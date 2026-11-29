@@ -21,7 +21,7 @@ Cell tokens (idea copied from extract_research.py's Cell): number; 'g' = printed
 value 0, obs = traces); '-' = printed dash, pas d'observation (NA, not_applicable, obs = no_observation);
 'oi' = printed "O.I." alone (NA, not_applicable, obs = incomplete); '<number>oi' = a value printed with "O.I."
 (value kept, obs = incomplete); 'x' = printed "×", nombre de jours non observés (NA, not_applicable,
-obs = days_not_observed); '?' = illegible (NA, illegible); trailing '!' = ocr_corrected; trailing 'd' = cell hidden in the binding gutter and
+obs = days_not_observed); 'n' = printed "»" (néant: value 0, obs = nil; sgt1929 Manoubia wind table only); '?' = illegible (NA, illegible); trailing '!' = ocr_corrected; trailing 'd' = cell hidden in the binding gutter and
 typed as the printed Année minus the other months (flag derived_from_totals; its annual check is then
 not independent).
 Printed annual totals (Année) are checks, not rows.
@@ -70,6 +70,8 @@ class Cell:
             self.value, self.flag, self.obs = None, "not_applicable", PRINTED[t]
         elif t == "g":
             self.value, self.obs = Decimal(0), PRINTED[t]
+        elif t == "n":   # printed "»" (néant, sgt1929 Manoubia wind table): nothing, value 0
+            self.value, self.obs = Decimal(0), "nil"
         else:
             self.value = Decimal(t)
 
@@ -104,7 +106,8 @@ def parse(path, ed):
             for k, v1, v2 in re.findall(r'(\w+)=(?:"([^"]*)"|(\S+))', head[len(name):]):
                 cur[k] = v1 or v2
             for k in ("view", "page", "year", "split"):
-                cur[k] = int(cur[k])
+                if k in cur:
+                    cur[k] = int(cur[k])
             secs.append(cur)
             continue
         if line.startswith("img:"):
@@ -151,6 +154,16 @@ FLAGS[("sgt1930", "Menzel-Temime", "spr")] = "total_mismatch"
 # sgt1929 p.283 (f311) Ben-Gardane: the extrême maxima "42.0 Août" is printed alone one line below the station's
 # line (in the blank gap before Gafsa); typed on the Ben-Gardane line.
 FLAGS[("sgt1929", "Ben-Gardane", "amax")] = "row_realigned"
+# sgt1929 p.284 (f312) Manoubia, rainfall Juillet SE printed "8" (no decimal; clear on a zoomed crop) while the
+# SE Année 19.1 is the sum of the other months: kept as printed, flagged.
+FLAGS[("sgt1929", "rain", "Juillet", "SE")] = "total_mismatch"
+# sgt1926 p.278-280 (temperature means 1901-1925): month / season cells contradicting both the mean of their
+# months (or the season / Année means) and moyenne = (minima + maxima) / 2, every digit clear on zoomed crops;
+# the misprinted cell is identified (e.g. Thala Mai maxima 29.72 for 24.72 restores both the Print. and the
+# Année means and the midpoint); kept as printed, flagged.
+for _k in (("Aïn-Draham", "mean", "aut"), ("Thala", "max", "m05"), ("Mactar", "min", "m12"),
+           ("Ben-Gardane", "mean", "m09")):
+    FLAGS[("sgt1926",) + _k] = "total_mismatch"
 FAIL_NOTES = {
     "meteo_climate": "Both failures re-read on zoomed native-resolution crops; printed values kept. sgt1930 p. 286 "
                      "Béja, mois le plus froid: maxima 14.6, minima 4.1, moyenne 10.3, every digit clear (the "
@@ -266,6 +279,27 @@ _FN_LATE = {
         " sgt1927 (1901-1925 means): Thala October mean 32, but the printed running total from September is 71 "
         "(36 + 32 = 68); the months add to 445 against an Année of 448 and Automne fails.",
 }
+FAIL_NOTES["meteo_temperature_means"] = (
+    "Every failure re-read on zoomed native-resolution crops; printed values kept. Identified misprints (flagged "
+    "`total_mismatch`): p. 278 Aïn-Draham Moyennes Autom. printed 16.17 (months and (minima + maxima) / 2 both "
+    "give 16.77); p. 279 Thala Maxima Mai printed 29.72 (24.72 restores the Print. 19.86, the Année 21.51 and the "
+    "midpoint 17.38); Mactar Minima Décembre printed 7.79 (2.79 restores the Hiver 1.93, the Année 8.97 and the "
+    "midpoint 6.40); p. 280 Ben-Gardane Moyennes Septembre printed 27.84 (25.84 restores the Autom. 21.50, the "
+    "Année 19.25 and the midpoint). Small printed inconsistencies, cell not identifiable (every digit clear): "
+    "p. 278 Bizerte Maxima Print. (19.89 vs 19.93) and Année (22.14 vs 22.16), Bizerte Avril moyenne 15.51 vs "
+    "midpoint 15.56; p. 279 Le Kef Minima Hiver (3.32 vs 3.29), Le Kef Décembre moyenne 8.27 vs midpoint 8.23; "
+    "p. 281 Médenine Minima Autom. 15.74 (months give 15.54), Maxima Autom. 28.34 (28.28), Octobre moyenne 22.25 "
+    "vs midpoint 22.15, Autom. moyenne 21.94 vs midpoint 22.04. p. 279 Le Kef Extrêmes Minima Print. printed -1 "
+    "although Mars is printed -5 (both clear): printed inconsistency.")
+FAIL_NOTES["meteo_humidity_means"] = (
+    "Every failure re-read on zoomed native-resolution crops; printed values kept (every digit clear, printed "
+    "inconsistencies, cell not identifiable): p. 280 Souk-el-Arba Moyennes Hiver printed 71 (Décembre 71, Janvier "
+    "73, Février 73 give 72.3); p. 281 Marsa Minima Eté printed 39 (Juin 34, Juillet 33, Août 36); p. 283 "
+    "Tatahouine Minima Automne printed 27 (Septembre 17, Octobre 31, Novembre 23).")
+FAIL_NOTES["meteo_rain_by_wind"] = (
+    "p. 284 rainfall SE: Juillet printed \"8\" (no decimal point, unlike every other rainfall cell; clear on a "
+    "zoomed crop) while the printed Année 19.1 = Février 2.3 + Mai 1.1 + Novembre 15.7: the Juillet cell is "
+    "evidently a misprint (broken \"»\" or \"0\"), kept as printed and flagged `total_mismatch`.")
 for _k, _v in _FN_LATE.items():
     FAIL_NOTES[_k] = FAIL_NOTES.get(_k, "") + _v
 
@@ -442,6 +476,119 @@ def means_cells(sec):
     return out
 
 
+# d) means 1901-1925 of temperature (sgt1926) and relative humidity (sgt1928): printed line -> (measure,
+# measure_fr, kind). kind "avg": a mean of daily values (season = mean of its three months, Année = mean of the
+# twelve); "min" / "max": an extreme (season = lowest / highest of its three months, Année = of the twelve).
+MEANS2 = {
+    "tempmeans": dict(out="meteo_temperature_means", table_id="temperature_means", unit="degC",
+                      title="Températures moyennes et extrêmes mensuelles, saisonnales et annuelles", lines={
+        "min": ("temp_mean_min", "Minima", "avg"),
+        "max": ("temp_mean_max", "Maxima", "avg"),
+        "mean": ("temp_mean", "Moyennes", "avg"),
+        "emin": ("temp_extreme_min", "Extrêmes : Minima", "min"),
+        "emax": ("temp_extreme_max", "Extrêmes : Maxima", "max")}, tol=Decimal("0.015"), tol_mid=Decimal("0.015")),
+    "hummeans": dict(out="meteo_humidity_means", table_id="humidity_means", unit="percent",
+                     title="Humidité relative. Moyennes et extrêmes mensuelles et annuelles", lines={
+        "mean": ("humidity_mean", "Moyennes", "avg"),
+        "min": ("humidity_min", "Minima", "min"),
+        "max": ("humidity_max", "Maxima", "max")}, tol=Decimal(1), tol_mid=None),
+}
+MEANS2_COLS = [(f"m{i:02d}", MONTHS[i - 1], MONTHS_FR[i - 1], "month") for i in range(1, 13)]
+MEANS2_COLS += [("yr", "year", "Année", "year"), ("win", "winter", "Hiver", "season"),
+                ("spr", "spring", "Printemps", "season"), ("sum", "summer", "Eté", "season"),
+                ("aut", "autumn", "Automne", "season")]
+SEASON2 = {"win": ("m12", "m01", "m02"), "spr": ("m03", "m04", "m05"), "sum": ("m06", "m07", "m08"),
+           "aut": ("m09", "m10", "m11"), "yr": tuple(f"m{i:02d}" for i in range(1, 13))}
+
+
+def means2_cells(sec):
+    """Temperature (sgt1926 p. 278-281) or relative humidity (sgt1928 p. 280-283) by station: means and extremes
+    of the period 1901-1925 for each month, season and the year. These exist only as means / extremes of the
+    period, so every printed cell is stored (seasons and Année included). Checks: for a mean line, each season
+    and the Année = the mean of its months within rounding (0.015 degC, 1 percent); for an extreme line, the
+    season / Année = the lowest (minima) or highest (maxima) of its months; in every column the minima <= the
+    moyenne <= the maxima, and for temperatures the extremes lie outside the mean minima / maxima and the
+    moyenne = (minima + maxima) / 2 within 0.015."""
+    spec = MEANS2[sec["table"]]
+    t = spec["out"]
+    lines = defaultdict(dict)
+    for r in sec["rows"]:
+        lines[(r["region"], r["station"])][r["label"]] = r
+    out = []
+    for (region, station), ls in lines.items():
+        tag = f"{sec['ed']} p.{sec['page']} (f{sec['view']}) {station}"
+        for lab, r in ls.items():
+            c = r["cells"]
+            kind = spec["lines"][lab][2]
+            for agg, ms in SEASON2.items():
+                vals = [c[m].value for m in ms]
+                if any(v is None for v in vals) or c[agg].value is None or c[agg].flag == "derived_from_totals":
+                    continue
+                if kind == "avg":
+                    got = (ssum(vals) / len(vals)).quantize(Decimal("0.001"))
+                    CHK.eq(t, f"{tag} {lab}: mean of months vs {agg}", got, c[agg].value, spec["tol"])
+                else:
+                    CHK.eq(t, f"{tag} {lab}: {kind} of months vs {agg}", (min if kind == "min" else max)(vals),
+                           c[agg].value)
+        order = [x for x in (("emin", "min", "mean", "max", "emax") if "emin" in spec["lines"] else
+                             ("min", "mean", "max")) if x in ls]
+        for col, *_ in MEANS2_COLS:
+            vals = [(x, ls[x]["cells"][col].value) for x in order if ls[x]["cells"][col].value is not None]
+            for (a, va), (b, vb) in zip(vals, vals[1:]):
+                CHK.n[t] += 1
+                if va > vb:
+                    CHK.fail[t].append(f"{tag} {col}: {a} {va} > {b} {vb}")
+            if spec["tol_mid"] is not None and all(x in ls for x in ("min", "mean", "max")):
+                mn, me, mx = (ls[x]["cells"][col].value for x in ("min", "mean", "max"))
+                if None not in (mn, me, mx):
+                    CHK.eq(t, f"{tag} {col}: moyenne vs (minima + maxima) / 2", (mn + mx) / 2, me, spec["tol_mid"])
+        for lab, r in ls.items():
+            meas, mfr, _ = spec["lines"][lab]
+            for col, en, fr, level in MEANS2_COLS:
+                cell = r["cells"][col]
+                out.append({"census": sec["ed"], "table_id": spec["table_id"], "gallica_ark": sec["ark"],
+                            "source_page": sec["page"], "gallica_view": sec["view"], "year": None,
+                            "region": region, "station": station, "period": sec["period"], "level": level,
+                            "month": en, "month_fr": fr, "measure": meas, "measure_fr": mfr, "unit": spec["unit"],
+                            "value": cell.value, "obs": cell.obs,
+                            "flag": FLAGS.get((sec["ed"], station, lab, col), cell.flag)})
+    return out
+
+
+# sgt1929 p. 284 Manoubia: printed block -> (measure, measure_fr, unit)
+WIND_BLOCKS = {
+    "rain": ("rainfall", "Hauteur de pluie en millimètres pour chaque direction de vent", "mm"),
+    "freq": ("rainy_wind_frequency", "Fréquence des vents pluvieux observés", "observations"),
+    "dry": ("dry_day_dominant_wind", "Direction du vent dominant pendant les jours sans pluie", "days"),
+}
+WIND_DIRS = ["N", "NE", "E", "SE", "S", "SW", "W", "NW"]
+
+
+def wind_cells(sec):
+    """Station centrale de la Manoubia de Tunis, année 1929 (sgt1929 p. 284): three blocks of month lines by wind
+    direction. The printed Année line of each block is a check (= sum of the twelve months), not a row."""
+    t, out = "meteo_rain_by_wind", []
+    for r in sec["rows"]:
+        c = r["cells"]
+        if r["label"] == "Année":
+            months = [x for x in sec["rows"] if x["region"] == r["region"] and x["label"] != "Année"]
+            for d in WIND_DIRS:
+                CHK.eq(t, f"{sec['ed']} p.{sec['page']} (f{sec['view']}) {r['region']} {d}: months vs Année",
+                       ssum(m["cells"][d].value for m in months), c[d].value)
+            continue
+        meas, mfr, unit = WIND_BLOCKS[r["region"]]
+        i = MONTHS_FR.index(r["label"])
+        for d in WIND_DIRS:
+            cell = c[d]
+            out.append({"census": sec["ed"], "table_id": "manoubia_rain_by_wind", "gallica_ark": sec["ark"],
+                        "source_page": sec["page"], "gallica_view": sec["view"], "year": sec["year"],
+                        "station": sec["station"], "month": MONTHS[i], "month_fr": r["label"],
+                        "wind_direction": d, "measure": meas, "measure_fr": mfr, "unit": unit,
+                        "value": cell.value, "obs": cell.obs,
+                        "flag": FLAGS.get((sec["ed"], r["region"], r["label"], d), cell.flag)})
+    return out
+
+
 DOC = {
     "census": "Source edition (`sgt1936` = *Statistique générale de la Tunisie*, 1936 edition).",
     "table_id": "`rainfall_solar_year` = *Relevé pluviométrique, année (solaire)*.",
@@ -580,6 +727,99 @@ TABLES = {
              "obs": "`traces` (\"gttes\", gouttes: value 0); `no_observation` (\"—\", value NA).",
              "flag": "Empty, `not_applicable` (dash printed), `derived_from_totals` (sgt1930 p. 290 Sfax "
                      "1926-1930 Hiver, broken type, typed as the sum of its three months)."}),
+    "meteo_temperature_means": dict(
+        title_fr="Températures moyennes et extrêmes mensuelles, saisonnales et annuelles de la période 1901-1925",
+        title_en="Mean and extreme temperatures by month, season and year, 1901-1925, by station", idx=5,
+        dims=["station", "period", "level", "month", "month_fr", "measure", "measure_fr", "unit"],
+        rows_text="(one per station, printed line and printed column: twelve months, the Année and four seasons; "
+                  "five lines per station: mean minima, mean maxima, mean temperature, extreme minima, extreme "
+                  "maxima). This retrospective table exists only as means and extremes of the period 1901-1925 "
+                  "(the yearly values behind them are not printed), so the means are stored: every printed "
+                  "cell, the seasons and the Année included; `year` is NA",
+        check_text="for the three mean lines, each season and the Année = the mean of its three / twelve months "
+                   "within 0.015 degC (two-decimal rounding); for the extreme lines, the season / Année = the "
+                   "lowest (minima) or highest (maxima) of its months; in every column extreme minima <= mean "
+                   "minima <= moyenne <= mean maxima <= extreme maxima; moyenne = (minima + maxima) / 2 within "
+                   "0.015",
+        doc={"table_id": "`temperature_means` = *d) Températures moyennes et extrêmes mensuelles, saisonnales et "
+                         "annuelles de la période 1901-1925* (sgt1926).",
+             "source_page": "Printed page number (one page per view, five stations per page).",
+             "year": "NA (means of a period: see `period`).",
+             "station": "Station heading as printed (capitals on the page; typed in title case with accents "
+                        "restored).",
+             "period": "`1901-1925`.",
+             "level": "`month`, `season` or `year`.",
+             "month": "Month (English), season (`winter` = December-February, `spring` = March-May, `summer` = "
+                      "June-August, `autumn` = September-November) or `year`.",
+             "month_fr": "Column heading (Année, Hiver D.J.F., Print. M.A.M., Eté J.J.A., Autom. S.O.N. typed "
+                         "in full).",
+             "measure": "`temp_mean_min` (mean of the daily minima), `temp_mean_max` (mean of the daily maxima), "
+                        "`temp_mean` (mean temperature), `temp_extreme_min` / `temp_extreme_max` (lowest / "
+                        "highest temperature observed over the period).",
+             "measure_fr": "Line label as printed.",
+             "unit": "`degC` (means to two decimals, extremes in whole degrees).",
+             "value": "Value as printed (negative extremes printed \"— 4\" stored -4).",
+             "obs": "Empty (every cell printed).",
+             "flag": "Empty, `derived_from_totals` (broken type typed from the other cells: Thala Maxima Hiver "
+                     "= mean of its months, Kairouan Maxima Autom. = 2 x moyenne - minima), `total_mismatch` "
+                     "(identified misprint, see Validation)."}),
+    "meteo_humidity_means": dict(
+        title_fr="Humidité relative. Moyennes et extrêmes mensuelles et annuelles observées durant la période "
+                 "1901-1925",
+        title_en="Relative humidity: mean and extremes by month, season and year, 1901-1925, by station", idx=6,
+        dims=["region", "station", "period", "level", "month", "month_fr", "measure", "measure_fr", "unit"],
+        rows_text="(one per station, printed line and printed column: twelve months, the Année and four seasons; "
+                  "three lines per station: moyennes, minima, maxima). This retrospective table exists only as "
+                  "means and extremes of the period 1901-1925, so the means are stored: every printed cell, "
+                  "the seasons and the Année included; `year` is NA",
+        check_text="for the moyennes, each season and the Année = the mean of its three / twelve months within "
+                   "1 percent (whole-percent rounding); the minima / maxima of a season or the Année = the "
+                   "lowest / highest of its months; in every column minima <= moyenne <= maxima",
+        doc={"table_id": "`humidity_means` = *Humidité relative. Moyennes et extrêmes mensuelles et annuelles "
+                         "observées durant la période 1901-1925* (sgt1928).",
+             "source_page": "Printed page number (one page per view).",
+             "year": "NA (means of a period: see `period`).",
+             "region": "Region heading as printed (capitals on the page, typed in title case), e.g. `Kroumirie`.",
+             "station": "Station heading as printed.",
+             "period": "`1901-1925`.",
+             "level": "`month`, `season` or `year`.",
+             "month": "Month (English), season (`winter` = December-February, `spring`, `summer`, `autumn` = "
+                      "September-November) or `year`.",
+             "month_fr": "Column heading as printed.",
+             "measure": "`humidity_mean` (mean relative humidity), `humidity_min` / `humidity_max` (lowest / "
+                        "highest relative humidity observed over the period).",
+             "measure_fr": "Line label as printed.",
+             "unit": "`percent` (relative humidity, whole percent).",
+             "value": "Value as printed; NA when a dash is printed.",
+             "obs": "`no_observation` (\"—\", value NA). Empty otherwise.",
+             "flag": "Empty, `not_applicable` (dash printed: see `obs`)."}),
+    "meteo_rain_by_wind": dict(
+        title_fr="Station centrale de la Manoubia de Tunis, année 1929 : hauteur de pluie et fréquence des vents "
+                 "pluvieux par direction de vent, direction du vent dominant pendant les jours sans pluie",
+        title_en="Tunis (Manoubia) central station, 1929: rainfall and rainy-wind frequency by wind direction and "
+                 "month, and dominant wind direction on days without rain", idx=7,
+        dims=["station", "month", "month_fr", "wind_direction", "measure", "measure_fr", "unit"],
+        rows_text="(one per block, month and wind direction: three blocks x 12 months x 8 directions). The printed "
+                  "Année line of each block is a check, not a row",
+        check_text="Année = sum of the twelve months, for each block and direction",
+        doc={"table_id": "`manoubia_rain_by_wind` = *Station centrale de la Manoubia de Tunis, année 1929* "
+                         "(sgt1929 p. 284).",
+             "source_page": "Printed page number.",
+             "year": "Calendar year of the observations (1929).",
+             "station": "`Tunis (Manoubia)` (the name used for the station in part c).",
+             "month": "Month (English); `month_fr` as printed.",
+             "month_fr": "Month as printed.",
+             "wind_direction": "Wind direction column as printed (N, NE, E, SE, S, SW, W, NW).",
+             "measure": "`rainfall` (height of rain fallen with that wind), `rainy_wind_frequency` (number of "
+                        "observations of that rainy wind), `dry_day_dominant_wind` (number of days without rain "
+                        "on which that wind was dominant).",
+             "measure_fr": "Block heading as printed.",
+             "unit": "`mm`, `observations` or `days`.",
+             "value": "Value as printed; 0 for a printed \"»\" (nothing) and for \"0\" (in the rainfall block "
+                      "the key reads \"gouttes = O\": traces, value 0).",
+             "obs": "`nil` (\"»\" printed: nothing); `traces` (\"0\" in the rainfall block, gouttes). Empty "
+                    "otherwise.",
+             "flag": "Empty or `total_mismatch` (rainfall Juillet SE, see Validation)."}),
 }
 
 SURVEY = {
@@ -628,16 +868,26 @@ SURVEY = {
                "essentielles fournies par les principales régions tunisiennes (année 1929)*, one spread, same "
                "columns as sgt1930, 30 localités, footnotes (1)-(2); transcribed (meteo_climate, "
                "meteo_sgt1929_cd.txt). f312 (p. 284) *Station centrale de la Manoubia de Tunis, année 1929*: "
-               "rainfall by wind direction and month, frequency of rainy winds, dominant wind on rainy days (fits "
-               "no meteo_ table; not transcribed). No part d) (means) is printed.",
-    "sgt1928": "f806-f835 Météorologie, parts a)-d) (views per part not yet surveyed page by page).",
+               "rainfall (mm) and frequency of rainy winds by wind direction and month, direction of the dominant "
+               "wind on days without rain, each with an Année line; transcribed (meteo_rain_by_wind, "
+               "meteo_sgt1929_wind.txt). No part d) (means) is printed.",
+    "sgt1928": "f806-f835 Météorologie, printed pages 254-283. f806-f812 (p. 254-260) a) relevé pluviométrique de "
+               "l'année agricole 1927-1928; f813 blank; f814-f829 (p. 262-277) b) année 1928, eight mm | jours "
+               "spreads; f830|f831 (p. 278-279) c) données climatologiques essentielles 1928; f832-f835 (p. "
+               "280-283) *Humidité relative. Moyennes et extrêmes mensuelles et annuelles observées durant la "
+               "période 1901-1925*, 31 stations under region headings (Kroumirie ... Extrême Sud), three lines "
+               "each (Moyennes, Minima, Maxima), columns Janvier-Décembre, Année, Hiver, Printemps, Eté, Automne; "
+               "transcribed (meteo_humidity_means, meteo_sgt1928_hum.txt).",
     "sgt1927": "f282-f287 a) relevé pluviométrique de l'année agricole 1926-1927; f288-f303 b) année solaire 1927 "
                "(mm | jours spreads); f304|f305 c) données climatologiques essentielles 1927; f306|f307 d) période "
                "1901-1925, pluies moyennes mensuelles, saisonnières et annuelles (année agricole à partir de "
                "septembre).",
     "sgt1926": "f819-f825 a) année agricole 1925-1926; f826-f839 b) année solaire 1926; f840|f841 c) données "
-               "climatologiques essentielles 1926; f842-f845 d) températures moyennes et extrêmes mensuelles, "
-               "saisonnières et annuelles 1901-1925.",
+               "climatologiques essentielles 1926; f842-f845 (p. 278-281) d) *Températures moyennes et extrêmes "
+               "mensuelles, saisonnales et annuelles de la période 1901-1925*, five stations per page, 20 "
+               "stations, five lines each (Minima, Maxima, Moyennes, Extrêmes Minima, Extrêmes Maxima), columns "
+               "J-D, Année, Hiver, Print., Eté, Autom.; transcribed (meteo_temperature_means, "
+               "meteo_sgt1926_d.txt).",
     "sgt1925": "f309-f315 a) année agricole 1924-1925; f316-f329 b) année solaire 1925; f330|f331 c) données "
                "climatologiques 1925; f332-f334 d) pluviométrie agricole 1900-1901 à 1924-1925 (five-year means).",
     "sgt1924": "f1247-f1251 a) année agricole 1923-1924; f1252-f1263 b) année solaire 1924; f1264|f1265 c) données "
@@ -661,7 +911,13 @@ PLANNED = [
     ("meteo_climate", "c) données climatologiques essentielles (temperatures, pressure, humidity, wind ... by "
      "region/station and month, with `measure`/`measure_fr` and `unit`), sgt1922-sgt1930"),
     ("meteo_means", "d) retrospective tables that exist only as means (five-year means 1900-1920 / 1900-1925, "
-     "decade means 1911-1920, temperatures 1901-1925, rainfall means 1901-1925), stored with `period`"),
+     "decade means 1911-1920, rainfall means 1901-1925), stored with `period`"),
+    ("meteo_temperature_means", "d) temperature means and extremes 1901-1925 by station, month, season and "
+     "year (sgt1926), stored with `period` and `level` (means only)"),
+    ("meteo_humidity_means", "relative humidity means and extremes 1901-1925 by station, month, season and year "
+     "(sgt1928), stored with `period` and `level` (means only)"),
+    ("meteo_rain_by_wind", "Tunis (Manoubia) 1929: rainfall, rainy-wind frequency and dry-day dominant wind by "
+     "wind direction and month (sgt1929 p. 284)"),
 ]
 
 
@@ -682,6 +938,10 @@ def build(write=True):
             recs["meteo_climate"] += climate_cells(s)
         if s["table"] == "means":
             recs["meteo_means"] += means_cells(s)
+        if s["table"] in MEANS2:
+            recs[MEANS2[s["table"]]["out"]] += means2_cells(s)
+        if s["table"] == "rainwind":
+            recs["meteo_rain_by_wind"] += wind_cells(s)
     # The printed key gives "×" a different meaning by edition: sgt1928 (and sgt1926) "pluie non mesurée"
     # (rain not measured); sgt1929-sgt1936 "nombre de jours non observés / le nombre de jours manque".
     for rows in recs.values():
@@ -709,11 +969,10 @@ def build(write=True):
 
 
 REMAINING = ("Transcribed: sgt1936 f123-f144 (complete), sgt1935 f166-f183 (complete), sgt1930 f818-f849 "
-             "(parts a)-d), complete) and sgt1929 f284-f311 (parts a)-c)). NOT YET TRANSCRIBED: sgt1929 f312 "
-             "(Manoubia rainfall by wind direction and month: fits no existing meteo_ table, would need a table "
-             "of its own); every Météorologie page of sgt1928 (f806-f835), sgt1927 (f282-f307), sgt1926 "
-             "(f819-f845), sgt1925 (f309-f334), sgt1924 (f1247-f1268), sgt1923 (f745-f764) and sgt1922 "
-             "(f255-f273). meteo_climate holds sgt1929-sgt1930; meteo_means holds sgt1930 only.")
+             "(parts a)-d), complete), sgt1929 f284-f312 (complete), sgt1928 f806-f835 (complete; f832-f835 "
+             "humidity means in meteo_humidity_means), sgt1927 f282-f307, sgt1926 f819-f845 (f842-f845 "
+             "temperature means in meteo_temperature_means). NOT YET TRANSCRIBED: every Météorologie page of "
+             "sgt1925 (f309-f334), sgt1924 (f1247-f1268), sgt1923 (f745-f764) and sgt1922 (f255-f273).")
 
 
 def write_md(out, spec, rows, cols, eds, fails):

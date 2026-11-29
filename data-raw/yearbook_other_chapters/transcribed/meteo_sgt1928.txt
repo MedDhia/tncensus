@@ -11,7 +11,7 @@
 #      (p. 278-279): TRANSCRIBED in meteo_sgt1928_cd.txt.
 #   f832-f835 (p. 280-283): "Humidité relative. Moyennes et extrêmes mensuelles et annuelles observées durant la
 #      période 1901-1925" (Moyennes / Minima / Maxima per month, season, year, by region and station). Not a rainfall
-#      table: fits no meteo_ table (meteo_means holds rainfall means). NOT TRANSCRIBED.
+#      table: transcribed separately in meteo_sgt1928_hum.txt (table meteo_humidity_means).
 # Every cell typed from native-resolution crops (hires.py page(ark, view)); no OCR (tesseract not available).
 # Printed key (head of part b): "Signes conventionnels : — pas d'observation; × pluie non mesurée; O gouttes;
 # OI observations incomplètes". Tokens: number; g = bare "0"/"O" or "gouttes" in a mm column (traces, 0);

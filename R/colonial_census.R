@@ -22,7 +22,7 @@
 #'   (semicolon-separated when a series spans several volumes),
 #'   \code{n_rows}, and \code{value_type} (\code{"count"}, \code{"percent"},
 #'   \code{"rate"}, \code{"francs"} for money amounts (francs, centimes
-#'   kept), \code{"hectares"} for areas, \code{"millimetres"} for rainfall, or \code{"mixed"} for tables whose
+#'   kept), \code{"hectares"} for areas, \code{"millimetres"} for rainfall, \code{"celsius"} for temperatures, or \code{"mixed"} for tables whose
 #'   \code{measure} column mixes counts, shares, areas or amounts (a
 #'   \code{unit} column then gives each row's unit where printed).
 #'

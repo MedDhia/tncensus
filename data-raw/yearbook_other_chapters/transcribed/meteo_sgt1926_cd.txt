@@ -65,5 +65,5 @@ Tatahouine | 123.8 31 37.6 20.0 28.8 16.1 6.2 11.1 48.0 Juin 2.0 Janv. 27.9 13.9
 # Gafsa (p. 280); Metlaoui, Tozeur, Kebili, Médenine, Tatahouine (p. 281). For each station five lines: Minima,
 # Maxima, Moyennes (mean temperatures, °C to two decimals), Extrêmes Minima, Extrêmes Maxima (whole °C, negatives
 # printed "— 4"); columns J F M A M J J A S O N D, Année, Hiver (D.J.F.), Print. (M.A.M.), Eté (J.J.A.), Autom.
-# (S.O.N.). NOT TRANSCRIBED: no section type covers temperatures (@means / meteo_means hold rainfall means only,
+# (S.O.N.). Transcribed separately in meteo_sgt1926_d.txt (table meteo_temperature_means); formerly not transcribed because no section type covered temperatures (@means / meteo_means hold rainfall means only,
 # stored as measure rainfall_mean in mm); this needs a new section type (e.g. @tempmeans) in extract_meteo.py.

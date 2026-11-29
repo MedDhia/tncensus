@@ -346,6 +346,9 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`meteo_means`](#meteo_means) | rainfall_means | by edition | 2,074 | millimetres | Mean monthly, seasonal and annual rainfall by station and period |
 | [`commerce_weights_measures`](#commerce_weights_measures) | weights_a;weights_b;weights_c | by edition | 368 | mixed | Weights and measures: first and periodic verification of instruments |
 | [`commerce_chemistry_lab`](#commerce_chemistry_lab) | chemistry | by edition | 842 | count | Chemistry laboratory: analyses made, by nature of sample and service |
+| [`meteo_temperature_means`](#meteo_temperature_means) | temperature_means | by edition | 1,700 | celsius | Mean and extreme temperatures by month, season and year, 1901-1925, by station |
+| [`meteo_humidity_means`](#meteo_humidity_means) | humidity_means | by edition | 1,581 | percent | Relative humidity: mean and extremes by month, season and year, 1901-1925, by station |
+| [`meteo_rain_by_wind`](#meteo_rain_by_wind) | manoubia_rain_by_wind | by edition | 288 | mixed | Tunis (Manoubia) central station, 1929: rainfall and rainy-wind frequency by wind direction and month, and dominant wind direction on days without rain |
 
 ### eur1906_t1_circonscription_nationality
 
@@ -18129,3 +18132,338 @@ Source `sgt`, table chemistry, printed pages by edition. 842 rows. Value type: c
 | Code | Printed label | N |
 |---|---|---:|
 | `analyses` |  | 842 |
+
+### meteo_temperature_means
+
+**Températures moyennes et extrêmes mensuelles, saisonnales et annuelles de la période 1901-1925**  
+*Mean and extreme temperatures by month, season and year, 1901-1925, by station*
+
+Source `sgt`, table temperature_means, printed pages by edition. 1,700 rows. Value type: celsius. Flags: (empty) 1,694, total_mismatch 4, derived_from_totals 2. Notes and validation: [`../yearbook_other_chapters/csv/meteo_temperature_means.md`](../yearbook_other_chapters/csv/meteo_temperature_means.md).
+
+| Column | Description |
+|---|---|
+| `census` | Source volume: `eur1906` (1906 European census), `ind1931` (1931 indigenous census), or the *Statistique générale* edition the value is taken from (`sgt1922` ... `sgt1939`). |
+| `table_id` | Table number or letter as printed (`text` for tables printed in the commentary). |
+| `gallica_ark` | Gallica ark of the bound volume holding that edition (views are numbered within it). |
+| `source_page` | Printed page number. |
+| `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
+| `year` | Year the figure refers to. |
+| `station` | Coded dimension. |
+| `period` | Coded dimension. |
+| `level` | Coded dimension. |
+| `month` | Coded dimension. |
+| `month_fr` | Printed French label for `month`. |
+| `measure` | Coded dimension. |
+| `measure_fr` | Printed French label for `measure`. |
+| `unit` | Coded dimension. |
+| `value` | The printed figure. |
+| `obs` | Coded dimension. |
+| `flag` | Data-quality flag; see the legend at the top. |
+
+`station`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `Aïn-Draham` |  | 85 |
+| `Ben-Gardane` |  | 85 |
+| `Bizerte` |  | 85 |
+| `Djerba` |  | 85 |
+| `Gabès` |  | 85 |
+| `Gafsa` |  | 85 |
+| `Kairouan` |  | 85 |
+| `Kébili` |  | 85 |
+| `Le Kef` |  | 85 |
+| `Mactar` |  | 85 |
+| `Metlaoui` |  | 85 |
+| `Médenine` |  | 85 |
+| `Sfax` |  | 85 |
+| `Souk-el-Arba` |  | 85 |
+| `Sousse` |  | 85 |
+| `Tabarka` |  | 85 |
+| `Tatahouine` |  | 85 |
+| `Thala` |  | 85 |
+| `Tozeur` |  | 85 |
+| `Tunis` |  | 85 |
+
+`period`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `1901-1925` |  | 1,700 |
+
+`level`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `month` |  | 1,200 |
+| `season` |  | 400 |
+| `year` |  | 100 |
+
+`month`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `april` | Avril | 100 |
+| `august` | Août | 100 |
+| `autumn` | Automne | 100 |
+| `december` | Décembre | 100 |
+| `february` | Février | 100 |
+| `january` | Janvier | 100 |
+| `july` | Juillet | 100 |
+| `june` | Juin | 100 |
+| `march` | Mars | 100 |
+| `may` | Mai | 100 |
+| `november` | Novembre | 100 |
+| `october` | Octobre | 100 |
+| `september` | Septembre | 100 |
+| `spring` | Printemps | 100 |
+| `summer` | Eté | 100 |
+| `winter` | Hiver | 100 |
+| `year` | Année | 100 |
+
+`measure`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `temp_extreme_max` | Extrêmes : Maxima | 340 |
+| `temp_extreme_min` | Extrêmes : Minima | 340 |
+| `temp_mean` | Moyennes | 340 |
+| `temp_mean_max` | Maxima | 340 |
+| `temp_mean_min` | Minima | 340 |
+
+`unit`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `degC` |  | 1,700 |
+
+`obs`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 1,700 |
+
+### meteo_humidity_means
+
+**Humidité relative. Moyennes et extrêmes mensuelles et annuelles observées durant la période 1901-1925**  
+*Relative humidity: mean and extremes by month, season and year, 1901-1925, by station*
+
+Source `sgt`, table humidity_means, printed pages by edition. 1,581 rows. Value type: percent. Flags: (empty) 1,573, not_applicable 8. Notes and validation: [`../yearbook_other_chapters/csv/meteo_humidity_means.md`](../yearbook_other_chapters/csv/meteo_humidity_means.md).
+
+| Column | Description |
+|---|---|
+| `census` | Source volume: `eur1906` (1906 European census), `ind1931` (1931 indigenous census), or the *Statistique générale* edition the value is taken from (`sgt1922` ... `sgt1939`). |
+| `table_id` | Table number or letter as printed (`text` for tables printed in the commentary). |
+| `gallica_ark` | Gallica ark of the bound volume holding that edition (views are numbered within it). |
+| `source_page` | Printed page number. |
+| `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
+| `year` | Year the figure refers to. |
+| `region` | Coded dimension. |
+| `station` | Coded dimension. |
+| `period` | Coded dimension. |
+| `level` | Coded dimension. |
+| `month` | Coded dimension. |
+| `month_fr` | Printed French label for `month`. |
+| `measure` | Coded dimension. |
+| `measure_fr` | Printed French label for `measure`. |
+| `unit` | Coded dimension. |
+| `value` | The printed figure. |
+| `obs` | Coded dimension. |
+| `flag` | Data-quality flag; see the legend at the top. |
+
+`region`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `Arad` |  | 51 |
+| `Bejaouas, Mogods, Bizerte` |  | 153 |
+| `Dakla et Thibar` |  | 153 |
+| `Extreme Sud` |  | 51 |
+| `Golfe de Tunis` |  | 306 |
+| `Hautes Plaines` |  | 204 |
+| `Kroumirie` |  | 51 |
+| `Metlaoui-Djerid` |  | 102 |
+| `Region de Gabes` |  | 102 |
+| `Region de Gafsa` |  | 102 |
+| `Region de Kairouan` |  | 153 |
+| `Region de Sfax` |  | 51 |
+| `Region de Sousse` |  | 102 |
+
+`station`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `Ben Ayech` |  | 51 |
+| `Ben-Gardane` |  | 51 |
+| `Bizerte` |  | 51 |
+| `Béja` |  | 51 |
+| `Chéri-Chéra` |  | 51 |
+| `Djerba` |  | 51 |
+| `El-Alem` |  | 51 |
+| `El-Aouïna` |  | 51 |
+| `El-Djem` |  | 51 |
+| `Fériana` |  | 51 |
+| `Gabès` |  | 51 |
+| `Gafsa` |  | 51 |
+| `Kairouan` |  | 51 |
+| `Korbous` |  | 51 |
+| `Le Kef` |  | 51 |
+| `Le Thibar` |  | 51 |
+| `Marsa` |  | 51 |
+| `Mateur` |  | 51 |
+| `Medjez-el-Bab` |  | 51 |
+| `Metlaoui` |  | 51 |
+| `Nabeul` |  | 51 |
+| `Redeyef` |  | 51 |
+| `Sakiet-Mine` |  | 51 |
+| `Sbeïtla` |  | 51 |
+| `Sfax` |  | 51 |
+| `Souk-el-Arba` |  | 51 |
+| `Sousse` |  | 51 |
+| `Tabarka` |  | 51 |
+| `Tatahouine` |  | 51 |
+| `Tozeur` |  | 51 |
+| `Tunis` |  | 51 |
+
+`period`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `1901-1925` |  | 1,581 |
+
+`level`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `month` |  | 1,116 |
+| `season` |  | 372 |
+| `year` |  | 93 |
+
+`month`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `april` | Avril | 93 |
+| `august` | Août | 93 |
+| `autumn` | Automne | 93 |
+| `december` | Décembre | 93 |
+| `february` | Février | 93 |
+| `january` | Janvier | 93 |
+| `july` | Juillet | 93 |
+| `june` | Juin | 93 |
+| `march` | Mars | 93 |
+| `may` | Mai | 93 |
+| `november` | Novembre | 93 |
+| `october` | Octobre | 93 |
+| `september` | Septembre | 93 |
+| `spring` | Printemps | 93 |
+| `summer` | Eté | 93 |
+| `winter` | Hiver | 93 |
+| `year` | Année | 93 |
+
+`measure`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `humidity_max` | Maxima | 527 |
+| `humidity_mean` | Moyennes | 527 |
+| `humidity_min` | Minima | 527 |
+
+`unit`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `percent` |  | 1,581 |
+
+`obs`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 1,573 |
+| `no_observation` |  | 8 |
+
+### meteo_rain_by_wind
+
+**Station centrale de la Manoubia de Tunis, année 1929 : hauteur de pluie et fréquence des vents pluvieux par direction de vent, direction du vent dominant pendant les jours sans pluie**  
+*Tunis (Manoubia) central station, 1929: rainfall and rainy-wind frequency by wind direction and month, and dominant wind direction on days without rain*
+
+Source `sgt`, table manoubia_rain_by_wind, printed pages by edition. 288 rows. Value type: mixed. Flags: (empty) 287, total_mismatch 1. Notes and validation: [`../yearbook_other_chapters/csv/meteo_rain_by_wind.md`](../yearbook_other_chapters/csv/meteo_rain_by_wind.md).
+
+| Column | Description |
+|---|---|
+| `census` | Source volume: `eur1906` (1906 European census), `ind1931` (1931 indigenous census), or the *Statistique générale* edition the value is taken from (`sgt1922` ... `sgt1939`). |
+| `table_id` | Table number or letter as printed (`text` for tables printed in the commentary). |
+| `gallica_ark` | Gallica ark of the bound volume holding that edition (views are numbered within it). |
+| `source_page` | Printed page number. |
+| `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
+| `year` | Year the figure refers to. |
+| `station` | Coded dimension. |
+| `month` | Coded dimension. |
+| `month_fr` | Printed French label for `month`. |
+| `wind_direction` | Coded dimension. |
+| `measure` | Coded dimension. |
+| `measure_fr` | Printed French label for `measure`. |
+| `unit` | Coded dimension. |
+| `value` | The printed figure. |
+| `obs` | Coded dimension. |
+| `flag` | Data-quality flag; see the legend at the top. |
+
+`station`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `Tunis (Manoubia)` |  | 288 |
+
+`month`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `april` | Avril | 24 |
+| `august` | Août | 24 |
+| `december` | Décembre | 24 |
+| `february` | Février | 24 |
+| `january` | Janvier | 24 |
+| `july` | Juillet | 24 |
+| `june` | Juin | 24 |
+| `march` | Mars | 24 |
+| `may` | Mai | 24 |
+| `november` | Novembre | 24 |
+| `october` | Octobre | 24 |
+| `september` | Septembre | 24 |
+
+`wind_direction`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `E` |  | 36 |
+| `N` |  | 36 |
+| `NE` |  | 36 |
+| `NW` |  | 36 |
+| `S` |  | 36 |
+| `SE` |  | 36 |
+| `SW` |  | 36 |
+| `W` |  | 36 |
+
+`measure`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `dry_day_dominant_wind` | Direction du vent dominant pendant les jours sans pluie | 96 |
+| `rainfall` | Hauteur de pluie en millimètres pour chaque direction de vent | 96 |
+| `rainy_wind_frequency` | Fréquence des vents pluvieux observés | 96 |
+
+`unit`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `days` |  | 96 |
+| `mm` |  | 96 |
+| `observations` |  | 96 |
+
+`obs`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 212 |
+| `nil` |  | 65 |
+| `traces` |  | 11 |
