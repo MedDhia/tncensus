@@ -1,0 +1,726 @@
+# sgt1928 (bpt6k91056510) f806-f835: "Météorologie", printed pages 254-283 (one page per view).
+# Survey:
+#   a) "Relevé pluviométrique de l'année agricole (1927-1928)", f806-f812 (p. 254-260), one table per page:
+#      Automne, Hiver, Printemps, Eté, Année 1927-28, Année 1901-1925 (normal). TRANSCRIBED below (@season).
+#   f813 (p. 261): blank.
+#   b) "Relevé pluviométrique" (année 1928, solar year), eight two-page spreads f814|f815 ... f828|f829
+#      (p. 262-277): left page stations + Millimètres de pluie Janvier-Novembre, right page Décembre, Total,
+#      Nombre de jours Janvier-Décembre, Total (split=11). TRANSCRIBED below (@rain). The scan of each right page
+#      repeats a sliver of the left page's Novembre column in the gutter (ignored).
+#   c) "Données climatologiques essentielles fournies par les principales régions tunisiennes", f830|f831
+#      (p. 278-279): TRANSCRIBED in meteo_sgt1928_cd.txt.
+#   f832-f835 (p. 280-283): "Humidité relative. Moyennes et extrêmes mensuelles et annuelles observées durant la
+#      période 1901-1925" (Moyennes / Minima / Maxima per month, season, year, by region and station). Not a rainfall
+#      table: fits no meteo_ table (meteo_means holds rainfall means). NOT TRANSCRIBED.
+# Every cell typed from native-resolution crops (hires.py page(ark, view)); no OCR (tesseract not available).
+# Printed key (head of part b): "Signes conventionnels : — pas d'observation; × pluie non mesurée; O gouttes;
+# OI observations incomplètes". Tokens: number; g = bare "0"/"O" or "gouttes" in a mm column (traces, 0);
+# "0.0" typed 0.0 (real zero); in the days columns "0" is a count of zero days; - = "—" (or nothing printed);
+# oi = "O.I." alone; x = "×" (sgt1928 key: pluie non mesurée; stored by extract_meteo.py as days_not_observed);
+# ? = illegible; trailing d = derived from the printed total.
+#
+# Part a) prints NO region headings in sgt1928 (groups separated by blank lines only): the region: lines are the
+# names used for the same groups in meteo_sgt1929.txt / sgt1930 part a), supplied (not printed).
+
+@season view=806 page=254 year=1928 split=6
+img: all
+cols: aut win spr sum yr nor
+region: Kroumirie
+Tabarka | 222.4 576.9 243.9 4.0 1047.2 988
+Sauvage | - 497.2 - - - -
+Aïn Draham | 272.6 1041.0 434.0 9.0 1756.6 1578
+El-Feïdja | 107.3 704.0 448.0 60.2 1319.5 1188
+# La Forestière: seasons add to 825.5, Année printed 825.0 (every digit clear on a zoomed crop): printed inconsistency.
+La Forestière | 71.0 401.1 301.4 52.0 825.0 -
+Oued Meliz | 55.4 208.3 153.7 9.9 427.3 -
+Bulla Régia | 40.5 312.0 138.0 14.0 504.5 -
+Souk-el-Arba | 133.6 224.8 124.7 29.0 512.1 436
+Fernana | 108.8 471.3 324.6 29.0 933.7 -
+Les Meknas | - 570.6 - - - -
+region: Mogods
+El-Guetma | 193.5 678.0 340.8 - - -
+Henchir-Sria | 152.5 457.1 238.0 12.3 859.9 -
+Sedjenane | 215.5 646.1 327.4 0.0 1189.0 -
+Oum-el-Aguareb | 153.0 389.4 287.7 5.8 835.9 -
+Rouiguiba I | 160.9 359.5 - - - -
+Rouiguiba II | 175.8 389.9 323.0 - - -
+Béja | 131.8 292.8 179.7 13.3 617.6 621
+Aïn-Essid | 102.2 328.5 216.4 0.0 647.1 -
+Le Munchar | 156.0 280.7 191.2 55.0 682.9 -
+Eddekila | 101.5 251.8 171.5 49.5 574.3 -
+Goussat-el-Bey | 98.6 259.2 128.1 8.0 493.9 -
+Chuiggui | - 293.1 140.0 - - 459
+Tindja | 102.0 359.3 133.9 0.0 595.2 -
+Bizerte (Carouba) | 175.4 438.4 207.6 0.4 821.8 595
+Bizerte (Contrôle) | - 514.1 - 0.0 - -
+region: Vallée Basse de la Medjerdah
+Utique I | 142.6 361.0 140.6 5.8 650.0 -
+Utique II | 142.6 361.0 140.6 5.8 650.0 -
+Mabtouha | 114.6 262.5 135.3 3.7 516.1 479
+El-Oggaline (Aïn-Rhelal) | - 348.2 139.7 4.9 - -
+Selma | 116.2 295.0 135.5 9.1 555.8 -
+De Carnières (Saint-Antoine) | 152.3 283.5 107.4 - - -
+De Carnières (A.S.I.H.) | 152.4 286.4 102.6 1.4 542.8 -
+Chougafa | 91.8 262.8 104.1 6.0 464.7 -
+Chaouat | 119.5 272.9 123.9 9.3 525.6 -
+
+@season view=807 page=255 year=1928 split=6
+img: all
+cols: aut win spr sum yr nor
+region: Vallée Basse de la Medjerdah
+Bordj Hadida | 88.6 267.3 125.6 7.4 488.9 -
+Sidi-Tabet | 124.9 268.9 119.8 13.2 526.8 -
+Djedeïda | 129.5 260.2 121.9 - - -
+Attar | - 273.3 - - - -
+El-Attar | - 297.9 - - - -
+Es-Souni | - 265.9 105.0 40.2 - -
+Tébourba | - 233.4 125.1 - - -
+El-Hattermine | - - 87.6 15.4 - -
+Bordj-Touta I | 96.8 236.9 134.8 62.2 530.7 -
+Bordj-Toum | 116.6 173.3 167.7 6.6 464.2 -
+Bordj-Toum (Saint Henri) | 115.8 277.8 176.3 7.5 577.4 -
+Bordj-Toum (Henchir-el-Bey) | - - 181.0 18.5 - -
+region: Golfe de Tunis
+Henchir-French | 154.0 219.0 119.4 47.7 540.1 -
+El-Hafsia | 126.4 255.6 106.2 18.5 506.7 -
+Massicault | 142.3 218.7 75.8 19.9 456.7 -
+Dridjat | 173.3 243.9 146.8 48.0 612.0 -
+# Mengoub: seasons add to 542.7, Année printed 537.7 (every digit clear on a zoomed crop): printed inconsistency.
+Mengoub | 170.7 227.7 123.2 21.1 537.7 -
+Fedjet-Kemaken | 138.5 241.5 106.1 13.1 499.2 -
+Khlédia | 105.0 231.6 106.1 20.5 463.2 -
+Bordj-Chakir | 160.9 276.9 121.6 7.0 566.4 425
+Dom. de la Foy (Cebala du Mornag) | - - 109.4 20.7 - -
+Saint Cyprien | 118.4 295.6 91.8 48.4 554.2 -
+M'Rira | 124.0 280.9 104.2 14.0 523.1 -
+Fouchana | - 265.1 93.3 17.4 - -
+Sedjoumi | 149.5 289.9 100.6 - - -
+Clos des Arcades | - 292.5 80.9 - - -
+Ecole Coloniale d'Agriculture | 214.0 315.2 129.1 2.7 661.0 -
+Service Botanique | 224.5 364.5 149.1 g 738.1 -
+El-Ariana | - - 103.4 1.0 - -
+La Soukra | 141.1 293.3 123.6 1.0 559.0 -
+Salammbô | - 352.9 173.6 0.0 - -
+El-Aouïna | 149.9 282.8 119.5 1.2 553.4 -
+Tunis (La Manoubia) | 154.5 325.0 92.6 3.3 575.4 405
+Tunis (Usine Elévatoire) | 173.5 330.1 124.5 0.9 629.0 -
+Tunis (Avenue Gambetta) | - - 126.8 1.1 - -
+Radès | 182.2 332.2 128.8 - - -
+Aïn-Kettan | 214.6 441.1 - - - -
+La Laverie (Douïmsi) | 181.7 384.8 144.4 12.8 723.7 -
+Kélibia | 204.0 357.0 133.0 0.0 694.0 394
+Menzel-Yahia | 179.9 - - - - -
+Menzel-Temime | 199.1 376.1 101.7 g 676.9 -
+
+@season view=808 page=256 year=1928 split=6
+img: all
+cols: aut win spr sum yr nor
+region: Golfe de Tunis
+Korbous | - - 121.1 0.5 - -
+Oued-el-Abid | 218.5 461.9 132.8 g 813.2 -
+Soltane | 198.5 292.9 101.7 2.5 595.6 -
+Fondouk-Djedid | - - - 1.6 - -
+Soliman | 242.7 240.4 77.1 0.5 560.7 471
+Kouba-Krira | 279.2 325.5 118.2 0.0 722.9 -
+Grombalia | 253.1 358.1 126.0 10.5 747.7 500
+Aïn-Tébornok | 251.3 392.6 152.3 16.3 812.5 -
+Bir-bou-Rekba | 80.6 252.3 43.6 1.7 378.2 -
+Hammamet | - 285.9 103.0 - - -
+Nabeul | 154.3 294.6 112.3 g 561.2 -
+region: Région de Dakla
+Bir-el-Akhdar | 177.5 169.5 115.2 25.5 487.7 -
+Medjez-el-Bab | 151.5 166.1 153.0 9.2 479.8 418
+Sidi-Abdallah (Ksar Tyr) | 148.6 193.5 120.2 - - -
+Montarnaud I | 146.4 215.5 131.6 36.3 529.8 -
+Montarnaud II | 124.5 184.2 122.4 39.7 470.8 -
+Melah-Rechga | 133.0 269.8 157.7 22.2 582.7 -
+Bordj-Sidi-Sabah | 168.5 219.4 128.9 - - -
+Beauce Tunisienne | 153.9 246.6 195.3 39.5 635.3 -
+Aïn-Tounga | 161.5 181.4 141.4 94.0 578.3 -
+Téboursouk | 143.5 316.8 232.0 44.1 736.4 526
+Sidi-Smaïl | - - - 44.0 - -
+Testour (Briouik) | - 249.6 164.4 54.0 - -
+Le Thibar | 113.5 323.0 176.1 32.0 644.6 652
+Zaouem | 123.0 243.0 174.0 7.2 547.2 460
+La Merdja | 94.1 - - - - 504
+Aïn-Garsa | 102.7 335.4 215.6 100.9 754.6 -
+Gafour (Ecole) | 131.2 220.9 115.0 - - -
+Gafour (supérieur) | 147.2 186.9 121.5 65.4 521.0 -
+Sidi-Ayed | 111.2 182.8 152.0 67.8 513.8 -
+Khalled | 129.0 298.0 217.0 66.0 710.0 -
+El-Aroussa (Sainte Lucie) | - - 100.9 100.5 - -
+El-Aroussa (Aïn-Sid) | 133.1 206.3 - - - -
+El-Aroussa (Domaine) | 116.7 198.7 118.5 62.9 496.8 -
+El-Aroussa (Djelida) | 129.9 218.2 95.8 83.5 527.4 -
+Er-Remil-Etat | 88.9 248.4 85.6 - - -
+Bir-el-Bey | 147.5 236.9 161.9 - - -
+region: Hautes Plaines Tunisiennes
+# Bahara: seasons add to 584.7, Année printed 581.1 (every digit clear on a zoomed crop): printed inconsistency.
+Bahara (Henchir-el-Meya) | 77.9 308.6 122.0 76.2 581.1 -
+Sidi-el-Faci | 139.7 220.3 108.6 103.0 571.6 -
+@season view=809 page=257 year=1928 split=6
+img: all
+cols: aut win spr sum yr nor
+region: Hautes Plaines Tunisiennes
+Lorbeuss (Les Romarins) | 90.6 212.3 125.0 38.4 466.3 -
+Lorbeuss (Gare) | - - 131.5 43.6 - -
+Salines de Lorbeuss | 98.6 220.7 139.5 59.0 517.8 -
+Zafrane (Mine Kebouch) | 71.7 184.3 118.0 - - -
+Zafrane (Bou-Djerid) | - - - 62.7 - -
+Le Kef | 85.4 337.3 151.8 102.0 676.5 496
+Le Sers | 123.8 244.1 111.7 48.5 528.1 -
+Aïn-el-Bida | - - - 30.8 - -
+Sakiet Mine | 82.7 308.0 165.6 74.0 630.3 -
+Coucha | 92.1 186.5 79.9 78.0 436.5 -
+Aïn-Kerma | - - - 78.8 - -
+Tadjerouine (Feuille) | 137.7 168.0 131.5 176.0 613.2 -
+Tadjerouine (Aïn-Zouagha) | 117.1 160.5 123.5 71.2 472.3 -
+Rebiba | 110.9 142.5 55.8 - - -
+Kalâa-Djerda | 83.9 95.9 61.9 76.9 318.6 -
+Le Ksour | 64.5 190.5 63.5 - - -
+Ebba-Ksour | 141.1 211.4 100.9 64.1 517.5 -
+Ben Arar | - - 121.2 42.7 - -
+Henchir-Brouich (Bir Hassen) | 163.1 205.0 157.3 21.5 546.9 -
+Henchir-Medjet-es-Soltane | 108.0 212.8 98.0 45.0 463.8 -
+Mactar | 147.6 322.8 154.4 109.5 734.3 470
+La Kessera | 191.0 295.1 - - - -
+Ousseltia (Baher-Chira) | 112.5 274.0 122.3 - - -
+Ousseltia (Oued-bou-Jedra) | - - - 95.0 - -
+Sainte Madeleine d'Ousseltia | 120.3 189.3 102.0 40.5 452.1 -
+Rohia | 136.4 160.4 79.8 97.8 474.4 -
+Bou-Habel | - - - 100.0 - -
+Thala | 154.0 184.9 90.8 153.4 583.1 448
+Le Chambi | 88.0 97.5 - 95.5 - -
+Kasserine | - - 27.2 98.2 - -
+Sbeïtla I | 63.6 120.7 42.4 24.4 251.1 -
+Sbeïtla II (Henchir-el-Aoudar) | - - - 67.7 - -
+Sbeïtla III | - - 37.5 105.4 - -
+Djilma | 140.0 103.0 77.0 46.0 366.0 -
+Fériana | 111.5 99.2 46.5 136.9 394.1 -
+region: Région de l'Oued Miliane
+Aïn-el-Asker | - 261.2 - - - 443
+Djebel Oust | 174.5 258.6 102.0 23.0 558.1 -
+Smindja (Depienne) | 185.8 258.3 126.6 14.1 584.8 -
+Moghrane | 161.0 277.0 149.0 36.0 623.0 504
+Zaghouan (Ville) | 172.8 265.5 148.4 17.4 604.1 506
+Zaghouan (Contrôle) | 174.2 279.0 154.2 18.7 626.1 -
+Val-Saint-Pierre | 131.9 233.7 113.4 27.0 506.0 -
+Bou-Remada | 142.5 224.1 131.6 43.8 542.0 -
+@season view=810 page=258 year=1928 split=6
+img: all
+cols: aut win spr sum yr nor
+region: Région de l'Oued Miliane
+Djebel-Rihane | - 214.0 166.7 49.5 - -
+Kheniguet le Goubellat (Beau Vallon) | 101.8 237.6 - - - -
+Kheniguet ed Deham | 131.2 222.1 145.0 58.4 556.7 -
+Sidi-Attia | 115.9 227.7 145.2 46.6 535.4 -
+Griffat-Soltane | 136.4 243.9 198.5 - - -
+Domaine La Fauvette | 109.7 223.6 131.0 12.5 476.8 -
+Foreston les lilas (Guedal-el-Beylik) | 103.6 241.2 129.1 40.0 513.9 -
+Thibika | 208.9 245.6 145.1 58.8 658.4 -
+Tarf-ech-Chena | 122.6 282.6 112.2 55.1 572.5 -
+Mechtah-Cheik-Amar | 125.1 - 173.7 50.0 - -
+Djebel-Mansour I (Ksar-bou-Kriss) | - 291.9 113.0 - - -
+Djebel-Mansour II (Sainte Gilberte) | 87.9 269.9 97.0 35.2 490.0 -
+Djebel-Mansour III (Henchir-Aouéli) | - - 108.3 65.5 - -
+Sidi-bou-Becker | 111.7 292.0 140.4 85.2 629.3 -
+Dhomda I | 123.3 239.6 158.5 - - -
+Dhomda II (Le Boisy) | 141.0 270.3 191.6 - - -
+Djebel-Djouggar | 133.2 298.9 178.3 25.5 635.9 508
+Henchir-Souar | 166.6 297.3 177.0 9.0 649.9 -
+Bou-Arada I | 103.0 238.9 169.6 46.9 558.4 -
+Bou-Arada II (Ferme d'Artois) | 116.1 248.5 145.5 52.8 562.9 -
+Bou-Arada (Plaine) | - - 158.1 - - -
+# Oued-Remil and Oued-Dridja Hiver: first digit not printed/broken ("00.0", "0.6"): derived from the Année.
+Oued-Remil | 93.4 200.0d 95.9 120.6 509.9 -
+Oued-Dridja | 120.8 220.6d 88.3 39.7 469.4 -
+Saadia du Bargon | 171.6 433.0 170.8 49.6 825.0 544
+region: Région de l'Enfida
+Sainte Marie du Zit I | 101.4 208.2 81.2 11.8 402.6 -
+Sainte Marie du Zit II (Bir-Hamadet) | 122.5 238.3 124.3 40.4 525.5 -
+Beni-Deraj | 125.5 268.0 105.1 13.0 511.6 -
+Bou-Ficha | 135.0 208.2 67.2 14.2 424.6 -
+Zériba (Aïn-Saboun) | 90.4 250.3 138.2 20.2 499.1 -
+Zériba (Frais Vallon) | 104.1 201.6 129.7 16.7 452.1 -
+Zériba | 101.0 200.0 95.5 23.0 419.5 -
+Djeradou Nord | 108.8 179.0 73.8 39.9 401.5 -
+Djeradou Sud | 98.0 221.8 72.4 14.7 406.9 -
+Val Suzon | 112.0 228.3 106.6 17.2 464.1 -
+Aïn-Battaria | 113.2 209.4 110.8 16.5 449.9 -
+Segermès (Marie-Louise) | 108.5 192.6 67.1 47.4 415.6 -
+Saouaf (Grandes Gouttes) | 116.2 211.9 - - - -
+Saouaf (Henchir-Zeguidane) | 121.2 160.3 94.6 16.8 392.9 -
+Saouaf (Aïn-Zectoun) | 121.8 231.3 144.2 23.2 520.5 -
+Saouaf (Sainte-Cécile) | 136.0 194.3 79.3 7.5 417.1 -
+Loukanda I | 129.0 268.2 141.1 23.4 561.7 -
+Loukanda II | - - 146.6 30.2 - -
+El-Kley | 97.0 209.0 52.0 1.0 359.0 -
+@season view=811 page=259 year=1928 split=6
+img: all
+cols: aut win spr sum yr nor
+region: Région de l'Enfida
+Djebibina | 122.0 144.6 85.7 13.5 365.8 -
+Sainte Maurice de Djebibina | 96.3 185.4 167.1 0.0 448.8 -
+Henchir-Kasbatt | 150.6 246.5 121.8 17.1 536.0 -
+Enfidaville | 121.3 223.7 63.2 7.6 415.8 360
+Kundar | - - 65.8 8.1 - -
+region: Région de Kairouan
+Besserour | 104.2 174.9 94.1 9.4 382.6 -
+El-Alem (Henriville) | 133.3 164.7 90.4 17.9 406.3 -
+Sbikha (Henchir Nedjema) | 98.2 162.8 74.2 0.0 335.2 -
+Kairouan | 87.8 142.2 56.8 38.5 325.3 290
+Saadia (Aïn Soltane) | 62.8 94.8 66.5 53.6 277.7 -
+Aïn-Koudiat | 89.0 193.5 97.1 76.2 455.8 -
+Sbikha-es-Sbatt | 151.3 168.3 78.8 5.0 403.4 -
+Sbikha | 101.6 175.2 77.6 6.0 360.4 -
+Sbikha (Henchir Aierah Nord) | 129.1 166.0 95.3 17.1 407.5 -
+Sbikha Est | - 140.6 69.3 12.4 - -
+Djebel-Trozza | 66.3 93.4 139.7 78.5 377.9 -
+Hadjeb-el-Aïoun I | - 136.0 90.0 35.0 - -
+Hadjeb-el-Aïoun II | 101.7 126.7 53.3 71.7 353.4 -
+Sidi-Amor-el-Kenani | 84.5 143.9 67.2 70.5 366.1 -
+Sidi Saad | 70.2 127.0 63.0 48.0 308.2 -
+Sidi-Mansour | 60.0 140.3 49.0 15.1 264.4 -
+Bou-Thadi | 47.2 123.5 28.4 1.0 200.1 -
+La Fauconnerie | 55.1 115.8 33.9 3.8 208.6 -
+region: Région de Sousse
+Sidi-bou-Ali | 90.0 197.0 40.5 11.0 338.5 -
+Akouda | 172.9 232.1 48.1 6.7 459.8 -
+Sousse | 61.6 146.2 38.6 1.5 247.9 320
+Monastir | 92.8 - 23.4 14.3 - -
+Téboulba (Bne Veine) | 170.0 252.0 36.0 10.0 468.0 -
+Sidi-el-Hani | 56.6 - - g - -
+Mahédia | 108.7 236.8 41.4 g 386.9 -
+Ksour-Essaf | 89.0 253.0 45.6 0.0 387.6 -
+Salakta | 76.0 243.5 49.1 g 368.6 -
+El-Djem | 67.5 205.7 68.3 21.5 363.0 261
+region: Région de Sfax
+La Provence Limaya | 44.0 109.5 32.0 3.5 189.0 -
+El-Mouassat (Sfax) | 36.0 115.7 42.8 0.0 194.5 -
+Sfax (Port) | 29.2 141.2 44.6 0.0 215.0 211
+Sfax (Réservoirs) | - - - 2.0 - -
+La Forestière | 96.4 149.3 43.3 2.8 291.8 -
+Mirabaud | 56.2 119.3 45.8 1.8 223.1 -
+@season view=812 page=260 year=1928 split=6
+img: all
+cols: aut win spr sum yr nor
+# p. 260: Kébili, Tatahouine, Dehibat, Fort-Saint form one unheaded group; split Nefzaoua / Extrême Sud as in
+# meteo_sgt1929.txt. Tabeditt Printemps printed "×" (typed x). Redeyef normal printed "»" (ditto of the "—"
+# above, typed -).
+region: Région de Sfax
+Molinos | 41.4 91.3 38.2 1.0 171.9 -
+De Nervo | 41.9 107.1 45.8 0.0 194.8 -
+Saint-Michel | 46.7 94.7 36.8 0.0 178.2 -
+Dolfus | 46.5 109.7 37.2 g 193.4 -
+Chahal (Ferme Salavy) | 40.6 117.9 46.3 0.0 204.8 -
+Chahal (Ferme Roux) | 42.7 116.2 34.2 0.0 193.1 -
+Ben Nessim | 47.9 133.4 54.8 1.5 237.6 -
+Laurens | 48.5 109.6 35.2 g 193.3 -
+Bordj-Lacroix | 41.4 129.6 42.2 0.0 213.2 -
+Graïba (Gare) | - 124.0 - - - -
+region: Région de Gafsa
+Maknassy (Gare) | 42.1 121.5 39.9 12.1 215.6 -
+Maknassy (Saint-Félix) | 39.2 82.4 32.6 8.0 162.2 -
+Maknassy (Domaine des 2 gazelles) | 49.6 89.9 40.7 10.6 190.8 -
+Sened | 46.5 72.6 38.1 16.1 173.3 -
+Zannouch | - - 44.0 30.0 - -
+Gafsa | 35.6 76.2 33.3 13.5 158.6 151
+region: Région de Metlaoui et Djerid
+Tabeditt | 1.0 - x 0.0 - -
+Redeyef | 28.1 61.0 56.5 16.6 162.2 -
+# Métlaoui: seasons add to 128.1, Année printed 128.0 (every digit clear on a zoomed crop): printed inconsistency.
+Métlaoui | 37.0 54.2 35.5 1.4 128.0 126
+Tozeur | 3.0 30.0 13.0 1.3 47.3 98
+region: Région de Gabès
+Saint-Michel du Sud | 83.0 138.7 48.1 0.0 269.8 -
+Gabès | 20.7 84.7 29.9 g 135.3 193
+El-Hamma de Gabès | 21.3 126.0 - - - -
+Matmata | 8.7 200.3 73.9 0.0 282.9 241
+region: Arad
+Djerba | 31.1 141.8 61.0 g 233.9 224
+Zarzis | 25.0 213.6 6.8 g 245.4 -
+Société Sidi-Chemmack | 23.6 142.4 - 0.0 - -
+Médenine | 6.0 104.0 65.0 0.0 175.0 122
+Ben-Gardane | 20.2 131.3 7.8 0.0 159.3 193
+region: Nefzaoua
+Kébili | 20.2 28.2 7.0 0.0 55.4 100
+region: Extrême Sud
+Tatahouine | 20.0 111.5 15.5 0.0 147.0 136
+Dehibat | 15.0 117.0 g 0.0 132.0 -
+Fort-Saint | - 55.7 g 0.0 - -
+
+# b) "Relevé pluviométrique" (année 1928), f814|f815 ... f828|f829 (p. 262-277). Region and contrôle headings
+# as printed (roman numerals dropped).
+@rain view=814 page=262 year=1928 split=11
+img: all
+cols: m01 m02 m03 m04 m05 m06 m07 m08 m09 m10 m11 m12 myr d01 d02 d03 d04 d05 d06 d07 d08 d09 d10 d11 d12 dyr
+region: Tunisie du Nord
+controle: Contrôle de Bizerte
+Bizerte Carouba | 140.8 68.2 95.6 82.2 29.8 0.0 0.4 0.0 45.2 87.1 92.9 154.5 796.7 17 9 13 7 6 0 1 0 7 9 13 18 100
+Bizerte (Port) | 233.3 42.8 56.5 62.9 2.8 0.0 0.0 0.0 22.5 50.6 91.2 262.0 - 19 8 10 7 oi 0 0 0 3 5 11 18 -
+Porto-Farina | 184.8 - - - - - - - - - - - - 24 - - - - - - - - - - - -
+Tindja | 110.8 80.4 55.1 54.3 24.5 0.0 0.0 0.0 57.5 6.0 88.1 85.4 562.1 16 9 9 6 4 0 0 0 4 4 12 12 76
+El Oggaline (Aïn Rhélal) | 141.0 89.0 61.4 37.0 41.3 0.0 2.3 2.6 5.8 14.9 107.9 121.8 625.0 18 8 11 4 6 0 2 1 9 5 9 13 86
+# Mabtouha (Saint-Victor): mm add to 503.9, Total printed 505.2 (every cell re-read on a zoomed crop, clear): printed inconsistency.
+Mabtouha (Saint-Victor) | 111.0 58.1 62.1 42.1 31.1 0.0 0.0 3.7 9.4 41.4 56.7 88.3 505.2 18 11 15 5 5 0 0 1 4 8 10 16 93
+Sedjenane (Gare) | 221.7 110.5 156.0 74.6 96.8 0.0 0.0 0.0 99.6 47.8 215.8 210.7 1233.5 20 10 17 5 5 0 0 0 6 4 13 19 99
+Henchir Sria | 175.5 57.7 131.6 44.5 61.9 0.0 12.3 g 73.7 74.4 152.9 147.9 932.4 23 13 17 7 7 0 5 1 10 11 17 21 132
+El-Guetma | 197.4 101.5 162.5 92.2 86.1 0.0 g - 39.3 65.1 239.8 221.8 - 24 12 16 8 6 0 4 - 6 6 18 24 -
+Utique | 139.7 75.3 60.8 44.5 35.3 0.0 g 5.8 9.0 48.8 74.6 86.4 580.2 16 11 13 7 6 0 1 1 4 7 11 16 93
+De Carnières (F. St-Antoine) | 118.9 64.7 45.1 31.1 31.2 0.0 - g 10.7 78.9 56.4 89.3 - 15 13 16 7 10 0 - 1 12 7 9 16 -
+De Carnières (A.S.I.H.) | 119.0 64.9 48.7 28.4 25.5 0.0 1.4 0.0 9.0 80.6 58.7 92.5 528.7 17 10 12 5 4 0 1 0 4 9 11 16 89
+controle: Contrôle de Béja
+Rouiguiba I | 190.4 65.7 125.2 - - - - - - - - - - 21 13 18 - - - - - - - - - -
+Rouiguiba II | 188.5 69.4 185.2 87.3 50.5 0.0 9.2 - - - - - - 21 11 13 6 5 0 1 - - - - - -
+# Béja: the Juillet days cell is blank (nothing printed); typed as the printed Total minus the other months.
+Béja | 132.6 69.3 106.1 36.5 37.1 g 12.0 1.3 43.1 54.8 154.8 123.5 771.1 18 13 16 8 6 2 4d 1 9 8 11 16 112
+Oum el Aguareb | 182.7 86.0 128.3 112.2 47.2 0.0 4.0 1.8 44.7 30.6 169.3 122.7 929.5 20 12 15 5 7 0 3 1 9 8 12 20 112
+Domaine Aïn-Essid | 132.0 99.0 100.9 62.3 53.2 0.0 0.0 0.0 46.2 34.2 135.3 168.1 831.2 15 11 11 3 4 0 0 0 2 3 10 13 72
+Le Munchar | 132.9 50.6 118.0 44.6 28.6 0.0 44.9 10.1 35.6 38.5 132.4 99.7 735.9 16 11 14 7 7 0 4 1 6 5 13 17 101
+Guermanez | - - - - - - - - - 18.9 163.0 96.7 - - - - - - - - - - oi 12 11 -
+# Beauce Tunisienne: mm add to 684.9, Total printed 685.2 (every cell re-read on a zoomed crop, clear): printed inconsistency.
+Beauce Tunisienne | 117.6 58.2 107.8 54.2 33.3 0.1 39.4 0.0 46.0 47.1 104.1 77.1 685.2 15 13 12 5 5 1 5 0 3 4 8 12 83
+controle: Contrôle de Tabarka
+Les Meknas | 196.1 115.0 112.0 63.5 - - - - 110.0 23.0 221.0 127.0 - 9 4 4 2 - - - - 2 2 7 x -
+# Tabarka: days add to 133, Total printed 132 (every cell re-read on a zoomed crop, clear): printed inconsistency.
+Tabarka | 178.5 141.0 114.5 70.1 59.3 0.0 4.0 0.0 42.8 80.7 241.2 173.1 1105.2 22 12 19 10 9 0 1 0 9 13 17 21 132
+Aïn-Sebâa | - - - - - - - - - - 128.9 201.6 - - - - - - - - - - - oi 16 -
+Sauvage | 243.0 113.7 152.5 91.5 - - - - - - - - - x 13 15 9 - - - - - - - - -
+Aïn-Draham | 467.0 194.0 246.0 99.0 89.0 0.0 9.0 0.0 114.0 127.0 364.0 359.0 2068.0 18 12 14 8 9 0 3 0 11 12 16 19 122
+Fernana | 183.8 96.4 153.4 113.5 57.7 0.0 29.0 0.0 21.0 47.8 193.9 216.3 1112.8 12 9 12 5 6 0 4 0 5 5 11 16 85
+Oued Meliz | 101.2 46.7 67.2 48.6 37.9 0.0 9.9 0.0 31.0 51.5 115.0 76.6 585.6 11 10 15 5 5 0 3 0 2 10 10 15 86
+
+@rain view=816 page=264 year=1928 split=11
+img: all
+cols: m01 m02 m03 m04 m05 m06 m07 m08 m09 m10 m11 m12 myr d01 d02 d03 d04 d05 d06 d07 d08 d09 d10 d11 d12 dyr
+region: Tunisie du Nord-Est
+controle: Contrôle de Tunis
+Selma | 122.1 70.1 64.4 37.6 33.5 0.0 3.3 5.8 11.4 53.2 83.3 74.1 558.8 15 8 15 5 5 0 2 2 6 9 10 16 93
+Sidi-Tabet | 118.1 60.3 55.1 35.5 29.2 0.0 0.5 12.7 19.7 38.5 71.8 78.6 520.0 16 9 11 5 4 0 3 1 9 4 12 15 89
+Bordj-Hadida | 116.5 74.6 59.3 20.8 45.5 0.0 2.2 5.2 29.9 56.8 98.0 78.6 587.4 19 12 17 7 5 0 3 1 10 13 15 20 122
+Goussat-el-Bey | 120.7 69.0 73.5 12.6 42.0 0.0 8.0 0.0 25.5 34.2 100.0 78.0 563.5 15 8 15 3 3 0 1 0 x 3 11 16 -
+Chouigui | 131.5 70.1 67.5 32.1 40.4 0.0 - - - - - 73.9 - 15 8 16 5 7 0 - - - - - 17 -
+Chaouat | 116.0 67.6 54.6 35.3 34.0 0.0 5.1 4.2 23.5 70.5 74.9 66.0 551.7 15 10 14 4 4 0 3 1 8 7 11 17 94
+Chougafa | 112.1 67.5 57.3 23.6 23.2 0.0 g 6.0 17.0 50.2 83.2 57.7 497.8 15 6 15 5 6 0 1 1 6 10 13 15 93
+Eddekhila | 130.4 67.2 78.5 55.2 37.8 0.0 29.5 20.0 40.0 42.0 82.5 65.0 648.1 15 9 12 4 4 0 2 1 5 5 11 13 81
+Bordj Touta I | 109.7 60.2 58.0 41.6 35.2 0.0 62.2 0.0 72.0 18.2 68.8 61.0 586.9 12 5 11 3 3 0 2 0 6 2 6 11 61
+Bordj Toum | 105.9 39.9 104.0 52.3 11.4 0.0 4.3 2.3 26.9 35.9 99.0 47.1 529.0 9 7 12 3 4 0 2 1 8 8 10 12 76
+Bordj Toum (St-Henri) | 128.7 76.3 96.1 47.3 32.9 0.0 7.5 0.0 47.8 32.2 105.0 75.6 649.4 16 9 15 3 4 0 1 0 7 6 10 12 83
+Bordj Toum (Hr El Bey) | 97.6 70.6 96.6 61.0 23.4 0.0 16.5 2.0 21.2 35.0 92.0 64.9 - 11 13 17 2 5 0 3 1 oi 4 10 20 -
+Tebourba | 104.5 60.2 66.7 30.0 28.4 0.0 - - - 55.0 56.9 29.5 - 9 6 7 2 4 0 - - - 3 6 2 -
+El-Hattermine | - 9.8 47.2 25.8 14.6 0.0 0.6 14.8 42.5 54.2 52.7 58.5 - - oi 14 5 5 0 1 1 8 6 9 11 -
+Djedeïda | 110.0 65.6 63.1 23.4 35.4 g - - 34.5 70.9 89.4 67.1 - 18 11 18 6 7 1 - - 9 9 9 15 -
+Sedjoumi | 124.6 78.5 54.7 33.9 12.0 0.0 - - - - 82.1 65.5 - 17 10 12 3 2 0 - - - - 8 11 -
+M'Rira | 114.1 79.0 44.5 37.2 22.5 0.0 14.0 0.0 26.8 26.0 64.8 64.4 493.3 11 7 11 5 2 0 1 0 3 4 8 12 64
+Fouchana | 123.9 74.1 43.4 36.9 13.0 0.0 15.3 2.1 43.6 26.2 54.3 86.2 519.0 19 11 14 7 3 0 2 1 7 8 10 19 101
+# El-Hafsia, Massicault: Avril days cell blank (nothing printed); typed as the printed Total minus the other months.
+El-Hafsia | 120.0 66.0 62.2 26.0 18.0 0.0 3.5 15.0 42.6 48.2 56.7 49.9 508.1 17 8 13 3d 2 0 2 1 7 4 10 13 80
+Massicault | 106.0 63.5 39.4 24.8 11.6 0.0 14.7 5.2 44.0 33.7 46.0 52.6 441.5 15 9 13 4d 3 0 2 1 5 4 8 10 74
+# Poincaré: Avril days cell blank (nothing printed, no Total): typed -.
+Poincaré | 95.3 55.8 60.3 46.9 - 0.0 45.5 - 10.0 53.0 64.0 57.5 - 14 8 11 - - 0 2 - x 4 7 8 -
+Henchir French | 117.5 60.5 64.7 42.2 12.5 0.0 45.0 2.7 33.0 74.7 57.7 52.7 563.2 14 9 13 3 3 0 2 1 8 6 10 13 82
+Service Botanique | 172.3 93.5 73.7 44.7 30.7 0.0 g 0.0 93.8 37.3 95.7 86.8 728.5 17 11 16 6 5 0 1 0 9 10 11 20 106
+Ecole Coloniale d'Agricult. | 144.8 78.5 59.9 38.1 31.1 0.0 1.5 1.2 84.5 28.4 74.1 81.5 623.6 19 9 16 7 5 0 1 1 9 6 8 18 99
+Ariana (école) | - 39.0 53.5 50.5 x - - - - - - - - - 8 10 6 x - - - - - - - -
+El-Ariana | - - 52.2 29.3 21.9 g g 1.0 109.3 31.6 61.1 76.2 - - - 11 4 7 1 1 1 8 7 7 17 -
+La Soukra | 145.7 63.7 64.6 47.8 11.2 0.0 1.0 0.0 119.8 42.3 80.8 75.4 652.3 15 6 6 3 3 0 1 0 4 5 6 15 64
+Salammbô S. O. S. | 165.5 92.6 86.6 64.8 22.2 0.0 0.0 0.0 77.0 - 76.0 91.9 - 12 6 11 4 2 0 0 0 6 - 8 18 -
+El-Aouïna | 122.3 69.5 66.5 34.8 18.2 g g 1.2 69.1 27.2 58.2 78.8 545.8 22 11 15 8 5 1 2 1 11 8 11 18 113
+Clos des Arcades | 111.3 88.8 40.9 28.2 11.8 0.0 - - 39.3 39.4 52.3 74.5 - oi 8 8 4 1 0 - - 3 2 4 7 -
+Tunis (Manoubia) | 139.9 94.1 44.6 24.3 23.7 g 2.5 0.8 74.3 24.6 69.3 84.3 582.4 19 11 21 10 9 3 3 1 14 12 13 23 139
+Tunis (Usine élévatoire) | 153.0 84.0 62.7 38.5 23.3 0.0 0.0 0.9 76.2 23.9 65.8 85.2 613.5 16 9 15 4 2 0 0 1 8 8 9 15 87
+# Tunis (Avenue Gambetta): days add to 72, Total printed 82; Décembre days printed "5" (zoomed crop, clear):
+# printed inconsistency (15 would fit).
+Tunis (Avenue Gambetta) | 149.7 80.2 62.3 40.9 23.6 0.0 0.0 1.1 82.0 22.2 67.2 85.9 615.1 15 7 15 4 2 0 0 1 8 6 9 5 82
+Radès | 174.2 68.0 70.1 35.7 23.0 0.0 - - - - - - - 6 1 6 2 3 0 - - - - - - -
+Bordj Chakir | 121.5 75.7 64.5 34.2 22.9 0.0 6.2 0.8 39.2 44.8 80.3 87.5 577.6 18 8 14 3 3 0 2 1 7 5 9 14 84
+Attar | 124.1 72.2 59.3 31.4 - - - - - 38.1 62.6 88.4 - 15 8 8 4 - - - - - 4 8 12 -
+El Attar (Ste-Anne) | 137.0 75.1 75.6 26.9 17.0 0.0 - 0.0 34.0 46.0 74.6 85.1 - 16 7 11 4 2 0 - 0 3 3 7 11 -
+Es Souni | 120.6 71.9 57.6 23.2 24.2 0.0 37.3 2.9 38.3 40.4 85.4 87.1 588.9 15 7 12 5 4 0 2 1 6 4 10 13 79
+Cébala du Mornag | - 104.4 54.2 34.8 20.4 0.0 19.0 1.7 66.9 30.6 74.9 103.5 - - 10 16 4 3 0 1 1 10 6 10 15 -
+La Laverie (Douïmsi) | 175.3 124.7 76.6 47.1 20.7 0.0 12.8 0.0 39.5 46.5 65.6 141.4 750.2 14 5 9 5 3 0 3 0 4 4 8 14 69
+Saint-Cyprien | 146.2 69.3 48.2 22.0 21.6 0.0 28.4 20.0 29.0 46.1 61.5 82.8 575.1 12 7 8 5 4 0 2 1 5 4 8 13 69
+Fedjet Kemaken | 122.1 60.1 54.6 35.5 16.0 g 9.3 3.8 61.1 52.7 52.8 63.4 531.4 22 8 17 5 6 1 3 1 7 4 11 15 100
+Drijat | 121.6 68.3 75.4 57.0 14.4 g 45.7 2.3 36.0 64.3 68.3 72.0 625.3 18 12 14 6 5 2 4 1 11 11 7 16 107
+
+@rain view=818 page=266 year=1928 split=11
+img: all
+cols: m01 m02 m03 m04 m05 m06 m07 m08 m09 m10 m11 m12 myr d01 d02 d03 d04 d05 d06 d07 d08 d09 d10 d11 d12 dyr
+region: Tunisie du Nord-Est
+controle: Contrôle de Tunis
+Mengoub | 101.9 66.1 60.5 45.3 17.4 0.0 18.7 2.4 33.0 52.2 56.3 62.1 515.9 15 7 10 4 2 0 2 1 6 6 9 10 72
+Khlédia | 98.3 74.9 49.5 39.3 17.3 0.5 18.0 2.0 59.5 25.0 54.4 74.4 513.1 7 6 9 3 2 1 2 1 9 7 12 15 74
+Aïn El Asker (Hr Boufarda) | 119.5 84.5 46.2 - - - - - 50.2 46.1 63.4 94.3 - 12 11 15 - - - - - 11 7 8 19 -
+Djebel Oust | 129.9 72.7 55.7 33.6 12.7 0.0 16.7 6.3 34.7 50.7 45.4 90.7 549.1 16 9 18 5 4 0 5 1 10 8 10 15 101
+controle: Contrôle de Grombalia
+Soliman | 133.3 52.7 34.6 28.2 14.3 g g 0.5 56.0 50.6 39.4 130.3 539.9 12 8 12 6 2 2 2 1 10 9 7 18 89
+Fondouk-Djedid | - - - - 20.0 g g 1.6 80.2 31.5 31.4 82.1 - - - - - 3 1 2 1 12 8 12 15 -
+Grombalia | 198.0 71.2 68.4 35.1 22.5 0.0 10.5 g 57.6 50.1 42.5 135.0 690.9 17 10 16 4 3 0 3 1 9 8 8 18 97
+Kouba-Kbira | 190.8 67.3 71.6 29.6 17.0 0.0 0.0 0.0 63.1 48.0 70.6 85.6 643.6 14 6 7 2 2 0 0 0 7 6 5 8 57
+Kélibia | 198.0 60.0 98.0 32.0 3.0 0.0 0.0 0.0 38.0 81.0 59.0 171.0 740.0 16 5 12 7 2 0 0 0 7 5 7 16 77
+Korbous | 205.1 89.5 59.9 47.5 13.7 g g 0.5 123.0 23.8 - - - 20 17 21 7 6 1 1 2 13 7 - - -
+Oued el Abid | 257.2 115.4 60.6 43.1 29.1 0.0 g g 62.0 36.2 156.6 181.4 941.6 17 12 18 6 5 0 2 1 12 6 12 14 105
+Menzel-Temime | 184.6 54.5 70.9 23.8 7.0 0.0 g 0.0 18.6 79.5 92.8 140.8 672.5 13 5 14 6 4 0 1 0 4 6 11 23 87
+Menzel Yahia | 173.8 - - - - - - - - - - - - x - - - - - - - - - - - -
+Soltane | 163.4 49.0 46.5 34.0 21.2 g g 2.5 70.5 50.1 50.7 90.8 578.7 14 11 15 5 2 1 2 1 8 8 7 15 89
+Aïn Kettan | 238.3 72.7 89.0 47.8 - - - - - 42.4 72.0 138.8 - 13 7 17 3 - - - - - 8 13 18 -
+Aïn Tébornok | 208.2 85.9 81.2 48.5 22.6 0.0 16.3 g 61.1 44.6 58.5 107.8 734.7 11 5 11 2 3 0 5 1 6 6 8 12 70
+Bir-bou-Rekba | 134.0 47.7 24.3 19.3 0.0 0.0 1.7 0.0 70.0 46.7 16.2 53.3 413.2 8 4 5 5 0 0 1 0 7 5 5 9 49
+Nabeul | 131.2 67.8 60.5 38.0 13.8 0.0 g g 44.1 71.0 26.8 52.8 506.0 16 8 14 3 3 0 2 1 8 5 8 16 84
+Hammamet | 151.9 60.0 44.5 30.5 28.0 0.0 - - - 76.0 38.0 30.0 - 11 6 9 3 2 0 - - - 4 2 4 -
+controle: Contrôle de Zagouhan
+Smindja (Depienne) | 132.9 82.0 84.1 33.6 8.9 0.0 10.3 3.8 35.7 69.1 53.9 93.2 607.5 20 10 18 5 5 0 6 1 8 8 11 16 108
+Moghrane | 137.0 85.0 96.0 42.0 11.0 0.0 18.0 18.0 47.0 92.0 57.0 98.0 701.0 15 8 12 4 3 0 7 1 7 6 8 14 85
+# Zaghouan (ville): days add to 96, Total printed 95 (every cell re-read on a zoomed crop, clear): printed inconsistency.
+Zaghouan (ville) | 134.1 73.7 113.6 21.8 13.0 g 6.4 11.0 73.8 109.1 43.1 76.0 675.6 16 9 14 6 4 1 3 1 9 10 11 12 95
+# Zaghouan (contrôle) Mai: printed "13." with the decimal not inked (typed ?); the printed Total less the other months gives 12.9, which does not fit the printed integer part 13.
+Zaghouan (contrôle) | 149.7 69.6 112.9 28.4 ? 0.0 7.7 11.0 66.3 110.3 43.8 88.0 700.6 17 10 14 4 5 0 5 1 10 7 9 19 101
+Sainte-Marie-du-Zit | 94.7 66.0 49.8 23.2 8.2 0.0 10.8 1.0 67.0 44.3 26.0 75.6 466.6 13 8 14 6 4 0 5 1 7 7 10 11 86
+Ste-Marie-du-Zit (B.-Hamadet) | 128.0 68.3 75.8 36.0 12.5 0.0 38.4 2.0 57.0 81.0 31.6 81.3 611.9 14 9 18 6 4 0 5 2 x 7 8 17 x
+# Ségermès: mm add to 511.2, Total printed 512.2 (every cell re-read on a zoomed crop, clear): printed inconsistency.
+Ségermès | 109.5 58.3 31.7 28.9 6.5 0.0 44.9 2.5 93.5 53.5 17.8 64.1 512.2 12 10 17 5 3 0 3 1 9 7 10 17 94
+Djeradou Nord | 107.5 48.0 47.2 20.4 6.2 4.6 35.3 g 90.7 71.8 23.4 50.5 505.6 9 3 6 3 x x x x 4 x x 6 x
+Djeradou Sud | 120.7 54.3 54.4 13.5 4.5 0.0 14.7 0.0 53.9 96.2 23.0 50.6 485.8 12 10 11 6 2 0 3 0 5 8 6 8 71
+Beni Deraj | 125.8 81.7 75.8 22.8 6.5 0.0 11.5 1.5 79.2 81.3 30.6 64.7 581.4 13 6 8 2 1 0 3 1 10 5 5 8 62
+Val Saint-Pierre | 111.0 82.3 89.1 12.0 12.3 0.0 13.5 13.5 49.7 130.5 52.3 74.7 640.9 12 5 5 2 3 0 2 2 4 2 6 13 56
+Tarf ech Chena | 171.1 53.4 62.8 38.2 11.2 0.0 36.3 18.8 23.5 159.3 43.3 37.9 655.8 13 8 9 3 1 0 6 1 2 8 8 7 66
+Thibika | 143.9 47.5 82.1 52.0 11.0 0.0 53.0 5.8 107.7 151.2 29.6 47.5 731.3 9 4 12 2 1 0 4 1 7 6 7 15 68
+Loukanda I | 128.0 97.8 75.7 51.4 14.0 0.0 23.4 0.0 106.4 107.0 - 120.0 - 7 7 5 2 1 0 2 0 8 4 - 5 -
+Loukanda II | 142.1 93.0 112.8 14.7 19.1 0.0 25.0 5.2 113.3 127.7 42.8 77.6 773.3 12 4 10 3 3 0 5 1 8 6 8 11 71
+Aïn-Zeriba (Frais Vallon) | 114.5 56.9 87.4 35.9 6.4 0.0 8.7 8.0 73.4 94.5 29.7 67.4 582.8 20 12 25 9 5 0 8 2 10 11 11 19 132
+Mechtah-Cheik-Amar | 145.4 48.1 102.2 55.7 15.8 0.8 19.2 30.0 71.0 75.5 71.5 - - 12 8 14 3 2 1 9 1 6 11 9 - -
+Henchir-Kasbatt | 138.1 57.2 64.4 56.6 0.8 0.0 g 17.1 42.0 143.8 51.0 71.5 642.5 18 9 10 3 1 0 2 3 2 6 9 15 78
+Djebel-Mansour (Aïn-Boura) | 184.7 46.0 68.4 22.7 21.9 0.0 22.4 - 61.0 104.0 - - - 15 8 12 5 6 0 7 - 7 6 - - -
+Djebel Mansour (Ste-Gilberte) | 163.3 54.0 47.0 21.8 28.2 0.0 16.6 18.6 74.2 145.2 56.5 90.6 716.0 15 11 14 3 3 0 3 1 6 9 5 12 82
+
+@rain view=820 page=268 year=1928 split=11
+img: all
+cols: m01 m02 m03 m04 m05 m06 m07 m08 m09 m10 m11 m12 myr d01 d02 d03 d04 d05 d06 d07 d08 d09 d10 d11 d12 dyr
+region: Tunisie du Nord-Est
+controle: Contrôle de Zagouhan
+Djebel-Mansour (H. Aouéli) | - 50.0 64.5 23.5 20.3 0.0 26.0 39.5 52.5 95.6 60.8 75.5 - - 7 11 2 4 0 2 1 6 8 8 12 -
+Dj.-Mansour (O.-el-Abouab) | - - - - - - - 5.0 35.6 134.1 55.0 81.1 - - - - - - - - 1 7 5 x 4 -
+Djebel-Mansour (S.-Auguste) | - - - - - - - - 60.1 140.4 39.0 70.8 - - - - - - - - - 8 5 4 7 -
+Dhomda I | 134.4 55.9 85.5 68.7 4.3 - - 12.4 36.5 142.0 37.4 64.5 - 6 4 4 3 1 - - 1 6 4 6 8 -
+Dhomda II | 156.5 64.7 110.9 64.4 16.3 - 21.0 0.0 69.8 114.2 36.0 59.4 - 16 8 15 4 3 - 2 0 10 9 7 11 -
+Domaine de La Fauvette | 110.3 72.3 70.5 48.0 12.5 0.0 12.5 0.0 117.0 89.0 28.0 74.2 634.3 7 5 6 2 1 0 1 0 5 4 5 5 41
+Griffat Soltane | 151.4 47.0 108.2 72.3 18.0 - - - 74.2 117.1 43.8 58.3 - 12 8 15 6 4 - - - 7 7 6 9 -
+Sidi bou Becker | 175.9 65.3 66.0 59.4 15.0 0.0 76.5 8.7 61.6 181.2 34.2 69.0 812.8 16 11 15 5 5 0 7 1 10 7 10 16 103
+Bou Remada | 105.8 65.1 84.0 35.9 11.7 0.0 39.8 4.0 62.7 126.2 46.1 67.8 649.1 22 10 19 6 7 0 7 1 5 11 14 21 123
+Djebel-Djouggar | 157.5 76.5 100.9 61.8 15.6 0.0 12.1 13.4 79.6 144.9 46.4 69.6 778.3 10 6 11 3 2 0 4 1 8 7 6 9 67
+Djebibina | 99.7 22.7 49.9 28.8 7.0 0.0 13.5 0.0 79.2 107.5 11.0 23.9 443.2 7 4 9 6 1 0 2 0 8 6 3 5 51
+Saint-Maurice-de-Djebibina | 107.8 44.7 110.9 51.8 4.4 0.0 0.0 0.0 - - - - - 11 4 13 4 2 0 0 0 - - - - -
+region: Haute Vallée de la Medjerdah
+controle: Contrôle de Souk-el-Arba
+El-Feïdja | 266.7 172.5 239.5 117.5 91.0 11.8 45.6 2.8 57.2 66.0 201.0 348.7 - 12 9 17 9 7 3 6 3 oi 12 8 13 -
+Ghardimaou | - - - - - - - - - - - 64.5 - - - - - - - - - - - - 13 -
+La Forestière | 137.4 96.0 159.7 83.7 58.0 0.0 50.0 2.0 89.2 53.0 140.5 164.9 1034.4 12 10 9 6 9 0 3 1 6 4 9 16 85
+Bulla-Régia | 208.0 25.0 60.0 34.0 44.0 0.0 14.0 0.0 27.0 51.0 84.0 155.5 702.5 14 4 13 5 7 0 3 0 5 5 5 14 75
+Souk-el-Arba | 117.3 39.5 46.2 41.5 37.0 0.0 27.0 2.0 24.0 49.0 76.0 76.1 535.6 15 13 16 6 9 0 3 2 10 8 10 19 111
+Melah-Rechga | 109.6 60.8 80.6 16.4 60.7 0.0 22.2 g 42.2 64.9 104.0 65.2 626.6 13 8 10 2 6 0 3 1 6 5 7 9 70
+Sidi Smaïl | 132.4 67.0 57.0 26.0 56.0 0.0 44.0 0.0 7.5 - 122.8 - - 12 8 oi 3 3 0 3 0 oi - 8 - -
+Zaouem | 102.0 44.0 88.0 47.0 39.0 0.0 6.2 1.0 34.0 51.0 116.0 92.0 620.2 16 13 14 5 7 0 3 1 9 11 14 20 113
+controle: Contrôle de Téboursouk
+Le Thibar | 156.3 73.6 67.4 35.6 73.1 0.0 30.0 2.0 56.4 64.4 100.7 97.9 757.4 18 13 16 4 8 0 4 1 10 13 13 18 118
+Téboursouk | 143.8 70.2 116.5 69.0 46.5 0.0 26.1 18.0 46.2 80.4 83.8 105.5 806.0 14 10 12 4 6 0 5 1 8 8 8 15 91
+Khalled | 150.0 66.5 114.5 59.0 43.5 0.0 66.0 0.0 73.0 142.0 80.0 88.5 883.0 14 12 13 7 6 0 5 0 3 9 8 11 88
+Gafour (école) | 105.7 51.2 57.0 30.8 27.2 0.0 - - - 104.3 61.0 65.3 - 16 8 11 4 5 0 - - - 8 5 14 -
+Gafour supérieure | 105.3 32.5 52.5 27.3 41.7 0.2 33.2 32.0 57.6 92.3 51.9 46.4 572.9 16 8 12 4 3 1 7 1 8 8 7 12 87
+Gafour (Saint-Guy) | - - - - - - - - - - 49.9 47.4 - - - - - - - - - - - 9 13 -
+Sidi el Faci (El Akhouat) | 113.9 34.7 51.8 24.8 32.0 0.0 90.8 12.2 80.9 92.6 38.9 53.8 626.4 12 8 9 3 5 0 5 2 6 8 5 14 77
+controle: Contrôle de Medjez-el-Bab
+Er-Remil Etat | 140.3 46.3 54.1 13.5 18.0 0.0 47.0 - - - - - - 11 7 10 3 2 0 5 - - - - - -
+Sidi-Abdallah (Ksar-Tyr) | 101.6 55.6 56.7 50.0 13.5 0.0 7.0 - 10.0 63.4 65.1 53.3 - 10 9 10 2 3 0 1 - oi 8 6 13 -
+Bir El Akhdar | 84.1 49.6 56.6 46.4 12.2 0.0 25.5 0.0 34.7 57.8 71.9 43.1 481.9 13 6 12 4 1 0 2 0 4 8 7 7 64
+Bou-Arada | 148.0 43.6 95.1 50.3 24.2 0.0 23.6 23.3 - 124.0 35.5 58.7 - 15 9 12 5 3 0 6 1 - 7 6 12 -
+Bou-Arada (Plaine) | 17.6 39.6 91.2 34.9 32.0 g - - - 110.0 39.5 52.5 - oi 7 16 5 5 1 - - - 8 9 17 -
+Bou-Arada (Ferme d'Artois) | 123.6 60.6 69.2 44.7 31.6 g 26.4 26.4 84.8 93.6 - - - 13 11 16 4 4 1 3 2 10 9 - - -
+Medjez-el-Bab | 80.5 46.0 88.0 50.0 15.0 0.0 8.0 1.2 51.2 69.8 61.5 67.0 538.2 13 9 13 6 1 0 2 1 7 9 8 10 79
+
+@rain view=822 page=270 year=1928 split=11
+img: all
+cols: m01 m02 m03 m04 m05 m06 m07 m08 m09 m10 m11 m12 myr d01 d02 d03 d04 d05 d06 d07 d08 d09 d10 d11 d12 dyr
+region: Haute Vallée de la Medjerdah
+controle: Contrôle de Medjez-el-Bab
+Oued Zarga Sainte-Alice | 129.3 53.7 130.2 48.0 32.6 0.2 48.9 - - - - - - 14 oi oi oi 6 1 4 - - - - - -
+Montarnaud I | 101.9 59.1 68.7 50.1 12.8 0.0 33.5 2.8 40.8 47.4 73.2 60.1 550.4 15 8 11 3 2 0 2 1 7 7 8 11 75
+Montarnaud II | 99.3 49.4 58.7 44.6 19.1 0.0 36.6 3.1 - 58.9 49.9 40.0 - 17 8 9 3 3 0 2 1 - 5 9 10 -
+Briouik (Testour) | 138.4 52.1 87.6 45.8 31.0 0.0 52.0 2.0 41.0 75.4 91.0 93.5 709.8 12 10 12 4 6 0 3 1 6 7 7 16 84
+Oued-Djedra | 126.9 44.3 97.5 52.7 - - - - - - - - - 12 9 16 6 - - - - - - - - -
+Henchir-Brouich | 111.0 52.5 79.9 60.0 17.4 g 7.5 14.0 52.5 61.2 68.6 64.2 588.8 15 10 17 7 8 2 4 1 12 12 12 17 117
+Le Goubellat | 113.7 56.6 87.8 46.0 15.4 - - 39.0 53.0 97.0 43.3 - - 12 9 13 oi 2 - - 1 7 9 7 - -
+Kang Morou | 138.4 32.0 65.1 47.2 - - - - - - - - - 12 7 8 3 - - - - - - - - -
+Bordj-Sidi-Sabah | 125.3 47.1 84.4 31.0 13.5 0.0 - 0.0 105.8 68.0 71.1 77.0 - 15 7 9 3 3 0 - 0 5 7 7 15 -
+# Sidi-Attia: mm add to 644.1, Total printed 644.0 (every cell re-read on a zoomed crop, clear): printed inconsistency.
+Sidi-Attia | 131.8 41.2 85.8 41.5 17.9 g 28.0 18.6 63.6 90.2 50.4 75.1 644.0 14 9 11 4 4 1 4 1 9 4 7 14 82
+Aïn-Tounga | 106.5 37.1 79.4 41.0 21.0 0.0 75.0 19.0 34.5 103.0 81.0 56.5 654.0 12 7 10 4 4 0 3 1 11 10 9 11 82
+Kheniguet (Le Goubellat) | 154.7 38.7 97.0 53.3 - - - - - 77.6 53.9 46.9 - 13 7 11 5 - - - - - 5 7 13 -
+Kheniguet-ed-Deham | 133.3 39.0 71.9 51.4 21.7 0.0 34.9 23.5 53.5 89.1 48.3 68.7 635.3 16 7 12 4 3 0 2 1 5 6 8 16 80
+Djebel Rihane | 149.2 46.0 100.7 58.1 7.9 g 13.0 36.5 63.6 140.4 42.9 67.9 726.2 15 7 11 4 2 1 3 1 7 9 8 19 87
+El Aroussa (Domaine) | 126.6 28.8 73.0 27.6 17.9 0.0 52.9 10.0 41.0 77.6 46.3 36.3 538.0 14 7 12 3 3 0 5 1 4 7 7 7 70
+El-Aroussa (Djelida) | 133.4 34.6 52.3 20.7 22.8 g 61.0 22.5 53.1 79.3 48.7 37.0 565.4 21 11 14 5 6 1 5 1 11 9 12 17 113
+El Aroussa (Sainte Lucie) | - 21.5 71.1 10.3 19.5 0.0 92.0 8.5 - - 63.5 - - - 5 9 2 2 0 3 1 - - 7 - -
+El Aroussa (Aïn Sid) | 126.8 26.3 60.2 25.2 - - - - 32.0 69.0 89.0 42.5 - 17 9 11 5 - - - - x x 6 10 -
+Sidi-Ayed | 108.5 25.4 93.0 30.7 28.3 0.0 61.8 6.0 - 102.5 32.5 38.7 - 11 4 11 3 2 0 1 1 - 11 4 6 -
+Oued Remil | 119.5 35.0 46.4 16.0 33.5 0.0 102.0 18.6 35.4 83.0 35.4 19.0 543.8 10 7 9 2 3 0 4 1 2 4 7 5 54
+region: Tunisie du Centre (Hautes Plaines)
+controle: Contrôle du Kef
+Aïn-Garsa | 168.7 44.6 114.0 51.9 49.7 0.0 67.5 33.4 35.0 74.0 95.5 106.3 840.6 16 5 16 4 4 0 4 3 x 5 9 14 x
+Oued-el-M'Rir | - 34.5 - - - - - - 176.3 249.4 - - - - 10 - - - - - - 8 11 - - -
+Le Kef | 197.3 50.7 58.1 16.8 76.9 g 82.7 19.3 51.3 70.5 84.8 77.6 786.0 16 12 16 7 5 2 9 1 11 11 11 15 116
+Lorbeuss (gare) | 88.6 43.3 48.6 26.9 56.0 0.0 31.9 11.7 41.3 68.3 42.2 42.1 500.9 14 14 13 5 4 0 4 1 9 5 4 16 89
+Salines de Lorbeuss | 123.8 26.6 48.6 26.0 64.9 1.5 32.5 25.0 67.7 62.4 63.9 35.1 578.0 12 12 12 5 6 1 7 1 13 12 10 13 104
+Lorbeuss les Romarins | 107.2 31.5 48.3 25.7 51.0 0.0 29.8 8.6 36.0 65.0 50.4 38.6 492.1 11 6 11 4 5 0 5 1 6 6 6 9 70
+Le Sers (gare) | 117.6 31.5 39.0 24.3 48.4 3.2 39.7 5.6 21.2 58.5 38.0 39.7 466.7 19 8 14 10 5 1 6 1 6 6 11 18 105
+Zafrane (Mine Kébouch) | 102.8 29.5 24.0 30.5 63.5 0.0 61.0 - - - - - - 9 5 6 4 4 0 6 - - - - - -
+Zafrane (Bou-Djerida) | - - - - - 0.0 62.7 0.0 50.7 69.4 71.5 57.7 - - - - - - 0 5 0 7 8 4 9 -
+Bahara (Henchir El-Meya) | 160.5 43.9 48.1 25.9 48.0 g 54.6 18.0 36.7 62.8 72.6 76.4 647.5 11 12 17 10 5 2 8 1 6 5 11 9 97
+Ben-Arar | 122.9 32.9 48.9 21.6 50.7 0.0 28.2 14.5 14.3 59.0 52.8 44.1 489.9 12 6 13 4 3 0 7 1 2 3 5 12 68
+Charemes | - - - - - - - - 23.0 62.0 64.0 72.0 - - - - - - - - - x 4 3 8 -
+Le Ksour | 96.0 34.0 35.0 17.0 11.5 0.0 59.0 - - 46.5 23.0 38.0 - 8 4 6 1 1 0 3 - - 4 1 7 -
+Ebba-Ksour | 112.9 37.2 42.5 22.3 36.1 2.0 59.5 2.6 31.6 43.9 34.2 29.6 454.4 16 11 15 7 5 1 11 1 9 9 7 15 107
+Sakiet-Mine | 177.4 42.3 67.8 39.8 58.0 0.0 58.5 15.5 61.5 65.0 66.5 49.3 701.6 13 10 9 5 6 0 6 5 8 9 6 12 89
+Coucha | 74.3 23.5 18.6 17.3 44.0 0.0 59.0 19.0 60.5 58.6 77.0 44.0 495.8 5 5 3 4 2 0 6 3 6 6 6 6 52
+Aïn-Kerma | - - - - - 0.0 58.8 20.0 57.5 51.5 59.3 80.3 - - - - - - 0 8 2 7 8 7 16 -
+Tadjerouine (A.-Zouagha) | 74.9 22.8 28.2 13.5 81.8 6.0 43.0 22.2 37.3 74.0 42.2 14.3 460.2 14 4 11 6 7 1 8 4 9 8 4 10 86
+Tadjerouine (Feuille) | 84.0 25.0 39.5 16.0 76.0 16.0 130.0 30.0 50.5 41.5 x 15.0 - 12 5 7 1 4 1 5 1 4 2 x 3 x
+Rebiba | 71.2 16.8 19.4 8.7 27.7 0.0 - 3.5 23.7 x 1.8 6.6 - 8 3 6 2 4 0 - oi 10 x oi 13 -
+
+@rain view=824 page=272 year=1928 split=11
+img: all
+cols: m01 m02 m03 m04 m05 m06 m07 m08 m09 m10 m11 m12 myr d01 d02 d03 d04 d05 d06 d07 d08 d09 d10 d11 d12 dyr
+region: Tunisie du Centre (Hautes Plaines)
+controle: Contrôle de Mactar
+Saadiah-du-Bargou | 215.1 96.6 103.5 45.7 21.6 0.0 46.6 3.0 78.8 138.0 42.6 92.8 884.3 17 8 16 4 4 0 5 1 6 8 6 14 89
+Oued-Dridja | 128.0 42.2 42.6 30.2 15.5 0.0 36.7 3.0 46.6 97.8 29.7 70.8 543.1 14 7 13 4 2 0 4 2 4 5 4 15 74
+Henchir Medjet-es-Soltane | 101.5 56.0 55.0 19.0 24.0 0.0 41.0 4.0 36.0 58.0 50.0 103.0 547.5 16 9 11 4 6 0 7 1 5 8 7 14 88
+Aïn-el-Bida | - - - 24.7 32.6 0.0 30.8 0.0 15.9 58.2 44.7 75.8 - - - - oi 4 0 5 0 3 6 4 13 -
+Mactar | 158.9 73.1 62.9 35.5 56.0 2.0 99.5 8.0 54.6 97.0 68.6 90.8 806.9 15 10 17 5 4 1 9 1 11 9 8 17 107
+La Kessera | 184.1 50.0 101.8 - - - - - 141.2 - - - - 8 4 7 - - - - - 5 - - - -
+Rohia | 84.0 18.0 23.2 16.9 39.7 0.0 94.6 3.2 37.1 49.7 13.0 5.5 384.9 12 1 7 5 4 0 8 1 7 7 1 2 55
+controle: Contrôle de Thala
+Kalaa-Djerda | 65.4 12.1 20.5 14.0 27.4 3.6 63.2 10.1 21.2 52.4 31.1 2.5 323.5 7 2 3 5 3 1 16 4 8 7 2 4 62
+Thala | 86.5 31.9 35.3 20.6 34.9 30.0 61.8 61.6 39.9 89.9 38.1 24.0 554.5 16 10 14 8 6 3 10 4 10 11 6 10 108
+Bou Habel | 72.9 25.1 47.6 - 64.5 20.0 78.5 1.5 37.0 61.0 26.0 35.5 - 14 6 10 - 3 1 7 1 5 7 5 x -
+Sbeïtla I | 62.8 27.0 13.1 11.8 17.5 0.0 18.6 5.8 36.5 67.6 7.0 2.6 270.3 9 3 5 5 1 0 7 2 5 7 1 1 46
+Sbeïtla (Henchir-Aouada) | 25.7 22.4 18.5 - 8.1 g 27.9 39.8 31.3 66.0 10.5 7.6 - 9 5 9 - 1 1 10 5 9 11 2 6 -
+Sbeïtla (Henchir-Touille) | - 26.0 18.2 8.7 10.6 14.6 46.5 44.3 17.3 89.2 4.3 6.1 - - 5 12 7 2 2 13 4 9 10 2 9 -
+Kasserine | - 15.1 13.0 13.5 0.0 0.0 37.9 60.3 102.3 60.0 14.2 5.8 - - oi 6 4 0 0 8 4 4 8 3 2 -
+Djilma | 49.0 9.2 40.0 14.0 23.0 0.0 24.0 22.0 - 116.0 15.0 22.0 - 6 1 8 5 1 0 7 2 - 6 1 2 -
+Feriana | 54.0 7.0 29.3 16.2 1.0 4.4 100.0 32.5 34.5 82.0 13.5 16.0 390.4 12 2 9 5 1 4 14 9 10 11 2 8 87
+Le Chambi | 49.5 17.0 - - 5.0 0.0 58.5 37.0 14.0 75.5 10.0 7.0 - 4 1 - - oi 0 4 1 oi 6 1 1 -
+region: Tunisie du Centre (Région Est intermédiaire entre les Hautes Plaines et le Sahel)
+controle: Contrôle de Kairouan
+Sbikha | 90.9 30.5 35.8 41.8 g 0.0 6.0 0.0 31.2 112.3 8.9 12.0 369.4 6 3 8 7 1 0 7 0 6 7 4 9 58
+Ste-Madeleine-d'Ousseltia | 109.1 26.0 64.0 21.4 16.6 g 37.9 2.6 61.6 99.8 20.6 32.2 491.8 15 12 20 9 6 1 13 4 11 13 9 13 126
+Ousseltia (Baher-Chira) | 132.9 67.1 44.6 45.0 32.7 0.0 67.3 - - 107.8 21.1 33.1 - 8 6 9 6 7 0 4 - - 6 4 4 -
+Ousseltia (Oued-bou-Jedra) | - - - - 29.0 0.0 95.0 g 91.3 144.0 29.4 28.4 - - - - - 5 0 11 2 8 7 3 6 -
+Besserour | 83.4 29.0 32.7 48.7 12.7 0.0 4.0 5.4 37.4 100.7 8.1 14.0 376.1 6 3 5 3 2 0 1 1 2 6 2 1 32
+El-Alem (Henriville) | 72.8 27.9 37.1 44.1 9.2 g 17.5 0.4 58.3 86.9 8.6 17.2 380.0 6 2 8 6 4 1 7 2 9 9 5 7 66
+Saadiah (Aïn Soltane) | 38.1 22.9 37.7 21.2 7.6 0.0 42.7 10.9 28.7 49.4 2.4 10.6 272.2 9 5 11 5 2 0 7 1 9 7 6 6 68
+Bir-el-Bey | 134.0 37.4 96.0 50.4 15.5 0.0 24.0 32.0 56.0 99.5 52.5 45.0 642.3 11 7 12 5 3 0 oi 1 8 7 8 7 -
+Sbikha-es-Sbatt | 99.8 26.1 33.9 35.4 9.5 g 5.0 0.0 23.3 124.0 11.1 19.4 387.5 14 6 12 7 4 1 5 0 4 9 4 7 73
+Hr Aieriah (Sbikha Nord) | 96.1 31.2 55.3 32.5 7.5 0.0 17.1 0.0 31.0 182.5 12.5 13.0 478.7 9 5 11 6 2 0 5 0 6 4 4 3 55
+Sbikha Henchir Nedjema | 90.6 29.8 27.3 38.9 8.0 0.0 0.0 0.0 16.2 102.5 9.0 12.8 335.1 7 3 6 2 1 0 0 0 5 6 3 3 36
+Sbikha Est | 87.6 25.0 29.3 40.0 0.0 0.0 12.4 0.0 39.3 121.2 9.7 11.0 375.5 7 2 7 3 0 0 5 0 8 5 3 2 42
+Kairouan | 61.3 32.3 41.8 14.9 0.1 g 38.5 g 54.1 118.1 3.4 23.9 388.4 14 7 12 7 4 2 8 3 8 12 8 12 97
+Sidi-el-Hani | - x x x 1.0 0.0 g g - 37.0 5.0 35.0 - - 8 13 x 2 0 3 1 - 8 3 7 -
+Aïn-Koudiat | 108.0 27.5 57.5 23.6 16.0 0.0 76.2 g 89.0 126.0 5.0 25.0 553.8 13 3 10 3 1 0 7 1 8 8 2 1 57
+Sidi-Amor-El-Kenani | 56.0 55.8 40.4 19.8 7.0 0.0 70.5 g 44.9 39.6 10.5 62.0 406.5 6 x 7 8 3 0 7 2 x 7 5 6 x
+El-Haouareb I | - - - - - - - - - 114.4 0.0 27.3 - - - - - - - - - - 6 0 3 -
+El-Haouareb II | - - - - - - - - - 70.5 0.0 22.2 - - - - - - - - - - 6 0 1 -
+
+@rain view=826 page=274 year=1928 split=11
+img: all
+cols: m01 m02 m03 m04 m05 m06 m07 m08 m09 m10 m11 m12 myr d01 d02 d03 d04 d05 d06 d07 d08 d09 d10 d11 d12 dyr
+region: Tunisie du Centre (Région Est intermédiaire entre les Hautes Plaines et le Sahel)
+controle: Contrôle de Kairouan
+El-Haouareb III | - - - - - - - - - - 0.0 22.5 - - - - - - - - - - - 0 1 -
+Sidi-Mansour | 87.7 23.3 33.1 5.9 10.0 0.0 6.3 8.8 69.6 132.7 6.5 21.0 404.9 10 4 5 3 1 0 3 2 6 8 2 3 47
+Sidi-Sâad | 71.5 18.5 28.0 14.5 20.5 0.0 36.5 11.5 81.0 80.5 10.5 15.2 - 7 3 8 4 2 0 5 3 6 8 oi oi -
+Hadjeb-el-Aïoun I | 83.0 18.0 30.0 18.0 42.0 0.0 35.0 0.0 48.0 79.0 - - - 4 1 4 2 2 0 3 0 4 4 - - -
+Hadjeb-el-Aïoun II | 69.4 19.5 17.7 8.2 27.4 0.0 52.7 19.0 62.1 102.6 10.4 8.0 397.0 10 2 8 4 1 0 8 2 5 10 1 2 53
+Djebel-Trozza | 56.8 8.8 120.2 5.0 14.5 0.0 26.0 52.5 83.0 37.0 10.8 - - 6 1 4 2 1 0 2 1 2 2 2 - -
+region: Tunisie de l'Est ou Sahel
+controle: Contrôle de Sousse
+Zeriba | 110.5 60.0 61.3 26.7 7.5 0.0 23.0 0.0 66.5 101.0 30.0 71.5 558.0 10 4 8 5 1 0 2 0 8 5 6 9 58
+Aïn-Saboun | 135.3 66.0 97.6 34.0 6.6 0.0 16.2 4.0 56.6 117.6 33.7 82.3 649.9 15 10 14 5 2 0 5 1 7 6 8 14 87
+Val Suzon | 136.8 58.7 49.1 52.7 4.8 0.0 17.2 0.0 50.2 84.3 18.1 63.7 535.6 11 6 8 4 1 0 3 0 6 4 2 7 52
+Aïn-Battaria | 125.5 52.7 73.2 31.6 6.0 0.0 14.0 2.5 77.2 131.0 25.0 60.0 598.7 13 5 15 5 3 0 3 2 8 6 7 12 79
+Bou-Ficha | 109.7 38.2 48.6 15.6 3.0 0.0 14.2 g 92.3 36.7 21.5 39.1 418.9 11 6 8 5 2 0 1 1 6 5 4 7 56
+Guedal-el-Beylik | 131.1 64.6 78.7 37.2 13.2 0.0 40.0 0.0 121.2 102.1 37.0 65.4 690.5 13 9 15 6 2 0 3 0 9 5 9 10 81
+Saouaf (Gdes gouttes) | 125.2 57.2 - - - - - - - - - - - 9 4 - - - - - - - - - - -
+El-Kley | 97.5 49.0 33.0 17.0 2.0 0.0 1.0 0.0 54.0 42.0 7.0 34.5 337.0 10 4 7 4 1 0 1 0 6 6 5 8 52
+Saouaf (Henchir Zeguidane) | 97.4 47.1 58.6 28.8 7.2 0.0 16.8 0.0 94.0 81.9 17.2 30.7 479.7 11 6 14 5 2 0 2 0 8 6 5 12 71
+Saouaf (Henchir Zectoun) | 130.6 59.3 94.9 41.6 7.7 g 20.4 2.8 83.3 97.9 21.1 63.9 623.5 14 10 16 5 2 1 6 1 11 7 8 14 95
+Saouaf (Ste-Cécile) | 113.3 46.5 55.8 23.5 0.0 0.0 7.5 0.0 72.5 63.0 18.2 42.6 442.9 6 4 9 4 0 0 2 0 5 5 7 5 47
+Enfidaville | 111.5 54.0 40.0 20.3 2.9 0.0 7.6 0.0 46.6 66.9 12.0 35.5 397.3 9 3 9 5 1 0 3 0 9 6 3 8 56
+Kundar | - 33.5 38.2 23.8 3.8 0.0 8.1 0.0 58.3 71.6 9.0 21.5 - - 4 8 4 1 0 3 0 6 5 3 3 -
+Henchir Souar | 156.4 86.2 110.5 60.3 6.2 0.0 5.5 3.5 76.0 163.1 54.8 73.2 - 9 7 11 3 1 0 3 1 oi 5 7 9 -
+Sidi-bou-Ali | 95.0 42.0 24.0 12.0 4.5 0.0 0.0 11.0 27.5 41.5 0.0 33.0 290.5 5 4 3 2 1 0 0 1 5 4 0 2 27
+Akouda | 118.7 72.0 35.9 9.4 2.8 0.0 6.7 0.0 72.0 39.0 9.0 33.0 398.5 13 5 8 4 2 0 2 0 8 4 4 2 52
+Sousse | 69.5 45.3 29.8 8.4 0.4 0.0 g 1.5 38.8 27.8 x 23.3 - 15 7 13 6 2 0 2 1 5 4 x 6 -
+Monastir | 44.0 63.0 13.6 9.8 0.0 0.0 14.3 0.0 76.0 2.0 2.0 19.0 - oi 4 6 4 0 0 1 0 5 oi 1 5 -
+Téboulba (Bonne Veine) | 155.0 67.0 30.0 6.0 g 0.0 10.0 0.0 75.0 40.0 21.0 70.0 474.0 14 7 8 3 1 0 3 0 3 6 6 11 62
+Mahdia | 93.8 85.0 35.4 6.0 0.0 0.0 g 0.0 98.2 26.5 72.0 109.5 526.4 11 5 6 2 0 0 1 0 7 4 4 12 52
+Ksour-Essaf | 105.2 93.0 42.6 3.0 0.0 0.0 0.0 0.0 72.4 32.2 33.0 95.0 476.4 8 4 4 1 0 0 0 0 5 3 3 5 33
+Salakta | 124.0 77.5 42.4 6.7 g 0.0 g 0.0 157.5 55.5 32.0 91.4 587.0 11 4 9 3 2 0 2 0 7 3 4 5 50
+El-Djem | 91.7 75.0 60.0 7.0 1.3 0.0 21.5 0.0 20.0 44.0 14.5 45.0 380.0 13 8 10 4 2 0 3 0 7 7 5 8 67
+controle: Contrôle de Sfax
+Sfax | 99.5 30.2 38.3 3.3 3.0 0.0 0.0 0.0 30.2 33.2 4.0 33.4 275.1 12 8 8 2 1 0 0 0 3 2 2 6 44
+Sfax (Réservoirs) | - - 20.0 7.5 g 0.0 2.0 0.0 17.0 33.5 1.0 18.0 - - - oi 6 2 0 1 0 6 3 2 6 -
+Sfax (Achichina) | - - - - - - - - - - 4.1 15.3 - - - - - - - - - - - 3 3 -
+La Forestière de Sfax | 65.3 52.0 35.0 8.3 0.0 0.0 2.8 0.0 22.7 28.2 11.3 40.2 265.8 11 3 7 4 0 0 2 0 6 3 4 5 45
+La Provence (Limaya) | 63.0 32.5 29.0 1.5 1.5 0.0 3.5 0.0 38.0 49.5 1.0 37.0 256.5 14 6 14 6 3 0 7 0 7 11 7 7 82
+Bou-Thadi | 54.1 43.2 24.6 2.6 1.2 0.0 1.0 g 31.8 68.1 3.6 48.8 279.0 14 6 7 3 1 0 6 1 7 8 6 10 69
+La Fauconnerie | 60.1 32.6 25.9 5.5 2.5 0.0 3.8 0.0 54.6 47.0 5.1 36.7 273.8 15 9 14 3 1 0 2 0 6 6 5 9 70
+
+@rain view=828 page=276 year=1928 split=11
+img: all
+cols: m01 m02 m03 m04 m05 m06 m07 m08 m09 m10 m11 m12 myr d01 d02 d03 d04 d05 d06 d07 d08 d09 d10 d11 d12 dyr
+region: Tunisie de l'Est ou Sahel
+controle: Contrôle de Sfax
+# Chahal (Salavy): mm add to 239.9, Total printed 230.9 (every cell re-read on a zoomed crop, clear): printed inconsistency.
+Chahal (Salavy) | 80.5 15.1 24.7 29.9 0.7 0.0 0.0 0.0 38.0 27.0 4.0 20.0 230.9 16 6 8 4 1 0 0 0 2 3 2 3 45
+Dolfus | 75.4 15.8 21.4 14.3 1.5 0.0 g 0.0 33.1 25.4 3.5 20.1 210.5 9 2 8 4 1 0 1 0 4 4 5 5 43
+Saint-Michel | 68.2 17.2 25.4 11.4 g 0.0 0.0 0.0 21.1 28.6 4.0 22.2 198.1 12 5 9 6 1 0 0 0 9 5 3 6 56
+De Nervo | 63.6 23.2 32.7 13.1 0.0 0.0 0.0 0.0 28.5 38.5 1.6 20.3 221.5 9 3 7 2 0 0 0 0 4 4 1 4 34
+Ben-Nessim | 81.5 30.5 31.8 22.2 0.8 0.0 1.5 0.0 32.2 31.8 2.2 36.0 270.5 11 5 7 5 1 0 1 0 3 5 2 8 48
+Molinos | 59.2 17.3 21.7 16.5 0.0 0.0 1.0 0.0 34.5 22.0 2.0 28.4 202.6 13 3 6 4 0 0 2 0 5 3 3 4 43
+Bordj-Lacroix | 82.8 20.5 24.9 15.8 1.5 0.0 0.0 0.0 30.9 26.2 6.7 24.3 233.6 13 7 13 5 1 0 0 0 6 7 7 11 70
+Mirabaud | 66.1 35.5 26.6 17.6 1.6 0.0 1.8 0.0 36.9 37.8 3.5 32.6 260.0 11 3 6 3 1 0 4 0 6 5 1 3 43
+Laurans | 70.3 19.0 19.5 15.7 0.0 0.0 g g 36.5 34.0 2.5 27.8 225.3 8 3 7 4 0 0 2 1 4 4 2 5 40
+Chahal (Ferme Roux) | 70.9 16.0 22.0 12.2 0.0 0.0 0.0 0.0 17.9 23.6 5.0 20.1 187.7 11 2 8 2 0 0 0 0 6 3 6 7 45
+El Mouassat | 77.2 18.4 28.8 14.0 0.0 0.0 0.0 0.0 - 30.6 0.0 26.4 - 10 2 7 3 0 0 0 0 - 2 0 3 -
+Graïba-Gare | 56.0 38.0 - - - - - - - - - - - 2 3 - - - - - - - - - - -
+region: Tunisie du Sud
+controle: Contrôle de Gafsa
+Maknassy (gare) | 66.4 20.3 24.9 15.0 0.0 0.0 5.0 7.1 31.0 40.2 8.0 45.0 262.9 8 2 5 1 0 0 2 1 2 6 1 3 31
+Maknassy (St-Félix) | 40.8 14.5 19.0 13.6 0.0 0.0 8.0 0.0 25.3 26.8 4.0 28.7 180.7 6 5 5 2 0 0 4 0 2 6 2 3 35
+Maknassy (Dome des deux gazelles) | 41.8 19.1 24.7 16.0 0.0 0.0 6.5 4.1 24.5 34.5 5.3 49.0 225.5 12 9 11 2 0 0 7 2 3 12 3 5 66
+Sened | 40.1 10.5 15.3 22.8 g 0.0 16.1 g 14.7 52.5 9.5 41.7 223.2 11 7 11 5 2 0 6 4 6 13 4 10 79
+Zannouch | - 6.0 12.0 32.0 0.0 0.0 30.0 0.0 29.0 44.0 13.4 45.4 - - 2 3 1 0 0 3 0 1 7 1 4 -
+Gafsa | 47.6 g 15.2 18.1 g g 10.0 3.5 16.6 48.7 6.2 23.7 189.6 10 4 8 3 1 1 5 1 7 9 2 5 56
+Tabeditt | - 0.0 x x 0.0 0.0 0.0 0.0 29.0 x x x - - 0 x 1 0 0 0 0 1 2 2 2 -
+Redeyef | 31.6 g 19.0 37.5 0.0 0.0 16.6 g 4.0 9.9 3.5 12.5 134.6 9 1 4 2 0 0 6 1 7 6 2 8 46
+Metlaoui | 33.6 g 20.5 14.9 g g 1.4 g 2.0 25.3 1.9 16.5 116.1 12 5 8 4 1 1 5 1 1 5 2 9 54
+controle: Contrôle de Djerba
+Djerba | 91.6 34.7 36.0 24.5 0.5 0.0 g 0.0 19.0 16.0 38.5 82.5 343.3 17 14 10 8 1 0 2 0 4 6 5 10 77
+controle: Contrôle de Gabès
+Saint-Michel-du-Sud | 102.9 12.4 25.1 23.0 0.0 0.0 0.0 0.0 48.7 23.8 4.1 31.9 271.9 16 6 6 2 0 0 0 0 2 4 3 3 42
+Gabès | 72.3 10.1 19.3 10.6 0.0 0.0 g 0.0 15.3 24.0 5.9 15.5 173.0 10 5 5 2 0 0 2 0 5 4 1 3 37
+El-Hamma de Gabès | 66.5 43.0 10.5 - - - - - - - - - - 9 4 6 - - - - - - - - - -
+region: Tunisie de l'Extrême-Sud
+controle: Contrôle de Tozeur
+Tozeur | 17.0 2.0 13.0 0.0 0.0 0.0 1.3 0.0 0.0 7.0 0.0 34.5 74.8 4 2 3 0 0 0 1 0 0 2 0 6 18
+controle: Territoires militaires
+Zarzis | 121.4 69.2 6.6 0.2 0.0 0.0 g 0.0 8.7 5.5 95.5 58.0 365.1 9 5 3 1 0 0 1 0 4 3 6 5 37
+Société Sidi Chemmack | 91.2 34.2 - - - 0.0 0.0 0.0 4.2 23.5 18.0 12.7 - 11 5 - - - 0 0 0 3 3 x 4 -
+Ben-Gardane | 66.8 45.5 5.3 2.5 0.0 0.0 0.0 0.0 17.5 g 34.5 21.4 193.5 12 7 4 3 0 0 0 0 3 1 1 4 35
+Kébili | 19.0 2.5 7.0 g 0.0 0.0 0.0 0.0 g 22.1 0.0 16.0 66.6 12 5 5 2 0 0 0 0 1 3 0 2 30
+Matmata | 120.4 73.6 73.9 0.0 0.0 0.0 0.0 0.0 12.0 12.5 14.0 93.3 399.7 8 6 3 0 0 0 0 0 3 4 2 6 32
+Médenine | 36.0 61.0 60.0 5.0 0.0 0.0 0.0 0.0 16.0 0.2 4.0 45.0 227.2 8 13 6 6 0 0 0 0 6 3 3 6 51
+# Tataouine: days add to 43, Total printed 39; Août printed 4 days against 0.0 mm (zoomed crop, clear): printed inconsistency.
+Tataouine | 57.5 44.0 15.5 g 0.0 0.0 0.0 0.0 7.6 4.8 4.0 22.5 155.9 10 10 3 1 0 0 0 4 3 3 4 5 39
+Dehibat | 62.0 39.0 g g 0.0 0.0 0.0 0.0 8.0 3.0 0.0 57.0 169.0 10 6 2 1 0 0 0 0 2 1 0 4 26
+Fort Saint | 50.2 0.0 0.0 g 0.0 0.0 0.0 0.0 g 0.0 x 25.0 - 6 0 0 1 0 0 0 0 2 0 x 4 -

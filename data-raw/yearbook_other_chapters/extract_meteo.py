@@ -45,6 +45,7 @@ CHK = Checks()
 CREDIT = "Source gallica.bnf.fr / Ministère des Affaires étrangères."
 
 PRINTED = {"g": "traces", "oi": "incomplete", "x": "days_not_observed", "-": "no_observation"}
+X_RAIN_NOT_MEASURED = {"sgt1926", "sgt1928"}  # editions whose key defines "×" as "pluie non mesurée"
 MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
           "november", "december"]
 MONTHS_FR = ["Janvier", "Février", "Mars", "Avril", "Mai", "Juin", "Juillet", "Août", "Septembre", "Octobre",
@@ -421,7 +422,7 @@ DOC = {
     "obs": "Printed observation sign: `traces` (\"gttes\", gouttes: rain too small to measure, value 0); "
            "`no_observation` (\"—\", pas d'observation, value NA); `incomplete` (\"O.I.\", observations "
            "incomplètes: NA when printed alone, the printed partial value when printed beside a number); "
-           "`days_not_observed` (\"×\", nombre de jours non observés, NA). Empty otherwise.",
+           "`days_not_observed` (\"×\", nombre de jours non observés, NA), or `rain_not_measured` (\"×\" in sgt1926 and sgt1928, whose key reads \"pluie non mesurée\", NA). Empty otherwise.",
     "flag": "Empty, `not_applicable` (no value printed: see `obs`), `illegible`, `ocr_corrected`, "
             "`total_mismatch`, `derived_from_totals` (sgt1935: cell lost in the binding gutter, value = printed "
             "Année minus the other eleven months; its integer part, where visible, agrees).",
@@ -640,6 +641,12 @@ def build(write=True):
             recs["meteo_climate"] += climate_cells(s)
         if s["table"] == "means":
             recs["meteo_means"] += means_cells(s)
+    # The printed key gives "×" a different meaning by edition: sgt1928 (and sgt1926) "pluie non mesurée"
+    # (rain not measured); sgt1929-sgt1936 "nombre de jours non observés / le nombre de jours manque".
+    for rows in recs.values():
+        for r in rows:
+            if r.get("obs") == "days_not_observed" and r["census"] in X_RAIN_NOT_MEASURED:
+                r["obs"] = "rain_not_measured"
     res = {}
     for out, spec in TABLES.items():
         rows = recs[out]

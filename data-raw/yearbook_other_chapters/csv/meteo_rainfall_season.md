@@ -2,13 +2,13 @@
 
 *Rainfall of the agricultural year: total rainfall by season and station.*
 
-Source: *Statistique générale de la Tunisie*, *Météorologie*, editions sgt1929, sgt1930. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, *Météorologie*, editions sgt1928, sgt1929, sgt1930. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views: sgt1929 p. 256, f284; sgt1929 p. 257, f285; sgt1929 p. 258, f286; sgt1929 p. 259, f287; sgt1929 p. 260, f288; sgt1929 p. 261, f289; sgt1929 p. 262, f290; sgt1930 p. 260, f818; sgt1930 p. 261, f819; sgt1930 p. 262, f820; sgt1930 p. 263, f821; sgt1930 p. 264, f822; sgt1930 p. 265, f823; sgt1930 p. 266, f824; sgt1930 p. 267, f825.
+Pages and views: sgt1928 p. 254, f806; sgt1928 p. 255, f807; sgt1928 p. 256, f808; sgt1928 p. 257, f809; sgt1928 p. 258, f810; sgt1928 p. 259, f811; sgt1928 p. 260, f812; sgt1929 p. 256, f284; sgt1929 p. 257, f285; sgt1929 p. 258, f286; sgt1929 p. 259, f287; sgt1929 p. 260, f288; sgt1929 p. 261, f289; sgt1929 p. 262, f290; sgt1930 p. 260, f818; sgt1930 p. 261, f819; sgt1930 p. 262, f820; sgt1930 p. 263, f821; sgt1930 p. 264, f822; sgt1930 p. 265, f823; sgt1930 p. 266, f824; sgt1930 p. 267, f825.
 
 Transcriptions: `../transcribed/meteo_<edition>.txt`; rebuild with `python3 -I data-raw/yearbook_other_chapters/extract_meteo.py build`.
 
-Rows: 2477 (one per station and season of the agricultural year, plus one row per printed normal annual rainfall). The agricultural year runs September-August (Automne = September-November, Hiver = December-February, Printemps = March-May, Eté = June-August) and is coded in `year` as the year it ends (1929-1930 = 1930). The printed annual total of the year (*Année 1929-30*) is a check, not a row. The printed normal (*Année 1901-1925*) exists only as a mean: it is stored with `season` = `year`, `measure` = `rainfall_mean`, `period` = `1901-1925` and `year` NA, only where a value is printed.
+Rows: 3606 (one per station and season of the agricultural year, plus one row per printed normal annual rainfall). The agricultural year runs September-August (Automne = September-November, Hiver = December-February, Printemps = March-May, Eté = June-August) and is coded in `year` as the year it ends (1929-1930 = 1930). The printed annual total of the year (*Année 1929-30*) is a check, not a row. The printed normal (*Année 1901-1925*) exists only as a mean: it is stored with `season` = `year`, `measure` = `rainfall_mean`, `period` = `1901-1925` and `year` NA, only where a value is printed.
 
 Partial coverage: Transcribed: sgt1936 f123-f144 (complete), sgt1935 f166-f183 (complete), sgt1930 f818-f849 (parts a)-d), complete) and sgt1929 f284-f311 (parts a)-c)). NOT YET TRANSCRIBED: sgt1929 f312 (Manoubia rainfall by wind direction and month: fits no existing meteo_ table, would need a table of its own); every Météorologie page of sgt1928 (f806-f835), sgt1927 (f282-f307), sgt1926 (f819-f845), sgt1925 (f309-f334), sgt1924 (f1247-f1268), sgt1923 (f745-f764) and sgt1922 (f255-f273). meteo_climate holds sgt1929-sgt1930; meteo_means holds sgt1930 only.
 
@@ -35,10 +35,14 @@ Partial coverage: Transcribed: sgt1936 f123-f144 (complete), sgt1935 f166-f183 (
 
 ## Validation
 
-- Année of the agricultural year = sum of the four seasons, for every line whose four seasons are printed and whose Année is printed: 405 checks; passed 394; failed 11.
+- Année of the agricultural year = sum of the four seasons, for every line whose four seasons are printed and whose Année is printed: 598 checks; passed 583; failed 15.
 
 Failed checks (printed values kept; each re-read on a native-resolution crop):
 
+  - sgt1928 p.254 (f806) La Forestière: seasons vs Année 1927-1928: cells give 825.5, printed 825.0 (difference -0.5)
+  - sgt1928 p.255 (f807) Mengoub: seasons vs Année 1927-1928: cells give 542.7, printed 537.7 (difference -5.0)
+  - sgt1928 p.256 (f808) Bahara (Henchir-el-Meya): seasons vs Année 1927-1928: cells give 584.7, printed 581.1 (difference -3.6)
+  - sgt1928 p.260 (f812) Métlaoui: seasons vs Année 1927-1928: cells give 128.1, printed 128.0 (difference -0.1)
   - sgt1929 p.261 (f289) El-Alem (Henriville): seasons vs Année 1928-1929: cells give 508.0, printed 507.5 (difference -0.5)
   - sgt1929 p.261 (f289) Mahédia: seasons vs Année 1928-1929: cells give 447.5, printed 447.3 (difference -0.2)
   - sgt1929 p.262 (f290) Bordj-Lacroix: seasons vs Année 1928-1929: cells give 233.4, printed 233.7 (difference 0.3)
@@ -53,8 +57,8 @@ Failed checks (printed values kept; each re-read on a native-resolution crop):
 
 Every failure was re-read on a zoomed native-resolution crop of the line; printed values kept. sgt1930 p. 262 Menzel-Temime: Printemps (172.6) is printed identical to Hiver, the Année implies 66.9, so the Printemps cell is flagged `total_mismatch`. p. 265 Djebel-Mansour (Sainte-Gilberte) (540.8 vs 510.8, a difference of exactly 30: one digit misprinted, cell not identifiable). Small differences (p. 260 Aïn-Sebaâ -0.6, p. 263 Le Kef I +0.2, p. 265 Sainte Maurice de Djebibina +0.1, Kundar +0.9): printed inconsistencies, every digit clear. sgt1929 (every digit clear on a zoomed crop, printed inconsistencies): p. 261 El-Alem (Henriville) (seasons 508.0, Année 507.5), Mahédia (447.5 vs 447.3); p. 262 Bordj-Lacroix (233.4 vs 233.7), Maknassy (Saint-Félix) (301.7 vs 305.7), Gabès (118.9 vs 119.5).
 
-- Flags: derived_from_totals: 2, not_applicable: 336, total_mismatch: 1.
-- Observation signs: no_observation: 336, traces: 12.
+- Flags: derived_from_totals: 4, not_applicable: 481, total_mismatch: 1.
+- Observation signs: no_observation: 480, rain_not_measured: 1, traces: 26.
 
 ## Image versus OCR
 
