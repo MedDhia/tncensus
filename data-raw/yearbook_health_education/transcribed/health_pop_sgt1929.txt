@@ -198,3 +198,29 @@ births ; Naissances déclarées | 1085 3351 937 1546 40 57 7016
 births_minus_deaths ; Différence entre naissances et décès | 626 711 427 725 -59 22 2452
 population ; Population approximative | 27922 82729 24131 44076 4994 2144 185996
 mortality_per_1000 ; Mortalité par 1.000 habitants | 16.43 31.91 21.13 18.62 19.82 16.32 24.53
+
+@interior_cost view=100 page=72 year=1929
+# Prix de la journée (francs, as printed in the same table; 'x' = printed », '.' = blank)
+Béja | x
+Bizerte | 25.95
+Téboursouk | 7.42
+Mateur | 19.87
+Souk-el-Arba | 10.04
+Grombalia | x
+Nabeul | x
+Zaghouan | x
+Le Kef | 18
+Tabarka | x
+Maktar | x
+Medjez-el-Bab | 19.20
+Sousse | 15.40
+Enfidaville | x
+Mahdia | 11.10
+Monastir | 12.04
+Thala | x
+Kairouan | 14.52
+Gabès | 14
+Djerba | 15.15
+Tozeur | 6
+Médenine | 4
+TOTAL | x

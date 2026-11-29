@@ -283,6 +283,13 @@ def run_checks(secs):
             check_natality(sec, t)
         elif t == "interior":
             check_interior(sec, t)
+        elif t == "interior_cost":
+            # the printed TOTAL price (sgt1922-sgt1924) is the plain mean of the prices printed above it
+            vals = [r["v"][0] for r in sec["rows"] if not tot_label(r["label"]) and r["v"][0] is not None]
+            tots = [r["v"][0] for r in sec["rows"] if tot_label(r["label"]) and r["v"][0] is not None]
+            if tots and vals:
+                CHK.eq("interior", f"{sec['ed']} interior cost per day: mean of hospital prices vs TOTAL",
+                       round(sum(vals) / len(vals), 2), tots[0], tol=0.006)
         elif t == "manouba" and "paying_m" in sec["cols"]:
             check_manouba_1939(sec, t)
         elif t in ("civil_wards", "sadiki_wards", "manouba"):
@@ -690,6 +697,16 @@ def ex_interior(all_secs):
                 out.append(dict(**base(sec), year=sec["year"], hospital=r["label"], measure=m,
                                 population=p, sex_age=SEX_AGE[sx][0] if sx else "", column_fr=fr,
                                 value=v, flag=flag_for("interior", sec["ed"], r["label"], c, raw)))
+        # "Prix de la journée" column of the same table, transcribed as a separate section
+        for cs in secs_of(all_secs, "interior_cost"):
+            if cs["ed"] != sec["ed"]:
+                continue
+            for r in cs["rows"]:
+                if tot_label(r["label"]) or r["raw"][0] in (".", "x"):
+                    continue        # » (no price given) and blank cells are not stored
+                out.append(dict(**base(cs), year=cs["year"], hospital=r["label"], measure="cost_per_patient_day",
+                                population="all", sex_age="", column_fr="Prix de la journée",
+                                value=r["v"][0], flag=flag_for("interior_cost", cs["ed"], r["label"], "cost", r["raw"][0])))
     return out
 
 
@@ -1225,15 +1242,37 @@ COMMENT.update({
         "Columns stored: Nombre de lits (`beds`), Malades hospitalisés européens / indigènes by men, women, "
         "children (`patients`), Nombre de journées d'hospitalisation (`patient_days`), Décès européens / "
         "indigènes by men, women, children (`deaths`), Nombre de consultations (`consultations`; not printed "
-        "in sgt1927–sgt1930). The financial column (Prix de la journée) is not extracted; the Total columns "
-        "and TOTAL row are not stored. Hospital names as printed (Kef (Le) / Le Kef, Mactar / Maktar, "
-        "Médenine et annexes, Menzel-Temime …).",
+        "in sgt1927–sgt1930), and the Prix de la journée (`cost_per_patient_day`, francs as printed, with "
+        "`table_id` = `interior_cost`, `population` = `all`). The Total columns and TOTAL row are not stored. "
+        "Hospital names as printed (Kef (Le) / Le Kef, Mactar / Maktar, Médenine et annexes, Menzel-Temime …).",
+        "Prix de la journée (`cost_per_patient_day`): the price of a patient-day printed in its own column of "
+        "the same table, in every edition (sgt1922–sgt1939; sgt1939 heads it \"Prix de revient de la journée "
+        "d'hospitalisation\" and also gives it for the Tunis hospitals, Sadiki and Ernest-Conseil with three "
+        "decimals). It is stored here rather than in `health_hospital_day_cost`, which holds the Tunis hospitals' "
+        "own \"Prix moyen de la journée\" tables (expenditure and staff-days by year): this column is one cell per "
+        "hospital and edition, printed beside the patient-days of this table. Printed in small type, often in "
+        "whole francs (\"15 »\" = 15). Cells printed » (no price given) and the blank cells of sgt1936 (prices "
+        "are printed only for 12 of 28 rows) are not stored. Read on the native-resolution images (column crops "
+        "magnified ×3–6; the small-type 1 and 4 were told apart on magnified crops and by the comparison below). "
+        "Check: the printed TOTAL price (sgt1922 6,43, sgt1923 8,74, sgt1924 9,42; sgt1925–sgt1930 print » "
+        "and sgt1935–sgt1939 nothing) is the plain mean of the hospitals' prices in sgt1924 (9,42); sgt1923 "
+        "gives 8,79 (16 prices summing to 140,66; 8,74 would need 139,84) and sgt1922 8,49 (14 prices; nor does "
+        "the days-weighted mean, 7,16, or the expenditure / days of `health_hospital_finance`, 10,37, give 6,43); "
+        "every price was re-read and is as printed, so the two TOTAL cells are kept as printed misprints or "
+        "computed on another basis (TOTAL is not stored). Comparison with `health_hospital_finance` "
+        "(sgt1922–sgt1930): of 133 prices, 42 equal expenditure / patient-days of this table to within 0,06 "
+        "franc (e.g. sgt1926 Sousse 13,85 vs 228.047 / 16.517 = 13,81; sgt1927 Kairouan 20,60 = 20,60); the "
+        "others are far from it, many being round tariffs (4, 6, 15 francs, Médenine 4 against 100+ francs "
+        "spent per day), so the column is a tariff or partial cost in many rows, not a derived ratio. Rows that "
+        "repeat the previous edition (sgt1929 Bizerte = sgt1928, 25,95; sgt1930 Medjez-el-Bab = sgt1929, 19,20) "
+        "repeat their price too. sgt1935 Djerba is printed 0,27 (kept as printed). sgt1930 Enfidaville is "
+        "printed 6 in the price column with no decimal part.",
         "Printed » = 0; cells printed 0 (sgt1936) are 0. sgt1935 prints no TOTAL row; its Médenine patient "
         "days are printed 2.294,5. sgt1936: the Médenine indigenous-deaths total is blank (the 80 printed "
         "between Médenine and Sfax belongs to Sfax). In sgt1939 the Tunis hospital rows repeat figures of the "
         "hospital tables (e.g. Sadiki 1.532 / 1.953 / 606 = its 1939 admissions). Footnote (sgt1939): the 520 beds "
         "of the Hôpital civil français, printed \"(a) 520\", exclude (a) the 280 beds for soldiers.",
-        "The 90 failed checks are listed below. Every page was re-read on the image; the inconsistencies are in "
+        "The 92 failed checks are listed below (two are the price TOTAL checks explained above). Every page was re-read on the image; the inconsistencies are in "
         "the print. They are concentrated in sgt1923 (TOTAL row whose men + women + children do not match its "
         "own totals), sgt1928, sgt1929 and above all sgt1936, whose table is visibly garbled (e.g. Sousse "
         "Europeans printed » » » 349, Monastir 69 / 199 / 81 / 8, Tabarka indigenous men 308 with a total of 0, "

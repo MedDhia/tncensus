@@ -868,8 +868,9 @@ COMMENT.update({
         "Failed checks, sgt1922 TOTAUX: 1913 (lines 168.500, printed 168.000), 1919 (lines 238.937,50, printed "
         "252.937,50) and 1920 (lines 350.700, printed 349.700). For 1919 and 1920 sgt1923 prints totals equal to the "
         "sum of the lines (238.937,50 and 350.700), and the sgt1922 figures are those of the receipts series: the "
-        "sgt1922 totals line was set from the receipts. The 1913 difference is not resolved (only sgt1922 prints "
-        "1913; not re-read cell by cell). sgt1923 prints all years up to 1922 with the same lines and amounts as "
+        "sgt1922 totals line was set from the receipts. The 1913 difference is not resolved: only sgt1922 prints "
+        "1913, and every 1913 cell was re-read on the native-resolution image (all as transcribed, lines summing to "
+        "168.500 against the printed 168.000), so it is a misprint of the total or of one line. sgt1923 prints all years up to 1922 with the same lines and amounts as "
         "sgt1922 (585 comparisons, no difference except these two totals).",
     ],
     "health_assistance_budget_receipts": [
@@ -939,9 +940,11 @@ COMMENT.update({
         "Tunis; Goutte de lait Lucien Saint de Sfax = Goutte de lait de Sfax); sgt1927 prints the totals of the "
         "Cuisines populaires israélites and the Société italienne in each other's row. All are kept as printed. "
         "The draft transcription was checked against the page images for every row with a failed check in sgt1922, "
-        "sgt1924, sgt1927, sgt1928, sgt1929 and sgt1930 and for part of sgt1925 and sgt1926 (row crops at native "
-        "resolution), and against the Gallica OCR elsewhere; no transcription error was found in those rows (one "
-        "doubtful sgt1928 cell, Goutte de lait de Thala, Subventions A. P. 1.100, is printed so).",
+        "sgt1924, sgt1927, sgt1928, sgt1929 and sgt1930 and for part of sgt1925 and sgt1926; the remaining rows, "
+        "first compared only with the Gallica OCR, were then read on the native-resolution images too (all 20 page "
+        "views, sgt1922–sgt1930, in column-band crops of about a third of a page each, with magnified crops for "
+        "doubtful digits). No transcription error was found, so no cell was changed (one doubtful sgt1928 cell, "
+        "Goutte de lait de Thala, Subventions A. P. 1.100, is printed so).",
         "Flagged (`total_mismatch`): balances misprinted where receipts and expenditure both agree with their parts "
         "and the next edition's cash at 1 January confirms the computed balance: sgt1926 Société française de Sfax "
         "(printed 534,40; 553,40 computed and carried into sgt1927) and de Bizerte (414,90; 14,90), sgt1927 Société "
@@ -979,8 +982,8 @@ COMMENT.update({
         "a) Budget of the Institut Pasteur de Tunis and of the Institut Arloing (sgt1922–sgt1930; not printed in "
         "sgt1935–sgt1939): receipts and expenditure lines as printed; the Arloing budget has a second part (new "
         "receipts, receipts carried forward and their use) and a third part (amounts outstanding / expenditure of "
-        "closed years) in sgt1922–sgt1924. TOTAL lines not stored. Failed checks (printed figures as transcribed; the "
-        "lines were compared with the Gallica OCR where it is legible): sgt1923 Arloing receipts 0,60 off; sgt1925 Pasteur receipts 3.000 off; sgt1928 "
+        "closed years) in sgt1922–sgt1924. TOTAL lines not stored. Failed checks (printed figures as transcribed; every "
+        "line and total of these four budgets was re-read on the native-resolution images, no misreading): sgt1923 Arloing receipts 0,60 off; sgt1925 Pasteur receipts 3.000 off; sgt1928 "
         "Arloing expenditure 10.005,95 off; sgt1930 Arloing receipts 40 off. The budget year is the edition's year.",
     ],
     "health_serum_vaccine_doses_pasteur": [
@@ -990,8 +993,9 @@ COMMENT.update({
         "nombre de doses distribuées; Service des sérums de convalescents; Sérums thérapeutiques préparés à "
         "l'Institut; Produits divers non préparés à l'Institut). `unit_fr` = the unit printed against the line "
         "(doses, flacons, flacons de 10 c.c., ampoules, échantillons); a unit printed once applies to the lines below "
-        "it, which are stored with `unit_fr` empty. No totals are printed, so there is no arithmetic check; the "
-        "values were compared with the Gallica OCR (every difference was an OCR gap).",
+        "it, which are stored with `unit_fr` empty. No totals are printed, so there is no arithmetic check; every "
+        "value was read on the native-resolution images (all nine editions; the Gallica OCR only as a cross-check, "
+        "where every difference was an OCR gap). No misreading was found.",
     ],
     "health_serum_vaccine_doses_arloing": [
         "c) \"Doses de sérums distribuées\" (`kind` = `serum`) and d) \"Doses de vaccins distribuées\" (`kind` = "

@@ -124,7 +124,7 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`health_hospital_civil_movements`](#health_hospital_civil_movements) | civil_movements | by edition | 154 | count | French Civil Hospital of Tunis: admissions and discharges |
 | [`health_hospital_civil_ward_days`](#health_hospital_civil_ward_days) | civil_ward_days | by edition | 97 | count | French Civil Hospital of Tunis: patient-days by ward (pavilion) |
 | [`health_hospital_civil_wards`](#health_hospital_civil_wards) | civil_wards | by edition | 235 | count | French Civil Hospital of Tunis: patients by ward, sex, nationality and payment status |
-| [`health_interior_hospitals`](#health_interior_hospitals) | interior | by edition | 4,171 | mixed | Hospitals and dispensaries of the interior: beds, patients, patient-days, deaths, consultations |
+| [`health_interior_hospitals`](#health_interior_hospitals) | interior | by edition | 4,365 | mixed | Hospitals and dispensaries of the interior: beds, patients, patient-days, deaths, consultations |
 | [`health_manouba_patients`](#health_manouba_patients) | manouba | by edition | 52 | count | Manouba mental hospital: beds and patients |
 | [`health_rabta_activity`](#health_rabta_activity) | rabta_population | by edition | 120 | mixed | Rabta hospital: patient-days, admissions, mean stay |
 | [`health_rabta_admissions_month_nationality`](#health_rabta_admissions_month_nationality) | rabta_months | by edition | 726 | count | Rabta hospital: admissions by month and nationality |
@@ -4831,7 +4831,7 @@ Source `sgt`, table civil_wards, printed pages by edition. 235 rows. Value type:
 **Hôpitaux, annexes et infirmeries-dispensaires de l'intérieur : malades et décès**  
 *Hospitals and dispensaries of the interior: beds, patients, patient-days, deaths, consultations*
 
-Source `sgt`, table interior, printed pages by edition. 4,171 rows. Value type: mixed. Flags: (empty) 4,171. Notes and validation: [`../yearbook_health_education/csv/health_interior_hospitals.md`](../yearbook_health_education/csv/health_interior_hospitals.md).
+Source `sgt`, table interior, printed pages by edition. 4,365 rows. Value type: mixed. Flags: (empty) 4,365. Notes and validation: [`../yearbook_health_education/csv/health_interior_hospitals.md`](../yearbook_health_education/csv/health_interior_hospitals.md).
 
 | Column | Description |
 |---|---|
@@ -4845,7 +4845,7 @@ Source `sgt`, table interior, printed pages by edition. 4,171 rows. Value type: 
 | `measure` | Coded dimension. |
 | `population` | Coded dimension. |
 | `sex_age` | Coded dimension. |
-| `column_fr` | Place or label as printed (15 distinct values). |
+| `column_fr` | Place or label as printed (16 distinct values). |
 | `value` | The printed figure. |
 | `flag` | Data-quality flag; see the legend at the top. |
 
@@ -4853,46 +4853,46 @@ Source `sgt`, table interior, printed pages by edition. 4,171 rows. Value type: 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `Bizerte` |  | 116 |
-| `Béja` |  | 176 |
-| `Djerba` |  | 176 |
-| `Enfidaville` |  | 176 |
-| `Ferryville` |  | 148 |
-| `Gabès` |  | 176 |
+| `Bizerte` |  | 120 |
+| `Béja` |  | 183 |
+| `Djerba` |  | 187 |
+| `Enfidaville` |  | 182 |
+| `Ferryville` |  | 152 |
+| `Gabès` |  | 186 |
 | `Gafsa` |  | 45 |
-| `Grombalia` |  | 176 |
-| `Hôp. Civil Français` |  | 15 |
-| `Hôp. Rég. Sfax` |  | 15 |
-| `Hôpital E. Conseil` |  | 15 |
-| `Hôpital Manouba` |  | 15 |
-| `Hôpital Régional de Sfax` |  | 15 |
-| `Hôpital Sadiki` |  | 15 |
-| `Kairouan` |  | 176 |
-| `Kef (Le)` |  | 75 |
-| `Le Kef` |  | 101 |
-| `Mactar` |  | 75 |
-| `Mahdia` |  | 176 |
-| `Maktar` |  | 101 |
-| `Mateur` |  | 176 |
-| `Medjez-el-Bab` |  | 176 |
-| `Menzel-Temime` |  | 44 |
-| `Menzel-Temine` |  | 15 |
-| `Monastir` |  | 176 |
-| `Médenine` |  | 116 |
-| `Médenine et annexes` |  | 60 |
-| `Nabeul` |  | 176 |
-| `Sidi-bou-Zid` |  | 15 |
+| `Grombalia` |  | 179 |
+| `Hôp. Civil Français` |  | 16 |
+| `Hôp. Rég. Sfax` |  | 16 |
+| `Hôpital E. Conseil` |  | 16 |
+| `Hôpital Manouba` |  | 16 |
+| `Hôpital Régional de Sfax` |  | 16 |
+| `Hôpital Sadiki` |  | 16 |
+| `Kairouan` |  | 184 |
+| `Kef (Le)` |  | 80 |
+| `Le Kef` |  | 108 |
+| `Mactar` |  | 79 |
+| `Mahdia` |  | 188 |
+| `Maktar` |  | 103 |
+| `Mateur` |  | 187 |
+| `Medjez-el-Bab` |  | 180 |
+| `Menzel-Temime` |  | 47 |
+| `Menzel-Temine` |  | 16 |
+| `Monastir` |  | 188 |
+| `Médenine` |  | 124 |
+| `Médenine et annexes` |  | 64 |
+| `Nabeul` |  | 182 |
+| `Sidi-bou-Zid` |  | 16 |
 | `Smala des Souassi` |  | 15 |
-| `Souk-el-Arba` |  | 176 |
-| `Souk-el-Khemis` |  | 30 |
-| `Souk-el-Khémis` |  | 15 |
-| `Sousse` |  | 176 |
-| `Tabarka` |  | 73 |
-| `Thala` |  | 176 |
-| `Tozeur` |  | 176 |
+| `Souk-el-Arba` |  | 186 |
+| `Souk-el-Khemis` |  | 32 |
+| `Souk-el-Khémis` |  | 16 |
+| `Sousse` |  | 188 |
+| `Tabarka` |  | 74 |
+| `Thala` |  | 183 |
+| `Tozeur` |  | 182 |
 | `Tébourba` |  | 45 |
-| `Téboursouk` |  | 176 |
-| `Zaghouan` |  | 176 |
+| `Téboursouk` |  | 183 |
+| `Zaghouan` |  | 185 |
 
 `measure`:
 
@@ -4900,6 +4900,7 @@ Source `sgt`, table interior, printed pages by edition. 4,171 rows. Value type: 
 |---|---|---:|
 | `beds` |  | 284 |
 | `consultations` |  | 195 |
+| `cost_per_patient_day` |  | 194 |
 | `deaths` |  | 1,704 |
 | `patient_days` |  | 284 |
 | `patients` |  | 1,704 |
@@ -4909,7 +4910,7 @@ Source `sgt`, table interior, printed pages by edition. 4,171 rows. Value type: 
 | Code | Printed label | N |
 |---|---|---:|
 | `(empty)` |  | 284 |
-| `all` |  | 479 |
+| `all` |  | 673 |
 | `european` |  | 1,704 |
 | `indigenous` |  | 1,704 |
 
@@ -4917,7 +4918,7 @@ Source `sgt`, table interior, printed pages by edition. 4,171 rows. Value type: 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 763 |
+| `(empty)` |  | 957 |
 | `child` |  | 1,136 |
 | `female` |  | 1,136 |
 | `male` |  | 1,136 |

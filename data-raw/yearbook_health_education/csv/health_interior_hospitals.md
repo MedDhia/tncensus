@@ -8,7 +8,7 @@ Pages and views used: sgt1922 (`bpt6k9105649x`): p. 54, f78; sgt1923 (`bpt6k9105
 
 Transcriptions: `../transcribed/health_pop_<edition>.txt`, section `@interior`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_population.py build`. Per-check output: `health_validation.json`.
 
-Rows: 4171. Years: 1922–1939 (12 years: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1935, 1936, 1939).
+Rows: 4365. Years: 1922–1939 (12 years: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1935, 1936, 1939).
 
 Printed once per edition, for the edition's own year; all editions are kept (SPEC_ADDENDUM rule 5).
 
@@ -30,20 +30,23 @@ Printed once per edition, for the edition's own year; all editions are kept (SPE
 
 Printed totals (row totals, TOTAUX lines, nationality brackets) and the printed "différence en plus / en moins" columns are not stored; they were used for validation.
 
-"Renseignements généraux" of the hospitals and infirmaries-dispensaries of the interior (and from sgt1936 the regional hospital of Sfax; sgt1939 also lists the Hôpital civil français, Sadiki, Ernest-Conseil and Manouba hospitals of Tunis and the Sfax regional hospital, kept as printed). Columns stored: Nombre de lits (`beds`), Malades hospitalisés européens / indigènes by men, women, children (`patients`), Nombre de journées d'hospitalisation (`patient_days`), Décès européens / indigènes by men, women, children (`deaths`), Nombre de consultations (`consultations`; not printed in sgt1927–sgt1930). The financial column (Prix de la journée) is not extracted; the Total columns and TOTAL row are not stored. Hospital names as printed (Kef (Le) / Le Kef, Mactar / Maktar, Médenine et annexes, Menzel-Temime …).
+"Renseignements généraux" of the hospitals and infirmaries-dispensaries of the interior (and from sgt1936 the regional hospital of Sfax; sgt1939 also lists the Hôpital civil français, Sadiki, Ernest-Conseil and Manouba hospitals of Tunis and the Sfax regional hospital, kept as printed). Columns stored: Nombre de lits (`beds`), Malades hospitalisés européens / indigènes by men, women, children (`patients`), Nombre de journées d'hospitalisation (`patient_days`), Décès européens / indigènes by men, women, children (`deaths`), Nombre de consultations (`consultations`; not printed in sgt1927–sgt1930), and the Prix de la journée (`cost_per_patient_day`, francs as printed, with `table_id` = `interior_cost`, `population` = `all`). The Total columns and TOTAL row are not stored. Hospital names as printed (Kef (Le) / Le Kef, Mactar / Maktar, Médenine et annexes, Menzel-Temime …).
+
+Prix de la journée (`cost_per_patient_day`): the price of a patient-day printed in its own column of the same table, in every edition (sgt1922–sgt1939; sgt1939 heads it "Prix de revient de la journée d'hospitalisation" and also gives it for the Tunis hospitals, Sadiki and Ernest-Conseil with three decimals). It is stored here rather than in `health_hospital_day_cost`, which holds the Tunis hospitals' own "Prix moyen de la journée" tables (expenditure and staff-days by year): this column is one cell per hospital and edition, printed beside the patient-days of this table. Printed in small type, often in whole francs ("15 »" = 15). Cells printed » (no price given) and the blank cells of sgt1936 (prices are printed only for 12 of 28 rows) are not stored. Read on the native-resolution images (column crops magnified ×3–6; the small-type 1 and 4 were told apart on magnified crops and by the comparison below). Check: the printed TOTAL price (sgt1922 6,43, sgt1923 8,74, sgt1924 9,42; sgt1925–sgt1930 print » and sgt1935–sgt1939 nothing) is the plain mean of the hospitals' prices in sgt1924 (9,42); sgt1923 gives 8,79 (16 prices summing to 140,66; 8,74 would need 139,84) and sgt1922 8,49 (14 prices; nor does the days-weighted mean, 7,16, or the expenditure / days of `health_hospital_finance`, 10,37, give 6,43); every price was re-read and is as printed, so the two TOTAL cells are kept as printed misprints or computed on another basis (TOTAL is not stored). Comparison with `health_hospital_finance` (sgt1922–sgt1930): of 133 prices, 42 equal expenditure / patient-days of this table to within 0,06 franc (e.g. sgt1926 Sousse 13,85 vs 228.047 / 16.517 = 13,81; sgt1927 Kairouan 20,60 = 20,60); the others are far from it, many being round tariffs (4, 6, 15 francs, Médenine 4 against 100+ francs spent per day), so the column is a tariff or partial cost in many rows, not a derived ratio. Rows that repeat the previous edition (sgt1929 Bizerte = sgt1928, 25,95; sgt1930 Medjez-el-Bab = sgt1929, 19,20) repeat their price too. sgt1935 Djerba is printed 0,27 (kept as printed). sgt1930 Enfidaville is printed 6 in the price column with no decimal part.
 
 Printed » = 0; cells printed 0 (sgt1936) are 0. sgt1935 prints no TOTAL row; its Médenine patient days are printed 2.294,5. sgt1936: the Médenine indigenous-deaths total is blank (the 80 printed between Médenine and Sfax belongs to Sfax). In sgt1939 the Tunis hospital rows repeat figures of the hospital tables (e.g. Sadiki 1.532 / 1.953 / 606 = its 1939 admissions). Footnote (sgt1939): the 520 beds of the Hôpital civil français, printed "(a) 520", exclude (a) the 280 beds for soldiers.
 
-The 90 failed checks are listed below. Every page was re-read on the image; the inconsistencies are in the print. They are concentrated in sgt1923 (TOTAL row whose men + women + children do not match its own totals), sgt1928, sgt1929 and above all sgt1936, whose table is visibly garbled (e.g. Sousse Europeans printed » » » 349, Monastir 69 / 199 / 81 / 8, Tabarka indigenous men 308 with a total of 0, consultations summing to 495.367 against 627.741). Cells are stored as printed and not flagged, because the faulty cell cannot be identified.
+The 92 failed checks are listed below (two are the price TOTAL checks explained above). Every page was re-read on the image; the inconsistencies are in the print. They are concentrated in sgt1923 (TOTAL row whose men + women + children do not match its own totals), sgt1928, sgt1929 and above all sgt1936, whose table is visibly garbled (e.g. Sousse Europeans printed » » » 349, Monastir 69 / 199 / 81 / 8, Tabarka indigenous men 308 with a total of 0, consultations summing to 495.367 against 627.741). Cells are stored as printed and not flagged, because the faulty cell cannot be identified.
 
 ## Validation
 
-- Checks against printed totals: 1384; passed: 1294; failed: 90.
+- Checks against printed totals: 1387; passed: 1295; failed: 92.
 
 Failed checks (printed values kept; every one was re-read on the page image and the printed figures are as transcribed; see the commentary above for the cells involved):
 
   - sgt1922 interior column beds: rows vs TOTAL: cells give 435, printed 438
   - sgt1922 interior column patient_days: rows vs TOTAL: cells give 68184, printed 65884
+  - sgt1922 interior cost per day: mean of hospital prices vs TOTAL: cells give 8.49, printed 6.43
   - sgt1923 interior Béja eur: m+f+c vs total: cells give 68, printed 62
   - sgt1923 interior Tozeur eur: m+f+c vs total: cells give 6, printed 4
   - sgt1923 interior TOTAL eur: m+f+c vs total: cells give 532, printed 472
@@ -60,6 +63,7 @@ Failed checks (printed values kept; every one was re-read on the page image and 
   - sgt1923 interior column din_m: rows vs TOTAL: cells give 171, printed 168
   - sgt1923 interior column din_t: rows vs TOTAL: cells give 210, printed 195
   - sgt1923 interior column consultations: rows vs TOTAL: cells give 157634, printed 157594
+  - sgt1923 interior cost per day: mean of hospital prices vs TOTAL: cells give 8.79, printed 8.74
   - sgt1924 interior column patient_days: rows vs TOTAL: cells give 90099, printed 90100
   - sgt1924 interior column consultations: rows vs TOTAL: cells give 144642, printed 143742
   - sgt1926 interior column patient_days: rows vs TOTAL: cells give 105279, printed 105289

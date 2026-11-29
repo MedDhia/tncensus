@@ -230,3 +230,28 @@ births ; Naissances déclarées | 769 2999 1041 1532 122 65 6528
 births_minus_deaths ; Différence entre naissances et décès | 380 -253 467 668 7 10 1771
 population ; Population approximative | 22206 79175 19029 42592 7379 1295 171676
 mortality_per_1000 ; Mortalité par 1.000 habitants | 17.51 34.68 30.16 20.28 17.48 42.47 27.70
+
+@interior_cost view=1053 page=63 year=1924
+# Prix de la journée (francs, as printed in the same table; 'x' = printed », '.' = blank)
+Medjez-el-Bab | x
+Béja | 12.54
+Kef (Le) | 7.48
+Sousse | 8
+Mahdia | 6.60
+Souk-el-Arba | 5.92
+Monastir | 6.99
+Nabeul | 11.25
+Mateur | 10.23
+Kairouan | x
+Grombalia | 8
+Thala | 17.40
+Enfidaville | x
+Ferryville | 9.88
+Zaghouan | 9.81
+Djerba | 14.56
+Mactar | 8.17
+Médenine et annexes | 5.50
+Téboursouk | 7.82
+Tozeur | x
+Gabès | 10
+TOTAL | 9.42

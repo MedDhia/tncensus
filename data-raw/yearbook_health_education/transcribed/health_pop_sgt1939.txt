@@ -220,3 +220,40 @@ Octobre | 714 0 0 10 2 0 5 0 47 1 0 0 1 780
 Novembre | 602 0 0 12 1 0 2 0 24 0 1 0 0 642
 Décembre | 510 0 0 3 1 0 2 0 40 0 3 0 0 559
 TOTAUX | 5956 0 3 63 96 0 112 0 654 54 12 0 1 6956
+
+@interior_cost view=44 page=38 year=1939
+# Prix de la journée (francs, as printed in the same table; 'x' = printed », '.' = blank)
+Béja | 44.10
+Bizerte | 39.73
+Djerba | 40
+Enfidaville | 59.85
+Ferryville | 65.31
+Grombalia | x
+Gabès | 20.22
+Gafsa | x
+Kairouan | 34.03
+Le Kef | 27.69
+Mateur | 24.40
+Menzel-Temime | 16.74
+Maktar | x
+Medjez-el-Bab | 57.31
+Mahdia | 25.89
+Monastir | 14.32
+Médenine | 57.64
+Nabeul | x
+Souk-el-Arba | 13.01
+Souk-el-Khemis | 18.40
+Sousse | 28.05
+Sidi-bou-Zid | 30.36
+Tabarka | 27.21
+Tébourba | x
+Téboursouk | x
+Tozeur | x
+Thala | 21.55
+Zaghouan | 26.26
+Hôp. Rég. Sfax | 28.51
+Hôp. Civil Français | 40.45
+Hôpital Sadiki | 49.421
+Hôpital E. Conseil | 28.140
+Hôpital Manouba | 23.66
+TOTAL | .

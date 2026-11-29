@@ -232,3 +232,34 @@ Octobre | 401 0 1 8 0 0 0 1 61 1 11 0 1 485
 Novembre | 411 0 1 7 0 0 0 2 42 5 2 0 1 471
 Décembre | 440 0 4 2 0 0 0 0 42 12 4 0 0 504
 TOTAUX | 4760 0 19 48 3 0 4 6 667 96 47 0 11 5661
+
+@interior_cost view=68 page=48 year=1935
+# Prix de la journée (francs, as printed in the same table; 'x' = printed », '.' = blank)
+Béja | x
+Bizerte | x
+Ferryville | x
+Mateur | 20.71
+Souk-el-Arba | x
+Souk-el-Khémis | 12.36
+Tabarka | x
+Grombalia | x
+Menzel-Temine | 27.97
+Nabeul | 29.10
+Tébourba | x
+Zaghouan | 38.73
+Le Kef | 12.79
+Maktar | x
+Medjez-el-Bab | x
+Téboursouk | x
+Enfidaville | x
+Kairouan | x
+Mahdia | 16.86
+Monastir | 9.35
+Sousse | 13.87
+Thala | x
+Smala des Souassi | x
+Gabès | 13.79
+Djerba | 0.27
+Gafsa | x
+Tozeur | x
+Médenine | 3.05

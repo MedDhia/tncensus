@@ -28,7 +28,7 @@ Printed once per edition; all editions are kept (SPEC_ADDENDUM rule 5).
 - `value`: francs; empty where the flag says so
 - `flag`: empty, or `derived_from_totals`, `total_mismatch`, `not_applicable`, `illegible`, `reprint_corrected` (see below)
 
-a) Budget of the Institut Pasteur de Tunis and of the Institut Arloing (sgt1922–sgt1930; not printed in sgt1935–sgt1939): receipts and expenditure lines as printed; the Arloing budget has a second part (new receipts, receipts carried forward and their use) and a third part (amounts outstanding / expenditure of closed years) in sgt1922–sgt1924. TOTAL lines not stored. Failed checks (printed figures as transcribed; the lines were compared with the Gallica OCR where it is legible): sgt1923 Arloing receipts 0,60 off; sgt1925 Pasteur receipts 3.000 off; sgt1928 Arloing expenditure 10.005,95 off; sgt1930 Arloing receipts 40 off. The budget year is the edition's year.
+a) Budget of the Institut Pasteur de Tunis and of the Institut Arloing (sgt1922–sgt1930; not printed in sgt1935–sgt1939): receipts and expenditure lines as printed; the Arloing budget has a second part (new receipts, receipts carried forward and their use) and a third part (amounts outstanding / expenditure of closed years) in sgt1922–sgt1924. TOTAL lines not stored. Failed checks (printed figures as transcribed; every line and total of these four budgets was re-read on the native-resolution images, no misreading): sgt1923 Arloing receipts 0,60 off; sgt1925 Pasteur receipts 3.000 off; sgt1928 Arloing expenditure 10.005,95 off; sgt1930 Arloing receipts 40 off. The budget year is the edition's year.
 
 ## Validation
 

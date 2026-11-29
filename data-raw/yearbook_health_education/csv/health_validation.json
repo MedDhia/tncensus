@@ -365,11 +365,12 @@
   "overlap_diffs": []
  },
  "health_interior_hospitals": {
-  "rows": 4171,
-  "checks": 1384,
+  "rows": 4365,
+  "checks": 1387,
   "failed": [
    "sgt1922 interior column beds: rows vs TOTAL: cells give 435, printed 438",
    "sgt1922 interior column patient_days: rows vs TOTAL: cells give 68184, printed 65884",
+   "sgt1922 interior cost per day: mean of hospital prices vs TOTAL: cells give 8.49, printed 6.43",
    "sgt1923 interior Béja eur: m+f+c vs total: cells give 68, printed 62",
    "sgt1923 interior Tozeur eur: m+f+c vs total: cells give 6, printed 4",
    "sgt1923 interior TOTAL eur: m+f+c vs total: cells give 532, printed 472",
@@ -386,6 +387,7 @@
    "sgt1923 interior column din_m: rows vs TOTAL: cells give 171, printed 168",
    "sgt1923 interior column din_t: rows vs TOTAL: cells give 210, printed 195",
    "sgt1923 interior column consultations: rows vs TOTAL: cells give 157634, printed 157594",
+   "sgt1923 interior cost per day: mean of hospital prices vs TOTAL: cells give 8.79, printed 8.74",
    "sgt1924 interior column patient_days: rows vs TOTAL: cells give 90099, printed 90100",
    "sgt1924 interior column consultations: rows vs TOTAL: cells give 144642, printed 143742",
    "sgt1926 interior column patient_days: rows vs TOTAL: cells give 105279, printed 105289",
