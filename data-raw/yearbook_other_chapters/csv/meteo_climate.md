@@ -2,13 +2,13 @@
 
 *Essential climatological data of the main Tunisian regions: rainfall, temperatures and winds by station.*
 
-Source: *Statistique générale de la Tunisie*, *Météorologie*, editions sgt1927, sgt1928, sgt1929, sgt1930. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, *Météorologie*, editions sgt1926, sgt1927, sgt1928, sgt1929, sgt1930. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views: sgt1927 p. 276, f304; sgt1927 p. 277, f305; sgt1928 p. 278, f830; sgt1928 p. 279, f831; sgt1929 p. 282, f310; sgt1929 p. 283, f311; sgt1930 p. 286, f844; sgt1930 p. 287, f845.
+Pages and views: sgt1926 p. 276, f840; sgt1926 p. 277, f841; sgt1927 p. 276, f304; sgt1927 p. 277, f305; sgt1928 p. 278, f830; sgt1928 p. 279, f831; sgt1929 p. 282, f310; sgt1929 p. 283, f311; sgt1930 p. 286, f844; sgt1930 p. 287, f845.
 
 Transcriptions: `../transcribed/meteo_<edition>.txt`; rebuild with `python3 -I data-raw/yearbook_other_chapters/extract_meteo.py build`.
 
-Rows: 2783 (one per station and measure: rainfall and rainy days of the year; maxima, minima and moyenne of the hottest and of the coldest month; absolute (extrême annuelle) maxima and minima with their dates; annual mean maxima, minima and moyenne; days of the year by dominant wind direction N ... NW and calm; plus one `dominant_wind` row per station). The dominant wind (*vent dominant*) is a direction, not a number: its row has `value` NA, flag `not_applicable`, and the printed direction in `text_fr` (e.g. `NW`, `SE - SW`).
+Rows: 3473 (one per station and measure: rainfall and rainy days of the year; maxima, minima and moyenne of the hottest and of the coldest month; absolute (extrême annuelle) maxima and minima with their dates; annual mean maxima, minima and moyenne; days of the year by dominant wind direction N ... NW and calm; plus one `dominant_wind` row per station). The dominant wind (*vent dominant*) is a direction, not a number: its row has `value` NA, flag `not_applicable`, and the printed direction in `text_fr` (e.g. `NW`, `SE - SW`).
 
 Partial coverage: Transcribed: sgt1936 f123-f144 (complete), sgt1935 f166-f183 (complete), sgt1930 f818-f849 (parts a)-d), complete) and sgt1929 f284-f311 (parts a)-c)). NOT YET TRANSCRIBED: sgt1929 f312 (Manoubia rainfall by wind direction and month: fits no existing meteo_ table, would need a table of its own); every Météorologie page of sgt1928 (f806-f835), sgt1927 (f282-f307), sgt1926 (f819-f845), sgt1925 (f309-f334), sgt1924 (f1247-f1268), sgt1923 (f745-f764) and sgt1922 (f255-f273). meteo_climate holds sgt1929-sgt1930; meteo_means holds sgt1930 only.
 
@@ -34,10 +34,19 @@ Partial coverage: Transcribed: sgt1936 f123-f144 (complete), sgt1935 f166-f183 (
 
 ## Validation
 
-- moyenne = (maxima + minima) / 2 within 0.3 degree (an approximate identity: at 0.1 degree eleven sgt1930 cells differ by 0.15-0.3, so the printed moyenne is not exactly the midpoint; in sgt1929 the hottest-month moyenne is printed systematically below the midpoint), for the hottest month, the coldest month and the annual mean, where both are printed; wind days N ... NW + calm at most the days of the year (sgt1930: they add to exactly 365 at only 17 of the 31 stations: days without observation are not counted, so equality is not an identity); printed vent dominant = direction(s) with the most days (calm aside): 566 checks; passed 541; failed 25.
+- moyenne = (maxima + minima) / 2 within 0.3 degree (an approximate identity: at 0.1 degree eleven sgt1930 cells differ by 0.15-0.3, so the printed moyenne is not exactly the midpoint; in sgt1929 the hottest-month moyenne is printed systematically below the midpoint), for the hottest month, the coldest month and the annual mean, where both are printed; wind days N ... NW + calm at most the days of the year (sgt1930: they add to exactly 365 at only 17 of the 31 stations: days without observation are not counted, so equality is not an identity); printed vent dominant = direction(s) with the most days (calm aside): 715 checks; passed 681; failed 34.
 
 Failed checks (printed values kept; each re-read on a native-resolution crop):
 
+  - sgt1926 p.276 (f840) Tabarca: hottest month moyenne vs (maxima + minima) / 2: cells give 26.8, printed 26.0 (difference -0.8)
+  - sgt1926 p.276 (f840) Aïn-Draham: hottest month moyenne vs (maxima + minima) / 2: cells give 25.6, printed 25.0 (difference -0.6)
+  - sgt1926 p.276 (f840) Béja: hottest month moyenne vs (maxima + minima) / 2: cells give 25.35, printed 25.0 (difference -0.35)
+  - sgt1926 p.276 (f840) Bizerte (Contrôle): wind days add to 388, more than the 365 days of the year
+  - sgt1926 p.276 (f840) Zaghouan: hottest month moyenne vs (maxima + minima) / 2: cells give 26.85, printed 26.3 (difference -0.55)
+  - sgt1926 p.276 (f840) Zaghouan: coldest month moyenne vs (maxima + minima) / 2: cells give 9.7, printed 10.1 (difference 0.4)
+  - sgt1926 p.276 (f840) Le Thibar: hottest month moyenne vs (maxima + minima) / 2: cells give 26.6, printed 26.1 (difference -0.5)
+  - sgt1926 p.276 (f840) La Smala des Souassi: coldest month moyenne vs (maxima + minima) / 2: cells give 9.85, printed 10.2 (difference 0.35)
+  - sgt1926 p.276 (f840) La Fauconnerie: hottest month moyenne vs (maxima + minima) / 2: cells give 28.35, printed 28.0 (difference -0.35)
   - sgt1927 p.276 (f304) Tozeur: wind days add to 369, more than the 365 days of the year
   - sgt1927 p.276 (f304) Médenine: hottest month moyenne vs (maxima + minima) / 2: cells give 32.35, printed 31.6 (difference -0.75)
   - sgt1928 p.278 (f830) Béja: hottest month moyenne vs (maxima + minima) / 2: cells give 23.5, printed 28.5 (difference 5.0)
@@ -66,8 +75,8 @@ Failed checks (printed values kept; each re-read on a native-resolution crop):
 
 Both failures re-read on zoomed native-resolution crops; printed values kept. sgt1930 p. 286 Béja, mois le plus froid: maxima 14.6, minima 4.1, moyenne 10.3, every digit clear (the midpoint is 9.35; misprinted cell not identifiable). p. 287 Djerba: wind days N 41, NE 31, E 108, SE 44, S 27, SW 32, W 44, NW 38, calm 0, vent dominant printed W (E has the most days): printed as such. sgt1929 p. 282 (f310), every cell re-read on native-resolution crops, printed values kept: the hottest-month moyenne is printed 0.35-0.7 below the midpoint of maxima and minima at Bizerte (Carouba), Tunis (Manoubia), Grombalia, Medjez-el-Bab, Thala, Kairouan, Sousse, Bou-Thadi, Zarzis and Kébili, and 1.2 below at Souk-el-Arba (40.1 / 19.5 / 28.6, every digit clear); the coldest-month moyenne is 0.35 above the midpoint at Bizerte (Carouba) and Medjez-el-Bab. In sgt1929 the printed moyenne is evidently computed from the daily means, not the midpoint, so these are not misprints. Fort Saint coldest month: maxima 14.2, minima printed "— 1.2" (dash as at Mactar and Thala, typed -1.2), moyenne 7.5: the midpoint is 6.5 (7.7 if the dash were a stray mark); kept as printed.
 
-- Flags: derived_from_totals: 31, illegible: 1, not_applicable: 142, row_realigned: 1.
-- Observation signs: no_observation: 21, traces: 1.
+- Flags: derived_from_totals: 31, illegible: 1, not_applicable: 174, row_realigned: 1.
+- Observation signs: no_observation: 23, traces: 1.
 
 ## Image versus OCR
 
