@@ -44,11 +44,11 @@ Common columns: census, table_id, gallica_ark, source_page, gallica_view, year, 
 
 | CSV | editions | rows | checks | failed |
 |---|---|---|---|---|
-| `meteo_rainfall_season` | sgt1928, sgt1929, sgt1930 | 3606 | 598 | 15 |
-| `meteo_rainfall_monthly` | sgt1928, sgt1929, sgt1930, sgt1935, sgt1936 | 19452 | 1152 | 42 |
-| `meteo_rain_days` | sgt1928, sgt1929, sgt1930, sgt1935, sgt1936 | 19452 | 1111 | 47 |
-| `meteo_climate` | sgt1928, sgt1929, sgt1930 | 2093 | 448 | 23 |
-| `meteo_means` | sgt1930 | 1360 | 395 | 2 |
+| `meteo_rainfall_season` | sgt1927, sgt1928, sgt1929, sgt1930 | 4592 | 765 | 18 |
+| `meteo_rainfall_monthly` | sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936 | 22668 | 1329 | 44 |
+| `meteo_rain_days` | sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936 | 22668 | 1289 | 48 |
+| `meteo_climate` | sgt1927, sgt1928, sgt1929, sgt1930 | 2783 | 566 | 25 |
+| `meteo_means` | sgt1927, sgt1930 | 2074 | 604 | 3 |
 
 ## Coverage
 
