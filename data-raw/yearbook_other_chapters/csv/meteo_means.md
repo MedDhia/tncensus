@@ -42,7 +42,7 @@ Failed checks (printed values kept; each re-read on a native-resolution crop):
   - sgt1930 p.288 (f846) Mabtouha (St-Victor) 1926-1930: months vs win: cells give 239, printed 199 (difference -40)
   - sgt1930 p.290 (f848) Sousse 1926-1930: months vs aut: cells give 104, printed 106 (difference 2)
 
-Both failures re-read on zoomed native-resolution crops; printed values kept. sgt1930 p. 288 Mabtouha (St-Victor) 1926-1930: Décembre 84, Janvier 113, Février 42 give 239, Hiver printed 199, and the printed Année 423 = 110 + 199 + 111 + 3 agrees with the Hiver: one of the three month cells is misprinted (likely Janvier 113 for 73), not identifiable with certainty. p. 290 Sousse 1926-1930: Septembre 64, Octobre 15, Novembre 25 give 104, Automne printed 106 (the Année 257 agrees with 106): a printed inconsistency beyond rounding.
+Both failures re-read on zoomed native-resolution crops; printed values kept. sgt1930 p. 288 Mabtouha (St-Victor) 1926-1930: Décembre 84, Janvier 113, Février 42 give 239, Hiver printed 199, and the printed Année 423 = 110 + 199 + 111 + 3 agrees with the Hiver: one of the three month cells is misprinted (likely Janvier 113 for 73), not identifiable with certainty. p. 290 Sousse 1926-1930: Septembre 64, Octobre 15, Novembre 25 give 104, Automne printed 106 (the Année 257 agrees with 106): a printed inconsistency beyond rounding. sgt1927 (1901-1925 means): Thala October mean 32, but the printed running total from September is 71 (36 + 32 = 68); the months add to 445 against an Année of 448 and Automne fails.
 
 - Flags: derived_from_totals: 2, not_applicable: 5.
 - Observation signs: no_observation: 5, traces: 16.

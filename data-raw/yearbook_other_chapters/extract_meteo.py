@@ -229,6 +229,45 @@ FAIL_NOTES = {
                               "417.6); p. 270-271 Dhomda II (533.0 vs 533.1), Sidi bou Becker (531.2 vs 541.2, one "
                               "digit off by 10); p. 272-273 Aïn-Tounga (531.0 vs 524.0).",
 }
+# sgt1926-sgt1928 failures (each re-read on zoomed native-resolution crops by the transcribing agent; printed
+# values kept; details also commented in the transcription files).
+_FN_LATE = {
+    "meteo_rainfall_season":
+        " sgt1928 (1927-28): La Forestière 825.5 vs 825.0, Mengoub 542.7 vs 537.7, Bahara 584.7 vs 581.1, Métlaoui "
+        "128.1 vs 128.0 (seasons vs printed Année). sgt1927 (1926-27): Tunis (Manoubia) 233.4 vs 233.3, "
+        "Aïn-Tebornok 305.8 vs 305.0, Dhomda 291.4 vs 391.4 (the 3 is clear: misprint). sgt1926 (1925-26): "
+        "Aïn-Kettan (0.1), Sainte-Marie-du-Zit (60.0; Printemps 27.0 probably meant 87.0), Coucha (6.0), Sbeïtla "
+        "(0.2), La Fauconnerie (0.1).",
+    "meteo_rainfall_monthly":
+        " sgt1928: Mabtouha 503.9 vs 505.2, Beauce Tunisienne 684.9 vs 685.2, Ségermès 511.2 vs 512.2, Sidi-Attia "
+        "644.1 vs 644.0, Chahal (Salavy) 239.9 vs 230.9 (months vs printed Total). sgt1927: Bir-bou-Rekba 230.4 vs "
+        "330.4 (November \"14.1\" at the gutter; 114.1 would reconcile but no hundreds digit is visible), "
+        "Montarnaud II 258.5 vs 256.5 (November \"21.8\" at the gutter). sgt1926: Sedjoumi (0.1), Kouba-Kbira (5.0), "
+        "Djebel-Djouggar (0.2), Saint-Maurice-de-Djebibina (16.2), Kheniguet (10.2), Salines de Lorbeuss (9.0; "
+        "September blurred, 79.2 kept), Sakiet-Mine (6.0), Mactar (0.5; November at the gutter), "
+        "Ste-Madeleine-d'Ousseltia (10.0; the other months already exceed the Total), Val Suzon (2.0), Djeradou "
+        "Nord (0.2), Enfidaville (18.0; Total 268.8 vs months 286.8, a digit swap), Tozeur (0.8), Zarzis (1.0; part "
+        "c gives 117.3, matching the months, so the printed Total 118.3 is the misprint), and the remaining small "
+        "differences listed in the transcription.",
+    "meteo_rain_days":
+        " sgt1928: Tabarka 133 vs 132, Tunis (Av. Gambetta) 72 vs 82 (December printed 5; 15 would fit), Zaghouan "
+        "(ville) 96 vs 95, Tataouine 43 vs 39. sgt1927: Chahal (Salavy) 33 vs 34. sgt1926: Aïn-Draham 83 vs 93, "
+        "Bordj Chakir 47 vs 41, Sakiet-Mine 94 vs 101 (months vs printed Total).",
+    "meteo_climate":
+        " sgt1928: Béja hottest-month moyenne printed 28.5 (maxima 27.2, minima 19.8 give 23.5); moyenne 0.35-0.55 "
+        "off the midpoint at Nabeul, Thala, Kairouan, Gabès and Zarzis (twice). sgt1927: Tozeur wind days add to "
+        "369 (> 365); Médenine hottest-month moyenne 31.6 vs midpoint 32.35. The 31 sgt1927 coldest-month "
+        "moyennes lie in the binding gutter with only the integer visible and are derived as the midpoint of "
+        "maxima and minima (`derived_from_totals`); the printed moyenne is not always the exact midpoint (see "
+        "sgt1928-sgt1929), so these are approximations. sgt1926: moyenne 0.35-0.8 off the midpoint at Tabarca, "
+        "Aïn-Draham, Béja, Zaghouan (twice), Le Thibar, La Smala des Souassi, La Fauconnerie; Bizerte (Contrôle) "
+        "wind days add to 388 (> 365).",
+    "meteo_means":
+        " sgt1927 (1901-1925 means): Thala October mean 32, but the printed running total from September is 71 "
+        "(36 + 32 = 68); the months add to 445 against an Année of 448 and Automne fails.",
+}
+for _k, _v in _FN_LATE.items():
+    FAIL_NOTES[_k] = FAIL_NOTES.get(_k, "") + _v
 
 
 def rain_cells(sec):
