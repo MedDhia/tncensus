@@ -1,0 +1,145 @@
+# Statistical sources for Tunisia: list and status
+
+Every known digitised source, with its link, size and whether the package uses it yet.
+
+- **bnsp.insee.fr** (BnSP, INSEE's digital library, a Gallica partner) serves each document as a single PDF; sizes are those its landing pages report. Our page-image tools work on the Gallica (`bpt6k`) volumes; the `bc6p` documents must be downloaded as PDFs and rendered first.
+- **Gallica volumes** (`bpt6k`) are read as native-resolution page images through the BnF IIIF gateway (openapi.bnf.fr); sizes are page counts.
+- **INS** PDFs moved from `files-ftp` to `files-ftp3`; the links below are the working ones (checked 2026-11-29).
+- **1957–2000:** no digitised yearbook found on bnsp.insee.fr, the BnF catalogue or the INS site. The BnF holds print copies and microfiche reproductions (IDC Leiden; CIS Bethesda), not digitised.
+
+## *Statistique générale de la Tunisie* (1913–1939)
+
+| Edition | Link | Size | Status |
+|---|---|---|---|
+| 1913 | [bc6p06z339b](https://www.bnsp.insee.fr/ark:/12148/bc6p06z339b) | 12 MB | Not used |
+| 1914 | [bc6p06z32vj](https://www.bnsp.insee.fr/ark:/12148/bc6p06z32vj) | 11 MB | Not used |
+| 1915 | [bc6p06xjjwk](https://www.bnsp.insee.fr/ark:/12148/bc6p06xjjwk) | 229 MB | Not used |
+| 1916 | [bc6p06xk9vb](https://www.bnsp.insee.fr/ark:/12148/bc6p06xk9vb) | 239 MB | Not used |
+| 1917 | [bc6p06xm9zn](https://www.bnsp.insee.fr/ark:/12148/bc6p06xm9zn) | 257 MB | Not used |
+| 1918 | [bc6p06xkhhr](https://www.bnsp.insee.fr/ark:/12148/bc6p06xkhhr) | 250 MB | Not used |
+| 1919 | [bc6p06x1hp2](https://www.bnsp.insee.fr/ark:/12148/bc6p06x1hp2) | 296 MB | Not used |
+| 1920 | [bc6p06xn9c2](https://www.bnsp.insee.fr/ark:/12148/bc6p06xn9c2) | 299 MB | Not used |
+| 1921 | [bc6p06x1hnq](https://www.bnsp.insee.fr/ark:/12148/bc6p06x1hnq) | 311 MB | Not used |
+| 1922 | [bpt6k9105649x](https://www.bnsp.insee.fr/ark:/12148/bpt6k9105649x) | 1,471 pages | Used (sgt1922, sgt1923, sgt1924) |
+| 1923 | [bc6p06xmb51](https://www.bnsp.insee.fr/ark:/12148/bc6p06xmb51) | 286 MB | Not used |
+| 1924 | [bc6p06xngx4](https://www.bnsp.insee.fr/ark:/12148/bc6p06xngx4) | 324 MB | Not used |
+| 1925 | [bpt6k9105650k](https://www.bnsp.insee.fr/ark:/12148/bpt6k9105650k) | 1,061 pages | Used (sgt1925, sgt1926) |
+| 1926 | [bc6p06xn9dd](https://www.bnsp.insee.fr/ark:/12148/bc6p06xn9dd) | 299 MB | Not used |
+| 1926-1927 (user label) | [bpt6k91056510](https://www.bnsp.insee.fr/ark:/12148/bpt6k91056510) | 1,057 pages | Used (sgt1927, sgt1928 — see note) |
+| 1928 | [bc6p06xngzg](https://www.bnsp.insee.fr/ark:/12148/bc6p06xngzg) | 303 MB | Not used |
+| 1929 | [bpt6k9105652d](https://www.bnsp.insee.fr/ark:/12148/bpt6k9105652d) | 1,071 pages | Used (sgt1929, sgt1930) |
+| 1930 | [bc6p06xpm83](https://www.bnsp.insee.fr/ark:/12148/bc6p06xpm83) | 315 MB | Not used |
+| 1931 | [bc6p06z32h3](https://www.bnsp.insee.fr/ark:/12148/bc6p06z32h3) | 37 MB | Not used |
+| 1932 | [bc6p06xpg03](https://www.bnsp.insee.fr/ark:/12148/bc6p06xpg03) | 299 MB | Not used |
+| 1933 | [bc6p06xpt1j](https://www.bnsp.insee.fr/ark:/12148/bc6p06xpt1j) | 203 MB | Not used |
+| 1934 | [bc6p06xk6pp](https://www.bnsp.insee.fr/ark:/12148/bc6p06xk6pp) | 201 MB | Not used |
+| 1935 | [bpt6k9105653t](https://www.bnsp.insee.fr/ark:/12148/bpt6k9105653t) | 340 pages | Used (sgt1935) |
+| 1936 | [bpt6k91056547](https://www.bnsp.insee.fr/ark:/12148/bpt6k91056547) | 212 pages | Used (sgt1936) |
+| 1937 | [bc6p06xjj40](https://www.bnsp.insee.fr/ark:/12148/bc6p06xjj40) | 148 MB | Not used |
+| 1938 | [bc6p06xkf8q](https://www.bnsp.insee.fr/ark:/12148/bc6p06xkf8q) | 150 MB | Not used |
+| 1939 | [bpt6k9105739w](https://www.bnsp.insee.fr/ark:/12148/bpt6k9105739w) | 190 pages | Used (sgt1939) |
+
+Note: `bpt6k91056510` is labelled 1926-1927 in the original list; our transcriptions read its edition titles as 1927 and 1928. The separate 1926 edition (`bc6p06xn9dd`) can settle this.
+
+## *Annuaire statistique de la Tunisie* (1940–1956)
+
+| Edition | Link | Size | Status |
+|---|---|---|---|
+| 1940-1946 | [bc6p06wqmtn](https://www.bnsp.insee.fr/ark:/12148/bc6p06wqmtn) | 190 MB | Not used |
+| 1947 | [bc6p06wqmp8](https://www.bnsp.insee.fr/ark:/12148/bc6p06wqmp8) | 172 MB | Not used |
+| 1948 | [bc6p06wqmxp](https://www.bnsp.insee.fr/ark:/12148/bc6p06wqmxp) | 157 MB | Not used |
+| 1949-1950 | [bc6p06wqmnx](https://www.bnsp.insee.fr/ark:/12148/bc6p06wqmnx) | 150 MB | Not used |
+| 1951-1952 | [bc6p06wqmrz](https://www.bnsp.insee.fr/ark:/12148/bc6p06wqmrz) | 146 MB | Not used |
+| 1953 | [bc6p06wqms9](https://www.bnsp.insee.fr/ark:/12148/bc6p06wqms9) | 165 MB | Not used |
+| 1954 | [bc6p06wqcg1](https://www.bnsp.insee.fr/ark:/12148/bc6p06wqcg1) | 159 MB | Not used |
+| 1955 | [bc6p06wqmv0](https://www.bnsp.insee.fr/ark:/12148/bc6p06wqmv0) | 170 MB | Not used |
+| 1956 | [bc6p06wqmwb](https://www.bnsp.insee.fr/ark:/12148/bc6p06wqmwb) | 180 MB | Not used |
+
+## *Documents statistiques sur le commerce de la Tunisie* (1907–1955)
+
+Detailed annual foreign-trade publication (customs). Not used.
+
+| Year | Link | Size |
+|---|---|---|
+| 1907 | [bc6p06z3mzj](https://www.bnsp.insee.fr/ark:/12148/bc6p06z3mzj) | 165 MB |
+| 1909 | [bc6p06z3sz3](https://www.bnsp.insee.fr/ark:/12148/bc6p06z3sz3) | 173 MB |
+| 1910 | [bc6p06z3sxr](https://www.bnsp.insee.fr/ark:/12148/bc6p06z3sxr) | 177 MB |
+| 1911 | [bc6p06z85bp](https://www.bnsp.insee.fr/ark:/12148/bc6p06z85bp) | 230 MB |
+| 1912 | [bc6p06z8538](https://www.bnsp.insee.fr/ark:/12148/bc6p06z8538) | 222 MB |
+| 1913 | [bc6p06z851k](https://www.bnsp.insee.fr/ark:/12148/bc6p06z851k) | 317 MB |
+| 1914 | [bc6p06z76s6](https://www.bnsp.insee.fr/ark:/12148/bc6p06z76s6) | 312 MB |
+| 1915 | [bc6p06z7k0p](https://www.bnsp.insee.fr/ark:/12148/bc6p06z7k0p) | 311 MB |
+| 1916 | [bc6p06z7jxp](https://www.bnsp.insee.fr/ark:/12148/bc6p06z7jxp) | 326 MB |
+| 1917 | [bc6p06z7906](https://www.bnsp.insee.fr/ark:/12148/bc6p06z7906) | 296 MB |
+| 1918 | [bc6p06z855z](https://www.bnsp.insee.fr/ark:/12148/bc6p06z855z) | 316 MB |
+| 1919 | [bc6p06z7jz1](https://www.bnsp.insee.fr/ark:/12148/bc6p06z7jz1) | 313 MB |
+| 1920 | [bc6p06z7kn7](https://www.bnsp.insee.fr/ark:/12148/bc6p06z7kn7) | 344 MB |
+| 1921 | [bc6p06z7w25](https://www.bnsp.insee.fr/ark:/12148/bc6p06z7w25) | 361 MB |
+| 1922 | [bc6p06z854m](https://www.bnsp.insee.fr/ark:/12148/bc6p06z854m) | 341 MB |
+| 1923 | [bc6p06z3t13](https://www.bnsp.insee.fr/ark:/12148/bc6p06z3t13) | 286 MB |
+| 1924 | [bc6p06z53t2](https://www.bnsp.insee.fr/ark:/12148/bc6p06z53t2) | 322 MB |
+| 1925 | [bc6p06z53sq](https://www.bnsp.insee.fr/ark:/12148/bc6p06z53sq) | 321 MB |
+| 1926 | [bc6p06z53q1](https://www.bnsp.insee.fr/ark:/12148/bc6p06z53q1) | 323 MB |
+| 1927 | [bc6p06z76w7](https://www.bnsp.insee.fr/ark:/12148/bc6p06z76w7) | 333 MB |
+| 1928 | [bc6p06z76vw](https://www.bnsp.insee.fr/ark:/12148/bc6p06z76vw) | 352 MB |
+| 1929 | [bc6p06z76p5](https://www.bnsp.insee.fr/ark:/12148/bc6p06z76p5) | 342 MB |
+| 1930 | [bc6p06z76xk](https://www.bnsp.insee.fr/ark:/12148/bc6p06z76xk) | 324 MB |
+| 1931 | [bc6p06z76tj](https://www.bnsp.insee.fr/ark:/12148/bc6p06z76tj) | 318 MB |
+| 1932 | [bc6p06z7w1t](https://www.bnsp.insee.fr/ark:/12148/bc6p06z7w1t) | 317 MB |
+| 1933 | [bc6p06z7w0g](https://www.bnsp.insee.fr/ark:/12148/bc6p06z7w0g) | 323 MB |
+| 1934 | [bc6p06z7kqx](https://www.bnsp.insee.fr/ark:/12148/bc6p06z7kqx) | 314 MB |
+| 1935 | [bc6p06z79bn](https://www.bnsp.insee.fr/ark:/12148/bc6p06z79bn) | 316 MB |
+| 1936 | [bc6p06z859b](https://www.bnsp.insee.fr/ark:/12148/bc6p06z859b) | 337 MB |
+| 1937 | [bc6p06z54nn](https://www.bnsp.insee.fr/ark:/12148/bc6p06z54nn) | 334 MB |
+| 1938 | [bc6p06z77cc](https://www.bnsp.insee.fr/ark:/12148/bc6p06z77cc) | 336 MB |
+| 1939 | [bc6p06z53rc](https://www.bnsp.insee.fr/ark:/12148/bc6p06z53rc) | 349 MB |
+| 1940 | [bc6p06z7968](https://www.bnsp.insee.fr/ark:/12148/bc6p06z7968) | 352 MB |
+| 1944, 1945, 1946 | [bc6p06z53nb](https://www.bnsp.insee.fr/ark:/12148/bc6p06z53nb) | 179 MB |
+| 1949 | [bc6p06z7kkj](https://www.bnsp.insee.fr/ark:/12148/bc6p06z7kkj) | 552 MB |
+| 1950 | [bc6p06z770k](https://www.bnsp.insee.fr/ark:/12148/bc6p06z770k) | 591 MB |
+| 1951 | [bc6p06z7k73](https://www.bnsp.insee.fr/ark:/12148/bc6p06z7k73) | 563 MB |
+| 1952 | [bc6p06z7k3q](https://www.bnsp.insee.fr/ark:/12148/bc6p06z7k3q) | 575 MB |
+| 1953 | [bc6p06z792w](https://www.bnsp.insee.fr/ark:/12148/bc6p06z792w) | 578 MB |
+| 1954 | [bc6p06z795x](https://www.bnsp.insee.fr/ark:/12148/bc6p06z795x) | 572 MB |
+| 1955 | [bc6p06z7w4v](https://www.bnsp.insee.fr/ark:/12148/bc6p06z7w4v) | 608 MB |
+
+No volume was found for 1908, 1941–1943, 1947 and 1948.
+
+## Other documents of the Service tunisien des statistiques
+
+| Document | Link | Size | Status |
+|---|---|---|---|
+| Rapport annuel sur l'activité du service tunisien des statistiques en 1950 | [bc6p06xsx4b](https://www.bnsp.insee.fr/ark:/12148/bc6p06xsx4b) | 12 MB | Not used |
+| Statistique démographiques de la Tunisie. Mouvement de la population : état civil. Année 1953 | [bc6p06xv9sv](https://www.bnsp.insee.fr/ark:/12148/bc6p06xv9sv) | 180 MB | Not used |
+| Statistiques démographiques de la Tunisie. Mouvement de la population : état civil année 1951 | [bc6p06xv9jf](https://www.bnsp.insee.fr/ark:/12148/bc6p06xv9jf) | 101 MB | Not used |
+| Statistiques démographiques de la Tunisie. Mouvement de la population : état civil année 1952 | [bc6p06xv9m4](https://www.bnsp.insee.fr/ark:/12148/bc6p06xv9m4) | 144 MB | Not used |
+
+## *Annuaire statistique de la Tunisie*, INS (2001–2021)
+
+| Edition | Link | Size | Status |
+|---|---|---|---|
+| 2001 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2001.pdf) | 1.2 MB | Not used |
+| 2002 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2002.pdf) | 5.4 MB | Not used |
+| 2003 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2003.pdf) | 5.4 MB | Not used |
+| 2004 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2004.pdf) | 7.2 MB | Not used |
+| 2005 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2005.pdf) | 6.0 MB | Not used |
+| 2006 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire-2006.pdf) | 7.5 MB | Not used |
+| 2007 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire-2007.pdf) | 5.8 MB | Not used |
+| 2008 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire-2008.pdf) | 5.5 MB | Not used |
+| 2007-2011 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire-2011.pdf) | 3.8 MB | Not used |
+| 2008-2012 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire_2012.pdf) | 3.6 MB | Not used |
+| 2010-2014 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2014.pdf) | 20.0 MB | Not used |
+| 2011-2015 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/Annuaire-2015.pdf) | 16.4 MB | Not used |
+| 2012-2016 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2016.pdf) | 20.6 MB | Not used |
+| 2013-2017 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2017.pdf) | 8.3 MB | Not used |
+| 2014-2018 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2018%20.pdf) | 8.5 MB | Not used |
+| 2015-2019 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2019%20avec%20lien_2.pdf) | 13.2 MB | Not used |
+| 2016-2020 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2020%20avec%20lien_5.pdf) | 15.7 MB | Not used |
+| 2017-2021 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2021avec%20lien_3.pdf) | 6.9 MB | Not used |
+
+## Census volumes (used)
+
+| Document | Link | Status |
+|---|---|---|
+| Dénombrement de la population européenne civile en Tunisie au 16 décembre 1906 | [bd6t53563851](https://gallica.bnf.fr/ark:/12148/bd6t53563851) | Used (eur1906) |
+| Dénombrement de la population civile indigène (musulmane et israélite) en Tunisie au 22 mars 1931 | [bpt6k994559s](https://gallica.bnf.fr/ark:/12148/bpt6k994559s) | Used (ind1931) |
