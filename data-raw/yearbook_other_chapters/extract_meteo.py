@@ -45,7 +45,7 @@ CHK = Checks()
 CREDIT = "Source gallica.bnf.fr / Ministère des Affaires étrangères."
 
 PRINTED = {"g": "traces", "oi": "incomplete", "x": "days_not_observed", "-": "no_observation"}
-X_RAIN_NOT_MEASURED = {"sgt1926", "sgt1927", "sgt1928"}  # editions whose key defines "×" as "pluie non mesurée"
+X_RAIN_NOT_MEASURED = {"sgt1925", "sgt1926", "sgt1927", "sgt1928"}  # editions whose key defines "×" as "pluie non mesurée"
 MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
           "november", "december"]
 MONTHS_FR = ["Janvier", "Février", "Mars", "Avril", "Mai", "Juin", "Juillet", "Août", "Septembre", "Octobre",
@@ -610,7 +610,7 @@ DOC = {
     "obs": "Printed observation sign: `traces` (\"gttes\", gouttes: rain too small to measure, value 0); "
            "`no_observation` (\"—\", pas d'observation, value NA); `incomplete` (\"O.I.\", observations "
            "incomplètes: NA when printed alone, the printed partial value when printed beside a number); "
-           "`days_not_observed` (\"×\", nombre de jours non observés, NA), or `rain_not_measured` (\"×\" in sgt1926-sgt1928, whose key reads \"pluie non mesurée\", NA). Empty otherwise.",
+           "`days_not_observed` (\"×\", nombre de jours non observés, NA), or `rain_not_measured` (\"×\" in sgt1925-sgt1928, whose key reads \"pluie non mesurée\", NA). Empty otherwise.",
     "flag": "Empty, `not_applicable` (no value printed: see `obs`), `illegible`, `ocr_corrected`, "
             "`total_mismatch`, `derived_from_totals` (sgt1935: cell lost in the binding gutter, value = printed "
             "Année minus the other eleven months; its integer part, where visible, agrees).",

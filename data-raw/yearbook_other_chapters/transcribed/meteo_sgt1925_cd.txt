@@ -61,3 +61,193 @@ region: Extrême Sud
 Matmata | 212.0 43 36.5 22.6 29.5 12.5 5.9 9.2d 47.0 J._J. 1.0 Mars-D. 24.1 12.9 18.4 35 136 25 28 22 95 12 12 0 NE
 Médenine | 175.0 49 36.6 20.8 28.7 15.2 6.8 11.0d 45.0 Juil. 1.0 Déc. 26.5 13.6 20.0 48 24 36 19 44 49 72 63 10 W
 Tatahouine | 111.0 43 38.8 20.6 29.6 15.6 6.8 11.2d 49.0 Juin 0.0 Déc. 27.6 14.1 20.9 24 83 31 2 5 77 129 14 0 W
+#
+# d) "Pluviométrie agricole des années 1900-1901 à 1924-1925. Tableaux comparatifs des moyennes saisonnales et
+# annuelles calculées pour les cinq périodes quinquennales de la période embrassée. — Les pluies sont exprimées en
+# millimètres entiers. — A = automne. — H = hiver. — P = printemps. — E = été." Three pages f332 (p. 308),
+# f333 (p. 309), f334 (p. 310), each holding three blocks of three stations side by side (27 stations).
+# Layout: for each station, six printed lines: periods "1900-01 à 1904-05", "1905-06 à 1909-10", "1910-11 à 1914-15",
+# "1915-16 à 1919-20", "1920-21 à 1924-25" and "Moyenne générale" (mean of the five periods); columns A H P E
+# Année (seasons of the agricultural year and the year), whole mm, thousands printed with a point ("1.004").
+# There are NO monthly columns, so @means (which needs m09 ... m08) does not fit, and extract_meteo.py has no
+# section for it: the values are recorded below as COMMENT lines (parser ignores them), one per station and period:
+#   #d <page> <station as printed> | <period> | A H P E Année
+# period: 1900-1905 = 1900-01 à 1904-05 ... 1920-1925 = 1920-21 à 1924-25; moyenne = "Moyenne générale".
+# Station names as printed in capitals, typed in the spelling of parts a-c (TABARKA = Tabarka, ZAOUEUR as printed,
+# SAINT-VICTOR = Mabtouha (Saint-Victor), CHOUIGUI = Chuiggui).
+# Every cell typed from native-resolution crops. The printed table is internally inconsistent in many places
+# (the seasons do not add to the Année, by more than rounding): every case below was re-read on zoomed crops,
+# digits clear, printed values kept:
+#   Tabarka 1920-25 (906 vs 966) and moyenne (956 vs 967); Aïn-Draham 1920-25 (1399 vs 1474), moyenne (1449 vs
+#   1484), moyenne H 631 vs mean of periods 651.2; Bizerte 1920-25 (477 vs 428), moyenne (530 vs 521);
+#   Saint-Victor Année column 59, 754, 756, 360, 444, 581 against seasons 421, 529, 527, 360, 441, 456 (misprinted
+#   column, only 1915-20 agrees); Chouigui 1910-15 (470 vs 433), 1915-20 (436 vs 391), 1920-25 (409 vs 485);
+#   Tunis moyenne (404 vs 383); Aïn-el-Asker 1900-05 (469 vs 430), 1920-25 (411 vs 462); Kélibia moyenne (528 vs
+#   521); Zaoueur 1920-25 (437 vs 385); Le Thibar 1920-25 (740 vs 681), moyenne (653 vs 640); Le Kef 1920-25 (518
+#   vs 521); Thala 1905-10 (329 vs 429), moyenne (444 vs 464); Mactar 1920-25 (456 vs 463); Kairouan 1920-25 (277
+#   vs 286); Sousse 1920-25 (332 vs 311); El-Djem 1920-25 (225 vs 148), moyenne (259 vs 237); Gabès 1920-25 (141 vs
+#   107); Djerba 1915-20 (253 vs 153), 1920-25 (204 vs 145), moyenne (235 vs 203); Ben-Gardane 1920-25 (211 vs
+#   219); Gafsa moyenne (145 vs 153) and moyenne P 39 vs mean of periods 48.6; Tataouine 1920-25 (132 vs 122).
+
+#d p308 Tabarka | 1900-1905 | 336 448 198 22 1004
+#d p308 Tabarka | 1905-1910 | 267 526 207 18 1018
+#d p308 Tabarka | 1910-1915 | 328 349 191 76 944
+#d p308 Tabarka | 1915-1920 | 317 324 231 33 905
+#d p308 Tabarka | 1920-1925 | 255 407 223 21 966
+#d p308 Tabarka | moyenne | 301 411 210 34 967
+#d p308 Aïn-Draham | 1900-1905 | 502 569 364 43 1478
+#d p308 Aïn-Draham | 1905-1910 | 363 767 381 58 1569
+#d p308 Aïn-Draham | 1910-1915 | 415 528 348 67 1358
+#d p308 Aïn-Draham | 1915-1920 | 429 630 412 70 1541
+#d p308 Aïn-Draham | 1920-1925 | 235 762 368 34 1474
+#d p308 Aïn-Draham | moyenne | 389 631 375 54 1484
+#d p308 El-Feïdja | 1900-1905 | 277 490 329 27 1123
+#d p308 El-Feïdja | 1905-1910 | 191 825 336 49 1401
+#d p308 El-Feïdja | 1910-1915 | 283 649 300 59 1291
+#d p308 El-Feïdja | 1915-1920 | 298 480 301 53 1132
+#d p308 El-Feïdja | 1920-1925 | 206 559 273 28 1065
+#d p308 El-Feïdja | moyenne | 251 600 307 43 1202
+#d p308 Béja | 1900-1905 | 193 353 184 32 762
+#d p308 Béja | 1905-1910 | 156 374 146 36 712
+#d p308 Béja | 1910-1915 | 165 259 147 52 623
+#d p308 Béja | 1915-1920 | 156 233 164 34 587
+#d p308 Béja | 1920-1925 | 118 296 169 22 607
+#d p308 Béja | moyenne | 157 303 162 35 658
+#d p308 Bizerte | 1900-1905 | 176 247 120 31 574
+#d p308 Bizerte | 1905-1910 | 163 361 102 26 652
+#d p308 Bizerte | 1910-1915 | 173 143 93 21 430
+#d p308 Bizerte | 1915-1920 | 175 204 117 25 521
+#d p308 Bizerte | 1920-1925 | 138 228 98 13 428
+#d p308 Bizerte | moyenne | 165 236 106 23 521
+#d p308 Saint-Victor | 1900-1905 | 127 173 107 14 59
+#d p308 Saint-Victor | 1905-1910 | 142 260 102 25 754
+#d p308 Saint-Victor | 1910-1915 | 153 241 108 25 756
+#d p308 Saint-Victor | 1915-1920 | 122 123 99 16 360
+#d p308 Saint-Victor | 1920-1925 | 118 216 102 5 444
+#d p308 Saint-Victor | moyenne | 132 203 104 17 581
+#d p308 Chouigui | 1900-1905 | 177 166 92 21 455
+#d p308 Chouigui | 1905-1910 | 121 273 134 22 549
+#d p308 Chouigui | 1910-1915 | 156 187 108 19 433
+#d p308 Chouigui | 1915-1920 | 117 156 108 55 391
+#d p308 Chouigui | 1920-1925 | 84 210 111 4 485
+#d p308 Chouigui | moyenne | 131 198 111 24 463
+#d p308 Tunis | 1900-1905 | 140 125 95 19 379
+#d p308 Tunis | 1905-1910 | 135 199 86 31 451
+#d p308 Tunis | 1910-1915 | 123 163 83 24 393
+#d p308 Tunis | 1915-1920 | 119 146 102 12 379
+#d p308 Tunis | 1920-1925 | 108 180 113 13 414
+#d p308 Tunis | moyenne | 125 163 96 20 383
+#d p308 Grombalia | 1900-1905 | 145 164 88 31 428
+#d p308 Grombalia | 1905-1910 | 148 226 95 14 483
+#d p308 Grombalia | 1910-1915 | 173 187 147 32 539
+#d p308 Grombalia | 1915-1920 | 133 157 119 24 433
+#d p308 Grombalia | 1920-1925 | 160 208 118 9 497
+#d p308 Grombalia | moyenne | 152 188 113 22 476
+#d p309 Aïn-el-Asker | 1900-1905 | 125 184 94 66 430
+#d p309 Aïn-el-Asker | 1905-1910 | 130 207 138 40 515
+#d p309 Aïn-el-Asker | 1910-1915 | 164 169 102 24 459
+#d p309 Aïn-el-Asker | 1915-1920 | 127 127 120 23 399
+#d p309 Aïn-el-Asker | 1920-1925 | 101 192 101 17 462
+#d p309 Aïn-el-Asker | moyenne | 129 175 111 34 453
+#d p309 Moghrane | 1900-1905 | 161 151 108 43 463
+#d p309 Moghrane | 1905-1910 | 159 187 128 31 505
+#d p309 Moghrane | 1910-1915 | 92 235 128 31 486
+#d p309 Moghrane | 1915-1920 | 141 183 151 28 503
+#d p309 Moghrane | 1920-1925 | 122 190 144 23 479
+#d p309 Moghrane | moyenne | 135 189 132 31 487
+#d p309 Kélibia | 1900-1905 | 129 188 58 55 430
+#d p309 Kélibia | 1905-1910 | 132 147 56 20 355
+#d p309 Kélibia | 1910-1915 | 249 298 128 15 690
+#d p309 Kélibia | 1915-1920 | 120 479 266 6 871
+#d p309 Kélibia | 1920-1925 | 109 125 59 5 297
+#d p309 Kélibia | moyenne | 148 247 113 20 521
+#d p309 Téboursouk | 1900-1905 | 136 167 125 41 469
+#d p309 Téboursouk | 1905-1910 | 97 280 125 58 560
+#d p309 Téboursouk | 1910-1915 | 150 208 150 41 549
+#d p309 Téboursouk | 1915-1920 | 140 190 168 26 524
+#d p309 Téboursouk | 1920-1925 | 111 192 132 30 464
+#d p309 Téboursouk | moyenne | 127 207 140 39 513
+#d p309 Zaoueur | 1900-1905 | 118 175 121 24 438
+#d p309 Zaoueur | 1905-1910 | 98 248 121 27 494
+#d p309 Zaoueur | 1910-1915 | 128 153 103 48 432
+#d p309 Zaoueur | 1915-1920 | 141 143 133 114 531
+#d p309 Zaoueur | 1920-1925 | 94 197 129 17 385
+#d p309 Zaoueur | moyenne | 116 183 121 46 456
+#d p309 Le Thibar | 1900-1905 | 155 170 112 28 465
+#d p309 Le Thibar | 1905-1910 | 145 338 176 40 699
+#d p309 Le Thibar | 1910-1915 | 152 228 198 55 633
+#d p309 Le Thibar | 1915-1920 | 193 249 222 58 722
+#d p309 Le Thibar | 1920-1925 | 166 337 197 40 681
+#d p309 Le Thibar | moyenne | 162 266 181 44 640
+#d p309 Le Kef | 1900-1905 | 158 219 135 68 580
+#d p309 Le Kef | 1905-1910 | 88 135 95 44 362
+#d p309 Le Kef | 1910-1915 | 119 202 134 81 536
+#d p309 Le Kef | 1915-1920 | 145 144 141 30 460
+#d p309 Le Kef | 1920-1925 | 125 188 181 24 521
+#d p309 Le Kef | moyenne | 127 178 137 49 491
+#d p309 Thala | 1900-1905 | 84 137 114 42 377
+#d p309 Thala | 1905-1910 | 88 107 113 21 429
+#d p309 Thala | 1910-1915 | 128 173 147 145 593
+#d p309 Thala | 1915-1920 | 151 99 148 67 465
+#d p309 Thala | 1920-1925 | 114 122 173 47 456
+#d p309 Thala | moyenne | 113 128 139 64 464
+#d p309 Mactar | 1900-1905 | 84 145 90 62 381
+#d p309 Mactar | 1905-1910 | 81 194 154 47 476
+#d p309 Mactar | 1910-1915 | 142 186 140 67 535
+#d p309 Mactar | 1915-1920 | 175 139 141 66 521
+#d p309 Mactar | 1920-1925 | 103 149 175 29 463
+#d p309 Mactar | moyenne | 117 162 140 54 475
+#d p310 Kairouan | 1900-1905 | 112 106 54 40 312
+#d p310 Kairouan | 1905-1910 | 87 51 39 35 212
+#d p310 Kairouan | 1910-1915 | 91 84 73 21 269
+#d p310 Kairouan | 1915-1920 | 150 80 112 30 372
+#d p310 Kairouan | 1920-1925 | 63 73 119 22 286
+#d p310 Kairouan | moyenne | 100 79 79 30 290
+#d p310 Sousse | 1900-1905 | 159 116 55 16 346
+#d p310 Sousse | 1905-1910 | 160 130 73 15 378
+#d p310 Sousse | 1910-1915 | 126 131 63 13 333
+#d p310 Sousse | 1915-1920 | 116 123 95 10 344
+#d p310 Sousse | 1920-1925 | 96 114 117 5 311
+#d p310 Sousse | moyenne | 131 123 81 12 344
+#d p310 El-Djem | 1900-1905 | 152 86 26 13 277
+#d p310 El-Djem | 1905-1910 | 93 99 49 18 259
+#d p310 El-Djem | 1910-1915 | 27 92 32 26 177
+#d p310 El-Djem | 1915-1920 | 106 101 93 22 322
+#d p310 El-Djem | 1920-1925 | 70 65 79 11 148
+#d p310 El-Djem | moyenne | 90 91 60 18 237
+#d p310 Sfax | 1900-1905 | 63 46 41 3 153
+#d p310 Sfax | 1905-1910 | 108 61 39 12 220
+#d p310 Sfax | 1910-1915 | 74 102 48 8 232
+#d p310 Sfax | 1915-1920 | 92 54 68 2 216
+#d p310 Sfax | 1920-1925 | 89 58 73 3 221
+#d p310 Sfax | moyenne | 85 64 54 6 208
+#d p310 Gabès | 1900-1905 | 49 62 54 2 167
+#d p310 Gabès | 1905-1910 | 62 78 39 15 194
+#d p310 Gabès | 1910-1915 | 80 100 26 1 207
+#d p310 Gabès | 1915-1920 | 74 43 70 8 195
+#d p310 Gabès | 1920-1925 | 72 17 51 1 107
+#d p310 Gabès | moyenne | 67 60 48 5 174
+#d p310 Djerba | 1900-1905 | 75 100 65 15 255
+#d p310 Djerba | 1905-1910 | 75 138 38 1 252
+#d p310 Djerba | 1910-1915 | 78 88 42 2 210
+#d p310 Djerba | 1915-1920 | 119 68 63 3 153
+#d p310 Djerba | 1920-1925 | 94 59 50 1 145
+#d p310 Djerba | moyenne | 88 91 52 4 203
+#d p310 Ben-Gardane | 1900-1905 | 43 85 35 2 165
+#d p310 Ben-Gardane | 1905-1910 | 53 165 35 1 254
+#d p310 Ben-Gardane | 1910-1915 | 70 81 21 1 173
+#d p310 Ben-Gardane | 1915-1920 | 42 71 24 2 139
+#d p310 Ben-Gardane | 1920-1925 | 83 80 47 1 219
+#d p310 Ben-Gardane | moyenne | 58 96 32 1 190
+#d p310 Gafsa | 1900-1905 | 63 59 29 10 161
+#d p310 Gafsa | 1905-1910 | 53 50 38 8 149
+#d p310 Gafsa | 1910-1915 | 33 67 55 19 174
+#d p310 Gafsa | 1915-1920 | 55 39 57 21 172
+#d p310 Gafsa | 1920-1925 | 21 28 64 1 113
+#d p310 Gafsa | moyenne | 45 49 39 12 153
+#d p310 Tataouine | 1900-1905 | 36 41 16 0 93
+#d p310 Tataouine | 1905-1910 | 34 70 38 7 149
+#d p310 Tataouine | 1910-1915 | 32 58 16 1 107
+#d p310 Tataouine | 1915-1920 | 30 44 57 5 136
+#d p310 Tataouine | 1920-1925 | 40 36 52 4 122
+#d p310 Tataouine | moyenne | 34 50 36 3 121

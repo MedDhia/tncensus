@@ -2,13 +2,13 @@
 
 *Mean monthly, seasonal and annual rainfall by station and period.*
 
-Source: *Statistique générale de la Tunisie*, *Météorologie*, editions sgt1927, sgt1930. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, *Météorologie*, editions sgt1924, sgt1927, sgt1930. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views: sgt1927 p. 278, f306; sgt1930 p. 288, f846; sgt1930 p. 289, f847; sgt1930 p. 290, f848; sgt1930 p. 291, f849.
+Pages and views: sgt1924 p. 276, f1266; sgt1924 p. 277, f1267; sgt1924 p. 278, f1268; sgt1927 p. 278, f306; sgt1930 p. 288, f846; sgt1930 p. 289, f847; sgt1930 p. 290, f848; sgt1930 p. 291, f849.
 
 Transcriptions: `../transcribed/meteo_<edition>.txt`; rebuild with `python3 -I data-raw/yearbook_other_chapters/extract_meteo.py build`.
 
-Rows: 2074 (one per station, period and printed column: twelve months September-August, four seasons, the year). These retrospective means exist only as means (the yearly values behind them are not printed in the same edition), so every printed cell is stored, the seasons and the year included; `year` is NA.
+Rows: 3281 (one per station, period and printed column: twelve months September-August, four seasons, the year). These retrospective means exist only as means (the yearly values behind them are not printed in the same edition), so every printed cell is stored, the seasons and the year included; `year` is NA.
 
 Partial coverage: Transcribed: sgt1936 f123-f144 (complete), sgt1935 f166-f183 (complete), sgt1930 f818-f849 (parts a)-d), complete), sgt1929 f284-f312 (complete), sgt1928 f806-f835 (complete; f832-f835 humidity means in meteo_humidity_means), sgt1927 f282-f307, sgt1926 f819-f845 (f842-f845 temperature means in meteo_temperature_means). NOT YET TRANSCRIBED: every Météorologie page of sgt1925 (f309-f334), sgt1924 (f1247-f1268), sgt1923 (f745-f764) and sgt1922 (f255-f273).
 
@@ -34,10 +34,12 @@ Partial coverage: Transcribed: sgt1936 f123-f144 (complete), sgt1935 f166-f183 (
 
 ## Validation
 
-- each season = sum of its three months within 1 mm and the Année = sum of the four seasons within 2 mm (the means are printed rounded to whole millimetres), where every cell is printed: 604 checks; passed 601; failed 3.
+- each season = sum of its three months within 1 mm and the Année = sum of the four seasons within 2 mm (the means are printed rounded to whole millimetres), where every cell is printed: 959 checks; passed 954; failed 5.
 
 Failed checks (printed values kept; each re-read on a native-resolution crop):
 
+  - sgt1924 p.276 (f1266) Zaouem 1911-1920: seasons vs Année: cells give 428, printed 528 (difference 100)
+  - sgt1924 p.278 (f1268) La Fauconnerie 1911-1920: months vs aut: cells give 79, printed 89 (difference 10)
   - sgt1927 p.278 (f306) Thala 1901-1925: months vs aut: cells give 116, printed 119 (difference 3)
   - sgt1930 p.288 (f846) Mabtouha (St-Victor) 1926-1930: months vs win: cells give 239, printed 199 (difference -40)
   - sgt1930 p.290 (f848) Sousse 1926-1930: months vs aut: cells give 104, printed 106 (difference 2)
