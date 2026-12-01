@@ -2136,3 +2136,79 @@ Minerai de zinc | 0 804996 0 0 0 0 0 0 0 0
 Sel marin | 0 0 0 0 0 160000 540000 0 100300 462716
 Autres marchandises | 16268 13400 0 26000 85100 184373 16776 89093 145993 108374
 TOTAUX | 180184 1271207 148682 26000 184382 446765 3721025 9264432 7807208 7187353
+
+# Belgique imports (f1316 quantities / f1317 values).
+@country_products view=1316 page=326 country=belgium flow=import measure=quantity
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+# Peaux et pelleteries: unit printed "kilo" here (sgt1923 had Quint), rows below ditto; taken as printed.
+Chocolat;Kilo | 0 0 0 0 0 27336 3379 2079 12972 ?
+Sucres;Kilo | 0 0 0 0 0 0 580281 1155415 1544853 ?
+Métaux bruts;Quint | 0 0 0 0 0 15173 12954 24038 25451 ?
+Produits chimiques;Kilo | 0 0 0 0 0 23212 144998 332982 675448 ?
+Verres, cristaux, verres à vitres;Kilo | 1927 0 0 0 0 714007 258931 449216 635371 ?
+Fils de coton;en 1000 mètres | 22082 0 0 0 30103 1082567 182354 741674 585064 ?
+Tissus de coton;Kilo | 1488 0 0 35 0 39784 25806 77809 92132 ?
+Papier et ses applications;Quint | 34 20 0 0 2 958 901 1028 847 ?
+Peaux et pelleteries;Kilo | 2935 0 0 0 0 24152 34713 90184 189611 ?
+Machines et mécaniques;Kilo | 13770 422 0 2312 33395 24309 229610 340919 120804 ?
+Wagons;Kilo | 0 0 0 0 0 0 810036 919442 826303 ?
+Ouvrages en métaux;Kilo | 3291 0 0 0 22730 210986 575231 288320 964570 ?
+Armes, poudres et munitions;Kilo | 151 0 0 0 1523 6197 10464 8853 19766 ?
+Autres marchandises;Kilo | 0 0 0 0 0 0 0 0 0 0
+
+@country_products view=1317 page=327 country=belgium flow=import measure=value
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+# Lines vs TOTAUX: exact except 1918 +30 (TOTAUX 9.870 vs lines 320 + 6.000 + 3.520 = 9.840; the three cells and TOTAUX
+# re-read on zoomed native crops, all clear); taken as printed. 1917 TOTAUX printed ». Wagons 1915 printed « (read as »).
+Chocolat | 0 0 0 0 0 136680 20274 12474 94696 507418
+Sucres | 0 0 0 0 0 0 2234082 2310830 1796963 3708247
+Métaux bruts | 0 0 0 0 0 1327591 1455482 3195394 2913022 1092568
+Produits chimiques | 0 0 0 0 0 67474 261673 336023 391708 1020088
+Verres, cristaux, verres à vitres | 200 0 0 0 0 2212766 592172 903958 909688 1322122
+Fils de coton | 2707 0 0 0 10828 573761 100621 407921 409545 402848
+Tissus de coton | 5240 0 0 320 0 661181 709029 2719476 2181379 498592
+Papier et ses applications | 1840 550 0 0 2950 334937 373484 409883 413240 1068606
+Peaux et pelleteries | 5814 0 0 0 0 416134 382710 1004162 2482380 2054976
+Machines et mécaniques | 5200 1805 0 6000 130000 109470 1414834 1977612 550802 621783
+Wagons | 0 0 0 0 0 0 2025090 3218047 2161906 695487
+Ouvrages en métaux | 1047 0 0 0 29250 717162 1909659 1106088 1938849 457383
+Armes, poudres et munitions | 1482 0 0 0 44031 242704 123230 230927 247517 131691
+Autres marchandises | 7264 5337 0 3520 46302 3337612 5241678 5974764 7191494 6283094
+TOTAUX | 30794 7692 0 9870 263361 10137472 16844018 23807559 23683189 19864903
+
+# Belgique exports (f1318 quantities / f1319 values).
+@country_products view=1318 page=328 country=belgium flow=export measure=quantity
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+# Avoine 1920 printed « (read as »). Autres marchandises: no unit printed.
+Peaux brutes et préparées;Kilo | 0 0 0 0 0 0 8942 32755 55660 ?
+Eponges lavées ou non;Kilo | 0 0 0 0 9642 20688 36310 28258 24985 ?
+Orge en grains;Quint | 0 0 0 0 310702 0 60043 3000 256012 ?
+Avoine en grains;Quint | 0 0 0 0 33823 0 0 0 6010 0
+Liège;Kilo | 0 0 0 0 0 0 0 0 0 ?
+Vins ordinaires et de liqueur;Hect | 0 0 0 0 236 1254 2864 3089 1613 ?
+Phosphates naturels;Quint | 0 0 0 0 66000 499960 725625 1075183 1267270 ?
+Minerai de plomb et plomb;Quint | 0 0 0 0 0 9290 67458 32751 11450 ?
+Minerai de zinc;Quint | 0 0 0 0 0 106210 52120 25371 54333 ?
+Sel (marin, de saline ou gemme);Quint | 0 0 0 0 0 0 0 3154 900 ?
+Autres marchandises; | 0 0 0 0 0 0 0 0 0 0
+
+@country_products view=1319 page=329 country=belgium flow=export measure=value
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+# 1915-1918 TOTAUX printed néant (0). Lines vs TOTAUX: exact except 1921 -6 (lines 29.635.779; all 1921 cells re-read on
+# zoomed native crops, clear); taken as printed. Minerai de zinc 1922 second digit faint, read 507.420 (closes 1922).
+Peaux brutes et préparées | 0 0 0 0 0 0 71676 1437000 264914 16988
+Eponges lavées ou non | 0 0 0 0 241050 557440 1429052 2020092 1093530 995500
+Orge en grains | 0 0 0 0 6524742 0 6004300 180000 12800600 16997790
+Avoine en grains | 0 0 0 0 676460 0 0 0 300500 0
+Liège | 0 0 0 0 0 0 0 0 0 148800
+Vins ordinaires et de liqueur | 0 0 0 0 7080 119130 266232 314790 134380 260040
+Phosphates naturels | 0 0 0 0 151800 4249660 4934434 5913506 7603620 10467120
+Minerai de plomb et plomb | 0 0 0 0 0 650300 14939340 2023620 629750 5027500
+Minerai de zinc | 0 0 0 0 0 3451825 1303000 507420 1086660 4441250
+Sel (marin, de saline ou gemme) | 0 0 0 0 0 0 0 63080 179909 348756
+Autres marchandises | 0 0 0 0 9241 548161 687745 399575 892318 850757
+TOTAUX | 0 0 0 0 7610373 9576516 29635773 12859083 24986181 39554501
