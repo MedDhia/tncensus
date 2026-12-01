@@ -1337,6 +1337,20 @@
   "overlap_diffs": [],
   "reprint_corrected": []
  },
+ "justice_hearing_schedule": {
+  "rows": 382,
+  "checks": 136,
+  "failed": [],
+  "flagged": {
+   "not_applicable": 2
+  },
+  "changes_between_editions": [
+   "sgt1923 → sgt1924: Djerba regular audiences civile, commerciale, simple police et correctionnelle: Tous les mardis → Tous les jeudis; Kairouan regular audiences correctionnelle et simple police: Les 2e et 4e mercredis → Les 2e et 4e mardis; Mahdia regular audiences civile, commerciale, simple police et correctionnelle: le 2e vendredi de chaque mois → le 2e jeudi de chaque mois; Thala regular audiences de simple police et correctionnelle: Les 1er et 3e lundis de chaque mois → Les 1er et 3e samedis chaque mois",
+   "sgt1925 → sgt1926: Le Kef itinerant Djerissa: 2e et 4e lundis → absent; Le Kef itinerant Ebba-Ksour: absent → 4e mardi; Le Kef itinerant Tadjerouine: absent → 3e lundi",
+   "sgt1929 → sgt1930: Gabès itinerant: Pas d'audience foraine → absent; Gabès itinerant Médenine: absent → 2e vendredi; Gafsa itinerant Tozeur: 2e samedi de chaque mois → 2e et 4e samedi de chaque mois; Gafsa regular audiences civile et commerciale: Tous les mardis → absent; Gafsa regular audiences civile et commerciale, simple police correctionnelle: absent → Tous les mardis; Gafsa regular audiences correctionnelle et simple police: 1er et 3e mardis → absent; Kairouan regular audiences civile et commerciale: Tous les mercredis → absent; Kairouan regular audiences civile, commerciale, correctionnelle et simple police: absent → Tous les mardis; Kairouan regular audiences correctionnelle et simple police: Les 2e et 4e mardis → absent; Sousse itinerant Monastir: 1er jeudi de chaque mois → 2e mardi de chaque mois; Sousse regular audiences civile et commerciale: Tous les lundis → Tous les mercredis; Thala itinerant: Pas d'audience foraine → absent; Thala itinerant Kasserine: absent → 2e mardi; Thala regular audiences civile et commerciale: Tous les lundis → absent; Thala regular audiences civile, commerciale: absent → Tous les vendredis; Thala regular audiences de simple police et correctionnelle: Les 1er et 3e samedis chaque mois → (no day printed)",
+   "sgt1930 → sgt1935: Gafsa itinerant Tozeur: 2e et 4e samedi de chaque mois → 3e et 4e samedi de chaque mois; Mahdia regular audiences civile, commerciale, simple police et correctionnelle: le 2e jeudi de chaque mois → Chaque jeudi; Le Kef itinerant Ebba-Ksour: 4e mardi → 2e et 4e mardis; Le Kef itinerant Mactar: 1er samedi → 1er lundi"
+  ]
+ },
  "_chapter_views": {
   "sgt1922": [
    85,

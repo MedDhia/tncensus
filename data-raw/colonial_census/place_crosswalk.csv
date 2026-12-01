@@ -1260,7 +1260,7 @@ locality,Aïn-Bittar,Bizerte,,Aïn-Bittar,Bizerte,,,exact,1,472,Aïn-Bittar,,37.
 locality,Aïn-Bittar,Contrôle de Bizerte,,Aïn-Bittar,Bizerte,,,exact,1,472,Aïn-Bittar,,37.247827,9.909697,eur1906_td_french_population_by_locality_1891_1901
 locality,Aïn-Djemala,Annexe de Teboursouk,,Aïn-Djemala,Téboursouk,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
 locality,Aïn-Draham,Annexe de Tabarca,,Aïn-Draham,Tabarka,,,exact,1,294,Aïn-Draham,,36.77716,8.689778,eur1906_td_french_population_by_locality_1891_1901
-locality,Aïn-Draham,,,Aïn-Draham,,,,exact,1,294,Aïn-Draham,,36.77716,8.689778,communes_water_pipes;communes_water_sales;education_schools
+locality,Aïn-Draham,,,Aïn-Draham,,,,exact,1,294,Aïn-Draham,,36.77716,8.689778,communes_water_pipes;communes_water_sales;education_schools;justice_hearing_schedule
 locality,Aïn-Draham,Souk-el-Arba,,Aïn-Draham,Souk-el-Arba,,,exact,1,294,Aïn-Draham,,36.77716,8.689778,eur1906_t2_locality_nationality
 locality,Aïn-Dridja,Contrôle de Mactar,,Aïn-Dridja,Maktar,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
 locality,Aïn-Frara,Contrôle de Thala,,Aïn-Frara,Thala,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
@@ -1391,7 +1391,7 @@ locality,Bou-Abdallah,,Nefzaoua,Bou-Abdallah,Territoires militaires du Sud,Nefza
 locality,Bou-Arada,Annexe de Medjez-el-Bab,,Bou-Arada,Medjez-el-Bab,,,exact,1,110,Bou-Arada,,36.351026,9.624131,eur1906_td_french_population_by_locality_1891_1901
 locality,Bou-Arada,Béja,,Bou-Arada,Béja,,,exact,1,110,Bou-Arada,,36.351026,9.624131,eur1906_t2_locality_nationality
 locality,Bou-Arada,,Medjez-El-Bab,Bou-Arada,Medjez-el-Bab,Medjez-el-Bab,,exact,1,110,Bou-Arada,,36.351026,9.624131,ind1931_t8_localities
-locality,Bou-Arada,,,Bou-Arada,,,,exact,1,110,Bou-Arada,,36.351026,9.624131,communes_water_pipes;communes_water_sales;education_schools
+locality,Bou-Arada,,,Bou-Arada,,,,exact,1,110,Bou-Arada,,36.351026,9.624131,communes_water_pipes;communes_water_sales;education_schools;justice_hearing_schedule
 locality,Bou-Argoub,Contrôle de Grombalia,,Bou-Argoub,Grombalia,,,exact,1,111,Bou-Argoub,,36.530964,10.551338,eur1906_td_french_population_by_locality_1891_1901
 locality,Bou-Arkoub,Grombalia,,Bou-Arkoub,Grombalia,,,ambiguous,2,,,,,,eur1906_t2_locality_nationality
 locality,Bou-Arkoub,,,Bou-Arkoub,,,,ambiguous,2,,,,,,education_schools
@@ -1530,7 +1530,7 @@ locality,Djemmal,,,Djemmal,,,,exact,1,128,Jemmel,,35.622038,10.771803,education_
 locality,Djemmal,Sousse,,Djemmal,Sousse,,,exact,1,128,Jemmel,,35.622038,10.771803,eur1906_t2_locality_nationality
 locality,Djendouba (Caïdat de),Souk-el-Arba,,Djendouba (Caïdat de),Souk-el-Arba,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Djeradou,,Zaghouan,Djeradou,Zaghouan,Zaghouan,,exact,1,1200,Jradou,,36.271026,10.327211,ind1931_t8_localities
-locality,Djerissa,,,Djerissa,,,,exact,1,131,Djerissa,,35.84663,8.63531,education_schools
+locality,Djerissa,,,Djerissa,,,,exact,1,131,Djerissa,,35.84663,8.63531,education_schools;justice_hearing_schedule
 locality,Djersine,,Nefzaoua,Djersine,Territoires militaires du Sud,Nefzaoua,,exact,1,884,Djersine,,33.54,8.823094,ind1931_t8_localities
 locality,Djeziret-El-Ouchichi,,,Djeziret-El-Ouchichi,,,,none,0,,,,,,ind1931_t8_localities
 locality,Djouaber,,Sfax,Djouaber,Sfax,Sfax,,none,0,,,,,,ind1931_t8_localities
@@ -1551,7 +1551,7 @@ locality,Dra ben Djouder,,,Dra ben Djouder,,,,exact,1,136,Draa Ben Djouder,,36.2
 locality,Draà ben-Djouder,Tunis,,Draà ben-Djouder,Tunis,,,exact,1,136,Draa Ben Djouder,,36.273409,10.020848,eur1906_t2_locality_nationality
 locality,Dubosville,,,Dubosville,,,,exact,1,137,Dubosville,,36.7800456445957,10.1923712831916,education_schools
 locality,Ebba-Ksour,Le Kef,,Ebba-Ksour,Le Kef,,,exact,1,138,Ebba-Ksour,,35.946201894084,8.83074324008434,eur1906_t2_locality_nationality
-locality,Ebba-Ksour,,,Ebba-Ksour,,,,exact,1,138,Ebba-Ksour,,35.946201894084,8.83074324008434,education_schools
+locality,Ebba-Ksour,,,Ebba-Ksour,,,,exact,1,138,Ebba-Ksour,,35.946201894084,8.83074324008434,education_schools;justice_hearing_schedule
 locality,Eddekhila,,,Eddekhila,,,,exact,1,139,Eddekhila,,36.86343,9.710727,communes_water_pipes;communes_water_sales;education_schools
 locality,El Mahrine,Tunis,,El Mahrine,Tunis,,,exact,1,394,El-Mahrine,,36.76225,9.85601,eur1906_t2_locality_nationality
 locality,El Mellaha (Lansarine),Tunis,,El Mellaha (Lansarine),Tunis,,,none,0,,,,,,eur1906_t2_locality_nationality
@@ -1599,7 +1599,7 @@ locality,Elleus,,Le Kef,Elleus,Le Kef,Le Kef,,exact,1,764,Elleus,,35.948681,9.09
 locality,Ellès,,,Ellès,,,,none,0,,,,,,education_schools
 locality,Enfida (Enchir),Béja,,Enfida (Enchir),Béja,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Enfidaville,Contrôle de Sousse,,Enfidaville,Sousse,,,exact,1,3,Enfidaville,,36.134153,10.375055,eur1906_td_french_population_by_locality_1891_1901
-locality,Enfidaville,,,Enfidaville,,,,exact,1,3,Enfidaville,,36.134153,10.375055,communes_water_pipes;communes_water_sales;education_schools
+locality,Enfidaville,,,Enfidaville,,,,exact,1,3,Enfidaville,,36.134153,10.375055,communes_water_pipes;communes_water_sales;education_schools;justice_hearing_schedule
 locality,Enfidaville,Sousse,,Enfidaville,Sousse,,,exact,1,3,Enfidaville,,36.134153,10.375055,eur1906_t2_locality_nationality
 locality,Enfidaville (Dar-El-Bey),,Sousse,Enfidaville (Dar-El-Bey),Sousse,Sousse,,none,0,,,,,,ind1931_t8_localities
 locality,Fartouna,,Nabeul,Fartouna,Grombalia,Nabeul,,exact,1,871,Fartouna,,36.75,10.780321,ind1931_t8_localities
@@ -1619,7 +1619,7 @@ locality,"Fermes non groupées, Chantiers isolés de travaux publics, Gardes des
 locality,Fernana (banlieue est d'Aïn-Draham),Souk-el-Arba,,Fernana (banlieue est d'Aïn-Draham),Souk-el-Arba,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Ferryville,Bizerte,,Ferryville,Bizerte,,,exact,1,453,Ferryville,,37.153727,9.788891,eur1906_t2_locality_nationality
 locality,Ferryville,Contrôle de Bizerte,,Ferryville,Bizerte,,,exact,1,453,Ferryville,,37.153727,9.788891,eur1906_td_french_population_by_locality_1891_1901
-locality,Ferryville,,,Ferryville,,,,exact,1,453,Ferryville,,37.153727,9.788891,communes_electricity_1922_1927;communes_electricity_1928;communes_electricity_networks;communes_water_pipes;communes_water_sales;education_schools;education_vocational
+locality,Ferryville,,,Ferryville,,,,exact,1,453,Ferryville,,37.153727,9.788891,communes_electricity_1922_1927;communes_electricity_1928;communes_electricity_networks;communes_water_pipes;communes_water_sales;education_schools;education_vocational;justice_hearing_schedule
 locality,Feïdja,Souk-el-Arba,,Feïdja,Souk-el-Arba,,,exact,1,1266,Feija,,36.486107,8.309115,eur1906_t2_locality_nationality
 locality,Fochville,,,Fochville,,,,exact,1,390,Fochville,,36.75833,10.22389,communes_electricity_networks
 locality,Fondouck-Djedid,Grombalia,,Fondouck-Djedid,Grombalia,,,none,0,,,,,,eur1906_t2_locality_nationality
@@ -1772,7 +1772,7 @@ locality,Kalâa-Sghira,Contrôle de Sousse,,Kalâa-Sghira,Sousse,,,none,0,,,,,,e
 locality,Kanguet-el-Hadjaj,,,Kanguet-el-Hadjaj,,,,exact,1,183,Khanguet-El-Hadjadj,,36.617603,10.406839,education_schools
 locality,Kasrine (El),,Madjeurs,Kasrine (El),Thala,Madjeurs,,exact,1,647,Kasserine,,35.17,8.84,ind1931_t8_localities
 locality,Kasserine,Contrôle de Thala,,Kasserine,Thala,,,exact,1,647,Kasserine,,35.17,8.84,eur1906_td_french_population_by_locality_1891_1901
-locality,Kasserine,,,Kasserine,,,,exact,1,647,Kasserine,,35.17,8.84,communes_water_pipes;communes_water_sales;education_schools
+locality,Kasserine,,,Kasserine,,,,exact,1,647,Kasserine,,35.17,8.84,communes_water_pipes;communes_water_sales;education_schools;justice_hearing_schedule
 locality,Kasserine,Thala,,Kasserine,Thala,,,exact,1,647,Kasserine,,35.17,8.84,eur1906_t2_locality_nationality
 locality,Kebbouch,Le Kef,,Kebbouch,Le Kef,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Kebili,,Nefzaoua,Kebili,Territoires militaires du Sud,Nefzaoua,,exact,1,26,Kebili,,33.7029352692366,8.96913732215862,ind1931_t8_localities
@@ -1860,7 +1860,7 @@ locality,La Cebala (Mornag),Tunis,,La Cebala (Mornag),Tunis,,,none,0,,,,,,eur190
 locality,La Cebala (route de Bizerte),Tunis,,La Cebala (route de Bizerte),Tunis,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,La Chebba,,,La Chebba,,,,exact,1,118,Chebba,,35.23369,11.110785,education_vocational
 locality,La Goulette,Contrôle de Tunis,,La Goulette,Tunis,,,exact,1,14,La Goulette,,36.820138,10.304205,eur1906_td_french_population_by_locality_1891_1901
-locality,La Goulette,,,La Goulette,,,,exact,1,14,La Goulette,,36.820138,10.304205,communes_electricity_1922_1927;communes_electricity_1928;communes_electricity_networks
+locality,La Goulette,,,La Goulette,,,,exact,1,14,La Goulette,,36.820138,10.304205,communes_electricity_1922_1927;communes_electricity_1928;communes_electricity_networks;justice_hearing_schedule
 locality,La Goulette-Neuve,Tunis,,La Goulette-Neuve,Tunis,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,La Goulette-Vieille,Tunis,,La Goulette-Vieille,Tunis,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,La Hafsia,Tunis,,La Hafsia,Tunis,,,exact,1,371,El-Hafsia,,36.802944,10.169428,eur1906_t2_locality_nationality
@@ -1912,6 +1912,7 @@ locality,Maamoura (El),,Nabeul,Maamoura (El),Grombalia,Nabeul,,exact,1,853,El-Ma
 locality,Maareth,,,Maareth,,,,exact,1,40,Maareth,,33.618174,10.286115,education_schools
 locality,Mactar,Contrôle de Mactar,,Mactar,Maktar,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
 locality,Mactar,Mactar,,Mactar,Maktar,,,none,0,,,,,,eur1906_t2_locality_nationality
+locality,Mactar,,,Mactar,,,,none,0,,,,,,justice_hearing_schedule
 locality,Madhia,Sousse,,Madhia,Sousse,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Maharine,,,Maharine,,,,exact,1,42,Maharine,,,,education_schools
 locality,Maharès,,,Maharès,,,,exact,1,734,Al-Maharas,,34.5276354727116,10.4970924885485,education_schools
@@ -1943,7 +1944,7 @@ locality,Massicault,,,Massicault,,,,none,0,,,,,,communes_water_pipes;communes_wa
 locality,Massicault,Tunis,,Massicault,Tunis,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Massicault (Bordj-el-Amri),,,Massicault (Bordj-el-Amri),,,,exact,1,48,Massicault (Borj-el-Amri),,36.713153,9.8835,education_schools
 locality,Mateur,Bizerte,,Mateur,Bizerte,,,exact,1,50,Mateur,,37.038887,9.664764,eur1906_t2_locality_nationality
-locality,Mateur,,,Mateur,,,,exact,1,50,Mateur,,37.038887,9.664764,communes_electricity_1922_1927;communes_electricity_1928;communes_electricity_networks;communes_water_pipes;communes_water_sales;education_schools
+locality,Mateur,,,Mateur,,,,exact,1,50,Mateur,,37.038887,9.664764,communes_electricity_1922_1927;communes_electricity_1928;communes_electricity_networks;communes_water_pipes;communes_water_sales;education_schools;justice_hearing_schedule
 locality,Mateur (ville et gare),Contrôle de Bizerte,,Mateur (ville et gare),Bizerte,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
 locality,Matmata,,Matmata,Matmata,Territoires militaires du Sud,Matmata,,exact,1,438,Matmata,,33.544142,9.967566,ind1931_t8_localities
 locality,Matmata,,,Matmata,,,,exact,1,438,Matmata,,33.544142,9.967566,education_schools
@@ -1959,7 +1960,7 @@ locality,Medenine,Territoire du Sud,,Medenine,Territoires militaires du Sud,,,ex
 locality,Medioula,,Ouled-Aoun,Medioula,Maktar,Oulad-Aoun,,none,0,,,,,,ind1931_t8_localities
 locality,Medjez-el-Bab,Annexe de Medjez-el-Bab,,Medjez-el-Bab,Medjez-el-Bab,,,exact,1,52,Medjez-El-Bab,,36.647829,9.612908,eur1906_td_french_population_by_locality_1891_1901
 locality,Medjez-el-Bab,Béja,,Medjez-el-Bab,Béja,,,exact,1,52,Medjez-El-Bab,,36.647829,9.612908,eur1906_t2_locality_nationality
-locality,Medjez-el-Bab,,,Medjez-el-Bab,,,,exact,1,52,Medjez-El-Bab,,36.647829,9.612908,communes_water_pipes;communes_water_sales;education_schools
+locality,Medjez-el-Bab,,,Medjez-el-Bab,,,,exact,1,52,Medjez-El-Bab,,36.647829,9.612908,communes_water_pipes;communes_water_sales;education_schools;justice_hearing_schedule
 locality,Medjez-el-Bab (Banlieue),Béja,,Medjez-el-Bab,Béja,,,qualifier_stripped,1,52,Medjez-El-Bab,,36.647829,9.612908,eur1906_t2_locality_nationality
 locality,Medou (El),,Aradh,Medou (El),Gabès,Aradh,,none,0,,,,,,ind1931_t8_localities
 locality,Megrine,Contrôle de Tunis,,Megrine,Tunis,,,exact,1,53,Megrine,,36.769903,10.232833,eur1906_td_french_population_by_locality_1891_1901
@@ -2005,7 +2006,7 @@ locality,Messaïba et Areg,,Djerid,Messaïba et Areg,Tozeur,Djerid,,none,0,,,,,,
 locality,Methouia,,Aradh,Methouia,Gabès,Aradh,,exact,1,859,Methouia,,33.96,10.004755,ind1931_t8_localities
 locality,Methouia,,,Methouia,,,,exact,1,859,Methouia,,33.96,10.004755,education_schools
 locality,Metlaoui,Contrôle de Gafsa,,Metlaoui,Gafsa,,,exact,1,166,Metlaoui,,34.326044,8.40181,eur1906_td_french_population_by_locality_1891_1901
-locality,Metlaoui,,,Metlaoui,,,,exact,1,166,Metlaoui,,34.326044,8.40181,education_schools;education_vocational;labour_strike_details
+locality,Metlaoui,,,Metlaoui,,,,exact,1,166,Metlaoui,,34.326044,8.40181,education_schools;education_vocational;justice_hearing_schedule;labour_strike_details
 locality,Metlaoui-Gare,Gafsa,,Metlaoui-Gare,Gafsa,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Metlaoui-Mine,Gafsa,,Metlaoui-Mine,Gafsa,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Metlaoui-Mine,,,Metlaoui-Mine,,,,none,0,,,,,,education_schools
@@ -2028,7 +2029,7 @@ locality,Moknine,Contrôle de Sousse,,Moknine,Sousse,,,exact,1,59,Moknine,,35.62
 locality,Moknine,,,Moknine,,,,exact,1,59,Moknine,,35.62915752625,10.8997464194273,education_schools
 locality,Moknine,Sousse,,Moknine,Sousse,,,exact,1,59,Moknine,,35.62915752625,10.8997464194273,eur1906_t2_locality_nationality
 locality,Monastir,Contrôle de Sousse,,Monastir,Sousse,,,exact,1,60,Monastir,,35.7693905804844,10.8195665940049,eur1906_td_french_population_by_locality_1891_1901
-locality,Monastir,,,Monastir,,,,exact,1,60,Monastir,,35.7693905804844,10.8195665940049,communes_water_pipes;communes_water_sales;education_schools;education_vocational
+locality,Monastir,,,Monastir,,,,exact,1,60,Monastir,,35.7693905804844,10.8195665940049,communes_water_pipes;communes_water_sales;education_schools;education_vocational;justice_hearing_schedule
 locality,Monastir,Sousse,,Monastir,Sousse,,,exact,1,60,Monastir,,35.7693905804844,10.8195665940049,eur1906_t2_locality_nationality
 locality,Monchar,Béja,,Monchar,Béja,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Monchar,Contrôle de Béja,,Monchar,Béja,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
@@ -2043,7 +2044,7 @@ locality,Moâtamer,,Sousse,Moâtamer,Sousse,Sousse,,exact,1,1073,Moatamer,,35.75
 locality,Msaken,,,Msaken,,,,exact,1,61,Msaken,,35.725724,10.580434,education_schools
 locality,Munchar,,,Munchar,,,,ambiguous,2,,,,,,education_schools
 locality,Mutuelleville,,,Mutuelleville,,,,exact,1,1277,Mutuelleville,,36.8320335425145,10.1716791126975,communes_electricity_networks
-locality,Médenine,,,Médenine,,,,exact,1,903,Medenine,,33.34,10.49,education_schools
+locality,Médenine,,,Médenine,,,,exact,1,903,Medenine,,33.34,10.49,education_schools;justice_hearing_schedule
 locality,Médenine,Territoires du Sud,,Médenine,Territoires militaires du Sud,,,exact,1,903,Medenine,,33.34,10.49,eur1906_t2_locality_nationality
 locality,Méginine (El),,Medjez-El-Bab,Méginine (El),Medjez-el-Bab,Medjez-el-Bab,,none,0,,,,,,ind1931_t8_localities
 locality,Mégrine,,,Mégrine,,,,exact,1,53,Megrine,,36.769903,10.232833,communes_electricity_networks;education_schools
@@ -2055,7 +2056,7 @@ locality,Métameur,,Ouerghemma (Terr. de Médenine),Métameur,Territoires milita
 locality,M’Saken,Sousse,,M’Saken,Sousse,,,exact,1,61,Msaken,,35.725724,10.580434,eur1906_t2_locality_nationality
 locality,Nabeul,Contrôle de Grombalia,,Nabeul,Grombalia,,,exact,1,63,Nabeul,,36.4512808841432,10.735593849038,eur1906_td_french_population_by_locality_1891_1901
 locality,Nabeul,Grombalia,,Nabeul,Grombalia,,,exact,1,63,Nabeul,,36.4512808841432,10.735593849038,eur1906_t2_locality_nationality
-locality,Nabeul,,,Nabeul,,,,exact,1,63,Nabeul,,36.4512808841432,10.735593849038,communes_electricity_networks;communes_water_pipes;communes_water_sales;education_schools;education_vocational
+locality,Nabeul,,,Nabeul,,,,exact,1,63,Nabeul,,36.4512808841432,10.735593849038,communes_electricity_networks;communes_water_pipes;communes_water_sales;education_schools;education_vocational;justice_hearing_schedule
 locality,Nabeul (Environs de),Grombalia,,Nabeul (Environs de),Grombalia,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Nagta,,La Skhira,Nagta,Sfax,La Skhira,,none,0,,,,,,ind1931_t8_localities
 locality,Nassen,Contrôle de Tunis,,Nassen,Tunis,,,exact,1,382,Nassen,,36.703106,10.233807,eur1906_td_french_population_by_locality_1891_1901
@@ -2352,10 +2353,10 @@ locality,Tabarca,Annexe de Tabarca,,Tabarca,Tabarka,,,none,0,,,,,,eur1906_td_fre
 locality,Tabarca,,,Tabarca,,,,none,0,,,,,,education_schools
 locality,Tabarca,Souk-el-Arba,,Tabarca,Souk-el-Arba,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Tabarca (Banlieue),Souk-el-Arba,,Tabarca,Souk-el-Arba,,,none,0,,,,,,eur1906_t2_locality_nationality
-locality,Tabarka,,,Tabarka,,,,exact,1,287,Tabarka,,36.9501862203016,8.75421451089274,communes_water_pipes;communes_water_sales
+locality,Tabarka,,,Tabarka,,,,exact,1,287,Tabarka,,36.9501862203016,8.75421451089274,communes_water_pipes;communes_water_sales;justice_hearing_schedule
 locality,Tabia-el-Oubira,Sousse,,Tabia-el-Oubira,Sousse,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Tadjerouine,Le Kef,,Tadjerouine,Le Kef,,,exact,1,1088,Tadjerouine,,35.89,8.55,eur1906_t2_locality_nationality
-locality,Tadjerouine,,,Tadjerouine,,,,exact,1,1088,Tadjerouine,,35.89,8.55,communes_water_pipes;communes_water_sales;education_schools
+locality,Tadjerouine,,,Tadjerouine,,,,exact,1,1088,Tadjerouine,,35.89,8.55,communes_water_pipes;communes_water_sales;education_schools;justice_hearing_schedule
 locality,Tadjerouine,,Tadjerouine,Tadjerouine,Le Kef,Tadjerouine,,exact,1,1088,Tadjerouine,,35.89,8.55,ind1931_t8_localities
 locality,Tadjimès,Annexe de Djerba,,Tadjimès,Djerba,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
 locality,Tadjérouine,,,Tadjérouine,,,,exact,1,1088,Tadjerouine,,35.89,8.55,communes_water_pipes;communes_water_sales
@@ -2414,7 +2415,7 @@ locality,Touza,,Monastir,Touza,Sousse,Monastir,,exact,1,820,Touza,,35.6320931507
 locality,Touza,Sousse,,Touza,Sousse,,,exact,1,820,Touza,,35.6320931507089,10.8277401977649,eur1906_t2_locality_nationality
 locality,Tozeur,Annexe de Tozeur,,Tozeur,Tozeur,,,exact,1,96,Tozeur,,33.918534,8.122933,eur1906_td_french_population_by_locality_1891_1901
 locality,Tozeur,Gafsa,,Tozeur,Gafsa,,,exact,1,96,Tozeur,,33.918534,8.122933,eur1906_t2_locality_nationality
-locality,Tozeur,,,Tozeur,,,,exact,1,96,Tozeur,,33.918534,8.122933,communes_water_pipes;communes_water_sales;education_schools;education_vocational
+locality,Tozeur,,,Tozeur,,,,exact,1,96,Tozeur,,33.918534,8.122933,communes_water_pipes;communes_water_sales;education_schools;education_vocational;justice_hearing_schedule
 locality,Triaga,,,Triaga,,,,exact,1,280,Triaga,,34.966791,10.369416,education_schools
 locality,Triaga,Sfax,,Triaga,Sfax,,,exact,1,280,Triaga,,34.966791,10.369416,eur1906_t2_locality_nationality
 locality,Tunis,Contrôle de Tunis,,Tunis,Tunis,,,exact,1,325,Tunis,,36.799257,10.176146,eur1906_td_french_population_by_locality_1891_1901
@@ -2424,9 +2425,9 @@ locality,Tunis et banlieue Nord,,,Tunis et banlieue Nord,,,,none,0,,,,,,labour_s
 locality,Turganess,Gabès,,Turganess,Gabès,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Turki,Contrôle de Grombalia,,Turki,Grombalia,,,exact,1,190,Turki,,36.575238,10.514759,eur1906_td_french_population_by_locality_1891_1901
 locality,Turki,,,Turki,,,,exact,1,190,Turki,,36.575238,10.514759,education_schools
-locality,Tébourba,,,Tébourba,,,,exact,1,1146,Tebourba,,36.84,9.85,communes_water_pipes;communes_water_sales;education_vocational
+locality,Tébourba,,,Tébourba,,,,exact,1,1146,Tebourba,,36.84,9.85,communes_water_pipes;communes_water_sales;education_vocational;justice_hearing_schedule
 locality,Téboursouk,Le Kef,,Téboursouk,Le Kef,,,exact,1,92,Téboursouk,,36.4578701666472,9.24907540240675,eur1906_t2_locality_nationality
-locality,Téboursouk,,,Téboursouk,,,,exact,1,92,Téboursouk,,36.4578701666472,9.24907540240675,communes_water_pipes;communes_water_sales
+locality,Téboursouk,,,Téboursouk,,,,exact,1,92,Téboursouk,,36.4578701666472,9.24907540240675,communes_water_pipes;communes_water_sales;justice_hearing_schedule
 locality,Téchine,,Matmata,Téchine,Territoires militaires du Sud,Matmata,,exact,1,1230,,Délégation de Matmata,33.476277,10.000219,ind1931_t8_localities
 locality,Téhente,,Mateur,Téhente,Bizerte,Mateur,,none,0,,,,,,ind1931_t8_localities
 locality,Utique,,,Utique,,,,exact,1,99,Utique,,37.05038,9.97594,education_schools
@@ -2449,7 +2450,7 @@ locality,Voie ferrée Kairouan-Aïn-Moularès (Chantiers de la),Thala,,Voie ferr
 locality,Zafrane,Le Kef,,Zafrane,Le Kef,,,exact,1,249,Zafrane,,36.14557,8.79654,eur1906_t2_locality_nationality
 locality,Zaghdoud,,Djelass,Zaghdoud,Kairouan,Djelass,,none,0,,,,,,ind1931_t8_localities
 locality,Zaghouan,Contrôle de Tunis,,Zaghouan,Tunis,,,exact,1,101,Zaghouan,,36.4031395193389,10.1420536107131,eur1906_td_french_population_by_locality_1891_1901
-locality,Zaghouan,,,Zaghouan,,,,exact,1,101,Zaghouan,,36.4031395193389,10.1420536107131,education_schools
+locality,Zaghouan,,,Zaghouan,,,,exact,1,101,Zaghouan,,36.4031395193389,10.1420536107131,education_schools;justice_hearing_schedule
 locality,Zaghouan,Tunis,,Zaghouan,Tunis,,,exact,1,101,Zaghouan,,36.4031395193389,10.1420536107131,eur1906_t2_locality_nationality
 locality,Zagrarine,,Matmata,Zagrarine,Territoires militaires du Sud,Matmata,,none,0,,,,,,ind1931_t8_localities
 locality,Zaouiet-Djedidi,,Soliman,Zaouiet-Djedidi,Grombalia,Soliman,,none,0,,,,,,ind1931_t8_localities
@@ -2465,7 +2466,7 @@ locality,Zaouit-Sidi-Et-Toumi,,Soliman,Zaouit-Sidi-Et-Toumi,Grombalia,Soliman,,n
 locality,Zarat,,Aradh,Zarat,Gabès,Aradh,,exact,1,797,Zarat,,33.67,10.352662,ind1931_t8_localities
 locality,Zarat,,,Zarat,,,,exact,1,797,Zarat,,33.67,10.352662,education_schools
 locality,Zarmedine,,Monastir,Zarmedine,Sousse,Monastir,,none,0,,,,,,ind1931_t8_localities
-locality,Zarzis,,,Zarzis,,,,exact,1,102,Zarzis,,33.5033032662621,11.1109307269972,education_schools
+locality,Zarzis,,,Zarzis,,,,exact,1,102,Zarzis,,33.5033032662621,11.1109307269972,education_schools;justice_hearing_schedule
 locality,Zarzis,Territoire du Sud,,Zarzis,Territoires militaires du Sud,,,exact,1,102,Zarzis,,33.5033032662621,11.1109307269972,eur1906_td_french_population_by_locality_1891_1901
 locality,Zarzis (Commune),Territoires du Sud,,Zarzis,Territoires militaires du Sud,,,qualifier_stripped,1,102,Zarzis,,33.5033032662621,11.1109307269972,eur1906_t2_locality_nationality
 locality,Zarzis (Environs de),Territoires du Sud,,Zarzis (Environs de),Territoires militaires du Sud,,,none,0,,,,,,eur1906_t2_locality_nationality

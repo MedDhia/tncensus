@@ -521,12 +521,200 @@ def apply_reprint(out, kept, allrecs):
     return done
 
 
+# ----------------------------------------------------------------- hearing schedules (text tables)
+# "Audiences régulières et foraines des Justices de paix du ressort" (Tribunal de Tunis, Tribunal de Sousse),
+# sgt1922-sgt1930 and sgt1935. Sections '@hearing_schedule', rows 'Justice || kind ;; locality ;; periodicity ;;
+# schedule ;; matter' (yb_tables text rows). One CSV row per printed clause (regular hearings) or per locality
+# (itinerant hearings); parsed fields where the printed text is unambiguous.
+
+HS_OUT = "justice_hearing_schedule"
+HS_TITLE_FR = "Audiences régulières et foraines des justices de paix du ressort des tribunaux de Tunis et de Sousse"
+HS_TITLE_EN = "Regular and itinerant hearings of the justices of the peace under the courts of Tunis and Sousse"
+HS_COURT_FR = {"Tunis": "Tribunal de Tunis", "Sousse": "Tribunal de Sousse"}
+HS_WD = {"lundi": "Monday", "mardi": "Tuesday", "mercredi": "Wednesday", "jeudi": "Thursday",
+         "vendredi": "Friday", "samedi": "Saturday", "dimanche": "Sunday"}
+HS_PERIODICITY = {"Mensuelle": 1, "Bi-mensuelle": 2, "Tri-mensuelle": 3}
+HS_FREQ = {0: "none", 1: "monthly", 2: "twice_monthly", 3: "thrice_monthly"}
+HS_NONE = "Pas d'audience foraine"
+HS_COLS = COMMON + ["court", "court_fr", "section_fr", "justice_of_peace", "hearing_kind", "locality", "matter_fr",
+                    "periodicity_fr", "schedule_fr", "weekday", "weekday_fr", "weeks_of_month", "frequency", "period",
+                    "value", "flag"]
+HS_COLDOC = {
+    "census": "edition of the *Statistique générale de la Tunisie* (sgtYYYY).",
+    "table_id": "`hearing_schedule`.",
+    "gallica_ark": "Gallica ark of the volume.",
+    "source_page": "printed page number.",
+    "gallica_view": "Gallica view (fNNNN) of the page.",
+    "year": "edition year: the schedule is the one in force when the edition was compiled (no year is printed).",
+    "court": "court of first instance whose district (ressort) the justices of the peace belong to: Tunis or Sousse.",
+    "court_fr": "the same, as in the heading (Tribunal de Tunis / Tribunal de Sousse).",
+    "section_fr": "table heading as printed (letter and wording change between editions).",
+    "justice_of_peace": "justice of the peace (justice de paix), as printed.",
+    "hearing_kind": "`regular` (DATE DES AUDIENCES RÉGULIÈRES, at the seat of the justice of the peace; Sousse "
+                    "district only) or `itinerant` (audiences foraines, held in the localities listed).",
+    "locality": "locality of the itinerant hearing, as printed (empty for regular hearings and for \"Pas "
+                "d'audience foraine\").",
+    "matter_fr": "kinds of hearing named in the clause (civile, commerciale, simple police, correctionnelle), as "
+                 "printed; empty for itinerant hearings (not stated).",
+    "periodicity_fr": "PÉRIODICITÉ column as printed (Tunis district only: Mensuelle, Bi-mensuelle, Tri-mensuelle).",
+    "schedule_fr": "day / date part of the printed text (JOURS D'AUDIENCE, or the date part of a regular-hearing "
+                   "clause), or \"Pas d'audience foraine\".",
+    "weekday": "weekday of the hearing (English), parsed from `schedule_fr`.",
+    "weekday_fr": "the same in French (singular).",
+    "weeks_of_month": "which weekdays of the month (`1;3`, `1;3;last` …) for hearings on given weekdays of the "
+                      "month; empty for weekly hearings.",
+    "frequency": "`weekly` (\"Tous les …\", \"Chaque …\"), `monthly`, `twice_monthly`, `thrice_monthly` (number of "
+                 "ordinal weekdays printed), `none` (\"Pas d'audience foraine\").",
+    "period": "`week` or `month`: the period `value` counts hearings in.",
+    "value": "number of hearings per `period` derived from the printed text (1 per week for \"Tous les …\"; the "
+             "count of printed ordinals per month; 0 for \"Pas d'audience foraine\"); NA when no day is printed.",
+    "flag": "`not_applicable` when the clause prints no day or date (value NA); else empty.",
+}
+
+
+def hs_parse_schedule(text):
+    """(weekday, weekday_fr, weeks_of_month, frequency, period, value, flag) from the printed day/date text."""
+    if text == HS_NONE:
+        return None, None, None, "none", "month", 0, ""
+    if not text:
+        return None, None, None, None, None, None, "not_applicable"
+    days = sorted({m for m in HS_WD if _re.search(rf"\b{m}s?\b", text)})
+    if len(days) != 1:
+        raise ValueError(f"hearing schedule: no single weekday in {text!r}")
+    wd = days[0]
+    if _re.match(r"(Tous les|Chaque)\b", text):
+        return HS_WD[wd], wd, None, "weekly", "week", 1, ""
+    ords = _re.findall(r"\b(1er|2e|3e|4e|dernier)\b", text)
+    if not ords:
+        raise ValueError(f"hearing schedule: no ordinal in {text!r}")
+    weeks = ";".join("last" if o == "dernier" else o.rstrip("er").rstrip("e") for o in ords)
+    return HS_WD[wd], wd, weeks, HS_FREQ[len(ords)], "month", len(ords), ""
+
+
+def hs_rows(hsecs):
+    rows, nchk, fails = [], 0, []
+    for s in hsecs:
+        for r in s["rows"]:
+            if "text" not in r or len(r["text"]) != 5:
+                raise ValueError(f"hearing schedule row {r!r} ({s['ed']} f{s['view']})")
+            kind, loc, per, sched, matter = r["text"]
+            if kind not in ("regular", "itinerant"):
+                raise ValueError(f"hearing kind {kind!r}")
+            wd, wdfr, weeks, freq, period, value, flag = hs_parse_schedule(sched)
+            if per:
+                nchk += 1
+                if HS_PERIODICITY[per] != value:
+                    fails.append(f"{s['ed']} f{s['view']} {r['label']} {loc}: {per} but {value} days printed")
+            rows.append({"census": s["ed"], "table_id": "hearing_schedule", "gallica_ark": s["ark"],
+                         "source_page": s["page"], "gallica_view": s["view"], "year": int(s["ed"][3:]),
+                         "court": s["court"], "court_fr": HS_COURT_FR[s["court"]], "section_fr": s["section_fr"],
+                         "justice_of_peace": r["label"], "hearing_kind": kind, "locality": loc or None,
+                         "matter_fr": matter or None, "periodicity_fr": per or None, "schedule_fr": sched or None,
+                         "weekday": wd, "weekday_fr": wdfr, "weeks_of_month": weeks, "frequency": freq,
+                         "period": period, "value": value, "flag": flag})
+    return rows, nchk, fails
+
+
+def hs_changes(rows):
+    """Entries that change from one edition to the next (key: court, justice, kind, locality or matter)."""
+    by = defaultdict(dict)
+    for r in rows:
+        k = (r["court"], r["justice_of_peace"], r["hearing_kind"], r["locality"] or r["matter_fr"] or "")
+        by[r["census"]][k] = by[r["census"]].get(k, ()) + (r["schedule_fr"] or "(no day printed)",)
+    eds = [e for e in ORDER if e in by]
+    out = []
+    for a, b in zip(eds, eds[1:]):
+        ch = []
+        for k in sorted(set(by[a]) | set(by[b])):
+            va, vb = by[a].get(k), by[b].get(k)
+            if va != vb:
+                what = f"{k[1]} {k[2]} {k[3]}".strip()
+                ch.append(f"{what}: " + ("; ".join(va) if va else "absent") + " → "
+                          + ("; ".join(vb) if vb else "absent"))
+        if ch:
+            out.append(f"{a} → {b}: " + "; ".join(ch))
+    return out
+
+
+def hs_write(hsecs):
+    rows, nchk, fails = hs_rows(hsecs)
+    write_csv(HS_OUT, HS_COLS, rows)
+    eds = [e for e in ORDER if e in {r["census"] for r in rows}]
+    fl = defaultdict(int)
+    for r in rows:
+        if r["flag"]:
+            fl[r["flag"]] += 1
+    views = "; ".join(f"{e} (`{EDITIONS[e]}`): " + ", ".join(
+        f"p. {s['page']}, f{s['view']} ({s['court']})" for s in hsecs if s["ed"] == e) for e in eds)
+    L = [f"# {HS_TITLE_FR}", "", f"*{HS_TITLE_EN}.*", "",
+         f"Source: *Statistique générale de la Tunisie*, chapter *{CHAPTER}*, editions {', '.join(eds)}. "
+         "Source gallica.bnf.fr / Ministère des Affaires étrangères.", "",
+         f"Pages and views: {views}.", "",
+         "Transcriptions: `../transcribed/justice_<edition>.txt` (sections `@hearing_schedule`); rebuild with "
+         f"`python3 data-raw/yearbook_other_chapters/{SCRIPT} build`.", "",
+         f"Rows: {len(rows)}. Editions: {len(eds)} (sgt1936 and sgt1939 print no hearing schedule).", "",
+         "Unit: `value` = number of hearings per `period` (week or month), derived from the printed text; the "
+         "pages print no figures, only the calendar of sittings in words.", "",
+         "Printed once per edition (SPEC_ADDENDUM rule 5): every edition is kept, `year` = edition year. The "
+         "schedules carry no date of their own; most entries are reprinted unchanged from edition to edition "
+         "(changes listed below).", "", "## Columns", ""]
+    L += [f"- `{c}`: {HS_COLDOC[c]}" for c in HS_COLS]
+    L += ["", "## Layout and parsing", "",
+          "The Tunis-district table has four columns (JUSTICES DE PAIX; LOCALITÉS où sont tenues les audiences "
+          "foraines; PÉRIODICITÉ; JOURS D'AUDIENCE) and lists only itinerant hearings. The Sousse-district table "
+          "has DATE DES AUDIENCES RÉGULIÈRES (running text per justice of the peace) instead of PÉRIODICITÉ, "
+          "and pairs the localities with the days line by line (e.g. \"Monastir / Enfidaville\" with \"1er jeudi "
+          "de chaque mois. / 3e vendredi de chaque mois.\"). Each regular-hearing text is split into its clauses "
+          "(one per weekday and kind of hearing, e.g. Sfax: \"Tous les mardis, audience civile. Tous les "
+          "mercredis, audience commerciale. Audiences correctionnelle et simple police les 2e et 4e mercredis de "
+          "chaque mois.\" = three rows); the day/date part goes to `schedule_fr`, the kinds of hearing to "
+          "`matter_fr`, wording as printed (hyphenation at line ends removed, superscript ordinals typed 1er, "
+          "2e …). \"Pas d'audience foraine\" is one itinerant row with empty locality and value 0 (the "
+          "JOURS D'AUDIENCE cell prints »).",
+          "",
+          "Why `value` is derived: the package requires a numeric value and the pages hold none. The count "
+          "of hearings per period is unambiguous in the printed text: \"Tous les lundis\" / \"Chaque jeudi\" = "
+          "1 per week; \"1er, 3e et dernier samedis\" = 3 per month; the Tunis PÉRIODICITÉ word (Mensuelle 1, "
+          "Bi-mensuelle 2, Tri-mensuelle 3) is checked against the number of ordinal days printed. Weekly and "
+          "monthly counts are kept apart through `period` (not converted). One clause prints no day: Thala, "
+          "sgt1930 and sgt1935, \"Audiences de simple police et correctionnelle.\" (value NA, flag "
+          "`not_applicable`).",
+          "",
+          "sgt1927 f108 prints its page number as \"80\" (the 0 is overprinted); the page sequence (f107 = 83, "
+          "f109 = 85) gives 84, stored in `source_page`. \"Tadjerouine.\" is printed with a stray full stop "
+          "(dropped). sgt1930 and sgt1935 print \"Tous les vendredis, audiences civile, commerciale.\" (Thala) "
+          "and \"audiences civile et commerciale, simple police correctionnelle\" (Gafsa) as given.",
+          "", "## Changes between editions", ""]
+    L += [f"- {c}" for c in hs_changes(rows)] or ["- none"]
+    L += ["", "## Validation", "",
+          f"- Checks (PÉRIODICITÉ word against the number of days printed): {nchk}; passed: {nchk - len(fails)}; "
+          f"failed: {len(fails)}."]
+    L += [f"  - {x}" for x in fails]
+    L += ["- Every weekday and ordinal parsed (the build stops on any clause it cannot parse).",
+          "- Flagged rows: " + (", ".join(f"{k}: {n}" for k, n in sorted(fl.items())) if fl else "none") + "."]
+    L += [f"  - {r['census']} p.{r['source_page']} {r['justice_of_peace']} {r['hearing_kind']} {r['matter_fr']} "
+          f"= NA ({r['flag']})" for r in rows if r["flag"]]
+    L += ["", "## Image versus OCR", "",
+          f"- Every entry typed from the native-resolution page images ({len(hsecs)} pages: "
+          + ", ".join(f"{s['ed']} f{s['view']} {s['court']}" for s in hsecs)
+          + "); the Gallica OCR was used only as a cross-check of place names.", "", SURVEY_REF]
+    (OUT / f"{HS_OUT}.md").write_text("\n".join(L) + "\n")
+    return dict(rows=len(rows), checks=nchk, failed=fails, flagged=dict(fl), changes_between_editions=hs_changes(rows))
+
+
+HS_RESULT = {}
+
+
 def build(write=True):
     secs = []
     for ed in ORDER:
         p = TR / f"justice_{ed}.txt"
         if p.exists():
             secs += parse(p, ed)
+    hsecs = [s for s in secs if s["table"] == "hearing_schedule"]
+    secs = [s for s in secs if s["table"] != "hearing_schedule"]
+    HS_RESULT.clear()
+    HS_RESULT.update(dict(zip(("rows", "n", "fails"), hs_rows(hsecs))), secs=hsecs)
     recs = defaultdict(list)
     secs_by_out = defaultdict(list)
     for s in secs:
@@ -570,6 +758,7 @@ def build(write=True):
             val[out] = dict(rows=len(r["rows"]), checks=r["n"], failed=r["fails"],
                             overlap_compared=r["compared"], overlap_diffs=[list(d) for d in r["diffs"]],
                             reprint_corrected=[list(x) for x in r["reprinted"]])
+        val[HS_OUT] = hs_write(HS_RESULT["secs"])
         val["_chapter_views"] = CHAPTER_VIEWS
         val["_survey"] = SURVEY
         write_validation(OUT / "justice_validation.json", val)
@@ -695,11 +884,14 @@ SURVEY = {
                "(with the new courts of Bizerte, Nabeul, Moknine, Djerba).",
 }
 
-NOT_DONE = ("Not transcribed: the text tables \"Audiences régulières et foraines des justices de paix du ressort\" "
-            "(per justice of the peace: localities of the itinerant hearings, periodicity, days of hearing; "
-            "sgt1922 f88, f90; sgt1923 f571, f573; sgt1924 f1061, f1063; sgt1925 f95-f96; sgt1926 f645-f646; "
-            "sgt1927 f107-f108; sgt1928 f631-f632; sgt1929 f109-f110; sgt1930 f643-f644; sgt1935 f73-f74). "
-            "They hold no counts, only schedules in running text.")
+NOT_DONE = ("The text tables \"Audiences régulières et foraines des justices de paix du ressort\" (per justice of "
+            "the peace: regular hearings at the seat, localities of the itinerant hearings, periodicity, days of "
+            "hearing; Tunis district: sgt1922 f88, sgt1923 f571, sgt1924 f1061, sgt1925 f95, sgt1926 f645, sgt1927 "
+            "f107, sgt1928 f631, sgt1929 f109, sgt1930 f643, sgt1935 f73; Sousse district: sgt1922 f90, sgt1923 "
+            "f573, sgt1924 f1063, sgt1925 f96, sgt1926 f646, sgt1927 f108, sgt1928 f632, sgt1929 f110, sgt1930 "
+            "f644, sgt1935 f74) are transcribed in `justice_hearing_schedule.csv` (one row per regular-hearing "
+            "clause or itinerant locality; `value` = hearings per week or month derived from the printed text). "
+            "sgt1936 and sgt1939 print no hearing schedule. No page of the chapter is left untranscribed.")
 
 
 def write_survey():
@@ -711,7 +903,7 @@ def write_survey():
     L += [f"| {e} | `{EDITIONS[e]}` | {a}–{b} |" for e, (a, b) in CHAPTER_VIEWS.items()]
     L += ["", "## Tables per edition", ""]
     L += [f"- **{e}**: {t}" for e, t in SURVEY.items()]
-    L += ["", "## Not transcribed", "", NOT_DONE, ""]
+    L += ["", "## Hearing schedules (text tables)", "", NOT_DONE, ""]
     (OUT / "justice_survey.md").write_text("\n".join(L) + "\n")
 
 
@@ -728,6 +920,10 @@ def main():
             print("   FAIL", f)
         for d in r["diffs"]:
             print("   DIFF", d)
+    h = HS_RESULT
+    print(f"{HS_OUT}: {len(h['rows'])} rows, {h['n']} checks, {len(h['fails'])} failed")
+    for f in h["fails"]:
+        print("   FAIL", f)
     print(f"total checks {tot_n}, failed {tot_f}")
 
 

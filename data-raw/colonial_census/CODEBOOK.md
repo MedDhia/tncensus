@@ -350,6 +350,7 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`meteo_humidity_means`](#meteo_humidity_means) | humidity_means | by edition | 1,581 | percent | Relative humidity: mean and extremes by month, season and year, 1901-1925, by station |
 | [`meteo_rain_by_wind`](#meteo_rain_by_wind) | manoubia_rain_by_wind | by edition | 288 | mixed | Tunis (Manoubia) central station, 1929: rainfall and rainy-wind frequency by wind direction and month, and dominant wind direction on days without rain |
 | [`commerce_country_products`](#commerce_country_products) | country_products | by edition | 8,276 | mixed | Trade with the principal countries of provenance and destination, by product (quantity and value) |
+| [`justice_hearing_schedule`](#justice_hearing_schedule) | hearing_schedule | by edition | 382 | count | Regular and itinerant hearings of the justices of the peace under the courts of Tunis and Sousse |
 
 ### eur1906_t1_circonscription_nationality
 
@@ -18552,3 +18553,115 @@ Source `sgt`, table country_products, printed pages by edition. 8,276 rows. Valu
 | `en 1000 mètres` |  | 12 |
 | `francs` |  | 4,138 |
 | `m2` |  | 12 |
+
+### justice_hearing_schedule
+
+**Audiences régulières et foraines des justices de paix du ressort des tribunaux de Tunis et de Sousse**  
+*Regular and itinerant hearings of the justices of the peace under the courts of Tunis and Sousse*
+
+Source `sgt`, table hearing_schedule, printed pages by edition. 382 rows. Value type: count. Flags: (empty) 380, not_applicable 2. Notes and validation: [`../yearbook_other_chapters/csv/justice_hearing_schedule.md`](../yearbook_other_chapters/csv/justice_hearing_schedule.md).
+
+| Column | Description |
+|---|---|
+| `census` | Source volume: `eur1906` (1906 European census), `ind1931` (1931 indigenous census), or the *Statistique générale* edition the value is taken from (`sgt1922` ... `sgt1939`). |
+| `table_id` | Table number or letter as printed (`text` for tables printed in the commentary). |
+| `gallica_ark` | Gallica ark of the bound volume holding that edition (views are numbered within it). |
+| `source_page` | Printed page number. |
+| `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
+| `year` | Year the figure refers to. |
+| `court` | Coded dimension. |
+| `court_fr` | Printed French label for `court`. |
+| `section_fr` | Place or label as printed (5 distinct values). |
+| `justice_of_peace` | Coded dimension. |
+| `hearing_kind` | Coded dimension. |
+| `locality` | Place or label as printed (22 distinct values). |
+| `matter_fr` | Place or label as printed (11 distinct values). |
+| `periodicity_fr` | Place or label as printed (3 distinct values). |
+| `schedule_fr` | Place or label as printed (42 distinct values). |
+| `weekday` | Coded dimension. |
+| `weekday_fr` | Printed French label for `weekday`. |
+| `weeks_of_month` | Coded dimension. |
+| `frequency` | Coded dimension. |
+| `period` | Coded dimension. |
+| `value` | The printed figure. |
+| `flag` | Data-quality flag; see the legend at the top. |
+
+`court`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `Sousse` | Tribunal de Sousse | 246 |
+| `Tunis` | Tribunal de Tunis | 136 |
+
+`justice_of_peace`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `Bizerte` |  | 20 |
+| `Béja` |  | 30 |
+| `Djerba` |  | 20 |
+| `Gabès` |  | 30 |
+| `Gafsa` |  | 38 |
+| `Grombalia` |  | 10 |
+| `Kairouan` |  | 28 |
+| `Le Kef` |  | 26 |
+| `Mahdia` |  | 20 |
+| `Sfax` |  | 40 |
+| `Souk-el-Arba` |  | 20 |
+| `Sousse` |  | 40 |
+| `Thala` |  | 30 |
+| `Tunis-Nord` |  | 20 |
+| `Tunis-Sud` |  | 10 |
+
+`hearing_kind`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `itinerant` |  | 236 |
+| `regular` |  | 146 |
+
+`weekday`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 48 |
+| `Friday` | vendredi | 76 |
+| `Monday` | lundi | 39 |
+| `Saturday` | samedi | 55 |
+| `Thursday` | jeudi | 44 |
+| `Tuesday` | mardi | 68 |
+| `Wednesday` | mercredi | 52 |
+
+`weeks_of_month`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 129 |
+| `1` |  | 68 |
+| `1;2;3` |  | 10 |
+| `1;3` |  | 56 |
+| `1;3;last` |  | 10 |
+| `2` |  | 43 |
+| `2;4` |  | 34 |
+| `3` |  | 26 |
+| `3;4` |  | 1 |
+| `4` |  | 5 |
+
+`frequency`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 2 |
+| `monthly` |  | 142 |
+| `none` |  | 46 |
+| `thrice_monthly` |  | 20 |
+| `twice_monthly` |  | 91 |
+| `weekly` |  | 81 |
+
+`period`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 2 |
+| `month` |  | 299 |
+| `week` |  | 81 |

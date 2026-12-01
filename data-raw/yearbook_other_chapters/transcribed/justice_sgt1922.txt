@@ -230,3 +230,55 @@ cols: value
 deposited | 134
 executed_in_full | 69
 remaining | 65
+
+# ---- Hearing schedules of the justices of the peace (appended; builder hearing_schedule in extract_justice.py).
+# Every entry typed from the native-resolution page image (hires.py page(ark, view)); Gallica OCR used only as a
+# cross-check. Rows 'Justice de paix || kind ;; locality ;; periodicity ;; schedule ;; matter' with kind
+# regular (DATE DES AUDIENCES RÉGULIÈRES, one row per printed clause, its day/date part in 'schedule' and the
+# kinds of hearing in 'matter') or itinerant (LOCALITÉS où sont tenues les audiences foraines, PÉRIODICITÉ,
+# JOURS D'AUDIENCE, one row per locality; "Pas d'audience foraine" as schedule with an empty locality).
+# Superscript ordinals typed 1er, 2e, 3e, 4e. Empty field = nothing printed.
+
+@hearing_schedule view=88 page=64 court=Tunis section_fr="d) Audiences régulières et foraines des Justices de paix du ressort"
+Tunis-Nord || itinerant ;; Tébourba ;; Mensuelle ;; 1er vendredi ;;
+Tunis-Nord || itinerant ;; La Goulette ;; Bi-mensuelle ;; 1er et 3e mardis ;;
+Tunis-Sud || itinerant ;; Zaghouan ;; Mensuelle ;; 1er vendredi ;;
+Grombalia || itinerant ;; Nabeul ;; Tri-mensuelle ;; 1er, 2e et 3e vendredis ;;
+Béja || itinerant ;; Medjez-el-Bab ;; Mensuelle ;; 2e lundi ;;
+Béja || itinerant ;; Téboursouk ;; Mensuelle ;; 1er jeudi ;;
+Béja || itinerant ;; Bou-Arada ;; Mensuelle ;; 3e samedi ;;
+Souk-el-Arba || itinerant ;; Aïn-Draham ;; Bi-mensuelle ;; 1er et 3e jeudis ;;
+Souk-el-Arba || itinerant ;; Tabarka ;; Bi-mensuelle ;; 1er et 3e vendredis ;;
+Bizerte || itinerant ;; Mateur ;; Tri-mensuelle ;; 1er, 3e et dernier samedis ;;
+Bizerte || itinerant ;; Ferryville ;; Bi-mensuelle ;; 2e et 4e mercredis ;;
+Le Kef || itinerant ;; Djerissa ;; Bi-mensuelle ;; 2e et 4e lundis ;;
+Le Kef || itinerant ;; Mactar ;; Mensuelle ;; 1er samedi ;;
+img: all
+
+@hearing_schedule view=90 page=66 court=Sousse section_fr="d) Audiences régulières et foraines des Justices de paix du ressort"
+Sousse || regular ;; ;; ;; Tous les lundis ;; audiences civile et commerciale
+Sousse || regular ;; ;; ;; Le 1er mardi de chaque mois ;; audience de simple police
+Sousse || itinerant ;; Monastir ;; ;; 1er jeudi de chaque mois ;;
+Sousse || itinerant ;; Enfidaville ;; ;; 3e vendredi de chaque mois ;;
+Sfax || regular ;; ;; ;; Tous les mardis ;; audience civile
+Sfax || regular ;; ;; ;; Tous les mercredis ;; audience commerciale
+Sfax || regular ;; ;; ;; les 2e et 4e mercredis de chaque mois ;; audiences correctionnelle et simple police
+Sfax || itinerant ;; ;; ;; Pas d'audience foraine ;;
+Gabès || regular ;; ;; ;; Tous les mercredis ;; audiences civile et commerciale
+Gabès || regular ;; ;; ;; les 1er et 3e samedis de chaque mois ;; audiences simple police et correctionnelle
+Gabès || itinerant ;; ;; ;; Pas d'audience foraine ;;
+Gafsa || regular ;; ;; ;; Tous les mardis ;; audiences civile et commerciale
+Gafsa || regular ;; ;; ;; 1er et 3e mardis ;; audiences correctionnelle et simple police
+Gafsa || itinerant ;; Metlaoui ;; ;; 2e vendredi de chaque mois ;;
+Gafsa || itinerant ;; Tozeur ;; ;; 2e samedi de chaque mois ;;
+Djerba || regular ;; ;; ;; Tous les mardis ;; audiences civile, commerciale, simple police et correctionnelle
+Djerba || itinerant ;; Zarzis ;; ;; 1er vendredi de chaque mois ;;
+Kairouan || regular ;; ;; ;; Tous les mercredis ;; audiences civile et commerciale
+Kairouan || regular ;; ;; ;; Les 2e et 4e mercredis ;; audiences correctionnelle et simple police
+Kairouan || itinerant ;; ;; ;; Pas d'audience foraine ;;
+Thala || regular ;; ;; ;; Tous les lundis ;; audiences civile et commerciale
+Thala || regular ;; ;; ;; Les 1er et 3e lundis de chaque mois ;; audiences de simple police et correctionnelle
+Thala || itinerant ;; ;; ;; Pas d'audience foraine ;;
+Mahdia || regular ;; ;; ;; le 2e vendredi de chaque mois ;; audiences civile, commerciale, simple police et correctionnelle
+Mahdia || itinerant ;; ;; ;; Pas d'audience foraine ;;
+img: all
