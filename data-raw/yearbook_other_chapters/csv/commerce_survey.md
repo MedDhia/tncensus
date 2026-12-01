@@ -68,8 +68,8 @@ consumption / prices / warehouses / weights pages.
 | `commerce_bonded_warehouses` | **done**, sgt1922-1924, 1040 rows | f422-424, f912-914, f1416-1418, every cell read on native-resolution crops (img: all), each printing typed separately from its own images; TOTAL column and TOTAUX checks only; 62 failed checks (misprints and the sgt1923 Sousse TOTAL omitting the stock), explained in the notes; 6 cells flagged `total_mismatch` |
 | `commerce_weights_measures` | **done**, sgt1922-1924, 368 rows | f425-426, f915-916, f1419-1420, every cell read on native-resolution crops (img: all), each printing typed separately from its own images; c) 1913-1924 by rule 4 (198 cells compared, no differences); 5 failed checks, 2 cells flagged `total_mismatch`, explained in the notes |
 | `commerce_chemistry_lab` | **done**, sgt1922-1924, 842 rows | f427, f917, f1421, every cell read on native-resolution crops (img: all), each printing typed separately; sample list and service columns differ by edition (no Contributions column in sgt1924); 11 failed checks, 4 cells flagged `total_mismatch`, explained in the notes |
-| `commerce_country_products` | **in progress**: sgt1922 France (import + export) done, 2740 rows; next sgt1922 Algérie f306-309, then Angleterre, Italie, États-Unis, Belgique, then sgt1923 (f788-815) and sgt1924 (f1292-1319) | sgt1922 f298-305, every cell read on native-resolution crops (img: all); 1922 quantities in the gutter typed `?`; 19 failed TOTAUX checks explained in the notes |
-| all others listed above | to do (next: rest of f298-325 `commerce_country_products`, then f326-403) | – |
+| `commerce_country_products` | **done**: sgt1922, sgt1923, sgt1924, all six countries, imports and exports, 8276 rows (1913-1924) | f298-325, f788-815, f1292-1319 read on native-resolution crops; 11384 overlap comparisons, 24 misreadings corrected, 7 genuine reprint differences listed; 207 failed TOTAUX checks explained in the notes; 3 cells `total_mismatch`, 312 last-year quantities `illegible` (gutter) |
+| all others listed above | to do (next: f326-403) | – |
 
 ## Image reading
 

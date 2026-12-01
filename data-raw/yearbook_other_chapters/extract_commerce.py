@@ -2312,8 +2312,14 @@ CP_COUNTRIES = ["france", "algeria", "england", "italy", "usa", "belgium"]
 CP_MEASURE = {"quantity": "quantité", "value": "valeur"}
 
 
+# product lines printed differently by the editions -> one code (the label of the earlier editions)
+CP_HARMONISE = {"Papier et ses applications en 1923": "Papier et ses applications",
+                "Métaux en 1923": "Métaux"}
+
+
 def cp_slug(label):
     import unicodedata
+    label = CP_HARMONISE.get(label, label).replace("Œ", "Oe").replace("œ", "oe")
     t = unicodedata.normalize("NFKD", label).encode("ascii", "ignore").decode().lower()
     t = "".join(ch if ch.isalnum() else "_" for ch in t)
     return "_".join(w for w in t.split("_") if w)[:60]
@@ -2356,19 +2362,20 @@ def build_country_products(secs, write):
                              "flow": f, "flow_fr": FLOW[f], "product": cp_slug(prod_fr), "product_fr": prod_fr,
                              "measure": m, "measure_fr": CP_MEASURE[m],
                              "unit": unit if m == "quantity" else "francs", "value": cell.value,
-                             "flag": cell.flag})
-    for r in recs:
-        if r["measure"] == "value":
-            continue
+                             "flag": cell.flag or ("total_mismatch" if (int(c), k, f, cp_slug(prod_fr), m)
+                                                   in CP_MISPRINTS else "")})
     for (ed, k, f, c), (tot, s) in sorted(totals.items()):
         CHK.eq(T_CP, f"{where(s)} {k} {f} {c}: sum of product values = TOTAUX",
                ssum(vals[(ed, k, f, c)].values()), tot)
         CHK.eq(T_CP, f"{where(s)} {k} {f} {c}: TOTAUX = commerce_trade_by_country (same edition)",
                tot, cty_tot.get((ed, f"{k}.{f}", c)))
-    key = ["year", "country_code", "flow", "product_fr", "measure"]
+    key = ["year", "country_code", "flow", "product", "measure"]
     kept, compared, diffs, n_ill = select_legible(recs, key)
+    porder = {}
+    for (k, f, p), i in order.items():
+        porder.setdefault((k, f, cp_slug(p)), i)
     kept.sort(key=lambda r: (r["year"], CP_COUNTRIES.index(r["country_code"]), r["flow"],
-                             order[(r["country_code"], r["flow"], r["product_fr"])], r["measure"]))
+                             porder[(r["country_code"], r["flow"], r["product"])], r["measure"]))
     fails = CHK.fail[T_CP]
     flagged = [f"{r['census']} {r['year']} {r['country_code']} {r['flow']} {r['product']} {r['measure']} {r['flag']}"
                for r in kept if r["flag"]]
@@ -2393,7 +2400,12 @@ def build_country_products(secs, write):
     return res
 
 
-CP_DONE = "sgt1922 France importations and exportations (f298-305)"
+CP_DONE = "sgt1922, sgt1923 and sgt1924, all six countries (f298-325, f788-815, f1292-1319)"
+# single misprinted cells identified by the TOTAUX check (printed value kept, flagged in every printing):
+# (year, country, flow, product, measure)
+CP_MISPRINTS = {(1920, "england", "export", "alfa", "value"),
+                (1924, "usa", "import", "huiles_lourdes_et_residus_de_petrole", "value"),
+                (1924, "italy", "import", "fils_de_coton", "value")}
 CP_DIMS = ["country", "country_fr", "country_code", "flow", "flow_fr", "product", "product_fr", "measure",
            "measure_fr", "unit"]
 CP_DOC = dict(DOC, table_id="`country_products` (Relations commerciales avec les principaux pays, by country)",
@@ -2408,7 +2420,7 @@ CP_DOC = dict(DOC, table_id="`country_products` (Relations commerciales avec les
               measure="`quantity` or `value`", measure_fr="quantité / valeur",
               unit="unit as printed in the UNITÉ column (its ditto marks resolved), `francs` for values",
               value="as printed; » stored as 0",
-              flag="empty or `illegible` (see notes)")
+              flag="empty, `illegible` (gutter) or `total_mismatch` (misprinted cell, see notes)")
 CP_PARAS = [
     "Each country occupies two spreads per flow: the even view prints the product lines (grouped under Animaux et "
     "produits animaux, Produits végétaux, Produits minéraux, Fabrications; the group headings are not stored), "
@@ -2417,32 +2429,81 @@ CP_PARAS = [
     "of the product values and against the country line of `commerce_trade_by_country` (same edition). No "
     "quantity total is printed (units differ). No nomenclature number is printed, so no `product_no` column is "
     "given; `product` is a code derived from the printed line.",
+    "Editions: sgt1922 (f298-325, years 1913-1922), sgt1923 (f788-815, 1914-1923) and sgt1924 (f1292-1319, "
+    "1915-1924), all six countries (France, Algérie, Angleterre, Italie, États-Unis, Belgique), both flows, "
+    "transcribed in full. The tables are reprinted from standing type, so the same broken sorts recur in the "
+    "three printings.",
+    "Product codes are harmonised across editions: `product` is the ASCII slug of the line, so punctuation "
+    "variants give one code (Italie exports *Bois Liège* / *Bois, Liège* -> `bois_liege`, *Bois Autres* / "
+    "*Bois, Autres* -> `bois_autres`), and sgt1924 Italie imports *Papier et ses applications en 1923* and "
+    "*Métaux en 1923* are coded as the earlier editions' *Papier et ses applications* and *Métaux* (the figures "
+    "of the overlap years agree). `product_fr` is kept as printed in the edition the value is taken from. Œ is "
+    "coded `oe`. sgt1924 drops two lines (France exports *Œufs de volailles*, Algérie exports *Huiles de "
+    "grignons d'olives*); their 1923 figures come from sgt1923 only.",
+    "Units are kept as printed in each edition, never converted. sgt1924 prints *Kilo* for Belgique imports "
+    "*Peaux et pelleteries* and the lines below it (Machines et mécaniques, Wagons, Ouvrages en métaux, Armes, "
+    "Autres marchandises), where sgt1922 and sgt1923 print *Quint*; the figures of the overlap years are "
+    "identical, so one of the two unit columns is a misprint, but the CSV keeps the unit of the printing the "
+    "value comes from (Quint for 1913-1914, Kilo for 1915-1924). Other unit differences are only a missing unit "
+    "on *Autres marchandises* in the earlier editions and *Quin.* / *Quint*. Belgique *Fils de coton* is printed "
+    "in *1000 mètres*.",
     "Gutter. The quantity of the last year of each edition lies against the binding: its right-hand digits are "
-    "hidden on both facing views (the last digit of a value such as 291.00- is lost), so every last-year "
-    "quantity is typed `?` (flag `illegible`) except where » is printed. The value columns are legible.",
-    "sgt1922 France importations: the 1913 column adds to TOTAUX exactly; the other years leave residuals "
-    "(sum of lines minus TOTAUX: 1914 -500, 1915 +50, 1916 -20.100, 1917 -55, 1918 -10.210, 1919 -33.600, 1920 "
-    "+9.890.402, 1921 +87.295). Every value of the 1915-1917 and 1920-1921 columns was re-read on zoomed "
-    "native-resolution crops and stands as transcribed, and the Gallica OCR shows no competing reading, so "
-    "the residuals are in the printed table; nothing is flagged. The 1922 value of *Espèces médicinales* has "
-    "a broken first digit (?58.567) and is typed `?`; the 1922 TOTAUX leaves 3.568.667 for it, which no "
-    "reading of the visible digits gives, so it is not derived. Every TOTAUX equals the France import line of "
-    "`commerce_trade_by_country`. *Eaux minérales* 1919 prints 254.188 hl against 293.368 francs (unit value far "
-    "below the other years) and *Tissus de soie* 1920 426 quintals against 9.707.195 francs: printed values "
-    "kept, not flagged (no check covers quantities).",
-    "sgt1922 France exportations: TOTAUX is reprinted unchanged by sgt1923 and sgt1924 (Gallica OCR of f795 and "
-    "f1299) but differs from the France export line of `commerce_trade_by_country` in 1915 (62.782.418 against "
-    "62.182.418), 1916 (51.904.159 against 51.994.059) and 1919 (120.932.134 against 129.932.134), so the two "
-    "tables of the same edition disagree in print. The product values match TOTAUX in 1922 exactly and in 1917 "
-    "within 2 francs; the other years leave residuals (sum of lines minus TOTAUX: 1913 +59.997, 1914 +1.754.372, "
-    "1915 -499.909, 1916 +10.215.526, 1918 -50.590, 1919 +14.432.181, 1920 -358.000). The 1913-1916 and 1919 "
-    "columns of f303 and f305 were re-read on zoomed native-resolution crops and stand as transcribed; most of "
-    "the f305 values are confirmed by the later printings' OCR (not used for values). *Vins ordinaires* 1916 "
-    "(11.403.490 francs for 46.779 hl, against 1.783.850 for 59.461 hl in 1915) would explain 10.000.000 of the "
-    "1916 residual if read 1.403.490, but it is printed so in all three editions' OCR and is not flagged; no "
-    "single cell explains the other residuals. *Vins de liqueur* 1921: the second digit is broken (3.?60), typed "
-    "`?`; TOTAUX implies about 3.360 (residual of 1 franc), not derived. *Poissons frais* 1913-1915 print the same "
-    "figure as quantity (kilo) and value.",
+    "hidden, so every last-year quantity is typed `?` and taken from the next edition (rule 4 with the "
+    "refinement that an illegible printing gives way to the latest legible one). The 1924 quantities, printed "
+    "only by sgt1924, stay `illegible` (311 rows), as does the 1923 quantity of France exports *Œufs de "
+    "volailles* (dropped by sgt1924). The value columns are legible.",
+    "Overlap. 11.384 printings were compared with the stored one; 31 cells differed after the first "
+    "transcription. Each was re-read on the native-resolution image of every edition printing it. 24 were "
+    "misreadings, mostly of broken sorts that recur in the three printings (a 6 with a damaged upper bow read "
+    "as 5, a 0 with a broken lower left read as 9, a 5 with a broken stem read as 3, a broken 8 read as 3), and "
+    "were corrected in the transcriptions: France imports Peaux brutes 1922 qty (sgt1923 223 -> 228), Fromages "
+    "1920 qty (sgt1922 267.605 -> 267.606), Lait concentré 1921 qty (sgt1922, sgt1924 28.275 -> 28.276), "
+    "Matériaux de construction 1921 qty (sgt1923 285.683 -> 285.688), Houille 1916 qty (sgt1923 4.392 -> "
+    "4.992), Huiles de pétrole 1919 qty (sgt1922, sgt1924 154 -> 164), Horlogerie 1921 qty (sgt1923, sgt1924 "
+    "3.591 -> 3.691), Peaux et pelleteries ouvrées 1916 value (sgt1922, sgt1923 2.510.545 -> 2.510.645); France "
+    "exports Citrons 1918 qty (sgt1924 72.945 -> 72.915), Graine de lin 1916 value (sgt1922 145.973 -> "
+    "115.973), Huiles de grignons 1921 value (sgt1923 2.382.575 -> 2.382.576), Vins de liqueur 1920 value "
+    "(sgt1924 683.800 -> 685.800); Algérie exports Sel 1915 qty (sgt1923 16.479 -> 16.470), Vins 1918 value "
+    "(sgt1923 1.130 -> 1.150); Angleterre imports Goudron minéral 1918 qty (sgt1924 2.232.254 -> 2.232.542: "
+    "sgt1924 prints 2.232. 54 with the final 2 displaced above the line), Autres tissus 1920 qty (sgt1923 6.149 "
+    "-> 6.140); Angleterre exports Eponges 1920 value (sgt1923 50.689 -> 50.680; the values of this line are "
+    "multiples of 5), Orge 1923 value (sgt1924 17.174.390 -> 17.174.300, which closes the 1923 column); Italie "
+    "imports Bois 1916 qty (sgt1923, sgt1924 3.599 -> 3.590), Colis postaux 1917 qty (sgt1923 31.929 -> "
+    "31.920), Sucres 1922 value (sgt1922 1.730 -> 1.760, closing 1922), Bois 1915 value (sgt1922 81.852 -> "
+    "81.862, closing 1915); Italie exports Plomb en masses 1915 qty (sgt1924 26.032 -> 26.062); États-Unis "
+    "imports Maïs 1921 qty (sgt1923 65.353 -> 65.333), Métaux bruts 1922 qty (sgt1923 275.409 -> 275.499). "
+    "The readings of the broken sorts in Vins de liqueur 1920, Vins 1918 (5 or 3) and the 0/9 cells are the "
+    "most doubtful; each follows the majority of the printings or the rounding of the line.",
+    "Genuine differences between the printings (kept as printed; the latest edition is stored): France exports "
+    "Avoine 1916 qty (sgt1922 135.582, sgt1923/sgt1924 135.282) and Plomb en masses 1915 qty (sgt1922 16.571, "
+    "later 16.371); Belgique imports Tissus de coton 1918 value (sgt1922 350, which closes TOTAUX 9.870; "
+    "sgt1923/sgt1924 320, leaving 30) and Fils de coton 1921 qty (sgt1922 182.534, later 182.354); Belgique "
+    "exports Phosphates naturels 1921 qty (sgt1922 725.652, later 725.625); France imports Fromages 1923 value "
+    "(sgt1923 179.932, sgt1924 4.179.932; the 425.223 kg of 1923 make the sgt1924 figure the plausible one, "
+    "although the sgt1923 column then exceeds its TOTAUX by 1.000.890 and the sgt1924 one by 5.000.890); Italie "
+    "imports Fils de coton 1923 value (sgt1923 2.808.332, with the line above blank and the column adding "
+    "exactly; sgt1924 3.973.566 and 370.437 above it, the column then 1.535.572 above TOTAUX).",
+    "Failed checks (each repeated in every edition printing the year unless stated). (i) Sum of the lines vs "
+    "TOTAUX: every column with a residual was re-read on zoomed native-resolution crops (see the comments in "
+    "the transcriptions) and stands as printed; the residuals are identical in the reprints, so they are in "
+    "the printed tables. Round residuals (e.g. France imports 1920 -9.890.402, France exports 1916 "
+    "-10.185.526 where *Vins ordinaires* 11.403.490 would explain 10.000.000 if read 1.403.490, Italie "
+    "imports 1920 -999.991, États-Unis imports 1919 +1.000.000 and 1920 +1.991.400, Algérie exports 1923 "
+    "+300.000) suggest dropped or wrong leading digits, but no single cell can be identified, so nothing is "
+    "flagged. (ii) Three cells are identified as misprints and flagged `total_mismatch` (printed value kept): "
+    "Angleterre exports *Alfa* 1920, printed 12.722 francs for 555.745 quintals (truncated; TOTAUX exceeds "
+    "the lines by 12.769.413); États-Unis imports *Huiles lourdes* 1924, clearly 1.968.255 (1.868.255 closes "
+    "1924); Italie imports *Fils de coton* 1924, faintly 515.797 (4.515.797 leaves +1 against a residual of "
+    "+4.000.001). (iii) TOTAUX vs `commerce_trade_by_country`: France exports 1915 (-600.000), 1916 (+89.900) "
+    "and 1919 (+9.000.000), Belgique exports 1919 (-600.000) and 1921 (+4.000), États-Unis imports 1916 (+300) "
+    "and 1920 (-3.000.000), Algérie exports 1921 (+300) and sgt1922 Italie imports 1914 (+100.000) are "
+    "disagreements between the two tables of the same edition, reprinted unchanged; sgt1923/sgt1924 Angleterre "
+    "exports 1923 (51.221.639 against 51.221.669; the lines add to TOTAUX), États-Unis imports 1923 "
+    "(+3.000.000) and exports 1923 (+90.500); sgt1924 Angleterre imports 1924 (TOTAUX 38.344.042 agrees with the "
+    "lines, the other table prints 39.344.042), Algérie imports 1924 (7), Belgique exports 1924 (-3.000). "
+    "TOTAUX is not stored, so these do not affect the CSV. sgt1922 1913-1914 residuals come from the gutter "
+    "column (leading digits restored where TOTAUX allowed, otherwise as read).",
+    "The 1924 figures are reprinted in sgt1925, which will allow a comparison when that edition is added.",
 ]
 
 

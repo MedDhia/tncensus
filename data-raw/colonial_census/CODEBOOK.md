@@ -349,6 +349,7 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`meteo_temperature_means`](#meteo_temperature_means) | temperature_means | by edition | 1,700 | celsius | Mean and extreme temperatures by month, season and year, 1901-1925, by station |
 | [`meteo_humidity_means`](#meteo_humidity_means) | humidity_means | by edition | 1,581 | percent | Relative humidity: mean and extremes by month, season and year, 1901-1925, by station |
 | [`meteo_rain_by_wind`](#meteo_rain_by_wind) | manoubia_rain_by_wind | by edition | 288 | mixed | Tunis (Manoubia) central station, 1929: rainfall and rainy-wind frequency by wind direction and month, and dominant wind direction on days without rain |
+| [`commerce_country_products`](#commerce_country_products) | country_products | by edition | 8,276 | mixed | Trade with the principal countries of provenance and destination, by product (quantity and value) |
 
 ### eur1906_t1_circonscription_nationality
 
@@ -18468,3 +18469,86 @@ Source `sgt`, table manoubia_rain_by_wind, printed pages by edition. 288 rows. V
 | `(empty)` |  | 212 |
 | `nil` |  | 65 |
 | `traces` |  | 11 |
+
+### commerce_country_products
+
+**Relations commerciales avec les principaux pays de provenance et de destination**  
+*Trade with the principal countries of provenance and destination, by product (quantity and value)*
+
+Source `sgt`, table country_products, printed pages by edition. 8,276 rows. Value type: mixed. Flags: (empty) 7,961, illegible 312, total_mismatch 3. Notes and validation: [`../yearbook_other_chapters/csv/commerce_country_products.md`](../yearbook_other_chapters/csv/commerce_country_products.md).
+
+| Column | Description |
+|---|---|
+| `census` | Source volume: `eur1906` (1906 European census), `ind1931` (1931 indigenous census), or the *Statistique générale* edition the value is taken from (`sgt1922` ... `sgt1939`). |
+| `table_id` | Table number or letter as printed (`text` for tables printed in the commentary). |
+| `gallica_ark` | Gallica ark of the bound volume holding that edition (views are numbered within it). |
+| `source_page` | Printed page number. |
+| `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
+| `year` | Year the figure refers to. |
+| `country` | Coded dimension. |
+| `country_fr` | Printed French label for `country`. |
+| `country_code` | Coded dimension. |
+| `flow` | Coded dimension. |
+| `flow_fr` | Printed French label for `flow`. |
+| `product` | Text (225 distinct values). |
+| `product_fr` | Printed French label for `product`. |
+| `measure` | Coded dimension. |
+| `measure_fr` | Printed French label for `measure`. |
+| `unit` | Coded dimension. |
+| `value` | The printed figure. |
+| `flag` | Data-quality flag; see the legend at the top. |
+
+`country`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `Algeria` | Algérie | 1,390 |
+| `Belgium` | Belgique | 600 |
+| `England` | Angleterre | 696 |
+| `France` | France | 3,286 |
+| `Italy` | Italie | 1,608 |
+| `United States` | Etats-Unis (Amérique) | 696 |
+
+`country_code`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `algeria` |  | 1,390 |
+| `belgium` |  | 600 |
+| `england` |  | 696 |
+| `france` |  | 3,286 |
+| `italy` |  | 1,608 |
+| `usa` |  | 696 |
+
+`flow`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `export` | Exportation | 4,100 |
+| `import` | Importation | 4,176 |
+
+`measure`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `quantity` | quantité | 4,138 |
+| `value` | valeur | 4,138 |
+
+`unit`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 46 |
+| `Gr` |  | 12 |
+| `Hect` |  | 156 |
+| `Hecto` |  | 12 |
+| `Kilo` |  | 1,959 |
+| `Paire` |  | 12 |
+| `Pièce` |  | 24 |
+| `Quin.` |  | 2 |
+| `Quint` |  | 1,591 |
+| `Tonne` |  | 12 |
+| `Tête` |  | 288 |
+| `en 1000 mètres` |  | 12 |
+| `francs` |  | 4,138 |
+| `m2` |  | 12 |
