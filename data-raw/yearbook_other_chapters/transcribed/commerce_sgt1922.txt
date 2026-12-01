@@ -2042,3 +2042,108 @@ TOTAUX | 7117039 8927725 3493214 8168661 7116434 16104517 21827494 89540984 8418
 # 1916 Huile de pétrole printed 3 089.917 (spacing damaged); 3.189.917 would make the lines add to 8.168.961, the
 # figure of commerce_trade_by_country, while this TOTAUX prints 8.168.661. 1920 TOTAUX 89.540.984 here vs
 # 86.540.984 in commerce_trade_by_country.
+
+@country_products view=320 page=296 country=usa flow=export measure=quantity
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+Peaux brutes;Kilo | 0 0 0 0 0 0 54869 0 0 0
+Eponges;Kilo | 0 0 19 0 396 0 6 0 445 ?
+Poulpes;Kilo | 15371 4752 3442 5042 11940 0 0 12501 22935 ?
+Dattes degla;Kilo | 0 0 0 0 0 0 4450 16478 65 ?
+Huile d'olive;Kilo | 5734 492 60 37 0 0 0 0 165498 ?
+Huile de grignons d'olives;Kilo | 34022 34245 0 0 0 0 0 0 1332596 ?
+Liège brut;Kilo | 0 0 0 0 0 0 0 0 0 ?
+Minerai de fer;Quint | 169500 420750 113000 318000 88610 0 0 0 0 ?
+Minerai de zinc;Quint | 0 0 0 78115 0 0 0 0 0 0
+Sel marin;Quint | 0 0 0 0 0 0 0 20000 60000 0
+Autres marchandises; | 0 0 0 0 0 0 0 0 0 ?
+
+@country_products view=321 page=297 country=usa flow=export measure=value
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+Peaux brutes | 0 0 0 0 0 0 96017 0 0 0
+Eponges | 0 0 475 0 6732 0 150 0 17200 220000
+Poulpes | 21524 7128 5163 7563 17910 0 0 56254 103207 199783
+Dattes degla | 0 0 0 0 0 0 3115 46138 162 3900
+Huile d'olive | 7434 640 78 48 0 0 0 0 711641 245941
+Huile de grignons d'olives | 23815 23972 0 0 0 0 0 0 2332039 2052233
+Liège brut | 0 0 0 0 0 0 0 0 0 1341482
+Minerai de fer | 211875 589050 158200 445200 124040 0 0 0 0 5112000
+Minerai de zinc | 0 0 0 804996 0 0 0 0 0 0
+Sel marin | 0 0 0 0 0 0 0 160000 540000 0
+Autres marchandises | 14127 59761 16268 13400 0 26000 85100 184373 16776 89093
+TOTAUX | 278775 680551 180184 1271207 148682 26000 184382 446765 3721025 9264432
+# Etats-Unis exports: lines add exactly to TOTAUX every year. Sel marin 1919 value printed « (inverted »), read 0.
+
+# ---- Belgique (f322-325). Unit ditto (—) resolved to the unit above.
+@country_products view=322 page=298 country=belgium flow=import measure=quantity
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+Chocolat;Kilo | 148501 111730 0 0 0 0 0 27336 3379 ?
+Sucres;Kilo | 0 0 0 0 0 0 0 0 580281 ?
+Métaux bruts;Quint | 3736 1717 0 0 0 0 0 15173 12954 ?
+Produits chimiques;Kilo | 382528 142212 0 0 0 0 0 23212 144998 ?
+Verres, cristaux, verres à vitres;Kilo | 1443291 713202 1927 0 0 0 0 714007 258931 ?
+Fils de coton;en 1000 mètres | 518938 259899 22082 0 0 0 30103 1082567 182534 ?
+Tissus de coton;Kilo | 156559 73189 1488 0 0 35 0 39784 25806 ?
+Papier et ses applications;Quint | 3673 2346 34 20 0 0 2 958 901 ?
+Peaux et pelleteries;Quint | 257489 120958 2935 0 0 0 0 24152 34713 ?
+Machines et mécaniques;Quint | 217406 145573 13770 422 0 2312 33395 24309 229610 ?
+Wagons;Quint | 0 0 0 0 0 0 0 0 810036 ?
+Ouvrages en métaux;Quint | 135532 166009 3291 0 0 0 22730 210986 575231 ?
+Armes, poudres et munitions;Quint | 7316 4305 151 0 0 0 1523 6197 10464 ?
+Autres marchandises; | 0 0 0 0 0 0 0 0 0 ?
+
+@country_products view=323 page=299 country=belgium flow=import measure=value
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+Chocolat | 153189 125745 0 0 0 0 0 136680 20274 12474
+Sucres | 0 0 0 0 0 0 0 0 2234082 2310830
+Métaux bruts | 167742 35590 0 0 0 0 0 1327591 1455482 3195394
+Produits chimiques | 38052 19135 0 0 0 0 0 67474 261673 336023
+Verres, cristaux, verres à vitres | 258302 147400 200 0 0 0 0 2212766 592172 903958
+Fils de coton | 55069 28154 2707 0 0 0 10828 573761 100621 407921
+Tissus de coton | 429957 218323 5240 0 0 350 0 661181 709029 2719476
+Papier et ses applications | 105806 76025 1840 550 0 0 2950 334937 373484 409883
+Peaux et pelleteries | 481849 268871 5814 0 0 0 0 416134 382710 1004162
+Machines et mécaniques | 157744 154573 5200 1805 0 6000 130000 109470 1414834 1977612
+Wagons | 0 0 0 0 0 0 0 0 2025090 3218047
+Ouvrages en métaux | 110506 117894 1047 0 0 0 29250 717162 1909659 1106088
+Armes, poudres et munitions | 45529 16655 1482 0 0 0 44031 242704 123230 230927
+Autres marchandises | 372642 215435 7264 5337 0 3520 46302 3337612 5241678 5974764
+TOTAUX | 2376387 1423800 30794 7692 0 9870 263361 10137472 16844018 23807559
+# Belgique imports: lines add exactly to TOTAUX every year. Wagons unit printed '—' under Quint (kept as resolved).
+
+@country_products view=324 page=300 country=belgium flow=export measure=quantity
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+Peaux brutes et préparées;Kilo | 3947 11311 0 0 0 0 0 0 8942 ?
+Eponges lavées ou non;Kilo | 32456 20011 0 0 0 0 9642 20688 36310 ?
+Orge en grains;Quint | 0 0 0 0 0 0 310702 0 60043 ?
+Avoine en grains;Quint | 0 0 0 0 0 0 33823 0 0 0
+Liège;Kilo | 285844 250325 0 0 0 0 0 0 0 0
+Vins ordinaires et de liqueur;Hect | 629 50 0 0 0 0 236 1254 2864 ?
+Phosphates naturels;Quint | 1049900 423458 0 0 0 0 66000 499960 725652 ?
+Minerai de plomb et plomb;Quint | 214431 119830 0 0 0 0 0 9290 67458 ?
+Minerai de zinc;Quint | 136760 92878 0 0 0 0 0 106210 52120 ?
+Sel (marin, de saline ou gemme);Quint | 16020 0 0 0 0 0 0 0 0 ?
+Autres marchandises; | 0 0 0 0 0 0 0 0 0 ?
+
+@country_products view=325 page=301 country=belgium flow=export measure=value
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+Peaux brutes et préparées | 9415 29681 0 0 0 0 0 0 71676 1437000
+Eponges lavées ou non | 779564 490515 0 0 0 0 241050 557440 1429052 2020092
+Orge en grains | 0 0 0 0 0 0 6524742 0 6004300 180000
+Avoine en grains | 0 0 0 0 0 0 676460 0 0 0
+Liège | 100045 87614 0 0 0 0 0 0 0 0
+Vins ordinaires et de liqueur | 19075 2275 0 0 0 0 7080 119130 266232 314790
+Phosphates naturels | 2624750 973963 0 0 0 0 151800 4249660 4934434 5913506
+Minerai de plomb et plomb | 3645327 1965212 0 0 0 0 0 650300 14939340 2023620
+Minerai de zinc | 2051400 956643 0 0 0 0 0 3451825 1303000 507420
+Sel (marin, de saline ou gemme) | 9500 0 0 0 0 0 0 0 0 63080
+Autres marchandises | 74982 64502 0 0 0 0 9241 548161 687745 399575
+TOTAUX | 9314058 4570395 0 0 0 0 7610373 9576516 29635773 12859083
+# Belgique exports: TOTAUX printed "néant" 1915-1918 (typed 0). Avoine 1920 printed « (typed 0). Lines vs TOTAUX
+# differ by -10 (1914) and -6 (1921); both columns re-read on 1.5x crops, cells as printed. Autres marchandises: no unit.
+# 1921 TOTAUX 29.635.773 here vs 29639773 in commerce_trade_by_country.
