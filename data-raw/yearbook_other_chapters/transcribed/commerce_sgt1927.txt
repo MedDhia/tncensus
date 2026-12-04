@@ -1819,7 +1819,7 @@ Autres marchandises;Kilo | 0 0 0 0 0 0 0 0 0 0
 
 @country_products view=341 page=313 country=algeria flow=import measure=value
 img: all
-# Algérie imports, lines vs TOTAUX (lines minus TOTAUX): 1918, 1922, 1926 exact; 1919 -1025, 1920 +8, 1921 -250,
+# Algérie imports, lines vs TOTAUX (lines minus TOTAUX): 1918, 1922, 1926 exact; 1919 -1025, 1920 +8, 1921 -150,
 # 1923 -30000, 1924 -160974, 1925 -1000000, 1927 -10030000. 1923-1927 columns re-read on zoomed crops, no misreading
 # found; taken as printed. TOTAUX 1924 74.347.901 (commerce_trade_by_country prints 74.347.908).
 cols: 1918 1919 1920 1921 1922 1923 1924 1925 1926 1927
@@ -1946,8 +1946,8 @@ Fils de coton, de laine et autres;Kilo | 238365 212551 173289 81722 229646 55415
 Tissus de lin, de chanvre ou de ramie, de jute;Quint | 1014 1277 6132 191 277 183 712 208 377 ?
 Tissus de coton (blanchis, teints, imprimés, écrus et autres);Quint | 29885 25116 16836 9209 17530 5465 1581 1685 1212 ?
 Tissus de laine;Quint | 437 432 650 66 63 9 24 9 2 ?
-# Autres tissus 1920: last digit broken (6.14?), read 9 (could be a broken 0).
-Autres tissus;Kilo | 747 1883 6149 2234 742 306 606 0 0 ?
+# Autres tissus 1920: last digit broken into an open glyph that may be 0 or 9 (6.14?): '?'.
+Autres tissus;Kilo | 747 1883 ? 2234 742 306 606 0 0 ?
 Machines et mécaniques;Kilo | 126828 489044 420148 236139 447447 459606 760030 479957 296192 ?
 Autres marchandises;Kilo | 0 0 0 0 0 0 0 0 0 0
 
@@ -2049,8 +2049,8 @@ Tissus de lin, de chanvre, de ramie et de jute;Quint | 0 28 2010 53 195 228 140 
 Tissus de coton de toutes sortes;Quint | 4909 7470 6200 3261 5815 4230 2445 3079 2480 ?
 Tissus de laine;Quint | 0 49 90 152 121 17 5 6 4 ?
 Tissus de soie et de bourre de soie;Kilo | 616 129 2387 3487 2953 118 950 1791 4352 ?
-# Papier 1918: third digit broken (37?.042), read 9 (the same open glyph as the broken 9 of Machines 1918 869).
-Papier et ses applications;Kilo | 379042 803682 543895 206575 265199 113139 228138 360518 323413 ?
+# Papier 1918: third digit broken into an open glyph that may be 0 or 9 (37?.042): '?'.
+Papier et ses applications;Kilo | ? 803682 543895 206575 265199 113139 228138 360518 323413 ?
 Métaux;Kilo | 0 0 0 40127 45534 28912 4758 9204 6348 ?
 Machines et mécaniques;Kilo | 869 132033 556834 152323 229079 118761 118259 259217 106570 ?
 Colis postaux;Kilo | 35145 63375 66576 49525 58650 41230 35072 58377 23473 ?
@@ -2181,3 +2181,170 @@ Ouvrages de sparterie et de vannerie | 5758 13880 77952 112764 40836 26738 11288
 Colis postaux | 87224 200506 183685 70096 87055 80915 158950 130059 181125 195680
 Autres marchandises | 882131 731990 3994504 5141025 7230006 5088279 9966121 13100286 13941833 11647650
 TOTAUX | 10638482 13133716 45813204 137414361 96196155 81057522 101969931 144109234 257433427 259525083
+
+@country_products view=352 page=324 country=usa flow=import measure=quantity
+img: all
+cols: 1918 1919 1920 1921 1922 1923 1924 1925 1926 1927
+# Lait concentré 1919: last digit broken into an open glyph that may be 0 or 9 (459.88?): '?'.
+Lait concentré et stérilisé;Kilo | 93313 ? 334476 23774 81016 169949 40531 71392 9901 ?
+Charcuterie - Jambon et lard - Viande salée - Conserves de viande;Kilo | 8641 13099 14575 73278 49546 54770 59784 29519 21249 ?
+Saindoux;Kilo | 6513 0 0 4671 13146 16592 12898 7262 5196 ?
+Froment en grains;Quint | 0 0 282667 241383 87883 74860 0 11368 0 ?
+Bois;Tonne | 55 1213 199 431 1159 2258 257 1690 419 ?
+Maïs en grains;Quint | 0 0 49552 65333 53301 10891 56821 6441 251 0
+Sucres;Kilo | 0 0 1110004 384634 4848097 965709 680948 639419 100884 ?
+Huile de pétrole raffinée et essence;Hect | 81619 117862 83686 138775 165369 128337 164706 195676 226524 ?
+Houille;Quint | 0 0 49752 137182 93000 124000 0 39732 40640 ?
+Huiles lourdes et résidus de pétrole;Kilo | 1934991 1288774 2059212 1592993 1571983 1991357 1874529 2338140 3299195 ?
+Mazout;Kilo | 0 0 0 1078778 738596 2079091 2186436 1995477 139536 ?
+Métaux bruts;Kilo | 185008 172617 362597 179928 275499 93248 4247 10762 40593 ?
+Fils de toutes sortes;Kilo | 626396 109256 0 128320 5175 1628 22 6300 175 0
+Papier et ses applications;Kilo | 0 6331 2549 2108 502 2681 742 945 1645 ?
+Peaux préparées et ouvrages en peau;Kilo | 8617 144817 68352 43668 52679 74878 15157 6797 13127 ?
+Ouvrages en métaux;Kilo | 219897 169417 431841 186033 90466 179565 22959 76124 42656 ?
+Machines et mécaniques;Kilo | 209076 2122013 3709535 1726542 1357747 1039112 1978556 1377692 3021284 ?
+Autres marchandises;Kilo | 0 0 0 0 0 0 0 0 0 0
+
+@country_products view=353 page=325 country=usa flow=import measure=value
+img: all
+# Huiles lourdes 1918: last digit broken off (2.572.70?), '?'. Huiles lourdes 1927 printed 2~379.501 (read 2.379.501).
+# Lines vs TOTAUX (lines minus TOTAUX, Huiles lourdes 1918 taken as 2.572.700): 1918 +81000, 1919 -1000000, 1920 -1991400,
+# 1921 -1000, 1923 -400000, 1924 +100000 (the same residuals as sgt1924's independent reading), 1922, 1926, 1927 exact,
+# 1925 +1409 (1925 column re-read on zoomed crops, no misreading found); taken as printed. TOTAUX 1920 89.540.984 and
+# 1923 32.191.189 (commerce_trade_by_country prints 86.540.984 and 35.191.189).
+cols: 1918 1919 1920 1921 1922 1923 1924 1925 1926 1927
+Lait concentré et stérilisé | 276401 985439 1793007 99963 401295 685382 105381 321779 43429 4251
+Charcuterie - Jambon et lard - Viande salée - Conserves de viande | 60954 105725 49841 263561 187143 323770 350154 204731 144482 319404
+Saindoux | 36351 0 0 75881 44696 49776 56751 38125 34813 50904
+Froment en grains | 0 0 25440030 35000535 12743035 5240200 0 1216316 0 6148935
+Bois | 42000 801811 157502 287120 911239 1294335 179199 1144559 709166 1628368
+Maïs en grains | 0 0 2973120 6531300 5830100 522768 3409260 508839 23092 0
+Sucres | 0 0 2100179 1428085 9691594 1109547 1498086 1445087 191686 11600
+Huile de pétrole raffinée et essence | 5104378 5470068 4471465 15379170 11514675 6762960 7615020 11703392 15497544 23932754
+Houille | 0 0 743028 3429433 2325000 1054026 0 502919 467360 1262151
+Huiles lourdes et résidus de pétrole | ? 1874789 3500660 1672642 1650582 1851962 1968255 2922675 4288953 2379501
+Mazout | 0 0 0 1132717 775526 1933555 2295758 2494346 181397 404314
+Métaux bruts | 411556 238594 368330 437103 469941 70593 8363 8929 123286 6108
+Fils de toutes sortes | 2382794 449100 0 577440 23288 5047 86 24255 2293 0
+Papier et ses applications | 0 19164 13161 18408 5784 10317 10863 9780 27710 15259
+Peaux préparées et ouvrages en peau | 209597 759867 1121892 621295 599358 956354 223397 95326 519342 457316
+Ouvrages en métaux | 552278 323874 2734309 671107 487868 455534 210184 394372 479444 419246
+Machines et mécaniques | 789398 5067648 17634976 11148687 6861386 4412271 7654968 7919501 20831753 27479602
+Autres marchandises | 3747110 4731415 24448084 5410430 8461717 5052792 9494402 5867952 7486711 17349654
+TOTAUX | 16104517 21827494 89540984 84185877 62984227 32191189 34980127 36821474 51052461 81869367
+
+@country_products view=354 page=326 country=usa flow=export measure=quantity
+img: all
+# 1927: » visible (partly cut at the gutter) for Eponges, Dattes degla, Minerai de zinc, Sel marin, Autres marchandises.
+cols: 1918 1919 1920 1921 1922 1923 1924 1925 1926 1927
+Peaux brutes;Kilo | 0 54869 0 0 0 5710 0 2927 17332 ?
+Eponges;Kilo | 0 6 0 445 1834 193 900 964 647 0
+Poulpes;Kilo | 0 0 12501 22935 44396 25769 0 21104 20320 ?
+Dattes degla;Kilo | 0 4450 16478 65 1300 1200 0 0 5 0
+Huile d'olive;Kilo | 0 0 0 165498 76866 142000 492053 867809 399614 ?
+Huile de grignons d'olives;Kilo | 0 0 0 1332596 1465881 153639 0 0 0 ?
+Liège brut;Kilo | 0 0 0 0 1627763 1579632 3254000 2129000 2038000 ?
+Minerai de fer;Quint | 0 0 0 0 1136000 1993150 561500 552250 438160 ?
+Minerai de zinc;Quint | 0 0 0 0 0 0 0 0 0 0
+Sel marin;Quint | 0 0 20000 60000 0 50150 160572 71000 48910 0
+Autres marchandises;Quint | 0 0 0 0 0 0 0 0 0 0
+
+@country_products view=355 page=327 country=usa flow=export measure=value
+img: all
+# Etats-Unis exports: lines add exactly to TOTAUX in every year. TOTAUX 1923 7.807.208 (commerce_trade_by_country
+# prints 7.897.708).
+# Sel marin 1919 printed « (read as »).
+cols: 1918 1919 1920 1921 1922 1923 1924 1925 1926 1927
+Peaux brutes | 0 96017 0 0 0 19985 0 17562 173110 469284
+Eponges | 0 150 0 17200 220000 9450 56465 188400 97050 0
+Poulpes | 0 0 56254 103207 199783 122403 0 105520 101600 38095
+Dattes degla | 0 3115 46138 162 3900 3600 0 0 25 0
+Huile d'olive | 0 0 0 711641 245941 568040 2412318 6074663 4395754 7906492
+Huile de grignons d'olives | 0 0 0 2332039 2052233 384097 0 0 0 41615
+Liège brut | 0 0 0 0 1341482 473890 1339980 1153037 3377076 3149100
+Minerai de fer | 0 0 0 0 5112000 5979450 2807500 3037375 2409880 7179480
+Minerai de zinc | 0 0 0 0 0 0 0 0 0 0
+Sel marin | 0 0 160000 540000 0 100300 462716 213000 171185 0
+Autres marchandises | 26000 85100 184373 16776 89093 145993 108374 271757 840135 984004
+TOTAUX | 26000 184382 446765 3721025 9264432 7807208 7187353 11061314 11565815 19768070
+
+@country_products view=356 page=328 country=belgium flow=import measure=quantity
+img: all
+# Peaux et pelleteries: unit printed "kilo" (as in sgt1924; sgt1922-1923 printed Quint), rows below ditto; taken as printed.
+cols: 1918 1919 1920 1921 1922 1923 1924 1925 1926 1927
+Chocolat;Kilo | 0 0 27336 3379 2079 12972 69987 86113 54620 ?
+Sucres;Kilo | 0 0 0 580281 1155415 1544853 1694279 1677203 1125646 ?
+Métaux bruts;Quint | 0 0 15173 12954 24038 25451 13300 6598 2798 ?
+Produits chimiques;Kilo | 0 0 23212 144998 332982 675448 2301165 3303068 463433 ?
+Verres, cristaux, verres à vitres;Kilo | 0 0 714007 258931 449216 635371 687073 579328 651796 ?
+Fils de coton;en 1000 mètres | 0 30103 1082567 182354 741674 585064 610376 598346 402025 ?
+Tissus de coton;Kilo | 35 0 39784 25806 77809 92132 21446 35030 30018 ?
+Papier et ses applications;Quint | 0 2 958 901 1028 847 1660 2504 251287 ?
+# Peaux et pelleteries 1920: second digit broken, only its top stroke printed (2?.152), read 4.
+Peaux et pelleteries;Kilo | 0 0 24152 34713 90184 189611 160732 160306 144037 ?
+Machines et mécaniques;Kilo | 2312 33395 24309 229610 340919 120804 150071 324866 162264 ?
+Wagons;Kilo | 0 0 0 810036 919442 826303 409110 956549 13240 ?
+Ouvrages en métaux;Kilo | 0 22730 210986 575231 288320 964570 165693 567659 115233 ?
+Armes, poudres et munitions;Kilo | 0 1523 6197 10464 8853 19766 12681 4840 5296 ?
+Autres marchandises;Kilo | 0 0 0 0 0 0 0 0 0 0
+
+@country_products view=357 page=329 country=belgium flow=import measure=value
+img: all
+# Chocolat 1925: second digit broken (6?8.764), read 5 (the 1925 lines then equal TOTAUX). Papier 1926 printed
+# 4.369.229 with the last two digits overprinted (bold), read as they stand.
+# Lines vs TOTAUX (lines minus TOTAUX): 1918 -30 (1918 column re-read: », 320, 6.000 and 3.520 only), 1926 -2001000
+# (TOTAUX 28.407.376; commerce_trade_by_country prints 26.407.376, which leaves -1000; 1926 column re-read on zoomed
+# crops, no misreading found), all other years exact; taken as printed.
+cols: 1918 1919 1920 1921 1922 1923 1924 1925 1926 1927
+Chocolat | 0 0 136680 20274 12474 94696 507418 658764 600820 1151520
+Sucres | 0 0 0 2234082 2310830 1796963 3708247 3799675 2100036 2659677
+Métaux bruts | 0 0 1327591 1455482 3195394 2913022 1092568 632929 785269 376040
+Produits chimiques | 0 0 67474 261673 336023 391708 1020088 1098189 544035 696171
+Verres, cristaux, verres à vitres | 0 0 2212766 592172 903958 909688 1322122 1209230 2051023 2892673
+Fils de coton | 0 10828 573761 100621 407921 409545 402848 209491 261316 616708
+Tissus de coton | 320 0 661181 709029 2719476 2181379 498592 934200 862540 1545187
+Papier et ses applications | 0 2950 334937 373484 409883 413240 1068606 2143949 4369229 1326701
+Peaux et pelleteries | 0 0 416134 382710 1004162 2482380 2054976 2447906 2803922 4785769
+Machines et mécaniques | 6000 130000 109470 1414834 1977612 550802 621783 2539350 2004857 1941727
+Wagons | 0 0 0 2025090 3218047 2161906 695487 2104342 29790 31266
+Ouvrages en métaux | 0 29250 717162 1909659 1106088 1938849 457383 3063799 590428 562660
+Armes, poudres et munitions | 0 44031 242704 123230 230927 247517 131691 82940 208495 329314
+Autres marchandises | 3520 46302 3337612 5241678 5974764 7191494 6283094 5668750 9194616 18706292
+TOTAUX | 9870 263361 10137472 16844018 23807559 23683189 19864903 26593514 28407376 37621705
+
+@country_products view=358 page=330 country=belgium flow=export measure=quantity
+img: all
+# Avoine 1920 printed « (read as »). Autres marchandises: no unit printed. 1927: » visible for Orge, Avoine, Liège,
+# Autres marchandises.
+cols: 1918 1919 1920 1921 1922 1923 1924 1925 1926 1927
+Peaux brutes et préparées;Kilo | 0 0 0 8942 32755 55660 3775 10994 5992 ?
+Eponges lavées ou non;Kilo | 0 9642 20688 36310 28258 24985 16409 19472 15972 ?
+Orge en grains;Quint | 0 310702 0 60043 3000 256012 199974 75112 95985 0
+Avoine en grains;Quint | 0 33823 0 0 0 6010 0 0 0 0
+Liège;Kilo | 0 0 0 0 0 0 348000 909124 0 0
+Vins ordinaires et de liqueur;Hect | 0 236 1254 2864 3089 1613 3708 3312 14944 ?
+Phosphates naturels;Quint | 0 66000 499960 725625 1075183 1267270 1744520 2184696 2241436 ?
+Minerai de plomb et plomb;Quint | 0 0 9290 67458 32751 11450 33886 20039 16298 ?
+Minerai de zinc;Quint | 0 0 106210 52120 25371 54333 88825 224127 216469 ?
+Sel (marin, de saline ou gemme);Quint | 0 0 0 0 3154 900 106252 219550 270065 ?
+Autres marchandises; | 0 0 0 0 0 0 0 0 0 0
+
+@country_products view=359 page=331 country=belgium flow=export measure=value
+img: all
+# TOTAUX 1918 printed 'néant' (stored 0). Peaux 1924 printed garbled '.98861' (point leading, figure apparently
+# transposed): typed '?'. The 1924 TOTAUX 39.554.501 minus the other lines gives 16.988 for it.
+# Lines vs TOTAUX: exact in every year except 1921 +6 (as in sgt1924's reading; 1921 column re-read, taken as printed).
+# TOTAUX 1924 39.554.501 (commerce_trade_by_country prints 39.551.501).
+cols: 1918 1919 1920 1921 1922 1923 1924 1925 1926 1927
+Peaux brutes et préparées | 0 0 0 71676 1437000 264914 ? 65964 86965 335656
+Eponges lavées ou non | 0 241050 557440 1429052 2020092 1093530 995500 3695700 2395800 636450
+Orge en grains | 0 6524742 0 6004300 180000 12800600 16997790 6384520 10558350 0
+Avoine en grains | 0 676460 0 0 0 300500 0 0 0 0
+Liège | 0 0 0 0 0 0 148800 726609 0 0
+Vins ordinaires et de liqueur | 0 7080 119130 266232 314790 134380 260040 287015 1034320 1326200
+Phosphates naturels | 0 151800 4249660 4934434 5913506 7603620 10467120 12015828 13448616 18302282
+Minerai de plomb et plomb | 0 0 650300 14939340 2023620 629750 5027500 3005850 2936980 5122900
+Minerai de zinc | 0 0 3451825 1303000 507420 1086660 4441250 17930160 17317520 13828750
+Sel (marin, de saline ou gemme) | 0 0 0 0 63080 179909 348756 658650 945228 551103
+Autres marchandises | 0 9241 548161 687745 399575 892318 850757 2089544 901883 1525501
+TOTAUX | 0 7610373 9576516 29635773 12859083 24986181 39554501 46859840 49625662 41628842
