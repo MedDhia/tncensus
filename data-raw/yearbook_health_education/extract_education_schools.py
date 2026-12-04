@@ -43,6 +43,7 @@ EDITIONS = OrderedDict([
     ("sgt1922", dict(ark="bpt6k9105649x", year=1922, chapter=(113, 152), lists=True)),
     ("sgt1924", dict(ark="bpt6k9105649x", year=1924, chapter=(1087, 1126), lists=True)),
     ("sgt1925", dict(ark="bpt6k9105650k", year=1925, chapter=(123, 162), lists=True)),
+    ("sgt1926", dict(ark="bpt6k9105650k", year=1926, chapter=(673, 712), lists=True)),
     ("sgt1927", dict(ark="bpt6k91056510", year=1927, chapter=(135, 174), lists=True)),
     ("sgt1928", dict(ark="bpt6k91056510", year=1928, chapter=(659, 698), lists=True)),
     ("sgt1929", dict(ark="bpt6k9105652d", year=1929, chapter=(137, 176), lists=True)),
