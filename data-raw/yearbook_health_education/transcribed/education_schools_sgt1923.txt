@@ -383,3 +383,52 @@ Souk-el-Arba | Garçons | 3 3 » » 3 | 18 ? 20 10 » » 50 | 16 8 16 20 » » 6
 Souk-el-Arba | Garçons (franco-arabe) | 3 2 1 » 3 | » ? » » » » 121 | » » » » » » » | 121 119
 Souk-el-Arba | Filles | 4 4 » » 4 | 18 ? 23 16 » » 58 | 12 3 14 19 » » 48 | 106 110
 AREPORTER | A reporter | 982 892 149 73 1114 | 3345 14348 2491 4207 593 129 25113 | 3233 1293 3244 3979 502 131 12382 | 37495 34161
+## views 624 625 pages 122 123
+REPORT | Report | 982 892 149 73 1114 | 3345 14348 2491 4207 593 129 25113 | 3233 1293 3244 3979 502 131 12382 | 37495 34161
+Souk-el-Khemis | Garçons (internat) | 3 4 » » 4 | 58 ? 7 34 » » 99 | » » » » » » » | 99 107
+Souk-el-Khemis | Garçons (franco-arabe) | 3 2 1 » 3 | » ? » » » » 95 | » » » » » » » | 95 75
+Souk-el-Khemis | Filles | 2 2 » » 2 | » » » » » » » | 18 5 7 26 » 3 59 | 59 62
+Soukra (La) | Mixte | 1 1 » 1 2 | 4 ? » 4 » » 8 | 4 » » 13 » » 17 | 25 25
+Sousse | Garçons (école primaire supérieure) | 13 19 1 » 20 | 147 ? 105 55 18 9 420 | » » » » » » » | 420 364
+Sousse | Garçons (école primaire élémentaire), rue Khéreddine | 9 10 » » 10 | 128 ? 149 72 36 2 405 | » » » » » » » | 405 388
+Sousse | Garçons (franco-arabe) | 13 11 3 2 16 | » ? » » » » 524 | » » » » » » » | 524 506
+Sousse | Filles (école primaire supérieure), avenue Boucher | 11 13 » » 13 | » » » » » » » | 126 8 146 43 32 5 360 | 360 340
+Sousse | Filles (école primaire élémentaire), place de la Gare | 10 10 » » 10 | » » » » » » » | 135 9 186 61 21 3 415 | 415 421
+Sousse | Filles musulmanes, rue Djebenet-el-Ghorba | 2 2 1 1 4 | » » » » » » » | » 71 » » » » 71 | 71 na  # "Création"
+Sousse | Filles musulmanes, rue El-Marr | 1 1 1 1 3 | » » » » » » » | » 31 » » » » 31 | 31 na  # "Création"
+Sousse | Filles musulmanes, rue de la Municipalité | 1 1 » 1 2 | » » » » » » » | » 24 » » » » 24 | 24 na  # "Création"
+Sousse | Filles musulmanes, rue Souk-el-Caïd | 2 2 1 1 4 | » » » » » » » | » 147 » » » » 147 | 147 282
+Sousse | Enfantine, place de la Gare. — Mixte | 4 4 » » 4 | 36 ? 41 6 4 2 90 | 28 » 46 9 3 » 86 | 176 187
+Tabarca | Garçons | 6 5 1 » 6 | 49 ? 2 36 » 1 168 | 9 » » 2 » » 11 | 179 154
+Tabarca | Filles | 3 3 » » 3 | » » » » » » » | 45 3 4 49 » 1 102 | 102 111
+Tadjerouine | Garçons (franco-arabe) | 1 1 » » 1 | 2 ? » 11 » » 34 | 2 1 » 4 » » 7 | 41 33
+Teboulba | Garçons | 3 2 1 » 3 | 2 ? » » » » 102 | » » » » » » » | 102 101
+Teboulbou | Garçons | 2 1 1 » 2 | » ? » » » » 81 | » » » » » » » | 81 71
+Tebourba | Mixte (avec internat) | 1 1 » » 1 | 16 ? » 6 » » 22 | 4 » » 2 » » 6 | 28 24
+Tebourba | Garçons (franco-arabe) | 3 2 1 » 3 | » ? » » » » 85 | » » » » » » » | 85 41
+Tebourba | Filles mixte | 1 1 » » 1 | 9 ? 1 7 1 » 18 | 2 » » 3 » » 5 | 23 32
+AREPORTER | A reporter | 1077 990 161 80 1231 | 3796 15439 2796 4438 652 143 27264 | 3606 1592 3633 4191 558 143 13723 | 40987 37485
+## views 626 627 pages 124 125
+REPORT | Report | 1077 990 161 80 1231 | 3796 15439 2796 4438 652 143 27264 | 3606 1592 3633 4191 558 143 13723 | 40987 37485
+Teboursouk | Garçons | 3 3 1 » 4 | 8 ? 2 9 » » 118 | » » » » » » » | 118 135
+Teboursouk | Filles | 1 1 » » 1 | 3 ? 2 11 » » 17 | 5 » 3 13 » » 21 | 38 14
+Testour | Mixte | 1 1 » » 1 | » ? 10 » » » 50 | » » 1 » » » 1 | 51 65
+Thala | Garçons | 2 2 » » 2 | 3 ? 1 4 » » 77 | » » » » » » » | 77 77
+Thala | Filles | 1 1 » » 1 | 3 ? » 3 » » 6 | 2 5 7 6 » » 20 | 26 19
+Tindja | Garçons | 2 2 » » 2 | 58 ? » 38 » » 96 | » » » » » » » | 96 79
+Tindja | Filles | 3 3 » » 3 | » » » » » » » | 46 2 » 37 » » 85 | 85 105
+Tozeur | Garçons | 4 3 1 » 4 | 2 ? 3 » » » 115 | » » » » » » » | 115 92
+Tozeur | Filles | 1 1 » » 1 | 3 ? » » » » 3 | 7 » 18 1 » » 26 | 29 28
+Turki | Garçons (franco-arabe) | 1 1 1 » 2 | 2 ? » » » » 39 | 1 » » » » » 1 | 40 40
+Utique | Mixte | 1 1 » » 1 | 5 ? » 4 » 1 11 | 2 » » 8 » » 10 | 21 27
+Villejacques | Mixte | 1 1 » » 1 | 1 ? » 15 » » 19 | » » » 3 » » 3 | 22 19
+Zaghouan | Garçons (avec internat) | 3 4 » » 4 | 44 ? » 14 » 1 60 | 6 » » » » » 6 | 66 62
+Zaghouan | Garçons (franco-arabe) | 3 2 1 » 3 | » ? » » » » 101 | » » » » » » » | 101 109
+Zaghouan | Filles | 2 2 » » 2 | 7 ? » 14 » » 21 | 15 » » 21 » » 36 | 57 55
+Zaghouan | Filles musulmanes | 3 2 1 » 3 | » » » » » » » | » 82 » » » » 82 | 82 85
+Zarat | Garçons (franco-arabe) | 2 1 1 » 2 | » ? » » » » 47 | » » » » » » » | 47 na  # "Création"
+Zarzis | Garçons | 3 2 1 » 3 | 7 ? 12 2 2 » 129 | 3#0 » » » » » 3#0 | 129 94  # 3 French girls printed in this boys' school; the general total (129) and the final column totals (3.701 French girls, 14.050 girls) imply none
+Zarzis | Filles | 1 1 » » 1 | » » » » » » » | 5 7 12 4 » 1 29 | 29 31
+Zéramdine | Garçons | 1 1 1 » 2 | » ? » » » » 74 | » » » » » » » | 74 64
+Zriba | Mixte | 1 1 » 1#0 1 | 8 ? » » » » 9 | 6 » » 1 » » 7 | 16 13  # Maîtres divers printed 1; the staff total (1) and the final totals (80 Maîtres divers, 1.275) imply 0
+TOTAL | Totaux des écoles primaires publiques | 1117 1026 169 80 1275 | 3950 16129 2826 4552 654 145 28256 | 3701 1688 3674 4285 558 144 14050 | 42306 38708#  # Musulmans boys in the binding (read 16.129), solved from the boys' total. Previous-year total printed 38.708 (the sgt1922 total); the itemised previous-year cells add to 38.699 and the printed carry-overs are inconsistent (views 614-617)
