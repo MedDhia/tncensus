@@ -80,6 +80,11 @@
 #  498     -        blank
 #  341     317      Laboratoire de chimie (outside the chapter)              same (@chemistry) + line Tartres et lies
 #
+# Status of this file: every section-format table of the chapter is transcribed below EXCEPT @country_products
+# (f360-387, about 5.000 cells), not yet done (stopped at that table boundary). Note for it: f360 shows the same
+# layout as sgt1924, with the 1925 quantity column running into the gutter of each even view (digits cut, as the
+# 1924 column in sgt1924), so 1925 quantities will need the facing-page edge and many will be '?'.
+#
 # No table of this chapter lacks an existing section format (the product tables f388-465 are left to the agent
 # designing the whole-nomenclature format).
 #
@@ -964,8 +969,8 @@ maize.import | 3204 1943 16 0
 maize.export | 13242 18663 3747 2423
 maize.balance | -10038 +16720 -3731 -2423
 
-# 1921-1922 maize balance: last digit broken (open on the left, looks like 3 at 3x zoom); read 8 (8.678 =
-# import - export). Failed checks (cells re-read on zoomed crops; the same misprints as sgt1924, so printed):
+# 1921-1922 maize balance: last digit reads 3 at 3x zoom (8.673, as sgt1923 prints it; sgt1922 and sgt1924
+# print 8.678 = import - export); typed as printed (failed check, overlap diff with sgt1922/sgt1924). Failed checks (cells re-read on zoomed crops; the same misprints as sgt1924, so printed):
 # 1915-16 semolina_pasta balance 2.099 (+1), 1916-17 maize balance printed '+' 16.720 (sign), 1919-20 wheat
 # balance 311.374 (1.000), 1920-21 wheat 497.996 (100), flour 850 (5), maize 463.985 (9.000). The printed
 # 1916-1925 balance averages of semolina_groats, semolina_pasta and maize equal the mean of the absolute values of
@@ -993,7 +998,7 @@ oats.export | 317985 167118 319981 66140 336725 109022 421301 199797 310549
 oats.balance | -317983 -156896 -319776 -59271 -336712 -91933 -420696 -192917 -306806
 maize.import | 2 476300 9113 208715 351 185982 1033 176092 88562
 maize.export | 14644 3315 435 2430 16966 1983 10543 5025 7784
-maize.balance | -14642 +463985 +8678 +206285 -16615 +183999 -2822 +169266 +86044
+maize.balance | -14642 +463985 +8673 +206285 -16615 +183999 -2822 +169266 +86044
 
 # ---- Céréales : b) Stoks disponibles (1.000 qt). Same columns as sgt1924; 1915-1920 on f472, 1921-1924 and c)
 # on f473. Maize printed 'Maïs et sorgho'. The 'restant pour la consommation' column lies against the binding of
