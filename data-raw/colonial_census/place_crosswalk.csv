@@ -1719,6 +1719,7 @@ locality,Hammamet,Grombalia,,Hammamet,Grombalia,,,exact,1,856,Hammamet,,36.41,10
 locality,Hammamet,,Nabeul,Hammamet,Grombalia,Nabeul,,exact,1,856,Hammamet,,36.41,10.622471,ind1931_t8_localities
 locality,Hammamet,,,Hammamet,,,,ambiguous,2,,,,,,communes_water_pipes;communes_water_sales;education_schools
 locality,Hammaïm,,,Hammaïm,,,,exact,1,16,Hammaim,,,,education_schools
+locality,Hammaïn,,,Hammaïn,,,,none,0,,,,,,education_schools
 locality,Haouaria (El),,Nabeul,Haouaria (El),Grombalia,Nabeul,,exact,1,201,Haouaria,,37.0497825586771,11.0115295196622,ind1931_t8_localities
 locality,Hara-Kebira,Annexe de Djerba,,Hara-Kebira,Djerba,,,exact,1,594,Hara-Kebira,,33.865056,10.866151,eur1906_td_french_population_by_locality_1891_1901
 locality,Hara-Srira (Djerba),,,Hara-Srira (Djerba),,,,none,0,,,,,,education_schools
