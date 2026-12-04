@@ -1312,12 +1312,14 @@ locality,Belli,Contrôle de Grombalia,,Belli,Grombalia,,,exact,1,64,Belli,,36.56
 locality,Belli,,,Belli,,,,exact,1,64,Belli,,36.567494,10.554707,education_schools
 locality,Belli,,Soliman,Belli,Grombalia,Soliman,,exact,1,64,Belli,,36.567494,10.554707,ind1931_t8_localities
 locality,"Belli, Nianou et environs",Grombalia,,Belli,Grombalia,,,qualifier_stripped,1,64,Belli,,36.567494,10.554707,eur1906_t2_locality_nationality
+locality,Bellí,,,Bellí,,,,exact,1,64,Belli,,36.567494,10.554707,education_schools
 locality,Belvédère,Tunis,,Belvédère,Tunis,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Bembla,,Monastir,Bembla,Sousse,Monastir,,exact,1,836,Bembla,,35.695591,10.793047,ind1931_t8_localities
 locality,Bembla,,,Bembla,,,,exact,1,836,Bembla,,35.695591,10.793047,education_schools
 locality,Ben-Arous,,,Ben-Arous,,,,exact,1,384,Ben-Arous,,36.753622,10.22472,education_schools
 locality,Ben-Arous,Tunis,,Ben-Arous,Tunis,,,exact,1,384,Ben-Arous,,36.753622,10.22472,eur1906_t2_locality_nationality
 locality,Ben-Arous (Fochville),,,Ben-Arous (Fochville),,,,none,0,,,,,,education_schools
+locality,Ben-Attar,,,Ben-Attar,,,,exact,1,73,Ben-Attar,,,,education_schools
 locality,Ben-Bachir,Contrôle de Souk-el-Arba,,Ben-Bachir,Souk-el-Arba,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
 locality,Ben-Bachir,Souk-el-Arba,,Ben-Bachir,Souk-el-Arba,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Ben-Gardane,,,Ben-Gardane,,,,exact,1,79,Ben-Gardane,,33.1398106305503,11.2162781205863,education_schools
@@ -1459,6 +1461,7 @@ locality,Chouïchia,Souk-el-Arba,,Chouïchia,Souk-el-Arba,,,exact,1,1045,Chouich
 locality,Chuiggui,,,Chuiggui,,,,exact,1,119,Chouigui,,36.8789035454845,9.80268817896235,education_schools
 locality,Cie des Eaux du Sahel (Chantiers de la),Kairouan,,Cie des Eaux du Sahel (Chantiers de la),Kairouan,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Creteville,,,Creteville,,,,exact,1,120,Creteville,,36.66188,10.32442,communes_electricity_networks
+locality,Créteville,,,Créteville,,,,exact,1,120,Creteville,,36.66188,10.32442,education_schools
 locality,Crétéville,Contrôle de Tunis,,Crétéville,Tunis,,,exact,1,120,Creteville,,36.66188,10.32442,eur1906_td_french_population_by_locality_1891_1901
 locality,Crétéville,,,Crétéville,,,,exact,1,120,Creteville,,36.66188,10.32442,education_schools
 locality,Crétéville,Tunis,,Crétéville,Tunis,,,exact,1,120,Creteville,,36.66188,10.32442,eur1906_t2_locality_nationality
@@ -1479,6 +1482,7 @@ locality,Degache,Gafsa,,Degache,Gafsa,,,exact,1,180,Degache,,33.9880067188828,8.
 locality,Deggache,,Djerid,Deggache,Tozeur,Djerid,,exact,1,180,Degache,,33.9880067188828,8.22202793871273,ind1931_t8_localities
 locality,Deggache,,,Deggache,,,,exact,1,180,Degache,,33.9880067188828,8.22202793871273,education_schools
 locality,Deggache (El-Oudiane),,,Deggache (El-Oudiane),,,,none,0,,,,,,education_schools
+locality,Deggache (El-Oudiané),,,Deggache (El-Oudiané),,,,none,0,,,,,,education_schools
 locality,Dehibat,,Tatahouine,Dehibat,Territoires militaires du Sud,Tatahouine,,exact,1,1128,Dehibat,,32.009904,10.697422,ind1931_t8_localities
 locality,Depienne,,,Depienne,,,,exact,1,122,Depienne,,36.456393,10.024742,education_schools
 locality,Dermech,,,Dermech,,,,none,0,,,,,,communes_electricity_networks

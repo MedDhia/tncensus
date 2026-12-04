@@ -168,7 +168,7 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`education_secondary_establishments_sgt1939`](#education_secondary_establishments_sgt1939) | secondary1939 | by edition | 336 | count | Secondary, higher-primary and technical establishments: pupils by nationality and sex (sgt1939) |
 | [`education_total_pupils`](#education_total_pupils) | total | by edition | 12 | count | Total pupils, public and private education, at 31 December |
 | [`education_vocational`](#education_vocational) | vocational | by edition | 255 | count | Vocational education of the indigenous population: apprentices by school |
-| [`education_schools`](#education_schools) | public_schools | by edition | 46,597 | count | Public primary schools and private schools, school by school: classes, staff and pupils by sex and nationality (sgt1922, sgt1930) |
+| [`education_schools`](#education_schools) | public_schools | by edition | 53,873 | count | Public primary schools and private schools, school by school: classes, staff and pupils by sex and nationality (sgt1922, sgt1930) |
 | [`communes_budget`](#communes_budget) | budget | by edition | 2,510 | francs | Municipal finances: receipts and expenditure of each commune |
 | [`communes_property`](#communes_property) | property | by edition | 1,959 | francs | Communal property: real estate and movable assets owned by each commune at 31 December |
 | [`communes_gas_tunis`](#communes_gas_tunis) | gas | by edition | 96 | mixed | Gas consumption and receipts, city of Tunis, public and private lighting |
@@ -7076,7 +7076,7 @@ Source `sgt`, table vocational, printed pages by edition. 255 rows. Value type: 
 **Écoles primaires publiques et écoles privées, école par école**  
 *Public primary schools and private schools, school by school: classes, staff and pupils by sex and nationality (sgt1922, sgt1930)*
 
-Source `sgt`, table public_schools, printed pages by edition. 46,597 rows. Value type: count. Flags: (empty) 45,557, derived_from_totals 937, not_applicable 86, total_mismatch 17. Notes and validation: [`../yearbook_health_education/csv/education_schools.md`](../yearbook_health_education/csv/education_schools.md).
+Source `sgt`, table public_schools, printed pages by edition. 53,873 rows. Value type: count. Flags: (empty) 52,809, derived_from_totals 939, not_applicable 108, total_mismatch 17. Notes and validation: [`../yearbook_health_education/csv/education_schools.md`](../yearbook_health_education/csv/education_schools.md).
 
 | Column | Description |
 |---|---|
@@ -7088,8 +7088,8 @@ Source `sgt`, table public_schools, printed pages by edition. 46,597 rows. Value
 | `year` | Year the figure refers to. |
 | `school_sector` | Coded dimension. |
 | `inspection_district` | Coded dimension. |
-| `locality` | Place or label as printed (311 distinct values). |
-| `school` | Text (185 distinct values). |
+| `locality` | Place or label as printed (315 distinct values). |
+| `school` | Text (186 distinct values). |
 | `school_group_fr` | Place or label as printed (1 distinct values). |
 | `row_order` | Text (466 distinct values). |
 | `measure` | Coded dimension. |
@@ -7105,45 +7105,45 @@ Source `sgt`, table public_schools, printed pages by edition. 46,597 rows. Value
 
 | Code | Printed label | N |
 |---|---|---:|
-| `private` |  | 3,213 |
-| `public` |  | 43,384 |
+| `private` |  | 3,757 |
+| `public` |  | 50,116 |
 
 `inspection_district`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 46,597 |
+| `(empty)` |  | 53,873 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `classes` | Nombre de classes | 2,741 |
-| `pupils` | Élèves | 32,892 |
-| `pupils_total_previous_year` | Totaux généraux de l'année précédente | 2,741 |
-| `staff_arabic` | Maîtres arabes | 2,741 |
-| `staff_french_diploma` | Maîtres pourvus de diplômes français | 2,741 |
-| `staff_other` | Maîtres divers | 2,741 |
+| `classes` | Nombre de classes | 3,169 |
+| `pupils` | Élèves | 38,028 |
+| `pupils_total_previous_year` | Totaux généraux de l'année précédente | 3,169 |
+| `staff_arabic` | Maîtres arabes | 3,169 |
+| `staff_french_diploma` | Maîtres pourvus de diplômes français | 3,169 |
+| `staff_other` | Maîtres divers | 3,169 |
 
 `sex`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `female` | Filles | 16,446 |
-| `male` | Garçons | 16,446 |
-| `total` |  | 13,705 |
+| `female` | Filles | 19,014 |
+| `male` | Garçons | 19,014 |
+| `total` |  | 15,845 |
 
 `nationality`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `french` | Français / Françaises | 5,482 |
-| `italian` | Italiennes / Italiens | 5,482 |
-| `jewish` | Israélites | 5,482 |
-| `maltese` | Maltais / Maltaises | 5,482 |
-| `muslim` | Musulmanes / Musulmans | 5,482 |
-| `other` | Divers / Diverses | 5,482 |
-| `total` |  | 13,705 |
+| `french` | Français / Françaises | 6,338 |
+| `italian` | Italiennes / Italiens | 6,338 |
+| `jewish` | Israélites | 6,338 |
+| `maltese` | Maltais / Maltaises | 6,338 |
+| `muslim` | Musulmanes / Musulmans | 6,338 |
+| `other` | Divers / Diverses | 6,338 |
+| `total` |  | 15,845 |
 
 ### communes_budget
 

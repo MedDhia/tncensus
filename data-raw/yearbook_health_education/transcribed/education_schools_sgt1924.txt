@@ -401,3 +401,93 @@ Souk-el-Arba | Garçons | 3 3 » » 3 | 24 7 50 26 » » 107 | » » » » » »
 Souk-el-Arba | Garçons (franco-arabe) | 3 2 1 » 3 | » 151 » » » » 151 | » » » » » » » | 151 121
 Souk-el-Arba | Filles | 3 3 » » 3 | » » » » » » » | 21 19 37 38 » » 115 | 115 106
 AREPORTER | A reporter | 1039 950 161 69 1180 | 3495 16760 2628 4138 590 126 27737 | 3381 1432 3328 4007 495 101 12744 | 40481 37495
+## views 1114 1115 pages 124 125
+REPORT | Report | 1039 950 161 69 1180 | 3495 16760 2628 4138 590 126 27737 | 3381 1432 3328 4007 495 101 12744 | 40481 37495
+Souk-el-Khemis | Garçons (internat) | 3 4 » » 4 | 63 » 14 18 1 » 96 | » » » » » » » | 96 99
+Souk-el-Khemis | Garçons (franco-arabe) | 3 2 1 » 3 | » 150 » » » » 150 | » » » » » » » | 150 95
+Souk-el-Khemis | Filles | 2 2 » » 2 | » » » » » » » | 18 7 11 22 1 » 59 | 59 59
+Soukra (La) | Mixte | 1 1 » » 1 | 3 » » 8 » » 11 | 5 » » 12 » » 17 | 28 25
+Sousse | Garçons (école primaire supérieure) | 15 19 » » 19 | 165 101 99 46 14 10 435 | 13 » » 2 » » 15 | 450 420
+Sousse | Garçons (école primaire élémentaire), rue Khéreddine | 9 10 » » 10 | 146 22 171 77 22 3 441 | » » » » » » » | 441 405
+Sousse | Garçons (franco-arabe) | 13 12 3 2 17 | » 519 » » » » 519 | » » » » » » » | 519 524
+Sousse | Filles (école primaire supérieure), avenue Boucher | 11 15 » » 15 | » » » » » » » | 126 5 130 41 23 10 335 | 335 360
+Sousse | Filles (école primaire élémentaire), place de la Gare | 10 10 » » 10 | » » » » » » » | 165 6 187 58 12 1 429 | 429 415
+Sousse | Filles musulmanes, rue Djebenet-el-Ghorba | 3 2 1 1 4 | » » » » » » » | » 72 » » » » 72 | 72 71
+Sousse | Filles musulmanes, rue El-Marr | 1 1 1 1 3 | » » » » » » » | » 29 » » » » 29 | 29 31
+Sousse | Filles musulmanes, rue Laroussi Zarrouk | 1 1 1 1 3 | » » » » » » » | » 116 » » » » 116 | 116 24
+Sousse | Filles musulmanes, rue Souk-el-Caïd | 4 2 1 1 4 | » » » » » » » | » 147 » » » » 147 | 147 147
+Sousse | Enfantine, place de la Gare. — Mixte | 4 4 » » 4 | 38 1 60 10 8 1 118 | 24 1 42 5 4 » 76 | 194 176
+Tabarca | Garçons | 6 5 1 » 6 | 49 89 1 27 » 1 167 | 8 » » 1 » » 9 | 176 179
+Tabarca | Filles | 3 3 » » 3 | » » » » » » » | 39 1 3 52 » 1 96 | 96 102
+Tadjerouine | Garçons (franco-arabe) | 1 1 » » 1 | 2 22 » 13 » » 37 | » 2 » 2 » » 4 | 41 41
+Teboulba | Garçons | 3 2 1 » 3 | » 121 » » » » 121 | » » » » » » » | 121 102
+Teboulbou | Garçons | 2 1 1 » 2 | » 90 » » » » 90 | » » » » » » » | 90 81
+Tebourba | Mixte (avec internat) | 1 1 » » 1 | 7 » 1 5 » » 13 | 3 » » 3 » » 6 | 19 28
+Tebourba | Garçons (franco-arabe) | 3 2 1 » 3 | » 122 » » » » 122 | » » » » » » » | 122 85
+Tebourba | Filles mixte | 1 1 » » 1 | 8 » » 7 2 » 17 | 4 » 1 3 » » 8 | 25 23
+AREPORTER | A reporter | 1139 1051 173 75 1299 | 3976 17997 2974 4349 637 141 30074 | 3786 1818 3702 4208 535 113 14162 | 44236 40987
+## views 1116 1117 pages 126 127
+REPORT | Report | 1139 1051 173 75 1299 | 3976 17997 2974 4349 637 141 30074 | 3786 1818 3702 4208 535 113 14162 | 44211#44236 40987  # grand total carried over as 44.211; the "A reporter" of view 1115 prints 44.236 (= 30.074 + 14.162)
+Teboursouk | Garçons (internat) | 5 4 1 » 5 | 13 172 5 15 » » 205 | » » » » » » » | 205 118
+Teboursouk | Filles | 1 1 » » 1 | » » » » » » » | 9 » 4 7 » » 20 | 20 38
+Testour | Mixte | 1 1 » » 1 | » 54 7 » » » 61 | » 1 1 » » » 2 | 63 51
+Thala | Garçons | 2 2 » » 2 | 1 65 1 4 » » 71 | » » » » » » » | 71 77
+Thala | Filles | 1 1 » » 1 | 5 » 2 3 1 » 11 | 4 3 6 7 1 » 21 | 32 26
+Tindja | Garçons | 2 2 » » 2 | 43 » » 30 » » 73 | » » » » » » » | 73 96
+Tindja | Filles | 3 3 » » 3 | 13 1 » 6 » » 20 | 47 2 1 38 » » 88 | 108 85
+Tozeur | Garçons | 4 3 1 » 4 | 3 106 3 » » » 112 | » » » » » » » | 112 115
+Tozeur | Filles | 1 1 » » 1 | 2 » » » » » 2 | 2 3 17 2 » » 24 | 26 29
+Triaga | Garçons | 1 1 » » 1 | 1 32 » » » » 33 | » » » » » » » | 33 na  # "Réouverture"
+Turki | Garçons (franco-arabe) | 1 1 1 » 2 | 2 37 » » » » 39 | 1 » » » » » 1 | 40 40
+Utique | Mixte | 1 1 » » 1 | 4 2 » 3 » 1 10 | » » » 9 » 1 10 | 20 21
+Villejacques | Mixte | 1 1 » » 1 | » 5 » 18 » » 23 | 1 » » 6 » » 7 | 30 22
+Zaghouan | Garçons (avec internat) | 3 4 » » 4 | 60 1 » 26 » 3 90 | 9 » » 5 » » 14 | 104 66
+Zaghouan | Garçons (franco-arabe) | 3 2 1 » 3 | » 106 » » » » 106 | » » » » » » » | 106 101
+Zaghouan | Filles | 1 1 » » 1 | » » » » » » » | 16 » 2 17 1 » 36 | 36 57
+Zaghouan | Filles musulmanes | 2 2 » 1 3 | » » » » » » » | » 96 » » » » 96 | 96 82
+Zarat | Garçons (franco-arabe) | 2 1 1 » 2 | » 54 » » » » 54 | » » » » » » » | 54 47
+Zarzis | Garçons | 4 2 2 » 4 | 5 136 4 4 1 » 150 | » » » » » » » | 150 129
+Zarzis | Filles | 1 1 » » 1 | » » » » » » » | 8 6 14 4 » » 32 | 32 29
+Zéramdine | Garçons | 2 1 1 » 2 | » 92 » » » » 92 | » » » » » » » | 92 74
+Zriba | Mixte | 1 1 » » 1 | 5 1 » » » » 6 | 5 » » » » » 5 | 11 16
+TOTAL | Totaux des écoles primaires publiques | 1182 1088 181 76 1345 | 4133 18861 2996 4458 639 145 31232 | 3888 1929 3747 4303 537 114 14518 | 45750 42306
+
+@ primary_private sector=private level=primary cols=cstaff,boys,girls,genprev table=b)_Ecoles_privées
+## views 1118 1119 pages 128 129
+Tunis | Ecole pratique de commerce | 1 3 » » 3 | 16 5 5 9 » » 35 | » » » » » » » | 35 42
+Tunis | Cours privés de commerce pour adultes | 1 1 » » 1 | 3 » 18 3 » » 24 | » » » » » » » | 24 40
+Tunis | Ecole secondaire libre, rue d'Algérie | 12 26 » 4 30 | 382 4 » 14 10 3 413 | » » » » » » » | 413 416
+Tunis | Ecole protestante : garçons | 4 4 » » 4 | 1 » 103 2 » » 106 | » » » » » » » | 106 104
+Tunis | Ecole protestante : filles | 4 5 » » 5 | » » » » » » » | » » 115 » » » 115 | 115 103
+Tunis | Ecole Mixte de Mme Bonhomme | 2 2 » » 2 | 11 » 3 » » » 14 | 10 6 10 5 » » 31 | 45 38
+Tunis | Ecole libre de jeunes filles musulmanes | 14 7 3 13 23 | » » » » » » » | » 420 » » » » 420 | 420 420
+Tunis | Pensionnat de Notre-Dame de Sion | 10 13 » 3 16 | » » » » » » » | 137 5 40 30 5 5 222 | 222 236
+Tunis | Ecole gratuite de Notre-Dame de Sion | 4 4 » » 4 | » » » » » » » | 103 » 12 68 34 1 218 | 218 214
+Tunis | Pensionnat des sœurs de Saint-Joseph | 8 8 » 8 16 | 21 4 4 13 7 1 50 | 128 14 21 55 16 2 236 | 286 307
+Ariana | Orfanotrofio « Principe di Piemonte » | 5 4 » » 4 | » » » 71 » » 71 | » » » » » » » | 71 71
+Bizerte | Ecole Umberto Ier | 6 9 » » 9 | » » 15 130 » » 145 | » » 30 127 » » 157 | 302 326
+Bizerte | Ecole de Mme Médevielle | 1 1 » » 1 | 9 » » 2 » » 11 | 5 » » 1 » 1 7 | 18 13
+Bizerte | Ecole de filles de Notre-Dame de Sion | 8 9 » 4 13 | 7 » » » 1 1 9 | 81 » 2 40 1 7 131 | 140 116
+Carthage | Orphelinat des sœurs de Sainte-Monique (sœurs franciscaines de Marie) | 2 3 » » 3 | » » » » » » » | 18 12 » 19 » 3 52 | 52 58
+Ferryville | Ecole de la Société Nord-Africaine (sœurs du Sacré-Cœur de Marie) | 5 5 » » 5 | 15 1 » 6 » » 22 | 132 1 » 15 » » 148 | 170 148
+Le Kef | Ecole Dante Alighieri | 5 1 » 1 2 | » » » 27 » » 27 | » » » 18 » » 18 | 45 59
+Aïn-Moularès | Ecole de M. Carrière | 3 3 » » 3 | 11 » » 42 » » 53 | 5 » » 28 » » 33 | 86 89
+AREPORTER | A reporter | 95 108 3 33 144 | 476 14 148 319 18 5 980 | 619 458 230 406 56 19 1788 | 2768 2800
+## views 1120 1121 pages 130 131
+REPORT | Report | 95 108 3 33 144 | 476 14 148 319 18 5 980 | 619 458 230 406 56 19 1788 | 2768 2800
+La Manouba | Ecole de Notre-Dame Auxiliatrice | 4 4 » 1 5 | 2 » » » » » 2 | 71 » 2 12 3 » 88 | 90 90
+La Manouba | Collège d'Hulst | 10 9 » 3 12 | 2 » » » » » 2 | 74 » » » » » 74 | 76 50
+La Marsa | Orphelinat Perret | 5 3 » 2 5 | 45 » » 11 1 1 58 | » » » » » » » | 58 44
+Mehdia | Ecole de Mme Parisi | 2 1 » 1 2 | » » » 24 » » 24 | » » » » » » » | 24 22
+Metlaoui | Ecole mixte de la Cie des Phosphates (sœurs de Saint-Joseph) | 4 4 » 1 5 | 23 » 2 60 6 1 92 | 38 » 2 83 8 » 131 | 223 224
+Redeyef | Ecole mixte de M. Landes | 5 5 » » 5 | 28 » » 50 » » 78 | 33 » » 51 » » 84 | 162 181
+St-Joseph-de-Thibar | Ecole de filles | 1 1 » » 1 | » » » » » » » | » 11 » » » » 11 | 11 22
+Seillonville | Ecole mixte de Mlle Lemplaire | 1 1 » » 1 | 42 » » » » » 42 | » » » » » » » | 42 27
+% Ecoles de l'Alliance Israélite (subventionnées)
+Tunis | Garçons : Rue Malta-Srira | 17 18 » 1 19 | 30 2 609 17 » 10 668 | » » 4 » » » 4 | 672 715
+Tunis | Garçons : Rue du Tribunal | 19 14 » 7 21 | 34 » 868 28 » 3 933 | » » 60 » » » 60 | 993 1010
+Tunis | Filles | 21 23 » 3 26 | » » » » » » » | 25 » 1063 44 1 16 1149 | 1149 1169
+Sfax | Garçons | 5 4 » 2 6 | » 6 229 » » » 235 | » » » » » » » | 235 223
+Sfax | Filles | 2 3 » » 3 | » » » » » » » | » » 80 » » » 80 | 80 83
+Sousse | Garçons | 4 2 » 2 4 | » » 120 » » » 120 | » » » » » » » | 120 140
+TOTAL | Totaux des écoles privées | 195 200 3 56 259 | 682 22 1976 509 25 20 3234 | 860 469 1441 596 68 35 3469 | 6703 6800
