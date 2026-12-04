@@ -1,0 +1,75 @@
+# Statistique générale de la Tunisie, édition 1928 (situation au 31 décembre 1928), volume bpt6k91056510
+# Chapitre VII, Instruction publique et beaux-arts. Lists a) Écoles primaires publiques and b) Écoles privées (views from 664).
+# Format: see the docstring of ../extract_education_schools.py. Typed from the native-resolution page images.
+# Musulmans (boys) is the last column of the left page, partly in the binding: typed where legible, "?" where not.
+
+@ primary_public sector=public level=primary cols=cstaff,boys,girls,genprev table=a)_Ecoles_primaires_publiques
+## views 664 665 pages 112 113
+Tunis | Garçons : Quartier Bab-Aléoua | 6 6 » » 6 | 43 137 » 75 4 » 259 | » » » » » » » | 259 196
+Tunis | Garçons : Rue Bab-el-Khadra | 11 12 » » 12 | 123 37 157 91 101 2 511 | » » » » » » » | 511 513
+Tunis | Garçons : Rue Claude-Bernard (Belvédère) | 2 2 » » 2 | 33 6 4 39 11 3 96 | » » » » » » » | 96 105
+Tunis | Garçons : Avenue Bab-Djedid | 6 7 » » 7 | 118 55 » 57 » 2 232 | » » » » » » » | 232 193
+Tunis | Garçons : Rue de Colmar | 8 9 » » 9 | 110 11 96 104 10 3 334 | » » » » » » » | 334 301
+Tunis | Garçons : Rue Dar-el Djeld | 9 6 3 » 9 | » 422 » » » » 422 | » » » » » » » | 422 399
+Tunis | Garçons : Rue de l'Eglise | 6 6 » » 6 | 79 33 7 115 41 1 276 | » » » » » » » | 276 262
+Tunis | Garçons : Quartier de Franceville | 2 2 » » 2 | 64 32 » 9 » » 105 | » » » » » » » | 105 51
+Tunis | Garçons : Rue des Glacières | 10 11 » » 11 | 119 7 225 105 12 3 471 | » » » » » » » | 471 477  # a pen mark over the Maîtres divers dash
+Tunis | Garçons : Place Halfaouine | 11 8 5 » 13 | 1 491 » » » » 492 | » » » » » » » | 492 499
+Tunis | Garçons : Rue Hoche | 7 7 » » 7 | 87 7 75 106 31 7 313 | » » » » » » » | 313 315
+Tunis | Garçons : Rue d'Italie | 9 9 » » 9 | 285 9 3 110 14 1 422 | » » » » » » » | 422 442
+Tunis | Garçons : Rue de la Loire | 3 3 » » 3 | 27 1 8 49 7 » 92 | » » » » » » » | 92 92
+Tunis | Garçons : (enfantine) av. de Londres | 5 5 » » 5 | 9 14 151 92 51 1 318 | » » » » » » » | 318 257
+Tunis | Garçons : Place aux Moutons | 6 5 2 » 7 | » 275 » » » » 275 | » » » » » » » | 275 245
+Tunis | Garçons : Rue de Normandie | 6 6 » » 6 | 83 » » 145 5 1 234 | » » » » » » » | 234 244
+Tunis | Garçons : Rue du Pacha (int. d'app.) | 3 5 1 » 6 | 6 93 » 1 » » 100 | » » » » » » » | 100 101
+Tunis | Garçons : Rue Sidi-Ali-Azouz | 7 5 2 1 8 | » 337 » » » » 337 | » » » » » » » | 337 330
+Tunis | Garçons : Rue Sidi-Essourdou | 6 5 1 2 8 | » 205 » » » » 205 | » » » » » » » | 205 194
+Tunis | Garçons : Rue de Suède | 3 3 » » 3 | 41 34 10 17 1 10 113 | » » » » » » » | 113 93
+Tunis | Garçons : Rue du Trésor | 7 5 3 » 8 | » 366 » » » » 366 | » » » » » » » | 366 274
+Tunis | Garçons : Rue du Tribunal | 13 9 4 2 15 | » 657 » » » » 657 | » » » » » » » | 657 632
+Tunis | Maternelle : Rue de Tripoli | 3 3 » » 3 | 58 » » 23 3 » 84 | 26 » » 12 5 » 43 | 127 91
+Tunis | Filles : Ecole Paul-Cambon | 16 21 » 13 34 | » » » » » » » | 318 5 148 42 6 6 525 | 525 491
+Tunis | Filles : Rue Arago | 11 11 » 1 12 | » » » » » » » | 119 1 257 98 52 » 527 | 527 515
+Tunis | Filles : (enfantine) Rue Arago | 3 3 » » 3 | » » » » » » » | 45 » 86 32 17 » 180 | 180 183
+Tunis | Filles : Quartier Bab-Aléoua | 6 7 » » 7 | » » » » » » » | 78 14 » 83 14 » 189 | 189 202
+Tunis | Mixte : (enfantine) Quart. Bab-Aléoua | 4 3 » 1 4 | 47 1 » 49 6 » 103 | 34 4 » 53 4 » 95 | 198 209
+Tunis | Filles : Avenue Bab-Djedid | 11 11 » 1 12 | 11 3 » 9 » 1 24 | 200 82 2 144 7 7 442 | 466 447
+Tunis | Filles : Rue Bab-el-Khadra | 10 12 » » 12 | » » » » » » » | 81 3 242 95 50 » 471 | 471 418
+Tunis | Filles : Rue Bab-Souika | 12 12 » 6 18 | 9 2 9 7 1 » 28 | 89 37 325 141 59 7 658 | 686 486
+AREPORTER | A reporter | 222 219 21 27 267 | 1353 3235 745 1203 298 35 6869 | 990 146 1060 700 214 20 3130 | 9999 9257
+## views 666 667 pages 114 115
+REPORT | Report | 222 219 21 27 267 | 1353 3235 745 1203 298 35 6869 | 990 146 1060 700 214 20 3130 | 9999 9257
+Tunis | Filles : Rue Cl.-Bernard (Belvédère) | 2 2 » » 2 | » » » » » » » | 43 14 2 31 9 1 100 | 100 92
+Tunis | Filles : Rue Hoche | 7 7 » » 7 | » » » » » » » | 66 2 97 118 26 » 309 | 309 296
+Tunis | Filles : Rue de Marseille | 10 10 » 1 11 | » » » » » » » | 139 1 156 70 9 2 377 | 377 384
+Tunis | Filles : Impasse Mousmar-el-Kassah | 9 9 » » 9 | 19 » 10 10 6 1 46 | 105 18 103 140 31 2 399 | 445 400
+Tunis | Filles : Rue de Normandie | 6 6 » » 6 | 1 » » 10 » » 11 | 59 » » 153 7 » 219 | 230 253
+Tunis | Mixte : Rue de Patras (enfantine) | 5 5 » » 5 | 41 » 64 35 1 » 141 | 37 » 87 30 1 » 155 | 296 266
+Tunis | Filles : Rue de la Ruche (fil. musulm.) | 3 2 1 3 6 | » » » » » » » | » 192 » » » » 192 | 192 139
+Tunis | Filles : Rue Sidi-Saber | 5 5 » » 5 | 4 » 16 8 3 » 31 | 34 6 121 52 8 1 222 | 253 196
+Tunis | Filles : Rue Zarouane (fil. musulm.) | 2 1 » 3 4 | » » » » » » » | » 116 » » » » 116 | 116 90
+Tunis | Mixte : Quartier de Franceville | 2 2 » » 2 | » » » » » » » | 70 15 » 11 1 » 97 | 97 117
+Tunis | Mixte : quartier de Mutuelleville | 2 2 » » 2 | 22 » » 4 » » 26 | 22 » » 1 » » 23 | 49 48
+Tunis | Maternelle : Boulevard Bab-Menara | 2 3 » » 3 | 51 12 » 9 1 » 73 | 54 6 » 16 2 » 78 | 151 169
+Agareb (El) | Garçons | 2 1 1 » 2 | » 39 » » » » 39 | » » » » » » » | 39 39
+Aïn-Draham | Mixte (Internat) | 2 3 » » 3 | 31 » 4 2 » » 37 | 22 4 3 7 » » 36 | 73 77
+Aïn-Draham | Garçons : franco-arabe (Internat) | 3 3 1 » 4 | » 125 » » » » 125 | » » » » » » » | 125 108
+Aïn-el-Asker | Mixte | 1 1 » » 1 | 1 11 » » » » 12 | 1 » » » » » 1 | 13 13
+Aïn-Rhellal | Mixte | 1 1 » » 1 | » » » 12 » » 12 | 2 » » 3 » » 5 | 17 29
+Akouda | Garçons | 7 5 2 » 7 | » 301 » » » » 301 | » » » » » » » | 301 291
+Alia (El) | Garçons | 2 1 1 » 2 | » 54 » » » » 54 | » » » » » » » | 54 54
+Aouareb (El) | Garçons | 1 1 » » 1 | 1 18 » » » » 19 | » » » » » » » | 19 16
+Aouïna | Mixte | 2 2 » » 2 | 7 » » 28 » » 35 | 9 » » 23 » » 32 | 67 53
+Aousdja (El) | Garçons | 2 1 1 » 2 | » 57 » » » » 57 | » » » » » » » | 57 53
+Ariana (L') | Enfants victimes de la guerre | 2 3 » » 3 | 31 » » » » » 31 | 25 » » » » » 25 | 56 58
+Ariana (L') | Ecole de plein air | 2 2 » » 2 | 19 » 7 1 2 » 29 | 14 1 9 6 » » 30 | 59 58
+Ariana (L') | Garçons | 4 4 » » 4 | 4 50 132 8 » » 194 | » » » » » » » | 194 184
+Ariana (L') | Filles | 4 4 » » 4 | » » » » » » » | 23 14 167 6 1 2 213 | 213 196
+Ariana (L') | Mixte enfantine | 2 2 » » 2 | » 13 16 4 » » 33 | 1 8 58 9 » » 76 | 109 93
+Armand-Colin | Mixte (avec internat) | 3 5 » » 5 | 17 » » 16 » » 33 | 17 » » 19 » » 36 | 69 77
+Aroussa (El) | Garçons | 1 1 » » 1 | 15 13 » 6 » » 34 | » » » » » » » | 34 22
+Aroussa (El) | Filles | 1 1 » » 1 | » » » » » » » | 8 » » 4 » » 12 | 12 16
+Attar | Mixte | 1 1 » » 1 | 5 » » » » » 5 | 5 1 » » » » 6 | 11 15
+Azib (El) | Mixte | 1 1 » » 1 | 7 » » » » » 7 | 3 » » » » » 3 | 10 5
+Baie-Ponty | Mixte | 1 1 » » 1 | 16 » » » » » 16 | 18 » » 1 » » 19 | 35 37
+AREPORTER | A reporter | 322 317 28 34 379 | 1645 3928 994 1356 311 36 8270 | 1767 544 1863 1400 309 28 5911 | 14181 13195#  # previous-year column: the Report plus the rows of this page give 13.201 (all re-read on a zoomed crop); printed 13.195

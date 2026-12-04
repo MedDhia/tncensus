@@ -1,0 +1,92 @@
+# sgt1922 (bpt6k9105649x) f255-f269: "Météorologie" (end of the Agriculture chapter), parts a) and b), printed
+# pages 231-245.
+# Survey (confirmed on the images):
+#   a) "Relevé pluviométrique de l'année agricole" 1921-1922, f255-f259 (p. 231-235), one table per page:
+#      Automne, Hiver, Printemps, Eté, Année 1921-22, Année 1901-10 (normal: normal=1901-1910).
+#      No region headings are printed: station groups are separated by blank lines only (marked "# group n").
+#   b) "Relevé pluviométrique" of the solar year 1922, f260-f269 (@rain), see below.
+#   c), d): see meteo_sgt1922_cd.txt.
+# Every cell typed from native-resolution crops (hires.py page(ark, view)); no OCR (tesseract not available).
+# KEY: see the note at the head of part b). In part a) "gouttes" is printed in words in the Eté column (typed g).
+# Tokens: number; g = gouttes; 0.0 = printed "0.0"; - = "—"; x = "×"; oi = "O.I."; ? = illegible; trailing d =
+# derived from the printed total.
+
+@season view=255 page=231 year=1922 split=6 normal=1901-1910
+img: all
+cols: aut win spr sum yr nor
+# group 1
+Tabarca | 198.8 667.9 61.3 8.0 936.0 973
+Sauvage | 261.5 695.2 82.1 5.7 1048.0 -
+Aïn-Draham | 353.2 1103.2 80.4 3.5 1540.3 1626
+El-Feïdja | 233.9 819.9 47.8 14.6 1116.2 1345
+Fernana | 133.9 530.8 31.9 g 696.6 -
+Ghardimaou | 73.3 351.1 20.4 12.9 457.7 -
+La Forestière | - - 32.2 17.5 - -
+# group 2
+Le Munchar | 115.3 396.2 37.3 2.2 551.0 625
+Béja | 130.2 435.9 12.0 4.3 582.4 737
+El-Afareg | 148.0 433.4 55.3 0.9 637.6 -
+Beauce Tunisienne | 55.0 525.9 91.1 2.0 674.0 -
+# group 3
+Sedjenane | 179.0 494.4 70.5 0.0 743.9 -
+Henchir-Sria | 173.0 460.0 25.0 0.0 658.0 -
+Eddekila | 85.1 300.5 18.0 g 403.6 -
+Chuiggui | - 390.7 10.9 - - 549
+Bordj-Hadida | 82.7 283.2 18.3 - - -
+# group 4
+Québar-Labiod | 68.0 283.9 30.9 3.0 384.8 -
+Michaud | 92.4 364.2 38.2 1.0 495.8 630
+Bizerte (La Pêcherie) | 126.5 305.0 36.0 2.0 469.5 570
+Bizerte (Contrôle) | - - 30.4 0.1 - -
+El-Azib | 170.1 661.0 31.4 0.0 862.5 -
+Ras-el-Djebel | 92.0 289.5 20.7 2.2 404.4 -
+Porto-Farina | 108.4 317.1 24.2 g 449.7 641
+# group 5
+Tindja | 84.4 304.6 18.6 6.0 413.6 -
+Mabtouha (Saint-Victor) | 89.0 297.3 22.9 4.1 413.3 496
+Aïn-Rhelal | - 373.0 - - - 648
+Selma | 89.4 362.8 23.8 4.5 480.5 574
+Sidi-Tabet | 94.3 232.8 17.5 0.0 344.6 -
+
+@season view=256 page=232 year=1922 split=6 normal=1901-1910
+img: all
+cols: aut win spr sum yr nor
+# group 1 (normals at the cut right edge of the page; Grombalia 464 and Soliman 475 partly cut, read with the
+# whole-page view)
+Souk-el-Arba | 60.5 254.5 30.1 4.6 349.7 -
+Zaouem | 75.6 260.4 - - 358.5 467
+Les Perrières | 64.4 272.7 14.6 7.0 358.7 530
+Sallèles | 67.0 230.0 12.0 0.0 309.0 -
+Le Thibar | 136.5 468.5 47.4 41.0 693.4 584
+# group 2
+Téboursouk | - 262.6 18.4 16.1 398.8 485
+Oued-Djedra | 117.5 303.3 55.1 5.8 481.7 -
+Medjez-el-Bab | 83.0 257.8 29.7 18.5 389.0 500
+Sidi-Abdallah | 80.9 283.1 28.3 0.5 392.8 -
+Goubellat | 113.7 291.2 44.4 6.8 456.1 516
+Tébourba | 64.5 245.8 17.5 g 327.8 -
+# group 3
+La Marsa (Institution Perret) | 48.8 165.9 13.0 - - -
+Salammbô | 44.0 257.6 15.7 0.5 317.8 -
+Tunis | 55.2 232.9 19.5 2.7 310.3 482
+Bordj-Chakir | 50.3 265.0 24.5 4.3 344.1 455
+Radès | 54.5 246.2 11.3 0.0 312.0 -
+# group 4
+Bordj-Fahrout | 67.5 274.0 21.3 1.1 363.9 -
+Ariana | 70.7 290.8 10.7 1.1 373.3 -
+La Soukra | - - 10.3 0.7 - -
+Service Botanique | - - - 1.1 - -
+# group 5
+Saint-Cyprien | 64.3 247.5 15.8 2.0 329.6 462
+Massicault | 63.7 218.4 20.1 6.7 308.9 -
+Henchir-Frendj | 74.5 235.0 31.4 5.5 364.4 -
+Montarnaud (I) | 70.2 203.3 20.0 5.9 299.4 -
+Montarnaud (II) | 73.4 247.8 28.1 4.8 354.1 -
+Fedjet-Kemaken | 87.9 253.0 21.1 g 362.0 -
+El-Hafsia | 52.2 290.3 28.6 7.2 378.3 -
+Mengoub | 67.0 242.4 23.4 1.9 334.7 -
+# group 6
+Grombalia | 79.2 270.2 22.5 g 371.9 464
+Soliman | 74.6 190.4 14.7 6.0 285.7 475
+Menzel-Temime | 121.7 230.9 16.6 2.5 371.7 -
+Nabeul | 52.6 138.6 16.3 0.0 207.5 -

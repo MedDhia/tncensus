@@ -23,8 +23,10 @@ Sedjenane | 129.3 661.3 153.0 6.7 950.3 -
 Henchir-Sria | 112.0 531.5 125.5 - - -
 Eddekila | 32.8 203.9 127.7 10.4 374.8 -
 Chuiggui | - 238.3 126.5 - - 549
+# Bordj-Hadida: seasons add to 427.1, Année printed 437.1: re-read on a zoomed crop, digits clear (printed inconsistency, kept).
 Bordj-Hadida | 31.5 249.4 133.5 12.7 437.1 -
 # group 4
+# Québar-Labiod: seasons add to 407.0, Année printed 406.0: re-read on a zoomed crop, digits clear (kept).
 Québar-Labiod | 30.7 225.2 138.6 12.5 406.0 -
 Michaud | 30.1 - - - - 630
 Bizerte (La Pêcherie) | 83.0 362.0 154.0 20.0 619.0 570
@@ -36,6 +38,255 @@ Porto-Farina | 39.9 314.5 147.7 2.5 504.6 641
 # group 5
 Tindja | 38.6 314.7 120.1 13.3 486.7 -
 Béchiuoa | 66.3 374.4 154.6 17.0 612.3 -
+# Mabtouha (Saint-Victor): seasons add to 467.8, Année printed 477.8: re-read on a zoomed crop, digits clear (kept).
 Mabtouha (Saint-Victor) | 42.3 274.1 148.7 2.7 477.8 496
 Selma | 43.2 279.2 97.8 - - -
 Sidi-Tabet | 61.1 207.1 122.2 13.0 403.4 574
+
+@season view=746 page=244 year=1923 split=6 normal=1901-1910
+img: all
+cols: aut win spr sum yr nor
+# group 1
+# Souk-el-Arba: seasons add to 484.5, Année printed 483.5: re-read on a zoomed crop, digits clear (kept).
+Souk-el-Arba | 76.9 179.0 215.2 13.4 483.5 -
+Zaouem | 49.0 214.5 185.0 17.0 465.5 467
+Les Perrières | 59.2 200.4 196.8 16.6 473.0 530
+Saint-Pierre | - 182.9 178.2 18.8 - -
+# Le Thibar: seasons add to 819.0, Année printed 818.1: re-read on a zoomed crop, digits clear (kept).
+Le Thibar | 112.9 414.6 255.0 36.5 818.1 584
+Aïn-Tounga | 35.0 197.0 181.9 31.5 445.4 -
+# group 2
+Téboursouk | 69.5 200.7 178.5 34.6 483.3 485
+Oued-Djedra | 65.0 234.7 199.3 12.0 511.0 -
+Medjez-el-Bab | 24.9 179.2 144.4 - - 500
+Domaine d'Ukraine | - 158.7 118.0 14.6 - -
+Kang Mourou | - - 104.4 - - -
+Sidi-Abdallah | 62.3 183.9 124.0 15.3 385.5 -
+Bordj Sidi-Sabah | - 197.1 170.9 - - -
+Goubellat | 51.0 173.3 170.4 11.2 405.9 516
+Henchir Rihane | - 181.6 187.2 20.2 - -
+Tébourba | 35.8 211.6 106.2 - - -
+# group 3
+Khalled | - - 189.6 20.3 - -
+Kassar-Saïd | - - 140.9 6.2 - -
+Salammbô | 36.5 223.7 119.5 0.0 379.7 -
+Tunis | 61.3 223.9 128.3 6.7 420.2 482
+Bordj-Chakir | 74.2 243.6 143.3 10.0 471.1 455
+Radès | 35.7 195.3 147.9 5.0 383.9 -
+# group 4
+Saint-Germain | - - 144.4 8.5 - -
+La Laverie | 77.5 321.3 155.7 - - -
+# group 5
+Service Botanique | 65.3 293.8 151.7 6.8 517.6 -
+Ariana | 59.4 228.8 150.1 6.0 444.3 -
+La Soukra | 45.7 238.5 131.0 5.8 421.0 -
+# group 6
+Saint-Cyprien | 59.4 223.8 135.2 - - 462
+Dridja | - 170.8 125.3 11.7 - -
+Massicault | 46.6 166.5 105.4 12.0 330.5 -
+Henchir-Frendj | 47.0 190.0 134.5 14.0 385.5 -
+Montarnaud (I) | 41.8 176.0 121.0 13.4 352.2 -
+Montarnaud (II) | 39.6 173.4 122.8 17.1 352.9 -
+Fedjet-Kemaken | 53.7 204.2 121.3 15.0 394.2 -
+El-Hafsia | 75.6 234.8 162.8 12.5 485.7 -
+Mengoub | 66.4 178.5 124.3 19.5 388.7 -
+
+@season view=747 page=245 year=1923 split=6 normal=1901-1910
+img: all
+cols: aut win spr sum yr nor
+# group 1
+Grombalia | 46.9 321.4 128.3 7.7 504.3 464
+Soliman | 41.0 273.7 110.1 3.4 428.2 475
+Menzel-Temime | 58.3 196.3 94.8 13.8 363.2 -
+Nabeul | 103.6 185.9 171.8 7.4 468.7 -
+Hammamet | 91.5 210.7 148.0 8.5 458.7 -
+Kélibia | 63.0 134.5 46.5 5.5 249.5 362
+Khlédia | 37.0 193.2 133.9 10.8 374.9 -
+Aïn-el-Asker | 60.0 170.5 107.9 - - 473
+Beaucastel | 71.6 190.3 118.9 15.2 396.0 439
+# group 2
+Smindja (Depienne) | 68.1 116.9 120.7 - - -
+# Moghrane: seasons add to 364.8, Année printed 264.8: re-read on a zoomed crop, digits clear (printed misprint, kept).
+Moghrane | 50.4 164.0 139.9 10.5 264.8 520
+Val-Saint-Pierre | 60.0 197.3 130.2 8.9 396.4 -
+Zaghouan (ville) | 55.6 177.1 - 0.4 - 538
+Zaghouan (contrôle) | 72.4 188.4 167.4 7.7 435.9 -
+Aïn-Zériba | 71.8 141.3 137.4 3.9 354.4 -
+Aïn-Battaria | 24.4 137.0 157.7 3.0 322.1 -
+Val-Suzon | 69.1 138.3 153.0 8.1 368.5 -
+Zériba (Oued-el-Hammam) | 89.7 205.2 162.4 4.3 461.6 -
+Oued-Dridja | 100.5 122.8 216.3 14.4 454.0 -
+Sainte-Marie-du-Zit | 66.4 105.3 134.2 5.0 310.9 -
+# group 3
+Saouaf | 62.5 162.3 145.8 3.0 373.6 -
+Bou-Ficha | 54.3 147.9 124.1 6.5 332.8 -
+El-Kley | 77.0 44.6 163.5 6.5 291.6 -
+Enfidaville | 77.8 125.8 147.6 20.2 371.4 -
+Djeradou | 42.4 103.6 130.8 1.0 277.8 -
+Djébébina | 80.5 60.4 155.2 9.5 305.6 -
+Saint-Maurice | 73.0 141.8 176.1 2.8 393.7 -
+# Henchir-Kasbate: seasons add to 343.7, Année printed 143.6: re-read on a zoomed crop, digits clear (printed misprint, kept).
+Henchir-Kasbate | 49.0 151.1 136.1 7.5 143.6 511
+Pont-du-Fahs | 27.4 - 137.8 - - -
+Sidi-bou-Becker | 96.9 142.9 156.9 13.5 410.2 -
+Sidi-Naoui | 62.2 125.5 132.6 0.1 320.4 -
+Ben Smain | 64.2 112.9 138.5 0.0 315.6 -
+Sidi-Aouidat | 58.9 116.7 142.6 0.0 318.2 -
+Aïn-Remada | 57.8 130.1 137.8 0.0 325.7 -
+Aïn-Allega | 65.2 157.0 139.6 0.0 361.8 -
+Aïn-Fourna | 76.8 - 126.3 0.4 - -
+# group 4
+Henchir Remana | 72.4 125.9 160.7 0.2 359.2 -
+Souk Rebaa | 76.4 158.5 172.8 0.4 408.1 -
+Aïn-M'zata | 79.0 137.4 177.8 9.3 403.5 -
+
+@season view=748 page=246 year=1923 split=6 normal=1901-1910
+img: all
+cols: aut win spr sum yr nor
+# group 1
+Sidi-Saïd | 68.0 117.3 - 0.3 - -
+Henchir Schilli | - - 138.5 6.0 - -
+El-Aroussa (école) | 55.3 161.0 197.1 43.8 457.2 -
+El-Aroussa | 47.5 150.5 189.9 44.9 432.8 -
+Goussat-el-Bey | 23.6 273.3 127.5 - - -
+Gafour | 72.1 163.6 186.5 14.6 436.8 -
+Sidi-Ayed | 61.8 156.2 173.2 30.8 422.0 -
+# group 2
+Aïn-Garsa | 84.9 293.4 202.2 0.0 580.5 -
+Bou-Arada | 91.4 175.7 169.6 25.2 461.9 -
+Er-Remil-Etat | 56.8 145.1 148.4 6.7 357.0 -
+Kheniguet-ed-Deham | 59.2 147.1 168.1 9.0 383.4 -
+Loukanda | 62.0 106.0 147.0 13.0 328.0 420
+Saadia du Bargou | 147.0 186.0 240.0 8.0 581.0 573
+Sodga | 251.6 324.2 - 0.0 - 585
+Djebel-Djouggar | 96.0 165.2 165.5 13.4 440.1 475
+Salines | 83.9 150.5 203.2 22.1 459.7 -
+Henchir Berouag (Ebba-Ksour) | 125.2 149.4 191.1 - - -
+# group 3
+Le Kef | 99.2 236.7 217.0 9.0 561.9 450
+Le Ksour | 46.8 140.3 140.5 19.1 346.7 -
+Mactar | 117.0 129.1 236.3 30.2 512.6 436
+# La Kessera: seasons add to 630.2, Année printed 635.2: re-read on a zoomed crop, digits clear (kept).
+La Kessera | 172.2 180.0 235.0 43.0 635.2 -
+# group 4
+Rohia | 88.4 67.2 157.9 5.6 319.1 -
+Kef-Rebiba | - - - 10.1 - -
+Sakiet-Mine | 105.6 218.1 236.6 30.4 590.7 -
+Coucha | 78.2 214.5 247.6 30.2 570.5 -
+Kalaa-Djerda | 93.1 73.2 187.5 32.4 386.2 -
+Tadjerouine | - - - - - -
+Thala | 140.7 133.0 147.0 8.7 429.4 359
+Sbiba | - 33.2 134.9 16.5 - -
+# group 5
+Djilma | 127.0 56.0 - - - -
+Sbeïtla | 111.0 25.2 137.5 3.0 276.7 -
+Le Chambi | 44.0 25.5 103.5 0.0 173.0 -
+La Fauconnerie | 135.2 47.6 99.0 0.9 282.7 -
+Guemouda | - - - - - 115
+Besserour | 122.8 33.4 155.4 2.3 313.9 -
+El-Allem (Henriville) | 103.5 32.3 154.2 0.0 290.0 -
+Saadia | 118.3 36.3 129.3 - - -
+Kairouan | 96.0 53.3 148.5 8.0 305.8 272
+Sidi Amor-el-Kenani | - - 101.2 4.6 - -
+
+@season view=749 page=247 year=1923 split=6 normal=1901-1910
+img: all
+cols: aut win spr sum yr nor
+# group 1
+Lahouareb | - - - 18.0 - -
+El-Aouareb | 128.0 21.7 162.6 0.0 312.3 -
+Sidi Saad | - - 163.1 - - -
+Sidi-Mansour | 146.7 35.5 116.6 24.8 323.6 -
+Adjeb-el-Aioun | - 41.0 128.1 40.5 - -
+La Smala des Souassi | 106.5 41.9 62.8 1.0 212.2 -
+Akouda | 79.5 81.5 117.5 4.0 282.5 -
+Sousse | 78.9 112.5 120.4 0.6 312.4 365
+Monastir | 93.2 123.3 67.7 - - -
+# Ksour-Essaf: Eté printed —, three seasons add to 444.9 against Année 449.4 (zoomed crop, digits clear; kept).
+Ksour-Essaf | 169.2 157.0 118.7 - 449.4 -
+# Salakta: seasons add to 525.0, Année printed 425.0: re-read on a zoomed crop, digits clear (kept).
+Salakta | 136.0 280.5 108.5 0.0 425.0 -
+Mahdia | - 202.0 83.5 - - -
+# group 2
+El-Djem | 103.0 29.0 75.0 - - 263
+Triaga | 121.5 26.1 137.3 - - -
+Sfax | 167.2 46.5 39.8 0.6 254.1 199
+Saint-Michel du Sud | - 19.5 27.2 - - -
+Les Aouinets | - 15.9 10.8 0.6 - -
+Gabès (école) | 280.2 25.0 15.0 4.0 324.2 179
+Gabès (jardin d'essais) | 264.3 24.1 13.8 3.0 305.2 -
+Djerba | 222.4 125.7 31.8 2.0 381.9 239
+# Zarzis: Eté printed —, three seasons add to 408.3 against Année 408.2 (kept).
+Zarzis | 236.3 138.6 33.4 - 408.2 -
+Ben-Gardane | 52.0 94.0 18.0 1.0 165.0 206
+# group 3
+Chahal | 108.3 10.8 39.3 0.0 158.4 -
+Laurans | - 18.2 52.8 - - -
+Dolfus | 107.1 18.9 41.9 - 167.9 -
+Saint-Michel | 96.5 28.5 60.8 0.2 186.0 -
+De Nervo | 108.4 11.3 66.9 0.0 186.6 -
+Ben-Nessim | 114.8 29.3 88.2 0.4 232.7 -
+Molinos | 70.7 30.7 77.6 - 179.0 -
+Bordj-Lacroix | 106.8 22.7 50.4 - 179.9 -
+Mirabeaud | 50.9 26.6 63.8 0.2 141.5 -
+Chaffar | 125.5 34.0 13.5 0.0 173.0 -
+Maknassy | 92.5 12.5 53.5 20.3 178.8 -
+Sened | - - - 70.4 - -
+# group 4
+# Gafsa: Eté printed —, three seasons add to 51.9 against Année 51.1 (zoomed crop, digits clear; kept).
+Gafsa | 8.3 25.5 18.1 - 51.1 159
+Tabéditt | 0.0 31.6 92.0 4.0 127.6 -
+Metlaoui | 19.5 25.2 51.1 4.1 99.9 119
+Redeyef | 18.2 30.7 75.6 7.7 132.2 -
+El-Hamma de Gabès | 351.7 29.2 13.7 6.4 401.0 -
+# group 5
+Tozeur | 47.6 40.2 54.0 6.4 148.2 80
+Kébili | 93.0 29.4 17.3 - 139.7 72
+# group 6
+Matmata | 400.9 78.0 41.1 - 520.0 205
+Médenine | 105.8 118.5 18.9 5.5 248.7 112
+Tataouine | 83.1 69.2 21.0 0.5 173.8 115
+
+@rain view=750 page=248 year=1923 split=11
+img: all
+cols: m01 m02 m03 m04 m05 m06 m07 m08 m09 m10 m11 m12 myr d01 d02 d03 d04 d05 d06 d07 d08 d09 d10 d11 d12 dyr
+# group 1 (no region heading printed)
+Tabarca | 314.1 210.0 111.5 60.4 6.8 10.9 0.3 2.3 34.2 33.4 207.5 331.8 1323.2 29 23 16 13 5 5 1 2 4 5 12 24 139
+Sauvage | 271.4 247.3 122.1 83.7 6.9 10.4 - - 38.1 26.0 151.5 221.2 - 28 22 14 12 4 2 - - 4 4 8 20 -
+Aïn-Draham | 387.2 361.1 259.0 109.8 17.3 35.0 g g 26.0 25.0 86.6 431.8 1738.8 27 23 19 10 7 6 2 1 8 4 7 19 133
+El-Feïdja | 310.6 280.3 272.3 74.0 7.9 17.7 0.0 0.0 9.0 15.0 27.4 148.1 1162.3 16 16 15 8 5 4 0 0 2 3 6 13 88
+Fernana | 143.2 198.1 132.8 53.9 12.4 8.7 0.0 2.1 3.7 15.0 15.3 279.0 864.2 22 14 15 5 2 3 0 1 2 1 5 15 85
+Ghardimaou | 91.6 86.8 128.4 50.5 14.7 17.3 g 0.9 9.7 14.5 1.2 79.4 495.0 26 19 18 14 7 3 3 2 6 1 5 13 117
+La Forestière | 162.0 143.1 188.5 56.1 14.1 13.8 g 1.1 5.7 14.5 11.4 104.9 715.2 30 23 21 13 6 4 2 2 7 3 8 18 137
+# group 2
+Le Munchar | 136.9 129.1 91.1 75.3 12.4 19.9 0.0 0.0 11.3 19.3 44.1 173.0 712.4 23 21 13 10 4 6 0 0 3 2 8 18 108
+Aïn-el-Abeger | 125.5 133.7 84.8 49.5 12.3 9.1 0.0 g 11.2 27.1 41.8 171.9 666.9 22 19 13 6 3 2 0 2 4 3 6 18 98
+Béja | 114.0 154.5 113.5 72.5 14.5 16.0 0.0 0.0 17.5 23.5 28.0 160.5 714.5 23 22 18 11 6 4 0 0 7 1 6 15 113
+El-Afareg | 123.2 152.5 104.9 73.6 13.8 18.9 0.2 g 33.0 27.6 32.3 179.9 759.9 26 23 17 13 4 6 3 3 7 2 12 22 138
+Beauce Tunisienne | 108.1 108.4 85.5 68.7 8.5 6.6 0.0 0.0 3.4 14.0 26.4 131.9 561.5 17 12 10 9 3 2 0 0 2 3 7 12 77
+# group 3
+Sedjenane | 307.2 227.1 89.3 49.7 14.0 6.7 0.0 0.0 10.0 25.0 138.4 327.8 1195.2 21 18 8 6 2 1 0 0 2 2 9 16 85
+Henchir-Sria | 246.0 167.0 87.0 32.5 6.0 21.0 - - 8.0 25.0 89.0 338.0 - 19 12 5 3 2 2 - - 1 2 9 21 -
+Eddekila | 113.4 62.4 58.1 62.1 7.5 10.4 0.0 0.0 10.9 21.0 38.5 106.3 490.6 13 10 9 6 1 4 0 0 3 2 3 14 65
+Chuiggui | 114.1 87.6 56.6 64.6 5.3 9.0 - - - 17.0 27.8 116.3 - 20 13 15 10 4 5 - - - 2 4 10 -
+Bordj-Hadida | 131.4 82.0 62.9 63.1 7.5 12.7 g 0.0 21.6 17.1 38.6 117.2 554.1 19 17 15 14 4 5 1 0 4 3 9 17 108
+Québar-Labiod | 110.5 84.7 57.9 71.4 9.3 12.5 g 0.0 5.0 27.1 20.6 - - 18 17 14 12 6 6 1 0 4 6 4 - -
+Michaud | 148.6 - - - - - - - - - - - - 15 - - - - - - - - - - - -
+Bizerte (La Pêcherie) | 179.0 133.0 93.0 59.0 2.0 48.0 1.0 0.0 15.0 58.0 82.0 201.0 871.0 25 19 10 12 1 2 1 0 7 6 10 22 115
+Bizerte (Contrôle) | 162.5 104.9 72.2 62.6 1.0 19.0 1.6 0.0 9.8 39.8 78.4 157.4 709.2 21 13 9 8 1 3 2 0 1 3 8 16 85
+El-Azib (Floréal) | 182.8 124.4 70.0 64.4 3.1 0.0 0.0 0.0 10.1 24.7 56.8 167.8 704.1 22 12 6 4 1 0 0 0 4 3 6 12 70
+El-Azib (jardin d'essais) | 162.2 - 70.5 59.8 4.0 19.0 0.0 0.0 15.0 28.0 61.5 174.3 - 14 - 9 6 2 2 0 0 3 1 7 13 -
+Ras-el-Djebel | 180.9 101.5 62.0 68.5 8.5 3.0 0.0 0.0 27.3 32.2 53.0 156.2 693.1 16 10 6 8 2 1 0 0 6 3 5 17 74
+Porto-Farina | 175.1 93.7 68.4 71.1 8.2 2.5 0.0 0.0 7.8 32.5 43.0 172.1 674.4 27 18 12 11 4 2 0 0 6 4 9 25 118
+# group 4
+Tindja | 166.1 105.3 61.9 58.2 g 13.3 0.0 0.0 2.4 29.2 44.3 142.2 622.9 21 14 8 9 1 3 0 0 3 4 6 24 93
+Bechioua | 194.6 128.7 84.5 68.2 1.9 17.0 0.0 0.0 26.2 38.3 29.6 199.2 788.2 10 12 11 6 4 2 0 0 3 5 6 19 87
+Mabtouha (Saint-Victor) | 140.4 96.4 63.8 77.4 7.5 2.7 0.0 0.0 9.5 20.4 36.9 125.9 580.9 18 16 8 10 2 2 0 0 3 3 4 16 82
+Selma | 143.3 96.3 58.6 32.6 6.6 5.8 0.0 - 5.4 21.9 30.9 121.1 - 16 14 9 7 2 4 0 - 2 3 5 16 -
+Sidi-Tabet | 109.7 69.8 50.5 65.0 6.7 13.0 0.0 0.0 15.8 17.0 19.0 96.8 463.3 14 10 7 7 2 6 0 0 3 1 3 11 64
+# group 5
+Souk-el-Arba | 60.2 77.2 112.3 68.0 34.9 13.4 g g 27.5 21.5 21.2 104.5 540.7 17 18 16 10 4 5 1 1 4 1 6 13 96
+Zaouem | 65.0 100.0 102.0 66.0 17.0 17.0 0.0 0.0 16.0 26.0 16.0 134.0 559.0 18 17 13 7 3 3 0 0 3 1 6 14 85
+Les Perrières | 60.2 89.1 113.0 72.0 11.8 15.1 1.5 g 15.5 17.5 15.7 117.7 529.1 14 14 14 7 4 6 3 1 6 1 7 14 91
+Saint-Pierre | 57.6 82.5 99.8 68.4 10.0 15.8 3.0 0.0 14.3 13.7 16.5 122.9 504.5 16 13 14 7 3 4 1 0 4 1 2 15 80
+Le Thibar | 140.9 179.7 139.0 104.0 12.0 36.0 0.5 g 27.7 18.0 41.2 196.9 895.9 24 21 15 10 2 6 1 1 5 1 7 16 109

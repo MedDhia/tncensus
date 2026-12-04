@@ -1,0 +1,39 @@
+# Statistique générale de la Tunisie, édition 1927, volume bpt6k91056510
+# Chapitre VII, Instruction publique et beaux-arts. Lists a) Écoles primaires publiques and b) Écoles privées (views from 140).
+# Format: see the docstring of ../extract_education_schools.py. Typed from the native-resolution page images.
+# Musulmans (boys) is the last column of the left page, partly in the binding: typed where legible, "?" where not.
+
+@ primary_public sector=public level=primary cols=cstaff,boys,girls,genprev table=a)_Ecoles_primaires_publiques
+## views 140 141 pages 112 113
+Tunis | Garçons : Quartier Bab-Aléoua | 5 5 » » 5 | 25 86 » 82 3 » 196 | » » » » » » » | 196 187
+Tunis | Garçons : Rue Bab-el-Khadra | 11 12 » » 12 | 101 20 164 115 112 1 513 | » » » » » » » | 513 502
+Tunis | Garçons : Rue Claude-Bernard (Belvédère) | 2 2 » » 2 | 42 7 4 38 10 4 105 | » » » » » » » | 105 86
+Tunis | Garçons : Avenue Bab-Djedid | 5 6 » » 6 | 101 18 » 73 1 » 193 | » » » » » » » | 193 189
+Tunis | Garçons : Rue de Colmar | 9 10 » » 10 | 88 7 94 96 14 2 301 | » » » » » » » | 301 325
+Tunis | Garçons : Rue Dar-el-Djeld | 8 5 3 » 8 | » 399 » » » » 399 | » » » » » » » | 399 366
+Tunis | Garçons : Rue de l'Eglise | 6 6 » » 6 | 59 31 3 126 42 1 262 | » » » » » » » | 262 261
+Tunis | Garçons : Quartier de Franceville | 1 1 » » 1 | 38 11 » 2 » » 51 | » » » » » » » | 51 41
+Tunis | Garçons : Rue des Glacières | 10 11 » » 11 | 112 4 214 127 16 4 477 | » » » » » » » | 477 436
+Tunis | Garçons : Place Halfaouine | 11 8 4 » 12 | 1 498 » » » » 499 | » » » » » » » | 499 488
+Tunis | Garçons : Rue Hoche | 7 7 » » 7 | 81 10 75 117 26 6 315 | » » » » » » » | 315 313
+Tunis | Garçons : Rue d'Italie | 9 10 » » 10 | 288 3 2 133 15 1 442 | » » » » » » » | 442 406
+Tunis | Garçons : Rue de la Loire | 4 4 » » 4 | 28 » 8 46 10 » 92 | » » » » » » » | 92 133
+Tunis | Garçons : (enfantine) av. de Londres | 5 5 » » 5 | 27 2 130 55 43 » 257 | » » » » » » » | 257 228
+Tunis | Garçons : Place aux Moutons | 6 4 2 » 6 | » 245 » » » » 245 | » » » » » » » | 245 231
+Tunis | Garçons : Rue de Normandie | 6 7 » » 7 | 83 2 » 148 8 3 244 | » » » » » » » | 244 238
+Tunis | Garçons : Rue du Pacha (int. d'app.) | 3 3 1 » 4 | 6 95 » » » » 101 | » » » » » » » | 101 54
+Tunis | Garçons : Rue Sidi-Ali-Azouz | 7 5 3 » 8 | » 330 » » » » 330 | » » » » » » » | 330 340
+Tunis | Garçons : Rue Sidi-Essourdou | 7 5 1 2 8 | » 194 » » » » 194 | » » » » » » » | 194 200
+Tunis | Garçons : Rue de Suède | 3 3 » » 3 | 24 28 7 23 ? 8 93 | » » » » » » » | 93 98  # Maltais cell printed blank; 3 from the row total
+Tunis | Garçons : Rue du Trésor | 7 5 4 » 9 | » 274 » » » » 274 | » » » » » » » | 274 281
+Tunis | Garçons : Rue du Tribunal | 13 10 4 » 14 | » 632 » » » » 632 | » » » » » » » | 632 602
+Tunis | Garçons : Rue de Tripoli | 2 1 » 1 2 | 38 1 » 25 » » 64 | 19 » » 8 » » 27 | 91 90
+Tunis | Filles : Ecole Paul-Cambon | 13 18 » 12 30 | » » » » » » » | 286 » 138 50 7 10 491 | 491 465
+Tunis | Filles : Rue Arago | 11 11 » 1 12 | » » » » » » » | 109 » 243 102 60 1 515 | 515 537
+Tunis | Filles : (enfantine) Rue Arago | 3 3 » » 3 | 1 » » » » » 1 | 45 » 90 22 23 2 182 | 183 184
+Tunis | Filles : Quartier Bab-Aléoua | 6 7 » » 7 | » » » » » » » | 74 12 » 104 12 » 202 | 202 192
+Tunis | Mixte : (enfantine) Quart. Bab-Aléoua | 4 3 » 1 4 | 35 10 » 68 5 » 118 | 35 4 » 49 3 » 91 | 209 220
+Tunis | Filles : Avenue Bab-Djedid | 11 10 » 1 11 | 18 2 » 5 » 1 26 | 212 54 2 139 7 7 421 | 447 420
+Tunis | Filles : Rue Bab-el-Khadra | 10 10 » » 10 | » » » » » » » | 55 3 225 88 47 » 418 | 418 461
+Tunis | Filles : Rue Bab-Souika | 11 12 » 6 18 | 6 3 3 6 » » 18 | 72 26 234 105 26 5 468 | 486 553
+AREPORTER | A reporter | 216 209 22 24 255 | 1202 ? 704 1285 308 31 6442 | 907 99 932 667 185 25 2815 | 9257 9127
