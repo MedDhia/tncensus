@@ -2258,14 +2258,18 @@ Espèce ovine;export | 2196087 152154 871152 4037104 714360 2029470 3184065 1560
 Espèce caprine;import | 12730 28080 8668 74315 248910 450790 45870 160552 103211
 Espèce caprine;export | 144 144 9 334 554 3707 33680 949 17315
 Espèce porcine;import | 80 800 150 4800 10285 8415 1571 4890 3231
-Espèce porcine;export | 157700 60400 214100 1803290 2766600 1211600 171560 1211186 691370
+Espèce porcine;export | 157700 60400 214100 1803200 2766600 1211600 171560 1211180 691370
 Volailles;import | 321 88 95 105 850 75 517 242 380
 Volailles;export | 7847 22181 20360 56390 57759 77425 125269 46823 86046
+# f327 value averages failing (mulassière, bovine, caprine import; mulassière export) are printed
+# inconsistencies: years re-read; where two averages fail they agree with each other.
 # f327 checks: several printed averages disagree with the printed years (e.g. Espèce asine import quantity
 # 1913-1917 printed 22, the years 86 18 7 3 7 give 24.2; Espèce caméline export 1918-1922 printed 321 for 230.8).
 # Every year of the failing lines was re-read on 1.3-4x crops of f326-327; the quantities also agree with the
 # c) TOTAL lines (f328-333), so the printed averages are wrong, not the years. Mulassière import value 1919:
 # last digit damaged (2.188.23?, read 2).
+# Espèce porcine export value 1920 1.803.200 and average 1918-1922 1.211.180: final 0 half-broken (looks like 9 / 6);
+# re-read at 8x, corrected from 1803290 / 1211186 (the years then give both printed averages exactly).
 
 # c) Importation et exportation par pays de provenance et de destination. Heading of each box printed across
 # the spread ("Espèce" on the even view, "Chevaline (par têtes)" on the odd view, over the export box).
@@ -2345,6 +2349,8 @@ Italie | 0 0 0 0 0 0 0 0 0 0
 Autres pays | 3 2 0 0 2 0 0 0 4 0
 TOTAL | 30014 7154 25215 2180 216 365 147 209 2089 10782
 
+# Espèce ovine imports 1921: the countries (2+30.134+8+560) sum to 30.704, TOTAL and a) print 30.702 (1.4x crop,
+# printed so).
 @product_by_country view=330 page=306 group=live_animals product="Espèce ovine" flow=import unit=têtes heading="Espèce Ovine (par têtes)"
 img: all
 cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
@@ -2457,6 +2463,8 @@ Laines;Quint;export | 6171 6682 21124 11434
 Soies;Quint;import | 676 434 573 610
 Soies;Quint;export | 70 21 79 43
 
+# f335 averages failing, printed inconsistencies (years re-read at 1-6x and equal to the c) TOTALs, f334-337):
+# Laines export 1913-1917 5.935 and 1913-1922 3.846; Soies export 1913-1917 60 and 1918-1922 59.
 @product_trade view=335 page=311 group=animal_spoils measure=quantity
 img: all
 cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
@@ -2477,6 +2485,8 @@ Laines;export | 834882 922363 3368346 1776355
 Soies;import | 949393 539666 899565 1209412
 Soies;export | 224704 66528 253536 138336
 
+# f335 Peaux brutes export value averages 1913-1917 3.380.092 and 1913-1922 4.929.086 agree with each other
+# but not with the years (90.000 lower over 1913-1917); years re-read, printed inconsistency.
 @product_trade view=335 page=311 group=animal_spoils measure=value
 img: all
 cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
@@ -2670,6 +2680,8 @@ Poissons conservés, marinés ou autrement préparés (y compris les thons et bo
 Eponges (y compris les colis postaux);Kilos;import | 9777 25717 14967 3678
 Eponges (y compris les colis postaux);Kilos;export | 216872 111518 139814 150771
 
+# f341 averages failing, printed inconsistencies (years = the c) TOTALs, re-read): Poissons secs export
+# 1918-1922 292.410 (years give 292.430,2); Éponges import 1918-1922 33.706 and 1913-1922 22.356.
 @product_trade view=341 page=317 group=fisheries measure=quantity
 img: all
 cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
@@ -2848,6 +2860,9 @@ Haricots et autres farineux;Quint;export | 1929 812 959 742
 Pommes de terre;Quint;import | 84184 102067 88699 81095
 Pommes de terre;Quint;export | 482 857 214 240
 
+# f345 averages failing, printed inconsistencies (years re-read, = the c) TOTALs): Blé export 1918-1922 353.104
+# (years 373.104); Avoine import 1913-1917 1.262; Maïs import 1913-1922 228.111 (twice the mean); Haricots export
+# 1918-1922 2.007 and 1913-1922 1.507; Pommes de terre import 1918-1922 10.336 and 1913-1922 46.334.
 @product_trade view=345 page=321 group=cereals measure=quantity
 img: all
 cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
@@ -2904,6 +2919,9 @@ Haricots et autres farineux;export | 99478 42534 53267 38612
 Pommes de terre;import | 821933 1076185 1225961 1698362
 Pommes de terre;export | 9635 17131 4289 4794
 
+# f347 averages failing, printed inconsistencies (years re-read at 1x-1.2x; in each pair the two averages agree
+# with each other): Blé import 1913-1917/1913-1922, Semoules en pâtes import 1913-1917/1913-1922, Orge import
+# 1918-1922/1913-1922, Maïs import 1913-1917/1913-1922; Pois chiches export 1913-1917 43.479 (years 43.480,8).
 @product_trade view=347 page=323 group=cereals measure=value
 img: all
 cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
@@ -3179,6 +3197,8 @@ Amandes;quint.;export | 4881 1357 5632 4419
 Graine de lin;quint.;import | 36 47 8 5
 Graine de lin;quint.;export | 17713 4481 12911 2937
 
+# f355 Dattes dégla export average 1913-1922 printed 6.360 (years give 13.359,8; the other two averages fit):
+# printed inconsistency.
 @product_trade view=355 page=331 group=fruits_seeds measure=quantity
 img: all
 cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
@@ -3207,6 +3227,9 @@ Amandes;export | 610154 169667 704045 552372
 Graine de lin;import | 1856 2119 480 480
 Graine de lin;export | 708531 188195 542283 123349
 
+# f355 value averages failing, printed inconsistencies (years re-read): Figues export and Amandes export
+# 1918-1922/1913-1922 (small differences, the two averages agree); Graine de lin export 1913-1922 891.065
+# (years 881.064,7).
 @product_trade view=355 page=331 group=fruits_seeds measure=value
 img: all
 cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
@@ -3347,6 +3370,8 @@ Huile d'olive (y compris les colis postaux);export | 16966596 16744757 9183191 1
 Huile de grignons;import | 0 0 0 101
 Huile de grignons;export | 1794782 1273603 484543 422773
 
+# f361 Huile d'olive export value averages: 1913-1917 16.984.410 (years 16.978.410,2) and 1913-1922 printed
+# 11.428.715 (years 31.425.714,6; leading digit misprinted): printed inconsistencies, years re-read.
 @product_trade view=361 page=337 group=vegetable_oils measure=value
 img: all
 cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
@@ -3471,6 +3496,8 @@ Fourrages;import | 19030 64112 184000 156698 49744 352220 28586 161355 94970
 Fourrages;export | 189384 492097 679443 633219 542139 101143 250607 489608 370108
 Vins ordinaires;import | 8995 275265 614752 753135 704315 598033 35515 589100 312307
 Vins ordinaires;export | 2654970 3732870 8888030 18412845 13987245 20801850 2208876 13164568 7686722
+# f363 also: Bois export 1918-1922 56.289 / 1913-1922 70.678 and Alfa export 1913-1922 289.634 disagree with the
+# re-read years (printed inconsistencies); a) Bois export 1920 prints 100.380, the c) TOTAL (f365) 100.389.
 # f363 averages: Bois import 1918-1922 printed 247.825 (the years, also printed as c) TOTALs, give 308.864) and
 # Henné export 1918-1922 printed 1.745 (years give 1.145): printed averages wrong; years re-read, printed so.
 
@@ -3488,6 +3515,7 @@ Suède | 148170 55347 11444 28050 13910 0 55910 99928 23090 47950
 Autres pays | 6502 9576 3909 10742 14783 12669 28283 47898 9734 77299
 TOTAL | 530119 456352 120301 229897 151921 108999 222003 454031 341194 418092
 
+# Bois exports 1920: the countries and TOTAL give 100.389, a) (f363, 4x crop) prints 100.380: printed so.
 @product_by_country view=365 page=341 group=other_vegetal product="Bois" flow=export unit=quintaux heading="Bois (en quintaux)"
 img: all
 cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
@@ -3760,6 +3788,10 @@ Minerai de plomb;quint;export | 628188 326430 155765 301631
 Minerai de zinc;quint;import | 0 0 0 0
 Minerai de zinc;quint;export | 332949 150450 0 126668
 
+# f375 averages failing, printed inconsistencies (years re-read, = the c) TOTALs): Minerai de fer import
+# 1913-1917 32.591; Minerai de plomb import 1918-1922/1913-1922. Minerai de plomb export 1920: a) prints 71.838
+# while the c) TOTAL and the countries (f377) give 71.888, which both printed averages (70.653, 192.590) fit:
+# the a) 1920 cell is the misprint, proven by the c) TOTAL and the averages; typed as printed.
 @product_trade view=375 page=351 group=mining measure=quantity
 img: all
 cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
@@ -3784,6 +3816,8 @@ Minerai de plomb;export | 10679196 5353452 2554546 4946748
 Minerai de zinc;import | 0 0 0 0
 Minerai de zinc;export | 4994235 1549635 0 1304680
 
+# f375 value averages failing, printed inconsistencies (years re-read): Phosphates export 1918-1922/1913-1922,
+# Minerai de fer export all three, Minerai de plomb import 1918-1922/1913-1922 (+1,6 / +1,2).
 @product_trade view=375 page=351 group=mining measure=value
 img: all
 cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
@@ -4370,7 +4404,7 @@ Tripoli | 33 26 19 27 20 26 14 3 2 10
 Autres pays | 30 3 0 0 4 66 37 56 1 72
 TOTAL | 1854 1490 1517 938 449 667 852 866 361 531
 
-# Peaux tannées exports 1920: TOTAL 324 (= the countries) against a) 323.
+# Peaux tannées exports 1920: the countries (64+60+72+127) and a) give 323, TOTAL prints 324 (re-read, printed so).
 @product_by_country view=393 page=369 group=leather product="Peaux tannées ou mégissées" flow=export unit=quintaux heading="Peaux tannées ou mégissées (en quintaux)"
 img: all
 cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
@@ -4399,7 +4433,7 @@ Tripoli | 11 9 4 11 1 1 2 2 9 11
 Autres pays | 144 84 5 11 1 4 35 738 54 15
 TOTAL | 1999 1847 581 1268 1014 834 1107 2067 630 866
 
-# Ouvrages en peau exports 1920: TOTAL 141 (= the countries) against a) 140.
+# Ouvrages en peau exports 1920: the countries (28+58+33+14+7) and a) give 140, TOTAL prints 141 (re-read, printed so).
 @product_by_country view=395 page=371 group=leather product="Ouvrages en peau ou en cuir" flow=export unit=quintaux heading="Ouvrages en peau ou en cuir (en quintaux)"
 img: all
 cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
@@ -4588,8 +4622,10 @@ Savons;quint;export | 10532 9179 11304 13189
 Ouvrages de sparterie;quint;import | 28 31 0 5
 Ouvrages de sparterie;quint;export | 18082 21170 11108 21198
 
-# Averages failing on f401 (years re-read on 0.75x-4x crops): Sparterie export quantity 1918-1922 11.402 and
-# 1913-1922 14.623 (they imply 20.808 for 1918, printed 20.890 and 20.800 in c)); Savons import value 1913-1917
+# Sparterie export quantity 1918 on f401 reads 20.800 at 6x (middle 0 broken; was typed 20890): with the c) TOTAL
+# 7.409 for 1919 the years give the printed averages 11.402 and 14.623; the a) 1919 cell prints 7.400 (clear),
+# so a) 1919 is the misprint, proven by the c) TOTAL and both averages. Other averages failing on f401 (years
+# re-read on 0.75x-4x crops, printed inconsistencies): Savons import value 1913-1917
 # 1.228.044 (+51 over five years); Sparterie import value 1918-1922 54.821 (+896) and export value 1474.426
 # (+4.001); each 1913-1922 average follows its 1918-1922 one.
 @product_trade view=401 page=377 group=other_manufactures measure=quantity
@@ -4598,7 +4634,7 @@ cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
 Savons;import | 9155 5691 4601 14007 11726 17514 18694 10708 14701
 Savons;export | 17985 4992 26615 6409 15507 18010 12438 14306 13372
 Ouvrages de sparterie;import | 7 2 0 148 76 709 14 187 101
-Ouvrages de sparterie;export | 17661 20890 7400 8073 7203 13525 17844 11402 14623
+Ouvrages de sparterie;export | 17661 20800 7400 8073 7203 13525 17844 11402 14623
 
 @product_trade view=400 page=376 group=other_manufactures measure=value
 img: all
@@ -4649,8 +4685,8 @@ Tripoli | 2127 2322 1982 3526 15 730 3828 2258 6707 4064
 Autres pays | 27 35 2 0 13 67 30 417 47 15
 TOTAL | 10532 9179 11304 13189 17985 4992 26615 6409 15507 18010
 
-# Sparterie exports: 1918 TOTAL 20.800 (= the countries) against a) 20.890; 1919 TOTAL 7.409 (= the countries)
-# against a) 7.400; 1921 the countries sum to 5.203 (France 3.683, clear), TOTAL and a) print 7.203.
+# Sparterie exports: 1918 TOTAL 20.800 = the countries = a) (a) re-read); 1919 TOTAL 7.409 (= the countries)
+# against a) 7.400 (printed inconsistency; the a) averages fit 7.409); 1921 the countries sum to 5.203 (France 3.683, clear), TOTAL and a) print 7.203.
 @product_by_country view=403 page=379 group=other_manufactures product="Ouvrages de sparterie" flow=export unit=quintaux heading="Ouvrages de sparterie (en quintaux)"
 img: all
 cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922

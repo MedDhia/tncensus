@@ -2,13 +2,13 @@
 
 *Navigation: movement of ships, by port.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 404, f428, p. 405, f429; sgt1923 (`bpt6k9105649x`): p. 416, f918, p. 417, f919; sgt1924 (`bpt6k9105649x`): p. 432, f1422, p. 433, f1423.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 404, f428, p. 405, f429; sgt1923 (`bpt6k9105649x`): p. 416, f918, p. 417, f919; sgt1924 (`bpt6k9105649x`): p. 432, f1422, p. 433, f1423; sgt1925 (`bpt6k9105650k`): p. 466, f490, p. 467, f491; sgt1926 (`bpt6k9105650k`): p. 436, f1000, p. 437, f1001; sgt1927 (`bpt6k91056510`): p. 434, f462, p. 435, f463.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 630. Years: 1922, 1923, 1924.
+Rows: 1260. Years: 1922, 1923, 1924, 1925, 1926, 1927.
 
 Units: as printed (ships, tonneaux de jauge, tonnes, passengers, head). value_type: count.
 
@@ -43,7 +43,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 373; passed: 365; failed: 8.
+- Checks against printed totals and identities: 748; passed: 728; failed: 20.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -55,6 +55,18 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1924 Sfax tonnage: entries + exits = combined: cells give 1308499, printed 1908499 (difference 600000)
   - sgt1924 E.passengers: sum of lines = Totaux: cells give 63316, printed 68316 (difference 5000)
   - sgt1924 Bizerte passengers: entries + exits = combined: cells give 11796, printed 16796 (difference 5000)
+  - sgt1925 E.ships: sum of lines = Totaux: cells give 9682, printed 9782 (difference 100)
+  - sgt1925 Sousse ships: entries + exits = combined: cells give 1230, printed 1330 (difference 100)
+  - sgt1927 S.ships: sum of lines = Totaux: cells give 9431, printed 9325 (difference -106)
+  - sgt1927 Bizerte ships: entries + exits = combined: cells give 1112, printed 1012 (difference -100)
+  - sgt1927 Houmt-Souk ships: entries + exits = combined: cells give 1345, printed 1339 (difference -6)
+  - sgt1927 E.tonnage: sum of lines = Totaux: cells give 4381619, printed 4376619 (difference -5000)
+  - sgt1927 Houmt-Souk tonnage: entries + exits = combined: cells give 173004, printed 168004 (difference -5000)
+  - sgt1927 S.passengers: sum of lines = Totaux: cells give 73475, printed 73486 (difference 11)
+  - sgt1927 Mahdia passengers: entries + exits = combined: cells give 346, printed 366 (difference 20)
+  - sgt1927 Aghir passengers: entries + exits = combined: cells give 768, printed 759 (difference -9)
+  - sgt1927 R.livestock: sum of lines = Totaux: cells give 22958, printed 22953 (difference -5)
+  - sgt1927 Gabès livestock: entries + exits = combined: cells give 94, printed 99 (difference 5)
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
@@ -67,6 +79,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (6 printings): sgt1922 f428, sgt1922 f429, sgt1923 f918, sgt1923 f919, sgt1924 f1422, sgt1924 f1423.
+- Read cell by cell on the page images (12 printings): sgt1922 f428, sgt1922 f429, sgt1923 f918, sgt1923 f919, sgt1924 f1422, sgt1924 f1423, sgt1925 f490, sgt1925 f491, sgt1926 f1000, sgt1926 f1001, sgt1927 f462, sgt1927 f463.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

@@ -2,13 +2,13 @@
 
 *Weights and measures: first and periodic verification of instruments.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 401, f425, p. 402, f426; sgt1923 (`bpt6k9105649x`): p. 413, f915, p. 414, f916; sgt1924 (`bpt6k9105649x`): p. 429, f1419, p. 430, f1420.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 401, f425, p. 402, f426; sgt1923 (`bpt6k9105649x`): p. 413, f915, p. 414, f916; sgt1924 (`bpt6k9105649x`): p. 429, f1419, p. 430, f1420; sgt1925 (`bpt6k9105650k`): p. 463, f487, p. 464, f488; sgt1926 (`bpt6k9105650k`): p. 433, f997, p. 434, f998; sgt1927 (`bpt6k91056510`): p. 431, f459, p. 432, f460.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 368. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924.
+Rows: 653. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927.
 
 Units: counts as printed (see `unit`); fees and stamp duty in francs with centimes; never converted. value_type: mixed.
 
@@ -38,7 +38,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 93; passed: 88; failed: 5.
+- Checks against printed totals and identities: 186; passed: 179; failed: 7.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -47,8 +47,10 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1923 p.413 (f915) weights_a renovated: lines vs Totaux: cells give 8667, printed 9667 (difference 1000)
   - sgt1923 p.413 (f915) weights_a tunis_1_2: admitted = made_tunisia + renovated + imported + -refused: cells give 15001, printed 16001 (difference 1000)
   - sgt1924 p.429 (f1419) weights_b adjusted: lines vs Totaux: cells give 22005, printed 22004 (difference -1)
+  - sgt1925 p.463 (f487) weights_b taxes: lines vs Totaux: cells give 263613.75, printed 263615.75 (difference 2.00)
+  - sgt1926 p.433 (f997) weights_b taxes: lines vs Totaux: cells give 279624.19, printed 279624.30 (difference 0.11)
 
-- Overlapping printings: 198 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 495 cell comparisons with other editions printing the same cell; 0 differences.
 
 - Flagged cells: total_mismatch: 2.
 
@@ -57,6 +59,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (9 printings): sgt1922 f425, sgt1922 f425, sgt1922 f426, sgt1923 f915, sgt1923 f915, sgt1923 f916, sgt1924 f1419, sgt1924 f1419, sgt1924 f1420.
+- Read cell by cell on the page images (18 printings): sgt1922 f425, sgt1922 f425, sgt1922 f426, sgt1923 f915, sgt1923 f915, sgt1923 f916, sgt1924 f1419, sgt1924 f1419, sgt1924 f1420, sgt1925 f487, sgt1925 f487, sgt1925 f488, sgt1926 f997, sgt1926 f997, sgt1926 f998, sgt1927 f459, sgt1927 f459, sgt1927 f460.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

@@ -2,13 +2,13 @@
 
 *Navigation: shipping on the coast, goods and passengers, by year.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 408, f432; sgt1923 (`bpt6k9105649x`): p. 420, f922; sgt1924 (`bpt6k9105649x`): p. 436, f1426.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 408, f432; sgt1923 (`bpt6k9105649x`): p. 420, f922; sgt1924 (`bpt6k9105649x`): p. 436, f1426; sgt1925 (`bpt6k9105650k`): p. 470, f494; sgt1926 (`bpt6k9105650k`): p. 440, f1004; sgt1927 (`bpt6k91056510`): p. 438, f466.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 72. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924.
+Rows: 90. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927.
 
 Units: ships, tonnes, passengers, as printed. value_type: count.
 
@@ -38,22 +38,22 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 17; passed: 16; failed: 1.
+- Checks against printed totals and identities: 35; passed: 34; failed: 1.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
   - sgt1923 p.420 (f922) nav_yearly 1923 S.goods = TOTAUX of a) par port: cells give 3626904, printed 3616904 (difference -10000)
 
-- Overlapping printings: 108 cell comparisons with other editions printing the same cell; 1 differences.
+- Overlapping printings: 270 cell comparisons with other editions printing the same cell; 1 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
-| 1923 / exits / goods | sgt1923 | 3616904 | sgt1924 | 3626904 |
+| 1923 / exits / goods | sgt1923 | 3616904 | sgt1927 | 3626904 |
 
 - Flagged cells: none.
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (3 printings): sgt1922 f432, sgt1923 f922, sgt1924 f1426.
+- Read cell by cell on the page images (6 printings): sgt1922 f432, sgt1923 f922, sgt1924 f1426, sgt1925 f494, sgt1926 f1004, sgt1927 f466.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

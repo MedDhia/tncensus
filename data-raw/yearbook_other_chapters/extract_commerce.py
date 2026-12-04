@@ -27,10 +27,11 @@ from yb_tables import (COMMON, fmt_val, check_col_totals, check_row, EDITIONS, O
 CHAPTER = "Commerce et navigation"
 SCRIPT = "extract_commerce.py"
 PREFIX = "commerce"
-EDITIONS_DONE = ["sgt1922", "sgt1923", "sgt1924"]
+EDITIONS_DONE = ["sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927"]
 
 # chapter title view .. last view before the next chapter (Colonisation), confirmed on the images
-CHAPTER_VIEWS = {"sgt1922": (281, 436), "sgt1923": (771, 926), "sgt1924": (1275, 1430)}
+CHAPTER_VIEWS = {"sgt1922": (281, 436), "sgt1923": (771, 926), "sgt1924": (1275, 1430), "sgt1925": (343, 498),
+                 "sgt1926": (853, 1008), "sgt1927": (315, 470)}
 
 FLOW = {"import": "Importation", "export": "Exportation"}
 PRODUCT_CLASS = {"animal": "Matières animales", "vegetal": "Matières végétales", "mineral": "Matières minérales",
@@ -760,6 +761,16 @@ EXPORT_ROWS = {
     "parcels_sponges": ("Colis postaux", "Eponges"),
     "parcels_olive_oil": ("Colis postaux", "Huiles d'olive"),
     "horse_tax": ("", "Taxes de sortie sur les jeunes chevaux"),
+    "piglets": ("Bêtes de somme exportées à destination de l'étranger", "Porcelets"),
+    "animal_other": ("", "Autres produits et dépouilles d'animaux"),
+    "poultry_dead": ("", "Volailles et pigeons morts"),
+    "tuna_salted": ("", "Thon salé"), "tuna_oil": ("", "Thon à l'huile"), "boutargue": ("", "Boutargues"),
+    "fish_dried": ("", "Poissons secs, salés ou fumés"), "fish_preserved": ("", "Poissons conservés ou marinés"),
+    "lobster": ("", "Langoustes"), "dates_degla": ("", "Dattes degla"), "dates_other": ("", "Dattes autres"),
+    "pepper": ("", "Piment"), "colonial_goods": ("", "Denrées coloniales"),
+    "resin_essences": ("", "Essences résineuses"), "sea_salt": ("", "Sel marin"),
+    "other_products": ("", "Autres produits"), "parcels_dates_degla": ("Colis postaux", "Dattes degla"),
+    "parcels_dates_other": ("Colis postaux", "Dattes autres"), "parcels_other": ("Colis postaux", "Autres produits"),
 }
 EXPORT_LABEL_ED = {("sgt1924", "butter_cheese"): "Beurre, fromages et graisses"}
 EXP_DIMS = ["product_group_fr", "product", "product_fr", "measure", "measure_fr", "unit"]
@@ -953,8 +964,15 @@ SHIP_FLAG = {"Français": "france", "Italien": "italy", "Anglais": "united_kingd
              "Japonais": "japan", "Péruvien": "peru", "Egyptien": "egypt", "Marocain": "morocco",
              "Dantzikois": "danzig", "Esthonien": "estonia", "Roumain": "romania", "Canadien": "canada",
              "Finlandais": "finland", "Bulgare": "bulgaria", "Turc": "turkey", "Panama": "panama",
-             "Argentin": "argentina", "Persan": "persia"}
-PROPULSION = {"vapeurs": "steam", "voiliers": "sail", "mixtes": "mixed"}
+             "Argentin": "argentina", "Persan": "persia",
+             # sgt1925-27 print country names instead of adjectives
+             "Italie": "italy", "France": "france", "Grande-Bretagne": "united_kingdom", "Espagne": "spain",
+             "Norvège": "norway", "Allemagne": "germany", "Yougo-Slavie": "yugoslavia", "Tunisie": "tunisia",
+             "Grèce": "greece", "Hollande": "netherlands", "Danemark": "denmark", "Suède": "sweden",
+             "Portugal": "portugal", "Belgique": "belgium", "Japon": "japan", "Etats-Unis": "united_states",
+             "Finlande": "finland", "Tchéco-Slovaquie": "czechoslovakia", "Pologne": "poland",
+             "Roumanie": "romania", "Esthonie": "estonia", "Dantzig (Ville libre)": "danzig", "Pérou": "peru"}
+PROPULSION = {"vapeurs": "steam", "voiliers": "sail", "mixtes": "mixed", "ensemble": "all"}
 FLAG_MISPRINTS = {
     ("sgt1922", "Italien.mixtes", "E.tonnage"): "printed 8.534; combined - exits and the column TOTAUX give 6.534",
     ("sgt1922", "Italien.voiliers", "S.passengers"): "printed 667; combined - entries gives 657 (column TOTAUX "
@@ -1603,12 +1621,27 @@ OW_DOC = {
     "unit": "`thousand_quintals` (oil a, b), `thousand_hectolitres` (wine a, b), `kilograms`, `hectolitres`, "
             "`kilograms_per_inhabitant`, `litres_per_inhabitant` (c), as printed",
     "value": "as printed; balance and campaign signed (+ = excess of imports, - = excess of exports)",
-    "flag": "always empty in this table",
+    "flag": "empty or `row_realigned` (see notes)",
 }
 
 
+# b) wine, sgt1925-1927: the figure lines of the first page are printed one row out of step with the year labels
+# (the five lines of sgt1925 f476 read, labels 1915-1919, the harvests 1919, 1915, 1916, 1917, 1918; sgt1926
+# f986 labels 1916-1919 hold 1915-1918 and 1919 is not printed; sgt1927 f448 labels 1917-1919 hold 1916-1918).
+# sgt1922-1924 and the agriculture chapter's wine production (125.000, 450.000, 432.200, 608.106, 444.157 hl for
+# 1915-1919) fix the true years. (edition, product, printed label) -> harvest; stored realigned, `row_realigned`.
+OW_REALIGN = {("sgt1925", "wine", 1915): 1919, ("sgt1925", "wine", 1916): 1915, ("sgt1925", "wine", 1917): 1916,
+              ("sgt1925", "wine", 1918): 1917, ("sgt1925", "wine", 1919): 1918,
+              ("sgt1926", "wine", 1916): 1915, ("sgt1926", "wine", 1917): 1916, ("sgt1926", "wine", 1918): 1917,
+              ("sgt1926", "wine", 1919): 1918,
+              ("sgt1927", "wine", 1917): 1916, ("sgt1927", "wine", 1918): 1917, ("sgt1927", "wine", 1919): 1918}
+# printings misprinted in the latest edition and passed over in the selection (checked, compared in the notes):
+# sgt1927 f447 olive oil 1922 production printed 480 (480 - 137 = 343, remaining printed 43); sgt1923-1926 print 180.
+OW_SKIP = {("sgt1927", "olive_oil", "production", 1922)}
+
+
 def build_oil_wine(secs, write):
-    recs, used, a, b, avgs = [], [], {}, {}, {}
+    recs, used, a, b, avgs, bp = [], [], {}, {}, {}, {}
     for s in secs:
         if not s["table"].startswith("oil_wine_"):
             continue
@@ -1623,14 +1656,20 @@ def build_oil_wine(secs, write):
                     m, period, year, unit = r["label"], c, int(c[:4]), OW_UNIT[(prod, "ab")]
                     a[(ed, prod, m, year)] = cell.value
                 elif tab == "oil_wine_stocks":
-                    m, period, year, unit = c, r["label"], int(r["label"]), OW_UNIT[(prod, "ab")]
+                    year = OW_REALIGN.get((ed, prod, int(r["label"])), int(r["label"]))
+                    m, period, unit = c, str(year), OW_UNIT[(prod, "ab")]
                     b[(ed, prod, m, year)] = cell.value
+                    bp[(ed, prod, m, int(r["label"]))] = cell.value   # as printed (c) is computed from it)
+                    if (ed, prod, m, year) in OW_SKIP:
+                        continue
                 else:
                     m, period, year, unit = "avg_consumption_" + c, s["period"], int(s["period"][5:]), OW_UNIT[(prod, c)]
                 recs.append({"census": ed, "table_id": tab, "gallica_ark": s["ark"], "source_page": s["page"],
                              "gallica_view": s["view"], "year": year, "period": period, "product": prod,
                              "product_fr": OW_PRODUCT[prod], "measure": m, "measure_fr": OW_MEASURE[m],
-                             "unit": unit, "value": cell.value, "flag": cell.flag})
+                             "unit": unit, "value": cell.value,
+                             "flag": cell.flag or ("row_realigned" if tab == "oil_wine_stocks" and
+                                                   (ed, prod, int(r["label"])) in OW_REALIGN else "")})
     for (ed, prod, m, y), v in sorted(a.items()):
         if m == "balance":
             CHK.eq(T_OW, f"{ed} {prod} {y}-{y + 1}: balance = import - export",
@@ -1649,7 +1688,7 @@ def build_oil_wine(secs, write):
     for r in recs:
         if r["measure"] == "avg_consumption_total":
             y0, y1 = int(r["period"][:4]), int(r["period"][5:])
-            vals = [b[(r["census"], r["product"], "remaining", y)] for y in range(y0, y1 + 1)]
+            vals = [bp[(r["census"], r["product"], "remaining", y)] for y in range(y0, y1 + 1)]
             mult = 100000 if r["product"] == "olive_oil" else 1000
             CHK.eq(T_OW, f"{r['census']} {r['product']}: average consumption {r['period']} = mean of the b) "
                    f"remaining column, in {r['unit']}", sum(vals) * mult / len(vals), r["value"])
@@ -1668,7 +1707,7 @@ def build_oil_wine(secs, write):
             "Olive oil and wine: imports and exports by commercial campaign, stocks available after each harvest, "
             "and average consumption. Printed titles: *Huile d'olive (1)* and *Vins*, each with *a) Importation et "
             "exportation par campagne commerciale*, *b) Stoks disponibles* and *c) Consommation moyenne des années "
-            "1912 à 1921* (sgt1922; sgt1923 1913 à 1922, sgt1924 1914 à 1923). Footnotes (translated): olive oil "
+            "1912 à 1921* (sgt1922; each later edition one year later, sgt1927 1917 à 1926). Footnotes (translated): olive oil "
             "(1) not including oils and *grignons* (pomace); wine a) (1) exports include those of the Navy; the "
             "sign + indicates the excess of imports over exports, the sign -, the excess of exports over imports; "
             "olive oil b) (1) the harvest considered is the one beginning at the end of the year and continuing "
@@ -1682,11 +1721,11 @@ def build_oil_wine(secs, write):
             "the oil per capita figure as *7,046* (kilograms, decimal comma); sgt1923 and sgt1924 print 7.",
             "Explanation of the failed checks (cells re-read on native-resolution crops of f412-415, f902-905 and "
             "f1406-1409; each line typed separately from its own edition's images). Olive oil 1919: production 165, "
-            "campaign - 20, remaining printed 135 (165 - 20 = 145), identically in all three editions; the campaign "
+            "campaign - 20, remaining printed 135 (165 - 20 = 145), identically in all six editions; the campaign "
             "agrees with a) (1919-1920 export 20) and the printed c) totals (14.590.000, 14.530.000, 14.680.000 kg) "
             "agree with the remaining column as printed (135), so the production figure (or the remaining figure "
             "from which consumption was computed) is misprinted; the table does not decide which, nothing flagged. "
-            "Wine 1916: production 450, campaign - 212, remaining printed 288 (450 - 212 = 238), in all three "
+            "Wine 1916: production 450, campaign - 212, remaining printed 288 (450 - 212 = 238), in all six "
             "editions; sgt1923 and sgt1924 c) totals agree with 288, so the same remark applies. sgt1922 wine c) "
             "total printed 218.800 hl while the ten remaining figures 1912-1921 average 226.000 (221.000 with 238 "
             "for 1916): not explained by any single cell, kept as printed. Failed average checks (three, all "
@@ -1695,6 +1734,17 @@ def build_oil_wine(secs, write):
             "sgt1924) average 2,4 and 1,2; the balance average 1913-14/1917-18 (printed - 128) equals the printed "
             "export average 129 minus that import average 1, so the printer averaged a different import figure; the "
             "yearly cells stand. No figure is flagged since averages are not stored.",
+            "Wine b), sgt1925-1927: the five figure lines of the first page are printed one row out of step with "
+            "the harvest labels. sgt1925 f476 prints, against the labels 1915-1919, the lines of the harvests 1919, "
+            "1915, 1916, 1917 and 1918; sgt1926 f986 prints the 1915-1918 lines against the labels 1916-1919 (the "
+            "1919 line is not printed); sgt1927 f448 prints the 1916-1918 lines against 1917-1919. The harvests "
+            "are fixed by sgt1922-1924 and by the wine production of the agriculture chapter (125.000, 450.000, "
+            "432.200, 608.106 and 444.157 hl for 1915-1919), and the realigned campaign column then agrees with a) "
+            "in every edition. These printings are stored under their true harvest, flagged `row_realigned`; c) "
+            "was checked against the remaining column as printed.",
+            "Olive oil b) 1922: sgt1927 f447 prints the production 480 (re-read on a zoomed crop) where sgt1923-"
+            "1926 print 180; 480 - 137 = 343 against the printed remaining 43, while 180 - 137 = 43. The sgt1927 "
+            "printing is taken as a misprint and passed over: the 1922 production is stored from sgt1926 (180).",
             "Survey of the whole chapter: `commerce_survey.md`.",
         ]
         write_csv(T_OW, cols, kept)
@@ -1706,7 +1756,7 @@ def build_oil_wine(secs, write):
                     "Selection (SPEC_ADDENDUM rule 4): a) and b) each edition prints the last ten campaigns or "
                     "harvests; each is stored once, from the latest edition printing it; every other printing is "
                     "compared and differences listed below. c) each edition prints a different ten-year average; "
-                    "all three are stored.",
+                    "all are stored (one per edition).",
                     "Units as printed (see `unit`); value_type: count (quantity).")
     return res
 
@@ -1912,9 +1962,10 @@ WH_PRODUCT = {
     "drugs": "Drogueries", "scourtins": "Scourtins", "metals": "Métaux", "casks": "Futailles",
     "sacks": "Sacs vides", "candles": "Bougies", "wine": "Vins", "mineral_oil": "Huile minérale", "sugar": "Sucre",
     "tea": "Thé", "olive_oil": "Huiles d'olive", "sponges": "Eponges", "pulses": "Légumes secs",
-    "flour": "Farines et semoules", "esparto_goods": "Sparteries", "almonds": "Amandes"}
+    "flour": "Farines et semoules", "esparto_goods": "Sparteries", "almonds": "Amandes",
+    "hoop_iron": "Feuillard", "tarpaulins": "Bâches"}
 # designations printed differently by port
-WH_PRODUCT_PORT = {("sousse", "cereals"): "Céréales", ("sousse", "textiles"): "Tissus",
+WH_PRODUCT_PORT = {("sousse", "flour"): "Farine et Semoule", ("sousse", "cereals"): "Céréales", ("sousse", "textiles"): "Tissus",
                    ("sousse", "misc"): "Articles divers", ("sfax", "cereals"): "Céréales",
                    ("sfax", "textiles"): "Tissus", ("sfax", "coffee_tea"): "Café et thé",
                    ("sfax", "misc"): "Articles divers"}
@@ -1922,7 +1973,8 @@ WH_PRODUCT_PORT = {("sousse", "cereals"): "Céréales", ("sousse", "textiles"): 
 WH_UNIT_SOUSSE = {"cereals": "kilo", "oils": "kilo", "wool": "kilo", "soap": "kilo", "textiles": "pièces",
                   "coffee_tea": "kilo", "drugs": "kilo", "scourtins": "douzaines", "metals": "kilo",
                   "casks": "pièces", "candles": "caisses", "wine": "hectolitres", "misc": "",
-                  "mineral_oil": "kilo", "sugar": "kilo", "tea": "kilo"}
+                  "mineral_oil": "kilo", "sugar": "kilo", "tea": "kilo", "flour": "balles", "hoop_iron": "paquets",
+                  "tarpaulins": "pièces"}
 WH_UNIT_SOUSSE_KIND = {("general", "sacks"): "pièces", ("bonded", "sacks"): "balles"}
 WH_MEASURE = {"existing": "Existant en magasin au 1er janvier", "entries": "Entrées pendant l'année",
               "exits": "Sorties pendant l'année", "remaining": "Restant en magasin au 1er janvier (année suivante)"}
@@ -2210,7 +2262,7 @@ CH_SAMPLE = {
     "prod_other": "Produits : divers autres", "soaps": "Savons", "salts": "Sels",
     "bran": "Sons, aliments pour le bétail", "spirits": "Spiritueux et liqueurs",
     "sulphur": "Soufres, produits anticryptogamiques", "sugars": "Sucres, miels, confiseries, confitures",
-    "earths": "Terres", "textiles": "Tissus, textiles, bonneterie", "urines": "Urines analyses médicales",
+    "tartars": "Tartres et lies", "earths": "Terres", "textiles": "Tissus, textiles, bonneterie", "urines": "Urines analyses médicales",
     "wines": "Vins, boissons alcooliques", "vinegars": "Vinaigres",
 }
 # designations printed differently in the later editions
@@ -2400,7 +2452,8 @@ def build_country_products(secs, write):
     return res
 
 
-CP_DONE = "sgt1922, sgt1923 and sgt1924, all six countries (f298-325, f788-815, f1292-1319)"
+CP_DONE = ("sgt1922 to sgt1927, all six countries (f298-325, f788-815, f1292-1319, f360-387, f870-897, "
+           "f332-359)")
 # single misprinted cells identified by the TOTAUX check (printed value kept, flagged in every printing):
 # (year, country, flow, product, measure)
 CP_MISPRINTS = {(1920, "england", "export", "alfa", "value"),

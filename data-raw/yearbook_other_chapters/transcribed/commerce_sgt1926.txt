@@ -64,7 +64,7 @@
 #  - export_duties: four new lines (other_animal_products, colonial_goods, resinous_essences, other_products):
 #    EXPORT_ROWS needs them.
 #  - nav_flag: pavillon names changed; SHIP_FLAG needs the country-name keys (and czechoslovakia).
-#  - warehouses Sousse: new lines flour_semolina (balles), hoop_iron (paquets), tarpaulins (pièces, entrepôt
+#  - warehouses Sousse: new lines flour (balles), hoop_iron (paquets), tarpaulins (pièces, entrepôt
 #    réel); WH_PRODUCT and WH_UNIT_SOUSSE need them; Thé is in caisses (sgt1924 kilo).
 #  - chemistry lab: absent.
 #  - No table in the transcribed range has a layout without an existing format.
@@ -538,9 +538,9 @@ Total | 11107207.81 17637371.81 24371783.13 20627187.93 21108175.35 22440308.64
 
 # Droits de sortie perçus, Exportation (francs, with centimes). Spread f868|f869. Averages not transcribed.
 # sgt1926 prints 44 lines: the 40 of sgt1924 plus four NEW lines, given new codes (not yet in EXPORT_ROWS):
-#   other_animal_products = "Autres produits et dépouilles d'animaux" (after the Peaux brutes),
+#   animal_other = "Autres produits et dépouilles d'animaux" (after the Peaux brutes),
 #   colonial_goods = "Denrées coloniales" (after Olives fraîches),
-#   resinous_essences = "Essences résineuses" (after Huiles de grignons),
+#   resin_essences = "Essences résineuses" (after Huiles de grignons),
 #   other_products = "Autres produits" (after the Colis postaux).
 # Label: "Beurre, fromages et graisses" as in sgt1924. f868 1920 column at the gutter: Poissons frais 844.3? and
 # Huiles de grignons 2.22?.66 lose the right half of their last digit; read 844.30 and 2.220,66 (left bow of a 0).
@@ -555,7 +555,7 @@ camels | 0 0 0 250
 hides_large | 3870.68 6844.48 29136.31 50141.52
 hides_sheep | 37434.25 52.60 36707.76 103803.05
 hides_goat | 2.40 0 19268.38 105547.02
-other_animal_products | 0 0 0 0
+animal_other | 0 0 0 0
 poultry | 0 0 0 0
 salted_meat | 0 0 0 0
 canned_meat | 0 0 0 0
@@ -575,7 +575,7 @@ colonial_goods | 0 0 0 0
 condensed_milk_sweet | 0 0 0 0
 olive_oil | 1657154.71 594930.47 1605482.40 48040.25
 pomace_oil | 32863.42 24445.17 21904.36 2220.66
-resinous_essences | 0 0 0 0
+resin_essences | 0 0 0 0
 charcoal | 0 0 0 0
 common_wood | 0 0 0 0
 alfa | 0 0 0 572081.86
@@ -604,7 +604,7 @@ camels | 6450 12262.50 0 0 0 0
 hides_large | 133452.67 148280.05 177148.45 125034.16 108925.79 75163.41
 hides_sheep | 85348.08 101047.25 130574.28 154320.46 194729.56 140268.33
 hides_goat | 71092.43 88325.06 113421.72 111728.90 115007.60 135277.33
-other_animal_products | 0 0 0 0 0 136.17
+animal_other | 0 0 0 0 0 136.17
 poultry | 0 0 0 3050.55 5396.15 17909
 salted_meat | 0 0 0 171.60 206.50 442.90
 canned_meat | 0 0 0 172.60 297 1181.55
@@ -624,7 +624,7 @@ colonial_goods | 0 0 0 0 0 810.49
 condensed_milk_sweet | 0 0 0 328.05 1075.31 0
 olive_oil | 2212359.80 2560177.88 1035778.09 725013.42 1491228.88 4064319.10
 pomace_oil | 79205.72 101001.21 30825.81 31897.65 27962.97 116412.49
-resinous_essences | 0 0 0 0 3 0
+resin_essences | 0 0 0 0 3 0
 charcoal | 0 0 0 666.50 0 0
 common_wood | 0 0 0 235.18 633 4653.75
 alfa | 174639.65 196690.25 425890.34 730699.65 807495.35 2560553.21
@@ -1329,7 +1329,7 @@ textiles | 150 225000 60 90000 210 315000 70 105000 140 210000
 Totaux | 42996 8140500 109348 19148000 152344 27288500 100975 17559000 51369 9729500
 # Sousse (f995): CHANGED LINE LIST. Magasins généraux: Céréales, Huiles, Laines, Savons (kilo), Tissus (pièces),
 # Sucre (kilo), Scourtins (douz.), Futailles (pièces), Bougies (caisses), NEW "Farine et Semoule" (balles; code
-# flour_semolina), NEW "Feuillard" (paquets; code hoop_iron); no café/thé, drogueries, métaux, sacs, vins lines.
+# flour), NEW "Feuillard" (paquets; code hoop_iron); no café/thé, drogueries, métaux, sacs, vins lines.
 # Entrepôt réel: Céréales (kilo), Thé (caisses; sgt1924 kilo), NEW "Bâches" (pièces; code tarpaulins). New codes
 # and units need WH_PRODUCT / WH_UNIT_SOUSSE entries. Huiles remaining quantity printed "256'676" (stray mark).
 # Laines remaining value 80.390 (total 485.478 - exits 405.088 = 80.390). No TOTAUX line. Failed checks, re-read
@@ -1347,7 +1347,7 @@ sugar | 0 0 0 0 0 0 0 0 0 0
 scourtins | 2515 101600 1246 74760 3761 176360 3284 147040 477 29320
 casks | 266 31920 0 0 266 31920 205 24600 61 7320
 candles | 0 0 0 0 0 0 0 0 0 0
-flour_semolina | 1059 232980 6234 1309140 7293 1542120 6745 1379500 548 162620
+flour | 1059 232980 6234 1309140 7293 1542120 6745 1379500 548 162620
 hoop_iron | 265 18550 128 8960 393 27510 117 8190 276 19320
 @warehouses view=995 page=431 port=sousse warehouse=bonded
 img: all

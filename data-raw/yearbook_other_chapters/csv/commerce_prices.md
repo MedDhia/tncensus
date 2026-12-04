@@ -2,13 +2,13 @@
 
 *Market prices (mercuriales): monthly minimum, maximum and average prices.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 392, f416, p. 393, f417, p. 394, f418, p. 395, f419, p. 396, f420, p. 397, f421; sgt1923 (`bpt6k9105649x`): p. 404, f906, p. 405, f907, p. 406, f908, p. 407, f909, p. 408, f910, p. 409, f911; sgt1924 (`bpt6k9105649x`): p. 420, f1410, p. 421, f1411, p. 422, f1412, p. 423, f1413, p. 424, f1414, p. 425, f1415.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 392, f416, p. 393, f417, p. 394, f418, p. 395, f419, p. 396, f420, p. 397, f421; sgt1923 (`bpt6k9105649x`): p. 404, f906, p. 405, f907, p. 406, f908, p. 407, f909, p. 408, f910, p. 409, f911; sgt1924 (`bpt6k9105649x`): p. 420, f1410, p. 421, f1411, p. 422, f1412, p. 423, f1413, p. 424, f1414, p. 425, f1415; sgt1925 (`bpt6k9105650k`): p. 454, f478, p. 455, f479, p. 456, f480, p. 457, f481, p. 458, f482, p. 459, f483; sgt1926 (`bpt6k9105650k`): p. 424, f988, p. 425, f989, p. 426, f990, p. 427, f991, p. 428, f992, p. 429, f993; sgt1927 (`bpt6k91056510`): p. 422, f450, p. 423, f451, p. 424, f452, p. 425, f453, p. 426, f454, p. 427, f455.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 4032. Years: 1922, 1923, 1924.
+Rows: 7812. Years: 1922, 1923, 1924, 1925, 1926, 1927.
 
 Unit: francs (with centimes) per unit as printed (see `unit`). value_type: francs.
 
@@ -49,7 +49,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 988; passed: 977; failed: 11.
+- Checks against printed totals and identities: 1855; passed: 1828; failed: 27.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -64,10 +64,26 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1924 f1412 tunis barley month 5: minimum <= average <= maximum: printed 57.50, 68.50, 59.50
   - sgt1924 f1412 tunis cattle_hides month 9: minimum <= average <= maximum: printed 400.00, 568.75, 537.50
   - sgt1924 f1412 tunis soft_wheat month 12: minimum <= average <= maximum: printed 125.50, 128.25, 1.31
+  - sgt1925 f483 sfax oil_second_press month 6: minimum <= average <= maximum: printed 644.00, 656.00, 652.00
+  - sgt1925 f483 sfax oil_second_press month 7: minimum <= average <= maximum: printed 675.00, 672.50, 680.00
+  - sgt1925 f483 sfax oil_second_press month 8: minimum <= average <= maximum: printed 696.87, 696.25, 695.62
+  - sgt1925 f482 sousse oil_first_press month 8: minimum <= average <= maximum: printed 735.00, 732.50, 740.00
+  - sgt1925 f480 tunis barley month 7: minimum <= average <= maximum: printed 83.40, 87.70, 86.00
+  - sgt1925 f481 tunis linseed month 9: minimum <= average <= maximum: printed 171.25, 138.75, 176.25
+  - sgt1925 f479 tunis mutton month 2: minimum <= average <= maximum: printed 2.12, 3.64, 3.15
+  - sgt1926 f992 sousse oil_masri_lampante month 6: minimum <= average <= maximum: printed 1016.00, 1048.50, 1021.00
+  - sgt1926 f990 tunis cattle_hides month 5: minimum <= average <= maximum: printed 593.00, 655.00, 618.00
+  - sgt1926 f991 tunis greasy_wool month 6: minimum <= average <= maximum: printed 1058.00, 1049.00, 1140.00
+  - sgt1926 f992 tunis oil_second_press month 11: minimum <= average <= maximum: printed 996.00, 906.00, 1016.00
+  - sgt1926 f990 tunis soft_wheat month 12: minimum <= average <= maximum: printed 181.00, 484.00, 187.00
+  - sgt1927 f454 sousse oil_second_press month 3: minimum <= average <= maximum: printed 1088.00, 1046.00, 1105.00
+  - sgt1927 f454 sousse pomace_oil month 6: minimum <= average <= maximum: printed 462.00, 484.00, 467.00
+  - sgt1927 f453 tunis greasy_wool month 10: minimum <= average <= maximum: printed 849.00, 820.00, 791.00
+  - sgt1927 f454 tunis oil_first_press month 2: minimum <= average <= maximum: printed 1097.00, 1162.00, 1127.00
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
-- Flagged cells: illegible: 15, not_applicable: 123, total_mismatch: 2.
+- Flagged cells: illegible: 15, not_applicable: 358, total_mismatch: 2.
 
   - sgt1922 p.395 1922 7 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
   - sgt1922 p.395 1922 7 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
@@ -209,9 +225,244 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1924 p.425 1924 12 / tunis / white_wine / minimum / francs_per_degree = NA (not_applicable)
   - sgt1924 p.425 1924 12 / tunis / white_wine / maximum / francs_per_degree = NA (not_applicable)
   - sgt1924 p.425 1924 12 / tunis / white_wine / average / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.455 1925 5 / tunis / pork_fillet / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 6 / tunis / pork_fillet / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 7 / tunis / pork_fillet / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 8 / tunis / pork_fillet / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 5 / tunis / pork_loin / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 6 / tunis / pork_loin / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 7 / tunis / pork_loin / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 8 / tunis / pork_loin / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 5 / tunis / pork_ham / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 6 / tunis / pork_ham / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 7 / tunis / pork_ham / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 8 / tunis / pork_ham / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 5 / tunis / pork_belly / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 6 / tunis / pork_belly / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 7 / tunis / pork_belly / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 8 / tunis / pork_belly / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 5 / tunis / pork_shoulder / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 6 / tunis / pork_shoulder / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 7 / tunis / pork_shoulder / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 8 / tunis / pork_shoulder / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 5 / tunis / pork_chine / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 6 / tunis / pork_chine / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 7 / tunis / pork_chine / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 8 / tunis / pork_chine / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 5 / tunis / pork_head / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 6 / tunis / pork_head / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 7 / tunis / pork_head / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.455 1925 8 / tunis / pork_head / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1925 p.457 1925 6 / tunis / maize / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 6 / tunis / maize / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 6 / tunis / maize / average / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 7 / tunis / maize / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 7 / tunis / maize / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 7 / tunis / maize / average / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 8 / tunis / maize / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 8 / tunis / maize / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 8 / tunis / maize / average / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 4 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 4 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 4 / tunis / daris / average / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 5 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 5 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 5 / tunis / daris / average / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 6 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 6 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 6 / tunis / daris / average / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 7 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 7 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 7 / tunis / daris / average / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 8 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 8 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 8 / tunis / daris / average / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 4 / tunis / linseed / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 4 / tunis / linseed / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 4 / tunis / linseed / average / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 5 / tunis / linseed / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 5 / tunis / linseed / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.457 1925 5 / tunis / linseed / average / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.459 1925 12 / sfax / olive_oil_first_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.459 1925 12 / sfax / olive_oil_first_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.459 1925 12 / sfax / olive_oil_first_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.459 1925 12 / sfax / olive_oil_second_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.459 1925 12 / sfax / olive_oil_second_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.459 1925 12 / sfax / olive_oil_second_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.459 1925 12 / sfax / olive_oil_masri_lampante / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.459 1925 12 / sfax / olive_oil_masri_lampante / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.459 1925 12 / sfax / olive_oil_masri_lampante / average / francs_per_quintal = NA (not_applicable)
+  - sgt1925 p.459 1925 1 / tunis / white_wine / minimum / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 1 / tunis / white_wine / maximum / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 1 / tunis / white_wine / average / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 2 / tunis / white_wine / minimum / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 2 / tunis / white_wine / maximum / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 2 / tunis / white_wine / average / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 3 / tunis / white_wine / minimum / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 3 / tunis / white_wine / maximum / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 3 / tunis / white_wine / average / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 4 / tunis / white_wine / minimum / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 4 / tunis / white_wine / maximum / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 4 / tunis / white_wine / average / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 5 / tunis / white_wine / minimum / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 5 / tunis / white_wine / maximum / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 5 / tunis / white_wine / average / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 6 / tunis / white_wine / minimum / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 6 / tunis / white_wine / maximum / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 6 / tunis / white_wine / average / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 7 / tunis / white_wine / minimum / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 7 / tunis / white_wine / maximum / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 7 / tunis / white_wine / average / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 8 / tunis / white_wine / minimum / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 8 / tunis / white_wine / maximum / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 8 / tunis / white_wine / average / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 9 / tunis / white_wine / minimum / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 9 / tunis / white_wine / maximum / francs_per_degree = NA (not_applicable)
+  - sgt1925 p.459 1925 9 / tunis / white_wine / average / francs_per_degree = NA (not_applicable)
+  - sgt1926 p.427 1926 1 / tunis / greasy_wool / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 1 / tunis / greasy_wool / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 1 / tunis / greasy_wool / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 8 / tunis / greasy_wool / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 8 / tunis / greasy_wool / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 8 / tunis / greasy_wool / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 9 / tunis / greasy_wool / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 9 / tunis / greasy_wool / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 9 / tunis / greasy_wool / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 3 / tunis / maize / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 3 / tunis / maize / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 3 / tunis / maize / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 4 / tunis / maize / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 4 / tunis / maize / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 4 / tunis / maize / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 5 / tunis / maize / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 5 / tunis / maize / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 5 / tunis / maize / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 6 / tunis / maize / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 6 / tunis / maize / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 6 / tunis / maize / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 7 / tunis / maize / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 7 / tunis / maize / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 7 / tunis / maize / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 8 / tunis / maize / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 8 / tunis / maize / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 8 / tunis / maize / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 3 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 3 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 3 / tunis / daris / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 5 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 5 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 5 / tunis / daris / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 6 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 6 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 6 / tunis / daris / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 7 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 7 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 7 / tunis / daris / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 8 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 8 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 8 / tunis / daris / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 5 / tunis / linseed / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 5 / tunis / linseed / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.427 1926 5 / tunis / linseed / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.428 1926 6 / tunis / olive_oil_first_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.428 1926 6 / tunis / olive_oil_first_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.428 1926 6 / tunis / olive_oil_first_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.428 1926 9 / sousse / olive_oil_second_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.428 1926 9 / sousse / olive_oil_second_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.428 1926 9 / sousse / olive_oil_second_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.428 1926 10 / sousse / olive_oil_second_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.428 1926 10 / sousse / olive_oil_second_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.428 1926 10 / sousse / olive_oil_second_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 6 / sfax / olive_oil_first_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 6 / sfax / olive_oil_first_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 6 / sfax / olive_oil_first_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 7 / sfax / olive_oil_first_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 7 / sfax / olive_oil_first_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 7 / sfax / olive_oil_first_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 8 / sfax / olive_oil_first_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 8 / sfax / olive_oil_first_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 8 / sfax / olive_oil_first_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 9 / sfax / olive_oil_first_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 9 / sfax / olive_oil_first_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 9 / sfax / olive_oil_first_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 10 / sfax / olive_oil_first_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 10 / sfax / olive_oil_first_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 10 / sfax / olive_oil_first_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 6 / sfax / olive_oil_second_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 6 / sfax / olive_oil_second_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 6 / sfax / olive_oil_second_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 7 / sfax / olive_oil_second_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 7 / sfax / olive_oil_second_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 7 / sfax / olive_oil_second_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 8 / sfax / olive_oil_second_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 8 / sfax / olive_oil_second_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 8 / sfax / olive_oil_second_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 9 / sfax / olive_oil_second_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 9 / sfax / olive_oil_second_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 9 / sfax / olive_oil_second_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 10 / sfax / olive_oil_second_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 10 / sfax / olive_oil_second_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 10 / sfax / olive_oil_second_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 6 / sfax / olive_oil_masri_lampante / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 6 / sfax / olive_oil_masri_lampante / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 6 / sfax / olive_oil_masri_lampante / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 7 / sfax / olive_oil_masri_lampante / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 7 / sfax / olive_oil_masri_lampante / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 7 / sfax / olive_oil_masri_lampante / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 8 / sfax / olive_oil_masri_lampante / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 8 / sfax / olive_oil_masri_lampante / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 8 / sfax / olive_oil_masri_lampante / average / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 9 / sfax / olive_oil_masri_lampante / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 9 / sfax / olive_oil_masri_lampante / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1926 p.429 1926 9 / sfax / olive_oil_masri_lampante / average / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 7 / tunis / maize / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 7 / tunis / maize / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 7 / tunis / maize / average / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 8 / tunis / maize / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 8 / tunis / maize / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 8 / tunis / maize / average / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 9 / tunis / maize / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 9 / tunis / maize / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 9 / tunis / maize / average / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 11 / tunis / maize / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 11 / tunis / maize / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 11 / tunis / maize / average / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 12 / tunis / maize / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 12 / tunis / maize / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 12 / tunis / maize / average / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 6 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 6 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 6 / tunis / daris / average / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 7 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 7 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 7 / tunis / daris / average / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 8 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 8 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.425 1927 8 / tunis / daris / average / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 10 / tunis / olive_oil_first_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 10 / tunis / olive_oil_first_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 10 / tunis / olive_oil_first_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 11 / tunis / olive_oil_first_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 11 / tunis / olive_oil_first_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 11 / tunis / olive_oil_first_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 9 / tunis / olive_oil_second_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 9 / tunis / olive_oil_second_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 9 / tunis / olive_oil_second_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 10 / tunis / olive_oil_masri_lampante / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 10 / tunis / olive_oil_masri_lampante / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 10 / tunis / olive_oil_masri_lampante / average / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 1 / sousse / olive_oil_second_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 1 / sousse / olive_oil_second_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 1 / sousse / olive_oil_second_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 2 / sousse / olive_oil_second_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 2 / sousse / olive_oil_second_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 2 / sousse / olive_oil_second_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 12 / sousse / pomace_oil / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 12 / sousse / pomace_oil / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1927 p.426 1927 12 / sousse / pomace_oil / average / francs_per_quintal = NA (not_applicable)
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (36 printings): sgt1922 f416, sgt1922 f417, sgt1922 f416, sgt1922 f417, sgt1922 f418, sgt1922 f419, sgt1922 f418, sgt1922 f419, sgt1922 f420, sgt1922 f420, sgt1922 f421, sgt1922 f421, sgt1923 f906, sgt1923 f907, sgt1923 f906, sgt1923 f907, sgt1923 f908, sgt1923 f909, sgt1923 f908, sgt1923 f909, sgt1923 f910, sgt1923 f910, sgt1923 f911, sgt1923 f911, sgt1924 f1410, sgt1924 f1411, sgt1924 f1410, sgt1924 f1411, sgt1924 f1412, sgt1924 f1413, sgt1924 f1412, sgt1924 f1413, sgt1924 f1414, sgt1924 f1414, sgt1924 f1415, sgt1924 f1415.
+- Read cell by cell on the page images (72 printings): sgt1922 f416, sgt1922 f417, sgt1922 f416, sgt1922 f417, sgt1922 f418, sgt1922 f419, sgt1922 f418, sgt1922 f419, sgt1922 f420, sgt1922 f420, sgt1922 f421, sgt1922 f421, sgt1923 f906, sgt1923 f907, sgt1923 f906, sgt1923 f907, sgt1923 f908, sgt1923 f909, sgt1923 f908, sgt1923 f909, sgt1923 f910, sgt1923 f910, sgt1923 f911, sgt1923 f911, sgt1924 f1410, sgt1924 f1411, sgt1924 f1410, sgt1924 f1411, sgt1924 f1412, sgt1924 f1413, sgt1924 f1412, sgt1924 f1413, sgt1924 f1414, sgt1924 f1414, sgt1924 f1415, sgt1924 f1415, sgt1925 f478, sgt1925 f479, sgt1925 f478, sgt1925 f479, sgt1925 f480, sgt1925 f481, sgt1925 f480, sgt1925 f481, sgt1925 f482, sgt1925 f482, sgt1925 f483, sgt1925 f483, sgt1926 f988, sgt1926 f989, sgt1926 f988, sgt1926 f989, sgt1926 f990, sgt1926 f991, sgt1926 f990, sgt1926 f991, sgt1926 f992, sgt1926 f992, sgt1926 f993, sgt1926 f993, sgt1927 f450, sgt1927 f451, sgt1927 f450, sgt1927 f451, sgt1927 f452, sgt1927 f453, sgt1927 f452, sgt1927 f453, sgt1927 f454, sgt1927 f454, sgt1927 f455, sgt1927 f455.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

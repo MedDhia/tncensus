@@ -2,13 +2,13 @@
 
 *Chemistry laboratory: analyses made, by nature of sample and service.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 403, f427; sgt1923 (`bpt6k9105649x`): p. 415, f917; sgt1924 (`bpt6k9105649x`): p. 431, f1421.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 403, f427; sgt1923 (`bpt6k9105649x`): p. 415, f917; sgt1924 (`bpt6k9105649x`): p. 431, f1421; sgt1925 (`bpt6k9105650k`): p. 317, f341.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 842. Years: 1922, 1923, 1924.
+Rows: 1094. Years: 1922, 1923, 1924, 1925.
 
 Unit: number of analyses. value_type: counts.
 
@@ -40,7 +40,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 152; passed: 141; failed: 11.
+- Checks against printed totals and identities: 202; passed: 191; failed: 11.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -67,6 +67,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (3 printings): sgt1922 f427, sgt1923 f917, sgt1924 f1421.
+- Read cell by cell on the page images (4 printings): sgt1922 f427, sgt1923 f917, sgt1924 f1421, sgt1925 f341.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

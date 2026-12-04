@@ -2,13 +2,13 @@
 
 *General (bonded) warehouses: movement of goods at Tunis, Sousse and Sfax.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 398, f422, p. 399, f423, p. 400, f424; sgt1923 (`bpt6k9105649x`): p. 410, f912, p. 411, f913, p. 412, f914; sgt1924 (`bpt6k9105649x`): p. 426, f1416, p. 427, f1417, p. 428, f1418.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 398, f422, p. 399, f423, p. 400, f424; sgt1923 (`bpt6k9105649x`): p. 410, f912, p. 411, f913, p. 412, f914; sgt1924 (`bpt6k9105649x`): p. 426, f1416, p. 427, f1417, p. 428, f1418; sgt1925 (`bpt6k9105650k`): p. 460, f484, p. 461, f485, p. 462, f486; sgt1926 (`bpt6k9105650k`): p. 430, f994, p. 431, f995, p. 432, f996; sgt1927 (`bpt6k91056510`): p. 428, f456, p. 429, f457, p. 430, f458.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 1040. Years: 1922, 1923, 1924.
+Rows: 1976. Years: 1922, 1923, 1924, 1925, 1926, 1927.
 
 Units: quantities as printed (quintaux at Tunis and Sfax; the unit column at Sousse), values in francs; never converted. The TOTAL column (existing + entries) and the Tunis TOTAUX line are checks only, not stored. value_type: mixed.
 
@@ -42,7 +42,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 732; passed: 670; failed: 62.
+- Checks against printed totals and identities: 1468; passed: 1331; failed: 137.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -105,9 +105,84 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1924 p.428 (f1418) warehouses esparto_goods: total.v = existing + entries: cells give 72630, printed 0 (difference -72630)
   - sgt1924 p.428 (f1418) warehouses esparto_goods: remaining.v = total - exits: cells give 0, printed 72630 (difference 72630)
   - sgt1924 p.428 (f1418) warehouses almonds: total.v = existing + entries: cells give 255273.50, printed 298883 (difference 43609.50)
+  - sgt1925 p.461 (f485) warehouses textiles: remaining.v = total - exits: cells give 40270, printed 34270 (difference -6000)
+  - sgt1925 p.461 (f485) warehouses casks: remaining.v = total - exits: cells give 31980, printed 31920 (difference -60)
+  - sgt1925 p.461 (f485) warehouses tea: remaining.v = total - exits: cells give 46455, printed 0 (difference -46455)
+  - sgt1925 p.462 (f486) warehouses coffee_tea: total.q = existing + entries: cells give 449.85, printed 450.07 (difference 0.22)
+  - sgt1926 p.430 (f994) warehouses entries.q: lines vs Totaux: cells give 109408, printed 109348 (difference -60)
+  - sgt1926 p.430 (f994) warehouses entries.v: lines vs Totaux: cells give 19138000, printed 19148000 (difference 10000)
+  - sgt1926 p.430 (f994) warehouses cereals: total.q = existing + entries: cells give 146290, printed 146230 (difference -60)
+  - sgt1926 p.430 (f994) warehouses cereals: total.v = existing + entries: cells give 23385000, printed 23395000 (difference 10000)
+  - sgt1926 p.431 (f995) warehouses oils: total.v = existing + entries: cells give 5977032, printed 5977038 (difference 6)
+  - sgt1926 p.431 (f995) warehouses textiles: remaining.v = total - exits: cells give 32400, printed 32200 (difference -200)
+  - sgt1927 p.429 (f457) warehouses wool: total.q = existing + entries: cells give 3306, printed 0 (difference -3306)
+  - sgt1927 p.429 (f457) warehouses wool: remaining.q = total - exits: cells give -3306, printed 0 (difference 3306)
+  - sgt1927 p.429 (f457) warehouses wool: total.v = existing + entries: cells give 80390, printed 0 (difference -80390)
+  - sgt1927 p.429 (f457) warehouses wool: remaining.v = total - exits: cells give -80390, printed 0 (difference 80390)
+  - sgt1927 p.429 (f457) warehouses soap: total.q = existing + entries: cells give 8530, printed 0 (difference -8530)
+  - sgt1927 p.429 (f457) warehouses soap: remaining.q = total - exits: cells give -8530, printed 0 (difference 8530)
+  - sgt1927 p.429 (f457) warehouses soap: total.v = existing + entries: cells give 38270, printed 0 (difference -38270)
+  - sgt1927 p.429 (f457) warehouses soap: remaining.v = total - exits: cells give -38270, printed 0 (difference 38270)
+  - sgt1927 p.429 (f457) warehouses textiles: total.q = existing + entries: cells give 206, printed 0 (difference -206)
+  - sgt1927 p.429 (f457) warehouses textiles: remaining.q = total - exits: cells give -206, printed 0 (difference 206)
+  - sgt1927 p.429 (f457) warehouses textiles: total.v = existing + entries: cells give 32200, printed 0 (difference -32200)
+  - sgt1927 p.429 (f457) warehouses textiles: remaining.v = total - exits: cells give -32200, printed 0 (difference 32200)
+  - sgt1927 p.429 (f457) warehouses casks: total.q = existing + entries: cells give 61, printed 0 (difference -61)
+  - sgt1927 p.429 (f457) warehouses casks: remaining.q = total - exits: cells give -61, printed 0 (difference 61)
+  - sgt1927 p.429 (f457) warehouses casks: total.v = existing + entries: cells give 7320, printed 0 (difference -7320)
+  - sgt1927 p.429 (f457) warehouses casks: remaining.v = total - exits: cells give -7320, printed 0 (difference 7320)
+  - sgt1927 p.429 (f457) warehouses candles: total.q = existing + entries: cells give 197, printed 0 (difference -197)
+  - sgt1927 p.429 (f457) warehouses candles: remaining.q = total - exits: cells give -127, printed 70 (difference 197)
+  - sgt1927 p.429 (f457) warehouses candles: total.v = existing + entries: cells give 19700, printed 0 (difference -19700)
+  - sgt1927 p.429 (f457) warehouses candles: remaining.v = total - exits: cells give -12700, printed 7000 (difference 19700)
+  - sgt1927 p.429 (f457) warehouses flour: total.q = existing + entries: cells give 548, printed 0 (difference -548)
+  - sgt1927 p.429 (f457) warehouses flour: remaining.q = total - exits: cells give -548, printed 0 (difference 548)
+  - sgt1927 p.429 (f457) warehouses flour: total.v = existing + entries: cells give 162620, printed 0 (difference -162620)
+  - sgt1927 p.429 (f457) warehouses flour: remaining.v = total - exits: cells give -162620, printed 0 (difference 162620)
+  - sgt1927 p.429 (f457) warehouses hoop_iron: total.q = existing + entries: cells give 276, printed 0 (difference -276)
+  - sgt1927 p.429 (f457) warehouses hoop_iron: remaining.q = total - exits: cells give -150, printed 126 (difference 276)
+  - sgt1927 p.429 (f457) warehouses hoop_iron: total.v = existing + entries: cells give 19320, printed 0 (difference -19320)
+  - sgt1927 p.429 (f457) warehouses hoop_iron: remaining.v = total - exits: cells give -8500, printed 10820 (difference 19320)
+  - sgt1927 p.429 (f457) warehouses cereals: total.q = existing + entries: cells give 493981, printed 0 (difference -493981)
+  - sgt1927 p.429 (f457) warehouses cereals: remaining.q = total - exits: cells give -493981, printed 0 (difference 493981)
+  - sgt1927 p.429 (f457) warehouses cereals: total.v = existing + entries: cells give 493981, printed 0 (difference -493981)
+  - sgt1927 p.429 (f457) warehouses cereals: remaining.v = total - exits: cells give -493981, printed 0 (difference 493981)
+  - sgt1927 p.429 (f457) warehouses tea: total.q = existing + entries: cells give 75, printed 0 (difference -75)
+  - sgt1927 p.429 (f457) warehouses tea: remaining.q = total - exits: cells give 0, printed 75 (difference 75)
+  - sgt1927 p.429 (f457) warehouses tea: total.v = existing + entries: cells give 52500, printed 0 (difference -52500)
+  - sgt1927 p.429 (f457) warehouses tea: remaining.v = total - exits: cells give 0, printed 52500 (difference 52500)
+  - sgt1927 p.430 (f458) warehouses cereals: remaining.q = total - exits: cells give 5816.08, printed 5815.08 (difference -1.00)
+  - sgt1927 p.430 (f458) warehouses almonds: remaining.q = total - exits: cells give 10.31, printed 1031 (difference 1020.69)
   - sfax general olive_oil q: existing 1 Jan 1924 (sgt1924 f1418) = remaining (sgt1923 f914): cells give 8133, printed 2133 (difference -6000)
   - sfax general textiles v: existing 1 Jan 1924 (sgt1924 f1418) = remaining (sgt1923 f914): cells give 56181, printed 56186 (difference 5)
   - tunis general cereals v: existing 1 Jan 1924 (sgt1924 f1416) = remaining (sgt1923 f912): cells give 3111723, printed 341723 (difference -2770000)
+  - sfax general cereals v: existing 1 Jan 1925 (sgt1925 f486) = remaining (sgt1924 f1418): cells give 292040, printed 297040 (difference 5000)
+  - sfax general coffee_tea q: existing 1 Jan 1925 (sgt1925 f486) = remaining (sgt1924 f1418): cells give 128.22, printed 128 (difference -0.22)
+  - sousse general cereals q: existing 1 Jan 1925 (sgt1925 f485) = remaining (sgt1924 f1417): cells give 832727, printed 832726 (difference -1)
+  - sousse general cereals v: existing 1 Jan 1926 (sgt1926 f995) = remaining (sgt1925 f485): cells give 4119472, printed 4119470 (difference -2)
+  - sousse general oils v: existing 1 Jan 1926 (sgt1926 f995) = remaining (sgt1925 f485): cells give 1587398, printed 1587392 (difference -6)
+  - tunis general cereals q: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 41416, printed 40230 (difference -1186)
+  - tunis general cereals v: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 6506820, printed 6435000 (difference -71820)
+  - tunis general colonial q: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 1737, printed 180 (difference -1557)
+  - tunis general colonial v: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 1368147, printed 90000 (difference -1278147)
+  - tunis general food q: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 248, printed 1800 (difference 1552)
+  - tunis general food v: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 761196, printed 900000 (difference 138804)
+  - tunis general hides q: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 190, printed 45 (difference -145)
+  - tunis general hides v: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 38856, printed 54000 (difference 15144)
+  - tunis general machines q: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 189, printed 0 (difference -189)
+  - tunis general machines v: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 130190, printed 0 (difference -130190)
+  - tunis general misc q: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 2161, printed 450 (difference -1711)
+  - tunis general misc v: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 301735, printed 270000 (difference -31735)
+  - tunis general oils q: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 1350, printed 50 (difference -1300)
+  - tunis general oils v: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 168257, printed 50000 (difference -118257)
+  - tunis general paper q: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 0, printed 10 (difference 10)
+  - tunis general paper v: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 0, printed 5000 (difference 5000)
+  - tunis general spirits q: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 124, printed 61 (difference -63)
+  - tunis general spirits v: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 107092, printed 91500 (difference -15592)
+  - tunis general textiles q: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 116, printed 150 (difference 34)
+  - tunis general textiles v: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 100538, printed 225000 (difference 124462)
+  - tunis general wool q: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 0, printed 20 (difference 20)
+  - tunis general wool v: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 0, printed 20000 (difference 20000)
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
@@ -122,6 +197,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (12 printings): sgt1922 f422, sgt1922 f423, sgt1922 f423, sgt1922 f424, sgt1923 f912, sgt1923 f913, sgt1923 f913, sgt1923 f914, sgt1924 f1416, sgt1924 f1417, sgt1924 f1417, sgt1924 f1418.
+- Read cell by cell on the page images (24 printings): sgt1922 f422, sgt1922 f423, sgt1922 f423, sgt1922 f424, sgt1923 f912, sgt1923 f913, sgt1923 f913, sgt1923 f914, sgt1924 f1416, sgt1924 f1417, sgt1924 f1417, sgt1924 f1418, sgt1925 f484, sgt1925 f485, sgt1925 f485, sgt1925 f486, sgt1926 f994, sgt1926 f995, sgt1926 f995, sgt1926 f996, sgt1927 f456, sgt1927 f457, sgt1927 f457, sgt1927 f458.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

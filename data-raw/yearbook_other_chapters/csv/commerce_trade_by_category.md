@@ -2,13 +2,13 @@
 
 *General information: imports and exports by category of products (value in francs).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 260, f284, p. 261, f285, p. 262, f286, p. 263, f287; sgt1923 (`bpt6k9105649x`): p. 272, f774, p. 273, f775, p. 274, f776, p. 275, f777; sgt1924 (`bpt6k9105649x`): p. 288, f1278, p. 289, f1279, p. 290, f1280, p. 291, f1281.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 260, f284, p. 262, f286; sgt1923 (`bpt6k9105649x`): p. 272, f774, p. 274, f776; sgt1924 (`bpt6k9105649x`): p. 288, f1278, p. 290, f1280; sgt1925 (`bpt6k9105650k`): p. 322, f346, p. 324, f348; sgt1926 (`bpt6k9105650k`): p. 292, f856, p. 294, f858; sgt1927 (`bpt6k91056510`): p. 290, f318, p. 291, f319, p. 292, f320, p. 293, f321.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 768. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924.
+Rows: 960. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927.
 
 Unit: francs (current values). value_type: francs.
 
@@ -36,7 +36,7 @@ Selection (SPEC_ADDENDUM rule 4): each edition prints the last ten years; each y
 
 The table prints, for each of the 32 categories of the customs nomenclature (5 animal, 10 vegetal, 2 mineral, 15 manufactured), the import and export values of the last ten years, followed on the odd view by three five-year averages (*Moyenne des années*). The averages and the TOTAUX lines are not stored; they were used as checks. The sum of the categories of each class is checked against the class line of table b) (`commerce_trade_by_class`) of the same edition. The same footnote on valuation (war price rises taken into account from 1920 only) applies.
 
-Gutter. Each spread prints the first four years on the even view and the rest on the odd view; the fourth year sits against the binding. sgt1923: the 1917 column (f774, f776) loses part of its last digit but every value is readable; the 1918 column (f775, f777) loses the leading digit(s) on 25 category lines and both TOTAUX, transcribed `?` (a value is transcribed only where its first digit is wholly visible). sgt1924: the 1918 column (f1278, f1280) loses its last three digits on every line (all `?` except `arms` export, printed », i.e. nil), and the 1919 column of f1279 loses the leading digit on 11 lines (`?`). A year is stored from the latest edition printing it legibly: 1918 from sgt1923 where legible (`arms` export from sgt1924), otherwise sgt1922; 1919 vegetal/mineral lines concerned from sgt1923. Illegible printings are not compared (101 printed cells).
+Gutter. Each spread prints the first four years on the even view and the rest on the odd view; the fourth year sits against the binding. sgt1923: the 1917 column (f774, f776) loses part of its last digit but every value is readable; the 1918 column (f775, f777) loses the leading digit(s) on 25 category lines and both TOTAUX, transcribed `?` (a value is transcribed only where its first digit is wholly visible). sgt1924: the 1918 column (f1278, f1280) loses its last three digits on every line (all `?` except `arms` export, printed », i.e. nil), and the 1919 column of f1279 loses the leading digit on 11 lines (`?`). A year is stored from the latest edition printing it legibly: 1918 from sgt1923 where legible (`arms` export from sgt1924), otherwise sgt1922; 1919 vegetal/mineral lines concerned from sgt1923. Illegible printings are not compared (133 printed cells).
 
 sgt1924 f1280: the two lines of *Produits chimiques* are labelled Exportation / Importation (inverted relative to every other category and to the other editions); the figures are in the usual order (import first, identical to sgt1922-1923 for the years in common, and the class checks pass), so they are stored as import / export.
 
@@ -52,7 +52,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 274; passed: 246; failed: 28.
+- Checks against printed totals and identities: 565; passed: 488; failed: 77.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -84,18 +84,62 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1924 p.291 (f1281) by_category 1924: sum of categories, export = TOTAUX export: cells give 582343545, printed 582353545 (difference 10000)
   - sgt1924 p.291 (f1281) by_category 1924: categories of class animal, export = b) class line: cells give 54347670, printed 54347560 (difference -110)
   - sgt1924 p.291 (f1281) by_category 1924: categories of class manufactures, export = b) class line: cells give 44630178, printed 44739278 (difference 109100)
+  - sgt1925 p.324 (f348) by_category 1916: sum of categories, export = TOTAUX export: cells give 118830946, printed 118794946 (difference -36000)
+  - sgt1925 p.324 (f348) by_category 1916: categories of class manufactures, export = b) class line: cells give 11672288, printed 11636288 (difference -36000)
+  - sgt1925 p.324 (f348) by_category 1918: sum of categories, import = TOTAUX import: cells give 208442588, printed 207442588 (difference -1000000)
+  - sgt1925 p.324 (f348) by_category 1918: categories of class vegetal, import = b) class line: cells give 53569271, printed 52569271 (difference -1000000)
+  - sgt1925 p.324 (f348) by_category 1918: sum of categories, export = TOTAUX export: cells give 129554206, printed 129548206 (difference -6000)
+  - sgt1925 p.324 (f348) by_category 1918: categories of class manufactures, export = b) class line: cells give 17350214, printed 17344214 (difference -6000)
+  - sgt1925 p.325 (f349) by_category 1923: sum of categories, import = TOTAUX import: cells give 817457220, printed 817459220 (difference 2000)
+  - sgt1925 p.325 (f349) by_category 1923: categories of class animal, import = b) class line: cells give 46245152, printed 46247152 (difference 2000)
+  - sgt1925 p.325 (f349) by_category 1924: sum of categories, import = TOTAUX import: cells give 927943822, printed 927943882 (difference 60)
+  - sgt1925 p.325 (f349) by_category 1924: categories of class manufactures, import = b) class line: cells give 604302406, printed 606302506 (difference 2000100)
+  - sgt1925 p.325 (f349) by_category 1924: sum of categories, export = TOTAUX export: cells give 582343545, printed 582353545 (difference 10000)
+  - sgt1925 p.325 (f349) by_category 1924: categories of class animal, export = b) class line: cells give 54347670, printed 54347560 (difference -110)
+  - sgt1925 p.325 (f349) by_category 1924: categories of class manufactures, export = b) class line: cells give 44630178, printed 44739278 (difference 109100)
+  - sgt1925 p.325 (f349) by_category 1925: sum of categories, export = TOTAUX export: cells give 846223831, printed 846225831 (difference 2000)
+  - sgt1925 p.325 (f349) by_category 1925: categories of class vegetal, export = b) class line: cells give 412118313, printed 412120313 (difference 2000)
+  - sgt1926 p.294 (f858) by_category 1918: sum of categories, import = TOTAUX import: cells give 208442588, printed 207442588 (difference -1000000)
+  - sgt1926 p.294 (f858) by_category 1918: categories of class vegetal, import = b) class line: cells give 53569271, printed 52569271 (difference -1000000)
+  - sgt1926 p.294 (f858) by_category 1918: sum of categories, export = TOTAUX export: cells give 129554206, printed 129548206 (difference -6000)
+  - sgt1926 p.294 (f858) by_category 1918: categories of class manufactures, export = b) class line: cells give 17350214, printed 17344214 (difference -6000)
+  - sgt1926 p.294 (f858) by_category 1919: sum of categories, export = TOTAUX export: cells give 202019871, printed 202028871 (difference 9000)
+  - sgt1926 p.294 (f858) by_category 1919: categories of class vegetal, export = b) class line: cells give 122514705, printed 122523705 (difference 9000)
+  - sgt1926 p.295 (f859) by_category 1923: sum of categories, import = TOTAUX import: cells give 817457220, printed 817459220 (difference 2000)
+  - sgt1926 p.295 (f859) by_category 1923: categories of class animal, import = b) class line: cells give 46245152, printed 46247152 (difference 2000)
+  - sgt1926 p.295 (f859) by_category 1924: sum of categories, import = TOTAUX import: cells give 927943822, printed 927943882 (difference 60)
+  - sgt1926 p.295 (f859) by_category 1924: categories of class manufactures, import = b) class line: cells give 604302406, printed 606302506 (difference 2000100)
+  - sgt1926 p.295 (f859) by_category 1924: sum of categories, export = TOTAUX export: cells give 582343545, printed 582353545 (difference 10000)
+  - sgt1926 p.295 (f859) by_category 1924: categories of class animal, export = b) class line: cells give 54347670, printed 54347560 (difference -110)
+  - sgt1926 p.295 (f859) by_category 1924: categories of class manufactures, export = b) class line: cells give 44630178, printed 44739278 (difference 109100)
+  - sgt1926 p.295 (f859) by_category 1925: sum of categories, export = TOTAUX export: cells give 846223831, printed 846225831 (difference 2000)
+  - sgt1926 p.295 (f859) by_category 1925: categories of class vegetal, export = b) class line: cells give 412118313, printed 412120313 (difference 2000)
+  - sgt1926 p.295 (f859) by_category 1926: sum of categories, export = TOTAUX export: cells give 1269724945, printed 1269724895 (difference -50)
+  - sgt1926 p.295 (f859) by_category 1926: categories of class animal, export = b) class line: cells give 103237393, printed 103237343 (difference -50)
+  - sgt1927 p.292 (f320) by_category 1918: sum of categories, import = TOTAUX import: cells give 208442588, printed 207442588 (difference -1000000)
+  - sgt1927 p.292 (f320) by_category 1918: categories of class vegetal, import = b) class line: cells give 53569271, printed 52569271 (difference -1000000)
+  - sgt1927 p.292 (f320) by_category 1918: sum of categories, export = TOTAUX export: cells give 129554206, printed 129548206 (difference -6000)
+  - sgt1927 p.292 (f320) by_category 1918: categories of class manufactures, export = b) class line: cells give 17350214, printed 17344214 (difference -6000)
+  - sgt1927 p.292 (f320) by_category 1919: sum of categories, export = TOTAUX export: cells give 202019871, printed 202028871 (difference 9000)
+  - sgt1927 p.292 (f320) by_category 1919: categories of class vegetal, export = b) class line: cells give 122514705, printed 122523705 (difference 9000)
+  - sgt1927 p.293 (f321) by_category 1923: sum of categories, import = TOTAUX import: cells give 817457220, printed 817459220 (difference 2000)
+  - sgt1927 p.293 (f321) by_category 1923: categories of class animal, import = b) class line: cells give 46245152, printed 46247152 (difference 2000)
+  - sgt1927 p.293 (f321) by_category 1924: sum of categories, import = TOTAUX import: cells give 927943822, printed 927943882 (difference 60)
+  - sgt1927 p.293 (f321) by_category 1924: categories of class manufactures, import = b) class line: cells give 604302406, printed 606302506 (difference 2000100)
+  - sgt1927 p.293 (f321) by_category 1924: sum of categories, export = TOTAUX export: cells give 582343545, printed 582353545 (difference 10000)
+  - sgt1927 p.293 (f321) by_category 1924: categories of class animal, export = b) class line: cells give 54347670, printed 54347560 (difference -110)
+  - sgt1927 p.293 (f321) by_category 1924: categories of class manufactures, export = b) class line: cells give 44630178, printed 44739278 (difference 109100)
+  - sgt1927 p.293 (f321) by_category 1925: sum of categories, export = TOTAUX export: cells give 846223831, printed 846225831 (difference 2000)
+  - sgt1927 p.293 (f321) by_category 1925: categories of class vegetal, export = b) class line: cells give 412118313, printed 412120313 (difference 2000)
+  - sgt1927 p.293 (f321) by_category 1926: sum of categories, export = TOTAUX export: cells give 1269724945, printed 1269724895 (difference -50)
+  - sgt1927 p.293 (f321) by_category 1926: categories of class animal, export = b) class line: cells give 103237393, printed 103237343 (difference -50)
 
-- Overlapping printings: 1051 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 2747 cell comparisons with other editions printing the same cell; 0 differences.
 
-- Flagged cells: total_mismatch: 4.
-
-  - sgt1924 p.290 1916 manufactures / pottery_glass / export / value / francs = 140527 (total_mismatch)
-  - sgt1922 p.261 1918 vegetal / beverages / import / value / francs = 2604952 (total_mismatch)
-  - sgt1923 p.275 1918 manufactures / yarns / export / value / francs = 36258 (total_mismatch)
-  - sgt1923 p.273 1919 vegetal / vegetal_misc / export / value / francs = 2780995 (total_mismatch)
+- Flagged cells: none.
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (12 printings): sgt1922 f284, sgt1922 f285, sgt1922 f286, sgt1922 f287, sgt1923 f774, sgt1923 f775, sgt1923 f776, sgt1923 f777, sgt1924 f1278, sgt1924 f1279, sgt1924 f1280, sgt1924 f1281.
+- Read cell by cell on the page images (24 printings): sgt1922 f284, sgt1922 f285, sgt1922 f286, sgt1922 f287, sgt1923 f774, sgt1923 f775, sgt1923 f776, sgt1923 f777, sgt1924 f1278, sgt1924 f1279, sgt1924 f1280, sgt1924 f1281, sgt1925 f346, sgt1925 f347, sgt1925 f348, sgt1925 f349, sgt1926 f856, sgt1926 f857, sgt1926 f858, sgt1926 f859, sgt1927 f318, sgt1927 f319, sgt1927 f320, sgt1927 f321.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

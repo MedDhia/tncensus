@@ -2,13 +2,13 @@
 
 *Navigation: movement of ships, by flag.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 406, f430, p. 407, f431; sgt1923 (`bpt6k9105649x`): p. 418, f920, p. 419, f921; sgt1924 (`bpt6k9105649x`): p. 434, f1424, p. 435, f1425.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 406, f430, p. 407, f431; sgt1923 (`bpt6k9105649x`): p. 418, f920, p. 419, f921; sgt1924 (`bpt6k9105649x`): p. 434, f1424, p. 435, f1425; sgt1925 (`bpt6k9105650k`): p. 468, f492, p. 469, f493; sgt1926 (`bpt6k9105650k`): p. 438, f1002, p. 439, f1003; sgt1927 (`bpt6k91056510`): p. 436, f464, p. 437, f465.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 980. Years: 1922, 1923, 1924.
+Rows: 1770. Years: 1922, 1923, 1924, 1925, 1926, 1927.
 
 Units: as printed (ships, tonneaux de jauge, tonnes, passengers, head). value_type: count.
 
@@ -46,7 +46,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 594; passed: 579; failed: 15.
+- Checks against printed totals and identities: 1094; passed: 1065; failed: 29.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -65,6 +65,20 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1922 E.ships: TOTAUX by flag = TOTAUX by port: cells give 9062, printed 9092 (difference 30)
   - sgt1924 R.tonnage: sum of lines = Totaux: cells give 7973863, printed 6973863 (difference -1000000)
   - sgt1924 Français.vapeurs tonnage: entries + exits = combined: cells give 2818475, printed 3818475 (difference 1000000)
+  - sgt1925 E.ships: sum of lines = Totaux: cells give 9775, printed 9782 (difference 7)
+  - sgt1925 Italie.mixtes ships: entries + exits = combined: cells give 10, printed 17 (difference 7)
+  - sgt1926 R.goods: sum of lines = Totaux: cells give 4583898, printed 4583889 (difference -9)
+  - sgt1926 Finlande.vapeurs goods: entries + exits = combined: cells give 5860, printed 5869 (difference 9)
+  - sgt1927 S.ships: sum of lines = Totaux: cells give 9324, printed 9325 (difference 1)
+  - sgt1927 Tunisie.vapeurs ships: entries + exits = combined: cells give 507, printed 508 (difference 1)
+  - sgt1927 S.tonnage: sum of lines = Totaux: cells give 4437597, printed 4377597 (difference -60000)
+  - sgt1927 Japon.ensemble tonnage: entries + exits = combined: cells give 96764, printed 36764 (difference -60000)
+  - sgt1927 Italie.voiliers goods: entries + exits = combined: cells give 75745, printed 75743 (difference -2)
+  - sgt1927 Japon.ensemble goods: entries + exits = combined: cells give 21353, printed 21355 (difference 2)
+  - sgt1927 R.passengers: sum of lines = Totaux: cells give 57051, printed 145439 (difference 88388)
+  - sgt1927 France.vapeurs passengers: entries + exits = combined: cells give 89280, printed 892 (difference -88388)
+  - sgt1927 R.livestock: sum of lines = Totaux: cells give 19953, printed 22953 (difference 3000)
+  - sgt1927 France.vapeurs livestock: entries + exits = combined: cells give 3764, printed 764 (difference -3000)
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
@@ -79,6 +93,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (6 printings): sgt1922 f430, sgt1922 f431, sgt1923 f920, sgt1923 f921, sgt1924 f1424, sgt1924 f1425.
+- Read cell by cell on the page images (12 printings): sgt1922 f430, sgt1922 f431, sgt1923 f920, sgt1923 f921, sgt1924 f1424, sgt1924 f1425, sgt1925 f492, sgt1925 f493, sgt1926 f1002, sgt1926 f1003, sgt1927 f464, sgt1927 f465.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

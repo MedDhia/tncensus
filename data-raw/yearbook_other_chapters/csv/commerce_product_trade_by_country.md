@@ -47,7 +47,7 @@ Comparison with `commerce_country_products` (same edition, country, flow and lin
 
 ## Validation
 
-- Checks against printed totals and identities: 2760; passed: 2679; failed: 81.
+- Checks against printed totals and identities: 2760; passed: 2680; failed: 80.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -129,7 +129,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1922 p.371 (f395) product_by_country Ouvrages en peau ou en cuir export 1920: TOTAL = a) quantity: cells give 141, printed 140 (difference -1)
   - sgt1922 p.374 (f398) product_by_country Machines pour l'agriculture import 1919: TOTAL = a) quantity: cells give 13477, printed 13478 (difference 1)
   - sgt1922 p.374 (f398) product_by_country Machines-outils import 1918: TOTAL = a) quantity: cells give 407, printed 408 (difference 1)
-  - sgt1922 p.379 (f403) product_by_country Ouvrages de sparterie export 1918: TOTAL = a) quantity: cells give 20800, printed 20890 (difference 90)
   - sgt1922 p.379 (f403) product_by_country Ouvrages de sparterie export 1919: TOTAL = a) quantity: cells give 7409, printed 7400 (difference -9)
   - sgt1922 p.379 (f403) product_by_country Ouvrages de sparterie export 1921: sum of countries = TOTAL: cells give 5203, printed 7203 (difference 2000)
 

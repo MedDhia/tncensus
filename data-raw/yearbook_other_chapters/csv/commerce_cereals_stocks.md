@@ -2,13 +2,13 @@
 
 *Cereals: available stocks and average consumption.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 386, f410, p. 387, f411; sgt1923 (`bpt6k9105649x`): p. 398, f900, p. 399, f901; sgt1924 (`bpt6k9105649x`): p. 414, f1404, p. 415, f1405.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 386, f410, p. 387, f411; sgt1923 (`bpt6k9105649x`): p. 398, f900, p. 399, f901; sgt1924 (`bpt6k9105649x`): p. 414, f1404, p. 415, f1405; sgt1925 (`bpt6k9105650k`): p. 448, f472, p. 449, f473; sgt1926 (`bpt6k9105650k`): p. 418, f982, p. 419, f983; sgt1927 (`bpt6k91056510`): p. 416, f444, p. 417, f445.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 258. Years: 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923.
+Rows: 336. Years: 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926.
 
 Units: thousands of quintals (b), quintals and kilograms per inhabitant (c), as printed; value_type: count (quantity).
 
@@ -45,7 +45,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 249; passed: 242; failed: 7.
+- Checks against printed totals and identities: 498; passed: 482; failed: 16.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -55,11 +55,26 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1923 1919 oats: production + campaign = remaining: cells give 132, printed 148 (difference 16)
   - sgt1924 1916 oats: production + campaign = remaining: cells give 83, printed 93 (difference 10)
   - sgt1924 1919 oats: production + campaign = remaining: cells give 132, printed 148 (difference 16)
+  - sgt1925 1916 oats: production + campaign = remaining: cells give 83, printed 93 (difference 10)
+  - sgt1925 1919 oats: production + campaign = remaining: cells give 132, printed 148 (difference 16)
+  - sgt1926 1916 oats: production + campaign = remaining: cells give 83, printed 93 (difference 10)
+  - sgt1926 1919 oats: production + campaign = remaining: cells give 132, printed 148 (difference 16)
+  - sgt1926 1924 wheat: production + campaign = remaining: cells give 3241, printed 2845 (difference -396)
+  - sgt1927 1919 oats: production + campaign = remaining: cells give 132, printed 148 (difference 16)
+  - sgt1927 1924 wheat: production + campaign = remaining: cells give 3271, printed 2845 (difference -426)
   - sgt1923 maize: average consumption 1913-1922 = mean of the b) consumption column x 1000: cells give 154700, printed 138200 (difference -16500)
+  - sgt1926 maize: average consumption 1916-1925 = mean of the b) consumption column x 1000: cells give 137700, printed 137500 (difference -200)
+  - sgt1927 maize: average consumption 1917-1926 = mean of the b) consumption column x 1000: cells give 155800, printed 115800 (difference -40000)
 
-- Overlapping printings: 360 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 900 cell comparisons with other editions printing the same cell; 3 differences.
 
-- Flagged cells: not_applicable: 6, total_mismatch: 1.
+| cell | edition | printed | stored from | printed |
+|---|---|---|---|---|
+| cereals_stocks / 1924 / wheat / production | sgt1925 | 2710 | sgt1927 | 2740 |
+| cereals_stocks / 1924 / wheat / production | sgt1926 | 2710 | sgt1927 | 2740 |
+| cereals_stocks / 1924 / wheat / campaign | sgt1925 | 135 | sgt1927 | 531 |
+
+- Flagged cells: not_applicable: 12, total_mismatch: 1.
 
   - sgt1922 p.387 1921 1912-1921 / barley / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
   - sgt1922 p.387 1921 1912-1921 / maize / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
@@ -68,9 +83,15 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1923 p.399 1922 1913-1922 / maize / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
   - sgt1924 p.415 1923 1914-1923 / barley / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
   - sgt1924 p.415 1923 1914-1923 / maize / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
+  - sgt1925 p.449 1924 1915-1924 / barley / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
+  - sgt1925 p.449 1924 1915-1924 / maize / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
+  - sgt1926 p.419 1925 1916-1925 / barley / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
+  - sgt1926 p.419 1925 1916-1925 / maize / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
+  - sgt1927 p.417 1926 1917-1926 / barley / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
+  - sgt1927 p.417 1926 1917-1926 / maize / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (9 printings): sgt1922 f410, sgt1922 f411, sgt1922 f411, sgt1923 f900, sgt1923 f901, sgt1923 f901, sgt1924 f1404, sgt1924 f1405, sgt1924 f1405.
+- Read cell by cell on the page images (18 printings): sgt1922 f410, sgt1922 f411, sgt1922 f411, sgt1923 f900, sgt1923 f901, sgt1923 f901, sgt1924 f1404, sgt1924 f1405, sgt1924 f1405, sgt1925 f472, sgt1925 f473, sgt1925 f473, sgt1926 f982, sgt1926 f983, sgt1926 f983, sgt1927 f444, sgt1927 f445, sgt1927 f445.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

@@ -2,13 +2,13 @@
 
 *Consumption: animals slaughtered, by commune.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 380, f404, p. 381, f405, p. 382, f406, p. 383, f407; sgt1923 (`bpt6k9105649x`): p. 392, f894, p. 393, f895, p. 394, f896, p. 395, f897; sgt1924 (`bpt6k9105649x`): p. 408, f1398, p. 409, f1399, p. 410, f1400, p. 411, f1401.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 380, f404, p. 381, f405, p. 382, f406, p. 383, f407; sgt1923 (`bpt6k9105649x`): p. 392, f894, p. 393, f895, p. 394, f896, p. 395, f897; sgt1924 (`bpt6k9105649x`): p. 408, f1398, p. 409, f1399, p. 410, f1400, p. 411, f1401; sgt1925 (`bpt6k9105650k`): p. 442, f466, p. 443, f467, p. 444, f468, p. 445, f469; sgt1926 (`bpt6k9105650k`): p. 412, f976, p. 413, f977, p. 414, f978, p. 415, f979; sgt1927 (`bpt6k91056510`): p. 410, f438, p. 411, f439, p. 412, f440, p. 413, f441.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 1298. Years: 1922, 1923, 1924.
+Rows: 2690. Years: 1922, 1923, 1924, 1925, 1926, 1927.
 
 Unit: head (number of animals), as printed. value_type: count.
 
@@ -45,7 +45,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 223; passed: 202; failed: 21.
+- Checks against printed totals and identities: 449; passed: 389; failed: 60.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -70,6 +70,45 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1924 f1400 Totaux goats = lines + Report: cells give 184916, printed 184926 (difference 10)
   - sgt1924 f1400 Totaux pigs = lines + Report: cells give 5053, printed 5056 (difference 3)
   - sgt1924 f1400 Totaux total = lines + Report: cells give 722603, printed 704508 (difference -18095)
+  - sgt1925 f466 Bizerte: total = sum of species: cells give 14697, printed 26909 (difference 12212)
+  - sgt1925 f466 Gafsa: total = sum of species: cells give 9976, printed 9970 (difference -6)
+  - sgt1925 f466 A reporter sheep = lines: cells give 110604, printed 110969 (difference 365)
+  - sgt1925 f468 Soliman: total = sum of species: cells give 5090, printed 4980 (difference -110)
+  - sgt1925 f468 Souk-el-Khemis: total = sum of species: cells give 6546, printed 6550 (difference 4)
+  - sgt1925 f468 Totaux cattle = lines + Report: cells give 59931, printed 60031 (difference 100)
+  - sgt1925 f468 Totaux sheep = lines + Report: cells give 429680, printed 429315 (difference -365)
+  - sgt1925 f468 Totaux total = lines + Report: cells give 702609, printed 702509 (difference -100)
+  - sgt1926 f976 Ben-Gardane: total = sum of species: cells give 12318, printed 13118 (difference 800)
+  - sgt1926 f976 Béja: total = sum of species: cells give 21511, printed 25511 (difference 4000)
+  - sgt1926 f976 Djemmal: total = sum of species: cells give 9551, printed 9581 (difference 30)
+  - sgt1926 f976 Feriana: total = sum of species: cells give 1701, printed 1715 (difference 14)
+  - sgt1926 f976 Kalaa-Kebira: total = sum of species: cells give 4170, printed 4167 (difference -3)
+  - sgt1926 f976 Le Krib: total = sum of species: cells give 2035, printed 2034 (difference -1)
+  - sgt1926 f976 A reporter sheep = lines: cells give 116246, printed 116277 (difference 31)
+  - sgt1926 f978 Menzel-bou-Zelfa: total = sum of species: cells give 5664, printed 5665 (difference 1)
+  - sgt1926 f978 Totaux calves = lines + Report: cells give 3274, printed 3275 (difference 1)
+  - sgt1926 f978 Totaux total = lines + Report: cells give 674992, printed 670183 (difference -4809)
+  - sgt1927 f438 Ariana (L'): total = sum of species: cells give 1635, printed 1633 (difference -2)
+  - sgt1927 f438 Bizerte: total = sum of species: cells give 19811, printed 19791 (difference -20)
+  - sgt1927 f438 El-Djem: total = sum of species: cells give 4000, printed 4001 (difference 1)
+  - sgt1927 f438 Gafsa: total = sum of species: cells give 9374, printed 8374 (difference -1000)
+  - sgt1927 f438 Kalaa-Kebira: total = sum of species: cells give 4870, printed 4970 (difference 100)
+  - sgt1927 f438 Le Kef: total = sum of species: cells give 17853, printed 17856 (difference 3)
+  - sgt1927 f438 Maharès: total = sum of species: cells give 252, printed 251 (difference -1)
+  - sgt1927 f438 Mahdia: total = sum of species: cells give 4659, printed 4649 (difference -10)
+  - sgt1927 f438 A reporter cattle = lines: cells give 12431, printed 12330 (difference -101)
+  - sgt1927 f438 A reporter calves = lines: cells give 1331, printed 1329 (difference -2)
+  - sgt1927 f438 A reporter goats = lines: cells give 81362, printed 81261 (difference -101)
+  - sgt1927 f438 A reporter total = lines: cells give 217590, printed 217680 (difference 90)
+  - sgt1927 f440 Mateur: total = sum of species: cells give 11104, printed 11134 (difference 30)
+  - sgt1927 f440 Maxula-Radès: total = sum of species: cells give 1351, printed 1349 (difference -2)
+  - sgt1927 f440 Sousse: total = sum of species: cells give 28996, printed 28992 (difference -4)
+  - sgt1927 f440 Totaux cattle = lines + Report: cells give 49323, printed 49419 (difference 96)
+  - sgt1927 f440 Totaux calves = lines + Report: cells give 6455, printed 6460 (difference 5)
+  - sgt1927 f440 Totaux sheep = lines + Report: cells give 385351, printed 385329 (difference -22)
+  - sgt1927 f440 Totaux goats = lines + Report: cells give 235915, printed 236317 (difference 402)
+  - sgt1927 f440 Totaux pigs = lines + Report: cells give 7517, printed 7415 (difference -102)
+  - sgt1927 f440 Totaux total = lines + Report: cells give 685286, printed 688136 (difference 2850)
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
@@ -110,6 +149,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (6 printings): sgt1922 f404, sgt1922 f406, sgt1923 f894, sgt1923 f896, sgt1924 f1398, sgt1924 f1400.
+- Read cell by cell on the page images (12 printings): sgt1922 f404, sgt1922 f406, sgt1923 f894, sgt1923 f896, sgt1924 f1398, sgt1924 f1400, sgt1925 f466, sgt1925 f468, sgt1926 f976, sgt1926 f978, sgt1927 f438, sgt1927 f440.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

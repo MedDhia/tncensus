@@ -2,13 +2,13 @@
 
 *General information: imports and exports by class of products (value in francs).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 258, f282; sgt1923 (`bpt6k9105649x`): p. 270, f772; sgt1924 (`bpt6k9105649x`): p. 286, f1276, p. 287, f1277.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 258, f282; sgt1923 (`bpt6k9105649x`): p. 270, f772; sgt1924 (`bpt6k9105649x`): p. 286, f1276; sgt1925 (`bpt6k9105650k`): p. 320, f344; sgt1926 (`bpt6k9105650k`): p. 290, f854; sgt1927 (`bpt6k91056510`): p. 288, f316, p. 289, f317.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 96. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924.
+Rows: 120. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927.
 
 Unit: francs (current values; see footnote on valuation from 1920). value_type: francs.
 
@@ -44,7 +44,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 210; passed: 199; failed: 11.
+- Checks against printed totals and identities: 420; passed: 403; failed: 17.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -59,8 +59,14 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1924 p.286 (f1276) by_class 1915: sum of classes, import = a) Mouvement global import: cells give 107246704, printed 107246504 (difference -200)
   - sgt1924 p.287 (f1277) by_class 1924: sum of classes, import = a) Mouvement global import: cells give 929943922, printed 927943882 (difference -2000040)
   - sgt1924 p.287 (f1277) by_class 1924: sum of classes, export = a) Mouvement global export: cells give 582452535, printed 582353545 (difference -98990)
+  - sgt1925 p.321 (f345) by_class 1924: sum of classes, import = a) Mouvement global import: cells give 929943922, printed 927943882 (difference -2000040)
+  - sgt1925 p.321 (f345) by_class 1924: sum of classes, export = a) Mouvement global export: cells give 582452535, printed 582353545 (difference -98990)
+  - sgt1926 p.291 (f855) by_class 1924: sum of classes, import = a) Mouvement global import: cells give 929943922, printed 927943882 (difference -2000040)
+  - sgt1926 p.291 (f855) by_class 1924: sum of classes, export = a) Mouvement global export: cells give 582452535, printed 582353545 (difference -98990)
+  - sgt1927 p.289 (f317) by_class 1924: sum of classes, import = a) Mouvement global import: cells give 929943922, printed 927943882 (difference -2000040)
+  - sgt1927 p.289 (f317) by_class 1924: sum of classes, export = a) Mouvement global export: cells give 582452535, printed 582353545 (difference -98990)
 
-- Overlapping printings: 144 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 360 cell comparisons with other editions printing the same cell; 0 differences.
 
 - Flagged cells: total_mismatch: 1.
 
@@ -68,6 +74,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (6 printings): sgt1922 f282, sgt1922 f283, sgt1923 f772, sgt1923 f773, sgt1924 f1276, sgt1924 f1277.
+- Read cell by cell on the page images (12 printings): sgt1922 f282, sgt1922 f283, sgt1923 f772, sgt1923 f773, sgt1924 f1276, sgt1924 f1277, sgt1925 f344, sgt1925 f345, sgt1926 f854, sgt1926 f855, sgt1927 f316, sgt1927 f317.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

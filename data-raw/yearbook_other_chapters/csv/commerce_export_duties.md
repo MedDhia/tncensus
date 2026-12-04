@@ -2,13 +2,13 @@
 
 *Export duties collected, by product.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 272, f296; sgt1923 (`bpt6k9105649x`): p. 272, f786; sgt1924 (`bpt6k9105649x`): p. 272, f1290, p. 273, f1291.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 272, f296; sgt1923 (`bpt6k9105649x`): p. 272, f786; sgt1924 (`bpt6k9105649x`): p. 272, f1290; sgt1925 (`bpt6k9105650k`): p. 334, f358; sgt1926 (`bpt6k9105650k`): p. 304, f868; sgt1927 (`bpt6k91056510`): p. 302, f330, p. 303, f331.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 452. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924.
+Rows: 768. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927.
 
 Unit: francs with centimes (current values). value_type: francs.
 
@@ -43,7 +43,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 27; passed: 21; failed: 6.
+- Checks against printed totals and identities: 57; passed: 40; failed: 17.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -53,13 +53,34 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1924 p.272 (f1290) export_duties 1918: sum of lines = TOTAL: cells give 707645.29, printed 707645.24 (difference -0.05)
   - sgt1924 p.273 (f1291) export_duties 1922: sum of lines = TOTAL: cells give 3412800.27, printed 3412803.27 (difference 3.00)
   - sgt1924 p.273 (f1291) export_duties 1924: sum of lines = TOTAL: cells give 2056475.22, printed 2056675.96 (difference 200.74)
+  - sgt1925 p.334 (f358) export_duties 1918: sum of lines = TOTAL: cells give 707645.29, printed 707645.24 (difference -0.05)
+  - sgt1925 p.335 (f359) export_duties 1922: sum of lines = TOTAL: cells give 3412800.27, printed 3412803.27 (difference 3.00)
+  - sgt1925 p.335 (f359) export_duties 1924: sum of lines = TOTAL: cells give 2056475.22, printed 2056675.96 (difference 200.74)
+  - sgt1926 p.304 (f868) export_duties 1918: sum of lines = TOTAL: cells give 707645.29, printed 707645.24 (difference -0.05)
+  - sgt1926 p.305 (f869) export_duties 1922: sum of lines = TOTAL: cells give 3412800.27, printed 3412803.27 (difference 3.00)
+  - sgt1926 p.305 (f869) export_duties 1924: sum of lines = TOTAL: cells give 2056475.22, printed 2056675.96 (difference 200.74)
+  - sgt1926 p.305 (f869) export_duties 1926: sum of lines = TOTAL: cells give 7616420.86, printed 7616420.77 (difference -0.09)
+  - sgt1927 p.302 (f330) export_duties 1918: sum of lines = TOTAL: cells give 707645.29, printed 707645.24 (difference -0.05)
+  - sgt1927 p.303 (f331) export_duties 1922: sum of lines = TOTAL: cells give 3412800.27, printed 3412803.27 (difference 3.00)
+  - sgt1927 p.303 (f331) export_duties 1924: sum of lines = TOTAL: cells give 2056472.22, printed 2056675.96 (difference 203.74)
+  - sgt1927 p.303 (f331) export_duties 1926: sum of lines = TOTAL: cells give 7616420.87, printed 7616420.77 (difference -0.10)
 
-- Overlapping printings: 448 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 1582 cell comparisons with other editions printing the same cell; 7 differences.
+
+| cell | edition | printed | stored from | printed |
+|---|---|---|---|---|
+| 1924 / basketry | sgt1924 | 24616.02 | sgt1927 | 24613.02 |
+| 1924 / basketry | sgt1925 | 24616.02 | sgt1927 | 24613.02 |
+| 1924 / basketry | sgt1926 | 24616.02 | sgt1927 | 24613.02 |
+| 1925 / other_products | sgt1925 | 1.62 | sgt1927 | 0 |
+| 1925 / other_products | sgt1926 | 1.62 | sgt1927 | 0 |
+| 1926 / olives_fresh | sgt1926 | 158.95 | sgt1927 | 158.96 |
+| 1926 / other_products | sgt1926 | 2.82 | sgt1927 | 0 |
 
 - Flagged cells: none.
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (6 printings): sgt1922 f296, sgt1922 f297, sgt1923 f786, sgt1923 f787, sgt1924 f1290, sgt1924 f1291.
+- Read cell by cell on the page images (12 printings): sgt1922 f296, sgt1922 f297, sgt1923 f786, sgt1923 f787, sgt1924 f1290, sgt1924 f1291, sgt1925 f358, sgt1925 f359, sgt1926 f868, sgt1926 f869, sgt1927 f330, sgt1927 f331.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.
