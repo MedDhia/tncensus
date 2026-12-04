@@ -1,8 +1,17 @@
 {
  "meteo_rainfall_season": {
-  "rows": 7454,
-  "checks": 1225,
+  "rows": 8256,
+  "checks": 1355,
   "failed": [
+   "sgt1923 p.243 (f745) Bordj-Hadida: seasons vs Année 1922-1923: cells give 427.1, printed 437.1 (difference 10.0)",
+   "sgt1923 p.243 (f745) Québar-Labiod: seasons vs Année 1922-1923: cells give 407.0, printed 406.0 (difference -1.0)",
+   "sgt1923 p.243 (f745) Mabtouha (Saint-Victor): seasons vs Année 1922-1923: cells give 467.8, printed 477.8 (difference 10.0)",
+   "sgt1923 p.244 (f746) Souk-el-Arba: seasons vs Année 1922-1923: cells give 484.5, printed 483.5 (difference -1.0)",
+   "sgt1923 p.244 (f746) Le Thibar: seasons vs Année 1922-1923: cells give 819.0, printed 818.1 (difference -0.9)",
+   "sgt1923 p.245 (f747) Moghrane: seasons vs Année 1922-1923: cells give 364.8, printed 264.8 (difference -100.0)",
+   "sgt1923 p.245 (f747) Henchir-Kasbate: seasons vs Année 1922-1923: cells give 343.7, printed 143.6 (difference -200.1)",
+   "sgt1923 p.246 (f748) La Kessera: seasons vs Année 1922-1923: cells give 630.2, printed 635.2 (difference 5.0)",
+   "sgt1923 p.247 (f749) Salakta: seasons vs Année 1922-1923: cells give 525.0, printed 425.0 (difference -100.0)",
    "sgt1925 p.285 (f309) Bordj-Hadida: seasons vs Année 1924-1925: cells give 333.7, printed 333.1 (difference -0.6)",
    "sgt1925 p.287 (f311) Grombalia: seasons vs Année 1924-1925: cells give 428.6, printed 422.6 (difference -6.0)",
    "sgt1925 p.287 (f311) Soliman: seasons vs Année 1924-1925: cells give 350.5, printed 350.4 (difference -0.1)",
@@ -34,6 +43,7 @@
    "sgt1930 p.265 (f823) Kundar: seasons vs Année 1929-1930: cells give 311.0, printed 311.9 (difference 0.9)"
   ],
   "editions": [
+   "sgt1923",
    "sgt1924",
    "sgt1925",
    "sgt1926",
@@ -43,14 +53,23 @@
    "sgt1930"
   ],
   "flagged": 5,
-  "not_applicable": 1018,
+  "not_applicable": 1107,
   "overlap_compared": 0,
   "overlap_diffs": []
  },
  "meteo_rainfall_monthly": {
-  "rows": 31476,
-  "checks": 1812,
+  "rows": 33780,
+  "checks": 1952,
   "failed": [
+   "sgt1923 p.250 (f752) Khalled mm: months vs Année: cells give 653.0, printed 593.0 (difference -60.0)",
+   "sgt1923 p.250 (f752) Nabeul mm: months vs Année: cells give 505.3, printed 506.2 (difference 0.9)",
+   "sgt1923 p.250 (f752) Hammamet mm: months vs Année: cells give 630.7, printed 638.7 (difference 8.0)",
+   "sgt1923 p.252 (f754) Oued Dridja mm: months vs Année: cells give 460.4, printed 480.9 (difference 20.5)",
+   "sgt1923 p.252 (f754) Enfidaville mm: months vs Année: cells give 419.2, printed 416.9 (difference -2.3)",
+   "sgt1923 p.254 (f756) Mactar mm: months vs Année: cells give 421.4, printed 420.8 (difference -0.6)",
+   "sgt1923 p.254 (f756) Rohia mm: months vs Année: cells give 240.8, printed 250.8 (difference 10.0)",
+   "sgt1923 p.254 (f756) La Fauconnerie mm: months vs Année: cells give 207.3, printed 199.3 (difference -8.0)",
+   "sgt1923 p.254 (f756) Sidi-Mansour mm: months vs Année: cells give 200.2, printed 200.4 (difference 0.2)",
    "sgt1924 p.262 (f1252) Aïn-Draham mm: months vs Année: cells give 1278.1, printed 127.8 (difference -1150.3)",
    "sgt1924 p.262 (f1252) Le Thibar mm: months vs Année: cells give 588.6, printed 388.6 (difference -200.0)",
    "sgt1924 p.264 (f1254) Tébourba mm: months vs Année: cells give 470.7, printed 470.0 (difference -0.7)",
@@ -122,6 +141,7 @@
    "sgt1936 p.132 (f143) Tatahouine mm: months vs Année: cells give 167.8, printed 193.7 (difference 25.9)"
   ],
   "editions": [
+   "sgt1923",
    "sgt1924",
    "sgt1925",
    "sgt1926",
@@ -132,15 +152,20 @@
    "sgt1935",
    "sgt1936"
   ],
-  "flagged": 219,
-  "not_applicable": 3493,
+  "flagged": 220,
+  "not_applicable": 3664,
   "overlap_compared": 0,
   "overlap_diffs": []
  },
  "meteo_rain_days": {
-  "rows": 31476,
-  "checks": 1763,
+  "rows": 33780,
+  "checks": 1902,
   "failed": [
+   "sgt1923 p.248 (f750) Bechioua days: months vs Année: cells give 78, printed 87 (difference 9)",
+   "sgt1923 p.250 (f752) La Soukra days: months vs Année: cells give 84, printed 85 (difference 1)",
+   "sgt1923 p.252 (f754) Enfidaville days: months vs Année: cells give 37, printed 31 (difference -6)",
+   "sgt1923 p.254 (f756) Saadia-du-Bargou days: months vs Année: cells give 48, printed 44 (difference -4)",
+   "sgt1923 p.254 (f756) Sbeïtla days: months vs Année: cells give 32, printed 52 (difference 20)",
    "sgt1924 p.264 (f1254) Bordj Toum days: months vs Année: cells give 55, printed 65 (difference 10)",
    "sgt1924 p.266 (f1256) Sainte-Marie-du-Zit days: months vs Année: cells give 57, printed 47 (difference -10)",
    "sgt1924 p.270 (f1260) Coucha days: months vs Année: cells give 107, printed 103 (difference -4)",
@@ -204,6 +229,7 @@
    "sgt1936 p.128 (f139) El-Djem days: months vs Année: cells give 68, printed 74 (difference 6)"
   ],
   "editions": [
+   "sgt1923",
    "sgt1924",
    "sgt1925",
    "sgt1926",
@@ -215,14 +241,22 @@
    "sgt1936"
   ],
   "flagged": 21,
-  "not_applicable": 4377,
+  "not_applicable": 4668,
   "overlap_compared": 0,
   "overlap_diffs": []
  },
  "meteo_climate": {
-  "rows": 4853,
-  "checks": 975,
+  "rows": 5520,
+  "checks": 1117,
   "failed": [
+   "sgt1923 p.258 (f760) Béja: vent dominant printed W, most days NW",
+   "sgt1923 p.258 (f760) Grombalia: vent dominant printed W, most days NW",
+   "sgt1923 p.258 (f760) Zaghouan: coldest month moyenne vs (maxima + minima) / 2: cells give 8.35, printed 8.0 (difference -0.35)",
+   "sgt1923 p.258 (f760) Le Kef: vent dominant printed SE, most days N",
+   "sgt1923 p.258 (f760) Sfax: vent dominant printed Variable - W à SW, most days SW",
+   "sgt1923 p.258 (f760) Gafsa: vent dominant printed N, most days NW",
+   "sgt1923 p.258 (f760) Médenine: vent dominant printed NE, most days SW",
+   "sgt1923 p.258 (f760) Tatahouine: vent dominant printed N, most days SW",
    "sgt1924 p.274 (f1264) Sfax: annual mean moyenne vs (maxima + minima) / 2: cells give 19.0, printed 19.9 (difference 0.9)",
    "sgt1924 p.274 (f1264) Médenine: coldest month moyenne vs (maxima + minima) / 2: cells give 11.4, printed 12.4 (difference 1.0)",
    "sgt1925 p.306 (f330) Le Kef: hottest month moyenne vs (maxima + minima) / 2: cells give 27.55, printed 26.2 (difference -1.35)",
@@ -265,6 +299,7 @@
    "sgt1930 p.286 (f844) Djerba: vent dominant printed W, most days E"
   ],
   "editions": [
+   "sgt1923",
    "sgt1924",
    "sgt1925",
    "sgt1926",
@@ -274,14 +309,47 @@
    "sgt1930"
   ],
   "flagged": 59,
-  "not_applicable": 294,
+  "not_applicable": 330,
   "overlap_compared": 0,
   "overlap_diffs": []
  },
  "meteo_means": {
-  "rows": 4091,
-  "checks": 1256,
+  "rows": 4766,
+  "checks": 1526,
   "failed": [
+   "sgt1923 p.260 (f762) Tabarka Moyenne générale: seasons vs Année: cells give 946, printed 966 (difference 20)",
+   "sgt1923 p.260 (f762) Tabarka Moyenne générale sum: mean of the 4 periods: cells give 37.2, printed 15 (difference -22.2)",
+   "sgt1923 p.260 (f762) Tabarka Moyenne générale yr: mean of the 4 periods: cells give 967.8, printed 966 (difference -1.8)",
+   "sgt1923 p.260 (f762) El-Feïdja Moyenne générale sum: mean of the 4 periods: cells give 47.0, printed 19 (difference -28.0)",
+   "sgt1923 p.260 (f762) El-Feïdja Moyenne générale yr: mean of the 4 periods: cells give 1236.8, printed 1209 (difference -27.8)",
+   "sgt1923 p.260 (f762) Bizerte Moyenne générale aut: mean of the 4 periods: cells give 171.8, printed 174 (difference 2.2)",
+   "sgt1923 p.260 (f762) Bizerte Moyenne générale yr: mean of the 4 periods: cells give 544.2, printed 547 (difference 2.8)",
+   "sgt1923 p.260 (f762) Saint-Victor 1900-1901 à 1904-1905: seasons vs Année: cells give 421, printed 590 (difference 169)",
+   "sgt1923 p.260 (f762) Saint-Victor 1905-1906 à 1909-1910: seasons vs Année: cells give 529, printed 754 (difference 225)",
+   "sgt1923 p.260 (f762) Saint-Victor 1910-1911 à 1914-1915: seasons vs Année: cells give 527, printed 756 (difference 229)",
+   "sgt1923 p.260 (f762) Saint-Victor Moyenne générale yr: mean of the 4 periods: cells give 615.0, printed 460 (difference -155.0)",
+   "sgt1923 p.260 (f762) Mateur 1900-1901 à 1904-1905: seasons vs Année: cells give 535, printed 834 (difference 299)",
+   "sgt1923 p.260 (f762) Mateur Moyenne générale yr: mean of the 4 periods: cells give 647.2, printed 571 (difference -76.2)",
+   "sgt1923 p.260 (f762) Tunis Moyenne générale win: mean of the 4 periods: cells give 158.2, printed 160 (difference 1.8)",
+   "sgt1923 p.260 (f762) Tunis Moyenne générale yr: mean of the 4 periods: cells give 400.5, printed 403 (difference 2.5)",
+   "sgt1923 p.261 (f763) Le Kef Moyenne générale win: mean of the 4 periods: cells give 175.0, printed 150 (difference -25.0)",
+   "sgt1923 p.261 (f763) Le Kef Moyenne générale sum: mean of the 4 periods: cells give 55.8, printed 57 (difference 1.2)",
+   "sgt1923 p.261 (f763) Le Kef Moyenne générale yr: mean of the 4 periods: cells give 484.5, printed 461 (difference -23.5)",
+   "sgt1923 p.261 (f763) Thala 1905-1906 à 1909-1910: seasons vs Année: cells give 329, printed 429 (difference 100)",
+   "sgt1923 p.261 (f763) Thala Moyenne générale win: mean of the 4 periods: cells give 129.0, printed 124 (difference -5.0)",
+   "sgt1923 p.261 (f763) Thala Moyenne générale yr: mean of the 4 periods: cells give 466.0, printed 436 (difference -30.0)",
+   "sgt1923 p.262 (f764) Kairouan Moyenne générale yr: mean of the 4 periods: cells give 291.2, printed 290 (difference -1.2)",
+   "sgt1923 p.262 (f764) Sousse Moyenne générale sum: mean of the 4 periods: cells give 13.5, printed 11 (difference -2.5)",
+   "sgt1923 p.262 (f764) Sousse Moyenne générale yr: mean of the 4 periods: cells give 350.2, printed 347 (difference -3.2)",
+   "sgt1923 p.262 (f764) El-Djem Moyenne générale aut: mean of the 4 periods: cells give 94.5, printed 98 (difference 3.5)",
+   "sgt1923 p.262 (f764) El-Djem Moyenne générale win: mean of the 4 periods: cells give 94.5, printed 93 (difference -1.5)",
+   "sgt1923 p.262 (f764) El-Djem Moyenne générale yr: mean of the 4 periods: cells give 258.8, printed 261 (difference 2.2)",
+   "sgt1923 p.262 (f764) Sfax Moyenne générale win: mean of the 4 periods: cells give 65.8, printed 86 (difference 20.2)",
+   "sgt1923 p.262 (f764) Sfax Moyenne générale yr: mean of the 4 periods: cells give 205.2, printed 225 (difference 19.8)",
+   "sgt1923 p.262 (f764) Djerba 1915-1916 à 1919-1920: seasons vs Année: cells give 253, printed 153 (difference -100)",
+   "sgt1923 p.262 (f764) Djerba Moyenne générale yr: mean of the 4 periods: cells give 217.5, printed 243 (difference 25.5)",
+   "sgt1923 p.262 (f764) Ben-Gardane Moyenne générale: seasons vs Année: cells give 183, printed 831 (difference 648)",
+   "sgt1923 p.262 (f764) Ben-Gardane Moyenne générale yr: mean of the 4 periods: cells give 182.8, printed 831 (difference 648.2)",
    "sgt1924 p.276 (f1266) Zaouem 1911-1920: seasons vs Année: cells give 428, printed 528 (difference 100)",
    "sgt1924 p.278 (f1268) La Fauconnerie 1911-1920: months vs aut: cells give 79, printed 89 (difference 10)",
    "sgt1925 p.308 (f332) Tabarka 1920-1921 à 1924-1925: seasons vs Année: cells give 906, printed 966 (difference 60)",
@@ -339,6 +407,7 @@
    "sgt1930 p.290 (f848) Sousse 1926-1930: months vs aut: cells give 104, printed 106 (difference 2)"
   ],
   "editions": [
+   "sgt1923",
    "sgt1924",
    "sgt1925",
    "sgt1927",

@@ -45,8 +45,8 @@ CHK = Checks()
 CREDIT = "Source gallica.bnf.fr / Ministère des Affaires étrangères."
 
 PRINTED = {"g": "traces", "oi": "incomplete", "x": "days_not_observed", "-": "no_observation"}
-IN_PROGRESS = {"sgt1922", "sgt1923"}  # editions whose transcription is not finished: skipped by build
-X_RAIN_NOT_MEASURED = {"sgt1925", "sgt1926", "sgt1927", "sgt1928"}  # editions whose key defines "×" as "pluie non mesurée"
+IN_PROGRESS = {"sgt1922"}  # editions whose transcription is not finished: skipped by build
+X_RAIN_NOT_MEASURED = {"sgt1923", "sgt1925", "sgt1926", "sgt1927", "sgt1928"}  # editions whose key defines "×" as "pluie non mesurée"
 MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
           "november", "december"]
 MONTHS_FR = ["Janvier", "Février", "Mars", "Avril", "Mai", "Juin", "Juillet", "Août", "Septembre", "Octobre",
@@ -498,7 +498,7 @@ def means_cells(sec):
 #     #d p<page> <station> | <y1>-<y2> or moyenne | A H P E Année
 # (ignored by parse(), read by parse_agmeans()). Editions are loaded only once listed here, with the offset
 # gallica_view - printed page of their part d (so a half-written transcription of another edition is skipped).
-AGMEANS_VIEW_OFFSET = {"sgt1925": 24}
+AGMEANS_VIEW_OFFSET = {"sgt1923": 502, "sgt1925": 24}
 AGMEANS_TITLE = ("Pluviométrie agricole : moyennes saisonnales et annuelles des périodes quinquennales")
 AGMEANS_COLS = SEASONS + [("yr", "year", "Année")]
 # Identified misprints of part d (printed values kept): the cell contradicts both its own line and the mean of the
@@ -705,7 +705,7 @@ DOC = {
     "obs": "Printed observation sign: `traces` (\"gttes\", gouttes: rain too small to measure, value 0); "
            "`no_observation` (\"—\", pas d'observation, value NA); `incomplete` (\"O.I.\", observations "
            "incomplètes: NA when printed alone, the printed partial value when printed beside a number); "
-           "`days_not_observed` (\"×\", nombre de jours non observés, NA), or `rain_not_measured` (\"×\" in sgt1925-sgt1928, whose key reads \"pluie non mesurée\", NA). Empty otherwise.",
+           "`days_not_observed` (\"×\", nombre de jours non observés, NA), or `rain_not_measured` (\"×\" in sgt1923 and sgt1925-sgt1928, whose key reads \"pluie non mesurée\", NA). Empty otherwise.",
     "flag": "Empty, `not_applicable` (no value printed: see `obs`), `illegible`, `ocr_corrected`, "
             "`total_mismatch`, `derived_from_totals` (sgt1935: cell lost in the binding gutter, value = printed "
             "Année minus the other eleven months; its integer part, where visible, agrees).",

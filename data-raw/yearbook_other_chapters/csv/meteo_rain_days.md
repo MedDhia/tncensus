@@ -2,13 +2,13 @@
 
 *Rainfall record: number of rainy days by station and month (solar year).*
 
-Source: *Statistique générale de la Tunisie*, *Météorologie*, editions sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, *Météorologie*, editions sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views: sgt1924 p. 263, f1253; sgt1924 p. 265, f1255; sgt1924 p. 267, f1257; sgt1924 p. 269, f1259; sgt1924 p. 271, f1261; sgt1924 p. 273, f1263; sgt1925 p. 293, f317; sgt1925 p. 295, f319; sgt1925 p. 297, f321; sgt1925 p. 299, f323; sgt1925 p. 301, f325; sgt1925 p. 303, f327; sgt1925 p. 305, f329; sgt1926 p. 263, f827; sgt1926 p. 265, f829; sgt1926 p. 267, f831; sgt1926 p. 269, f833; sgt1926 p. 271, f835; sgt1926 p. 273, f837; sgt1926 p. 275, f839; sgt1927 p. 261, f289; sgt1927 p. 263, f291; sgt1927 p. 265, f293; sgt1927 p. 267, f295; sgt1927 p. 269, f297; sgt1927 p. 271, f299; sgt1927 p. 273, f301; sgt1927 p. 275, f303; sgt1928 p. 263, f815; sgt1928 p. 265, f817; sgt1928 p. 267, f819; sgt1928 p. 269, f821; sgt1928 p. 271, f823; sgt1928 p. 273, f825; sgt1928 p. 275, f827; sgt1928 p. 277, f829; sgt1929 p. 265, f293; sgt1929 p. 267, f295; sgt1929 p. 269, f297; sgt1929 p. 271, f299; sgt1929 p. 273, f301; sgt1929 p. 275, f303; sgt1929 p. 277, f305; sgt1929 p. 279, f307; sgt1929 p. 281, f309; sgt1930 p. 269, f827; sgt1930 p. 271, f829; sgt1930 p. 273, f831; sgt1930 p. 275, f833; sgt1930 p. 277, f835; sgt1930 p. 279, f837; sgt1930 p. 281, f839; sgt1930 p. 283, f841; sgt1930 p. 285, f843; sgt1935 p. 147, f167; sgt1935 p. 149, f169; sgt1935 p. 151, f171; sgt1935 p. 153, f173; sgt1935 p. 155, f175; sgt1935 p. 157, f177; sgt1935 p. 159, f179; sgt1935 p. 161, f181; sgt1935 p. 163, f183; sgt1936 p. 113, f124; sgt1936 p. 115, f126; sgt1936 p. 117, f128; sgt1936 p. 119, f130; sgt1936 p. 121, f132; sgt1936 p. 123, f134; sgt1936 p. 125, f136; sgt1936 p. 127, f138; sgt1936 p. 129, f140; sgt1936 p. 131, f142; sgt1936 p. 133, f144.
+Pages and views: sgt1923 p. 249, f751; sgt1923 p. 251, f753; sgt1923 p. 253, f755; sgt1923 p. 255, f757; sgt1923 p. 257, f759; sgt1924 p. 263, f1253; sgt1924 p. 265, f1255; sgt1924 p. 267, f1257; sgt1924 p. 269, f1259; sgt1924 p. 271, f1261; sgt1924 p. 273, f1263; sgt1925 p. 293, f317; sgt1925 p. 295, f319; sgt1925 p. 297, f321; sgt1925 p. 299, f323; sgt1925 p. 301, f325; sgt1925 p. 303, f327; sgt1925 p. 305, f329; sgt1926 p. 263, f827; sgt1926 p. 265, f829; sgt1926 p. 267, f831; sgt1926 p. 269, f833; sgt1926 p. 271, f835; sgt1926 p. 273, f837; sgt1926 p. 275, f839; sgt1927 p. 261, f289; sgt1927 p. 263, f291; sgt1927 p. 265, f293; sgt1927 p. 267, f295; sgt1927 p. 269, f297; sgt1927 p. 271, f299; sgt1927 p. 273, f301; sgt1927 p. 275, f303; sgt1928 p. 263, f815; sgt1928 p. 265, f817; sgt1928 p. 267, f819; sgt1928 p. 269, f821; sgt1928 p. 271, f823; sgt1928 p. 273, f825; sgt1928 p. 275, f827; sgt1928 p. 277, f829; sgt1929 p. 265, f293; sgt1929 p. 267, f295; sgt1929 p. 269, f297; sgt1929 p. 271, f299; sgt1929 p. 273, f301; sgt1929 p. 275, f303; sgt1929 p. 277, f305; sgt1929 p. 279, f307; sgt1929 p. 281, f309; sgt1930 p. 269, f827; sgt1930 p. 271, f829; sgt1930 p. 273, f831; sgt1930 p. 275, f833; sgt1930 p. 277, f835; sgt1930 p. 279, f837; sgt1930 p. 281, f839; sgt1930 p. 283, f841; sgt1930 p. 285, f843; sgt1935 p. 147, f167; sgt1935 p. 149, f169; sgt1935 p. 151, f171; sgt1935 p. 153, f173; sgt1935 p. 155, f175; sgt1935 p. 157, f177; sgt1935 p. 159, f179; sgt1935 p. 161, f181; sgt1935 p. 163, f183; sgt1936 p. 113, f124; sgt1936 p. 115, f126; sgt1936 p. 117, f128; sgt1936 p. 119, f130; sgt1936 p. 121, f132; sgt1936 p. 123, f134; sgt1936 p. 125, f136; sgt1936 p. 127, f138; sgt1936 p. 129, f140; sgt1936 p. 131, f142; sgt1936 p. 133, f144.
 
 Transcriptions: `../transcribed/meteo_<edition>.txt`; rebuild with `python3 -I data-raw/yearbook_other_chapters/extract_meteo.py build`.
 
-Rows: 31476 (one per station, month and edition). The printed annual totals (*Année*) are checks, not rows. Each solar year is printed in one edition only, so no overlap selection is needed (SPEC_ADDENDUM rule 4 would apply to any year printed twice).
+Rows: 33780 (one per station, month and edition). The printed annual totals (*Année*) are checks, not rows. Each solar year is printed in one edition only, so no overlap selection is needed (SPEC_ADDENDUM rule 4 would apply to any year printed twice).
 
 Partial coverage: Transcribed: sgt1936 f123-f144 (complete), sgt1935 f166-f183 (complete), sgt1930 f818-f849 (parts a)-d), complete), sgt1929 f284-f312 (complete), sgt1928 f806-f835 (complete; f832-f835 humidity means in meteo_humidity_means), sgt1927 f282-f307, sgt1926 f819-f845 (f842-f845 temperature means in meteo_temperature_means), sgt1925 f309-f334 (parts a)-d), complete; f332-f334 five-year agricultural means in meteo_means). NOT YET TRANSCRIBED: every Météorologie page of sgt1924 (f1247-f1268), sgt1923 (f745-f764) and sgt1922 (f255-f273).
 
@@ -29,15 +29,20 @@ Partial coverage: Transcribed: sgt1936 f123-f144 (complete), sgt1935 f166-f183 (
 - `measure_fr`: Column heading as printed.
 - `unit`: `mm` (millimetres, one decimal) or `days`.
 - `value`: Value as printed; NA when nothing was observed.
-- `obs`: Printed observation sign: `traces` ("gttes", gouttes: rain too small to measure, value 0); `no_observation` ("—", pas d'observation, value NA); `incomplete` ("O.I.", observations incomplètes: NA when printed alone, the printed partial value when printed beside a number); `days_not_observed` ("×", nombre de jours non observés, NA), or `rain_not_measured` ("×" in sgt1925-sgt1928, whose key reads "pluie non mesurée", NA). Empty otherwise.
+- `obs`: Printed observation sign: `traces` ("gttes", gouttes: rain too small to measure, value 0); `no_observation` ("—", pas d'observation, value NA); `incomplete` ("O.I.", observations incomplètes: NA when printed alone, the printed partial value when printed beside a number); `days_not_observed` ("×", nombre de jours non observés, NA), or `rain_not_measured` ("×" in sgt1923 and sgt1925-sgt1928, whose key reads "pluie non mesurée", NA). Empty otherwise.
 - `flag`: Empty, `not_applicable` (no value printed: see `obs`), `illegible`, `ocr_corrected`, `total_mismatch`, `derived_from_totals` (sgt1935: cell lost in the binding gutter, value = printed Année minus the other eleven months; its integer part, where visible, agrees).
 
 ## Validation
 
-- Annual total = sum of the twelve months, for every line whose twelve months are all observed and whose annual total is printed: 1763 checks; passed 1702; failed 61.
+- Annual total = sum of the twelve months, for every line whose twelve months are all observed and whose annual total is printed: 1902 checks; passed 1836; failed 66.
 
 Failed checks (printed values kept; each re-read on a native-resolution crop):
 
+  - sgt1923 p.248 (f750) Bechioua days: months vs Année: cells give 78, printed 87 (difference 9)
+  - sgt1923 p.250 (f752) La Soukra days: months vs Année: cells give 84, printed 85 (difference 1)
+  - sgt1923 p.252 (f754) Enfidaville days: months vs Année: cells give 37, printed 31 (difference -6)
+  - sgt1923 p.254 (f756) Saadia-du-Bargou days: months vs Année: cells give 48, printed 44 (difference -4)
+  - sgt1923 p.254 (f756) Sbeïtla days: months vs Année: cells give 32, printed 52 (difference 20)
   - sgt1924 p.264 (f1254) Bordj Toum days: months vs Année: cells give 55, printed 65 (difference 10)
   - sgt1924 p.266 (f1256) Sainte-Marie-du-Zit days: months vs Année: cells give 57, printed 47 (difference -10)
   - sgt1924 p.270 (f1260) Coucha days: months vs Année: cells give 107, printed 103 (difference -4)
@@ -102,8 +107,8 @@ Failed checks (printed values kept; each re-read on a native-resolution crop):
 
 sgt1936 p. 113 (f124): the Mai column is printed as an exact copy of the Avril column on every line of the page, which explains all eighteen failures on that page (Mai cells flagged `total_mismatch`; the true May values are not recoverable from the annual total alone with certainty, so the printed values are kept). Every other failure below was re-read month by month on zoomed native-resolution crops; the printed values are kept and the misprinted cell cannot be identified unless stated: sgt1936 p. 115 Henchir-French, Radès; p. 117 Fedjet-Khemakhem, Dridjat, Djebel-Oust, Menzel-bou-Zelfa, Beni-Aïech, Bir-bou-Rekba; p. 121 Mell-Rechga; p. 123 Testour-Briouik; p. 123 Ksar-bou-Kriss (Ouled-Zaïr), Henchir-Sidi-bou-Goussa, Henchir-el-Bey and Sidi-bou-Rouis (Gare): the four days-Année cells at the foot of the page are printed out of line (the month sums 57, 54, 92, 40 match the printed 40/55/92/55 only after shifting), a misprint in the totals, so no row is flagged; p. 125 Lorbeuss (Gare); p. 127 Sbeïtla (Henchir-Touille), Sbeïtla-Nord; p. 129 El-Djem. sgt1935 p. 149 Djebel Oust (96 vs 101), p. 153 Sidi bou Becker (91 vs 93), p. 157 Le Sers (gare) (60 vs 58), Tadjerouine (Aïn-Zouagha) (68 vs 73) and Mactar (68 vs 78): every month re-read on zoomed crops; printed inconsistencies. sgt1929 (every cell re-read on zoomed crops, printed values kept): p. 270-271 La Forestière (months 91, Total printed 81); p. 274-275 Sbeïtla (Henchir-Touille) (months 90, Total printed 60, likely 90 misprinted). sgt1928: Tabarka 133 vs 132, Tunis (Av. Gambetta) 72 vs 82 (December printed 5; 15 would fit), Zaghouan (ville) 96 vs 95, Tataouine 43 vs 39. sgt1927: Chahal (Salavy) 33 vs 34. sgt1926: Aïn-Draham 83 vs 93, Bordj Chakir 47 vs 41, Sakiet-Mine 94 vs 101 (months vs printed Total).
 
-- Flags: derived_from_totals: 3, not_applicable: 4377, total_mismatch: 18.
-- Observation signs: days_not_observed: 121, incomplete: 196, no_observation: 3655, rain_not_measured: 406.
+- Flags: derived_from_totals: 3, not_applicable: 4668, total_mismatch: 18.
+- Observation signs: days_not_observed: 121, incomplete: 196, no_observation: 3813, rain_not_measured: 539.
 
 ## Image versus OCR
 
