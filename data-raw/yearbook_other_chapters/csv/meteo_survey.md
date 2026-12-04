@@ -25,7 +25,7 @@ Survey of the meteorology pages of the *Statistique générale de la Tunisie*, v
 - **sgt1928**: f806-f835 Météorologie, printed pages 254-283. f806-f812 (p. 254-260) a) relevé pluviométrique de l'année agricole 1927-1928; f813 blank; f814-f829 (p. 262-277) b) année 1928, eight mm | jours spreads; f830|f831 (p. 278-279) c) données climatologiques essentielles 1928; f832-f835 (p. 280-283) *Humidité relative. Moyennes et extrêmes mensuelles et annuelles observées durant la période 1901-1925*, 31 stations under region headings (Kroumirie ... Extrême Sud), three lines each (Moyennes, Minima, Maxima), columns Janvier-Décembre, Année, Hiver, Printemps, Eté, Automne; transcribed (meteo_humidity_means, meteo_sgt1928_hum.txt).
 - **sgt1927**: f282-f287 a) relevé pluviométrique de l'année agricole 1926-1927; f288-f303 b) année solaire 1927 (mm | jours spreads); f304|f305 c) données climatologiques essentielles 1927; f306|f307 d) période 1901-1925, pluies moyennes mensuelles, saisonnières et annuelles (année agricole à partir de septembre).
 - **sgt1926**: f819-f825 a) année agricole 1925-1926; f826-f839 b) année solaire 1926; f840|f841 c) données climatologiques essentielles 1926; f842-f845 (p. 278-281) d) *Températures moyennes et extrêmes mensuelles, saisonnales et annuelles de la période 1901-1925*, five stations per page, 20 stations, five lines each (Minima, Maxima, Moyennes, Extrêmes Minima, Extrêmes Maxima), columns J-D, Année, Hiver, Print., Eté, Autom.; transcribed (meteo_temperature_means, meteo_sgt1926_d.txt).
-- **sgt1925**: f309-f315 a) année agricole 1924-1925; f316-f329 b) année solaire 1925; f330|f331 c) données climatologiques 1925; f332-f334 d) pluviométrie agricole 1900-1901 à 1924-1925 (five-year means).
+- **sgt1925**: f309-f315 a) année agricole 1924-1925; f316-f329 b) année solaire 1925; f330|f331 c) données climatologiques 1925; f332-f334 (p. 308-310) d) *Pluviométrie agricole des années 1900-1901 à 1924-1925*, comparative tables of the seasonal and annual means of the five five-year periods, 27 stations, six lines each (five periods and Moyenne générale), columns A, H, P, E, Année; transcribed (meteo_means, `#d` lines of meteo_sgt1925_cd.txt).
 - **sgt1924**: f1247-f1251 a) année agricole 1923-1924; f1252-f1263 b) année solaire 1924; f1264|f1265 c) données climatologiques 1924; f1266-f1268 d) moyennes pluviométriques mensuelles, saisonnières et annuelles de la période décennale 1911-1920.
 - **sgt1923**: f745-f749 a) année agricole 1922-1923 (with the 1901-1910 normal); f750-f759 b) année solaire 1923; f760|f761 c) données climatologiques essentielles 1923; f762-f764 d) pluviométrie agricole 1900-1901 à 1919-1920 (five-year means).
 - **sgt1922**: f255-f259 a) année agricole 1921-1922; f260-f269 b) année solaire 1922; f270|f271 c) données climatologiques 1922; f272|f273 d) statistique thermométrique 1911-1920.
@@ -51,12 +51,12 @@ Common columns: census, table_id, gallica_ark, source_page, gallica_view, year, 
 | `meteo_rainfall_monthly` | sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936 | 31476 | 1812 | 69 |
 | `meteo_rain_days` | sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936 | 31476 | 1763 | 61 |
 | `meteo_climate` | sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930 | 4853 | 975 | 40 |
-| `meteo_means` | sgt1924, sgt1927, sgt1930 | 3281 | 959 | 5 |
+| `meteo_means` | sgt1924, sgt1925, sgt1927, sgt1930 | 4091 | 1256 | 55 |
 | `meteo_temperature_means` | sgt1926 | 1700 | 2198 | 22 |
 | `meteo_humidity_means` | sgt1928 | 1581 | 1507 | 3 |
 | `meteo_rain_by_wind` | sgt1929 | 288 | 24 | 1 |
 
 ## Coverage
 
-Transcribed: sgt1936 f123-f144 (complete), sgt1935 f166-f183 (complete), sgt1930 f818-f849 (parts a)-d), complete), sgt1929 f284-f312 (complete), sgt1928 f806-f835 (complete; f832-f835 humidity means in meteo_humidity_means), sgt1927 f282-f307, sgt1926 f819-f845 (f842-f845 temperature means in meteo_temperature_means). NOT YET TRANSCRIBED: every Météorologie page of sgt1925 (f309-f334), sgt1924 (f1247-f1268), sgt1923 (f745-f764) and sgt1922 (f255-f273).
+Transcribed: sgt1936 f123-f144 (complete), sgt1935 f166-f183 (complete), sgt1930 f818-f849 (parts a)-d), complete), sgt1929 f284-f312 (complete), sgt1928 f806-f835 (complete; f832-f835 humidity means in meteo_humidity_means), sgt1927 f282-f307, sgt1926 f819-f845 (f842-f845 temperature means in meteo_temperature_means), sgt1925 f309-f334 (parts a)-d), complete; f332-f334 five-year agricultural means in meteo_means). NOT YET TRANSCRIBED: every Météorologie page of sgt1924 (f1247-f1268), sgt1923 (f745-f764) and sgt1922 (f255-f273).
 

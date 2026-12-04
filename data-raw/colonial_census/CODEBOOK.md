@@ -343,7 +343,7 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`commerce_prices`](#commerce_prices) | prices_animal_products;prices_cereals;prices_live;prices_oils;prices_retail;prices_wine | by edition | 4,032 | francs | Market prices (mercuriales): monthly minimum, maximum and average prices |
 | [`commerce_bonded_warehouses`](#commerce_bonded_warehouses) | warehouses_a;warehouses_b;warehouses_c | by edition | 1,040 | mixed | General (bonded) warehouses: movement of goods at Tunis, Sousse and Sfax |
 | [`meteo_climate`](#meteo_climate) | climate_essentials | by edition | 4,853 | mixed | Essential climatological data of the main Tunisian regions: rainfall, temperatures and winds by station |
-| [`meteo_means`](#meteo_means) | rainfall_means | by edition | 3,281 | millimetres | Mean monthly, seasonal and annual rainfall by station and period |
+| [`meteo_means`](#meteo_means) | rainfall_means | by edition | 4,091 | millimetres | Mean monthly, seasonal and annual rainfall by station and period |
 | [`commerce_weights_measures`](#commerce_weights_measures) | weights_a;weights_b;weights_c | by edition | 368 | mixed | Weights and measures: first and periodic verification of instruments |
 | [`commerce_chemistry_lab`](#commerce_chemistry_lab) | chemistry | by edition | 842 | count | Chemistry laboratory: analyses made, by nature of sample and service |
 | [`meteo_temperature_means`](#meteo_temperature_means) | temperature_means | by edition | 1,700 | celsius | Mean and extreme temperatures by month, season and year, 1901-1925, by station |
@@ -17842,7 +17842,7 @@ Source `sgt`, table climate_essentials, printed pages by edition. 4,853 rows. Va
 **Pluies moyennes mensuelles, par saison et annuelles**  
 *Mean monthly, seasonal and annual rainfall by station and period*
 
-Source `sgt`, table rainfall_means, printed pages by edition. 3,281 rows. Value type: millimetres. Flags: (empty) 3,274, not_applicable 5, derived_from_totals 2. Notes and validation: [`../yearbook_other_chapters/csv/meteo_means.md`](../yearbook_other_chapters/csv/meteo_means.md).
+Source `sgt`, table rainfall_means, printed pages by edition. 4,091 rows. Value type: millimetres. Flags: (empty) 4,075, total_mismatch 9, not_applicable 5, derived_from_totals 2. Notes and validation: [`../yearbook_other_chapters/csv/meteo_means.md`](../yearbook_other_chapters/csv/meteo_means.md).
 
 | Column | Description |
 |---|---|
@@ -17852,7 +17852,7 @@ Source `sgt`, table rainfall_means, printed pages by edition. 3,281 rows. Value 
 | `source_page` | Printed page number. |
 | `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
 | `year` | Year the figure refers to. |
-| `station` | Text (84 distinct values). |
+| `station` | Text (86 distinct values). |
 | `period` | Coded dimension. |
 | `level` | Coded dimension. |
 | `month` | Coded dimension. |
@@ -17868,18 +17868,24 @@ Source `sgt`, table rainfall_means, printed pages by edition. 3,281 rows. Value 
 
 | Code | Printed label | N |
 |---|---|---:|
+| `1900-1901 à 1904-1905` |  | 135 |
 | `1901-1925` |  | 714 |
 | `1901-1930` |  | 680 |
+| `1905-1906 à 1909-1910` |  | 135 |
+| `1910-1911 à 1914-1915` |  | 135 |
 | `1911-1920` |  | 1,207 |
+| `1915-1916 à 1919-1920` |  | 135 |
+| `1920-1921 à 1924-1925` |  | 135 |
 | `1926-1930` |  | 680 |
+| `Moyenne générale` |  | 135 |
 
 `level`:
 
 | Code | Printed label | N |
 |---|---|---:|
 | `month` |  | 2,316 |
-| `season` |  | 772 |
-| `year` |  | 193 |
+| `season` |  | 1,420 |
+| `year` |  | 355 |
 
 `month`:
 
@@ -17887,7 +17893,7 @@ Source `sgt`, table rainfall_means, printed pages by edition. 3,281 rows. Value 
 |---|---|---:|
 | `april` | Avril | 193 |
 | `august` | Août | 193 |
-| `autumn` | Automne | 193 |
+| `autumn` | Automne | 355 |
 | `december` | Décembre | 193 |
 | `february` | Février | 193 |
 | `january` | Janvier | 193 |
@@ -17898,28 +17904,28 @@ Source `sgt`, table rainfall_means, printed pages by edition. 3,281 rows. Value 
 | `november` | Novembre | 193 |
 | `october` | Octobre | 193 |
 | `september` | Septembre | 193 |
-| `spring` | Printemps | 193 |
-| `summer` | Eté | 193 |
-| `winter` | Hiver | 193 |
-| `year` | Année | 193 |
+| `spring` | Printemps | 355 |
+| `summer` | Eté | 355 |
+| `winter` | Hiver | 355 |
+| `year` | Année | 355 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `rainfall_mean` | Pluies moyennes mensuelles, par saison et annuelles | 3,281 |
+| `rainfall_mean` | Pluies moyennes mensuelles, par saison et annuelles / Pluviométrie agricole : moyennes saisonnales et annuelles des périodes quinquennales | 4,091 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `mm` |  | 3,281 |
+| `mm` |  | 4,091 |
 
 `obs`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 3,260 |
+| `(empty)` |  | 4,070 |
 | `no_observation` |  | 5 |
 | `traces` |  | 16 |
 

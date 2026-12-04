@@ -45,6 +45,7 @@ CHK = Checks()
 CREDIT = "Source gallica.bnf.fr / Ministère des Affaires étrangères."
 
 PRINTED = {"g": "traces", "oi": "incomplete", "x": "days_not_observed", "-": "no_observation"}
+IN_PROGRESS = {"sgt1922", "sgt1923"}  # editions whose transcription is not finished: skipped by build
 X_RAIN_NOT_MEASURED = {"sgt1925", "sgt1926", "sgt1927", "sgt1928"}  # editions whose key defines "×" as "pluie non mesurée"
 MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
           "november", "december"]
@@ -279,6 +280,21 @@ _FN_LATE = {
         " sgt1927 (1901-1925 means): Thala October mean 32, but the printed running total from September is 71 "
         "(36 + 32 = 68); the months add to 445 against an Année of 448 and Automne fails.",
 }
+FAIL_NOTES["meteo_means"] += (
+    " sgt1925 p. 308-310 (f332-f334, part d, five-year agricultural means 1900-1901 à 1924-1925): every failing "
+    "line was re-read on zoomed native-resolution crops by the transcribing agent (digits clear; printed values "
+    "kept; list in the header of `meteo_sgt1925_cd.txt`). The printed Année column is evidently computed from the "
+    "yearly totals and the Moyenne générale Année is the mean of the printed period Années (e.g. Thala 1905-10 "
+    "Année 429 with seasons adding to 329, Djerba 1915-20 153 vs 253, yet both Moyenne générale Années equal the "
+    "mean of the printed Années), so a disagreement between seasons and Année does not by itself identify the "
+    "misprinted cell; these are left unflagged. Flagged `total_mismatch` only where one cell contradicts both its "
+    "line and the mean of the five periods: Saint-Victor (Mabtouha) Année column 59, 754, 756, 444 and Moyenne "
+    "générale 581 (seasons 421, 529, 527, 441, 456; only 1915-20 agrees: misprinted column); Aïn-Draham Moyenne "
+    "générale Hiver 631 (periods give 651.2, which also restores the Année 1484 within the 1915-25 pattern); Gafsa "
+    "Moyenne générale Printemps 39 (periods give 48.6, restoring the Année 153); Tunis Moyenne générale Année 383 "
+    "(seasons 404, mean of the period Années 403.2); Kélibia Moyenne générale Année 521 (528, 528.6). Small "
+    "differences of the Moyenne générale against the mean of the periods (Le Thibar Hiver 1.6, Sousse Année 1.6, "
+    "El-Djem Hiver 2.4 and Printemps 4.2) are printed inconsistencies, cell not identifiable.")
 FAIL_NOTES["meteo_temperature_means"] = (
     "Every failure re-read on zoomed native-resolution crops; printed values kept. Identified misprints (flagged "
     "`total_mismatch`): p. 278 Aïn-Draham Moyennes Autom. printed 16.17 (months and (minima + maxima) / 2 both "
@@ -473,6 +489,85 @@ def means_cells(sec):
                         "measure_fr": "Pluies moyennes mensuelles, par saison et annuelles", "unit": "mm",
                         "value": cell.value, "obs": cell.obs,
                         "flag": FLAGS.get((sec["ed"], r["station"], r["label"], col), cell.flag)})
+    return out
+
+
+# d) "Pluviométrie agricole des années 1900-1901 à 19xx. Tableaux comparatifs des moyennes saisonnales et annuelles
+# calculées pour les cinq périodes quinquennales" (sgt1923 1900-1920, sgt1925 1900-1925): no monthly columns, so
+# @means does not fit; the transcription records each printed line as a comment line
+#     #d p<page> <station> | <y1>-<y2> or moyenne | A H P E Année
+# (ignored by parse(), read by parse_agmeans()). Editions are loaded only once listed here, with the offset
+# gallica_view - printed page of their part d (so a half-written transcription of another edition is skipped).
+AGMEANS_VIEW_OFFSET = {"sgt1925": 24}
+AGMEANS_TITLE = ("Pluviométrie agricole : moyennes saisonnales et annuelles des périodes quinquennales")
+AGMEANS_COLS = SEASONS + [("yr", "year", "Année")]
+# Identified misprints of part d (printed values kept): the cell contradicts both its own line and the mean of the
+# five periods (see FAIL_NOTES["meteo_means"]).
+for _st, _per, _col in (
+        [("Saint-Victor", p, "yr") for p in ("1900-1905", "1905-1910", "1910-1915", "1920-1925", "moyenne")]
+        + [("Aïn-Draham", "moyenne", "win"), ("Gafsa", "moyenne", "spr"), ("Tunis", "moyenne", "yr"),
+           ("Kélibia", "moyenne", "yr")]):
+    FLAGS[("sgt1925", _st, "agmeans", _per, _col)] = "total_mismatch"
+
+
+def agmeans_period(p):
+    """'1900-1905' -> '1900-1901 à 1904-1905' (as printed, years in full); 'moyenne' -> 'Moyenne générale'."""
+    if p == "moyenne":
+        return "Moyenne générale"
+    y1, y2 = map(int, p.split("-"))
+    if y2 - y1 != 5:
+        raise ValueError(f"part d period {p!r} is not five agricultural years")
+    return f"{y1}-{y1 + 1} à {y2 - 1}-{y2}"
+
+
+def parse_agmeans(path, ed):
+    """Rows of the '#d' comment lines of one transcription file: (station, page, period key, cells)."""
+    out = []
+    for n, line in enumerate(path.read_text().splitlines(), 1):
+        if not line.startswith("#d "):
+            continue
+        head, per, vals = (x.strip() for x in line[3:].split("|"))
+        page, station = head.split(" ", 1)
+        cells = [Cell(x) for x in vals.split()]
+        if not page.startswith("p") or len(cells) != len(AGMEANS_COLS):
+            raise ValueError(f"{path.name}:{n}: bad part d line")
+        out.append((station.strip(), int(page[1:]), per, dict(zip((c[0] for c in AGMEANS_COLS), cells))))
+    return out
+
+
+def agmeans_cells(lines, ed):
+    """d) five-year agricultural rainfall means (whole mm) by station: five periods and the Moyenne générale,
+    columns Automne, Hiver, Printemps, Été, Année; every printed cell is a row of meteo_means (level season /
+    year). Checks: Année = the four seasons within 2 mm (four rounded means, as for @means); the Moyenne générale
+    = the mean of the five periods within 1 mm, column by column."""
+    out, t, off = [], "meteo_means", AGMEANS_VIEW_OFFSET[ed]
+    by = defaultdict(dict)
+    for st, page, per, c in lines:
+        by[st][per] = (page, c)
+    for st, pers in by.items():
+        for per, (page, c) in pers.items():
+            tag = f"{ed} p.{page} (f{page + off}) {st} {agmeans_period(per)}"
+            if all(c[k].value is not None for k in ("aut", "win", "spr", "sum", "yr")):
+                CHK.eq(t, f"{tag}: seasons vs Année", ssum(c[k].value for k in ("aut", "win", "spr", "sum")),
+                       c["yr"].value, Decimal(2))
+        five = [c for per, (_, c) in pers.items() if per != "moyenne"]
+        if "moyenne" in pers and len(five) >= 4:
+            page, mo = pers["moyenne"]
+            for k, *_ in AGMEANS_COLS:
+                vals = [c[k].value for c in five]
+                if None in vals or mo[k].value is None:
+                    continue
+                CHK.eq(t, f"{ed} p.{page} (f{page + off}) {st} Moyenne générale {k}: mean of the {len(vals)} "
+                       f"periods", (ssum(vals) / len(vals)).quantize(Decimal("0.1")), mo[k].value, Decimal(1))
+        for per, (page, c) in pers.items():
+            for k, en, fr in AGMEANS_COLS:
+                cell = c[k]
+                out.append({"census": ed, "table_id": "agricultural_rainfall_means", "gallica_ark": EDITIONS[ed],
+                            "source_page": page, "gallica_view": page + off, "year": None, "station": st,
+                            "period": agmeans_period(per), "level": "year" if k == "yr" else "season",
+                            "month": en, "month_fr": fr, "measure": "rainfall_mean", "measure_fr": AGMEANS_TITLE,
+                            "unit": "mm", "value": cell.value, "obs": cell.obs,
+                            "flag": FLAGS.get((ed, st, "agmeans", per, k), cell.flag)})
     return out
 
 
@@ -705,17 +800,24 @@ TABLES = {
         title_en="Mean monthly, seasonal and annual rainfall by station and period", idx=4,
         dims=["station", "period", "level", "month", "month_fr", "measure", "measure_fr", "unit"],
         rows_text="(one per station, period and printed column: twelve months September-August, four seasons, "
-                  "the year). These retrospective means exist only as means (the yearly values behind them are "
+                  "the year; for sgt1925 part d, `table_id` `agricultural_rainfall_means`, four seasons and the "
+                  "year only, for five five-year periods and the Moyenne générale). These retrospective means exist only as means (the yearly values behind them are "
                   "not printed in the same edition), so every printed cell is stored, the seasons and the year "
                   "included; `year` is NA.",
         check_text="each season = sum of its three months within 1 mm and the Année = sum of the four seasons "
-                   "within 2 mm (the means are printed rounded to whole millimetres), where every cell is printed",
+                   "within 2 mm (the means are printed rounded to whole millimetres), where every cell is printed; "
+                   "for the five-year agricultural means (sgt1925 part d) also the Moyenne générale = the mean of "
+                   "the five periods within 1 mm, column by column",
         doc={"table_id": "`rainfall_means` = *d) Pluies moyennes mensuelles, par saison et annuelles pour les "
-                         "périodes : 1926-1930 et 1901-1930*.",
+                         "périodes : 1926-1930 et 1901-1930*; `agricultural_rainfall_means` = *d) Pluviométrie "
+                         "agricole des années 1900-1901 à 1924-1925. Tableaux comparatifs des moyennes saisonnales et "
+                         "annuelles calculées pour les cinq périodes quinquennales* (sgt1925).",
              "source_page": "Printed page number (one page per table).",
              "year": "NA (means of a period: see `period`).",
              "station": "Station heading as printed.",
-             "period": "Period of the mean as printed (`1926-1930`, `1901-1930`).",
+             "period": "Period of the mean as printed (`1926-1930`, `1901-1930`; five-year agricultural periods "
+                       "`1900-1901 à 1904-1905` ... `1920-1921 à 1924-1925` with years in full, and `Moyenne "
+                       "générale` = the mean of the five).",
              "level": "`month`, `season` or `year`.",
              "month": "Month (English), season (`autumn` = September-November, `winter`, `spring`, `summer`) or "
                       "`year` (agricultural year September-August).",
@@ -726,7 +828,8 @@ TABLES = {
              "value": "Mean as printed; 0 for \"gttes\"; NA when a dash is printed.",
              "obs": "`traces` (\"gttes\", gouttes: value 0); `no_observation` (\"—\", value NA).",
              "flag": "Empty, `not_applicable` (dash printed), `derived_from_totals` (sgt1930 p. 290 Sfax "
-                     "1926-1930 Hiver, broken type, typed as the sum of its three months)."}),
+                     "1926-1930 Hiver, broken type, typed as the sum of its three months), `total_mismatch` "
+                     "(sgt1925 part d: identified misprints, see Validation)."}),
     "meteo_temperature_means": dict(
         title_fr="Températures moyennes et extrêmes mensuelles, saisonnales et annuelles de la période 1901-1925",
         title_en="Mean and extreme temperatures by month, season and year, 1901-1925, by station", idx=5,
@@ -889,7 +992,10 @@ SURVEY = {
                "J-D, Année, Hiver, Print., Eté, Autom.; transcribed (meteo_temperature_means, "
                "meteo_sgt1926_d.txt).",
     "sgt1925": "f309-f315 a) année agricole 1924-1925; f316-f329 b) année solaire 1925; f330|f331 c) données "
-               "climatologiques 1925; f332-f334 d) pluviométrie agricole 1900-1901 à 1924-1925 (five-year means).",
+               "climatologiques 1925; f332-f334 (p. 308-310) d) *Pluviométrie agricole des années 1900-1901 à "
+               "1924-1925*, comparative tables of the seasonal and annual means of the five five-year periods, 27 "
+               "stations, six lines each (five periods and Moyenne générale), columns A, H, P, E, Année; "
+               "transcribed (meteo_means, `#d` lines of meteo_sgt1925_cd.txt).",
     "sgt1924": "f1247-f1251 a) année agricole 1923-1924; f1252-f1263 b) année solaire 1924; f1264|f1265 c) données "
                "climatologiques 1924; f1266-f1268 d) moyennes pluviométriques mensuelles, saisonnières et annuelles "
                "de la période décennale 1911-1920.",
@@ -924,10 +1030,19 @@ PLANNED = [
 def build(write=True):
     secs = []
     for ed in ORDER:
+        if ed in IN_PROGRESS:
+            continue   # transcription still being written: not built yet
+        ag = []
         for p in sorted(TR.glob(f"{PREFIX}_{ed}.txt")) + sorted(TR.glob(f"{PREFIX}_{ed}_*.txt")):
             secs += parse(p, ed)
+            if ed in AGMEANS_VIEW_OFFSET:
+                ag += parse_agmeans(p, ed)
+        if ag:
+            secs.append({"table": "agmeans", "ed": ed, "lines": ag})
     recs = {k: [] for k in TABLES}
     for s in secs:
+        if s["table"] == "agmeans":
+            recs["meteo_means"] += agmeans_cells(s["lines"], s["ed"])
         if s["table"] == "season":
             recs["meteo_rainfall_season"] += season_cells(s)
         if s["table"] == "rain":
@@ -971,8 +1086,9 @@ def build(write=True):
 REMAINING = ("Transcribed: sgt1936 f123-f144 (complete), sgt1935 f166-f183 (complete), sgt1930 f818-f849 "
              "(parts a)-d), complete), sgt1929 f284-f312 (complete), sgt1928 f806-f835 (complete; f832-f835 "
              "humidity means in meteo_humidity_means), sgt1927 f282-f307, sgt1926 f819-f845 (f842-f845 "
-             "temperature means in meteo_temperature_means). NOT YET TRANSCRIBED: every Météorologie page of "
-             "sgt1925 (f309-f334), sgt1924 (f1247-f1268), sgt1923 (f745-f764) and sgt1922 (f255-f273).")
+             "temperature means in meteo_temperature_means), sgt1925 f309-f334 (parts a)-d), complete; f332-f334 "
+             "five-year agricultural means in meteo_means). NOT YET TRANSCRIBED: every Météorologie page of "
+             "sgt1924 (f1247-f1268), sgt1923 (f745-f764) and sgt1922 (f255-f273).")
 
 
 def write_md(out, spec, rows, cols, eds, fails):
