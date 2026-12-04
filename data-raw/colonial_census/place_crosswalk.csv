@@ -1588,6 +1588,7 @@ locality,El-Haffen,Contrôle de Gafsa,,El-Haffen,Gafsa,,,none,0,,,,,,eur1906_td_
 locality,El-Hamma,Annexe de Tozeur,,El-Hamma,Tozeur,,,exact,1,179,El-Hamma du Djerid,,33.9974860897746,8.17062268988454,eur1906_td_french_population_by_locality_1891_1901
 locality,El-Hamma,Contrôle de Gabès,,El-Hamma,Gabès,,,exact,1,507,El-Hamma,,33.8841,9.79184,eur1906_td_french_population_by_locality_1891_1901
 locality,El-Hamma (des Beni-Zid),Gabès,,El-Hamma (des Beni-Zid),Gabès,,,none,0,,,,,,eur1906_t2_locality_nationality
+locality,El-Hamma du Djerid,,,El-Hamma du Djerid,,,,exact,1,179,El-Hamma du Djerid,,33.9974860897746,8.17062268988454,education_schools
 locality,El-Haouid,Contrôle de Bizerte,,El-Haouid,Bizerte,,,exact,1,1270,El-Haouid,,37.0840269307432,9.98654329920046,eur1906_td_french_population_by_locality_1891_1901
 locality,El-Kantara,Annexe de Djerba,,El-Kantara,Djerba,,,exact,1,156,El-Kantara,,33.684519,10.918133,eur1906_td_french_population_by_locality_1891_1901
 locality,El-Kantara,Gabès,,El-Kantara,Gabès,,,exact,1,156,El-Kantara,,33.684519,10.918133,eur1906_t2_locality_nationality
@@ -1611,6 +1612,7 @@ locality,Fedj-Hassein,Contrôle du Kef,,Fedj-Hassein,Le Kef,,,none,0,,,,,,eur190
 locality,Fedj-el-Adoum,Annexe de Teboursouk,,Fedj-el-Adoum,Téboursouk,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
 locality,Fedjet Khemaken,,,Fedjet Khemaken,,,,none,0,,,,,,education_schools
 locality,Fedjet-Khemakhem,,,Fedjet-Khemakhem,,,,none,0,,,,,,education_schools
+locality,Fedjet-Khemakhen,,,Fedjet-Khemakhen,,,,none,0,,,,,,education_schools
 locality,Fehri (El),,Nabeul,Fehri (El),Grombalia,Nabeul,,none,0,,,,,,ind1931_t8_localities
 locality,Feriana,Contrôle de Thala,,Feriana,Thala,,,exact,1,649,Feriana,,34.9430540101271,8.56531927971463,eur1906_td_french_population_by_locality_1891_1901
 locality,Feriana,,,Feriana,,,,exact,1,649,Feriana,,34.9430540101271,8.56531927971463,communes_water_pipes;communes_water_sales
