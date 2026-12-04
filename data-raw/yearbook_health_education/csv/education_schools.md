@@ -8,7 +8,7 @@ Pages and views: sgt1922 public pp. 94–119, f118–f143, private pp. 120–123
 
 Transcriptions: `../transcribed/education_schools_<edition>.txt`; rebuild with `python3 data-raw/yearbook_health_education/extract_education_schools.py build`. Every check is listed in `education_schools_validation.json`.
 
-Rows: 61676 (one per printed cell). Schools: sgt1922/public_schools 350; sgt1922/private_schools 32; sgt1924/public_schools 396; sgt1924/private_schools 32; sgt1925/public_schools 412; sgt1925/private_schools 32; sgt1926/public_schools 428; sgt1926/private_schools 31; sgt1927/public_schools 432; sgt1927/private_schools 31; sgt1928/public_schools 441; sgt1928/private_schools 31; sgt1929/public_schools 451; sgt1929/private_schools 31; sgt1930/public_schools 466; sgt1930/private_schools 31.
+Rows: 68629 (one per printed cell). Schools: sgt1922/public_schools 350; sgt1922/private_schools 32; sgt1923/public_schools 377; sgt1923/private_schools 32; sgt1924/public_schools 396; sgt1924/private_schools 32; sgt1925/public_schools 412; sgt1925/private_schools 32; sgt1926/public_schools 428; sgt1926/private_schools 31; sgt1927/public_schools 432; sgt1927/private_schools 31; sgt1928/public_schools 441; sgt1928/private_schools 31; sgt1929/public_schools 451; sgt1929/private_schools 31; sgt1930/public_schools 466; sgt1930/private_schools 31.
 
 ## Coverage
 
@@ -21,9 +21,9 @@ Both editions print the same table: Localités | Désignation des établissement
 
 ## Cell conventions and flags
 
-- `derived_from_totals` (939 cells): the boys' Musulmans column is printed in the binding on most spreads (sgt1922 throughout; sgt1930 views 676–695 and the private list, partly; only the last digits or nothing are visible). Each such cell is solved as the boys' Totaux minus the other five nationalities. On the spreads where the column is legible (sgt1930 views 696–701, and some private rows) it was read and checked. One sgt1922 cell (Ghardimaou, previous-year total) is printed as two numbers, 81 for boys and 38 for girls, and stored as 119 with this flag. Derived cells were compared with the visible digit fragments where spot-checked, and their page sums agree with the printed Musulmans carry-overs where those are legible (sgt1930).
-- `total_mismatch` (18 cells): a printed school cell that does not agree with its row total and its column total; the printed value is stored and the value the totals imply is used for the checks. Each was re-read on a native-resolution crop. They are listed below.
-- `not_applicable` (123 cells): previous-year column printed "Création" (new school) or "Réouverture" (reopened), or left blank because a single previous-year total is printed in a bracket for two lines; in that case the bracketed figure is stored on the first line and covers both (sgt1922: Oued-Ellil Garçons + Filles = 58, Saïda Garçons + Filles = 101).
+- `derived_from_totals` (1250 cells): the boys' Musulmans column is printed in the binding on most spreads (sgt1922 throughout; sgt1930 views 676–695 and the private list, partly; only the last digits or nothing are visible). Each such cell is solved as the boys' Totaux minus the other five nationalities. On the spreads where the column is legible (sgt1930 views 696–701, and some private rows) it was read and checked. One sgt1922 cell (Ghardimaou, previous-year total) is printed as two numbers, 81 for boys and 38 for girls, and stored as 119 with this flag. Derived cells were compared with the visible digit fragments where spot-checked, and their page sums agree with the printed Musulmans carry-overs where those are legible (sgt1930).
+- `total_mismatch` (42 cells): a printed school cell that does not agree with its row total and its column total; the printed value is stored and the value the totals imply is used for the checks. Each was re-read on a native-resolution crop. They are listed below.
+- `not_applicable` (144 cells): previous-year column printed "Création" (new school) or "Réouverture" (reopened), or left blank because a single previous-year total is printed in a bracket for two lines; in that case the bracketed figure is stored on the first line and covers both (sgt1922: Oued-Ellil Garçons + Filles = 58, Saïda Garçons + Filles = 101).
 - Schools printed with » in every column are stored with 0 (sgt1922: Azib (El), Mixte (fermée); the La Manouba private secondary school for girls opened on 1 March 1923; the Bizerte Ecole Umberto Ier, see below).
 - sgt1922 private schools: the printed "A reporter" of the first private spread exceeds its itemised rows by 7 classes, 8 Maîtres divers, 170 Italian boys and 108 Italian girls (278 pupils), and the final "Totaux des écoles privées" and the primary-education total count them; the only school with no figures is the Bizerte Ecole Umberto Ier (printed » throughout, 288 pupils the previous year), so the figures are apparently that school's, left out of its line. Because the printed total carries information not recoverable from the rows, the private total row of sgt1922 **is stored**, with `locality = "TOTAL (printed)"` and `school = "Totaux des écoles privées"` (SPEC rule): do not add it to the school rows.
 
@@ -52,8 +52,8 @@ Both editions print the same table: Localités | Désignation des établissement
 
 ## Validation
 
-- Checks against printed totals: 19454; passed: 19397; failed: 57. Kinds: row checks (staff, boys, girls, boys + girls = Totaux généraux) 14414; page column checks (printed Report + the page's rows = printed A reporter or final total, every column) 2520; carry-over checks (each Report = the previous page's A reporter) 2184; grand-total checks (all school rows of a table = its printed final total, every column) 336.
-- Cells solved from row totals: 935 (their groups have no independent row check).
+- Checks against printed totals: 21517; passed: 21449; failed: 68. Kinds: row checks (staff, boys, girls, boys + girls = Totaux généraux) 15848; page column checks (printed Report + the page's rows = printed A reporter or final total, every column) 2834; carry-over checks (each Report = the previous page's A reporter) 2457; grand-total checks (all school rows of a table = its printed final total, every column) 378.
+- Cells solved from row totals: 1246 (their groups have no independent row check).
 
 Failed checks. Every cell involved was re-read on a native-resolution crop (and against the Gallica OCR); the printed figures are kept:
 
@@ -78,6 +78,17 @@ Failed checks. Every cell involved was re-read on a native-resolution crop (and 
   - sgt1922 primary_private l437 Totaux des écoles privées: girls italian, sum of all school rows of the table vs printed total: cells give 426, printed 534. stored (see notes): includes the 7 classes, 8 Maîtres divers, 170 Italian boys and 108 Italian girls of the first spread's carry-over that are not itemised (apparently the Ecole Umberto Ier, Bizerte); Musulmans in the binding, solved from the boys' total (37, as in the primary-education total)
   - sgt1922 primary_private l437 Totaux des écoles privées: girls TOTAUX, sum of all school rows of the table vs printed total: cells give 3158, printed 3266. stored (see notes): includes the 7 classes, 8 Maîtres divers, 170 Italian boys and 108 Italian girls of the first spread's carry-over that are not itemised (apparently the Ecole Umberto Ier, Bizerte); Musulmans in the binding, solved from the boys' total (37, as in the primary-education total)
   - sgt1922 primary_private l437 Totaux des écoles privées: TOTAUX généraux, sum of all school rows of the table vs printed total: cells give 6310, printed 6588. stored (see notes): includes the 7 classes, 8 Maîtres divers, 170 Italian boys and 108 Italian girls of the first spread's carry-over that are not itemised (apparently the Ecole Umberto Ier, Bizerte); Musulmans in the binding, solved from the boys' total (37, as in the primary-education total)
+  - sgt1923 primary_public l203 El-Hamma du Djerid / Garçons: boys by column vs printed TOTAUX: cells give 38, printed 0. boys' total printed as a dash; Musulmans 38 legible in the binding and the general total 38 imply 38. Previous year "Création"
+  - sgt1923 primary_public l255 Ksar-Lahmar / Mixte: staff by column vs printed TOTAUX: cells give 2, printed 0. "Création". Staff printed 1 1 1 with a dash total; the column carry-overs (Maîtres divers 58, total 837) imply no Maître divers and a total of 2. Français printed 2 with Musulmans 57 legible and a boys' total of 57; the Français carry-over (2.686) implies 0
+  - sgt1923 primary_public l430 Zarzis / Garçons: girls by column vs printed TOTAUX: cells give 0, printed 3. 3 French girls printed in this boys' school; the general total (129) and the final column totals (3.701 French girls, 14.050 girls) imply none
+  - sgt1923 primary_public l210 Report: Report previous-year total vs previous page's A reporter: cells give 21317, printed None
+  - sgt1923 primary_public l240 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 24131, printed 24106. previous-year carry-over printed 24.106; this page's Report (21.317) plus its rows give 24.131 (rows re-read on a zoomed crop). Musulmans printed in the binding (read 8.774), solved from the boys' total (8.777)
+  - sgt1923 primary_public l277 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 26603, printed 26627. previous-year carry-over printed 26.627; the Report (24.106) plus the rows give 26.603, and 24.131 (see the previous page) plus the rows 26.628 (rows re-read)
+  - sgt1923 primary_public l434 Totaux des écoles primaires publiques: previous-year total, printed Report + rows of the page vs printed: cells give 38698, printed 38708. Musulmans boys in the binding (read 16.129), solved from the boys' total. Previous-year total printed 38.708 (the sgt1922 total); the itemised previous-year cells add to 38.699 and the printed carry-overs are inconsistent (views 614-617)
+  - sgt1923 primary_public l434 Totaux des écoles primaires publiques: previous-year total, sum of all school rows of the table vs printed total: cells give 38699, printed 38708. Musulmans boys in the binding (read 16.129), solved from the boys' total. Previous-year total printed 38.708 (the sgt1922 total); the itemised previous-year cells add to 38.699 and the printed carry-overs are inconsistent (views 614-617)
+  - sgt1923 primary_private l474 TOTAL / Totaux des écoles privées: staff by column vs printed TOTAUX: cells give 253, printed 252. Maîtres français printed 198; the rows (with the carry-over) add to 197, and 197 + 3 + 52 = 252, the printed staff total. Musulmans and Israélites boys partly in the binding (read 42 and ?.103)
+  - sgt1923 primary_private l474 Totaux des écoles privées: staff fr, printed Report + rows of the page vs printed: cells give 197, printed 198. Maîtres français printed 198; the rows (with the carry-over) add to 197, and 197 + 3 + 52 = 252, the printed staff total. Musulmans and Israélites boys partly in the binding (read 42 and ?.103)
+  - sgt1923 primary_private l474 Totaux des écoles privées: staff fr, sum of all school rows of the table vs printed total: cells give 197, printed 198. Maîtres français printed 198; the rows (with the carry-over) add to 197, and 197 + 3 + 52 = 252, the printed staff total. Musulmans and Israélites boys partly in the binding (read 42 and ?.103)
   - sgt1924 primary_public l364 AREPORTER / A reporter: staff by column vs printed TOTAUX: cells give 1046, printed 1049. Maîtres divers carry-over misprinted 61: the rows add to 64 (and 838+147+64 = 1.049, the printed staff total)
   - sgt1924 primary_public l430 REPORT / Report: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 44236, printed 44211. grand total carried over as 44.211; the "A reporter" of view 1115 prints 44.236 (= 30.074 + 14.162)
   - sgt1924 primary_public l364 A reporter: staff other, printed Report + rows of the page vs printed: cells give 64, printed 61. Maîtres divers carry-over misprinted 61: the rows add to 64 (and 838+147+64 = 1.049, the printed staff total)
@@ -123,6 +134,30 @@ Cells flagged `total_mismatch`:
   - sgt1922 private_schools Tunis / Garçons : Rue Malta-Srira: pupils male italian printed 41
   - sgt1922 private_schools Tunis / Garçons : Rue du Tribunal: pupils female jewish printed 0
   - sgt1922 private_schools Tunis / Garçons : Rue du Tribunal: pupils female italian printed 70
+  - sgt1923 public_schools Djebel-Abiod / Mixte: pupils male french printed 1
+  - sgt1923 public_schools Djebel-Hallouf / Mixte: pupils male french printed 3
+  - sgt1923 public_schools Kalaâ-Djerda / Filles: staff_arabic total total printed 1
+  - sgt1923 public_schools Kalaat-Senam (Mine) / Garçons: pupils male other printed 0
+  - sgt1923 public_schools Kalaat-Senam (Mine) / Filles: pupils male other printed 0
+  - sgt1923 public_schools Kalaat-Senam (Mine) / Filles: pupils female maltese printed 0
+  - sgt1923 public_schools Kalaâ-Kebira / Garçons: pupils male other printed 1
+  - sgt1923 public_schools Kalaâ-Srira / Garçons (franco-arabe): pupils male other printed 1
+  - sgt1923 public_schools Kalaâ-Srira / Garçons (franco-arabe): pupils female maltese printed 1
+  - sgt1923 public_schools Kef (Le) / Garçons (internat) avec cours complémentaire: pupils male other printed 0
+  - sgt1923 public_schools Kef (Le) / Garçons (internat) avec cours complémentaire: pupils female jewish printed 75
+  - sgt1923 public_schools Kef (Le) / Filles: pupils male other printed 1
+  - sgt1923 public_schools Kef (Le) / Filles: pupils female jewish printed 0
+  - sgt1923 public_schools Kef (Le) / Filles: pupils female maltese printed 0
+  - sgt1923 public_schools Kelibia / Filles: pupils female maltese printed 4
+  - sgt1923 public_schools Ksar-Lahmar / Mixte: staff_other total total printed 1
+  - sgt1923 public_schools Ksar-Lahmar / Mixte: pupils male french printed 2
+  - sgt1923 public_schools Mornaghia / Mixte: pupils female muslim printed 1
+  - sgt1923 public_schools Nabeul / Garçons (franco-arabe): pupils female french printed 24
+  - sgt1923 public_schools Nabeul / Garçons: pupils female jewish printed 130
+  - sgt1923 public_schools Nabeul / Filles: pupils female french printed 0
+  - sgt1923 public_schools Nabeul / Filles: pupils female jewish printed 0
+  - sgt1923 public_schools Zarzis / Garçons: pupils female french printed 3
+  - sgt1923 public_schools Zriba / Mixte: staff_other total total printed 1
   - sgt1926 public_schools Bizerte / Filles (école primaire élémentaire), place de la gare: pupils female maltese printed 0
   - sgt1927 public_schools Saint-Germain / Mixte: pupils male maltese printed 1
   - sgt1927 public_schools Saint-Henri / Mixte: pupils male maltese printed 0
@@ -140,7 +175,7 @@ Cells flagged `total_mismatch`:
 
 The school rows of each list were summed by sex and nationality and compared, cell by cell, with the same edition's "Total général de l'enseignement primaire" (`education_primary_totals.csv`, rows `public_primary`, `private`) and comparative school-population table (`education_school_population.csv`, same rows). The list's own printed final total is compared too.
 
-- 416 comparisons (2 editions x 2 sectors x 13 cells: 12 sex x nationality cells and the previous-year total, against each of the 2 tables). Summed printed school cells equal to the other table: 373; different: 43. Summed with the values the totals imply for the `total_mismatch` cells: equal 397, different 19. The list's own printed final total equals the other table in 415 of 416.
+- 468 comparisons (2 editions x 2 sectors x 13 cells: 12 sex x nationality cells and the previous-year total, against each of the 2 tables). Summed printed school cells equal to the other table: 417; different: 51. Summed with the values the totals imply for the `total_mismatch` cells: equal 447, different 21. The list's own printed final total equals the other table in 467 of 468.
 
 Differences (schools summed as printed / as implied by the totals / the list's printed total / the other table):
 
@@ -158,6 +193,14 @@ Differences (schools summed as printed / as implied by the totals / the list's p
   - sgt1922 private girls jewish vs `education_school_population`: 1286 / 1356 / 1356 / 1356
   - sgt1922 private girls italian vs `education_primary_totals`: 496 / 426 / 534 / 534
   - sgt1922 private girls italian vs `education_school_population`: 496 / 426 / 534 / 534
+  - sgt1923 public boys french vs `education_primary_totals`: 3952 / 3950 / 3950 / 3950
+  - sgt1923 public boys french vs `education_school_population`: 3952 / 3950 / 3950 / 3950
+  - sgt1923 public girls french vs `education_primary_totals`: 3704 / 3701 / 3701 / 3701
+  - sgt1923 public girls french vs `education_school_population`: 3704 / 3701 / 3701 / 3701
+  - sgt1923 public girls muslim vs `education_primary_totals`: 1689 / 1688 / 1688 / 1688
+  - sgt1923 public girls muslim vs `education_school_population`: 1689 / 1688 / 1688 / 1688
+  - sgt1923 public previous-year total vs `education_primary_totals`: 38699 / 38699 / 38708 / 38708
+  - sgt1923 public previous-year total vs `education_school_population`: 38699 / 38699 / 38708 / 38708
   - sgt1926 public girls maltese vs `education_primary_totals`: 537 / 538 / 538 / 538
   - sgt1926 public girls maltese vs `education_school_population`: 537 / 538 / 538 / 538
   - sgt1928 public previous-year total vs `education_primary_totals`: 53728 / 53728 / 53722 / 53722

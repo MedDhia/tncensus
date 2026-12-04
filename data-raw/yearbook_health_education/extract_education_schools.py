@@ -41,6 +41,7 @@ NAME = "education_schools"
 
 EDITIONS = OrderedDict([
     ("sgt1922", dict(ark="bpt6k9105649x", year=1922, chapter=(113, 152), lists=True)),
+    ("sgt1923", dict(ark="bpt6k9105649x", year=1923, chapter=(597, 636), lists=True)),
     ("sgt1924", dict(ark="bpt6k9105649x", year=1924, chapter=(1087, 1126), lists=True)),
     ("sgt1925", dict(ark="bpt6k9105650k", year=1925, chapter=(123, 162), lists=True)),
     ("sgt1926", dict(ark="bpt6k9105650k", year=1926, chapter=(673, 712), lists=True)),
