@@ -1,8 +1,15 @@
 {
  "meteo_rainfall_season": {
-  "rows": 8256,
-  "checks": 1355,
+  "rows": 8964,
+  "checks": 1480,
   "failed": [
+   "sgt1922 p.231 (f255) Sauvage: seasons vs Année 1921-1922: cells give 1044.5, printed 1048.0 (difference 3.5)",
+   "sgt1922 p.231 (f255) Québar-Labiod: seasons vs Année 1921-1922: cells give 385.8, printed 384.8 (difference -1.0)",
+   "sgt1922 p.232 (f256) Henchir-Frendj: seasons vs Année 1921-1922: cells give 346.4, printed 364.4 (difference 18.0)",
+   "sgt1922 p.234 (f258) Rohia: seasons vs Année 1921-1922: cells give 263.1, printed 263.0 (difference -0.1)",
+   "sgt1922 p.234 (f258) Kalaa-Djerda: seasons vs Année 1921-1922: cells give 294.1, printed 294.0 (difference -0.1)",
+   "sgt1922 p.234 (f258) Kasserine: seasons vs Année 1921-1922: cells give 273.1, printed 251.1 (difference -22.0)",
+   "sgt1922 p.235 (f259) Saint-Michel: seasons vs Année 1921-1922: cells give 118.4, printed 108.4 (difference -10.0)",
    "sgt1923 p.243 (f745) Bordj-Hadida: seasons vs Année 1922-1923: cells give 427.1, printed 437.1 (difference 10.0)",
    "sgt1923 p.243 (f745) Québar-Labiod: seasons vs Année 1922-1923: cells give 407.0, printed 406.0 (difference -1.0)",
    "sgt1923 p.243 (f745) Mabtouha (Saint-Victor): seasons vs Année 1922-1923: cells give 467.8, printed 477.8 (difference 10.0)",
@@ -43,6 +50,7 @@
    "sgt1930 p.265 (f823) Kundar: seasons vs Année 1929-1930: cells give 311.0, printed 311.9 (difference 0.9)"
   ],
   "editions": [
+   "sgt1922",
    "sgt1923",
    "sgt1924",
    "sgt1925",
@@ -53,14 +61,25 @@
    "sgt1930"
   ],
   "flagged": 5,
-  "not_applicable": 1107,
+  "not_applicable": 1176,
   "overlap_compared": 0,
   "overlap_diffs": []
  },
  "meteo_rainfall_monthly": {
-  "rows": 33780,
-  "checks": 1952,
+  "rows": 36060,
+  "checks": 2082,
   "failed": [
+   "sgt1922 p.236 (f260) Aïn-Draham mm: months vs Année: cells give 1245.6, printed 1251.5 (difference 5.9)",
+   "sgt1922 p.236 (f260) Bordj-Hadida mm: months vs Année: cells give 294.0, printed 29.4 (difference -264.6)",
+   "sgt1922 p.238 (f262) Medjez-el-Bab mm: months vs Année: cells give 275.6, printed 291.3 (difference 15.7)",
+   "sgt1922 p.238 (f262) Klédia mm: months vs Année: cells give 242.3, printed 132.3 (difference -110.0)",
+   "sgt1922 p.238 (f262) Val-Saint-Pierre mm: months vs Année: cells give 295.6, printed 294.6 (difference -1.0)",
+   "sgt1922 p.242 (f266) La Kessera mm: months vs Année: cells give 496.2, printed 516.2 (difference 20.0)",
+   "sgt1922 p.242 (f266) Besserour mm: months vs Année: cells give 361.1, printed 261.1 (difference -100.0)",
+   "sgt1922 p.242 (f266) El-Aouareb mm: months vs Année: cells give 233.3, printed 230.8 (difference -2.5)",
+   "sgt1922 p.244 (f268) Gabès (école) mm: months vs Année: cells give 306.7, printed 106.7 (difference -200.0)",
+   "sgt1922 p.244 (f268) Redeyef mm: months vs Année: cells give 121.7, printed 195.5 (difference 73.8)",
+   "sgt1922 p.244 (f268) Tozeur mm: months vs Année: cells give 113.3, printed 118.3 (difference 5.0)",
    "sgt1923 p.250 (f752) Khalled mm: months vs Année: cells give 653.0, printed 593.0 (difference -60.0)",
    "sgt1923 p.250 (f752) Nabeul mm: months vs Année: cells give 505.3, printed 506.2 (difference 0.9)",
    "sgt1923 p.250 (f752) Hammamet mm: months vs Année: cells give 630.7, printed 638.7 (difference 8.0)",
@@ -141,6 +160,7 @@
    "sgt1936 p.132 (f143) Tatahouine mm: months vs Année: cells give 167.8, printed 193.7 (difference 25.9)"
   ],
   "editions": [
+   "sgt1922",
    "sgt1923",
    "sgt1924",
    "sgt1925",
@@ -153,14 +173,27 @@
    "sgt1936"
   ],
   "flagged": 220,
-  "not_applicable": 3664,
+  "not_applicable": 4004,
   "overlap_compared": 0,
   "overlap_diffs": []
  },
  "meteo_rain_days": {
-  "rows": 33780,
-  "checks": 1902,
+  "rows": 36060,
+  "checks": 2032,
   "failed": [
+   "sgt1922 p.236 (f260) El-Feïdja days: months vs Année: cells give 109, printed 110 (difference 1)",
+   "sgt1922 p.236 (f260) Bizerte (La Pêcherie) days: months vs Année: cells give 100, printed 90 (difference -10)",
+   "sgt1922 p.236 (f260) Tindja days: months vs Année: cells give 67, printed 66 (difference -1)",
+   "sgt1922 p.236 (f260) Les Perrières days: months vs Année: cells give 56, printed 53 (difference -3)",
+   "sgt1922 p.238 (f262) Medjez-el-Bab days: months vs Année: cells give 66, printed 70 (difference 4)",
+   "sgt1922 p.238 (f262) Goubellat days: months vs Année: cells give 58, printed 61 (difference 3)",
+   "sgt1922 p.238 (f262) Tébourba days: months vs Année: cells give 52, printed 51 (difference -1)",
+   "sgt1922 p.238 (f262) Hammamet days: months vs Année: cells give 32, printed 37 (difference 5)",
+   "sgt1922 p.238 (f262) Klédia days: months vs Année: cells give 41, printed 42 (difference 1)",
+   "sgt1922 p.242 (f266) Sousse days: months vs Année: cells give 58, printed 56 (difference -2)",
+   "sgt1922 p.244 (f268) Mirabeau days: months vs Année: cells give 26, printed 23 (difference -3)",
+   "sgt1922 p.244 (f268) Redeyef days: months vs Année: cells give 36, printed 35 (difference -1)",
+   "sgt1922 p.244 (f268) Tozeur days: months vs Année: cells give 25, printed 26 (difference 1)",
    "sgt1923 p.248 (f750) Bechioua days: months vs Année: cells give 78, printed 87 (difference 9)",
    "sgt1923 p.250 (f752) La Soukra days: months vs Année: cells give 84, printed 85 (difference 1)",
    "sgt1923 p.252 (f754) Enfidaville days: months vs Année: cells give 37, printed 31 (difference -6)",
@@ -229,6 +262,7 @@
    "sgt1936 p.128 (f139) El-Djem days: months vs Année: cells give 68, printed 74 (difference 6)"
   ],
   "editions": [
+   "sgt1922",
    "sgt1923",
    "sgt1924",
    "sgt1925",
@@ -241,14 +275,16 @@
    "sgt1936"
   ],
   "flagged": 21,
-  "not_applicable": 4668,
+  "not_applicable": 5060,
   "overlap_compared": 0,
   "overlap_diffs": []
  },
  "meteo_climate": {
-  "rows": 5520,
-  "checks": 1117,
+  "rows": 6187,
+  "checks": 1258,
   "failed": [
+   "sgt1922 p.246 (f270) Kairouan: hottest month moyenne vs (maxima + minima) / 2: cells give 30.25, printed 39.2 (difference 8.95)",
+   "sgt1922 p.246 (f270) Gabès: coldest month moyenne vs (maxima + minima) / 2: cells give 9.05, printed 10.5 (difference 1.45)",
    "sgt1923 p.258 (f760) Béja: vent dominant printed W, most days NW",
    "sgt1923 p.258 (f760) Grombalia: vent dominant printed W, most days NW",
    "sgt1923 p.258 (f760) Zaghouan: coldest month moyenne vs (maxima + minima) / 2: cells give 8.35, printed 8.0 (difference -0.35)",
@@ -299,6 +335,7 @@
    "sgt1930 p.286 (f844) Djerba: vent dominant printed W, most days E"
   ],
   "editions": [
+   "sgt1922",
    "sgt1923",
    "sgt1924",
    "sgt1925",
@@ -308,8 +345,8 @@
    "sgt1929",
    "sgt1930"
   ],
-  "flagged": 59,
-  "not_applicable": 330,
+  "flagged": 65,
+  "not_applicable": 374,
   "overlap_compared": 0,
   "overlap_diffs": []
  },

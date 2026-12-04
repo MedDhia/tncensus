@@ -168,7 +168,7 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`education_secondary_establishments_sgt1939`](#education_secondary_establishments_sgt1939) | secondary1939 | by edition | 336 | count | Secondary, higher-primary and technical establishments: pupils by nationality and sex (sgt1939) |
 | [`education_total_pupils`](#education_total_pupils) | total | by edition | 12 | count | Total pupils, public and private education, at 31 December |
 | [`education_vocational`](#education_vocational) | vocational | by edition | 255 | count | Vocational education of the indigenous population: apprentices by school |
-| [`education_schools`](#education_schools) | public_schools | by edition | 31,025 | count | Public primary schools and private schools, school by school: classes, staff and pupils by sex and nationality (sgt1922, sgt1930) |
+| [`education_schools`](#education_schools) | public_schools | by edition | 39,049 | count | Public primary schools and private schools, school by school: classes, staff and pupils by sex and nationality (sgt1922, sgt1930) |
 | [`communes_budget`](#communes_budget) | budget | by edition | 2,510 | francs | Municipal finances: receipts and expenditure of each commune |
 | [`communes_property`](#communes_property) | property | by edition | 1,959 | francs | Communal property: real estate and movable assets owned by each commune at 31 December |
 | [`communes_gas_tunis`](#communes_gas_tunis) | gas | by edition | 96 | mixed | Gas consumption and receipts, city of Tunis, public and private lighting |
@@ -336,13 +336,13 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`commerce_slaughter_by_commune`](#commerce_slaughter_by_commune) | slaughter | by edition | 1,298 | count | Consumption: animals slaughtered, by commune |
 | [`commerce_cereals_balance`](#commerce_cereals_balance) | cereals | by edition | 252 | mixed | Cereals: imports and exports by commercial campaign |
 | [`commerce_cereals_stocks`](#commerce_cereals_stocks) | cereals_consumption;cereals_stocks | by edition | 258 | mixed | Cereals: available stocks and average consumption |
-| [`meteo_rainfall_monthly`](#meteo_rainfall_monthly) | rainfall_solar_year | by edition | 33,780 | millimetres | Rainfall record: total rainfall in millimetres by station and month (solar year) |
-| [`meteo_rain_days`](#meteo_rain_days) | rainfall_solar_year | by edition | 33,780 | count | Rainfall record: number of rainy days by station and month (solar year) |
+| [`meteo_rainfall_monthly`](#meteo_rainfall_monthly) | rainfall_solar_year | by edition | 36,060 | millimetres | Rainfall record: total rainfall in millimetres by station and month (solar year) |
+| [`meteo_rain_days`](#meteo_rain_days) | rainfall_solar_year | by edition | 36,060 | count | Rainfall record: number of rainy days by station and month (solar year) |
 | [`commerce_oil_wine_balance`](#commerce_oil_wine_balance) | oil_wine_consumption;oil_wine_stocks;oil_wine_trade | by edition | 156 | mixed | Olive oil and wine: imports and exports by commercial campaign, available stocks and average consumption |
-| [`meteo_rainfall_season`](#meteo_rainfall_season) | rainfall_agricultural_year | by edition | 8,256 | millimetres | Rainfall of the agricultural year: total rainfall by season and station |
+| [`meteo_rainfall_season`](#meteo_rainfall_season) | rainfall_agricultural_year | by edition | 8,964 | millimetres | Rainfall of the agricultural year: total rainfall by season and station |
 | [`commerce_prices`](#commerce_prices) | prices_animal_products;prices_cereals;prices_live;prices_oils;prices_retail;prices_wine | by edition | 4,032 | francs | Market prices (mercuriales): monthly minimum, maximum and average prices |
 | [`commerce_bonded_warehouses`](#commerce_bonded_warehouses) | warehouses_a;warehouses_b;warehouses_c | by edition | 1,040 | mixed | General (bonded) warehouses: movement of goods at Tunis, Sousse and Sfax |
-| [`meteo_climate`](#meteo_climate) | climate_essentials | by edition | 5,520 | mixed | Essential climatological data of the main Tunisian regions: rainfall, temperatures and winds by station |
+| [`meteo_climate`](#meteo_climate) | climate_essentials | by edition | 6,187 | mixed | Essential climatological data of the main Tunisian regions: rainfall, temperatures and winds by station |
 | [`meteo_means`](#meteo_means) | rainfall_means | by edition | 4,766 | millimetres | Mean monthly, seasonal and annual rainfall by station and period |
 | [`commerce_weights_measures`](#commerce_weights_measures) | weights_a;weights_b;weights_c | by edition | 368 | mixed | Weights and measures: first and periodic verification of instruments |
 | [`commerce_chemistry_lab`](#commerce_chemistry_lab) | chemistry | by edition | 842 | count | Chemistry laboratory: analyses made, by nature of sample and service |
@@ -7076,7 +7076,7 @@ Source `sgt`, table vocational, printed pages by edition. 255 rows. Value type: 
 **Écoles primaires publiques et écoles privées, école par école**  
 *Public primary schools and private schools, school by school: classes, staff and pupils by sex and nationality (sgt1922, sgt1930)*
 
-Source `sgt`, table public_schools, printed pages by edition. 31,025 rows. Value type: count. Flags: (empty) 30,096, derived_from_totals 853, not_applicable 59, total_mismatch 17. Notes and validation: [`../yearbook_health_education/csv/education_schools.md`](../yearbook_health_education/csv/education_schools.md).
+Source `sgt`, table public_schools, printed pages by edition. 39,049 rows. Value type: count. Flags: (empty) 38,032, derived_from_totals 931, not_applicable 69, total_mismatch 17. Notes and validation: [`../yearbook_health_education/csv/education_schools.md`](../yearbook_health_education/csv/education_schools.md).
 
 | Column | Description |
 |---|---|
@@ -7088,7 +7088,7 @@ Source `sgt`, table public_schools, printed pages by edition. 31,025 rows. Value
 | `year` | Year the figure refers to. |
 | `school_sector` | Coded dimension. |
 | `inspection_district` | Coded dimension. |
-| `locality` | Place or label as printed (308 distinct values). |
+| `locality` | Place or label as printed (309 distinct values). |
 | `school` | Text (183 distinct values). |
 | `school_group_fr` | Place or label as printed (1 distinct values). |
 | `row_order` | Text (466 distinct values). |
@@ -7105,45 +7105,45 @@ Source `sgt`, table public_schools, printed pages by edition. 31,025 rows. Value
 
 | Code | Printed label | N |
 |---|---|---:|
-| `private` |  | 2,142 |
-| `public` |  | 28,883 |
+| `private` |  | 2,669 |
+| `public` |  | 36,380 |
 
 `inspection_district`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 31,025 |
+| `(empty)` |  | 39,049 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `classes` | Nombre de classes | 1,825 |
-| `pupils` | Élèves | 21,900 |
-| `pupils_total_previous_year` | Totaux généraux de l'année précédente | 1,825 |
-| `staff_arabic` | Maîtres arabes | 1,825 |
-| `staff_french_diploma` | Maîtres pourvus de diplômes français | 1,825 |
-| `staff_other` | Maîtres divers | 1,825 |
+| `classes` | Nombre de classes | 2,297 |
+| `pupils` | Élèves | 27,564 |
+| `pupils_total_previous_year` | Totaux généraux de l'année précédente | 2,297 |
+| `staff_arabic` | Maîtres arabes | 2,297 |
+| `staff_french_diploma` | Maîtres pourvus de diplômes français | 2,297 |
+| `staff_other` | Maîtres divers | 2,297 |
 
 `sex`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `female` | Filles | 10,950 |
-| `male` | Garçons | 10,950 |
-| `total` |  | 9,125 |
+| `female` | Filles | 13,782 |
+| `male` | Garçons | 13,782 |
+| `total` |  | 11,485 |
 
 `nationality`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `french` | Français / Françaises | 3,650 |
-| `italian` | Italiennes / Italiens | 3,650 |
-| `jewish` | Israélites | 3,650 |
-| `maltese` | Maltais / Maltaises | 3,650 |
-| `muslim` | Musulmanes / Musulmans | 3,650 |
-| `other` | Divers / Diverses | 3,650 |
-| `total` |  | 9,125 |
+| `french` | Français / Françaises | 4,594 |
+| `italian` | Italiennes / Italiens | 4,594 |
+| `jewish` | Israélites | 4,594 |
+| `maltese` | Maltais / Maltaises | 4,594 |
+| `muslim` | Musulmanes / Musulmans | 4,594 |
+| `other` | Divers / Diverses | 4,594 |
+| `total` |  | 11,485 |
 
 ### communes_budget
 
@@ -17052,7 +17052,7 @@ Source `sgt`, table cereals_consumption;cereals_stocks, printed pages by edition
 **Relevé pluviométrique : hauteur totale de pluie en millimètres et dixièmes, par station et par mois**  
 *Rainfall record: total rainfall in millimetres by station and month (solar year)*
 
-Source `sgt`, table rainfall_solar_year, printed pages by edition. 33,780 rows. Value type: millimetres. Flags: (empty) 29,896, not_applicable 3,664, derived_from_totals 186, illegible 34. Notes and validation: [`../yearbook_other_chapters/csv/meteo_rainfall_monthly.md`](../yearbook_other_chapters/csv/meteo_rainfall_monthly.md).
+Source `sgt`, table rainfall_solar_year, printed pages by edition. 36,060 rows. Value type: millimetres. Flags: (empty) 31,836, not_applicable 4,004, derived_from_totals 186, illegible 34. Notes and validation: [`../yearbook_other_chapters/csv/meteo_rainfall_monthly.md`](../yearbook_other_chapters/csv/meteo_rainfall_monthly.md).
 
 | Column | Description |
 |---|---|
@@ -17064,7 +17064,7 @@ Source `sgt`, table rainfall_solar_year, printed pages by edition. 33,780 rows. 
 | `year` | Year the figure refers to. |
 | `region` | Coded dimension. |
 | `controle` | Coded dimension. |
-| `station` | Text (877 distinct values). |
+| `station` | Text (895 distinct values). |
 | `month` | Coded dimension. |
 | `month_fr` | Printed French label for `month`. |
 | `measure` | Coded dimension. |
@@ -17078,7 +17078,7 @@ Source `sgt`, table rainfall_solar_year, printed pages by edition. 33,780 rows. 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 4,932 |
+| `(empty)` |  | 7,212 |
 | `Haute Vallée de la Medjerdah` |  | 3,204 |
 | `I. — Tunisie du Nord` |  | 1,056 |
 | `II. — Tunisie du Nord-Est` |  | 2,736 |
@@ -17101,7 +17101,7 @@ Source `sgt`, table rainfall_solar_year, printed pages by edition. 33,780 rows. 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 4,932 |
+| `(empty)` |  | 7,212 |
 | `Contrôle de Bizerte` |  | 1,308 |
 | `Contrôle de Béja` |  | 768 |
 | `Contrôle de Djerba` |  | 60 |
@@ -17133,47 +17133,47 @@ Source `sgt`, table rainfall_solar_year, printed pages by edition. 33,780 rows. 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `april` | Avril | 2,815 |
-| `august` | Août | 2,815 |
-| `december` | Décembre | 2,815 |
-| `february` | Février | 2,815 |
-| `january` | Janvier | 2,815 |
-| `july` | Juillet | 2,815 |
-| `june` | Juin | 2,815 |
-| `march` | Mars | 2,815 |
-| `may` | Mai | 2,815 |
-| `november` | Novembre | 2,815 |
-| `october` | Octobre | 2,815 |
-| `september` | Septembre | 2,815 |
+| `april` | Avril | 3,005 |
+| `august` | Août | 3,005 |
+| `december` | Décembre | 3,005 |
+| `february` | Février | 3,005 |
+| `january` | Janvier | 3,005 |
+| `july` | Juillet | 3,005 |
+| `june` | Juin | 3,005 |
+| `march` | Mars | 3,005 |
+| `may` | Mai | 3,005 |
+| `november` | Novembre | 3,005 |
+| `october` | Octobre | 3,005 |
+| `september` | Septembre | 3,005 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `rainfall` | Hauteur totale en millimètres et dixièmes | 33,780 |
+| `rainfall` | Hauteur totale en millimètres et dixièmes | 36,060 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `mm` |  | 33,780 |
+| `mm` |  | 36,060 |
 
 `obs`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 28,920 |
+| `(empty)` |  | 30,751 |
 | `incomplete` |  | 32 |
-| `no_observation` |  | 3,582 |
-| `rain_not_measured` |  | 82 |
-| `traces` |  | 1,164 |
+| `no_observation` |  | 3,918 |
+| `rain_not_measured` |  | 86 |
+| `traces` |  | 1,273 |
 
 ### meteo_rain_days
 
 **Relevé pluviométrique : nombre de jours de pluie, par station et par mois**  
 *Rainfall record: number of rainy days by station and month (solar year)*
 
-Source `sgt`, table rainfall_solar_year, printed pages by edition. 33,780 rows. Value type: count. Flags: (empty) 29,091, not_applicable 4,668, total_mismatch 18, derived_from_totals 3. Notes and validation: [`../yearbook_other_chapters/csv/meteo_rain_days.md`](../yearbook_other_chapters/csv/meteo_rain_days.md).
+Source `sgt`, table rainfall_solar_year, printed pages by edition. 36,060 rows. Value type: count. Flags: (empty) 30,979, not_applicable 5,060, total_mismatch 18, derived_from_totals 3. Notes and validation: [`../yearbook_other_chapters/csv/meteo_rain_days.md`](../yearbook_other_chapters/csv/meteo_rain_days.md).
 
 | Column | Description |
 |---|---|
@@ -17185,7 +17185,7 @@ Source `sgt`, table rainfall_solar_year, printed pages by edition. 33,780 rows. 
 | `year` | Year the figure refers to. |
 | `region` | Coded dimension. |
 | `controle` | Coded dimension. |
-| `station` | Text (877 distinct values). |
+| `station` | Text (895 distinct values). |
 | `month` | Coded dimension. |
 | `month_fr` | Printed French label for `month`. |
 | `measure` | Coded dimension. |
@@ -17199,7 +17199,7 @@ Source `sgt`, table rainfall_solar_year, printed pages by edition. 33,780 rows. 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 4,932 |
+| `(empty)` |  | 7,212 |
 | `Haute Vallée de la Medjerdah` |  | 3,204 |
 | `I. — Tunisie du Nord` |  | 1,056 |
 | `II. — Tunisie du Nord-Est` |  | 2,736 |
@@ -17222,7 +17222,7 @@ Source `sgt`, table rainfall_solar_year, printed pages by edition. 33,780 rows. 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 4,932 |
+| `(empty)` |  | 7,212 |
 | `Contrôle de Bizerte` |  | 1,308 |
 | `Contrôle de Béja` |  | 768 |
 | `Contrôle de Djerba` |  | 60 |
@@ -17254,39 +17254,39 @@ Source `sgt`, table rainfall_solar_year, printed pages by edition. 33,780 rows. 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `april` | Avril | 2,815 |
-| `august` | Août | 2,815 |
-| `december` | Décembre | 2,815 |
-| `february` | Février | 2,815 |
-| `january` | Janvier | 2,815 |
-| `july` | Juillet | 2,815 |
-| `june` | Juin | 2,815 |
-| `march` | Mars | 2,815 |
-| `may` | Mai | 2,815 |
-| `november` | Novembre | 2,815 |
-| `october` | Octobre | 2,815 |
-| `september` | Septembre | 2,815 |
+| `april` | Avril | 3,005 |
+| `august` | Août | 3,005 |
+| `december` | Décembre | 3,005 |
+| `february` | Février | 3,005 |
+| `january` | Janvier | 3,005 |
+| `july` | Juillet | 3,005 |
+| `june` | Juin | 3,005 |
+| `march` | Mars | 3,005 |
+| `may` | Mai | 3,005 |
+| `november` | Novembre | 3,005 |
+| `october` | Octobre | 3,005 |
+| `september` | Septembre | 3,005 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `rain_days` | Nombre de jours | 33,780 |
+| `rain_days` | Nombre de jours | 36,060 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `days` |  | 33,780 |
+| `days` |  | 36,060 |
 
 `obs`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 29,111 |
+| `(empty)` |  | 30,999 |
 | `days_not_observed` |  | 121 |
 | `incomplete` |  | 196 |
-| `no_observation` |  | 3,813 |
+| `no_observation` |  | 4,205 |
 | `rain_not_measured` |  | 539 |
 
 ### commerce_oil_wine_balance
@@ -17381,7 +17381,7 @@ Source `sgt`, table oil_wine_consumption;oil_wine_stocks;oil_wine_trade, printed
 **Relevé pluviométrique de l'année agricole : pluies totales par saison et pour l'année**  
 *Rainfall of the agricultural year: total rainfall by season and station*
 
-Source `sgt`, table rainfall_agricultural_year, printed pages by edition. 8,256 rows. Value type: millimetres. Flags: (empty) 7,144, not_applicable 1,107, derived_from_totals 4, total_mismatch 1. Notes and validation: [`../yearbook_other_chapters/csv/meteo_rainfall_season.md`](../yearbook_other_chapters/csv/meteo_rainfall_season.md).
+Source `sgt`, table rainfall_agricultural_year, printed pages by edition. 8,964 rows. Value type: millimetres. Flags: (empty) 7,783, not_applicable 1,176, derived_from_totals 4, total_mismatch 1. Notes and validation: [`../yearbook_other_chapters/csv/meteo_rainfall_season.md`](../yearbook_other_chapters/csv/meteo_rainfall_season.md).
 
 | Column | Description |
 |---|---|
@@ -17393,7 +17393,7 @@ Source `sgt`, table rainfall_agricultural_year, printed pages by edition. 8,256 
 | `year` | Year the figure refers to. |
 | `region` | Coded dimension. |
 | `controle` | Coded dimension. |
-| `station` | Text (627 distinct values). |
+| `station` | Text (639 distinct values). |
 | `period` | Coded dimension. |
 | `season` | Coded dimension. |
 | `season_fr` | Printed French label for `season`. |
@@ -17408,7 +17408,7 @@ Source `sgt`, table rainfall_agricultural_year, printed pages by edition. 8,256 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 4,650 |
+| `(empty)` |  | 5,358 |
 | `Arad` |  | 89 |
 | `Extrême Sud` |  | 44 |
 | `Golfe de Tunis` |  | 527 |
@@ -17431,14 +17431,15 @@ Source `sgt`, table rainfall_agricultural_year, printed pages by edition. 8,256 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 8,256 |
+| `(empty)` |  | 8,964 |
 
 `period`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `1901-1910` |  | 196 |
+| `1901-1910` |  | 248 |
 | `1901-1925` |  | 164 |
+| `1921-1922` |  | 656 |
 | `1922-1923` |  | 752 |
 | `1923-1924` |  | 744 |
 | `1924-1925` |  | 948 |
@@ -17452,34 +17453,34 @@ Source `sgt`, table rainfall_agricultural_year, printed pages by edition. 8,256 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `autumn` | Automne | 1,974 |
-| `spring` | Printemps | 1,974 |
-| `summer` | Eté | 1,974 |
-| `winter` | Hiver | 1,974 |
-| `year` | Année | 360 |
+| `autumn` | Automne | 2,138 |
+| `spring` | Printemps | 2,138 |
+| `summer` | Eté | 2,138 |
+| `winter` | Hiver | 2,138 |
+| `year` | Année | 412 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `rainfall` | Relevé des pluies totales par saison et pour l'année | 7,896 |
-| `rainfall_mean` | Relevé des pluies totales par saison et pour l'année | 360 |
+| `rainfall` | Relevé des pluies totales par saison et pour l'année | 8,552 |
+| `rainfall_mean` | Relevé des pluies totales par saison et pour l'année | 412 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `mm` |  | 8,256 |
+| `mm` |  | 8,964 |
 
 `obs`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 7,057 |
+| `(empty)` |  | 7,674 |
 | `incomplete` |  | 1 |
-| `no_observation` |  | 1,106 |
+| `no_observation` |  | 1,175 |
 | `rain_not_measured` |  | 1 |
-| `traces` |  | 91 |
+| `traces` |  | 113 |
 
 ### commerce_prices
 
@@ -17716,7 +17717,7 @@ Source `sgt`, table warehouses_a;warehouses_b;warehouses_c, printed pages by edi
 **Données climatologiques essentielles fournies par les principales régions tunisiennes**  
 *Essential climatological data of the main Tunisian regions: rainfall, temperatures and winds by station*
 
-Source `sgt`, table climate_essentials, printed pages by edition. 5,520 rows. Value type: mixed. Flags: (empty) 5,131, not_applicable 330, derived_from_totals 57, illegible 1, row_realigned 1. Notes and validation: [`../yearbook_other_chapters/csv/meteo_climate.md`](../yearbook_other_chapters/csv/meteo_climate.md).
+Source `sgt`, table climate_essentials, printed pages by edition. 6,187 rows. Value type: mixed. Flags: (empty) 5,748, not_applicable 374, derived_from_totals 57, illegible 7, row_realigned 1. Notes and validation: [`../yearbook_other_chapters/csv/meteo_climate.md`](../yearbook_other_chapters/csv/meteo_climate.md).
 
 | Column | Description |
 |---|---|
@@ -17732,7 +17733,7 @@ Source `sgt`, table climate_essentials, printed pages by edition. 5,520 rows. Va
 | `measure` | Coded dimension. |
 | `measure_fr` | Printed French label for `measure`. |
 | `unit` | Coded dimension. |
-| `date_fr` | Place or label as printed (58 distinct values). |
+| `date_fr` | Place or label as printed (64 distinct values). |
 | `text_fr` | Place or label as printed (10 distinct values). |
 | `value` | The printed figure. |
 | `obs` | Coded dimension. |
@@ -17742,99 +17743,99 @@ Source `sgt`, table climate_essentials, printed pages by edition. 5,520 rows. Va
 
 | Code | Printed label | N |
 |---|---|---:|
-| `Extrême Sud` |  | 552 |
-| `Région Centrale` |  | 782 |
-| `Région des Oasis` |  | 1,564 |
-| `Région du Nord` |  | 897 |
-| `Région du Nord-Est` |  | 920 |
+| `Extrême Sud` |  | 621 |
+| `Région Centrale` |  | 874 |
+| `Région des Oasis` |  | 1,771 |
+| `Région du Nord` |  | 1,012 |
+| `Région du Nord-Est` |  | 1,035 |
 | `Sahara` |  | 92 |
-| `Sahel` |  | 713 |
+| `Sahel` |  | 782 |
 
 `station`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `Aïn-Draham` |  | 184 |
-| `Ben-Gardane` |  | 184 |
-| `Bizerte` |  | 46 |
+| `Aïn-Draham` |  | 207 |
+| `Ben-Gardane` |  | 207 |
+| `Bizerte` |  | 69 |
 | `Bizerte (Carouba)` |  | 92 |
 | `Bizerte (Contrôle)` |  | 46 |
 | `Bou-Thadi` |  | 23 |
-| `Béja` |  | 161 |
-| `Djerba` |  | 184 |
+| `Béja` |  | 184 |
+| `Djerba` |  | 207 |
 | `Fort Saint` |  | 92 |
-| `Gabès` |  | 184 |
-| `Gafsa` |  | 184 |
-| `Grombalia` |  | 184 |
-| `Kairouan` |  | 184 |
-| `Kébili` |  | 184 |
-| `Kélibia` |  | 184 |
+| `Gabès` |  | 207 |
+| `Gafsa` |  | 207 |
+| `Grombalia` |  | 207 |
+| `Kairouan` |  | 207 |
+| `Kébili` |  | 207 |
+| `Kélibia` |  | 207 |
 | `La Fauconnerie` |  | 138 |
-| `La Smala des Souassi` |  | 92 |
-| `Le Kef` |  | 184 |
-| `Le Thibar` |  | 184 |
-| `Mactar` |  | 184 |
-| `Matmata` |  | 184 |
+| `La Smala des Souassi` |  | 115 |
+| `Le Kef` |  | 207 |
+| `Le Thibar` |  | 207 |
+| `Mactar` |  | 207 |
+| `Matmata` |  | 207 |
 | `Medjez-el-Bab` |  | 46 |
-| `Metlaoui` |  | 184 |
-| `Médenine` |  | 184 |
-| `Nabeul` |  | 184 |
-| `Sfax` |  | 184 |
-| `Souk-el-Arba` |  | 184 |
-| `Sousse` |  | 184 |
-| `Tabarca` |  | 161 |
+| `Metlaoui` |  | 207 |
+| `Médenine` |  | 207 |
+| `Nabeul` |  | 207 |
+| `Sfax` |  | 207 |
+| `Souk-el-Arba` |  | 207 |
+| `Sousse` |  | 207 |
+| `Tabarca` |  | 184 |
 | `Tabarka` |  | 23 |
-| `Tatahouine` |  | 184 |
-| `Thala` |  | 184 |
-| `Tozeur` |  | 184 |
-| `Tunis` |  | 92 |
+| `Tatahouine` |  | 207 |
+| `Thala` |  | 207 |
+| `Tozeur` |  | 207 |
+| `Tunis` |  | 115 |
 | `Tunis (Manoubia)` |  | 92 |
-| `Zaghouan` |  | 184 |
-| `Zarzis` |  | 184 |
+| `Zaghouan` |  | 207 |
+| `Zarzis` |  | 207 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `calm_days` | Nombre de jours au cours de l'année pendant lesquels le vent dominant a été : Calme | 240 |
-| `dominant_wind` | Vent dominant | 240 |
-| `rain_days` | Pluies : nombre de jours | 240 |
-| `rainfall` | Pluies : millimètres | 240 |
-| `temp_absolute_max` | Température extrême annuelle : maxima | 240 |
-| `temp_absolute_min` | Température extrême annuelle : minima | 240 |
-| `temp_annual_mean` | Température moyenne annuelle : moyenne | 240 |
-| `temp_annual_mean_max` | Température moyenne annuelle : maxima | 240 |
-| `temp_annual_mean_min` | Température moyenne annuelle : minima | 240 |
-| `temp_coldest_month_max` | Température moyenne du mois le plus froid : maxima | 240 |
-| `temp_coldest_month_mean` | Température moyenne du mois le plus froid : moyenne | 240 |
-| `temp_coldest_month_min` | Température moyenne du mois le plus froid : minima | 240 |
-| `temp_hottest_month_max` | Température moyenne du mois le plus chaud : maxima | 240 |
-| `temp_hottest_month_mean` | Température moyenne du mois le plus chaud : moyenne | 240 |
-| `temp_hottest_month_min` | Température moyenne du mois le plus chaud : minima | 240 |
-| `wind_days_e` | Nombre de jours au cours de l'année pendant lesquels le vent dominant a été : E | 240 |
-| `wind_days_n` | Nombre de jours au cours de l'année pendant lesquels le vent dominant a été : N | 240 |
-| `wind_days_ne` | Nombre de jours au cours de l'année pendant lesquels le vent dominant a été : NE | 240 |
-| `wind_days_nw` | Nombre de jours au cours de l'année pendant lesquels le vent dominant a été : NW | 240 |
-| `wind_days_s` | Nombre de jours au cours de l'année pendant lesquels le vent dominant a été : S | 240 |
-| `wind_days_se` | Nombre de jours au cours de l'année pendant lesquels le vent dominant a été : SE | 240 |
-| `wind_days_sw` | Nombre de jours au cours de l'année pendant lesquels le vent dominant a été : SW | 240 |
-| `wind_days_w` | Nombre de jours au cours de l'année pendant lesquels le vent dominant a été : W | 240 |
+| `calm_days` | Nombre de jours au cours de l'année pendant lesquels le vent dominant a été : Calme | 269 |
+| `dominant_wind` | Vent dominant | 269 |
+| `rain_days` | Pluies : nombre de jours | 269 |
+| `rainfall` | Pluies : millimètres | 269 |
+| `temp_absolute_max` | Température extrême annuelle : maxima | 269 |
+| `temp_absolute_min` | Température extrême annuelle : minima | 269 |
+| `temp_annual_mean` | Température moyenne annuelle : moyenne | 269 |
+| `temp_annual_mean_max` | Température moyenne annuelle : maxima | 269 |
+| `temp_annual_mean_min` | Température moyenne annuelle : minima | 269 |
+| `temp_coldest_month_max` | Température moyenne du mois le plus froid : maxima | 269 |
+| `temp_coldest_month_mean` | Température moyenne du mois le plus froid : moyenne | 269 |
+| `temp_coldest_month_min` | Température moyenne du mois le plus froid : minima | 269 |
+| `temp_hottest_month_max` | Température moyenne du mois le plus chaud : maxima | 269 |
+| `temp_hottest_month_mean` | Température moyenne du mois le plus chaud : moyenne | 269 |
+| `temp_hottest_month_min` | Température moyenne du mois le plus chaud : minima | 269 |
+| `wind_days_e` | Nombre de jours au cours de l'année pendant lesquels le vent dominant a été : E | 269 |
+| `wind_days_n` | Nombre de jours au cours de l'année pendant lesquels le vent dominant a été : N | 269 |
+| `wind_days_ne` | Nombre de jours au cours de l'année pendant lesquels le vent dominant a été : NE | 269 |
+| `wind_days_nw` | Nombre de jours au cours de l'année pendant lesquels le vent dominant a été : NW | 269 |
+| `wind_days_s` | Nombre de jours au cours de l'année pendant lesquels le vent dominant a été : S | 269 |
+| `wind_days_se` | Nombre de jours au cours de l'année pendant lesquels le vent dominant a été : SE | 269 |
+| `wind_days_sw` | Nombre de jours au cours de l'année pendant lesquels le vent dominant a été : SW | 269 |
+| `wind_days_w` | Nombre de jours au cours de l'année pendant lesquels le vent dominant a été : W | 269 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `days` |  | 2,400 |
-| `degC` |  | 2,640 |
-| `direction` |  | 240 |
-| `mm` |  | 240 |
+| `days` |  | 2,690 |
+| `degC` |  | 2,959 |
+| `direction` |  | 269 |
+| `mm` |  | 269 |
 
 `obs`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 5,426 |
-| `no_observation` |  | 91 |
+| `(empty)` |  | 6,078 |
+| `no_observation` |  | 106 |
 | `rain_not_measured` |  | 2 |
 | `traces` |  | 1 |
 

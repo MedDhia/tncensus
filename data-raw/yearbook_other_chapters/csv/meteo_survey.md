@@ -47,10 +47,10 @@ Common columns: census, table_id, gallica_ark, source_page, gallica_view, year, 
 
 | CSV | editions | rows | checks | failed |
 |---|---|---|---|---|
-| `meteo_rainfall_season` | sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930 | 8256 | 1355 | 38 |
-| `meteo_rainfall_monthly` | sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936 | 33780 | 1952 | 78 |
-| `meteo_rain_days` | sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936 | 33780 | 1902 | 66 |
-| `meteo_climate` | sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930 | 5520 | 1117 | 48 |
+| `meteo_rainfall_season` | sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930 | 8964 | 1480 | 45 |
+| `meteo_rainfall_monthly` | sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936 | 36060 | 2082 | 89 |
+| `meteo_rain_days` | sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936 | 36060 | 2032 | 79 |
+| `meteo_climate` | sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930 | 6187 | 1258 | 50 |
 | `meteo_means` | sgt1923, sgt1924, sgt1925, sgt1927, sgt1930 | 4766 | 1526 | 88 |
 | `meteo_temperature_means` | sgt1926 | 1700 | 2198 | 22 |
 | `meteo_humidity_means` | sgt1928 | 1581 | 1507 | 3 |
