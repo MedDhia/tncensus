@@ -1,0 +1,41 @@
+# sgt1923 (bpt6k9105649x) f745-f759: "Météorologie" (end of the Agriculture chapter), parts a) and b).
+# HEADER-PLACEHOLDER
+
+@season view=745 page=243 year=1923 split=6 normal=1901-1910
+img: all
+cols: aut win spr sum yr nor
+# group 1
+Tabarca | 152.6 631.6 178.7 13.5 976.4 973
+Sauvage | 164.3 644.5 212.7 - - -
+Aïn-Draham | 344.9 916.6 386.1 35.0 1682.6 1626
+El-Feïdja | 197.2 785.5 354.2 17.7 1354.6 1345
+Fernana | 140.0 425.2 199.1 10.8 775.1 -
+Ghardimaou | 90.4 240.4 193.6 18.2 542.6 -
+La Forestière | 117.0 411.7 258.7 14.9 802.3 -
+# group 2
+Le Munchar | 51.5 309.1 178.8 19.9 559.3 625
+Aïn-el-Abeyer | - 314.4 146.6 9.1 - -
+Béja | 62.7 315.0 189.5 16.0 583.2 737
+El-Afareg | 83.4 338.2 192.3 19.1 633.0 -
+Beauce Tunisienne | 45.4 253.9 162.7 6.6 468.6 -
+# group 3
+Sedjenane | 129.3 661.3 153.0 6.7 950.3 -
+Henchir-Sria | 112.0 531.5 125.5 - - -
+Eddekila | 32.8 203.9 127.7 10.4 374.8 -
+Chuiggui | - 238.3 126.5 - - 549
+Bordj-Hadida | 31.5 249.4 133.5 12.7 437.1 -
+# group 4
+Québar-Labiod | 30.7 225.2 138.6 12.5 406.0 -
+Michaud | 30.1 - - - - 630
+Bizerte (La Pêcherie) | 83.0 362.0 154.0 20.0 619.0 570
+Bizerte (Contrôle) | 54.6 - 135.8 20.6 503.3 -
+El-Azib (Floréal) | - 360.0 137.5 0.0 - -
+El-Azib (jardin d'essai) | - - 134.3 19.0 - -
+Ras-el-Djebel | 48.9 335.7 139.0 3.0 526.6 -
+Porto-Farina | 39.9 314.5 147.7 2.5 504.6 641
+# group 5
+Tindja | 38.6 314.7 120.1 13.3 486.7 -
+Béchiuoa | 66.3 374.4 154.6 17.0 612.3 -
+Mabtouha (Saint-Victor) | 42.3 274.1 148.7 2.7 477.8 496
+Selma | 43.2 279.2 97.8 - - -
+Sidi-Tabet | 61.1 207.1 122.2 13.0 403.4 574
