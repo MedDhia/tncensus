@@ -496,3 +496,20 @@ Ferryville | Ecole de la Société Nord-Africaine (sœurs du Sacré-Cœur de Mar
 Le Kef | Ecole Dante Alighieri | 6 » » 4 4 | » » » 46 » » 46 | » » » 48 » » 48 | 94 44
 Aïn-Moularès | Ecole de M. Merlet | 3 2 » 1 3 | 18 » » 28 » 1 47 | 21 » » 28 » 1 50 | 97 96
 AREPORTER | A reporter | 100 108 2 49 159 | 522 ? 174 354 23 21 1113 | 721 546 193 411 75 28 1974 | 3087 2888
+## views 168 169 pages 140 141
+REPORT | Report | 100 108 2 49 159 | 522 19 174 354 23 21 1113 | 721 546 193 411 75 28 1974 | 3087 2888
+La Manouba | Ecole de Notre-Dame Auxiliatrice | 4 4 » 2 6 | » » » 2 1 » 3 | 67 1 1 35 1 » 105 | 108 110
+La Manouba | Collège d'Hulst | 12 9 » 3 12 | 3 » » » » » 3 | 81 » » » » 3 84 | 87 95
+La Marsa | Orphelinat Perret | 6 3 » 2 5 | 39 4 » 6 » » 49 | » » » » » » » | 49 62
+Mehdia | Ecole Francesco Valenza | 6 » » 4 4 | » » » 25 » » 25 | » » » 28 1 » 29 | 54 51
+Metlaoui | Ecole mixte de la Cie des Phosphates (sœurs de Saint-Joseph) | 4 4 » 1 5 | 40 » » 54 1 3 98 | 49 » » 49 2 3 103 | 201 204
+Redeyef | Ecole mixte | 5 5 » » 5 | 22 » » 38 4 2 66 | 33 » » 48 2 3 86 | 152 155
+St-Joseph-de-Thibar | Ecole Mixte | 1 1 » » 1 | 11 » » » » » 11 | 8 » » 3 » » 11 | 22 23
+Seillonville | Ecole mixte de Mlle Lemplaire | 1 1 » » 1 | 40 » » » » » 40 | » » » » » » » | 40 45
+% Ecoles de l'Alliance Israélite (subventionnées)
+Tunis | Garçons : Rue Malta-Srira | 17 20 » 1 21 | 98 20 583 24 » 9 734 | » » » » » » » | 734 700
+Tunis | Garçons : Rue du Tribunal | 19 17 » 4 21 | 67 17 831 » » 15 930 | » » 47 » » » 47 | 977 999
+Tunis | Filles | 22 21 » 3 24 | » » » » » » » | 59 » 963 16 » 5 1043 | 1043 1028
+Sfax | Garçons | 5 4 » 2 6 | » 13 184 » » » 197 | » » » » » » » | 197 204
+Sousse | Garçons | 4 4 » 1 5 | » » 129 » » » 129 | » » 36 » » » 36 | 165 75
+TOTAL | Totaux des écoles privées | 206 201 2 72 275 | 842 73 1901 503 29 50 3398 | 1018 547 1240 590 81 42 3518 | 6916 6639

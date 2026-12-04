@@ -482,7 +482,7 @@ Zarzis | Garçons | 5 3 2 » 5 | 9 167 10 » 1 » 187 | » » » » » » » | 1
 Zarzis | Filles | 1 1 » » 1 | » » » » » » » | 5 10 10 » » » 25 | 25 16
 Zéramdine | Garçons | 3 2 1 » 3 | » 116 » » » » 116 | » » » » » » » | 116 116
 Zriba | Mixte | 1 1 » » 1 | 8 4 » » » » 12 | 4 » » » » » 4 | 16 27
-TOTAL | Totaux des écoles primaires publiques | 1419 1287 229 101 1617 | 5633 25876 3488 4135 532 135 39799 | 5335 2930 4160 3878 510 124 16937 | 56736 53722
+TOTAL | Totaux des écoles primaires publiques | 1419 1287 229 101 1617 | 5633 25876 3488 4135 532 135 39799 | 5335 2930 4160 3878 510 124 16937 | 56736 53722  # the rows add to 53.728 previous-year pupils: the final total carries the A reporter of view 666 (13.195 printed against rows giving 13.201)
 
 @ primary_private sector=private level=primary cols=cstaff,boys,girls,genprev table=b)_Ecoles_privées
 ## views 690 691 pages 138 139
