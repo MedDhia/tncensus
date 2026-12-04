@@ -69,7 +69,28 @@ consumption / prices / warehouses / weights pages.
 | `commerce_weights_measures` | **done**, sgt1922-1924, 368 rows | f425-426, f915-916, f1419-1420, every cell read on native-resolution crops (img: all), each printing typed separately from its own images; c) 1913-1924 by rule 4 (198 cells compared, no differences); 5 failed checks, 2 cells flagged `total_mismatch`, explained in the notes |
 | `commerce_chemistry_lab` | **done**, sgt1922-1924, 842 rows | f427, f917, f1421, every cell read on native-resolution crops (img: all), each printing typed separately; sample list and service columns differ by edition (no Contributions column in sgt1924); 11 failed checks, 4 cells flagged `total_mismatch`, explained in the notes |
 | `commerce_country_products` | **done**: sgt1922, sgt1923, sgt1924, all six countries, imports and exports, 8276 rows (1913-1924) | f298-325, f788-815, f1292-1319 read on native-resolution crops; 11384 overlap comparisons, 24 misreadings corrected, 7 genuine reprint differences listed; 207 failed TOTAUX checks explained in the notes; 3 cells `total_mismatch`, 312 last-year quantities `illegible` (gutter) |
-| all others listed above | to do (next: f326-403) | – |
+| `commerce_product_trade` | **sgt1922 done** (f326-403), 2920 rows; sgt1923 (f816-893) and sgt1924 (f1320-1397) to do | every cell read on native-resolution crops (img: all), 1916 (gutter) on joined crops of the two facing views; 874 checks (printed averages and TOTAL lines), 112 failed, each explained in a comment of `transcribed/commerce_sgt1922.txt`; 7 cells flagged (6 `derived_from_totals`, 1 `illegible`) |
+| `commerce_product_trade_by_country` | **sgt1922 done** (f326-403), 7720 rows; sgt1923 and sgt1924 to do | every cell read on native-resolution crops (img: all); 2760 checks (sum of countries = TOTAL, TOTAL = a) quantity), 81 failed, each explained in the transcription; 1 cell `total_mismatch`; compared, for information only, with `commerce_country_products` |
+| all others listed above | to do | – |
+
+### Principal products, sgt1922 f326-403 (survey)
+
+Each product group fills two to six spreads (even view = left page, odd view = right page): a) quantities,
+UNITÉS column, 1913-1916 on the even view and 1917-1922 + *Moyenne des années* 1913-1917, 1918-1922, 1913-1922
+on the odd view; b) values in francs, same layout (no unit column); c) one box per product, imports by
+*pays de provenance* on the even view and exports by *pays de destination* on the odd view, ten years
+1913-1922 with a TOTAL line, quantities only, unit in the box heading; *Néant* boxes print » throughout.
+The 1916 column of a) and b) lies in the gutter of the even view. No nomenclature number is printed.
+Groups and views: Animaux vivants f326-333; Dépouilles d'animaux f334-337; Produits animaux f336-339;
+Pêches f340-343; Céréales et farineux alimentaires f344-353; Fruits et graines f354-359; Huiles végétales
+f360-363; Autres produits végétaux f362-369; Combustibles minéraux f370-373; Produits miniers (phosphates,
+minerais de fer, de plomb, de zinc) f374-377; Métaux (fers, plombs, zinc) f378-381; Produits chimiques (sel
+marin, superphosphate de chaux; a) on f380-381, b) c) on f382-383; the Sel marin export values are printed
+as *Valeurs rectifiées*); Tissus (lin/chanvre/ramie, jute, sacs de jute, coton, laine, fez/chéchias) f384-391;
+Peaux et pelleterie f390-395; Ouvrages en métaux (four kinds of machines and ouvrages en métaux) f394-401;
+Autres produits fabriqués (savons, ouvrages de sparterie) f400-403. A group's a) b) often start below the
+last c) boxes of the previous group on the same view. sgt1923 (+490) and sgt1924 (+994) are expected to repeat
+the layout with the years shifted; check before transcribing.
 
 ## Image reading
 
@@ -95,3 +116,8 @@ transcribed as check columns (not stored). OCR not used.
 `commerce_prices`: every cell of every printing (sgt1922 f416-421, sgt1923 f906-911, sgt1924 f1410-1415) read on native-resolution crops, each printing typed from its own images; gutter columns read on both facing pages; Gallica OCR used only as a cross-check.
 
 `commerce_weights_measures` and `commerce_chemistry_lab`: every cell of every printing (sgt1922 f425-427, sgt1923 f915-917, sgt1924 f1419-1421) read on native-resolution crops, each printing typed from its own images; cells behind failing checks re-read on zoomed crops. OCR not used.
+
+`commerce_product_trade` and `commerce_product_trade_by_country` (sgt1922 f326-403): every cell read on
+native-resolution crops, 0.75x-1x for the bodies and 1.6x-4x for every cell behind a failing check; the 1916
+gutter column read on joined crops of both facing views. The printed averages and TOTAL lines are transcribed
+as check columns only. OCR not used.

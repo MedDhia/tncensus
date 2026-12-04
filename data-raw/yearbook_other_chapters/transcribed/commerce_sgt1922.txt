@@ -3695,3 +3695,971 @@ img: all
 cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
 Néant | 0 0 0 0 0 0 0 0 0 0
 # f370-371: Houille imports 1921 (countries 1.554.059, TOTAL and a) 1.553.359), 1922 (countries 1.714.371, TOTAL 1.714.471), re-read, printed so. Several printed averages of f371 disagree with the years (also printed as c) TOTALs): the averages are taken as wrong.
+
+@product_by_country view=372 page=348 group=mineral_fuels product="Huiles de pétrole raffinées" flow=import unit=hectolitres heading="Huiles de pétrole raffinées (en hectolitres)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 53 12728 0 7 57 109 14 219 464 13
+Russie | 51573 0 0 0 0 0 0 0 0 0
+Etats-Unis (Amérique) | 68448 146019 60196 105433 46909 64463 100653 38725 90568 122086
+Roumanie | 7079 0 0 0 0 0 0 0 0 0
+Autres pays | 1 1 2 154 2112 39 0 6 248 17417
+TOTAL | 127154 158748 60198 105594 49078 64611 100667 38950 91280 139516
+
+@product_by_country view=372 page=348 group=mineral_fuels product="Essence" flow=import unit=hectolitres heading="Essence (en hectolitres)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 43 4 3 1070 1948 4150 150 1 597 831
+Algérie | 0 14 0 0 4 485 0 1 1 0
+Etats-Unis (Amérique) | 3788 16180 5952 20825 5926 17156 17209 44961 48187 43283
+Roumanie | 6893 12413 0 0 0 0 0 0 0 0
+Autres pays | 0 0 2 16 427 164 22 2 120 9477
+TOTAL | 10724 28611 5957 21911 8305 21955 17381 44965 48905 53591
+
+@product_by_country view=372 page=348 group=mineral_fuels product="Huiles lourdes et résidus de pétrole" flow=import unit=quintaux heading="Huiles lourdes et résidus (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 6310 4331 4648 5550 2568 3558 3101 9807 8061 8522
+Algérie | 220 169 0 0 0 0 2 8 129 111
+Angleterre | 618 426 235 237 110 126 108 163 83 47
+Autriche | 732 562 0 0 0 0 0 0 1 0
+Belgique | 353 238 0 0 0 0 0 0 56 1408
+Italie | 832 603 46 0 0 0 3 77 17 55
+Allemagne | 174 170 0 0 0 0 0 0 0 0
+Russie | 3623 3462 0 348 938 0 0 167 3 27
+Etats-Unis (Amérique) | 8700 6674 8492 15665 15718 19350 12888 20592 15930 23106
+Autres pays | 3098 4432 3843 3135 295 88 20 16 195 1748
+TOTAL | 24660 21067 17264 24935 19629 23122 16122 30830 24475 35024
+
+@product_by_country view=373 page=349 group=mineral_fuels product="Huiles de pétrole raffinées" flow=export unit=hectolitres heading="Huiles de pétrole raffinées (en hectolitres)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=373 page=349 group=mineral_fuels product="Essence" flow=export unit=hectolitres heading="Essence (en hectolitres)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=373 page=349 group=mineral_fuels product="Huiles lourdes et résidus de pétrole" flow=export unit=quintaux heading="Huiles lourdes et résidus de pétrole (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+# ---- PRODUITS MINIERS (phosphates; minerai de fer; minerai de plomb; minerai de zinc). a) b) and the
+# Phosphates c) boxes on f374-375; the other c) boxes on f376-377. Unit "quint" for all lines.
+@product_trade view=374 page=350 group=mining measure=quantity
+img: all
+cols: 1913 1914 1915 1916
+Phosphates;quint;import | 22 0 0 0
+Phosphates;quint;export | 19848803 14271617 11140686 10347384
+Minerai de fer;quint;import | 12 17520 51428 82244
+Minerai de fer;quint;export | 5895041 5018952 2857370 4626690
+Minerai de plomb;quint;import | 92 66 60 40293
+Minerai de plomb;quint;export | 628188 326430 155765 301631
+Minerai de zinc;quint;import | 0 0 0 0
+Minerai de zinc;quint;export | 332949 150450 0 126668
+
+@product_trade view=375 page=351 group=mining measure=quantity
+img: all
+cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
+Phosphates;import | 0 0 0 0 0 0 4 0 2
+Phosphates;export | 6124413 9380817 11296619 14816561 14552390 20741311 12346581 14157539 13252060
+Minerai de fer;import | 11250 0 0 15700 72306 65152 32591 30632 31561
+Minerai de fer;export | 5802437 5131360 2902820 4385743 2040126 6016266 4840098 4095263 4467681
+Minerai de plomb;import | 25055 36278 16265 50814 31364 2689 13113 25482 19298
+Minerai de plomb;export | 160621 100589 60517 71838 59976 60296 314527 70653 192590
+Minerai de zinc;import | 0 0 0 0 0 0 0 0 0
+Minerai de zinc;export | 100507 122105 38666 160037 78120 61611 142115 92108 117111
+
+@product_trade view=374 page=350 group=mining measure=value
+img: all
+cols: 1913 1914 1915 1916
+Phosphates;import | 500 0 0 0
+Phosphates;export | 49622007 32824719 25623578 23798983
+Minerai de fer;import | 187 27010 14850 489100
+Minerai de fer;export | 7368801 7026533 4000318 6477366
+Minerai de plomb;import | 5120 3599 3282 1060812
+Minerai de plomb;export | 10679196 5353452 2554546 4946748
+Minerai de zinc;import | 0 0 0 0
+Minerai de zinc;export | 4994235 1549635 0 1304680
+
+@product_trade view=375 page=351 group=mining measure=value
+img: all
+cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
+Phosphates;import | 0 0 0 0 0 0 100 0 50
+Phosphates;export | 14086150 21575879 25982224 125940768 98956252 114077210 29191087 77288467 53239777
+Minerai de fer;import | 101250 0 0 157004 723055 651522 126479 306316 216398
+Minerai de fer;export | 8123412 7183904 4063948 17981546 9180567 27073197 6590285 13097232 9848259
+Minerai de plomb;import | 692953 714504 562643 2794784 2822820 242021 353153 1427356 890255
+Minerai de plomb;export | 2634184 1649660 992479 5032160 2279088 3497168 5233625 2690111 3961868
+Minerai de zinc;import | 0 0 0 0 0 0 0 0 0
+Minerai de zinc;export | 1035222 1257682 398260 5201202 1953000 1232220 1776754 2008473 1892614
+
+@product_by_country view=374 page=350 group=mining product="Phosphates" flow=import unit=quintaux heading="Phosphates (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 22 0 0 0 0 0 0 0 0 0
+Autres pays | 0 0 0 0 0 0 0 0 0 0
+TOTAL | 22 0 0 0 0 0 0 0 0 0
+
+# Phosphates exports: the TOTAL line is set in a smaller bold face whose 1 looks like a 4 (compare "11 296
+# 619"); read on a 2.2x crop: 1918 9.380.817, 1922 20.741.311 (both = a)). 1920 printed 14.816.619 (a) and the
+# countries 14.816.561) and 1921 14.552.390 (countries 14.552.340): printed so.
+@product_by_country view=375 page=351 group=mining product="Phosphates" flow=export unit=quintaux heading="Phosphates (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 6985286 3995290 3425033 2400553 1422810 1489960 4841200 7920622 5762775 10108629
+Angleterre | 1813051 1933969 1966987 1733449 2046447 4202371 2417479 1435351 843778 1479524
+Autriche | 373600 253350 0 0 0 0 0 50000 27500 0
+Belgique | 1049900 423458 0 0 0 0 66000 499960 725652 1075183
+Italie | 4531830 4128105 3989780 3697320 2259086 2808946 3352380 3681334 5226120 5625130
+Espagne | 529850 492950 609310 744740 163150 620480 372040 249930 463540 566440
+Suède | 130265 55809 45720 90920 0 0 0 51950 30000 0
+Allemagne | 1846632 1024662 0 0 0 0 0 0 531870 641050
+Russie | 194952 142483 0 0 0 0 0 0 0 0
+Hollande | 982660 842947 68504 267692 0 0 34000 349820 392410 538390
+Portugal | 404040 365080 579220 624630 127300 239300 180220 259380 258865 208134
+Danemark | 124371 70250 368580 788080 105620 19760 0 0 66480 128620
+Autres pays | 882366 543264 87552 0 0 0 33300 318214 223350 370211
+TOTAL | 19848803 14271617 11140686 10347384 6124413 9380817 11296619 14816619 14552390 20741311
+
+# Minerai de fer imports 1920: every country prints » and TOTAL », while a) prints 15.700 q (and b)
+# 157.004 fr, consistent with it): the box omits the 1920 imports. Re-read on crops of f375/f376.
+@product_by_country view=376 page=352 group=mining product="Minerai de fer" flow=import unit=quintaux heading="Minerai de fer (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 2 0 0 0 0 0 0 0 57306 34020
+Algérie | 10 0 0 4658 0 0 0 0 15000 6030
+Italie | 0 0 0 19100 11250 0 0 0 0 0
+Autriche | 0 0 0 0 0 0 0 0 0 0
+Espagne | 0 17520 51428 58486 0 0 0 0 0 25102
+TOTAL | 12 17520 51428 82244 11250 0 0 0 72306 65152
+
+@product_by_country view=376 page=352 group=mining product="Minerai de plomb" flow=import unit=quintaux heading="Minerai de plomb (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 13 6 1 1020 2 6096 6 31740 3966 735
+Algérie | 0 6 0 39221 25008 30123 16083 12502 27273 1901
+Espagne | 76 49 48 51 45 59 176 72 120 51
+Autres pays | 3 5 11 1 0 0 0 6500 5 2
+TOTAL | 92 66 60 40293 25055 36278 16265 50814 31364 2689
+
+@product_by_country view=376 page=352 group=mining product="Minerai de zinc" flow=import unit=quintaux heading="Minerai de zinc (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+# Minerai de fer exports 1920: printed Angleterre 3 947 903 and TOTAL 4 385 713 (2.0x crop, clear); the
+# countries sum to 4 385 683 and a) prints 4 385 743 (Angleterre 3 947 963 would give a)). Typed as printed.
+@product_by_country view=377 page=353 group=mining product="Minerai de fer" flow=export unit=quintaux heading="Minerai de fer (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 1 400 0 171600 92687 600 59000 395780 127870 164750
+Angleterre | 2768390 2559042 2744370 4137090 5621150 5130760 2843820 3947903 1658086 2199810
+Hollande | 2957150 2004760 0 0 0 0 0 0 254160 2515706
+Etats-Unis (Amérique) | 169500 420750 113000 318000 88600 0 0 0 0 1136000
+Autres pays | 0 34000 0 0 0 0 0 42000 10 0
+TOTAL | 5895041 5018952 2857370 4626690 5802437 5131360 2902820 4385713 2040126 6016266
+
+# Minerai de plomb exports 1920: TOTAL 71.888 (= the countries) against a) 71.838 (2.5x crop of f375):
+# a 3/8 disagreement between the two tables, typed as printed.
+@product_by_country view=377 page=353 group=mining product="Minerai de plomb" flow=export unit=quintaux heading="Minerai de plomb (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 13581 7387 68800 57322 113286 31155 29264 25964 22753 23014
+Algérie | 19603 12722 2237 5460 0 0 0 0 0 0
+Angleterre | 61460 29620 0 0 0 0 0 0 0 0
+Belgique | 214431 119830 0 0 0 0 0 9290 3000 30750
+Italie | 49968 45757 61328 132919 47333 69427 31192 36634 5155 6132
+Allemagne | 38475 10000 0 0 0 0 0 0 2000 400
+Espagne | 149230 30150 12000 105930 0 0 0 0 27056 0
+Autriche | 17660 7050 0 0 0 0 0 0 0 0
+Autres pays | 63780 63914 11400 0 2 7 61 0 12 0
+TOTAL | 628188 326430 155765 301631 160621 100589 60517 71888 59976 60296
+
+@product_by_country view=377 page=353 group=mining product="Minerai de zinc" flow=export unit=quintaux heading="Minerai de zinc (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 61338 23162 0 28356 58129 43502 38666 38400 26000 24300
+Algérie | 80031 23300 0 381 70 0 0 15427 0 0
+Angleterre | 21840 1120 0 19776 42308 78603 0 0 0 0
+Belgique | 136760 92878 0 0 0 0 0 106210 52120 25371
+Allemagne | 32980 6340 0 0 0 0 0 0 0 11940
+Autres pays | 0 3650 0 78155 0 0 0 0 0 0
+TOTAL | 332949 150450 0 126668 100507 122105 38666 160037 78120 61611
+
+# ---- MÉTAUX (fers; plombs; zinc). a) b) and the Fers c) boxes on f378-379. Unit "quint" for all lines.
+# Plombs import 1914 printed "1 606" with a damaged 6 (3x crop; the 1913-1917 average 3.645 needs 1.606).
+@product_trade view=378 page=354 group=metals measure=quantity
+img: all
+cols: 1913 1914 1915 1916
+Fers;quint;import | 322037 237004 38754 27345
+Fers;quint;export | 0 0 0 0
+Plombs;quint;import | 1273 1606 14170 827
+Plombs;quint;export | 0 46 69066 149504
+Zinc;quint;import | 1479 1228 640 11995
+Zinc;quint;export | 0 0 0 0
+
+@product_trade view=379 page=355 group=metals measure=quantity
+img: all
+cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
+Fers;import | 14960 20860 48965 167419 159901 159832 128020 111395 119708
+Fers;export | 0 0 0 0 0 0 0 0 0
+Plombs;import | 348 145 242 1352 2228 5566 3645 1906 2776
+Plombs;export | 187126 154446 58396 95045 152304 129054 81148 117849 99498
+Zinc;import | 4156 120 1614 2826 1274 2834 3899 1734 2817
+Zinc;export | 0 0 0 0 0 0 0 0 0
+
+@product_trade view=378 page=354 group=metals measure=value
+img: all
+cols: 1913 1914 1915 1916
+Fers;import | 7642994 5582943 1240382 1614780
+Fers;export | 0 0 0 0
+Plombs;import | 60759 91542 502824 83679
+Plombs;export | 0 201540 4109098 13502165
+Zinc;import | 113630 94129 71537 170983
+Zinc;export | 0 0 0 0
+
+# Plombs import value 1922 printed 1.292 379 (4x crop, clear); the 1918-1922 and 1913-1922 averages
+# (410.025, 283.726) imply 1.292.879: averages fail, the year is typed as printed.
+@product_trade view=379 page=355 group=metals measure=value
+img: all
+cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
+Fers;import | 1561188 2292571 4660835 18031432 20543808 18676657 3528457 12841061 8184759
+Fers;export | 0 0 0 0 0 0 0 0 0
+Plombs;import | 48327 24044 63424 183410 486367 1292379 157426 410025 283726
+Plombs;export | 15794785 13193100 4911780 18058550 35029920 15486480 6721517 17335966 12028742
+Zinc;import | 95120 36861 312652 618248 392281 781995 109080 428407 268744
+Zinc;export | 0 0 0 0 0 0 0 0 0
+
+# Fers imports 1920: the countries (France 99.696 ... Autres pays 5.434, 1.6x crop) sum to 168.319, TOTAL and
+# a) print 167.419: a country cell is 900 too high, typed as printed.
+# Fers imports 1921: TOTAL printed 159.001 (1.6x crop, clear) where the countries and a) give 159.901: a
+# misprinted digit, typed as printed.
+@product_by_country view=378 page=354 group=metals product="Fers" flow=import unit=quintaux heading="Fers (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 304153 221825 25894 12022 8474 10051 33381 99696 133416 123613
+Algérie | 2810 1854 1780 1521 789 380 613 2604 622 1049
+Italie | 502 936 1479 217 0 3 494 4182 404 156
+Belgique | 3724 1475 0 0 0 0 29 15032 12742 22479
+Angleterre | 9806 10627 7708 9718 2997 3278 11896 41345 3648 5501
+Allemagne | 751 19 0 0 0 0 0 26 109 95
+Autriche | 177 106 0 0 0 0 0 0 423 127
+Autres pays | 114 162 1893 3867 2700 7148 2552 5434 8537 6812
+TOTAL | 322037 237004 38754 27345 14960 20860 48965 167419 159001 159832
+
+@product_by_country view=379 page=355 group=metals product="Fers" flow=export unit=quintaux heading="Fers (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+# Plombs imports 1922: the countries sum to 5.616, TOTAL and a) print 5.566 (2x crop, all clear).
+@product_by_country view=380 page=356 group=metals product="Plombs" flow=import unit=quintaux heading="Plombs (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 986 952 614 557 273 107 232 1217 728 482
+Algérie | 14 0 13452 0 0 1 0 92 1 4947
+Italie | 43 23 0 0 0 0 0 24 1 2
+Espagne | 0 245 100 270 53 35 0 18 0 12
+Angleterre | 45 300 0 0 0 0 0 0 0 0
+Autres pays | 185 86 4 0 22 2 10 1 1498 173
+TOTAL | 1273 1606 14170 827 348 145 242 1352 2228 5566
+
+@product_by_country view=380 page=356 group=metals product="Zinc" flow=import unit=quintaux heading="Zinc (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 1478 1157 629 156 402 100 709 1463 1011 500
+Algérie | 0 9 6 11836 3754 19 0 13 120 1
+Belgique | 0 52 0 0 0 0 0 142 111 1453
+Autres pays | 1 10 5 3 0 1 905 1208 32 880
+TOTAL | 1479 1228 640 11995 4156 120 1614 2826 1274 2834
+
+@product_by_country view=381 page=357 group=metals product="Plombs" flow=export unit=quintaux heading="Plombs (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 0 0 16571 43320 170287 154346 58322 95045 87396 126788
+Algérie | 0 0 0 502 0 100 70 0 0 265
+Italie | 0 1 26062 7182 0 0 4 0 0 0
+Angleterre | 0 45 0 98500 16839 0 0 0 450 0
+Autres pays | 0 0 26433 0 0 0 0 0 64458 2001
+TOTAL | 0 46 69066 149504 187126 154446 58396 95045 152304 129054
+
+@product_by_country view=381 page=357 group=metals product="Zinc" flow=export unit=quintaux heading="Zinc (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+# ---- FABRICATIONS. PRODUITS CHIMIQUES (sel marin; superphosphate de chaux). a) on f380-381 (below the metals
+# boxes), b) and c) on f382-383. Unit "quint". In b) every Sel marin export value, averages included, carries
+# the call (1) "Valeurs rectifiées" (corrected values); typed as printed.
+@product_trade view=380 page=356 group=chemicals measure=quantity
+img: all
+cols: 1913 1914 1915 1916
+Sel marin;quint;import | 3790 600 9369 0
+Sel marin;quint;export | 717418 789885 309438 203389
+Superphosphate de chaux;quint;import | 21008 2540 0 0
+Superphosphate de chaux;quint;export | 507013 32648 105925 175871
+
+# Sel marin export average 1913-1917 printed 522.074 (3x crop) for 422.074: misprinted first digit; the years
+# are confirmed by the c) TOTALs.
+@product_trade view=381 page=357 group=chemicals measure=quantity
+img: all
+cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
+Sel marin;import | 500 1 0 1 14 48 2852 13 1432
+Sel marin;export | 90241 91537 65331 223631 220937 360638 522074 192415 307245
+Superphosphate de chaux;import | 807 42445 71634 102842 59552 83360 4871 71967 38419
+Superphosphate de chaux;export | 74630 220 0 0 0 10126 179217 2069 90643
+
+@product_trade view=382 page=358 group=chemicals measure=value
+img: all
+cols: 1913 1914 1915 1916
+Sel marin;import | 4049 700 8103 0
+Sel marin;export | 394580 434436 185662 122033
+Superphosphate de chaux;import | 82265 19000 0 0
+Superphosphate de chaux;export | 941579 228536 741475 1231097
+
+# Superphosphate export value average 1913-1922 printed 427.428, while its own 1913-1917 and 1918-1922
+# averages (733.019, 121.796, both = the years) give 427.408.
+@product_trade view=383 page=359 group=chemicals measure=value
+img: all
+cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
+Sel marin;import | 385 71 0 12 168 261 2647 102 1375
+Sel marin;export | 58656 91537 117595 559077 441874 577020 239073 357420 298247
+Superphosphate de chaux;import | 14040 967500 1316740 2879548 1786560 2500800 23061 1890229 956645
+Superphosphate de chaux;export | 522410 1540 0 0 0 607440 733019 121796 427428
+
+@product_by_country view=382 page=358 group=chemicals product="Sel marin" flow=import unit=quintaux heading="Sel marin (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 1 0 0 0 0 0 0 1 14 3
+Italie | 3780 600 9361 0 0 1 0 0 0 0
+Angleterre | 9 0 8 0 0 0 0 0 0 0
+Autres pays | 0 0 0 0 500 0 0 0 0 45
+TOTAL | 3790 600 9369 0 500 1 0 1 14 48
+
+# Superphosphate imports 1920: TOTAL and Algérie 102.841 against a) 102.842.
+# Superphosphate imports 1921: France 49.405 + Algérie 10.094 + Italie 8 = 59.507, TOTAL and a) print 59.552
+# (1.8x crop, all clear).
+@product_by_country view=382 page=358 group=chemicals product="Superphosphate de chaux" flow=import unit=quintaux heading="Superphosphate de chaux (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 203 0 0 0 0 0 0 0 49405 14060
+Algérie | 17595 240 0 0 807 42445 71634 102841 10094 69300
+Belgique | 10 0 0 0 0 0 0 0 0 0
+Italie | 3200 2300 0 0 0 0 0 0 8 0
+Autres pays | 0 0 0 0 0 0 0 0 0 0
+TOTAL | 21008 2540 0 0 807 42445 71634 102841 59552 83360
+
+# Sel marin exports 1913: the countries (1.8x crop, clear) sum to 716.918, TOTAL and a) print 717.418.
+@product_by_country view=383 page=359 group=chemicals product="Sel marin" flow=export unit=quintaux heading="Sel marin (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 10 0 1 5 0 30489 4000 10 567 1508
+Algérie | 13400 18800 16470 36750 44900 45100 50695 38129 20300 13100
+Autriche | 149395 349605 0 0 0 0 0 0 0 0
+Norvège | 264079 122918 119690 49963 16140 0 0 0 0 0
+Bulgarie | 43245 33795 19802 0 0 0 0 29277 0 0
+Roumanie | 39674 9651 0 0 0 0 0 0 0 0
+Belgique | 16020 0 0 0 0 0 0 0 0 3154
+Grèce | 0 146103 40315 116666 29200 0 2210 4500 0 216773
+Suède | 157519 51190 0 0 0 0 0 0 0 0
+Autres pays | 33576 57823 113160 5 1 15948 8426 151715 200070 126103
+TOTAL | 717418 789885 309438 203389 90241 91537 65331 223631 220937 360638
+
+@product_by_country view=383 page=359 group=chemicals product="Superphosphate de chaux" flow=export unit=quintaux heading="Superphosphate de chaux (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 0 0 24500 19550 0 0 0 0 0 0
+Algérie | 0 0 0 9950 0 0 0 0 0 0
+Belgique | 350 0 0 0 0 0 0 0 0 0
+Italie | 130749 31338 5200 0 0 0 0 0 0 10123
+Angleterre | 0 0 14985 53810 39630 0 0 0 0 0
+Danemark | 0 0 40000 0 0 0 0 0 0 0
+Autres pays | 375914 1310 21240 92561 35000 220 0 0 0 3
+TOTAL | 507013 32648 105925 175871 74630 220 0 0 0 10126
+
+# ---- TISSUS (tissus de lin, de chanvre et de ramie; tissus de jute autres que les sacs; sacs de jute; tissus
+# de coton; tissus de laine; fez, chéchias ou bonnets rouges). a) b) on f384-385, c) boxes on f386-389.
+# Units as printed: quint, except Fez imports in pièces and Fez exports in kilos.
+# Tissus de jute import value 1921 printed "1 549.423" with damaged 4s (3x crop); the 1918-1922 average
+# 1.340.002 needs 1.549.423 +-2.
+@product_trade view=384 page=360 group=fabrics measure=quantity
+img: all
+cols: 1913 1914 1915 1916
+Tissus de lin, de chanvre et de ramie;quint;import | 1819 1414 628 1056
+Tissus de lin, de chanvre et de ramie;quint;export | 162 608 156 189
+Tissus de jute autres que les sacs;quint;import | 2389 2426 1750 3443
+Tissus de jute autres que les sacs;quint;export | 0 0 0 0
+Sacs de jute;quint;import | 16839 7192 18499 16397
+Sacs de jute;quint;export | 0 0 0 0
+Tissus de coton;quint;import | 44248 34027 49398 54349
+Tissus de coton;quint;export | 767 686 925 595
+Tissus de laine;quint;import | 1940 1201 1122 2156
+Tissus de laine;quint;export | 2207 1448 1222 1450
+Fez, chéchias ou bonnets rouges;pièces;import | 37901 50997 36155 41307
+Fez, chéchias ou bonnets rouges;kilos;export | 25181 27253 11317 11591
+
+@product_trade view=385 page=361 group=fabrics measure=quantity
+img: all
+cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
+Tissus de lin, de chanvre et de ramie;import | 379 767 1071 623 660 493 1059 723 891
+Tissus de lin, de chanvre et de ramie;export | 40 101 24 251 273 207 231 171 201
+Tissus de jute autres que les sacs;import | 5636 1935 3688 2896 2186 1262 3129 2393 2761
+Tissus de jute autres que les sacs;export | 0 0 0 0 0 0 0 0 0
+Sacs de jute;import | 19837 20195 24199 24740 23822 10263 15753 20644 18198
+Sacs de jute;export | 0 0 0 0 0 0 0 0 0
+Tissus de coton;import | 45097 38689 36335 27884 27878 37433 45424 33614 39534
+Tissus de coton;export | 1379 458 625 1312 366 457 870 643 757
+Tissus de laine;import | 2274 3521 3266 2866 1243 1523 1738 2484 2111
+Tissus de laine;export | 1728 1769 1396 2709 1666 1966 1611 1901 1756
+Fez, chéchias ou bonnets rouges;import | 37364 15360 18148 30845 11956 26666 40745 20595 30670
+Fez, chéchias ou bonnets rouges;export | 8207 7580 8606 17396 17399 20448 16710 14286 15498
+
+@product_trade view=384 page=360 group=fabrics measure=value
+img: all
+cols: 1913 1914 1915 1916
+Tissus de lin, de chanvre et de ramie;import | 426935 364353 230484 461595
+Tissus de lin, de chanvre et de ramie;export | 26776 119793 36700 30328
+Tissus de jute autres que les sacs;import | 318496 342536 280481 620044
+Tissus de jute autres que les sacs;export | 0 0 0 0
+Sacs de jute;import | 2167363 901456 2053598 2459179
+Sacs de jute;export | 0 0 0 0
+Tissus de coton;import | 14244832 10498581 14134638 23548538
+Tissus de coton;export | 293139 271311 502195 355165
+Tissus de laine;import | 1442695 796075 683953 1985707
+Tissus de laine;export | 2003275 1121338 658822 1210356
+Fez, chéchias ou bonnets rouges;import | 53261 73377 46750 69750
+Fez, chéchias ou bonnets rouges;export | 906516 981108 407412 417276
+
+# Averages that fail on f385 (years re-read on 1.5x-4x crops): Sacs de jute value 1913-1917 2.898.901 and
+# 1913-1922 6.679.965 both match exactly if 1914 were 2.901.456 instead of the printed 901.456 (whose unit value,
+# 125 fr/q, agrees with 1913); Tissus de coton import quantity 1918-1922 (33.614 against 33.643,8), import value
+# 1918-1922 (71.778.262 against 71.718.262) and export value (442.268 / 650.960 against 442.263,8 / 650.958,1).
+@product_trade view=385 page=361 group=fabrics measure=value
+img: all
+cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
+Tissus de lin, de chanvre et de ramie;import | 210942 502670 330909 1534712 1416713 808420 338862 918685 628773
+Tissus de lin, de chanvre et de ramie;export | 11302 81060 4100 727465 709878 621210 44979 428743 236861
+Tissus de jute autres que les sacs;import | 1460606 1091423 1654451 1496625 1549423 908086 604433 1340002 972217
+Tissus de jute autres que les sacs;export | 0 0 0 0 0 0 0 0 0
+Sacs de jute;import | 4912905 8450768 9622361 13398045 17102865 3731108 2898901 10461029 6679965
+Sacs de jute;export | 0 0 0 0 0 0 0 0 0
+Tissus de coton;import | 28583940 44125162 49069023 54127079 87971512 123298536 18202106 71778262 44960184
+Tissus de coton;export | 789509 336850 722027 1967910 585600 685875 442268 859652 650960
+Tissus de laine;import | 2190227 3856760 5356796 16407510 7288491 9181946 1419731 8418301 4919016
+Tissus de laine;export | 1442916 1726162 1925670 5634446 5909658 3671941 1287341 3773576 2530458
+Fez, chéchias ou bonnets rouges;import | 83473 61788 161742 185070 59780 133330 65322 120342 92832
+Fez, chéchias ou bonnets rouges;export | 295452 272880 309816 1304700 521970 2044800 601553 890833 746193
+
+@product_by_country view=386 page=362 group=fabrics product="Tissus de lin, de chanvre et de ramie" flow=import unit=quintaux heading="Tissus de lin, de chanvre et de ramie (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 1698 1164 568 1005 366 632 885 416 551 309
+Algérie | 26 202 0 2 0 49 37 17 10 1
+Italie | 44 3 27 16 1 0 16 148 60 99
+Angleterre | 24 0 18 24 9 84 26 15 5 43
+Turquie | 6 0 0 0 0 0 0 0 0 1
+Egypte | 15 13 15 5 3 0 0 0 4 5
+Autres pays | 6 32 0 4 0 2 107 27 30 35
+TOTAL | 1819 1414 628 1056 379 767 1071 623 660 493
+
+# Tissus de jute imports (1.8x crop, all clear): 1919 the countries sum to 2.688 (France 1.420), TOTAL and a)
+# print 3.688; 1920 they sum to 2.902, TOTAL and a) print 2.896; 1922 TOTAL 1.263 (= countries), a) 1.262.
+@product_by_country view=386 page=362 group=fabrics product="Tissus de jute autres que les sacs" flow=import unit=quintaux heading="Tissus de jute autres que les sacs (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 2329 2411 1473 3353 3770 1367 1420 2129 1639 1078
+Algérie | 40 1 260 17 93 55 76 144 185 99
+Angleterre | 14 4 10 48 160 35 683 293 187 27
+Autriche | 0 5 0 0 0 0 0 0 0 0
+Allemagne | 2 0 0 0 0 0 0 0 0 0
+Autres pays | 4 5 7 25 1613 478 509 336 175 59
+TOTAL | 2389 2426 1750 3443 5636 1935 3688 2896 2186 1263
+
+# "Indes (Cies anglais)": printed "Indes (C^ies anglais)", the Comptoirs anglais of the other tables.
+@product_by_country view=386 page=362 group=fabrics product="Sacs de jute" flow=import unit=quintaux heading="Sacs de jute (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 14911 6144 11802 14633 15661 15006 7012 6109 13440 8502
+Algérie | 801 474 153 284 334 281 179 455 783 428
+Italie | 29 52 0 0 216 0 0 1847 22 77
+Angleterre | 10 9 65 13 1083 895 568 5896 787 208
+Indes (Cies anglais) | 547 293 6246 1433 1958 2668 5650 8778 5421 202
+Egypte | 169 143 0 0 0 1 5146 0 0 16
+Tripoli | 23 54 33 0 31 76 14 0 13 10
+Autres pays | 349 23 200 34 554 1268 5630 1655 3356 820
+TOTAL | 16839 7192 18499 16397 19837 20195 24199 24740 23822 10263
+
+# Tissus de lin exports: 1916 the countries and TOTAL give 89 (clear, on f387) while a) prints 189 (f384
+# gutter); 1922 TOTAL printed 297 (1.6x crop) where the countries and a) give 207.
+@product_by_country view=387 page=363 group=fabrics product="Tissus de lin, de chanvre et de ramie" flow=export unit=quintaux heading="Tissus de lin, de chanvre et de ramie (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 94 403 146 74 31 76 24 22 148 197
+Algérie | 19 180 0 1 9 22 0 211 0 8
+Italie | 1 0 0 0 0 0 0 0 0 0
+Tripoli | 12 8 0 0 0 0 0 11 0 1
+Maroc | 31 16 9 13 0 0 0 0 0 0
+Autres pays | 5 1 1 1 0 3 0 7 125 1
+TOTAL | 162 608 156 89 40 101 24 251 273 297
+
+@product_by_country view=387 page=363 group=fabrics product="Tissus de jute autres que les sacs" flow=export unit=quintaux heading="Tissus de jute autres que les sacs (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=387 page=363 group=fabrics product="Sacs de jute" flow=export unit=quintaux heading="Sacs de jute (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=388 page=364 group=fabrics product="Tissus de coton" flow=import unit=quintaux heading="Tissus de coton (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 14606 10296 3852 3749 3704 2432 2640 8473 13776 11937
+Algérie | 1808 880 5814 107 190 67 159 460 823 383
+Italie | 9081 8864 15225 14608 11183 5194 7487 6601 3251 5815
+Angleterre | 15880 12094 22837 33610 28960 29885 25116 10837 9209 17532
+Belgique | 1662 732 15 0 0 0 0 397 259 778
+Allemagne | 373 200 44 0 0 0 0 4 0 1
+Autriche | 103 104 0 0 0 0 0 0 0 1
+Espagne | 110 139 623 877 400 786 468 330 60 160
+Suisse | 220 139 216 200 0 240 16 72 184 106
+Turquie | 47 43 0 0 0 0 0 0 9 31
+Autres pays | 358 536 772 1198 660 85 449 710 307 689
+TOTAL | 44248 34027 49398 54349 45097 38689 36335 27884 27878 37433
+
+@product_by_country view=388 page=364 group=fabrics product="Tissus de laine" flow=import unit=quintaux heading="Tissus de laine (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 1445 965 765 1766 1903 2808 2567 1590 618 992
+Algérie | 132 118 179 61 74 251 58 250 263 229
+Italie | 9 5 61 98 12 0 49 77 152 122
+Angleterre | 136 52 102 179 249 437 432 651 66 63
+Autriche | 2 1 0 0 0 0 0 0 0 0
+Tripoli | 65 10 10 16 0 21 6 13 20 20
+Turquie | 108 43 0 8 0 0 0 44 26 37
+Autres pays | 43 7 5 28 36 4 154 241 98 60
+TOTAL | 1940 1201 1122 2156 2274 3521 3266 2866 1243 1523
+
+@product_by_country view=389 page=365 group=fabrics product="Tissus de coton" flow=export unit=quintaux heading="Tissus de coton (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 103 61 59 16 41 1 31 204 24 56
+Algérie | 125 228 325 491 1289 457 326 457 75 114
+Italie | 12 4 47 6 0 0 30 0 3 17
+Angleterre | 21 34 0 16 14 0 0 106 42 50
+Malte | 1 1 1 5 0 0 92 33 10 12
+Egypte | 3 1 7 0 0 0 0 12 3 16
+Tripoli | 365 319 457 26 15 0 130 477 205 191
+Maroc | 96 38 29 35 20 0 0 0 0 0
+Autres pays | 41 0 0 0 0 0 16 23 4 1
+TOTAL | 767 686 925 595 1379 458 625 1312 366 457
+
+# Tissus de laine exports 1916: the countries (1.8x crop) sum to 1.451, TOTAL and a) print 1.450.
+@product_by_country view=389 page=365 group=fabrics product="Tissus de laine" flow=export unit=quintaux heading="Tissus de laine (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 131 153 100 31 75 167 68 232 160 173
+Algérie | 220 148 294 345 373 305 314 378 125 137
+Italie | 3 4 7 0 12 1 0 3 5 3
+Egypte | 1418 850 720 1042 1261 1258 559 1511 1051 1416
+Tripoli | 417 269 101 27 5 38 455 564 301 205
+Autres pays | 18 24 0 6 2 0 0 21 24 32
+TOTAL | 2207 1448 1222 1450 1728 1769 1396 2709 1666 1966
+
+# Fez boxes: imports headed "IMPORTATION (pièces)", exports "EXPORTATION (kilog.)".
+@product_by_country view=390 page=366 group=fabrics product="Fez, chéchias ou bonnets rouges" flow=import unit=pièces heading="Fez, chéchias ou bonnets rouges (pièces)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 35716 50049 33598 37432 35607 15360 17667 21639 4175 10728
+Algérie | 318 500 1785 70 50 0 479 2154 0 3
+Turquie | 810 392 0 0 0 0 0 4 40 310
+Tripoli | 351 9 0 0 0 0 2 30 48 43
+Autres pays | 706 47 772 3805 1707 0 0 7018 7693 15582
+TOTAL | 37901 50997 36155 41307 37364 15360 18148 30845 11956 26666
+
+@product_by_country view=391 page=367 group=fabrics product="Fez, chéchias ou bonnets rouges" flow=export unit=kilos heading="Fez, chéchias ou bonnets rouges (kilog.)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 1 121 0 0 0 0 0 0 0 213
+Algérie | 40 57 6 16 104 50 1 174 263 80
+Turquie | 552 522 0 0 0 0 0 0 0 0
+Egypte | 18245 12700 5218 9160 7829 6362 4102 13951 10089 11743
+Tripoli | 6343 13853 6093 2414 224 293 4408 3271 6945 8213
+Autres pays | 0 0 0 1 50 875 95 0 102 199
+TOTAL | 25181 27253 11317 11591 8207 7580 8606 17396 17399 20448
+
+# ---- PEAUX ET PELLETERIE (peaux tannées ou mégissées; peaux corroyées; ouvrages en peau ou en cuir). a) b) on
+# f390-391 below the Fez boxes, c) boxes on f392-393. Unit "quint". The first line reads "Peaux tannées ou
+# mégissées" in a) and in the title but "Peaux préparées ou mégissées" in b); one product, the a) label kept.
+@product_trade view=390 page=366 group=leather measure=quantity
+img: all
+cols: 1913 1914 1915 1916
+Peaux tannées ou mégissées;quint;import | 6389 4604 4218 4872
+Peaux tannées ou mégissées;quint;export | 267 26 66 87
+Peaux corroyées;quint;import | 1854 1490 1517 938
+Peaux corroyées;quint;export | 0 0 0 0
+Ouvrages en peau ou en cuir;quint;import | 1999 1847 581 1268
+Ouvrages en peau ou en cuir;quint;export | 193 314 368 382
+
+@product_trade view=391 page=367 group=leather measure=quantity
+img: all
+cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
+Peaux tannées ou mégissées;import | 4895 4891 11206 6281 6734 6444 4995 7111 6053
+Peaux tannées ou mégissées;export | 151 39 408 323 207 177 119 231 175
+Peaux corroyées;import | 449 667 852 866 361 531 1249 655 953
+Peaux corroyées;export | 0 0 0 0 0 0 0 0 0
+Ouvrages en peau ou en cuir;import | 1014 834 1107 2067 630 866 1342 1101 1221
+Ouvrages en peau ou en cuir;export | 144 36 135 140 101 445 280 171 226
+
+@product_trade view=390 page=366 group=leather measure=value
+img: all
+cols: 1913 1914 1915 1916
+Peaux tannées ou mégissées;import | 1476768 1459128 1838449 2037219
+Peaux tannées ou mégissées;export | 160440 15552 39642 52092
+Peaux corroyées;import | 1201221 791256 1309625 756861
+Peaux corroyées;export | 0 0 0 0
+Ouvrages en peau ou en cuir;import | 543260 530728 290424 961460
+Ouvrages en peau ou en cuir;export | 48717 138044 274171 260481
+
+# Peaux tannées value averages 1918-1922 and 1913-1922 fail (import 7.139.752 / 4.473.196 against 7.199.752 /
+# 4.503.196: a 300.000 difference over the five years; export 461.417 / 266.589, 100 over five years); the
+# years re-read on a 1.6x crop.
+@product_trade view=391 page=367 group=leather measure=value
+img: all
+cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
+Peaux tannées ou mégissées;import | 2221636 2555738 6204604 10521616 8428631 8288173 1806640 7139752 4473196
+Peaux tannées ou mégissées;export | 91080 23970 264452 974910 725935 317718 71761 461417 266589
+Peaux corroyées;import | 832578 1203290 2572952 3950157 1205723 1819758 978308 2150376 1564342
+Peaux corroyées;export | 0 0 0 0 0 0 0 0 0
+Ouvrages en peau ou en cuir;import | 568739 1183185 2322769 17938023 2599303 3561308 578922 5520917 3049920
+Ouvrages en peau ou en cuir;export | 52303 14220 167025 148057 403080 3337800 154743 814036 484390
+
+# Peaux tannées imports (1.4x crop, all clear): 1919 TOTAL 11.606 (= the countries) against a) 11.206; 1921
+# the countries and a) give 6.734, TOTAL prints 6.735.
+@product_by_country view=392 page=368 group=leather product="Peaux tannées ou mégissées" flow=import unit=quintaux heading="Peaux tannées ou mégissées (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 3439 3277 3377 3608 3447 4086 7902 4174 5387 4104
+Algérie | 64 29 5 185 812 673 699 900 265 269
+Italie | 29 22 0 0 0 0 343 119 8 97
+Belgique | 2490 1126 29 0 0 0 0 210 347 895
+Allemagne | 188 18 0 0 0 0 0 0 0 0
+Egypte | 61 37 54 488 507 71 33 3 7 0
+Tripoli | 3 0 509 129 0 0 17 2 1 9
+Autres pays | 115 95 244 462 129 61 2212 873 719 1070
+TOTAL | 6389 4604 4218 4872 4895 4891 11606 6281 6735 6444
+
+# Peaux corroyées imports 1915: the countries (France 1.277 ... Tripoli 19, 1.2x crop) sum to 1.413, TOTAL and
+# a) print 1.517.
+@product_by_country view=392 page=368 group=leather product="Peaux corroyées" flow=import unit=quintaux heading="Peaux corroyées (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 890 904 1277 807 275 343 390 490 261 345
+Algérie | 15 76 57 86 129 232 372 140 85 71
+Italie | 36 16 1 0 0 0 1 2 6 1
+Angleterre | 22 4 3 18 15 0 31 99 2 25
+Belgique | 74 64 0 0 0 0 0 29 0 6
+Allemagne | 50 34 3 0 0 0 0 1 4 0
+Turquie | 207 103 0 0 0 0 0 20 0 1
+Egypte | 497 260 53 0 6 0 7 26 0 0
+Tripoli | 33 26 19 27 20 26 14 3 2 10
+Autres pays | 30 3 0 0 4 66 37 56 1 72
+TOTAL | 1854 1490 1517 938 449 667 852 866 361 531
+
+# Peaux tannées exports 1920: TOTAL 324 (= the countries) against a) 323.
+@product_by_country view=393 page=369 group=leather product="Peaux tannées ou mégissées" flow=export unit=quintaux heading="Peaux tannées ou mégissées (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 52 8 20 63 113 21 98 64 101 58
+Algérie | 9 0 46 24 36 18 247 60 45 38
+Tripoli | 52 10 0 0 0 0 2 72 18 0
+Autres pays | 154 8 0 0 2 0 61 127 43 81
+TOTAL | 267 26 66 87 151 39 408 324 207 177
+
+@product_by_country view=393 page=369 group=leather product="Peaux corroyées" flow=export unit=quintaux heading="Peaux corroyées (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=394 page=370 group=leather product="Ouvrages en peau ou en cuir" flow=import unit=quintaux heading="Ouvrages en peau ou en cuir (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 1439 1271 449 841 844 571 669 1079 442 670
+Algérie | 167 252 35 179 147 58 50 21 39 42
+Italie | 73 53 18 17 10 19 48 61 40 72
+Angleterre | 71 36 20 91 5 156 100 110 29 33
+Espagne | 37 65 50 118 6 25 203 48 16 1
+Turquie | 43 61 0 0 0 0 0 3 1 22
+Allemagne | 14 16 0 0 0 0 0 5 0 0
+Tripoli | 11 9 4 11 1 1 2 2 9 11
+Autres pays | 144 84 5 11 1 4 35 738 54 15
+TOTAL | 1999 1847 581 1268 1014 834 1107 2067 630 866
+
+# Ouvrages en peau exports 1920: TOTAL 141 (= the countries) against a) 140.
+@product_by_country view=395 page=371 group=leather product="Ouvrages en peau ou en cuir" flow=export unit=quintaux heading="Ouvrages en peau ou en cuir (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 8 141 163 164 11 5 41 28 56 96
+Algérie | 29 53 104 71 49 5 24 58 2 66
+Italie | 4 0 0 0 0 0 0 0 2 171
+Tripoli | 15 32 33 0 0 1 39 33 40 68
+Maroc | 131 86 68 147 84 25 31 14 0 0
+Autres pays | 6 2 0 0 0 0 0 7 1 44
+TOTAL | 193 314 368 382 144 36 135 141 101 445
+
+# ---- OUVRAGES EN MÉTAUX (machines et mécaniques à vapeur; machines pour l'agriculture; machines
+# dynamo-électriques; machines-outils; ouvrages en métaux). a) on f394-395 below the leather boxes, b) on
+# f396-397, c) boxes on f396-401. Unit "quint". 1916 lies in the gutter of f394 / f396 with its last digit
+# partly cut (4x crops): quantities Machines à vapeur 1.456, agriculture 6.607, dynamo 90, outils 554
+# (confirmed by the c) TOTALs; dynamo and outils derived from them, flag derived_from_totals), Ouvrages en
+# métaux import 40.061 and export 4.463 (both agree with the 1913-1917 average); values 444.810, 969.266
+# (last digit 6 or 8), 26.320, 135.806, 5.427.963, 489.151.
+@product_trade view=394 page=370 group=metal_goods measure=quantity
+img: all
+cols: 1913 1914 1915 1916
+Machines à vapeur;quint;import | 10235 10682 5152 1456
+Machines à vapeur;quint;export | 0 0 0 0
+Machines pour l'agriculture;quint;import | 25868 17742 4210 6607
+Machines pour l'agriculture;quint;export | 0 0 0 0
+Machines dynamo-électriques;quint;import | 1834 737 298 90
+Machines dynamo-électriques;quint;export | 0 0 0 0
+Machines-outils;quint;import | 2255 1072 345 554
+Machines-outils;quint;export | 0 0 0 0
+Ouvrages en métaux;quint;import | 278793 213246 32005 40061
+Ouvrages en métaux;quint;export | 7198 5886 13158 4463
+
+# Averages failing on f395, the years confirmed by the c) TOTALs: Machines pour l'agriculture 1918-1922 17.050
+# and 1913-1922 14.154 (10.000 too high over 1918-1922); Ouvrages en métaux export 1918-1922 4.771 and
+# 1913-1922 5.944 (they imply 3.381 for 1919, which a), b)'s large 1919 value and the c) TOTAL print 8.381).
+@product_trade view=395 page=371 group=metal_goods measure=quantity
+img: all
+cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
+Machines à vapeur;import | 943 2647 11622 27230 14743 10842 5693 13417 9555
+Machines à vapeur;export | 0 0 0 0 0 0 0 0 0
+Machines pour l'agriculture;import | 1865 817 13478 28611 20813 11530 11258 17050 14154
+Machines pour l'agriculture;export | 0 0 0 0 0 0 0 0 0
+Machines dynamo-électriques;import | 322 201 260 514 709 2108 656 758 707
+Machines dynamo-électriques;export | 0 0 0 0 0 0 0 0 0
+Machines-outils;import | 372 408 742 2869 1545 2419 919 1596 1258
+Machines-outils;export | 0 0 0 0 0 0 0 0 0
+Ouvrages en métaux;import | 25647 14077 18193 54286 49864 100635 117950 47411 82681
+Ouvrages en métaux;export | 4875 2482 8381 7343 6173 4476 7116 4771 5944
+
+@product_trade view=396 page=372 group=metal_goods measure=value
+img: all
+cols: 1913 1914 1915 1916
+Machines à vapeur;import | 1604971 1847009 904249 444810
+Machines à vapeur;export | 0 0 0 0
+Machines pour l'agriculture;import | 1730563 1540698 365577 969266
+Machines pour l'agriculture;export | 0 0 0 0
+Machines dynamo-électriques;import | 265565 137244 72305 26320
+Machines dynamo-électriques;export | 0 0 0 0
+Machines-outils;import | 276841 213003 49479 135806
+Machines-outils;export | 0 0 0 0
+Ouvrages en métaux;import | 15651335 10411865 3880567 5427963
+Ouvrages en métaux;export | 480739 451193 658698 489151
+
+# Value averages 1913-1917 failing on f397: agriculture 978.425 implies 1916 = 969.464 (printed 969.26x, the
+# gutter digits 2 and 6 read on a 4x crop); dynamo 123.216 implies 24.321 (printed 26.320).
+@product_trade view=397 page=373 group=metal_goods measure=value
+img: all
+cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
+Machines à vapeur;import | 273244 584241 3948958 13540608 12544425 9320767 1014856 7987800 4501328
+Machines à vapeur;export | 0 0 0 0 0 0 0 0 0
+Machines pour l'agriculture;import | 285823 158371 2370781 14305405 11723821 6272554 978425 6966186 3972306
+Machines pour l'agriculture;export | 0 0 0 0 0 0 0 0 0
+Machines dynamo-électriques;import | 116645 93487 154373 514360 1013158 3053394 123216 965754 544485
+Machines dynamo-électriques;export | 0 0 0 0 0 0 0 0 0
+Machines-outils;import | 76975 183869 363095 1936804 1491166 2322372 150421 1259461 704941
+Machines-outils;export | 0 0 0 0 0 0 0 0 0
+Ouvrages en métaux;import | 4895604 3514550 3813993 13845343 14941760 31951795 8053467 13613488 10833478
+Ouvrages en métaux;export | 838802 607453 8692546 1062891 1852020 2237910 583716 2890564 1737141
+
+@product_by_country view=396 page=372 group=metal_goods product="Machines à vapeur" flow=import unit=quintaux heading="Machines à vapeur (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 2132 4092 4531 384 215 1285 607 3737 6322 1877
+Italie | 15 555 0 12 0 0 466 908 1358 1003
+Angleterre | 2778 2748 593 917 187 167 1152 1333 397 2166
+Suisse | 3313 750 20 4 267 379 1081 616 366 2883
+Allemagne | 1086 1330 8 0 0 0 0 600 1839 410
+Etats-Unis (Amérique) | 720 647 0 125 142 789 7974 18974 3777 1736
+Autres pays | 191 560 0 14 132 27 342 1062 684 767
+TOTAL | 10235 10682 5152 1456 943 2647 11622 27230 14743 10842
+
+@product_by_country view=397 page=373 group=metal_goods product="Machines à vapeur" flow=export unit=quintaux heading="Machines à vapeur (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+# Machines agriculture imports 1919: TOTAL 13.477 (= the countries) against a) 13.478; Machines-outils imports
+# 1918: TOTAL 407 (= the countries) against a) 408.
+@product_by_country view=398 page=374 group=metal_goods product="Machines pour l'agriculture" flow=import unit=quintaux heading="Machines pour l'agriculture (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 9121 4005 1457 1106 502 491 3010 9383 5983 4905
+Algérie | 207 126 0 583 1163 35 1085 872 130 257
+Italie | 17 25 51 8 0 0 25 758 267 221
+Angleterre | 2730 2224 434 802 62 168 1279 1063 569 1019
+Allemagne | 1845 657 237 0 0 0 0 1486 916 176
+Etats-Unis (Amérique) | 11667 10150 2031 4108 138 122 7332 14385 12538 4662
+Autres pays | 281 555 0 0 0 1 746 664 410 290
+TOTAL | 25868 17742 4210 6607 1865 817 13477 28611 20813 11530
+
+@product_by_country view=398 page=374 group=metal_goods product="Machines dynamo-électriques" flow=import unit=quintaux heading="Machines dynamo-électriques (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 1159 692 256 72 217 178 255 477 610 2084
+Italie | 15 12 1 4 0 0 2 15 17 8
+Angleterre | 48 4 0 7 9 0 0 0 0 2
+Allemagne | 600 26 0 0 0 0 0 0 10 2
+Etats-Unis (Amérique) | 1 0 0 7 95 0 0 4 14 4
+Suisse | 9 0 41 0 0 0 3 1 17 0
+Autres pays | 2 3 0 0 1 23 0 17 41 8
+TOTAL | 1834 737 298 90 322 201 260 514 709 2108
+
+@product_by_country view=398 page=374 group=metal_goods product="Machines-outils" flow=import unit=quintaux heading="Machines-outils (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 1583 889 271 436 125 147 424 1806 1048 1865
+Algérie | 0 0 1 43 242 205 0 83 25 62
+Italie | 25 21 1 0 0 0 63 242 47 111
+Angleterre | 93 54 35 74 0 28 64 223 13 5
+Allemagne | 350 65 2 0 0 0 0 191 181 167
+Etats-Unis (Amérique) | 45 14 35 1 5 26 146 47 43 28
+Autres pays | 159 29 0 0 0 1 45 277 188 181
+TOTAL | 2255 1072 345 554 372 407 742 2869 1545 2419
+
+@product_by_country view=399 page=375 group=metal_goods product="Machines pour l'agriculture" flow=export unit=quintaux heading="Machines pour l'agriculture (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=399 page=375 group=metal_goods product="Machines dynamo-électriques" flow=export unit=quintaux heading="Machines dynamo-électriques (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=399 page=375 group=metal_goods product="Machines-outils" flow=export unit=quintaux heading="Machines-outils (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=400 page=376 group=metal_goods product="Ouvrages en métaux" flow=import unit=quintaux heading="Ouvrages en métaux (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 255571 199140 26244 32868 16707 9379 13097 44100 40468 84215
+Algérie | 1554 1725 961 858 1794 103 349 337 203 722
+Italie | 3932 1058 2264 747 126 53 177 399 168 1563
+Angleterre | 2802 1531 1361 2766 3092 1213 2003 2612 1486 5652
+Autriche | 499 291 0 0 0 0 0 0 60 340
+Allemagne | 7878 2973 32 0 0 0 0 2017 209 390
+Belgique | 3336 2917 138 4 0 0 192 1624 5650 2864
+Suisse | 1744 1317 114 333 381 69 120 86 55 26
+Etats-Unis (Amérique) | 838 2003 550 1800 2790 2196 1441 2945 1338 863
+Turquie | 190 85 0 0 0 0 0 0 0 58
+Autres pays | 449 206 341 685 757 1064 814 166 227 3942
+TOTAL | 278793 213246 32005 40061 25647 14077 18193 54286 49864 100635
+
+@product_by_country view=401 page=377 group=metal_goods product="Ouvrages en métaux" flow=export unit=quintaux heading="Ouvrages en métaux (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 2376 1816 4441 1925 3048 1992 2260 2277 3970 2229
+Algérie | 1121 2698 421 1366 1685 297 5999 4144 1757 1733
+Italie | 142 75 240 150 11 159 41 649 105 95
+Angleterre | 6 144 11 4 0 0 22 4 0 19
+Belgique | 0 13 0 0 0 0 0 7 2 220
+Tripoli | 803 329 28 10 0 2 38 90 33 92
+Maroc | 2535 736 7970 130 98 1 5 120 40 50
+Autres pays | 215 75 47 878 33 31 16 52 266 38
+TOTAL | 7198 5886 13158 4463 4875 2482 8381 7343 6173 4476
+
+# ---- AUTRES PRODUITS FABRIQUÉS (savons; ouvrages de sparterie). a) b) on f400-401 below the Ouvrages en
+# métaux import box, c) boxes on f402-403. Unit "quint". 1916 in the gutter of f400, read on a 4x crop.
+@product_trade view=400 page=376 group=other_manufactures measure=quantity
+img: all
+cols: 1913 1914 1915 1916
+Savons;quint;import | 24748 21108 21025 17436
+Savons;quint;export | 10532 9179 11304 13189
+Ouvrages de sparterie;quint;import | 28 31 0 5
+Ouvrages de sparterie;quint;export | 18082 21170 11108 21198
+
+# Averages failing on f401 (years re-read on 0.75x-4x crops): Sparterie export quantity 1918-1922 11.402 and
+# 1913-1922 14.623 (they imply 20.808 for 1918, printed 20.890 and 20.800 in c)); Savons import value 1913-1917
+# 1.228.044 (+51 over five years); Sparterie import value 1918-1922 54.821 (+896) and export value 1474.426
+# (+4.001); each 1913-1922 average follows its 1918-1922 one.
+@product_trade view=401 page=377 group=other_manufactures measure=quantity
+img: all
+cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
+Savons;import | 9155 5691 4601 14007 11726 17514 18694 10708 14701
+Savons;export | 17985 4992 26615 6409 15507 18010 12438 14306 13372
+Ouvrages de sparterie;import | 7 2 0 148 76 709 14 187 101
+Ouvrages de sparterie;export | 17661 20890 7400 8073 7203 13525 17844 11402 14623
+
+@product_trade view=400 page=376 group=other_manufactures measure=value
+img: all
+cols: 1913 1914 1915 1916
+Savons;import | 1269575 1106782 1303018 1443363
+Savons;export | 610895 532408 655131 765012
+Ouvrages de sparterie;import | 507 715 0 275
+Ouvrages de sparterie;export | 558855 629963 359304 893798
+
+@product_trade view=401 page=377 group=other_manufactures measure=value
+img: all
+cols: 1917 1918 1919 1920 1921 1922 A1913-1917 A1918-1922 A1913-1922
+Savons;import | 1017431 784898 1042748 5112661 3693731 5516928 1228044 3230193 2229119
+Savons;export | 1043173 289544 1543688 1967502 4884592 2971642 721324 2331393 1526359
+Ouvrages de sparterie;import | 244 107 0 38467 23739 210896 348 54821 27585
+Ouvrages de sparterie;export | 783747 1850592 519088 1210916 1080471 2707062 645133 1474426 1059780
+
+@product_by_country view=402 page=378 group=other_manufactures product="Savons" flow=import unit=quintaux heading="Savons (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 22746 18239 19623 15290 6760 1748 3033 11477 10782 16455
+Algérie | 1713 2630 1268 1569 638 0 33 39 744 1049
+Italie | 227 151 73 19 86 0 164 529 6 0
+Angleterre | 52 57 55 551 1671 3941 1369 1959 1 5
+Autres pays | 10 31 6 7 0 2 2 3 193 5
+TOTAL | 24748 21108 21025 17436 9155 5691 4601 14007 11726 17514
+
+# Heading printed "Ovrages de sparterie" (sic).
+@product_by_country view=402 page=378 group=other_manufactures product="Ouvrages de sparterie" flow=import unit=quintaux heading="Ovrages de sparterie (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+Algérie | 22 31 0 5 0 0 0 31 51 16
+Italie | 5 0 0 0 7 2 0 1 1 0
+Autres pays | 1 0 0 0 0 0 0 116 24 693
+TOTAL | 28 31 0 5 7 2 0 148 76 709
+
+@product_by_country view=403 page=379 group=other_manufactures product="Savons" flow=export unit=quintaux heading="Savons (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 39 100 175 92 13270 3760 10909 115 192 174
+Algérie | 21 26 22 79 1074 325 4615 117 352 11
+Italie | 82 84 462 170 75 0 758 26 404 275
+Angleterre | 2 1 0 2 0 0 0 0 187 5
+Malte | 8216 6591 8458 9242 3532 20 6366 2950 7106 11967
+Egypte | 5 12 203 78 6 90 109 526 508 1499
+Turquie | 13 8 0 0 0 0 0 0 4 0
+Tripoli | 2127 2322 1982 3526 15 730 3828 2258 6707 4064
+Autres pays | 27 35 2 0 13 67 30 417 47 15
+TOTAL | 10532 9179 11304 13189 17985 4992 26615 6409 15507 18010
+
+# Sparterie exports: 1918 TOTAL 20.800 (= the countries) against a) 20.890; 1919 TOTAL 7.409 (= the countries)
+# against a) 7.400; 1921 the countries sum to 5.203 (France 3.683, clear), TOTAL and a) print 7.203.
+@product_by_country view=403 page=379 group=other_manufactures product="Ouvrages de sparterie" flow=export unit=quintaux heading="Ouvrages de sparterie (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922
+France | 16478 19799 10295 19635 16946 20400 6692 6593 3683 12545
+Algérie | 646 418 374 548 515 268 428 790 367 464
+Italie | 247 262 193 523 113 46 129 520 621 189
+Angleterre | 71 0 0 80 0 0 0 0 0 0
+Malte | 7 29 93 99 0 0 20 47 48 1
+Egypte | 587 548 135 0 25 0 0 0 0 52
+Tripoli | 21 59 12 313 57 63 71 36 65 152
+Autres pays | 25 55 6 0 5 23 69 87 419 122
+TOTAL | 18082 21170 11108 21198 17661 20800 7409 8073 7203 13525

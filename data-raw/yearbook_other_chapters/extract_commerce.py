@@ -21,7 +21,7 @@ from decimal import Decimal
 from pathlib import Path as _Path
 
 sys.path.insert(0, str(_Path(__file__).resolve().parent))  # shared helper yb_tables.py
-from yb_tables import (COMMON, check_col_totals, check_row, EDITIONS, ORDER, OUT, TR, Checks, coverage_lines, parse, select_latest, ssum, where,
+from yb_tables import (COMMON, fmt_val, check_col_totals, check_row, EDITIONS, ORDER, OUT, TR, Checks, coverage_lines, parse, select_latest, ssum, where,
                        write_csv, write_notes, write_validation)
 
 CHAPTER = "Commerce et navigation"
@@ -2507,6 +2507,318 @@ CP_PARAS = [
 ]
 
 
+# ----------------------------------------------------------------- Commerce des principaux produits (f326-403)
+#
+# Two tables from the section *Commerce des principaux produits (1913-1922)* (sgt1922 f326-403; sgt1923 +490,
+# sgt1924 +994): commerce_product_trade (a) quantities and b) values by year, per product line and flow) and
+# commerce_product_trade_by_country (c) quantities by country of provenance / destination). Transcription format:
+# the header comment before the first @product_trade section of transcribed/commerce_sgt1922.txt.
+#
+# To add an edition (e.g. sgt1923): transcribe its views with the same section names, group codes and product
+# labels as printed, then add the edition and the views done to PT_DONE. Editions not listed in PT_DONE are
+# ignored (no rows, no checks), whatever their transcription files contain.
+
+T_PT = "commerce_product_trade"
+T_PC = "commerce_product_trade_by_country"
+# edition -> views transcribed (sgt1922 numbering + offset); sections outside these views are ignored
+PT_DONE = {"sgt1922": (326, 403)}
+PT_OFFSET = {"sgt1922": 0, "sgt1923": 490, "sgt1924": 994}
+# group code -> (product class, group heading as printed, commerce_trade_by_category categories it belongs to)
+PT_GROUP = {
+    "live_animals": ("animal", "Animaux vivants", ("live_animals",)),
+    "animal_spoils": ("animal", "Dépouilles d'animaux", ()),
+    "animal_products": ("animal", "Produits animaux", ()),
+    "fisheries": ("animal", "Pêches", ()),
+    "cereals": ("vegetal", "Céréales et farineux alimentaires", ()),
+    "fruits_seeds": ("vegetal", "Fruits et graines", ()),
+    "vegetable_oils": ("vegetal", "Huiles végétales", ()),
+    "other_vegetal": ("vegetal", "Autres produits végétaux", ()),
+    "mineral_fuels": ("mineral", "Combustibles minéraux", ()),
+    "mining": ("mineral", "Produits miniers", ()),
+    "metals": ("mineral", "Métaux", ("metals",)),
+    "chemicals": ("manufactures", "Produits chimiques", ("chemicals",)),
+    "fabrics": ("manufactures", "Tissus", ()),
+    "leather": ("manufactures", "Peaux et pelleterie", ("leather_goods",)),
+    "metal_goods": ("manufactures", "Ouvrages en métaux", ("metal_goods",)),
+    "other_manufactures": ("manufactures", "Autres produits fabriqués", ()),
+}
+# groups whose b) lines are the whole of their commerce_trade_by_category categories (sum checked)
+PT_CAT_COMPLETE = set()
+PT_MEASURE = {"quantity": "quantité", "value": "valeur en francs"}
+# country as printed in the c) boxes -> code of COUNTRY (commerce_trade_by_country) or a new code
+PT_COUNTRY = {v[1]: k for k, v in COUNTRY.items()}
+PT_COUNTRY.update({"Etats-Unis": "usa", "Etats-Unis (Amérique)": "usa", "Indes (Comptoirs Anglais)": "india",
+                   "Indes (Cies anglais)": "india"})
+PT_COUNTRY_EXTRA = {"french_colonies": ("French colonies", "Colonies françaises"),
+                    "gibraltar": ("Gibraltar", "Gibraltar"),
+                    "argentina": ("Argentina", "République Argentine")}  # codes absent from COUNTRY
+PT_COUNTRY.update({v[1]: k for k, v in PT_COUNTRY_EXTRA.items()})
+# products of the c) boxes compared with commerce_country_products: product as in a) -> line of that table
+PT_CP_PRODUCT = {p: p for p in ("Espèce chevaline", "Espèce mulassière", "Espèce asine", "Espèce bovine",
+                                "Espèce ovine", "Espèce caprine", "Espèce porcine")}
+# misprinted cells identified by a failing check (printed value kept, flagged total_mismatch):
+# (edition, table, year, product, flow, measure or country)
+# a) cells partly hidden in the fold, completed from the c) TOTAL of the same product and year (flag
+# derived_from_totals): (edition, year, product, flow, measure)
+PT_DERIVED = {("sgt1922", 1916, "Peaux brutes", "import", "quantity"),
+              ("sgt1922", 1922, "Pommes de terre", "import", "value"),
+              ("sgt1922", 1916, "Dattes communes", "import", "quantity"),
+              ("sgt1922", 1916, "Vins ordinaires", "export", "quantity"),
+              ("sgt1922", 1916, "Machines dynamo-électriques", "import", "quantity"),
+              ("sgt1922", 1916, "Machines-outils", "import", "quantity")}
+PT_MISPRINTS = {
+    # c) Espèce ovine imports 1921: the countries add to 30.704, TOTAL and a) print 30.702; France prints 2
+    # where commerce_country_products prints » (0), so the France cell is the misprint
+    ("sgt1922", "pc", 1921, "Espèce ovine", "import", "france"),
+}
+
+
+def pt_in_scope(s):
+    lo, hi = PT_DONE.get(s["ed"], (1, 0))
+    return lo + PT_OFFSET[s["ed"]] <= s["view"] <= hi + PT_OFFSET[s["ed"]]
+
+
+def pt_avg_cols(c):
+    a, b = c[1:].split("-")
+    return [str(y) for y in range(int(a), int(b) + 1)]
+
+
+def build_product_trade(secs, write):
+    pt_secs = [s for s in secs if s["table"] in ("product_trade", "product_by_country") and s["ed"] in PT_DONE
+               and pt_in_scope(s)]
+    recs, crecs = [], []
+    line = defaultdict(dict)       # (ed, group, measure, product, flow) -> {col: Cell}
+    where_of = {}
+    units, order = {}, {}
+    for s in pt_secs:
+        if s["table"] != "product_trade":
+            continue
+        g, m = s["group"], s["measure"]
+        for r in s["rows"]:
+            parts = r["label"].split(";")
+            prod, flow = parts[0], parts[-1]
+            if len(parts) == 3:
+                units[(s["ed"], g, prod, flow)] = parts[1]
+            key = (s["ed"], g, m, prod, flow)
+            order.setdefault((g, prod), len(order))
+            for c, cell in r["cells"].items():
+                line[key][c] = (cell, s)
+            where_of[key] = s
+    # checks: printed averages, group TOTAL lines
+    for key, cells in line.items():
+        ed, g, m, prod, flow = key
+        s = where_of[key]
+        for c in cells:
+            if not c.startswith("A"):
+                continue
+            ys = pt_avg_cols(c)
+            vals = [cells[y][0].value if y in cells else None for y in ys]
+            if any(x is None for x in vals) or cells[c][0].value is None:
+                continue
+            mean = sum(vals, Decimal(0)) / len(vals)
+            CHK.eq(T_PT, f"{where(s)} {prod} {flow} {m}: average {c[1:]}", mean.quantize(Decimal("0.1")),
+                   cells[c][0].value, tol=Decimal(1))
+    for key, cells in line.items():
+        ed, g, m, prod, flow = key
+        if prod != "TOTAL":
+            continue
+        for c, (cell, s) in cells.items():
+            parts = [line[k][c][0].value for k in line if k[:3] == (ed, g, m) and k[4] == flow
+                     and k[3] != "TOTAL" and c in line[k]]
+            CHK.eq(T_PT, f"{where(s)} {g} {flow} {m} {c}: sum of lines = TOTAL", ssum(parts), cell.value)
+    # records of a) b)
+    for key, cells in line.items():
+        ed, g, m, prod, flow = key
+        if prod == "TOTAL":
+            continue
+        cl, gfr, _ = PT_GROUP[g]
+        unit = units.get((ed, g, prod, flow)) if m == "quantity" else "francs"
+        for c, (cell, s) in cells.items():
+            if c.startswith("A"):
+                continue
+            flag = cell.flag or ("total_mismatch" if (ed, "pt", int(c), prod, flow, m) in PT_MISPRINTS else
+                                 "derived_from_totals" if (ed, int(c), prod, flow, m) in PT_DERIVED else "")
+            recs.append({"census": ed, "table_id": "principal_products_ab", "gallica_ark": s["ark"],
+                         "source_page": s["page"], "gallica_view": s["view"], "year": int(c),
+                         "product_class": cl, "product_class_fr": PRODUCT_CLASS[cl], "product_group": g,
+                         "product_group_fr": gfr, "product": cp_slug(prod), "product_fr": prod, "flow": flow,
+                         "flow_fr": FLOW[flow], "measure": m, "measure_fr": PT_MEASURE[m], "unit": unit,
+                         "value": cell.value, "flag": flag})
+    # check b) group values against commerce_trade_by_category, where the group is the whole category
+    cat = {}
+    for s in secs:
+        if s["table"] == "by_category":
+            for lab, cs in rows_of(s).items():
+                for c in s["cols"]:
+                    cat[(s["ed"], lab, c)] = cs[c].value
+    # c) by country
+    for s in pt_secs:
+        if s["table"] != "product_by_country":
+            continue
+        g, prod, flow = s["group"], s["product"], s["flow"]
+        R = rows_of(s)
+        tot = R.get("TOTAL", R.get("Néant"))
+        for c in s["cols"]:
+            CHK.eq(T_PC, f"{where(s)} {prod} {flow} {c}: sum of countries = TOTAL",
+                   ssum(cs[c].value for lab, cs in R.items() if lab not in ("TOTAL", "Néant")) if "TOTAL" in R else None, tot[c].value)
+            a = line.get((s["ed"], g, "quantity", prod, flow), {}).get(c)
+            CHK.eq(T_PC, f"{where(s)} {prod} {flow} {c}: TOTAL = a) quantity", tot[c].value,
+                   a[0].value if a else None)
+        cl, gfr, _ = PT_GROUP[g]
+        for lab, cs in R.items():
+            if lab in ("TOTAL", "Néant"):
+                continue
+            k = PT_COUNTRY[lab]
+            en = COUNTRY[k][0] if k in COUNTRY else PT_COUNTRY_EXTRA[k][0]
+            for c in s["cols"]:
+                cell = cs[c]
+                flag = cell.flag or ("total_mismatch" if (s["ed"], "pc", int(c), prod, flow, k) in PT_MISPRINTS
+                                     else "")
+                crecs.append({"census": s["ed"], "table_id": "principal_products_c", "gallica_ark": s["ark"],
+                              "source_page": s["page"], "gallica_view": s["view"], "year": int(c),
+                              "product_class": cl, "product_class_fr": PRODUCT_CLASS[cl], "product_group": g,
+                              "product_group_fr": gfr, "product": cp_slug(prod), "product_fr": prod,
+                              "flow": flow, "flow_fr": FLOW[flow], "country": en, "country_fr": lab,
+                              "country_code": k, "measure": "quantity", "measure_fr": "quantité",
+                              "unit": s["unit"], "value": cell.value, "flag": flag})
+    # c) vs commerce_country_products (same edition, same country, flow and product line, same unit)
+    cp = {}
+    for s in secs:
+        if s["table"] == "country_products" and s["measure"] == "quantity":
+            for r in s["rows"]:
+                pfr, u = (r["label"].split(";") + [None])[:2]
+                for c in s["cols"]:
+                    cp[(s["ed"], s["country"], s["flow"], pfr, c)] = r["cells"][c].value
+    xcmp, xdiff = 0, []
+    for r in crecs:
+        p = PT_CP_PRODUCT.get(r["product_fr"])
+        x = cp.get((r["census"], r["country_code"], r["flow"], p, str(r["year"]))) if p else None
+        if x is None or r["value"] is None:
+            continue
+        xcmp += 1
+        if x != r["value"]:
+            xdiff.append(f"{r['census']} {r['product_fr']} {r['flow']} {r['country_fr']} {r['year']}: "
+                         f"c) {fmt_val(r['value'])}, commerce_country_products {fmt_val(x)}")
+    # b) values of a group whose lines make up whole commerce_trade_by_category categories
+    catcmp = []
+    for g, (cl, gfr, cats) in PT_GROUP.items():
+        if not cats:
+            continue
+        for ed in PT_DONE:
+            for flow in FLOW:
+                ks = [k for k in line if k[:3] == (ed, g, "value") and k[4] == flow and k[3] != "TOTAL"]
+                if not ks:
+                    continue
+                for c in [c for c in line[ks[0]] if not c.startswith("A")]:
+                    got = ssum(line[k][c][0].value for k in ks)
+                    printed = ssum(cat.get((ed, f"{x}.{flow}", c)) for x in cats)
+                    if g in PT_CAT_COMPLETE:
+                        CHK.eq(T_PT, f"{where(line[ks[0]][c][1])} {g} {flow} {c}: sum of b) values = "
+                               f"commerce_trade_by_category {'+'.join(cats)}", got, printed)
+                    elif got is not None and printed is not None:
+                        catcmp.append(f"{ed} {g} {flow} {c}: b) lines {fmt_val(got)} of category "
+                                      f"{fmt_val(printed)} ({(got / printed * 100):.1f}%)" if printed else "")
+    out = {}
+    for T_, rs, key, dims, tid in (
+            (T_PT, recs, ["year", "product_group", "product", "flow", "measure"], PT_DIMS, "ab"),
+            (T_PC, crecs, ["year", "product_group", "product", "flow", "country_code"], PC_DIMS, "c")):
+        kept, compared, diffs, n_ill = select_legible(rs, key)
+        kept.sort(key=lambda r: (r["year"], list(PT_GROUP).index(r["product_group"]),
+                                 order[(r["product_group"], r["product_fr"])], list(FLOW).index(r["flow"]),
+                                 r.get("country_code", ""), r["measure"]))
+        fails = CHK.fail[T_]
+        flagged = [" ".join(str(r[k]) for k in ["census"] + key) + f" {r['flag']}" for r in kept if r["flag"]]
+        used = [s for s in pt_secs if (s["table"] == "product_trade") == (tid == "ab")]
+        out[T_] = dict(rows=len(kept), checks=CHK.n[T_], failed=list(fails), overlap_compared=compared,
+                       overlap_diffs=[list(d) for d in diffs], flagged=flagged,
+                       editions=sorted({s["ed"] for s in used}), value_type="quantities as printed and francs",
+                       illegible_printings_not_compared=n_ill,
+                       done={e: f"f{a + PT_OFFSET[e]}-{b + PT_OFFSET[e]}" for e, (a, b) in PT_DONE.items()})
+        if tid == "ab":
+            out[T_].update(category_shares=catcmp)
+        else:
+            out[T_].update(cross_table_compared=xcmp, cross_table_diffs=xdiff)
+        if write:
+            cols = COMMON + dims + ["value", "flag"]
+            write_csv(T_, cols, kept)
+            if tid == "ab":
+                write_notes(T_, CHAPTER, SCRIPT, kept, cols, PT_DOC, "Commerce des principaux produits : "
+                            "importation et exportation par année solaire (quantité ; valeur en francs)",
+                            "Trade in the principal products: imports and exports by calendar year (quantity; "
+                            "value in francs)", PT_PARAS + pt_cat_paras(catcmp), CHK.n[T_], fails, compared, diffs, coverage_lines(used),
+                            RULE4.replace("from the latest edition printing it", "from the latest edition "
+                                          "printing it legibly"), PT_UNIT)
+            else:
+                write_notes(T_, CHAPTER, SCRIPT, kept, cols, PC_DOC, "Commerce des principaux produits : "
+                            "importation et exportation par pays de provenance et de destination",
+                            "Trade in the principal products: imports and exports by country of provenance and "
+                            "destination (quantity)", PC_PARAS + pt_cp_paras(xcmp, xdiff), CHK.n[T_], fails, compared, diffs,
+                            coverage_lines(used), RULE4.replace("from the latest edition printing it",
+                                                                "from the latest edition printing it legibly"),
+                            PT_UNIT)
+    return out[T_PT], out[T_PC]
+
+
+def pt_cp_paras(n, diffs):
+    p = (f"Comparison with `commerce_country_products` (same edition, country, flow and line): {n} cells compared, "
+         f"{len(diffs)} differ.")
+    if diffs:
+        p += (" The differing cells were re-read on both tables' images and stand as printed (the two tables of "
+              "the same edition disagree; neither is corrected): " + "; ".join(diffs) + ".")
+    return [p] + PC_XNOTES
+
+
+def pt_cat_paras(rows):
+    if not rows:
+        return []
+    return ["Share of the commerce_trade_by_category value covered by the b) lines of each group (information, "
+            "not a check; the categories also contain products not detailed here): " + "; ".join(rows) + "."]
+
+
+PT_DIMS = ["product_class", "product_class_fr", "product_group", "product_group_fr", "product", "product_fr",
+           "flow", "flow_fr", "measure", "measure_fr", "unit"]
+PC_DIMS = ["product_class", "product_class_fr", "product_group", "product_group_fr", "product", "product_fr",
+           "flow", "flow_fr", "country", "country_fr", "country_code", "measure", "measure_fr", "unit"]
+PT_DOC = dict(DOC, table_id="`principal_products_ab` (Commerce des principaux produits, a) quantité and b) valeur "
+                            "en francs, par année solaire)",
+              census="edition the value is taken from: the latest edition printing that year legibly (rule 4)",
+              product_group="code of the group heading (e.g. `live_animals`)",
+              product_group_fr="group heading as printed (e.g. *Animaux vivants*)",
+              product="code derived from the printed line (ASCII slug of `product_fr`)",
+              product_fr="product line as printed; no nomenclature number is printed in these tables",
+              measure="`quantity` (table a) or `value` (table b)", measure_fr="quantité / valeur en francs",
+              unit="unit as printed in the UNITÉ column of table a) (its ditto resolved), `francs` for values",
+              value="as printed; » stored as 0",
+              flag="empty, `illegible` or `total_mismatch` (misprinted cell, see notes)")
+PC_DOC = dict(PT_DOC, table_id="`principal_products_c` (Commerce des principaux produits, c) par pays de "
+                               "provenance et de destination)",
+              country="country of provenance (imports) or destination (exports), English",
+              country_fr="country as printed", country_code="short code (as in `commerce_trade_by_country`)",
+              measure="`quantity`", measure_fr="quantité",
+              unit="unit as printed in the heading of the box (e.g. *par têtes*, *en quintaux*)")
+PC_XNOTES = []   # explanations of the differences with commerce_country_products
+PT_UNIT = ("Units: quantities in the unit printed (Tête, Kilo, Quint = quintal métrique, Hectol. = hectolitre, "
+           "Pièce), never converted; values in francs. value_type: quantities and francs.")
+PT_PARAS = [
+    "Each product group of the section *Commerce des principaux produits (1913-1922)* prints a) quantities and "
+    "b) values in francs by calendar year, one line per product and flow (Importation / Exportation), followed "
+    "by three averages (*Moyenne des années* 1913-1917, 1918-1922, 1913-1922). The averages are not stored; "
+    "each is checked against the mean of the stored years (the printed averages are rounded or truncated to "
+    "the unit, so a difference below 1 passes). The quantities by country of the same products (table c) are "
+    "in `commerce_product_trade_by_country`; their TOTAL lines are checked against the a) quantities.",
+    "Survey of the whole chapter and of the views still to transcribe: `commerce_survey.md`.",
+]
+PC_PARAS = [
+    "Table c) of each product group of the section *Commerce des principaux produits (1913-1922)*: for each "
+    "product, one box of imports by country of provenance (even view) and one of exports by country of "
+    "destination (odd view), quantities for ten years, with a TOTAL line. TOTAL is not stored: it is checked "
+    "against the sum of the countries and against the a) quantity of `commerce_product_trade` (same edition). "
+    "Where the product and the country also appear in `commerce_country_products` (same line and unit), the "
+    "quantities are compared as well. Boxes printed *Néant* are not stored.",
+    "Survey of the whole chapter and of the views still to transcribe: `commerce_survey.md`.",
+]
+
+
 def build(write):
     secs = []
     for ed in EDITIONS_DONE:
@@ -2557,6 +2869,7 @@ def build(write):
     res[T_WM] = build_weights(secs, write)
     res[T_CHEM] = build_chemistry(secs, write)
     res[T_CP] = build_country_products(secs, write)
+    res[T_PT], res[T_PC] = build_product_trade(secs, write)
     if write:
         cols = COMMON + DIMS + ["value", "flag"]
         write_csv(T, cols, kept)
@@ -2596,6 +2909,10 @@ def main():
             print("   FAIL", f)
         for x in d["overlap_diffs"]:
             print("   DIFF", x)
+        for x in d.get("cross_table_diffs", []):
+            print("   XDIFF", x)
+        for x in d.get("category_shares", []):
+            print("   CAT", x)
 
 
 if __name__ == "__main__":
