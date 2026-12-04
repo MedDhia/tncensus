@@ -1237,6 +1237,7 @@ locality,Aouina (El),,Tunis-Banlieue,Aouina (El),Tunis,Tunis-Banlieue,,exact,1,1
 locality,Aouinet-Oum-Hend,,,Aouinet-Oum-Hend,,,,none,0,,,,,,ind1931_t8_localities
 locality,Aousdja,,Bizerte,Aousdja,Bizerte,Bizerte,,exact,1,134,Aousdja,,37.14169,10.101721,ind1931_t8_localities
 locality,Aousdja (El),,,Aousdja (El),,,,exact,1,134,Aousdja,,37.14169,10.101721,education_schools
+locality,Aouïna,,,Aouïna,,,,ambiguous,2,,,,,,education_schools
 locality,Aouïna (El),,,Aouïna (El),,,,ambiguous,2,,,,,,education_schools
 locality,Aram,,Aradh,Aram,Gabès,Aradh,,exact,1,807,Aram,,33.583574,10.318444,ind1931_t8_localities
 locality,Araïna (El),,Fraichiches,Araïna (El),Thala,Fraichiches,,none,0,,,,,,ind1931_t8_localities
@@ -2232,6 +2233,7 @@ locality,Sbikha,,,Sbikha,,,,exact,1,726,Sbikha,,35.93,10.02,communes_water_pipes
 locality,Schuiggui,Contrôle de Tunis,,Schuiggui,Tunis,,,exact,1,119,Chouigui,,36.8789035454845,9.80268817896235,eur1906_td_french_population_by_locality_1891_1901
 locality,Schuiggui,Tunis,,Schuiggui,Tunis,,,exact,1,119,Chouigui,,36.8789035454845,9.80268817896235,eur1906_t2_locality_nationality
 locality,Sebbala-du-Mornag,,,Sebbala-du-Mornag,,,,exact,1,76,Sebbala-du-Mornag,,36.67931,10.29195,education_schools
+locality,Sebbala-du-Mornag.,,,Sebbala-du-Mornag.,,,,exact,1,76,Sebbala-du-Mornag,,36.67931,10.29195,education_schools
 locality,Sebguine,Contrôle de Tunis,,Sebguine,Tunis,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
 locality,Sedjenane,,Mateur,Sedjenane,Bizerte,Mateur,,exact,1,454,Sedjenane,,37.0576560512723,9.23990483816083,ind1931_t8_localities
 locality,Sedjenane,,,Sedjenane,,,,exact,1,454,Sedjenane,,37.0576560512723,9.23990483816083,communes_water_pipes;communes_water_sales
@@ -2262,6 +2264,7 @@ locality,Sidi-Alouane,,Mahdia,Sidi-Alouane,Sousse,Mahdia,,exact,1,791,Sidi-Allou
 locality,Sidi-Alouane,,,Sidi-Alouane,,,,exact,1,791,Sidi-Allouane,,35.371567,10.937811,education_schools
 locality,Sidi-Ameur,,,Sidi-Ameur,,,,exact,1,1064,Sidi-Ameur,,35.739443,10.705365,education_schools
 locality,Sidi-Ameur,,Sousse,Sidi-Ameur,Sousse,Sousse,,exact,1,1064,Sidi-Ameur,,35.739443,10.705365,ind1931_t8_localities
+locality,Sidi-Amor-b -Salem,,,Sidi-Amor-b -Salem,,,,none,0,,,,,,education_schools
 locality,Sidi-Amor-b.-Salem,,,Sidi-Amor-b.-Salem,,,,none,0,,,,,,education_schools
 locality,Sidi-Assaker,,,Sidi-Assaker,,,,exact,1,785,Sidi-Assaker,,35.41676,10.88955,education_schools
 locality,Sidi-Athman,Tunis,,Sidi-Athman,Tunis,,,exact,1,355,Sidi-Athman,,36.966622,9.921459,eur1906_t2_locality_nationality

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """School-by-school lists of the public-instruction chapter ("Instruction publique et beaux-arts") of the
-Statistique générale de la Tunisie: a) public primary schools and b) private schools, editions sgt1922 and
-sgt1930. sgt1939 prints no school-by-school primary list (see the notes); its only per-establishment tables
+Statistique générale de la Tunisie: a) public primary schools and b) private schools, editions sgt1922,
+sgt1929 and sgt1930 (the other editions are still to be transcribed). sgt1939 prints no school-by-school primary list (see the notes); its only per-establishment tables
 (secondary / higher-primary / technical establishments, vocational schools) are already extracted in
 education_secondary_establishments_sgt1939.csv and education_vocational.csv, as are the 1922/1930 lists of
 establishments with civil personality (education_civil_personality_establishments.csv) and of vocational
@@ -41,6 +41,7 @@ NAME = "education_schools"
 
 EDITIONS = OrderedDict([
     ("sgt1922", dict(ark="bpt6k9105649x", year=1922, chapter=(113, 152), lists=True)),
+    ("sgt1929", dict(ark="bpt6k9105652d", year=1929, chapter=(137, 176), lists=True)),
     ("sgt1930", dict(ark="bpt6k9105652d", year=1930, chapter=(671, 710), lists=True)),
     ("sgt1939", dict(ark="bpt6k9105739w", year=1939, chapter=(65, 76), lists=False)),
 ])
@@ -359,7 +360,7 @@ def name_changes(allrows):
 # ---------------------------------------------------------------- notes
 
 COLDOC = OrderedDict([
-    ("census", "edition (`sgt1922`, `sgt1930`)"),
+    ("census", "edition (`sgt1922`, `sgt1929`, `sgt1930`)"),
     ("table_id", "`public_schools` (a) Écoles primaires publiques) or `private_schools` (b) Écoles privées)"),
     ("gallica_ark", "Gallica volume ark (views are numbered within a volume)"),
     ("source_page", "printed page number. Each list is printed across two-page spreads: classes, staff and the "
@@ -368,7 +369,7 @@ COLDOC = OrderedDict([
     ("gallica_view", "Gallica view (fNNNN) of that page"),
     ("year", "year of the edition; pupils and staff at 31 December of that year"),
     ("school_sector", "`public` or `private`"),
-    ("inspection_district", "always empty: in sgt1922 and sgt1930 the public list is printed in one alphabetical "
+    ("inspection_district", "always empty: in sgt1922, sgt1929 and sgt1930 the public list is printed in one alphabetical "
                             "sequence of localities (Tunis first) under a heading naming the inspection districts "
                             "collectively, with no district per school or district subtotal (see below)"),
     ("locality", "locality as printed (period spelling; the article in brackets as printed, e.g. `Ariana (L')`); "
@@ -538,7 +539,11 @@ def write_notes(res):
           "itemised (see above); (iii) previous-year totals: the printed carry-overs are misprinted (sgt1922 "
           "public −6; sgt1930 public +23 and +86, private +27), the summary tables copy the lists' printed final "
           "totals; (iv) sgt1930 public boys' Français: lists and population table 6.676, the primary-education "
-          "total prints 6.667 (a misprint already flagged in `education_primary_totals.csv`). No other difference: "
+          "total prints 6.667 (a misprint already flagged in `education_primary_totals.csv`); (v) sgt1929 public: "
+          "boys' Musulmans and Israélites differ only through the two row misprints kept with `total_mismatch` "
+          "(Msaken 482 for 422, Nabeul franco-arabe 4 for 1; the implied values agree), and girls' Musulmanes "
+          "(+1), Israélites (−1) and the previous-year total (−24) through the printed carry-overs of views 161 "
+          "and 157, which the final total and both summary tables copy. No other difference: "
           "every other sex x nationality cell of the summed schools agrees with both summary tables.", ""]
     L += ["## Schools that changed between 1922 and 1930", "",
           "Compared by locality (normalised spelling) and designation; no linking is attempted. sgt1939 prints no "
