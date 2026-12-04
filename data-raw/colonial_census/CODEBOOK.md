@@ -346,7 +346,7 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`meteo_means`](#meteo_means) | rainfall_means | by edition | 4,766 | millimetres | Mean monthly, seasonal and annual rainfall by station and period |
 | [`commerce_weights_measures`](#commerce_weights_measures) | weights_a;weights_b;weights_c | by edition | 368 | mixed | Weights and measures: first and periodic verification of instruments |
 | [`commerce_chemistry_lab`](#commerce_chemistry_lab) | chemistry | by edition | 842 | count | Chemistry laboratory: analyses made, by nature of sample and service |
-| [`meteo_temperature_means`](#meteo_temperature_means) | temperature_means | by edition | 1,700 | celsius | Mean and extreme temperatures by month, season and year, 1901-1925, by station |
+| [`meteo_temperature_means`](#meteo_temperature_means) | temperature_means | by edition | 2,200 | celsius | Mean and extreme temperatures by month, season and year, 1901-1925, by station |
 | [`meteo_humidity_means`](#meteo_humidity_means) | humidity_means | by edition | 1,581 | percent | Relative humidity: mean and extremes by month, season and year, 1901-1925, by station |
 | [`meteo_rain_by_wind`](#meteo_rain_by_wind) | manoubia_rain_by_wind | by edition | 288 | mixed | Tunis (Manoubia) central station, 1929: rainfall and rainy-wind frequency by wind direction and month, and dominant wind direction on days without rain |
 | [`commerce_country_products`](#commerce_country_products) | country_products | by edition | 8,276 | mixed | Trade with the principal countries of provenance and destination, by product (quantity and value) |
@@ -18108,7 +18108,7 @@ Source `sgt`, table chemistry, printed pages by edition. 842 rows. Value type: c
 **Températures moyennes et extrêmes mensuelles, saisonnales et annuelles de la période 1901-1925**  
 *Mean and extreme temperatures by month, season and year, 1901-1925, by station*
 
-Source `sgt`, table temperature_means, printed pages by edition. 1,700 rows. Value type: celsius. Flags: (empty) 1,694, total_mismatch 4, derived_from_totals 2. Notes and validation: [`../yearbook_other_chapters/csv/meteo_temperature_means.md`](../yearbook_other_chapters/csv/meteo_temperature_means.md).
+Source `sgt`, table temperature_means, printed pages by edition. 2,200 rows. Value type: celsius. Flags: (empty) 2,193, total_mismatch 5, derived_from_totals 2. Notes and validation: [`../yearbook_other_chapters/csv/meteo_temperature_means.md`](../yearbook_other_chapters/csv/meteo_temperature_means.md).
 
 | Column | Description |
 |---|---|
@@ -18134,40 +18134,42 @@ Source `sgt`, table temperature_means, printed pages by edition. 1,700 rows. Val
 
 | Code | Printed label | N |
 |---|---|---:|
-| `Aïn-Draham` |  | 85 |
-| `Ben-Gardane` |  | 85 |
-| `Bizerte` |  | 85 |
-| `Djerba` |  | 85 |
-| `Gabès` |  | 85 |
-| `Gafsa` |  | 85 |
-| `Kairouan` |  | 85 |
-| `Kébili` |  | 85 |
-| `Le Kef` |  | 85 |
-| `Mactar` |  | 85 |
-| `Metlaoui` |  | 85 |
-| `Médenine` |  | 85 |
-| `Sfax` |  | 85 |
-| `Souk-el-Arba` |  | 85 |
-| `Sousse` |  | 85 |
-| `Tabarka` |  | 85 |
+| `Aïn-Draham` |  | 110 |
+| `Ben-Gardane` |  | 110 |
+| `Bizerte` |  | 110 |
+| `Djerba` |  | 110 |
+| `Gabès` |  | 110 |
+| `Gafsa` |  | 110 |
+| `Kairouan` |  | 110 |
+| `Kébili` |  | 110 |
+| `Le Kef` |  | 110 |
+| `Mactar` |  | 110 |
+| `Metlaoui` |  | 110 |
+| `Médenine` |  | 110 |
+| `Sfax` |  | 110 |
+| `Souk-el-Arba` |  | 110 |
+| `Sousse` |  | 110 |
+| `Tabarka` |  | 110 |
 | `Tatahouine` |  | 85 |
-| `Thala` |  | 85 |
-| `Tozeur` |  | 85 |
-| `Tunis` |  | 85 |
+| `Tataouine` |  | 25 |
+| `Thala` |  | 110 |
+| `Tozeur` |  | 110 |
+| `Tunis` |  | 110 |
 
 `period`:
 
 | Code | Printed label | N |
 |---|---|---:|
 | `1901-1925` |  | 1,700 |
+| `1911-1920` |  | 500 |
 
 `level`:
 
 | Code | Printed label | N |
 |---|---|---:|
 | `month` |  | 1,200 |
-| `season` |  | 400 |
-| `year` |  | 100 |
+| `season` |  | 800 |
+| `year` |  | 200 |
 
 `month`:
 
@@ -18175,7 +18177,7 @@ Source `sgt`, table temperature_means, printed pages by edition. 1,700 rows. Val
 |---|---|---:|
 | `april` | Avril | 100 |
 | `august` | Août | 100 |
-| `autumn` | Automne | 100 |
+| `autumn` | Automne | 200 |
 | `december` | Décembre | 100 |
 | `february` | Février | 100 |
 | `january` | Janvier | 100 |
@@ -18186,32 +18188,32 @@ Source `sgt`, table temperature_means, printed pages by edition. 1,700 rows. Val
 | `november` | Novembre | 100 |
 | `october` | Octobre | 100 |
 | `september` | Septembre | 100 |
-| `spring` | Printemps | 100 |
-| `summer` | Eté | 100 |
-| `winter` | Hiver | 100 |
-| `year` | Année | 100 |
+| `spring` | Printemps | 200 |
+| `summer` | Eté | 200 |
+| `winter` | Hiver | 200 |
+| `year` | Année | 200 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `temp_extreme_max` | Extrêmes : Maxima | 340 |
-| `temp_extreme_min` | Extrêmes : Minima | 340 |
-| `temp_mean` | Moyennes | 340 |
-| `temp_mean_max` | Maxima | 340 |
-| `temp_mean_min` | Minima | 340 |
+| `temp_extreme_max` | Extrêmes : Maxima | 440 |
+| `temp_extreme_min` | Extrêmes : Minima | 440 |
+| `temp_mean` | Moyennes | 440 |
+| `temp_mean_max` | Maxima | 440 |
+| `temp_mean_min` | Minima | 440 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `degC` |  | 1,700 |
+| `degC` |  | 2,200 |
 
 `obs`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 1,700 |
+| `(empty)` |  | 2,200 |
 
 ### meteo_humidity_means
 

@@ -301,12 +301,17 @@ FAIL_NOTES["meteo_temperature_means"] = (
     "give 16.77); p. 279 Thala Maxima Mai printed 29.72 (24.72 restores the Print. 19.86, the Année 21.51 and the "
     "midpoint 17.38); Mactar Minima Décembre printed 7.79 (2.79 restores the Hiver 1.93, the Année 8.97 and the "
     "midpoint 6.40); p. 280 Ben-Gardane Moyennes Septembre printed 27.84 (25.84 restores the Autom. 21.50, the "
-    "Année 19.25 and the midpoint). Small printed inconsistencies, cell not identifiable (every digit clear): "
+    "Année 19.25 and the midpoint); sgt1922 p. 249 Tunis Eté moyenne printed 25.13 ((minima + maxima) / 2 = "
+    "25.23, which also restores the Année 18.12 as the mean of the seasons; the printed value gives 18.085). Small printed inconsistencies, cell not identifiable (every digit clear): "
     "p. 278 Bizerte Maxima Print. (19.89 vs 19.93) and Année (22.14 vs 22.16), Bizerte Avril moyenne 15.51 vs "
     "midpoint 15.56; p. 279 Le Kef Minima Hiver (3.32 vs 3.29), Le Kef Décembre moyenne 8.27 vs midpoint 8.23; "
     "p. 281 Médenine Minima Autom. 15.74 (months give 15.54), Maxima Autom. 28.34 (28.28), Octobre moyenne 22.25 "
     "vs midpoint 22.15, Autom. moyenne 21.94 vs midpoint 22.04. p. 279 Le Kef Extrêmes Minima Print. printed -1 "
-    "although Mars is printed -5 (both clear): printed inconsistency.")
+    "although Mars is printed -5 (both clear): printed inconsistency. sgt1922 part d (1911-1920, f272|f273), "
+    "digits clear on native-resolution crops, printed inconsistencies, cell not identifiable: p. 248 Aïn-Draham "
+    "Automne moyenne 16.83 vs midpoint 16.865; p. 249 Sfax Eté moyenne 25.63 vs midpoint 25.655; Tunis Année "
+    "maxima 23.11 vs mean of the seasons 23.088; Tunis Année moyenne 18.12 fails only through the flagged Eté "
+    "moyenne.")
 FAIL_NOTES["meteo_humidity_means"] = (
     "Every failure re-read on zoomed native-resolution crops; printed values kept (every digit clear, printed "
     "inconsistencies, cell not identifiable): p. 280 Souk-el-Arba Moyennes Hiver printed 71 (Décembre 71, Janvier "
@@ -650,6 +655,87 @@ def means2_cells(sec):
     return out
 
 
+# d) sgt1922 "Statistique thermométrique pour la période 1911-1920" (p. 248|249, f272|f273): no monthly
+# columns, five blocks (Automne, Hiver | Printemps, Eté, Année), each max. min. moyennes, extrêmes max. min.
+# Transcribed as "#t" comment lines (a prefix distinct from the "#d" rainfall-means lines of parse_agmeans), read
+# only for the editions listed here: edition -> (period, {block: (page, view)}).
+TEMPD = {"sgt1922": ("1911-1920", {"aut": (248, 272), "win": (248, 272), "spr": (249, 273), "sum": (249, 273),
+                                   "yr": (249, 273)})}
+TEMPD_LINES = ("max", "min", "mean", "emax", "emin")
+# p. 249 Tunis Eté moyenne printed 25.13: (minima + maxima) / 2 gives 25.23, which also restores the Année 18.12
+# as the mean of the seasons (18.11; the printed 25.13 gives 18.085). Every digit clear: identified misprint.
+FLAGS[("sgt1922", "Tunis", "tempd", "mean", "sum")] = "total_mismatch"
+
+
+def parse_tempd(path, ed):
+    """'#t station | aut: max min mean emax emin | win: ... | spr: ... | sum: ... | yr: ...' -> (station, cells)."""
+    out = []
+    for n, line in enumerate(path.read_text().splitlines(), 1):
+        if not line.startswith("#t "):
+            continue
+        station, *blocks = (x.strip() for x in line[3:].split("|"))
+        cells = {}
+        for b in blocks:
+            k, vals = (x.strip() for x in b.split(":", 1))
+            vs = [Cell(x) for x in vals.split()]
+            if k not in TEMPD[ed][1] or len(vs) != len(TEMPD_LINES):
+                raise ValueError(f"{path.name}:{n}: bad part d temperature line")
+            cells[k] = dict(zip(TEMPD_LINES, vs))
+        if set(cells) != set(TEMPD[ed][1]):
+            raise ValueError(f"{path.name}:{n}: part d temperature line lacks a block")
+        out.append((station, cells))
+    return out
+
+
+def tempd_cells(lines, ed):
+    """sgt1922 part d temperature means and extremes 1911-1920 by station, season and year, into
+    meteo_temperature_means (level season / year). Checks: moyenne = (minima + maxima) / 2 within 0.015; extreme
+    minima <= mean minima <= moyenne <= mean maxima <= extreme maxima; for the mean lines the Année = the mean of
+    the four seasons within 0.015; for the extremes the Année = the lowest / highest of the seasons."""
+    t, spec = "meteo_temperature_means", MEANS2["tempmeans"]
+    period, pages = TEMPD[ed]
+    cols = {c[0]: c for c in MEANS2_COLS}
+    meas = {"max": "max", "min": "min", "mean": "mean", "emax": "emax", "emin": "emin"}
+    out = []
+    for st, cells in lines:
+        for k, c in cells.items():
+            page, view = pages[k]
+            tag = f"{ed} p.{page} (f{view}) {st} {k}"
+            v = {x: c[x].value for x in TEMPD_LINES}
+            if None not in (v["min"], v["mean"], v["max"]):
+                CHK.eq(t, f"{tag}: moyenne vs (minima + maxima) / 2", (v["min"] + v["max"]) / 2, v["mean"],
+                       spec["tol_mid"])
+            vals = [(x, v[x]) for x in ("emin", "min", "mean", "max", "emax") if v[x] is not None]
+            for (a, va), (b, vb) in zip(vals, vals[1:]):
+                CHK.n[t] += 1
+                if va > vb:
+                    CHK.fail[t].append(f"{tag}: {a} {va} > {b} {vb}")
+        tag = f"{ed} p.{pages['yr'][0]} (f{pages['yr'][1]}) {st} yr"
+        for x in TEMPD_LINES:
+            ss = [cells[k][x].value for k in ("aut", "win", "spr", "sum")]
+            yv = cells["yr"][x].value
+            if None in ss or yv is None:
+                continue
+            if x.startswith("e"):
+                CHK.eq(t, f"{tag} {x}: {'min' if x == 'emin' else 'max'} of seasons vs Année",
+                       (min if x == "emin" else max)(ss), yv)
+            else:
+                CHK.eq(t, f"{tag} {x}: mean of seasons vs Année", (ssum(ss) / 4).quantize(Decimal("0.001")), yv,
+                       spec["tol"])
+        for x in ("min", "max", "mean", "emin", "emax"):
+            m, mfr, _ = spec["lines"][meas[x]]
+            for k in ("yr", "win", "spr", "sum", "aut"):
+                _, en, fr, level = cols[k]
+                page, view = pages[k]
+                cell = cells[k][x]
+                out.append({"census": ed, "table_id": "temperature_means_1911_1920", "gallica_ark": EDITIONS[ed],
+                            "source_page": page, "gallica_view": view, "year": None, "station": st,
+                            "period": period, "level": level, "month": en, "month_fr": fr, "measure": m,
+                            "measure_fr": mfr, "unit": "degC", "value": cell.value, "obs": cell.obs,
+                            "flag": FLAGS.get((ed, st, "tempd", x, k), cell.flag)})
+    return out
+
+
 # sgt1929 p. 284 Manoubia: printed block -> (measure, measure_fr, unit)
 WIND_BLOCKS = {
     "rain": ("rainfall", "Hauteur de pluie en millimètres pour chaque direction de vent", "mm"),
@@ -831,26 +917,33 @@ TABLES = {
                      "1926-1930 Hiver, broken type, typed as the sum of its three months), `total_mismatch` "
                      "(sgt1925 part d: identified misprints, see Validation)."}),
     "meteo_temperature_means": dict(
-        title_fr="Températures moyennes et extrêmes mensuelles, saisonnales et annuelles de la période 1901-1925",
-        title_en="Mean and extreme temperatures by month, season and year, 1901-1925, by station", idx=5,
+        title_fr="Températures moyennes et extrêmes mensuelles, saisonnales et annuelles de la période 1901-1925 "
+                 "(sgt1926); Statistique thermométrique pour la période 1911-1920 (sgt1922)",
+        title_en="Mean and extreme temperatures by month, season and year, 1901-1925 and 1911-1920, by station",
+        idx=5,
         dims=["station", "period", "level", "month", "month_fr", "measure", "measure_fr", "unit"],
         rows_text="(one per station, printed line and printed column: twelve months, the Année and four seasons; "
                   "five lines per station: mean minima, mean maxima, mean temperature, extreme minima, extreme "
                   "maxima). This retrospective table exists only as means and extremes of the period 1901-1925 "
                   "(the yearly values behind them are not printed), so the means are stored: every printed "
-                  "cell, the seasons and the Année included; `year` is NA",
+                  "cell, the seasons and the Année included; `year` is NA. sgt1922 part d (1911-1920, p. 248|249) "
+                  "prints only the four seasons and the Année (no months): five rows per station and measure, "
+                  "`level` season / year",
         check_text="for the three mean lines, each season and the Année = the mean of its three / twelve months "
                    "within 0.015 degC (two-decimal rounding); for the extreme lines, the season / Année = the "
                    "lowest (minima) or highest (maxima) of its months; in every column extreme minima <= mean "
                    "minima <= moyenne <= mean maxima <= extreme maxima; moyenne = (minima + maxima) / 2 within "
-                   "0.015",
+                   "0.015; sgt1922 (no months): the Année = the mean of the four seasons within 0.015 (mean "
+                   "lines) or their lowest / highest (extremes), plus the same column checks",
         doc={"table_id": "`temperature_means` = *d) Températures moyennes et extrêmes mensuelles, saisonnales et "
-                         "annuelles de la période 1901-1925* (sgt1926).",
-             "source_page": "Printed page number (one page per view, five stations per page).",
+                         "annuelles de la période 1901-1925* (sgt1926); `temperature_means_1911_1920` = *d) "
+                         "Statistique thermométrique pour la période 1911-1920* (sgt1922).",
+             "source_page": "Printed page number (sgt1926: one page per view, five stations per page; sgt1922: "
+                            "p. 248 Automne and Hiver, p. 249 Printemps, Eté and Année).",
              "year": "NA (means of a period: see `period`).",
              "station": "Station heading as printed (capitals on the page; typed in title case with accents "
                         "restored).",
-             "period": "`1901-1925`.",
+             "period": "`1901-1925` (sgt1926) or `1911-1920` (sgt1922).",
              "level": "`month`, `season` or `year`.",
              "month": "Month (English), season (`winter` = December-February, `spring` = March-May, `summer` = "
                       "June-August, `autumn` = September-November) or `year`.",
@@ -865,7 +958,7 @@ TABLES = {
              "obs": "Empty (every cell printed).",
              "flag": "Empty, `derived_from_totals` (broken type typed from the other cells: Thala Maxima Hiver "
                      "= mean of its months, Kairouan Maxima Autom. = 2 x moyenne - minima), `total_mismatch` "
-                     "(identified misprint, see Validation)."}),
+                     "(identified misprint, see Validation; sgt1922 Tunis Eté moyenne)."}),
     "meteo_humidity_means": dict(
         title_fr="Humidité relative. Moyennes et extrêmes mensuelles et annuelles observées durant la période "
                  "1901-1925",
@@ -1003,7 +1096,8 @@ SURVEY = {
                "f760|f761 c) données climatologiques essentielles 1923; f762-f764 d) pluviométrie agricole "
                "1900-1901 à 1919-1920 (five-year means).",
     "sgt1922": "f255-f259 a) année agricole 1921-1922; f260-f269 b) année solaire 1922; f270|f271 c) données "
-               "climatologiques 1922; f272|f273 d) statistique thermométrique 1911-1920.",
+               "climatologiques 1922; f272|f273 d) statistique thermométrique 1911-1920 (seasons and year, 20 stations); "
+               "part d transcribed (meteo_temperature_means, `#t` lines of meteo_sgt1922_cd.txt).",
 }
 VIEWS = {"sgt1922": "255-273", "sgt1923": "745-764", "sgt1924": "1247-1268", "sgt1925": "309-334",
          "sgt1926": "819-845", "sgt1927": "282-307", "sgt1928": "806-835", "sgt1929": "284-312",
@@ -1019,7 +1113,8 @@ PLANNED = [
     ("meteo_means", "d) retrospective tables that exist only as means (five-year means 1900-1920 / 1900-1925, "
      "decade means 1911-1920, rainfall means 1901-1925), stored with `period`"),
     ("meteo_temperature_means", "d) temperature means and extremes 1901-1925 by station, month, season and "
-     "year (sgt1926), stored with `period` and `level` (means only)"),
+     "year (sgt1926) and 1911-1920 by station, season and year (sgt1922), stored with `period` and `level` "
+     "(means only)"),
     ("meteo_humidity_means", "relative humidity means and extremes 1901-1925 by station, month, season and year "
      "(sgt1928), stored with `period` and `level` (means only)"),
     ("meteo_rain_by_wind", "Tunis (Manoubia) 1929: rainfall, rainy-wind frequency and dry-day dominant wind by "
@@ -1032,17 +1127,23 @@ def build(write=True):
     for ed in ORDER:
         if ed in IN_PROGRESS:
             continue   # transcription still being written: not built yet
-        ag = []
+        ag, td = [], []
         for p in sorted(TR.glob(f"{PREFIX}_{ed}.txt")) + sorted(TR.glob(f"{PREFIX}_{ed}_*.txt")):
             secs += parse(p, ed)
             if ed in AGMEANS_VIEW_OFFSET:
                 ag += parse_agmeans(p, ed)
+            if ed in TEMPD:
+                td += parse_tempd(p, ed)
         if ag:
             secs.append({"table": "agmeans", "ed": ed, "lines": ag})
+        if td:
+            secs.append({"table": "tempd", "ed": ed, "lines": td})
     recs = {k: [] for k in TABLES}
     for s in secs:
         if s["table"] == "agmeans":
             recs["meteo_means"] += agmeans_cells(s["lines"], s["ed"])
+        if s["table"] == "tempd":
+            recs["meteo_temperature_means"] += tempd_cells(s["lines"], s["ed"])
         if s["table"] == "season":
             recs["meteo_rainfall_season"] += season_cells(s)
         if s["table"] == "rain":
@@ -1088,7 +1189,8 @@ REMAINING = ("Transcribed: sgt1936 f123-f144 (complete), sgt1935 f166-f183 (comp
              "humidity means in meteo_humidity_means), sgt1927 f282-f307, sgt1926 f819-f845 (f842-f845 "
              "temperature means in meteo_temperature_means), sgt1925 f309-f334 (parts a)-d), complete; f332-f334 "
              "five-year agricultural means in meteo_means). NOT YET TRANSCRIBED: every Météorologie page of "
-             "sgt1924 (f1247-f1268), sgt1923 (f745-f764) and sgt1922 (f255-f273).")
+             "sgt1924 (f1247-f1268), sgt1923 (f745-f764) and sgt1922 f255-f271 (sgt1922 f272|f273, part d "
+             "temperature means 1911-1920, transcribed in meteo_temperature_means).")
 
 
 def write_md(out, spec, rows, cols, eds, fails):

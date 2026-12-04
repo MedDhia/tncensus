@@ -456,9 +456,14 @@
   "overlap_diffs": []
  },
  "meteo_temperature_means": {
-  "rows": 1700,
-  "checks": 2198,
+  "rows": 2200,
+  "checks": 2798,
   "failed": [
+   "sgt1922 p.248 (f272) Aïn-Draham aut: moyenne vs (minima + maxima) / 2: cells give 16.865, printed 16.83 (difference -0.035)",
+   "sgt1922 p.249 (f273) Tunis sum: moyenne vs (minima + maxima) / 2: cells give 25.23, printed 25.13 (difference -0.10)",
+   "sgt1922 p.249 (f273) Tunis yr max: mean of seasons vs Année: cells give 23.088, printed 23.11 (difference 0.022)",
+   "sgt1922 p.249 (f273) Tunis yr mean: mean of seasons vs Année: cells give 18.085, printed 18.12 (difference 0.035)",
+   "sgt1922 p.249 (f273) Sfax sum: moyenne vs (minima + maxima) / 2: cells give 25.655, printed 25.63 (difference -0.025)",
    "sgt1926 p.278 (f842) Aïn-Draham mean: mean of months vs aut: cells give 16.773, printed 16.17 (difference -0.603)",
    "sgt1926 p.278 (f842) Aïn-Draham aut: moyenne vs (minima + maxima) / 2: cells give 16.77, printed 16.17 (difference -0.60)",
    "sgt1926 p.278 (f842) Bizerte max: mean of months vs spr: cells give 19.927, printed 19.89 (difference -0.037)",
@@ -483,9 +488,10 @@
    "sgt1926 p.281 (f845) Médenine aut: moyenne vs (minima + maxima) / 2: cells give 22.04, printed 21.94 (difference -0.10)"
   ],
   "editions": [
+   "sgt1922",
    "sgt1926"
   ],
-  "flagged": 6,
+  "flagged": 7,
   "not_applicable": 0,
   "overlap_compared": 0,
   "overlap_diffs": []
@@ -544,7 +550,7 @@
   "sgt1925": "f309-f315 a) année agricole 1924-1925; f316-f329 b) année solaire 1925; f330|f331 c) données climatologiques 1925; f332-f334 (p. 308-310) d) *Pluviométrie agricole des années 1900-1901 à 1924-1925*, comparative tables of the seasonal and annual means of the five five-year periods, 27 stations, six lines each (five periods and Moyenne générale), columns A, H, P, E, Année; transcribed (meteo_means, `#d` lines of meteo_sgt1925_cd.txt).",
   "sgt1924": "f1247-f1251 a) année agricole 1923-1924; f1252-f1263 b) année solaire 1924; f1264|f1265 c) données climatologiques 1924; f1266-f1268 d) moyennes pluviométriques mensuelles, saisonnières et annuelles de la période décennale 1911-1920.",
   "sgt1923": "f745-f749 a) année agricole 1922-1923 (with the 1901-1910 normal); f750-f759 b) année solaire 1923; f760|f761 c) données climatologiques essentielles 1923; f762-f764 d) pluviométrie agricole 1900-1901 à 1919-1920 (five-year means).",
-  "sgt1922": "f255-f259 a) année agricole 1921-1922; f260-f269 b) année solaire 1922; f270|f271 c) données climatologiques 1922; f272|f273 d) statistique thermométrique 1911-1920."
+  "sgt1922": "f255-f259 a) année agricole 1921-1922; f260-f269 b) année solaire 1922; f270|f271 c) données climatologiques 1922; f272|f273 d) statistique thermométrique 1911-1920 (seasons and year, 20 stations); part d transcribed (meteo_temperature_means, `#t` lines of meteo_sgt1922_cd.txt)."
  },
- "_remaining": "Transcribed: sgt1936 f123-f144 (complete), sgt1935 f166-f183 (complete), sgt1930 f818-f849 (parts a)-d), complete), sgt1929 f284-f312 (complete), sgt1928 f806-f835 (complete; f832-f835 humidity means in meteo_humidity_means), sgt1927 f282-f307, sgt1926 f819-f845 (f842-f845 temperature means in meteo_temperature_means), sgt1925 f309-f334 (parts a)-d), complete; f332-f334 five-year agricultural means in meteo_means). NOT YET TRANSCRIBED: every Météorologie page of sgt1924 (f1247-f1268), sgt1923 (f745-f764) and sgt1922 (f255-f273)."
+ "_remaining": "Transcribed: sgt1936 f123-f144 (complete), sgt1935 f166-f183 (complete), sgt1930 f818-f849 (parts a)-d), complete), sgt1929 f284-f312 (complete), sgt1928 f806-f835 (complete; f832-f835 humidity means in meteo_humidity_means), sgt1927 f282-f307, sgt1926 f819-f845 (f842-f845 temperature means in meteo_temperature_means), sgt1925 f309-f334 (parts a)-d), complete; f332-f334 five-year agricultural means in meteo_means). NOT YET TRANSCRIBED: every Météorologie page of sgt1924 (f1247-f1268), sgt1923 (f745-f764) and sgt1922 f255-f271 (sgt1922 f272|f273, part d temperature means 1911-1920, transcribed in meteo_temperature_means)."
 }
