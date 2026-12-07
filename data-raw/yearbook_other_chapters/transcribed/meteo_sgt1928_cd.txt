@@ -1,0 +1,53 @@
+# sgt1928 (bpt6k91056510), "Météorologie", part c): f830|f831 (p. 278|279).
+# Every cell typed from native-resolution crops (hires.py page(ark, view)); no OCR used.
+# c) "Données climatologiques essentielles fournies par les principales régions tunisiennes" (année 1928; the
+# year is not repeated in the title), one spread; split=8: Pluies and Température moyenne du mois le plus chaud /
+# le plus froid on p. 278, the rest on p. 279. Same columns as sgt1929/sgt1930 part c). Negative values printed
+# "— 2.0" typed -2.0. Region names printed vertically beside brackets: Région du Nord, Région du Nord-Est,
+# Région Centrale, Sahel, Région des Oasis, Extrême Sud; "Sahara : Fort Saint" on one line. No footnotes.
+# Tabarca temperatures printed with a degree sign as decimal mark ("34°4") typed 34.4. Dates typed as printed
+# ('_' = space). Sousse and Fort Saint print "—" for Pluies; Nabeul prints "—" for the annual minima and moyenne.
+# Béja hottest-month moyenne printed 28.5 against maxima 27.2 / minima 19.8 (clear on the crop): printed as such.
+# Moyenne vs midpoint off by 0.35-0.55 (re-read on zoomed crops, every digit clear, printed as such): Nabeul hottest
+# month 27.2, Thala coldest 4.9, Kairouan coldest 10.8, Gabès coldest 11.5, Zarzis coldest 10.1 and annual 20.9.
+# No part d) of rainfall means is printed in sgt1928 (f832-f835 hold relative humidity 1901-1925, not transcribed).
+@climate view=830 page=278 year=1928 split=8
+img: all
+cols: mm days hmax hmin hmean cmax cmin cmean amax amaxd amin amind ymax ymin ymean wN wNE wE wSE wS wSW wW wNW wcalm wdom
+region: Région du Nord
+Tabarca | 1105.2 132 34.4 23.6 29.0 15.3 9.3 12.3 42.0 Août 6.0 Fév. 24.0 15.4 19.7 40 31 37 20 178 35 6 19 0 S
+Aïn-Draham | 2068.0 122 33.2 21.0 27.1 8.5 3.9 6.2 39.5 Août 1.0 F._D. 19.4 11.4 15.4 10 5 9 68 29 46 31 166 0 NW
+Béja | 771.1 112 27.2 19.8 28.5 12.7 5.5 9.2 41.6 Août 0.0 Fév. 24.1 11.5 17.8 1 20 15 9 3 32 62 224 0 NW
+Bizerte (Carouba) | 796.7 100 33.7 21.5 27.6 14.9 7.8 11.4 38.7 Août 1.9 Fév. 23.0 13.4 18.2 11 68 24 28 20 18 50 143 4 NW
+Souk-el-Arba | 535.6 111 41.1 20.0 30.5 13.9 3.7 8.8 48.0 Août 0.0 F.D. 26.4 10.7 18.5 36 3 5 2 4 7 50 64 195 NW
+region: Région du Nord-Est
+Tunis (Manoubia) | 582.4 139 33.0 21.8 27.4 13.6 6.8 10.2 39.4 Août 3.0 Fév. 22.4 13.2 17.8 4 107 32 34 9 45 12 119 4 NW
+Grombalia | 690.9 97 34.1 22.1 28.1 13.8 6.6 10.2 40.0 Juil. 2.0 Fév. 23.2 13.5 18.3 39 1 36 24 47 11 185 20 3 W
+Kélibia | 740.0 77 34.0 23.4 28.7 14.5 8.3 11.4 40.0 Août 5.0 N._D. 23.2 14.8 19.0 44 12 6 23 71 27 70 113 0 NW
+Nabeul | 506.0 84 33.1 22.4 27.2 15.3 7.4 11.5 37.5 Juil. 1.4 Fév. 23.0 - - 22 4 29 13 66 28 98 82 24 W
+Zaghouan | 700.6 101 35.9 23.0 29.4 12.2 7.6 9.9 43.0 Juil. 4.0 Fév. 23.0 14.4 18.7 0 0 82 17 17 1 237 12 0 W
+region: Région Centrale
+Le Thibar | 757.4 118 37.5 22.7 30.1 12.0 5.6 8.8 42.0 Juil.-A 2.0 Mars 23.5 12.8 18.1 42 19 123 10 17 8 101 46 0 E
+Le Kef | 786.0 116 34.8 20.0 27.4 10.4 3.4 6.9 39.2 Juil. 0.4 J.F.D. 22.0 10.8 16.4 43 40 43 18 20 17 67 43 6 W
+Mactar | 806.9 107 32.2 20.9 26.5 6.0 0.8 3.4 36.0 Août -2.0 Déc. 19.5 10.1 15.1 39 24 5 3 24 77 138 56 0 W
+Thala | 554.5 108 33.5 19.1 26.3 8.0 0.7 4.9 42.0 Juin -3.0 F.M. 21.1 8.5 14.8 31 5 15 6 89 26 85 50 0 S
+region: Sahel
+Kairouan | 388.4 97 37.4 21.1 29.2 15.1 5.4 10.8 44.2 Août 0.8 Déc. 26.1 12.3 19.2 64 54 17 48 42 40 34 52 14 N
+Sousse | - - 31.0 23.4 27.2 13.9 7.9 10.9 40.1 Juil. 4.8 F.D. 22.3 14.5 18.4 53 17 20 19 53 32 46 111 3 NW
+La Fauconnerie | 273.8 70 38.5 20.8 29.6 14.1 5.1 9.8 44.5 Août 0.5 Déc. 26.1 12.5 19.3 42 51 23 4 5 37 49 41 40 NE
+Sfax | 275.1 44 30.1 23.1 26.6 16.0 7.6 11.8 34.0 Juil. 4.0 J.F.M.D 22.9 14.9 18.9 36 34 69 67 38 39 30 43 7 E
+region: Région des Oasis
+Gabès | 173.0 37 30.9 24.3 27.6 14.6 7.7 11.5 40.0 Août 5.2 J._D. 22.8 15.6 19.2 19 72 32 55 8 77 26 42 23 SW
+Djerba | 343.3 77 34.1 23.7 28.9 15.9 9.7 13.0 40.0 Juil.-A 6.0 J._M 24.8 16.0 20.4 32 54 123 31 21 14 53 38 0 E
+Zarzis | 365.1 37 36.9 23.5 30.2 15.5 4.0 10.1 45.0 Août 2.0 Fév. 27.1 13.9 20.9 113 45 35 13 9 9 18 124 0 NW
+Ben-Gardane | 193.5 35 37.6 20.6 29.1 15.8 5.0 10.4 45.0 Juil.-A 0.0 J._D 27.4 12.5 19.9 134 60 37 19 11 31 45 28 1 N
+Gafsa | 189.6 56 37.3 24.0 30.6 13.2 5.1 9.4 41.0 Juil.-A 2.0 Déc. 25.1 13.7 19.4 206 26 2 1 25 4 3 4 33 N
+Metlaoui | 116.1 54 38.6 24.8 31.7 14.0 6.3 10.1 43.4 Juil. 2.0 Déc. 26.2 15.3 20.7 31 12 129 1 33 2 155 3 0 W
+Tozeur | 74.8 18 41.9 24.5 33.2 15.4 4.6 10.0 47.0 Juil. 2.0 Déc. 28.7 14.1 21.4 0 191 2 0 0 0 101 0 72 NE
+Kébili | 66.6 30 45.3 24.5 34.9 13.3 5.7 9.5 52.0 Juil. 2.0 Déc. 29.8 14.6 22.2 22 194 5 3 10 17 2 15 98 NE
+region: Extrême Sud
+Matmata | 399.7 32 33.3 23.9 28.6 11.6 6.3 9.2 40.0 Août 3.0 J.D. 23.5 14.9 19.2 30 122 34 48 53 57 10 12 0 NE
+Médenine | 227.2 51 38.8 24.2 31.5 16.6 8.9 12.7 46.0 Juil.-A 4.0 Janv 27.6 15.8 21.7 39 14 96 11 26 19 132 22 7 W
+Tatahouine | 155.9 39 39.5 22.5 31.0 15.0 7.2 11.4 45.0 Juil.-A 1.0 Déc 27.8 14.4 21.1 54 58 46 21 37 48 80 19 0 W
+region: Sahara
+Fort Saint | - - 39.3 20.7 29.8 14.7 1.4 8.0 45.0 Juin -3.9 Déc. 28.9 11.9 20.4 53 55 51 37 36 23 52 41 3 NE

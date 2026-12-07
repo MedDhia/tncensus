@@ -1,0 +1,92 @@
+# sgt1922 (bpt6k9105649x), "Météorologie" (end of the Agriculture chapter), parts c) and d): f270-f273 (p. 246-249).
+# Survey confirmed on the images: c) f270|f271 (p. 246|247), d) f272|f273 (p. 248|249).
+# Every cell typed from native-resolution crops (hires.py page(ark, view)); no OCR (tesseract not available).
+# Tokens: number; - = "—"; ? = illegible; trailing d = derived; text cells: '_' stands for a space.
+#
+# c) "Données climatologiques essentielles fournies en 1922 par les principales régions tunisiennes", one spread
+# f270|f271; split=8, same columns as sgt1924 part c). Region names printed vertically beside brackets: Région du
+# Nord, Région du Nord-Est, Région Centrale, Sahel, Région des Oasis, Extrême Sud. No footnotes, no key.
+# Tabarca's temperatures are printed with a degree sign as decimal mark ("32°3"), typed 32.3. Aïn-Draham rainfall
+# printed "1.251.5" (thousands point), typed 1251.5.
+# Absolute maximum (amax): the column stands in the binding gutter and is printed at the edge of BOTH pages (the
+# left copy cut after the units digit, the right copy with its first digit half hidden); each value is the
+# combined reading. The tens digit is illegible on both copies at Le Kef "?7.0", Mactar "?8.0", Kairouan "?5.0",
+# Sousse "?1.0", La Smala des Souassi "?9.0" and Sfax "?8.0" (probably 3 or 4 in each case): typed ?.
+# Dates as printed: "A." (août), "S.", "Juill._A.", "Juin_J._S.", "Juin,_J.", minima "J._F.", "J_D", "J._D".
+# Kélibia absolute minimum printed "3 0" (point missing), typed 3.0.
+@climate view=270 page=246 year=1922 split=8
+img: all
+cols: mm days hmax hmin hmean cmax cmin cmean amax amaxd amin amind ymax ymin ymean wN wNE wE wSE wS wSW wW wNW wcalm wdom
+region: Région du Nord
+Tabarca | 675.4 101 32.3 22.2 27.2 16.6 6.4 11.5 44.0 A. 1.0 J. 23.7 12.6 17.9 19 43 51 41 127 66 4 14 0 S
+Aïn-Draham | 1251.5 92 33.8 20.4 27.1 7.9 4.2 6.0 41.0 A. -1.5 J. 20.3 10.7 15.5 9 51 0 4 11 35 5 250 0 NW
+Béja | 417.7 76 - - - 12.5 4.8 8.6 - - -1.0 D. 24.4 11.4 18.0 42 19 21 1 0 1 26 140 115 NW
+Bizerte | 390.0 90 33.8 21.7 27.7 14.5 6.2 10.3 44.0 A. 0.0 J. 23.6 12.7 18.1 39 20 27 24 24 15 133 67 15 W
+Souk-el-Arba | 316.3 86 42.2 19.7 30.9 12.5 4.2 8.4 47.0 A. -3.0 D. 24.7 10.7 17.7 85 20 28 13 6 6 58 105 44 NW
+region: Région du Nord-Est
+Tunis | 266.9 84 35.1 22.2 28.6 14.3 7.9 11.1 43.8 A. 1.1 J. 24.0 13.9 19.0 42 30 48 41 9 44 40 100 11 NW
+Grombalia | 303.9 60 37.7 20.1 28.9 13.7 6.4 10.0 47.0 A. 0.5 F. 25.2 12.6 19.0 43 0 5 27 6 10 17 113 142 NW
+Kélibia | 192.5 40 34.0 23.2 28.6 14.7 9.3 12.0 40.0 A. 3.0 J. 23.9 15.3 19.6 34 15 9 16 48 41 40 132 29 NW
+Nabeul | 263.4 62 32.7 19.3 26.0 12.5 6.0 9.2 42.0 A. 5.3 J. 23.5 11.8 17.6 15 5 15 32 8 2 13 186 83 NW
+Zaghouan | 300.0 66 36.5 22.3 29.4 12.8 6.2 9.5 44.0 A. 0.0 J. 23.4 13.4 18.4 3 4 41 30 24 6 226 25 6 W
+region: Région Centrale
+Le Thibar | 607.7 82 36.2 22.1 29.1 12.1 5.5 8.8 44.5 A. 0.0 J. 23.2 12.6 18.1 47 36 67 10 19 15 150 21 0 W
+Le Kef | 353.5 67 31.5 18.9 25.2 11.0 3.1 7.0 ? A. -2.0 D. 20.1 9.5 14.8 62 12 16 35 18 29 75 90 28 NW
+Mactar | 349.3 65 33.4 20.2 26.8 7.7 1.8 4.7 ? Juill._A. -4.0 J. 19.9 9.7 14.8 0 6 21 0 3 1 46 140 148 NW
+Thala | 395.5 61 - - - - - - - - - - - - - 35 9 2 30 10 91 26 126 2 NW
+region: Sahel
+# Kairouan: hottest-month moyenne printed 39.2 against maxima 39.6 / minima 20.9 (midpoint 30.25): misprint kept
+# (zoomed crop, digits clear).
+Kairouan | 193.8 36 39.6 20.9 39.2 15.6 5.0 10.3 ? A. -1.0 D. 27.1 12.6 19.8 209 6 16 3 0 5 90 3 33 N
+Sousse | 133.9 56 33.0 20.6 26.8 15.4 6.2 10.8 ? A. -1.5 J. 23.7 12.8 18.2 123 23 10 40 52 52 0 65 0 N
+La Smala des Souassi | 163.0 60 35.3 17.1 26.2 15.9 4.3 10.1 ? Juill. -4.0 D. 24.1 9.4 16.7 78 49 46 57 34 42 18 36 3 N
+region: Région des Oasis
+Sfax | 266.8 31 34.4 19.6 27.0 17.0 5.4 11.2 ? A. 3.0 D. 25.8 14.1 20.0 35 24 55 28 34 20 51 21 6 E
+# Gabès: coldest-month moyenne 10.5 vs midpoint 9.05 of 14.1 / 4.0 (zoomed crop, digits clear): kept. Rainfall
+# 106.7 repeats the misprinted part b) Total of Gabès (école) (months add to 306.7).
+Gabès | 106.7 23 32.4 23.4 27.9 14.1 4.0 10.5 42.0 S. 2.0 F. 24.4 14.9 19.6 4 11 226 5 7 4 105 2 0 E
+Djerba | 288.8 29 32.3 21.6 26.9 14.7 8.5 11.6 41.0 S. 1.0 J._F. 24.4 14.1 19.2 57 79 45 11 24 10 13 33 62 NE
+Zarzis | 331.0 31 38.3 17.1 27.7 16.8 5.2 11.0 49.0 S. 0.0 J_D. 29.2 13.2 21.2 69 46 45 43 17 53 64 28 0 N
+Ben-Gardane | 116.3 18 35.7 17.5 26.6 14.1 2.9 8.5 46.0 Juin_J._S. -3.0 F. 26.9 10.3 18.6 67 24 59 56 64 28 29 13 25 N
+Gafsa | 70.5 38 38.0 20.1 29.0 11.9 1.9 6.9 44.0 Juin 1.9 D. 27.0 11.6 19.3 216 55 6 6 18 6 10 44 4 N
+Metlaoui | 91.7 53 38.0 24.3 31.1 13.6 4.9 9.2 42.8 Juin -3.0 J. 26.2 14.7 20.4 60 63 76 31 10 24 2 11 44 E
+Tozeur | 118.3 26 43.9 25.0 34.4 14.4 5.6 10.0 49.0 Juill. 0.0 J. 27.9 14.9 21.4 11 26 91 150 28 11 8 1 39 SE
+Kébili | 134.9 19 43.6 21.3 32.4 11.4 1.6 6.5 49.0 Juin,_J. -3.0 J._D 28.4 12.3 20.3 6 13 190 7 6 5 4 1 132 E
+region: Extrême Sud
+Matmata | 501.8 27 39.2 23.2 31.2 9.4 0.3 4.8 46.0 Juin -4.0 D. 24.9 12.6 18.7 11 153 7 51 6 94 11 32 0 NE
+Médenine | 190.4 45 38.2 22.2 30.2 15.1 6.8 10.9 46.0 Juin 1.0 D. 27.8 15.2 21.5 39 25 7 39 12 48 14 49 132 NW
+Tatahouine | 145.6 35 36.6 20.2 28.3 13.2 7.5 10.4 46.0 Juin 0.0 D. 25.7 14.0 19.8 33 34 68 12 25 65 102 26 0 W
+
+# d) "Statistique thermométrique pour la période 1911-1920", one spread f272|f273 (p. 248|249). Layout does NOT
+# fit @tempmeans (no monthly columns): five blocks Automne, Hiver, Printemps, Eté, Année, each with Températures
+# moyennes max., min., moyennes, Extrêmes max., min. (25 columns; means in degC to two decimals, extremes whole
+# degC, negatives printed "— 5" typed -5). 20 stations in groups (no region headings). The gutter holds a narrow
+# partial reprint of the Hiver extremes-min column at the left edge of p. 249 (the "2?0", "1?5" fragments): it is
+# a duplicate of the last column of p. 248, not a separate column.
+# Read by parse_tempd() of extract_meteo.py ("#t" lines, distinct from the "#d" rainfall-means lines).
+# Recorded below as "#t station | aut: max min mean emax emin | win: ... | spr: ... | sum: ... | yr: ...".
+# Every cell read on native-resolution crops; none illegible, none derived. No footnotes. Doubtful: Souk-el-Arba
+# Printemps min printed "7:96" (colon for point), typed 7.96; Sfax Automne min printed "15 63".
+# Hand checks (moyenne = (max+min)/2 within 0.015; Année = mean of seasons; Année extremes = extreme of seasons):
+# small departures only, digits clear on zoomed crops, kept: Aïn-Draham Automne (midpoint 16.865 vs 16.83), Tunis
+# Eté (25.23 vs 25.13), Sfax Eté (25.655 vs 25.63), Tunis Année max (seasons give 23.09 vs 23.11).
+#t Tabarka | aut: 24.76 15.36 20.06 31 6 | win: 16.26 8.10 12.18 29 0 | spr: 21.20 11.30 16.25 34 5 | sum: 30.23 19.33 24.78 47 10 | yr: 23.11 13.52 18.31 47 0
+#t Aïn-Draham | aut: 21.50 12.23 16.83 40 2 | win: 11.13 4.56 7.84 26 -5 | spr: 18.00 8.16 13.08 33 -1 | sum: 30.03 16.76 23.39 43 8 | yr: 20.16 10.42 15.29 43 -5
+#t Bizerte | aut: 24.33 16.10 20.21 41 4 | win: 15.63 9.00 12.31 25 0 | spr: 20.16 12.63 16.39 35 2 | sum: 28.96 20.13 24.54 42 8 | yr: 22.27 14.46 18.36 42 0
+#t Tunis | aut: 24.63 15.03 19.83 45 1 | win: 15.50 7.20 11.35 27 -1 | spr: 21.16 10.90 16.03 38 2 | sum: 31.06 19.40 25.13 48 11 | yr: 23.11 13.13 18.12 48 -1
+#t Souk-el-Arba | aut: 26.40 12.20 19.30 45 0 | win: 15.90 4.16 10.03 28 -6 | spr: 22.86 7.96 15.41 43 -2 | sum: 36.10 17.40 26.75 48 8 | yr: 25.31 10.43 17.87 48 -6
+#t Le Kef | aut: 22.90 11.56 17.23 44 2 | win: 12.73 3.76 8.24 30 -5 | spr: 20.96 8.30 14.63 36 -1 | sum: 33.40 17.66 25.53 45 8 | yr: 22.49 10.32 16.40 45 -5
+#t Thala | aut: 22.70 10.56 16.63 46 -2 | win: 12.16 2.93 7.54 27 -7 | spr: 20.56 6.96 13.76 39 -4 | sum: 33.86 16.46 25.16 50 5 | yr: 22.32 9.22 15.77 50 -7
+#t Mactar | aut: 19.93 10.73 15.33 39 -1 | win: 9.63 2.06 5.84 29 -7 | spr: 18.76 6.80 12.78 39 -4 | sum: 30.83 16.70 23.76 45 5 | yr: 19.78 9.07 14.42 45 -7
+#t Sousse | aut: 25.03 14.90 19.96 43 5 | win: 15.63 7.03 11.33 29 -1 | spr: 20.56 11.03 15.79 38 3 | sum: 29.76 19.60 24.68 47 11 | yr: 22.74 13.14 17.94 47 -1
+#t Sfax | aut: 26.56 15.63 21.09 43 3 | win: 18.40 7.70 13.05 35 -4 | spr: 22.76 12.63 17.69 37 3 | sum: 30.83 20.48 25.63 44 12 | yr: 24.63 14.11 19.37 44 -4
+#t Kairouan | aut: 27.36 14.03 20.69 45 2 | win: 17.36 5.03 11.19 29 -3 | spr: 24.83 9.96 17.39 42 0 | sum: 36.60 18.70 27.65 49 10 | yr: 26.53 11.93 19.23 49 -3
+#t Gabès | aut: 26.83 15.80 21.31 49 2 | win: 17.60 6.43 12.01 31 -3 | spr: 24.50 12.70 18.60 43 3 | sum: 32.13 21.00 26.56 50 9 | yr: 25.26 13.98 19.62 50 -3
+#t Djerba | aut: 28.73 17.60 23.16 48 6 | win: 18.23 9.23 13.73 30 2 | spr: 24.26 13.60 18.93 39 4 | sum: 32.56 21.10 26.83 47 8 | yr: 25.94 15.38 20.66 48 2
+#t Ben-Gardane | aut: 29.83 14.10 21.96 50 4 | win: 19.40 5.06 12.23 35 -4 | spr: 27.13 10.86 18.99 46 0 | sum: 35.96 19.63 27.79 53 11 | yr: 28.08 12.41 20.24 53 -4
+#t Gafsa | aut: 27.23 13.50 20.36 49 2 | win: 15.60 4.23 9.91 33 -4 | spr: 26.63 10.93 18.78 46 1 | sum: 38.06 20.50 29.28 53 10 | yr: 26.88 12.29 19.58 53 -4
+#t Metlaoui | aut: 26.26 15.86 21.06 42 4 | win: 15.16 6.60 10.88 25 -3 | spr: 24.96 13.36 19.16 39 3 | sum: 37.00 22.35 29.67 46 15 | yr: 25.84 14.54 20.19 46 -3
+#t Tozeur | aut: 28.50 14.46 21.48 45 3 | win: 17.46 5.56 11.51 29 -1 | spr: 27.96 12.40 20.18 43 1 | sum: 39.53 22.26 30.89 50 15 | yr: 28.36 13.67 21.01 50 -1
+#t Kébili | aut: 29.66 12.76 21.21 51 -3 | win: 17.43 3.53 10.48 30 -7 | spr: 29.26 10.73 19.99 45 -4 | sum: 41.80 20.16 30.98 54 12 | yr: 29.53 11.79 20.66 54 -7
+#t Médenine | aut: 27.10 15.33 21.21 46 1 | win: 17.63 6.30 11.96 33 0 | spr: 25.36 11.96 18.66 42 1 | sum: 34.70 20.13 27.41 49 11 | yr: 26.19 13.43 19.81 49 0
+#t Tataouine | aut: 28.06 14.66 21.36 45 1 | win: 17.63 5.63 11.63 37 -5 | spr: 26.36 10.93 18.64 44 -2 | sum: 36.56 19.90 28.23 48 11 | yr: 27.15 12.78 19.96 48 -5

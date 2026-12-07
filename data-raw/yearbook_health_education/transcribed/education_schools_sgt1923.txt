@@ -1,0 +1,474 @@
+# Statistique générale de la Tunisie, édition 1923, volume bpt6k9105649x
+# Chapitre VII, Instruction publique et beaux-arts. Lists a) Écoles primaires publiques and b) Écoles privées (views from 602).
+# Format: see the docstring of ../extract_education_schools.py. Typed from the native-resolution page images.
+# Musulmans (boys) is the last column of the left page, mostly in the binding: "?" (solved from the row total) unless the boys' total is a dash.
+
+@ primary_public sector=public level=primary cols=cstaff,boys,girls,genprev table=a)_Ecoles_primaires_publiques
+## views 602 603 pages 100 101
+Tunis | Garçons : Quartier Bab-Aléoua | 5 5 » » 5 | 30 ? » 121 5 » 181 | » » » » » » » | 181 196
+Tunis | Garçons : Rue Bab-el-Khadra | 9 9 » » 9 | 73 ? 102 157 98 2 432 | » » » » » » » | 432 448
+Tunis | Garçons : Rue Claude-Bernard (Belvédère) | 1 1 » » 1 | 34 ? 5 21 4 » 67 | » » » » » » » | 67 65
+Tunis | Garçons : Avenue Bab-Djedid | 5 5 » » 5 | 81 ? 2 104 4 » 196 | » » » » » » » | 196 191
+Tunis | Garçons : Rue de Colmar | 10 10 » » 10 | 102 ? 128 136 16 2 388 | » » » » » » » | 388 416
+Tunis | Garçons : Rue de l'Eglise | 6 6 » » 6 | 39 ? 5 168 49 2 287 | » » » » » » » | 287 290
+Tunis | Garçons : Rue des Glacières | 8 8 » » 8 | 45 ? 126 164 22 5 365 | » » » » » » » | 365 363
+Tunis | Garçons : Place Halfaouine | 11 8 3 » 11 | » ? » » » » 503 | » » » » » » » | 503 422
+Tunis | Garçons : Rue Hoche | 6 6 » » 6 | 47 ? 46 124 44 » 264 | » » » » » » » | 264 245
+Tunis | Garçons : Rue d'Italie | 9 9 » » 9 | 299 ? 4 101 12 6 422 | » » » » » » » | 422 421
+Tunis | Garçons : Rue de la Loire | 3 3 » » 3 | 9 ? 1 42 20 » 74 | » » » » » » » | 74 90
+Tunis | Garçons : (enfantine) av. de Londres | 5 5 » » 5 | 35 ? 92 94 68 1 290 | » » » » » » » | 290 273
+Tunis | Garçons : Place aux Moutons | 6 5 2 » 7 | » ? » » » » 230 | » » » » » » » | 230 176
+Tunis | Garçons : Rue de Normandie | 6 6 » » 6 | 49 ? » 201 5 2 258 | » » » » » » » | 258 263
+Tunis | Garçons : Rue du Pacha (int. d'app.) | 2 2 1 » 3 | » ? » » » » 55 | » » » » » » » | 55 51
+Tunis | Garçons : Rue Sidi-Essourdou | 6 4 3 » 7 | 1 ? » » » » 205 | » » » » » » » | 205 187
+Tunis | Garçons : Rue de Suède | 3 3 » » 3 | 36 ? 18 25 3 15 102 | » » » » » » » | 102 93
+Tunis | Garçons : Rue du Trésor | 7 5 3 » 8 | » ? » » » » 370 | » » » » » » » | 370 311
+Tunis | Garçons : Rue du Tribunal | 13 11 4 » 15 | » ? » » » » 680 | » » » » » » » | 680 580
+Tunis | Garçons : Rue de Tripoli | 3 3 » » 3 | 13 ? » 71 3 » 87 | » » » » » » » | 87 89
+Tunis | Filles : Ecole Paul-Cambon | 17 15 » 12 27 | » » » » » » » | 233 1 146 50 » 13 443 | 443 373
+Tunis | Filles : Rue Arago | 9 8 » 2 10 | » » » » » » » | 78 » 205 102 37 10 432 | 432 418
+Tunis | Filles : (enfantine) Rue Arago | 3 3 » » 3 | » » » » » » » | 18 » 79 46 41 » 184 | 184 178
+Tunis | Filles : Quartier Bab-Aléoua | 6 6 » 1 7 | » » » » » » » | 72 2 » 144 6 2 226 | 226 215
+Tunis | Mixte : (enfantine) Quart. Bab-Aléoua | 4 3 » 1 4 | 22 ? » 73 3 1 102 | 20 3 » 78 11 » 112 | 214 170
+Tunis | Filles : Avenue Bab-Djedid | 9 9 » 1 10 | » » » » » » » | 149 28 3 231 17 1 429 | 429 385
+Tunis | Filles : Rue Bab-el-Khadra | 10 10 » 1 11 | » » » » » » » | 37 4 240 132 60 » 473 | 473 491
+Tunis | Filles : Rue Bab-Souika | 12 12 » 6 18 | » » » » » » » | 45 15 292 165 62 3 582 | 582 487
+AREPORTER | A reporter | 194 180 16 24 220 | 915 2120 529 1602 356 36 5558 | 652 53 965 948 234 29 2881 | 8439 7887
+## views 604 605 pages 102 103
+REPORT | Report | 194 180 16 24 220 | 915 2120 529 1602 356 36 5558 | 652 53 965 948 234 29 2881 | 8439 7887
+Tunis | Filles : Rue Cl.-Bernard (Belvédère) | 2 2 » » 2 | » » » » » » » | 27 2 4 32 14 2 81 | 81 79
+Tunis | Filles : Rue Chaker | 3 3 » » 3 | 1 ? » 11 4 » 16 | 10 » 7 58 11 » 86 | 102 98
+Tunis | Filles : Rue Hoche | 5 5 » » 5 | » » » » » » » | 39 3 54 101 22 » 219 | 219 203
+Tunis | Filles : Rue de Marseille | 10 10 » 1 11 | » » » » » » » | 90 » 247 72 9 5 423 | 423 428
+Tunis | Filles : Rue de Normandie | 6 6 » » 6 | » » » » » » » | 52 » » 191 3 4 250 | 250 248
+Tunis | Filles : Rue de Patras | 5 5 » » 5 | » » » » » » » | 52 2 74 56 4 » 188 | 188 200
+Tunis | Filles : Rue de la Ruche (fil. musulm.) | 2 1 » 2 3 | » » » » » » » | » 83 » » » » 83 | 83 78
+Tunis | Filles : Rue Sidi-Saber | 8 8 » » 8 | » » » » » » » | 76 4 78 192 24 2 376 | 376 386
+Tunis | Filles : Rue Zarouane (fil. musulm.) | 2 1 » 2 3 | » » » » » » » | » 65 » » » » 65 | 65 53
+Tunis | Mixte : Quartier de Franceville | 2 2 » » 2 | 21 ? » 5 2 » 30 | 31 1 » 7 1 » 40 | 70 45
+Tunis | Mixte : quartier de Mutuelleville | 1 1 » » 1 | 8 ? » 1 » » 9 | 11 » » 2 » » 13 | 22 27
+Tunis | Maternelle : Boulevard Bab-Menara | 2 2 » » 2 | 27 ? » 33 4 1 75 | 41 2 » 29 4 » 76 | 151 152
+# Adjim (Djerba) | Garçons (Voir Djerba): cross-reference line, no figures
+Agareb (El) | Garçons | 1 1 1 » 2 | 1 ? 1 » » » 48 | » » 1 » » » 1 | 49 42
+Aïn-Draham | Garçons (Internat de) | 3 4 » » 4 | 36 ? 3 10 » » 93 | 5 » 1 1 » 1 8 | 101 91
+Aïn-Draham | Filles (Internat de) | 2 3 » » 3 | » » » » » » » | 18 » 2 9 » 1 30 | 30 33
+Aïn-el-Asker | Mixte | 1 1 » » 1 | 1 ? » 1 1 » 4 | 1 » » 3 1 » 5 | 9 13
+Akouda | Garçons | 5 3 1 1 5 | » ? » » » » 245 | 1 » » » » » 1 | 246 185
+Alia (El) | Garçons | 2 1 1 » 2 | » ? » » » » 58 | » » » » » » » | 58 63
+Aousdja (El) | Garçons | 1 » 1 » 1 | » ? » » » » 19 | » » » » » » » | 19 36
+Ariana (L') | Enfants victimes de la guerre | 2 4 » » 4 | 36 ? » » » » 36 | 40 » » » » » 40 | 76 69
+Ariana (L') | Ecole de plein air | 2 2 » » 2 | 20 ? 4 2 » » 26 | 11 » 2 » » » 13 | 39 34
+Ariana (L') | Garçons | 4 4 » » 4 | 2 ? 143 8 » » 182 | » » » » » » » | 182 161
+Ariana (L') | Filles | 4 4 » » 4 | » » » » » » » | 3 6 170 3 » » 182 | 182 180
+Ariana (L') | Mixte enfantine | 1 1 » » 1 | 1 ? 19 4 » » 28 | » 3 22 1 » » 26 | 54 43
+Armand-Colin | Mixte (avec internat) | 3 4 » » 4 | 24 ? » 20 » » 44 | 17 » » 7 » » 24 | 68 68
+Aroussa (El) | Garçons | 1 1 » » 1 | 24 ? » 5 » » 34 | » » » » » » » | 34 30
+Aroussa (El) | Filles | 1 1 » » 1 | » » » » » » » | 16 » » 7 » » 23 | 23 24
+# Attaïa (El) | Garçons (Voir Kerkenna): cross-reference line, no figures
+Azib (El) | Mixte | 1 1 » » 1 | 3 ? » 3 » » 6 | 1 » » 2 » » 3 | 9 na  # previous year printed "Réouverture"
+Baie-Ponty | Mixte | 1 1 » » 1 | 11 ? » 1 » » 13 | 15 » » » » 1 16 | 29 32
+AREPORTER | A reporter | 277 262 20 30 312 | 1131 2584 699 1706 367 37 6524 | 1209 224 1627 1721 327 45 5153 | 11677 10988
+## views 606 607 pages 104 105
+REPORT | Report | 277 262 20 30 312 | 1131 2584 699 1706 367 37 6524 | 1209 224 1627 1721 327 45 5153 | 11677 10988
+Bardo (Le) | Garçons | 2 2 » » 2 | 19 ? » 16 » 1 38 | 19 » » 5 » 2 26 | 64 96
+Bardo (Le) | Filles | 3 3 » » 3 | 25 ? » 23 4 1 67 | 30 1 » 27 9 6 73 | 140 102
+Bathan (El) | Mixte | 1 1 » » 1 | 5 ? » » » » 6 | 2 » » » » » 2 | 8 10
+Bazina | Mixte | 1 1 » » 1 | 2 ? » 12 » » 14 | » » » 10 » » 10 | 24 29
+Béja | Garçons (Internat de) | 7 7 » » 7 | 94 ? 6 90 » » 199 | 15 » 5 3 » » 23 | 222 236
+Béja | Garçons (franco-arabe) | 8 6 2 » 8 | » ? 109 » » » 380 | » » » » » » » | 380 353
+Béja | Filles (Internat de) | 8 9 » » 9 | » » » » » » » | 73 16 114 90 2 » 295 | 295 309
+Béja | Enfantine | 2 2 » » 2 | 8 ? 34 14 » » 56 | 11 9 30 17 » » 67 | 123 105
+Bekalta | Garçons | 2 1 1 » 2 | » ? » » » » 73 | » » » » » » » | 73 71
+Belli | Mixte | 1 1 » » 1 | » ? » 11 » » 13 | 1 » » 5 » » 6 | 19 17
+Ben-Arous | Mixte | 1 1 » » 1 | 14 ? » 2 » » 16 | 22 » » 4 » » 26 | 42 41
+Ben-Attar | Mixte | 1 1 » » 1 | 9 ? » » » » 9 | 8 » » » » » 8 | 17 na  # "Création"
+Ben-Gardane | Garçons | 2 1 1 » 2 | 1 ? 4 » » » 57 | 1 » » » 1 » 2 | 59 52
+Beni-Khalled | Mixte | 1 1 1 » 2 | » ? » 2 » » 52 | » » » » » » » | 52 51
+Beni-Khiar | Garçons | 2 1 1 1 3 | » ? » » » » 82 | » » » » » » » | 82 77
+Besbessia | Garçons | 1 1 » » 1 | » ? » 30 » » 30 | » » » » » » » | 30 33
+Besbessia | Filles | 1 1 » » 1 | » » » » » » » | » » » 29 » » 29 | 29 33
+Bir-bou-Rekba | Mixte | 1 1 » » 1 | » ? » 1 5 » 14 | » 1 » 4 1 » 6 | 20 na  # "Création"
+Bir-Halima | Mixte | 2 2 » » 2 | » ? » 23 » » 23 | » » » 29 » » 29 | 52 58
+Birine | Mixte | 2 2 » » 2 | » ? » 29 » » 29 | » » » 27 » » 27 | 56 57
+Bir-M'cherga | Mixte | 1 1 » » 1 | 10 ? » 3 » 1 16 | 8 » » 6 » » 14 | 30 29
+Bir-M'roua | Mixte | 1 1 » » 1 | 3 ? » » » » 7 | 4 » » » » » 4 | 11 9
+Bizerte | Garçons (Collège Stephen-Pichon) | 10 18 » » 18 | 234 ? 15 25 » 7 309 | 2 » » » » » 2 | 311 302
+Bizerte | Garçons (école primaire élémentaire, rue d'Algérie) | 7 7 » » 7 | 66 ? 110 35 6 » 218 | » » » » » » » | 218 246
+Bizerte | Garçons (école primaire élémentaire, rue de Grèce) | 6 7 » » 7 | 120 ? 36 101 5 » 262 | » » » » » » » | 262 239
+Bizerte | Garçons (école franco-arabe), rue de Constantinople | 7 5 2 » 7 | » ? » » » » 232 | » » » » » » » | 232 227
+Bizerte | Filles (école primaire supérieure) | 9 12 » » 12 | 6 ? 2 1 » » 9 | 195 3 20 21 » » 239 | 248 254
+Bizerte | Filles (école primaire élémentaire), rue de Constantinople | 7 7 » » 7 | » » » » » » » | 58 2 130 63 » » 253 | 253 274
+Bizerte | Filles (école primaire élémentaire), place de la gare | 4 4 » » 4 | » » » » » » » | 47 3 7 63 » 2 122 | 122 138
+Bizerte | Enfantine : mixte | 1 1 » » 1 | 13 ? 11 8 2 1 36 | 9 » 9 5 » 1 24 | 60 40
+Bordj-Frendj | Mixte | 1 1 » » 1 | » ? 1 8 » » 9 | 1 » 1 6 » » 8 | 17 na  # "Création"
+AREPORTER | A reporter | 380 371 28 31 430 | 1760 ? 1027 2140 389 48 8780 | 1715 259 1943 2135 340 56 6448 | 15228 14476
+## views 608 609 pages 106 107
+REPORT | Report | 380 371 28 31 430 | 1760 3416 1027 2140 389 48 8780 | 1715 259 1943 2135 340 56 6448 | 15228 14476
+Bou-Arada | Mixte | 1 1 » » 1 | 11 ? » 1 » » 15 | 9 1 » 4 » » 14 | 29 27
+Bou-Arkoub | Mixte | 1 1 » » 1 | 1 ? » 23 » » 24 | 3 » » 18 » » 21 | 45 42
+Bou-Ficha | Mixte | 2 2 » » 2 | 3 ? » 13 » » 28 | 6 » » 14 » » 20 | 48 38
+Bou-Jaber | Mixte | 1 1 » » 1 | 6 ? » 20 » » 26 | 3 » » 20 » » 23 | 49 33
+Bou-Thadi | Garçons | 1 1 » » 1 | » ? » » » » 21 | » » » » » » » | 21 8
+Carthage | Mixte | 1 1 1 » 2 | 3 ? » 6 » » 43 | 2 » » 5 » » 7 | 50 28
+Chaouat | Mixte | 1 1 » » 1 | 6 ? » 2 » » 8 | 10 » » 1 » » 11 | 19 24
+Chebaou | Garçons | 1 1 » » 1 | » ? » 28 » » 28 | » » » » » » » | 28 25
+Chebaou | Filles | 1 1 » » 1 | » » » » » » » | » » » 28 » » 28 | 28 28
+Chebba (La) | Garçons | 2 1 1 » 2 | 1 ? 5 » » » 108 | » » » » » » » | 108 82
+Chenini de Gabès | Garçons | 3 1 1 1 3 | » ? » 3 » » 130 | » » » » » » » | 130 114
+# Chergui | Garçons (Voir Kerkenna): cross-reference line, no figures
+Chuiggui | Mixte | 1 1 » » 1 | 1 ? » 5 » » 15 | » 1 » 4 » » 5 | 20 23
+Crétéville | Mixte | 1 1 » » 1 | 1 ? » 7 » » 12 | 5 » » 7 » » 12 | 24 25
+Dar-Chabane | Garçons | 3 2 1 » 3 | » ? » » » » 122 | » » » » » » » | 122 101
+Dar-Chabane | Filles musulmanes | 3 1 1 3 5 | » » » » » » » | » 87 » » » » 87 | 87 104
+Depienne | Mixte | 1 1 » » 1 | 7 ? » 6 » » 17 | 4 » » 5 » » 9 | 26 31
+Deggache (El-Oudiane) | Garçons | 2 1 1 » 2 | 1 ? » » » » 51 | » » » » » » » | 51 37
+Djebel-Abiod | Mixte | 1 1 » » 1 | 1#3 6 » 2 » » 11 | 7 » » 1 » » 8 | 19 13  # Français printed 1, Musulmans 6 legible: the row total (11) implies 3; the printed 1 and 3 of this row and the next look swapped. Divers printed as a "=" mark, read as a dash
+Djebel-Hallouf | Mixte | 1 1 » » 1 | 3#1 » » 24 » 1 26 | 1 » » 21 » » 22 | 48 49  # Français printed 3, Musulmans a dash: the row total (26) implies 1 (see the line above); the column carry-over agrees
+Djebel-Mdilla | Mixte | 2 2 » » 2 | 1 ? » 16 » 1 18 | 1 » » 13 » 1 15 | 33 na  # "Création"
+Djebel-Trozza | Mixte | 1 1 » » 1 | 3 ? » 7 3 1 14 | 2 » » 6 1 » 9 | 23 15
+Djebeniana | Garçons | 2 1 1 » 2 | » ? » » » » 62 | » » » » » » » | 62 22
+Djedeïda | Garçons | 1 1 » » 1 | 6 ? 3 15 » » 27 | 4 » » 7 » » 11 | 38 35
+Djedeïda | Filles | 1 1 » » 1 | 3 ? » 12 1 » 19 | 6 » 3 12 1 » 22 | 41 31
+# Djem (El) | Mixte (Voir El-Djem): cross-reference line, no figures
+Djemmal | Garçons | 4 3 1 » 4 | » ? » » » » 141 | » » » » » » » | 141 150
+Djemmal | Filles | 1 1 » » 1 | 6 ? 1 4 » » 11 | 4 » » 3 » » 7 | 18 15
+Adjim (Djerba) | Garçons | 3 2 1 » 3 | 2 ? » » » » 167 | » » » » » » » | 167 86
+El-May (Djerba) | Garçons | 3 2 1 » 3 | » ? » » » » 106 | » » » » » » » | 106 80
+Guellala (Djerba) | Garçons | 2 1 1 » 2 | » ? » » » » 57 | » » » » » » » | 57 17
+Oued-Zebib (Djerba) | Garçons | 2 1 1 » 2 | » ? » » » » 84 | » » » » » » » | 84 na  # "Création"
+AREPORTER | A reporter | 430 408 40 35 483 | 1826 4531 1036 2334 393 51 10171 | 1782 348 1946 2304 342 57 6779 | 16950 15759
+## views 610 611 pages 108 109
+REPORT | Report | 430 408 40 35 483 | 1826 4531 1036 2334 393 51 10171 | 1782 348 1946 2304 342 57 6779 | 16950 15759
+Hara-Srira (Djerba) | Garçons | 1 1 » » 1 | » ? 83 » » » 93 | » » » » » » » | 93 36
+Houmt-Souk (Djerba) | Garçons | 6 4 3 » 7 | 7 ? 12 3 35 6 288 | » » » » » » » | 288 240
+Houmt-Souk (Djerba) | Filles | 2 2 » » 2 | 2 ? 2 1 8 1 14 | 14 5 4 8 42 2 75 | 89 81
+Houmt-Souk (Djerba) | Filles musulmanes | 1 1 » 2 3 | » » » » » » » | » 69 » » » » 69 | 69 61
+Mahboubine (Djerba) | Garçons | 3 2 1 » 3 | » ? » » » » 114 | » » » » » » » | 114 82
+Midoun (Djerba) | Garçons | 3 2 1 » 3 | » ? » » » » 134 | » » » » » » » | 134 73
+Djerissa | Garçons | 2 2 » » 2 | 15 ? » 47 » » 64 | » » » » » » » | 64 56
+Djerissa | Filles | 1 1 » » 1 | » » » » » » » | 16 » » 44 1 1 62 | 62 58
+Djouggar | Mixte | 1 1 » » 1 | 3 ? » » » » 3 | 8 » » » » » 8 | 11 11
+Dubosville | Garçons coéducation | 1 1 » » 1 | 11 ? » 8 4 » 23 | 8 » » 3 2 » 13 | 36 30
+Dubosville | Filles coéducation | 1 1 » » 1 | 14 ? » 18 » 1 33 | 18 » » 6 » » 24 | 57 41
+Ebba-Ksour | Garçons | 2 2 1 » 3 | 9 ? 18 14 5 1 101 | » » » » » » » | 101 52
+Ebba-Ksour | Filles | 1 1 » » 1 | » » » » » » » | 8 3 13 18 » » 42 | 42 34
+Eddekhila | Mixte | 1 1 » » 1 | 1 ? » 4 » » 9 | 4 » » 1 » » 5 | 14 12
+# El-Agareb | Garçons (Voir Agareb); El-Aroussa | Mixte (Voir Aroussa); El-Battan | Garçons (Voir Battan): cross-reference lines, no figures
+El-Djem | Mixte | 3 2 1 » 3 | 2 ? » » » » 84 | 2 » » » » » 2 | 86 90
+# El-Hamma de Gabès | Mixte (Voir Hamma); El-Oudref | (Voir Oudref): cross-reference lines, no figures
+Enfidaville | Garçons | 2 2 » » 2 | 9 ? 3 21 » » 59 | » » » » » » » | 59 58
+Enfidaville | Filles | 1 1 » » 1 | » » » » » » » | 10 1 6 18 » » 35 | 35 43
+Fedjet-Khemakhen | Mixte | 1 1 » » 1 | 6 ? » 1 » » 15 | 3 » » » » » 3 | 18 23
+Fériana | Mixte | 3 2 1 » 3 | 8 ? » » » » 97 | 4 1 » 1 » » 6 | 103 89
+Ferryville | Garçons | 12 13 » » 13 | 201 ? 6 116 4 1 346 | 20 » » 1 » » 21 | 367 435
+Ferryville | Ecole des apprentis de l'Arsenal | » » » » » | » » » » » » » | » » » » » » » | » 30
+Ferryville | Garçons (internat d'apprentissage ind.) | 1 1 » » 1 | » ? » » » » 33 | » » » » » » » | 33 20
+Ferryville | Filles | 6 7 » » 7 | » » » » » » » | 140 3 5 88 2 1 239 | 239 262
+Ferryville | Enfantine : mixte | 2 2 » » 2 | 27 ? 4 20 » » 52 | 30 » 4 27 1 » 62 | 114 90
+Fondouk-Choucha | Mixte | 1 1 » » 1 | 3 ? » 12 1 » 16 | 3 » » 10 2 2 17 | 33 25
+Fondouk-Djedid | Garçons | 1 1 » » 1 | 4 ? » 11 » » 15 | 8 » » 13 » » 21 | 36 29
+Fondouk-Djedid | Filles | 1 1 » » 1 | 1 ? » 20 » » 22 | 7 » 1 22 » » 30 | 52 40
+Fouchana | Mixte | 1 1 » » 1 | 1 ? » 14 » » 15 | » » » 11 » » 11 | 26 23
+AREPORTER | A reporter | 491 465 48 37 550 | 2150 5332 ? 2644 450 61 11801 | 2085 430 1979 2575 392 63 7524 | 19325 17883
+## views 612 613 pages 110 111
+REPORT | Report | 465#491 463#465 48 37 550 | 2150 5332 1164 2644 450 61 11801 | 2085 430 1979 2575 392 63 7524 | 19325 17883  # classes and Maîtres français printed 465 and 463; the preceding "A reporter" prints 491 and 465, which the rows give
+Foum-Tatahouine | Mixte | 2 1 1 » 2 | 1 ? 14 » » » 72 | » » » » » » » | 72 72
+Furna | Garçons | 1 1 » » 1 | » ? » 26 » » 27 | » » » » » » » | 27 42
+Furna | Filles | 1 1 » » 1 | » » » » » » » | » » » 32 » » 32 | 32 34
+Gabès | Garçons | 4 5 » » 5 | 45 ? 24 17 4 » 98 | 4 1 » » » » 5 | 103 99
+Gabès | Filles | 4 4 » » 4 | 16 ? 9 3 1 » 29 | 44 1 46 17 7 » 115 | 144 125
+Gabès | Filles musulmanes | 1 1 » 1 2 | » » » » » » » | » 32 » » » » 32 | 32 13
+Gabès | Garçons (section agricole) | 1 1 » » 1 | » ? » » » » 25 | » » » » » » » | 25 26
+Gabès | Garçons (quartier de Djara) | 8 6 2 » 8 | » ? 42 » » » 349 | » » » » » » » | 349 327
+Gabès | Garçons (quartier de Menzel) | 5 3 2 » 5 | » ? » » » » 207 | » » » » » » » | 207 197
+Gafour | Garçons | 3 3 » » 3 | 46 ? 1 38 » » 126 | » » » » » » » | 126 82
+Gafour | Filles | 2 2 » » 2 | » » » » » » » | 45 1 » 29 » » 75 | 75 73
+Gafsa (ville) | Garçons | 9 7 3 » 10 | 6 ? 57 3 » » 438 | » » » » » » » | 438 383
+Gafsa (ville) | Filles | 2 2 » » 2 | 1 ? » » » » 3 | 6 5 50 1 » » 62 | 65 60
+Gafsa (ville) | Filles musulmanes | 1 1 » 1 2 | » » » » » » » | » 36 » » » » 36 | 36 32
+Gafsa (gare) | Mixte | 3 3 » » 3 | 18 ? 4 17 » » 39 | 21 » 1 17 » » 39 | 78 98
+Galite (La) | Mixte | 1 1 » » 1 | 2 ? » 11 » » 13 | 2 » » 5 » » 7 | 20 20
+Garn-Alfaya | Mixte | 1 1 » » 1 | » ? » 8 » » 8 | 3 » » 10 » » 13 | 21 19
+Ghardimaou | Garçons | 3 2 1 » 3 | 25 ? » 10 » » 120 | » » » » » » » | 120 107
+Ghardimaou | Filles | 1 1 » » 1 | » » » » » » » | 18 3 » 13 » » 34 | 34 35
+Ghenouche | Garçons (franco-arabe) | 2 1 1 » 2 | » ? » » » » 88 | » » » » » » » | 88 na  # "Création"
+Goubellat (Le) | Mixte (avec internat) | 2 2 » » 2 | 21 ? » 10 » » 32 | 10 » » » » » 10 | 42 32
+Goulette (La) | Garçons | 7 7 1 » 8 | 51 ? 202 39 5 6 354 | » » » » » » » | 354 343
+Goulette (La) | Filles | 9 10 » 5 15 | » » » » » » » | 44 17 221 20 4 1 307 | 307 312
+Goulette (La) | Enfantine : mixte | 3 3 » » 3 | 6 ? 54 » 4 » 68 | 6 7 85 4 2 » 104 | 172 160
+Grombalia | Garçons | 3 2 1 1 4 | 12 ? » 53 » » 182 | » » » » » » » | 182 188
+Grombalia | Filles | 3 3 » » 3 | 3 ? » 18 » » 21 | 13 15 » 59 » » 87 | 108 101
+# Guellala | Garçons (Voir Djerba): cross-reference line, no figures
+Hadjeb-el-Aïoun | Mixte | 2 1 1 » 2 | 3 ? 9 4 » » 69 | 1 » 2 2 » » 5 | 74 78
+El-Hamma du Djerid | Garçons | 2 1 1 » 2 | » 38 » » » » »#38 | » » » » » » » | 38 na  # boys' total printed as a dash; Musulmans 38 legible in the binding and the general total 38 imply 38. Previous year "Création"
+Hamma (El) de Gabès | Garçons | 4 3 1 » 4 | 1 ? 19 » » » 168 | 1 » » » » » 1 | 169 166
+Hamaïm | Mixte | 1 1 » » 1 | » ? » 18 » » 18 | » » » 17 » » 17 | 35 35
+Hammamet | Garçons | 4 2 2 » 4 | 4 ? » 10 » » 153 | » » » » » » » | 153 144
+Hammamet | Filles | 1 1 » » 1 | » » » » » » » | 7 7 3 9 » » 26 | 26 31
+AREPORTER | A reporter | 587 548 65 45 658 | 2411 7076 1599 2929 464 67 14546 | 2310 555 2387 2810 405 64 8531 | 23077 na  # previous-year carry-over not printed
+## views 614 615 pages 112 113
+REPORT | Report | 587 548 65 45 658 | 2411 7076 1599 2929 464 67 14546 | 2310 555 2387 2810 405 64 8531 | 23077 21317
+Hammam-Lif | Garçons | 3 3 » » 3 | 18 ? 31 62 2 1 140 | » » » » » » » | 140 122
+Hammam-Lif | Filles | 3 3 » » 3 | » » » » » » » | 22 14 38 75 1 1 151 | 151 132
+Hammam-Lif | Enfantine : mixte | 1 1 » » 1 | 3 ? 9 12 2 1 34 | 2 3 9 10 3 » 27 | 61 41
+# Houmt-Souk | Garçons, Filles, Filles musulmanes (Voir Djerba): cross-reference lines, no figures
+Jalta | Mixte | 1 1 » » 1 | » ? » 3 » » 3 | 2 » » 6 » » 8 | 11 9
+Kairouan | Garçons (primaire élémentaire) | 3 3 » » 3 | 20 ? 27 22 2 » 82 | » » » » » » » | 82 85
+Kairouan | Garçons (franco-arabe), r. des Remparts | 10 7 4 4 15 | » ? » » » » 465 | » » » » » » » | 465 433
+Kairouan | Garçons (franco-arabe), rue Zarrouk | 4 3 1 » 4 | » ? » » » » 168 | » » » » » » » | 168 168
+Kairouan | Filles et enfantine : mixte | 3 3 » 1 4 | 4 ? 6 2 » » 12 | 33 1 26 22 2 » 84 | 96 92
+Kairouan | Filles musulmanes | 3 2 1 3 6 | » » » » » » » | » 125 » » » » 125 | 125 129
+Kalaâ-Djerda | Garçons | 2 2 » » 2 | 6 ? » 49 » » 56 | 4 » 1 42 » » 47 | 103 100
+Kalaâ-Djerda | Filles | 1 1 1#0 » 1 | » ? » 16 » » 16 | 5 » 2 25 » 1 33 | 49 47
+Kalaât-el-Andleuss | Garçons | 2 1 1 » 2 | » ? » » » » 39 | » » » » » » » | 39 37
+Kalaât-es-Senam (gare) | Mixte | 1 1 » » 1 | 7 ? » 7 » » 16 | 4 » » 14 » » 18 | 34 46
+Kalaat-Senam (Mine) | Garçons | 1 1 » » 1 | » » » 6 » »#1 7 | 1 » » 7 » » 8 | 15 25  # boys' Divers printed as a dash; the 1 printed two lines lower (Kalaâ-Kebira) belongs here: Musulmans (a dash) legible, row total 7, column carry-over agree
+Kalaat-Senam (Mine) | Filles | 1 1 » » 1 | 1 9 » 16 » »#1 27 | » » » 26 »#1 » 27 | 54 64  # boys' Divers and girls' Maltaises printed as dashes; their 1s are printed two lines lower (Kalaâ-Srira). Musulmans 9 legible; row totals and carry-overs agree
+Kalaâ-Kebira | Garçons | 2 1 1 » 2 | 1 64 » » » 1#0 65 | » » » » » » » | 65 64  # the Divers 1 printed here belongs two lines up (Kalaat-Senam Mine, Garçons): Musulmans 64 legible, row total 65
+Kalaâ-Srira | Garçons (franco-arabe) | 2 1 1 » 2 | » 70 » » » 1#0 70 | » » » » 1#0 » » | 70 65  # the boys' Divers 1 and girls' Maltaises 1 printed here belong two lines up (Kalaat-Senam Mine, Filles); girls' total a dash
+Kebili | Mixte | 2 1 1 » 2 | 1 ? 8 » » » 44 | » » » » » » » | 44 43
+Kef (Le) | Garçons (internat) avec cours complémentaire | 6 7 » » 7 | 62 5 96 38 » »#1 202 | » » 75#0 » » » » | 202 207  # Musulmans 5 legible; boys' Divers 1 printed two lines lower (Filles row); the 75 Jewish girls printed here belong to the Filles line below (girls' total a dash)
+Kef (Le) | Garçons (franco-arabe) | 7 3 2 1 6 | » ? » » » » 285 | » » » » » » » | 285 246
+Kef (Le) | Filles | 6 7 » » 7 | » » » » » 1#0 » | 49 15 »#75 52 »#4 » 195 | 195 203  # boys' Divers 1 belongs two lines up (boys' total a dash); Israélites 75 printed one line up and Maltaises 4 printed two lines down (Kelibia Filles); girls' total 195 and the column carry-overs imply them here
+Kelibia | Garçons | 2 1 1 » 2 | » ? » 10 » » 47 | » » » 6 » » 6 | 53 63
+Kelibia | Filles | 1 1 » » 1 | 1 ? » 10 » » 11 | » » » 8 4#0 » 8 | 19 20  # Maltaises 4 belongs to Le Kef Filles (girls' total here 8)
+Chergui (Kerkenna) | Garçons | 2 1 1 » 2 | » ? » » » » 107 | » » » » » » » | 107 60
+El-Attaïa (Kerkenna) | Garçons | 2 1 1 » 2 | » ? » » » » 55 | » » » » » » » | 55 49
+Kellabine (Kerkenna) | Garçons | 4 2 1 1 4 | » ? » » » » 113 | » » » » » » » | 113 102
+Mélita (Kerkenna) | Garçons | 2 1 1 » 2 | » ? » » » » 85 | » » » » » » » | 85 62
+Ouled-Kacem (Kerkenna) | Garçons | 3 3 1 1 5 | 1 ? » » » » 118 | » » » » » » » | 118 100
+AREPORTER | A reporter | 667 611 83 56 750 | 2536 ? 1776 3182 470 72 16813 | 2432 713 2538 3103 416 66 9268 | 26081 24106#  # previous-year carry-over printed 24.106; this page's Report (21.317) plus its rows give 24.131 (rows re-read on a zoomed crop). Musulmans printed in the binding (read 8.774), solved from the boys' total (8.777)
+## views 616 617 pages 114 115
+REPORT | Report | 667 611 83 56 750 | 2536 8777 1776 3182 470 72 16813 | 2432 713 2538 3103 416 66 9268 | 26081 24106
+Ouled-Yanèg (Kerkenna) | Garçons | 2 1 1 » 2 | » ? » » » » 76 | » » » » » » » | 76 70
+Remla (Kerkenna) | Garçons | 3 2 1 » 3 | » ? » » » » 94 | » » » » » » » | 94 61
+Khanguet-el-Hadjaj | Mixte | 1 1 » » 1 | 9 ? » 7 » » 19 | 1 » » 2 » » 3 | 22 23
+Khanguet-gare | Mixte | 2 2 » » 2 | 1 ? » 39 » » 44 | » 2 » 16 » » 18 | 62 61
+Khlédia | Mixte | 1 1 » » 1 | 9 ? » » » » 12 | 2 » » 2 » » 4 | 16 16
+Korba | Garçons | 1 1 1 » 2 | 1 ? » » » » 78 | 1 » » » » » 1 | 79 44
+Korbous | Mixte | 1 1 » » 1 | » ? » » » » 4 | » 5 » » » » 5 | 9 na  # "Réouverture"
+Kram | Garçons | 1 1 » » 1 | 10 ? » 11 » » 47 | » » » » » » » | 47 44
+Kram | Institut héliothérapique | 1 1 » » 1 | 4 ? 2 6 1 » 14 | 4 » » 3 1 » 8 | 22 na  # "Création"
+Kram | Filles | 1 1 » » 1 | » » » » » » » | 17 10 2 13 1 » 43 | 43 45
+Ksar (El) | Garçons (franco-arabe) | 3 2 1 » 3 | » ? » » » » 103 | » » » » » » » | 103 94
+Ksar-Hellal | Mixte | 4 3 1 1 5 | 1 ? » » » » 149 | 3 » » » » » 3 | 152 111
+Ksar-Lahmar | Mixte | 1 1 1 1#0 »#2 | 2#0 57 » » » » 57 | » 7 » » » » 7 | 64 na  # "Création". Staff printed 1 1 1 with a dash total; the column carry-overs (Maîtres divers 58, total 837) imply no Maître divers and a total of 2. Français printed 2 with Musulmans 57 legible and a boys' total of 57; the Français carry-over (2.686) implies 0
+Ksour | Mixte | 2 1 1 » 2 | » ? » » » » 34 | » » » » » » » | 34 27
+Ksour-Essaf | Garçons | 3 2 1 » 3 | » ? » » » » 114 | » » » » » » » | 114 100
+La Laverie (Djebel-Reças) | Mixte | 2 2 » » 2 | 8 ? » 23 » » 33 | 1 1 » 20 1 » 23 | 56 55
+Maharès | Mixte | 1 1 1 » 2 | 4 ? » 4 » » 120 | 2 5 » » » » 7 | 127 51
+Maharine | Mixte | 1 1 » » 1 | » ? » 4 » » 4 | » » » 5 » » 5 | 9 12
+# Mahboubine | Garçons (Voir Djerba): cross-reference line, no figures
+Maareth | Garçons (franco-arabe) | 2 1 1 » 2 | » ? 1 » 1 » 81 | » » » » » » » | 81 53
+Mahdia | Garçons | 8 6 3 » 9 | 11 ? 24 3 » » 422 | » » » » » » » | 422 373
+Mahdia | Filles | 4 4 » » 4 | 10 ? 32 » » » 54 | 12 3 57 5 » » 77 | 131 101
+Mahdia | Filles musulmanes | 2 2 1 1 4 | » » » » » » » | » 89 » » » » 89 | 89 64
+Maktar | Garçons | 2 1 1 » 2 | 1 ? » 2 » » 49 | 1 » » 1 » » 2 | 51 39
+Maknassy | Mixte | 1 1 » » 1 | 4 ? 1 1 » » 17 | 8 » » 2 » » 10 | 27 24
+Manouba (La) | Garçons | 3 3 1 » 4 | 16 ? » 28 » » 93 | 7 » » » » 2 9 | 102 98
+Manouba (La) | Filles | 1 1 » » 1 | » » » » » » » | 12 2 » 13 » » 27 | 27 22
+Marsa (La) | Garçons | 4 3 1 » 4 | 6 ? 32 8 3 » 201 | » » » » » » » | 201 179
+Marsa (La) | Filles | 2 2 » » 2 | » » » » » » » | 8 26 27 12 3 » 76 | 76 66
+Massicault (Bordj-el-Amri) | Mixte | 1 1 » » 1 | 3 ? » 10 » » 13 | 3 » » 12 » » 15 | 28 30
+Mateur | Garçons | 6 7 » » 7 | 43 ? 31 146 2 » 225 | » » » » » » » | 225 218
+Mateur | Garçons (franco-arabe) | 3 2 1 » 3 | » ? » » » » 138 | » » » » » » » | 138 107
+Mateur | Filles (internat) | 6 6 » » 6 | » » » » » » » | 46 4 40 134 2 1 227 | 227 214
+Mateur | Enfantine | 2 2 » » 2 | 9 ? 17 29 » » 56 | 5 1 19 32 » » 57 | 113 95
+AREPORTER | A reporter | 745 678 101 58 837 | 2686 10510 1916 3503 477 72 19164 | 2565 868 2683 3375 424 69 9984 | 29148 26627#  # previous-year carry-over printed 26.627; the Report (24.106) plus the rows give 26.603, and 24.131 (see the previous page) plus the rows 26.628 (rows re-read)
+## views 618 619 pages 116 117
+REPORT | Report | 745 678 101 58 837 | 2686 10510 1916 3503 477 72 19164 | 2565 868 2683 3375 424 69 9984 | 29148 26627
+Matmata | Garçons | 2 1 1 » 2 | » ? 4 » » » 51 | » » » » » » » | 51 34
+Maxula-Radès | Garçons (Internat de) | 5 7 » 1 8 | 100 ? 1 41 4 2 153 | » » » » » » » | 153 157
+Maxula-Radès | Garçons (franco-arabe) | 2 1 1 » 2 | » ? » » » » 87 | » » » » » » » | 87 63
+Maxula-Radès | Filles (Internat de) | 7 8 » 2 10 | 6 ? » 2 2 » 10 | 125 6 » 24 8 1 164 | 174 180
+Médenine | Garçons | 3 2 1 » 3 | 3 ? 8 » 3 » 93 | » » » » » » » | 93 93
+Médenine | Filles | 1 1 » » 1 | 1 ? » » » » 1 | 3 » 12 3 1 » 19 | 20 34
+Medjez-el-Bab | Garçons | 4 3 1 » 4 | 13 ? 15 30 2 » 138 | » » » » » » » | 138 124
+Medjez-el-Bab | Filles | 2 2 » » 2 | » » » » » » » | 14 3 14 25 3 » 59 | 59 71
+Mégrine | Garçons | 1 1 » » 1 | 8 ? » 7 » » 17 | 8 » » 4 1 » 13 | 30 26
+Mégrine | Filles | 1 1 » » 1 | 7 ? » 10 2 » 22 | 7 » » 8 » 1 16 | 38 30
+Meheri-Zebbeus | Garçons | 1 1 » » 1 | 2 ? » 31 » 2 36 | » » » » » » » | 36 24
+Meheri-Zebbeus | Filles | 1 1 » » 1 | » » » » » » » | 2 » » 23 » » 25 | 25 18
+# Mélita | Garçons (Voir Kerkenna): cross-reference line, no figures
+Menzel-Abdarrahmane | Garçons | 2 1 1 » 2 | » ? » » » » 54 | » » » » » » » | 54 63
+Menzel-bou-Zelfa | Garçons | 2 1 1 » 2 | 1 ? 8 4 » » 48 | » » » » » » » | 48 52
+Menzel-Djemil | Mixte | 2 1 1 » 2 | » ? » » » » 50 | » » » » » » » | 50 41
+Menzel-Temime | Garçons | 2 1 1 1 3 | 4 ? » » » » 105 | » » » » » » » | 105 82
+Merira | Garçons | 1 1 » » 1 | » ? » 27 » » 28 | » » » » » » » | 28 21
+Merira | Filles | 1 1 » » 1 | » » » » » » » | 2 » » 29 » » 31 | 31 19
+Methouia | Garçons | 3 2 1 » 3 | » ? » » » » 109 | » » » » » » » | 109 94
+Metlaoui-Mine | Garçons | 2 1 1 » 2 | » ? » » » » 55 | » » » » » » » | 55 52
+Metline | Garçons | 2 1 1 » 2 | » ? » » » » 66 | » » » 1 » » 1 | 67 54
+Michaud | Mixte | 1 1 » » 1 | 1 ? » 8 » » 13 | 1 » » 6 » » 7 | 20 21
+# Midoun | Garçons (Voir Djerba): cross-reference line, no figures
+Moghrane | Mixte | 1 1 » » 1 | 4 ? » 7 2 » 13 | 2 » » 4 » » 6 | 19 20
+Monastir | Garçons | 9 7 3 » 10 | 5 ? 11 4 3 » 469 | » » » » » » » | 469 432
+Monastir | Filles | 2 2 » » 2 | 2 ? 12 1 2 » 17 | 4 6 25 2 5 » 42 | 59 48
+Monastir | Filles musulmanes | 3 2 1 2 5 | » » » » » » » | » 84 » » » » 84 | 84 79
+Moknine | Garçons | 6 4 1 1 6 | 3 ? 29 » » » 280 | » » » » » » » | 280 281
+Moknine | Filles | 1 1 » » 1 | » » » » » » » | 3 » 42 » » » 45 | 45 37
+Mornaghia | Mixte | 1 1 » » 1 | 5 ? » 7 » » 15 | 6 1#0 » 8 » » 14 | 29 41  # printed 1 Muslim girl: the row total (14) and the column carry-over (967) imply 0
+AREPORTER | A reporter | 816 736 117 65 918 | 2851 11984 2004 3682 497 76 21094 | 2742 967 2776 3512 442 71 10510 | 31604 28918
+## views 620 621 pages 118 119
+REPORT | Report | 816 736 117 65 918 | 2851 11984 2004 3682 497 76 21094 | 2742 967 2776 3512 442 71 10510 | 31604 28918
+Msaken | Garçons | 5 4 1 » 5 | 2 ? » » » » 231 | 1 » » » » » 1 | 232 169
+Munchar | Mixte | 1 1 » » 1 | 4 ? » 1 » » 5 | 4 » » 1 » » 5 | 10 10
+Nabeul | Garçons (franco-arabe) | 7 5 4 » 9 | 11 ? 1 5 » » 278 | 24#0 » » » » » » | 278 408  # the 24 French girls printed here belong to the Filles line (girls' total a dash here). Previous-year total printed once (bracketed) for this line and the next
+Nabeul | Garçons | 4 4 » » 4 | 17 » ? 11 » » 197 | » » 130#0 » » » » | 197 na  # Musulmans a dash, legible; Israélites in the binding (read 16., solved from the row total). The 130 Jewish girls printed here belong to the Filles line (girls' total a dash here); see the line above for the previous year
+Nabeul | Filles | 5 5 » 1 6 | 2 ? 4 » » » 6 | »#24 1 »#130 18 » » 173 | 179 167  # French (24) and Jewish (130) girls printed on the two lines above; the girls' total 173 and the column carry-overs imply them here
+Nabeul | Filles musulmanes | 4 2 2 3 7 | » » » » » » » | » 151 » » » » 151 | 151 155
+Nassen | Mixte | 1 1 » » 1 | 2 ? » 14 » » 17 | » » » 6 » » 6 | 23 24
+Nefta | Garçons | 3 1 1 1 3 | 1 ? 12 » » » 129 | » » » » » » » | 129 90
+Ouardenine | Garçons | 2 1 1 » 2 | » ? » » » » 27 | » » » » » » » | 27 33
+Oudref (El) | Garçons | 2 1 1 » 2 | » ? » » » » 80 | » » » » » » » | 80 86
+Oued-Ellil | Garçons | 1 1 » » 1 | » ? » 29 » » 29 | » » » » » » » | 29 26
+Oued-Ellil | Filles | 1 1 » » 1 | » » » » » » » | » » » 33 » » 33 | 33 35
+Oued-Meliz | Mixte | 1 » 1 » 1 | 1 ? » 2 » » 28 | » » » 1 » » 1 | 29 24
+Oued-Zerga | Mixte | 1 1 » » 1 | » ? » 8 » » 14 | » » » 6 » » 6 | 20 22
+# Ouled-Kacem | Garçons (Voir Kerkenna); Oued-Yaneg | Garçons (Voir Kerkenna): cross-reference lines, no figures
+Philippe-Thomas | Garçons | 1 1 » » 1 | 4 ? 6 13 3 » 40 | » » » » » » » | 40 27
+Philippe-Thomas | Filles | 1 1 » » 1 | » » » » » » » | 4 2 7 6 1 » 20 | 20 21
+Pichon | Mixte | 1 1 » » 1 | 1 ? » 1 » » 18 | 3 » » » » » 3 | 21 24
+Pont-du-Fahs | Mixte | 1 1 » » 1 | 5 ? » 9 » » 24 | 5 » » 11 » » 16 | 40 41
+Porto-Farina | Garçons | 2 1 1 » 2 | 32 ? » 2 2 » 68 | 1 » » » » » 1 | 69 77
+Porto-Farina | Filles | 1 1 » » 1 | » » » » » » » | 16 2 » » 2 » 20 | 20 33
+Potinville | Mixte | 2 2 » » 2 | 1 ? » 22 8 » 37 | » » » 13 1 » 14 | 51 62
+Protville | Mixte | 1 1 » » 1 | 1 ? » 2 » » 15 | 1 » » 3 » » 4 | 19 27
+Ras-el-Djebel | Garçons | 3 2 1 » 3 | » ? 5 » » » 90 | » » » » » » » | 90 85
+Rebiba | Mixte | 1 1 » » 1 | 6 ? » 21 » » 27 | 5 » » 11 » » 16 | 43 44
+Rebiba | Enfantine | 1 1 » » 1 | » ? » 8 » » 8 | 3 » » 9 » » 12 | 20 na  # "Création"
+# Remla | Garçons (Voir Kerkenna): cross-reference line, no figures
+Reyville | Garçons | 1 1 » 1 2 | » ? » 27 » » 28 | » » » » » » » | 28 29
+Reyville | Filles | 1 1 » » 1 | » » » » » » » | » 2 » 14 » » 16 | 16 19
+Sahaline | Garçons | 2 1 1 1 3 | » ? » » » » 48 | » » » » » » » | 48 58
+Saïda | Garçons | 1 1 » » 1 | » ? » 48 » » 48 | » » » » » » » | 48 38
+Saïda | Filles | 1 1 » » 1 | » » » » » » » | » » » 50 » » 50 | 50 46
+Saint-Cyprien | Mixte | 1 1 » » 1 | 6 ? » 2 » » 12 | 8 » » » » » 8 | 20 21
+Saint-Germain | Mixte | 1 1 » » 1 | 9 ? » » » » 11 | 13 1 » » » » 14 | 25 29
+Sakiet-Mine | Mixte | 2 2 » » 2 | 5 ? 2 26 » » 35 | 3 » » 24 » » 27 | 62 46
+Sakiet-Ed-Daïr | Garçons (franco-arabe) | 3 2 1 » 3 | » ? » » » » 151 | » » » » » » » | 151 na  # "Création"
+Sakiet-Ez-Zit | Garçons (franco-arabe) | 4 3 1 » 4 | » ? » » » » 144 | » » » » » » » | 144 na  # "Création"
+AREPORTER | A reporter | 886 791 133 72 996 | 2961 13256 2203 3933 510 76 22939 | 2833 1126 2913 3718 446 71 11107 | 34046 30894
+## views 622 623 pages 120 121
+REPORT | Report | 886 791 133 72 996 | 2961 13256 2203 3933 510 76 22939 | 2833 1126 2913 3718 446 71 11107 | 34046 30894
+Sakiet-Sidi-Youssef | Mixte | 1 1 » » 1 | 3 ? » 3 » » 18 | 2 » » 3 » » 5 | 23 23
+Sbeïtla | Garçons | 1 1 » » 1 | 10 ? 8 7 » » 48 | » » » » » » » | 48 31
+Sbeïtla | Filles | 1 1 » » 1 | » » » » » » » | 16 » 4 3 2 » 25 | 25 17
+Sbiba | Garçons | 1 1 1 » 2 | » ? » » » » 41 | » » » » » » » | 41 60
+Sebbala-du-Mornag | Mixte | 1 1 » » 1 | 7 ? » 13 » » 29 | 10 2 » 9 2 » 23 | 52 38
+Sedjoumi | Mixte | 1 1 » » 1 | » ? » 16 » » 16 | » » » 13 » » 13 | 29 39
+Sened | Mixte | 1 1 1 » 2 | » ? » » » » 12 | » » » 2 2 » 4 | 16 23
+Sers | Garçons | 2 1 1 » 2 | » ? » » » » 47 | » » » » » » » | 47 44
+Sfax | Garçons (école primaire supérieure) | 9 16 » » 16 | 131 ? 37 28 14 13 239 | » » » » » » » | 239 246
+Sfax | Garçons (école primaire élémentaire) | 8 9 » » 9 | 78 ? 101 55 31 21 286 | » » » » » » » | 286 315
+Sfax | Garçons (franco-arabe) | 9 6 4 » 10 | » ? » » » » 475 | » » » » » » » | 475 499
+Sfax | Filles (école primaire supérieure) | 8 15 » » 15 | » » » » » » » | 147 » 43 22 8 12 232 | 232 258
+Sfax | Filles (école primaire élémentaire) | 8 9 » » 9 | » » » » » » » | 78 7 144 31 12 37 309 | 309 334
+Sfax | Filles musulmanes | 3 2 1 » 3 | » » » » » » » | » 51 » » » » 51 | 51 na  # "Création"
+Sfax | Enfantine. — Mixte | 3 3 » » 3 | 20 ? 30 14 2 7 73 | 11 1 53 10 1 6 82 | 155 75
+Sfax | Moulinville. — Mixte | 3 3 » » 3 | 33 ? 16 7 7 » 69 | 30 4 13 10 11 1 69 | 138 100
+Sfax | Picville. — Garçons | 3 3 » » 3 | 31 ? 11 35 20 9 106 | » » » » » » » | 106 120
+Sfax | Picville. — Filles | 5 5 » » 5 | 14 ? 5 18 7 2 46 | 63 2 19 67 18 3 172 | 218 200
+Sidi-Amor-b.-Salem | Mixte | 2 1 » 1 2 | 6 ? » 37 2 » 46 | 2 » » 36 » » 38 | 84 83
+Sidi-bou-Saïd | Garçons (franco-arabe) | 2 1 1 » 2 | » ? » » » » 44 | » » » » » » » | 44 50
+Sidi-bou-Zid | Mixte | 2 1 1 » 2 | 2 ? 5 » » » 96 | 3 5 4 » » » 12 | 108 31
+Sidi-Tabet | Mixte | 1 1 » » 1 | 4 ? » 4 » » 8 | 4 » » 1 » » 5 | 13 15
+Siliana | Mixte | 1 1 1 » 2 | 2 ? 5 2 » » 37 | 3 » » 1 » » 4 | 41 24
+Slata | Mixte | 1 1 » » 1 | » ? » 3 » » 3 | 2 1 » 5 » 1 9 | 12 15
+Smala-des-Souassi | Garçons | 2 1 1 » 2 | » ? » » » » 51 | » » » » » » » | 51 25
+Soliman | Garçons | 4 3 1 » 4 | 7 ? 27 6 » 1 155 | » » » » » » » | 155 156
+Soliman | Filles | 1 1 » » 1 | » » » » » » » | 1 » 21 9 » » 31 | 31 32
+Soliman | Filles musulmanes | 2 2 2 » 4 | » » » » » » » | » 83 » » » » 83 | 83 73
+Souk-el-Arba | Garçons | 3 3 » » 3 | 18 ? 20 10 » » 50 | 16 8 16 20 » » 60 | 110 112
+Souk-el-Arba | Garçons (franco-arabe) | 3 2 1 » 3 | » ? » » » » 121 | » » » » » » » | 121 119
+Souk-el-Arba | Filles | 4 4 » » 4 | 18 ? 23 16 » » 58 | 12 3 14 19 » » 48 | 106 110
+AREPORTER | A reporter | 982 892 149 73 1114 | 3345 14348 2491 4207 593 129 25113 | 3233 1293 3244 3979 502 131 12382 | 37495 34161
+## views 624 625 pages 122 123
+REPORT | Report | 982 892 149 73 1114 | 3345 14348 2491 4207 593 129 25113 | 3233 1293 3244 3979 502 131 12382 | 37495 34161
+Souk-el-Khemis | Garçons (internat) | 3 4 » » 4 | 58 ? 7 34 » » 99 | » » » » » » » | 99 107
+Souk-el-Khemis | Garçons (franco-arabe) | 3 2 1 » 3 | » ? » » » » 95 | » » » » » » » | 95 75
+Souk-el-Khemis | Filles | 2 2 » » 2 | » » » » » » » | 18 5 7 26 » 3 59 | 59 62
+Soukra (La) | Mixte | 1 1 » 1 2 | 4 ? » 4 » » 8 | 4 » » 13 » » 17 | 25 25
+Sousse | Garçons (école primaire supérieure) | 13 19 1 » 20 | 147 ? 105 55 18 9 420 | » » » » » » » | 420 364
+Sousse | Garçons (école primaire élémentaire), rue Khéreddine | 9 10 » » 10 | 128 ? 149 72 36 2 405 | » » » » » » » | 405 388
+Sousse | Garçons (franco-arabe) | 13 11 3 2 16 | » ? » » » » 524 | » » » » » » » | 524 506
+Sousse | Filles (école primaire supérieure), avenue Boucher | 11 13 » » 13 | » » » » » » » | 126 8 146 43 32 5 360 | 360 340
+Sousse | Filles (école primaire élémentaire), place de la Gare | 10 10 » » 10 | » » » » » » » | 135 9 186 61 21 3 415 | 415 421
+Sousse | Filles musulmanes, rue Djebenet-el-Ghorba | 2 2 1 1 4 | » » » » » » » | » 71 » » » » 71 | 71 na  # "Création"
+Sousse | Filles musulmanes, rue El-Marr | 1 1 1 1 3 | » » » » » » » | » 31 » » » » 31 | 31 na  # "Création"
+Sousse | Filles musulmanes, rue de la Municipalité | 1 1 » 1 2 | » » » » » » » | » 24 » » » » 24 | 24 na  # "Création"
+Sousse | Filles musulmanes, rue Souk-el-Caïd | 2 2 1 1 4 | » » » » » » » | » 147 » » » » 147 | 147 282
+Sousse | Enfantine, place de la Gare. — Mixte | 4 4 » » 4 | 36 ? 41 6 4 2 90 | 28 » 46 9 3 » 86 | 176 187
+Tabarca | Garçons | 6 5 1 » 6 | 49 ? 2 36 » 1 168 | 9 » » 2 » » 11 | 179 154
+Tabarca | Filles | 3 3 » » 3 | » » » » » » » | 45 3 4 49 » 1 102 | 102 111
+Tadjerouine | Garçons (franco-arabe) | 1 1 » » 1 | 2 ? » 11 » » 34 | 2 1 » 4 » » 7 | 41 33
+Teboulba | Garçons | 3 2 1 » 3 | 2 ? » » » » 102 | » » » » » » » | 102 101
+Teboulbou | Garçons | 2 1 1 » 2 | » ? » » » » 81 | » » » » » » » | 81 71
+Tebourba | Mixte (avec internat) | 1 1 » » 1 | 16 ? » 6 » » 22 | 4 » » 2 » » 6 | 28 24
+Tebourba | Garçons (franco-arabe) | 3 2 1 » 3 | » ? » » » » 85 | » » » » » » » | 85 41
+Tebourba | Filles mixte | 1 1 » » 1 | 9 ? 1 7 1 » 18 | 2 » » 3 » » 5 | 23 32
+AREPORTER | A reporter | 1077 990 161 80 1231 | 3796 15439 2796 4438 652 143 27264 | 3606 1592 3633 4191 558 143 13723 | 40987 37485
+## views 626 627 pages 124 125
+REPORT | Report | 1077 990 161 80 1231 | 3796 15439 2796 4438 652 143 27264 | 3606 1592 3633 4191 558 143 13723 | 40987 37485
+Teboursouk | Garçons | 3 3 1 » 4 | 8 ? 2 9 » » 118 | » » » » » » » | 118 135
+Teboursouk | Filles | 1 1 » » 1 | 3 ? 2 11 » » 17 | 5 » 3 13 » » 21 | 38 14
+Testour | Mixte | 1 1 » » 1 | » ? 10 » » » 50 | » » 1 » » » 1 | 51 65
+Thala | Garçons | 2 2 » » 2 | 3 ? 1 4 » » 77 | » » » » » » » | 77 77
+Thala | Filles | 1 1 » » 1 | 3 ? » 3 » » 6 | 2 5 7 6 » » 20 | 26 19
+Tindja | Garçons | 2 2 » » 2 | 58 ? » 38 » » 96 | » » » » » » » | 96 79
+Tindja | Filles | 3 3 » » 3 | » » » » » » » | 46 2 » 37 » » 85 | 85 105
+Tozeur | Garçons | 4 3 1 » 4 | 2 ? 3 » » » 115 | » » » » » » » | 115 92
+Tozeur | Filles | 1 1 » » 1 | 3 ? » » » » 3 | 7 » 18 1 » » 26 | 29 28
+Turki | Garçons (franco-arabe) | 1 1 1 » 2 | 2 ? » » » » 39 | 1 » » » » » 1 | 40 40
+Utique | Mixte | 1 1 » » 1 | 5 ? » 4 » 1 11 | 2 » » 8 » » 10 | 21 27
+Villejacques | Mixte | 1 1 » » 1 | 1 ? » 15 » » 19 | » » » 3 » » 3 | 22 19
+Zaghouan | Garçons (avec internat) | 3 4 » » 4 | 44 ? » 14 » 1 60 | 6 » » » » » 6 | 66 62
+Zaghouan | Garçons (franco-arabe) | 3 2 1 » 3 | » ? » » » » 101 | » » » » » » » | 101 109
+Zaghouan | Filles | 2 2 » » 2 | 7 ? » 14 » » 21 | 15 » » 21 » » 36 | 57 55
+Zaghouan | Filles musulmanes | 3 2 1 » 3 | » » » » » » » | » 82 » » » » 82 | 82 85
+Zarat | Garçons (franco-arabe) | 2 1 1 » 2 | » ? » » » » 47 | » » » » » » » | 47 na  # "Création"
+Zarzis | Garçons | 3 2 1 » 3 | 7 ? 12 2 2 » 129 | 3#0 » » » » » 3#0 | 129 94  # 3 French girls printed in this boys' school; the general total (129) and the final column totals (3.701 French girls, 14.050 girls) imply none
+Zarzis | Filles | 1 1 » » 1 | » » » » » » » | 5 7 12 4 » 1 29 | 29 31
+Zéramdine | Garçons | 1 1 1 » 2 | » ? » » » » 74 | » » » » » » » | 74 64
+Zriba | Mixte | 1 1 » 1#0 1 | 8 ? » » » » 9 | 6 » » 1 » » 7 | 16 13  # Maîtres divers printed 1; the staff total (1) and the final totals (80 Maîtres divers, 1.275) imply 0
+TOTAL | Totaux des écoles primaires publiques | 1117 1026 169 80 1275 | 3950 16129 2826 4552 654 145 28256 | 3701 1688 3674 4285 558 144 14050 | 42306 38708#  # Musulmans boys in the binding (read 16.129), solved from the boys' total. Previous-year total printed 38.708 (the sgt1922 total); the itemised previous-year cells add to 38.699 and the printed carry-overs are inconsistent (views 614-617)
+
+@ primary_private sector=private level=primary cols=cstaff,boys,girls,genprev table=b)_Ecoles_privées
+## views 628 629 pages 126 127
+Tunis | Ecole pratique de commerce | 1 3 » » 3 | 11 6 10 10 3 2 42 | » » » » » » » | 42 40
+Tunis | Cours privés de commerce pour adultes | 3 1 » » 1 | 4 3 25 5 » 3 40 | » » » » » » » | 40 25
+Tunis | Ecole secondaire libre, rue d'Algérie | 11 28 » 1 29 | 373 ? » 22 15 1 416 | » » » » » » » | 416 393
+Tunis | Ecole protestante : garçons | 4 4 » » 4 | 1 » 103 » » » 104 | » » » » » » » | 104 101
+Tunis | Ecole protestante : filles | 4 4 » 1 5 | » » » » » » » | » » 103 » » » 103 | 103 108
+Tunis | Ecole Mixte de Mme Bonhomme | 1 2 » » 2 | 5 ? 3 3 » » 11 | 12 4 4 5 2 » 27 | 38 37
+Tunis | Ecole libre de jeunes filles musulmanes | 14 7 3 13 23 | » » » » » » » | » 420 » » » » 420 | 420 420
+Tunis | Pensionnat de Notre-Dame de Sion | 10 15 » 1 16 | » » » » » » » | 150 5 38 28 9 6 236 | 236 237
+Tunis | Ecole gratuite de Notre-Dame de Sion | 4 4 » » 4 | » » » » » » » | 84 » 6 74 46 4 214 | 214 206
+Tunis | Pensionnat des sœurs de Saint-Joseph | 8 8 » 7 15 | 13 ? 5 11 9 3 44 | 148 15 18 59 17 6 263 | 307 336
+Ariana | Orfanotrofio « Principe di Piemonte » | 5 4 » » 4 | » ? » 71 » » 71 | » » » » » » » | 71 83
+Bizerte | Ecole Umberto Ier | 6 8 » » 8 | 4 ? 33 150 » 2 189 | » » 34 103 » » 137 | 326 278
+Bizerte | Ecole de Mme Médevielle | 1 1 » » 1 | 6 ? » 1 » » 7 | 5 » » 1 » » 6 | 13 9
+Bizerte | Ecole de filles de Notre-Dame de Sion | 7 6 » 6 12 | » » » » » » » | 64 » 3 43 1 5 116 | 116 129
+Carthage | Orphelinat des sœurs de Sainte-Monique (sœurs franciscaines de Marie) | 2 2 » » 2 | » » » » » » » | 21 15 » 18 4 » 58 | 58 39
+Ferryville | Ecole de la Société Nord-Africaine (sœurs du Sacré-Cœur de Marie) | 5 5 » » 5 | 7 3 ? 5 » » 15 | 126 1 » 6 » » 133 | 148 164  # a 3 is printed in the binding between Musulmans and Israélites; the Israélites carry-over (179) puts it under Musulmans
+Le Kef | Ecole Dante Alighieri | 1 » » 3 3 | » ? » 46 » » 46 | » » » 13 » » 13 | 59 28
+Aïn-Moularès | Ecole de M. Carrière | 3 3 » » 3 | 14 ? » 40 » » 54 | 8 » » 27 » » 35 | 89 73
+AREPORTER | A reporter | 90 105 3 32 140 | 438 20 179 364 27 11 1039 | 618 460 206 377 79 21 1761 | 2800 2706
+## views 630 631 pages 128 129
+REPORT | Report | 90 105 3 32 140 | 438 20 179 364 27 11 1039 | 618 460 206 377 79 21 1761 | 2800 2706
+La Manouba | Ecole de Notre-Dame Auxiliatrice | 4 4 » 1 5 | 2 » » » » » 2 | 60 » 1 24 3 » 88 | 90 82
+La Manouba | Collège d'Hulst | 10 7 » 4 11 | » » » » » » » | 50 » » » » » 50 | 50 na  # "Création"
+La Marsa | Orphelinat Perret | 4 3 » 1 4 | 32 ? » 8 2 2 44 | » » » » » » » | 44 37
+Mehdia | Ecole de Mme Pellegrino | 1 1 » 1 2 | » ? » 22 » » 22 | » » » » » » » | 22 20
+Metlaoui | Ecole mixte de la Cie des Phosphates (sœurs de Saint-Joseph) | 4 4 » 1 5 | 25 ? 3 72 4 1 105 | 34 » 2 73 5 5 119 | 224 252
+Redeyef | Ecole mixte de M. Combès | 4 5 » » 5 | 33 ? » 60 » » 93 | 36 » » 52 » » 88 | 181 168
+St-Joseph-de-Thibar | Ecole de filles | 1 1 » » 1 | » ? » » » » 9 | » 13 » » » » 13 | 22 23
+Seillonville | Ecole mixte de Mlle Lemplaire | 1 1 » » 1 | 27 ? » » » » 27 | » » » » » » » | 27 36
+% Ecoles de l'Alliance Israélite (subventionnées)
+Tunis | Garçons : Rue Malta-Srira | 17 18 » 1 19 | 21 1 673 10 » 10 715 | » » » » » » » | 715 714
+Tunis | Garçons : Rue du Tribunal | 20 14 » 4 18 | 35 1 898 27 » 4 965 | » » 45 » » » 45 | 1010 1005
+Tunis | Filles | 21 25 » 3 28 | » » 3 » » » 3 | 18 » 1105 24 » 19 1166 | 1169 1082
+Sfax | Garçons | 5 4 » 2 6 | 2 11 207 » » » 220 | » » 3 » » » 3 | 223 235
+Sfax | Filles | 2 3 » » 3 | » » » » » » » | » » 83 » » » 83 | 83 76
+Sousse | Garçons | 4 2 » 2 4 | » ? 140 » » » 140 | » » » » » » » | 140 152
+TOTAL | Totaux des écoles privées | 188 198# 3 52 252 | 615 42 2103 563 33 28 3384 | 816 473 1445 550 87 45 3416 | 6800 6588  # Maîtres français printed 198; the rows (with the carry-over) add to 197, and 197 + 3 + 52 = 252, the printed staff total. Musulmans and Israélites boys partly in the binding (read 42 and ?.103)
