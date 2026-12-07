@@ -233,7 +233,7 @@ sgt1925,general_c,bpt6k9105650k,324,348,1916,manufactures,Fabrications,colours,C
 sgt1925,general_c,bpt6k9105650k,324,348,1916,manufactures,Fabrications,colours,Couleurs,import,Importation,value,valeur,francs,516019,
 sgt1925,general_c,bpt6k9105650k,324,348,1916,manufactures,Fabrications,compositions,Compositions diverses,export,Exportation,value,valeur,francs,808982,
 sgt1925,general_c,bpt6k9105650k,324,348,1916,manufactures,Fabrications,compositions,Compositions diverses,import,Importation,value,valeur,francs,3750568,
-sgt1925,general_c,bpt6k9105650k,324,348,1916,manufactures,Fabrications,pottery_glass,"Poteries, verres et cristaux",export,Exportation,value,valeur,francs,140527,
+sgt1925,general_c,bpt6k9105650k,324,348,1916,manufactures,Fabrications,pottery_glass,"Poteries, verres et cristaux",export,Exportation,value,valeur,francs,140527,total_mismatch
 sgt1925,general_c,bpt6k9105650k,324,348,1916,manufactures,Fabrications,pottery_glass,"Poteries, verres et cristaux",import,Importation,value,valeur,francs,1211680,
 sgt1925,general_c,bpt6k9105650k,324,348,1916,manufactures,Fabrications,yarns,Fils,export,Exportation,value,valeur,francs,44604,
 sgt1925,general_c,bpt6k9105650k,324,348,1916,manufactures,Fabrications,yarns,Fils,import,Importation,value,valeur,francs,3468590,
@@ -348,7 +348,7 @@ sgt1927,general_c,bpt6k91056510,290,318,1918,vegetal,Matières végétales,dyes_
 sgt1927,general_c,bpt6k91056510,290,318,1918,vegetal,Matières végétales,vegetal_misc,Produits et déchets divers,export,Exportation,value,valeur,francs,2284857,
 sgt1927,general_c,bpt6k91056510,290,318,1918,vegetal,Matières végétales,vegetal_misc,Produits et déchets divers,import,Importation,value,valeur,francs,297672,
 sgt1927,general_c,bpt6k91056510,290,318,1918,vegetal,Matières végétales,beverages,Boissons,export,Exportation,value,valeur,francs,3905860,
-sgt1927,general_c,bpt6k91056510,290,318,1918,vegetal,Matières végétales,beverages,Boissons,import,Importation,value,valeur,francs,2604952,
+sgt1927,general_c,bpt6k91056510,290,318,1918,vegetal,Matières végétales,beverages,Boissons,import,Importation,value,valeur,francs,2604952,total_mismatch
 sgt1927,general_c,bpt6k91056510,290,318,1918,mineral,Matières minérales,stones_fuels,"Marbres, pierres, terres et combustibles minéraux",export,Exportation,value,valeur,francs,24180690,
 sgt1927,general_c,bpt6k91056510,290,318,1918,mineral,Matières minérales,stones_fuels,"Marbres, pierres, terres et combustibles minéraux",import,Importation,value,valeur,francs,30571319,
 sgt1927,general_c,bpt6k91056510,290,318,1918,mineral,Matières minérales,metals,Métaux,export,Exportation,value,valeur,francs,24031268,
@@ -363,7 +363,7 @@ sgt1927,general_c,bpt6k91056510,292,320,1918,manufactures,Fabrications,compositi
 sgt1927,general_c,bpt6k91056510,292,320,1918,manufactures,Fabrications,compositions,Compositions diverses,import,Importation,value,valeur,francs,2923190,
 sgt1927,general_c,bpt6k91056510,292,320,1918,manufactures,Fabrications,pottery_glass,"Poteries, verres et cristaux",export,Exportation,value,valeur,francs,111963,
 sgt1927,general_c,bpt6k91056510,292,320,1918,manufactures,Fabrications,pottery_glass,"Poteries, verres et cristaux",import,Importation,value,valeur,francs,1639091,
-sgt1927,general_c,bpt6k91056510,292,320,1918,manufactures,Fabrications,yarns,Fils,export,Exportation,value,valeur,francs,36258,
+sgt1927,general_c,bpt6k91056510,292,320,1918,manufactures,Fabrications,yarns,Fils,export,Exportation,value,valeur,francs,36258,total_mismatch
 sgt1927,general_c,bpt6k91056510,292,320,1918,manufactures,Fabrications,yarns,Fils,import,Importation,value,valeur,francs,8752813,
 sgt1927,general_c,bpt6k91056510,292,320,1918,manufactures,Fabrications,fabrics,Tissus,export,Exportation,value,valeur,francs,2690169,
 sgt1927,general_c,bpt6k91056510,292,320,1918,manufactures,Fabrications,fabrics,Tissus,import,Importation,value,valeur,francs,59701814,
@@ -409,7 +409,7 @@ sgt1927,general_c,bpt6k91056510,290,318,1919,vegetal,Matières végétales,fibre
 sgt1927,general_c,bpt6k91056510,290,318,1919,vegetal,Matières végétales,fibres,"Filaments, tiges et fruits à ouvrer",import,Importation,value,valeur,francs,604318,
 sgt1927,general_c,bpt6k91056510,290,318,1919,vegetal,Matières végétales,dyes_tannins,Teintures et tanins,export,Exportation,value,valeur,francs,522017,
 sgt1927,general_c,bpt6k91056510,290,318,1919,vegetal,Matières végétales,dyes_tannins,Teintures et tanins,import,Importation,value,valeur,francs,1822275,
-sgt1927,general_c,bpt6k91056510,290,318,1919,vegetal,Matières végétales,vegetal_misc,Produits et déchets divers,export,Exportation,value,valeur,francs,2780995,
+sgt1927,general_c,bpt6k91056510,290,318,1919,vegetal,Matières végétales,vegetal_misc,Produits et déchets divers,export,Exportation,value,valeur,francs,2780995,total_mismatch
 sgt1927,general_c,bpt6k91056510,290,318,1919,vegetal,Matières végétales,vegetal_misc,Produits et déchets divers,import,Importation,value,valeur,francs,868272,
 sgt1927,general_c,bpt6k91056510,290,318,1919,vegetal,Matières végétales,beverages,Boissons,export,Exportation,value,valeur,francs,9156283,
 sgt1927,general_c,bpt6k91056510,290,318,1919,vegetal,Matières végétales,beverages,Boissons,import,Importation,value,valeur,francs,2506113,

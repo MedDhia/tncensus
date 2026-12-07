@@ -649,7 +649,7 @@ sgt1925,navigation_a,bpt6k9105650k,467,491,1925,Tunis-Goulette,exits,Sorties,ton
 sgt1925,navigation_a,bpt6k9105650k,467,491,1925,Tunis-Goulette,exits,Sorties,goods,Tonnes de marchandises,tonnes,1424755,
 sgt1925,navigation_a,bpt6k9105650k,467,491,1925,Tunis-Goulette,exits,Sorties,passengers,Passagers,persons,51927,
 sgt1925,navigation_a,bpt6k9105650k,467,491,1925,Tunis-Goulette,exits,Sorties,livestock,Têtes de bétail,head,64561,
-sgt1925,navigation_a,bpt6k9105650k,466,490,1925,Sousse,entries,Entrées,ships,Nombre de navires,ships,569,
+sgt1925,navigation_a,bpt6k9105650k,466,490,1925,Sousse,entries,Entrées,ships,Nombre de navires,ships,569,total_mismatch
 sgt1925,navigation_a,bpt6k9105650k,466,490,1925,Sousse,entries,Entrées,tonnage,Tonneaux de jauge,tons register,294624,
 sgt1925,navigation_a,bpt6k9105650k,466,490,1925,Sousse,entries,Entrées,goods,Tonnes de marchandises,tonnes,34787,
 sgt1925,navigation_a,bpt6k9105650k,466,490,1925,Sousse,entries,Entrées,passengers,Passagers,persons,156,
@@ -1084,7 +1084,7 @@ sgt1927,navigation_a,bpt6k91056510,434,462,1927,Bizerte,entries,Entrées,tonnage
 sgt1927,navigation_a,bpt6k91056510,434,462,1927,Bizerte,entries,Entrées,goods,Tonnes de marchandises,tonnes,167985,
 sgt1927,navigation_a,bpt6k91056510,434,462,1927,Bizerte,entries,Entrées,passengers,Passagers,persons,10184,
 sgt1927,navigation_a,bpt6k91056510,434,462,1927,Bizerte,entries,Entrées,livestock,Têtes de bétail,head,38,
-sgt1927,navigation_a,bpt6k91056510,435,463,1927,Bizerte,exits,Sorties,ships,Nombre de navires,ships,600,
+sgt1927,navigation_a,bpt6k91056510,435,463,1927,Bizerte,exits,Sorties,ships,Nombre de navires,ships,600,total_mismatch
 sgt1927,navigation_a,bpt6k91056510,435,463,1927,Bizerte,exits,Sorties,tonnage,Tonneaux de jauge,tons register,472801,
 sgt1927,navigation_a,bpt6k91056510,435,463,1927,Bizerte,exits,Sorties,goods,Tonnes de marchandises,tonnes,236305,
 sgt1927,navigation_a,bpt6k91056510,435,463,1927,Bizerte,exits,Sorties,passengers,Passagers,persons,11920,
@@ -1117,14 +1117,14 @@ sgt1927,navigation_a,bpt6k91056510,434,462,1927,Mahdia,entries,Entrées,livestoc
 sgt1927,navigation_a,bpt6k91056510,435,463,1927,Mahdia,exits,Sorties,ships,Nombre de navires,ships,254,
 sgt1927,navigation_a,bpt6k91056510,435,463,1927,Mahdia,exits,Sorties,tonnage,Tonneaux de jauge,tons register,19008,
 sgt1927,navigation_a,bpt6k91056510,435,463,1927,Mahdia,exits,Sorties,goods,Tonnes de marchandises,tonnes,14717,
-sgt1927,navigation_a,bpt6k91056510,435,463,1927,Mahdia,exits,Sorties,passengers,Passagers,persons,167,
+sgt1927,navigation_a,bpt6k91056510,435,463,1927,Mahdia,exits,Sorties,passengers,Passagers,persons,167,total_mismatch
 sgt1927,navigation_a,bpt6k91056510,435,463,1927,Mahdia,exits,Sorties,livestock,Têtes de bétail,head,0,
 sgt1927,navigation_a,bpt6k91056510,434,462,1927,Houmt-Souk,entries,Entrées,ships,Nombre de navires,ships,678,
-sgt1927,navigation_a,bpt6k91056510,434,462,1927,Houmt-Souk,entries,Entrées,tonnage,Tonneaux de jauge,tons register,89064,
+sgt1927,navigation_a,bpt6k91056510,434,462,1927,Houmt-Souk,entries,Entrées,tonnage,Tonneaux de jauge,tons register,89064,total_mismatch
 sgt1927,navigation_a,bpt6k91056510,434,462,1927,Houmt-Souk,entries,Entrées,goods,Tonnes de marchandises,tonnes,11677,
 sgt1927,navigation_a,bpt6k91056510,434,462,1927,Houmt-Souk,entries,Entrées,passengers,Passagers,persons,2855,
 sgt1927,navigation_a,bpt6k91056510,434,462,1927,Houmt-Souk,entries,Entrées,livestock,Têtes de bétail,head,373,
-sgt1927,navigation_a,bpt6k91056510,435,463,1927,Houmt-Souk,exits,Sorties,ships,Nombre de navires,ships,667,
+sgt1927,navigation_a,bpt6k91056510,435,463,1927,Houmt-Souk,exits,Sorties,ships,Nombre de navires,ships,667,total_mismatch
 sgt1927,navigation_a,bpt6k91056510,435,463,1927,Houmt-Souk,exits,Sorties,tonnage,Tonneaux de jauge,tons register,83940,
 sgt1927,navigation_a,bpt6k91056510,435,463,1927,Houmt-Souk,exits,Sorties,goods,Tonnes de marchandises,tonnes,3494,
 sgt1927,navigation_a,bpt6k91056510,435,463,1927,Houmt-Souk,exits,Sorties,passengers,Passagers,persons,2806,
@@ -1197,7 +1197,7 @@ sgt1927,navigation_a,bpt6k91056510,434,462,1927,Aghir,entries,Entrées,livestock
 sgt1927,navigation_a,bpt6k91056510,435,463,1927,Aghir,exits,Sorties,ships,Nombre de navires,ships,256,
 sgt1927,navigation_a,bpt6k91056510,435,463,1927,Aghir,exits,Sorties,tonnage,Tonneaux de jauge,tons register,1654,
 sgt1927,navigation_a,bpt6k91056510,435,463,1927,Aghir,exits,Sorties,goods,Tonnes de marchandises,tonnes,340,
-sgt1927,navigation_a,bpt6k91056510,435,463,1927,Aghir,exits,Sorties,passengers,Passagers,persons,509,
+sgt1927,navigation_a,bpt6k91056510,435,463,1927,Aghir,exits,Sorties,passengers,Passagers,persons,509,total_mismatch
 sgt1927,navigation_a,bpt6k91056510,435,463,1927,Aghir,exits,Sorties,livestock,Têtes de bétail,head,39,
 sgt1927,navigation_a,bpt6k91056510,434,462,1927,La Chebba,entries,Entrées,ships,Nombre de navires,ships,134,
 sgt1927,navigation_a,bpt6k91056510,434,462,1927,La Chebba,entries,Entrées,tonnage,Tonneaux de jauge,tons register,1035,

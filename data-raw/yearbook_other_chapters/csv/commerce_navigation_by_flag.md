@@ -24,8 +24,8 @@ Selection: each edition prints a single year; no overlap.
 - `year`: year of the movement (not printed in the heading; the reference year of the edition, confirmed by c) sur le littoral)
 - `ship_flag`: flag (nationality) of the ships, English code
 - `ship_flag_fr`: pavillon as printed
-- `propulsion`: `steam`, `sail`, `mixed`
-- `propulsion_fr`: vapeurs, voiliers, mixtes (as printed)
+- `propulsion`: `steam`, `sail`, `mixed`; `all` for a flag printed on one line (sgt1927)
+- `propulsion_fr`: vapeurs, voiliers, mixtes (as printed); ensemble (no split printed)
 - `movement`: `entries` or `exits`
 - `movement_fr`: as printed
 - `measure`: `ships`, `tonnage`, `goods`, `passengers`, `livestock`
@@ -34,13 +34,15 @@ Selection: each edition prints a single year; no overlap.
 - `value`: as printed (» stored as 0)
 - `flag`: empty or `total_mismatch` (see notes)
 
-Movement of ships by flag (pavillon, in order of importance) and propulsion (vapeurs = steam, voiliers = sail, mixtes = mixed): ships, register tonnage, tonnes of goods, passengers, head of livestock, entries and exits. Only the flag / propulsion lines printed are stored (27 lines in sgt1922, 35 in sgt1923, 36 in sgt1924; a line printed with » throughout, e.g. Canadien entries 1924, is stored as 0). The *Entrées et sorties réunies* block and the TOTAUX are checks only; the TOTAUX are also compared with those of a) par port.
+Movement of ships by flag (pavillon, in order of importance) and propulsion (vapeurs = steam, voiliers = sail, mixtes = mixed): ships, register tonnage, tonnes of goods, passengers, head of livestock, entries and exits. Only the flag / propulsion lines printed are stored (27 lines in sgt1922, 35 in sgt1923, 36 in sgt1924, 26 in sgt1925, 25 in sgt1926, 28 in sgt1927; a line printed with » throughout, e.g. Canadien entries 1924, is stored as 0). The *Entrées et sorties réunies* block and the TOTAUX are checks only; the TOTAUX are also compared with those of a) par port.
 
-Year: not printed; the reference year of each edition (1922, 1923, 1924), as for a) par port. No overlap between editions.
+Labels: sgt1922-1924 print the flags as adjectives (Français, Italien, Anglais ...), sgt1925-1927 as country names (France, Italie, Grande-Bretagne ...; sgt1927 heads the table *Par puissances*); `ship_flag_fr` keeps the printed form and `ship_flag` one code for both. sgt1927 splits only Italie, France, Espagne and Tunisie by propulsion and prints every other flag on one line, stored with propulsion `all` (`propulsion_fr` *ensemble*).
 
-Gutter: the entries livestock column lies against the binding; every cell read on the crop and equal to combined minus exits.
+Year: not printed; the reference year of each edition (1922 to 1927), as for a) par port. No overlap between editions.
 
-Explanation of the failed checks (every cell re-read on a zoomed native-resolution crop): (i) sgt1922 prints 9.092 as the entries ships TOTAUX, against 9.062 for the sum of the lines, the TOTAUX of a) par port and combined (18.038) - exits (8.976): a misprinted total (not stored). (ii) sgt1924 prints 3.818.475 as the combined tonnage of French steamers, for 2.818.475 = entries + exits, and the combined TOTAUX agrees with 2.818.475: a misprint in the combined block (not stored). (iii) the remaining failures locate six misprinted sgt1922 cells, flagged `total_mismatch`: Italien.mixtes E.tonnage: printed 8.534; combined - exits and the column TOTAUX give 6.534; Italien.voiliers S.passengers: printed 667; combined - entries gives 657 (column TOTAUX agrees with the next two corrections); Tunisien.voiliers S.passengers: printed 3.452; combined - entries gives 8.452 (with the previous cell the column TOTAUX 68.349 is reached); Yougo-Slave.vapeurs S.tonnage: printed 58.216; combined - entries and the column TOTAUX give 68.216; Suédois.vapeurs S.goods: printed 14.184; combined - entries gives 14.180; Japonais.vapeurs S.goods: printed 14.726; combined - entries gives 14.720 (with the previous cell the column TOTAUX 3.015.888 is reached).
+Gutter: the entries livestock column lies against the binding; every cell read on the crop and equal to combined minus exits. sgt1925: the combined livestock 11 of France voiliers is printed half a line low (between France voiliers and Italie vapeurs) and belongs to France voiliers.
+
+Explanation of the failed checks (every cell re-read on a zoomed native-resolution crop): (i) sgt1922 prints 9.092 as the entries ships TOTAUX, against 9.062 for the sum of the lines, the TOTAUX of a) par port and combined (18.038) - exits (8.976): a misprinted total (not stored). (ii) sgt1924 prints 3.818.475 as the combined tonnage of French steamers, for 2.818.475 = entries + exits, and the combined TOTAUX agrees with 2.818.475: a misprint in the combined block (not stored). (iii) the remaining failures of sgt1922-1924 locate six misprinted sgt1922 cells, flagged `total_mismatch`, and those of sgt1925-1927 three more (line check and column check failing by the same amount): sgt1922 Italien.mixtes E.tonnage: printed 8.534; combined - exits and the column TOTAUX give 6.534; sgt1922 Italien.voiliers S.passengers: printed 667; combined - entries gives 657 (column TOTAUX agrees with the next two corrections); sgt1922 Tunisien.voiliers S.passengers: printed 3.452; combined - entries gives 8.452 (with the previous cell the column TOTAUX 68.349 is reached); sgt1922 Yougo-Slave.vapeurs S.tonnage: printed 58.216; combined - entries and the column TOTAUX give 68.216; sgt1922 Suédois.vapeurs S.goods: printed 14.184; combined - entries gives 14.180; sgt1922 Japonais.vapeurs S.goods: printed 14.726; combined - entries gives 14.720 (with the previous cell the column TOTAUX 3.015.888 is reached); sgt1925 Italie.mixtes E.ships: printed 2; combined - exits (17 - 8) and the column TOTAUX (9.782) give 9; sgt1927 Tunisie.vapeurs S.ships: printed 250; combined - entries (508 - 257) and the column TOTAUX (9.325) give 251; sgt1927 Japon.ensemble S.tonnage: printed 78.382; combined - entries (36.764 - 18.382) and the column TOTAUX (4.377.597) give 18.382. (iv) misprints in the combined block (not stored): sgt1926 Finlande vapeurs combined goods 5.869 (clear on a zoomed crop) for entries » + exits 5.860, hence the combined TOTAUX (4.583.889) 9 below the lines; sgt1927 France vapeurs combined passengers 892 and livestock 764, evidently truncated (entries + exits = 89.280 and 3.764, and the combined TOTAUX 145.439 and 22.953 agree with the full figures). (v) sgt1927 Italie voiliers combined goods 75.743 against entries + exits 75.745 and Japon combined goods 21.355 against 21.353: the two offset in the combined TOTAUX; not located, nothing flagged.
 
 Survey of the whole chapter: `commerce_survey.md`.
 
@@ -82,7 +84,7 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
-- Flagged cells: total_mismatch: 6.
+- Flagged cells: total_mismatch: 9.
 
   - sgt1922 p.407 1922 italy / sail / exits / passengers / persons = 667 (total_mismatch)
   - sgt1922 p.406 1922 italy / mixed / entries / tonnage / tons register = 8534 (total_mismatch)
@@ -90,6 +92,9 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1922 p.407 1922 tunisia / sail / exits / passengers / persons = 3452 (total_mismatch)
   - sgt1922 p.407 1922 sweden / steam / exits / goods / tonnes = 14184 (total_mismatch)
   - sgt1922 p.407 1922 japan / steam / exits / goods / tonnes = 14726 (total_mismatch)
+  - sgt1925 p.468 1925 italy / mixed / entries / ships / ships = 2 (total_mismatch)
+  - sgt1927 p.437 1927 tunisia / steam / exits / ships / ships = 250 (total_mismatch)
+  - sgt1927 p.437 1927 japan / all / exits / tonnage / tons register = 78382 (total_mismatch)
 
 ## Image versus OCR
 

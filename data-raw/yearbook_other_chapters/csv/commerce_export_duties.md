@@ -4,7 +4,7 @@
 
 Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 272, f296; sgt1923 (`bpt6k9105649x`): p. 272, f786; sgt1924 (`bpt6k9105649x`): p. 272, f1290; sgt1925 (`bpt6k9105650k`): p. 334, f358; sgt1926 (`bpt6k9105650k`): p. 304, f868; sgt1927 (`bpt6k91056510`): p. 302, f330, p. 303, f331.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 272, f296; sgt1923 (`bpt6k9105649x`): p. 272, f786; sgt1924 (`bpt6k9105649x`): p. 272, f1290; sgt1925 (`bpt6k9105650k`): p. 334, f358; sgt1926 (`bpt6k9105650k`): p. 304, f868, p. 305, f869; sgt1927 (`bpt6k91056510`): p. 302, f330, p. 303, f331.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
@@ -12,7 +12,7 @@ Rows: 768. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 19
 
 Unit: francs with centimes (current values). value_type: francs.
 
-Selection (SPEC_ADDENDUM rule 4): each edition prints the last ten years; each year is stored once, from the latest edition printing it legibly (1913 from sgt1922, 1914 from sgt1923, 1915-1924 from sgt1924); every other printing of the same cell is compared and the differences listed below.
+Selection (SPEC_ADDENDUM rule 4): each edition prints the last ten years; each year is stored once, from the latest edition printing it legibly (1913 from sgt1922, 1914 from sgt1923, 1915 from sgt1924, 1916 from sgt1925, 1917 from sgt1926, 1918-1927 from sgt1927); every other printing of the same cell is compared and the differences listed below.
 
 ## Columns
 
@@ -33,11 +33,13 @@ Selection (SPEC_ADDENDUM rule 4): each edition prints the last ten years; each y
 
 Export duties collected (droits de sortie perçus, exportation) by product line, including the duties on parcel post (Colis postaux) and the exit tax on young horses. Francs with centimes; printed » stored as 0. The TOTAL and the three averages (*Moyenne des années*) are not stored; the TOTAL was used as a check. Total export duties by year = sum of the stored rows.
 
-Lines: sgt1922 and sgt1923 print 26 lines; sgt1924 prints 40, adding 14 lines (poultry, salted and canned meat, eggs, condensed milk pure and sweetened, potatoes, pulses, fresh and dried fruit, charcoal, other common wood, fresh vegetables, fodder) that are » in every year before 1924, and renames *Beurres et fromages* to *Beurre, fromages et graisses*. Under rule 4 every year 1915-1924 comes from sgt1924, so the added lines carry 0 (as printed) for 1915-1923; 1913 and 1914 have only the 26 lines (the added lines are absent, not zero). The animal lines refer to the decrees of 12 June and 28 August 1920 (duties on beasts of burden exported to foreign countries).
+Lines: sgt1922 and sgt1923 print 26 lines; sgt1924 prints 40, adding 14 lines (poultry, salted and canned meat, eggs, condensed milk pure and sweetened, potatoes, pulses, fresh and dried fruit, charcoal, other common wood, fresh vegetables, fodder) that are » in every year before 1924, and renames *Beurres et fromages* to *Beurre, fromages et graisses*. sgt1925 prints 42 lines (adding *Essences résineuses* and *Autres produits*), sgt1926 44 (adding *Autres produits et dépouilles d'animaux* and *Denrées coloniales*), sgt1927 59 (adding *Porcelets*, *Volailles et pigeons morts*, *Thon salé*, *Thon à l'huile*, *Boutargues*, *Poissons secs, salés ou fumés*, *Poissons conservés ou marinés*, *Langoustes*, *Dattes degla*, *Dattes autres*, *Piment*, *Sel marin* and three *Colis postaux* lines: Dattes degla, Dattes autres, Autres produits); each added line is printed » for the years before its first figure. Under rule 4 each year comes with the line set of the edition it is taken from: 1913 and 1914 have the 26 lines of sgt1922-1923, 1915 the 40 of sgt1924, 1916 the 42 of sgt1925, 1917 the 44 of sgt1926 and 1918-1927 the 59 of sgt1927 (a line absent from an edition is absent, not zero, for the years taken from it). The animal lines refer to the decrees of 12 June and 28 August 1920 (duties on beasts of burden exported to foreign countries).
 
-Gutter: sgt1922 f296, the last digits of the 1916 TOTAL (`?`); sgt1923 f786, the 1917 column loses its centimes on every non-zero line (`?`), and f787 the 1918 column loses leading digits on five lines and the TOTAL (`?`). Illegible printings (20 cells) are not compared; sgt1924 is legible throughout.
+Gutter: sgt1922 f296, the last digits of the 1916 TOTAL (`?`); sgt1923 f786, the 1917 column loses its centimes on every non-zero line (`?`), and f787 the 1918 column loses leading digits on five lines and the TOTAL (`?`). Illegible printings (20 cells) are not compared; sgt1924 is legible throughout, as are sgt1925-1927 (the 1919 centimes of sgt1925 f358, the 1920 column of sgt1926 f868, where *Poissons frais* and *Huiles de grignons* lose the right half of their last digit, read 0, and the 1921 centimes of sgt1927 f330 lie against the gutter; each column adds to its TOTAL).
 
-Explanation of the failed checks (cells re-read on native-resolution crops; the same figures in every edition printing the year): 1918, the lines exceed the TOTAL (707.645,24) by 0,05; 1922, they fall 3,00 short of the TOTAL (3.412.803,27); neither is located. 1924 (sgt1924 only): the lines sum to 2.056.475,22 against a TOTAL of 2.056.675,96 (200,74 short); the printed 1920-1924 averages are themselves inconsistent on several lines (e.g. camels, large hides, dried fruit, fodder) and do not locate the gap; nothing flagged. sgt1925 reprints 1924.
+*Autres produits*: sgt1925 and sgt1926 print 1,62 (1925) and 2,82 (1926) on a line *Autres produits* set below the *Colis postaux* brace (coded `other_products`). sgt1927 prints two lines, *Autres produits* (`other_products`, 232,23 in 1927 and » before) and *Colis postaux : Autres produits* (`parcels_other`), and carries the 1,62 and 2,82 on the parcel-post line; the TOTALs are unchanged. The overlap differences on `other_products` 1925 and 1926 are this reattribution; rule 4 keeps the sgt1927 lines (1,62 and 2,82 under `parcels_other`, 0 under `other_products`).
+
+Explanation of the failed checks (cells re-read on native-resolution crops; the same figures in every edition printing the year): 1918, the lines exceed the TOTAL (707.645,24) by 0,05 (sgt1922, sgt1924-1927; sgt1923 illegible); 1922, they fall 3,00 short of the TOTAL (3.412.803,27; all six editions); neither is located. 1924 (sgt1924-1926): the lines sum to 2.056.475,22 against a TOTAL of 2.056.675,96 (200,74 short); the printed 1920-1924 averages are themselves inconsistent on several lines (e.g. camels, large hides, dried fruit, fodder) and do not locate the gap; nothing flagged. sgt1927 prints *Ouvrages de sparterie* 1924 as 24.613,02 (re-read on a 3x crop) where sgt1924-1926 print 24.616,02, widening the gap to 203,74: a lone outlier against three identical printings, passed over (`PASS_OVER`); the cell is stored from sgt1926. 1926 (sgt1926 and sgt1927): the lines exceed the TOTAL (7.616.420,77) by 0,09 in sgt1926 and 0,10 in sgt1927, whose *Olives fraîches* reads 158,96 against 158,95; neither printing closes the column, so rule 4 keeps the sgt1927 cell; not located. 1925 and 1927 are exact.
 
 Survey of the whole chapter: `commerce_survey.md`.
 
@@ -65,17 +67,15 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1927 p.303 (f331) export_duties 1924: sum of lines = TOTAL: cells give 2056472.22, printed 2056675.96 (difference 203.74)
   - sgt1927 p.303 (f331) export_duties 1926: sum of lines = TOTAL: cells give 7616420.87, printed 7616420.77 (difference -0.10)
 
-- Overlapping printings: 1582 cell comparisons with other editions printing the same cell; 7 differences.
+- Overlapping printings: 1582 cell comparisons with other editions printing the same cell; 5 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
-| 1924 / basketry | sgt1924 | 24616.02 | sgt1927 | 24613.02 |
-| 1924 / basketry | sgt1925 | 24616.02 | sgt1927 | 24613.02 |
-| 1924 / basketry | sgt1926 | 24616.02 | sgt1927 | 24613.02 |
 | 1925 / other_products | sgt1925 | 1.62 | sgt1927 | 0 |
 | 1925 / other_products | sgt1926 | 1.62 | sgt1927 | 0 |
 | 1926 / olives_fresh | sgt1926 | 158.95 | sgt1927 | 158.96 |
 | 1926 / other_products | sgt1926 | 2.82 | sgt1927 | 0 |
+| 1924 / basketry | sgt1927 | 24613.02 | sgt1926 | 24616.02 |
 
 - Flagged cells: none.
 

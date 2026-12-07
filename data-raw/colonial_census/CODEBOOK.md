@@ -299,9 +299,9 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`agriculture_olive`](#agriculture_olive) | olive | by edition | 1,234 | count | Olive trees by caïdat (unproductive and wild, young untaxed, taxed) |
 | [`mutuality_insurance`](#mutuality_insurance) | ins_accident;ins_accident_work;ins_fire;ins_hail;ins_hail_constitution | by edition | 1,080 | mixed | Agricultural mutual insurance: policies, insured values, contributions, subsidies, claims and costs by level of the mutual system (local caisses, regional caisse, reinsurers), fire, hail and accident branches, by year (1913-1935) |
 | [`mutuality_office_credit_agricole`](#mutuality_office_credit_agricole) | office_operations;office_resources | by edition | 58 | francs | Public office for indigenous agricultural credit: resources (endowments, subsidies, loans, sales of State land) and operations (medium- and short-term credit), by year (1925-1934) |
-| [`commerce_trade_by_class`](#commerce_trade_by_class) | general_b | by edition | 96 | francs | General information: imports and exports by class of products (value in francs) |
-| [`commerce_trade_by_category`](#commerce_trade_by_category) | general_c | by edition | 768 | francs | General information: imports and exports by category of products (value in francs) |
-| [`commerce_trade_by_origin_group`](#commerce_trade_by_origin_group) | general_d | by edition | 192 | francs | General information: products by country group of provenance and destination (value in francs) |
+| [`commerce_trade_by_class`](#commerce_trade_by_class) | general_b | by edition | 120 | francs | General information: imports and exports by class of products (value in francs) |
+| [`commerce_trade_by_category`](#commerce_trade_by_category) | general_c | by edition | 960 | francs | General information: imports and exports by category of products (value in francs) |
+| [`commerce_trade_by_origin_group`](#commerce_trade_by_origin_group) | general_d | by edition | 240 | francs | General information: products by country group of provenance and destination (value in francs) |
 | [`agriculture_dates`](#agriculture_dates) | dates | by edition | 528 | count | Date palms (canoun) by caïdat and age, degla and common, at 1 November |
 | [`agriculture_animals`](#agriculture_animals) | animals | by edition | 4,336 | count | Livestock by species, contrôle civil and caïdat (European-owned, indigenous-owned, total) |
 | [`mutuality_provident_societies`](#mutuality_provident_societies) | prev | by edition | 445 | francs | Indigenous (Tunisian) provident societies: loans by type, loans cancelled, recoveries by type and loans outstanding, by year (1913-1939) |
@@ -321,36 +321,38 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`research_school_enrolment`](#research_school_enrolment) | school_enrolment | by edition | 99 | count | Colonial school of agriculture: enrolment by school year (regular students in first and second year, auditors) |
 | [`research_school_origin`](#research_school_origin) | school_origin | by edition | 190 | count | Colonial school of agriculture (Tunis): students entering the school, by place of origin |
 | [`research_school_promotions`](#research_school_promotions) | school_promotions | by edition | 165 | count | Colonial school of agriculture: regular students and diplomas by promotion |
-| [`commerce_trade_by_country`](#commerce_trade_by_country) | general_e | by edition | 696 | francs | General information: trade with the different countries (value in francs) |
-| [`commerce_customs_duties`](#commerce_customs_duties) | general_f | by edition | 420 | francs | General information: import duties collected, by category of products |
-| [`commerce_export_duties`](#commerce_export_duties) | export_duties | by edition | 452 | francs | Export duties collected, by product |
+| [`commerce_trade_by_country`](#commerce_trade_by_country) | general_e | by edition | 870 | francs | General information: trade with the different countries (value in francs) |
+| [`commerce_customs_duties`](#commerce_customs_duties) | general_f | by edition | 525 | francs | General information: import duties collected, by category of products |
+| [`commerce_export_duties`](#commerce_export_duties) | export_duties | by edition | 768 | francs | Export duties collected, by product |
 | [`mutuality_balance_sheets`](#mutuality_balance_sheets) | bilan;pl | by edition | 365 | francs | Balance sheets of the Banque populaire française de Tunisie (with its profit and loss account), the Coopérative tunisienne de crédit and the consumers' cooperative « La Maison Française », sgt1926-sgt1930 |
 | [`labour_early_accidents_nationality`](#labour_early_accidents_nationality) | acc_nat | by edition | 156 | count | Industrial accidents by occupation and nationality of the victim, sgt1922-sgt1924 |
 | [`labour_early_accidents_outcome`](#labour_early_accidents_outcome) | acc_sev | by edition | 117 | count | Industrial accidents by occupation and outcome (deaths, incapacity over / under one month), sgt1922-sgt1924 |
 | [`labour_early_accidents_causes`](#labour_early_accidents_causes) | acc_cause | by edition | 585 | count | Industrial accidents by occupation and material cause, sgt1922-sgt1924 |
-| [`commerce_navigation_by_port`](#commerce_navigation_by_port) | navigation_a | by edition | 630 | mixed | Navigation: movement of ships, by port |
-| [`commerce_navigation_by_flag`](#commerce_navigation_by_flag) | navigation_b | by edition | 980 | mixed | Navigation: movement of ships, by flag |
-| [`commerce_navigation_yearly`](#commerce_navigation_yearly) | navigation_c | by edition | 72 | mixed | Navigation: shipping on the coast, goods and passengers, by year |
-| [`commerce_cabotage`](#commerce_cabotage) | navigation_d | by edition | 150 | mixed | Navigation: coastal trade, by port of dispatch and destination |
-| [`commerce_fisheries`](#commerce_fisheries) | fisheries | by edition | 252 | mixed | Sea fisheries, by nationality and type of fishing |
-| [`commerce_slaughter_by_commune`](#commerce_slaughter_by_commune) | slaughter | by edition | 1,298 | count | Consumption: animals slaughtered, by commune |
-| [`commerce_cereals_balance`](#commerce_cereals_balance) | cereals | by edition | 252 | mixed | Cereals: imports and exports by commercial campaign |
-| [`commerce_cereals_stocks`](#commerce_cereals_stocks) | cereals_consumption;cereals_stocks | by edition | 258 | mixed | Cereals: available stocks and average consumption |
+| [`commerce_navigation_by_port`](#commerce_navigation_by_port) | navigation_a | by edition | 1,260 | mixed | Navigation: movement of ships, by port |
+| [`commerce_navigation_by_flag`](#commerce_navigation_by_flag) | navigation_b | by edition | 1,770 | mixed | Navigation: movement of ships, by flag |
+| [`commerce_navigation_yearly`](#commerce_navigation_yearly) | navigation_c | by edition | 90 | mixed | Navigation: shipping on the coast, goods and passengers, by year |
+| [`commerce_cabotage`](#commerce_cabotage) | navigation_d | by edition | 300 | mixed | Navigation: coastal trade, by port of dispatch and destination |
+| [`commerce_fisheries`](#commerce_fisheries) | fisheries | by edition | 522 | mixed | Sea fisheries, by nationality and type of fishing |
+| [`commerce_slaughter_by_commune`](#commerce_slaughter_by_commune) | slaughter | by edition | 2,690 | count | Consumption: animals slaughtered, by commune |
+| [`commerce_cereals_balance`](#commerce_cereals_balance) | cereals | by edition | 315 | mixed | Cereals: imports and exports by commercial campaign |
+| [`commerce_cereals_stocks`](#commerce_cereals_stocks) | cereals_consumption;cereals_stocks | by edition | 336 | mixed | Cereals: available stocks and average consumption |
 | [`meteo_rainfall_monthly`](#meteo_rainfall_monthly) | rainfall_solar_year | by edition | 36,060 | millimetres | Rainfall record: total rainfall in millimetres by station and month (solar year) |
 | [`meteo_rain_days`](#meteo_rain_days) | rainfall_solar_year | by edition | 36,060 | count | Rainfall record: number of rainy days by station and month (solar year) |
-| [`commerce_oil_wine_balance`](#commerce_oil_wine_balance) | oil_wine_consumption;oil_wine_stocks;oil_wine_trade | by edition | 156 | mixed | Olive oil and wine: imports and exports by commercial campaign, available stocks and average consumption |
+| [`commerce_oil_wine_balance`](#commerce_oil_wine_balance) | oil_wine_consumption;oil_wine_stocks;oil_wine_trade | by edition | 204 | mixed | Olive oil and wine: imports and exports by commercial campaign, available stocks and average consumption |
 | [`meteo_rainfall_season`](#meteo_rainfall_season) | rainfall_agricultural_year | by edition | 8,964 | millimetres | Rainfall of the agricultural year: total rainfall by season and station |
-| [`commerce_prices`](#commerce_prices) | prices_animal_products;prices_cereals;prices_live;prices_oils;prices_retail;prices_wine | by edition | 4,032 | francs | Market prices (mercuriales): monthly minimum, maximum and average prices |
-| [`commerce_bonded_warehouses`](#commerce_bonded_warehouses) | warehouses_a;warehouses_b;warehouses_c | by edition | 1,040 | mixed | General (bonded) warehouses: movement of goods at Tunis, Sousse and Sfax |
+| [`commerce_prices`](#commerce_prices) | prices_animal_products;prices_cereals;prices_live;prices_oils;prices_retail;prices_wine | by edition | 7,812 | francs | Market prices (mercuriales): monthly minimum, maximum and average prices |
+| [`commerce_bonded_warehouses`](#commerce_bonded_warehouses) | warehouses_a;warehouses_b;warehouses_c | by edition | 1,976 | mixed | General (bonded) warehouses: movement of goods at Tunis, Sousse and Sfax |
 | [`meteo_climate`](#meteo_climate) | climate_essentials | by edition | 6,187 | mixed | Essential climatological data of the main Tunisian regions: rainfall, temperatures and winds by station |
 | [`meteo_means`](#meteo_means) | rainfall_means | by edition | 4,766 | millimetres | Mean monthly, seasonal and annual rainfall by station and period |
-| [`commerce_weights_measures`](#commerce_weights_measures) | weights_a;weights_b;weights_c | by edition | 368 | mixed | Weights and measures: first and periodic verification of instruments |
-| [`commerce_chemistry_lab`](#commerce_chemistry_lab) | chemistry | by edition | 842 | count | Chemistry laboratory: analyses made, by nature of sample and service |
+| [`commerce_weights_measures`](#commerce_weights_measures) | weights_a;weights_b;weights_c | by edition | 653 | mixed | Weights and measures: first and periodic verification of instruments |
+| [`commerce_chemistry_lab`](#commerce_chemistry_lab) | chemistry | by edition | 1,094 | count | Chemistry laboratory: analyses made, by nature of sample and service |
 | [`meteo_temperature_means`](#meteo_temperature_means) | temperature_means | by edition | 2,200 | celsius | Mean and extreme temperatures by month, season and year, 1901-1925, by station |
 | [`meteo_humidity_means`](#meteo_humidity_means) | humidity_means | by edition | 1,581 | percent | Relative humidity: mean and extremes by month, season and year, 1901-1925, by station |
 | [`meteo_rain_by_wind`](#meteo_rain_by_wind) | manoubia_rain_by_wind | by edition | 288 | mixed | Tunis (Manoubia) central station, 1929: rainfall and rainy-wind frequency by wind direction and month, and dominant wind direction on days without rain |
-| [`commerce_country_products`](#commerce_country_products) | country_products | by edition | 8,276 | mixed | Trade with the principal countries of provenance and destination, by product (quantity and value) |
+| [`commerce_country_products`](#commerce_country_products) | country_products | by edition | 10,334 | mixed | Trade with the principal countries of provenance and destination, by product (quantity and value) |
 | [`justice_hearing_schedule`](#justice_hearing_schedule) | hearing_schedule | by edition | 382 | count | Regular and itinerant hearings of the justices of the peace under the courts of Tunis and Sousse |
+| [`commerce_product_trade`](#commerce_product_trade) | principal_products_ab | by edition | 2,920 | mixed | Trade in the principal products: imports and exports by calendar year (quantity; value in francs) |
+| [`commerce_product_trade_by_country`](#commerce_product_trade_by_country) | principal_products_c | by edition | 7,720 | count | Trade in the principal products: imports and exports by country of provenance and destination (quantity) |
 
 ### eur1906_t1_circonscription_nationality
 
@@ -14439,7 +14441,7 @@ Source `sgt`, table office_operations;office_resources, printed pages by edition
 **Renseignements généraux : résumé des importations et des exportations par classe de produits (valeur en francs)**  
 *General information: imports and exports by class of products (value in francs)*
 
-Source `sgt`, table general_b, printed pages by edition. 96 rows. Value type: francs. Flags: (empty) 95, total_mismatch 1. Notes and validation: [`../yearbook_other_chapters/csv/commerce_trade_by_class.md`](../yearbook_other_chapters/csv/commerce_trade_by_class.md).
+Source `sgt`, table general_b, printed pages by edition. 120 rows. Value type: francs. Flags: (empty) 119, total_mismatch 1. Notes and validation: [`../yearbook_other_chapters/csv/commerce_trade_by_class.md`](../yearbook_other_chapters/csv/commerce_trade_by_class.md).
 
 | Column | Description |
 |---|---|
@@ -14463,36 +14465,36 @@ Source `sgt`, table general_b, printed pages by edition. 96 rows. Value type: fr
 
 | Code | Printed label | N |
 |---|---|---:|
-| `animal` | Matières animales | 24 |
-| `manufactures` | Fabrications | 24 |
-| `mineral` | Matières minérales | 24 |
-| `vegetal` | Matières végétales | 24 |
+| `animal` | Matières animales | 30 |
+| `manufactures` | Fabrications | 30 |
+| `mineral` | Matières minérales | 30 |
+| `vegetal` | Matières végétales | 30 |
 
 `flow`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `export` | Exportation | 48 |
-| `import` | Importation | 48 |
+| `export` | Exportation | 60 |
+| `import` | Importation | 60 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `value` | valeur | 96 |
+| `value` | valeur | 120 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `francs` |  | 96 |
+| `francs` |  | 120 |
 
 ### commerce_trade_by_category
 
 **Renseignements généraux : résumé des importations et des exportations par catégorie de produits (valeur en francs)**  
 *General information: imports and exports by category of products (value in francs)*
 
-Source `sgt`, table general_c, printed pages by edition. 768 rows. Value type: francs. Flags: (empty) 764, total_mismatch 4. Notes and validation: [`../yearbook_other_chapters/csv/commerce_trade_by_category.md`](../yearbook_other_chapters/csv/commerce_trade_by_category.md).
+Source `sgt`, table general_c, printed pages by edition. 960 rows. Value type: francs. Flags: (empty) 956, total_mismatch 4. Notes and validation: [`../yearbook_other_chapters/csv/commerce_trade_by_category.md`](../yearbook_other_chapters/csv/commerce_trade_by_category.md).
 
 | Column | Description |
 |---|---|
@@ -14518,73 +14520,73 @@ Source `sgt`, table general_c, printed pages by edition. 768 rows. Value type: f
 
 | Code | Printed label | N |
 |---|---|---:|
-| `animal` | Matières animales | 120 |
-| `manufactures` | Fabrications | 360 |
-| `mineral` | Matières minérales | 48 |
-| `vegetal` | Matières végétales | 240 |
+| `animal` | Matières animales | 150 |
+| `manufactures` | Fabrications | 450 |
+| `mineral` | Matières minérales | 60 |
+| `vegetal` | Matières végétales | 300 |
 
 `product_category`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `animal_medicinal` | Substances animales propres à la médecine et à la parfumerie | 24 |
-| `animal_products` | Produits et dépouilles d'animaux | 24 |
-| `arms` | Armes, poudres et munitions | 24 |
-| `basketry` | Ouvrages de sparterie et de vannerie | 24 |
-| `beverages` | Boissons | 24 |
-| `chemicals` | Produits chimiques | 24 |
-| `colonial_goods` | Denrées coloniales de consommation | 24 |
-| `colours` | Couleurs | 24 |
-| `compositions` | Compositions diverses | 24 |
-| `dyes_tannins` | Teintures et tanins | 24 |
-| `fabrics` | Tissus | 24 |
-| `farinaceous_foods` | Farineux alimentaires | 24 |
-| `fibres` | Filaments, tiges et fruits à ouvrer | 24 |
-| `fisheries` | Pêches | 24 |
-| `fruits_seeds` | Fruits et graines | 24 |
-| `furniture` | Meubles et ouvrages en bois | 24 |
-| `hard_materials` | Matières dures à tailler | 24 |
-| `leather_goods` | Peaux et pelleteries ouvrées | 24 |
-| `live_animals` | Animaux vivants | 24 |
-| `medicinal_plants` | Espèces médicinales | 24 |
-| `metal_goods` | Ouvrages en métaux | 24 |
-| `metals` | Métaux | 24 |
-| `misc_goods` | Ouvrages en matières diverses | 24 |
-| `musical_instruments` | Instruments de musique | 24 |
-| `oils_saps` | Huiles et sucs végétaux | 24 |
-| `paper` | Papier et ses applications | 24 |
-| `pottery_glass` | Poteries, verres et cristaux | 24 |
-| `prepared_dyes` | Teintures préparées | 24 |
-| `stones_fuels` | Marbres, pierres, terres et combustibles minéraux | 24 |
-| `vegetal_misc` | Produits et déchets divers | 24 |
-| `wood` | Bois | 24 |
-| `yarns` | Fils | 24 |
+| `animal_medicinal` | Substances animales propres à la médecine et à la parfumerie | 30 |
+| `animal_products` | Produits et dépouilles d'animaux | 30 |
+| `arms` | Armes, poudres et munitions | 30 |
+| `basketry` | Ouvrages de sparterie et de vannerie | 30 |
+| `beverages` | Boissons | 30 |
+| `chemicals` | Produits chimiques | 30 |
+| `colonial_goods` | Denrées coloniales de consommation | 30 |
+| `colours` | Couleurs | 30 |
+| `compositions` | Compositions diverses | 30 |
+| `dyes_tannins` | Teintures et tanins | 30 |
+| `fabrics` | Tissus | 30 |
+| `farinaceous_foods` | Farineux alimentaires | 30 |
+| `fibres` | Filaments, tiges et fruits à ouvrer | 30 |
+| `fisheries` | Pêches | 30 |
+| `fruits_seeds` | Fruits et graines | 30 |
+| `furniture` | Meubles et ouvrages en bois | 30 |
+| `hard_materials` | Matières dures à tailler | 30 |
+| `leather_goods` | Peaux et pelleteries ouvrées | 30 |
+| `live_animals` | Animaux vivants | 30 |
+| `medicinal_plants` | Espèces médicinales | 30 |
+| `metal_goods` | Ouvrages en métaux | 30 |
+| `metals` | Métaux | 30 |
+| `misc_goods` | Ouvrages en matières diverses | 30 |
+| `musical_instruments` | Instruments de musique | 30 |
+| `oils_saps` | Huiles et sucs végétaux | 30 |
+| `paper` | Papier et ses applications | 30 |
+| `pottery_glass` | Poteries, verres et cristaux | 30 |
+| `prepared_dyes` | Teintures préparées | 30 |
+| `stones_fuels` | Marbres, pierres, terres et combustibles minéraux | 30 |
+| `vegetal_misc` | Produits et déchets divers | 30 |
+| `wood` | Bois | 30 |
+| `yarns` | Fils | 30 |
 
 `flow`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `export` | Exportation | 384 |
-| `import` | Importation | 384 |
+| `export` | Exportation | 480 |
+| `import` | Importation | 480 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `value` | valeur | 768 |
+| `value` | valeur | 960 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `francs` |  | 768 |
+| `francs` |  | 960 |
 
 ### commerce_trade_by_origin_group
 
 **Renseignements généraux : classement des produits par pays de provenance et de destination (valeur en francs)**  
 *General information: products by country group of provenance and destination (value in francs)*
 
-Source `sgt`, table general_d, printed pages by edition. 192 rows. Value type: francs. Flags: (empty) 186, total_mismatch 6. Notes and validation: [`../yearbook_other_chapters/csv/commerce_trade_by_origin_group.md`](../yearbook_other_chapters/csv/commerce_trade_by_origin_group.md).
+Source `sgt`, table general_d, printed pages by edition. 240 rows. Value type: francs. Flags: (empty) 235, total_mismatch 5. Notes and validation: [`../yearbook_other_chapters/csv/commerce_trade_by_origin_group.md`](../yearbook_other_chapters/csv/commerce_trade_by_origin_group.md).
 
 | Column | Description |
 |---|---|
@@ -14610,36 +14612,36 @@ Source `sgt`, table general_d, printed pages by edition. 192 rows. Value type: f
 
 | Code | Printed label | N |
 |---|---|---:|
-| `animal` | Matières animales | 48 |
-| `manufactures` | Fabrications | 48 |
-| `mineral` | Matières minérales | 48 |
-| `vegetal` | Matières végétales | 48 |
+| `animal` | Matières animales | 60 |
+| `manufactures` | Fabrications | 60 |
+| `mineral` | Matières minérales | 60 |
+| `vegetal` | Matières végétales | 60 |
 
 `origin_group`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `foreign_colonies` | de l'Étranger et des Colonies françaises | 96 |
-| `france_algeria` | de France et d'Algérie | 96 |
+| `foreign_colonies` | de l'Étranger et des Colonies françaises | 120 |
+| `france_algeria` | de France et d'Algérie | 120 |
 
 `flow`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `export` | Exportation | 96 |
-| `import` | Importation | 96 |
+| `export` | Exportation | 120 |
+| `import` | Importation | 120 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `value` | valeur | 192 |
+| `value` | valeur | 240 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `francs` |  | 192 |
+| `francs` |  | 240 |
 
 ### agriculture_dates
 
@@ -15977,7 +15979,7 @@ Source `sgt`, table school_promotions, printed pages by edition. 165 rows. Value
 **Renseignements généraux : résumé des relations commerciales avec les différents pays (valeur en francs)**  
 *General information: trade with the different countries (value in francs)*
 
-Source `sgt`, table general_e, printed pages by edition. 696 rows. Value type: francs. Flags: (empty) 694, total_mismatch 2. Notes and validation: [`../yearbook_other_chapters/csv/commerce_trade_by_country.md`](../yearbook_other_chapters/csv/commerce_trade_by_country.md).
+Source `sgt`, table general_e, printed pages by edition. 870 rows. Value type: francs. Flags: (empty) 868, total_mismatch 2. Notes and validation: [`../yearbook_other_chapters/csv/commerce_trade_by_country.md`](../yearbook_other_chapters/csv/commerce_trade_by_country.md).
 
 | Column | Description |
 |---|---|
@@ -16002,95 +16004,95 @@ Source `sgt`, table general_e, printed pages by edition. 696 rows. Value type: f
 
 | Code | Printed label | N |
 |---|---|---:|
-| `Algeria` | Algérie | 24 |
-| `Austria` | Autriche | 24 |
-| `Belgium` | Belgique | 24 |
-| `Brazil` | Brésil | 24 |
-| `Bulgaria` | Bulgarie | 24 |
-| `China` | Chine | 24 |
-| `Denmark` | Danemark | 24 |
-| `Egypt` | Egypte | 24 |
-| `England` | Angleterre | 24 |
-| `France` | France | 24 |
-| `Germany` | Allemagne | 24 |
-| `Greece` | Grèce | 24 |
-| `India: British settlements` | Indes : Comptoirs Anglais | 24 |
-| `Italy` | Italie | 24 |
-| `Japan` | Japon | 24 |
-| `Malta` | Malte | 24 |
-| `Morocco` | Maroc | 24 |
-| `Netherlands` | Hollande | 24 |
-| `Norway` | Norvège | 24 |
-| `Other countries` | Autres pays | 24 |
-| `Portugal` | Portugal | 24 |
-| `Romania` | Roumanie | 24 |
-| `Russia` | Russie | 24 |
-| `Spain` | Espagne | 24 |
-| `Sweden` | Suède | 24 |
-| `Switzerland` | Suisse | 24 |
-| `Tripoli (Libya)` | Tripoli | 24 |
-| `Turkey` | Turquie | 24 |
-| `United States` | Etats-Unis (Amérique) | 24 |
+| `Algeria` | Algérie | 30 |
+| `Austria` | Autriche | 30 |
+| `Belgium` | Belgique | 30 |
+| `Brazil` | Brésil | 30 |
+| `Bulgaria` | Bulgarie | 30 |
+| `China` | Chine | 30 |
+| `Denmark` | Danemark | 30 |
+| `Egypt` | Egypte | 30 |
+| `England` | Angleterre | 30 |
+| `France` | France | 30 |
+| `Germany` | Allemagne | 30 |
+| `Greece` | Grèce | 30 |
+| `India: British settlements` | Indes : Comptoirs Anglais | 30 |
+| `Italy` | Italie | 30 |
+| `Japan` | Japon | 30 |
+| `Malta` | Malte | 30 |
+| `Morocco` | Maroc | 30 |
+| `Netherlands` | Hollande | 30 |
+| `Norway` | Norvège | 30 |
+| `Other countries` | Autres pays | 30 |
+| `Portugal` | Portugal | 30 |
+| `Romania` | Roumanie | 30 |
+| `Russia` | Russie | 30 |
+| `Spain` | Espagne | 30 |
+| `Sweden` | Suède | 30 |
+| `Switzerland` | Suisse | 30 |
+| `Tripoli (Libya)` | Tripoli | 30 |
+| `Turkey` | Turquie | 30 |
+| `United States` | Etats-Unis (Amérique) | 30 |
 
 `country_code`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `algeria` |  | 24 |
-| `austria` |  | 24 |
-| `belgium` |  | 24 |
-| `brazil` |  | 24 |
-| `bulgaria` |  | 24 |
-| `china` |  | 24 |
-| `denmark` |  | 24 |
-| `egypt` |  | 24 |
-| `england` |  | 24 |
-| `france` |  | 24 |
-| `germany` |  | 24 |
-| `greece` |  | 24 |
-| `india` |  | 24 |
-| `italy` |  | 24 |
-| `japan` |  | 24 |
-| `malta` |  | 24 |
-| `morocco` |  | 24 |
-| `netherlands` |  | 24 |
-| `norway` |  | 24 |
-| `other` |  | 24 |
-| `portugal` |  | 24 |
-| `romania` |  | 24 |
-| `russia` |  | 24 |
-| `spain` |  | 24 |
-| `sweden` |  | 24 |
-| `switzerland` |  | 24 |
-| `tripoli` |  | 24 |
-| `turkey` |  | 24 |
-| `usa` |  | 24 |
+| `algeria` |  | 30 |
+| `austria` |  | 30 |
+| `belgium` |  | 30 |
+| `brazil` |  | 30 |
+| `bulgaria` |  | 30 |
+| `china` |  | 30 |
+| `denmark` |  | 30 |
+| `egypt` |  | 30 |
+| `england` |  | 30 |
+| `france` |  | 30 |
+| `germany` |  | 30 |
+| `greece` |  | 30 |
+| `india` |  | 30 |
+| `italy` |  | 30 |
+| `japan` |  | 30 |
+| `malta` |  | 30 |
+| `morocco` |  | 30 |
+| `netherlands` |  | 30 |
+| `norway` |  | 30 |
+| `other` |  | 30 |
+| `portugal` |  | 30 |
+| `romania` |  | 30 |
+| `russia` |  | 30 |
+| `spain` |  | 30 |
+| `sweden` |  | 30 |
+| `switzerland` |  | 30 |
+| `tripoli` |  | 30 |
+| `turkey` |  | 30 |
+| `usa` |  | 30 |
 
 `flow`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `export` | Exportation | 348 |
-| `import` | Importation | 348 |
+| `export` | Exportation | 435 |
+| `import` | Importation | 435 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `value` | valeur | 696 |
+| `value` | valeur | 870 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `francs` |  | 696 |
+| `francs` |  | 870 |
 
 ### commerce_customs_duties
 
 **Renseignements généraux : droits de douane perçus (importation)**  
 *General information: import duties collected, by category of products*
 
-Source `sgt`, table general_f, printed pages by edition. 420 rows. Value type: francs. Flags: (empty) 419, reprint_corrected 1. Notes and validation: [`../yearbook_other_chapters/csv/commerce_customs_duties.md`](../yearbook_other_chapters/csv/commerce_customs_duties.md).
+Source `sgt`, table general_f, printed pages by edition. 525 rows. Value type: francs. Flags: (empty) 523, reprint_corrected 1, total_mismatch 1. Notes and validation: [`../yearbook_other_chapters/csv/commerce_customs_duties.md`](../yearbook_other_chapters/csv/commerce_customs_duties.md).
 
 | Column | Description |
 |---|---|
@@ -16114,69 +16116,69 @@ Source `sgt`, table general_f, printed pages by edition. 420 rows. Value type: f
 
 | Code | Printed label | N |
 |---|---|---:|
-| `animal` | Matières animales | 60 |
-| `manufactures` | Fabrications | 204 |
-| `mineral` | Matières minérales | 24 |
-| `vegetal` | Matières végétales | 132 |
+| `animal` | Matières animales | 75 |
+| `manufactures` | Fabrications | 255 |
+| `mineral` | Matières minérales | 30 |
+| `vegetal` | Matières végétales | 165 |
 
 `product_category`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `animal_medicinal` | Substances animales propres à la médecine et à la parfumerie | 12 |
-| `animal_products` | Produits et dépouilles d'animaux | 12 |
-| `arms` | Armes, poudres et munitions | 12 |
-| `basketry` | Ouvrages de sparterie et de vannerie | 12 |
-| `beverages` | Boissons | 12 |
-| `chemicals` | Produits chimiques | 12 |
-| `colonial_other` | Denrées coloniales de consommation : Autres | 12 |
-| `colonial_sugar` | Denrées coloniales de consommation : Sucres | 12 |
-| `colours` | Couleurs | 12 |
-| `compositions` | Compositions diverses | 12 |
-| `dyes_tannins` | Teintures et tanins | 12 |
-| `fabrics` | Tissus | 12 |
-| `farinaceous_foods` | Farineux alimentaires | 12 |
-| `fibres` | Filaments, tiges et fruits à ouvrer | 12 |
-| `fisheries` | Pêches | 12 |
-| `fruits_seeds` | Fruits et graines | 12 |
-| `furniture` | Meubles | 12 |
-| `glass` | Verres et cristaux | 12 |
-| `hard_materials` | Matières dures à tailler | 12 |
-| `leather_goods` | Peaux et pelleteries ouvrées | 12 |
-| `live_animals` | Animaux vivants | 12 |
-| `medicinal_plants` | Espèces médicinales | 12 |
-| `metal_goods` | Ouvrages en métaux | 12 |
-| `metals` | Métaux | 12 |
-| `misc_goods` | Ouvrages en matières diverses | 12 |
-| `musical_instruments` | Instruments de musique | 12 |
-| `oils_saps` | Huiles et sucs végétaux | 12 |
-| `paper` | Papiers et ses applications | 12 |
-| `pottery` | Poteries | 12 |
-| `prepared_dyes` | Teintures préparées | 12 |
-| `stones_fuels` | Marbres, pierres, terres et combustibles minéraux | 12 |
-| `vegetal_misc` | Produits et déchets divers | 12 |
-| `wood` | Bois | 12 |
-| `wood_goods` | Ouvrages en bois | 12 |
-| `yarns` | Fils | 12 |
+| `animal_medicinal` | Substances animales propres à la médecine et à la parfumerie | 15 |
+| `animal_products` | Produits et dépouilles d'animaux | 15 |
+| `arms` | Armes, poudres et munitions | 15 |
+| `basketry` | Ouvrages de sparterie et de vannerie | 15 |
+| `beverages` | Boissons | 15 |
+| `chemicals` | Produits chimiques | 15 |
+| `colonial_other` | Denrées coloniales de consommation : Autres | 15 |
+| `colonial_sugar` | Denrées coloniales de consommation : Sucres | 15 |
+| `colours` | Couleurs | 15 |
+| `compositions` | Compositions diverses | 15 |
+| `dyes_tannins` | Teintures et tanins | 15 |
+| `fabrics` | Tissus | 15 |
+| `farinaceous_foods` | Farineux alimentaires | 15 |
+| `fibres` | Filaments, tiges et fruits à ouvrer | 15 |
+| `fisheries` | Pêches | 15 |
+| `fruits_seeds` | Fruits et graines | 15 |
+| `furniture` | Meubles | 15 |
+| `glass` | Verres et cristaux | 15 |
+| `hard_materials` | Matières dures à tailler | 15 |
+| `leather_goods` | Peaux et pelleteries ouvrées | 15 |
+| `live_animals` | Animaux vivants | 15 |
+| `medicinal_plants` | Espèces médicinales | 15 |
+| `metal_goods` | Ouvrages en métaux | 15 |
+| `metals` | Métaux | 15 |
+| `misc_goods` | Ouvrages en matières diverses | 15 |
+| `musical_instruments` | Instruments de musique | 15 |
+| `oils_saps` | Huiles et sucs végétaux | 15 |
+| `paper` | Papiers et ses applications | 15 |
+| `pottery` | Poteries | 15 |
+| `prepared_dyes` | Teintures préparées | 15 |
+| `stones_fuels` | Marbres, pierres, terres et combustibles minéraux | 15 |
+| `vegetal_misc` | Produits et déchets divers | 15 |
+| `wood` | Bois | 15 |
+| `wood_goods` | Ouvrages en bois | 15 |
+| `yarns` | Fils | 15 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `import_duties` | droits de douane perçus (importation) | 420 |
+| `import_duties` | droits de douane perçus (importation) | 525 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `francs` |  | 420 |
+| `francs` |  | 525 |
 
 ### commerce_export_duties
 
 **Droits de sortie perçus (exportation)**  
 *Export duties collected, by product*
 
-Source `sgt`, table export_duties, printed pages by edition. 452 rows. Value type: francs. Flags: (empty) 452. Notes and validation: [`../yearbook_other_chapters/csv/commerce_export_duties.md`](../yearbook_other_chapters/csv/commerce_export_duties.md).
+Source `sgt`, table export_duties, printed pages by edition. 768 rows. Value type: francs. Flags: (empty) 768. Notes and validation: [`../yearbook_other_chapters/csv/commerce_export_duties.md`](../yearbook_other_chapters/csv/commerce_export_duties.md).
 
 | Column | Description |
 |---|---|
@@ -16199,58 +16201,77 @@ Source `sgt`, table export_duties, printed pages by edition. 452 rows. Value typ
 
 | Code | Printed label | N |
 |---|---|---:|
-| `alfa` | Alfa brut | 12 |
-| `basketry` | Ouvrages de sparterie (alfa travaillé) | 12 |
-| `butter_cheese` | Beurre, fromages et graisses / Beurres et fromages | 12 |
-| `camels` | Animaux de l'espèce caméline | 12 |
-| `canned_meat` | Conserves de viandes en boîte | 10 |
-| `cellulose_pulp` | Pâtes de cellulose (pâtes d'alfa et de diss) | 12 |
-| `charcoal` | Charbon de bois | 10 |
-| `common_wood` | Autres bois communs | 10 |
-| `condensed_milk` | Lait concentré pur | 10 |
-| `condensed_milk_sweet` | Lait concentré sucré | 10 |
-| `donkeys` | Anes, ânesses et ânons | 12 |
-| `dried_pulses` | Légumes secs | 10 |
-| `eggs` | Œufs de volailles | 10 |
-| `foals` | Poulains et pouliches | 12 |
-| `fodder` | Fourrages | 10 |
-| `fresh_fish` | Poissons frais autres que le thon et la boutargue | 12 |
-| `fruit_dried` | secs | 10 |
-| `fruit_fresh` | frais | 10 |
-| `hides_goat` | de chèvres et de chevreaux | 12 |
-| `hides_large` | grandes | 12 |
-| `hides_sheep` | de moutons et d'agneaux | 12 |
-| `horse_tax` | Taxes de sortie sur les jeunes chevaux | 12 |
-| `horses` | Chevaux et juments | 12 |
-| `lead_metal` | Plomb (métal) | 12 |
-| `lead_ore` | Minerai de plomb | 12 |
-| `mules` | Mules et mulets | 12 |
-| `octopus` | Poulpes | 12 |
-| `olive_oil` | d'olive | 12 |
-| `olives_fresh` | Olives fraîches | 12 |
-| `parcels_olive_oil` | Huiles d'olive | 12 |
-| `parcels_sponges` | Eponges | 12 |
-| `pomace` | Grignons | 12 |
-| `pomace_oil` | de grignons | 12 |
-| `potatoes` | Pommes de terre | 10 |
-| `poultry` | Volailles et pigeons vivants | 10 |
-| `rags` | Chiffons | 12 |
-| `salted_meat` | Viandes salées | 10 |
-| `sponges_unwashed` | non lavées | 12 |
-| `sponges_washed` | lavées | 12 |
-| `vegetables_fresh` | Légumes frais | 10 |
+| `alfa` | Alfa brut | 15 |
+| `animal_other` | Autres produits et dépouilles d'animaux | 11 |
+| `basketry` | Ouvrages de sparterie (alfa travaillé) | 15 |
+| `boutargue` | Boutargues | 10 |
+| `butter_cheese` | Beurre, fromages et graisses / Beurres et fromages | 15 |
+| `camels` | Animaux de l'espèce caméline | 15 |
+| `canned_meat` | Conserves de viandes en boîte | 13 |
+| `cellulose_pulp` | Pâtes de cellulose (pâtes d'alfa et de diss) | 15 |
+| `charcoal` | Charbon de bois | 13 |
+| `colonial_goods` | Denrées coloniales | 11 |
+| `common_wood` | Autres bois communs | 13 |
+| `condensed_milk` | Lait concentré pur | 13 |
+| `condensed_milk_sweet` | Lait concentré sucré | 13 |
+| `dates_degla` | Dattes degla | 10 |
+| `dates_other` | Dattes autres | 10 |
+| `donkeys` | Anes, ânesses et ânons | 15 |
+| `dried_pulses` | Légumes secs | 13 |
+| `eggs` | Œufs de volailles | 13 |
+| `fish_dried` | Poissons secs, salés ou fumés | 10 |
+| `fish_preserved` | Poissons conservés ou marinés | 10 |
+| `foals` | Poulains et pouliches | 15 |
+| `fodder` | Fourrages | 13 |
+| `fresh_fish` | Poissons frais autres que le thon et la boutargue | 15 |
+| `fruit_dried` | secs | 13 |
+| `fruit_fresh` | frais | 13 |
+| `hides_goat` | de chèvres et de chevreaux | 15 |
+| `hides_large` | grandes | 15 |
+| `hides_sheep` | de moutons et d'agneaux | 15 |
+| `horse_tax` | Taxes de sortie sur les jeunes chevaux | 15 |
+| `horses` | Chevaux et juments | 15 |
+| `lead_metal` | Plomb (métal) | 15 |
+| `lead_ore` | Minerai de plomb | 15 |
+| `lobster` | Langoustes | 10 |
+| `mules` | Mules et mulets | 15 |
+| `octopus` | Poulpes | 15 |
+| `olive_oil` | d'olive | 15 |
+| `olives_fresh` | Olives fraîches | 15 |
+| `other_products` | Autres produits | 12 |
+| `parcels_dates_degla` | Dattes degla | 10 |
+| `parcels_dates_other` | Dattes autres | 10 |
+| `parcels_olive_oil` | Huiles d'olive | 15 |
+| `parcels_other` | Autres produits | 10 |
+| `parcels_sponges` | Eponges | 15 |
+| `pepper` | Piment | 10 |
+| `piglets` | Porcelets | 10 |
+| `pomace` | Grignons | 15 |
+| `pomace_oil` | de grignons | 15 |
+| `potatoes` | Pommes de terre | 13 |
+| `poultry` | Volailles et pigeons vivants | 13 |
+| `poultry_dead` | Volailles et pigeons morts | 10 |
+| `rags` | Chiffons | 15 |
+| `resin_essences` | Essences résineuses | 12 |
+| `salted_meat` | Viandes salées | 13 |
+| `sea_salt` | Sel marin | 10 |
+| `sponges_unwashed` | non lavées | 15 |
+| `sponges_washed` | lavées | 15 |
+| `tuna_oil` | Thon à l'huile | 10 |
+| `tuna_salted` | Thon salé | 10 |
+| `vegetables_fresh` | Légumes frais | 13 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `export_duties` | droits de sortie perçus (exportation) | 452 |
+| `export_duties` | droits de sortie perçus (exportation) | 768 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `francs` |  | 452 |
+| `francs` |  | 768 |
 
 ### mutuality_balance_sheets
 
@@ -16506,7 +16527,7 @@ Source `sgt`, table acc_cause, printed pages by edition. 585 rows. Value type: c
 **Navigation : mouvement des navires, a) par port**  
 *Navigation: movement of ships, by port*
 
-Source `sgt`, table navigation_a, printed pages by edition. 630 rows. Value type: mixed. Flags: (empty) 626, total_mismatch 4. Notes and validation: [`../yearbook_other_chapters/csv/commerce_navigation_by_port.md`](../yearbook_other_chapters/csv/commerce_navigation_by_port.md).
+Source `sgt`, table navigation_a, printed pages by edition. 1,260 rows. Value type: mixed. Flags: (empty) 1,250, total_mismatch 10. Notes and validation: [`../yearbook_other_chapters/csv/commerce_navigation_by_port.md`](../yearbook_other_chapters/csv/commerce_navigation_by_port.md).
 
 | Column | Description |
 |---|---|
@@ -16529,61 +16550,62 @@ Source `sgt`, table navigation_a, printed pages by edition. 630 rows. Value type
 
 | Code | Printed label | N |
 |---|---|---:|
-| `Adjim` |  | 30 |
-| `Aghir` |  | 30 |
-| `Bizerte` |  | 30 |
-| `El-Kantara` |  | 30 |
-| `Gabès` |  | 30 |
-| `Hammamet` |  | 30 |
-| `Houmt-Souk` |  | 30 |
-| `Kerkennah` |  | 30 |
-| `Kélibia` |  | 30 |
-| `La Chebba` |  | 30 |
-| `La Galite` |  | 30 |
-| `La Skira` |  | 30 |
-| `Mehdia` |  | 30 |
-| `Monastir` |  | 30 |
-| `Nabeul` |  | 30 |
-| `Sfax` |  | 30 |
-| `Sidi-Daoud` |  | 30 |
-| `Sousse` |  | 30 |
-| `Tabarka` |  | 30 |
-| `Tunis-Goulette` |  | 30 |
-| `Zarzis` |  | 30 |
+| `Adjim` |  | 60 |
+| `Aghir` |  | 60 |
+| `Bizerte` |  | 60 |
+| `El-Kantara` |  | 60 |
+| `Gabès` |  | 60 |
+| `Hammamet` |  | 60 |
+| `Houmt-Souk` |  | 60 |
+| `Kerkennah` |  | 60 |
+| `Kélibia` |  | 60 |
+| `La Chebba` |  | 60 |
+| `La Galite` |  | 60 |
+| `La Skira` |  | 60 |
+| `Mahdia` |  | 10 |
+| `Mehdia` |  | 50 |
+| `Monastir` |  | 60 |
+| `Nabeul` |  | 60 |
+| `Sfax` |  | 60 |
+| `Sidi-Daoud` |  | 60 |
+| `Sousse` |  | 60 |
+| `Tabarka` |  | 60 |
+| `Tunis-Goulette` |  | 60 |
+| `Zarzis` |  | 60 |
 
 `movement`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `entries` | Entrées | 315 |
-| `exits` | Sorties | 315 |
+| `entries` | Entrées | 630 |
+| `exits` | Sorties | 630 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `goods` | Tonnes de marchandises | 126 |
-| `livestock` | Têtes de bétail | 126 |
-| `passengers` | Passagers | 126 |
-| `ships` | Nombre de navires | 126 |
-| `tonnage` | Tonneaux de jauge | 126 |
+| `goods` | Tonnes de marchandises | 252 |
+| `livestock` | Têtes de bétail | 252 |
+| `passengers` | Passagers | 252 |
+| `ships` | Nombre de navires | 252 |
+| `tonnage` | Tonneaux de jauge | 252 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `head` |  | 126 |
-| `persons` |  | 126 |
-| `ships` |  | 126 |
-| `tonnes` |  | 126 |
-| `tons register` |  | 126 |
+| `head` |  | 252 |
+| `persons` |  | 252 |
+| `ships` |  | 252 |
+| `tonnes` |  | 252 |
+| `tons register` |  | 252 |
 
 ### commerce_navigation_by_flag
 
 **Navigation : mouvement des navires, b) par pavillons**  
 *Navigation: movement of ships, by flag*
 
-Source `sgt`, table navigation_b, printed pages by edition. 980 rows. Value type: mixed. Flags: (empty) 974, total_mismatch 6. Notes and validation: [`../yearbook_other_chapters/csv/commerce_navigation_by_flag.md`](../yearbook_other_chapters/csv/commerce_navigation_by_flag.md).
+Source `sgt`, table navigation_b, printed pages by edition. 1,770 rows. Value type: mixed. Flags: (empty) 1,761, total_mismatch 9. Notes and validation: [`../yearbook_other_chapters/csv/commerce_navigation_by_flag.md`](../yearbook_other_chapters/csv/commerce_navigation_by_flag.md).
 
 | Column | Description |
 |---|---|
@@ -16610,77 +16632,80 @@ Source `sgt`, table navigation_b, printed pages by edition. 980 rows. Value type
 | Code | Printed label | N |
 |---|---|---:|
 | `argentina` | Argentin | 10 |
-| `belgium` | Belge | 30 |
+| `belgium` | Belge / Belgique | 60 |
 | `bulgaria` | Bulgare | 10 |
 | `canada` | Canadien | 20 |
-| `danzig` | Dantzikois | 20 |
-| `denmark` | Danois | 30 |
+| `czechoslovakia` | Tchéco-Slovaquie | 20 |
+| `danzig` | Dantzig (Ville libre) / Dantzikois | 30 |
+| `denmark` | Danemark / Danois | 60 |
 | `egypt` | Egyptien | 30 |
-| `estonia` | Esthonien | 20 |
-| `finland` | Finlandais | 10 |
-| `france` | Français | 70 |
-| `germany` | Allemand | 30 |
-| `greece` | Grec | 70 |
-| `italy` | Italien | 90 |
-| `japan` | Japonais | 20 |
+| `estonia` | Esthonie / Esthonien | 50 |
+| `finland` | Finlandais / Finlande | 40 |
+| `france` | France / Français | 130 |
+| `germany` | Allemagne / Allemand | 60 |
+| `greece` | Grec / Grèce | 120 |
+| `italy` | Italie / Italien | 180 |
+| `japan` | Japon / Japonais | 40 |
 | `morocco` | Marocain | 20 |
-| `netherlands` | Hollandais | 40 |
-| `norway` | Norvégien | 30 |
-| `panama` | Panama | 10 |
+| `netherlands` | Hollandais / Hollande | 70 |
+| `norway` | Norvège / Norvégien | 60 |
+| `panama` | Panama | 30 |
 | `persia` | Persan | 10 |
-| `peru` | Péruvien | 10 |
-| `portugal` | Portugais | 40 |
-| `romania` | Roumain | 20 |
+| `peru` | Pérou / Péruvien | 30 |
+| `poland` | Pologne | 10 |
+| `portugal` | Portugais / Portugal | 70 |
+| `romania` | Roumain / Roumanie | 30 |
 | `russia` | Russe | 20 |
-| `spain` | Espagnol | 50 |
-| `sweden` | Suédois | 40 |
-| `tunisia` | Tunisien | 60 |
+| `spain` | Espagne / Espagnol | 90 |
+| `sweden` | Suède / Suédois | 70 |
+| `tunisia` | Tunisie / Tunisien | 130 |
 | `turkey` | Turc | 10 |
-| `united_kingdom` | Anglais | 70 |
-| `united_states` | Américain | 30 |
-| `yugoslavia` | Yougo-Slave | 60 |
+| `united_kingdom` | Anglais / Grande-Bretagne | 110 |
+| `united_states` | Américain / Etats-Unis | 60 |
+| `yugoslavia` | Yougo-Slave / Yougo-Slavie | 90 |
 
 `propulsion`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `mixed` | mixtes | 80 |
-| `sail` | voiliers | 220 |
-| `steam` | vapeurs | 680 |
+| `all` | ensemble | 180 |
+| `mixed` | mixtes | 120 |
+| `sail` | voiliers | 350 |
+| `steam` | vapeurs | 1,120 |
 
 `movement`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `entries` | Entrées | 490 |
-| `exits` | Sorties | 490 |
+| `entries` | Entrées | 885 |
+| `exits` | Sorties | 885 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `goods` | Tonnes de marchandises | 196 |
-| `livestock` | Têtes de bétail | 196 |
-| `passengers` | Passagers | 196 |
-| `ships` | Nombre de navires | 196 |
-| `tonnage` | Tonneaux de jauge | 196 |
+| `goods` | Tonnes de marchandises | 354 |
+| `livestock` | Têtes de bétail | 354 |
+| `passengers` | Passagers | 354 |
+| `ships` | Nombre de navires | 354 |
+| `tonnage` | Tonneaux de jauge | 354 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `head` |  | 196 |
-| `persons` |  | 196 |
-| `ships` |  | 196 |
-| `tonnes` |  | 196 |
-| `tons register` |  | 196 |
+| `head` |  | 354 |
+| `persons` |  | 354 |
+| `ships` |  | 354 |
+| `tonnes` |  | 354 |
+| `tons register` |  | 354 |
 
 ### commerce_navigation_yearly
 
 **Navigation : c) sur le littoral ; marchandises et passagers**  
 *Navigation: shipping on the coast, goods and passengers, by year*
 
-Source `sgt`, table navigation_c, printed pages by edition. 72 rows. Value type: mixed. Flags: (empty) 72. Notes and validation: [`../yearbook_other_chapters/csv/commerce_navigation_yearly.md`](../yearbook_other_chapters/csv/commerce_navigation_yearly.md).
+Source `sgt`, table navigation_c, printed pages by edition. 90 rows. Value type: mixed. Flags: (empty) 89, reprint_corrected 1. Notes and validation: [`../yearbook_other_chapters/csv/commerce_navigation_yearly.md`](../yearbook_other_chapters/csv/commerce_navigation_yearly.md).
 
 | Column | Description |
 |---|---|
@@ -16702,31 +16727,31 @@ Source `sgt`, table navigation_c, printed pages by edition. 72 rows. Value type:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `entries` | Entrées | 36 |
-| `exits` | Sorties | 36 |
+| `entries` | Entrées | 45 |
+| `exits` | Sorties | 45 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `goods` | Marchandises (Tonnes) | 24 |
-| `passengers` | Passagers | 24 |
-| `ships` | Navires | 24 |
+| `goods` | Marchandises (Tonnes) | 30 |
+| `passengers` | Passagers | 30 |
+| `ships` | Navires | 30 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `persons` |  | 24 |
-| `ships` |  | 24 |
-| `tonnes` |  | 24 |
+| `persons` |  | 30 |
+| `ships` |  | 30 |
+| `tonnes` |  | 30 |
 
 ### commerce_cabotage
 
 **Navigation : d) cabotage ; mouvement par port d'expédition et de destination**  
 *Navigation: coastal trade, by port of dispatch and destination*
 
-Source `sgt`, table navigation_d, printed pages by edition. 150 rows. Value type: mixed. Flags: (empty) 150. Notes and validation: [`../yearbook_other_chapters/csv/commerce_cabotage.md`](../yearbook_other_chapters/csv/commerce_cabotage.md).
+Source `sgt`, table navigation_d, printed pages by edition. 300 rows. Value type: mixed. Flags: (empty) 300. Notes and validation: [`../yearbook_other_chapters/csv/commerce_cabotage.md`](../yearbook_other_chapters/csv/commerce_cabotage.md).
 
 | Column | Description |
 |---|---|
@@ -16749,57 +16774,57 @@ Source `sgt`, table navigation_d, printed pages by edition. 150 rows. Value type
 
 | Code | Printed label | N |
 |---|---|---:|
-| `Adjim` |  | 6 |
-| `Aghir` |  | 6 |
-| `Bizerte` |  | 6 |
-| `El-Biban` |  | 6 |
-| `El-Kantara` |  | 6 |
-| `Gabès` |  | 6 |
-| `Hammamet` |  | 6 |
-| `Houmt-Souk` |  | 6 |
-| `Kélibia` |  | 6 |
-| `La Chebba` |  | 6 |
-| `La Galite` |  | 6 |
-| `La Goulette` |  | 6 |
-| `La Skira` |  | 6 |
-| `Marsa-Ksiba` |  | 6 |
-| `Mehdia` |  | 6 |
-| `Monastir` |  | 6 |
-| `Nabeul` |  | 6 |
-| `Porto-Farina` |  | 6 |
-| `Ports non occupés` |  | 6 |
-| `Sfax` |  | 6 |
-| `Sidi-Daoud` |  | 6 |
-| `Sousse` |  | 6 |
-| `Tabarka` |  | 6 |
-| `Tunis` |  | 6 |
-| `Zarzis` |  | 6 |
+| `Adjim` |  | 12 |
+| `Aghir` |  | 12 |
+| `Bizerte` |  | 12 |
+| `El-Biban` |  | 12 |
+| `El-Kantara` |  | 12 |
+| `Gabès` |  | 12 |
+| `Hammamet` |  | 12 |
+| `Houmt-Souk` |  | 12 |
+| `Kélibia` |  | 12 |
+| `La Chebba` |  | 12 |
+| `La Galite` |  | 12 |
+| `La Goulette` |  | 12 |
+| `La Skira` |  | 12 |
+| `Marsa-Ksiba` |  | 12 |
+| `Mehdia` |  | 12 |
+| `Monastir` |  | 12 |
+| `Nabeul` |  | 12 |
+| `Porto-Farina` |  | 12 |
+| `Ports non occupés` |  | 12 |
+| `Sfax` |  | 12 |
+| `Sidi-Daoud` |  | 12 |
+| `Sousse` |  | 12 |
+| `Tabarka` |  | 12 |
+| `Tunis` |  | 12 |
+| `Zarzis` |  | 12 |
 
 `direction`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `destination` | de destination | 75 |
-| `dispatch` | d'expédition | 75 |
+| `destination` | de destination | 150 |
+| `dispatch` | d'expédition | 150 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `cargo_weight` | poids des cargaisons | 150 |
+| `cargo_weight` | poids des cargaisons | 300 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `quintaux` |  | 150 |
+| `quintaux` |  | 300 |
 
 ### commerce_fisheries
 
 **Pêches maritimes par nationalité et par genre de pêche**  
 *Sea fisheries, by nationality and type of fishing*
 
-Source `sgt`, table fisheries, printed pages by edition. 252 rows. Value type: mixed. Flags: (empty) 250, not_applicable 2. Notes and validation: [`../yearbook_other_chapters/csv/commerce_fisheries.md`](../yearbook_other_chapters/csv/commerce_fisheries.md).
+Source `sgt`, table fisheries, printed pages by edition. 522 rows. Value type: mixed. Flags: (empty) 519, not_applicable 2, total_mismatch 1. Notes and validation: [`../yearbook_other_chapters/csv/commerce_fisheries.md`](../yearbook_other_chapters/csv/commerce_fisheries.md).
 
 | Column | Description |
 |---|---|
@@ -16822,40 +16847,40 @@ Source `sgt`, table fisheries, printed pages by edition. 252 rows. Value type: m
 
 | Code | Printed label | N |
 |---|---|---:|
-| `all` |  | 42 |
-| `anglo_maltese` | Anglo-Maltais | 42 |
-| `france` | Français | 42 |
-| `greece` | Grecs | 42 |
-| `italy` | Italiens | 42 |
-| `tunisia` | Tunisiens | 42 |
+| `all` |  | 87 |
+| `anglo_maltese` | Anglo-Maltais | 87 |
+| `france` | Français | 87 |
+| `greece` | Grecs | 87 |
+| `italy` | Italiens | 87 |
+| `tunisia` | Tunisiens | 87 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `boats` | Navires | 70 |
-| `catch_value` | Produit de la pêche en francs | 14 |
-| `catch_weight` | Produit de la pêche en kilogrammes | 14 |
-| `crew` | Équipages | 70 |
-| `foot_fishers` | Pêcheurs à pied | 14 |
-| `tonnage` | Jauge | 70 |
+| `boats` | Navires | 145 |
+| `catch_value` | Produit de la pêche en francs | 29 |
+| `catch_weight` | Produit de la pêche en kilogrammes | 29 |
+| `crew` | Équipages | 145 |
+| `foot_fishers` | Pêcheurs à pied | 29 |
+| `tonnage` | Jauge | 145 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `boats` |  | 70 |
-| `francs` |  | 14 |
-| `kg` |  | 14 |
-| `persons` |  | 84 |
-| `tons register` |  | 70 |
+| `boats` |  | 145 |
+| `francs` |  | 29 |
+| `kg` |  | 29 |
+| `persons` |  | 174 |
+| `tons register` |  | 145 |
 
 ### commerce_slaughter_by_commune
 
 **Consommation : animaux abattus**  
 *Consumption: animals slaughtered, by commune*
 
-Source `sgt`, table slaughter, printed pages by edition. 1,298 rows. Value type: count. Flags: (empty) 1,266, not_applicable 29, row_realigned 2, total_mismatch 1. Notes and validation: [`../yearbook_other_chapters/csv/commerce_slaughter_by_commune.md`](../yearbook_other_chapters/csv/commerce_slaughter_by_commune.md).
+Source `sgt`, table slaughter, printed pages by edition. 2,690 rows. Value type: count. Flags: (empty) 2,658, not_applicable 29, row_realigned 2, total_mismatch 1. Notes and validation: [`../yearbook_other_chapters/csv/commerce_slaughter_by_commune.md`](../yearbook_other_chapters/csv/commerce_slaughter_by_commune.md).
 
 | Column | Description |
 |---|---|
@@ -16865,7 +16890,7 @@ Source `sgt`, table slaughter, printed pages by edition. 1,298 rows. Value type:
 | `source_page` | Printed page number. |
 | `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
 | `year` | Year the figure refers to. |
-| `commune` | Place or label as printed (73 distinct values). |
+| `commune` | Place or label as printed (74 distinct values). |
 | `species` | Coded dimension. |
 | `species_fr` | Printed French label for `species`. |
 | `measure` | Coded dimension. |
@@ -16878,33 +16903,33 @@ Source `sgt`, table slaughter, printed pages by edition. 1,298 rows. Value type:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `calves` | Veaux | 177 |
-| `camels` | Chameaux | 177 |
-| `cattle` | Bœufs ou vaches / Bœufs, vaches | 177 |
-| `goats` | Chèvres / Chèvres, chevreaux | 177 |
-| `horses` | Chevaux, mulets | 59 |
-| `other` | Autres | 177 |
-| `pigs` | Porcs | 177 |
-| `sheep` | Moutons / Moutons, agneaux | 177 |
+| `calves` | Veaux | 351 |
+| `camels` | Chameaux | 351 |
+| `cattle` | Bœufs ou vaches / Bœufs, vaches | 351 |
+| `goats` | Chèvres / Chèvres, chevreaux | 351 |
+| `horses` | Chevaux, mulets | 233 |
+| `other` | Autres | 351 |
+| `pigs` | Porcs | 351 |
+| `sheep` | Moutons / Moutons, agneaux | 351 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `animals_slaughtered` | animaux abattus | 1,298 |
+| `animals_slaughtered` | animaux abattus | 2,690 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `head` |  | 1,298 |
+| `head` |  | 2,690 |
 
 ### commerce_cereals_balance
 
 **Céréales : a) Importation et exportation par campagne commerciale**  
 *Cereals: imports and exports by commercial campaign*
 
-Source `sgt`, table cereals, printed pages by edition. 252 rows. Value type: mixed. Flags: (empty) 247, total_mismatch 4, row_realigned 1. Notes and validation: [`../yearbook_other_chapters/csv/commerce_cereals_balance.md`](../yearbook_other_chapters/csv/commerce_cereals_balance.md).
+Source `sgt`, table cereals, printed pages by edition. 315 rows. Value type: mixed. Flags: (empty) 309, total_mismatch 5, row_realigned 1. Notes and validation: [`../yearbook_other_chapters/csv/commerce_cereals_balance.md`](../yearbook_other_chapters/csv/commerce_cereals_balance.md).
 
 | Column | Description |
 |---|---|
@@ -16941,45 +16966,48 @@ Source `sgt`, table cereals, printed pages by edition. 252 rows. Value type: mix
 | `1921-1922` |  | 21 |
 | `1922-1923` |  | 21 |
 | `1923-1924` |  | 21 |
+| `1924-1925` |  | 21 |
+| `1925-1926` |  | 21 |
+| `1926-1927` |  | 21 |
 
 `product`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `barley` | Orge | 36 |
-| `flour` | Farine | 36 |
-| `maize` | Maïs et sorgho | 36 |
-| `oats` | Avoine | 36 |
-| `semolina_groats` | Semoules en gruaux | 36 |
-| `semolina_pasta` | Semoules en pâtes | 36 |
-| `wheat` | Blés (dur et tendre) | 36 |
+| `barley` | Orge | 45 |
+| `flour` | Farine | 45 |
+| `maize` | Maïs et sorgho | 45 |
+| `oats` | Avoine | 45 |
+| `semolina_groats` | Semoules en gruaux | 45 |
+| `semolina_pasta` | Semoules en pâtes | 45 |
+| `wheat` | Blés (dur et tendre) | 45 |
 
 `flow`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `balance` | Balance | 84 |
-| `export` | Exportation | 84 |
-| `import` | Importation | 84 |
+| `balance` | Balance | 105 |
+| `export` | Exportation | 105 |
+| `import` | Importation | 105 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `quantity` | quantité | 252 |
+| `quantity` | quantité | 315 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `quintals` |  | 252 |
+| `quintals` |  | 315 |
 
 ### commerce_cereals_stocks
 
 **Céréales : b) Stoks disponibles ; c) Consommation moyenne**  
 *Cereals: available stocks and average consumption*
 
-Source `sgt`, table cereals_consumption;cereals_stocks, printed pages by edition. 258 rows. Value type: mixed. Flags: (empty) 251, not_applicable 6, total_mismatch 1. Notes and validation: [`../yearbook_other_chapters/csv/commerce_cereals_stocks.md`](../yearbook_other_chapters/csv/commerce_cereals_stocks.md).
+Source `sgt`, table cereals_consumption;cereals_stocks, printed pages by edition. 336 rows. Value type: mixed. Flags: (empty) 322, not_applicable 12, total_mismatch 2. Notes and validation: [`../yearbook_other_chapters/csv/commerce_cereals_stocks.md`](../yearbook_other_chapters/csv/commerce_cereals_stocks.md).
 
 | Column | Description |
 |---|---|
@@ -17009,43 +17037,49 @@ Source `sgt`, table cereals_consumption;cereals_stocks, printed pages by edition
 | `1914` |  | 20 |
 | `1914-1923` |  | 6 |
 | `1915` |  | 20 |
+| `1915-1924` |  | 6 |
 | `1916` |  | 20 |
+| `1916-1925` |  | 6 |
 | `1917` |  | 20 |
+| `1917-1926` |  | 6 |
 | `1918` |  | 20 |
 | `1919` |  | 20 |
 | `1920` |  | 20 |
 | `1921` |  | 20 |
 | `1922` |  | 20 |
 | `1923` |  | 20 |
+| `1924` |  | 20 |
+| `1925` |  | 20 |
+| `1926` |  | 20 |
 
 `product`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `barley` | Orge | 66 |
-| `maize` | Maïs et sorgho | 66 |
-| `oats` | Avoine | 60 |
-| `wheat` | Blé (1) / Blés (1) | 66 |
+| `barley` | Orge | 87 |
+| `maize` | Maïs et sorgho | 87 |
+| `oats` | Avoine | 75 |
+| `wheat` | Blé (1) / Blés (1) | 87 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `avg_consumption_per_capita` | Consommation moyenne par habitant | 9 |
-| `avg_consumption_total` | Consommation moyenne totale | 9 |
-| `campaign` | Campagne commerciale consécutive | 48 |
-| `consumption` | Quantités restant pour la consommation | 48 |
-| `production` | Production | 48 |
-| `remaining` | Quantités restant dans le pays | 48 |
-| `seed` | Quantités prélevées pour les semences | 48 |
+| `avg_consumption_per_capita` | Consommation moyenne par habitant | 18 |
+| `avg_consumption_total` | Consommation moyenne totale | 18 |
+| `campaign` | Campagne commerciale consécutive | 60 |
+| `consumption` | Quantités restant pour la consommation | 60 |
+| `production` | Production | 60 |
+| `remaining` | Quantités restant dans le pays | 60 |
+| `seed` | Quantités prélevées pour les semences | 60 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `kilograms_per_inhabitant` |  | 9 |
-| `quintals` |  | 9 |
-| `thousand_quintals` |  | 240 |
+| `kilograms_per_inhabitant` |  | 18 |
+| `quintals` |  | 18 |
+| `thousand_quintals` |  | 300 |
 
 ### meteo_rainfall_monthly
 
@@ -17294,7 +17328,7 @@ Source `sgt`, table rainfall_solar_year, printed pages by edition. 36,060 rows. 
 **Huile d'olive ; Vins : a) Importation et exportation par campagne commerciale ; b) Stoks disponibles ; c) Consommation moyenne**  
 *Olive oil and wine: imports and exports by commercial campaign, available stocks and average consumption*
 
-Source `sgt`, table oil_wine_consumption;oil_wine_stocks;oil_wine_trade, printed pages by edition. 156 rows. Value type: mixed. Flags: (empty) 156. Notes and validation: [`../yearbook_other_chapters/csv/commerce_oil_wine_balance.md`](../yearbook_other_chapters/csv/commerce_oil_wine_balance.md).
+Source `sgt`, table oil_wine_consumption;oil_wine_stocks;oil_wine_trade, printed pages by edition. 204 rows. Value type: mixed. Flags: (empty) 189, row_realigned 15. Notes and validation: [`../yearbook_other_chapters/csv/commerce_oil_wine_balance.md`](../yearbook_other_chapters/csv/commerce_oil_wine_balance.md).
 
 | Column | Description |
 |---|---|
@@ -17328,10 +17362,13 @@ Source `sgt`, table oil_wine_consumption;oil_wine_stocks;oil_wine_trade, printed
 | `1914-1923` |  | 4 |
 | `1915` |  | 6 |
 | `1915-1916` |  | 6 |
+| `1915-1924` |  | 4 |
 | `1916` |  | 6 |
 | `1916-1917` |  | 6 |
+| `1916-1925` |  | 4 |
 | `1917` |  | 6 |
 | `1917-1918` |  | 6 |
+| `1917-1926` |  | 4 |
 | `1918` |  | 6 |
 | `1918-1919` |  | 6 |
 | `1919` |  | 6 |
@@ -17344,37 +17381,43 @@ Source `sgt`, table oil_wine_consumption;oil_wine_stocks;oil_wine_trade, printed
 | `1922-1923` |  | 6 |
 | `1923` |  | 6 |
 | `1923-1924` |  | 6 |
+| `1924` |  | 6 |
+| `1924-1925` |  | 6 |
+| `1925` |  | 6 |
+| `1925-1926` |  | 6 |
+| `1926` |  | 6 |
+| `1926-1927` |  | 6 |
 
 `product`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `olive_oil` | Huile d'olive | 78 |
-| `wine` | Vins | 78 |
+| `olive_oil` | Huile d'olive | 102 |
+| `wine` | Vins | 102 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `avg_consumption_per_capita` | Consommation moyenne par habitant | 6 |
-| `avg_consumption_total` | Consommation moyenne totale | 6 |
-| `balance` | Balance | 24 |
-| `campaign` | Campagne commerciale consécutive | 24 |
-| `export` | Exportation | 24 |
-| `import` | Importation | 24 |
-| `production` | Production | 24 |
-| `remaining` | Quantités restant dans le pays | 24 |
+| `avg_consumption_per_capita` | Consommation moyenne par habitant | 12 |
+| `avg_consumption_total` | Consommation moyenne totale | 12 |
+| `balance` | Balance | 30 |
+| `campaign` | Campagne commerciale consécutive | 30 |
+| `export` | Exportation | 30 |
+| `import` | Importation | 30 |
+| `production` | Production | 30 |
+| `remaining` | Quantités restant dans le pays | 30 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `hectolitres` |  | 3 |
-| `kilograms` |  | 3 |
-| `kilograms_per_inhabitant` |  | 3 |
-| `litres_per_inhabitant` |  | 3 |
-| `thousand_hectolitres` |  | 72 |
-| `thousand_quintals` |  | 72 |
+| `hectolitres` |  | 6 |
+| `kilograms` |  | 6 |
+| `kilograms_per_inhabitant` |  | 6 |
+| `litres_per_inhabitant` |  | 6 |
+| `thousand_hectolitres` |  | 90 |
+| `thousand_quintals` |  | 90 |
 
 ### meteo_rainfall_season
 
@@ -17487,7 +17530,7 @@ Source `sgt`, table rainfall_agricultural_year, printed pages by edition. 8,964 
 **Mercuriales**  
 *Market prices (mercuriales): monthly minimum, maximum and average prices*
 
-Source `sgt`, table prices_animal_products;prices_cereals;prices_live;prices_oils;prices_retail;prices_wine, printed pages by edition. 4,032 rows. Value type: francs. Flags: (empty) 3,892, not_applicable 123, illegible 15, total_mismatch 2. Notes and validation: [`../yearbook_other_chapters/csv/commerce_prices.md`](../yearbook_other_chapters/csv/commerce_prices.md).
+Source `sgt`, table prices_animal_products;prices_cereals;prices_live;prices_oils;prices_retail;prices_wine, printed pages by edition. 7,812 rows. Value type: francs. Flags: (empty) 7,436, not_applicable 358, illegible 15, total_mismatch 3. Notes and validation: [`../yearbook_other_chapters/csv/commerce_prices.md`](../yearbook_other_chapters/csv/commerce_prices.md).
 
 | Column | Description |
 |---|---|
@@ -17512,107 +17555,107 @@ Source `sgt`, table prices_animal_products;prices_cereals;prices_live;prices_oil
 
 | Code | Printed label | N |
 |---|---|---:|
-| `1` |  | 336 |
-| `10` |  | 336 |
-| `11` |  | 336 |
-| `12` |  | 336 |
-| `2` |  | 336 |
-| `3` |  | 336 |
-| `4` |  | 336 |
-| `5` |  | 336 |
-| `6` |  | 336 |
-| `7` |  | 336 |
-| `8` |  | 336 |
-| `9` |  | 336 |
+| `1` |  | 651 |
+| `10` |  | 651 |
+| `11` |  | 651 |
+| `12` |  | 651 |
+| `2` |  | 651 |
+| `3` |  | 651 |
+| `4` |  | 651 |
+| `5` |  | 651 |
+| `6` |  | 651 |
+| `7` |  | 651 |
+| `8` |  | 651 |
+| `9` |  | 651 |
 
 `market`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `sfax` | Place de Sfax | 324 |
-| `sousse` | Place de Sousse | 432 |
-| `tunis` | Place de Tunis | 3,276 |
+| `sfax` | Place de Sfax | 576 |
+| `sousse` | Place de Sousse | 864 |
+| `tunis` | Place de Tunis | 6,372 |
 
 `product`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `barley` | Orge | 108 |
-| `beef_breast_neck` | Bœuf, 2e catégorie, poitrine et collier | 36 |
-| `beef_fillet` | Bœuf, 1re catégorie, filets | 36 |
-| `beef_live` | Bœuf, sur pied | 108 |
-| `beef_rib` | Bœuf, 1re catégorie, côtes | 36 |
-| `beef_short_rib` | Bœuf, 2e catégorie, plats de côtes | 36 |
-| `beef_shoulder` | Bœuf, 2e catégorie, épaules | 36 |
-| `beef_sirloin` | Bœuf, 1re catégorie, aloyaux | 36 |
-| `beef_thigh` | Bœuf, 1re catégorie, cuisses | 36 |
-| `broad_beans` | Fèves et fèverolles | 108 |
-| `cattle_hides` | Peaux de bœuf | 108 |
+| `barley` | Orge | 216 |
+| `beef_breast_neck` | Bœuf, 2e catégorie, poitrine et collier | 72 |
+| `beef_fillet` | Bœuf, 1re catégorie, filets | 72 |
+| `beef_live` | Bœuf, sur pied | 216 |
+| `beef_rib` | Bœuf, 1re catégorie, côtes | 72 |
+| `beef_short_rib` | Bœuf, 2e catégorie, plats de côtes | 72 |
+| `beef_shoulder` | Bœuf, 2e catégorie, épaules | 72 |
+| `beef_sirloin` | Bœuf, 1re catégorie, aloyaux | 72 |
+| `beef_thigh` | Bœuf, 1re catégorie, cuisses | 72 |
+| `broad_beans` | Fèves et fèverolles | 216 |
+| `cattle_hides` | Peaux de bœuf | 216 |
 | `chickpeas` | Pois chiches | 36 |
-| `daris` | Daris (sorgho blanc) | 108 |
-| `durum_wheat` | Blé dur | 108 |
+| `daris` | Daris (sorgho blanc) | 216 |
+| `durum_wheat` | Blé dur | 216 |
 | `eggs` | Œufs | 36 |
-| `goat_skins` | Peaux de chèvre | 108 |
-| `greasy_wool` | Laines en suint | 108 |
-| `linseed` | Graines de lin | 108 |
-| `maize` | Maïs | 108 |
-| `mutton_breast_neck` | Mouton, 2e catégorie, poitrine et collets | 36 |
-| `mutton_fillet` | Mouton, 1re catégorie, filets | 36 |
-| `mutton_leg` | Mouton, 1re catégorie, gigots | 36 |
-| `mutton_live` | Mouton, sur pied | 108 |
-| `mutton_rack` | Mouton, 1re catégorie, carrés | 36 |
-| `mutton_scrag` | Mouton, 2e catégorie, bas carrés | 36 |
-| `mutton_shoulder` | Mouton, 2e catégorie, épaules | 36 |
-| `oats` | Avoine | 108 |
-| `olive_oil_first_pressing` | Huile d'olive, 1re pression | 324 |
-| `olive_oil_masri_lampante` | Huile d'olive, masri lampante | 324 |
-| `olive_oil_second_pressing` | Huile d'olive, 2e pression | 324 |
-| `pomace_oil` | Huile de grignons | 108 |
-| `pork_belly` | Porc, 1re catégorie, poitrine | 36 |
-| `pork_chine` | Porc, 2e catégorie, échine | 36 |
-| `pork_fillet` | Porc, 1re catégorie, filets | 36 |
-| `pork_ham` | Porc, 1re catégorie, jambons | 36 |
-| `pork_head` | Porc, 2e catégorie, tête | 36 |
-| `pork_live` | Porc, sur pied | 108 |
-| `pork_loin` | Porc, 1re catégorie, reins | 36 |
-| `pork_shoulder` | Porc, 2e catégorie, épaules | 36 |
-| `red_wine` | Vin rouge | 144 |
-| `sheep_skins` | Peaux de mouton | 108 |
-| `soft_wheat` | Blé tendre | 108 |
-| `veal_breast` | Veau, 2e catégorie, poitrines | 36 |
-| `veal_flank` | Veau, 1re catégorie, pans | 36 |
-| `veal_leg` | Veau, 1re catégorie, cuisseaux / Veau, 1re catégorie, cuissots | 36 |
+| `goat_skins` | Peaux de chèvre | 216 |
+| `greasy_wool` | Laines en suint | 216 |
+| `linseed` | Graines de lin | 216 |
+| `maize` | Maïs | 216 |
+| `mutton_breast_neck` | Mouton, 2e catégorie, poitrine et collets | 72 |
+| `mutton_fillet` | Mouton, 1re catégorie, filets | 72 |
+| `mutton_leg` | Mouton, 1re catégorie, gigots | 72 |
+| `mutton_live` | Mouton, sur pied | 216 |
+| `mutton_rack` | Mouton, 1re catégorie, carrés | 72 |
+| `mutton_scrag` | Mouton, 2e catégorie, bas carrés | 72 |
+| `mutton_shoulder` | Mouton, 2e catégorie, épaules | 72 |
+| `oats` | Avoine | 216 |
+| `olive_oil_first_pressing` | Huile d'olive, 1re pression | 624 |
+| `olive_oil_masri_lampante` | Huile d'olive, masri lampante | 624 |
+| `olive_oil_second_pressing` | Huile d'olive, 2e pression | 624 |
+| `pomace_oil` | Huile de grignons | 216 |
+| `pork_belly` | Porc, 1re catégorie, poitrine | 72 |
+| `pork_chine` | Porc, 2e catégorie, échine | 72 |
+| `pork_fillet` | Porc, 1re catégorie, filets | 72 |
+| `pork_ham` | Porc, 1re catégorie, jambons | 72 |
+| `pork_head` | Porc, 2e catégorie, tête | 72 |
+| `pork_live` | Porc, sur pied | 216 |
+| `pork_loin` | Porc, 1re catégorie, reins | 72 |
+| `pork_shoulder` | Porc, 2e catégorie, épaules | 72 |
+| `red_wine` | Vin rouge | 252 |
+| `sheep_skins` | Peaux de mouton | 216 |
+| `soft_wheat` | Blé tendre | 216 |
+| `veal_breast` | Veau, 2e catégorie, poitrines | 72 |
+| `veal_flank` | Veau, 1re catégorie, pans | 72 |
+| `veal_leg` | Veau, 1re catégorie, cuisseaux / Veau, 1re catégorie, cuissots | 72 |
 | `veal_live` | Veau, sur pied | 36 |
-| `veal_loin` | Veau, 2e catégorie, longes | 36 |
-| `veal_rack` | Veau, 1re catégorie, carrés | 36 |
-| `veal_shoulder` | Veau, 2e catégorie, épaules | 36 |
-| `white_wine` | Vin blanc | 144 |
+| `veal_loin` | Veau, 2e catégorie, longes | 72 |
+| `veal_rack` | Veau, 1re catégorie, carrés | 72 |
+| `veal_shoulder` | Veau, 2e catégorie, épaules | 72 |
+| `white_wine` | Vin blanc | 252 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `average` | moyen / moyenne / prix moyen mensuel | 1,968 |
-| `maximum` | maximum / minimum | 1,032 |
-| `minimum` | maximum / minimum | 1,032 |
+| `average` | moyen / moyenne / prix moyen mensuel | 3,876 |
+| `maximum` | maximum / minimum | 1,968 |
+| `minimum` | maximum / minimum | 1,968 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `francs_per_degree` |  | 216 |
+| `francs_per_degree` |  | 432 |
 | `francs_per_hectolitre` |  | 72 |
 | `francs_per_hundred` |  | 36 |
-| `francs_per_kilogram` |  | 1,296 |
-| `francs_per_piece` |  | 216 |
-| `francs_per_quintal` |  | 2,196 |
+| `francs_per_kilogram` |  | 2,556 |
+| `francs_per_piece` |  | 432 |
+| `francs_per_quintal` |  | 4,284 |
 
 ### commerce_bonded_warehouses
 
 **Magasins généraux : mouvement des marchandises**  
 *General (bonded) warehouses: movement of goods at Tunis, Sousse and Sfax*
 
-Source `sgt`, table warehouses_a;warehouses_b;warehouses_c, printed pages by edition. 1,040 rows. Value type: mixed. Flags: (empty) 1,034, total_mismatch 6. Notes and validation: [`../yearbook_other_chapters/csv/commerce_bonded_warehouses.md`](../yearbook_other_chapters/csv/commerce_bonded_warehouses.md).
+Source `sgt`, table warehouses_a;warehouses_b;warehouses_c, printed pages by edition. 1,976 rows. Value type: mixed. Flags: (empty) 1,964, total_mismatch 12. Notes and validation: [`../yearbook_other_chapters/csv/commerce_bonded_warehouses.md`](../yearbook_other_chapters/csv/commerce_bonded_warehouses.md).
 
 | Column | Description |
 |---|---|
@@ -17638,79 +17681,82 @@ Source `sgt`, table warehouses_a;warehouses_b;warehouses_c, printed pages by edi
 
 | Code | Printed label | N |
 |---|---|---:|
-| `sfax` | Magasins de Sfax | 288 |
-| `sousse` | Magasins de Sousse | 440 |
-| `tunis` | Magasins de Tunis | 312 |
+| `sfax` | Magasins de Sfax | 576 |
+| `sousse` | Magasins de Sousse | 776 |
+| `tunis` | Magasins de Tunis | 624 |
 
 `warehouse`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `bonded` | Entrepôt réel | 112 |
-| `general` | Magasins généraux | 928 |
+| `bonded` | Entrepôt réel | 184 |
+| `general` | Magasins généraux | 1,792 |
 
 `product`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `almonds` | Amandes | 24 |
-| `candles` | Bougies | 24 |
-| `casks` | Futailles | 24 |
-| `cereals` | Céréales / Céréales et grains | 96 |
-| `chemicals` | Produits chimiques | 24 |
-| `coffee_tea` | Café et thé | 48 |
-| `colonial` | Denrées coloniales | 24 |
-| `dates` | Dattes | 24 |
+| `almonds` | Amandes | 48 |
+| `candles` | Bougies | 48 |
+| `casks` | Futailles | 48 |
+| `cereals` | Céréales / Céréales et grains | 192 |
+| `chemicals` | Produits chimiques | 48 |
+| `coffee_tea` | Café et thé | 72 |
+| `colonial` | Denrées coloniales | 48 |
+| `dates` | Dattes | 48 |
 | `drugs` | Drogueries | 24 |
-| `esparto_goods` | Sparteries | 24 |
-| `flour` | Farines et semoules | 24 |
-| `food` | Produits alimentaires | 24 |
-| `hides` | Cuirs et peaux | 24 |
-| `machines` | Machines | 24 |
+| `esparto_goods` | Sparteries | 48 |
+| `flour` | Farine et Semoule / Farines et semoules | 72 |
+| `food` | Produits alimentaires | 48 |
+| `hides` | Cuirs et peaux | 48 |
+| `hoop_iron` | Feuillard | 24 |
+| `machines` | Machines | 48 |
 | `metals` | Métaux | 24 |
 | `mineral_oil` | Huile minérale | 16 |
-| `misc` | Articles divers / Marchandises diverses | 64 |
-| `oils` | Huiles | 48 |
-| `olive_oil` | Huiles d'olive | 24 |
-| `paper` | Papier | 24 |
-| `pulses` | Légumes secs | 24 |
+| `misc` | Articles divers / Marchandises diverses | 112 |
+| `oils` | Huiles | 96 |
+| `olive_oil` | Huiles d'olive | 48 |
+| `paper` | Papier | 48 |
+| `pulses` | Légumes secs | 48 |
 | `sacks` | Sacs vides | 40 |
-| `scourtins` | Scourtins | 40 |
-| `soap` | Savons | 24 |
-| `spirits` | Liqueurs et spiritueux | 24 |
-| `sponges` | Eponges | 24 |
-| `sugar` | Sucre | 48 |
-| `tea` | Thé | 16 |
-| `textiles` | Tissus / Tissus et cotonnades | 72 |
+| `scourtins` | Scourtins | 64 |
+| `soap` | Savons | 48 |
+| `spirits` | Liqueurs et spiritueux | 48 |
+| `sponges` | Eponges | 48 |
+| `sugar` | Sucre | 96 |
+| `tarpaulins` | Bâches | 24 |
+| `tea` | Thé | 40 |
+| `textiles` | Tissus / Tissus et cotonnades | 144 |
 | `wine` | Vins | 24 |
-| `wool` | Laines | 72 |
+| `wool` | Laines | 144 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `entries_quantity` | Entrées pendant l'année : Quantités | 130 |
-| `entries_value` | Entrées pendant l'année : Valeur | 130 |
-| `existing_quantity` | Existant en magasin au 1er janvier : Quantités | 130 |
-| `existing_value` | Existant en magasin au 1er janvier : Valeur | 130 |
-| `exits_quantity` | Sorties pendant l'année : Quantités | 130 |
-| `exits_value` | Sorties pendant l'année : Valeur | 130 |
-| `remaining_quantity` | Restant en magasin au 1er janvier (année suivante) : Quantités | 130 |
-| `remaining_value` | Restant en magasin au 1er janvier (année suivante) : Valeur | 130 |
+| `entries_quantity` | Entrées pendant l'année : Quantités | 247 |
+| `entries_value` | Entrées pendant l'année : Valeur | 247 |
+| `existing_quantity` | Existant en magasin au 1er janvier : Quantités | 247 |
+| `existing_value` | Existant en magasin au 1er janvier : Valeur | 247 |
+| `exits_quantity` | Sorties pendant l'année : Quantités | 247 |
+| `exits_value` | Sorties pendant l'année : Valeur | 247 |
+| `remaining_quantity` | Restant en magasin au 1er janvier (année suivante) : Quantités | 247 |
+| `remaining_value` | Restant en magasin au 1er janvier (année suivante) : Valeur | 247 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
 | `(empty)` |  | 8 |
-| `balles` |  | 8 |
-| `caisses` |  | 12 |
-| `douzaines` |  | 20 |
-| `francs` |  | 520 |
+| `balles` |  | 20 |
+| `caisses` |  | 32 |
+| `douzaines` |  | 32 |
+| `francs` |  | 988 |
 | `hectolitres` |  | 12 |
-| `kilo` |  | 124 |
-| `pièces` |  | 36 |
-| `quintaux` |  | 300 |
+| `kilo` |  | 200 |
+| `paquets` |  | 12 |
+| `pièces` |  | 72 |
+| `quintaux` |  | 600 |
 
 ### meteo_climate
 
@@ -17936,7 +17982,7 @@ Source `sgt`, table rainfall_means, printed pages by edition. 4,766 rows. Value 
 **Poids et mesures**  
 *Weights and measures: first and periodic verification of instruments*
 
-Source `sgt`, table weights_a;weights_b;weights_c, printed pages by edition. 368 rows. Value type: mixed. Flags: (empty) 366, total_mismatch 2. Notes and validation: [`../yearbook_other_chapters/csv/commerce_weights_measures.md`](../yearbook_other_chapters/csv/commerce_weights_measures.md).
+Source `sgt`, table weights_a;weights_b;weights_c, printed pages by edition. 653 rows. Value type: mixed. Flags: (empty) 651, total_mismatch 2. Notes and validation: [`../yearbook_other_chapters/csv/commerce_weights_measures.md`](../yearbook_other_chapters/csv/commerce_weights_measures.md).
 
 | Column | Description |
 |---|---|
@@ -17958,54 +18004,54 @@ Source `sgt`, table weights_a;weights_b;weights_c, printed pages by edition. 368
 
 | Code | Printed label | N |
 |---|---|---:|
-| `all` | Ensemble (résultats généraux) | 132 |
-| `bizerte` | Bizerte | 45 |
-| `sfax` | Sfax | 45 |
-| `sousse` | Sousse | 45 |
-| `tunis_1` | 1re Tunis | 24 |
+| `all` | Ensemble (résultats généraux) | 165 |
+| `bizerte` | Bizerte | 90 |
+| `sfax` | Sfax | 90 |
+| `sousse` | Sousse | 90 |
+| `tunis_1` | 1re Tunis | 48 |
 | `tunis_1_2` | 1re et 2e Tunis | 14 |
-| `tunis_1_2_3` | 1re, 2e et 3e Tunis | 7 |
-| `tunis_2` | 2e Tunis | 24 |
-| `tunis_3` | 3e Tunis | 8 |
-| `tunis_city` | Tunis (ville) | 24 |
+| `tunis_1_2_3` | 1re, 2e et 3e Tunis | 28 |
+| `tunis_2` | 2e Tunis | 48 |
+| `tunis_3` | 3e Tunis | 32 |
+| `tunis_city` | Tunis (ville) | 48 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `adjusted` | Nombre d'instruments défectueux : Rajustés / Nombre d'instruments reconnus défectueux : Rajustés | 31 |
-| `admitted` | Nombre d'instruments : Admis | 12 |
-| `civil` | Nombre d'établissements publics vérifiés gratuitement : Civils | 31 |
-| `imported` | Nombre d'instruments présentés : Importés / Vérification première, nombre d'instruments vérifiés : Importés | 24 |
-| `made_tunisia` | Nombre d'instruments présentés : Fabriqués en Tunisie / Vérification première, nombre d'instruments vérifiés : Fabriqués en Tunisie | 24 |
-| `makers_active` | Nombre de fabricants ou ajusteurs ayant exercé leur profession en 1921 / Nombre de fabricants ou ajusteurs ayant exercé leur profession en 1923 / Nombre de fabricants ou ajusteurs ayant exercé leur profession en 1924 | 12 |
-| `makers_mark` | Nombre de fabricants ou ajusteurs ayant déposé leur marque | 12 |
-| `military` | Nombre d'établissements publics vérifiés gratuitement : Militaires | 31 |
-| `refused` | Nombre d'instruments : Refusés | 12 |
-| `renovated` | Nombre d'instruments présentés : Remis à neuf / Vérification première, nombre d'instruments vérifiés : Remis à neuf | 24 |
-| `reports` | Nombre de procès-verbaux dressés | 31 |
-| `stamp` | Droit de timbre | 31 |
-| `subjects` | Nombre d'assujettis exercés | 31 |
-| `taxes` | Montant des taxes / Montant des taxes perçues | 31 |
-| `withdrawn` | Nombre d'instruments défectueux : Mis hors service / Nombre d'instruments reconnus défectueux : Mis hors service | 31 |
+| `adjusted` | Nombre d'instruments défectueux : Rajustés / Nombre d'instruments reconnus défectueux : Rajustés | 55 |
+| `admitted` | Nombre d'instruments : Admis | 24 |
+| `civil` | Nombre d'établissements publics vérifiés gratuitement : Civils | 55 |
+| `imported` | Nombre d'instruments présentés : Importés / Vérification première, nombre d'instruments vérifiés : Importés | 39 |
+| `made_tunisia` | Nombre d'instruments présentés : Fabriqués en Tunisie / Vérification première, nombre d'instruments vérifiés : Fabriqués en Tunisie | 39 |
+| `makers_active` | Nombre de fabricants ou ajusteurs ayant exercé leur profession en 1921 / Nombre de fabricants ou ajusteurs ayant exercé leur profession en 1923 / Nombre de fabricants ou ajusteurs ayant exercé leur profession en 1924 / Nombre de fabricants ou ajusteurs ayant exercé leur profession en 1927 | 24 |
+| `makers_mark` | Nombre de fabricants ou ajusteurs ayant déposé leur marque | 24 |
+| `military` | Nombre d'établissements publics vérifiés gratuitement : Militaires | 55 |
+| `refused` | Nombre d'instruments : Refusés | 24 |
+| `renovated` | Nombre d'instruments présentés : Remis à neuf / Vérification première, nombre d'instruments vérifiés : Remis à neuf | 39 |
+| `reports` | Nombre de procès-verbaux dressés | 55 |
+| `stamp` | Droit de timbre | 55 |
+| `subjects` | Nombre d'assujettis exercés | 55 |
+| `taxes` | Montant des taxes / Montant des taxes perçues | 55 |
+| `withdrawn` | Nombre d'instruments défectueux : Mis hors service / Nombre d'instruments reconnus défectueux : Mis hors service | 55 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `establishments` |  | 62 |
-| `francs` |  | 62 |
-| `instruments` |  | 158 |
-| `makers` |  | 24 |
-| `persons` |  | 31 |
-| `reports` |  | 31 |
+| `establishments` |  | 110 |
+| `francs` |  | 110 |
+| `instruments` |  | 275 |
+| `makers` |  | 48 |
+| `persons` |  | 55 |
+| `reports` |  | 55 |
 
 ### commerce_chemistry_lab
 
 **Laboratoire de chimie : analyses effectuées**  
 *Chemistry laboratory: analyses made, by nature of sample and service*
 
-Source `sgt`, table chemistry, printed pages by edition. 842 rows. Value type: count. Flags: (empty) 838, total_mismatch 4. Notes and validation: [`../yearbook_other_chapters/csv/commerce_chemistry_lab.md`](../yearbook_other_chapters/csv/commerce_chemistry_lab.md).
+Source `sgt`, table chemistry, printed pages by edition. 1,094 rows. Value type: count. Flags: (empty) 1,090, total_mismatch 4. Notes and validation: [`../yearbook_other_chapters/csv/commerce_chemistry_lab.md`](../yearbook_other_chapters/csv/commerce_chemistry_lab.md).
 
 | Column | Description |
 |---|---|
@@ -18030,78 +18076,79 @@ Source `sgt`, table chemistry, printed pages by edition. 842 rows. Value type: c
 | Code | Printed label | N |
 |---|---|---:|
 | `alcohol` | Alcools | 7 |
-| `alcohol_denat` | Alcools et dénaturants | 13 |
+| `alcohol_denat` | Alcools et dénaturants | 19 |
 | `beets` | Betteraves | 7 |
-| `bran` | Sons, aliments pour le bétail | 20 |
-| `cereals` | Céréales et graines diverses | 13 |
-| `coffee_tea` | Cafés et thés | 20 |
-| `colours` | Couleurs | 20 |
+| `bran` | Sons, aliments pour le bétail | 26 |
+| `cereals` | Céréales et graines diverses | 19 |
+| `coffee_tea` | Cafés et thés | 26 |
+| `colours` | Couleurs | 26 |
 | `denatured` | Alcools dénaturés et composants | 7 |
-| `earths` | Terres | 20 |
-| `fertilisers` | Engrais / Engrais, phosphates | 20 |
-| `flours` | Farines et farineux alimentaires | 20 |
-| `fuels` | Combustibles | 20 |
+| `earths` | Terres | 26 |
+| `fertilisers` | Engrais / Engrais, phosphates | 26 |
+| `flours` | Farines et farineux alimentaires | 26 |
+| `fuels` | Combustibles | 26 |
 | `glues` | Colles, gélatines, clarifiants | 7 |
-| `grignons` | Grignons, huiles de grignons | 20 |
-| `limestone` | Calcaire, chaux, ciments et mortiers | 20 |
-| `lyes` | Lessives | 20 |
-| `marine_insurance` | Divers pour expertises assurances maritimes | 20 |
+| `grignons` | Grignons, huiles de grignons | 26 |
+| `limestone` | Calcaire, chaux, ciments et mortiers | 26 |
+| `lyes` | Lessives | 26 |
+| `marine_insurance` | Divers pour expertises assurances maritimes | 26 |
 | `milk` | Laits | 7 |
-| `milk_all` | Laits et laits condensés | 13 |
+| `milk_all` | Laits et laits condensés | 19 |
 | `milk_condensed` | Laits condensés | 7 |
-| `musts` | Moûts mutés | 20 |
+| `musts` | Moûts mutés | 26 |
 | `oil_essential` | Huiles : essentielles | 7 |
-| `oil_linseed` | Huiles : de lin | 20 |
-| `oil_mineral` | Huiles : minérales | 20 |
-| `oil_olive` | Huiles : d'olive | 20 |
-| `oil_other` | Huiles : autres | 20 |
-| `olives` | Olives | 20 |
-| `ores` | Minerais et métaux | 20 |
-| `perfumery` | Parfumerie et extraits alcooliques | 20 |
-| `petroleum` | Pétroles, mazouts / Pétroles, mazouts, essences | 20 |
+| `oil_linseed` | Huiles : de lin | 26 |
+| `oil_mineral` | Huiles : minérales | 26 |
+| `oil_olive` | Huiles : d'olive | 26 |
+| `oil_other` | Huiles : autres | 26 |
+| `olives` | Olives | 26 |
+| `ores` | Minerais et métaux | 26 |
+| `perfumery` | Parfumerie et extraits alcooliques | 26 |
+| `petroleum` | Pétroles, mazouts / Pétroles, mazouts, essences | 26 |
 | `phosphates` | Phosphates | 14 |
-| `prod_chem` | Produits : chimiques / Produits : chimiques divers | 20 |
-| `prod_food` | Produits : alimentaires divers | 20 |
-| `prod_other` | Produits : divers autres / Produits : divers autres pour herboristes | 20 |
-| `prod_pharma` | Produits : pharmaceutiques | 20 |
-| `prod_pharmacy` | Produits : divers pour pharmacies | 6 |
-| `salts` | Sel marin / Sels | 20 |
-| `soaps` | Savons | 20 |
-| `spices` | Epices | 14 |
-| `spirits` | Spiritueux et liqueurs | 20 |
-| `sugars` | Sucres, miels, confiseries, confitures | 20 |
-| `sulphur` | Soufres, produits anticryptogamiques | 20 |
-| `tars` | Goudrons, huiles de goudron / Goudrons, huiles de goudrons, résines | 20 |
-| `textiles` | Tissus, textiles, bonneterie | 20 |
-| `tomato` | Conserves de tomates | 20 |
-| `urines` | Urines analyses médicales / Urines, analyses médicales | 20 |
-| `vinegars` | Vinaigres | 20 |
-| `waters` | Eaux | 20 |
-| `wines` | Vins, boissons alcooliques | 20 |
+| `prod_chem` | Produits : chimiques / Produits : chimiques divers | 26 |
+| `prod_food` | Produits : alimentaires divers | 26 |
+| `prod_other` | Produits : divers autres / Produits : divers autres pour herboristes | 26 |
+| `prod_pharma` | Produits : pharmaceutiques | 26 |
+| `prod_pharmacy` | Produits : divers pour pharmacies | 12 |
+| `salts` | Sel marin / Sels | 26 |
+| `soaps` | Savons | 26 |
+| `spices` | Epices | 20 |
+| `spirits` | Spiritueux et liqueurs | 26 |
+| `sugars` | Sucres, miels, confiseries, confitures | 26 |
+| `sulphur` | Soufres, produits anticryptogamiques | 26 |
+| `tars` | Goudrons, huiles de goudron / Goudrons, huiles de goudrons, résines | 26 |
+| `tartars` | Tartres et lies | 6 |
+| `textiles` | Tissus, textiles, bonneterie | 26 |
+| `tomato` | Conserves de tomates | 26 |
+| `urines` | Urines analyses médicales / Urines, analyses médicales | 26 |
+| `vinegars` | Vinaigres | 26 |
+| `waters` | Eaux | 26 |
+| `wines` | Vins, boissons alcooliques | 26 |
 
 `service`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `customs` | Douanes (échantillons reconnus) | 126 |
+| `customs` | Douanes (échantillons reconnus) | 168 |
 | `excise` | Contributions diverses / Contributions indirectes | 86 |
-| `fraud_good` | Répression des fraudes : Bons | 126 |
-| `fraud_suspect` | Répression des fraudes : Suspects | 126 |
-| `other_admin` | Autres administrations | 126 |
-| `public` | Analyses payantes pour le public | 126 |
-| `studies` | Études et recherches | 126 |
+| `fraud_good` | Répression des fraudes : Bons | 168 |
+| `fraud_suspect` | Répression des fraudes : Suspects | 168 |
+| `other_admin` | Autres administrations | 168 |
+| `public` | Analyses payantes pour le public | 168 |
+| `studies` | Études et recherches | 168 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `analyses` | analyses effectuées | 842 |
+| `analyses` | analyses effectuées | 1,094 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `analyses` |  | 842 |
+| `analyses` |  | 1,094 |
 
 ### meteo_temperature_means
 
@@ -18445,7 +18492,7 @@ Source `sgt`, table manoubia_rain_by_wind, printed pages by edition. 288 rows. V
 **Relations commerciales avec les principaux pays de provenance et de destination**  
 *Trade with the principal countries of provenance and destination, by product (quantity and value)*
 
-Source `sgt`, table country_products, printed pages by edition. 8,276 rows. Value type: mixed. Flags: (empty) 7,961, illegible 312, total_mismatch 3. Notes and validation: [`../yearbook_other_chapters/csv/commerce_country_products.md`](../yearbook_other_chapters/csv/commerce_country_products.md).
+Source `sgt`, table country_products, printed pages by edition. 10,334 rows. Value type: mixed. Flags: (empty) 10,029, illegible 301, total_mismatch 3, reprint_corrected 1. Notes and validation: [`../yearbook_other_chapters/csv/commerce_country_products.md`](../yearbook_other_chapters/csv/commerce_country_products.md).
 
 | Column | Description |
 |---|---|
@@ -18472,56 +18519,56 @@ Source `sgt`, table country_products, printed pages by edition. 8,276 rows. Valu
 
 | Code | Printed label | N |
 |---|---|---:|
-| `Algeria` | Algérie | 1,390 |
-| `Belgium` | Belgique | 600 |
-| `England` | Angleterre | 696 |
-| `France` | France | 3,286 |
-| `Italy` | Italie | 1,608 |
-| `United States` | Etats-Unis (Amérique) | 696 |
+| `Algeria` | Algérie | 1,732 |
+| `Belgium` | Belgique | 750 |
+| `England` | Angleterre | 870 |
+| `France` | France | 4,102 |
+| `Italy` | Italie | 2,010 |
+| `United States` | Etats-Unis (Amérique) | 870 |
 
 `country_code`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `algeria` |  | 1,390 |
-| `belgium` |  | 600 |
-| `england` |  | 696 |
-| `france` |  | 3,286 |
-| `italy` |  | 1,608 |
-| `usa` |  | 696 |
+| `algeria` |  | 1,732 |
+| `belgium` |  | 750 |
+| `england` |  | 870 |
+| `france` |  | 4,102 |
+| `italy` |  | 2,010 |
+| `usa` |  | 870 |
 
 `flow`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `export` | Exportation | 4,100 |
-| `import` | Importation | 4,176 |
+| `export` | Exportation | 5,114 |
+| `import` | Importation | 5,220 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `quantity` | quantité | 4,138 |
-| `value` | valeur | 4,138 |
+| `quantity` | quantité | 5,167 |
+| `value` | valeur | 5,167 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 46 |
-| `Gr` |  | 12 |
-| `Hect` |  | 156 |
-| `Hecto` |  | 12 |
-| `Kilo` |  | 1,959 |
-| `Paire` |  | 12 |
-| `Pièce` |  | 24 |
+| `(empty)` |  | 55 |
+| `Gr` |  | 15 |
+| `Hect` |  | 195 |
+| `Hecto` |  | 15 |
+| `Kilo` |  | 2,451 |
+| `Paire` |  | 15 |
+| `Pièce` |  | 30 |
 | `Quin.` |  | 2 |
-| `Quint` |  | 1,591 |
-| `Tonne` |  | 12 |
-| `Tête` |  | 288 |
-| `en 1000 mètres` |  | 12 |
-| `francs` |  | 4,138 |
-| `m2` |  | 12 |
+| `Quint` |  | 1,984 |
+| `Tonne` |  | 15 |
+| `Tête` |  | 360 |
+| `en 1000 mètres` |  | 15 |
+| `francs` |  | 5,167 |
+| `m2` |  | 15 |
 
 ### justice_hearing_schedule
 
@@ -18634,3 +18681,250 @@ Source `sgt`, table hearing_schedule, printed pages by edition. 382 rows. Value 
 | `(empty)` |  | 2 |
 | `month` |  | 299 |
 | `week` |  | 81 |
+
+### commerce_product_trade
+
+**Commerce des principaux produits : importation et exportation par année solaire (quantité ; valeur en francs)**  
+*Trade in the principal products: imports and exports by calendar year (quantity; value in francs)*
+
+Source `sgt`, table principal_products_ab, printed pages by edition. 2,920 rows. Value type: mixed. Flags: (empty) 2,913, derived_from_totals 6, illegible 1. Notes and validation: [`../yearbook_other_chapters/csv/commerce_product_trade.md`](../yearbook_other_chapters/csv/commerce_product_trade.md).
+
+| Column | Description |
+|---|---|
+| `census` | Source volume: `eur1906` (1906 European census), `ind1931` (1931 indigenous census), or the *Statistique générale* edition the value is taken from (`sgt1922` ... `sgt1939`). |
+| `table_id` | Table number or letter as printed (`text` for tables printed in the commentary). |
+| `gallica_ark` | Gallica ark of the bound volume holding that edition (views are numbered within it). |
+| `source_page` | Printed page number. |
+| `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
+| `year` | Year the figure refers to. |
+| `product_class` | Coded dimension. |
+| `product_class_fr` | Printed French label for `product_class`. |
+| `product_group` | Coded dimension. |
+| `product_group_fr` | Printed French label for `product_group`. |
+| `product` | Text (73 distinct values). |
+| `product_fr` | Printed French label for `product`. |
+| `flow` | Coded dimension. |
+| `flow_fr` | Printed French label for `flow`. |
+| `measure` | Coded dimension. |
+| `measure_fr` | Printed French label for `measure`. |
+| `unit` | Coded dimension. |
+| `value` | The printed figure. |
+| `flag` | Data-quality flag; see the legend at the top. |
+
+`product_class`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `animal` | Matières animales | 760 |
+| `manufactures` | Fabrications | 720 |
+| `mineral` | Matières minérales | 440 |
+| `vegetal` | Matières végétales | 1,000 |
+
+`product_group`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `animal_products` | Produits animaux | 120 |
+| `animal_spoils` | Dépouilles d'animaux | 120 |
+| `cereals` | Céréales et farineux alimentaires | 440 |
+| `chemicals` | Produits chimiques | 80 |
+| `fabrics` | Tissus | 240 |
+| `fisheries` | Pêches | 160 |
+| `fruits_seeds` | Fruits et graines | 200 |
+| `leather` | Peaux et pelleterie | 120 |
+| `live_animals` | Animaux vivants | 360 |
+| `metal_goods` | Ouvrages en métaux | 200 |
+| `metals` | Métaux | 120 |
+| `mineral_fuels` | Combustibles minéraux | 160 |
+| `mining` | Produits miniers | 160 |
+| `other_manufactures` | Autres produits fabriqués | 80 |
+| `other_vegetal` | Autres produits végétaux | 280 |
+| `vegetable_oils` | Huiles végétales | 80 |
+
+`flow`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `export` | Exportation | 1,460 |
+| `import` | Importation | 1,460 |
+
+`measure`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `quantity` | quantité | 1,460 |
+| `value` | valeur en francs | 1,460 |
+
+`unit`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `Kilo` |  | 60 |
+| `Kilos` |  | 80 |
+| `Quint` |  | 300 |
+| `Tête` |  | 160 |
+| `francs` |  | 1,460 |
+| `hectol` |  | 40 |
+| `hectol.` |  | 20 |
+| `kilos` |  | 10 |
+| `pièces` |  | 10 |
+| `quint` |  | 680 |
+| `quint.` |  | 100 |
+
+### commerce_product_trade_by_country
+
+**Commerce des principaux produits : importation et exportation par pays de provenance et de destination**  
+*Trade in the principal products: imports and exports by country of provenance and destination (quantity)*
+
+Source `sgt`, table principal_products_c, printed pages by edition. 7,720 rows. Value type: count. Flags: (empty) 7,719, total_mismatch 1. Notes and validation: [`../yearbook_other_chapters/csv/commerce_product_trade_by_country.md`](../yearbook_other_chapters/csv/commerce_product_trade_by_country.md).
+
+| Column | Description |
+|---|---|
+| `census` | Source volume: `eur1906` (1906 European census), `ind1931` (1931 indigenous census), or the *Statistique générale* edition the value is taken from (`sgt1922` ... `sgt1939`). |
+| `table_id` | Table number or letter as printed (`text` for tables printed in the commentary). |
+| `gallica_ark` | Gallica ark of the bound volume holding that edition (views are numbered within it). |
+| `source_page` | Printed page number. |
+| `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
+| `year` | Year the figure refers to. |
+| `product_class` | Coded dimension. |
+| `product_class_fr` | Printed French label for `product_class`. |
+| `product_group` | Coded dimension. |
+| `product_group_fr` | Printed French label for `product_group`. |
+| `product` | Text (73 distinct values). |
+| `product_fr` | Printed French label for `product`. |
+| `flow` | Coded dimension. |
+| `flow_fr` | Printed French label for `flow`. |
+| `country` | Coded dimension. |
+| `country_fr` | Printed French label for `country`. |
+| `country_code` | Coded dimension. |
+| `measure` | Coded dimension. |
+| `measure_fr` | Printed French label for `measure`. |
+| `unit` | Coded dimension. |
+| `value` | The printed figure. |
+| `flag` | Data-quality flag; see the legend at the top. |
+
+`product_class`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `animal` | Matières animales | 2,070 |
+| `manufactures` | Fabrications | 2,070 |
+| `mineral` | Matières minérales | 940 |
+| `vegetal` | Matières végétales | 2,640 |
+
+`product_group`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `animal_products` | Produits animaux | 320 |
+| `animal_spoils` | Dépouilles d'animaux | 280 |
+| `cereals` | Céréales et farineux alimentaires | 1,170 |
+| `chemicals` | Produits chimiques | 260 |
+| `fabrics` | Tissus | 720 |
+| `fisheries` | Pêches | 640 |
+| `fruits_seeds` | Fruits et graines | 480 |
+| `leather` | Peaux et pelleterie | 370 |
+| `live_animals` | Animaux vivants | 830 |
+| `metal_goods` | Ouvrages en métaux | 470 |
+| `metals` | Métaux | 230 |
+| `mineral_fuels` | Combustibles minéraux | 270 |
+| `mining` | Produits miniers | 440 |
+| `other_manufactures` | Autres produits fabriqués | 250 |
+| `other_vegetal` | Autres produits végétaux | 800 |
+| `vegetable_oils` | Huiles végétales | 190 |
+
+`flow`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `export` | Exportation | 3,630 |
+| `import` | Importation | 4,090 |
+
+`country`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `Algeria` | Algérie | 1,170 |
+| `Argentina` | République Argentine | 10 |
+| `Austria` | Autriche | 160 |
+| `Belgium` | Belgique | 190 |
+| `Bulgaria` | Bulgarie | 10 |
+| `China` | Chine | 10 |
+| `Denmark` | Danemark | 20 |
+| `Egypt` | Egypte | 200 |
+| `England` | Angleterre | 370 |
+| `France` | France | 1,290 |
+| `French colonies` | Colonies françaises | 10 |
+| `Germany` | Allemagne | 180 |
+| `Gibraltar` | Gibraltar | 10 |
+| `Greece` | Grèce | 60 |
+| `India: British settlements` | Indes (Cies anglais) / Indes (Comptoirs Anglais) | 20 |
+| `Italy` | Italie | 1,010 |
+| `Japan` | Japon | 10 |
+| `Malta` | Malte | 390 |
+| `Morocco` | Maroc | 80 |
+| `Netherlands` | Hollande | 20 |
+| `Norway` | Norvège | 20 |
+| `Other countries` | Autres pays | 1,280 |
+| `Portugal` | Portugal | 40 |
+| `Romania` | Roumanie | 50 |
+| `Russia` | Russie | 90 |
+| `Spain` | Espagne | 130 |
+| `Sweden` | Suède | 30 |
+| `Switzerland` | Suisse | 40 |
+| `Tripoli (Libya)` | Tripoli | 490 |
+| `Turkey` | Turquie | 170 |
+| `United States` | Etats-Unis / Etats-Unis (Amérique) | 160 |
+
+`country_code`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `algeria` |  | 1,170 |
+| `argentina` |  | 10 |
+| `austria` |  | 160 |
+| `belgium` |  | 190 |
+| `bulgaria` |  | 10 |
+| `china` |  | 10 |
+| `denmark` |  | 20 |
+| `egypt` |  | 200 |
+| `england` |  | 370 |
+| `france` |  | 1,290 |
+| `french_colonies` |  | 10 |
+| `germany` |  | 180 |
+| `gibraltar` |  | 10 |
+| `greece` |  | 60 |
+| `india` |  | 20 |
+| `italy` |  | 1,010 |
+| `japan` |  | 10 |
+| `malta` |  | 390 |
+| `morocco` |  | 80 |
+| `netherlands` |  | 20 |
+| `norway` |  | 20 |
+| `other` |  | 1,280 |
+| `portugal` |  | 40 |
+| `romania` |  | 50 |
+| `russia` |  | 90 |
+| `spain` |  | 130 |
+| `sweden` |  | 30 |
+| `switzerland` |  | 40 |
+| `tripoli` |  | 490 |
+| `turkey` |  | 170 |
+| `usa` |  | 160 |
+
+`measure`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `quantity` | quantité | 7,720 |
+
+`unit`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `hectolitres` |  | 210 |
+| `kilog.` |  | 960 |
+| `kilos` |  | 60 |
+| `pièces` |  | 50 |
+| `quintaux` |  | 5,710 |
+| `têtes` |  | 730 |

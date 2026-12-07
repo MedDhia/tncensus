@@ -33,11 +33,11 @@ Selection: each edition prints a single year; no overlap.
 
 Movement of ships by port (21 ports, printed in order of importance, which changes from one edition to the next): ships, register tonnage, tonnes of goods, passengers and head of livestock, entries and exits. The printed *Entrées et sorties réunies* block and the TOTAUX line are not stored; they were used as checks (entries + exits = combined on every line and measure; lines = TOTAUX).
 
-Year: the heading prints no year. Each edition prints the movement of its reference year (sgt1922: 1922, sgt1923: 1923, sgt1924: 1924); the TOTAUX of entries agree with the yearly series c) *sur le littoral* of the same edition (see `commerce_navigation_yearly`). The editions do not overlap.
+Year: the heading prints no year. Each edition prints the movement of its reference year (sgt1922: 1922, sgt1923: 1923, ..., sgt1927: 1927); the TOTAUX of entries agree with the yearly series c) *sur le littoral* of the same edition (see `commerce_navigation_yearly`). The editions do not overlap. Port names are stored as printed (sgt1927 prints *Mahdia* where the earlier editions print *Mehdia*).
 
-Gutter: the entries livestock column (Têtes de bétail) lies against the binding on the left page (repeated, cut, at the edge of the right page in sgt1923 and sgt1924); every cell was read on the crop and equals combined minus exits. sgt1922: the exits ships TOTAUX is partly hidden (`?` in the transcription; check only).
+Gutter: the entries livestock column (Têtes de bétail) lies against the binding on the left page (repeated, cut, at the edge of the right page in sgt1923, sgt1924 and sgt1927); every cell was read on the crop and equals combined minus exits. sgt1922: the exits ships TOTAUX is partly hidden (`?` in the transcription; check only).
 
-Explanation of the failed checks (each cell re-read on a zoomed native-resolution crop; in every case the line check and the column check fail by the same amount, which locates the misprint, flagged `total_mismatch`): sgt1922 Tunis-Goulette S.tonnage: printed 1.454.848; entries + exits = combined and the column TOTAUX both give 1.434.848; sgt1923 Tabarka S.goods: printed 9.550; the combined line and the column TOTAUX both give 9.553; sgt1924 Sfax S.tonnage: printed 353.802; the combined line and the column TOTAUX both give 953.802; sgt1924 Bizerte E.passengers: printed 3.303; the combined line and the column TOTAUX both give 8.303; sgt1922 Italien.mixtes E.tonnage: printed 8.534; combined - exits and the column TOTAUX give 6.534; sgt1922 Italien.voiliers S.passengers: printed 667; combined - entries gives 657 (column TOTAUX agrees with the next two corrections); sgt1922 Tunisien.voiliers S.passengers: printed 3.452; combined - entries gives 8.452 (with the previous cell the column TOTAUX 68.349 is reached); sgt1922 Yougo-Slave.vapeurs S.tonnage: printed 58.216; combined - entries and the column TOTAUX give 68.216; sgt1922 Suédois.vapeurs S.goods: printed 14.184; combined - entries gives 14.180; sgt1922 Japonais.vapeurs S.goods: printed 14.726; combined - entries gives 14.720 (with the previous cell the column TOTAUX 3.015.888 is reached).
+Explanation of the failed checks (each cell re-read on a zoomed native-resolution crop; in every case the line check and the column check fail by the same amount, which locates the misprint, flagged `total_mismatch`): sgt1922 Tunis-Goulette S.tonnage: printed 1.454.848; entries + exits = combined and the column TOTAUX both give 1.434.848; sgt1923 Tabarka S.goods: printed 9.550; the combined line and the column TOTAUX both give 9.553; sgt1924 Sfax S.tonnage: printed 353.802; the combined line and the column TOTAUX both give 953.802; sgt1924 Bizerte E.passengers: printed 3.303; the combined line and the column TOTAUX both give 8.303; sgt1925 Sousse E.ships: printed 569; the combined line (1.330 - 661) and the column TOTAUX (9.782) both give 669; sgt1927 Bizerte S.ships: printed 600; the combined line (1.012 - 512) gives 500, and with the next cell the column TOTAUX (9.325) is reached; sgt1927 Houmt-Souk S.ships: printed 667; the combined line (1.339 - 678) gives 661 (column TOTAUX: see the previous cell); sgt1927 Houmt-Souk E.tonnage: printed 89.064; the combined line (168.004 - 83.940) and the column TOTAUX both give 84.064; sgt1927 Mahdia S.passengers: printed 167; the combined line (366 - 179) gives 187, and with the next cell the column TOTAUX (73.486) is reached; sgt1927 Aghir S.passengers: printed 509; the combined line (759 - 259) gives 500 (column TOTAUX: see the previous cell). sgt1927 Gabès: the combined livestock is printed 99 while entries 16 (re-read on both facing pages) + exits 78 = 94, and the combined TOTAUX (22.953) agrees with 94: a misprint in the combined block (not stored). sgt1926 passes every check.
 
 Survey of the whole chapter: `commerce_survey.md`.
 
@@ -70,12 +70,18 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
-- Flagged cells: total_mismatch: 4.
+- Flagged cells: total_mismatch: 10.
 
   - sgt1922 p.405 1922 Tunis-Goulette / exits / tonnage / tons register = 1454848 (total_mismatch)
   - sgt1923 p.417 1923 Tabarka / exits / goods / tonnes = 9550 (total_mismatch)
   - sgt1924 p.433 1924 Sfax / exits / tonnage / tons register = 353802 (total_mismatch)
   - sgt1924 p.432 1924 Bizerte / entries / passengers / persons = 3303 (total_mismatch)
+  - sgt1925 p.466 1925 Sousse / entries / ships / ships = 569 (total_mismatch)
+  - sgt1927 p.435 1927 Bizerte / exits / ships / ships = 600 (total_mismatch)
+  - sgt1927 p.435 1927 Mahdia / exits / passengers / persons = 167 (total_mismatch)
+  - sgt1927 p.434 1927 Houmt-Souk / entries / tonnage / tons register = 89064 (total_mismatch)
+  - sgt1927 p.435 1927 Houmt-Souk / exits / ships / ships = 667 (total_mismatch)
+  - sgt1927 p.435 1927 Aghir / exits / passengers / persons = 509 (total_mismatch)
 
 ## Image versus OCR
 

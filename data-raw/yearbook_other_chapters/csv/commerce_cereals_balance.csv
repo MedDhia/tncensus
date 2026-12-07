@@ -304,7 +304,7 @@ sgt1927,cereals,bpt6k91056510,415,443,1927,1926-1927,semolina_groats,Semoules en
 sgt1927,cereals,bpt6k91056510,415,443,1927,1926-1927,semolina_groats,Semoules en gruaux,balance,Balance,quantity,quantité,quintals,-24968,
 sgt1927,cereals,bpt6k91056510,415,443,1927,1926-1927,semolina_pasta,Semoules en pâtes,import,Importation,quantity,quantité,quintals,1061,
 sgt1927,cereals,bpt6k91056510,415,443,1927,1926-1927,semolina_pasta,Semoules en pâtes,export,Exportation,quantity,quantité,quintals,1183,
-sgt1927,cereals,bpt6k91056510,415,443,1927,1926-1927,semolina_pasta,Semoules en pâtes,balance,Balance,quantity,quantité,quintals,878,
+sgt1927,cereals,bpt6k91056510,415,443,1927,1926-1927,semolina_pasta,Semoules en pâtes,balance,Balance,quantity,quantité,quintals,878,total_mismatch
 sgt1927,cereals,bpt6k91056510,415,443,1927,1926-1927,barley,Orge,import,Importation,quantity,quantité,quintals,42488,
 sgt1927,cereals,bpt6k91056510,415,443,1927,1926-1927,barley,Orge,export,Exportation,quantity,quantité,quintals,814069,
 sgt1927,cereals,bpt6k91056510,415,443,1927,1926-1927,barley,Orge,balance,Balance,quantity,quantité,quintals,-771581,

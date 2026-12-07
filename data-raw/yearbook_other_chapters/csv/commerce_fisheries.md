@@ -29,17 +29,19 @@ Selection: each edition prints a single year; no overlap.
 - `measure_fr`: column as printed
 - `unit`: `boats`, `tons register`, `persons`, `kg`, `francs`
 - `value`: as printed (» stored as 0; empty when the francs were not yet received)
-- `flag`: empty or `not_applicable` (value not yet received, footnote)
+- `flag`: empty, `not_applicable` (value not yet received, footnote) or `total_mismatch` (see notes)
 
 Sea fisheries by type of fishing and nationality of the boats: boats, register tonnage and crews for Tunisian, Italian, French, Greek and Anglo-Maltese boats; foot fishers (pêcheurs à pied) and the catch in kilograms and francs, printed for all nationalities together (`ship_flag` = `all`). The *Récapitulation* columns and the TOTAUX line are not stored; they were used as checks (nationalities = récapitulation on every line; lines = TOTAUX).
 
-Types of fishing as printed: sgt1922 prints four lines (Sardines, Anchois, Allaches; Pêches en mer et dans les lacs; Éponges; Thonaires); sgt1923 and sgt1924 split sea and lake fishing (printed *Pêche en mer* and *— dans les lacs*, typed *Pêche dans les lacs*). No English translation is attempted.
+Types of fishing as printed: sgt1922 prints four lines (Sardines, Anchois, Allaches; Pêches en mer et dans les lacs; Éponges; Thonaires); sgt1923-1927 split sea and lake fishing (printed *Pêche en mer* and *— dans les lacs*, typed *Pêche dans les lacs*; sgt1926 adds *(Non portés au Titre III)* to the sardines line). No English translation is attempted.
 
-Year: not printed; the reference year of each edition (1922, 1923, 1924), as for the navigation tables. No overlap between editions.
+Year: not printed; the reference year of each edition (1922 to 1927), as for the navigation tables. No overlap between editions.
 
-Missing values: sgt1922 prints `(1)` for the francs of sea/lake fishing, of the thonaires and of the total, with the footnote *Au moment de mettre sous presse ces renseignements ne nous sont pas encore parvenus*: stored empty with `not_applicable`. sgt1923 prints » » for the catch of *Pêche en mer* (stored 0 as printed, though evidently not reported). sgt1924: the kg of *Pêche en mer* carries the footnote *A l'exception des ports de : Hammamet, Monastir, Mahdia*.
+Missing values: sgt1922 prints `(1)` for the francs of sea/lake fishing, of the thonaires and of the total, with the footnote *Au moment de mettre sous presse ces renseignements ne nous sont pas encore parvenus*: stored empty with `not_applicable`. sgt1923 prints » » for the catch of *Pêche en mer* (stored 0 as printed, though evidently not reported). sgt1924-1927: the kg of *Pêche en mer* carries the footnote *A l'exception des ports de : Hammamet, Monastir, Mahdia*.
 
 Gutter: the Greek crews column lies against the binding on the left page; every cell was read on the native-resolution crop (cut digits repeated at the edge of the right page) and equals the récapitulation minus the other nationalities.
+
+Explanation of the failed checks (sgt1926 only; sgt1922-1925 and sgt1927 pass every check; cells re-read on zoomed crops of f1006-1007): the French tonnage of *Pêche en mer* is clearly printed 34, while the récapitulation (5.244) and the French TOTAUX (121) both imply 94: flagged `total_mismatch` (printed value kept); this accounts for the récapitulation and TOTAUX tonnage failures. The boats récapitulation of *Pêche en mer* (2.943) and of the TOTAUX (4.114) exceed the nationalities (2.940, 4.111) by 3; every boats cell stands as printed, not located.
 
 Survey of the whole chapter: `commerce_survey.md`.
 
@@ -56,10 +58,11 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
-- Flagged cells: not_applicable: 2.
+- Flagged cells: not_applicable: 2, total_mismatch: 1.
 
   - sgt1922 p.410 1922 all / catch_value / francs = NA (not_applicable)
   - sgt1922 p.410 1922 all / catch_value / francs = NA (not_applicable)
+  - sgt1926 p.442 1926 france / tonnage / tons register = 34 (total_mismatch)
 
 ## Image versus OCR
 

@@ -12,7 +12,7 @@ Rows: 7720. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922.
 
 Units: quantities in the unit printed (Tête, Kilo, Quint = quintal métrique, Hectol. = hectolitre, Pièce), never converted; values in francs. value_type: quantities and francs.
 
-Selection (SPEC_ADDENDUM rule 4): each edition prints the last ten years; each year is stored once, from the latest edition printing it legibly (1913 from sgt1922, 1914 from sgt1923, 1915-1924 from sgt1924); every other printing of the same cell is compared and the differences listed below.
+Selection (SPEC_ADDENDUM rule 4): each edition prints the last ten years; each year is stored once, from the latest edition printing it legibly (1913 from sgt1922, 1914 from sgt1923, 1915 from sgt1924, 1916 from sgt1925, 1917 from sgt1926, 1918-1927 from sgt1927); every other printing of the same cell is compared and the differences listed below.
 
 ## Columns
 

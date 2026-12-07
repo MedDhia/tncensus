@@ -1082,7 +1082,7 @@ commune,Saint-Germain,,Tunis-Banlieue,Saint-Germain,Tunis,Tunis-Banlieue,,exact,
 commune,Saint-Germain,Tunis,,Saint-Germain,Tunis,,,exact,1,72,Saint-Germain,,36.74594,10.3078,cens1926_communes
 commune,Sbeitla,,,Sbeitla,,,,exact,1,665,Sbeitla,,35.2293172832342,9.12985405406912,communes_budget
 commune,Sbeïtla,,Madjeurs,Sbeïtla,Thala,Madjeurs,,exact,1,665,Sbeitla,,35.2293172832342,9.12985405406912,ind1931_t7_communes
-commune,Sbeïtla,,,Sbeïtla,,,,exact,1,665,Sbeitla,,35.2293172832342,9.12985405406912,communes_budget;communes_building_permits;communes_property;communes_slaughter_dues;communes_terraces;ind1931_t7annex_communes_1921_1931
+commune,Sbeïtla,,,Sbeïtla,,,,exact,1,665,Sbeitla,,35.2293172832342,9.12985405406912,commerce_slaughter_by_commune;communes_budget;communes_building_permits;communes_property;communes_slaughter_dues;communes_terraces;ind1931_t7annex_communes_1921_1931
 commune,Sfax,,,Sfax,,,,exact,1,80,Sfax,,34.73309867816,10.7583704515768,commerce_slaughter_by_commune;communes_budget;communes_building_permits;communes_building_values_1939;communes_loans_caisse;communes_property;communes_slaughter_dues;communes_terraces;ind1931_t7annex_communes_1921_1931
 commune,Sfax,,Sfax,Sfax,Sfax,Sfax,,exact,1,80,Sfax,,34.73309867816,10.7583704515768,ind1931_t7_communes
 commune,Sfax,Sfax,,Sfax,Sfax,,,exact,1,80,Sfax,,34.73309867816,10.7583704515768,cens1926_communes

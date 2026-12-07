@@ -4,7 +4,7 @@
 
 Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 264, f288; sgt1923 (`bpt6k9105649x`): p. 276, f778; sgt1924 (`bpt6k9105649x`): p. 292, f1282; sgt1925 (`bpt6k9105650k`): p. 326, f350; sgt1926 (`bpt6k9105650k`): p. 296, f860; sgt1927 (`bpt6k91056510`): p. 294, f322, p. 295, f323.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 264, f288, p. 265, f289; sgt1923 (`bpt6k9105649x`): p. 276, f778; sgt1924 (`bpt6k9105649x`): p. 292, f1282; sgt1925 (`bpt6k9105650k`): p. 326, f350; sgt1926 (`bpt6k9105650k`): p. 296, f860; sgt1927 (`bpt6k91056510`): p. 294, f322, p. 295, f323.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
@@ -12,7 +12,7 @@ Rows: 240. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 19
 
 Unit: francs (current values). value_type: francs.
 
-Selection (SPEC_ADDENDUM rule 4): each edition prints the last ten years; each year is stored once, from the latest edition printing it legibly (1913 from sgt1922, 1914 from sgt1923, 1915-1924 from sgt1924); every other printing of the same cell is compared and the differences listed below.
+Selection (SPEC_ADDENDUM rule 4): each edition prints the last ten years; each year is stored once, from the latest edition printing it legibly (1913 from sgt1922, 1914 from sgt1923, 1915 from sgt1924, 1916 from sgt1925, 1917 from sgt1926, 1918-1927 from sgt1927); every other printing of the same cell is compared and the differences listed below.
 
 ## Columns
 
@@ -36,11 +36,11 @@ Selection (SPEC_ADDENDUM rule 4): each edition prints the last ten years; each y
 
 For each of the four classes of products, the table splits imports and exports between two groups of countries: France and Algeria, and foreign countries with the French colonies. A Récapitulation (sum of the classes) and a TOTAL (imports + exports) close each column; they are not stored and were used as checks, together with the b) class lines (`commerce_trade_by_class`: France-Algérie + Étranger = class line of the same edition).
 
-Gutter: the first five years are on the even view, the last five on the odd view. sgt1922 f289: the 1918 France-Algérie column loses leading digits on `mineral` export and TOTAL (`?`); sgt1923 f779: the 1919 France-Algérie column is cut on every line (all `?`); these are stored from the latest legible printing (9 illegible printed cells, not compared).
+Gutter: the first five years are on the even view, the last five on the odd view. sgt1922 f289: the 1918 France-Algérie column loses leading digits on `mineral` export and TOTAL (`?`); sgt1923 f779: the 1919 France-Algérie column is cut on every line (all `?`); these are stored from the latest legible printing (9 illegible printed cells, not compared). sgt1925 (1920 Étranger and 1921 France-Algérie columns at the gutter edge), sgt1926 and sgt1927 (1922 Étranger column compressed against the gutter) are legible throughout.
 
-Misprints (printed values kept, flagged `total_mismatch`): (i) 1915 `manufactures` import, Étranger 19.776.907 (all editions): the classes exceed the Récapitulation by 200 and the c) categories give 45.087.412 for the class, so this cell (not France-Algérie) carries the 200-franc error already seen in the b) class line. (ii) 1918 `animal` import, France-Algérie 5.027.593 (all editions): the Récapitulation is 1.000.000 higher than the classes and the b) line (8.036.067) implies about 6.030.000. (iii) 1918 `manufactures` import, Étranger 63.477.415 (all editions): the b) line (112.551.419) less France-Algérie gives 63.747.417 and the Récapitulation 63.747.415 (transposed digits). (iv) 1920 `manufactures` import, France-Algérie: sgt1922 prints 241.075.431, which agrees with the Récapitulation and the b) line; sgt1923 and sgt1924 print 241.507.431 (a reprint error, 432.000 too high); the stored value comes from sgt1924 under rule 4 and carries the flag, the correct figure being the sgt1922 printing. (v) 1923 `manufactures` import (sgt1923, sgt1924): France-Algérie 452.548.838, 6.000.000 below the Récapitulation and the b) line (implying 458.548.838), and Étranger 95.088.696, 90 above what the Récapitulation and the b) line imply.
+Misprints (printed values kept, flagged `total_mismatch` in each printing carrying them): (i) 1915 `manufactures` import, Étranger 19.776.907 (sgt1922-1924, the editions printing 1915): the classes exceed the Récapitulation by 200 and the c) categories give 45.087.412 for the class, so this cell (not France-Algérie) carries the 200-franc error already seen in the b) class line. (ii) 1918 `animal` import, France-Algérie 5.027.593 (all six editions): the Récapitulation is 1.000.000 higher than the classes and the b) line (8.036.067) implies about 6.030.000. (iii) 1918 `manufactures` import, Étranger 63.477.415 (all six editions): the b) line (112.551.419) less France-Algérie gives 63.747.417 and the Récapitulation 63.747.415 (transposed digits). (iv) 1920 `manufactures` import, France-Algérie: sgt1922 prints 241.075.431, which agrees with the Récapitulation and the b) line; sgt1923-1927 print 241.507.431 (a reprint error, 432.000 too high, which fails both checks in each of the five reprints). The five reprints are passed over (`PASS_OVER`) and the cell is stored from sgt1922 (241.075.431, unflagged; before sgt1925-1927 were added it was stored from sgt1924 with the flag). (v) 1923 `manufactures` import (sgt1923-1927): France-Algérie 452.548.838, 6.000.000 below the Récapitulation and the b) line (implying 458.548.838), and Étranger 95.088.696, 90 above what the Récapitulation and the b) line imply. (vi) 1918 `manufactures` import, France-Algérie: sgt1927 prints 84.804.002 (f322, re-read on the crop: clearly 84) where sgt1922-1926 print 48.804.002; with it the classes exceed the Récapitulation (75.609.140, printed in every edition) by 35.000.000 and the b) class line by 35.729.998, where the earlier printings fail only by the residuals of (ii)-(iii). The sgt1927 printing (flagged) is passed over and the cell is stored from sgt1926 (48.804.002).
 
-Explanation of the other failed checks (every cell re-read on a native-resolution crop): 1918 (all editions) a residual of 3.000 on `animal` import and of 2 between `mineral` and `manufactures` import against the b) lines, part of misprints (ii)-(iii), whose exact correct figures the totals do not fix. 1918 Étranger TOTAL: sgt1922 prints 171.239.679 (= Récapitulation import + export), sgt1923-1924 171.239.697 (reprint transposition; totals not stored). 1924 (sgt1924): the Récapitulation (676.369.187 + 251.574.695 import, 294.041.360 + 288.312.185 export) agrees exactly with table a) and the c) TOTAUX, but the class cells exceed it by 10 (France-Algérie import), 199.910 (Étranger import) and fall 4 short (Étranger export); the France-Algérie TOTAL 970.408.547 is 2.000 below its Récapitulation. The 1924 b) class lines are themselves inconsistent with table a) (see `commerce_trade_by_class`); the c) categories of the same edition agree with these cells on `animal` export (54.347.670) and come close on `manufactures` (import 604.302.406 against 604.302.386, export 44.630.178 against 44.640.178), so the faulty cells cannot be identified; nothing is flagged. sgt1925 reprints 1924.
+Explanation of the other failed checks (every cell re-read on a native-resolution crop): 1918 (all six editions) a residual of 3.000 on `animal` import and of 2 between `mineral` and `manufactures` import against the b) lines, part of misprints (ii)-(iii), whose exact correct figures the totals do not fix. 1918 Étranger TOTAL: sgt1922 prints 171.239.679 (= Récapitulation import + export), sgt1923-1927 171.239.697 (reprint transposition; totals not stored). 1924 (sgt1924-1927, the same cells in the four printings): the Récapitulation (676.369.187 + 251.574.695 import, 294.041.360 + 288.312.185 export) agrees exactly with table a) and the c) TOTAUX, but the class cells exceed it by 10 (France-Algérie import), 199.910 (Étranger import) and fall 4 short (Étranger export); the France-Algérie TOTAL 970.408.547 is 2.000 below its Récapitulation. The 1924 b) class lines are themselves inconsistent with table a) (see `commerce_trade_by_class`); against them the class cells also differ on `animal` and `vegetal` import (100.000 each) and `vegetal` export (4). The c) categories of the same edition agree with these cells on `animal` export (54.347.670) and come close on `manufactures` (import 604.302.406 against 604.302.386, export 44.630.178 against 44.640.178), so the faulty cells cannot be identified; nothing is flagged. sgt1925, sgt1926 and sgt1927 reprint the 1924 column unchanged (f351, f861, f323 re-read), so the reprints do not settle it. Apart from (vi), sgt1925-1927 fail no check that the earlier editions pass, and 1925-1927 are exact in every check.
 
 Survey of the whole chapter: `commerce_survey.md`.
 
@@ -158,16 +158,20 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
-| 1918 / manufactures / france_algeria / import | sgt1922 | 48804002 | sgt1927 | 84804002 |
-| 1918 / manufactures / france_algeria / import | sgt1923 | 48804002 | sgt1927 | 84804002 |
-| 1918 / manufactures / france_algeria / import | sgt1924 | 48804002 | sgt1927 | 84804002 |
-| 1918 / manufactures / france_algeria / import | sgt1925 | 48804002 | sgt1927 | 84804002 |
-| 1918 / manufactures / france_algeria / import | sgt1926 | 48804002 | sgt1927 | 84804002 |
-| 1920 / manufactures / france_algeria / import | sgt1922 | 241075431 | sgt1927 | 241507431 |
+| 1920 / manufactures / france_algeria / import | sgt1923 | 241507431 | sgt1922 | 241075431 |
+| 1920 / manufactures / france_algeria / import | sgt1924 | 241507431 | sgt1922 | 241075431 |
+| 1920 / manufactures / france_algeria / import | sgt1925 | 241507431 | sgt1922 | 241075431 |
+| 1920 / manufactures / france_algeria / import | sgt1926 | 241507431 | sgt1922 | 241075431 |
+| 1918 / manufactures / france_algeria / import | sgt1927 | 84804002 | sgt1926 | 48804002 |
+| 1920 / manufactures / france_algeria / import | sgt1927 | 241507431 | sgt1922 | 241075431 |
 
-- Flagged cells: total_mismatch: 1.
+- Flagged cells: total_mismatch: 5.
 
   - sgt1924 p.292 1915 manufactures / foreign_colonies / import / value / francs = 19776907 (total_mismatch)
+  - sgt1927 p.294 1918 animal / france_algeria / import / value / francs = 5027593 (total_mismatch)
+  - sgt1927 p.294 1918 manufactures / foreign_colonies / import / value / francs = 63477415 (total_mismatch)
+  - sgt1927 p.295 1923 manufactures / foreign_colonies / import / value / francs = 95088696 (total_mismatch)
+  - sgt1927 p.295 1923 manufactures / france_algeria / import / value / francs = 452548838 (total_mismatch)
 
 ## Image versus OCR
 

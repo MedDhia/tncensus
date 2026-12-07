@@ -5421,7 +5421,7 @@ sgt1926,prices_live,bpt6k9105650k,425,989,1926,11,tunis,Place de Tunis,pork_live
 sgt1926,prices_live,bpt6k9105650k,425,989,1926,11,tunis,Place de Tunis,pork_live,"Porc, sur pied",maximum,maximum,francs_per_kilogram,7.66,
 sgt1926,prices_live,bpt6k9105650k,425,989,1926,11,tunis,Place de Tunis,pork_live,"Porc, sur pied",average,moyen,francs_per_kilogram,6.58,
 sgt1926,prices_live,bpt6k9105650k,425,989,1926,12,tunis,Place de Tunis,pork_live,"Porc, sur pied",minimum,minimum,francs_per_kilogram,5.37,
-sgt1926,prices_live,bpt6k9105650k,425,989,1926,12,tunis,Place de Tunis,pork_live,"Porc, sur pied",maximum,maximum,francs_per_kilogram,17.35,
+sgt1926,prices_live,bpt6k9105650k,425,989,1926,12,tunis,Place de Tunis,pork_live,"Porc, sur pied",maximum,maximum,francs_per_kilogram,17.35,total_mismatch
 sgt1926,prices_live,bpt6k9105650k,425,989,1926,12,tunis,Place de Tunis,pork_live,"Porc, sur pied",average,moyen,francs_per_kilogram,6.36,
 sgt1926,prices_retail,bpt6k9105650k,424,988,1926,1,tunis,Place de Tunis,beef_fillet,"Bœuf, 1re catégorie, filets",average,prix moyen mensuel,francs_per_kilogram,16.00,
 sgt1926,prices_retail,bpt6k9105650k,424,988,1926,2,tunis,Place de Tunis,beef_fillet,"Bœuf, 1re catégorie, filets",average,prix moyen mensuel,francs_per_kilogram,15.00,

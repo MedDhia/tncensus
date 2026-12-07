@@ -1019,7 +1019,7 @@ sgt1925,navigation_b,bpt6k9105650k,469,493,1925,italy,Italie,sail,voiliers,exits
 sgt1925,navigation_b,bpt6k9105650k,469,493,1925,italy,Italie,sail,voiliers,exits,Sorties,goods,Tonnes de marchandises,tonnes,71799,
 sgt1925,navigation_b,bpt6k9105650k,469,493,1925,italy,Italie,sail,voiliers,exits,Sorties,passengers,Passagers,persons,525,
 sgt1925,navigation_b,bpt6k9105650k,469,493,1925,italy,Italie,sail,voiliers,exits,Sorties,livestock,Têtes de bétail,head,1,
-sgt1925,navigation_b,bpt6k9105650k,468,492,1925,italy,Italie,mixed,mixtes,entries,Entrées,ships,Nombre de navires,ships,2,
+sgt1925,navigation_b,bpt6k9105650k,468,492,1925,italy,Italie,mixed,mixtes,entries,Entrées,ships,Nombre de navires,ships,2,total_mismatch
 sgt1925,navigation_b,bpt6k9105650k,468,492,1925,italy,Italie,mixed,mixtes,entries,Entrées,tonnage,Tonneaux de jauge,tons register,12216,
 sgt1925,navigation_b,bpt6k9105650k,468,492,1925,italy,Italie,mixed,mixtes,entries,Entrées,goods,Tonnes de marchandises,tonnes,675,
 sgt1925,navigation_b,bpt6k9105650k,468,492,1925,italy,Italie,mixed,mixtes,entries,Entrées,passengers,Passagers,persons,0,
@@ -1604,7 +1604,7 @@ sgt1927,navigation_b,bpt6k91056510,436,464,1927,tunisia,Tunisie,steam,vapeurs,en
 sgt1927,navigation_b,bpt6k91056510,436,464,1927,tunisia,Tunisie,steam,vapeurs,entries,Entrées,goods,Tonnes de marchandises,tonnes,11533,
 sgt1927,navigation_b,bpt6k91056510,436,464,1927,tunisia,Tunisie,steam,vapeurs,entries,Entrées,passengers,Passagers,persons,717,
 sgt1927,navigation_b,bpt6k91056510,436,464,1927,tunisia,Tunisie,steam,vapeurs,entries,Entrées,livestock,Têtes de bétail,head,2,
-sgt1927,navigation_b,bpt6k91056510,437,465,1927,tunisia,Tunisie,steam,vapeurs,exits,Sorties,ships,Nombre de navires,ships,250,
+sgt1927,navigation_b,bpt6k91056510,437,465,1927,tunisia,Tunisie,steam,vapeurs,exits,Sorties,ships,Nombre de navires,ships,250,total_mismatch
 sgt1927,navigation_b,bpt6k91056510,437,465,1927,tunisia,Tunisie,steam,vapeurs,exits,Sorties,tonnage,Tonneaux de jauge,tons register,67604,
 sgt1927,navigation_b,bpt6k91056510,437,465,1927,tunisia,Tunisie,steam,vapeurs,exits,Sorties,goods,Tonnes de marchandises,tonnes,15549,
 sgt1927,navigation_b,bpt6k91056510,437,465,1927,tunisia,Tunisie,steam,vapeurs,exits,Sorties,passengers,Passagers,persons,1123,
@@ -1695,7 +1695,7 @@ sgt1927,navigation_b,bpt6k91056510,436,464,1927,japan,Japon,all,ensemble,entries
 sgt1927,navigation_b,bpt6k91056510,436,464,1927,japan,Japon,all,ensemble,entries,Entrées,passengers,Passagers,persons,0,
 sgt1927,navigation_b,bpt6k91056510,436,464,1927,japan,Japon,all,ensemble,entries,Entrées,livestock,Têtes de bétail,head,0,
 sgt1927,navigation_b,bpt6k91056510,437,465,1927,japan,Japon,all,ensemble,exits,Sorties,ships,Nombre de navires,ships,4,
-sgt1927,navigation_b,bpt6k91056510,437,465,1927,japan,Japon,all,ensemble,exits,Sorties,tonnage,Tonneaux de jauge,tons register,78382,
+sgt1927,navigation_b,bpt6k91056510,437,465,1927,japan,Japon,all,ensemble,exits,Sorties,tonnage,Tonneaux de jauge,tons register,78382,total_mismatch
 sgt1927,navigation_b,bpt6k91056510,437,465,1927,japan,Japon,all,ensemble,exits,Sorties,goods,Tonnes de marchandises,tonnes,16200,
 sgt1927,navigation_b,bpt6k91056510,437,465,1927,japan,Japon,all,ensemble,exits,Sorties,passengers,Passagers,persons,0,
 sgt1927,navigation_b,bpt6k91056510,437,465,1927,japan,Japon,all,ensemble,exits,Sorties,livestock,Têtes de bétail,head,0,

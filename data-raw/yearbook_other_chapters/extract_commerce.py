@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Commerce chapter (chapter XII *Commerce et navigation*) of the Statistique générale de la Tunisie.
 
-Done so far: editions sgt1922, sgt1923, sgt1924, tables *Renseignements généraux* a) Mouvement global,
-b) par classe, c) par catégorie and d) par pays de provenance et de destination (valeur en francs).
+Done so far: editions sgt1922 to sgt1927, every section-format table of the chapter (the principal-products
+tables are built only for the editions in PT_DONE). Printings shown to be misprints are passed over in the
+selection through PASS_OVER (see select_legible).
 Later edition groups (sgt1925-27, sgt1928-30, sgt1935-39) extend this script: add the edition to EDITIONS_DONE,
 write transcribed/commerce_<edition>.txt with the same section names and row codes, and add new tables to TABLES.
 
@@ -113,8 +114,9 @@ DOC = {
     "flag": "empty, or `total_mismatch` (see notes)",
 }
 RULE4 = ("Selection (SPEC_ADDENDUM rule 4): each edition prints the last ten years; each year is stored once, from "
-         "the latest edition printing it (1913 from sgt1922, 1914 from sgt1923, 1915-1924 from sgt1924); every "
-         "other printing of the same cell is compared and the differences listed below.")
+         "the latest edition printing it (1913 from sgt1922, 1914 from sgt1923, 1915 from sgt1924, 1916 from "
+         "sgt1925, 1917 from sgt1926, 1918-1927 from sgt1927); every other printing of the same cell is compared "
+         "and the differences listed below.")
 PARAS = [
     "The printed a) table *Mouvement global des importations et des exportations* (importation, exportation, "
     "total) is not stored: its import and export lines equal the sums of the four classes and are used as a check "
@@ -130,8 +132,8 @@ PARAS = [
     "the vegetal Total is misprinted, 40.000 too high) and its manufactured categories sum to 45.087.412, which "
     "with the other three classes gives exactly 107.246.504. The manufactures import cell (45.087.612) is "
     "therefore misprinted by 200 francs (flagged `total_mismatch`), and the manufactures Total is a second "
-    "misprint (40.000 too low; totals are not stored). All three editions print the same figures; re-read on "
-    "zoomed crops of f1276 (sgt1924) and on f282, f772.",
+    "misprint (40.000 too low; totals are not stored). The three editions printing 1915 (sgt1922-1924) print the "
+    "same figures; re-read on zoomed crops of f1276 (sgt1924) and on f282, f772.",
 ]
 
 
@@ -176,10 +178,10 @@ CATEGORY = {
 # Misprints identified by a failing check (class total of table b) or TOTAUX) together with the printed
 # five-year averages; printed value kept, flagged total_mismatch. (category.flow, year) -> editions
 CAT_MISPRINTS = {
-    ("beverages.import", "1918"): ("sgt1922", "sgt1923"),
-    ("vegetal_misc.export", "1919"): ("sgt1922", "sgt1923", "sgt1924"),
-    ("pottery_glass.export", "1916"): ("sgt1922", "sgt1923", "sgt1924"),
-    ("yarns.export", "1918"): ("sgt1922", "sgt1923"),
+    ("beverages.import", "1918"): ("sgt1922", "sgt1923", "sgt1925", "sgt1926", "sgt1927"),
+    ("vegetal_misc.export", "1919"): ("sgt1922", "sgt1923", "sgt1924", "sgt1926", "sgt1927"),
+    ("pottery_glass.export", "1916"): ("sgt1922", "sgt1923", "sgt1924", "sgt1925"),
+    ("yarns.export", "1918"): ("sgt1922", "sgt1923", "sgt1925", "sgt1926", "sgt1927"),
 }
 
 
@@ -223,18 +225,64 @@ def records_cat(sec):
     return out
 
 
-def select_legible(recs, key):
-    """Rule 4 with one refinement: an illegible printing (gutter) gives way to the latest legible one."""
+def select_legible(recs, key, table=None):
+    """Rule 4 with two refinements: an illegible printing (gutter) gives way to the latest legible one, and a
+    printing listed in PASS_OVER for `table` (shown to be a misprint) gives way to the latest other printing; the
+    passed-over printing is still compared with the stored one (and listed among the differences)."""
+    passed = [r for r in recs if table and (r["census"], table, tuple(r[k] for k in key)) in PASS_OVER]
+    pid = {id(r) for r in passed}
     by = defaultdict(list)
     for r in recs:
-        by[tuple(r[k] for k in key)].append(r)
+        if id(r) not in pid:
+            by[tuple(r[k] for k in key)].append(r)
     keep, n_ill = [], 0
     for rs in by.values():
         ok = [r for r in rs if r["value"] is not None]
         n_ill += len(rs) - len(ok)
         keep += ok if ok else rs
     kept, compared, diffs = select_latest(keep, key)
+    stored = {tuple(r[k] for k in key): r for r in kept}
+    for r in sorted(passed, key=lambda r: ORDER.index(r["census"])):
+        k = tuple(r[x] for x in key)
+        s = stored[k]          # KeyError: a passed-over printing must have another printing to fall back on
+        compared += 1
+        if r["value"] != s["value"]:
+            diffs.append((k, r["census"], r["value"], s["census"], s["value"]))
     return kept, compared, diffs, n_ill
+
+
+# Printings passed over in the selection (exception to rule 4): the latest printing of a cell is shown to be a
+# misprint, because it fails a check that an earlier printing passes, or because it is a lone outlier against
+# several identical earlier printings; the cell is then stored from the latest other printing (see the notes of
+# each table). (edition, table, selection key as in the DIFF lists) -> evidence
+PASS_OVER = {
+    ("sgt1927", "commerce_trade_by_origin_group", (1918, "manufactures", "france_algeria", "import")):
+        "printed 84.804.002 (re-read on the crop), 48.804.002 in sgt1922-1926; the classes then exceed the "
+        "Récapitulation (75.609.140) by 35.000.000 and the b) class line by 35.729.998",
+    **{(ed, "commerce_trade_by_origin_group", (1920, "manufactures", "france_algeria", "import")):
+       "printed 241.507.431 by sgt1923-1927; sgt1922 prints 241.075.431, which closes the Récapitulation and the "
+       "b) class line" for ed in ("sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927")},
+    ("sgt1927", "commerce_customs_duties", (1926, "compositions")):
+        "printed 874.101,69 (last sort broken, 0 or 9), sgt1926 874.101,60; the sgt1926 1926 column adds exactly "
+        "to the TOTAL 22.440.308,64, the sgt1927 one exceeds it by 0,09",
+    ("sgt1927", "commerce_export_duties", (1924, "basketry")):
+        "printed 24.613,02, 24.616,02 in sgt1924-1926; the lone outlier widens the 1924 gap to the TOTAL from "
+        "200,74 to 203,74",
+    ("sgt1927", "commerce_cereals_stocks", ("cereals_stocks", "1924", "wheat", "production")):
+        "third digit broken, read 2.740; sgt1925 and sgt1926 print 2.710, and sgt1925 2.710 + 135 = 2.845 closes "
+        "the identity with the printed remaining",
+    ("sgt1926", "commerce_cereals_stocks", ("cereals_stocks", "1924", "wheat", "campaign")):
+        "printed +531 (digits of +135 transposed); sgt1925 +135 closes production + campaign = remaining (2.710 + "
+        "135 = 2.845) and agrees with the a) 1924-1925 balances of wheat, flour and semolina in grain equivalent",
+    ("sgt1927", "commerce_cereals_stocks", ("cereals_stocks", "1924", "wheat", "campaign")):
+        "printed +531 as in sgt1926; see the sgt1926 entry",
+    ("sgt1927", "commerce_country_products",
+     (1920, "algeria", "import", "laines_en_masses_peignees_ou_cardees_et_laines_teintes", "value")):
+        "tens digit a broken sort, read 1.791.951; sgt1922-1925 print 1.791.931 (sgt1926 illegible)",
+    ("sgt1926", "commerce_country_products", (1924, "belgium", "export", "peaux_brutes_et_preparees", "value")):
+        "printed garbled '.98861' (sgt1927 illegible); sgt1924 and sgt1925 print 16.988, which closes the 1924 "
+        "column exactly, while '98.861' leaves it 81.873 above TOTAUX",
+}
 
 
 CAT_DIMS = ["product_class", "product_class_fr", "product_category", "product_category_fr", "flow", "flow_fr",
@@ -258,7 +306,7 @@ def build_category(secs, by_class, write):
             recs += records_cat(s)
             used.append(s)
     key = ["year", "product_category", "flow"]
-    kept, compared, diffs, n_ill = select_legible(recs, key)
+    kept, compared, diffs, n_ill = select_legible(recs, key, T_CAT)
     kept.sort(key=lambda r: (r["year"], list(CATEGORY).index(r["product_category"]), r["flow"]))
     fails = CHK.fail[T_CAT]
     flagged = [f"{r['census']} {r['year']} {r['product_category']} {r['flow']}" for r in kept if r["flag"]]
@@ -280,25 +328,30 @@ def build_category(secs, by_class, write):
             "digit but every value is readable; the 1918 column (f775, f777) loses the leading digit(s) on 25 "
             "category lines and both TOTAUX, transcribed `?` (a value is transcribed only where its first digit is "
             "wholly visible). sgt1924: the 1918 column (f1278, f1280) loses its last three digits on every "
-            "line (all `?` except `arms` export, printed », i.e. nil), and the 1919 column of f1279 loses the leading digit on 11 lines (`?`). A year is "
-            "stored from the latest edition printing it legibly: 1918 from sgt1923 where legible (`arms` export from sgt1924), otherwise "
-            "sgt1922; 1919 vegetal/mineral lines concerned from sgt1923. Illegible printings are not compared "
-            f"({n_ill} printed cells).",
+            "line (all `?` except `arms` export, printed », i.e. nil), and the 1919 column of f1279 loses the leading digit on 11 lines (`?`). "
+            "sgt1925: the 1919 column (f346, f348) loses its last digit on most lines (`?` unless the whole "
+            "number is visible). sgt1926 (1920 column at the gutter edge) and sgt1927 (1921 column, digits "
+            "compressed) are legible throughout. A year is stored from the latest edition printing it legibly: "
+            "1913-1917 from sgt1922-1926 in turn (each legible in the edition concerned), 1918-1927 from sgt1927. "
+            f"Illegible printings are not compared ({n_ill} printed cells).",
             "sgt1924 f1280: the two lines of *Produits chimiques* are labelled Exportation / Importation (inverted "
             "relative to every other category and to the other editions); the figures are in the usual order "
             "(import first, identical to sgt1922-1923 for the years in common, and the class checks pass), so they "
-            "are stored as import / export.",
-            "Misprints identified (printed values kept, flagged `total_mismatch`): (i) `beverages` import 1918, "
-            "printed 2.604.952 in sgt1922 and sgt1923: the vegetal class line (52.569.271) and TOTAUX "
+            "are stored as import / export. sgt1925-1927 label them in the usual order.",
+            "Misprints identified (printed values kept, flagged `total_mismatch` in every printing that carries "
+            "them): (i) `beverages` import 1918, "
+            "printed 2.604.952 in sgt1922, sgt1923 and sgt1925-1927: the vegetal class line (52.569.271) and TOTAUX "
             "(207.442.588) are 1.000.000 lower than the categories, and the printed 1918-1922 average (3.419.698) "
-            "implies 1.604.952. (ii) `vegetal_misc` export 1919, printed 2.780.995 in all three editions: the "
+            "implies 1.604.952. (ii) `vegetal_misc` export 1919, printed 2.780.995 in sgt1922-1924, sgt1926 and "
+            "sgt1927 (sgt1925: gutter, `?`): the "
             "class line and TOTAUX are 9.000 higher and the 1918-1922 average (3.746.430) implies 2.789.995. "
-            "(iii) `pottery_glass` export 1916, printed 140.527 in all three editions: the manufactures line and "
+            "(iii) `pottery_glass` export 1916, printed 140.527 in sgt1922-1925: the manufactures line and "
             "TOTAUX are 36.000 lower, and the 1913-1917 average (148.564) implies 104.527. (iv) `yarns` export "
-            "1918, printed 36.258 (sgt1922, sgt1923): the manufactures line and TOTAUX are 6.000 lower and the "
-            "1918-1922 average (368.325) implies 30.258. (i) is illegible in the 1918 gutter column of both "
-            "sgt1923 and sgt1924 (the leading digit, which carries the error, is hidden), so the stored value "
-            "comes from sgt1922; (iv) is legible in sgt1923 and stored from it; both carry the flag.",
+            "1918, printed 36.258 (sgt1922, sgt1923, sgt1925-1927): the manufactures line and TOTAUX are 6.000 "
+            "lower and the 1918-1922 average (368.325) implies 30.258. sgt1925-1927 reprint the four cells and "
+            "fail the same checks by the same amounts (f346-349, f856-859 and f318-321 re-read); (i), (ii) and "
+            "(iv) are stored from sgt1927, (iii) from sgt1925, all with the flag. No later printing corrects "
+            "any of them.",
             "The sgt1923 and sgt1924 lines of this table were re-typed in full from the page images (f774-777, "
             "f1278-1281), independently of the sgt1922 transcription; every legible cell agrees with the earlier "
             "transcription, the only changes being legibility judgments in the gutter columns (sgt1923 1918: eight "
@@ -312,16 +365,26 @@ def build_category(secs, by_class, write):
             "1915 manufactures import (all editions): the categories give 45.087.412 against the b) line 45.087.612; "
             "TOTAUX (107.246.504) agrees with the categories, so the 200-franc error is in table b) (see "
             "`commerce_trade_by_class`, where this cell is already flagged). "
-            "1923 animal import (sgt1923, sgt1924): categories 2.000 below the b) class line and TOTAUX; the "
+            "1923 animal import (sgt1923-1927): categories 2.000 below the b) class line and TOTAUX; the "
             "sgt1923 1919-1923 average of `live_animals` import (11.877.863) implies 16.934.116 for the printed "
             "16.932.116, but the sgt1924 1920-1924 average (12.637.641) agrees with the printed cell, so nothing is "
-            "flagged. "
-            "1924 (sgt1924): the categories sum to 927.943.822 (import) and 582.343.545 (export) against TOTAUX "
+            "flagged; sgt1925-1927 reprint the same cells. "
+            "1924 (sgt1924-1927, identical in the four printings): the categories sum to 927.943.822 (import) and "
+            "582.343.545 (export) against TOTAUX "
             "927.943.882 and 582.353.545 (differences 60 and 10.000); the averages locate no cell. The b) class "
             "lines for 1924 disagree much more (manufactures import 606.302.506 against 604.302.406 here, export "
             "44.739.278 against 44.630.178, animal export 54.347.560 against 54.347.670): TOTAUX of this table "
-            "agree with table a), so the 1924 errors are mostly in table b). Comparison with sgt1925 will settle "
-            "these when that edition is added.",
+            "agree with table a), so the 1924 errors are mostly in table b). sgt1925, sgt1926 and sgt1927 reprint "
+            "the 1924 category cells, TOTAUX and b) class lines unchanged, so the reprints do not settle these "
+            "errors; nothing is flagged. "
+            "1925 vegetal export (sgt1925-1927, the same cells in the three printings): the categories sum to "
+            "2.000 less than the vegetal class line (412.120.313) and TOTAUX (846.225.831, which agrees with "
+            "table a)); the sgt1927 1923-1927 averages agree with the printed category cells, so no cell is "
+            "located. 1926 animal export (sgt1926, sgt1927): the categories exceed the animal class line "
+            "(103.237.343) and TOTAUX by 50; the sgt1927 averages agree with the cells, not located. Every cell "
+            "of these columns was re-read on native-resolution crops (f347, f349, f857, f859, f319, f321) and "
+            "stands as printed. The sgt1925-1927 printings of 1916-1924 agree cell for cell with the earlier "
+            "editions (no overlap difference).",
             "Printed averages also disagree, without any failing total, for `fibres` import 1913-1917 (sgt1922: "
             "222.643 printed, cells give 262.644) and `colonial_goods` export 1918-1922 (1.019.121 printed, cells "
             "give 1.018.521): averages are not stored and were not used to change any cell.",
@@ -347,11 +410,12 @@ ORIGIN = {"F": ("france_algeria", "de France et d'Algérie"),
 # (row, column) -> (editions, note)
 ORG_MISPRINTS = {
     ("manufactures.import", "1915.E"): ("sgt1922", "sgt1923", "sgt1924"),
-    ("animal.import", "1918.F"): ("sgt1922", "sgt1923", "sgt1924"),
-    ("manufactures.import", "1918.E"): ("sgt1922", "sgt1923", "sgt1924"),
-    ("manufactures.import", "1920.F"): ("sgt1923", "sgt1924"),
-    ("manufactures.import", "1923.F"): ("sgt1923", "sgt1924"),
-    ("manufactures.import", "1923.E"): ("sgt1923", "sgt1924"),
+    ("animal.import", "1918.F"): ("sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927"),
+    ("manufactures.import", "1918.E"): ("sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927"),
+    ("manufactures.import", "1918.F"): ("sgt1927",),
+    ("manufactures.import", "1920.F"): ("sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927"),
+    ("manufactures.import", "1923.F"): ("sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927"),
+    ("manufactures.import", "1923.E"): ("sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927"),
 }
 
 
@@ -411,7 +475,7 @@ def build_origin(secs, by_class, write):
             recs += records_org(s)
             used.append(s)
     key = ["year", "product_class", "origin_group", "flow"]
-    kept, compared, diffs, n_ill = select_legible(recs, key)
+    kept, compared, diffs, n_ill = select_legible(recs, key, T_ORG)
     kept.sort(key=lambda r: (r["year"], list(PRODUCT_CLASS).index(r["product_class"]), r["origin_group"],
                              r["flow"]))
     fails = CHK.fail[T_ORG]
@@ -432,33 +496,48 @@ def build_origin(secs, by_class, write):
             "Gutter: the first five years are on the even view, the last five on the odd view. sgt1922 f289: the "
             "1918 France-Algérie column loses leading digits on `mineral` export and TOTAL (`?`); sgt1923 f779: "
             "the 1919 France-Algérie column is cut on every line (all `?`); these are stored from the latest "
-            f"legible printing ({n_ill} illegible printed cells, not compared).",
-            "Misprints (printed values kept, flagged `total_mismatch`): (i) 1915 `manufactures` import, Étranger "
-            "19.776.907 (all editions): the classes exceed the Récapitulation by 200 and the c) categories give "
+            f"legible printing ({n_ill} illegible printed cells, not compared). sgt1925 (1920 Étranger and 1921 "
+            "France-Algérie columns at the gutter edge), sgt1926 and sgt1927 (1922 Étranger column compressed "
+            "against the gutter) are legible throughout.",
+            "Misprints (printed values kept, flagged `total_mismatch` in each printing carrying them): (i) 1915 "
+            "`manufactures` import, Étranger "
+            "19.776.907 (sgt1922-1924, the editions printing 1915): the classes exceed the Récapitulation by 200 "
+            "and the c) categories give "
             "45.087.412 for the class, so this cell (not France-Algérie) carries the 200-franc error already seen "
-            "in the b) class line. (ii) 1918 `animal` import, France-Algérie 5.027.593 (all editions): the "
+            "in the b) class line. (ii) 1918 `animal` import, France-Algérie 5.027.593 (all six editions): the "
             "Récapitulation is 1.000.000 higher than the classes and the b) line (8.036.067) implies about "
-            "6.030.000. (iii) 1918 `manufactures` import, Étranger 63.477.415 (all editions): the b) line "
+            "6.030.000. (iii) 1918 `manufactures` import, Étranger 63.477.415 (all six editions): the b) line "
             "(112.551.419) less France-Algérie gives 63.747.417 and the Récapitulation 63.747.415 (transposed "
             "digits). (iv) 1920 `manufactures` import, France-Algérie: sgt1922 prints 241.075.431, which agrees "
-            "with the Récapitulation and the b) line; sgt1923 and sgt1924 print 241.507.431 (a reprint error, "
-            "432.000 too high); the stored value comes from sgt1924 under rule 4 and carries the flag, the "
-            "correct figure being the sgt1922 printing. (v) 1923 `manufactures` import (sgt1923, sgt1924): "
+            "with the Récapitulation and the b) line; sgt1923-1927 print 241.507.431 (a reprint error, "
+            "432.000 too high, which fails both checks in each of the five reprints). The five reprints are "
+            "passed over (`PASS_OVER`) and the cell is stored from sgt1922 (241.075.431, unflagged; before "
+            "sgt1925-1927 were added it was stored from sgt1924 with the flag). (v) 1923 `manufactures` import (sgt1923-1927): "
             "France-Algérie 452.548.838, 6.000.000 below the Récapitulation and the b) line (implying "
-            "458.548.838), and Étranger 95.088.696, 90 above what the Récapitulation and the b) line imply.",
+            "458.548.838), and Étranger 95.088.696, 90 above what the Récapitulation and the b) line imply. "
+            "(vi) 1918 `manufactures` import, France-Algérie: sgt1927 prints 84.804.002 (f322, re-read on the "
+            "crop: clearly 84) where sgt1922-1926 print 48.804.002; with it the classes exceed the "
+            "Récapitulation (75.609.140, printed in every edition) by 35.000.000 and the b) class line by "
+            "35.729.998, where the earlier printings fail only by the residuals of (ii)-(iii). The sgt1927 "
+            "printing (flagged) is passed over and the cell is stored from sgt1926 (48.804.002).",
             "Explanation of the other failed checks (every cell re-read on a native-resolution crop): 1918 "
-            "(all editions) a residual of 3.000 on `animal` import and of 2 between `mineral` and `manufactures` "
+            "(all six editions) a residual of 3.000 on `animal` import and of 2 between `mineral` and `manufactures` "
             "import against the b) lines, part of misprints (ii)-(iii), whose exact correct figures the totals do "
             "not fix. 1918 Étranger TOTAL: sgt1922 prints 171.239.679 (= Récapitulation import + export), "
-            "sgt1923-1924 171.239.697 (reprint transposition; totals not stored). 1924 (sgt1924): the "
+            "sgt1923-1927 171.239.697 (reprint transposition; totals not stored). 1924 (sgt1924-1927, the same "
+            "cells in the four printings): the "
             "Récapitulation (676.369.187 + 251.574.695 import, 294.041.360 + 288.312.185 export) agrees exactly "
             "with table a) and the c) TOTAUX, but the class cells exceed it by 10 (France-Algérie import), "
             "199.910 (Étranger import) and fall 4 short (Étranger export); the France-Algérie TOTAL 970.408.547 "
             "is 2.000 below its Récapitulation. The 1924 b) class lines are themselves inconsistent with table "
-            "a) (see `commerce_trade_by_class`); the c) categories of the same edition agree with these cells on "
+            "a) (see `commerce_trade_by_class`); against them the class cells also differ on `animal` and "
+            "`vegetal` import (100.000 each) and `vegetal` export (4). The c) categories of the same edition agree "
+            "with these cells on "
             "`animal` export (54.347.670) and come close on `manufactures` (import 604.302.406 against 604.302.386, "
             "export 44.630.178 against 44.640.178), so the faulty cells cannot be identified; nothing is flagged. "
-            "sgt1925 reprints 1924.",
+            "sgt1925, sgt1926 and sgt1927 reprint the 1924 column unchanged (f351, f861, f323 re-read), so the "
+            "reprints do not settle it. Apart from (vi), sgt1925-1927 fail no check that the earlier editions "
+            "pass, and 1925-1927 are exact in every check.",
             "Survey of the whole chapter: `commerce_survey.md`.",
         ]
         write_notes(T_ORG, CHAPTER, SCRIPT, kept, cols, ORG_DOC,
@@ -532,7 +611,7 @@ def build_country(secs, write):
                 if len(CHK.fail[T_CTY]) > n0:
                     avg_fail.append((ed, y0, y1, lab))
     key = ["year", "country_code", "flow"]
-    kept, compared, diffs, n_ill = select_legible(recs, key)
+    kept, compared, diffs, n_ill = select_legible(recs, key, T_CTY)
     order = list(COUNTRY)
     kept.sort(key=lambda r: (r["year"], order.index(r["country_code"]), r["flow"]))
     # an average failure is 'corroborated' when every year of its window was printed identically by every
@@ -571,23 +650,29 @@ CTY_DOC = dict(DOC, table_id="`general_e` (Renseignements généraux, e) Résum�
                country_code="short code of the country line (`other` = Autres pays)",
                flag="empty or `total_mismatch` (see notes)")
 # Misprints located by two independent printed averages and the TOTAUX gap; printed value kept, flagged.
-CTY_MISPRINTS = {("sgt1924", "tripoli.export", "1924"), ("sgt1924", "egypt.import", "1924")}
+CTY_MISPRINTS = {(ed, k, "1924") for ed in ("sgt1924", "sgt1925", "sgt1926", "sgt1927")
+                 for k in ("tripoli.export", "egypt.import")}
 CTY_PARAS = [
     "The table prints, for 28 named countries and *Autres pays*, the value of imports from and exports to each "
     "country for the last ten years, then (odd view) three printed averages (*Moyenne des années*: two five-year "
     "and one ten-year) and a TOTAUX line per flow. Averages and TOTAUX are not stored; they were used as checks "
     "(sum of countries = TOTAUX; printed average x number of years = sum of the cells, tolerance one franc per "
-    "year for rounding). The TOTAUX agree with the TOTAUX of table c) (`commerce_trade_by_category`) wherever both are legible. "
+    "year for rounding). The TOTAUX agree with the TOTAUX of table c) (`commerce_trade_by_category`) wherever both are "
+    "legible, except 1925 export, printed 846.225.631 here by sgt1925-1927 (the countries add to it) and "
+    "846.225.831 in tables a), b) and c). "
     "Printed » is stored as 0. Country names are those printed; *Tripoli* is Ottoman, then Italian Tripolitania; "
     "*Indes : Comptoirs Anglais* = British India.",
     "Gutter. The fourth year of each even view lies against the binding. sgt1922: the 1916 column loses its "
     "last digit on most lines (`?`; f290 legible on 10 lines, f292 only on lines printed »), and on f293 the "
     "1917 export TOTAUX loses a middle digit. sgt1923: the 1917 column of f782 loses the last digit on 6 lines "
     "(`?`), and the 1918 column (f781, f783) loses leading digits on the larger values (`?`, a value kept only "
-    "when its first digit is wholly visible). sgt1924 is legible throughout. A year is stored from the latest "
+    "when its first digit is wholly visible). sgt1924 is legible throughout; so are sgt1925 (the 1919 column at "
+    "the gutter edge, last digits partly cut but read and checked by the printed 1916-1920 averages), sgt1926 and "
+    "sgt1927 (the 1921 column of f324 and f326 against the gutter, half-hidden last digits read from their visible "
+    "part and consistent with the printed 1918-1922 averages). A year is stored from the latest "
     "edition printing it legibly; illegible printings are not compared. sgt1922 f293 `other` export 1921: the "
     "last digit is damaged type (3 or 5), transcribed `?`; sgt1923 and sgt1924 print 6.910.483.",
-    "Every overlapping cell agrees between the editions (each printing typed from its own image). The TOTAUX "
+    "Every overlapping cell agrees between the six editions (each printing typed from its own image). The TOTAUX "
     "failures are therefore in the printed table itself and recur in every edition printing the year: "
     "1918 import (sum of countries 430 below TOTAUX), 1919 export (600.002 below), 1920 import (667.684 below), "
     "1921 import (300 below), 1922 import (687.602 below) and export (618.940 above), 1923 import (2.999.990 "
@@ -596,13 +681,23 @@ CTY_PARAS = [
     "`egypt` and `turkey` import would explain the 3 million, but the sgt1924 1920-1924 averages agree with the "
     "printed 1923 cells), so nothing is flagged. sgt1922 1917 export: the TOTAUX is in the gutter (`?`); sgt1923 "
     "and sgt1924 print 125.672.079 and the check passes there.",
-    "1924 (sgt1924 only): the countries exceed TOTAUX import by 906 and fall 23.736 short of TOTAUX export. "
+    "1924 (sgt1924, reprinted unchanged by sgt1925-1927): the countries exceed TOTAUX import by 906 and fall "
+    "23.736 short of TOTAUX export. "
     "Both printed averages containing 1924 (1920-1924 and 1915-1924) imply 10.121.094 for `tripoli` export "
     "(printed 10.101.094, re-read on a zoomed crop) and 401 less than the printed 1.364.829 for `egypt` import; "
     "both corrections go in the direction of the TOTAUX gap, so these two cells are flagged `total_mismatch` "
-    "(printed value kept). The residuals (3.736 export, 505 import) are not located. sgt1925 reprints 1924.",
+    "(printed value kept) in the four printings, the stored rows coming from sgt1927. The residuals (3.736 "
+    "export, 505 import) are not located. The later averages containing 1924 (sgt1925 1921-1925 and 1916-1925, "
+    "sgt1927 1923-1927 and 1918-1927) agree with the printed cells, and the sgt1926 averages of `tripoli` imply "
+    "sums 30.000 (export) and 6.000 (import) higher over 1922-1926, so the correction rests on the sgt1924 "
+    "averages and the TOTAUX gap only. "
+    "1927 export (sgt1927 only): the countries add to 1.024.232.122, 2.441.360 below TOTAUX (1.026.673.482, "
+    "which agrees with table a)); every 1927 cell was re-read on f325 and f327 and cross-checked against the "
+    "Gallica OCR, and the printed 1923-1927 and 1918-1927 averages locate no cell; not resolved, nothing flagged. "
+    "The other TOTAUX failures of sgt1925-1927 (1918-1924) are those listed above, identical in every printing; "
+    "1916, 1917, 1925, 1926 and 1927 import are exact.",
     "Failed average checks (averages are not stored and were never used to change a cell). Every year of every "
-    "failing average window is printed identically by two or three editions, except the 1924 cells discussed "
+    "failing average window is printed identically by two or more editions, except the 1924 cells discussed "
     "above, so the failures are misprinted or miscomputed averages: (i) round-number slips in one average only "
     "(e.g. sgt1922 `algeria` export 1913-1922, 1.000.000; sgt1923 `turkey` export 1914-1923, 300.000, `russia` "
     "export 1919-1923, 20.000; sgt1924 `usa` import 1915-1919, 10.000.000, `france` export 1915-1924, 50.000.000, "
@@ -615,7 +710,21 @@ CTY_PARAS = [
     "the sgt1923 1919-1923 average (172.237) and `russia` export prints the 1915-1919 average (27.432) in the "
     "1920-1924 column. (iv) sgt1922 `algeria` import 1918-1922 and 1913-1922 both imply 11.560.684 for 1918 "
     "(printed 11.650.684 in sgt1922 and sgt1924, a possible transposition), but correcting it would widen the "
-    "1918 TOTAUX gap, so the cell is not flagged.",
+    "1918 TOTAUX gap, so the cell is not flagged. "
+    "sgt1925-1927 (the cells of every failing window are printed identically by at least two editions, and the "
+    "printed averages of sgt1926 were re-read on crops of f863 and f865): (i) round slips in one average: "
+    "sgt1925 `austria` export 1916-1925 (10.000.000 on the ten-year sum), `austria` import 1916-1925 "
+    "(2.000.000), `russia` import 1916-1920 (25.000); sgt1926 `england` export 1922-1926 (50.000.000), "
+    "`germany` import 1917-1926 (200.000), `japan` import 1917-1926 (10.000), `greece` import 1922-1926 (100); "
+    "sgt1927 `sweden` import 1923-1927 (printed 10.056.851 for 6.036.851), `norway` export 1923-1927 (1.000). "
+    "(ii) small differences: sgt1926 `belgium` export 1922-1926 (202), `china` export 1922-1926 (printed 2 for "
+    "five nil years); sgt1927 `egypt` export (483-486), `sweden` export (178-577), `tripoli` import 1918-1927 "
+    "(54). (iii) both windows containing the same years agree with each other but not with the cells: sgt1926 "
+    "`brazil` import 1917-1921 and 1917-1926 (540.000 more), `malta` import 1922-1926 and 1917-1926 "
+    "(1.000.000 more), `tripoli` export and import 1922-1926 and 1917-1926 (30.000 and 6.000 more); the TOTAUX "
+    "of those years show no matching gap and the cells are reprinted identically by sgt1927 (and the earlier "
+    "editions), so the averages were computed on other figures; sgt1927 `bulgaria` import 1923-1927 and "
+    "1918-1927 omit the 1927 value (977.835; the 1927 import column adds exactly to TOTAUX).",
 ]
 
 
@@ -638,6 +747,9 @@ DUTY_ROWS = dict(
 DUTY_ROWS["paper"] = ("manufactures", "Papiers et ses applications")
 # reprint differences judged on the totals: the later printing is the corrected one
 CUS_REPRINT = {("1923", "live_animals"): "sgt1923 prints 33.773, sgt1924 23.773"}
+# misprinted cells located by the TOTAL and the printed averages (printed value kept, flagged total_mismatch)
+CUS_MISPRINTS = {("sgt1927", "1927", "furniture"): "printed 156.491,51; the TOTAL and the 1923-1927 average "
+                 "(128.759,85) both imply 156.191,51"}
 CUS_DIMS = ["product_class", "product_class_fr", "product_category", "product_category_fr", "measure", "measure_fr",
             "unit"]
 CUS_DOC = dict(DOC, table_id="`general_f` (Renseignements généraux, f) Droits de douane perçus, importation)",
@@ -647,7 +759,7 @@ CUS_DOC = dict(DOC, table_id="`general_f` (Renseignements généraux, f) Droits 
                product_category_fr="line as printed",
                measure="`import_duties`", measure_fr="droits de douane perçus (importation)",
                value="duties collected, francs with centimes, as printed",
-               flag="empty, `reprint_corrected` (see notes)")
+               flag="empty, `reprint_corrected` or `total_mismatch` (see notes)")
 
 
 def build_customs(secs, write):
@@ -667,8 +779,9 @@ def build_customs(secs, write):
                              "product_class": cl, "product_class_fr": PRODUCT_CLASS[cl], "product_category": k,
                              "product_category_fr": fr, "measure": "import_duties",
                              "measure_fr": "droits de douane perçus (importation)", "unit": "francs",
-                             "value": cell.value, "flag": cell.flag})
-    kept, compared, diffs, n_ill = select_legible(recs, ["year", "product_category"])
+                             "value": cell.value,
+                             "flag": cell.flag or ("total_mismatch" if (s["ed"], c, k) in CUS_MISPRINTS else "")})
+    kept, compared, diffs, n_ill = select_legible(recs, ["year", "product_category"], T_CUS)
     for r in kept:
         if (str(r["year"]), r["product_category"]) in CUS_REPRINT and not r["flag"]:
             r["flag"] = "reprint_corrected"
@@ -693,17 +806,32 @@ def build_customs(secs, write):
             "TOTAL, and on f294 the last digit of the 1916 TOTAL and of *Produits et déchets divers* (`?`); "
             "sgt1923 f785, the 1918 column is cut on every line except six short values (`?`). A year is stored "
             f"from the latest edition printing it legibly ({n_ill} illegible printed cells, not compared). "
-            "sgt1924 prints every year legibly.",
+            "sgt1924-1927 print every year legibly (the 1919 centimes of sgt1925 f356 and the 1921 centimes of "
+            "sgt1927 f328 lie against the gutter but were read on zoomed crops).",
             "Reprint difference: 1923 *Animaux vivants*, sgt1923 prints 33.773 and sgt1924 23.773 (both read on "
-            "zoomed crops); the sgt1924 figure reduces the 1923 TOTAL gap and is stored (flag "
-            "`reprint_corrected`).",
+            "zoomed crops); the sgt1924 figure reduces the 1923 TOTAL gap; sgt1925-1927 print 23.773 as "
+            "sgt1924, and the cell is stored from sgt1927 (flag `reprint_corrected`). "
+            "1922 *Ouvrages en métaux*: sgt1926 prints 853.792,61 (f867, clear on a 3x crop) where sgt1922-1925 "
+            "and sgt1927 print 853.702,61; with 853.792,61 the 1922 lines exceed the TOTAL by 89,94, with "
+            "853.702,61 they fall 0,06 short as in every other printing: a reprint error of sgt1926 alone; the "
+            "stored value (sgt1927, rule 4) is the correct one. "
+            "1926 *Compositions diverses*: sgt1927 prints 874.101,69 (f329; the last sort broken, 0 or 9) where "
+            "sgt1926 prints 874.101,60; the sgt1926 1926 column adds exactly to the TOTAL (22.440.308,64), the "
+            "sgt1927 one exceeds it by 0,09. The sgt1927 printing is passed over (`PASS_OVER`) and the cell is "
+            "stored from sgt1926.",
             "Explanation of the failed checks (every cell of the failing columns re-read on native-resolution "
             "crops; the same figures in every edition printing the year): 1918, the lines sum to 20.00 less than "
-            "the TOTAL (6.181.022,80; sgt1922 and sgt1924); 1922, 0.06 less than the TOTAL (17.637.371,81; all "
-            "three editions); neither is located. 1923: sgt1923 lines exceed the TOTAL (24.371.783,13) by "
-            "19.005, sgt1924 (with Animaux vivants 23.773) by 9.005. The sgt1924 1920-1924 printed averages agree "
+            "the TOTAL (6.181.022,80; sgt1922 and sgt1924-1927, sgt1923 being illegible); 1922, 0.06 less than "
+            "the TOTAL (17.637.371,81; every edition except sgt1926, see above); neither is located. 1923: sgt1923 "
+            "lines exceed the TOTAL (24.371.783,13) by "
+            "19.005, sgt1924-1927 (with Animaux vivants 23.773) by 9.005. The sgt1924 1920-1924 printed averages agree "
             "with the printed 1923 lines (within rounding) and the TOTAL average equals the mean of the printed "
-            "TOTALs, so the residual 9.005 cannot be assigned to a line; nothing flagged.",
+            "TOTALs, so the residual 9.005 cannot be assigned to a line; nothing flagged. "
+            "sgt1926 1922 (89,94) and sgt1927 1926 (0,09): the two reprint differences above. sgt1927 1927: the "
+            "lines exceed the TOTAL by 300; *Meubles* is printed 156.491,51 (clear on a 2x crop) while the TOTAL "
+            "and the printed 1923-1927 average (128.759,85) both imply 156.191,51: the cell is flagged "
+            "`total_mismatch` (printed value kept). The printed 1923-1927 average of *Tissus* (2.363.331,38) is "
+            "10.000 below its cells while every TOTAL passes: an average misprint (averages not stored).",
             "Survey of the whole chapter: `commerce_survey.md`.",
         ]
         write_notes(T_CUS, CHAPTER, SCRIPT, kept, cols, CUS_DOC,
@@ -803,7 +931,7 @@ def build_export(secs, write):
                              "product_fr": EXPORT_LABEL_ED.get((s["ed"], k), fr), "measure": "export_duties",
                              "measure_fr": "droits de sortie perçus (exportation)", "unit": "francs",
                              "value": cell.value, "flag": cell.flag})
-    kept, compared, diffs, n_ill = select_legible(recs, ["year", "product"])
+    kept, compared, diffs, n_ill = select_legible(recs, ["year", "product"], T_EXP)
     order = list(EXPORT_ROWS)
     kept.sort(key=lambda r: (r["year"], order.index(r["product"])))
     fails = CHK.fail[T_EXP]
@@ -822,20 +950,41 @@ def build_export(secs, write):
             "Lines: sgt1922 and sgt1923 print 26 lines; sgt1924 prints 40, adding 14 lines (poultry, salted and "
             "canned meat, eggs, condensed milk pure and sweetened, potatoes, pulses, fresh and dried fruit, "
             "charcoal, other common wood, fresh vegetables, fodder) that are » in every year before 1924, and "
-            "renames *Beurres et fromages* to *Beurre, fromages et graisses*. Under rule 4 every year 1915-1924 "
-            "comes from sgt1924, so the added lines carry 0 (as printed) for 1915-1923; 1913 and 1914 have only "
-            "the 26 lines (the added lines are absent, not zero). The animal lines refer to the decrees of 12 June "
+            "renames *Beurres et fromages* to *Beurre, fromages et graisses*. sgt1925 prints 42 lines (adding "
+            "*Essences résineuses* and *Autres produits*), sgt1926 44 (adding *Autres produits et dépouilles "
+            "d'animaux* and *Denrées coloniales*), sgt1927 59 (adding *Porcelets*, *Volailles et pigeons morts*, "
+            "*Thon salé*, *Thon à l'huile*, *Boutargues*, *Poissons secs, salés ou fumés*, *Poissons conservés ou "
+            "marinés*, *Langoustes*, *Dattes degla*, *Dattes autres*, *Piment*, *Sel marin* and three *Colis "
+            "postaux* lines: Dattes degla, Dattes autres, Autres produits); each added line is printed » for the "
+            "years before its first figure. Under rule 4 each year comes with the line set of the edition it is "
+            "taken from: 1913 and 1914 have the 26 lines of sgt1922-1923, 1915 the 40 of sgt1924, 1916 the 42 of "
+            "sgt1925, 1917 the 44 of sgt1926 and 1918-1927 the 59 of sgt1927 (a line absent from an edition is "
+            "absent, not zero, for the years taken from it). The animal lines refer to the decrees of 12 June "
             "and 28 August 1920 (duties on beasts of burden exported to foreign countries).",
             "Gutter: sgt1922 f296, the last digits of the 1916 TOTAL (`?`); sgt1923 f786, the 1917 column loses "
             "its centimes on every non-zero line (`?`), and f787 the 1918 column loses leading digits on five "
             f"lines and the TOTAL (`?`). Illegible printings ({n_ill} cells) are not compared; sgt1924 is legible "
-            "throughout.",
+            "throughout, as are sgt1925-1927 (the 1919 centimes of sgt1925 f358, the 1920 column of sgt1926 f868, "
+            "where *Poissons frais* and *Huiles de grignons* lose the right half of their last digit, read 0, and "
+            "the 1921 centimes of sgt1927 f330 lie against the gutter; each column adds to its TOTAL).",
+            "*Autres produits*: sgt1925 and sgt1926 print 1,62 (1925) and 2,82 (1926) on a line *Autres produits* "
+            "set below the *Colis postaux* brace (coded `other_products`). sgt1927 prints two lines, *Autres "
+            "produits* (`other_products`, 232,23 in 1927 and » before) and *Colis postaux : Autres produits* "
+            "(`parcels_other`), and carries the 1,62 and 2,82 on the parcel-post line; the TOTALs are unchanged. "
+            "The overlap differences on `other_products` 1925 and 1926 are this reattribution; rule 4 keeps the "
+            "sgt1927 lines (1,62 and 2,82 under `parcels_other`, 0 under `other_products`).",
             "Explanation of the failed checks (cells re-read on native-resolution crops; the same figures in every "
-            "edition printing the year): 1918, the lines exceed the TOTAL (707.645,24) by 0,05; 1922, they fall "
-            "3,00 short of the TOTAL (3.412.803,27); neither is located. 1924 (sgt1924 only): the lines sum to "
+            "edition printing the year): 1918, the lines exceed the TOTAL (707.645,24) by 0,05 (sgt1922, "
+            "sgt1924-1927; sgt1923 illegible); 1922, they fall 3,00 short of the TOTAL (3.412.803,27; all six "
+            "editions); neither is located. 1924 (sgt1924-1926): the lines sum to "
             "2.056.475,22 against a TOTAL of 2.056.675,96 (200,74 short); the printed 1920-1924 averages are "
             "themselves inconsistent on several lines (e.g. camels, large hides, dried fruit, fodder) and do not "
-            "locate the gap; nothing flagged. sgt1925 reprints 1924.",
+            "locate the gap; nothing flagged. sgt1927 prints *Ouvrages de sparterie* 1924 as 24.613,02 (re-read "
+            "on a 3x crop) where sgt1924-1926 print 24.616,02, widening the gap to 203,74: a lone outlier against "
+            "three identical printings, passed over (`PASS_OVER`); the cell is stored from sgt1926. 1926 (sgt1926 "
+            "and sgt1927): the lines exceed the TOTAL (7.616.420,77) by 0,09 in sgt1926 and 0,10 in sgt1927, whose "
+            "*Olives fraîches* reads 158,96 against 158,95; neither printing closes the column, so rule 4 keeps the "
+            "sgt1927 cell; not located. 1925 and 1927 are exact.",
             "Survey of the whole chapter: `commerce_survey.md`.",
         ]
         write_notes(T_EXP, CHAPTER, SCRIPT, kept, cols, EXP_DOC, "Droits de sortie perçus (exportation)",
@@ -862,6 +1011,18 @@ NAV_MISPRINTS = {
     ("sgt1924", "Sfax", "S.tonnage"): "printed 353.802; the combined line and the column TOTAUX both give 953.802",
     ("sgt1924", "Bizerte", "E.passengers"): "printed 3.303; the combined line and the column TOTAUX both give "
     "8.303",
+    ("sgt1925", "Sousse", "E.ships"): "printed 569; the combined line (1.330 - 661) and the column TOTAUX (9.782) "
+    "both give 669",
+    ("sgt1927", "Bizerte", "S.ships"): "printed 600; the combined line (1.012 - 512) gives 500, and with the next "
+    "cell the column TOTAUX (9.325) is reached",
+    ("sgt1927", "Houmt-Souk", "S.ships"): "printed 667; the combined line (1.339 - 678) gives 661 (column TOTAUX: "
+    "see the previous cell)",
+    ("sgt1927", "Houmt-Souk", "E.tonnage"): "printed 89.064; the combined line (168.004 - 83.940) and the column "
+    "TOTAUX both give 84.064",
+    ("sgt1927", "Mahdia", "S.passengers"): "printed 167; the combined line (366 - 179) gives 187, and with the next "
+    "cell the column TOTAUX (73.486) is reached",
+    ("sgt1927", "Aghir", "S.passengers"): "printed 509; the combined line (759 - 259) gives 500 (column TOTAUX: see "
+    "the previous cell)",
 }
 NAV_DOC = dict(DOC, census="edition (each edition prints one year, its reference year)",
                table_id="`navigation_a` (Mouvement des navires, a) Par port)",
@@ -936,16 +1097,20 @@ def build_nav_port(secs, write):
             "exits. The printed *Entrées et sorties réunies* block and the TOTAUX line are not stored; they were "
             "used as checks (entries + exits = combined on every line and measure; lines = TOTAUX).",
             "Year: the heading prints no year. Each edition prints the movement of its reference year (sgt1922: "
-            "1922, sgt1923: 1923, sgt1924: 1924); the TOTAUX of entries agree with the yearly series c) *sur le "
-            "littoral* of the same edition (see `commerce_navigation_yearly`). The editions do not overlap.",
+            "1922, sgt1923: 1923, ..., sgt1927: 1927); the TOTAUX of entries agree with the yearly series c) *sur le "
+            "littoral* of the same edition (see `commerce_navigation_yearly`). The editions do not overlap. Port "
+            "names are stored as printed (sgt1927 prints *Mahdia* where the earlier editions print *Mehdia*).",
             "Gutter: the entries livestock column (Têtes de bétail) lies against the binding on the left page "
-            "(repeated, cut, at the edge of the right page in sgt1923 and sgt1924); every cell was read on the "
-            "crop and equals combined minus exits. sgt1922: the exits ships TOTAUX is partly hidden (`?` in the "
+            "(repeated, cut, at the edge of the right page in sgt1923, sgt1924 and sgt1927); every cell was read on "
+            "the crop and equals combined minus exits. sgt1922: the exits ships TOTAUX is partly hidden (`?` in the "
             "transcription; check only).",
             "Explanation of the failed checks (each cell re-read on a zoomed native-resolution crop; in every case "
             "the line check and the column check fail by the same amount, which locates the misprint, flagged "
             "`total_mismatch`): "
-            + "; ".join(f"{e} {l} {c}: {n}" for (e, l, c), n in NAV_MISPRINTS.items()) + ".",
+            + "; ".join(f"{e} {l} {c}: {n}" for (e, l, c), n in PORT_MISPRINTS.items()) + ". "
+            "sgt1927 Gabès: the combined livestock is printed 99 while entries 16 (re-read on both facing pages) "
+            "+ exits 78 = 94, and the combined TOTAUX (22.953) agrees with 94: a misprint in the combined block "
+            "(not stored). sgt1926 passes every check.",
             "Survey of the whole chapter: `commerce_survey.md`.",
         ]
         write_csv(T_PORT, cols, kept)
@@ -984,11 +1149,19 @@ FLAG_MISPRINTS = {
     ("sgt1922", "Suédois.vapeurs", "S.goods"): "printed 14.184; combined - entries gives 14.180",
     ("sgt1922", "Japonais.vapeurs", "S.goods"): "printed 14.726; combined - entries gives 14.720 (with the "
     "previous cell the column TOTAUX 3.015.888 is reached)",
+    ("sgt1925", "Italie.mixtes", "E.ships"): "printed 2; combined - exits (17 - 8) and the column TOTAUX (9.782) "
+    "give 9",
+    ("sgt1927", "Tunisie.vapeurs", "S.ships"): "printed 250; combined - entries (508 - 257) and the column TOTAUX "
+    "(9.325) give 251",
+    ("sgt1927", "Japon.ensemble", "S.tonnage"): "printed 78.382; combined - entries (36.764 - 18.382) and the column "
+    "TOTAUX (4.377.597) give 18.382",
 }
+PORT_MISPRINTS = dict(NAV_MISPRINTS)   # a) par port only, for its notes
 NAV_MISPRINTS.update(FLAG_MISPRINTS)
 FLAG_DOC = dict(NAV_DOC, table_id="`navigation_b` (Mouvement des navires, b) Par pavillons)",
                 ship_flag="flag (nationality) of the ships, English code", ship_flag_fr="pavillon as printed",
-                propulsion="`steam`, `sail`, `mixed`", propulsion_fr="vapeurs, voiliers, mixtes (as printed)")
+                propulsion="`steam`, `sail`, `mixed`; `all` for a flag printed on one line (sgt1927)",
+                propulsion_fr="vapeurs, voiliers, mixtes (as printed); ensemble (no split printed)")
 
 
 def build_nav_flag(secs, write):
@@ -1021,20 +1194,34 @@ def build_nav_flag(secs, write):
             "Movement of ships by flag (pavillon, in order of importance) and propulsion (vapeurs = steam, "
             "voiliers = sail, mixtes = mixed): ships, register tonnage, tonnes of goods, passengers, head of "
             "livestock, entries and exits. Only the flag / propulsion lines printed are stored (27 lines in "
-            "sgt1922, 35 in sgt1923, 36 in sgt1924; a line printed with » throughout, e.g. Canadien entries 1924, "
-            "is stored as 0). The *Entrées et sorties réunies* block and the TOTAUX are checks only; the TOTAUX "
-            "are also compared with those of a) par port.",
-            "Year: not printed; the reference year of each edition (1922, 1923, 1924), as for a) par port. No "
+            "sgt1922, 35 in sgt1923, 36 in sgt1924, 26 in sgt1925, 25 in sgt1926, 28 in sgt1927; a line printed "
+            "with » throughout, e.g. Canadien entries 1924, is stored as 0). The *Entrées et sorties réunies* "
+            "block and the TOTAUX are checks only; the TOTAUX are also compared with those of a) par port.",
+            "Labels: sgt1922-1924 print the flags as adjectives (Français, Italien, Anglais ...), sgt1925-1927 as "
+            "country names (France, Italie, Grande-Bretagne ...; sgt1927 heads the table *Par puissances*); "
+            "`ship_flag_fr` keeps the printed form and `ship_flag` one code for both. sgt1927 splits only Italie, "
+            "France, Espagne and Tunisie by propulsion and prints every other flag on one line, stored with "
+            "propulsion `all` (`propulsion_fr` *ensemble*).",
+            "Year: not printed; the reference year of each edition (1922 to 1927), as for a) par port. No "
             "overlap between editions.",
             "Gutter: the entries livestock column lies against the binding; every cell read on the crop and equal "
-            "to combined minus exits.",
+            "to combined minus exits. sgt1925: the combined livestock 11 of France voiliers is printed half a line "
+            "low (between France voiliers and Italie vapeurs) and belongs to France voiliers.",
             "Explanation of the failed checks (every cell re-read on a zoomed native-resolution crop): "
             "(i) sgt1922 prints 9.092 as the entries ships TOTAUX, against 9.062 for the sum of the lines, the "
             "TOTAUX of a) par port and combined (18.038) - exits (8.976): a misprinted total (not stored). "
             "(ii) sgt1924 prints 3.818.475 as the combined tonnage of French steamers, for 2.818.475 = entries + "
             "exits, and the combined TOTAUX agrees with 2.818.475: a misprint in the combined block (not stored). "
-            "(iii) the remaining failures locate six misprinted sgt1922 cells, flagged `total_mismatch`: "
-            + "; ".join(f"{l} {c}: {n}" for (e, l, c), n in FLAG_MISPRINTS.items()) + ".",
+            "(iii) the remaining failures of sgt1922-1924 locate six misprinted sgt1922 cells, flagged "
+            "`total_mismatch`, and those of sgt1925-1927 three more (line check and column check failing by the "
+            "same amount): "
+            + "; ".join(f"{e} {l} {c}: {n}" for (e, l, c), n in FLAG_MISPRINTS.items()) + ". "
+            "(iv) misprints in the combined block (not stored): sgt1926 Finlande vapeurs combined goods 5.869 "
+            "(clear on a zoomed crop) for entries » + exits 5.860, hence the combined TOTAUX (4.583.889) 9 below the "
+            "lines; sgt1927 France vapeurs combined passengers 892 and livestock 764, evidently truncated (entries + "
+            "exits = 89.280 and 3.764, and the combined TOTAUX 145.439 and 22.953 agree with the full figures). "
+            "(v) sgt1927 Italie voiliers combined goods 75.743 against entries + exits 75.745 and Japon combined "
+            "goods 21.355 against 21.353: the two offset in the combined TOTAUX; not located, nothing flagged.",
             "Survey of the whole chapter: `commerce_survey.md`.",
         ]
         write_csv(T_FLAG, cols, kept)
@@ -1052,7 +1239,10 @@ YR_MEASURE = {"ships": ("Navires", "ships"), "goods": ("Marchandises (Tonnes)", 
 YR_DOC = dict(NAV_DOC, census=CAT_DOC["census"],
               table_id="`navigation_c` (Mouvement des navires, c) Sur le littoral ; marchandises et passagers)",
               year="calendar year of the movement", measure="`ships`, `goods`, `passengers`",
-              unit="`ships`, `tonnes`, `persons`", value="as printed", flag="empty")
+              unit="`ships`, `tonnes`, `persons`", value="as printed",
+              flag="empty or `reprint_corrected` (see notes)")
+# reprint differences judged on the checks: the later printings are the corrected ones
+YR_REPRINT = {(1923, "exits", "goods"): "sgt1923 prints 3.616.904, sgt1924-1927 3.626.904"}
 
 
 def build_nav_yearly(secs, write):
@@ -1075,10 +1265,15 @@ def build_nav_yearly(secs, write):
                              "measure_fr": YR_MEASURE[m][0], "unit": YR_MEASURE[m][1], "value": cell.value,
                              "flag": cell.flag})
     kept, compared, diffs = select_latest(recs, ["year", "movement", "measure"])
+    for r in kept:
+        if (r["year"], r["movement"], r["measure"]) in YR_REPRINT and not r["flag"]:
+            r["flag"] = "reprint_corrected"
     kept.sort(key=lambda r: (r["year"], r["movement"], list(YR_MEASURE).index(r["measure"])))
     fails = CHK.fail[T_YR]
     res = dict(rows=len(kept), checks=CHK.n[T_YR], failed=list(fails), overlap_compared=compared,
-               overlap_diffs=[list(d) for d in diffs], flagged=[], editions=EDITIONS_DONE, value_type="count")
+               overlap_diffs=[list(d) for d in diffs],
+               flagged=[f"{r['census']} {r['year']} {r['movement']} {r['measure']}" for r in kept if r["flag"]],
+               editions=EDITIONS_DONE, value_type="count")
     if write:
         cols = COMMON + ["movement", "movement_fr", "measure", "measure_fr", "unit", "value", "flag"]
         paras = [
@@ -1086,17 +1281,20 @@ def build_nav_yearly(secs, write):
             "passengers, by calendar year. The last year of each edition was checked against the TOTAUX of a) "
             "*par port* of the same edition (ships, goods and passengers, entries and exits).",
             "Explanation of the failed check and of the overlap difference: sgt1923 prints the 1923 exits of goods "
-            "as 3.616.904 tonnes, while its own a) par port and b) par pavillons TOTAUX give 3.626.904; sgt1924 "
-            "reprints the year as 3.626.904, which is the value stored (rule 4). Both printings re-read on "
-            "native-resolution crops of f922 and f1426.",
+            "as 3.616.904 tonnes, while its own a) par port and b) par pavillons TOTAUX give 3.626.904; sgt1924, "
+            "sgt1925, sgt1926 and sgt1927 reprint the year as 3.626.904, which is the value stored (rule 4, from "
+            "sgt1927, flagged `reprint_corrected`). Printings re-read on native-resolution crops of f922 and "
+            "f1426. sgt1925-1927: the reference year of each edition agrees with its own a) par port TOTAUX, and "
+            "every year they reprint agrees with the earlier printings. The 1921 entries of goods are printed "
+            "46.468 tonnes in every edition (apparently a dropped digit; no check covers it, kept as printed).",
             "Survey of the whole chapter: `commerce_survey.md`.",
         ]
         write_csv(T_YR, cols, kept)
         write_notes(T_YR, CHAPTER, SCRIPT, kept, cols, YR_DOC,
                     "Navigation : c) sur le littoral ; marchandises et passagers",
                     "Navigation: shipping on the coast, goods and passengers, by year", paras, CHK.n[T_YR], fails,
-                    compared, diffs, coverage_lines(used), RULE4.replace("1915-1924", "1915-1924; every cell "
-                    "1915-1923 printed by two or three editions"),
+                    compared, diffs, coverage_lines(used), RULE4.replace("1918-1927 from sgt1927", "1918-1927 from sgt1927; every "
+                    "cell 1914-1926 printed by two to six editions"),
                     "Units: ships, tonnes, passengers, as printed. value_type: count.")
     return res
 
@@ -1136,10 +1334,11 @@ def build_cabotage(secs, write):
         cols = COMMON + ["port", "direction", "direction_fr", "measure", "measure_fr", "unit", "value", "flag"]
         paras = [
             "Coastal trade (cabotage): weight of cargoes by port of dispatch and by port of destination, 25 ports "
-            "(the same list in the three editions), quintaux métriques. Each cargo is counted once at each end, "
+            "(the same list in every edition sgt1922-1927), quintaux métriques. Each cargo is counted once at each end, "
             "so the two TOTAUX are equal; TOTAUX not stored (checked against the lines).",
-            "Year: not printed; the reference year of each edition (1922, 1923, 1924), as for a) par port. No "
-            "overlap between editions.",
+            "Year: not printed; the reference year of each edition (1922 to 1927), as for a) par port. No "
+            "overlap between editions. sgt1925 misprints the heading letter as a) for d). Every check passes in "
+            "the six editions.",
             "Survey of the whole chapter: `commerce_survey.md`.",
         ]
         write_csv(T_CAB, cols, kept)
@@ -1165,7 +1364,10 @@ FISH_DOC = dict(NAV_DOC, table_id="`fisheries` (Pêches maritimes par nationalit
                 measure="`boats`, `tonnage`, `crew`, `foot_fishers`, `catch_weight`, `catch_value`",
                 measure_fr="column as printed", unit="`boats`, `tons register`, `persons`, `kg`, `francs`",
                 value="as printed (» stored as 0; empty when the francs were not yet received)",
-                flag="empty or `not_applicable` (value not yet received, footnote)")
+                flag="empty, `not_applicable` (value not yet received, footnote) or `total_mismatch` (see notes)")
+# misprinted cells located by the row (récapitulation) and column (TOTAUX) checks: printed value kept, flagged
+FISH_MISPRINTS = {("sgt1926", "Pêche en mer", "FR.tonnage"): "printed 34; the récapitulation (5.244) and the FR "
+                  "TOTAUX (121) both imply 94"}
 FISH_KEY = {"ships": "boats", "tonnage": "tonnage", "crew": "crew", "foot": "foot_fishers", "kg": "catch_weight",
             "francs": "catch_value"}
 
@@ -1194,7 +1396,9 @@ def build_fisheries(secs, write):
                              "source_page": s["page"], "gallica_view": s["view"], "year": int(s["year"]),
                              "fishing_type_fr": r["label"], "ship_flag": fl, "ship_flag_fr": flfr,
                              "measure": FISH_KEY[m], "measure_fr": FISH_MEASURE[m][0], "unit": FISH_MEASURE[m][1],
-                             "value": cell.value, "flag": cell.flag})
+                             "value": cell.value,
+                             "flag": cell.flag or ("total_mismatch" if (s["ed"], r["label"], c) in FISH_MISPRINTS
+                                                   else "")})
     kept, compared, diffs = select_latest(recs, ["year", "fishing_type_fr", "ship_flag", "measure"])
     fails = CHK.fail[T_FISH]
     flagged = [f"{r['census']} {r['fishing_type_fr']} {r['measure']}" for r in kept if r["flag"]]
@@ -1210,18 +1414,25 @@ def build_fisheries(secs, write):
             "*Récapitulation* columns and the TOTAUX line are not stored; they were used as checks (nationalities "
             "= récapitulation on every line; lines = TOTAUX).",
             "Types of fishing as printed: sgt1922 prints four lines (Sardines, Anchois, Allaches; Pêches en mer et "
-            "dans les lacs; Éponges; Thonaires); sgt1923 and sgt1924 split sea and lake fishing (printed *Pêche en "
-            "mer* and *— dans les lacs*, typed *Pêche dans les lacs*). No English translation is attempted.",
-            "Year: not printed; the reference year of each edition (1922, 1923, 1924), as for the navigation "
+            "dans les lacs; Éponges; Thonaires); sgt1923-1927 split sea and lake fishing (printed *Pêche en "
+            "mer* and *— dans les lacs*, typed *Pêche dans les lacs*; sgt1926 adds *(Non portés au Titre III)* to "
+            "the sardines line). No English translation is attempted.",
+            "Year: not printed; the reference year of each edition (1922 to 1927), as for the navigation "
             "tables. No overlap between editions.",
             "Missing values: sgt1922 prints `(1)` for the francs of sea/lake fishing, of the thonaires and of the "
             "total, with the footnote *Au moment de mettre sous presse ces renseignements ne nous sont pas encore "
             "parvenus*: stored empty with `not_applicable`. sgt1923 prints » » for the catch of *Pêche en mer* "
-            "(stored 0 as printed, though evidently not reported). sgt1924: the kg of *Pêche en mer* carries the "
+            "(stored 0 as printed, though evidently not reported). sgt1924-1927: the kg of *Pêche en mer* carries the "
             "footnote *A l'exception des ports de : Hammamet, Monastir, Mahdia*.",
             "Gutter: the Greek crews column lies against the binding on the left page; every cell was read on the "
             "native-resolution crop (cut digits repeated at the edge of the right page) and equals the "
             "récapitulation minus the other nationalities.",
+            "Explanation of the failed checks (sgt1926 only; sgt1922-1925 and sgt1927 pass every check; cells "
+            "re-read on zoomed crops of f1006-1007): the French tonnage of *Pêche en mer* is clearly printed 34, "
+            "while the récapitulation (5.244) and the French TOTAUX (121) both imply 94: flagged `total_mismatch` "
+            "(printed value kept); this accounts for the récapitulation and TOTAUX tonnage failures. The boats "
+            "récapitulation of *Pêche en mer* (2.943) and of the TOTAUX (4.114) exceed the nationalities (2.940, "
+            "4.111) by 3; every boats cell stands as printed, not located.",
             "Survey of the whole chapter: `commerce_survey.md`.",
         ]
         write_csv(T_FISH, cols, kept)
@@ -1248,9 +1459,9 @@ SLA_DOC = {
     "census": "edition (each prints one year; no overlap)",
     "table_id": "`slaughter` (Consommation : animaux abattus)",
     "gallica_ark": "Gallica volume ark", "source_page": "printed page number", "gallica_view": "Gallica view (fNNNN)",
-    "year": "reference year of the edition (not printed: 1922, 1923, 1924)",
+    "year": "reference year of the edition (not printed: 1922 to 1927)",
     "commune": "commune as printed in that edition",
-    "species": "`cattle`, `calves`, `sheep`, `goats`, `pigs`, `horses` (sgt1924 only), `camels`, `other`",
+    "species": "`cattle`, `calves`, `sheep`, `goats`, `pigs`, `horses` (sgt1924-1927), `camels`, `other`",
     "species_fr": "column heading as printed",
     "measure": "`animals_slaughtered`", "measure_fr": "animaux abattus", "unit": "`head`",
     "value": "number of animals as printed (» stored as 0); empty when the slaughter dues were farmed out "
@@ -1291,7 +1502,8 @@ def build_slaughter(secs, write):
                     flag = "row_realigned"
                 elif (ed, r["label"], c) in SLA_MISPRINT:
                     flag = "total_mismatch"
-                fr = SLA_SPECIES_1924.get(c, SLA_SPECIES[c]) if ed == "sgt1924" else SLA_SPECIES[c]
+                fr = SLA_SPECIES_1924.get(c, SLA_SPECIES[c]) if ORDER.index(ed) >= ORDER.index("sgt1924") \
+                    else SLA_SPECIES[c]
                 recs.append({"census": ed, "table_id": "slaughter", "gallica_ark": s["ark"],
                              "source_page": s["page"] + (0 if c in SLA_LEFT else 1),
                              "gallica_view": s["view"] + (0 if c in SLA_LEFT else 1), "year": int(s["year"]),
@@ -1314,8 +1526,15 @@ def build_slaughter(secs, write):
             "Columns: sgt1922 and sgt1923 print seven species (bœufs ou vaches, veaux, moutons, chèvres, porcs, "
             "chameaux, autres); sgt1924 adds *chevaux, mulets* and prints *moutons, agneaux* and *chèvres, "
             "chevreaux*. Communes as printed in each edition (sgt1924 writes *Ariana (L')*, *El-Hamma*, *Le Kef*, "
-            "*La Marsa*, *Zazhouan* [sic] ...; sgt1923 prints Souk-el-Arba before Soliman). No English "
-            "translation or harmonisation of commune names is attempted.",
+            "*La Marsa*, *Zazhouan* [sic] ...; sgt1923 prints Souk-el-Arba before Soliman). sgt1925-1927 print the "
+            "eight species of sgt1924 under the same headings; their commune lists change slightly (sgt1925 "
+            "reorders a few communes; sgt1926 drops Le Kram, prints *Kalaa-Kebira* and *Zaghouan*, and gives "
+            "figures for Medjez-el-Bab; sgt1927 adds Sbeïtla and drops Aïn-Draham, Le Kram and Le Krib). No English "
+            "translation or harmonisation of commune names is attempted. Footnotes of sgt1926-1927 (translated): "
+            "Aïn-Draham, dues levied at 6 francs per kilogram of meat slaughtered; the total could not be given by "
+            "the commune (sgt1926 Aïn-Draham, sgt1927 Bardo: TOTAUX cell », not stored); Bizerte, the *autres* "
+            "column includes young bulls and heifers, the *porcs* column wild boars. sgt1925 Tunis *autres* is "
+            "printed *205 (ânes)* (donkeys).",
             "Not applicable: sgt1923 Ksour-Essaf and Medjez-el-Bab (*Droits affermés*: slaughter dues farmed out) "
             "and Maharès (*Taxe instituée en 1924*); sgt1924 Medjez-el-Bab (*Droits d'abatage affermés*): stored "
             "empty with `not_applicable`. sgt1924 Souk-el-Arba total printed *10.358 et 829 kig. viande foraine* "
@@ -1336,7 +1555,25 @@ def build_slaughter(secs, write):
             "(moutons, chameaux, total on the first spread; bœufs 18.009 lower, veaux 100 lower, chèvres and "
             "porcs slightly higher on the second). The printed TOTAUX line is consistent with itself (the "
             "species add to 704.508 within one unit), so it was evidently set from different figures than the "
-            "lines; the cells stand as printed and nothing is flagged.",
+            "lines; the cells stand as printed and nothing is flagged. "
+            "sgt1925 (every row concerned re-read on 2x zooms of f466-469): Bizerte prints total 26.909 for "
+            "species summing to 14.697 (the moutons 1.350 are clear; a dropped figure of about 13.562 would close "
+            "it but cannot be located); Gafsa 9.970 for 9.976, Soliman 4.980 for 5.090, Souk-el-Khemis 6.550 for "
+            "6.546; the A reporter moutons (110.969) exceed the first-spread lines by 365, an excess not carried "
+            "into the TOTAUX moutons (429.315, 365 below the lines + Report); TOTAUX bœufs 60.031 and grand total "
+            "702.509 differ from the lines by +100 and -100. "
+            "sgt1926 (re-read on zoomed crops of f976-979): row totals differ from their species at Ben-Gardane "
+            "(+800), Béja (+4.000), Djemmal (+30), Feriana (+14), Kalaa-Kebira (-3), Le Krib (-1) and "
+            "Menzel-bou-Zelfa (+1); A reporter moutons +31; TOTAUX veaux +1 and grand total -4.809. Sidi-bou-Saïd "
+            "bœufs: first digit a broken sort, read 385, which closes both the row and the column. "
+            "sgt1927 (re-read on 1.6-3x crops of f438-441, the Gallica OCR agreeing): row totals differ at Ariana "
+            "(-2), Bizerte (-20), El-Djem (+1), Gafsa (-1.000), Kalaa-Kebira (+100), Le Kef (+3), Maharès (-1), "
+            "Mahdia (-10), Mateur (+30), Maxula-Radès (-2) and Sousse (-4); the A reporter line differs from the "
+            "first-spread columns (bœufs -101, veaux -2, chèvres -101, total +90) and its moutons 122.593 are "
+            "carried as 122.595; the TOTAUX line differs from lines + Report on bœufs (+96), veaux (+5), moutons "
+            "(-22), chèvres (+402), porcs (-102) and the grand total (+2.850). In all three editions the printed "
+            "table carries several errors per column, so no single cell is located and nothing is flagged; "
+            "totals are not stored.",
             "Survey of the whole chapter: `commerce_survey.md`.",
         ]
         write_csv(T_SLA, cols, kept)
@@ -1356,7 +1593,8 @@ CER_PRODUCT = {"wheat": "Blés (dur et tendre)", "flour": "Farine", "semolina_gr
 CER_FLOW = {"import": "Importation", "export": "Exportation", "balance": "Balance"}
 # printed sign contradicted by the import/export lines and by the printed five-year averages of the balance
 CER_MISPRINTS = {("1916-1917", "maize", "balance"), ("1919-1920", "wheat", "balance"),
-                 ("1920-1921", "wheat", "balance"), ("1920-1921", "maize", "balance")}
+                 ("1920-1921", "wheat", "balance"), ("1920-1921", "maize", "balance"),
+                 ("1926-1927", "semolina_pasta", "balance")}
 # printed one line too high (above the Importation line); the balance confirms the line
 CER_REALIGN = {("sgt1922", "1912-1913", "flour", "import")}
 CER_DOC = {
@@ -1411,7 +1649,7 @@ def build_cereals(secs, write):
         if len(vals) == y1 - y0 + 1 and None not in vals:
             CHK.eq(T_CER, f"{ed} {prod} {flow}: printed average {y0 - 1}-{y0}/{y1 - 1}-{y1} = mean of the years",
                    (sum(vals) / len(vals)).quantize(Decimal(1)), printed, tol=Decimal(1))
-    kept, compared, diffs, n_ill = select_legible(recs, ["campaign", "product", "flow"])
+    kept, compared, diffs, n_ill = select_legible(recs, ["campaign", "product", "flow"], T_CER)
     kept.sort(key=lambda r: (r["year"], list(CER_PRODUCT).index(r["product"]), list(CER_FLOW).index(r["flow"])))
     fails = CHK.fail[T_CER]
     flagged = [f"{r['census']} {r['campaign']} {r['product']} {r['flow']} {r['flag']}" for r in kept if r["flag"]]
@@ -1434,20 +1672,32 @@ def build_cereals(secs, write):
             "flour export 1914-1915 has its first digit under an ink blot (`?`). Each of these campaigns is legible "
             "in another printing, from which it is stored (latest legible printing). sgt1922 prints the flour import "
             "of 1912-1913 (596.204) one line too high, above *Importation*; stored on the import line (the balance "
-            "596.204 - 33.024 = 563.180 agrees), flagged `row_realigned`.",
+            "596.204 - 33.024 = 563.180 agrees), flagged `row_realigned`. sgt1925 (1918-1919), sgt1926 "
+            "(1919-1920) and sgt1927 (1920-1921) print their binding column legibly.",
             "Explanation of the failed balance checks (each cell re-read on native-resolution crops of every printing; "
-            "every one recurs identically in the two or three printings, each typed from its own image): "
-            "maize 1916-1917 is printed *+ 16.720* in all three editions while exports (18.663) exceed imports "
+            "every one recurs identically in every printing of the campaign, up to six, each typed from its own "
+            "image): maize 1916-1917 is printed *+ 16.720* in sgt1922-1926 while exports (18.663) exceed imports "
             "(1.943); the printed five-campaign averages of sgt1924 (+57.407, i.e. the mean with - 16.720) confirm the "
             "negative value, so the cell is flagged `total_mismatch` (printed sign kept). Wheat 1919-1920 (703 - 311.077, "
             "printed - 311.374), wheat 1920-1921 (printed 497.996 for 498.096) and maize 1920-1921 (463.985 for "
             "472.985): the printed averages of the balance that include these campaigns are higher by exactly "
-            "(1.000 + 100) / 5 = 220 (wheat, all three editions) and 9.000 / 5 = 1.800 (maize, sgt1923 and sgt1924; sgt1922 2.400), i.e. they were "
-            "computed from the correct balances; the three cells are flagged `total_mismatch` (printed value kept). "
+            "(1.000 + 100) / 5 = 220 (wheat, sgt1922-1924 and again sgt1926 1916-17/1920-21 and sgt1927 "
+            "1917-18/1921-22; the ten-campaign averages by 110) and 9.000 / 5 = 1.800 (maize, sgt1923, sgt1924 and "
+            "sgt1927; sgt1922 2.400; the sgt1927 ten-campaign average by 900), i.e. they were "
+            "computed from the correct balances; the three cells are flagged `total_mismatch` (printed value kept) "
+            "in every printing. "
             "Flour 1920-1921 (850 for 855), semolina in pasta 1913-1914 (2.843 for 2.793) and 1915-1916 (2.099 for "
             "2.100): the import and export lines and the balance are each clearly printed and the averages do not "
-            "decide; so nothing is flagged. sgt1923 prints the maize balance 1921-1922 as 8.673 "
-            "(sgt1922 and sgt1924: 8.678, which agrees with 9.113 - 435); the sgt1924 value is stored.",
+            "decide; so nothing is flagged. The maize balance 1921-1922 is printed 8.673 by sgt1923 and sgt1925 "
+            "(sgt1925 re-read at 3x zoom) and 8.678 by sgt1922, sgt1924, sgt1926 and sgt1927, which agrees with "
+            "9.113 - 435; the value stored (sgt1927, rule 4) is the correct one. "
+            "New in sgt1925-1927: semolina in pasta 1926-1927 (sgt1927) printed *+ 878* while 1.061 - 1.183 = "
+            "-122, and the printed 1922-23/1926-27 and 1917-18/1926-27 balance averages (+515, -2.194) are lower "
+            "by exactly 1.000 / 5 and 1.000 / 10, i.e. computed with -122: flagged `total_mismatch` (printed value "
+            "kept). Semolina in groats 1925-1926 (sgt1926 and sgt1927): export 19.645 (clear in both printings) "
+            "and balance -18.722, while 743 - 19.645 = -18.902; the sgt1926 export averages imply 19.465 "
+            "(transposed digits, balance right), but the sgt1927 balance averages imply -18.902 (export right), so "
+            "the two editions' averages point to different cells; not located, nothing flagged.",
             "Explanation of the remaining failed average checks (besides those explained above by the four flagged "
             "balances): the printed averages were evidently computed from figures "
             "differing slightly from the yearly lines (differences of a few units to a few hundred quintals on most "
@@ -1455,7 +1705,14 @@ def build_cereals(secs, write):
             "export). A few are grossly wrong (sgt1922 semolina in groats export 1912-13/1916-17 printed 55.405 "
             "where the five campaigns average 1.494; sgt1923 oats import 1918-19/1922-23 5.465 for 3.465; sgt1924 "
             "semolina in pasta export 1919-20/1923-24 3.090 for 6.091). The yearly cells concerned were re-read and "
-            "stand as transcribed; averages are not stored, so nothing is flagged on their account.",
+            "stand as transcribed; averages are not stored, so nothing is flagged on their account. "
+            "sgt1925-1927: the sgt1925 ten-campaign balance averages of semolina in groats, semolina in pasta and "
+            "maize (29.254, -2.708, 86.044) equal the mean of the absolute values of the two printed five-campaign "
+            "averages (the compiler ignored their signs); sgt1926 flour import and balance 1921-22/1925-26 are "
+            "2.000 below the mean of the printed campaigns (10.000 on the sum), and its maize balance averages "
+            "1916-17/1920-21 and 1916-17/1925-26 are 4.888 and 2.444 below that mean (24.440 on the sums), which no "
+            "single campaign explains; sgt1927 barley import and balance averages differ by 9-18, "
+            "oats import 1922-23/1926-27 by 70 (8.210 for 8.280); none of these locates a cell.",
             "Survey of the whole chapter: `commerce_survey.md`.",
         ]
         write_csv(T_CER, cols, kept)
@@ -1464,7 +1721,7 @@ def build_cereals(secs, write):
                     "Cereals: imports and exports by commercial campaign", paras, CHK.n[T_CER], fails, compared,
                     diffs, coverage_lines(used),
                     "Selection (SPEC_ADDENDUM rule 4): each edition prints the last ten campaigns (sgt1922 "
-                    "1912-1913 to 1921-1922, sgt1923 to 1922-1923, sgt1924 to 1923-1924); each campaign is stored "
+                    "1912-1913 to 1921-1922, sgt1923 to 1922-1923, ..., sgt1927 to 1926-1927); each campaign is stored "
                     "once, from the latest edition printing it legibly; every other printing is compared and the "
                     "differences listed below.",
                     "Unit: metric quintals, as printed. value_type: count (quantity).")
@@ -1483,7 +1740,7 @@ CST_MEASURE = {"production": ("Production", "thousand_quintals"),
                "avg_consumption_total": ("Consommation moyenne totale", "quintals"),
                "avg_consumption_per_capita": ("Consommation moyenne par habitant", "kilograms_per_inhabitant")}
 # printed average omits one year of the b) column (see notes)
-CST_MISPRINTS = {("sgt1923", "maize", "avg_consumption_total")}
+CST_MISPRINTS = {("sgt1923", "maize", "avg_consumption_total"), ("sgt1927", "maize", "avg_consumption_total")}
 CST_DOC = {
     "census": "edition the value is taken from (b: latest edition printing the harvest, rule 4; c: each edition "
               "prints its own ten-year period)",
@@ -1541,7 +1798,7 @@ def build_cereals_stocks(secs, write):
             vals = [b[(r["census"], y, r["product"], "consumption")] for y in range(y0, y1 + 1)]
             CHK.eq(T_CST, f"{r['census']} {r['product']}: average consumption {r['period']} = mean of the b) "
                    f"consumption column x 1000", sum(vals) * 1000 / len(vals), r["value"])
-    kept, compared, diffs, n_ill = select_legible(recs, ["table_id", "period", "product", "measure"])
+    kept, compared, diffs, n_ill = select_legible(recs, ["table_id", "period", "product", "measure"], T_CST)
     kept.sort(key=lambda r: (r["table_id"] != "cereals_stocks", r["year"], list(CST_PRODUCT).index(r["product"]),
                              list(CST_MEASURE).index(r["measure"])))
     fails = CHK.fail[T_CST]
@@ -1554,7 +1811,8 @@ def build_cereals_stocks(secs, write):
         paras = [
             "Cereal stocks available after each harvest and average consumption. Full printed titles: *Céréales : "
             "b) Stoks disponibles* (two-page spread) and *c) Consommation moyenne des années 1912 à 1921* (sgt1922; "
-            "sgt1923 *1913 à 1922*, sgt1924 *1914-1923*). Footnotes (translated): (1) wheat includes flours and "
+            "sgt1923 *1913 à 1922*, sgt1924 *1914-1923*, sgt1925 *1915-1924*, sgt1926 *1916 à 1925*, sgt1927 "
+            "*1917 à 1926*; sgt1925-1927 print the maize line *Maïs et sorgho*). Footnotes (translated): (1) wheat includes flours and "
             "semolinas, counted as the corresponding weight of grain; (2) the sign + indicates the excess of imports "
             "over exports, the sign -, the excess of exports over imports; (3) seed not included.",
             "Column codes of b) (all in thousands of quintals): `production` = Production; `campaign` = Campagne "
@@ -1569,7 +1827,8 @@ def build_cereals_stocks(secs, write):
             "the same four lines under 1922 (and different ones under 1923), so the label is a misprint and the "
             "lines were transcribed as harvest 1922 (stored from sgt1924 under rule 4 in any case).",
             "Explanation of the failed checks (cells re-read on native-resolution crops of f410-411, f900-901 and "
-            "f1404-1405; each recurs identically in the three printings, each typed from its own image). Oats 1916 "
+            "f1404-1405; each recurs identically in every printing of the harvest, each typed from its own "
+            "image). Oats 1916 "
             "(360 - 277 = 83, printed remaining 93) and oats 1919 (450 - 318 = 132, printed 148): the campaign "
             "figures agree with the a) table (`commerce_cereals_balance`, oats balance 1916-1917 -277.087 and "
             "1919-1920 -317.983 quintals) and remaining - seed = consumption holds (93 - 42 = 51, 148 - 38 = 110), "
@@ -1577,7 +1836,19 @@ def build_cereals_stocks(secs, write):
             "decide which, so nothing is flagged. sgt1923 c) maize total is printed 138.200 quintals while the ten "
             "harvests 1913-1922 average 154.700; 138.200 is the sum of the nine harvests 1914-1922 (1.382 thousand "
             "quintals) divided by ten, i.e. the 1913 line (165) was left out. sgt1924 (141.900) and sgt1922 "
-            "(215.600) agree with their columns. The printed value is kept and flagged `total_mismatch`.",
+            "(215.600) agree with their columns. The printed value is kept and flagged `total_mismatch`. "
+            "sgt1925-1927: oats 1916 (sgt1925, sgt1926) and oats 1919 (all three) repeat the failures above. "
+            "Wheat 1924: sgt1925 prints production 2.710, campaign +135, remaining 2.845, which closes the "
+            "identity, and +135 (thousand quintals) agrees with the a) 1924-1925 balances of wheat (+35.358), flour "
+            "(+70.397) and semolina (+2.990 quintals) counted in grain; sgt1926 prints the campaign +531 (digits "
+            "transposed; 2.710 + 531 = 3.241 against 2.845), and sgt1927 prints +531 and a production whose third "
+            "digit is broken, read 2.740. The seed and consumption columns agree with the remaining 2.845 in all "
+            "three. The sgt1926 and sgt1927 campaign and the sgt1927 production are passed over (`PASS_OVER`): "
+            "the 1924 production is stored from sgt1926 (2.710) and the campaign from sgt1925 (+135). "
+            "c) sgt1926 maize total 137.500 against the mean of its b) consumption column, 137.700 (the column is "
+            "in thousands of quintals, so a rounding difference; not flagged); sgt1927 maize total printed 115.800 "
+            "while the column gives 155.800 (second digit misprinted): flagged `total_mismatch`. sgt1927 barley "
+            "campaign 1918 is printed with a broken leading 1 ('! 070'), read -1.070 (2.850 - 1.780).",
             "Survey of the whole chapter: `commerce_survey.md`.",
         ]
         write_csv(T_CST, cols, kept)
@@ -1586,9 +1857,10 @@ def build_cereals_stocks(secs, write):
                     "Cereals: available stocks and average consumption", paras, CHK.n[T_CST], fails, compared,
                     diffs, coverage_lines(used),
                     "Selection (SPEC_ADDENDUM rule 4): b) each edition prints the last ten harvests (sgt1922 "
-                    "1912-1921, sgt1923 1913-1922, sgt1924 1914-1923); each harvest is stored once, from the latest "
-                    "edition printing it; every other printing is compared and differences listed below. c) each "
-                    "edition prints a different ten-year average; all three are stored.",
+                    "1912-1921, sgt1923 1913-1922, ..., sgt1927 1917-1926); each harvest is stored once, from the "
+                    "latest edition printing it (except the 1924 wheat cells passed over, see above); every other "
+                    "printing is compared and differences listed below. c) each edition prints a different "
+                    "ten-year average; all six are stored.",
                     "Units: thousands of quintals (b), quintals and kilograms per inhabitant (c), as printed; "
                     "value_type: count (quantity).")
     return res
@@ -1692,7 +1964,7 @@ def build_oil_wine(secs, write):
             mult = 100000 if r["product"] == "olive_oil" else 1000
             CHK.eq(T_OW, f"{r['census']} {r['product']}: average consumption {r['period']} = mean of the b) "
                    f"remaining column, in {r['unit']}", sum(vals) * mult / len(vals), r["value"])
-    kept, compared, diffs, n_ill = select_legible(recs, ["table_id", "product", "period", "measure"])
+    kept, compared, diffs, n_ill = select_legible(recs, ["table_id", "product", "period", "measure"], T_OW)
     kept.sort(key=lambda r: (list(OW_PRODUCT).index(r["product"]),
                              ["oil_wine_trade", "oil_wine_stocks", "oil_wine_consumption"].index(r["table_id"]),
                              r["year"], list(OW_MEASURE).index(r["measure"])))
@@ -1718,9 +1990,11 @@ def build_oil_wine(secs, write):
             "Y-(Y+1)). The c) totals are checked against the mean of the b) *remaining* column of the same edition "
             "(1.000 quintals = 100.000 kg; 1.000 hl = 1.000 hl). The three printed averages of a) (*Moyenne des "
             "années*) were transcribed as checks (tolerance 1) and are not stored. Printed » = 0. sgt1922 prints "
-            "the oil per capita figure as *7,046* (kilograms, decimal comma); sgt1923 and sgt1924 print 7.",
-            "Explanation of the failed checks (cells re-read on native-resolution crops of f412-415, f902-905 and "
-            "f1406-1409; each line typed separately from its own edition's images). Olive oil 1919: production 165, "
+            "the oil per capita figure as *7,046* (kilograms, decimal comma); sgt1923 and sgt1924 print 7; sgt1925-1927 "
+            "again print three decimals (7,364, 8,214, 7,443).",
+            "Explanation of the failed checks (cells re-read on native-resolution crops of f412-415, f902-905, "
+            "f1406-1409, f474-477, f984-987 and f446-449; each line typed separately from its own edition's "
+            "images). Olive oil 1919: production 165, "
             "campaign - 20, remaining printed 135 (165 - 20 = 145), identically in all six editions; the campaign "
             "agrees with a) (1919-1920 export 20) and the printed c) totals (14.590.000, 14.530.000, 14.680.000 kg) "
             "agree with the remaining column as printed (135), so the production figure (or the remaining figure "
@@ -1825,13 +2099,14 @@ PRI_LABEL_ED = {("sgt1924", "veal_leg"): "Veau, 1re catégorie, cuissots"}
 PRI_MISPRINTS = {
     ("sgt1924", "durum_wheat", 12, "min"): "printed '1 38'; the maximum 146,25 and average 142,10 imply 138",
     ("sgt1924", "soft_wheat", 12, "max"): "printed '1 31'; the minimum 125,50 and average 128,25 imply 131",
+    ("sgt1926", "pork", 12, "max"): "printed '17 35'; the minimum 5,37 and average 6,36 imply 7,35",
 }
 PRI_DOC = {
     "census": "edition (each prints one year, its reference year; no overlap)",
     "table_id": "`prices_live`, `prices_retail`, `prices_animal_products`, `prices_cereals`, `prices_oils`, "
                 "`prices_wine` (sub-tables of *Mercuriales*)",
     "gallica_ark": "Gallica volume ark", "source_page": "printed page number", "gallica_view": "Gallica view (fNNNN)",
-    "year": "reference year of the edition (not printed in the heading: 1922, 1923, 1924)",
+    "year": "reference year of the edition (not printed in the heading: 1922 to 1927)",
     "month": "month, 1-12 (printed Janvier ... Décembre)",
     "market": "`tunis`, `sousse`, `sfax`", "market_fr": "as printed (Place de ...)",
     "product": "product code (live animal, cut of meat, hide, cereal, oil, wine)",
@@ -1841,13 +2116,14 @@ PRI_DOC = {
     "unit": "`francs_per_kilogram`, `francs_per_quintal`, `francs_per_piece`, `francs_per_hundred` (eggs), "
             "`francs_per_degree`, `francs_per_hectolitre` (wine), as printed",
     "value": "price in francs, with centimes (printed '1 35' = 1.35; » in the centimes column = .00)",
-    "flag": "empty or `not_applicable` (printed — (1) *Aucune transaction* / *Sans affaires*)",
+    "flag": "empty, `not_applicable` (printed — (1) *Aucune transaction* / *Sans affaires*), `illegible` or "
+            "`total_mismatch` (see notes)",
 }
 
 
 PRI_PARAS = [
     "Market prices (*Mercuriales*) for the reference year of each edition (the heading prints no year: sgt1922 "
-    "1922, sgt1923 1923, sgt1924 1924; consecutive editions do not overlap). Sub-tables (table_id): `prices_live` "
+    "1922, sgt1923 1923, ..., sgt1927 1927; consecutive editions do not overlap). Sub-tables (table_id): `prices_live` "
     "*Animaux (Viande sur pied et viande abattue)*, live weight per kg, minimum / maximum / moyen; `prices_retail` "
     "*Prix moyen mensuel du kilogr. de viande au détail par catégories et par espèces* (beef, veal, mutton, pork "
     "by cut and category; one monthly average per cut); `prices_animal_products` *Dépouilles et produits animaux* "
@@ -1859,10 +2135,15 @@ PRI_PARAS = [
     "Content differs between editions: sgt1922 prints live veal, eggs, chickpeas and the wine price per hectolitre; "
     "sgt1923 and sgt1924 do not (their live-animal table has beef, mutton and pork; the beef 'moyen' column "
     "lies against the binding and is repeated, cut, at the edge of the facing page). Products are stored only for "
-    "the editions that print them.",
+    "the editions that print them. sgt1925-1927 print the sub-tables of sgt1924 (no eggs), with *Blé tendre* "
+    "before *Blé dur*, the veal and mutton 2e catégorie retail cuts in another order (sgt1926, sgt1927) and, in "
+    "sgt1927, a single *Cours moyen* per oil at Sfax (stored as the average); columns are coded by their printed "
+    "headings, so the codes are unchanged.",
     "Values: francs with centimes ('1 35' = 1,35; '2 »' = 2,00), stored with two decimals. A dash with footnote "
     "(1) *Aucune transaction* / *Sans affaires* (sgt1922), or a lone » with footnote (») *Aucune transaction* / "
-    "*Sans affaires* (sgt1923, sgt1924), means no transaction that month: stored empty, flag `not_applicable`. "
+    "*Sans affaires* (sgt1923-1927), means no transaction that month: stored empty, flag `not_applicable` (so "
+    "are sgt1925 pork retail May-August, sgt1925 Sfax oils December and sgt1926 Sfax oils June-September, "
+    "printed » in every column). "
     "Daris (white sorghum): every edition prints the three headings as *maximum | minimum | moyenne*, but the "
     "first column is always the lower; stored as `minimum` / `maximum` by position, `measure_fr` keeping the "
     "printed heading.",
@@ -1871,7 +2152,8 @@ PRI_PARAS = [
     "column lies in the binding (only the » of some centimes visible), stored `illegible`. sgt1923 oats minimum: "
     "the tens digit is partly cut; read from its visible remnant, each reading agreeing with the printed maximum "
     "and average. The remaining gutter columns (sgt1922 veal carrés / longes, oats and maize; sgt1923 veal "
-    "carrés, barley average; sgt1924 veal carrés, barley average) were read on the crops of both facing pages.",
+    "carrés, barley average; sgt1924 veal carrés, barley average; sgt1925 veal carrés and longes, hide and barley "
+    "averages, oats minimum; sgt1927 veal carrés, oats minimum) were read on the crops of both facing pages.",
     "Checks: on every line with minimum, maximum and average, minimum <= average <= maximum (the average is not "
     "always the midpoint, so no stricter check is made). Explanation of the failed checks (all cells re-read on "
     "native-resolution crops; the printed values are kept): sgt1922 Sfax masri lampante February, average printed "
@@ -1883,10 +2165,25 @@ PRI_PARAS = [
     "675,30 above the maximum 673,10 (probably 670,30); sgt1924 barley May, average 68,50 (57,50-59,50, probably "
     "58,50); sgt1924 cattle hides September, average 568,75 above the maximum 537,50 (the minimum 400 or the "
     "average is misprinted; not decidable); sgt1924 soft wheat December, maximum printed '1 31' (hundreds digit "
-    "missing). The two cells printed with the hundreds digit missing are flagged `total_mismatch`: "
+    "missing). The cells printed with a digit missing or added are flagged `total_mismatch`: "
     + "; ".join(f"{e} {p} month {m} {s}: {n}" for (e, p, m, s), n in PRI_MISPRINTS.items()) + " (the "
     "first passes the check only because 1,38 is below the average). Not caught by the check: sgt1922 Tunis masri "
-    "lampante June maximum printed 843,75 (minimum 335, average 339,35; probably 343,75), kept as printed.",
+    "lampante June maximum printed 843,75 (minimum 335, average 339,35; probably 343,75), kept as printed. "
+    "sgt1925-1927 (each cell re-read on native-resolution crops; printed values kept): sgt1925 mutton live "
+    "February average 3,64 above the maximum 3,15; barley July average 87,70 above the maximum 86 (probably "
+    "84,70); linseed September average 138,75 below the minimum 171,25 (probably 173,75); Sousse first-pressing "
+    "oil August average 732,50 below the minimum 735 (probably 737,50); Sfax second-pressing oil June average "
+    "656 above the maximum 652 (probably 648) and July 672,50 below the minimum 675 (probably 677,50); Sfax "
+    "second-pressing August minimum 696,87 and maximum 695,62 (interchanged in print). sgt1926 cattle hides May "
+    "maximum 618 below the average 655 (probably 718); soft wheat December average 484 (181-187, probably 184); "
+    "greasy wool June average 1.049 below the minimum 1.058 (probably 1.099); Sousse masri lampante June "
+    "average 1.048,50 (1.016-1.021, probably 1.018,50); Tunis second-pressing oil November average 906 "
+    "(996-1.016, probably 1.006). sgt1927 greasy wool October minimum 849 above the maximum 791 (average 820); "
+    "Tunis first-pressing oil February average 1.162 above the maximum 1.127; Sousse second-pressing March "
+    "average 1.046 below the minimum 1.088; Sousse pomace oil June average 484 above the maximum 467. Not caught "
+    "by the check, kept as printed: sgt1926 maize September maximum 185 (minimum 127, average 131; probably 135) "
+    "and linseed August maximum 287 (226, 231,50; probably 237); sgt1926 pork live December maximum printed "
+    "'17 35' (minimum 5,37, average 6,36: 7,35), an extra digit, flagged `total_mismatch` (listed above).",
     "The Gallica OCR was used only as a cross-check (it renders » and the centimes column unreliably).",
     "Survey of the whole chapter: `commerce_survey.md`.",
 ]
@@ -1976,6 +2273,8 @@ WH_UNIT_SOUSSE = {"cereals": "kilo", "oils": "kilo", "wool": "kilo", "soap": "ki
                   "mineral_oil": "kilo", "sugar": "kilo", "tea": "kilo", "flour": "balles", "hoop_iron": "paquets",
                   "tarpaulins": "pièces"}
 WH_UNIT_SOUSSE_KIND = {("general", "sacks"): "pièces", ("bonded", "sacks"): "balles"}
+# Sousse unit printed differently by an edition: (edition, warehouse, line) -> unit
+WH_UNIT_SOUSSE_ED = {("sgt1926", "bonded", "tea"): "caisses", ("sgt1927", "bonded", "tea"): "caisses"}
 WH_MEASURE = {"existing": "Existant en magasin au 1er janvier", "entries": "Entrées pendant l'année",
               "exits": "Sorties pendant l'année", "remaining": "Restant en magasin au 1er janvier (année suivante)"}
 WH_QV = {"q": ("quantity", "Quantités"), "v": ("value", "Valeur")}
@@ -1987,6 +2286,12 @@ WH_MISPRINTS = {
     ("sgt1924", "tunis", "general", "cereals", "existing.v"),
     ("sgt1924", "tunis", "general", "food", "exits.q"),
     ("sgt1924", "sfax", "general", "almonds", "entries.v"),
+    ("sgt1925", "sousse", "bonded", "tea", "exits.v"),
+    ("sgt1925", "sfax", "general", "coffee_tea", "existing.q"),
+    ("sgt1926", "tunis", "general", "cereals", "entries.q"),
+    ("sgt1926", "tunis", "general", "cereals", "entries.v"),
+    ("sgt1926", "sousse", "general", "oils", "existing.v"),
+    ("sgt1927", "sfax", "general", "almonds", "remaining.q"),
 }
 WH_DOC = dict(DOC, census="edition (each edition prints one year, its reference year)",
               table_id="`warehouses_a` (Tunis), `warehouses_b` (Sousse), `warehouses_c` (Sfax)",
@@ -2034,7 +2339,8 @@ def build_warehouses(secs, write):
                 if qv == "v":
                     unit = "francs"
                 elif port == "sousse":
-                    unit = WH_UNIT_SOUSSE_KIND.get((kind, lab), WH_UNIT_SOUSSE.get(lab))
+                    unit = WH_UNIT_SOUSSE_ED.get((ed, kind, lab),
+                                                 WH_UNIT_SOUSSE_KIND.get((kind, lab), WH_UNIT_SOUSSE.get(lab)))
                 else:
                     unit = "quintaux"
                 flag = cell.flag or ("total_mismatch" if (ed, port, kind, lab, col) in WH_MISPRINTS else "")
@@ -2084,7 +2390,10 @@ WH_PARAS = [
     "réel), c) Magasins de Sfax. For each line the printed columns are the stock on 1 January, entries and exits "
     "during the year, the TOTAL (stock + entries) and the stock remaining on 1 January of the next year, each as "
     "quantity and value. Product lists differ between editions (Sousse adds Entrepôt réel scourtins, huile minérale "
-    "and thé in 1923; prints no Articles divers in 1924); every line printed is stored. At Sfax several lines print "
+    "and thé in 1923; prints no Articles divers in 1924; from 1925 prints *Farine et Semoule* (balles), "
+    "*Feuillard* (paquets) and sugar in the general warehouses and *Bâches* (pièces) in the Entrepôt réel, without "
+    "the café et thé, drogueries, métaux, sacs vides and vins lines; the Entrepôt réel *Thé* is counted in caisses "
+    "from 1926); every line printed is stored. At Sfax several lines print "
     "» for the quantity but a value (goods counted only in francs); » is stored as 0 as printed.",
     "Explanation of the failed checks (every cell involved re-read on a native-resolution crop; printed values "
     "kept). The TOTAL column is not stored, so a misprint located there needs no flag. "
@@ -2116,7 +2425,33 @@ WH_PARAS = [
     "point misplaced; 298.883 - 254.833 = 44.050; flagged); sparteries TOTAL and exits printed » although the "
     "stock 72.630 francs is carried to the remaining. "
     "Opening-stock continuity: Sfax huiles d'olive 1924 opening 2.133 q against 8.133 closing in sgt1923 (each "
-    "printing internally consistent); Sfax tissus 56.186 against 56.181 francs; Tunis céréales (misprint above).",
+    "printing internally consistent); Sfax tissus 56.186 against 56.181 francs; Tunis céréales (misprint above). "
+    "sgt1925 (re-read on 2x crops of f484-486): Sousse Entrepôt réel thé exits value printed 2.505 (the exits "
+    "quantity repeated; total 48.960 and remaining » need 48.960; flagged); Sousse tissus remaining value 34.270 "
+    "for total - exits = 40.270 (34.270 is carried as the 1926 opening stock, so the exits or TOTAL figure is "
+    "wrong; not located); Sousse futailles remaining value 31.920 for 31.980 (266 pieces x 120 = 31.920 agrees "
+    "with the unit value of the line, so the exits value 56.100 is probably the misprint; not flagged); Sfax "
+    "café et thé opening quantity printed 128 for 128,22 (the TOTAL 450,07 and the sgt1924 closing stock both "
+    "need 128,22; flagged); Sfax céréales opening value 297.040, the correct sgt1924 closing value (see the "
+    "sgt1924 misprint above); Sousse céréales opening quantity 832.726 against the sgt1924 closing 832.727 "
+    "(each printing internally consistent). "
+    "sgt1926 (re-read on zoomed crops of f994-996): Tunis prints every value in round thousands and an opening "
+    "stock that continues the sgt1925 closing stock on no line except the empty ones (the 26 continuity "
+    "failures for Tunis 1926; each line and the TOTAUX are internally consistent, and the sgt1927 opening stock "
+    "continues the sgt1926 closing stock), evidently a re-estimated statement; stored as printed. Tunis "
+    "céréales entries quantity 106.060 (condensed type) and value 16.950.000 (damaged middle digit, re-read on 6x "
+    "crops): the TOTAL (146.230, 23.395.000) and the entries TOTAUX (109.348, 19.148.000) both need 106.000 and "
+    "16.960.000; both flagged. Sousse huiles opening value printed 1.587.392 (clear on a 2x crop): the TOTAL "
+    "5.977.038 and the sgt1925 closing stock 1.587.398 both need 1.587.398; flagged. Sousse céréales opening "
+    "value 4.119.470 against the sgt1925 closing 4.119.472 (each printing internally consistent); Sousse tissus "
+    "remaining value 32.200 for 34.270 - 1.870 = 32.400 (carried unchanged to 1927; not located). "
+    "sgt1927 (f456-458): at Sousse the TOTAL column is printed » on every line without entries (laines, savons, "
+    "tissus, futailles, farine et semoule, feuillard, thé) and on bougies and the Entrepôt réel céréales, so the "
+    "36 identity checks on these nine lines fail by construction (the TOTAL is not stored; the other columns "
+    "are consistent with the 1926 closing stock). Sfax céréales remaining quantity 5.815,08 for 58.486 - "
+    "52.669,92 = 5.816,08 (not located); Sfax amandes remaining quantity printed '1.031 »' for 10,31 (2.715,30 - "
+    "2.704,99; point misplaced, flagged). Tunis *Marchandises diverses* remaining quantity (broken leading digit) "
+    "read 940 and the entries TOTAUX (small type) read 165.145, both as the other cells require.",
     "Survey of the whole chapter: `commerce_survey.md`.",
 ]
 
@@ -2176,7 +2511,8 @@ WM_PARAS = [
     "service, reports drawn up), both by circonscription for the edition's reference year; c) Résultats "
     "généraux, the country totals of both for the last ten years. In a) the Tunis circonscriptions are bracketed "
     "into one line (1re and 2e; 1re, 2e and 3e in sgt1924, which adds a 3e Tunis to b)). The a) heading reads "
-    "'exercé leur profession en 1921' in sgt1922 (1923 and 1924 in the later editions), stored as printed. "
+    "'exercé leur profession en 1921' in sgt1922 (1923 and 1924 in the next two editions; sgt1925 and sgt1926 "
+    "still print 1924), stored as printed. "
     "Footnote (1) to Importés: weights and measures that passed the first verification in France are exempt in "
     "Tunisia. The TOTAUX lines are checks only; c) for the reference year repeats the a) and b) TOTAUX "
     "(compared, stored once in each table as printed).",
@@ -2187,7 +2523,11 @@ WM_PARAS = [
     "the same 103); sgt1923 a) 1re-2e Tunis renovated printed 1.423 (column sums to 8.667 against TOTAUX 9.667, "
     "the line short by the same 1.000). The TOTAUX and c) agree with the corrected values. sgt1924 b) Rajustés: "
     "the seven lines sum to 22.005, TOTAUX (and c) 1924) 22.004; every cell re-read on a zoomed crop, the misprint "
-    "cannot be located, nothing flagged.",
+    "cannot be located, nothing flagged. sgt1925 b) taxes: the lines sum to 263.613,75 against TOTAUX "
+    "263.615,75 (2,00 short; every cell clear on the crop of f487, Sousse printed 52.457 »); sgt1926 b) taxes: "
+    "0,11 short of TOTAUX 279.624,30 (Sousse printed 57.847,44 on a zoomed crop of f997). Neither is located, "
+    "nothing flagged; c) of each edition repeats the printed TOTAUX. sgt1927 and the c) series of sgt1925-1927 "
+    "(compared with every earlier printing, no difference) pass every check.",
     "Survey of the whole chapter: `commerce_survey.md`.",
 ]
 
@@ -2304,7 +2644,10 @@ CH_PARAS = [
     "samples changes between editions (sgt1922 prints alcohols and denatured alcohols, milk and condensed milk "
     "separately and essential oils; sgt1923 adds beets, cereals, glues; sgt1924 merges fertilisers and "
     "phosphates and adds products for pharmacies); every line printed is stored, with its designation as printed. "
-    "No year is printed in the heading; the year stored is the edition's reference year.",
+    "No year is printed in the heading; the year stored is the edition's reference year. sgt1925 prints the "
+    "table outside the chapter, at f341 (p. 317, just before the chapter title), with the columns of sgt1924 and "
+    "one more line, *Tartres et lies*; sgt1926 and sgt1927 print no chemistry table (their slot, f999 and f461, "
+    "is blank). The sgt1925 table passes every check.",
     "Explanation of the failed checks (all cells re-read on zoomed native-resolution crops; printed values kept): "
     + "; ".join(f"{e} {r} {c}: {n}" for (e, r, c), n in CH_MISPRINTS.items()) + " (these four flagged "
     "`total_mismatch`). sgt1922: the customs column sums to 1.878 against TOTAUX 1.879 and the line totals sum to "
@@ -2422,7 +2765,10 @@ def build_country_products(secs, write):
         CHK.eq(T_CP, f"{where(s)} {k} {f} {c}: TOTAUX = commerce_trade_by_country (same edition)",
                tot, cty_tot.get((ed, f"{k}.{f}", c)))
     key = ["year", "country_code", "flow", "product", "measure"]
-    kept, compared, diffs, n_ill = select_legible(recs, key)
+    kept, compared, diffs, n_ill = select_legible(recs, key, T_CP)
+    for r in kept:
+        if tuple(r[k] for k in key) in CP_REPRINT and not r["flag"]:
+            r["flag"] = "reprint_corrected"
     porder = {}
     for (k, f, p), i in order.items():
         porder.setdefault((k, f, cp_slug(p)), i)
@@ -2473,7 +2819,8 @@ CP_DOC = dict(DOC, table_id="`country_products` (Relations commerciales avec les
               measure="`quantity` or `value`", measure_fr="quantité / valeur",
               unit="unit as printed in the UNITÉ column (its ditto marks resolved), `francs` for values",
               value="as printed; » stored as 0",
-              flag="empty, `illegible` (gutter) or `total_mismatch` (misprinted cell, see notes)")
+              flag="empty, `illegible` (gutter), `total_mismatch` (misprinted cell) or `reprint_corrected` (see "
+                   "notes)")
 CP_PARAS = [
     "Each country occupies two spreads per flow: the even view prints the product lines (grouped under Animaux et "
     "produits animaux, Produits végétaux, Produits minéraux, Fabrications; the group headings are not stored), "
@@ -2482,10 +2829,14 @@ CP_PARAS = [
     "of the product values and against the country line of `commerce_trade_by_country` (same edition). No "
     "quantity total is printed (units differ). No nomenclature number is printed, so no `product_no` column is "
     "given; `product` is a code derived from the printed line.",
-    "Editions: sgt1922 (f298-325, years 1913-1922), sgt1923 (f788-815, 1914-1923) and sgt1924 (f1292-1319, "
-    "1915-1924), all six countries (France, Algérie, Angleterre, Italie, États-Unis, Belgique), both flows, "
-    "transcribed in full. The tables are reprinted from standing type, so the same broken sorts recur in the "
-    "three printings.",
+    "Editions: sgt1922 (f298-325, years 1913-1922), sgt1923 (f788-815, 1914-1923), sgt1924 (f1292-1319, "
+    "1915-1924), sgt1925 (f360-387, 1916-1925), sgt1926 (f870-897, 1917-1926) and sgt1927 (f332-359, "
+    "1918-1927), all six countries (France, Algérie, Angleterre, Italie, États-Unis, Belgique), both flows, "
+    "transcribed in full. The tables are reprinted from standing type, so the same broken sorts recur in "
+    "successive printings. sgt1926 and sgt1927 misprint some column heads (sgt1926 Angleterre exports 1923 headed "
+    "1924, Italie exports 1924 headed 1914; sgt1927 likewise); the columns are taken in their printed order. "
+    "sgt1925 adds three Italie export lines (Espèce mulassière; Os, sabots et cornes de bétail; Plomb en masses, "
+    "barres ou plaques), and several lines change order between editions (stored under their own codes).",
     "Product codes are harmonised across editions: `product` is the ASCII slug of the line, so punctuation "
     "variants give one code (Italie exports *Bois Liège* / *Bois, Liège* -> `bois_liege`, *Bois Autres* / "
     "*Bois, Autres* -> `bois_autres`), and sgt1924 Italie imports *Papier et ses applications en 1923* and "
@@ -2497,15 +2848,18 @@ CP_PARAS = [
     "*Peaux et pelleteries* and the lines below it (Machines et mécaniques, Wagons, Ouvrages en métaux, Armes, "
     "Autres marchandises), where sgt1922 and sgt1923 print *Quint*; the figures of the overlap years are "
     "identical, so one of the two unit columns is a misprint, but the CSV keeps the unit of the printing the "
-    "value comes from (Quint for 1913-1914, Kilo for 1915-1924). Other unit differences are only a missing unit "
+    "value comes from (Quint for 1913-1914, Kilo for 1915-1927; sgt1925-1927 print Kilo as sgt1924). Other unit "
+    "differences are only a missing unit "
     "on *Autres marchandises* in the earlier editions and *Quin.* / *Quint*. Belgique *Fils de coton* is printed "
     "in *1000 mètres*.",
     "Gutter. The quantity of the last year of each edition lies against the binding: its right-hand digits are "
-    "hidden, so every last-year quantity is typed `?` and taken from the next edition (rule 4 with the "
-    "refinement that an illegible printing gives way to the latest legible one). The 1924 quantities, printed "
-    "only by sgt1924, stay `illegible` (311 rows), as does the 1923 quantity of France exports *Œufs de "
-    "volailles* (dropped by sgt1924). The value columns are legible.",
-    "Overlap. 11.384 printings were compared with the stored one; 31 cells differed after the first "
+    "hidden, so every last-year quantity is typed `?` (sgt1926 types the 1926 quantities that are wholly "
+    "visible, and » as 0) and taken from the next edition (rule 4 with the "
+    "refinement that an illegible printing gives way to the latest legible one). The 1927 quantities, printed "
+    "only by sgt1927, stay `illegible` (300 rows; » visible is stored 0), as does the 1923 quantity of France "
+    "exports *Œufs de volailles* (dropped by sgt1924). The value columns are legible, apart from single broken "
+    "sorts typed `?` (listed in the transcription comments; each is stored from another printing).",
+    "Overlap, sgt1922-1924. 11.384 printings were compared with the stored one; 31 cells differed after the first "
     "transcription. Each was re-read on the native-resolution image of every edition printing it. 24 were "
     "misreadings, mostly of broken sorts that recur in the three printings (a 6 with a damaged upper bow read "
     "as 5, a 0 with a broken lower left read as 9, a 5 with a broken stem read as 3, a broken 8 read as 3), and "
@@ -2527,7 +2881,39 @@ CP_PARAS = [
     "imports Maïs 1921 qty (sgt1923 65.353 -> 65.333), Métaux bruts 1922 qty (sgt1923 275.409 -> 275.499). "
     "The readings of the broken sorts in Vins de liqueur 1920, Vins 1918 (5 or 3) and the 0/9 cells are the "
     "most doubtful; each follows the majority of the printings or the rounding of the line.",
-    "Genuine differences between the printings (kept as printed; the latest edition is stored): France exports "
+    "Overlap, sgt1925-1927 (29.158 printings compared in all six editions). The cells differing from another "
+    "printing were re-read on the native-resolution images (by the transcribers, see the section comments, and "
+    "again for this comparison where a check depends on them); two were mis-typed and are "
+    "corrected in the transcriptions (sgt1926 France exports *Froment* 1919 value 24.485.640 -> 24.485.610; "
+    "sgt1927 Italie imports *Fils de coton* 1920 qty 291.303 -> 291.308). The others stand as printed: "
+    "(a) the later printing is a lone outlier and is passed over (`PASS_OVER`), the cell being stored from the "
+    "latest other printing: Algérie imports *Laines en masses* 1920 value, sgt1927 1.791.951 (broken tens digit) "
+    "against 1.791.931 in sgt1922-1925, stored from sgt1925; Belgique exports *Peaux brutes et préparées* 1924 "
+    "value, sgt1926 '.98861' (garbled; sgt1927 illegible) against 16.988 in sgt1924-1925, which closes the 1924 "
+    "column exactly, stored from sgt1925. (b) the stored latest printing agrees with the majority and an earlier "
+    "printing is the outlier (broken sorts or a reprint slip): France exports *Vins de liqueur* 1920 (sgt1925 "
+    "683.800, others 685.800), Algérie imports *Huile d'olive* 1921 (sgt1925 4.228, others 4.328), Angleterre "
+    "imports *Goudron minéral* 1922 qty (sgt1926 5.837.829, others 5.887.829), France imports *Outils* 1923 qty "
+    "(sgt1924 313.287, others 318.287), Algérie exports *Orge* 1923 qty (sgt1926 23.020, clear, others 28.020). "
+    "(c) the latest printing corrects an earlier one: Italie imports *Beurre* 1924 qty, printed » by sgt1924 "
+    "against a value of 1.243 francs, 1 by sgt1925-1927 (flagged `reprint_corrected`). (d) not decided by the "
+    "checks, rule 4 kept: Algérie exports *Eponges* and *Vins* 1918 values (1.753 / 1.750 and 1.150 / 1.130, "
+    "broken sorts; no combination closes the column); Algérie imports 1924 *Semoules en pâtes* (sgt1924 "
+    "212.434, sgt1925-1927 61.960) and *Bois* (1.447.553, later 1.447.053): with the sgt1924 figures the 1924 "
+    "residual is 10.000, with the later ones 160.974, but 61.960 francs for 295 quintals is the plausible unit "
+    "value, so the later printing is kept; Algérie exports *Teintures et tanins* 1924 (sgt1924 586.850, later "
+    "586.055; residuals 80.600 and 81.395); France exports *Phosphates* 1926 value (sgt1926 64.039.854, faint, "
+    "sgt1927 64.030.854, clear; residuals 1.000 and 10.000); the 1925-1926 quantities printed in the sgt1926 "
+    "gutter column and again, away from the gutter, by sgt1927 (Angleterre exports *Minerai de fer* 1925, "
+    "France imports *Fruits et graines*, *Huiles d'olive*, *Huiles de graines*, *Bois*, *Ficelles* 1926, "
+    "Algérie exports *Vins* 1926, Angleterre exports *Alfa* 1926), for which the sgt1927 reading is stored. "
+    "(e) Algérie exports *Ouvrages de sparterie et de vannerie* quantity 1924-1926: sgt1925-1926 print 56.491, "
+    "64.650 and 151.171, sgt1927 56, 64 and 151 (clear), all under the unit Quint; the values (112.982, "
+    "135.324, 377.928 francs) give about 2 francs per unit with the first figures and 2.000-2.500 francs with "
+    "the second, against 110-180 francs per quintal in 1918-1923, so the earlier figures look like kilograms and "
+    "sgt1927 has dropped their last three digits; neither fits the printed unit, rule 4 kept (sgt1927).",
+    "Genuine differences between the printings of sgt1922-1924 (kept as printed; the latest edition is "
+    "stored): France exports "
     "Avoine 1916 qty (sgt1922 135.582, sgt1923/sgt1924 135.282) and Plomb en masses 1915 qty (sgt1922 16.571, "
     "later 16.371); Belgique imports Tissus de coton 1918 value (sgt1922 350, which closes TOTAUX 9.870; "
     "sgt1923/sgt1924 320, leaving 30) and Fils de coton 1921 qty (sgt1922 182.534, later 182.354); Belgique "
@@ -2535,8 +2921,10 @@ CP_PARAS = [
     "(sgt1923 179.932, sgt1924 4.179.932; the 425.223 kg of 1923 make the sgt1924 figure the plausible one, "
     "although the sgt1923 column then exceeds its TOTAUX by 1.000.890 and the sgt1924 one by 5.000.890); Italie "
     "imports Fils de coton 1923 value (sgt1923 2.808.332, with the line above blank and the column adding "
-    "exactly; sgt1924 3.973.566 and 370.437 above it, the column then 1.535.572 above TOTAUX).",
-    "Failed checks (each repeated in every edition printing the year unless stated). (i) Sum of the lines vs "
+    "exactly; sgt1924 3.973.566 and 370.437 above it, the column then 1.535.572 above TOTAUX). sgt1925-1927 "
+    "reprint the later figure of each of these cells.",
+    "Failed checks (each repeated in every edition printing the year unless stated; a printing with a `?` "
+    "cell in the column is not checked). (i) Sum of the lines vs "
     "TOTAUX: every column with a residual was re-read on zoomed native-resolution crops (see the comments in "
     "the transcriptions) and stands as printed; the residuals are identical in the reprints, so they are in "
     "the printed tables. Round residuals (e.g. France imports 1920 -9.890.402, France exports 1916 "
@@ -2556,8 +2944,30 @@ CP_PARAS = [
     "lines, the other table prints 39.344.042), Algérie imports 1924 (7), Belgique exports 1924 (-3.000). "
     "TOTAUX is not stored, so these do not affect the CSV. sgt1922 1913-1914 residuals come from the gutter "
     "column (leading digits restored where TOTAUX allowed, otherwise as read).",
-    "The 1924 figures are reprinted in sgt1925, which will allow a comparison when that edition is added.",
+    "Failed checks of sgt1925-1927 (TOTAUX minus the lines; every column concerned re-read on zoomed "
+    "native-resolution crops, see the comments of each section in the transcriptions). (i) The 1916-1924 "
+    "residuals are those of sgt1922-1924, reprinted identically, except where an edition's own reading of a "
+    "cell differs (the cells of (b)-(d) above): France exports 1920 +360.000 in sgt1925 (Vins de liqueur), "
+    "Algérie imports 1921 +250 in sgt1925 (Huile d'olive), 1920 -8 in sgt1927 (Laines), 1924 +160.974 in "
+    "sgt1925-1927 against +10.000 in sgt1924 (Semoules, Bois), Algérie exports 1918 +13 in sgt1925 and -7 in "
+    "sgt1927 against -10 in sgt1922-1923 (Eponges, Vins), 1924 +81.395 against +80.600 (Teintures), Belgique "
+    "exports 1924 -81.873 in sgt1926 (Peaux). (ii) Years first printed in sgt1925-1927, the same in every "
+    "printing unless stated, none located: France imports 1925 +789.509, 1926 -94.900, 1927 -7.018.375; France "
+    "exports 1925 +3.001.000, 1926 +1.000 (sgt1926) / +10.000 (sgt1927, Phosphates), 1927 -120; Algérie "
+    "imports 1925 +1.000.000, 1927 +10.030.000; Algérie exports 1927 +100; Italie imports 1925 -1.020, 1927 "
+    "-60.038; Italie exports 1926 -3.969.800, 1927 -929.460; États-Unis imports 1925 -1.409; Belgique imports "
+    "1926 +2.001.000 (sgt1927; sgt1926 has Papier illegible). Angleterre imports and exports and États-Unis "
+    "exports add exactly in 1925-1927. (iii) TOTAUX vs `commerce_trade_by_country`, new: Belgique imports 1926 "
+    "(TOTAUX 28.407.376, the other table 26.407.376, against which the lines leave 1.000; sgt1926 and sgt1927); "
+    "sgt1927 France imports 1927 (995.527.304 against 995.525.304) and Angleterre exports 1927 (71.077.327 "
+    "against 71.149.725). The 1924 TOTAUX, reprinted by sgt1925-1927, give the same differences as in "
+    "sgt1924. The three cells flagged `total_mismatch` (Angleterre *Alfa* 1920, États-Unis *Huiles lourdes* "
+    "1924, Italie *Fils de coton* 1924) are printed identically by sgt1925-1927 and carry the flag in every "
+    "printing.",
 ]
+# the latest printing corrects an earlier one (printed value of the stored edition kept, flagged)
+CP_REPRINT = {(1924, "italy", "import", "beurre", "quantity"): "sgt1924 prints », sgt1925-1927 print 1 (value "
+              "1.243 francs in all four)"}
 
 
 # ----------------------------------------------------------------- Commerce des principaux produits (f326-403)
@@ -2927,7 +3337,7 @@ def build(write):
         cols = COMMON + DIMS + ["value", "flag"]
         write_csv(T, cols, kept)
         expl = ["Explanation of the failed checks. (i) Nine failures are the 1915 misprints described above (vegetal "
-                "Total, manufactures import and Total), repeated in each of the three editions; re-read on "
+                "Total, manufactures import and Total), repeated in each of the three editions printing 1915; re-read on "
                 "native-resolution crops of f282, f772 and f1276. "
                 "(ii) sgt1924, 1924: the four classes sum to 929.943.922 (imports) and 582.452.535 (exports), "
                 "while the a) table prints 927.943.882 and 582.353.545 (differences 2.000.040 and 98.990). Every "
@@ -2937,8 +3347,13 @@ def build(write):
                 "native-resolution crop and stands as transcribed. The c) category table of the same edition differs "
                 "from b) on manufactures import (604.302.406), manufactures export (44.630.178) and animal export "
                 "(54.347.670), but the differences (2.000.100, 109.100, -110) do not equal the a) discrepancies, so "
-                "no single b) cell can be identified as the misprint and nothing is flagged. The 1924 "
-                "figures are reprinted in sgt1925, which will allow a comparison when that edition is added."]
+                "no single b) cell can be identified as the misprint and nothing is flagged. "
+                "(iii) sgt1925, sgt1926 and sgt1927 reprint the 1924 column of a) and b) unchanged (the same two "
+                "failures, 2.000.040 and 98.990, in each; f345, f855 and f317 re-read on native crops), and their "
+                "c) tables reprint the same 1924 category cells, so the later editions do not settle the 1924 "
+                "discrepancy; the stored 1924 rows (from sgt1927) are as printed, nothing flagged. Every other "
+                "year of sgt1925-1927 (1916-1923, 1925-1927) passes both checks, and the 1916-1924 cells agree with "
+                "every earlier printing (no overlap difference)."]
         paras = PARAS + expl + ["Survey of the whole chapter: `commerce_survey.md`."]
         write_notes(T, CHAPTER, SCRIPT, kept, cols, DOC,
                     "Renseignements généraux : résumé des importations et des exportations par classe de produits "
@@ -2948,6 +3363,7 @@ def build(write):
                     "Unit: francs (current values; see footnote on valuation from 1920). value_type: francs.")
         write_validation(OUT / f"{PREFIX}_validation.json",
                          dict(res, _chapter_views=CHAPTER_VIEWS, _editions_done=EDITIONS_DONE,
+                              _passed_over=[[e, t, list(k), n] for (e, t, k), n in PASS_OVER.items()],
                               _remaining="see commerce_survey.md, section 'Work plan and status'"))
     return res
 

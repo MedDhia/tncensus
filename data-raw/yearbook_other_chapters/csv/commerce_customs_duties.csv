@@ -475,7 +475,7 @@ sgt1927,general_f,bpt6k91056510,301,329,1926,mineral,Matières minérales,metals
 sgt1927,general_f,bpt6k91056510,301,329,1926,manufactures,Fabrications,chemicals,Produits chimiques,import_duties,droits de douane perçus (importation),francs,261854.29,
 sgt1927,general_f,bpt6k91056510,301,329,1926,manufactures,Fabrications,prepared_dyes,Teintures préparées,import_duties,droits de douane perçus (importation),francs,47829.01,
 sgt1927,general_f,bpt6k91056510,301,329,1926,manufactures,Fabrications,colours,Couleurs,import_duties,droits de douane perçus (importation),francs,147780.96,
-sgt1927,general_f,bpt6k91056510,301,329,1926,manufactures,Fabrications,compositions,Compositions diverses,import_duties,droits de douane perçus (importation),francs,874101.69,
+sgt1926,general_f,bpt6k9105650k,303,867,1926,manufactures,Fabrications,compositions,Compositions diverses,import_duties,droits de douane perçus (importation),francs,874101.60,
 sgt1927,general_f,bpt6k91056510,301,329,1926,manufactures,Fabrications,pottery,Poteries,import_duties,droits de douane perçus (importation),francs,341987.59,
 sgt1927,general_f,bpt6k91056510,301,329,1926,manufactures,Fabrications,glass,Verres et cristaux,import_duties,droits de douane perçus (importation),francs,420325.47,
 sgt1927,general_f,bpt6k91056510,301,329,1926,manufactures,Fabrications,yarns,Fils,import_duties,droits de douane perçus (importation),francs,389999.80,
@@ -519,7 +519,7 @@ sgt1927,general_f,bpt6k91056510,301,329,1927,manufactures,Fabrications,paper,Pap
 sgt1927,general_f,bpt6k91056510,301,329,1927,manufactures,Fabrications,leather_goods,Peaux et pelleteries ouvrées,import_duties,droits de douane perçus (importation),francs,1023223.34,
 sgt1927,general_f,bpt6k91056510,301,329,1927,manufactures,Fabrications,metal_goods,Ouvrages en métaux,import_duties,droits de douane perçus (importation),francs,2666228.30,
 sgt1927,general_f,bpt6k91056510,301,329,1927,manufactures,Fabrications,arms,"Armes, poudres et munitions",import_duties,droits de douane perçus (importation),francs,145081.46,
-sgt1927,general_f,bpt6k91056510,301,329,1927,manufactures,Fabrications,furniture,Meubles,import_duties,droits de douane perçus (importation),francs,156491.51,
+sgt1927,general_f,bpt6k91056510,301,329,1927,manufactures,Fabrications,furniture,Meubles,import_duties,droits de douane perçus (importation),francs,156491.51,total_mismatch
 sgt1927,general_f,bpt6k91056510,301,329,1927,manufactures,Fabrications,wood_goods,Ouvrages en bois,import_duties,droits de douane perçus (importation),francs,213588.30,
 sgt1927,general_f,bpt6k91056510,301,329,1927,manufactures,Fabrications,musical_instruments,Instruments de musique,import_duties,droits de douane perçus (importation),francs,159480.84,
 sgt1927,general_f,bpt6k91056510,301,329,1927,manufactures,Fabrications,basketry,Ouvrages de sparterie et de vannerie,import_duties,droits de douane perçus (importation),francs,212115.06,

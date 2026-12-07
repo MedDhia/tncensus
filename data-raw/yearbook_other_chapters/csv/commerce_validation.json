@@ -120,7 +120,12 @@
   ],
   "overlap_compared": 2747,
   "overlap_diffs": [],
-  "flagged": [],
+  "flagged": [
+   "sgt1925 1916 pottery_glass export",
+   "sgt1927 1918 beverages import",
+   "sgt1927 1918 yarns export",
+   "sgt1927 1919 vegetal_misc export"
+  ],
   "editions": [
    "sgt1922",
    "sgt1923",
@@ -244,63 +249,15 @@
   "overlap_diffs": [
    [
     [
-     1918,
-     "manufactures",
-     "france_algeria",
-     "import"
-    ],
-    "sgt1922",
-    "48804002",
-    "sgt1927",
-    "84804002"
-   ],
-   [
-    [
-     1918,
+     1920,
      "manufactures",
      "france_algeria",
      "import"
     ],
     "sgt1923",
-    "48804002",
-    "sgt1927",
-    "84804002"
-   ],
-   [
-    [
-     1918,
-     "manufactures",
-     "france_algeria",
-     "import"
-    ],
-    "sgt1924",
-    "48804002",
-    "sgt1927",
-    "84804002"
-   ],
-   [
-    [
-     1918,
-     "manufactures",
-     "france_algeria",
-     "import"
-    ],
-    "sgt1925",
-    "48804002",
-    "sgt1927",
-    "84804002"
-   ],
-   [
-    [
-     1918,
-     "manufactures",
-     "france_algeria",
-     "import"
-    ],
-    "sgt1926",
-    "48804002",
-    "sgt1927",
-    "84804002"
+    "241507431",
+    "sgt1922",
+    "241075431"
    ],
    [
     [
@@ -309,14 +266,66 @@
      "france_algeria",
      "import"
     ],
+    "sgt1924",
+    "241507431",
     "sgt1922",
-    "241075431",
+    "241075431"
+   ],
+   [
+    [
+     1920,
+     "manufactures",
+     "france_algeria",
+     "import"
+    ],
+    "sgt1925",
+    "241507431",
+    "sgt1922",
+    "241075431"
+   ],
+   [
+    [
+     1920,
+     "manufactures",
+     "france_algeria",
+     "import"
+    ],
+    "sgt1926",
+    "241507431",
+    "sgt1922",
+    "241075431"
+   ],
+   [
+    [
+     1918,
+     "manufactures",
+     "france_algeria",
+     "import"
+    ],
     "sgt1927",
-    "241507431"
+    "84804002",
+    "sgt1926",
+    "48804002"
+   ],
+   [
+    [
+     1920,
+     "manufactures",
+     "france_algeria",
+     "import"
+    ],
+    "sgt1927",
+    "241507431",
+    "sgt1922",
+    "241075431"
    ]
   ],
   "flagged": [
-   "sgt1924 1915 manufactures foreign_colonies import"
+   "sgt1924 1915 manufactures foreign_colonies import",
+   "sgt1927 1918 animal france_algeria import",
+   "sgt1927 1918 manufactures foreign_colonies import",
+   "sgt1927 1923 manufactures foreign_colonies import",
+   "sgt1927 1923 manufactures france_algeria import"
   ],
   "editions": [
    "sgt1922",
@@ -482,7 +491,10 @@
   ],
   "overlap_compared": 2541,
   "overlap_diffs": [],
-  "flagged": [],
+  "flagged": [
+   "sgt1927 1924 tripoli export",
+   "sgt1927 1924 egypt import"
+  ],
   "editions": [
    "sgt1922",
    "sgt1923",
@@ -544,14 +556,15 @@
      1926,
      "compositions"
     ],
-    "sgt1926",
-    "874101.60",
     "sgt1927",
-    "874101.69"
+    "874101.69",
+    "sgt1926",
+    "874101.60"
    ]
   ],
   "flagged": [
-   "sgt1927 1923 live_animals"
+   "sgt1927 1923 live_animals",
+   "sgt1927 1927 furniture"
   ],
   "editions": [
    "sgt1922",
@@ -588,36 +601,6 @@
   ],
   "overlap_compared": 1582,
   "overlap_diffs": [
-   [
-    [
-     1924,
-     "basketry"
-    ],
-    "sgt1924",
-    "24616.02",
-    "sgt1927",
-    "24613.02"
-   ],
-   [
-    [
-     1924,
-     "basketry"
-    ],
-    "sgt1925",
-    "24616.02",
-    "sgt1927",
-    "24613.02"
-   ],
-   [
-    [
-     1924,
-     "basketry"
-    ],
-    "sgt1926",
-    "24616.02",
-    "sgt1927",
-    "24613.02"
-   ],
    [
     [
      1925,
@@ -657,6 +640,16 @@
     "2.82",
     "sgt1927",
     "0"
+   ],
+   [
+    [
+     1924,
+     "basketry"
+    ],
+    "sgt1927",
+    "24613.02",
+    "sgt1926",
+    "24616.02"
    ]
   ],
   "flagged": [],
@@ -702,7 +695,13 @@
    "sgt1922 Tunis-Goulette exits tonnage",
    "sgt1923 Tabarka exits goods",
    "sgt1924 Sfax exits tonnage",
-   "sgt1924 Bizerte entries passengers"
+   "sgt1924 Bizerte entries passengers",
+   "sgt1925 Sousse entries ships",
+   "sgt1927 Bizerte exits ships",
+   "sgt1927 Mahdia exits passengers",
+   "sgt1927 Houmt-Souk entries tonnage",
+   "sgt1927 Houmt-Souk exits ships",
+   "sgt1927 Aghir exits passengers"
   ],
   "editions": [
    "sgt1922",
@@ -756,7 +755,10 @@
    "sgt1922 yugoslavia steam exits tonnage",
    "sgt1922 tunisia sail exits passengers",
    "sgt1922 sweden steam exits goods",
-   "sgt1922 japan steam exits goods"
+   "sgt1922 japan steam exits goods",
+   "sgt1925 italy mixed entries ships",
+   "sgt1927 tunisia steam exits ships",
+   "sgt1927 japan all exits tonnage"
   ],
   "editions": [
    "sgt1922",
@@ -788,7 +790,9 @@
     "3626904"
    ]
   ],
-  "flagged": [],
+  "flagged": [
+   "sgt1927 1923 exits goods"
+  ],
   "editions": [
    "sgt1922",
    "sgt1923",
@@ -829,7 +833,8 @@
   "overlap_diffs": [],
   "flagged": [
    "sgt1922 Pêches en mer et dans les lacs catch_value",
-   "sgt1922 Thonaires catch_value"
+   "sgt1922 Thonaires catch_value",
+   "sgt1926 Pêche en mer tonnage"
   ],
   "editions": [
    "sgt1922",
@@ -1053,7 +1058,8 @@
    "sgt1926 1916-1917 maize balance total_mismatch",
    "sgt1927 1919-1920 wheat balance total_mismatch",
    "sgt1927 1920-1921 wheat balance total_mismatch",
-   "sgt1927 1920-1921 maize balance total_mismatch"
+   "sgt1927 1920-1921 maize balance total_mismatch",
+   "sgt1927 1926-1927 semolina_pasta balance total_mismatch"
   ],
   "editions": [
    "sgt1922",
@@ -1094,12 +1100,12 @@
      "cereals_stocks",
      "1924",
      "wheat",
-     "production"
+     "campaign"
     ],
+    "sgt1926",
+    "531",
     "sgt1925",
-    "2710",
-    "sgt1927",
-    "2740"
+    "135"
    ],
    [
     [
@@ -1108,10 +1114,10 @@
      "wheat",
      "production"
     ],
-    "sgt1926",
-    "2710",
     "sgt1927",
-    "2740"
+    "2740",
+    "sgt1926",
+    "2710"
    ],
    [
     [
@@ -1120,10 +1126,10 @@
      "wheat",
      "campaign"
     ],
-    "sgt1925",
-    "135",
     "sgt1927",
-    "531"
+    "531",
+    "sgt1925",
+    "135"
    ]
   ],
   "flagged": [
@@ -1139,6 +1145,7 @@
    "sgt1926 1916-1925 barley avg_consumption_per_capita not_applicable",
    "sgt1926 1916-1925 maize avg_consumption_per_capita not_applicable",
    "sgt1927 1917-1926 barley avg_consumption_per_capita not_applicable",
+   "sgt1927 1917-1926 maize avg_consumption_total total_mismatch",
    "sgt1927 1917-1926 maize avg_consumption_per_capita not_applicable"
   ],
   "editions": [
@@ -1473,6 +1480,7 @@
    "sgt1925 tunis white_wine 9 minimum not_applicable",
    "sgt1925 tunis white_wine 9 maximum not_applicable",
    "sgt1925 tunis white_wine 9 average not_applicable",
+   "sgt1926 tunis pork_live 12 maximum total_mismatch",
    "sgt1926 tunis greasy_wool 1 minimum not_applicable",
    "sgt1926 tunis greasy_wool 1 maximum not_applicable",
    "sgt1926 tunis greasy_wool 1 average not_applicable",
@@ -1775,7 +1783,13 @@
    "sgt1922 sousse bonded cereals remaining_quantity total_mismatch",
    "sgt1924 tunis general food exits_quantity total_mismatch",
    "sgt1924 tunis general cereals existing_value total_mismatch",
-   "sgt1924 sfax general almonds entries_value total_mismatch"
+   "sgt1924 sfax general almonds entries_value total_mismatch",
+   "sgt1925 sousse bonded tea exits_value total_mismatch",
+   "sgt1925 sfax general coffee_tea existing_quantity total_mismatch",
+   "sgt1926 tunis general cereals entries_quantity total_mismatch",
+   "sgt1926 tunis general cereals entries_value total_mismatch",
+   "sgt1926 sousse general oils existing_value total_mismatch",
+   "sgt1927 sfax general almonds remaining_quantity total_mismatch"
   ],
   "editions": [
    "sgt1922",
@@ -2161,7 +2175,7 @@
    "sgt1926 p.319 (f883) country_products england import 1924: TOTAUX = commerce_trade_by_country (same edition): cells give 38344042, printed 39344042 (difference 1000000)",
    "sgt1926 p.313 (f877) country_products france export 1917: sum of product values = TOTAUX: cells give 80743168, printed 80743170 (difference 2)",
    "sgt1926 p.313 (f877) country_products france export 1918: sum of product values = TOTAUX: cells give 82202871, printed 82253461 (difference 50590)",
-   "sgt1926 p.313 (f877) country_products france export 1919: sum of product values = TOTAUX: cells give 135364345, printed 120932134 (difference -14432211)",
+   "sgt1926 p.313 (f877) country_products france export 1919: sum of product values = TOTAUX: cells give 135364315, printed 120932134 (difference -14432181)",
    "sgt1926 p.313 (f877) country_products france export 1919: TOTAUX = commerce_trade_by_country (same edition): cells give 120932134, printed 129932134 (difference 9000000)",
    "sgt1926 p.313 (f877) country_products france export 1925: sum of product values = TOTAUX: cells give 411013053, printed 414014053 (difference 3001000)",
    "sgt1926 p.313 (f877) country_products france export 1926: sum of product values = TOTAUX: cells give 611055484, printed 611056484 (difference 1000)",
@@ -2287,19 +2301,6 @@
    ],
    [
     [
-     1919,
-     "france",
-     "export",
-     "froment",
-     "value"
-    ],
-    "sgt1926",
-    "24485640",
-    "sgt1927",
-    "24485610"
-   ],
-   [
-    [
      1915,
      "france",
      "export",
@@ -2323,58 +2324,6 @@
     "683800",
     "sgt1927",
     "685800"
-   ],
-   [
-    [
-     1920,
-     "algeria",
-     "import",
-     "laines_en_masses_peignees_ou_cardees_et_laines_teintes",
-     "value"
-    ],
-    "sgt1922",
-    "1791931",
-    "sgt1927",
-    "1791951"
-   ],
-   [
-    [
-     1920,
-     "algeria",
-     "import",
-     "laines_en_masses_peignees_ou_cardees_et_laines_teintes",
-     "value"
-    ],
-    "sgt1923",
-    "1791931",
-    "sgt1927",
-    "1791951"
-   ],
-   [
-    [
-     1920,
-     "algeria",
-     "import",
-     "laines_en_masses_peignees_ou_cardees_et_laines_teintes",
-     "value"
-    ],
-    "sgt1924",
-    "1791931",
-    "sgt1927",
-    "1791951"
-   ],
-   [
-    [
-     1920,
-     "algeria",
-     "import",
-     "laines_en_masses_peignees_ou_cardees_et_laines_teintes",
-     "value"
-    ],
-    "sgt1925",
-    "1791931",
-    "sgt1927",
-    "1791951"
    ],
    [
     [
@@ -2453,58 +2402,6 @@
     "5837829",
     "sgt1927",
     "5887829"
-   ],
-   [
-    [
-     1920,
-     "italy",
-     "import",
-     "fils_de_coton",
-     "quantity"
-    ],
-    "sgt1922",
-    "291308",
-    "sgt1927",
-    "291303"
-   ],
-   [
-    [
-     1920,
-     "italy",
-     "import",
-     "fils_de_coton",
-     "quantity"
-    ],
-    "sgt1923",
-    "291308",
-    "sgt1927",
-    "291303"
-   ],
-   [
-    [
-     1920,
-     "italy",
-     "import",
-     "fils_de_coton",
-     "quantity"
-    ],
-    "sgt1924",
-    "291308",
-    "sgt1927",
-    "291303"
-   ],
-   [
-    [
-     1920,
-     "italy",
-     "import",
-     "fils_de_coton",
-     "quantity"
-    ],
-    "sgt1925",
-    "291308",
-    "sgt1927",
-    "291303"
    ],
    [
     [
@@ -2677,32 +2574,6 @@
    ],
    [
     [
-     1924,
-     "belgium",
-     "export",
-     "peaux_brutes_et_preparees",
-     "value"
-    ],
-    "sgt1924",
-    "16988",
-    "sgt1926",
-    "98861"
-   ],
-   [
-    [
-     1924,
-     "belgium",
-     "export",
-     "peaux_brutes_et_preparees",
-     "value"
-    ],
-    "sgt1925",
-    "16988",
-    "sgt1926",
-    "98861"
-   ],
-   [
-    [
      1925,
      "algeria",
      "export",
@@ -2843,11 +2714,38 @@
     "843045",
     "sgt1927",
     "813045"
+   ],
+   [
+    [
+     1924,
+     "belgium",
+     "export",
+     "peaux_brutes_et_preparees",
+     "value"
+    ],
+    "sgt1926",
+    "98861",
+    "sgt1925",
+    "16988"
+   ],
+   [
+    [
+     1920,
+     "algeria",
+     "import",
+     "laines_en_masses_peignees_ou_cardees_et_laines_teintes",
+     "value"
+    ],
+    "sgt1927",
+    "1791951",
+    "sgt1925",
+    "1791931"
    ]
   ],
   "flagged": [
    "sgt1927 1920 england export alfa value total_mismatch",
    "sgt1923 1923 france export oeufs_de_volailles quantity illegible",
+   "sgt1927 1924 italy import beurre quantity reprint_corrected",
    "sgt1927 1924 italy import fils_de_coton value total_mismatch",
    "sgt1927 1924 usa import huiles_lourdes_et_residus_de_petrole value total_mismatch",
    "sgt1927 1927 france export espece_chevaline quantity illegible",
@@ -3561,6 +3459,149 @@
   "sgt1925",
   "sgt1926",
   "sgt1927"
+ ],
+ "_passed_over": [
+  [
+   "sgt1927",
+   "commerce_trade_by_origin_group",
+   [
+    1918,
+    "manufactures",
+    "france_algeria",
+    "import"
+   ],
+   "printed 84.804.002 (re-read on the crop), 48.804.002 in sgt1922-1926; the classes then exceed the Récapitulation (75.609.140) by 35.000.000 and the b) class line by 35.729.998"
+  ],
+  [
+   "sgt1923",
+   "commerce_trade_by_origin_group",
+   [
+    1920,
+    "manufactures",
+    "france_algeria",
+    "import"
+   ],
+   "printed 241.507.431 by sgt1923-1927; sgt1922 prints 241.075.431, which closes the Récapitulation and the b) class line"
+  ],
+  [
+   "sgt1924",
+   "commerce_trade_by_origin_group",
+   [
+    1920,
+    "manufactures",
+    "france_algeria",
+    "import"
+   ],
+   "printed 241.507.431 by sgt1923-1927; sgt1922 prints 241.075.431, which closes the Récapitulation and the b) class line"
+  ],
+  [
+   "sgt1925",
+   "commerce_trade_by_origin_group",
+   [
+    1920,
+    "manufactures",
+    "france_algeria",
+    "import"
+   ],
+   "printed 241.507.431 by sgt1923-1927; sgt1922 prints 241.075.431, which closes the Récapitulation and the b) class line"
+  ],
+  [
+   "sgt1926",
+   "commerce_trade_by_origin_group",
+   [
+    1920,
+    "manufactures",
+    "france_algeria",
+    "import"
+   ],
+   "printed 241.507.431 by sgt1923-1927; sgt1922 prints 241.075.431, which closes the Récapitulation and the b) class line"
+  ],
+  [
+   "sgt1927",
+   "commerce_trade_by_origin_group",
+   [
+    1920,
+    "manufactures",
+    "france_algeria",
+    "import"
+   ],
+   "printed 241.507.431 by sgt1923-1927; sgt1922 prints 241.075.431, which closes the Récapitulation and the b) class line"
+  ],
+  [
+   "sgt1927",
+   "commerce_customs_duties",
+   [
+    1926,
+    "compositions"
+   ],
+   "printed 874.101,69 (last sort broken, 0 or 9), sgt1926 874.101,60; the sgt1926 1926 column adds exactly to the TOTAL 22.440.308,64, the sgt1927 one exceeds it by 0,09"
+  ],
+  [
+   "sgt1927",
+   "commerce_export_duties",
+   [
+    1924,
+    "basketry"
+   ],
+   "printed 24.613,02, 24.616,02 in sgt1924-1926; the lone outlier widens the 1924 gap to the TOTAL from 200,74 to 203,74"
+  ],
+  [
+   "sgt1927",
+   "commerce_cereals_stocks",
+   [
+    "cereals_stocks",
+    "1924",
+    "wheat",
+    "production"
+   ],
+   "third digit broken, read 2.740; sgt1925 and sgt1926 print 2.710, and sgt1925 2.710 + 135 = 2.845 closes the identity with the printed remaining"
+  ],
+  [
+   "sgt1926",
+   "commerce_cereals_stocks",
+   [
+    "cereals_stocks",
+    "1924",
+    "wheat",
+    "campaign"
+   ],
+   "printed +531 (digits of +135 transposed); sgt1925 +135 closes production + campaign = remaining (2.710 + 135 = 2.845) and agrees with the a) 1924-1925 balances of wheat, flour and semolina in grain equivalent"
+  ],
+  [
+   "sgt1927",
+   "commerce_cereals_stocks",
+   [
+    "cereals_stocks",
+    "1924",
+    "wheat",
+    "campaign"
+   ],
+   "printed +531 as in sgt1926; see the sgt1926 entry"
+  ],
+  [
+   "sgt1927",
+   "commerce_country_products",
+   [
+    1920,
+    "algeria",
+    "import",
+    "laines_en_masses_peignees_ou_cardees_et_laines_teintes",
+    "value"
+   ],
+   "tens digit a broken sort, read 1.791.951; sgt1922-1925 print 1.791.931 (sgt1926 illegible)"
+  ],
+  [
+   "sgt1926",
+   "commerce_country_products",
+   [
+    1924,
+    "belgium",
+    "export",
+    "peaux_brutes_et_preparees",
+    "value"
+   ],
+   "printed garbled '.98861' (sgt1927 illegible); sgt1924 and sgt1925 print 16.988, which closes the 1924 column exactly, while '98.861' leaves it 81.873 above TOTAUX"
+  ]
  ],
  "_remaining": "see commerce_survey.md, section 'Work plan and status'"
 }

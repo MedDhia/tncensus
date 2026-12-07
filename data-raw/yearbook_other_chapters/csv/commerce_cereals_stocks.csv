@@ -239,8 +239,8 @@ sgt1927,cereals_stocks,bpt6k91056510,417,445,1923,1923,maize,Maïs et sorgho,cam
 sgt1927,cereals_stocks,bpt6k91056510,417,445,1923,1923,maize,Maïs et sorgho,remaining,Quantités restant dans le pays,thousand_quintals,43,
 sgt1927,cereals_stocks,bpt6k91056510,417,445,1923,1923,maize,Maïs et sorgho,seed,Quantités prélevées pour les semences,thousand_quintals,6,
 sgt1927,cereals_stocks,bpt6k91056510,417,445,1923,1923,maize,Maïs et sorgho,consumption,Quantités restant pour la consommation,thousand_quintals,37,
-sgt1927,cereals_stocks,bpt6k91056510,417,445,1924,1924,wheat,Blés (1),production,Production,thousand_quintals,2740,
-sgt1927,cereals_stocks,bpt6k91056510,417,445,1924,1924,wheat,Blés (1),campaign,Campagne commerciale consécutive,thousand_quintals,531,
+sgt1926,cereals_stocks,bpt6k9105650k,419,983,1924,1924,wheat,Blés (1),production,Production,thousand_quintals,2710,
+sgt1925,cereals_stocks,bpt6k9105650k,449,473,1924,1924,wheat,Blés (1),campaign,Campagne commerciale consécutive,thousand_quintals,135,
 sgt1927,cereals_stocks,bpt6k91056510,417,445,1924,1924,wheat,Blés (1),remaining,Quantités restant dans le pays,thousand_quintals,2845,
 sgt1927,cereals_stocks,bpt6k91056510,417,445,1924,1924,wheat,Blés (1),seed,Quantités prélevées pour les semences,thousand_quintals,529,
 sgt1927,cereals_stocks,bpt6k91056510,417,445,1924,1924,wheat,Blés (1),consumption,Quantités restant pour la consommation,thousand_quintals,2316,
@@ -333,5 +333,5 @@ sgt1927,cereals_consumption,bpt6k91056510,417,445,1926,1917-1926,wheat,Blé (1),
 sgt1927,cereals_consumption,bpt6k91056510,417,445,1926,1917-1926,wheat,Blé (1),avg_consumption_per_capita,Consommation moyenne par habitant,kilograms_per_inhabitant,89,
 sgt1927,cereals_consumption,bpt6k91056510,417,445,1926,1917-1926,barley,Orge,avg_consumption_total,Consommation moyenne totale,quintals,741900,
 sgt1927,cereals_consumption,bpt6k91056510,417,445,1926,1917-1926,barley,Orge,avg_consumption_per_capita,Consommation moyenne par habitant,kilograms_per_inhabitant,,not_applicable
-sgt1927,cereals_consumption,bpt6k91056510,417,445,1926,1917-1926,maize,Maïs et sorgho,avg_consumption_total,Consommation moyenne totale,quintals,115800,
+sgt1927,cereals_consumption,bpt6k91056510,417,445,1926,1917-1926,maize,Maïs et sorgho,avg_consumption_total,Consommation moyenne totale,quintals,115800,total_mismatch
 sgt1927,cereals_consumption,bpt6k91056510,417,445,1926,1917-1926,maize,Maïs et sorgho,avg_consumption_per_capita,Consommation moyenne par habitant,kilograms_per_inhabitant,,not_applicable

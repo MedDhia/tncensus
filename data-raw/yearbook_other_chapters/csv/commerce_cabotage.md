@@ -31,9 +31,9 @@ Selection: each edition prints a single year; no overlap.
 - `value`: as printed (» stored as 0)
 - `flag`: empty
 
-Coastal trade (cabotage): weight of cargoes by port of dispatch and by port of destination, 25 ports (the same list in the three editions), quintaux métriques. Each cargo is counted once at each end, so the two TOTAUX are equal; TOTAUX not stored (checked against the lines).
+Coastal trade (cabotage): weight of cargoes by port of dispatch and by port of destination, 25 ports (the same list in every edition sgt1922-1927), quintaux métriques. Each cargo is counted once at each end, so the two TOTAUX are equal; TOTAUX not stored (checked against the lines).
 
-Year: not printed; the reference year of each edition (1922, 1923, 1924), as for a) par port. No overlap between editions.
+Year: not printed; the reference year of each edition (1922 to 1927), as for a) par port. No overlap between editions. sgt1925 misprints the heading letter as a) for d). Every check passes in the six editions.
 
 Survey of the whole chapter: `commerce_survey.md`.
 

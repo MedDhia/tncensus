@@ -82,7 +82,7 @@ sgt1926,general_d,bpt6k9105650k,296,860,1917,manufactures,Fabrications,france_al
 sgt1927,general_d,bpt6k91056510,294,322,1918,animal,Matières animales,foreign_colonies,de l'Étranger et des Colonies françaises,export,Exportation,value,valeur,francs,2059126,
 sgt1927,general_d,bpt6k91056510,294,322,1918,animal,Matières animales,foreign_colonies,de l'Étranger et des Colonies françaises,import,Importation,value,valeur,francs,2005474,
 sgt1927,general_d,bpt6k91056510,294,322,1918,animal,Matières animales,france_algeria,de France et d'Algérie,export,Exportation,value,valeur,francs,4794677,
-sgt1927,general_d,bpt6k91056510,294,322,1918,animal,Matières animales,france_algeria,de France et d'Algérie,import,Importation,value,valeur,francs,5027593,
+sgt1927,general_d,bpt6k91056510,294,322,1918,animal,Matières animales,france_algeria,de France et d'Algérie,import,Importation,value,valeur,francs,5027593,total_mismatch
 sgt1927,general_d,bpt6k91056510,294,322,1918,vegetal,Matières végétales,foreign_colonies,de l'Étranger et des Colonies françaises,export,Exportation,value,valeur,francs,7377720,
 sgt1927,general_d,bpt6k91056510,294,322,1918,vegetal,Matières végétales,foreign_colonies,de l'Étranger et des Colonies françaises,import,Importation,value,valeur,francs,38208577,
 sgt1927,general_d,bpt6k91056510,294,322,1918,vegetal,Matières végétales,france_algeria,de France et d'Algérie,export,Exportation,value,valeur,francs,49760511,
@@ -92,9 +92,9 @@ sgt1927,general_d,bpt6k91056510,294,322,1918,mineral,Matières minérales,foreig
 sgt1927,general_d,bpt6k91056510,294,322,1918,mineral,Matières minérales,france_algeria,de France et d'Algérie,export,Exportation,value,valeur,francs,20592445,
 sgt1927,general_d,bpt6k91056510,294,322,1918,mineral,Matières minérales,france_algeria,de France et d'Algérie,import,Importation,value,valeur,francs,6416851,
 sgt1927,general_d,bpt6k91056510,294,322,1918,manufactures,Fabrications,foreign_colonies,de l'Étranger et des Colonies françaises,export,Exportation,value,valeur,francs,2349872,
-sgt1927,general_d,bpt6k91056510,294,322,1918,manufactures,Fabrications,foreign_colonies,de l'Étranger et des Colonies françaises,import,Importation,value,valeur,francs,63477415,
+sgt1927,general_d,bpt6k91056510,294,322,1918,manufactures,Fabrications,foreign_colonies,de l'Étranger et des Colonies françaises,import,Importation,value,valeur,francs,63477415,total_mismatch
 sgt1927,general_d,bpt6k91056510,294,322,1918,manufactures,Fabrications,france_algeria,de France et d'Algérie,export,Exportation,value,valeur,francs,14994342,
-sgt1927,general_d,bpt6k91056510,294,322,1918,manufactures,Fabrications,france_algeria,de France et d'Algérie,import,Importation,value,valeur,francs,84804002,
+sgt1926,general_d,bpt6k9105650k,296,860,1918,manufactures,Fabrications,france_algeria,de France et d'Algérie,import,Importation,value,valeur,francs,48804002,
 sgt1927,general_d,bpt6k91056510,294,322,1919,animal,Matières animales,foreign_colonies,de l'Étranger et des Colonies françaises,export,Exportation,value,valeur,francs,4453820,
 sgt1927,general_d,bpt6k91056510,294,322,1919,animal,Matières animales,foreign_colonies,de l'Étranger et des Colonies françaises,import,Importation,value,valeur,francs,4139364,
 sgt1927,general_d,bpt6k91056510,294,322,1919,animal,Matières animales,france_algeria,de France et d'Algérie,export,Exportation,value,valeur,francs,6454180,
@@ -126,7 +126,7 @@ sgt1927,general_d,bpt6k91056510,294,322,1920,mineral,Matières minérales,france
 sgt1927,general_d,bpt6k91056510,294,322,1920,manufactures,Fabrications,foreign_colonies,de l'Étranger et des Colonies françaises,export,Exportation,value,valeur,francs,14794383,
 sgt1927,general_d,bpt6k91056510,294,322,1920,manufactures,Fabrications,foreign_colonies,de l'Étranger et des Colonies françaises,import,Importation,value,valeur,francs,159984832,
 sgt1927,general_d,bpt6k91056510,294,322,1920,manufactures,Fabrications,france_algeria,de France et d'Algérie,export,Exportation,value,valeur,francs,18089282,
-sgt1927,general_d,bpt6k91056510,294,322,1920,manufactures,Fabrications,france_algeria,de France et d'Algérie,import,Importation,value,valeur,francs,241507431,
+sgt1922,general_d,bpt6k9105649x,265,289,1920,manufactures,Fabrications,france_algeria,de France et d'Algérie,import,Importation,value,valeur,francs,241075431,
 sgt1927,general_d,bpt6k91056510,294,322,1921,animal,Matières animales,foreign_colonies,de l'Étranger et des Colonies françaises,export,Exportation,value,valeur,francs,28388570,
 sgt1927,general_d,bpt6k91056510,294,322,1921,animal,Matières animales,foreign_colonies,de l'Étranger et des Colonies françaises,import,Importation,value,valeur,francs,14948798,
 sgt1927,general_d,bpt6k91056510,294,322,1921,animal,Matières animales,france_algeria,de France et d'Algérie,export,Exportation,value,valeur,francs,13830584,
@@ -172,9 +172,9 @@ sgt1927,general_d,bpt6k91056510,295,323,1923,mineral,Matières minérales,foreig
 sgt1927,general_d,bpt6k91056510,295,323,1923,mineral,Matières minérales,france_algeria,de France et d'Algérie,export,Exportation,value,valeur,francs,95275176,
 sgt1927,general_d,bpt6k91056510,295,323,1923,mineral,Matières minérales,france_algeria,de France et d'Algérie,import,Importation,value,valeur,francs,25521970,
 sgt1927,general_d,bpt6k91056510,295,323,1923,manufactures,Fabrications,foreign_colonies,de l'Étranger et des Colonies françaises,export,Exportation,value,valeur,francs,21991393,
-sgt1927,general_d,bpt6k91056510,295,323,1923,manufactures,Fabrications,foreign_colonies,de l'Étranger et des Colonies françaises,import,Importation,value,valeur,francs,95088696,
+sgt1927,general_d,bpt6k91056510,295,323,1923,manufactures,Fabrications,foreign_colonies,de l'Étranger et des Colonies françaises,import,Importation,value,valeur,francs,95088696,total_mismatch
 sgt1927,general_d,bpt6k91056510,295,323,1923,manufactures,Fabrications,france_algeria,de France et d'Algérie,export,Exportation,value,valeur,francs,24658886,
-sgt1927,general_d,bpt6k91056510,295,323,1923,manufactures,Fabrications,france_algeria,de France et d'Algérie,import,Importation,value,valeur,francs,452548838,
+sgt1927,general_d,bpt6k91056510,295,323,1923,manufactures,Fabrications,france_algeria,de France et d'Algérie,import,Importation,value,valeur,francs,452548838,total_mismatch
 sgt1927,general_d,bpt6k91056510,295,323,1924,animal,Matières animales,foreign_colonies,de l'Étranger et des Colonies françaises,export,Exportation,value,valeur,francs,24764611,
 sgt1927,general_d,bpt6k91056510,295,323,1924,animal,Matières animales,foreign_colonies,de l'Étranger et des Colonies françaises,import,Importation,value,valeur,francs,19747941,
 sgt1927,general_d,bpt6k91056510,295,323,1924,animal,Matières animales,france_algeria,de France et d'Algérie,export,Exportation,value,valeur,francs,29583059,

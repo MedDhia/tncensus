@@ -645,7 +645,7 @@ sgt1927,general_e,bpt6k91056510,297,325,1924,England,Angleterre,england,export,E
 sgt1927,general_e,bpt6k91056510,297,325,1924,England,Angleterre,england,import,Importation,value,valeur,francs,39344042,
 sgt1927,general_e,bpt6k91056510,297,325,1924,Italy,Italie,italy,export,Exportation,value,valeur,francs,101969931,
 sgt1927,general_e,bpt6k91056510,297,325,1924,Italy,Italie,italy,import,Importation,value,valeur,francs,53935676,
-sgt1927,general_e,bpt6k91056510,297,325,1924,Tripoli (Libya),Tripoli,tripoli,export,Exportation,value,valeur,francs,10101094,
+sgt1927,general_e,bpt6k91056510,297,325,1924,Tripoli (Libya),Tripoli,tripoli,export,Exportation,value,valeur,francs,10101094,total_mismatch
 sgt1927,general_e,bpt6k91056510,297,325,1924,Tripoli (Libya),Tripoli,tripoli,import,Importation,value,valeur,francs,5161389,
 sgt1927,general_e,bpt6k91056510,297,325,1924,Spain,Espagne,spain,export,Exportation,value,valeur,francs,7600724,
 sgt1927,general_e,bpt6k91056510,297,325,1924,Spain,Espagne,spain,import,Importation,value,valeur,francs,2947811,
@@ -654,7 +654,7 @@ sgt1927,general_e,bpt6k91056510,297,325,1924,Malta,Malte,malta,import,Importatio
 sgt1927,general_e,bpt6k91056510,297,325,1924,United States,Etats-Unis (Amérique),usa,export,Exportation,value,valeur,francs,7187353,
 sgt1927,general_e,bpt6k91056510,297,325,1924,United States,Etats-Unis (Amérique),usa,import,Importation,value,valeur,francs,34980127,
 sgt1927,general_e,bpt6k91056510,297,325,1924,Egypt,Egypte,egypt,export,Exportation,value,valeur,francs,10292470,
-sgt1927,general_e,bpt6k91056510,297,325,1924,Egypt,Egypte,egypt,import,Importation,value,valeur,francs,1364829,
+sgt1927,general_e,bpt6k91056510,297,325,1924,Egypt,Egypte,egypt,import,Importation,value,valeur,francs,1364829,total_mismatch
 sgt1927,general_e,bpt6k91056510,297,325,1924,Morocco,Maroc,morocco,export,Exportation,value,valeur,francs,39346,
 sgt1927,general_e,bpt6k91056510,297,325,1924,Morocco,Maroc,morocco,import,Importation,value,valeur,francs,3699349,
 sgt1927,general_e,bpt6k91056510,297,325,1924,Greece,Grèce,greece,export,Exportation,value,valeur,francs,5133130,

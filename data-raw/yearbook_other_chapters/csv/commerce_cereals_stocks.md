@@ -12,7 +12,7 @@ Rows: 336. Years: 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 19
 
 Units: thousands of quintals (b), quintals and kilograms per inhabitant (c), as printed; value_type: count (quantity).
 
-Selection (SPEC_ADDENDUM rule 4): b) each edition prints the last ten harvests (sgt1922 1912-1921, sgt1923 1913-1922, sgt1924 1914-1923); each harvest is stored once, from the latest edition printing it; every other printing is compared and differences listed below. c) each edition prints a different ten-year average; all three are stored.
+Selection (SPEC_ADDENDUM rule 4): b) each edition prints the last ten harvests (sgt1922 1912-1921, sgt1923 1913-1922, ..., sgt1927 1917-1926); each harvest is stored once, from the latest edition printing it (except the 1924 wheat cells passed over, see above); every other printing is compared and differences listed below. c) each edition prints a different ten-year average; all six are stored.
 
 ## Columns
 
@@ -31,7 +31,7 @@ Selection (SPEC_ADDENDUM rule 4): b) each edition prints the last ten harvests (
 - `value`: as printed; campaign signed as printed (+ = excess of imports, - = excess of exports)
 - `flag`: empty, `not_applicable` (per capita printed », not computed) or `total_mismatch` (see notes)
 
-Cereal stocks available after each harvest and average consumption. Full printed titles: *Céréales : b) Stoks disponibles* (two-page spread) and *c) Consommation moyenne des années 1912 à 1921* (sgt1922; sgt1923 *1913 à 1922*, sgt1924 *1914-1923*). Footnotes (translated): (1) wheat includes flours and semolinas, counted as the corresponding weight of grain; (2) the sign + indicates the excess of imports over exports, the sign -, the excess of exports over imports; (3) seed not included.
+Cereal stocks available after each harvest and average consumption. Full printed titles: *Céréales : b) Stoks disponibles* (two-page spread) and *c) Consommation moyenne des années 1912 à 1921* (sgt1922; sgt1923 *1913 à 1922*, sgt1924 *1914-1923*, sgt1925 *1915-1924*, sgt1926 *1916 à 1925*, sgt1927 *1917 à 1926*; sgt1925-1927 print the maize line *Maïs et sorgho*). Footnotes (translated): (1) wheat includes flours and semolinas, counted as the corresponding weight of grain; (2) the sign + indicates the excess of imports over exports, the sign -, the excess of exports over imports; (3) seed not included.
 
 Column codes of b) (all in thousands of quintals): `production` = Production; `campaign` = Campagne commerciale consécutive (net trade of the commercial campaign following the harvest, signed); `remaining` = Quantités restant dans le pays; `seed` = Quantités prélevées pour les semences; `consumption` = Quantités restant pour la consommation. The identities production + campaign = remaining and remaining - seed = consumption are checks (all values are stored as printed). The c) totals are checked against the mean of the b) consumption column of the same edition (x 1000).
 
@@ -39,7 +39,7 @@ c) prints a per-capita figure for wheat only; the barley and maize cells are pri
 
 sgt1923 labels its last harvest *1923* (f901); the sequence runs 1913-1921 then 1923 and sgt1924 prints the same four lines under 1922 (and different ones under 1923), so the label is a misprint and the lines were transcribed as harvest 1922 (stored from sgt1924 under rule 4 in any case).
 
-Explanation of the failed checks (cells re-read on native-resolution crops of f410-411, f900-901 and f1404-1405; each recurs identically in the three printings, each typed from its own image). Oats 1916 (360 - 277 = 83, printed remaining 93) and oats 1919 (450 - 318 = 132, printed 148): the campaign figures agree with the a) table (`commerce_cereals_balance`, oats balance 1916-1917 -277.087 and 1919-1920 -317.983 quintals) and remaining - seed = consumption holds (93 - 42 = 51, 148 - 38 = 110), so either the production or the remaining-and-consumption figures are misprinted; the table does not decide which, so nothing is flagged. sgt1923 c) maize total is printed 138.200 quintals while the ten harvests 1913-1922 average 154.700; 138.200 is the sum of the nine harvests 1914-1922 (1.382 thousand quintals) divided by ten, i.e. the 1913 line (165) was left out. sgt1924 (141.900) and sgt1922 (215.600) agree with their columns. The printed value is kept and flagged `total_mismatch`.
+Explanation of the failed checks (cells re-read on native-resolution crops of f410-411, f900-901 and f1404-1405; each recurs identically in every printing of the harvest, each typed from its own image). Oats 1916 (360 - 277 = 83, printed remaining 93) and oats 1919 (450 - 318 = 132, printed 148): the campaign figures agree with the a) table (`commerce_cereals_balance`, oats balance 1916-1917 -277.087 and 1919-1920 -317.983 quintals) and remaining - seed = consumption holds (93 - 42 = 51, 148 - 38 = 110), so either the production or the remaining-and-consumption figures are misprinted; the table does not decide which, so nothing is flagged. sgt1923 c) maize total is printed 138.200 quintals while the ten harvests 1913-1922 average 154.700; 138.200 is the sum of the nine harvests 1914-1922 (1.382 thousand quintals) divided by ten, i.e. the 1913 line (165) was left out. sgt1924 (141.900) and sgt1922 (215.600) agree with their columns. The printed value is kept and flagged `total_mismatch`. sgt1925-1927: oats 1916 (sgt1925, sgt1926) and oats 1919 (all three) repeat the failures above. Wheat 1924: sgt1925 prints production 2.710, campaign +135, remaining 2.845, which closes the identity, and +135 (thousand quintals) agrees with the a) 1924-1925 balances of wheat (+35.358), flour (+70.397) and semolina (+2.990 quintals) counted in grain; sgt1926 prints the campaign +531 (digits transposed; 2.710 + 531 = 3.241 against 2.845), and sgt1927 prints +531 and a production whose third digit is broken, read 2.740. The seed and consumption columns agree with the remaining 2.845 in all three. The sgt1926 and sgt1927 campaign and the sgt1927 production are passed over (`PASS_OVER`): the 1924 production is stored from sgt1926 (2.710) and the campaign from sgt1925 (+135). c) sgt1926 maize total 137.500 against the mean of its b) consumption column, 137.700 (the column is in thousands of quintals, so a rounding difference; not flagged); sgt1927 maize total printed 115.800 while the column gives 155.800 (second digit misprinted): flagged `total_mismatch`. sgt1927 barley campaign 1918 is printed with a broken leading 1 ('! 070'), read -1.070 (2.850 - 1.780).
 
 Survey of the whole chapter: `commerce_survey.md`.
 
@@ -70,11 +70,11 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
-| cereals_stocks / 1924 / wheat / production | sgt1925 | 2710 | sgt1927 | 2740 |
-| cereals_stocks / 1924 / wheat / production | sgt1926 | 2710 | sgt1927 | 2740 |
-| cereals_stocks / 1924 / wheat / campaign | sgt1925 | 135 | sgt1927 | 531 |
+| cereals_stocks / 1924 / wheat / campaign | sgt1926 | 531 | sgt1925 | 135 |
+| cereals_stocks / 1924 / wheat / production | sgt1927 | 2740 | sgt1926 | 2710 |
+| cereals_stocks / 1924 / wheat / campaign | sgt1927 | 531 | sgt1925 | 135 |
 
-- Flagged cells: not_applicable: 12, total_mismatch: 1.
+- Flagged cells: not_applicable: 12, total_mismatch: 2.
 
   - sgt1922 p.387 1921 1912-1921 / barley / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
   - sgt1922 p.387 1921 1912-1921 / maize / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
@@ -88,6 +88,7 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1926 p.419 1925 1916-1925 / barley / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
   - sgt1926 p.419 1925 1916-1925 / maize / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
   - sgt1927 p.417 1926 1917-1926 / barley / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
+  - sgt1927 p.417 1926 1917-1926 / maize / avg_consumption_total / quintals = 115800 (total_mismatch)
   - sgt1927 p.417 1926 1917-1926 / maize / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
 
 ## Image versus OCR
