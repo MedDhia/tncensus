@@ -4216,3 +4216,135 @@ Angleterre | 14985 53810 39630 0 0 0 0 0 0 0
 Danemark | 40000 0 0 0 0 0 0 0 0 0
 Autres pays | 21240 92561 35000 220 0 0 0 3 374 6
 TOTAL | 105925 175871 74630 220 0 0 0 10126 1314 1595
+
+# ---- TISSUS (tissus de lin, de chanvre et de ramie; tissus de jute autres que les sacs; sacs de jute; tissus
+# de coton; tissus de laine; fez, chéchias ou bonnets rouges). a) b) on f1378-1379, c) boxes on f1380-1385.
+# Units as printed: quint (ditto —), except Fez imports in pièces and Fez exports in kilos. The heading prints
+# "Tissus de lin; de chanvre et de ramie"; the line labels follow sgt1922.
+@product_trade view=1378 page=388 group=fabrics measure=quantity
+img: all
+cols: 1915 1916 1917 1918
+Tissus de lin, de chanvre et de ramie;quint;import | 628 1056 379 767
+Tissus de lin, de chanvre et de ramie;quint;export | 156 189 40 101
+Tissus de jute autres que les sacs;quint;import | 1750 3443 5636 1935
+Tissus de jute autres que les sacs;quint;export | 0 0 0 0
+Sacs de jute;quint;import | 18499 16397 19837 20195
+Sacs de jute;quint;export | 0 0 0 0
+Tissus de coton;quint;import | 49398 54349 45097 38689
+Tissus de coton;quint;export | 925 595 1379 458
+Tissus de laine;quint;import | 1122 2156 2274 3521
+Tissus de laine;quint;export | 1222 1450 1728 1769
+Fez, chéchias ou bonnets rouges;pièces;import | 36155 41307 37364 15360
+Fez, chéchias ou bonnets rouges;kilos;export | 11317 11591 8207 7580
+
+# f1379 failing averages printed so (years re-read at 1.1x-1.2x, 1918 on both views): Tissus de laine export
+# 1920-1924 2.745 for 2.299 (1915-1924 then off by half); Tissus de coton and laine import small differences.
+# Values: Tissus de lin import 1920-1924 946.428 for 940.428, Tissus de coton import 1920-1924 82.260.393 for
+# 83.260.393; the rest within a few francs.
+@product_trade view=1379 page=389 group=fabrics measure=quantity
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Tissus de lin, de chanvre et de ramie;import | 1071 623 660 493 443 406 780 525 652
+Tissus de lin, de chanvre et de ramie;export | 24 251 273 207 150 125 102 201 151
+Tissus de jute autres que les sacs;import | 3688 2896 2186 1262 2760 4221 3290 2665 2977
+Tissus de jute autres que les sacs;export | 0 0 0 0 0 0 0 0 0
+Sacs de jute;import | 24199 24740 23822 10263 15952 16017 19825 18159 18992
+Sacs de jute;export | 0 0 0 0 0 0 0 0 0
+Tissus de coton;import | 36335 27884 27878 37433 33666 28650 44773 31120 37946
+Tissus de coton;export | 625 1312 366 457 922 720 796 755 775
+Tissus de laine;import | 3266 2866 1243 1523 1410 1749 2468 1762 2115
+Tissus de laine;export | 1396 2709 1666 1966 2550 2606 1513 2745 2129
+Fez, chéchias ou bonnets rouges;import | 18148 30845 11956 26666 63239 52118 29666 36964 33315
+Fez, chéchias ou bonnets rouges;export | 8606 17396 17399 20448 21510 22131 9460 19776 14618
+
+@product_trade view=1378 page=388 group=fabrics measure=value
+img: all
+cols: 1915 1916 1917 1918
+Tissus de lin, de chanvre et de ramie;import | 230484 461595 210942 502670
+Tissus de lin, de chanvre et de ramie;export | 36700 30328 11302 81060
+Tissus de jute autres que les sacs;import | 280481 620044 1460606 1091423
+Tissus de jute autres que les sacs;export | 0 0 0 0
+Sacs de jute;import | 2053598 2459179 4912905 8450768
+Sacs de jute;export | 0 0 0 0
+Tissus de coton;import | 14134638 23548538 28583940 44125162
+Tissus de coton;export | 502195 355165 789509 336850
+Tissus de laine;import | 683953 1985707 2190227 3856760
+Tissus de laine;export | 658822 1210356 1442916 1726162
+Fez, chéchias ou bonnets rouges;import | 46750 69750 83473 61788
+Fez, chéchias ou bonnets rouges;export | 407412 417276 295452 272880
+
+@product_trade view=1379 page=389 group=fabrics measure=value
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Tissus de lin, de chanvre et de ramie;import | 330909 1534712 1416713 808420 278649 663646 347320 946428 646874
+Tissus de lin, de chanvre et de ramie;export | 4100 727465 709878 621210 375850 311300 32698 549140 290919
+Tissus de jute autres que les sacs;import | 1654451 1496625 1549423 908086 1349307 1987612 1021401 1458210 1239805
+Tissus de jute autres que les sacs;export | 0 0 0 0 0 0 0 0 0
+Sacs de jute;import | 9622361 13398045 17102865 3731108 5418391 6523588 5499762 9234799 7367280
+Sacs de jute;export | 0 0 0 0 0 0 0 0 0
+Tissus de coton;import | 49069023 54127079 87971512 123298536 76112488 74792350 31892260 82260393 57567316
+Tissus de coton;export | 722027 1967910 585600 685875 1382730 1079580 541149 1140339 840744
+Tissus de laine;import | 5356796 16407510 7288491 9181946 7101759 9990840 2814688 9994104 6404398
+Tissus de laine;export | 1925670 5634446 5909658 3671941 7867000 3148780 1392789 5246365 3319577
+Fez, chéchias ou bonnets rouges;import | 161742 185070 59780 133330 379434 156354 84700 182793 133746
+Fez, chéchias ou bonnets rouges;export | 309816 1304700 521970 2044800 3011400 3319650 340567 2040504 1190535
+
+# f1380-1381 failed checks, re-read at 1x, printed so: Tissus de jute imports 1919 (countries 2.688, TOTAL and a)
+# 3.688), 1920 (countries 2.902, TOTAL and a) 2.896), 1922 (TOTAL and countries 1.263, a) 1.262); Tissus de lin
+# exports 1916 (countries and TOTAL 89, a) 189), 1922 (countries 207 = a), TOTAL 297).
+@product_by_country view=1380 page=390 group=fabrics product="Tissus de lin, de chanvre et de ramie" flow=import unit=quintaux heading="Tissus de lin, de chanvre et de ramie (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 568 1005 366 632 885 416 551 309 382 329
+Algérie | 0 2 0 49 37 17 10 1 1 1
+Italie | 27 16 1 0 16 148 60 99 34 11
+Angleterre | 18 24 9 84 26 15 5 43 4 0
+Turquie | 0 0 0 0 0 0 0 1 0 0
+Egypte | 15 5 3 0 0 0 4 5 4 0
+Autres pays | 0 4 0 2 107 27 30 35 18 65
+TOTAL | 628 1056 379 767 1071 623 660 493 443 406
+
+@product_by_country view=1380 page=390 group=fabrics product="Tissus de jute autres que les sacs" flow=import unit=quintaux heading="Tissus de jute autres que les sacs (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 1473 3353 3770 1367 1420 2129 1639 1078 2394 2367
+Algérie | 260 17 93 55 76 144 185 99 220 187
+Angleterre | 10 48 160 35 683 293 187 27 0 1
+Autriche | 0 0 0 0 0 0 0 0 0 0
+Allemagne | 0 0 0 0 0 0 0 0 0 0
+Autres pays | 7 25 1613 478 509 336 175 59 146 1666
+TOTAL | 1750 3443 5636 1935 3688 2896 2186 1263 2760 4221
+
+@product_by_country view=1380 page=390 group=fabrics product="Sacs de jute" flow=import unit=quintaux heading="Sacs de jute (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 11802 14633 15661 15006 7012 6109 13440 8502 12319 9542
+Algérie | 153 284 334 281 179 455 783 428 744 2347
+Italie | 0 0 216 0 0 1847 22 77 215 128
+Angleterre | 65 13 1083 895 568 5896 787 208 179 710
+Indes (Cies anglais) | 6246 1433 1958 2668 5650 8778 5421 202 912 2542
+Egypte | 0 0 0 1 5146 0 0 16 0 0
+Tripoli | 33 0 31 76 14 0 13 10 4 0
+Autres pays | 200 34 554 1268 5630 1655 3356 820 1579 748
+TOTAL | 18499 16397 19837 20195 24199 24740 23822 10263 15952 16017
+
+@product_by_country view=1381 page=391 group=fabrics product="Tissus de lin, de chanvre et de ramie" flow=export unit=quintaux heading="Tissus de lin, de chanvre et de ramie (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 146 74 31 76 24 22 148 197 55 84
+Algérie | 0 1 9 22 0 211 0 8 0 6
+Italie | 0 0 0 0 0 0 0 0 53 30
+Tripoli | 0 0 0 0 0 11 0 1 1 0
+Maroc | 9 13 0 0 0 0 0 0 0 0
+Autres pays | 1 1 0 3 0 7 125 1 41 5
+TOTAL | 156 89 40 101 24 251 273 297 150 125
+
+@product_by_country view=1381 page=391 group=fabrics product="Tissus de jute autres que les sacs" flow=export unit=quintaux heading="Tissus de jute autres que les sacs (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=1381 page=391 group=fabrics product="Sacs de jute" flow=export unit=quintaux heading="Sacs de jute (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+Néant | 0 0 0 0 0 0 0 0 0 0

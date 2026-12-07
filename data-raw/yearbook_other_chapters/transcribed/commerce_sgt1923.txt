@@ -3990,3 +3990,128 @@ Belgique | 92878 0 0 0 0 0 106210 52120 25371 54333
 Allemagne | 6340 0 0 0 0 0 0 0 11940 46811
 Autres pays | 3650 0 78155 0 0 0 0 0 0 0
 TOTAL | 150450 0 126668 100507 122105 38666 160037 78120 61611 128337
+
+# ---- MÉTAUX (fers; plombs; zinc). Fers and Zinc exports printed » in every year. f868 1917 column read on
+# f868 and on the strip at the left edge of f869 (4x).
+@product_trade view=868 page=366 group=metals measure=quantity
+img: all
+cols: 1914 1915 1916 1917
+Fers;quint;import | 237004 38754 27345 14960
+Fers;quint;export | 0 0 0 0
+Plombs;quint;import | 1606 14170 827 348
+Plombs;quint;export | 46 69066 149504 187126
+Zinc;quint;import | 1228 640 11995 4156
+Zinc;quint;export | 0 0 0 0
+
+# f869: the three averages of Plombs export (quantity and value) and of Zinc import (quantity) are printed »
+# although the years are not 0 (misplaced » of the export lines); typed - (no average printed) so that they
+# are not read as zero averages. Other failing averages (years re-read at 1-4x; printed so): Plombs import
+# quantity 1914-1918 3.431 and 1914-1923 3.127 (years give 3.419, 3.121); Plombs import value 1914-1918 150.683,
+# 1919-1923 541.144, 1914-1923 345.913 (years give 150.083, 541.245, 345.664); Zinc import value 1919-1923
+# 498.823 (years give 498.824,6).
+@product_trade view=869 page=367 group=metals measure=quantity
+img: all
+cols: 1918 1919 1920 1921 1922 1923 A1914-1918 A1919-1923 A1914-1923
+Fers;import | 20860 48965 167419 159901 159832 205664 67784 148356 108070
+Fers;export | 0 0 0 0 0 0 0 0 0
+Plombs;import | 145 242 1352 2228 5566 4727 3431 2823 3127
+Plombs;export | 154446 58396 95045 152304 129054 177827 - - -
+Zinc;import | 120 1614 2826 1274 2834 2045 - - -
+Zinc;export | 0 0 0 0 0 0 0 0 0
+
+@product_trade view=868 page=366 group=metals measure=value
+img: all
+cols: 1914 1915 1916 1917
+Fers;import | 5582943 1240382 1614780 1561188
+Fers;export | 0 0 0 0
+Plombs;import | 91542 502824 83679 48327
+Plombs;export | 201540 4109098 13502165 15794785
+Zinc;import | 94129 71537 170983 95120
+Zinc;export | 0 0 0 0
+
+@product_trade view=869 page=367 group=metals measure=value
+img: all
+cols: 1918 1919 1920 1921 1922 1923 A1914-1918 A1919-1923 A1914-1923
+Fers;import | 2292571 4660835 18031432 20543808 18676657 17957664 2458372 15974079 9216226
+Fers;export | 0 0 0 0 0 0 0 0 0
+Plombs;import | 24044 63424 183410 486367 1292379 680643 150683 541144 345913
+Plombs;export | 13193100 4911780 18058550 35029920 15486480 20450105 - - -
+Zinc;import | 36861 312652 618248 392281 781995 388947 93726 498823 296275
+Zinc;export | 0 0 0 0 0 0 0 0 0
+
+# Fers imports: the box is headed 1913 1914 ... 1921 1923 (1922 missing) and its columns are those of the sgt1922
+# box (1913 TOTAL 322.037; "1921" TOTAL 159.001 where a) 1921 prints 159.901); typed under the years as printed.
+# Failing: 1920 the countries add to 168.319, TOTAL (and a)) 167.419; 1921 the countries add to 159.901 = a),
+# TOTAL prints 159.001. Re-read at 1-2x: printed so.
+@product_by_country view=868 page=366 group=metals product="Fers" flow=import unit=quintaux heading="Fers (en quintaux)"
+img: all
+cols: 1913 1914 1915 1916 1917 1918 1919 1920 1921 1923
+France | 304153 221825 25894 12022 8474 10051 33381 99696 133416 169743
+Algérie | 2810 1854 1780 1521 789 380 613 2604 622 531
+Italie | 502 936 1479 217 0 3 494 4182 404 283
+Belgique | 3724 1475 0 0 0 0 29 15032 12742 26530
+Angleterre | 9806 10627 7708 9718 2997 3278 11896 41345 3648 5858
+Allemagne | 751 19 0 0 0 0 0 26 109 102
+Autriche | 177 106 0 0 0 0 0 0 423 24
+Autres pays | 114 162 1893 3867 2700 7148 2552 5434 8537 2593
+TOTAL | 322037 237004 38754 27345 14960 20860 48965 167419 159001 205664
+
+@product_by_country view=869 page=367 group=metals product="Fers" flow=export unit=quintaux heading="Fers (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+# Plombs imports 1922: the countries add to 5.616, TOTAL (and a)) print 5.566; column re-read: printed so.
+@product_by_country view=870 page=368 group=metals product="Plombs" flow=import unit=quintaux heading="Plombs (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 952 614 557 273 107 232 1217 728 482 582
+Algérie | 0 13452 0 0 1 0 92 1 4947 4113
+Italie | 23 0 0 0 0 0 24 1 2 0
+Espagne | 245 100 270 53 35 0 18 0 12 0
+Angleterre | 300 0 0 0 0 0 0 0 0 0
+Autres pays | 86 4 0 22 2 10 1 1498 173 32
+TOTAL | 1606 14170 827 348 145 242 1352 2228 5566 4727
+
+@product_by_country view=870 page=368 group=metals product="Zinc" flow=import unit=quintaux heading="Zinc (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 1157 629 156 402 100 709 1463 1011 500 1155
+Algérie | 9 6 11836 3754 19 0 13 120 1 0
+Belgique | 52 0 0 0 0 0 142 111 1453 880
+Autres pays | 10 5 3 0 1 905 1208 32 880 10
+TOTAL | 1228 640 11995 4156 120 1614 2826 1274 2834 2045
+
+@product_by_country view=871 page=369 group=metals product="Plombs" flow=export unit=quintaux heading="Plombs (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 0 16571 43320 170287 154346 58322 95045 87396 126788 177757
+Algérie | 0 0 502 0 100 70 0 0 265 70
+Italie | 1 26062 7182 0 0 4 0 0 0 0
+Angleterre | 45 0 98500 16839 0 0 0 450 0 0
+Autres pays | 0 26433 0 0 0 0 0 64458 2001 0
+TOTAL | 46 69066 149504 187126 154446 58396 95045 152304 129054 177827
+
+@product_by_country view=871 page=369 group=metals product="Zinc" flow=export unit=quintaux heading="Zinc (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+# ---- FABRICATIONS. PRODUITS CHIMIQUES (sel marin; superphosphate de chaux). a) on f870-871, b) and c) on
+# f872-873. Sel marin import 1914: middle digit broken (6?0, read 600, which the printed average 1914-1918 2.094
+# gives exactly).
+@product_trade view=870 page=368 group=chemicals measure=quantity
+img: all
+cols: 1914 1915 1916 1917
+Sel marin;quint;import | 600 9369 0 500
+Sel marin;quint;export | 789885 309438 203389 90241
+Superphosphate de chaux;quint;import | 2540 0 0 807
+Superphosphate de chaux;quint;export | 32648 105925 175871 74630
+
+@product_trade view=871 page=369 group=chemicals measure=quantity
+img: all
+cols: 1918 1919 1920 1921 1922 1923 A1914-1918 A1919-1923 A1914-1923
+Sel marin;import | 1 0 1 14 48 5 2094 13 1053
+Sel marin;export | 91537 65331 223631 220937 360638 408083 296898 255724 276311
+Superphosphate de chaux;import | 42445 71634 102842 59552 83360 67298 9158 76937 43047
+Superphosphate de chaux;export | 220 0 0 0 10126 1314 77859 2288 40073
