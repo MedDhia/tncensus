@@ -4719,3 +4719,52 @@ Savons;import | 784898 1042748 5112661 3693731 5516928 5841655 1131108 4241545 2
 Savons;export | 289544 1543688 1967502 4884592 2971642 2978026 657054 2869090 1763072
 Ouvrages de sparterie;import | 107 0 38467 23739 210896 100789 268 74778 37523
 Ouvrages de sparterie;export | 1850592 519088 1210916 1080471 2707062 2681985 903480 1639044 1271262
+
+# Savons imports 1922: TOTAL prints 17.145; the countries and a) f891 give 17.514 (re-read: printed so).
+@product_by_country view=892 page=390 group=other_manufactures product="Savons" flow=import unit=quintaux heading="Savons (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 18239 19623 15290 6760 1748 3033 11477 10782 16455 22165
+Algérie | 2630 1268 1569 638 0 33 39 744 1049 540
+Italie | 151 73 19 86 0 164 529 6 0 0
+Angleterre | 57 55 551 1671 3941 1369 1959 1 5 73
+Autres pays | 31 6 7 0 2 2 3 193 5 8
+TOTAL | 21108 21025 17436 9155 5691 4601 14007 11726 17145 22786
+
+@product_by_country view=892 page=390 group=other_manufactures product="Ouvrages de sparterie" flow=import unit=quintaux heading="Ovrages de sparterie (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+Algérie | 31 0 5 0 0 0 31 51 16 5
+Italie | 0 0 0 7 2 0 1 1 0 146
+Autres pays | 0 0 0 0 0 0 116 24 693 202
+TOTAL | 31 0 5 7 2 0 148 76 709 353
+
+# Savons exports 1917: the countries add to 17.805, TOTAL (and a)) print 17.985; re-read: printed so.
+@product_by_country view=893 page=391 group=other_manufactures product="Savons" flow=export unit=quintaux heading="Savons (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 100 175 92 13270 3760 10909 115 192 174 95
+Algérie | 26 22 79 1074 325 4615 117 352 11 45
+Italie | 84 462 170 75 0 758 26 404 275 313
+Angleterre | 1 0 2 0 0 0 0 187 5 0
+Malte | 6591 8458 9242 3352 20 6366 2950 7106 11967 7578
+Egypte | 12 203 78 6 90 109 526 508 1499 1133
+Turquie | 8 0 0 0 0 0 0 4 0 0
+Tripoli | 2322 1982 3526 15 730 3828 2258 6707 4064 4063
+Autres pays | 35 2 0 13 67 30 417 47 15 9
+TOTAL | 9179 11304 13189 17985 4992 26615 6409 15507 18010 13236
+
+# Ouvrages de sparterie exports (re-read: printed so): 1919 TOTAL 7.409 (= the countries), a) f891 7.400;
+# 1921 the countries add to 5.203, TOTAL (and a)) 7.203.
+@product_by_country view=893 page=391 group=other_manufactures product="Ouvrages de sparterie" flow=export unit=quintaux heading="Ouvrages de sparterie (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 19799 10295 19635 16946 20400 6692 6593 3683 12545 13728
+Algérie | 418 374 548 515 268 428 790 367 464 678
+Italie | 262 193 523 113 46 129 520 621 189 153
+Angleterre | 0 0 80 0 0 0 0 0 0 0
+Malte | 29 93 99 0 0 20 47 48 1 0
+Egypte | 548 135 0 25 0 0 0 0 52 360
+Tripoli | 59 12 313 57 63 71 36 65 152 175
+Autres pays | 55 6 0 5 23 69 87 419 122 232
+TOTAL | 21170 11108 21198 17661 20800 7409 8073 7203 13525 15326
