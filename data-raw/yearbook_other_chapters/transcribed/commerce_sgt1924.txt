@@ -3616,3 +3616,603 @@ Tripoli | 10197 17442 3473 7978 9 130 644 1416 4624 7861
 Malte | 39518 43628 29080 13122 250 60810 12787 5000 7666 2520
 Autres pays | 5254 8987 458 458 310 17514 6412 73 3496 270
 TOTAL | 84055 89107 103587 73444 53016 100389 43786 10840 61108 65620
+
+# f1360-1361 failed checks, re-read at 1x-4x, printed so: Henné imports 1917 (countries 2.090, TOTAL and a)
+# 2.114), 1920 (countries 2.513 = a), TOTAL 2.512); Alfa exports 1917 (countries 16.442 with Algérie printed 72,
+# TOTAL and a) 17.095), 1918 (countries and TOTAL 20.323, a) 20.863); Henné exports 1920 (countries 1.569 = a),
+# TOTAL 1.059).
+@product_by_country view=1360 page=370 group=other_vegetal product="Liège" flow=import unit=quintaux heading="Liège (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 0 0 2 1003 0 0 5 2 225
+Algérie | 192 1357 8 0 389 0 249 392 325 53
+Italie | 0 0 0 0 0 0 0 5 0 0
+Autres pays | 25 0 1 2 1 0 2 0 0 0
+TOTAL | 217 1357 9 4 1393 0 251 402 327 278
+
+@product_by_country view=1360 page=370 group=other_vegetal product="Alfa" flow=import unit=quintaux heading="Alfa (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 0 0 0 0 0 2 0 0 0
+Tripoli | 3 0 0 0 0 0 0 11 2 0
+Algérie | 0 0 0 0 0 0 439 20 170 2
+Italie | 0 0 0 0 0 0 0 0 0 0
+Autres pays | 0 0 0 0 0 0 0 1 0 0
+TOTAL | 3 0 0 0 0 0 441 32 172 2
+
+@product_by_country view=1360 page=370 group=other_vegetal product="Henné" flow=import unit=quintaux heading="Henné (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 3 66 24 10 4 0 6 28 9 8
+Algérie | 22 0 0 0 0 9 2 17 0 1
+Tripoli | 1552 909 1796 1783 1781 2009 1832 1684 2486 2367
+Egypte | 357 902 270 265 857 495 5 269 28 356
+Autres pays | 0 0 0 0 28 0 0 22 69 15
+TOTAL | 1934 1877 2114 2058 2670 2512 1845 2020 2592 2747
+
+@product_by_country view=1361 page=371 group=other_vegetal product="Liège" flow=export unit=quintaux heading="Liège (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 10 2894 2 0 0 15572 4173 20477 13839 7036
+Algérie | 5453 21605 9986 1642 9699 21327 3313 7876 21844 39919
+Autriche | 0 0 0 0 0 0 0 0 0 0
+Belgique | 0 0 0 0 0 0 0 0 0 2480
+Italie | 524 70 215 491 219 2402 632 1 293 576
+Allemagne | 0 0 0 0 0 7791 9711 0 0 0
+Autres pays | 0 2778 0 1 35 9481 3460 18280 15867 32769
+TOTAL | 5987 27347 10203 2134 9953 56573 21289 46634 51843 82780
+
+@product_by_country view=1361 page=371 group=other_vegetal product="Alfa" flow=export unit=quintaux heading="Alfa (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 2960 358 253 4174 1694 13040 10516 8549 22819 50295
+Algérie | 1676 1237 72 1480 57 513 1330 2023 1866 5366
+Angleterre | 315830 257911 12710 12893 249219 555745 161597 191050 422556 715115
+Italie | 2794 1616 2928 1776 1619 2643 1099 3543 1271 2625
+Tripoli | 1 0 410 0 89 14 0 61 46 2
+Autres pays | 73 99 69 0 0 114 97 12 152 7561
+TOTAL | 323334 261221 17095 20323 252678 572069 174639 205238 448710 780964
+
+@product_by_country view=1361 page=371 group=other_vegetal product="Henné" flow=export unit=quintaux heading="Henné (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 156 86 15 9 6 138 73 64 63 134
+Algérie | 211 161 332 1385 1182 1376 725 694 883 1158
+Tripoli | 0 0 0 0 11 0 1 0 1 0
+Maroc | 0 0 0 0 0 0 0 0 0 0
+Malte | 40 0 0 0 0 55 0 0 0 0
+Angleterre | 0 0 0 0 0 0 0 5 0 0
+Autres pays | 0 0 0 0 0 0 0 0 5 0
+TOTAL | 407 247 347 1394 1199 1059 799 763 952 1292
+
+# f1362-1363 failed checks, re-read at 1x-3x, printed so: Écorces imports 1920 (countries 950, TOTAL and a)
+# 1.000); Fourrages imports 1920 (countries 8.954 = a), TOTAL 8.964); Vins imports 1918 (countries and TOTAL 82;
+# a) prints 588 on both views), 1924 (countries 161 with France printed "1:31", a mark between 1 and 31 that is
+# not clearly a point; TOTAL and a) 1.721); Vins exports 1924 (countries 360.250, TOTAL and a) 360.050).
+@product_by_country view=1362 page=372 group=other_vegetal product="Ecorces à tan" flow=import unit=quintaux heading="Écorces à tan (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 256 373 283 635 235 834 381 370 353 530
+Algérie | 45 58 1014 187 14 94 90 98 451 82
+Italie | 2 0 0 0 42 16 21 22 38 3
+Turquie | 0 0 0 0 2 2 10 22 0 1
+Autres pays | 0 0 0 0 19 4 2 0 61 1
+TOTAL | 303 431 1297 822 312 1000 504 512 903 617
+
+@product_by_country view=1362 page=372 group=other_vegetal product="Fourrages" flow=import unit=quintaux heading="Fourrages (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 2 16 825 15 27 0 10 16 58
+Algérie | 789 515 2015 3854 14591 8926 1421 389 6456 12907
+Italie | 0 0 0 0 55 0 0 8601 1 0
+Autres pays | 0 0 0 10 4 1 0 2673 1 0
+TOTAL | 789 517 2031 4689 14665 8964 1421 11673 6474 12965
+
+@product_by_country view=1362 page=372 group=other_vegetal product="Vins ordinaires" flow=import unit=hectolitres heading="Vins ordinaires en futailles (en hectolitres)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 205 172 52 16 528 98 1106 844 1290 131
+Algérie | 209 45 39 14 82 41 159 175 151 10
+Italie | 25 11 3 0 319 224 335 200 97 20
+Autres pays | 4 21 16 52 9 17 31 10 1 0
+TOTAL | 443 249 110 82 938 380 1631 1229 1539 1721
+
+@product_by_country view=1363 page=373 group=other_vegetal product="Ecorces à tan" flow=export unit=quintaux heading="Écorces à tan (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 144 124 0 0 0 0 700 37 0
+Algérie | 0 0 0 1980 199 0 0 515 0 95
+Italie | 13825 29803 12519 19562 11067 7983 40 22236 17638 6798
+Malte | 50 0 0 55 0 285 13453 0 60 0
+Egypte | 5184 7302 15183 7628 2470 12113 1505 7615 8233 4763
+Portugal | 0 0 0 0 0 0 0 0 3000 0
+Autres pays | 5 3 26 21 19 38 10 25 16 23
+TOTAL | 19064 37252 27852 29246 13755 20419 15008 31091 28984 11679
+
+@product_by_country view=1363 page=373 group=other_vegetal product="Fourrages" flow=export unit=quintaux heading="Fourrages (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 1999 100 0 0 120 14 0 45 0
+Algérie | 66 272 132 123 371 54 762 583 85 1219
+Italie | 0 139 0 0 1196 320 3037 247 33334 22992
+Tripoli | 4806 28955 19926 28134 3170 0 0 287 571 3276
+Autres pays | 691 10235 885 26420 70757 41721 9095 2254 3665 2690
+TOTAL | 5563 41600 21043 54677 75494 42215 12908 3371 37700 30177
+
+@product_by_country view=1363 page=373 group=other_vegetal product="Vins ordinaires" flow=export unit=hectolitres heading="Vins ordinaires en futailles (en hectolitres)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 59460 46773 86178 119892 291726 189241 143015 196349 306516 350915
+Algérie | 335 252 144 39 49 50 34 2045 2548 56
+Belgique | 0 0 0 0 236 1254 2797 3058 1589 1878
+Italie | 0 0 1 0 0 14 526 1 18 2
+Malte | 40 0 0 0 0 1 1743 2 237 6
+Egypte | 0 0 0 0 0 1 2284 247 369 35
+Autres pays | 937 812 2176 4494 4234 3202 4991 6179 4279 7358
+TOTAL | 60772 47837 88499 124425 296245 193763 155390 207881 315556 360050
+
+# ==== MATIÈRES MINÉRALES. COMBUSTIBLES MINÉRAUX (houille; huiles de pétrole raffinées; essence; huiles
+# lourdes et résidus de pétrole). a) b) and the Houille c) boxes on f1364-1365. Every export cell printed ».
+# The 1923 Houille cells of the c) import box (Angleterre, TOTAL) are printed in a smaller, different type.
+@product_trade view=1364 page=374 group=mineral_fuels measure=quantity
+img: all
+cols: 1915 1916 1917 1918
+Houille;quint;import | 1272549 1001557 724047 789805
+Houille;quint;export | 0 0 0 0
+Huiles de pétrole raffinées;hectol;import | 60198 105594 49078 64611
+Huiles de pétrole raffinées;hectol;export | 0 0 0 0
+Essence;hectol;import | 5957 21911 8305 21955
+Essence;hectol;export | 0 0 0 0
+Huiles lourdes et résidus de pétrole;quint;import | 17264 24935 19629 23122
+Huiles lourdes et résidus de pétrole;quint;export | 0 0 0 0
+
+# f1365 failing averages printed so (years re-read at 1.1x): Essence import 1915-1919 25.101 for 15.102 (1915-1924
+# then off by half); value: Houille import 1920-1924 30.309.493 for 29.709.493, Huiles de pétrole small
+# differences.
+@product_trade view=1365 page=375 group=mineral_fuels measure=quantity
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Houille;import | 1156103 1163588 1553359 1714471 2271470 2138788 988812 1768335 1378573
+Houille;export | 0 0 0 0 0 0 0 0 0
+Huiles de pétrole raffinées;import | 100667 38950 91280 139516 120251 152209 76029 108441 92235
+Huiles de pétrole raffinées;export | 0 0 0 0 0 0 0 0 0
+Essence;import | 17381 44965 48905 53591 72739 88596 25101 61759 43430
+Essence;export | 0 0 0 0 0 0 0 0 0
+Huiles lourdes et résidus de pétrole;import | 16122 30830 24475 35024 55237 54187 20214 39951 30082
+Huiles lourdes et résidus de pétrole;export | 0 0 0 0 0 0 0 0 0
+
+@product_trade view=1364 page=374 group=mineral_fuels measure=value
+img: all
+cols: 1915 1916 1917 1918
+Houille;import | 7787896 11055923 10074561 18134763
+Houille;export | 0 0 0 0
+Huiles de pétrole raffinées;import | 1004211 2330762 1839539 3225547
+Huiles de pétrole raffinées;export | 0 0 0 0
+Essence;import | 114443 905857 750088 2494382
+Essence;export | 0 0 0 0
+Huiles lourdes et résidus de pétrole;import | 493453 1426520 2026547 3146027
+Huiles lourdes et résidus de pétrole;export | 0 0 0 0
+
+@product_trade view=1365 page=375 group=mineral_fuels measure=value
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Houille;import | 20315245 17295325 40627098 44769646 19306270 26549127 13473677 30309493 21891585
+Houille;export | 0 0 0 0 0 0 0 0 0
+Huiles de pétrole raffinées;import | 4205782 1558000 8209480 6975800 5773632 4575906 2521128 5418563 3969845
+Huiles de pétrole raffinées;export | 0 0 0 0 0 0 0 0 0
+Essence;import | 1282733 2992725 7320800 6678100 4408620 6935463 1109503 5667141 3388322
+Essence;export | 0 0 0 0 0 0 0 0 0
+Huiles lourdes et résidus de pétrole;import | 2672837 5241046 2610770 3720699 5359367 5899884 1953077 4566353 3259715
+Huiles lourdes et résidus de pétrole;export | 0 0 0 0 0 0 0 0 0
+
+# Houille imports, re-read at 1x-4x, printed so: 1921 (countries 1.554.059, a) 1.553.359, TOTAL prints 1.355.359),
+# 1922 (countries 1.714.371, TOTAL and a) 1.714.471), 1923 (countries 2.271.857, a) 2.271.470, TOTAL 2.270.470),
+# 1924 (countries 2.138.778, TOTAL and a) 2.138.788).
+@product_by_country view=1364 page=374 group=mineral_fuels product="Houille" flow=import unit=quintaux heading="Houille (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 6047 4922 864 40604 131694 17897 80898 136767 41632 76382
+Algérie | 5642 6211 5578 20 103 15043 544 131756 1989 2098
+Angleterre | 1253327 989166 716339 742809 1007732 997348 1130955 1296600 2062789 2057958
+Belgique | 0 0 0 0 0 12958 26580 850 0 0
+Italie | 200 0 0 3 0 62 1783 322 132 0
+Malte | 5259 0 0 270 0 7036 584 1232 845 100
+Autres pays | 2074 1258 1266 6099 16574 113244 312715 146844 164470 2240
+TOTAL | 1272549 1001557 724047 789805 1156103 1163588 1355359 1714471 2270470 2138788
+
+@product_by_country view=1365 page=375 group=mineral_fuels product="Houille" flow=export unit=quintaux heading="Houille (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=1366 page=376 group=mineral_fuels product="Huiles de pétrole raffinées" flow=import unit=hectolitres heading="Huiles de pétrole raffinées (en hectolitres)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 7 57 109 14 219 464 13 43 271
+Russie | 0 0 0 0 0 0 0 0 0 40299
+Etats-Unis (Amérique) | 60196 105433 46909 64463 100653 38725 90568 122086 78105 109001
+Roumanie | 0 0 0 0 0 0 0 0 0 0
+Autres pays | 2 154 2112 39 0 6 248 17417 42103 2638
+TOTAL | 60198 105594 49078 64611 100667 38950 91280 139516 120251 152209
+
+@product_by_country view=1366 page=376 group=mineral_fuels product="Essence" flow=import unit=hectolitres heading="Essence (en hectolitres)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 3 1070 1948 4150 150 1 597 831 1077 1240
+Algérie | 0 0 4 485 0 1 1 0 30 45
+Etats-Unis (Amérique) | 5952 20825 5926 17156 17209 44961 48187 43283 50232 55705
+Roumanie | 0 0 0 0 0 0 0 0 0 0
+Autres pays | 2 16 427 164 22 2 120 9477 21400 31606
+TOTAL | 5957 21911 8305 21955 17381 44965 48905 53591 72739 88596
+
+# Huiles lourdes imports 1924: the countries add to 54.214, TOTAL and a) 54.187; column re-read at 1x, printed so.
+@product_by_country view=1366 page=376 group=mineral_fuels product="Huiles lourdes et résidus de pétrole" flow=import unit=quintaux heading="Huiles lourdes et résidus de pétrole (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 4648 5550 2568 3558 3101 9807 8061 8522 7161 5294
+Algérie | 0 0 0 0 2 8 129 111 1073 1702
+Angleterre | 235 237 110 126 108 163 83 47 275 985
+Autriche | 0 0 0 0 0 0 1 0 0 0
+Belgique | 0 0 0 0 0 0 56 1408 4025 3422
+Italie | 46 0 0 0 3 77 17 55 5 1
+Allemagne | 0 0 0 0 0 0 0 0 0 0
+Russie | 0 348 938 0 0 167 3 27 0 0
+Etats-Unis (Amérique) | 8492 15665 15718 19350 12888 20592 15930 23106 40704 40609
+Autres pays | 3843 3135 295 88 20 16 195 1748 1994 2201
+TOTAL | 17264 24935 19629 23122 16122 30830 24475 35024 55237 54187
+
+@product_by_country view=1367 page=377 group=mineral_fuels product="Huiles de pétrole raffinées" flow=export unit=hectolitres heading="Huiles de pétrole raffinées (en hectolitres)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=1367 page=377 group=mineral_fuels product="Essence" flow=export unit=hectolitres heading="Essence (en hectolitres)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=1367 page=377 group=mineral_fuels product="Huiles lourdes et résidus de pétrole" flow=export unit=quintaux heading="Huiles lourdes et résidus de pétrole (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+# ---- PRODUITS MINIERS (phosphates; minerai de fer; minerai de plomb; minerai de zinc). a) b) and the
+# Phosphates c) boxes on f1368-1369; the other c) boxes on f1370-1371. Unit "quint" for all lines (ditto —).
+@product_trade view=1368 page=378 group=mining measure=quantity
+img: all
+cols: 1915 1916 1917 1918
+Phosphates;quint;import | 0 0 0 0
+Phosphates;quint;export | 11140686 10347384 6124413 9380817
+Minerai de fer;quint;import | 51428 82244 11250 0
+Minerai de fer;quint;export | 2857370 4626690 5802437 5131360
+Minerai de plomb;quint;import | 60 40293 25055 36278
+Minerai de plomb;quint;export | 155765 301631 160621 100589
+Minerai de zinc;quint;import | 0 0 0 0
+Minerai de zinc;quint;export | 0 126668 100507 122105
+
+# f1369 failing averages printed so (years re-read at 1x-4x; 1918 on both views): Phosphates export 1915-1919
+# 9.857.984 for 9.657.984; Minerai de plomb import 1920-1924 28.856 for 22.856; Minerai de fer export all three
+# off by 20; Minerai de zinc export 1920-1924 off by 199. Minerai de plomb export 1920 reads 71.888 at 4x (the
+# third digit lightly inked), which its 1920-1924 average confirms.
+@product_trade view=1369 page=379 group=mining measure=quantity
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Phosphates;import | 0 0 0 0 0 0 0 0 0
+Phosphates;export | 11296619 14816561 14552390 20741311 22525713 23890157 9857984 19305226 14581605
+Minerai de fer;import | 0 15700 72306 65152 48020 56616 28985 51559 40272
+Minerai de fer;export | 2902820 4385743 2040126 6016266 7747556 8067423 4264155 5651443 4957799
+Minerai de plomb;import | 16265 50814 31364 2689 7486 21928 23590 28856 23223
+Minerai de plomb;export | 60517 71888 59976 60296 99114 151843 155826 88624 122225
+Minerai de zinc;import | 0 0 0 0 0 0 0 0 0
+Minerai de zinc;export | 38666 160037 78120 61611 128337 158247 77589 117071 97330
+
+@product_trade view=1368 page=378 group=mining measure=value
+img: all
+cols: 1915 1916 1917 1918
+Phosphates;import | 0 0 0 0
+Phosphates;export | 25623578 23798983 14086150 21575879
+Minerai de fer;import | 14850 489100 101250 0
+Minerai de fer;export | 4000318 6477366 8123412 7183904
+Minerai de plomb;import | 3282 1060812 692953 714504
+Minerai de plomb;export | 2554546 4946748 2634184 1649660
+Minerai de zinc;import | 0 0 0 0
+Minerai de zinc;export | 0 1304680 1035222 1257682
+
+# f1369 failing value averages printed so (years re-read at 1.1x): round-amount differences (Phosphates export
+# 1915-1919 +2.000, Minerai de plomb import 1915-1919 +400, plomb export 1920-1924 -2.000, zinc export 1920-1924
+# +20.000). Minerai de zinc export 1921 printed "1.953.00?": the last sort is a broken 0 or 9 (4x), typed ?.
+@product_trade view=1369 page=379 group=mining measure=value
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Phosphates;import | 0 0 0 0 0 0 0 0 0
+Phosphates;export | 25982224 125940768 98956252 114077210 135154278 143340942 22215363 123493890 72854627
+Minerai de fer;import | 0 157004 723055 651522 144059 194010 121040 373930 247485
+Minerai de fer;export | 4063948 17981546 9180567 27073197 23242668 40337115 5969790 23563019 14766405
+Minerai de plomb;import | 562643 2794784 2822820 242021 411757 2302449 607239 1714766 1161003
+Minerai de plomb;export | 992479 5032160 2279088 3497168 5451270 22776450 2555523 7805227 5180375
+Minerai de zinc;import | 0 0 0 0 0 0 0 0 0
+Minerai de zinc;export | 398260 5201202 ? 1232220 2566740 7912350 799169 3793102 2296136
+
+# Phosphates imports: the box prints no country name, a single » in the label column and » in every cell and
+# in TOTAL; transcribed as a Néant box.
+@product_by_country view=1368 page=378 group=mining product="Phosphates" flow=import unit=quintaux heading="Phosphates (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+# Phosphates exports: the TOTAL line (and France 1922-1923) is set in a smaller bold face whose 1 looks like
+# a 4; read on 1x-2x crops with that in mind: 1915 11.140.686, 1918 9.380.817, 1919 11.296.619, 1920 printed
+# 14.816.619 (a) and the countries 14.816.561), 1922 20.741.311, 1924 23.890.157.
+# Failed checks, printed so: 1920 (above); 1921 countries 14.552.340, TOTAL and a) 14.552.390; 1924 countries
+# 23.890.257, TOTAL and a) 23.890.157 (columns re-read at 1x-2x).
+@product_by_country view=1369 page=379 group=mining product="Phosphates" flow=export unit=quintaux heading="Phosphates (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 3425033 2400553 1422810 1489960 4841200 7920622 5762775 10108629 11237212 9706220
+Angleterre | 1966987 1733449 2046447 4202371 2417479 1435351 843778 1479524 1227610 1961949
+Autriche | 0 0 0 0 0 50000 27500 0 0 0
+Belgique | 0 0 0 0 66000 499960 725652 1075183 1267270 1744520
+Italie | 3989780 3697320 2259086 2808946 3352380 3681334 5226120 5625130 6200090 7201730
+Espagne | 609310 744740 163150 620480 372040 249930 463540 566440 805910 1108380
+Suède | 45720 90920 0 0 0 51950 30000 0 0 79518
+Allemagne | 0 0 0 0 0 0 531870 641050 712040 543050
+Russie | 0 0 0 0 0 0 0 0 0 0
+Hollande | 68504 267692 0 0 34000 349820 392410 538390 670100 755332
+Portugal | 579220 624630 127300 239300 180220 259380 258865 208134 284160 498970
+Danemark | 368580 788080 105620 19760 0 0 66480 128620 0 0
+Autres pays | 87552 0 0 0 33300 318214 223350 370211 121321 290588
+TOTAL | 11140686 10347384 6124413 9380817 11296619 14816619 14552390 20741311 22525713 23890157
+
+# f1370-1371 failed checks, re-read at 1x-2x, printed so: Minerai de fer imports 1920 (all countries and TOTAL »,
+# a) prints 15.700); Minerai de fer exports 1920 (countries 4.385.683, TOTAL 4.385.713, a) 4.385.743).
+@product_by_country view=1370 page=380 group=mining product="Minerai de fer" flow=import unit=quintaux heading="Minerai de fer (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 0 0 0 0 0 57306 34020 20 1010
+Algérie | 0 4658 0 0 0 0 15000 6030 48000 28680
+Italie | 0 19100 11250 0 0 0 0 0 0 0
+Autriche | 0 0 0 0 0 0 0 0 0 26
+Espagne | 51428 58486 0 0 0 0 0 25102 0 26900
+TOTAL | 51428 82244 11250 0 0 0 72306 65152 48020 56616
+
+@product_by_country view=1370 page=380 group=mining product="Minerai de plomb" flow=import unit=quintaux heading="Minerai de plomb (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 1 1020 2 6096 6 31740 3966 735 3953 11371
+Algérie | 0 39221 25008 30123 16083 12502 27273 1901 3461 10508
+Espagne | 48 51 45 59 176 72 120 51 71 49
+Autres pays | 11 1 0 0 0 6500 5 2 1 0
+TOTAL | 60 40293 25055 36278 16265 50814 31364 2689 7486 21928
+
+@product_by_country view=1370 page=380 group=mining product="Minerai de zinc" flow=import unit=quintaux heading="Minerai de zinc (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=1371 page=381 group=mining product="Minerai de fer" flow=export unit=quintaux heading="Minerai de fer (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 171600 92687 600 59000 395780 127870 164750 1036610 1032300
+Angleterre | 2744370 4137090 5621150 5130760 2843820 3947903 1658086 2199810 3918747 3695410
+Hollande | 0 0 0 0 0 0 254160 2515706 751840 2771030
+Etats-Unis (Amérique) | 113000 318000 88600 0 0 0 0 1136000 1993150 561500
+Autres pays | 0 0 0 0 0 42000 10 0 47209 7183
+TOTAL | 2857370 4626690 5802437 5131360 2902820 4385713 2040126 6016266 7747556 8067423
+
+# Minerai de plomb exports, Autres pays 1918 printed ".7" (a stray point before the 7), typed 7.
+@product_by_country view=1371 page=381 group=mining product="Minerai de plomb" flow=export unit=quintaux heading="Minerai de plomb (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 68800 57322 113286 31155 29264 25964 22753 23014 46621 46355
+Algérie | 2237 5460 0 0 0 0 0 0 2 36
+Angleterre | 0 0 0 0 0 0 0 0 0 0
+Belgique | 0 0 0 0 0 9290 3000 30750 11450 33190
+Italie | 61328 132919 47333 69427 31192 36634 5155 6132 20211 55280
+Allemagne | 0 0 0 0 0 0 2000 400 20830 16979
+Espagne | 12000 105930 0 0 0 0 27056 0 0 0
+Autriche | 0 0 0 0 0 0 0 0 0 0
+Autres pays | 11400 0 2 7 61 0 12 0 0 3
+TOTAL | 155765 301631 160621 100589 60517 71888 59976 60296 99114 151843
+
+@product_by_country view=1371 page=381 group=mining product="Minerai de zinc" flow=export unit=quintaux heading="Minerai de zinc (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 28356 58129 43502 38666 38400 26000 24300 27193 41244
+Algérie | 0 381 70 0 0 15427 0 0 0 0
+Angleterre | 0 19776 42308 78603 0 0 0 0 0 2870
+Belgique | 0 0 0 0 0 106210 52120 25371 54333 88825
+Allemagne | 0 0 0 0 0 0 0 11940 46811 25308
+Autres pays | 0 78155 0 0 0 0 0 0 0 0
+TOTAL | 0 126668 100507 122105 38666 160037 78120 61611 128337 158247
+
+# ---- MÉTAUX (fers; plombs; zinc). a) b) and the Fers c) boxes on f1372-1373. Unit "quint" (ditto —).
+@product_trade view=1372 page=382 group=metals measure=quantity
+img: all
+cols: 1915 1916 1917 1918
+Fers;quint;import | 38754 27345 14960 20860
+Fers;quint;export | 0 0 0 0
+Plombs;quint;import | 14170 827 348 145
+Plombs;quint;export | 69066 149504 187126 154446
+Zinc;quint;import | 640 11995 4156 120
+Zinc;quint;export | 0 0 0 0
+
+# f1373 failing averages printed so (years re-read at 1.1x-1.2x, 1918 on both views): Plombs import quantity
+# 1920-1924 3.545 for 3.486; values: Plombs import 1915-1919 124.459 for 144.460, Zinc import 1915-1919 135.430
+# for 137.431.
+@product_trade view=1373 page=383 group=metals measure=quantity
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Fers;import | 48965 167419 159901 159832 205664 282644 30177 195092 112634
+Fers;export | 0 0 0 0 0 0 0 0 0
+Plombs;import | 242 1352 2228 5566 4727 3555 3146 3545 3340
+Plombs;export | 58396 95045 152304 129054 177827 148176 123707 140481 132094
+Zinc;import | 1614 2826 1274 2834 2045 1944 3705 2184 2944
+Zinc;export | 0 0 0 0 0 0 0 0 0
+
+@product_trade view=1372 page=382 group=metals measure=value
+img: all
+cols: 1915 1916 1917 1918
+Fers;import | 1240382 1614780 1561188 2292571
+Fers;export | 0 0 0 0
+Plombs;import | 502824 83679 48327 24044
+Plombs;export | 4109098 13502165 15794785 13193100
+Zinc;import | 71537 170983 95120 36861
+Zinc;export | 0 0 0 0
+
+@product_trade view=1373 page=383 group=metals measure=value
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Fers;import | 4660835 18031432 20543808 18676657 17957664 25208801 2273951 20083672 11178811
+Fers;export | 0 0 0 0 0 0 0 0 0
+Plombs;import | 63424 183410 486367 1292379 680643 758973 124459 680454 402456
+Plombs;export | 4911780 18058550 35029920 15486480 20450105 37044000 10302185 25213811 17757998
+Zinc;import | 312652 618248 392281 781995 388947 714152 135430 579124 357277
+Zinc;export | 0 0 0 0 0 0 0 0 0
+
+# Failed checks, printed so: 1920 countries 168.319, TOTAL and a) 167.419; 1921 countries 159.901 = a), TOTAL
+# 159.001.
+# Fers imports c): the box heads its columns 1914, 1915, ..., 1921, 1923, 1924 (no 1922 column); the first
+# column holds 1914 figures (TOTAL 237.004). Transcribed with the columns as headed. Re-read at 1x-2x.
+@product_by_country view=1372 page=382 group=metals product="Fers" flow=import unit=quintaux heading="Fers (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1923 1924
+France | 221825 25894 12022 8474 10051 33381 99696 133416 169743 245850
+Algérie | 1854 1780 1521 789 380 613 2604 622 531 3520
+Italie | 936 1479 217 0 3 494 4182 404 283 45
+Belgique | 1475 0 0 0 0 29 15032 12742 26530 12552
+Angleterre | 10627 7708 9718 2997 3278 11896 41345 3648 5858 8009
+Allemagne | 19 0 0 0 0 0 26 109 102 0
+Autriche | 106 0 0 0 0 0 0 423 24 0
+Autres pays | 162 1893 3867 2700 7148 2552 5434 8537 2593 12668
+TOTAL | 237004 38754 27345 14960 20860 48965 167419 159001 205664 282644
+
+@product_by_country view=1373 page=383 group=metals product="Fers" flow=export unit=quintaux heading="Fers (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+# f1374 failed checks, re-read at 1x, printed so: Plombs imports 1922 (countries 5.616, TOTAL and a) 5.566); Zinc
+# imports 1924 (countries 2.944, TOTAL and a) 1.944).
+@product_by_country view=1374 page=384 group=metals product="Plombs" flow=import unit=quintaux heading="Plombs (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 614 557 273 107 232 1217 728 482 582 274
+Algérie | 13452 0 0 1 0 92 1 4947 4113 3250
+Italie | 0 0 0 0 0 24 1 2 0 0
+Espagne | 100 270 53 35 0 18 0 12 0 0
+Angleterre | 0 0 0 0 0 0 0 0 0 0
+Autres pays | 4 0 22 2 10 1 1498 173 32 31
+TOTAL | 14170 827 348 145 242 1352 2228 5566 4727 3555
+
+@product_by_country view=1374 page=384 group=metals product="Zinc" flow=import unit=quintaux heading="Zinc (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 629 156 402 100 709 1463 1011 500 1155 1907
+Algérie | 6 11836 3754 19 0 13 120 1 0 17
+Belgique | 0 0 0 0 0 142 111 1453 880 713
+Autres pays | 5 3 0 1 905 1208 32 880 10 307
+TOTAL | 640 11995 4156 120 1614 2826 1274 2834 2045 1944
+
+@product_by_country view=1375 page=385 group=metals product="Plombs" flow=export unit=quintaux heading="Plombs (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 16571 43320 170287 154346 58322 95045 87396 126788 177757 147099
+Algérie | 0 502 0 100 70 0 0 265 70 881
+Italie | 26062 7182 0 0 4 0 0 0 0 0
+Angleterre | 0 98500 16839 0 0 0 450 0 0 0
+Autres pays | 26433 0 0 0 0 0 64458 2001 0 196
+TOTAL | 69066 149504 187126 154446 58396 95045 152304 129054 177827 148176
+
+@product_by_country view=1375 page=385 group=metals product="Zinc" flow=export unit=quintaux heading="Zinc (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+# ---- FABRICATIONS. PRODUITS CHIMIQUES (sel marin; superphosphate de chaux). a) at the foot of f1374-1375,
+# b) and c) on f1376-1377. Unit "quint". Sel marin import average 1915-1919 printed "1974" (no point).
+@product_trade view=1374 page=384 group=chemicals measure=quantity
+img: all
+cols: 1915 1916 1917 1918
+Sel marin;quint;import | 9369 0 500 1
+Sel marin;quint;export | 309438 203389 90241 91537
+Superphosphate de chaux;quint;import | 0 0 807 42445
+Superphosphate de chaux;quint;export | 105925 175871 74630 220
+
+# f1375 Sel marin export averages printed so (years re-read at 1.1x-1.2x and = the c) TOTALs): 1915-1919 61.987
+# for 151.987, 1920-1924 482.926 for 480.928, 1915-1924 272.456 for 316.458.
+@product_trade view=1375 page=385 group=chemicals measure=quantity
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Sel marin;import | 0 1 14 48 5 4 1974 14 994
+Sel marin;export | 65331 223631 220937 360638 408083 1191352 61987 482926 272456
+Superphosphate de chaux;import | 71634 102842 59552 83360 67298 165705 22977 95751 59364
+Superphosphate de chaux;export | 0 0 0 10126 1314 1595 71329 2607 36968
+
+# b) Sel marin export values 1915-1922 carry the call (1) "Valeurs rectifiées"; typed as printed. Superphosphate
+# import 1918 967.500 and export 1918 1.540 read whole on f1376.
+@product_trade view=1376 page=386 group=chemicals measure=value
+img: all
+cols: 1915 1916 1917 1918
+Sel marin;import | 8103 0 385 71
+Sel marin;export | 185662 122033 58656 91537
+Superphosphate de chaux;import | 0 0 14040 967500
+Superphosphate de chaux;export | 741475 1231097 522410 1540
+
+# f1377 failing averages printed so (years re-read at 1.1x-1.2x): Sel marin export 1920-1924 5.968.192 is the
+# five-year sum, not the mean (1915-1924 3.041.644 then wrong too); Superphosphate export 1920-1924 154.025 for
+# 134.025.
+@product_trade view=1377 page=387 group=chemicals measure=value
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Sel marin;import | 0 12 168 261 150 105 1712 139 925
+Sel marin;export | 117595 559077 441874 577020 816165 3574056 115096 5968192 3041644
+Superphosphate de chaux;import | 1316740 2879548 1786560 2500800 2018943 6572124 459656 3151595 1805625
+Superphosphate de chaux;export | 0 0 0 607440 27594 35090 499304 154025 326664
+
+@product_by_country view=1376 page=386 group=chemicals product="Sel marin" flow=import unit=quintaux heading="Sel marin (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 0 0 0 0 1 14 3 5 4
+Italie | 9361 0 0 1 0 0 0 0 0 0
+Angleterre | 8 0 0 0 0 0 0 0 0 0
+Autres pays | 0 0 500 0 0 0 0 45 0 0
+TOTAL | 9369 0 500 1 0 1 14 48 5 4
+
+# Superphosphate imports, re-read at 1x, printed so: 1920 countries and TOTAL 102.841, a) 102.842; 1921 countries
+# 59.507, TOTAL and a) 59.552.
+@product_by_country view=1376 page=386 group=chemicals product="Superphosphate de chaux" flow=import unit=quintaux heading="Superphosphate de chaux (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 0 0 0 0 0 49405 14060 1 9602
+Algérie | 0 0 807 42445 71634 102841 10094 69300 67296 141103
+Belgique | 0 0 0 0 0 0 0 0 1 15000
+Italie | 0 0 0 0 0 0 8 0 0 0
+Autres pays | 0 0 0 0 0 0 0 0 0 0
+TOTAL | 0 0 807 42445 71634 102841 59552 83360 67298 165705
+
+@product_by_country view=1377 page=387 group=chemicals product="Sel marin" flow=export unit=quintaux heading="Sel marin (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 1 5 0 30489 4000 10 567 1508 135 91059
+Algérie | 16470 36750 44900 45100 50695 38129 20300 13100 12900 14500
+Autriche | 0 0 0 0 0 0 0 0 0 35000
+Norvège | 119690 49963 16140 0 0 0 0 0 0 147160
+Bulgarie | 19802 0 0 0 0 29277 0 0 0 25830
+Roumanie | 0 0 0 0 0 0 0 0 0 0
+Belgique | 0 0 0 0 0 0 0 3154 89954 106252
+Grèce | 40315 116666 29200 0 2210 4500 0 216773 111386 96455
+Suède | 0 0 0 0 0 0 0 0 0 53780
+Autres pays | 113160 5 1 15948 8426 151715 200070 126103 193708 621316
+TOTAL | 309438 203389 90241 91537 65331 223631 220937 360638 408083 1191352
+
+@product_by_country view=1377 page=387 group=chemicals product="Superphosphate de chaux" flow=export unit=quintaux heading="Superphosphate de chaux (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 24500 19550 0 0 0 0 0 0 120 60
+Algérie | 0 9950 0 0 0 0 0 0 800 1479
+Belgique | 0 0 0 0 0 0 0 0 0 0
+Italie | 5200 0 0 0 0 0 0 10123 20 50
+Angleterre | 14985 53810 39630 0 0 0 0 0 0 0
+Danemark | 40000 0 0 0 0 0 0 0 0 0
+Autres pays | 21240 92561 35000 220 0 0 0 3 374 6
+TOTAL | 105925 175871 74630 220 0 0 0 10126 1314 1595
