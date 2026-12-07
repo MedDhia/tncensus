@@ -2943,7 +2943,7 @@ Semoules en pâtes;import | 166087 197669 182401 79951
 Semoules en pâtes;export | 23019 17849 16917 17257
 Orge;import | 3206939 1902326 133676 44917
 Orge;export | 661731 17316558 4576971 1479240
-Avoine;import | 54354 1467 1472 13000
+Avoine;import | 54354 1467 1472 ?
 Avoine;export | 1399480 10439880 6039740 10930200
 Maïs;import | 7019292 2265566 268 19860
 Maïs;export | 152 4940 231610 14953
@@ -2963,7 +2963,7 @@ Pommes de terre;export | 17131 4289 4794 6227
 # Pois chiches import 1914-1923 290.174 (years give 290.075); Haricots export 1919-1923 510.441 and 1914-1923
 # 281.604 (years give 490.433, 271.601). In each pair the two averages agree with each other.
 # 1917 cells (f836, in the fold): the last digit of several is cut by the gutter (Orge import 44.917, Avoine
-# import 13.000, Orge export 1.479.240); the readings agree with the printed averages.
+# import 13.00? typed ?, Orge export 1.479.240); the readings agree with the printed averages.
 @product_trade view=837 page=335 group=cereals measure=value
 img: all
 cols: 1918 1919 1920 1921 1922 1923 A1914-1918 A1919-1923 A1914-1923
