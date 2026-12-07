@@ -2212,3 +2212,1407 @@ Minerai de zinc | 0 0 0 0 0 3451825 1303000 507420 1086660 4441250
 Sel (marin, de saline ou gemme) | 0 0 0 0 0 0 0 63080 179909 348756
 Autres marchandises | 0 0 0 0 9241 548161 687745 399575 892318 850757
 TOTAUX | 0 0 0 0 7610373 9576516 29635773 12859083 24986181 39554501
+
+# ==== Commerce des principaux produits (1915-1924) (f1320-1397): whole-nomenclature product trade tables ====
+# Format: as in commerce_sgt1922.txt (header comment before its first @product_trade section). sgt1924 repeats
+# the sgt1922 layout with the years shifted by two: a) and b) even view = lines + 1915-1918 (the 1918 column
+# touches the gutter and is read on both views), odd view = 1919-1924 + Moyenne des années 1915-1919, 1920-1924,
+# 1915-1924; c) boxes 1915-1924. Every cell typed from the sgt1924 page images (native-resolution crops, img: all).
+
+# ---- MATIÈRES ANIMALES. ANIMAUX VIVANTS (espèces chevaline; mulassière; asine; caméline; bovine; ovine;
+# caprine; volailles)
+@product_trade view=1320 page=330 group=live_animals measure=quantity
+img: all
+cols: 1915 1916 1917 1918
+Espèce chevaline;Tête;import | 18 45 47 27
+Espèce chevaline;Tête;export | 232 283 39 66
+Espèce mulassière;Tête;import | 53 46 11 9
+Espèce mulassière;Tête;export | 73 45 9 5
+Espèce asine;Tête;import | 7 3 7 1
+Espèce asine;Tête;export | 88 45 320 23
+Espèce caméline;Tête;import | 0 0 0 0
+Espèce caméline;Tête;export | 86 2 2785 0
+Espèce bovine;Tête;import | 25215 2180 216 365
+Espèce bovine;Tête;export | 22216 4578 1975 710
+Espèce ovine;Tête;import | 97819 4015 74155 53022
+Espèce ovine;Tête;export | 150091 84633 60931 3917
+Espèce caprine;Tête;import | 1054 347 1273 2808
+Espèce caprine;Tête;export | 3095 25 10 8
+Espèce porcine;Tête;import | 2 3 2 4
+Espèce porcine;Tête;export | 1795 1594 1577 604
+Volailles;Kilo;import | 20 65 185 37
+Volailles;Kilo;export | 2742 1967 4130 11674
+
+# f1321 quantity: the failing averages (chevaline, mulassière, asine, caméline, bovine, ovine, caprine export
+# and import, volailles export) are printed so: every year of these lines re-read at 1.6x on f1320-1321 (the
+# 1918 column also on the joined gutter crop); the printed averages disagree with the printed years.
+@product_trade view=1321 page=331 group=live_animals measure=quantity
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Espèce chevaline;import | 196 82 146 211 347 279 66 213 139
+Espèce chevaline;export | 1329 391 602 1511 974 1150 389 695 542
+Espèce mulassière;import | 1811 763 381 381 1078 1170 386 754 570
+Espèce mulassière;export | 143 60 80 58 66 218 55 98 76
+Espèce asine;import | 11 8 43 77 81 46 5 51 28
+Espèce asine;export | 499 57 365 491 615 591 195 424 260
+Espèce caméline;import | 0 0 0 0 0 0 0 0 0
+Espèce caméline;export | 165 33 86 870 150 88 588 246 417
+Espèce bovine;import | 147 209 2089 10782 10163 459 5625 4740 5182
+Espèce bovine;export | 1240 2760 21340 24694 26250 14747 6142 17960 12000
+Espèce ovine;import | 32630 25373 30702 20876 19227 12959 52328 21827 36578
+Espèce ovine;export | 22341 46264 6947 41843 43891 41053 64382 36000 50190
+Espèce caprine;import | 792 1029 2374 4351 2737 1070 1255 2780 2018
+Espèce caprine;export | 1 6 11 127 378 2731 628 450 539
+Espèce porcine;import | 1 12 11 9 223 865 2 224 113
+Espèce porcine;export | 2141 4508 4611 6058 5332 4719 1542 5045 3294
+Volailles;import | 24 21 250 22 114 112 66 104 85
+Volailles;export | 10716 17622 16988 15485 13710 15018 4446 15764 10105
+
+@product_trade view=1320 page=330 group=live_animals measure=value
+img: all
+cols: 1915 1916 1917 1918
+Espèce chevaline;import | 7800 39550 18600 15150
+Espèce chevaline;export | 77250 88375 13025 22200
+Espèce mulassière;import | 23700 28450 4250 2950
+Espèce mulassière;export | 29200 18000 3600 2000
+Espèce asine;import | 760 235 2100 100
+Espèce asine;export | 3520 18000 12800 920
+Espèce caméline;import | 0 0 0 0
+Espèce caméline;export | 21500 500 696250 0
+Espèce bovine;import | 3856875 604975 127600 332900
+Espèce bovine;export | 4729655 1111010 451480 147750
+Espèce ovine;import | 2133432 87942 1572922 1170834
+Espèce ovine;export | 5848614 2971092 2196087 152154
+Espèce caprine;import | 13733 4608 12730 28080
+Espèce caprine;export | 55683 432 144 144
+Espèce porcine;import | 200 400 80 800
+Espèce porcine;export | 179500 159400 157700 60400
+Volailles;import | 45 158 321 88
+Volailles;export | 5210 3737 7847 22181
+
+# f1321 value: years re-read at 1.5x-7x; the failing averages are printed so (several are plainly misprinted:
+# caprine export 1915-1919 printed 11.015.946, porcine import 1920-1924 822.370 and volailles export 1920-1924
+# 407.688 are five-year sums, mulassière export 1915-1919 printed 2.200 for 22.000). Mulassière import 1919
+# printed 2.188.23x, last digit broken off: typed ?. Porcine export 1920 1.803.200, middle 0 of 200 half broken.
+# Asine export 1915 first digit heavy, read 3 (3.520).
+@product_trade view=1321 page=331 group=live_animals measure=value
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Espèce chevaline;import | 273600 337500 1022160 1617040 2155375 1192620 70940 1364939 717939
+Espèce chevaline;export | 407476 558700 515000 803050 517100 721100 121665 622990 372327
+Espèce mulassière;import | ? 2280000 982440 1058260 1642300 1620945 449116 1516789 982952
+Espèce mulassière;export | 57200 120000 80000 58000 66000 327000 2200 130200 66200
+Espèce asine;import | 6050 6400 20360 43105 30300 19680 1849 21969 11909
+Espèce asine;export | 19960 10545 36500 98200 110700 147750 10986 80739 45862
+Espèce caméline;import | 0 0 0 0 0 0 0 0 0
+Espèce caméline;export | 41250 26400 51600 348000 75000 44000 151900 109000 125450
+Espèce bovine;import | 100260 194020 2590455 15637540 10352145 558126 1004520 5866457 3435488
+Espèce bovine;export | 279590 2066645 14560481 9634950 12845565 8181300 1343897 9457788 5400842
+Espèce ovine;import | 761606 2122018 6122680 3996460 2323050 1696476 1145147 3252137 2198642
+Espèce ovine;export | 871152 4037104 714360 2029470 2933530 4021550 2545820 2747203 2646512
+Espèce caprine;import | 8668 74315 248910 450790 167835 100466 13564 208463 111014
+Espèce caprine;export | 9 334 554 3707 15000 120675 11015946 140270 1114621
+Espèce porcine;import | 150 4800 10285 8415 137145 661725 318 822370 82446
+Espèce porcine;export | 214100 1803200 2766600 1211600 1972840 1887600 154220 2151292 1152756
+Volailles;import | 95 105 850 75 627 719 141 476 308
+Volailles;export | 20360 56390 57759 77425 95970 120144 11867 407688 46697
+
+# c) Importation et exportation par pays de provenance et de destination. Heading of each box printed across
+# the spread ("Espèce" on the even view, "Chevaline (par têtes)" on the odd view, over the export box).
+@product_by_country view=1322 page=332 group=live_animals product="Espèce chevaline" flow=import unit=têtes heading="Espèce Chevaline (par têtes)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 2 7 4 0 98 43 6 30 37 17
+Algérie | 9 22 24 25 24 27 116 152 282 216
+Italie | 3 0 0 0 0 1 15 4 1 4
+Malte | 1 1 0 0 56 2 5 25 7 26
+Autres pays | 3 15 19 2 18 9 4 0 20 16
+TOTAL | 18 45 47 27 196 82 146 211 347 279
+
+@product_by_country view=1322 page=332 group=live_animals product="Espèce mulassière" flow=import unit=têtes heading="Espèce Mulassière (par têtes)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 2 0 0 1166 202 14 0 21 0
+Algérie | 14 4 3 0 26 68 223 305 485 193
+Italie | 0 0 0 0 0 12 0 21 498 914
+Malte | 39 0 0 0 194 53 65 38 61 58
+Autres pays | 0 40 8 9 425 428 79 17 13 5
+TOTAL | 53 46 11 9 1811 763 381 381 1078 1170
+
+@product_by_country view=1322 page=332 group=live_animals product="Espèce asine" flow=import unit=têtes heading="Espèce Asine (par têtes)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 1 0 4 0 0 0 1 7 0 9
+Algérie | 2 2 2 0 1 3 29 62 30 2
+Italie | 4 0 1 0 0 0 4 0 1 4
+Malte | 0 0 0 0 1 4 3 0 2 0
+Autres pays | 0 1 0 1 9 1 6 8 48 31
+TOTAL | 7 3 7 1 11 8 43 77 81 46
+
+# 1923: the countries add to 1.004, TOTAL prints 974 (= a) quantity); every 1923 cell re-read at 2.5x, printed so.
+@product_by_country view=1323 page=333 group=live_animals product="Espèce chevaline" flow=export unit=têtes heading="Espèce Chevaline (par têtes)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 65 45 3 1 3 169 76 199 107 98
+Algérie | 19 16 6 28 65 19 4 9 47 107
+Italie | 0 1 1 0 877 93 39 46 28 20
+Malte | 142 221 29 37 383 107 445 496 519 392
+Egypte | 0 0 0 0 0 0 0 0 0 0
+Autres pays | 6 0 0 0 1 3 38 761 303 533
+TOTAL | 232 283 39 66 1329 391 602 1511 974 1150
+
+@product_by_country view=1323 page=333 group=live_animals product="Espèce mulassière" flow=export unit=têtes heading="Espèce Mulassière (par têtes)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 6 21 4 1 0 55 18 26 2 0
+Algérie | 6 3 0 2 8 0 0 1 13 174
+Italie | 0 0 0 0 119 4 0 3 7 0
+Malte | 61 21 5 2 16 1 62 28 44 33
+Egypte | 0 0 0 0 0 0 0 0 0 10
+Autres pays | 0 0 0 0 0 0 0 0 0 1
+TOTAL | 73 45 9 5 143 60 80 58 66 218
+
+@product_by_country view=1323 page=333 group=live_animals product="Espèce asine" flow=export unit=têtes heading="Espèce Asine (par têtes)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 2 0 304 1 2 2 15 4 7 84
+Algérie | 2 0 1 0 1 6 1 15 10 19
+Italie | 1 0 0 0 63 4 6 72 33 10
+Malte | 82 45 15 21 433 45 341 351 556 477
+Autres pays | 1 0 0 1 0 0 2 49 9 1
+TOTAL | 88 45 320 23 499 57 365 491 615 591
+
+@product_by_country view=1324 page=334 group=live_animals product="Espèce caméline" flow=import unit=têtes heading="Espèce Cameline (par têtes)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=1324 page=334 group=live_animals product="Espèce bovine" flow=import unit=têtes heading="Espèce Bovine (par têtes)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 57 64 56 88 45 148 190 293 292 407
+Algérie | 25158 2116 158 277 102 61 1895 10489 9865 52
+Italie | 0 0 0 0 0 0 0 0 0 0
+Autres pays | 0 0 2 0 0 0 4 0 6 0
+TOTAL | 25215 2180 216 365 147 209 2089 10782 10163 459
+
+# 1921: the countries add to 30.704, TOTAL and a) print 30.702; the 1921 column re-read at 1x-2x, France prints 2
+# (clear), printed so (the same misprint as sgt1922, which PT_MISPRINTS flags on France).
+@product_by_country view=1324 page=334 group=live_animals product="Espèce ovine" flow=import unit=têtes heading="Espèce Ovine (par têtes)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 5 17 0 9 37 2 2 0 12
+Algérie | 97802 3170 74138 53022 32621 22643 30134 16569 15511 9089
+Italie | 0 0 0 0 0 0 0 0 0 0
+Malte | 0 0 0 0 0 0 8 0 0 0
+Autres pays | 17 840 0 0 0 2693 560 4305 3716 3858
+TOTAL | 97819 4015 74155 53022 32630 25373 30702 20876 19227 12959
+
+@product_by_country view=1325 page=335 group=live_animals product="Espèce caméline" flow=export unit=têtes heading="Espèce Cameline (par têtes)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 9 0 0 0 0 0 0 6 2 6
+Algérie | 0 0 0 0 0 0 0 2 1 0
+Tripoli | 77 2 0 0 165 33 84 817 28 37
+Egypte | 0 0 2785 0 0 0 0 34 119 0
+Autres pays | 0 0 0 0 0 0 2 11 0 45
+TOTAL | 86 2 2785 0 165 33 86 870 150 88
+
+@product_by_country view=1325 page=335 group=live_animals product="Espèce bovine" flow=export unit=têtes heading="Espèce Bovine (par têtes)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 7421 4003 400 0 322 1503 94 2053 2361 627
+Algérie | 0 0 1 10 0 60 0 131 1768 2862
+Italie | 2060 0 0 0 100 1126 12383 11344 6589 502
+Autres pays | 12735 575 1574 700 818 71 8863 11166 15532 10756
+TOTAL | 22216 4578 1975 710 1240 2760 21340 24694 26250 14747
+
+@product_by_country view=1325 page=335 group=live_animals product="Espèce ovine" flow=export unit=têtes heading="Espèce Ovine (par têtes)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 147139 83907 59004 2112 21014 45996 6786 38060 36182 11439
+Algérie | 0 220 48 36 0 0 0 3421 7560 29360
+Italie | 0 0 0 0 0 0 0 0 0 0
+Malte | 0 0 0 891 0 0 2 0 0 6
+Autres pays | 2952 506 1879 878 1327 268 159 362 149 248
+TOTAL | 150091 84633 60931 3917 22341 46264 6947 41843 43891 41053
+
+@product_by_country view=1326 page=336 group=live_animals product="Espèce caprine" flow=import unit=têtes heading="Espèce Caprine (par têtes)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 0 0 0 0 0 0 1 0 0
+Algérie | 1040 135 1273 2808 792 927 2127 3094 605 740
+Italie | 0 0 0 0 0 0 0 0 0 0
+Malte | 0 0 0 0 0 0 0 0 0 0
+Autres pays | 14 212 0 0 0 102 247 1256 2132 330
+TOTAL | 1054 347 1273 2808 792 1029 2374 4351 2737 1070
+
+@product_by_country view=1326 page=336 group=live_animals product="Espèce porcine" flow=import unit=têtes heading="Espèce Porcine (par têtes)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 0 0 0 0 11 4 0 4 6
+Algérie | 2 3 2 3 0 1 7 9 219 859
+Italie | 0 0 0 0 0 0 0 0 0 0
+Autres pays | 0 0 0 1 1 0 0 0 0 0
+TOTAL | 2 3 2 4 1 12 11 9 223 865
+
+# 1920: every country and the TOTAL print » while a) prints 21; 1922: the countries and TOTAL give 32 while a)
+# prints 22 (a) re-read at 1.6x on f1321). Printed so.
+@product_by_country view=1326 page=336 group=live_animals product="Volailles" flow=import unit=kilog. heading="Volailles (en kilog.)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 3 0 115 3 2 0 75 18 30 75
+Angleterre | 0 0 70 0 22 0 0 0 29 0
+Italie | 6 20 0 0 0 0 0 0 0 0
+Malte | 7 4 0 0 0 0 0 0 0 14
+Autres pays | 4 41 0 34 0 0 175 14 55 23
+TOTAL | 20 65 185 37 24 0 250 32 114 112
+
+@product_by_country view=1327 page=337 group=live_animals product="Espèce caprine" flow=export unit=têtes heading="Espèce Caprine (par têtes)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 2928 0 3 1 0 0 9 62 35 7
+Algérie | 0 1 2 7 0 3 0 64 337 2724
+Italie | 0 0 1 0 0 0 0 0 0 0
+Autres pays | 167 24 4 0 1 3 2 1 6 0
+TOTAL | 3095 25 10 8 1 6 11 127 378 2731
+
+@product_by_country view=1327 page=337 group=live_animals product="Espèce porcine" flow=export unit=têtes heading="Espèce Porcine (par têtes)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 864 798 0 0 1480 4267 3513 3293 4829 2541
+Algérie | 96 244 1382 0 0 0 150 944 0 208
+Italie | 0 0 0 0 0 0 0 270 0 821
+Malte | 833 548 193 449 643 226 870 1526 492 1142
+Autres pays | 2 4 2 155 18 15 78 25 11 7
+TOTAL | 1795 1594 1577 604 2141 4508 4611 6058 5332 4719
+
+@product_by_country view=1327 page=337 group=live_animals product="Volailles" flow=export unit=kilog. heading="Volailles (en kilog.)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 0 50 0 0 0 85 25 174 79
+Algérie | 0 7 5 2 0 0 40 30 0 0
+Italie | 0 0 0 0 0 0 0 0 9 4
+Malte | 0 0 0 0 0 0 0 0 2 4
+Autres pays | 2742 1960 4075 11672 10716 17622 16863 15430 13525 14931
+TOTAL | 2742 1967 4130 11674 10716 17622 16988 15485 13710 15018
+
+# ---- DÉPOUILLES D'ANIMAUX (Peaux brutes; laines; soies). a), b) and the first c) box on one spread.
+# a) Peaux brutes import 1916: printed "38" (re-read at 4x; nothing after the 8, a digit apparently lost, as in
+# sgt1922); typed as printed, the c) TOTAL (f1328) prints 384.
+@product_trade view=1328 page=338 group=animal_spoils measure=quantity
+img: all
+cols: 1915 1916 1917 1918
+Peaux brutes;Quint;import | 422 38 461 234
+Peaux brutes;Quint;export | 19970 19572 15319 16266
+Laines;Quint;import | 1486 399 314 536
+Laines;Quint;export | 21124 11434 7967 1838
+Soies;Quint;import | 573 610 463 478
+Soies;Quint;export | 79 43 35 41
+
+# f1329 failing averages (Peaux brutes export 1915-1919 and 1915-1924, Laines export 1915-1919) are printed so:
+# the years re-read at 1x-2x and equal to the c) TOTALs where boxes exist.
+@product_trade view=1329 page=339 group=animal_spoils measure=quantity
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Peaux brutes;import | 572 501 740 933 1371 1294 345 968 657
+Peaux brutes;export | 19872 12525 15570 18012 22326 20178 18000 17722 17860
+Laines;import | 1962 1905 1448 1872 2116 3011 940 2070 1505
+Laines;export | 2535 1601 2704 5103 9835 6918 8930 5232 7106
+Soies;import | 774 531 557 510 657 426 580 536 558
+Soies;export | 78 77 29 21 17 10 55 31 43
+
+# b) Soies export 1915: printed "23.5356" (re-read at 4x, six digits with the point after the second); typed as
+# the digits print, 235356.
+@product_trade view=1328 page=338 group=animal_spoils measure=value
+img: all
+cols: 1915 1916 1917 1918
+Peaux brutes;import | 90564 47937 95768 190570
+Peaux brutes;export | 3857521 3870662 2997908 3119346
+Laines;import | 210182 72316 83197 271657
+Laines;export | 3368346 1776355 1068474 243246
+Soies;import | 899565 1209412 1491501 244955
+Soies;export | 235356 138336 113056 132576
+
+# f1329 failing value averages are printed so: Peaux brutes export and Laines export years re-read at 2x (Laines
+# export 1920-1924 printed 2.406.212 for 2.806.212 given by the years); Peaux brutes import 1915-1924 off by 9.
+@product_trade view=1329 page=339 group=animal_spoils measure=value
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Peaux brutes;import | 289435 440675 780744 883000 839217 943433 142855 777414 460125
+Peaux brutes;export | 3914271 10830573 9666477 4859733 9469283 10244551 3551742 9013928 6282885
+Laines;import | 647370 3550529 2977930 3303000 1537522 3515312 256944 2976859 1616902
+Laines;export | 334192 842019 1713395 1795577 4937189 4742880 1358526 2406212 1882369
+Soies;import | 3650891 6808876 6298163 12468738 11815943 10958428 1499265 9670030 5584648
+Soies;export | 250432 919920 710125 264125 214125 137670 173951 449193 311572
+
+@product_by_country view=1328 page=338 group=animal_spoils product="Peaux brutes" flow=import unit=quintaux heading="Peaux brutes (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 19 161 244 7 321 314 202 229 442 399
+Algérie | 158 109 184 227 82 87 524 450 522 346
+Tripoli | 0 0 0 0 0 8 4 0 0 414
+Indes (Comptoirs Anglais) | 39 114 29 0 0 47 10 186 0 98
+Autres pays | 206 0 4 0 169 45 0 68 407 37
+TOTAL | 422 384 461 234 572 501 740 933 1371 1294
+
+# Algérie 1916 printed 113 with an ink blot before the first 1 (re-read at 2x). 1923: the countries add to 22.266,
+# TOTAL and a) print 22.326; the 1923 column re-read at 2x, printed so.
+@product_by_country view=1329 page=339 group=animal_spoils product="Peaux brutes" flow=export unit=quintaux heading="Peaux brutes (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 14612 14162 14676 15545 13311 10661 8873 11440 14604 15084
+Algérie | 1026 113 622 233 2498 884 994 1907 2694 3279
+Italie | 3870 5070 0 477 2611 224 3140 3085 3708 0
+Autres pays | 462 227 21 11 1452 756 2563 1580 1260 1815
+TOTAL | 19970 19572 15319 16266 19872 12525 15570 18012 22326 20178
+
+@product_by_country view=1330 page=340 group=animal_spoils product="Laines" flow=import unit=quintaux heading="Laines (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 271 118 197 286 996 639 380 1108 520 760
+Algérie | 1148 192 117 236 943 983 564 270 428 229
+Espagne | 4 0 0 14 0 50 108 264 10 15
+Tripoli | 0 89 0 0 0 56 1 115 622 1409
+Autres pays | 63 0 0 0 23 177 395 115 536 598
+TOTAL | 1486 399 314 536 1962 1905 1448 1872 2116 3011
+
+# 1921: the countries and TOTAL print 257, a) prints 557 (both re-read at 2x); printed so.
+@product_by_country view=1330 page=340 group=animal_spoils product="Soies" flow=import unit=quintaux heading="Soies (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 231 320 249 204 475 254 151 194 317 90
+Italie | 203 255 92 192 173 209 63 220 260 246
+Chine | 134 32 121 80 126 51 1 64 70 90
+Japon | 2 0 0 2 0 0 0 4 1 0
+Colonies françaises | 0 3 0 0 0 0 2 0 9 0
+Autres pays | 3 0 1 0 0 17 40 28 0 0
+TOTAL | 573 610 463 478 774 531 257 510 657 426
+
+@product_by_country view=1331 page=341 group=animal_spoils product="Laines" flow=export unit=quintaux heading="Laines (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 8013 11434 7967 1838 2151 1171 1326 3956 7682 5483
+Algérie | 43 0 0 0 65 120 42 474 1098 1162
+Tripoli | 0 0 0 0 0 0 52 9 0 0
+Italie | 13068 0 0 0 319 309 1100 345 519 95
+Autres pays | 0 0 0 0 0 1 184 319 536 178
+TOTAL | 21124 11434 7967 1838 2535 1601 2704 5103 9835 6918
+
+@product_by_country view=1331 page=341 group=animal_spoils product="Soies" flow=export unit=quintaux heading="Soies (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 34 20 15 6 17 20 13 11 15 3
+Italie | 0 0 0 0 0 0 4 0 0 0
+Autres pays | 45 23 20 35 61 57 12 10 2 7
+TOTAL | 79 43 35 41 78 77 29 21 17 10
+
+# ---- PRODUITS ANIMAUX (cire; œufs; beurre). a) and b) below the last Dépouilles boxes on f1330-1331, their
+# c) boxes on f1332-1333.
+# Œufs export 1918 14.600: the last digit, in the fold, is a broken 0 that looks like 6 on both views (re-read at
+# 3x); 0 gives the printed average 1915-1919 (16.882).
+@product_trade view=1330 page=340 group=animal_products measure=quantity
+img: all
+cols: 1915 1916 1917 1918
+Cire;Kilo;import | 79 372 88 48
+Cire;Kilo;export | 65675 113319 77091 23371
+Œufs;Kilo;import | 273 4860 118 42
+Œufs;Kilo;export | 3718 47230 5291 14600
+Beurre;Quint;import | 1844 1372 651 489
+Beurre;Quint;export | 163 275 32 18
+
+# f1331 failing averages printed so (years re-read at 1x-1.6x): Œufs export 1920-1924 24.655 and 1915-1924 20.369
+# for 24.855 / 20.869, Beurre export 1920-1924 55 for 43.8; Œufs import 1920-1924 off by 2.
+@product_trade view=1331 page=341 group=animal_products measure=quantity
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Cire;import | 188 49719 264 307 1095 2169 155 10711 5433
+Cire;export | 59188 50447 68191 75477 53660 51481 67728 59851 63790
+Œufs;import | 140 404 96 879 977 382 1086 550 818
+Œufs;export | 13572 29129 29105 22611 23773 19659 16882 24655 20369
+Beurre;import | 390 864 1158 1668 1833 2076 949 1520 1234
+Beurre;export | 5 12 11 71 99 26 98 55 77
+
+@product_trade view=1330 page=340 group=animal_products measure=value
+img: all
+cols: 1915 1916 1917 1918
+Cire;import | 102 1434 239 217
+Cire;export | 210160 362621 252541 74787
+Œufs;import | 234 4930 152 239
+Œufs;export | 5949 75568 8466 23360
+Beurre;import | 567904 545868 396322 463364
+Beurre;export | 45676 49590 9086 5026
+
+# f1331 failing value averages printed so (years re-read): Cire export 1920-1924 330.581 for 350.581, Beurre
+# import 1915-1919 593.075 for 473.075 and 1920-1924 1.974.274 for 1.574.274; Cire import 1915-1919 660 for 640.6;
+# others off by a few francs.
+@product_trade view=1331 page=341 group=animal_products measure=value
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Cire;import | 1211 323173 1568 1827 4708 18979 660 70051 35352
+Cire;export | 189402 310429 436423 377385 268300 360367 217902 330581 274242
+Œufs;import | 398 2262 696 5744 6389 2292 1191 3477 2334
+Œufs;export | 21715 163122 232840 90944 106978 98295 27010 138440 82725
+Beurre;import | 391919 1026758 1345758 1931903 1490783 2076169 593075 1974274 1083678
+Beurre;export | 1434 12971 10740 70820 123437 33025 22162 50199 36181
+
+# Mismatches with a), re-read at 1x-2x, printed so: Beurre imports 1921 TOTAL 1.159 (= the countries; a) prints
+# 1.158); Cire exports 1917 TOTAL 78.919 (= the countries; a) prints 77.091, the France line alone); Beurre
+# exports 1922 TOTAL 7.082 (= the countries; a) prints 71 quintals for 70.820 francs). Œufs exports 1923 Autres
+# pays 23.758 with TOTAL 23.773 and 1924 18.734 + 900 + 25 = 19.659: the sums close.
+# c) of PRODUITS ANIMAUX (f1332-1333). The Cire import box heads its 1923 column "1933" (misprint).
+@product_by_country view=1332 page=342 group=animal_products product="Cire" flow=import unit=kilog. heading="Cire (en kilog.)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 30 20 53 15 188 206 116 103 440 268
+Algérie | 49 25 35 33 0 49513 142 204 655 1901
+Autres pays | 0 327 0 0 0 0 6 0 0 0
+TOTAL | 79 372 88 48 188 49719 264 307 1095 2169
+
+@product_by_country view=1332 page=342 group=animal_products product="Œufs" flow=import unit=kilog. heading="Œufs (en kilog.)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 0 0 0 10 0 45 4 15 35
+Algérie | 167 169 118 42 130 111 51 176 210 347
+Malte | 0 0 0 0 0 0 0 0 0 0
+Tripoli | 105 4691 0 0 0 0 0 0 0 0
+Autres pays | 1 0 0 0 0 293 0 699 752 0
+TOTAL | 273 4860 118 42 140 404 96 879 977 382
+
+@product_by_country view=1332 page=342 group=animal_products product="Beurre" flow=import unit=quintaux heading="Beurre (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 1693 1329 632 468 362 793 1094 1450 1702 1978
+Algérie | 23 33 10 19 21 25 34 39 71 54
+Italie | 121 3 0 0 0 2 0 24 17 1
+Tripoli | 0 3 0 0 0 30 8 28 6 4
+Autres pays | 7 4 9 2 7 14 23 127 37 39
+TOTAL | 1844 1372 651 489 390 864 1159 1668 1833 2076
+
+@product_by_country view=1333 page=343 group=animal_products product="Cire" flow=export unit=kilog. heading="Cire (en kilog.)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 59494 107221 77091 19989 52282 39859 54839 64990 51660 46577
+Algérie | 0 0 0 0 935 145 0 4722 0 3075
+Belgique | 0 0 0 0 0 0 0 0 0 0
+Italie | 930 2175 0 0 2201 412 10218 0 2000 1081
+Malte | 472 682 0 200 102 2450 3134 0 0 748
+Allemagne | 0 0 0 0 0 0 0 1987 0 0
+Tripoli | 0 0 0 0 10 0 0 0 0 0
+Roumanie | 0 0 0 0 0 0 0 0 0 0
+Autres pays | 4779 3241 1828 3182 3658 7581 0 3778 0 0
+TOTAL | 65675 113319 78919 23371 59188 50447 68191 75477 53660 51481
+
+@product_by_country view=1333 page=343 group=animal_products product="Œufs" flow=export unit=kilog. heading="Œufs (en kilog.)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 0 0 0 0 0 0 0 0 0
+Algérie | 0 6 0 0 0 0 0 0 0 900
+Italie | 0 0 0 0 0 0 0 0 15 25
+Malte | 0 0 0 0 0 0 0 0 0 0
+Autres pays | 3718 47224 5291 14600 13572 29129 29105 22611 23758 18734
+TOTAL | 3718 47230 5291 14600 13572 29129 29105 22611 23773 19659
+
+@product_by_country view=1333 page=343 group=animal_products product="Beurre" flow=export unit=quintaux heading="Beurre (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 0 0 9 0 0 0 0 4 2
+Algérie | 0 1 29 0 0 0 1 3814 2 3
+Turquie | 0 0 0 0 0 0 0 0 0 0
+Egypte | 122 115 0 0 0 0 0 3032 82 17
+Autres pays | 41 159 3 9 5 12 10 236 11 4
+TOTAL | 163 275 32 18 5 12 11 7082 99 26
+
+# ---- PÊCHES (poissons frais; poissons secs, salés ou fumés; poissons conservés, marinés ou autrement
+# préparés; éponges). Unit printed "Kilos" for all lines.
+@product_trade view=1334 page=344 group=fisheries measure=quantity
+img: all
+cols: 1915 1916 1917 1918
+Poissons frais;Kilos;import | 42676 110140 74210 107908
+Poissons frais;Kilos;export | 39185 99498 44362 39024
+Poissons secs, salés ou fumés;Kilos;import | 256301 213222 222207 205762
+Poissons secs, salés ou fumés;Kilos;export | 412952 262026 177169 214197
+Poissons conservés, marinés ou autrement préparés (y compris les thons et boutargues);Kilos;import | 123401 276034 53165 156965
+Poissons conservés, marinés ou autrement préparés (y compris les thons et boutargues);Kilos;export | 930117 376689 370340 250100
+Eponges (y compris les colis postaux);Kilos;import | 14967 3678 890 3314
+Eponges (y compris les colis postaux);Kilos;export | 139814 150771 89508 34099
+
+# f1335 failing averages printed so: years re-read at 1x-2x and equal to the c) TOTALs where boxes exist
+# (f1334-1337). Several 1920-1924 averages are off by round amounts (Poissons frais import 238.527 for 198.527,
+# export 555.236 for 255.234; Poissons secs import 638.995 for 438.995), the 1915-1924 averages then off by half.
+@product_trade view=1335 page=345 group=fisheries measure=quantity
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Poissons frais;import | 142073 243094 177751 150420 214614 206758 95402 238527 166965
+Poissons frais;export | 188159 150306 320791 230188 292816 282069 82046 555236 268641
+Poissons secs, salés ou fumés;import | 370178 398860 503563 469278 409006 414268 253534 638995 446270
+Poissons secs, salés ou fumés;export | 265467 572970 262507 147010 142880 780217 266362 381117 323740
+Poissons conservés, marinés ou autrement préparés (y compris les thons et boutargues);import | 138128 320269 236657 292295 363328 300154 149539 302541 226040
+Poissons conservés, marinés ou autrement préparés (y compris les thons et boutargues);export | 544863 529379 625995 535773 525765 697840 494422 582950 538686
+Eponges (y compris les colis postaux);import | 16823 31305 39635 76752 45923 43802 7934 49484 28659
+Eponges (y compris les colis postaux);export | 162124 162923 214162 218699 192916 179815 115283 193705 154494
+
+@product_trade view=1334 page=344 group=fisheries measure=value
+img: all
+cols: 1915 1916 1917 1918
+Poissons frais;import | 14383 56012 67939 106812
+Poissons frais;export | 39185 99498 44362 39024
+Poissons secs, salés ou fumés;import | 256301 213222 232701 303116
+Poissons secs, salés ou fumés;export | 410690 244064 184202 192777
+Poissons conservés, marinés ou autrement préparés (y compris les thons et boutargues);import | 173613 471609 141101 722331
+Poissons conservés, marinés ou autrement préparés (y compris les thons et boutargues);export | 2323132 936497 917916 616364
+Eponges (y compris les colis postaux);import | 373867 48949 14712 43760
+Eponges (y compris les colis postaux);export | 3638854 3624779 2201148 831267
+
+# f1335 failing value averages printed so (years re-read at 1x-2x): round-amount misprints (Poissons frais import
+# 1920-1924 726.148 for 746.148, Éponges export 1920-1924 11.695.750 for 11.715.750, Poissons conservés export
+# 1915-1919 1.263.845 for 1.227.845) and small differences on Poissons conservés import and Éponges import.
+@product_trade view=1335 page=345 group=fisheries measure=value
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Poissons frais;import | 180757 850829 675454 571596 858309 774552 85181 726148 405665
+Poissons frais;export | 243033 605333 1389174 884715 1350997 1269310 93020 1099906 596463
+Poissons secs, salés ou fumés;import | 679913 1418420 1622589 1531113 1269339 1227473 337051 1413787 875419
+Poissons secs, salés ou fumés;export | 238921 143225 577515 294020 428640 2730700 254131 834820 544475
+Poissons conservés, marinés ou autrement préparés (y compris les thons et boutargues);import | 620249 1611883 1144907 1359379 1617224 1531119 425661 1452902 939282
+Poissons conservés, marinés ou autrement préparés (y compris les thons et boutargues);export | 1345318 3698888 4006775 4793724 6288770 7416260 1263845 5240884 3252365
+Eponges (y compris les colis postaux);import | 660123 4060029 6065990 8952656 3162658 2953855 229082 5034638 2631855
+Eponges (y compris les colis postaux);export | 4016276 6408214 8496228 26082110 8632200 8960000 2862465 11695750 7279108
+
+@product_by_country view=1334 page=344 group=fisheries product="Poissons frais" flow=import unit=kilog. heading="Poissons frais (en kilog.)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 0 2 1 0 0 0 0 31 385
+Algérie | 42608 110125 74208 107907 142073 243094 177751 150195 214485 205319
+Italie | 68 15 0 0 0 0 0 225 0 0
+Tripoli | 0 0 0 0 0 0 0 0 0 0
+Autres pays | 0 0 0 0 0 0 0 0 98 1054
+TOTAL | 42676 110140 74210 107908 142073 243094 177751 150420 214614 206758
+
+# Tripoli 1916: printed 3?5, the middle digit raised and only its top half inked (3, 8 or 2?), typed ?. 1919: the
+# countries add to 188.209, TOTAL (and a)) print 188.159; column re-read at 2x, printed so.
+@product_by_country view=1335 page=345 group=fisheries product="Poissons frais" flow=export unit=kilog. heading="Poissons frais (en kilog.)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 9091 4453 13443 1481 16897 19954 33235 8331 5197 1380
+Algérie | 80 0 0 0 0 0 0 0 904 470
+Italie | 29441 44069 29066 23545 61993 30876 77716 118430 133886 260290
+Malte | 0 0 0 0 0 0 4455 0 0 0
+Tripoli | 541 ? 0 0 0 0 0 0 0 0
+Autres pays | 32 50591 1853 13998 109319 99476 205385 103427 152829 19929
+TOTAL | 39185 99498 44362 39024 188159 150306 320791 230188 292816 282069
+
+# f1336-1337 failed checks, the columns re-read at 1.1x-3x, printed so: Poissons secs imports 1924 (countries
+# 414.068, TOTAL and a) 414.268); Poissons conservés imports 1916 (countries 276.029, TOTAL 276.034), 1917
+# (countries 53.165 = a); TOTAL 53.135), 1920 (countries and TOTAL 230.269; a) prints 320.269); Poissons secs
+# exports 1924 (countries 760.217, a) 780.217; the TOTAL prints 697.940, the Poissons conservés export TOTAL of
+# the box below); Poissons conservés exports 1924 (countries and TOTAL 697.940, a) 697.840); Éponges exports 1915
+# (countries 139.147, TOTAL and a) 139.814), 1917 (countries 89.511, TOTAL 89.508), 1924 (countries 179.815 = a),
+# TOTAL prints 111.518).
+@product_by_country view=1336 page=346 group=fisheries product="Poissons secs, salés ou fumés" flow=import unit=kilog. heading="Poissons secs, salés ou fumés (en kilog.)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 95505 70545 32636 32677 81534 192956 263806 238420 240410 248170
+Algérie | 19251 35481 154875 130404 210767 73634 64734 40455 41169 39351
+Angleterre | 49318 25236 6564 10228 42042 70116 58248 29496 13728 16541
+Italie | 77675 39215 8270 0 27357 39804 56998 86786 54027 58970
+Malte | 7478 0 0 26030 6015 15850 29761 17327 12482 2663
+Etats-Unis | 0 0 0 243 0 289 33 1459 0 1208
+Espagne | 6314 16756 19770 0 1973 1642 4475 14508 33287 0
+Portugal | 720 25989 0 0 0 2525 14187 21156 11610 25338
+Autres pays | 40 0 92 6180 490 2044 11321 19671 2293 21827
+TOTAL | 256301 213222 222207 205762 370178 398860 503563 469278 409006 414268
+
+@product_by_country view=1336 page=346 group=fisheries product="Poissons conservés, marinés ou autrement préparés (y compris les thons et boutargues)" flow=import unit=kilog. heading="Poissons conservés, marinés ou autrement préparés (y compris les thons et boutargues) (en kilog.)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 33528 39589 8633 33378 35688 107726 69121 41351 53496 62190
+Algérie | 746 690 4464 18024 7619 19197 5933 5853 11760 17173
+Angleterre | 9788 14933 695 1754 13692 21828 5387 9825 7412 8348
+Italie | 25460 30599 2860 0 2025 1069 6955 58745 45083 41369
+Espagne | 20054 56010 30726 81734 35216 12941 31480 30166 23582 19991
+Portugal | 12574 128703 5759 21288 29125 56339 114274 137307 211159 131576
+Malte | 232 0 0 0 247 0 55 214 977 0
+Norvège | 19576 0 0 0 0 232 0 246 1207 3322
+Etats-Unis | 213 3123 0 0 222 4904 281 6739 2012 7985
+Autres pays | 1230 2382 28 787 14294 6033 3171 1849 6640 8200
+TOTAL | 123401 276034 53135 156965 138128 230269 236657 292295 363328 300154
+
+@product_by_country view=1336 page=346 group=fisheries product="Eponges (y compris les colis postaux)" flow=import unit=kilog. heading="Éponges (y compris les colis postaux) (en kilog.)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 2276 163 54 883 633 587 64 159 1272 257
+Algérie | 0 16 0 0 0 0 0 1 0 0
+Autriche | 0 0 0 0 0 0 0 0 0 0
+Italie | 1045 0 302 191 80 2864 2480 3249 10104 8104
+Grèce | 0 700 0 0 0 0 0 0 0 1067
+Malte | 0 0 0 0 0 0 0 0 0 0
+Tripoli | 1057 365 0 2240 15069 21959 31876 67020 27033 9720
+Autres pays | 10589 2434 534 0 1041 5895 5215 6323 7514 24654
+TOTAL | 14967 3678 890 3314 16823 31305 39635 76752 45923 43802
+
+@product_by_country view=1337 page=347 group=fisheries product="Poissons secs, salés ou fumés" flow=export unit=kilog. heading="Poissons secs, salés ou fumés (en kilog.)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 136 84 15255 0 0 768 0 6258 1683 610
+Algérie | 344 240 118 20 0 299 2971 14685 1074 2407
+Italie | 325529 210500 57375 142781 221463 505403 244481 119030 135585 749343
+Malte | 15910 34646 74200 22450 39936 51149 7920 5157 2150 1914
+Grèce | 61439 8639 10841 0 0 9915 432 95 0 2418
+Tripoli | 4568 1988 2724 44840 1634 2981 1065 350 524 48
+Etats-Unis | 3442 5042 11940 0 0 0 0 0 0 0
+Autres pays | 1584 887 4716 4106 2434 2455 5638 1435 1864 3477
+TOTAL | 412952 262026 177169 214197 265467 572970 262507 147010 142880 697940
+
+@product_by_country view=1337 page=347 group=fisheries product="Poissons conservés, marinés ou autrement préparés (y compris les thons et boutargues)" flow=export unit=kilog. heading="Poissons conservés, marinés ou autrement préparés (y compris les thons et boutargues) (en kilog.)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 29076 324624 42209 81658 139626 109740 85712 119784 145916 121174
+Algérie | 3409 1596 1292 693 6652 5171 2219 2463 4938 6303
+Italie | 793965 22357 322719 164567 331691 310645 401693 345646 317526 501294
+Malte | 100089 28080 0 0 61115 56242 7274 35720 36354 44926
+Maroc | 310 7 190 0 0 0 0 54 0 31
+Tripoli | 40 15 20 1280 376 163 0 70 0 0
+Autres pays | 3228 10 3910 1902 5403 47418 129097 32036 21031 24212
+TOTAL | 930117 376689 370340 250100 544863 529379 625995 535773 525765 697940
+
+@product_by_country view=1337 page=347 group=fisheries product="Eponges (y compris les colis postaux)" flow=export unit=kilog. heading="Éponges (y compris les colis postaux) (en kilog.)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 110295 115962 72639 14615 120066 95127 134939 147672 138550 119461
+Algérie | 0 0 0 0 301 21 87 87 94 54
+Angleterre | 2018 44 197 0 8050 1267 289 2826 212 2363
+Autriche | 0 0 0 0 0 0 6451 182 0 268
+Belgique | 0 0 0 0 9642 20686 36310 28258 24985 16409
+Italie | 22792 32295 12893 19413 20198 40028 30008 32038 20028 32147
+Malte | 26 127 294 40 0 0 415 147 0 43
+Espagne | 554 13 0 0 1014 860 18 294 3439 2437
+Grèce | 3388 495 0 0 2 541 152 26 25 0
+Allemagne | 0 0 0 0 0 0 1188 3329 91 1975
+Autres pays | 74 1835 3488 31 2851 4393 4305 3840 5492 4658
+TOTAL | 139814 150771 89508 34099 162124 162923 214162 218699 192916 111518
+
+# ==== MATIÈRES VÉGÉTALES. CÉRÉALES ET FARINEUX ALIMENTAIRES (blé dur et blé tendre; farine; semoules en
+# gruaux; semoules en pâtes; orge; avoine; maïs; fèves; pois chiches; haricots et autres farineux; pommes de
+# terre). a) quantities fill the spread f1338-1339; b) values f1340-1341; c) boxes f1340-1347 (as in sgt1922).
+@product_trade view=1338 page=348 group=cereals measure=quantity
+img: all
+cols: 1915 1916 1917 1918
+Blé dur et blé tendre;Quint;import | 75321 12247 57118 1712
+Blé dur et blé tendre;Quint;export | 155524 112933 1412 211498
+Farine;Quint;import | 174043 29326 54823 71
+Farine;Quint;export | 8243 9387 10285 21230
+Semoules en gruaux;Quint;import | 7098 458 427 24
+Semoules en gruaux;Quint;export | 706 641 486 4914
+Semoules en pâtes;Quint;import | 2401 1837 624 12
+Semoules en pâtes;Quint;export | 325 308 314 1168
+Orge;Quint;import | 92517 7091 2349 1223
+Orge;Quint;export | 824598 217951 70440 550410
+Avoine;Quint;import | 74 78 2880 28
+Avoine;Quint;export | 521994 301987 546510 380021
+Maïs;Quint;import | 97181 9 545 3
+Maïs;Quint;export | 260 12190 787 1974
+Fèves;Quint;import | 2300 2147 1684 102
+Fèves;Quint;export | 46329 37493 11493 104368
+Pois chiches;Quint;import | 13122 6290 3815 787
+Pois chiches;Quint;export | 942 4811 426 11850
+Haricots et autres farineux;Quint;import | 9960 9512 7938 2853
+Haricots et autres farineux;Quint;export | 959 742 587 1499
+Pommes de terre;Quint;import | 88699 81095 55622 35459
+Pommes de terre;Quint;export | 214 240 311 2240
+
+# f1339 failing averages printed so (years re-read at 1x-1.1x, 1918 on both views): Avoine 1924 prints 176.914 on
+# the import line and 14.537 on the export line, while the printed averages of both lines give import 14.537 and
+# export 176.914 (the two 1924 cells look exchanged; typed as printed); Fèves export 1920-1924 70.921 for 110.920;
+# Haricots import 1915-1919 77.032 for 7.082; Farine import, Avoine export 1915-1919, Fèves and Pois chiches small
+# differences.
+@product_trade view=1339 page=349 group=cereals measure=quantity
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Blé dur et blé tendre;import | 2457 282875 246401 222192 306620 152380 29771 242094 135932
+Blé dur et blé tendre;export | 863636 48106 587898 154382 822668 230854 269000 368782 318891
+Farine;import | 341 577 9139 91158 63791 54317 51961 43797 47379
+Farine;export | 30118 10783 38469 40553 46838 16440 15853 30617 23235
+Semoules en gruaux;import | 23 7506 10421 19062 27723 11334 1606 15209 8408
+Semoules en gruaux;export | 27785 18965 14725 5113 4642 753 6906 8840 7873
+Semoules en pâtes;import | 5 8 111 994 1173 1322 976 722 849
+Semoules en pâtes;export | 7830 19864 3144 1067 193 753 1989 5005 3497
+Orge;import | 1681 62567 9054 203833 42061 118526 20972 87208 54090
+Orge;export | 1397559 139682 1428672 128040 1089716 431022 612192 643426 627809
+Avoine;import | 2 8825 1417 5979 903 176914 612 6332 3472
+Avoine;export | 302926 220570 507531 133788 272153 14537 410528 262191 336360
+Maïs;import | 0 281989 182694 100590 122561 165946 19548 170756 95152
+Maïs;export | 18762 1396 5271 2700 9882 9013 6795 5653 6224
+Fèves;import | 1281 1006 1357 12035 2197 13099 1503 5919 3711
+Fèves;export | 178801 6609 224263 28134 187135 108461 75677 70921 73299
+Pois chiches;import | 1727 113 3292 9984 2835 2060 5148 3657 4403
+Pois chiches;export | 14205 5962 7797 2669 3232 7484 6447 5429 5983
+Haricots et autres farineux;import | 5148 10169 9928 10828 12386 16621 77032 11986 9534
+Haricots et autres farineux;export | 3914 1141 1519 1865 16680 8999 1540 6041 3790
+Pommes de terre;import | 57959 86026 85279 86957 107337 99353 63767 92990 78379
+Pommes de terre;export | 947 740 760 980 404 777 790 732 761
+
+# b) values. Broken sorts: Avoine import 1917 printed "13.00)", the last digit's left half not inked (3 or 0),
+# typed ?; Pois chiches import 1924 printed "18?.396", the third digit a smudge, typed ?; Avoine export 1921
+# "43.647.66b", last digit read 6.
+@product_trade view=1340 page=350 group=cereals measure=value
+img: all
+cols: 1915 1916 1917 1918
+Blé dur et blé tendre;import | 2205920 328278 2001136 82580
+Blé dur et blé tendre;export | 4665720 3387990 42360 6314940
+Farine;import | 7865081 1349216 3015354 4436
+Farine;export | 329720 375480 411400 849160
+Semoules en gruaux;import | 344096 21286 18607 2016
+Semoules en gruaux;export | 30352 27572 20915 211308
+Semoules en pâtes;import | 197669 182401 79951 1092
+Semoules en pâtes;export | 17849 16917 17257 64216
+Orge;import | 1902326 133676 44917 35807
+Orge;export | 17316558 4576971 1479240 11558610
+Avoine;import | 1467 1472 ? 643
+Avoine;export | 10439880 6039740 10930200 7600420
+Maïs;import | 2265566 268 19860 130
+Maïs;export | 4940 231610 14953 37506
+Fèves;import | 99393 117902 151369 6998
+Fèves;export | 1158226 937337 287330 2609198
+Pois chiches;import | 540777 329771 333281 80987
+Pois chiches;export | 31076 158778 14079 391044
+Haricots et autres farineux;import | 747342 874793 1031200 382585
+Haricots et autres farineux;export | 53267 38612 29645 99780
+Pommes de terre;import | 1225961 1698362 2091847 1484656
+Pommes de terre;export | 4289 4794 6227 44797
+
+# f1341 failing value averages printed so (years re-read at 1.2x-4x; 1918 on both views): round-amount misprints
+# (Blé export 1915-1919 8.264.018 for 8.064.018, Semoules en gruaux import 1915-1919 81.636 for 77.636, Orge
+# export 1915-1919 10.856.024 for 12.856.024, Avoine import 1920-1924 416.960 for 436.960, Fèves import 1920-1924
+# 332.054 for 532.054, Pommes de terre import 1920-1924 5.506.296 for 5.506.696); Avoine export 1920-1924 off by
+# 201.600; the rest small. Avoine export 1922 reads 8.027.280 at 4x (final 0 clean).
+@product_trade view=1341 page=351 group=cereals measure=value
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Blé dur et blé tendre;import | 133399 25458750 35679665 31842750 22299850 13254180 950263 25707039 13328651
+Blé dur et blé tendre;export | 25909080 4810600 71311454 13585616 65813440 28548210 8264018 36813864 22538941
+Farine;import | 20762 72125 777575 9128375 6378990 6439005 2450970 4559214 3505092
+Farine;export | 1204720 1293960 5753820 4258065 5152180 2137200 634096 3719045 2176571
+Semoules en gruaux;import | 2175 728082 1354730 2478060 3049530 1360080 81636 1794096 937866
+Semoules en gruaux;export | 1194770 2370681 2576848 562395 510629 112963 296983 1226703 761843
+Semoules en pâtes;import | 876 1551 16612 148718 175023 276650 92398 123711 108055
+Semoules en pâtes;export | 430654 2681574 613043 160009 28060 91894 109379 714916 412148
+Orge;import | 53310 4504824 814860 18344970 2523660 6557473 434007 6549118 3491563
+Orge;export | 29348739 8380920 142867200 7682400 54485800 36635870 10856024 50010638 30433331
+Avoine;import | 360 644225 120485 567945 52548 799595 3455 416960 210208
+Avoine;export | 6458520 13234200 43647666 8027280 13607650 11497410 8293763 17801241 13047497
+Maïs;import | 0 16919340 18204170 10012300 5888976 9957270 457165 12196411 6326788
+Maïs;export | 356478 83760 463848 162000 592920 721040 129098 404714 266906
+Fèves;import | 105704 85523 135659 1203483 173011 1062594 96213 332054 314144
+Fèves;export | 4470021 495645 22426259 1969345 15906516 9219165 1892422 10003386 5947904
+Pois chiches;import | 190561 8488 230452 698913 204483 ? 295076 265547 280312
+Pois chiches;export | 468761 596199 935678 213541 290884 935499 212744 594360 403552
+Haricots et autres farineux;import | 875167 1627072 1489125 1624265 1471447 2255759 782294 1693534 1237914
+Haricots et autres farineux;export | 370386 128969 182315 208464 1562033 1028910 118338 622138 370238
+Pommes de terre;import | 3153197 3785149 4959127 5008155 7513643 6267406 1930805 5506296 3718550
+Pommes de terre;export | 18950 54053 56276 58750 24218 62162 15811 51094 33453
+
+# Blé imports 1915: the countries add to 77.190, TOTAL (and a)) print 75.321 (the Etats-Unis 1.869 apparently left
+# out); Blé exports 1924: the countries add to 230.454, TOTAL and a) 230.854. Both columns re-read at 1x-2x,
+# printed so.
+@product_by_country view=1340 page=350 group=cereals product="Blé dur et blé tendre" flow=import unit=quintaux heading="Blé dur et blé tendre (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 32151 1 0 0 0 0 27 31780 22605 58641
+Algérie | 11127 12038 57101 1673 2393 61 4821 5729 10853 2215
+Italie | 0 0 0 0 0 0 30 43 20 0
+Turquie | 0 0 0 0 0 0 0 0 0 0
+Russie | 865 0 0 0 0 0 0 0 0 0
+Tripoli | 22 2 0 0 0 143 124 161 135 0
+Etats-Unis (Amérique) | 1869 5 0 0 0 282667 241383 87883 74860 0
+Autres pays | 31156 201 17 39 64 4 16 96596 198147 91524
+TOTAL | 75321 12247 57118 1712 2457 282875 246401 222192 306620 152380
+
+@product_by_country view=1341 page=351 group=cereals product="Blé dur et blé tendre" flow=export unit=quintaux heading="Blé dur et blé tendre (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 153374 111687 649 210048 816187 2979 339734 74041 747707 202487
+Algérie | 1876 102 0 0 0 45000 14846 73346 23676 13361
+Italie | 0 20 0 0 0 0 212746 2344 26715 11320
+Tripoli | 54 300 0 600 202 0 263 2500 93 611
+Autres pays | 220 824 763 850 47247 127 20309 2151 24477 2675
+TOTAL | 155524 112933 1412 211498 863636 48106 587898 154382 822668 230854
+
+# Farine imports 1917: the countries add to 54.823 (= a)), TOTAL prints 45.823 (re-read at 4x, clear). Printed so.
+@product_by_country view=1342 page=352 group=cereals product="Farine" flow=import unit=quintaux heading="Farine (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 118814 11062 32017 1 0 501 8150 78984 58030 47091
+Algérie | 55034 18247 22735 69 307 41 970 11671 5750 1957
+Italie | 0 0 0 0 0 6 0 1 0 0
+Russie | 0 0 0 0 0 0 0 0 0 0
+Autres pays | 195 17 71 1 34 29 19 502 11 5269
+TOTAL | 174043 29326 45823 71 341 577 9139 91158 63791 54317
+
+@product_by_country view=1342 page=352 group=cereals product="Semoules en gruaux" flow=import unit=quintaux heading="Semoules en gruaux (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 3794 107 29 5 11 7475 10378 3046 6512 551
+Algérie | 3303 348 396 19 11 30 36 16008 21209 10773
+Autres pays | 1 3 2 0 1 1 7 8 2 10
+TOTAL | 7098 458 427 24 23 7506 10421 19062 27723 11334
+
+# Semoules en pâtes imports 1918: the countries and TOTAL give 11, a) prints 12 (both re-read at 1x-1.1x); printed
+# so.
+@product_by_country view=1342 page=352 group=cereals product="Semoules en pâtes" flow=import unit=quintaux heading="Semoules en pâtes (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 2314 1702 589 0 4 7 83 453 859 1011
+Algérie | 61 135 35 8 0 0 26 455 274 295
+Italie | 16 0 0 0 0 1 2 82 22 16
+Autres pays | 10 0 0 3 1 0 0 4 18 0
+TOTAL | 2401 1837 624 11 5 8 111 994 1173 1322
+
+@product_by_country view=1342 page=352 group=cereals product="Orge" flow=import unit=quintaux heading="Orge (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 28061 5 0 0 3 2 1 0 0 150
+Algérie | 5425 7081 2340 1188 1665 150 7384 8422 8952 14129
+Italie | 0 0 0 0 0 0 3 1168 0 10858
+Russie | 8021 0 0 0 0 0 0 0 0 0
+Tripoli | 24 0 0 0 0 31895 1637 1473 364 50
+Autres pays | 50986 5 9 35 13 30520 29 192770 32745 93339
+TOTAL | 92517 7091 2349 1223 1681 62567 9054 203833 42061 118526
+
+@product_by_country view=1343 page=353 group=cereals product="Farine" flow=export unit=quintaux heading="Farine (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 8243 8760 5919 18700 21855 9183 24494 27495 33264 12729
+Algérie | 0 104 75 62 30 19 620 10843 11015 3571
+Italie | 0 0 0 0 1057 0 6 0 721 10
+Russie | 0 0 0 0 0 0 0 0 0 0
+Autres pays | 0 523 4291 2468 7176 1581 13349 2215 1838 130
+TOTAL | 8243 9387 10285 21230 30118 10783 38469 40553 46838 16440
+
+@product_by_country view=1343 page=353 group=cereals product="Semoules en gruaux" flow=export unit=quintaux heading="Semoules en gruaux (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 703 548 0 4772 26738 17155 12816 1767 3545 626
+Algérie | 0 91 484 109 25 1800 80 3237 460 73
+Autres pays | 3 2 2 33 1022 10 1829 109 637 54
+TOTAL | 706 641 486 4914 27785 18965 14725 5113 4642 753
+
+# Semoules en pâtes exports 1924: the countries and TOTAL print 459, a) prints 753 (the Semoules en gruaux 1924
+# export figure); re-read at 1x-2x, printed so.
+@product_by_country view=1343 page=353 group=cereals product="Semoules en pâtes" flow=export unit=quintaux heading="Semoules en pâtes (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 2 0 0 0 7143 18951 2543 590 37 122
+Algérie | 44 19 8 21 3 2 1 12 7 4
+Italie | 0 0 0 0 0 0 75 0 0 0
+Egypte | 0 0 0 0 0 0 525 3 10 2
+Autres pays | 279 289 306 1147 684 911 0 462 139 331
+TOTAL | 325 308 314 1168 7830 19864 3144 1067 193 459
+
+# Orge exports 1922: the countries add to 128.050, TOTAL and a) 128.040 (column re-read at 1x-3x); printed so.
+@product_by_country view=1343 page=353 group=cereals product="Orge" flow=export unit=quintaux heading="Orge (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 255109 10703 0 494873 821517 124069 201361 9904 247523 91013
+Algérie | 1037 306 597 0 6910 541 10206 33029 23020 1667
+Angleterre | 353168 0 0 0 149750 0 457348 0 343486 14224
+Malte | 5142 309 12483 8850 5758 0 11428 2034 24154 2513
+Gibraltar | 20700 0 57360 0 0 0 11836 0 0 0
+Autres pays | 189442 206633 0 46687 413624 15072 736493 83083 451533 321605
+TOTAL | 824598 217951 70440 550410 1397559 139682 1428672 128040 1089716 431022
+
+# f1344-1345 failed checks, re-read at 1x-2x, printed so: Maïs imports 1924 (countries 165.951, TOTAL and a)
+# 165.946); Avoine exports 1919 (countries and TOTAL 322.926; a) 302.926), 1923 (countries 272.173, TOTAL and a)
+# 272.153); Maïs exports 1921 (countries 5.075, TOTAL and a) 5.271); Fèves exports 1915 (countries 41.279, TOTAL
+# and a) 46.329), 1918 (box 104.358, a) 104.368).
+# Avoine 1924: the c) TOTALs print imports 14.537 and exports 176.914, the reverse of the a) 1924 cells (f1339).
+@product_by_country view=1344 page=354 group=cereals product="Avoine" flow=import unit=quintaux heading="Avoine (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 2 2 2880 1 2 8773 1408 2 7 6
+Algérie | 62 40 0 27 0 0 5 4 624 0
+Italie | 0 0 0 0 0 0 0 0 0 0
+Autres pays | 10 36 0 0 0 52 4 5973 272 14531
+TOTAL | 74 78 2880 28 2 8825 1417 5979 903 14537
+
+@product_by_country view=1344 page=354 group=cereals product="Maïs" flow=import unit=quintaux heading="Maïs (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 94862 6 9 3 0 1338 6523 4668 500 0
+Algérie | 10 0 534 0 0 0 0 2 4 34
+Russie | 0 0 0 0 0 0 0 0 0 0
+Etats-Unis (Amérique) | 0 0 0 0 0 49552 65313 58301 10891 56821
+République Argentine | 0 0 0 0 0 403 598 16794 82955 56580
+Autres pays | 2309 3 2 0 0 230696 110260 20825 28211 52516
+TOTAL | 97181 9 545 3 0 281989 182694 100590 122561 165946
+
+@product_by_country view=1344 page=354 group=cereals product="Fèves" flow=import unit=quintaux heading="Fèves (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 2049 1931 1534 44 854 998 627 861 1102 446
+Algérie | 245 201 150 58 408 8 33 49 74 41
+Italie | 0 2 0 0 4 0 696 11094 981 12612
+Malte | 0 0 0 0 0 0 0 21 0 0
+Egypte | 0 13 0 0 0 0 1 3 10 0
+Tripoli | 0 0 0 0 0 0 0 0 21 0
+Autres pays | 6 0 0 0 15 0 0 7 9 0
+TOTAL | 2300 2147 1684 102 1281 1006 1357 12035 2197 13099
+
+@product_by_country view=1345 page=355 group=cereals product="Avoine" flow=export unit=quintaux heading="Avoine (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 521683 135582 321613 373489 252225 102046 271992 95699 44710 43983
+Algérie | 301 0 0 0 300 118469 4769 4013 721 7169
+Italie | 0 0 0 0 1865 0 177861 31575 188379 87263
+Malte | 0 0 0 50 50 50 101 0 0 0
+Autres pays | 10 166405 224897 6482 68486 5 52808 2501 38363 38499
+TOTAL | 521994 301987 546510 380021 322926 220570 507531 133788 272153 176914
+
+@product_by_country view=1345 page=355 group=cereals product="Maïs" flow=export unit=quintaux heading="Maïs (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 250 12052 480 1974 17265 1276 1722 304 3428 6678
+Algérie | 0 0 0 0 1140 0 3233 2209 3769 1628
+Autres pays | 10 138 307 0 357 120 120 187 2685 707
+TOTAL | 260 12190 787 1974 18762 1396 5271 2700 9882 9013
+
+@product_by_country view=1345 page=355 group=cereals product="Fèves" flow=export unit=quintaux heading="Fèves (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 23308 11272 200 103986 122945 1208 88280 10807 84752 24167
+Algérie | 4029 0 0 0 7012 0 7454 10695 10190 43330
+Malte | 13935 25953 11272 90 12977 5270 29565 6027 13194 3188
+Tripoli | 0 264 21 0 1153 130 327 267 78 239
+Autres pays | 7 4 0 282 34714 1 98637 338 78921 37537
+TOTAL | 46329 37493 11493 104358 178801 6609 224263 28134 187135 108461
+
+# f1346-1347 failed checks, re-read at 1x-2x, printed so: Pois chiches imports 1917 (countries 3.755, TOTAL and a)
+# 3.815); Haricots imports 1924 (countries 16.621 = a), TOTAL 16.821); Pommes de terre imports 1919 (countries and
+# TOTAL 57.958, a) 57.959); Pois chiches exports 1922 (countries and TOTAL 2.670, a) 2.669).
+@product_by_country view=1346 page=356 group=cereals product="Pois chiches" flow=import unit=quintaux heading="Pois chiches (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 10332 2550 2429 609 1121 112 2312 4752 568 930
+Algérie | 100 798 217 16 376 1 443 12 34 161
+Italie | 0 0 0 0 169 0 2 3 51 0
+Turquie | 0 0 0 0 0 0 0 0 0 0
+Maroc | 2690 2841 0 129 45 0 534 4844 2172 765
+Autres pays | 0 101 1109 33 16 0 1 373 10 204
+TOTAL | 13122 6290 3815 787 1727 113 3292 9984 2835 2060
+
+@product_by_country view=1346 page=356 group=cereals product="Haricots et autres farineux" flow=import unit=quintaux heading="Haricots et autres farineux (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 8844 6690 6193 1204 2862 9553 9201 9302 9069 9166
+Algérie | 13 4 1 0 811 7 90 122 234 335
+Autriche | 0 0 0 0 0 0 0 6 0 0
+Italie | 168 1602 0 0 1209 196 472 238 446 2806
+Russie | 0 0 0 0 0 0 0 0 0 0
+Maroc | 0 0 0 0 0 21 2 45 26 0
+Autres pays | 935 1216 1744 1649 266 392 163 1115 2611 4314
+TOTAL | 9960 9512 7938 2853 5148 10169 9928 10828 12386 16821
+
+@product_by_country view=1346 page=356 group=cereals product="Pommes de terre" flow=import unit=quintaux heading="Pommes de terre (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 44643 58567 49159 23669 37860 59774 53689 44978 56458 71221
+Algérie | 82 72 14 39 53 75 71 125 620 639
+Autriche | 0 0 0 0 0 0 0 0 0 0
+Italie | 17468 13960 5411 6488 34 24229 28698 29297 32274 24070
+Malte | 22362 8082 979 5230 10067 48 2129 3204 1795 345
+Tripoli | 4142 414 59 7 10 1869 692 4280 1453 3006
+Autres pays | 2 0 0 26 9934 31 0 5073 14737 72
+TOTAL | 88699 81095 55622 35459 57958 86026 85279 86957 107337 99353
+
+@product_by_country view=1347 page=357 group=cereals product="Pois chiches" flow=export unit=quintaux heading="Pois chiches (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 693 0 0 11798 10142 4809 1539 66 624 717
+Algérie | 0 0 426 0 0 0 14 410 106 543
+Italie | 0 0 0 0 0 0 0 2186 0 0
+Tripoli | 0 0 0 0 313 41 118 8 65 123
+Autres pays | 249 4811 0 52 3750 1112 6126 0 2437 6101
+TOTAL | 942 4811 426 11850 14205 5962 7797 2670 3232 7484
+
+@product_by_country view=1347 page=357 group=cereals product="Haricots et autres farineux" flow=export unit=quintaux heading="Haricots et autres farineux (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 0 0 0 383 55 177 993 5108 7362
+Algérie | 18 0 0 0 2214 0 18 27 3125 310
+Tripoli | 0 26 8 117 31 1 377 23 19 15
+Italie | 0 0 0 0 0 0 2 0 118 0
+Autres pays | 941 716 579 1382 1286 1085 945 822 8310 1312
+TOTAL | 959 742 587 1499 3914 1141 1519 1865 16680 8999
+
+@product_by_country view=1347 page=357 group=cereals product="Pommes de terre" flow=export unit=quintaux heading="Pommes de terre (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 0 0 0 0 0 0 495 6 257
+Algérie | 0 0 0 2 346 0 93 0 2 0
+Angleterre | 0 0 0 0 0 0 0 0 0 0
+Italie | 0 0 0 0 0 0 0 0 0 2
+Grèce | 0 0 0 0 0 0 0 0 0 0
+Tripoli | 0 0 0 0 0 0 0 1 0 0
+Autres pays | 214 240 311 2238 601 740 667 484 396 518
+TOTAL | 214 240 311 2240 947 740 760 980 404 777
+
+# ---- FRUITS ET GRAINES (dattes dégla; dattes communes; figues; amandes; graine de lin). a) b) on f1348-1349,
+# c) boxes f1350-1353. Unit printed "quint." for all lines (ditto —).
+@product_trade view=1348 page=358 group=fruits_seeds measure=quantity
+img: all
+cols: 1915 1916 1917 1918
+Dattes dégla;quint.;import | 0 0 0 0
+Dattes dégla;quint.;export | 13010 12844 7151 11680
+Dattes communes;quint.;import | 27770 6467 6990 1426
+Dattes communes;quint.;export | 19157 21396 12270 10452
+Figues;quint.;import | 4308 8204 5211 699
+Figues;quint.;export | 30 176 1071 548
+Amandes;quint.;import | 926 911 1500 1459
+Amandes;quint.;export | 5632 4419 515 8886
+Graine de lin;quint.;import | 8 5 3 1
+Graine de lin;quint.;export | 12911 2937 1772 10485
+
+# 1918 (f1348, re-read at 4x on both views): Dattes communes export prints 10.452 and Graine de lin export 10.485;
+# the printed 1915-1919 averages (18.941, 7.537) fit the two cells exchanged (10.485 and 10.452); typed as
+# printed. Other failing averages printed so (years re-read at 1x): Dattes communes export 1915-1924 18.602 for
+# 18.309, Amandes export 1920-1924 5.676 for 5.658.
+@product_trade view=1349 page=359 group=fruits_seeds measure=quantity
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Dattes dégla;import | 0 0 0 0 0 0 0 0 0
+Dattes dégla;export | 15205 12830 14784 19412 12875 16224 11978 15225 13602
+Dattes communes;import | 2571 41524 36145 8702 14208 13731 9045 22862 15954
+Dattes communes;export | 31398 15813 10877 26851 17385 17489 18941 17683 18602
+Figues;import | 2506 5845 4374 4542 4641 6512 4186 5183 4685
+Figues;export | 267 79 55 29 79 33 418 55 237
+Amandes;import | 3377 1731 1396 1849 1972 1088 1635 1607 1621
+Amandes;export | 3082 7826 8304 2369 5758 4034 4507 5676 5092
+Graine de lin;import | 782 263 52 4 8 67 160 79 120
+Graine de lin;export | 9613 9089 20140 5576 10425 5241 7537 10094 8816
+
+@product_trade view=1348 page=358 group=fruits_seeds measure=value
+img: all
+cols: 1915 1916 1917 1918
+Dattes dégla;import | 0 0 0 0
+Dattes dégla;export | 910764 899101 500615 817594
+Dattes communes;import | 668244 225335 338760 133237
+Dattes communes;export | 478930 534922 306755 262138
+Figues;import | 181059 375006 401412 97689
+Figues;export | 943 5474 33193 16986
+Amandes;import | 87191 124370 227084 352018
+Amandes;export | 704045 552372 64371 1110785
+Graine de lin;import | 480 480 530 350
+Graine de lin;export | 542283 123349 74437 438987
+
+# f1349 failing value averages printed so (years re-read at 1x): Dattes dégla export 1915-1924 printed 1.106.259
+# (years give 2.765.646); Dattes communes import and Amandes import 1920-1924 and 1915-1924, Graine de lin export
+# 1915-1919 off by round amounts.
+@product_trade view=1349 page=359 group=fruits_seeds measure=value
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Dattes dégla;import | 0 0 0 0 0 0 0 0 0
+Dattes dégla;export | 1064351 3592352 3696035 5823708 3862269 6489672 838486 4692807 1106259
+Dattes communes;import | 249634 4152398 7951841 1914477 2131281 2265587 323042 3688517 2005779
+Dattes communes;export | 784949 1265013 1087665 4296246 2781599 3497742 473539 2585653 1529596
+Figues;import | 375815 374078 717556 744286 809044 1222723 286196 773538 529867
+Figues;export | 8290 14299 8308 3218 9826 4910 12977 8112 10545
+Amandes;import | 1021923 314428 375439 561759 549934 359803 362517 424273 393395
+Amandes;export | 385292 2175555 2947838 829073 2015356 1210107 563373 1835586 1199479
+Graine de lin;import | 8134 34142 7187 592 837 10461 1995 10644 6320
+Graine de lin;export | 403761 1863317 3826526 641261 1198855 786141 316963 1663220 989892
+
+# f1350-1351 failed checks, re-read at 1x-2x, printed so: Dattes communes imports 1917 (countries and TOTAL 6.930,
+# a) 6.990); Figues imports 1922 (4.541 vs a) 4.542) and 1923 (4.644 vs a) 4.641); Dattes dégla exports 1915
+# (countries 13.011, TOTAL 13.010) and 1918 (countries 11.685, TOTAL 11.680); Dattes communes exports 1918 (TOTAL
+# 10.485, a) prints 10.452, see f1349).
+@product_by_country view=1350 page=360 group=fruits_seeds product="Dattes dégla" flow=import unit=quintaux heading="Dattes dégla (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=1350 page=360 group=fruits_seeds product="Dattes communes" flow=import unit=quintaux heading="Dattes communes (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 22 0 0 0 0 89 0 0 16 138
+Algérie | 2860 1920 6722 1409 2330 10307 12390 6631 4609 6311
+Turquie | 3648 0 188 0 0 0 1018 196 1530 185
+Tripoli | 21206 246 0 17 241 31127 22619 1804 5778 1800
+Autres pays | 34 4301 20 0 0 1 118 71 2275 5297
+TOTAL | 27770 6467 6930 1426 2571 41524 36145 8702 14208 13731
+
+# Figues imports 1924, Autres pays printed "01" (re-read at 1x-2x; the 0 apparently a stray sort), typed 1.
+@product_by_country view=1350 page=360 group=fruits_seeds product="Figues" flow=import unit=quintaux heading="Figues (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 240 1008 2 691 400 432 3 113 273 132
+Algérie | 3482 7147 5197 0 1905 5009 3956 3917 3833 6053
+Italie | 174 7 2 8 82 204 85 181 241 320
+Espagne | 47 24 0 0 116 0 0 125 225 6
+Turquie | 0 0 0 0 0 0 5 2 0 0
+Tripoli | 0 0 0 0 3 190 325 202 13 0
+Autres pays | 365 18 10 0 0 10 0 1 59 1
+TOTAL | 4308 8204 5211 699 2506 5845 4374 4541 4644 6512
+
+@product_by_country view=1351 page=361 group=fruits_seeds product="Dattes dégla" flow=export unit=quintaux heading="Dattes dégla (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 3299 2839 3995 7191 8736 1809 5143 8078 2911 5194
+Algérie | 7 0 1 239 473 65 292 36 0 0
+Italie | 8391 8180 2183 3520 5567 9162 8241 9580 9080 10354
+Malte | 383 1130 328 35 87 283 426 279 260 80
+Grèce | 2 2 0 130 0 396 7 33 7 42
+Egypte | 93 70 70 128 86 242 83 523 154 235
+Tripoli | 605 505 459 318 96 129 215 250 250 211
+Autres pays | 231 118 115 124 160 744 377 633 213 108
+TOTAL | 13010 12844 7151 11680 15205 12830 14784 19412 12875 16224
+
+@product_by_country view=1351 page=361 group=fruits_seeds product="Dattes communes" flow=export unit=quintaux heading="Dattes communes (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 14 814 1869 5571 10143 3113 270 324 1331 252
+Algérie | 17350 19948 9011 4130 17781 9222 7882 22258 13229 15827
+Italie | 548 46 342 419 1677 2218 1818 1612 1245 366
+Tripoli | 1156 427 968 324 17 9 18 1026 110 116
+Malte | 88 161 5 0 1134 838 842 1629 846 925
+Autres pays | 1 0 75 41 646 413 47 2 624 3
+TOTAL | 19157 21396 12270 10485 31398 15813 10877 26851 17385 17489
+
+# Figues exports: the box head prints "Pays de provenance" (for destination).
+@product_by_country view=1351 page=361 group=fruits_seeds product="Figues" flow=export unit=quintaux heading="Figues (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 1 0 209 0 0 32 16 1 1
+Algérie | 0 0 56 0 0 12 10 0 0 24
+Italie | 0 0 0 0 0 21 0 0 0 0
+Tripoli | 30 155 1014 335 263 1 13 0 75 3
+Autres pays | 0 20 1 4 4 45 0 13 3 5
+TOTAL | 30 176 1071 548 267 79 55 29 79 33
+
+# Graine de lin exports 1918: TOTAL prints 10.452, the a) cell prints 10.485 (see f1349); the countries add to
+# 10.452. Printed so.
+# Amandes imports 1921: the countries add to 1.395, TOTAL and a) 1.396; re-read at 1x, printed so.
+@product_by_country view=1352 page=362 group=fruits_seeds product="Amandes" flow=import unit=quintaux heading="Amandes (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 228 379 576 144 1616 1031 369 692 466 425
+Algérie | 18 9 5 0 7 24 0 1 9 36
+Italie | 680 520 914 1180 1205 554 969 1056 1403 542
+Espagne | 0 0 0 117 50 0 5 31 35 34
+Turquie | 0 0 0 0 0 66 2 64 31 42
+Autres pays | 0 3 5 18 499 56 50 5 28 9
+TOTAL | 926 911 1500 1459 3377 1731 1396 1849 1972 1088
+
+@product_by_country view=1352 page=362 group=fruits_seeds product="Graine de lin" flow=import unit=quintaux heading="Graine de lin (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 8 5 3 1 782 263 4 4 8 67
+Autres pays | 0 0 0 0 0 0 48 0 0 0
+TOTAL | 8 5 3 1 782 263 52 4 8 67
+
+@product_by_country view=1353 page=363 group=fruits_seeds product="Amandes" flow=export unit=quintaux heading="Amandes (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 5417 4091 239 8132 3069 6897 7317 1988 4810 3458
+Algérie | 0 0 6 0 0 8 6 1 2 1
+Italie | 47 26 0 49 9 8 177 0 20 26
+Autres pays | 168 302 270 705 4 913 804 380 926 549
+TOTAL | 5632 4419 515 8886 3082 7826 8304 2369 5758 4034
+
+@product_by_country view=1353 page=363 group=fruits_seeds product="Graine de lin" flow=export unit=quintaux heading="Graine de lin (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 11800 2761 1772 10429 9596 9089 20040 5574 8429 5126
+Algérie | 0 0 0 0 0 0 0 0 0 103
+Malte | 0 2 0 0 0 0 0 1 2 0
+Tripoli | 6 24 0 23 17 0 0 1 6 11
+Autres pays | 1105 150 0 0 0 0 100 0 1988 1
+TOTAL | 12911 2937 1772 10452 9613 9089 20140 5576 10425 5241
+
+# ---- HUILES VÉGÉTALES (huile d'olive et huile de grignons). a) b) and the Huile d'olive c) boxes on f1354-1355.
+# 1918 column in the fold, read at 2x on both views: digits cut off at the gutter are typed ? (Huile d'olive
+# export quantity "80.38?", Huile de grignons export quantity "16.29?", Huile d'olive import value "89?" with
+# an unknown number of digits hidden, Huile d'olive export value "10.470.77?"). Huile d'olive import 1918
+# quantity prints 6 on both views; Huile de grignons export value 1.140.770 reads whole on f1355.
+@product_trade view=1354 page=364 group=vegetable_oils measure=quantity
+img: all
+cols: 1915 1916 1917 1918
+Huile d'olive (y compris les colis postaux);quint;import | 6068 3933 1033 6
+Huile d'olive (y compris les colis postaux);quint;export | 70584 85417 235400 ?
+Huile de grignons;quint;import | 0 2 88 0
+Huile de grignons;quint;export | 6922 6039 21903 ?
+
+@product_trade view=1355 page=365 group=vegetable_oils measure=quantity
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Huile d'olive (y compris les colis postaux);import | 19 320 36 91 3547 18376 2212 4474 3343
+Huile d'olive (y compris les colis postaux);export | 219433 5271 234185 270331 109691 76796 138243 139255 138749
+Huile de grignons;import | 0 62 0 0 2589 979 18 726 372
+Huile de grignons;export | 14603 888 31680 40402 12326 12759 13153 19611 16382
+
+@product_trade view=1354 page=364 group=vegetable_oils measure=value
+img: all
+cols: 1915 1916 1917 1918
+Huile d'olive (y compris les colis postaux);import | 615223 466526 140130 ?
+Huile d'olive (y compris les colis postaux);export | 9183191 11126541 30870966 ?
+Huile de grignons;import | 0 101 7540 0
+Huile de grignons;export | 484543 422773 1533196 1140770
+
+# f1355 failing value averages printed so (years re-read at 1.1x): Huile d'olive import 1920-1924 2.517.234 for
+# 2.237.234; Huile de grignons export 1920-1924 and 1915-1924 off by 400 and 200.
+@product_trade view=1355 page=365 group=vegetable_oils measure=value
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Huile d'olive (y compris les colis postaux);import | 6450 199731 21629 49283 1737773 9177754 247845 2517234 1382540
+Huile d'olive (y compris les colis postaux);export | 28631868 3057239 100699369 86505848 43943058 46126075 18076664 56066318 37071491
+Huile de grignons;import | 0 22280 0 0 1035552 289336 1528 269434 135481
+Huile de grignons;export | 1022200 310891 5543998 5656225 3081567 4465580 920696 3811252 2365974
+
+# Huile d'olive c): imports 1924 TOTAL 18.168 (= the countries), a) prints 18.376; re-read at 1x-2x, printed so.
+@product_by_country view=1354 page=364 group=vegetable_oils product="Huile d'olive (y compris les colis postaux)" flow=import unit=quintaux heading="Huile d'olive (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 7 0 0 0 2 0 0 13 2 368
+Algérie | 6060 3841 1033 5 16 99 7 5 3541 17777
+Italie | 0 0 0 0 0 5 1 9 1 0
+Autres pays | 1 92 0 1 1 216 28 64 3 23
+TOTAL | 6068 3933 1033 6 19 320 36 91 3547 18168
+
+@product_by_country view=1355 page=365 group=vegetable_oils product="Huile d'olive (y compris les colis postaux)" flow=export unit=quintaux heading="Huile d'olive (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 51355 76663 218144 55349 213013 4895 140466 135128 76175 39662
+Algérie | 124 74 12402 7893 5601 2 106 321 243 168
+Angleterre | 15 14 1351 13268 1 0 1032 5150 3482 2
+Italie | 16959 1241 17 0 0 0 84198 121797 24300 30944
+Malte | 1050 1764 1012 2336 495 0 888 904 542 458
+Tripoli | 110 5002 1190 1197 0 45 2133 3400 2921 1043
+Autres pays | 971 659 1284 338 323 329 5362 3631 2028 4519
+TOTAL | 70584 85417 235400 80381 219433 5271 234185 270331 109691 76796
+
+@product_by_country view=1356 page=366 group=vegetable_oils product="Huile de grignons" flow=import unit=quintaux heading="Huile de grignons (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 0 2 88 0 0 62 0 0 1701 141
+Italie | 0 0 0 0 0 0 0 0 0 0
+Autres pays | 0 0 0 0 0 0 0 0 888 838
+TOTAL | 0 2 88 0 0 62 0 0 2589 979
+
+@product_by_country view=1357 page=367 group=vegetable_oils product="Huile de grignons" flow=export unit=quintaux heading="Huile de grignons (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 3274 1152 21903 16297 14505 888 13615 24582 10790 12759
+Italie | 0 0 0 0 0 0 1570 146 0 0
+Egypte | 0 0 0 0 0 0 3169 47 0 0
+Etats-Unis (Amérique) | 0 0 0 0 0 0 13326 14659 1536 0
+Autres pays | 3648 4887 0 0 98 0 0 968 0 0
+TOTAL | 6922 6039 21903 16297 14603 888 31680 40402 12326 12759
+
+# ---- AUTRES PRODUITS VÉGÉTAUX (bois; liège; alfa; henné; écorces à tan; fourrages; vins ordinaires). a) on
+# f1356-1357 (below the Huile de grignons boxes), b) on f1358-1359, c) boxes f1358-1363. Units: quint, Vins
+# ordinaires hectol. 1918 column read on both views (whole on f1356). Bois export 1924 "65.?20": an ink blot
+# over the hundreds digit, read 6.
+@product_trade view=1356 page=366 group=other_vegetal measure=quantity
+img: all
+cols: 1915 1916 1917 1918
+Bois;quint;import | 120301 229897 151921 108999
+Bois;quint;export | 84055 89107 103587 73444
+Liège;quint;import | 217 1357 9 4
+Liège;quint;export | 5987 27347 10203 2134
+Alfa;quint;import | 3 0 0 0
+Alfa;quint;export | 323334 261221 17095 20863
+Henné;quint;import | 1934 1877 2114 2058
+Henné;quint;export | 407 247 347 1394
+Ecorces à tan;quint;import | 303 431 1297 822
+Ecorces à tan;quint;export | 19064 37252 27852 29246
+Fourrages;quint;import | 789 517 2031 4689
+Fourrages;quint;export | 5563 41600 21043 54677
+Vins ordinaires;hectol.;import | 443 249 110 588
+Vins ordinaires;hectol.;export | 60772 47837 88499 124425
+
+# f1357 failing averages printed so (years re-read at 1x-1.1x, 1918 on both views): Bois import 1915-1919 178.624
+# for 166.624; Liège import, Alfa import (1915-1919 printed 27 for 0,6), Écorces export, Fourrages import small or
+# round differences; Vins ordinaires import 1915-1924 1.766 (twice the mean) and export 1920-1924 616.209 /
+# 1915-1924 372.605 (about two and a half and twice the means).
+@product_trade view=1357 page=367 group=other_vegetal measure=quantity
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Bois;import | 222003 454031 341194 418092 476065 504327 178624 438742 308683
+Bois;export | 53016 100380 43786 10840 61108 65620 80642 56347 68495
+Liège;import | 1393 0 251 402 327 278 596 212 404
+Liège;export | 9953 56573 21289 46634 51843 82780 11125 51824 31475
+Alfa;import | 0 0 441 32 172 2 27 109 68
+Alfa;export | 252678 572069 174639 205238 448710 780964 175038 436324 305681
+Henné;import | 2670 2513 1845 2020 2592 2747 2131 2343 2237
+Henné;export | 1199 1569 799 763 952 1292 719 1075 897
+Ecorces à tan;import | 312 1000 504 512 903 617 633 707 670
+Ecorces à tan;export | 13755 20419 15008 31091 28984 11679 25434 21436 23405
+Fourrages;import | 14665 8954 1421 11673 6474 12965 4558 8298 6418
+Fourrages;export | 75494 42215 12908 3371 37700 30177 39676 25274 32475
+Vins ordinaires;import | 938 380 1631 1229 1539 1721 466 1300 1766
+Vins ordinaires;export | 296245 193763 155390 207881 315556 360050 128889 616209 372605
+
+# b) Fourrages export 1919 "679.443": an ink blot under the last digits, read 3 (re-read at 1x-1.1x).
+@product_trade view=1358 page=368 group=other_vegetal measure=value
+img: all
+cols: 1915 1916 1917 1918
+Bois;import | 1365303 3069190 2832659 3480299
+Bois;export | 483380 481141 879767 638505
+Liège;import | 7379 26967 1131 405
+Liège;export | 209545 957152 357103 74704
+Alfa;import | 10 0 0 0
+Alfa;export | 4425005 1959157 128213 156472
+Henné;import | 159575 142009 267863 567257
+Henné;export | 30567 18949 25902 111317
+Ecorces à tan;import | 5393 12133 34939 36177
+Ecorces à tan;export | 381279 745067 557052 584927
+Fourrages;import | 4202 5361 19030 64112
+Fourrages;export | 50069 374405 189384 492097
+Vins ordinaires;import | 18769 20563 8995 275265
+Vins ordinaires;export | 1823160 1435110 2654970 3732870
+
+# f1359 failing value averages printed so (years re-read at 1x-1.1x): Alfa import 1920-1924 17.718 for 23.718,
+# Alfa export 1915-1919 1.732.786 for 1.712.786, Écorces export 1915-1919 off by 200; the rest are truncation
+# differences of 1-2 francs.
+@product_trade view=1359 page=369 group=other_vegetal measure=value
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Bois;import | 8643390 19350458 10162459 17892671 16353753 16365354 3878168 16024939 9951553
+Bois;export | 706126 2675603 1790690 538165 2136725 1547020 637783 1737640 1187711
+Liège;import | 6903 0 33076 53011 22578 27839 8557 27301 17929
+Liège;export | 348352 2828654 554027 3342148 2265383 8278024 389371 3453647 1921509
+Alfa;import | 0 0 66111 4693 47414 372 2 17718 8860
+Alfa;export | 1895085 13157587 5239170 3078570 6281940 12495424 1732786 8050538 4891662
+Henné;import | 1391941 276473 202918 222257 362865 412274 505729 295355 400542
+Henné;export | 95352 475604 240243 343516 477145 647840 56415 436869 246642
+Ecorces à tan;import | 49846 23011 12599 12814 39654 30835 27697 23782 25739
+Ecorces à tan;export | 275098 775926 645359 1243689 1159344 467188 508484 858301 683392
+Fourrages;import | 184000 156698 49744 352220 194208 388945 55341 228363 141852
+Fourrages;export | 679443 633219 542139 101143 942488 754444 357079 594686 475882
+Vins ordinaires;import | 614752 753135 704315 598033 1418206 1592947 187668 1013327 600497
+Vins ordinaires;export | 8888030 18412845 13987245 20801850 25248470 28804000 3706828 21450882 12578855
+
+@product_by_country view=1358 page=368 group=other_vegetal product="Bois" flow=import unit=quintaux heading="Bois (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 67996 70306 53891 44869 59918 187287 170390 173889 192584 200561
+Algérie | 17718 100615 64368 36089 49413 80318 112592 73729 33319 106003
+Autriche | 6350 8210 0 0 0 0 50 510 640 2890
+Italie | 4713 3546 2966 14825 16349 36380 20988 32070 25395 31874
+Turquie | 8171 0 0 0 0 0 0 0 2 0
+Etats-Unis (Amérique) | 0 8428 1701 547 12130 2220 4350 12441 22680 520
+Roumanie | 0 0 302 0 0 0 0 204 24910 7230
+Suède | 11444 28050 13910 0 55910 99928 23090 47950 63348 25365
+Autres pays | 3909 10742 14783 12669 28283 47898 9734 77299 113187 129884
+TOTAL | 120301 229897 151921 108999 222003 454031 341194 418092 476065 504327
+
+# Bois exports 1920: the countries and TOTAL give 100.389, a) (f1357) prints 100.380: printed so.
+@product_by_country view=1359 page=369 group=other_vegetal product="Bois" flow=export unit=quintaux heading="Bois (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 22811 708 229 12 10 218 827 1648 4614 2432
+Algérie | 4781 12057 57403 51874 52021 19986 22702 2390 36961 42849
+Italie | 1494 6285 12944 0 416 1731 414 313 3747 9688
+Tripoli | 10197 17442 3473 7978 9 130 644 1416 4624 7861
+Malte | 39518 43628 29080 13122 250 60810 12787 5000 7666 2520
+Autres pays | 5254 8987 458 458 310 17514 6412 73 3496 270
+TOTAL | 84055 89107 103587 73444 53016 100389 43786 10840 61108 65620
