@@ -4115,3 +4115,377 @@ Sel marin;import | 1 0 1 14 48 5 2094 13 1053
 Sel marin;export | 91537 65331 223631 220937 360638 408083 296898 255724 276311
 Superphosphate de chaux;import | 42445 71634 102842 59552 83360 67298 9158 76937 43047
 Superphosphate de chaux;export | 220 0 0 0 10126 1314 77859 2288 40073
+
+# b) values: Sel marin export values printed with the call (1) "Valeurs rectifiées" for 1914-1922. The last
+# average column is headed "1919-1923" (printed twice; it is the 1914-1923 average, typed A1914-1923). f872 1917
+# cells in the fold have their last digit cut on f872 and f873 (38?, 58.65?, 14.04?, 522.41?): typed ?.
+@product_trade view=872 page=370 group=chemicals measure=value
+img: all
+cols: 1914 1915 1916 1917
+Sel marin;import | 700 8103 0 ?
+Sel marin;export | 434436 185662 122033 ?
+Superphosphate de chaux;import | 19000 0 0 ?
+Superphosphate de chaux;export | 228536 741475 1231097 ?
+
+@product_trade view=873 page=371 group=chemicals measure=value
+img: all
+cols: 1918 1919 1920 1921 1922 1923 A1914-1918 A1919-1923 A1914-1923
+Sel marin;import | 71 0 12 168 261 150 1851 118 985
+Sel marin;export | 91537 117595 559077 441874 577020 816165 178465 502346 340405
+Superphosphate de chaux;import | 967500 1316740 2879548 1786560 2500800 2018943 80108 2100518 1090313
+Superphosphate de chaux;export | 1540 0 0 0 607440 27594 499304 127007 313155
+
+@product_by_country view=872 page=370 group=chemicals product="Sel marin" flow=import unit=quintaux heading="Sel marin (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 0 0 0 0 0 0 1 14 3 5
+Italie | 600 9361 0 0 1 0 0 0 0 0
+Angleterre | 0 8 0 0 0 0 0 0 0 0
+Autres pays | 0 0 0 500 0 0 0 0 45 0
+TOTAL | 600 9369 0 500 1 0 1 14 48 5
+
+# Superphosphate imports (re-read at 1.5x, printed so): 1920 TOTAL 102.841 (= the countries), a) f871 102.842;
+# 1921 the countries add to 59.507, TOTAL (and a)) 59.552.
+@product_by_country view=872 page=370 group=chemicals product="Superphosphate de chaux" flow=import unit=quintaux heading="Superphosphate de chaux (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 0 0 0 0 0 0 0 49405 14060 1
+Algérie | 240 0 0 807 42445 71634 102841 10094 69300 67296
+Belgique | 0 0 0 0 0 0 0 0 0 1
+Italie | 2300 0 0 0 0 0 0 8 0 0
+Autres pays | 0 0 0 0 0 0 0 0 0 0
+TOTAL | 2540 0 0 807 42445 71634 102841 59552 83360 67298
+
+@product_by_country view=873 page=371 group=chemicals product="Sel marin" flow=export unit=quintaux heading="Sel marin (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 0 1 5 0 30489 4000 10 567 1508 135
+Algérie | 18800 16470 36750 44900 45100 50695 38129 20300 13100 12900
+Autriche | 349605 0 0 0 0 0 0 0 0 0
+Norvège | 122918 119690 49963 16140 0 0 0 0 0 0
+Bulgarie | 33795 19802 0 0 0 0 29277 0 0 0
+Roumanie | 9651 0 0 0 0 0 0 0 0 0
+Belgique | 0 0 0 0 0 0 0 0 3154 89954
+Grèce | 146103 40315 116666 29200 0 2210 4500 0 216773 111386
+Suède | 51190 0 0 0 0 0 0 0 0 0
+Autres pays | 57823 113160 5 1 15948 8426 151715 200070 126103 193708
+TOTAL | 789885 309438 203389 90241 91537 65331 223631 220937 360638 408083
+
+@product_by_country view=873 page=371 group=chemicals product="Superphosphate de chaux" flow=export unit=quintaux heading="Superphosphate de chaux (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 0 24500 19550 0 0 0 0 0 0 120
+Algérie | 0 0 9950 0 0 0 0 0 0 800
+Belgique | 0 0 0 0 0 0 0 0 0 0
+Italie | 31338 5200 0 0 0 0 0 0 10123 20
+Angleterre | 0 14985 53810 39630 0 0 0 0 0 0
+Danemark | 0 40000 0 0 0 0 0 0 0 0
+Autres pays | 1310 21240 92561 35000 220 0 0 0 3 374
+TOTAL | 32648 105925 175871 74630 220 0 0 0 10126 1314
+
+# ---- TISSUS (tissus de lin, de chanvre et de ramie; tissus de jute autres que les sacs; sacs de jute; tissus
+# de coton; tissus de laine; fez, chéchias ou bonnets rouges). a) b) on f874-875, c) boxes on f876-881. Units as
+# printed: quint, except Fez imports in pièces and Fez exports in kilos.
+# f874 1917 column: hidden in the fold except the first digits (37?, 5.63?, 19.8??, 45.0??, 2.?, 1.7??, 37.36?,
+# 8.20?; values 210.94?, 11.30?, 1.460.60?, 4.912.96?, 789.50?, 2.190.22?, 1.442.91?, 83.47?, 295.45?), typed ?;
+# Tissus de coton import value 28.583.940 is complete. Tissus de coton export 1918 (f875): middle digit damaged
+# (4?8), typed ?. Tissus de laine export value 1914: last digit printed small and raised (1.121.338).
+@product_trade view=874 page=372 group=fabrics measure=quantity
+img: all
+cols: 1914 1915 1916 1917
+Tissus de lin, de chanvre et de ramie;quint;import | 1414 628 1056 ?
+Tissus de lin, de chanvre et de ramie;quint;export | 608 156 189 ?
+Tissus de jute autres que les sacs;quint;import | 2426 1750 3443 ?
+Tissus de jute autres que les sacs;quint;export | 0 0 0 0
+Sacs de jute;quint;import | 7192 18499 16397 ?
+Sacs de jute;quint;export | 0 0 0 0
+Tissus de coton;quint;import | 34027 49398 54349 ?
+Tissus de coton;quint;export | 686 925 595 ?
+Tissus de laine;quint;import | 1201 1122 2156 ?
+Tissus de laine;quint;export | 1448 1222 1450 ?
+Fez, chéchias ou bonnets rouges;pièces;import | 50997 36155 41307 ?
+Fez, chéchias ou bonnets rouges;kilos;export | 27253 11317 11591 ?
+
+# Sacs de jute import average 1919-1923 printed 27.795, the years give 19.795 (re-read: printed so).
+@product_trade view=875 page=373 group=fabrics measure=quantity
+img: all
+cols: 1918 1919 1920 1921 1922 1923 A1914-1918 A1919-1923 A1914-1923
+Tissus de lin, de chanvre et de ramie;import | 767 1071 623 660 493 443 848 658 753
+Tissus de lin, de chanvre et de ramie;export | 101 24 251 273 207 150 219 181 200
+Tissus de jute autres que les sacs;import | 1935 3688 2896 2186 1262 2760 3038 2558 2798
+Tissus de jute autres que les sacs;export | 0 0 0 0 0 0 0 0 0
+Sacs de jute;import | 20195 24199 24740 23822 10263 15952 16424 27795 22109
+Sacs de jute;export | 0 0 0 0 0 0 0 0 0
+Tissus de coton;import | 38689 36335 27884 27878 37433 33666 44312 32639 38475
+Tissus de coton;export | ? 625 1312 366 457 922 808 736 772
+Tissus de laine;import | 3521 3266 2866 1243 1523 1410 2054 2061 2116
+Tissus de laine;export | 1769 1396 2709 1666 1966 2550 1523 2057 1790
+Fez, chéchias ou bonnets rouges;import | 15360 18148 30845 11956 26666 63239 36236 30170 33203
+Fez, chéchias ou bonnets rouges;export | 7580 8606 17396 17399 20448 21510 13190 17072 15131
+
+@product_trade view=874 page=372 group=fabrics measure=value
+img: all
+cols: 1914 1915 1916 1917
+Tissus de lin, de chanvre et de ramie;import | 364353 230484 461595 ?
+Tissus de lin, de chanvre et de ramie;export | 119793 36700 30328 ?
+Tissus de jute autres que les sacs;import | 342536 280481 620044 ?
+Tissus de jute autres que les sacs;export | 0 0 0 0
+Sacs de jute;import | 901456 2053598 2459179 ?
+Sacs de jute;export | 0 0 0 0
+Tissus de coton;import | 10498581 14134638 23548538 28583940
+Tissus de coton;export | 271311 502195 355165 ?
+Tissus de laine;import | 796075 683953 1985707 ?
+Tissus de laine;export | 1121338 658822 1210356 ?
+Fez, chéchias ou bonnets rouges;import | 73377 46750 69750 ?
+Fez, chéchias ou bonnets rouges;export | 981108 407412 417276 ?
+
+# f875 value averages failing (years re-read; printed so): Tissus de coton import 1914-1918 24.174.167 (with
+# 1917 28.583.940 the years give 24.178.172) and 1914-1923 51.146.947 (years 51.146.950); Tissus de laine import
+# 1919-1923 9.067.282 (years give 9.067.300).
+@product_trade view=875 page=373 group=fabrics measure=value
+img: all
+cols: 1918 1919 1920 1921 1922 1923 A1914-1918 A1919-1923 A1914-1923
+Tissus de lin, de chanvre et de ramie;import | 502670 330909 1534712 1416713 808420 278649 348008 873880 610944
+Tissus de lin, de chanvre et de ramie;export | 81060 4100 727465 709878 621210 375850 55836 487700 271768
+Tissus de jute autres que les sacs;import | 1091423 1654451 1496625 1549423 908086 1349307 759018 1391578 1075298
+Tissus de jute autres que les sacs;export | 0 0 0 0 0 0 0 0 0
+Sacs de jute;import | 8450768 9622361 13398045 17102865 3731108 5418391 3755581 9854554 6805067
+Sacs de jute;export | 0 0 0 0 0 0 0 0 0
+Tissus de coton;import | 44125162 49069023 54127079 87971512 123298536 76112488 24174167 78115727 51146947
+Tissus de coton;export | 336850 722027 1967910 585600 685875 1382730 451006 1068828 759917
+Tissus de laine;import | 3856760 5356796 16407510 7288491 9181946 7101759 1902544 9067282 5484913
+Tissus de laine;export | 1726162 1925670 5634446 5909658 3671941 7867000 1231919 5001743 3116831
+Fez, chéchias ou bonnets rouges;import | 61788 161742 185070 59780 133330 379434 67027 183871 125449
+Fez, chéchias ou bonnets rouges;export | 272880 309816 1304700 521970 2044800 3011400 474826 1438537 956681
+
+@product_by_country view=876 page=374 group=fabrics product="Tissus de lin, de chanvre et de ramie" flow=import unit=quintaux heading="Tissus de lin, de chanvre et de ramie (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 1164 568 1005 366 632 885 416 551 309 382
+Algérie | 202 0 2 0 49 37 17 10 1 1
+Italie | 3 27 16 1 0 16 148 60 99 34
+Angleterre | 0 18 24 9 84 26 15 5 43 4
+Turquie | 0 0 0 0 0 0 0 0 1 0
+Egypte | 13 15 5 3 0 0 0 4 5 4
+Autres pays | 32 0 4 0 2 107 27 30 35 18
+TOTAL | 1414 628 1056 379 767 1071 623 660 493 443
+
+# Tissus de jute autres que les sacs imports (re-read at 1-2x; printed so): 1919 the countries add to 2.688, TOTAL (and a)) 3.688;
+# 1920 they add to 2.902, TOTAL (and a)) 2.896; 1922 TOTAL 1.263 (= the countries), a) f875 1.262.
+@product_by_country view=876 page=374 group=fabrics product="Tissus de jute autres que les sacs" flow=import unit=quintaux heading="Tissus de jute autres que les sacs (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 2411 1473 3353 3770 1367 1420 2129 1639 1078 2394
+Algérie | 1 260 17 93 55 76 144 185 99 220
+Angleterre | 4 10 48 160 35 683 293 187 27 0
+Autriche | 5 0 0 0 0 0 0 0 0 0
+Allemagne | 0 0 0 0 0 0 0 0 0 0
+Autres pays | 5 7 25 1613 478 509 336 175 59 146
+TOTAL | 2426 1750 3443 5636 1935 3688 2896 2186 1263 2760
+
+@product_by_country view=876 page=374 group=fabrics product="Sacs de jute" flow=import unit=quintaux heading="Sacs de jute (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 6144 11802 14633 15661 15006 7012 6109 13440 8502 12319
+Algérie | 474 153 284 334 281 179 455 783 428 744
+Italie | 52 0 0 216 0 0 1847 22 77 215
+Angleterre | 9 65 13 1083 895 568 5896 787 208 179
+Indes (Cies anglais) | 293 6246 1433 1958 2668 5650 8778 5421 202 912
+Egypte | 143 0 0 0 1 5146 0 0 16 0
+Tripoli | 54 33 0 31 76 14 0 13 10 4
+Autres pays | 23 200 34 554 1268 5630 1655 3356 820 1579
+TOTAL | 7192 18499 16397 19837 20195 24199 24740 23822 10263 15952
+
+# Tissus de lin, de chanvre et de ramie exports (re-read; printed so): 1916 TOTAL 89 (= the countries), a) f874 189;
+# 1922 TOTAL 297, the countries and a) f875 give 207.
+@product_by_country view=877 page=375 group=fabrics product="Tissus de lin, de chanvre et de ramie" flow=export unit=quintaux heading="Tissus de lin, de chanvre et de ramie (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 403 146 74 31 76 24 22 148 197 55
+Algérie | 180 0 1 9 22 0 211 0 8 0
+Italie | 0 0 0 0 0 0 0 0 0 53
+Tripoli | 8 0 0 0 0 0 11 0 1 1
+Maroc | 16 9 13 0 0 0 0 0 0 0
+Autres pays | 1 1 1 0 3 0 7 125 1 41
+TOTAL | 608 156 89 40 101 24 251 273 297 150
+
+@product_by_country view=877 page=375 group=fabrics product="Tissus de jute autres que les sacs" flow=export unit=quintaux heading="Tissus de jute autres que les sacs (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=877 page=375 group=fabrics product="Sacs de jute" flow=export unit=quintaux heading="Sacs de jute (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=878 page=376 group=fabrics product="Tissus de coton" flow=import unit=quintaux heading="Tissus de coton (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 10296 3852 3749 3704 2432 2640 8473 13776 11937 20287
+Algérie | 880 5814 107 190 67 159 460 823 383 2172
+Italie | 8864 15225 14608 11183 5194 7487 6601 3251 5815 4231
+Angleterre | 12094 22837 33610 28960 29885 25116 10837 9209 17532 5463
+Belgique | 732 15 0 0 0 0 397 259 778 921
+Allemagne | 200 44 0 0 0 0 4 0 1 1
+Autriche | 104 0 0 0 0 0 0 0 1 23
+Espagne | 139 623 877 400 786 468 330 60 160 95
+Suisse | 139 216 200 0 240 16 72 184 106 109
+Turquie | 43 0 0 0 0 0 0 9 31 11
+Autres pays | 536 772 1198 660 85 449 710 307 689 353
+TOTAL | 34027 49398 54349 45097 38689 36335 27884 27878 37433 33666
+
+@product_by_country view=878 page=376 group=fabrics product="Tissus de laine" flow=import unit=quintaux heading="Tissus de laine (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 965 765 1766 1903 2808 2567 1590 618 992 973
+Algérie | 118 179 61 74 251 58 250 263 229 253
+Italie | 5 61 98 12 0 49 77 152 122 17
+Angleterre | 52 102 179 249 437 432 651 66 63 9
+Autriche | 1 0 0 0 0 0 0 0 0 0
+Tripoli | 10 10 16 0 21 6 13 20 20 9
+Turquie | 43 0 8 0 0 0 44 26 37 42
+Autres pays | 7 5 28 36 4 154 241 98 60 107
+TOTAL | 1201 1122 2156 2274 3521 3266 2866 1243 1523 1410
+
+@product_by_country view=879 page=377 group=fabrics product="Tissus de coton" flow=export unit=quintaux heading="Tissus de coton (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 61 59 16 41 1 31 204 24 56 64
+Algérie | 228 325 491 1289 457 326 457 75 114 77
+Italie | 4 47 6 0 0 30 0 3 17 0
+Angleterre | 34 0 16 14 0 0 106 42 50 84
+Malte | 1 1 5 0 0 92 33 10 12 4
+Egypte | 1 7 0 0 0 0 12 3 16 2
+Tripoli | 319 457 26 15 0 130 477 205 191 681
+Maroc | 38 29 35 20 0 0 0 0 0 4
+Autres pays | 0 0 0 0 0 16 23 4 1 6
+TOTAL | 686 925 595 1379 458 625 1312 366 457 922
+
+# Tissus de laine exports 1916: the countries add to 1.451, TOTAL (and a)) print 1.450; re-read: printed so.
+@product_by_country view=879 page=377 group=fabrics product="Tissus de laine" flow=export unit=quintaux heading="Tissus de laine (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 153 100 31 75 167 68 232 160 173 272
+Algérie | 148 294 345 373 305 314 378 125 137 154
+Italie | 4 7 0 12 1 0 3 5 3 8
+Egypte | 850 720 1042 1261 1258 559 1511 1051 1416 1737
+Tripoli | 269 101 27 5 38 455 564 301 205 319
+Autres pays | 24 0 6 2 0 0 21 24 32 60
+TOTAL | 1448 1222 1450 1728 1769 1396 2709 1666 1966 2550
+
+@product_by_country view=880 page=378 group=fabrics product="Fez, chéchias ou bonnets rouges" flow=import unit=pièces heading="Fez, chéchias ou bonnets rouges (pièces)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 50049 33598 37432 35607 15360 17667 21639 4175 10728 27354
+Algérie | 500 1785 70 50 0 479 2154 0 3 50
+Turquie | 392 0 0 0 0 0 4 40 310 0
+Tripoli | 9 0 0 0 0 2 30 48 43 4
+Autres pays | 47 772 3805 1707 0 0 7018 7693 15582 35831
+TOTAL | 50997 36155 41307 37364 15360 18148 30845 11956 26666 63239
+
+@product_by_country view=881 page=379 group=fabrics product="Fez, chéchias ou bonnets rouges" flow=export unit=kilos heading="Fez, chéchias ou bonnets rouges (kilog.)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 121 0 0 0 0 0 0 0 213 10
+Algérie | 57 6 16 104 50 1 174 263 80 75
+Turquie | 522 0 0 0 0 0 0 0 0 0
+Egypte | 12700 5218 9160 7829 6362 4102 13951 10089 11743 11074
+Tripoli | 13853 6093 2414 224 293 4408 3271 6945 8213 10351
+Autres pays | 0 0 1 50 875 95 0 102 199 0
+TOTAL | 27253 11317 11591 8207 7580 8606 17396 17399 20448 21510
+
+# ---- PEAUX ET PELLETERIE (peaux tannées ou mégissées; peaux corroyées; ouvrages en peau ou en cuir). a) b) on
+# f880-881 below the Fez boxes, c) boxes on f882-883. Unit "quint". The first line reads "Peaux tannées ou
+# mégissées" in a) but "Peaux préparées ou mégissées" in b); one product, the a) label kept. f880 1917
+# quantities hidden in the fold (4.8??, 1??, 4??, 1.0??, 14?), typed ?; the 1917 values are legible on the
+# strip of f880 at the left edge of f881 (4x).
+@product_trade view=880 page=378 group=leather measure=quantity
+img: all
+cols: 1914 1915 1916 1917
+Peaux tannées ou mégissées;quint;import | 4604 4218 4872 ?
+Peaux tannées ou mégissées;quint;export | 26 66 87 ?
+Peaux corroyées;quint;import | 1490 1517 938 ?
+Peaux corroyées;quint;export | 0 0 0 0
+Ouvrages en peau ou en cuir;quint;import | 1847 581 1268 ?
+Ouvrages en peau ou en cuir;quint;export | 314 368 382 ?
+
+@product_trade view=881 page=379 group=leather measure=quantity
+img: all
+cols: 1918 1919 1920 1921 1922 1923 A1914-1918 A1919-1923 A1914-1923
+Peaux tannées ou mégissées;import | 4891 11206 6281 6734 6444 8831 4696 7899 6297
+Peaux tannées ou mégissées;export | 39 408 323 207 177 319 74 287 180
+Peaux corroyées;import | 667 852 866 361 531 407 994 603 798
+Peaux corroyées;export | 0 0 0 0 0 0 0 0 0
+Ouvrages en peau ou en cuir;import | 834 1107 2067 630 866 746 1108 1083 1096
+Ouvrages en peau ou en cuir;export | 36 135 140 101 445 194 249 203 226
+
+@product_trade view=880 page=378 group=leather measure=value
+img: all
+cols: 1914 1915 1916 1917
+Peaux tannées ou mégissées;import | 1459128 1838449 2037219 2221636
+Peaux tannées ou mégissées;export | 15552 39642 52092 91080
+Peaux corroyées;import | 791256 1309625 756861 832578
+Peaux corroyées;export | 0 0 0 0
+Ouvrages en peau ou en cuir;import | 530728 290424 961460 568739
+Ouvrages en peau ou en cuir;export | 138044 274171 260481 52303
+
+# Peaux corroyées export value: every year printed », the average 1914-1923 printed 5 (misprint): typed as printed.
+# Ouvrages en peau averages failing (years re-read at 1-4x, 1917 on both views; printed so): import 1914-1918
+# 710.928 and 1914-1923 3.285.307 (years give 706.907, 3.283.297); export 1919-1923 1.541.094 (years give
+# 1.141.094).
+@product_trade view=881 page=379 group=leather measure=value
+img: all
+cols: 1918 1919 1920 1921 1922 1923 A1914-1918 A1919-1923 A1914-1923
+Peaux tannées ou mégissées;import | 2555738 6204604 10521616 8428631 8288173 12116557 2022433 9111916 5567175
+Peaux tannées ou mégissées;export | 23970 264452 974910 725935 317718 637540 44467 584111 314289
+Peaux corroyées;import | 1203290 2572952 3950157 1205723 1819758 1570157 978722 2223749 1601235
+Peaux corroyées;export | 0 0 0 0 0 0 0 0 5
+Ouvrages en peau ou en cuir;import | 1183185 2322769 17938023 2599303 3561308 2877033 710928 5859687 3285307
+Ouvrages en peau ou en cuir;export | 14220 167025 148057 403080 3337800 1649510 147844 1541094 644469
+
+# Peaux tannées ou mégissées imports (re-read at 1-2x; printed so): TOTAL 1919 11.606 and 1921 6.735, the countries and
+# a) f881 give 11.206 and 6.734.
+@product_by_country view=882 page=380 group=leather product="Peaux tannées ou mégissées" flow=import unit=quintaux heading="Peaux tannées ou mégissées (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 3277 3377 3608 3447 4086 7902 4174 5387 4104 5742
+Algérie | 29 5 185 812 673 699 900 265 269 118
+Italie | 22 0 0 0 0 343 119 8 97 129
+Belgique | 1126 29 0 0 0 0 210 347 895 1874
+Allemagne | 18 0 0 0 0 0 0 0 0 0
+Egypte | 37 54 488 507 71 33 3 7 0 1
+Tripoli | 0 509 129 0 0 17 2 1 9 1
+Autres pays | 95 244 462 129 61 2212 873 719 1070 966
+TOTAL | 4604 4218 4872 4895 4891 11606 6281 6735 6444 8831
+
+# Peaux corroyées imports 1915: the countries add to 1.413, TOTAL (and a)) print 1.517; re-read: printed so.
+@product_by_country view=882 page=380 group=leather product="Peaux corroyées" flow=import unit=quintaux heading="Peaux corroyées (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 904 1277 807 275 343 390 490 261 345 325
+Algérie | 76 57 86 129 232 372 140 85 71 27
+Italie | 16 1 0 0 0 1 2 6 1 0
+Angleterre | 4 3 18 15 0 31 99 2 25 4
+Belgique | 64 0 0 0 0 0 29 0 6 12
+Allemagne | 34 3 0 0 0 0 1 4 0 0
+Turquie | 103 0 0 0 0 0 20 0 1 25
+Egypte | 260 53 0 6 0 7 26 0 0 0
+Tripoli | 26 19 27 20 26 14 3 2 10 6
+Autres pays | 3 0 0 4 66 37 56 1 72 8
+TOTAL | 1490 1517 938 449 667 852 866 361 531 407
+
+# Peaux tannées ou mégissées exports 1920: TOTAL 324, the countries and a) f881 give 323; re-read: printed so.
+@product_by_country view=883 page=381 group=leather product="Peaux tannées ou mégissées" flow=export unit=quintaux heading="Peaux tannées ou mégissées (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 8 20 63 113 21 98 64 101 58 186
+Algérie | 0 46 24 36 18 247 60 45 38 24
+Tripoli | 10 0 0 0 0 2 72 18 0 0
+Autres pays | 8 0 0 2 0 61 127 43 81 109
+TOTAL | 26 66 87 151 39 408 324 207 177 319
+
+@product_by_country view=883 page=381 group=leather product="Peaux corroyées" flow=export unit=quintaux heading="Peaux corroyées (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+Néant | 0 0 0 0 0 0 0 0 0 0
