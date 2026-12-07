@@ -4651,3 +4651,71 @@ Néant | 0 0 0 0 0 0 0 0 0 0
 img: all
 cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
 Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=890 page=388 group=metal_goods product="Ouvrages en métaux" flow=import unit=quintaux heading="Ouvrages en métaux (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 199140 26244 32868 16707 9379 13097 44100 40468 84215 80168
+Algérie | 1725 961 858 1794 103 349 337 203 722 850
+Italie | 1058 2264 747 126 53 177 399 168 1563 696
+Angleterre | 1531 1361 2766 3092 1213 2003 2612 1486 5652 701
+Autriche | 291 0 0 0 0 0 0 60 340 160
+Allemagne | 2973 32 0 0 0 0 2017 209 390 230
+Belgique | 2917 138 4 0 0 192 1624 5650 2864 9457
+Suisse | 1317 114 333 381 69 120 86 55 26 41
+Etats-Unis (Amérique) | 2003 550 1800 2790 2196 1441 2945 1338 863 1530
+Turquie | 85 0 0 0 0 0 0 0 58 43
+Autres pays | 206 341 685 757 1064 814 166 227 3942 11240
+TOTAL | 213246 32005 40061 25647 14077 18193 54286 49864 100635 105116
+
+@product_by_country view=891 page=389 group=metal_goods product="Ouvrages en métaux" flow=export unit=quintaux heading="Ouvrages en métaux (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 1816 4441 1925 3048 1992 2260 2277 3970 2229 6488
+Algérie | 2698 421 1366 1685 297 5999 4144 1757 1733 1498
+Italie | 75 240 150 11 159 41 649 105 95 52
+Angleterre | 144 11 4 0 0 22 4 0 19 962
+Belgique | 13 0 0 0 0 0 7 2 220 68
+Tripoli | 329 28 10 0 2 38 90 33 92 144
+Maroc | 736 7970 130 98 1 5 120 40 50 0
+Autres pays | 75 47 878 33 31 16 52 266 38 3984
+TOTAL | 5886 13158 4463 4875 2482 8381 7343 6173 4476 13196
+
+# ---- AUTRES PRODUITS FABRIQUÉS (savons; ouvrages de sparterie). a) b) on f890-891 below the Ouvrages en
+# métaux import box, c) boxes on f892-893. Unit "quint". 1917 in the fold of f890, read at 4x on f890 and on the
+# strip at the left edge of f891. Savons export value 1920: last digit damaged (1.967.50?, read 2).
+@product_trade view=890 page=388 group=other_manufactures measure=quantity
+img: all
+cols: 1914 1915 1916 1917
+Savons;quint;import | 21108 21025 17436 9155
+Savons;quint;export | 9179 11304 13189 17985
+Ouvrages de sparterie;quint;import | 31 0 5 7
+Ouvrages de sparterie;quint;export | 21170 11108 21198 17661
+
+# Ouvrages de sparterie export 1918: 20.800, the tens digit damaged (0 or 9; re-read at 6x; 20.800 agrees with
+# the printed averages).
+@product_trade view=891 page=389 group=other_manufactures measure=quantity
+img: all
+cols: 1918 1919 1920 1921 1922 1923 A1914-1918 A1919-1923 A1914-1923
+Savons;import | 5691 4601 14007 11726 17514 22786 14883 14127 14505
+Savons;export | 4992 26615 6409 15507 18010 13236 11330 15955 13642
+Ouvrages de sparterie;import | 2 0 148 76 709 353 9 257 133
+Ouvrages de sparterie;export | 20800 7400 8073 7203 13525 15326 18387 10305 14346
+
+@product_trade view=890 page=388 group=other_manufactures measure=value
+img: all
+cols: 1914 1915 1916 1917
+Savons;import | 1106782 1303018 1443363 1017481
+Savons;export | 532408 655131 765012 1043173
+Ouvrages de sparterie;import | 715 0 275 244
+Ouvrages de sparterie;export | 629963 359304 893798 783747
+
+# Ouvrages de sparterie export value averages 1919-1923 1.639.044 and 1914-1923 1.271.262: the years give
+# 1.639.904 and 1.271.693 (years re-read at 3x; printed so).
+@product_trade view=891 page=389 group=other_manufactures measure=value
+img: all
+cols: 1918 1919 1920 1921 1922 1923 A1914-1918 A1919-1923 A1914-1923
+Savons;import | 784898 1042748 5112661 3693731 5516928 5841655 1131108 4241545 2686326
+Savons;export | 289544 1543688 1967502 4884592 2971642 2978026 657054 2869090 1763072
+Ouvrages de sparterie;import | 107 0 38467 23739 210896 100789 268 74778 37523
+Ouvrages de sparterie;export | 1850592 519088 1210916 1080471 2707062 2681985 903480 1639044 1271262
