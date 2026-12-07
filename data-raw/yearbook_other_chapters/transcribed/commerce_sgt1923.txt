@@ -4489,3 +4489,165 @@ TOTAL | 26 66 87 151 39 408 324 207 177 319
 img: all
 cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
 Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=884 page=382 group=leather product="Ouvrages en peau ou en cuir" flow=import unit=quintaux heading="Ouvrages en peau ou en cuir (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 1271 449 841 844 571 669 1079 442 670 625
+Algérie | 252 35 179 147 58 50 21 39 42 43
+Italie | 53 18 17 10 19 48 61 40 72 18
+Angleterre | 36 20 91 5 156 100 110 29 33 2
+Espagne | 65 50 118 6 25 203 48 16 1 1
+Turquie | 61 0 0 0 0 0 3 1 22 23
+Allemagne | 16 0 0 0 0 0 5 0 0 0
+Tripoli | 9 4 11 1 1 2 2 9 11 7
+Autres pays | 84 5 11 1 4 35 738 54 15 27
+TOTAL | 1847 581 1268 1014 834 1107 2067 630 866 746
+
+# Ouvrages en peau exports 1920: TOTAL 141, the countries and a) f881 give 140; re-read: printed so.
+@product_by_country view=885 page=383 group=leather product="Ouvrages en peau ou en cuir" flow=export unit=quintaux heading="Ouvrages en peau ou en cuir (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 141 163 164 11 5 41 28 56 96 27
+Algérie | 53 104 71 49 5 24 58 2 66 58
+Italie | 0 0 0 0 0 0 0 2 171 1
+Tripoli | 32 33 0 0 1 39 33 40 68 61
+Maroc | 86 68 147 84 25 31 14 0 0 0
+Autres pays | 2 0 0 0 0 0 7 1 44 47
+TOTAL | 314 368 382 144 36 135 141 101 445 194
+
+# ---- OUVRAGES EN MÉTAUX (machines et mécaniques à vapeur; machines pour l'agriculture; machines
+# dynamo-électriques; machines-outils; ouvrages en métaux). a) on f884-885, b) on f886-887, c) boxes on
+# f886-891. Unit "quint". Exports printed » for the four kinds of machines. f884 1917: Machines à vapeur
+# import hidden in the fold except its last digits (?43), typed ?.
+@product_trade view=884 page=382 group=metal_goods measure=quantity
+img: all
+cols: 1914 1915 1916 1917
+Machines à vapeur;quint;import | 10682 5152 1456 ?
+Machines à vapeur;quint;export | 0 0 0 0
+Machines pour l'agriculture;quint;import | 17742 4210 6607 1865
+Machines pour l'agriculture;quint;export | 0 0 0 0
+Machines dynamo-électriques;quint;import | 737 298 90 322
+Machines dynamo-électriques;quint;export | 0 0 0 0
+Machines-outils;quint;import | 1072 345 554 372
+Machines-outils;quint;export | 0 0 0 0
+Ouvrages en métaux;quint;import | 213246 32005 40061 25647
+Ouvrages en métaux;quint;export | 5886 13158 4463 4875
+
+@product_trade view=885 page=383 group=metal_goods measure=quantity
+img: all
+cols: 1918 1919 1920 1921 1922 1923 A1914-1918 A1919-1923 A1914-1923
+Machines à vapeur;import | 2647 11622 27230 14743 10842 10998 4176 15087 9631
+Machines à vapeur;export | 0 0 0 0 0 0 0 0 0
+Machines pour l'agriculture;import | 817 13478 28611 20813 11530 18829 6248 18652 12450
+Machines pour l'agriculture;export | 0 0 0 0 0 0 0 0 0
+Machines dynamo-électriques;import | 201 260 514 709 2108 2610 330 1240 785
+Machines dynamo-électriques;export | 0 0 0 0 0 0 0 0 0
+Machines-outils;import | 408 742 2869 1545 2419 2767 550 2068 1309
+Machines-outils;export | 0 0 0 0 0 0 0 0 0
+Ouvrages en métaux;import | 14077 18193 54286 49864 100635 105116 65007 65619 65313
+Ouvrages en métaux;export | 2482 8381 7343 6173 4476 13196 6173 7914 7043
+
+# f886 1917 values read in the fold on f886 and on the strip at the left edge of f887 (4x). f887: three cells
+# have a damaged last digit, typed ?: Machines pour l'agriculture import 1921 (11.723.82?), Machines-outils import
+# 1921 (1.491.?66, the hundreds digit), Ouvrages en métaux import 1919 (3.813.99?).
+# Ouvrages en métaux export averages 1914-1918 609.059 and 1914-1923 2.348.853: the years give 609.061 and
+# 2.348.854 (1917 838.809 read in the fold, last digit unsure; printed so).
+@product_trade view=886 page=384 group=metal_goods measure=value
+img: all
+cols: 1914 1915 1916 1917
+Machines à vapeur;import | 1847009 904249 444810 273244
+Machines à vapeur;export | 0 0 0 0
+Machines pour l'agriculture;import | 1540698 365577 969266 285823
+Machines pour l'agriculture;export | 0 0 0 0
+Machines dynamo-électriques;import | 137244 72305 26320 116645
+Machines dynamo-électriques;export | 0 0 0 0
+Machines-outils;import | 213003 49479 135806 76975
+Machines-outils;export | 0 0 0 0
+Ouvrages en métaux;import | 10411865 3880567 5427963 4895604
+Ouvrages en métaux;export | 451193 658698 489151 838809
+
+@product_trade view=887 page=385 group=metal_goods measure=value
+img: all
+cols: 1918 1919 1920 1921 1922 1923 A1914-1918 A1919-1923 A1914-1923
+Machines à vapeur;import | 584241 3948958 13540608 12544425 9320767 5256762 810711 8922304 4866507
+Machines à vapeur;export | 0 0 0 0 0 0 0 0 0
+Machines pour l'agriculture;import | 158371 2370781 14305405 ? 6272554 8473036 663947 8629119 4646518
+Machines pour l'agriculture;export | 0 0 0 0 0 0 0 0 0
+Machines dynamo-électriques;import | 93487 154373 514360 1013158 3053394 2332725 89200 1413602 751401
+Machines dynamo-électriques;export | 0 0 0 0 0 0 0 0 0
+Machines-outils;import | 183869 363095 1936804 ? 2322372 1660044 131826 1554696 843261
+Machines-outils;export | 0 0 0 0 0 0 0 0 0
+Ouvrages en métaux;import | 3514550 ? 13845343 14941760 31951795 27991792 5626110 18508937 12067523
+Ouvrages en métaux;export | 607453 8692546 1062891 1852020 2237910 6597870 609059 4088647 2348853
+
+# Machines à vapeur imports 1923: the countries add to 10.998 = a) f885, TOTAL prints 10.999 (re-read): printed so.
+@product_by_country view=886 page=384 group=metal_goods product="Machines à vapeur" flow=import unit=quintaux heading="Machines à vapeur (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 4092 4531 384 215 1285 607 3737 6322 1877 4983
+Italie | 555 0 12 0 0 466 908 1358 1003 1080
+Angleterre | 2748 593 917 187 167 1152 1333 397 2166 1300
+Suisse | 750 20 4 267 379 1081 616 366 2883 0
+Allemagne | 1330 8 0 0 0 0 600 1839 410 138
+Etats-Unis (Amérique) | 647 0 125 142 789 7974 18974 3777 1736 2839
+Autres pays | 560 0 14 132 27 342 1062 684 767 658
+TOTAL | 10682 5152 1456 943 2647 11622 27230 14743 10842 10999
+
+@product_by_country view=887 page=385 group=metal_goods product="Machines à vapeur" flow=export unit=quintaux heading="Machines à vapeur (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+# Machines pour l'agriculture imports 1919: TOTAL 13.477 (= the countries), a) f885 prints 13.478: printed so.
+@product_by_country view=888 page=386 group=metal_goods product="Machines pour l'agriculture" flow=import unit=quintaux heading="Machines pour l'agriculture (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 4005 1457 1106 502 491 3010 9383 5983 4905 9048
+Algérie | 126 0 583 1163 35 1085 872 130 257 1293
+Italie | 25 51 8 0 0 25 758 267 221 173
+Angleterre | 2224 434 802 62 168 1279 1063 569 1019 1874
+Allemagne | 657 237 0 0 0 0 1486 916 176 220
+Etats-Unis (Amérique) | 10150 2031 4108 138 122 7332 14385 12538 4662 5993
+Autres pays | 555 0 0 0 1 746 664 410 290 228
+TOTAL | 17742 4210 6607 1865 817 13477 28611 20813 11530 18829
+
+@product_by_country view=888 page=386 group=metal_goods product="Machines dynamo-électriques" flow=import unit=quintaux heading="Machines dynamo-électriques (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 692 256 72 217 178 255 477 610 2084 2481
+Italie | 12 1 4 0 0 2 15 17 8 11
+Angleterre | 4 0 7 9 0 0 0 0 2 19
+Allemagne | 26 0 0 0 0 0 0 10 2 3
+Etats-Unis (Amérique) | 0 0 7 95 0 0 4 14 4 0
+Suisse | 0 41 0 0 0 3 1 17 0 2
+Autres pays | 3 0 0 1 23 0 17 41 8 94
+TOTAL | 737 298 90 322 201 260 514 709 2108 2610
+
+# Machines-outils imports 1918: TOTAL 407 (= the countries), a) f885 prints 408: printed so.
+@product_by_country view=888 page=386 group=metal_goods product="Machines-outils" flow=import unit=quintaux heading="Machines-outils (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 889 271 436 125 147 424 1806 1048 1865 2120
+Algérie | 0 1 43 242 205 0 83 25 62 29
+Italie | 21 1 0 0 0 63 242 47 111 6
+Angleterre | 54 35 74 0 28 64 223 13 5 65
+Allemagne | 65 2 0 0 0 0 191 181 167 108
+Etats-Unis (Amérique) | 14 35 1 5 26 146 47 43 28 28
+Autres pays | 29 0 0 0 1 45 277 188 181 411
+TOTAL | 1072 345 554 372 407 742 2869 1545 2419 2767
+
+@product_by_country view=889 page=387 group=metal_goods product="Machines pour l'agriculture" flow=export unit=quintaux heading="Machines pour l'agriculture (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=889 page=387 group=metal_goods product="Machines dynamo-électriques" flow=export unit=quintaux heading="Machines dynamo-électriques (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=889 page=387 group=metal_goods product="Machines-outils" flow=export unit=quintaux heading="Machines-outils (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+Néant | 0 0 0 0 0 0 0 0 0 0
