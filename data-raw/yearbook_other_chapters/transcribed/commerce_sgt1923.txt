@@ -3402,7 +3402,7 @@ TOTAL | 4481 12911 2937 1772 10452 9613 9089 20140 5576 10425
 
 # ---- HUILES VÉGÉTALES (huile d'olive et huile de grignons)
 # f850 1917 column in the fold: quantities legible (1.033, 235.400, 88, 21.903); values Huile d'olive export
-# 30.870.96?, Huile de grignons 7.54? and 1.533.19? have their last digit cut (typed ?).
+# 30.870.966 (re-read at 5x on f850 and on the f851 gutter edge), Huile de grignons 7.54? and 1.533.19? have their last digit cut (typed ?).
 @product_trade view=850 page=348 group=vegetable_oils measure=quantity
 img: all
 cols: 1914 1915 1916 1917
@@ -3425,7 +3425,7 @@ Huile de grignons;export | 16297 14603 888 31680 40402 12326 13871 19979 16925
 img: all
 cols: 1914 1915 1916 1917
 Huile d'olive (y compris les colis postaux);import | 148413 615223 466526 140130
-Huile d'olive (y compris les colis postaux);export | 16744757 9183191 11126541 ?
+Huile d'olive (y compris les colis postaux);export | 16744757 9183191 11126541 30870966
 Huile de grignons;import | 0 0 101 ?
 Huile de grignons;export | 1273603 484543 422773 ?
 
