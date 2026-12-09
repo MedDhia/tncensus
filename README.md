@@ -334,6 +334,10 @@ print(hist_trend)
   <img src="man/figures/plot_historical_literacy.png" width="100%" alt="68 Years of Educational Transformation in Tunisia (1956-2024)" />
 </p>
 
+<p align="center">
+  <img src="man/figures/plot_colonial_schooling_legacy.png" width="100%" alt="Colonial-to-Modern Schooling in Tunisia: 1919-1939 Expansion & 2024 Legacy" />
+</p>
+
 ---
 
 ### 5. Historical Place Name Resolution & Geo-Harmonization
