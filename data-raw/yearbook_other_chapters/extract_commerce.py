@@ -256,6 +256,16 @@ def select_legible(recs, key, table=None):
 # several identical earlier printings; the cell is then stored from the latest other printing (see the notes of
 # each table). (edition, table, selection key as in the DIFF lists) -> evidence
 PASS_OVER = {
+    # principal products, sgt1924 a): misprints shown by its own c) boxes and averages (re-read on the scans)
+    ("sgt1924", "commerce_product_trade", (1916, "animal_spoils", "peaux_brutes", "import", "quantity")):
+        "printed 38; the c) TOTAL of every edition and sgt1922 a) give 384",
+    ("sgt1923", "commerce_product_trade", (1916, "animal_spoils", "peaux_brutes", "import", "quantity")):
+        "printed 38 as in sgt1924; the c) TOTAL (384) and sgt1922 a) give 384",
+    ("sgt1924", "commerce_product_trade", (1918, "fruits_seeds", "dattes_communes", "export", "quantity")):
+        "Dattes communes and Graine de lin exchanged (10.452 / 10.485); the c) TOTALs, the printed averages and "
+        "sgt1922-1923 give the other way round",
+    ("sgt1924", "commerce_product_trade", (1918, "fruits_seeds", "graine_de_lin", "export", "quantity")):
+        "exchanged with Dattes communes, see that line",
     ("sgt1927", "commerce_trade_by_origin_group", (1918, "manufactures", "france_algeria", "import")):
         "printed 84.804.002 (re-read on the crop), 48.804.002 in sgt1922-1926; the classes then exceed the "
         "Récapitulation (75.609.140) by 35.000.000 and the b) class line by 35.729.998",
@@ -2984,7 +2994,7 @@ CP_REPRINT = {(1924, "italy", "import", "beurre", "quantity"): "sgt1924 prints �
 T_PT = "commerce_product_trade"
 T_PC = "commerce_product_trade_by_country"
 # edition -> views transcribed (sgt1922 numbering + offset); sections outside these views are ignored
-PT_DONE = {"sgt1922": (326, 403)}
+PT_DONE = {"sgt1922": (326, 403), "sgt1923": (326, 403), "sgt1924": (326, 403)}
 PT_OFFSET = {"sgt1922": 0, "sgt1923": 490, "sgt1924": 994}
 # group code -> (product class, group heading as printed, commerce_trade_by_category categories it belongs to)
 PT_GROUP = {
@@ -3033,6 +3043,10 @@ PT_MISPRINTS = {
     # c) Espèce ovine imports 1921: the countries add to 30.704, TOTAL and a) print 30.702; France prints 2
     # where commerce_country_products prints » (0), so the France cell is the misprint
     ("sgt1922", "pc", 1921, "Espèce ovine", "import", "france"),
+    # a) Avoine 1924 (sgt1924 f1339): import 176.914 and export 14.537 printed exchanged; the c) boxes (f1344-1345)
+    # give import 14.537 and export 176.914. Only sgt1924 prints 1924: kept as printed, flagged.
+    ("sgt1924", "pt", 1924, "Avoine", "import", "quantity"),
+    ("sgt1924", "pt", 1924, "Avoine", "export", "quantity"),
 }
 
 
@@ -3185,7 +3199,7 @@ def build_product_trade(secs, write):
     for T_, rs, key, dims, tid in (
             (T_PT, recs, ["year", "product_group", "product", "flow", "measure"], PT_DIMS, "ab"),
             (T_PC, crecs, ["year", "product_group", "product", "flow", "country_code"], PC_DIMS, "c")):
-        kept, compared, diffs, n_ill = select_legible(rs, key)
+        kept, compared, diffs, n_ill = select_legible(rs, key, T_)
         kept.sort(key=lambda r: (r["year"], list(PT_GROUP).index(r["product_group"]),
                                  order[(r["product_group"], r["product_fr"])], list(FLOW).index(r["flow"]),
                                  r.get("country_code", ""), r["measure"]))
@@ -3208,7 +3222,7 @@ def build_product_trade(secs, write):
                 write_notes(T_, CHAPTER, SCRIPT, kept, cols, PT_DOC, "Commerce des principaux produits : "
                             "importation et exportation par année solaire (quantité ; valeur en francs)",
                             "Trade in the principal products: imports and exports by calendar year (quantity; "
-                            "value in francs)", PT_PARAS + pt_cat_paras(catcmp), CHK.n[T_], fails, compared, diffs, coverage_lines(used),
+                            "value in francs)", PT_PARAS + PT_EDITION_PARAS + pt_cat_paras(catcmp), CHK.n[T_], fails, compared, diffs, coverage_lines(used),
                             RULE4.replace("from the latest edition printing it", "from the latest edition "
                                           "printing it legibly"), PT_UNIT)
             else:
@@ -3220,6 +3234,21 @@ def build_product_trade(secs, write):
                                                                 "from the latest edition printing it legibly"),
                             PT_UNIT)
     return out[T_PT], out[T_PC]
+
+
+PT_EDITION_PARAS = [
+    "Editions sgt1922 (1913-1922), sgt1923 (1914-1923) and sgt1924 (1915-1924), each transcribed from its own scans "
+    "and verified separately (blind samples of 80 stored cells: 80/80 in each of sgt1923 and sgt1924; every "
+    "failing check re-read or traced). Each year is stored from the latest edition printing it legibly; the other "
+    "printings are compared and the differences listed below. Printings shown by the page to be misprints are "
+    "passed over: Peaux brutes import 1916 (sgt1923 and sgt1924 print 38; the c) TOTALs and sgt1922 give 384, "
+    "stored from sgt1922) and the exchanged sgt1924 1918 export lines of Dattes communes and Graine de lin "
+    "(stored from sgt1923, which agrees with the c) TOTALs and the printed averages). Avoine 1924 (sgt1924 only): "
+    "a) prints import 176.914 and export 14.537, which the c) boxes give the other way round; kept as printed, "
+    "flagged `total_mismatch`. Most failures are printed averages that disagree with the printed years by round "
+    "amounts (1.000, 10.000, 1.000.000), consistent with addition slips in the original; the year cells were "
+    "re-read and, for quantities, agree with the independent c) TOTALs.",
+]
 
 
 def pt_cp_paras(n, diffs):

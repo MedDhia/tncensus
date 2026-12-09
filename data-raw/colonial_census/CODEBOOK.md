@@ -351,8 +351,9 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`meteo_rain_by_wind`](#meteo_rain_by_wind) | manoubia_rain_by_wind | by edition | 288 | mixed | Tunis (Manoubia) central station, 1929: rainfall and rainy-wind frequency by wind direction and month, and dominant wind direction on days without rain |
 | [`commerce_country_products`](#commerce_country_products) | country_products | by edition | 10,334 | mixed | Trade with the principal countries of provenance and destination, by product (quantity and value) |
 | [`justice_hearing_schedule`](#justice_hearing_schedule) | hearing_schedule | by edition | 382 | count | Regular and itinerant hearings of the justices of the peace under the courts of Tunis and Sousse |
-| [`commerce_product_trade`](#commerce_product_trade) | principal_products_ab | by edition | 2,920 | mixed | Trade in the principal products: imports and exports by calendar year (quantity; value in francs) |
-| [`commerce_product_trade_by_country`](#commerce_product_trade_by_country) | principal_products_c | by edition | 7,720 | count | Trade in the principal products: imports and exports by country of provenance and destination (quantity) |
+| [`commerce_product_trade`](#commerce_product_trade) | principal_products_ab | by edition | 3,504 | mixed | Trade in the principal products: imports and exports by calendar year (quantity; value in francs) |
+| [`commerce_product_trade_by_country`](#commerce_product_trade_by_country) | principal_products_c | by edition | 9,271 | count | Trade in the principal products: imports and exports by country of provenance and destination (quantity) |
+| [`labour_collective_agreements`](#labour_collective_agreements) | arbitration;conventions | by edition | 14 | count | Collective agreements made binding by order in 1939, and arbitration awards or agreements made binding in 1939 |
 
 ### eur1906_t1_circonscription_nationality
 
@@ -18687,7 +18688,7 @@ Source `sgt`, table hearing_schedule, printed pages by edition. 382 rows. Value 
 **Commerce des principaux produits : importation et exportation par année solaire (quantité ; valeur en francs)**  
 *Trade in the principal products: imports and exports by calendar year (quantity; value in francs)*
 
-Source `sgt`, table principal_products_ab, printed pages by edition. 2,920 rows. Value type: mixed. Flags: (empty) 2,913, derived_from_totals 6, illegible 1. Notes and validation: [`../yearbook_other_chapters/csv/commerce_product_trade.md`](../yearbook_other_chapters/csv/commerce_product_trade.md).
+Source `sgt`, table principal_products_ab, printed pages by edition. 3,504 rows. Value type: mixed. Flags: (empty) 3,500, total_mismatch 2, derived_from_totals 1, illegible 1. Notes and validation: [`../yearbook_other_chapters/csv/commerce_product_trade.md`](../yearbook_other_chapters/csv/commerce_product_trade.md).
 
 | Column | Description |
 |---|---|
@@ -18715,68 +18716,68 @@ Source `sgt`, table principal_products_ab, printed pages by edition. 2,920 rows.
 
 | Code | Printed label | N |
 |---|---|---:|
-| `animal` | Matières animales | 760 |
-| `manufactures` | Fabrications | 720 |
-| `mineral` | Matières minérales | 440 |
-| `vegetal` | Matières végétales | 1,000 |
+| `animal` | Matières animales | 912 |
+| `manufactures` | Fabrications | 864 |
+| `mineral` | Matières minérales | 528 |
+| `vegetal` | Matières végétales | 1,200 |
 
 `product_group`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `animal_products` | Produits animaux | 120 |
-| `animal_spoils` | Dépouilles d'animaux | 120 |
-| `cereals` | Céréales et farineux alimentaires | 440 |
-| `chemicals` | Produits chimiques | 80 |
-| `fabrics` | Tissus | 240 |
-| `fisheries` | Pêches | 160 |
-| `fruits_seeds` | Fruits et graines | 200 |
-| `leather` | Peaux et pelleterie | 120 |
-| `live_animals` | Animaux vivants | 360 |
-| `metal_goods` | Ouvrages en métaux | 200 |
-| `metals` | Métaux | 120 |
-| `mineral_fuels` | Combustibles minéraux | 160 |
-| `mining` | Produits miniers | 160 |
-| `other_manufactures` | Autres produits fabriqués | 80 |
-| `other_vegetal` | Autres produits végétaux | 280 |
-| `vegetable_oils` | Huiles végétales | 80 |
+| `animal_products` | Produits animaux | 144 |
+| `animal_spoils` | Dépouilles d'animaux | 144 |
+| `cereals` | Céréales et farineux alimentaires | 528 |
+| `chemicals` | Produits chimiques | 96 |
+| `fabrics` | Tissus | 288 |
+| `fisheries` | Pêches | 192 |
+| `fruits_seeds` | Fruits et graines | 240 |
+| `leather` | Peaux et pelleterie | 144 |
+| `live_animals` | Animaux vivants | 432 |
+| `metal_goods` | Ouvrages en métaux | 240 |
+| `metals` | Métaux | 144 |
+| `mineral_fuels` | Combustibles minéraux | 192 |
+| `mining` | Produits miniers | 192 |
+| `other_manufactures` | Autres produits fabriqués | 96 |
+| `other_vegetal` | Autres produits végétaux | 336 |
+| `vegetable_oils` | Huiles végétales | 96 |
 
 `flow`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `export` | Exportation | 1,460 |
-| `import` | Importation | 1,460 |
+| `export` | Exportation | 1,752 |
+| `import` | Importation | 1,752 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `quantity` | quantité | 1,460 |
-| `value` | valeur en francs | 1,460 |
+| `quantity` | quantité | 1,752 |
+| `value` | valeur en francs | 1,752 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `Kilo` |  | 60 |
-| `Kilos` |  | 80 |
-| `Quint` |  | 300 |
-| `Tête` |  | 160 |
-| `francs` |  | 1,460 |
-| `hectol` |  | 40 |
-| `hectol.` |  | 20 |
-| `kilos` |  | 10 |
-| `pièces` |  | 10 |
-| `quint` |  | 680 |
-| `quint.` |  | 100 |
+| `Kilo` |  | 72 |
+| `Kilos` |  | 96 |
+| `Quint` |  | 360 |
+| `Tête` |  | 192 |
+| `francs` |  | 1,752 |
+| `hectol` |  | 48 |
+| `hectol.` |  | 24 |
+| `kilos` |  | 12 |
+| `pièces` |  | 12 |
+| `quint` |  | 816 |
+| `quint.` |  | 120 |
 
 ### commerce_product_trade_by_country
 
 **Commerce des principaux produits : importation et exportation par pays de provenance et de destination**  
 *Trade in the principal products: imports and exports by country of provenance and destination (quantity)*
 
-Source `sgt`, table principal_products_c, printed pages by edition. 7,720 rows. Value type: count. Flags: (empty) 7,719, total_mismatch 1. Notes and validation: [`../yearbook_other_chapters/csv/commerce_product_trade_by_country.md`](../yearbook_other_chapters/csv/commerce_product_trade_by_country.md).
+Source `sgt`, table principal_products_c, printed pages by edition. 9,271 rows. Value type: count. Flags: (empty) 9,271. Notes and validation: [`../yearbook_other_chapters/csv/commerce_product_trade_by_country.md`](../yearbook_other_chapters/csv/commerce_product_trade_by_country.md).
 
 | Column | Description |
 |---|---|
@@ -18807,124 +18808,178 @@ Source `sgt`, table principal_products_c, printed pages by edition. 7,720 rows. 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `animal` | Matières animales | 2,070 |
-| `manufactures` | Fabrications | 2,070 |
-| `mineral` | Matières minérales | 940 |
-| `vegetal` | Matières végétales | 2,640 |
+| `animal` | Matières animales | 2,484 |
+| `manufactures` | Fabrications | 2,484 |
+| `mineral` | Matières minérales | 1,124 |
+| `vegetal` | Matières végétales | 3,179 |
 
 `product_group`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `animal_products` | Produits animaux | 320 |
-| `animal_spoils` | Dépouilles d'animaux | 280 |
-| `cereals` | Céréales et farineux alimentaires | 1,170 |
-| `chemicals` | Produits chimiques | 260 |
-| `fabrics` | Tissus | 720 |
-| `fisheries` | Pêches | 640 |
-| `fruits_seeds` | Fruits et graines | 480 |
-| `leather` | Peaux et pelleterie | 370 |
-| `live_animals` | Animaux vivants | 830 |
-| `metal_goods` | Ouvrages en métaux | 470 |
-| `metals` | Métaux | 230 |
-| `mineral_fuels` | Combustibles minéraux | 270 |
-| `mining` | Produits miniers | 440 |
-| `other_manufactures` | Autres produits fabriqués | 250 |
-| `other_vegetal` | Autres produits végétaux | 800 |
-| `vegetable_oils` | Huiles végétales | 190 |
+| `animal_products` | Produits animaux | 384 |
+| `animal_spoils` | Dépouilles d'animaux | 336 |
+| `cereals` | Céréales et farineux alimentaires | 1,404 |
+| `chemicals` | Produits chimiques | 312 |
+| `fabrics` | Tissus | 864 |
+| `fisheries` | Pêches | 768 |
+| `fruits_seeds` | Fruits et graines | 576 |
+| `leather` | Peaux et pelleterie | 444 |
+| `live_animals` | Animaux vivants | 996 |
+| `metal_goods` | Ouvrages en métaux | 564 |
+| `metals` | Métaux | 276 |
+| `mineral_fuels` | Combustibles minéraux | 324 |
+| `mining` | Produits miniers | 524 |
+| `other_manufactures` | Autres produits fabriqués | 300 |
+| `other_vegetal` | Autres produits végétaux | 971 |
+| `vegetable_oils` | Huiles végétales | 228 |
 
 `flow`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `export` | Exportation | 3,630 |
-| `import` | Importation | 4,090 |
+| `export` | Exportation | 4,367 |
+| `import` | Importation | 4,904 |
 
 `country`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `Algeria` | Algérie | 1,170 |
-| `Argentina` | République Argentine | 10 |
-| `Austria` | Autriche | 160 |
-| `Belgium` | Belgique | 190 |
-| `Bulgaria` | Bulgarie | 10 |
-| `China` | Chine | 10 |
-| `Denmark` | Danemark | 20 |
-| `Egypt` | Egypte | 200 |
-| `England` | Angleterre | 370 |
-| `France` | France | 1,290 |
-| `French colonies` | Colonies françaises | 10 |
-| `Germany` | Allemagne | 180 |
-| `Gibraltar` | Gibraltar | 10 |
-| `Greece` | Grèce | 60 |
-| `India: British settlements` | Indes (Cies anglais) / Indes (Comptoirs Anglais) | 20 |
-| `Italy` | Italie | 1,010 |
-| `Japan` | Japon | 10 |
-| `Malta` | Malte | 390 |
-| `Morocco` | Maroc | 80 |
-| `Netherlands` | Hollande | 20 |
-| `Norway` | Norvège | 20 |
-| `Other countries` | Autres pays | 1,280 |
-| `Portugal` | Portugal | 40 |
-| `Romania` | Roumanie | 50 |
-| `Russia` | Russie | 90 |
-| `Spain` | Espagne | 130 |
-| `Sweden` | Suède | 30 |
-| `Switzerland` | Suisse | 40 |
-| `Tripoli (Libya)` | Tripoli | 490 |
-| `Turkey` | Turquie | 170 |
-| `United States` | Etats-Unis / Etats-Unis (Amérique) | 160 |
+| `Algeria` | Algérie | 1,404 |
+| `Argentina` | République Argentine | 12 |
+| `Austria` | Autriche | 192 |
+| `Belgium` | Belgique | 228 |
+| `Bulgaria` | Bulgarie | 12 |
+| `China` | Chine | 12 |
+| `Denmark` | Danemark | 24 |
+| `Egypt` | Egypte | 240 |
+| `England` | Angleterre | 444 |
+| `France` | France | 1,546 |
+| `French colonies` | Colonies françaises | 12 |
+| `Germany` | Allemagne | 216 |
+| `Gibraltar` | Gibraltar | 12 |
+| `Greece` | Grèce | 72 |
+| `India: British settlements` | Indes (Cies anglais) / Indes (Comptoirs Anglais) | 24 |
+| `Italy` | Italie | 1,212 |
+| `Japan` | Japon | 12 |
+| `Malta` | Malte | 468 |
+| `Morocco` | Maroc | 96 |
+| `Netherlands` | Hollande | 24 |
+| `Norway` | Norvège | 24 |
+| `Other countries` | Autres pays | 1,545 |
+| `Portugal` | Portugal | 48 |
+| `Romania` | Roumanie | 60 |
+| `Russia` | Russie | 108 |
+| `Spain` | Espagne | 156 |
+| `Sweden` | Suède | 36 |
+| `Switzerland` | Suisse | 48 |
+| `Tripoli (Libya)` | Tripoli | 588 |
+| `Turkey` | Turquie | 204 |
+| `United States` | Etats-Unis / Etats-Unis (Amérique) | 192 |
 
 `country_code`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `algeria` |  | 1,170 |
-| `argentina` |  | 10 |
-| `austria` |  | 160 |
-| `belgium` |  | 190 |
-| `bulgaria` |  | 10 |
-| `china` |  | 10 |
-| `denmark` |  | 20 |
-| `egypt` |  | 200 |
-| `england` |  | 370 |
-| `france` |  | 1,290 |
-| `french_colonies` |  | 10 |
-| `germany` |  | 180 |
-| `gibraltar` |  | 10 |
-| `greece` |  | 60 |
-| `india` |  | 20 |
-| `italy` |  | 1,010 |
-| `japan` |  | 10 |
-| `malta` |  | 390 |
-| `morocco` |  | 80 |
-| `netherlands` |  | 20 |
-| `norway` |  | 20 |
-| `other` |  | 1,280 |
-| `portugal` |  | 40 |
-| `romania` |  | 50 |
-| `russia` |  | 90 |
-| `spain` |  | 130 |
-| `sweden` |  | 30 |
-| `switzerland` |  | 40 |
-| `tripoli` |  | 490 |
-| `turkey` |  | 170 |
-| `usa` |  | 160 |
+| `algeria` |  | 1,404 |
+| `argentina` |  | 12 |
+| `austria` |  | 192 |
+| `belgium` |  | 228 |
+| `bulgaria` |  | 12 |
+| `china` |  | 12 |
+| `denmark` |  | 24 |
+| `egypt` |  | 240 |
+| `england` |  | 444 |
+| `france` |  | 1,546 |
+| `french_colonies` |  | 12 |
+| `germany` |  | 216 |
+| `gibraltar` |  | 12 |
+| `greece` |  | 72 |
+| `india` |  | 24 |
+| `italy` |  | 1,212 |
+| `japan` |  | 12 |
+| `malta` |  | 468 |
+| `morocco` |  | 96 |
+| `netherlands` |  | 24 |
+| `norway` |  | 24 |
+| `other` |  | 1,545 |
+| `portugal` |  | 48 |
+| `romania` |  | 60 |
+| `russia` |  | 108 |
+| `spain` |  | 156 |
+| `sweden` |  | 36 |
+| `switzerland` |  | 48 |
+| `tripoli` |  | 588 |
+| `turkey` |  | 204 |
+| `usa` |  | 192 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `quantity` | quantité | 7,720 |
+| `quantity` | quantité | 9,271 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `hectolitres` |  | 210 |
-| `kilog.` |  | 960 |
-| `kilos` |  | 60 |
-| `pièces` |  | 50 |
-| `quintaux` |  | 5,710 |
-| `têtes` |  | 730 |
+| `hectolitres` |  | 252 |
+| `kilog.` |  | 1,152 |
+| `kilos` |  | 72 |
+| `pièces` |  | 60 |
+| `quintaux` |  | 6,859 |
+| `têtes` |  | 876 |
+
+### labour_collective_agreements
+
+**Liste des conventions collectives rendues obligatoires par arrêtés au cours de l'année 1939 ; Sentences arbitrales ou accords rendus obligatoires en 1939**  
+*Collective agreements made binding by order in 1939, and arbitration awards or agreements made binding in 1939*
+
+Source `sgt`, table arbitration;conventions, printed pages by edition. 14 rows. Value type: count. Flags: (empty) 14. Notes and validation: [`../yearbook_other_chapters/csv/labour_collective_agreements.md`](../yearbook_other_chapters/csv/labour_collective_agreements.md).
+
+| Column | Description |
+|---|---|
+| `census` | Source volume: `eur1906` (1906 European census), `ind1931` (1931 indigenous census), or the *Statistique générale* edition the value is taken from (`sgt1922` ... `sgt1939`). |
+| `table_id` | Table number or letter as printed (`text` for tables printed in the commentary). |
+| `gallica_ark` | Gallica ark of the bound volume holding that edition (views are numbered within it). |
+| `source_page` | Printed page number. |
+| `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
+| `year` | Year the figure refers to. |
+| `kind` | Coded dimension. |
+| `item_no` | Coded dimension. |
+| `award_fr` | Place or label as printed (5 distinct values). |
+| `order_date_fr` | Place or label as printed (6 distinct values). |
+| `conclusion_date_fr` | Place or label as printed (14 distinct values). |
+| `industry_fr` | Place or label as printed (14 distinct values). |
+| `scope_fr` | Place or label as printed (2 distinct values). |
+| `publication_date_fr` | Place or label as printed (8 distinct values). |
+| `measure` | Coded dimension. |
+| `value` | The printed figure. |
+| `flag` | Data-quality flag; see the legend at the top. |
+
+`kind`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `arbitration_award` |  | 4 |
+| `collective_agreement` |  | 6 |
+| `conciliation_agreement` |  | 4 |
+
+`item_no`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `1` |  | 2 |
+| `2` |  | 2 |
+| `3` |  | 2 |
+| `4` |  | 2 |
+| `5` |  | 2 |
+| `6` |  | 2 |
+| `7` |  | 1 |
+| `8` |  | 1 |
+
+`measure`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `items_listed` |  | 14 |
