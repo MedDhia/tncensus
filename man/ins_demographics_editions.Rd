@@ -5,7 +5,7 @@
 \alias{ins_demographics_editions}
 \title{Edition-Level INS Demographic Indicators (All Vintages, 1995--2021)}
 \format{
-A \code{data.frame} with 1,773 rows and 4 columns:
+A \code{data.frame} with 1,785 rows and 4 columns:
 \describe{
   \item{metric}{Indicator name (same names as \code{\link{ins_demographics_annual}})}
   \item{year}{Reference year}

@@ -35,7 +35,9 @@ def norm_token(w):
         return None, (x0 + x1) / 2, False
     t2 = t.strip("()*").rstrip("*")
     if re.fullmatch(r"\.?[0-9][0-9.,]*", t2):
-        return t2, (x0 + x1) / 2, False
+        # Fused RTL/footnote parentheses can inflate x1 toward the right margin
+        xc = x0 + 2.6 * len(t2) if t.startswith(")") else (x0 + x1) / 2
+        return t2, xc, False
     return None, (x0 + x1) / 2, True
 
 def lines_of(words, tol=4.5):
@@ -66,7 +68,7 @@ def classify(label, prev):
     if "feminin" in l:
         return {"pop": ("pop_female_thousands", "pop"), "births": ("births_female", "births"),
                 "deaths": ("deaths_female", "deaths")}.get(prev, (None, prev))
-    if "nombre de naissances" in l: return "births", "births"
+    if "nombre de naissances" in l or (l == "naissances" and prev != "births"): return "births", "births"
     if "observ" in l and prev == "births": return "births", "births"
     if "nombre de deces" in l or "nombre de dec" in l:
         if "corrig" in l: return "deaths_corrected", "deaths"

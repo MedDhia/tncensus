@@ -22,6 +22,11 @@ test_that("ins_demographics_annual is internally consistent", {
   expect_true(all(abs(d$births / d$population_thousands - d$crude_birth_rate) <= 0.15))
   # natural increase (%) = (CBR - CDR) / 10
   expect_true(all(abs((d$crude_birth_rate - d$crude_death_rate) / 10 - d$natural_increase_pct) <= 0.02))
+  # stillbirth rate = stillbirths / births * 1000
+  expect_true(all(abs(d$stillbirths / d$births * 1000 - d$stillbirth_rate) <= 0.15))
+  # nuptiality rate = 2 * marriages / population (1995-2020; 2021 revised denominator)
+  d_pre21 <- d[d$year <= 2020L, ]
+  expect_true(all(abs(2 * d_pre21$marriages / d_pre21$population_thousands - d_pre21$nuptiality_rate) <= 0.15))
   # regression guard: fused Arabic/digit tokens once truncated these to 3 digits
   expect_equal(d$marriages[d$year == 2000], 63902)
   expect_equal(d$stillbirths[d$year == 2000], 1641)
@@ -32,6 +37,8 @@ test_that("ins_demographics_editions keeps every vintage", {
   data("ins_demographics_editions", package = "tncensus")
   e <- ins_demographics_editions
   expect_equal(length(unique(e$edition)), 18L)
+  expect_equal(sum(e$metric == "births"), 91L)
+  expect_equal(sum(e$metric == "population_thousands"), 91L)
   expect_false(anyDuplicated(e[, c("metric", "year", "edition")]) > 0)
   # documented revision: 2017 TFR revised from 2.21 to 2.29
   tfr17 <- e$value[e$metric == "tfr" & e$year == 2017]

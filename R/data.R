@@ -763,7 +763,7 @@
 #' démographiques" table of each INS *Annuaire statistique de la Tunisie*
 #' edition (2001--2021), so revisions between editions can be traced.
 #'
-#' @format A \code{data.frame} with 1,773 rows and 4 columns:
+#' @format A \code{data.frame} with 1,785 rows and 4 columns:
 #' \describe{
 #'   \item{metric}{Indicator name (same names as \code{\link{ins_demographics_annual}})}
 #'   \item{year}{Reference year}
