@@ -77,6 +77,7 @@ install.packages(c("sf", "ggplot2", "arrow"))
 
 | Dataset | Admin Level | Period | Dimensions | Description |
 |:---|:---|:---:|:---:|:---|
+| `longitudinal_population` | Modern Delegation | 1891–2014 | 2,608 × 16 | Spatially harmonized colonial-to-modern population panel across 264 delegations (12 waves). |
 | `colonial_tunisian_pop` | Locality / Caidat | 1926–1956 | 871 × 26 | Tunisian Muslim & Jewish populations across 871 localities over 5 censuses. |
 | `colonial_european_pop` | Locality / Civil Control | 1891–1936 | 525 × 24 | French, Italian, Maltese, and other European populations over 8 censuses. |
 | `colonial_age_caidat_1931` | Caidat | 1931 | 37 × 14 | Age pyramid and sex breakdown of the Tunisian population by caidat. |
@@ -187,6 +188,14 @@ panel_edu <- get_tn_census(
 # 4. Load filtered administrative boundaries (like tigris::counties / tracts)
 ne_govs   <- tn_governorates(region = "North East")   # 7 governorates
 sfax_dels <- tn_delegations(governorate = "Sfax")     # Sfax delegations
+
+# 5. Query longitudinal population back to the colonial era (1891-2014)
+hist_pop <- get_tn_census(
+  geography = "national",
+  variables = c(pop = "total_population", tunisians = "total_tunisians", europeans = "total_europeans"),
+  year      = c(1926, 1931, 1936, 1956, 2004, 2014),
+  output    = "wide"
+)
 ```
 
 ---

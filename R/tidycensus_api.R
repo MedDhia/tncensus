@@ -29,21 +29,50 @@
 #' @export
 load_variables <- function(
     year = 2024,
-    dataset = c("auto", "panel", "rgph2024", "rgph2014", "rgph2004", "rgph1984")
+    dataset = c("auto", "panel", "longitudinal", "rgph2024", "rgph2014", "rgph2004", "rgph1984")
 ) {
   dataset <- match.arg(dataset)
+  colonial_years <- c("1891", "1896", "1901", "1906", "1911", "1921", "1926", "1931", "1936", "1956")
   if (dataset == "auto") {
     yr_chr <- as.character(year)[1L]
-    dataset <- switch(
-      yr_chr,
-      "2024" = "rgph2024",
-      "2014" = "rgph2014",
-      "2004" = "rgph2004",
-      "1984" = "rgph1984",
-      "panel" = "panel",
-      stop("Unsupported year: ", year, ". Choose 2024, 2014, 2004, 1984, or dataset = 'panel'.",
-           call. = FALSE)
-    )
+    if (yr_chr %in% colonial_years) {
+      dataset <- "longitudinal"
+    } else {
+      dataset <- switch(
+        yr_chr,
+        "2024" = "rgph2024",
+        "2014" = "rgph2014",
+        "2004" = "rgph2004",
+        "1984" = "rgph1984",
+        "panel" = "panel",
+        "longitudinal" = "longitudinal",
+        stop("Unsupported year: ", year,
+             ". Choose 1891-1956, 1984, 2004, 2014, 2024, or dataset = 'panel'/'longitudinal'.",
+             call. = FALSE)
+      )
+    }
+  }
+
+  if (dataset == "longitudinal") {
+    return(data.frame(
+      name = c(
+        "tunisian_muslims", "tunisian_jews", "total_tunisians",
+        "french", "italians", "total_europeans", "total_population"
+      ),
+      label = c(
+        "Tunisian Muslim population (1926-1956)",
+        "Tunisian Jewish population (1926-1956)",
+        "Total Tunisian population (1926-1956)",
+        "French population (1891-1936)",
+        "Italian population (1911-1936)",
+        "Total European population (1911-1936)",
+        "Total enumerated population (1891-2014)"
+      ),
+      concept = "Longitudinal Population (1891-2014)",
+      year = "1891-2014",
+      dataset = "longitudinal",
+      stringsAsFactors = FALSE
+    ))
   }
 
   if (dataset == "panel") {
@@ -220,22 +249,47 @@ get_tn_census <- function(
          call. = FALSE)
   }
 
-  # Handle multi-year panel query (e.g. year = c(2014, 2024))
-  if (length(year) > 1L) {
-    if (!all(year %in% c(2014, 2024))) {
-      stop("Multi-year queries currently support year = c(2014, 2024) via census_panel.", call. = FALSE)
-    }
-    if (geography != "delegation") {
-      stop("Harmonized 2014-2024 panel queries only support geography = 'delegation'.", call. = FALSE)
-    }
-    return(.query_panel(
-      variables = variables, years = sort(unique(year)),
+  colonial_years <- c(1891L, 1896L, 1901L, 1906L, 1911L, 1921L, 1926L, 1931L, 1936L, 1956L)
+  long_years <- c(colonial_years, 2004L, 2014L)
+
+  if (identical(year, "all") || identical(year, "longitudinal")) {
+    return(.query_longitudinal(
+      geography = geography, variables = variables, years = long_years,
       governorate = governorate, region = region,
       output = output, geometry = geometry, keep_geo_vars = keep_geo_vars
     ))
   }
 
-  yr <- as.integer(year[1L])
+  yr_int <- as.integer(year)
+  if (any(yr_int %in% colonial_years)) {
+    if (!all(yr_int %in% long_years)) {
+      stop("Longitudinal queries with colonial years support: ",
+           paste(long_years, collapse = ", "), ".", call. = FALSE)
+    }
+    return(.query_longitudinal(
+      geography = geography, variables = variables, years = sort(unique(yr_int)),
+      governorate = governorate, region = region,
+      output = output, geometry = geometry, keep_geo_vars = keep_geo_vars
+    ))
+  }
+
+  # Handle multi-year panel query (e.g. year = c(2014, 2024))
+  if (length(yr_int) > 1L) {
+    if (!all(yr_int %in% c(2014L, 2024L))) {
+      stop("Multi-year queries support c(2014, 2024) via census_panel or any combination of ",
+           paste(long_years, collapse = ", "), " via longitudinal_population.", call. = FALSE)
+    }
+    if (geography != "delegation") {
+      stop("Harmonized 2014-2024 panel queries only support geography = 'delegation'.", call. = FALSE)
+    }
+    return(.query_panel(
+      variables = variables, years = sort(unique(yr_int)),
+      governorate = governorate, region = region,
+      output = output, geometry = geometry, keep_geo_vars = keep_geo_vars
+    ))
+  }
+
+  yr <- yr_int[1L]
   if (yr == 2024L) {
     res <- .query_2024(geography, variables, governorate, region, output)
   } else if (yr == 2014L) {
@@ -243,7 +297,7 @@ get_tn_census <- function(
   } else if (yr == 2004L) {
     res <- .query_2004(geography, variables, governorate, output)
   } else {
-    stop("Unsupported year: ", year, ". Choose 2024, 2014, 2004, or c(2014, 2024).", call. = FALSE)
+    stop("Unsupported year: ", year, ". Choose 1891-1956, 2004, 2014, 2024, or 'all'.", call. = FALSE)
   }
 
   if (geometry) {
@@ -487,6 +541,107 @@ get_tn_census <- function(
 
   if (geometry) {
     res <- .attach_geometry(res, geography = "delegation", keep_geo_vars = keep_geo_vars)
+  }
+  res
+}
+
+#' @noRd
+.query_longitudinal <- function(geography, variables, years, governorate, region, output, geometry, keep_geo_vars) {
+  if (geography == "sector") {
+    stop("Longitudinal colonial-to-modern series is not available at sector level.", call. = FALSE)
+  }
+  env <- new.env(parent = emptyenv())
+  utils::data("longitudinal_population", package = "tncensus", envir = env)
+  raw <- env$longitudinal_population
+  raw <- raw[raw$year %in% as.integer(years), , drop = FALSE]
+  raw <- .filter_geo(raw, governorate = governorate, region = region, gov_col = "governorate_name", reg_col = "region_name")
+
+  pop_cols <- c(
+    "tunisian_muslims", "tunisian_jews", "total_tunisians",
+    "french", "italians", "total_europeans", "total_population"
+  )
+  if (is.null(variables)) {
+    variables <- "total_population"
+  }
+
+  if (geography == "delegation") {
+    raw$GEOID <- as.character(raw$delegation_code)
+    raw$NAME <- raw$delegation_name
+    raw$NAME_AR <- raw$delegation_name_ar
+    raw$governorate <- raw$governorate_name
+    raw$region <- raw$region_name
+    id_cols <- c("GEOID", "NAME", "NAME_AR", "governorate", "region")
+  } else if (geography == "governorate") {
+    grp <- paste(raw$governorate_code, raw$year, sep = "::")
+    agg <- lapply(split(raw, grp), function(sub_df) {
+      vals <- lapply(pop_cols, function(col) {
+        if (all(is.na(sub_df[[col]]))) NA_real_ else sum(sub_df[[col]], na.rm = TRUE)
+      })
+      names(vals) <- pop_cols
+      row <- data.frame(
+        GEOID = as.character(sub_df$governorate_code[1L]),
+        NAME = sub_df$governorate_name[1L],
+        region = sub_df$region_name[1L],
+        year = sub_df$year[1L],
+        stringsAsFactors = FALSE
+      )
+      cbind(row, as.data.frame(vals, stringsAsFactors = FALSE))
+    })
+    raw <- do.call(rbind, agg)
+    rownames(raw) <- NULL
+    id_cols <- c("GEOID", "NAME", "region")
+  } else if (geography == "region") {
+    grp <- paste(raw$region_name, raw$year, sep = "::")
+    agg <- lapply(split(raw, grp), function(sub_df) {
+      vals <- lapply(pop_cols, function(col) {
+        if (all(is.na(sub_df[[col]]))) NA_real_ else sum(sub_df[[col]], na.rm = TRUE)
+      })
+      names(vals) <- pop_cols
+      row <- data.frame(
+        GEOID = sub_df$region_name[1L],
+        NAME = sub_df$region_name[1L],
+        year = sub_df$year[1L],
+        stringsAsFactors = FALSE
+      )
+      cbind(row, as.data.frame(vals, stringsAsFactors = FALSE))
+    })
+    raw <- do.call(rbind, agg)
+    rownames(raw) <- NULL
+    id_cols <- c("GEOID", "NAME")
+  } else {
+    agg <- lapply(split(raw, raw$year), function(sub_df) {
+      vals <- lapply(pop_cols, function(col) {
+        if (all(is.na(sub_df[[col]]))) NA_real_ else sum(sub_df[[col]], na.rm = TRUE)
+      })
+      names(vals) <- pop_cols
+      row <- data.frame(
+        GEOID = "TN",
+        NAME = "Tunisia",
+        year = sub_df$year[1L],
+        stringsAsFactors = FALSE
+      )
+      cbind(row, as.data.frame(vals, stringsAsFactors = FALSE))
+    })
+    raw <- do.call(rbind, agg)
+    rownames(raw) <- NULL
+    id_cols <- c("GEOID", "NAME")
+  }
+
+  # Process year-by-year to preserve year column in tidy/wide output
+  yr_frames <- lapply(sort(unique(raw$year)), function(yr) {
+    sub_y <- raw[raw$year == yr, , drop = FALSE]
+    sel <- .rename_and_select_vars(sub_y[, c(id_cols, pop_cols), drop = FALSE], id_cols, variables)
+    if (output == "wide") {
+      sel$data$year <- as.integer(yr)
+      return(sel$data)
+    }
+    .to_tidy(sel$data, id_cols, sel$vars, as.integer(yr))
+  })
+  res <- do.call(rbind, yr_frames)
+  rownames(res) <- NULL
+
+  if (geometry) {
+    res <- .attach_geometry(res, geography = geography, keep_geo_vars = keep_geo_vars)
   }
   res
 }

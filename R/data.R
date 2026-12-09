@@ -661,3 +661,45 @@
 #'             by.y = c("name_printed", "caidat_printed"), all.x = TRUE)
 #' mean(!is.na(ch$lat))
 "colonial_place_crosswalk"
+
+
+#' Longitudinal Delegation Population Panel (1891--2014)
+#'
+#' Spatially harmonized longitudinal population series across 264 modern
+#' Tunisian delegations spanning 125 years from the colonial period
+#' (1891--1936), independence (1956), and contemporary censuses (2004, 2014).
+#' Colonial localities from \code{\link{colonial_tunisian_pop}} and
+#' \code{\link{colonial_european_pop}} are geolocated via
+#' \code{\link{historical_geonames}} and spatially joined into modern 2024
+#' delegation boundaries (\code{\link{load_geojson}}).
+#'
+#' @format A \code{data.frame} with 2,608 rows and 16 columns:
+#' \describe{
+#'   \item{delegation_code}{Modern INS 4-digit delegation code}
+#'   \item{delegation_id_merged}{Time-consistent merged delegation ID (1984--2014)}
+#'   \item{delegation_name}{Modern French delegation name}
+#'   \item{delegation_name_ar}{Modern Arabic delegation name}
+#'   \item{governorate_code}{INS 2-digit governorate code}
+#'   \item{governorate_name}{Governorate name}
+#'   \item{region_name}{Economic region name}
+#'   \item{year}{Census year (1891, 1896, 1901, 1906, 1911, 1921, 1926, 1931, 1936, 1956, 2004, 2014)}
+#'   \item{period}{Historical era (\code{"Colonial (1891-1936)"}, \code{"Independence (1956)"}, or \code{"Contemporary (2004-2014)"})}
+#'   \item{tunisian_muslims}{Tunisian Muslim population (1926--1956)}
+#'   \item{tunisian_jews}{Tunisian Jewish population (1926--1956)}
+#'   \item{total_tunisians}{Total Tunisian population (1926--1956)}
+#'   \item{french}{French population (1891--1936)}
+#'   \item{italians}{Italian population (1911--1936)}
+#'   \item{total_europeans}{Total European population (1911--1936)}
+#'   \item{total_population}{Total enumerated population (sum of Tunisians and Europeans where both are available)}
+#' }
+#'
+#' @source Colonial and 2004 series compiled in
+#'   \code{replication_package_ben_salah_al_2024} by
+#'   Ben Salah et al., 2024 (\doi{10.1016/j.jce.2024.09.002}); 2014 data from
+#'   Institut National de la Statistique (INS) Tunisia.
+#'
+#' @examples
+#' data(longitudinal_population)
+#' head(longitudinal_population)
+#' aggregate(total_population ~ year, data = longitudinal_population, FUN = sum, na.rm = TRUE)
+"longitudinal_population"

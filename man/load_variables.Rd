@@ -6,7 +6,8 @@
 \usage{
 load_variables(
   year = 2024,
-  dataset = c("auto", "panel", "rgph2024", "rgph2014", "rgph2004", "rgph1984")
+  dataset = c("auto", "panel", "longitudinal", "rgph2024", "rgph2014", "rgph2004",
+    "rgph1984")
 )
 }
 \arguments{
