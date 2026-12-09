@@ -707,19 +707,32 @@
 
 #' Annual National Demographic & Vital Statistics Series (1995--2021)
 #'
-#' Harmonized 27-year annual national demographic series extracted from all 18
-#' editions of the INS *Annuaire statistique de la Tunisie* (2001--2021).
-#' Overlapping years are reconciled by retaining the latest revised INS edition.
+#' Harmonized 27-year annual national demographic series extracted from the
+#' "Principales caractéristiques démographiques" table of all 18 editions of the
+#' INS *Annuaire statistique de la Tunisie* (2001--2021). Each edition reports
+#' five to seven years; where editions overlap, each indicator takes the value
+#' from the latest edition reporting it.
 #'
-#' @format A \code{data.frame} with 27 rows (years 1995--2021) and 20 columns:
+#' @details INS revised its series twice in this period: 2010--2014 figures were
+#'   revised after the 2014 census (2014/2015 editions), and 2015--2020 figures
+#'   in the 2020/2021 editions. Because indicators can come from different
+#'   editions, a few combinations mix vintages: for 2010--2012,
+#'   \code{deaths_corrected} comes from the 2011/2012 editions (later editions
+#'   publish only registered deaths) while \code{crude_death_rate} is the revised
+#'   2014 figure. Use \code{\link{ins_demographics_editions}} to select a single
+#'   vintage. Registered and corrected deaths are kept separate: 2013--2015 have
+#'   only registered deaths and 2020--2021 only corrected deaths.
+#'
+#' @format A \code{data.frame} with 27 rows (years 1995--2021) and 21 columns:
 #' \describe{
 #'   \item{year}{Calendar year (1995--2021)}
-#'   \item{source_edition}{INS Statistical Yearbook edition year used}
+#'   \item{source_edition}{Latest INS yearbook edition contributing to the row}
 #'   \item{population_thousands}{Estimated July 1 population (thousands)}
 #'   \item{pop_male_thousands}{Male population (thousands)}
 #'   \item{pop_female_thousands}{Female population (thousands)}
 #'   \item{births}{Observed live births}
 #'   \item{deaths_corrected}{Corrected deaths (adjusted for vital registration coverage)}
+#'   \item{deaths_registered}{Deaths registered in civil registration (observed)}
 #'   \item{stillbirths}{Registered stillbirths}
 #'   \item{marriages}{Registered marriages}
 #'   \item{divorces}{Judicial divorces}
@@ -742,3 +755,25 @@
 #' data(ins_demographics_annual)
 #' head(ins_demographics_annual)
 "ins_demographics_annual"
+
+
+#' Edition-Level INS Demographic Indicators (All Vintages, 1995--2021)
+#'
+#' Long-format table of every value read from the "Principales caractéristiques
+#' démographiques" table of each INS *Annuaire statistique de la Tunisie*
+#' edition (2001--2021), so revisions between editions can be traced.
+#'
+#' @format A \code{data.frame} with 1,773 rows and 4 columns:
+#' \describe{
+#'   \item{metric}{Indicator name (same names as \code{\link{ins_demographics_annual}})}
+#'   \item{year}{Reference year}
+#'   \item{edition}{Yearbook edition year}
+#'   \item{value}{Published value}
+#' }
+#'
+#' @source Institut National de la Statistique (INS), <https://www.ins.tn/>.
+#'
+#' @examples
+#' data(ins_demographics_editions)
+#' subset(ins_demographics_editions, metric == "tfr" & year == 2017)
+"ins_demographics_editions"
