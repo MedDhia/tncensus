@@ -4551,8 +4551,8 @@ Ouvrages en métaux;export | 2482 8381 7343 6173 4476 13196 6173 7914 7043
 # f886 1917 values read in the fold on f886 and on the strip at the left edge of f887 (4x). f887: three cells
 # have a damaged last digit, typed ?: Machines pour l'agriculture import 1921 (11.723.82?), Machines-outils import
 # 1921 (1.491.?66, the hundreds digit), Ouvrages en métaux import 1919 (3.813.99?).
-# Ouvrages en métaux export averages 1914-1918 609.059 and 1914-1923 2.348.853: the years give 609.061 and
-# 2.348.854 (1917 838.809 read in the fold, last digit unsure; printed so).
+# Ouvrages en métaux export 1917 (in the fold): 838.802, the last digit has the flat base of a 2 on 6-8x crops of
+# f886 and of the f887 edge strip (first typed 838.809); the printed averages 609.059 and 2.348.853 then agree.
 @product_trade view=886 page=384 group=metal_goods measure=value
 img: all
 cols: 1914 1915 1916 1917
@@ -4565,7 +4565,7 @@ Machines dynamo-électriques;export | 0 0 0 0
 Machines-outils;import | 213003 49479 135806 76975
 Machines-outils;export | 0 0 0 0
 Ouvrages en métaux;import | 10411865 3880567 5427963 4895604
-Ouvrages en métaux;export | 451193 658698 489151 838809
+Ouvrages en métaux;export | 451193 658698 489151 838802
 
 @product_trade view=887 page=385 group=metal_goods measure=value
 img: all
