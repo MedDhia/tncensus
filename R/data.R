@@ -703,3 +703,42 @@
 #' head(longitudinal_population)
 #' aggregate(total_population ~ year, data = longitudinal_population, FUN = sum, na.rm = TRUE)
 "longitudinal_population"
+
+
+#' Annual National Demographic & Vital Statistics Series (1995--2021)
+#'
+#' Harmonized 27-year annual national demographic series extracted from all 18
+#' editions of the INS *Annuaire statistique de la Tunisie* (2001--2021).
+#' Overlapping years are reconciled by retaining the latest revised INS edition.
+#'
+#' @format A \code{data.frame} with 27 rows (years 1995--2021) and 20 columns:
+#' \describe{
+#'   \item{year}{Calendar year (1995--2021)}
+#'   \item{source_edition}{INS Statistical Yearbook edition year used}
+#'   \item{population_thousands}{Estimated July 1 population (thousands)}
+#'   \item{pop_male_thousands}{Male population (thousands)}
+#'   \item{pop_female_thousands}{Female population (thousands)}
+#'   \item{births}{Observed live births}
+#'   \item{deaths_corrected}{Corrected deaths (adjusted for vital registration coverage)}
+#'   \item{stillbirths}{Registered stillbirths}
+#'   \item{marriages}{Registered marriages}
+#'   \item{divorces}{Judicial divorces}
+#'   \item{crude_birth_rate}{Crude birth rate (per 1,000 population)}
+#'   \item{crude_death_rate}{Crude death rate (per 1,000 population)}
+#'   \item{stillbirth_rate}{Stillbirth rate (per 1,000 births)}
+#'   \item{nuptiality_rate}{Crude marriage rate (per 1,000 population)}
+#'   \item{natural_increase_pct}{Rate of natural population increase (\%)}
+#'   \item{tfr}{Total fertility rate (children per woman)}
+#'   \item{infant_mortality_rate}{Infant mortality rate (per 1,000 live births)}
+#'   \item{life_expectancy_total}{Life expectancy at birth, total (years)}
+#'   \item{life_expectancy_male}{Life expectancy at birth, male (years)}
+#'   \item{life_expectancy_female}{Life expectancy at birth, female (years)}
+#' }
+#'
+#' @source Institut National de la Statistique (INS), *Annuaire statistique de
+#'   la Tunisie* (editions 2001--2021), <https://www.ins.tn/>.
+#'
+#' @examples
+#' data(ins_demographics_annual)
+#' head(ins_demographics_annual)
+"ins_demographics_annual"
