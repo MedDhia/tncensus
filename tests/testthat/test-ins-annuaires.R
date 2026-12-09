@@ -7,6 +7,8 @@ test_that("ins_demographics_annual covers 1995-2021 with valid vital statistics"
 
   expect_false(anyNA(d$population_thousands))
   expect_false(anyNA(d$births))
+  expect_false(anyNA(d$infant_mortality_rate))
+  expect_equal(d$infant_mortality_rate[d$year == 2002L], 22.1)
   expect_true(all(d$population_thousands > 8500 & d$population_thousands < 12500))
   expect_true(all(diff(d$population_thousands) > 0))
   expect_true(all(d$tfr > 1.5 & d$tfr < 3.0))
@@ -37,8 +39,10 @@ test_that("ins_demographics_editions keeps every vintage", {
   data("ins_demographics_editions", package = "tncensus")
   e <- ins_demographics_editions
   expect_equal(length(unique(e$edition)), 18L)
-  expect_equal(sum(e$metric == "births"), 91L)
-  expect_equal(sum(e$metric == "population_thousands"), 91L)
+  expect_equal(sum(e$metric == "births"), 92L)
+  expect_equal(sum(e$metric == "population_thousands"), 92L)
+  expect_equal(sum(e$metric == "marriages"), 92L)
+  expect_equal(sum(e$metric == "infant_mortality_rate"), 92L)
   expect_false(anyDuplicated(e[, c("metric", "year", "edition")]) > 0)
   # documented revision: 2017 TFR revised from 2.21 to 2.29
   tfr17 <- e$value[e$metric == "tfr" & e$year == 2017]

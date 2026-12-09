@@ -53,8 +53,8 @@ def lines_of(words, tol=4.5):
 
 def year_header(lines):
     for y, ws in lines:
-        yrs = [(int(w[4].strip("() ")), (w[0] + w[2]) / 2) for w in ws
-               if re.fullmatch(r"(199\d|20[0-2]\d)", w[4].strip("() ")) and 170 <= w[0] <= 570]
+        yrs = [(int(w[4].strip("()* ")), (w[0] + w[2]) / 2) for w in ws
+               if re.fullmatch(r"(199\d|20[0-2]\d)", w[4].strip("()* ")) and 170 <= w[0] <= 570]
         if len(yrs) >= 4:
             return sorted(yrs, key=lambda t: t[1]), y
     return None, None
@@ -145,7 +145,7 @@ for pdf in sorted(glob.glob(os.path.join(PDF_DIR, "annuaire-*.pdf"))):
                 buckets[min(yc, key=lambda c: abs(c[1] - xc))[0]].append(num)
         vals = {yr: parse(t) for yr, t in buckets.items()}
         if lab: labels.append([y, lab, None])
-        if sum(v is not None for v in vals.values()) >= 2:
+        if sum(v is not None for v in vals.values()) >= 1:
             values.append((y, vals))
 
     prev = None
@@ -158,7 +158,7 @@ for pdf in sorted(glob.glob(os.path.join(PDF_DIR, "annuaire-*.pdf"))):
         L = min(near, key=lambda L: abs(L[0] - y))
         if L[2] is None:
             # only genuine continuation lines inherit the metric above
-            if not re.match(r"^\W*(en milli|pour 1000|isf|1000 naiss)", fold(L[1])):
+            if not re.match(r"^\W*(en\s*milli|pour\s*1000|isf|1000\s*naiss)", fold(L[1])):
                 continue
             above = [M for M in labels if M[2] and 0 < L[0] - M[0] <= 24]
             if not above: continue
