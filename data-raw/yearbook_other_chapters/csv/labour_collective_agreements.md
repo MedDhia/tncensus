@@ -6,7 +6,7 @@ Source: *Statistique générale de la Tunisie*, chapter *Travail et prévoyance 
 
 Transcriptions: `../transcribed/labour_sgt1939.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_labour.py build`.
 
-Rows: 14 (6 collective agreements, 8 awards or agreements). A text table: one row per printed line, every field as printed; no numeric values (value_type: text). Read on the page images (all fields).
+Rows: 14 (6 collective agreements, 8 awards or agreements). A text table: one row per printed line, every field as printed. The pages print no figures (no workers or firms covered); `value` = 1 per listed entry so that the table carries a count (value_type: count; unit: agreements or awards listed). Read on the page images (all fields).
 
 ## Columns
 
@@ -24,6 +24,9 @@ Rows: 14 (6 collective agreements, 8 awards or agreements). A text table: one ro
 - `industry_fr`: industry, trade or commerce as printed
 - `scope_fr`: champ d'application
 - `publication_date_fr`: date of publication in the J.O. (awards)
+- `measure`: `items_listed`: the row counts one printed entry of the list
+- `value`: 1 for every row: one collective agreement, award or accord as listed (summing `value` by `kind` gives the number made binding in 1939). The pages print no number of workers, firms or establishments covered, so no other count exists
+- `flag`: empty (every entry read on the image)
 
-Printed in sgt1939 only. 'Industrie de 'ameublement' is kept as printed (missing l'). No totals: no checks.
+Printed in sgt1939 only. 'Industrie de 'ameublement' is kept as printed (missing l'). No totals are printed; check: 6 rows of kind collective_agreement on p. 166 and 8 rows on p. 167 (counted on the images).
 

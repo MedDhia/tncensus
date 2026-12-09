@@ -2943,7 +2943,7 @@ Semoules en pâtes;import | 166087 197669 182401 79951
 Semoules en pâtes;export | 23019 17849 16917 17257
 Orge;import | 3206939 1902326 133676 44917
 Orge;export | 661731 17316558 4576971 1479240
-Avoine;import | 54354 1467 1472 13000
+Avoine;import | 54354 1467 1472 ?
 Avoine;export | 1399480 10439880 6039740 10930200
 Maïs;import | 7019292 2265566 268 19860
 Maïs;export | 152 4940 231610 14953
@@ -2963,7 +2963,7 @@ Pommes de terre;export | 17131 4289 4794 6227
 # Pois chiches import 1914-1923 290.174 (years give 290.075); Haricots export 1919-1923 510.441 and 1914-1923
 # 281.604 (years give 490.433, 271.601). In each pair the two averages agree with each other.
 # 1917 cells (f836, in the fold): the last digit of several is cut by the gutter (Orge import 44.917, Avoine
-# import 13.000, Orge export 1.479.240); the readings agree with the printed averages.
+# import 13.00? typed ?, Orge export 1.479.240); the readings agree with the printed averages.
 @product_trade view=837 page=335 group=cereals measure=value
 img: all
 cols: 1918 1919 1920 1921 1922 1923 A1914-1918 A1919-1923 A1914-1923
@@ -3402,7 +3402,7 @@ TOTAL | 4481 12911 2937 1772 10452 9613 9089 20140 5576 10425
 
 # ---- HUILES VÉGÉTALES (huile d'olive et huile de grignons)
 # f850 1917 column in the fold: quantities legible (1.033, 235.400, 88, 21.903); values Huile d'olive export
-# 30.870.96?, Huile de grignons 7.54? and 1.533.19? have their last digit cut (typed ?).
+# 30.870.966 (re-read at 5x on f850 and on the f851 gutter edge), Huile de grignons 7.54? and 1.533.19? have their last digit cut (typed ?).
 @product_trade view=850 page=348 group=vegetable_oils measure=quantity
 img: all
 cols: 1914 1915 1916 1917
@@ -3425,7 +3425,7 @@ Huile de grignons;export | 16297 14603 888 31680 40402 12326 13871 19979 16925
 img: all
 cols: 1914 1915 1916 1917
 Huile d'olive (y compris les colis postaux);import | 148413 615223 466526 140130
-Huile d'olive (y compris les colis postaux);export | 16744757 9183191 11126541 ?
+Huile d'olive (y compris les colis postaux);export | 16744757 9183191 11126541 30870966
 Huile de grignons;import | 0 0 101 ?
 Huile de grignons;export | 1273603 484543 422773 ?
 
@@ -4489,3 +4489,282 @@ TOTAL | 26 66 87 151 39 408 324 207 177 319
 img: all
 cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
 Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=884 page=382 group=leather product="Ouvrages en peau ou en cuir" flow=import unit=quintaux heading="Ouvrages en peau ou en cuir (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 1271 449 841 844 571 669 1079 442 670 625
+Algérie | 252 35 179 147 58 50 21 39 42 43
+Italie | 53 18 17 10 19 48 61 40 72 18
+Angleterre | 36 20 91 5 156 100 110 29 33 2
+Espagne | 65 50 118 6 25 203 48 16 1 1
+Turquie | 61 0 0 0 0 0 3 1 22 23
+Allemagne | 16 0 0 0 0 0 5 0 0 0
+Tripoli | 9 4 11 1 1 2 2 9 11 7
+Autres pays | 84 5 11 1 4 35 738 54 15 27
+TOTAL | 1847 581 1268 1014 834 1107 2067 630 866 746
+
+# Ouvrages en peau exports 1920: TOTAL 141, the countries and a) f881 give 140; re-read: printed so.
+@product_by_country view=885 page=383 group=leather product="Ouvrages en peau ou en cuir" flow=export unit=quintaux heading="Ouvrages en peau ou en cuir (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 141 163 164 11 5 41 28 56 96 27
+Algérie | 53 104 71 49 5 24 58 2 66 58
+Italie | 0 0 0 0 0 0 0 2 171 1
+Tripoli | 32 33 0 0 1 39 33 40 68 61
+Maroc | 86 68 147 84 25 31 14 0 0 0
+Autres pays | 2 0 0 0 0 0 7 1 44 47
+TOTAL | 314 368 382 144 36 135 141 101 445 194
+
+# ---- OUVRAGES EN MÉTAUX (machines et mécaniques à vapeur; machines pour l'agriculture; machines
+# dynamo-électriques; machines-outils; ouvrages en métaux). a) on f884-885, b) on f886-887, c) boxes on
+# f886-891. Unit "quint". Exports printed » for the four kinds of machines. f884 1917: Machines à vapeur
+# import hidden in the fold except its last digits (?43), typed ?.
+@product_trade view=884 page=382 group=metal_goods measure=quantity
+img: all
+cols: 1914 1915 1916 1917
+Machines à vapeur;quint;import | 10682 5152 1456 ?
+Machines à vapeur;quint;export | 0 0 0 0
+Machines pour l'agriculture;quint;import | 17742 4210 6607 1865
+Machines pour l'agriculture;quint;export | 0 0 0 0
+Machines dynamo-électriques;quint;import | 737 298 90 322
+Machines dynamo-électriques;quint;export | 0 0 0 0
+Machines-outils;quint;import | 1072 345 554 372
+Machines-outils;quint;export | 0 0 0 0
+Ouvrages en métaux;quint;import | 213246 32005 40061 25647
+Ouvrages en métaux;quint;export | 5886 13158 4463 4875
+
+@product_trade view=885 page=383 group=metal_goods measure=quantity
+img: all
+cols: 1918 1919 1920 1921 1922 1923 A1914-1918 A1919-1923 A1914-1923
+Machines à vapeur;import | 2647 11622 27230 14743 10842 10998 4176 15087 9631
+Machines à vapeur;export | 0 0 0 0 0 0 0 0 0
+Machines pour l'agriculture;import | 817 13478 28611 20813 11530 18829 6248 18652 12450
+Machines pour l'agriculture;export | 0 0 0 0 0 0 0 0 0
+Machines dynamo-électriques;import | 201 260 514 709 2108 2610 330 1240 785
+Machines dynamo-électriques;export | 0 0 0 0 0 0 0 0 0
+Machines-outils;import | 408 742 2869 1545 2419 2767 550 2068 1309
+Machines-outils;export | 0 0 0 0 0 0 0 0 0
+Ouvrages en métaux;import | 14077 18193 54286 49864 100635 105116 65007 65619 65313
+Ouvrages en métaux;export | 2482 8381 7343 6173 4476 13196 6173 7914 7043
+
+# f886 1917 values read in the fold on f886 and on the strip at the left edge of f887 (4x). f887: three cells
+# have a damaged last digit, typed ?: Machines pour l'agriculture import 1921 (11.723.82?), Machines-outils import
+# 1921 (1.491.?66, the hundreds digit), Ouvrages en métaux import 1919 (3.813.99?).
+# Ouvrages en métaux export 1917 (in the fold): 838.802, the last digit has the flat base of a 2 on 6-8x crops of
+# f886 and of the f887 edge strip (first typed 838.809); the printed averages 609.059 and 2.348.853 then agree.
+@product_trade view=886 page=384 group=metal_goods measure=value
+img: all
+cols: 1914 1915 1916 1917
+Machines à vapeur;import | 1847009 904249 444810 273244
+Machines à vapeur;export | 0 0 0 0
+Machines pour l'agriculture;import | 1540698 365577 969266 285823
+Machines pour l'agriculture;export | 0 0 0 0
+Machines dynamo-électriques;import | 137244 72305 26320 116645
+Machines dynamo-électriques;export | 0 0 0 0
+Machines-outils;import | 213003 49479 135806 76975
+Machines-outils;export | 0 0 0 0
+Ouvrages en métaux;import | 10411865 3880567 5427963 4895604
+Ouvrages en métaux;export | 451193 658698 489151 838802
+
+@product_trade view=887 page=385 group=metal_goods measure=value
+img: all
+cols: 1918 1919 1920 1921 1922 1923 A1914-1918 A1919-1923 A1914-1923
+Machines à vapeur;import | 584241 3948958 13540608 12544425 9320767 5256762 810711 8922304 4866507
+Machines à vapeur;export | 0 0 0 0 0 0 0 0 0
+Machines pour l'agriculture;import | 158371 2370781 14305405 ? 6272554 8473036 663947 8629119 4646518
+Machines pour l'agriculture;export | 0 0 0 0 0 0 0 0 0
+Machines dynamo-électriques;import | 93487 154373 514360 1013158 3053394 2332725 89200 1413602 751401
+Machines dynamo-électriques;export | 0 0 0 0 0 0 0 0 0
+Machines-outils;import | 183869 363095 1936804 ? 2322372 1660044 131826 1554696 843261
+Machines-outils;export | 0 0 0 0 0 0 0 0 0
+Ouvrages en métaux;import | 3514550 ? 13845343 14941760 31951795 27991792 5626110 18508937 12067523
+Ouvrages en métaux;export | 607453 8692546 1062891 1852020 2237910 6597870 609059 4088647 2348853
+
+# Machines à vapeur imports 1923: the countries add to 10.998 = a) f885, TOTAL prints 10.999 (re-read): printed so.
+@product_by_country view=886 page=384 group=metal_goods product="Machines à vapeur" flow=import unit=quintaux heading="Machines à vapeur (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 4092 4531 384 215 1285 607 3737 6322 1877 4983
+Italie | 555 0 12 0 0 466 908 1358 1003 1080
+Angleterre | 2748 593 917 187 167 1152 1333 397 2166 1300
+Suisse | 750 20 4 267 379 1081 616 366 2883 0
+Allemagne | 1330 8 0 0 0 0 600 1839 410 138
+Etats-Unis (Amérique) | 647 0 125 142 789 7974 18974 3777 1736 2839
+Autres pays | 560 0 14 132 27 342 1062 684 767 658
+TOTAL | 10682 5152 1456 943 2647 11622 27230 14743 10842 10999
+
+@product_by_country view=887 page=385 group=metal_goods product="Machines à vapeur" flow=export unit=quintaux heading="Machines à vapeur (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+# Machines pour l'agriculture imports 1919: TOTAL 13.477 (= the countries), a) f885 prints 13.478: printed so.
+@product_by_country view=888 page=386 group=metal_goods product="Machines pour l'agriculture" flow=import unit=quintaux heading="Machines pour l'agriculture (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 4005 1457 1106 502 491 3010 9383 5983 4905 9048
+Algérie | 126 0 583 1163 35 1085 872 130 257 1293
+Italie | 25 51 8 0 0 25 758 267 221 173
+Angleterre | 2224 434 802 62 168 1279 1063 569 1019 1874
+Allemagne | 657 237 0 0 0 0 1486 916 176 220
+Etats-Unis (Amérique) | 10150 2031 4108 138 122 7332 14385 12538 4662 5993
+Autres pays | 555 0 0 0 1 746 664 410 290 228
+TOTAL | 17742 4210 6607 1865 817 13477 28611 20813 11530 18829
+
+@product_by_country view=888 page=386 group=metal_goods product="Machines dynamo-électriques" flow=import unit=quintaux heading="Machines dynamo-électriques (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 692 256 72 217 178 255 477 610 2084 2481
+Italie | 12 1 4 0 0 2 15 17 8 11
+Angleterre | 4 0 7 9 0 0 0 0 2 19
+Allemagne | 26 0 0 0 0 0 0 10 2 3
+Etats-Unis (Amérique) | 0 0 7 95 0 0 4 14 4 0
+Suisse | 0 41 0 0 0 3 1 17 0 2
+Autres pays | 3 0 0 1 23 0 17 41 8 94
+TOTAL | 737 298 90 322 201 260 514 709 2108 2610
+
+# Machines-outils imports 1918: TOTAL 407 (= the countries), a) f885 prints 408: printed so.
+@product_by_country view=888 page=386 group=metal_goods product="Machines-outils" flow=import unit=quintaux heading="Machines-outils (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 889 271 436 125 147 424 1806 1048 1865 2120
+Algérie | 0 1 43 242 205 0 83 25 62 29
+Italie | 21 1 0 0 0 63 242 47 111 6
+Angleterre | 54 35 74 0 28 64 223 13 5 65
+Allemagne | 65 2 0 0 0 0 191 181 167 108
+Etats-Unis (Amérique) | 14 35 1 5 26 146 47 43 28 28
+Autres pays | 29 0 0 0 1 45 277 188 181 411
+TOTAL | 1072 345 554 372 407 742 2869 1545 2419 2767
+
+@product_by_country view=889 page=387 group=metal_goods product="Machines pour l'agriculture" flow=export unit=quintaux heading="Machines pour l'agriculture (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=889 page=387 group=metal_goods product="Machines dynamo-électriques" flow=export unit=quintaux heading="Machines dynamo-électriques (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=889 page=387 group=metal_goods product="Machines-outils" flow=export unit=quintaux heading="Machines-outils (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+Néant | 0 0 0 0 0 0 0 0 0 0
+
+@product_by_country view=890 page=388 group=metal_goods product="Ouvrages en métaux" flow=import unit=quintaux heading="Ouvrages en métaux (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 199140 26244 32868 16707 9379 13097 44100 40468 84215 80168
+Algérie | 1725 961 858 1794 103 349 337 203 722 850
+Italie | 1058 2264 747 126 53 177 399 168 1563 696
+Angleterre | 1531 1361 2766 3092 1213 2003 2612 1486 5652 701
+Autriche | 291 0 0 0 0 0 0 60 340 160
+Allemagne | 2973 32 0 0 0 0 2017 209 390 230
+Belgique | 2917 138 4 0 0 192 1624 5650 2864 9457
+Suisse | 1317 114 333 381 69 120 86 55 26 41
+Etats-Unis (Amérique) | 2003 550 1800 2790 2196 1441 2945 1338 863 1530
+Turquie | 85 0 0 0 0 0 0 0 58 43
+Autres pays | 206 341 685 757 1064 814 166 227 3942 11240
+TOTAL | 213246 32005 40061 25647 14077 18193 54286 49864 100635 105116
+
+@product_by_country view=891 page=389 group=metal_goods product="Ouvrages en métaux" flow=export unit=quintaux heading="Ouvrages en métaux (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 1816 4441 1925 3048 1992 2260 2277 3970 2229 6488
+Algérie | 2698 421 1366 1685 297 5999 4144 1757 1733 1498
+Italie | 75 240 150 11 159 41 649 105 95 52
+Angleterre | 144 11 4 0 0 22 4 0 19 962
+Belgique | 13 0 0 0 0 0 7 2 220 68
+Tripoli | 329 28 10 0 2 38 90 33 92 144
+Maroc | 736 7970 130 98 1 5 120 40 50 0
+Autres pays | 75 47 878 33 31 16 52 266 38 3984
+TOTAL | 5886 13158 4463 4875 2482 8381 7343 6173 4476 13196
+
+# ---- AUTRES PRODUITS FABRIQUÉS (savons; ouvrages de sparterie). a) b) on f890-891 below the Ouvrages en
+# métaux import box, c) boxes on f892-893. Unit "quint". 1917 in the fold of f890, read at 4x on f890 and on the
+# strip at the left edge of f891. Savons export value 1920: last digit damaged (1.967.50?, read 2).
+@product_trade view=890 page=388 group=other_manufactures measure=quantity
+img: all
+cols: 1914 1915 1916 1917
+Savons;quint;import | 21108 21025 17436 9155
+Savons;quint;export | 9179 11304 13189 17985
+Ouvrages de sparterie;quint;import | 31 0 5 7
+Ouvrages de sparterie;quint;export | 21170 11108 21198 17661
+
+# Ouvrages de sparterie export 1918: 20.800, the tens digit damaged (0 or 9; re-read at 6x; 20.800 agrees with
+# the printed averages).
+@product_trade view=891 page=389 group=other_manufactures measure=quantity
+img: all
+cols: 1918 1919 1920 1921 1922 1923 A1914-1918 A1919-1923 A1914-1923
+Savons;import | 5691 4601 14007 11726 17514 22786 14883 14127 14505
+Savons;export | 4992 26615 6409 15507 18010 13236 11330 15955 13642
+Ouvrages de sparterie;import | 2 0 148 76 709 353 9 257 133
+Ouvrages de sparterie;export | 20800 7400 8073 7203 13525 15326 18387 10305 14346
+
+@product_trade view=890 page=388 group=other_manufactures measure=value
+img: all
+cols: 1914 1915 1916 1917
+Savons;import | 1106782 1303018 1443363 1017481
+Savons;export | 532408 655131 765012 1043173
+Ouvrages de sparterie;import | 715 0 275 244
+Ouvrages de sparterie;export | 629963 359304 893798 783747
+
+# Ouvrages de sparterie export value averages 1919-1923 1.639.044 and 1914-1923 1.271.262: the years give
+# 1.639.904 and 1.271.693 (years re-read at 3x; printed so).
+@product_trade view=891 page=389 group=other_manufactures measure=value
+img: all
+cols: 1918 1919 1920 1921 1922 1923 A1914-1918 A1919-1923 A1914-1923
+Savons;import | 784898 1042748 5112661 3693731 5516928 5841655 1131108 4241545 2686326
+Savons;export | 289544 1543688 1967502 4884592 2971642 2978026 657054 2869090 1763072
+Ouvrages de sparterie;import | 107 0 38467 23739 210896 100789 268 74778 37523
+Ouvrages de sparterie;export | 1850592 519088 1210916 1080471 2707062 2681985 903480 1639044 1271262
+
+# Savons imports 1922: TOTAL prints 17.145; the countries and a) f891 give 17.514 (re-read: printed so).
+@product_by_country view=892 page=390 group=other_manufactures product="Savons" flow=import unit=quintaux heading="Savons (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 18239 19623 15290 6760 1748 3033 11477 10782 16455 22165
+Algérie | 2630 1268 1569 638 0 33 39 744 1049 540
+Italie | 151 73 19 86 0 164 529 6 0 0
+Angleterre | 57 55 551 1671 3941 1369 1959 1 5 73
+Autres pays | 31 6 7 0 2 2 3 193 5 8
+TOTAL | 21108 21025 17436 9155 5691 4601 14007 11726 17145 22786
+
+@product_by_country view=892 page=390 group=other_manufactures product="Ouvrages de sparterie" flow=import unit=quintaux heading="Ovrages de sparterie (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+Algérie | 31 0 5 0 0 0 31 51 16 5
+Italie | 0 0 0 7 2 0 1 1 0 146
+Autres pays | 0 0 0 0 0 0 116 24 693 202
+TOTAL | 31 0 5 7 2 0 148 76 709 353
+
+# Savons exports 1917: the countries add to 17.805, TOTAL (and a)) print 17.985; re-read: printed so.
+@product_by_country view=893 page=391 group=other_manufactures product="Savons" flow=export unit=quintaux heading="Savons (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 100 175 92 13270 3760 10909 115 192 174 95
+Algérie | 26 22 79 1074 325 4615 117 352 11 45
+Italie | 84 462 170 75 0 758 26 404 275 313
+Angleterre | 1 0 2 0 0 0 0 187 5 0
+Malte | 6591 8458 9242 3352 20 6366 2950 7106 11967 7578
+Egypte | 12 203 78 6 90 109 526 508 1499 1133
+Turquie | 8 0 0 0 0 0 0 4 0 0
+Tripoli | 2322 1982 3526 15 730 3828 2258 6707 4064 4063
+Autres pays | 35 2 0 13 67 30 417 47 15 9
+TOTAL | 9179 11304 13189 17985 4992 26615 6409 15507 18010 13236
+
+# Ouvrages de sparterie exports (re-read: printed so): 1919 TOTAL 7.409 (= the countries), a) f891 7.400;
+# 1921 the countries add to 5.203, TOTAL (and a)) 7.203.
+@product_by_country view=893 page=391 group=other_manufactures product="Ouvrages de sparterie" flow=export unit=quintaux heading="Ouvrages de sparterie (en quintaux)"
+img: all
+cols: 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923
+France | 19799 10295 19635 16946 20400 6692 6593 3683 12545 13728
+Algérie | 418 374 548 515 268 428 790 367 464 678
+Italie | 262 193 523 113 46 129 520 621 189 153
+Angleterre | 0 0 80 0 0 0 0 0 0 0
+Malte | 29 93 99 0 0 20 47 48 1 0
+Egypte | 548 135 0 25 0 0 0 0 52 360
+Tripoli | 59 12 313 57 63 71 36 65 152 175
+Autres pays | 55 6 0 5 23 69 87 419 122 232
+TOTAL | 21170 11108 21198 17661 20800 7409 8073 7203 13525 15326

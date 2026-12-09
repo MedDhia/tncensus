@@ -762,7 +762,7 @@ TEXT_TABLES = {
     ),
 }
 AGREE_COLS = ["census", "table_id", "gallica_ark", "source_page", "gallica_view", "year", "kind", "item_no",
-              "award_fr", "order_date_fr", "conclusion_date_fr", "industry_fr", "scope_fr", "publication_date_fr"]
+              "award_fr", "order_date_fr", "conclusion_date_fr", "industry_fr", "scope_fr", "publication_date_fr", "measure", "value", "flag"]
 
 
 def agreements(secs):
@@ -779,6 +779,7 @@ def agreements(secs):
                 base.update(kind="arbitration_award" if t[0] != "Accord" else "conciliation_agreement",
                             award_fr=t[0], order_date_fr="", conclusion_date_fr=t[1], industry_fr=t[2],
                             scope_fr=t[3], publication_date_fr=t[4])
+            base.update(measure="items_listed", value=1, flag="")
             out.append(base)
     return out
 
@@ -795,19 +796,25 @@ def write_agreements(secs):
            "order_date_fr": "date of the arrêté d'extension and of its publication in the J.O.T., as printed",
            "conclusion_date_fr": "date of conclusion of the convention / date of the sentence or accord",
            "industry_fr": "industry, trade or commerce as printed", "scope_fr": "champ d'application",
-           "publication_date_fr": "date of publication in the J.O. (awards)"}
+           "publication_date_fr": "date of publication in the J.O. (awards)",
+           "measure": "`items_listed`: the row counts one printed entry of the list",
+           "value": "1 for every row: one collective agreement, award or accord as listed (summing `value` by "
+                    "`kind` gives the number made binding in 1939). The pages print no number of workers, firms "
+                    "or establishments covered, so no other count exists",
+           "flag": "empty (every entry read on the image)"}
     L = [f"# {sp['title_fr']}", "", f"*{sp['title_en']}.*", "",
          f"Source: *Statistique générale de la Tunisie*, chapter *{CHAPTER}*, edition sgt1939 (`{EDITIONS['sgt1939']}`), "
          "p. 166, f172 and p. 167, f173. Source gallica.bnf.fr / Ministère des Affaires étrangères.", "",
          "Transcriptions: `../transcribed/labour_sgt1939.txt`; rebuild with "
          "`python3 data-raw/yearbook_other_chapters/extract_labour.py build`.", "",
          f"Rows: {len(rows)} (6 collective agreements, 8 awards or agreements). A text table: one row per printed "
-         "line, every field as printed; no numeric values (value_type: text). Read on the page images (all fields).",
+         "line, every field as printed. The pages print no figures (no workers or firms covered); `value` = 1 per listed entry so that the table carries a count (value_type: count; unit: agreements or awards listed). Read on the page images (all fields).",
          "", "## Columns", ""]
     for c in AGREE_COLS:
         L.append(f"- `{c}`: {doc.get(c) or DOC.get(c, '')}")
-    L += ["", "Printed in sgt1939 only. 'Industrie de 'ameublement' is kept as printed (missing l'). No totals: no "
-          "checks.", ""]
+    L += ["", "Printed in sgt1939 only. 'Industrie de 'ameublement' is kept as printed (missing l'). No totals are "
+          "printed; check: 6 rows of kind collective_agreement on p. 166 and 8 rows on p. 167 (counted on the "
+          "images).", ""]
     (OUT / "labour_collective_agreements.md").write_text("\n".join(L) + "\n")
     return rows
 

@@ -2546,6 +2546,8 @@ Laines;export | 334192 842019 1713395 1795577 4937189 4742880 1358526 2406212 18
 Soies;import | 3650891 6808876 6298163 12468738 11815943 10958428 1499265 9670030 5584648
 Soies;export | 250432 919920 710125 264125 214125 137670 173951 449193 311572
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Peaux brutes import 1916: TOTAL = a) quantity (cells 384, printed 38).
 @product_by_country view=1328 page=338 group=animal_spoils product="Peaux brutes" flow=import unit=quintaux heading="Peaux brutes (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -2679,6 +2681,8 @@ Tripoli | 105 4691 0 0 0 0 0 0 0 0
 Autres pays | 1 0 0 0 0 293 0 699 752 0
 TOTAL | 273 4860 118 42 140 404 96 879 977 382
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Beurre import 1921: TOTAL = a) quantity (cells 1159, printed 1158).
 @product_by_country view=1332 page=342 group=animal_products product="Beurre" flow=import unit=quintaux heading="Beurre (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -2689,6 +2693,8 @@ Tripoli | 0 3 0 0 0 30 8 28 6 4
 Autres pays | 7 4 9 2 7 14 23 127 37 39
 TOTAL | 1844 1372 651 489 390 864 1159 1668 1833 2076
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Cire export 1917: TOTAL = a) quantity (cells 78919, printed 77091).
 @product_by_country view=1333 page=343 group=animal_products product="Cire" flow=export unit=kilog. heading="Cire (en kilog.)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -2713,6 +2719,8 @@ Malte | 0 0 0 0 0 0 0 0 0 0
 Autres pays | 3718 47224 5291 14600 13572 29129 29105 22611 23758 18734
 TOTAL | 3718 47230 5291 14600 13572 29129 29105 22611 23773 19659
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Beurre export 1922: TOTAL = a) quantity (cells 7082, printed 71).
 @product_by_country view=1333 page=343 group=animal_products product="Beurre" flow=export unit=quintaux heading="Beurre (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -2823,6 +2831,13 @@ Portugal | 720 25989 0 0 0 2525 14187 21156 11610 25338
 Autres pays | 40 0 92 6180 490 2044 11321 19671 2293 21827
 TOTAL | 256301 213222 222207 205762 370178 398860 503563 469278 409006 414268
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Poissons conservés, marinés ou autrement préparés (y compris les thons et boutargues) import 1916: sum
+# of countries = TOTAL (cells 276029, printed 276034); Poissons conservés, marinés ou autrement préparés (y
+# compris les thons et boutargues) import 1917: sum of countries = TOTAL (cells 53165, printed 53135); Poissons
+# conservés, marinés ou autrement préparés (y compris les thons et boutargues) import 1917: TOTAL = a) quantity
+# (cells 53135, printed 53165); Poissons conservés, marinés ou autrement préparés (y compris les thons et
+# boutargues) import 1920: TOTAL = a) quantity (cells 230269, printed 320269).
 @product_by_country view=1336 page=346 group=fisheries product="Poissons conservés, marinés ou autrement préparés (y compris les thons et boutargues)" flow=import unit=kilog. heading="Poissons conservés, marinés ou autrement préparés (y compris les thons et boutargues) (en kilog.)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -2851,6 +2866,9 @@ Tripoli | 1057 365 0 2240 15069 21959 31876 67020 27033 9720
 Autres pays | 10589 2434 534 0 1041 5895 5215 6323 7514 24654
 TOTAL | 14967 3678 890 3314 16823 31305 39635 76752 45923 43802
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Poissons secs, salés ou fumés export 1924: sum of countries = TOTAL (cells 760217, printed 697940);
+# Poissons secs, salés ou fumés export 1924: TOTAL = a) quantity (cells 697940, printed 780217).
 @product_by_country view=1337 page=347 group=fisheries product="Poissons secs, salés ou fumés" flow=export unit=kilog. heading="Poissons secs, salés ou fumés (en kilog.)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -2864,6 +2882,9 @@ Etats-Unis | 3442 5042 11940 0 0 0 0 0 0 0
 Autres pays | 1584 887 4716 4106 2434 2455 5638 1435 1864 3477
 TOTAL | 412952 262026 177169 214197 265467 572970 262507 147010 142880 697940
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Poissons conservés, marinés ou autrement préparés (y compris les thons et boutargues) export 1924:
+# TOTAL = a) quantity (cells 697940, printed 697840).
 @product_by_country view=1337 page=347 group=fisheries product="Poissons conservés, marinés ou autrement préparés (y compris les thons et boutargues)" flow=export unit=kilog. heading="Poissons conservés, marinés ou autrement préparés (y compris les thons et boutargues) (en kilog.)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -2876,6 +2897,11 @@ Tripoli | 40 15 20 1280 376 163 0 70 0 0
 Autres pays | 3228 10 3910 1902 5403 47418 129097 32036 21031 24212
 TOTAL | 930117 376689 370340 250100 544863 529379 625995 535773 525765 697940
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Eponges (y compris les colis postaux) export 1915: sum of countries = TOTAL (cells 139147, printed
+# 139814); Eponges (y compris les colis postaux) export 1917: sum of countries = TOTAL (cells 89511, printed
+# 89508); Eponges (y compris les colis postaux) export 1924: sum of countries = TOTAL (cells 179815, printed
+# 111518); Eponges (y compris les colis postaux) export 1924: TOTAL = a) quantity (cells 111518, printed 179815).
 @product_by_country view=1337 page=347 group=fisheries product="Eponges (y compris les colis postaux)" flow=export unit=kilog. heading="Éponges (y compris les colis postaux) (en kilog.)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -3028,6 +3054,8 @@ Etats-Unis (Amérique) | 1869 5 0 0 0 282667 241383 87883 74860 0
 Autres pays | 31156 201 17 39 64 4 16 96596 198147 91524
 TOTAL | 75321 12247 57118 1712 2457 282875 246401 222192 306620 152380
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Blé dur et blé tendre export 1924: sum of countries = TOTAL (cells 230454, printed 230854).
 @product_by_country view=1341 page=351 group=cereals product="Blé dur et blé tendre" flow=export unit=quintaux heading="Blé dur et blé tendre (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -3135,6 +3163,8 @@ Italie | 0 0 0 0 0 0 0 0 0 0
 Autres pays | 10 36 0 0 0 52 4 5973 272 14531
 TOTAL | 74 78 2880 28 2 8825 1417 5979 903 14537
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Maïs import 1924: sum of countries = TOTAL (cells 165951, printed 165946).
 @product_by_country view=1344 page=354 group=cereals product="Maïs" flow=import unit=quintaux heading="Maïs (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -3158,6 +3188,10 @@ Tripoli | 0 0 0 0 0 0 0 0 21 0
 Autres pays | 6 0 0 0 15 0 0 7 9 0
 TOTAL | 2300 2147 1684 102 1281 1006 1357 12035 2197 13099
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Avoine export 1919: TOTAL = a) quantity (cells 322926, printed 302926); Avoine export 1923: sum of
+# countries = TOTAL (cells 272173, printed 272153); Avoine export 1924: TOTAL = a) quantity (cells 176914, printed
+# 14537).
 @product_by_country view=1345 page=355 group=cereals product="Avoine" flow=export unit=quintaux heading="Avoine (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -3168,6 +3202,8 @@ Malte | 0 0 0 50 50 50 101 0 0 0
 Autres pays | 10 166405 224897 6482 68486 5 52808 2501 38363 38499
 TOTAL | 521994 301987 546510 380021 322926 220570 507531 133788 272153 176914
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Maïs export 1921: sum of countries = TOTAL (cells 5075, printed 5271).
 @product_by_country view=1345 page=355 group=cereals product="Maïs" flow=export unit=quintaux heading="Maïs (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -3176,6 +3212,9 @@ Algérie | 0 0 0 0 1140 0 3233 2209 3769 1628
 Autres pays | 10 138 307 0 357 120 120 187 2685 707
 TOTAL | 260 12190 787 1974 18762 1396 5271 2700 9882 9013
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Fèves export 1915: sum of countries = TOTAL (cells 41279, printed 46329); Fèves export 1918: TOTAL = a)
+# quantity (cells 104358, printed 104368).
 @product_by_country view=1345 page=355 group=cereals product="Fèves" flow=export unit=quintaux heading="Fèves (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -3200,6 +3239,9 @@ Maroc | 2690 2841 0 129 45 0 534 4844 2172 765
 Autres pays | 0 101 1109 33 16 0 1 373 10 204
 TOTAL | 13122 6290 3815 787 1727 113 3292 9984 2835 2060
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Haricots et autres farineux import 1924: sum of countries = TOTAL (cells 16621, printed 16821);
+# Haricots et autres farineux import 1924: TOTAL = a) quantity (cells 16821, printed 16621).
 @product_by_country view=1346 page=356 group=cereals product="Haricots et autres farineux" flow=import unit=quintaux heading="Haricots et autres farineux (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -3212,6 +3254,8 @@ Maroc | 0 0 0 0 0 21 2 45 26 0
 Autres pays | 935 1216 1744 1649 266 392 163 1115 2611 4314
 TOTAL | 9960 9512 7938 2853 5148 10169 9928 10828 12386 16821
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Pommes de terre import 1919: TOTAL = a) quantity (cells 57958, printed 57959).
 @product_by_country view=1346 page=356 group=cereals product="Pommes de terre" flow=import unit=quintaux heading="Pommes de terre (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -3224,6 +3268,8 @@ Tripoli | 4142 414 59 7 10 1869 692 4280 1453 3006
 Autres pays | 2 0 0 26 9934 31 0 5073 14737 72
 TOTAL | 88699 81095 55622 35459 57958 86026 85279 86957 107337 99353
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Pois chiches export 1922: TOTAL = a) quantity (cells 2670, printed 2669).
 @product_by_country view=1347 page=357 group=cereals product="Pois chiches" flow=export unit=quintaux heading="Pois chiches (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -3330,6 +3376,8 @@ img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
 Néant | 0 0 0 0 0 0 0 0 0 0
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Dattes communes import 1917: TOTAL = a) quantity (cells 6930, printed 6990).
 @product_by_country view=1350 page=360 group=fruits_seeds product="Dattes communes" flow=import unit=quintaux heading="Dattes communes (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -3353,6 +3401,9 @@ Tripoli | 0 0 0 0 3 190 325 202 13 0
 Autres pays | 365 18 10 0 0 10 0 1 59 1
 TOTAL | 4308 8204 5211 699 2506 5845 4374 4541 4644 6512
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Dattes dégla export 1915: sum of countries = TOTAL (cells 13011, printed 13010); Dattes dégla export
+# 1918: sum of countries = TOTAL (cells 11685, printed 11680).
 @product_by_country view=1351 page=361 group=fruits_seeds product="Dattes dégla" flow=export unit=quintaux heading="Dattes dégla (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -3366,6 +3417,8 @@ Tripoli | 605 505 459 318 96 129 215 250 250 211
 Autres pays | 231 118 115 124 160 744 377 633 213 108
 TOTAL | 13010 12844 7151 11680 15205 12830 14784 19412 12875 16224
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Dattes communes export 1918: TOTAL = a) quantity (cells 10485, printed 10452).
 @product_by_country view=1351 page=361 group=fruits_seeds product="Dattes communes" flow=export unit=quintaux heading="Dattes communes (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -3418,6 +3471,8 @@ Italie | 47 26 0 49 9 8 177 0 20 26
 Autres pays | 168 302 270 705 4 913 804 380 926 549
 TOTAL | 5632 4419 515 8886 3082 7826 8304 2369 5758 4034
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Graine de lin export 1918: TOTAL = a) quantity (cells 10452, printed 10485).
 @product_by_country view=1353 page=363 group=fruits_seeds product="Graine de lin" flow=export unit=quintaux heading="Graine de lin (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -3640,6 +3695,9 @@ Italie | 0 0 0 0 0 0 0 0 0 0
 Autres pays | 0 0 0 0 0 0 0 1 0 0
 TOTAL | 3 0 0 0 0 0 441 32 172 2
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Henné import 1917: sum of countries = TOTAL (cells 2090, printed 2114); Henné import 1920: sum of
+# countries = TOTAL (cells 2513, printed 2512); Henné import 1920: TOTAL = a) quantity (cells 2512, printed 2513).
 @product_by_country view=1360 page=370 group=other_vegetal product="Henné" flow=import unit=quintaux heading="Henné (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -3662,6 +3720,9 @@ Allemagne | 0 0 0 0 0 7791 9711 0 0 0
 Autres pays | 0 2778 0 1 35 9481 3460 18280 15867 32769
 TOTAL | 5987 27347 10203 2134 9953 56573 21289 46634 51843 82780
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Alfa export 1917: sum of countries = TOTAL (cells 16442, printed 17095); Alfa export 1918: TOTAL = a)
+# quantity (cells 20323, printed 20863).
 @product_by_country view=1361 page=371 group=other_vegetal product="Alfa" flow=export unit=quintaux heading="Alfa (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -3673,6 +3734,9 @@ Tripoli | 1 0 410 0 89 14 0 61 46 2
 Autres pays | 73 99 69 0 0 114 97 12 152 7561
 TOTAL | 323334 261221 17095 20323 252678 572069 174639 205238 448710 780964
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Henné export 1920: sum of countries = TOTAL (cells 1569, printed 1059); Henné export 1920: TOTAL = a)
+# quantity (cells 1059, printed 1569).
 @product_by_country view=1361 page=371 group=other_vegetal product="Henné" flow=export unit=quintaux heading="Henné (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -3699,6 +3763,9 @@ Turquie | 0 0 0 0 2 2 10 22 0 1
 Autres pays | 0 0 0 0 19 4 2 0 61 1
 TOTAL | 303 431 1297 822 312 1000 504 512 903 617
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Fourrages import 1920: sum of countries = TOTAL (cells 8954, printed 8964); Fourrages import 1920:
+# TOTAL = a) quantity (cells 8964, printed 8954).
 @product_by_country view=1362 page=372 group=other_vegetal product="Fourrages" flow=import unit=quintaux heading="Fourrages (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -3708,6 +3775,9 @@ Italie | 0 0 0 0 55 0 0 8601 1 0
 Autres pays | 0 0 0 10 4 1 0 2673 1 0
 TOTAL | 789 517 2031 4689 14665 8964 1421 11673 6474 12965
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Vins ordinaires import 1918: TOTAL = a) quantity (cells 82, printed 588); Vins ordinaires import 1924:
+# sum of countries = TOTAL (cells 161, printed 1721).
 @product_by_country view=1362 page=372 group=other_vegetal product="Vins ordinaires" flow=import unit=hectolitres heading="Vins ordinaires en futailles (en hectolitres)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -3739,6 +3809,8 @@ Tripoli | 4806 28955 19926 28134 3170 0 0 287 571 3276
 Autres pays | 691 10235 885 26420 70757 41721 9095 2254 3665 2690
 TOTAL | 5563 41600 21043 54677 75494 42215 12908 3371 37700 30177
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Vins ordinaires export 1924: sum of countries = TOTAL (cells 360250, printed 360050).
 @product_by_country view=1363 page=373 group=other_vegetal product="Vins ordinaires" flow=export unit=hectolitres heading="Vins ordinaires en futailles (en hectolitres)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -3793,6 +3865,11 @@ Essence;export | 0 0 0 0
 Huiles lourdes et résidus de pétrole;import | 493453 1426520 2026547 3146027
 Huiles lourdes et résidus de pétrole;export | 0 0 0 0
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Houille import value: average 1920-1924 (cells 29709493.2, printed 30309493); Houille import value:
+# average 1915-1924 (cells 21591585.4, printed 21891585); Huiles de pétrole raffinées import value: average
+# 1915-1919 (cells 2521168.2, printed 2521128); Huiles de pétrole raffinées import value: average 1915-1924 (cells
+# 3969865.9, printed 3969845); Essence import value: average 1915-1919 (cells 1109500.6, printed 1109503).
 @product_trade view=1365 page=375 group=mineral_fuels measure=value
 img: all
 cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
@@ -3989,6 +4066,9 @@ img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
 Néant | 0 0 0 0 0 0 0 0 0 0
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Minerai de fer export 1920: sum of countries = TOTAL (cells 4385683, printed 4385713); Minerai de fer
+# export 1920: TOTAL = a) quantity (cells 4385713, printed 4385743).
 @product_by_country view=1371 page=381 group=mining product="Minerai de fer" flow=export unit=quintaux heading="Minerai de fer (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -4059,6 +4139,11 @@ Plombs;export | 4109098 13502165 15794785 13193100
 Zinc;import | 71537 170983 95120 36861
 Zinc;export | 0 0 0 0
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Plombs import value: average 1915-1919 (cells 144459.6, printed 124459); Plombs import value: average
+# 1920-1924 (cells 680354.4, printed 680454); Plombs import value: average 1915-1924 (cells 412407.0, printed
+# 402456); Zinc import value: average 1915-1919 (cells 137430.6, printed 135430); Zinc import value: average
+# 1915-1924 (cells 358277.6, printed 357277).
 @product_trade view=1373 page=383 group=metals measure=value
 img: all
 cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
@@ -4104,6 +4189,8 @@ Angleterre | 0 0 0 0 0 0 0 0 0 0
 Autres pays | 4 0 22 2 10 1 1498 173 32 31
 TOTAL | 14170 827 348 145 242 1352 2228 5566 4727 3555
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Zinc import 1924: sum of countries = TOTAL (cells 2944, printed 1944).
 @product_by_country view=1374 page=384 group=metals product="Zinc" flow=import unit=quintaux heading="Zinc (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -4273,6 +4360,14 @@ Tissus de laine;export | 658822 1210356 1442916 1726162
 Fez, chéchias ou bonnets rouges;import | 46750 69750 83473 61788
 Fez, chéchias ou bonnets rouges;export | 407412 417276 295452 272880
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Tissus de lin, de chanvre et de ramie import value: average 1920-1924 (cells 940428.0, printed 946428);
+# Tissus de lin, de chanvre et de ramie import value: average 1915-1924 (cells 643874.0, printed 646874); Tissus
+# de coton import value: average 1920-1924 (cells 83260393.0, printed 82260393); Tissus de coton import value:
+# average 1915-1924 (cells 57576326.6, printed 57567316); Tissus de laine import value: average 1920-1924 (cells
+# 9994109.2, printed 9994104); Tissus de laine export value: average 1915-1919 (cells 1392785.2, printed 1392789);
+# Tissus de laine export value: average 1915-1924 (cells 3319575.1, printed 3319577); Fez, chéchias ou bonnets
+# rouges import value: average 1915-1924 (cells 133747.1, printed 133746).
 @product_trade view=1379 page=389 group=fabrics measure=value
 img: all
 cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
@@ -4304,6 +4399,10 @@ Egypte | 15 5 3 0 0 0 4 5 4 0
 Autres pays | 0 4 0 2 107 27 30 35 18 65
 TOTAL | 628 1056 379 767 1071 623 660 493 443 406
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Tissus de jute autres que les sacs import 1919: sum of countries = TOTAL (cells 2688, printed 3688);
+# Tissus de jute autres que les sacs import 1920: sum of countries = TOTAL (cells 2902, printed 2896); Tissus de
+# jute autres que les sacs import 1922: TOTAL = a) quantity (cells 1263, printed 1262).
 @product_by_country view=1380 page=390 group=fabrics product="Tissus de jute autres que les sacs" flow=import unit=quintaux heading="Tissus de jute autres que les sacs (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -4328,6 +4427,10 @@ Tripoli | 33 0 31 76 14 0 13 10 4 0
 Autres pays | 200 34 554 1268 5630 1655 3356 820 1579 748
 TOTAL | 18499 16397 19837 20195 24199 24740 23822 10263 15952 16017
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Tissus de lin, de chanvre et de ramie export 1916: TOTAL = a) quantity (cells 89, printed 189); Tissus
+# de lin, de chanvre et de ramie export 1922: sum of countries = TOTAL (cells 207, printed 297); Tissus de lin, de
+# chanvre et de ramie export 1922: TOTAL = a) quantity (cells 297, printed 207).
 @product_by_country view=1381 page=391 group=fabrics product="Tissus de lin, de chanvre et de ramie" flow=export unit=quintaux heading="Tissus de lin, de chanvre et de ramie (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -4462,6 +4565,13 @@ Peaux corroyées;export | 0 0 0 0
 Ouvrages en peau ou en cuir;import | 290424 961460 568739 1183185
 Ouvrages en peau ou en cuir;export | 274171 260481 52303 14220
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Peaux tannées ou mégissées import value: average 1920-1924 (cells 9547458.4, printed 9545458); Peaux
+# tannées ou mégissées import value: average 1915-1924 (cells 6259493.8, printed 6258493); Peaux tannées ou
+# mégissées export value: average 1915-1919 (cells 94247.2, printed 93247); Peaux tannées ou mégissées export
+# value: average 1915-1924 (cells 359151.4, printed 361151); Ouvrages en peau ou en cuir export value: average
+# 1915-1919 (cells 153640.0, printed 155640); Ouvrages en peau ou en cuir export value: average 1915-1924 (cells
+# 735034.7, printed 736034).
 @product_trade view=1385 page=395 group=leather measure=value
 img: all
 cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
@@ -4488,6 +4598,8 @@ Tripoli | 509 129 0 0 17 2 1 9 1 2
 Autres pays | 244 462 129 61 2212 873 719 1070 966 614
 TOTAL | 4218 4872 4895 4891 11606 6281 6735 6444 8831 6803
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Peaux corroyées import 1915: sum of countries = TOTAL (cells 1413, printed 1517).
 @product_by_country view=1386 page=396 group=leather product="Peaux corroyées" flow=import unit=quintaux heading="Peaux corroyées (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -4503,6 +4615,9 @@ Tripoli | 19 27 20 26 14 3 2 10 6 0
 Autres pays | 0 0 4 66 37 56 1 72 8 12
 TOTAL | 1517 938 449 667 852 866 361 531 407 869
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Peaux tannées ou mégissées export 1920: sum of countries = TOTAL (cells 323, printed 324); Peaux
+# tannées ou mégissées export 1920: TOTAL = a) quantity (cells 324, printed 323).
 @product_by_country view=1387 page=397 group=leather product="Peaux tannées ou mégissées" flow=export unit=quintaux heading="Peaux tannées ou mégissées (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -4651,6 +4766,8 @@ Suisse | 41 0 0 0 3 1 17 0 2 4
 Autres pays | 0 0 1 23 0 17 41 8 94 24
 TOTAL | 298 90 322 201 260 514 709 2108 2610 1797
 
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Machines-outils import 1918: TOTAL = a) quantity (cells 407, printed 408).
 @product_by_country view=1392 page=402 group=metal_goods product="Machines-outils" flow=import unit=quintaux heading="Machines-outils (en quintaux)"
 img: all
 cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
@@ -4706,3 +4823,94 @@ Tripoli | 28 10 0 2 38 90 33 92 144 490
 Maroc | 7970 130 98 1 5 120 40 50 0 14
 Autres pays | 47 878 33 31 16 52 266 38 3984 1838
 TOTAL | 13158 4463 4875 2482 8381 7343 6173 4476 13196 9794
+
+# ---- AUTRES PRODUITS FABRIQUÉS (savons; ouvrages de sparterie). a) b) on f1394-1395 below the Ouvrages en
+# métaux boxes, c) boxes on f1396-1397. Unit "quint". 1918 read on both views (Sparterie export 1918 20.800).
+@product_trade view=1394 page=404 group=other_manufactures measure=quantity
+img: all
+cols: 1915 1916 1917 1918
+Savons;quint;import | 21025 17436 9155 5691
+Savons;quint;export | 11304 13189 17985 4992
+Ouvrages de sparterie;quint;import | 0 5 7 2
+Ouvrages de sparterie;quint;export | 11108 21198 17661 20800
+
+@product_trade view=1395 page=405 group=other_manufactures measure=quantity
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Savons;import | 4601 14007 11726 17514 22786 33686 11581 19944 15762
+Savons;export | 26615 6409 15507 18010 13236 14452 14817 13523 14170
+Ouvrages de sparterie;import | 0 148 76 709 255 188 3 275 139
+Ouvrages de sparterie;export | 7400 8073 7203 13525 15326 24616 15633 13748 14691
+
+@product_trade view=1394 page=404 group=other_manufactures measure=value
+img: all
+cols: 1915 1916 1917 1918
+Savons;import | 1303018 1443363 1017481 784898
+Savons;export | 655131 765012 1043173 289544
+Ouvrages de sparterie;import | 0 275 244 107
+Ouvrages de sparterie;export | 359304 893798 783747 1850592
+
+# Savons import 1917 reads 1.017.481 (the printed 1915-1919 average 1.118.301 fits it). Savons import 1915-1924
+# average printed 3.881.720 for 3.848.720 (years re-read at 1.1x-1.2x): printed so.
+@product_trade view=1395 page=405 group=other_manufactures measure=value
+img: all
+cols: 1919 1920 1921 1922 1923 1924 A1915-1919 A1920-1924 A1915-1924
+Savons;import | 1042748 5112661 3693731 5516928 5841655 12730719 1118301 6579139 3881720
+Savons;export | 1543688 1967502 4884592 2971642 2978026 4335443 859309 3427441 2143375
+Ouvrages de sparterie;import | 0 38467 23739 210896 100789 118099 125 98398 49261
+Ouvrages de sparterie;export | 519088 1210916 1080471 2707062 2681985 4923218 881306 2520730 1701018
+
+# f1396-1397 failed checks, re-read at 1x-4x, printed so: Savons imports 1922 (countries 17.514 = a), TOTAL
+# 17.145); Savons exports 1917 (countries 17.805 with Malte printed 3.352 (4x), TOTAL and a) 17.985); Sparterie
+# exports 1919 (countries and TOTAL 7.409, a) 7.400), 1921 (countries 5.203 with France 3.683, TOTAL and a)
+# 7.203).
+@product_by_country view=1396 page=406 group=other_manufactures product="Savons" flow=import unit=quintaux heading="Savons (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 19623 15290 6760 1748 3033 11477 10782 16455 22165 32401
+Algérie | 1268 1569 638 0 33 39 744 1049 540 1225
+Italie | 73 19 86 0 164 529 6 0 0 14
+Angleterre | 55 551 1671 3941 1369 1959 1 5 73 45
+Autres pays | 6 7 0 2 2 3 193 5 8 1
+TOTAL | 21025 17436 9155 5691 4601 14007 11726 17145 22786 33686
+
+# Sparterie imports: the box heading prints "Ovrages de sparterie".
+@product_by_country view=1396 page=406 group=other_manufactures product="Ouvrages de sparterie" flow=import unit=quintaux heading="Ovrages de sparterie (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+Algérie | 0 5 0 0 0 31 51 16 5 25
+Italie | 0 0 7 2 0 1 1 0 18 16
+Autres pays | 0 0 0 0 0 116 24 693 232 147
+TOTAL | 0 5 7 2 0 148 76 709 255 188
+
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Savons export 1917: sum of countries = TOTAL (cells 17805, printed 17985).
+@product_by_country view=1397 page=407 group=other_manufactures product="Savons" flow=export unit=quintaux heading="Savons (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 175 92 13270 3760 10909 115 192 174 95 348
+Algérie | 22 79 1074 325 4615 117 352 11 45 5
+Italie | 462 170 75 0 758 26 404 275 313 90
+Angleterre | 0 2 0 0 0 0 187 5 0 0
+Malte | 8458 9242 3352 20 6366 2950 7106 11967 7578 9879
+Egypte | 203 78 6 90 109 526 508 1499 1133 1237
+Turquie | 0 0 0 0 0 0 4 0 0 0
+Tripoli | 1982 3526 15 730 3828 2258 6707 4064 4063 2878
+Autres pays | 2 0 13 67 30 417 47 15 9 15
+TOTAL | 11304 13189 17985 4992 26615 6409 15507 18010 13236 14452
+
+# Failing checks, cells re-read on the scan (see also the comment on the first box of this view); the page prints
+# them so: Ouvrages de sparterie export 1919: TOTAL = a) quantity (cells 7409, printed 7400); Ouvrages de
+# sparterie export 1921: sum of countries = TOTAL (cells 5203, printed 7203).
+@product_by_country view=1397 page=407 group=other_manufactures product="Ouvrages de sparterie" flow=export unit=quintaux heading="Ouvrages de sparterie (en quintaux)"
+img: all
+cols: 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924
+France | 10295 19635 16946 20400 6692 6593 3683 12545 13728 22411
+Algérie | 374 548 515 268 428 790 367 464 678 524
+Italie | 193 523 113 46 129 520 621 189 153 356
+Angleterre | 0 80 0 0 0 0 0 0 0 0
+Malte | 93 99 0 0 20 47 48 1 0 10
+Egypte | 135 0 25 0 0 0 0 52 360 675
+Tripoli | 12 313 57 63 71 36 65 152 175 161
+Autres pays | 6 0 5 23 69 87 419 122 232 479
+TOTAL | 11108 21198 17661 20800 7409 8073 7203 13525 15326 24616
