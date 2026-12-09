@@ -198,6 +198,10 @@ hist_pop <- get_tn_census(
 )
 ```
 
+<p align="center">
+  <img src="man/figures/plot_long_run_colonial.png" width="100%" alt="123 Years of Tunisian Population History: Colonial Era to Modern Censuses (1891-2014)" />
+</p>
+
 ---
 
 ### 1. Exploring 10-Year Socioeconomic Changes (2014–2024 Panel)
