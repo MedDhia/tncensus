@@ -1,0 +1,226 @@
+# Commerce chapter (chapter XII, Commerce et navigation), sgt1936 (ark bpt6k91056547), views 146-171
+# (146 chapter title; 164 section title Mouvement des navires et pêches maritimes; 171 blank).
+# Format: see yb_tables.py. Every transcribed section read cell by cell on native-resolution scans of this
+# edition's own pages (img: all), no value copied from another edition's transcription.
+#
+# ======================================================================= SURVEY (page by page, f146-171)
+#   f146 (p. 135)    Chapter title CHAPITRE XII COMMERCE ET NAVIGATION.
+#   f147 (p. 136)    Top: Tonnage global des exportations et des importations tunisiennes (1927-1936, tonnes).
+#                    Bottom: Balance Commerciale de la Tunisie (valeur en francs), 1883, 1903, 1913-1936. -> general
+#   f148 (p. 137)    Principales importations (quantities, 1936 France+Algérie / Étranger / Total; 1935; 1934).
+#   f149 (p. 138)    Principales exportations (quantities, 1936 France+Algérie / Étranger / Total; 1935; 1934).
+#   f150-151 (139-40) Résumé des relations commerciales avec les différents pays (1934-1936, francs).     -> by_country
+#   f152 (p. 141)    Droits de douane perçus (1934-1936, summary by 4 classes + total import/export).
+#   f153|f154 (142-3) Consommation: Animaux abattus (1936), 5 main communes + Autres communes + Total.    -> slaughter
+#   f155-161 (144-50) Mercuriales (1936): live animals, hides/wool, cereals, olive oil (Sfax), wine (Tunis).
+#   f162-163 (151-2) Poids et mesures (1936; Résultats généraux 1934-1936).
+#   f164 (p. 153)    Section divider MOUVEMENT DES NAVIRES ET PÊCHES MARITIMES.
+#   f165|f166 (154-5) Navigation: Mouvement des navires par port (1936), 23 ports + Total.                -> nav_port
+#   f167 (p. 156)    Navigation b) Sur la totalité du littoral (1933-1936).                               -> nav_yearly
+#   f168 (p. 157)    Navigation c) Navigation (cabotage) par port (1936, quintaux).                       -> cabotage
+#   f169|f170 (158-9) Pêche maritime par nationalité et par genre de pêche (1936).                        -> fisheries
+#   f171             Blank.
+#
+# ======================================================================= TRANSCRIPTION
+
+# f147 (p. 136): Balance Commerciale de la Tunisie (valeur en francs), 1883, 1903, 1913-1936.
+# Note: 1928-1936 values are rounded to thousands of francs; 1921 Total prints 1.395.594.041 (same +1M misprint as sgt1939).
+# 1918 export prints 129.548.200 (vs 129.548.206 in sgt1922-27; Total prints 336.990.788 = 207.442.588 + 129.548.200).
+@general view=147 page=136 years=1883-1936
+img: all
+cols: 1883 1903 1913 1914 1915 1916 1917 1918 1919 1920 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930 1931 1932 1933 1934 1935 1936
+import | 26965554 83612877 144254678 132487834 107246504 134255316 142041685 207442588 285761022 635562552 721700155 856377102 817459220 927943882 1086270752 1360331544 1771629439 1680175000 1984455000 2107455000 1872524000 1771517000 1368917000 1250272000 1230624000 1013608000
+export | 17827344 71398543 178663605 106623141 125536674 118794946 125672079 129548200 202028871 337057488 672893886 444679644 554014384 582353545 846225831 1269724895 1026673482 1233352000 1408443000 1127233000 835872000 861033000 685886000 674297000 772255000 840616000
+Total | 44792878 155011520 322918283 239110975 232783178 253050262 267713764 336990788 487789893 972620040 1395594041 1301056746 1371473604 1510297427 1932496583 2630056439 2798302921 2913527000 3392898000 3234688000 2708396000 2632550000 2054803000 1924569000 2002879000 1854224000
+
+# f150-f151 (pp. 139-140): Résumé des relations commerciales avec les différents pays (valeurs en francs), 1934-1936.
+# Note: f150 Algérie 1936 export prints 35.273 (missing .000 for 35.273.000); f151 TOTAUX 1934 export prints 674.297.0000 (extra 0).
+@by_country view=150 page=139 years=1934-1936
+img: all
+cols: 1934 1935 1936
+france.import | 823980000 790589000 631122000
+france.export | 344124000 425054000 564624000
+algeria.import | 108061000 50213000 80913000
+algeria.export | 62697000 52980000 35273
+england.import | 26597000 33556000 28016000
+england.export | 51900000 69468000 72688000
+italy.import | 54638000 76252000 13610000
+italy.export | 131188000 113729000 50785000
+tripoli.import | 7694000 8474000 510000
+tripoli.export | 21996000 18805000 15187000
+spain.import | 12863000 13978000 6057000
+spain.export | 7063000 8833000 5990000
+malta.import | 1086000 457000 442000
+malta.export | 4190000 6672000 2692000
+usa.import | 17135000 50530000 34077000
+usa.export | 10444000 21262000 19639000
+egypt.import | 1660000 1840000 5887000
+egypt.export | 2549000 1547000 1770000
+morocco.import | 1939000 2468000 9060000
+morocco.export | 1408000 2152000 434000
+greece.import | 14775000 13622000 1290000
+greece.export | 5153000 15055000 4083000
+portugal.import | 961000 627000 681000
+portugal.export | 4586000 4013000 2003000
+switzerland.import | 3727000 3209000 2087000
+switzerland.export | 126000 111000 424000
+brazil.import | 6720000 6351000 5551000
+brazil.export | 0 0 5000
+china.import | 7175000 6255000 6289000
+china.export | 0 256000 0
+
+@by_country view=151 page=140 years=1934-1936
+img: all
+cols: 1934 1935 1936
+india.import | 10025000 11880000 13363000
+india.export | 0 0 368000
+netherlands.import | 11791000 16703000 13757000
+netherlands.export | 11680000 13171000 17892000
+bulgaria.import | 0 0 2064000
+bulgaria.export | 0 0 6000
+sweden.import | 7922000 5123000 6037000
+sweden.export | 419000 454000 475000
+norway.import | 2463000 1843000 1125000
+norway.export | 647000 1235000 4511000
+austria.import | 3010000 3852000 1469000
+austria.export | 0 0 145000
+germany.import | 14394000 17960000 11607000
+germany.export | 3671000 1757000 9826000
+russia.import | 5405000 5010000 7163000
+russia.export | 0 0 0
+turkey.import | 4668000 1772000 474000
+turkey.export | 88000 95000 0
+denmark.import | 5298000 4913000 4437000
+denmark.export | 504000 4000 1498000
+belgium.import | 19068000 19917000 15903000
+belgium.export | 7358000 8509000 22300000
+japan.import | 3907000 7903000 3099000
+japan.export | 117000 17000 6000
+romania.import | 27990000 15206000 48224000
+romania.export | 23000 0 0
+french_colonies.import | 1689000 702000 4306000
+french_colonies.export | 0 2000 240000
+other.import | 43631000 59419000 53988000
+other.export | 23660000 7074000 7752000
+Total.import | 1250272000 1230624000 1013608000
+Total.export | 674297000 772255000 840616000
+
+# f153|f154 (pp. 142-143): Consommation — Animaux abattus (1936).
+# Note: Tunis and Autres communes merge sheep & goats into one column; Totaux prints combined 835.967.
+@slaughter view=153 page=142 year=1936
+img: all
+cols: cattle calves sheep goats pigs horses camels other total
+Bizerte | 8860 0 21549 1863 0 0 0 5 32272
+Kairouan | 2135 15 21081 9836 0 0 406 0 33473
+Sfax | 6089 0 50109 17331 296 0 71 0 73897
+Sousse | 4871 3636 33274 4137 273 0 36 0 46227
+Tunis | 45763 1686 321630 - 5732 1296 67 0 376174
+Autres communes | 21681 4887 355157 - 3321 0 1016 0 386262
+Totaux | 89595 10224 835967 - 9622 1296 1596 5 948305
+
+# f165|f166 (pp. 154-155): Navigation — Mouvement des navires par port (1936).
+@nav_port view=165 page=154 year=1936
+img: all
+cols: E.ships E.tonnage E.goods E.passengers E.livestock
+La Galite | 93 854 166 0 3
+Tabarka | 63 27836 41 0 0
+Bizerte | 476 726049 162665 23193 0
+La Goulette | 268 469237 111655 1655 0
+Tunis | 1491 1880966 400369 46156 0
+Sidi-Daoud | 74 2218 905 181 0
+Kélibia | 39 571 95 0 0
+Nabeul | 12 200 33 18 0
+Hammamet | 4 30 18 0 0
+Sousse | 594 556455 62670 34 0
+Monastir | 92 5066 2329 0 2
+Mahdia | 80 1108 924 0 0
+La Chebba | 50 545 217 0 15
+Sfax | 1646 940248 140593 34 900
+Kerkennah | 105 983 109 0 16
+La Skhira | 13 96 22 0 0
+Gabès | 449 64104 14516 0 0
+Zarzis | 302 35788 3038 0 65
+Houmt-Souk | 606 142522 16461 138 841
+Adjim | 349 5326 3100 0 44
+El-Kantara | 90 680 78 0 13
+Aghir | 107 1475 981 0 308
+Marsa-Ksiba | 427 5929 6500 0 239
+Totaux | 7430 4868286 927485 71425 2446
+
+@nav_port view=166 page=155 year=1936
+img: all
+cols: S.ships S.tonnage S.goods S.passengers S.livestock R.ships R.tonnage R.goods R.passengers R.livestock
+La Galite | 93 854 231 0 0 186 1708 397 0 3
+Tabarka | 63 27836 4675 0 0 126 55672 4716 0 0
+Bizerte | 474 728448 133270 23169 0 950 1490497 295935 46362 0
+La Goulette | 267 467585 666925 1642 0 535 936822 778580 3297 0
+Tunis | 1491 1880966 597871 50611 0 2982 3763932 998240 96767 0
+Sidi-Daoud | 74 2218 351 245 0 148 4436 1256 426 0
+Kélibia | 39 571 674 0 0 78 1142 669 0 0
+Nabeul | 12 200 115 12 0 24 400 148 30 0
+Hammamet | 4 30 0 0 0 8 60 18 0 0
+Sousse | 598 558112 346010 62 12 1192 1114567 408680 0 12
+Monastir | 92 5053 9792 0 0 184 10119 12121 96 2
+Mahdia | 85 2768 4231 4 0 165 3876 5155 0 0
+La Chebba | 46 489 97 0 0 96 1034 314 4 15
+Sfax | 1636 941412 1277432 193 918 3282 1881660 1420025 0 1818
+Kerkennah | 107 1059 24 0 0 212 2042 133 0 16
+La Skhira | 13 96 56 0 53 26 192 78 0 53
+Gabès | 464 64267 5086 10 44 913 128371 19602 0 44
+Zarzis | 293 35829 1046 3 0 595 71617 4084 0 65
+Houmt-Souk | 591 142430 2660 63 800 1197 284952 19121 0 1641
+Adjim | 304 5029 1301 1 0 653 10355 4401 0 44
+El-Kantara | 90 674 264 10 0 180 1354 342 201 13
+Aghir | 111 1487 211 0 200 218 2962 1192 0 508
+Marsa-Ksiba | 476 7307 873 0 100 903 13236 7873 0 339
+Totaux | 7423 4874720 305195 76025 2127 14853 9743006 3980680 147450 4573
+
+# f167 (p. 156): Navigation b) Sur la totalité du littoral; marchandises et passagers (1933-1936).
+@nav_yearly view=167 page=156 years=1933-1936
+img: all
+cols: E.ships E.goods E.passengers S.ships S.goods S.passengers
+1933 | 7456 889079 72649 7025 2653329 74705
+1934 | 7110 912562 67354 7091 2858958 69759
+1935 | 7082 791465 63927 7067 2835442 66783
+1936 | 7430 927485 71425 7423 3053195 76025
+
+# f168 (p. 157): Navigation c) Navigation (cabotage) mouvement par port des entrées et sorties (1936, quintaux).
+@cabotage view=168 page=157 year=1936
+img: all
+cols: destination dispatch
+La Galite | 1660 1940
+Tabarka | 70 740
+Bizerte | 37750 32720
+La Goulette | 12050 43480
+Tunis | 40790 204600
+Sidi-Daoud | 9050 3510
+Kélibia | 950 5740
+Nabeul | 330 1150
+Hammamet | 180 0
+Sousse | 49920 31550
+Monastir | 23290 6920
+Mahdia | 8620 3450
+La Chebba | 2170 970
+Sfax | 506470 742750
+Kerkennah | 1090 240
+La Skira | 220 560
+Zarzis | 26360 10400
+Gabès | 84160 43960
+Houmt-Souk | 147510 26450
+Adjim | 31000 9090
+El-Kantara | 780 2250
+Aghir | 9810 2110
+Marsa-Ksiba | 65000 8730
+Totaux | 1059230 1180431
+
+# f169|f170 (pp. 158-159): Pêche maritime par nationalité et par genre de pêche (1936).
+# Note: f170 has printing shifts in Récapitulation on Éponges/Thonaires (kept as printed) and prints the overall
+# kg/francs totals (9.326.400 / 24.646.120) on the Thonaires row.
+@fisheries view=169 page=158 year=1936
+img: all
+cols: TN.ships TN.tonnage TN.crew IT.ships IT.tonnage IT.crew FR.ships FR.tonnage FR.crew GR.ships GR.tonnage GR.crew AM.ships AM.tonnage AM.crew R.ships R.tonnage R.crew kg francs
+Sardines, anchois, allaches et maquereaux | 62 108 327 63 344 224 13 38 58 0 0 0 0 0 0 138 490 609 2325700 2418550
+Pêche de mer | 2037 2997 7137 474 1281 1640 92 157 316 9 12 21 36 43 85 0 0 0 5958100 13015550
+Pêche dans les lacs | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 93600 5605720
+Éponges | 486 598 1590 304 1817 1130 0 0 0 8 76 159 0 0 0 2418550 798 2491 262370 908550
+Thonaires | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2879 48 448 9326400 24646120

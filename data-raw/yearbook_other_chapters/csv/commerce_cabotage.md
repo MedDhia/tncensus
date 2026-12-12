@@ -2,13 +2,13 @@
 
 *Navigation: coastal trade, by port of dispatch and destination.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 409, f433; sgt1923 (`bpt6k9105649x`): p. 421, f923; sgt1924 (`bpt6k9105649x`): p. 437, f1427; sgt1925 (`bpt6k9105650k`): p. 471, f495; sgt1926 (`bpt6k9105650k`): p. 441, f1005; sgt1927 (`bpt6k91056510`): p. 439, f467; sgt1939 (`bpt6k9105739w`): p. 140, f146.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 409, f433; sgt1923 (`bpt6k9105649x`): p. 421, f923; sgt1924 (`bpt6k9105649x`): p. 437, f1427; sgt1925 (`bpt6k9105650k`): p. 471, f495; sgt1926 (`bpt6k9105650k`): p. 441, f1005; sgt1927 (`bpt6k91056510`): p. 439, f467; sgt1936 (`bpt6k91056547`): p. 157, f168; sgt1939 (`bpt6k9105739w`): p. 140, f146.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 346. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1939.
+Rows: 392. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1936, 1939.
 
 Unit: quintaux métriques (100 kg), as printed, not converted. value_type: quintaux.
 
@@ -39,7 +39,11 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 14; passed: 14; failed: 0.
+- Checks against printed totals and identities: 16; passed: 15; failed: 1.
+
+Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
+
+  - sgt1936 p.157 (f168) cabotage dispatch: lines vs Totaux: cells give 1183310, printed 1180431 (difference -2879)
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
@@ -47,6 +51,6 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (7 printings): sgt1922 f433, sgt1923 f923, sgt1924 f1427, sgt1925 f495, sgt1926 f1005, sgt1927 f467, sgt1939 f146.
+- Read cell by cell on the page images (8 printings): sgt1922 f433, sgt1923 f923, sgt1924 f1427, sgt1925 f495, sgt1926 f1005, sgt1927 f467, sgt1936 f168, sgt1939 f146.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

@@ -1,8 +1,11 @@
 {
  "commerce_trade_by_class": {
   "rows": 120,
-  "checks": 443,
+  "checks": 469,
   "failed": [
+   "sgt1936 p.136 (f147) general 1883: Total = import + export: cells give 44792898, printed 44792878 (difference -20)",
+   "sgt1936 p.136 (f147) general 1903: Total = import + export: cells give 155011420, printed 155011520 (difference 100)",
+   "sgt1936 p.136 (f147) general 1921: Total = import + export: cells give 1394594041, printed 1395594041 (difference 1000000)",
    "sgt1939 p.118 (f124) general 1921: Total = import + export: cells give 1394594041, printed 1395594041 (difference 1000000)",
    "sgt1922 p.258 (f282) by_class 1915: vegetal Total = import + export: cells give 91423545, printed 91463545 (difference 40000)",
    "sgt1922 p.258 (f282) by_class 1915: manufactures Total = import + export: cells give 54008633, printed 53968433 (difference -40200)",
@@ -34,6 +37,7 @@
    "sgt1925",
    "sgt1926",
    "sgt1927",
+   "sgt1936",
    "sgt1939"
   ],
   "value_type": "francs"
@@ -135,6 +139,7 @@
    "sgt1925",
    "sgt1926",
    "sgt1927",
+   "sgt1936",
    "sgt1939"
   ],
   "value_type": "francs",
@@ -337,14 +342,15 @@
    "sgt1925",
    "sgt1926",
    "sgt1927",
+   "sgt1936",
    "sgt1939"
   ],
   "value_type": "francs",
   "illegible_printings_not_compared": 9
  },
  "commerce_trade_by_country": {
-  "rows": 1050,
-  "checks": 1060,
+  "rows": 1230,
+  "checks": 1066,
   "failed": [
    "sgt1922 p.269 (f293) by_country 1918: sum of countries, import = TOTAUX import: cells give 207442158, printed 207442588 (difference 430)",
    "sgt1922 p.269 (f293) by_country 1919: sum of countries, export = TOTAUX export: cells give 201428869, printed 202028871 (difference 600002)",
@@ -492,6 +498,9 @@
    "sgt1927 p.299 (f327) by_country average 1923-1927 bulgaria.import: printed average x 5 = sum of years: cells give 3563999, printed 2586165 (difference -977834)",
    "sgt1927 p.299 (f327) by_country average 1923-1927 sweden.import: printed average x 5 = sum of years: cells give 30184257, printed 50284255 (difference 20099998)",
    "sgt1927 p.299 (f327) by_country average 1923-1927 norway.export: printed average x 5 = sum of years: cells give 2407004, printed 2406005 (difference -999)",
+   "sgt1936 p.140 (f151) by_country 1934: sum of countries, export = TOTAUX export: cells give 695591000, printed 674297000 (difference -21294000)",
+   "sgt1936 p.140 (f151) by_country 1936: sum of countries, import = TOTAUX import: cells give 1012608000, printed 1013608000 (difference 1000000)",
+   "sgt1936 p.140 (f151) by_country 1936: sum of countries, export = TOTAUX export: cells give 805378273, printed 840616000 (difference 35237727)",
    "sgt1939 p.122 (f128) by_country 1937: sum of countries, import = TOTAUX import: cells give 1306312000, printed 1324312000 (difference 18000000)"
   ],
   "overlap_compared": 2541,
@@ -507,6 +516,7 @@
    "sgt1925",
    "sgt1926",
    "sgt1927",
+   "sgt1936",
    "sgt1939"
   ],
   "value_type": "francs",
@@ -579,6 +589,7 @@
    "sgt1925",
    "sgt1926",
    "sgt1927",
+   "sgt1936",
    "sgt1939"
   ],
   "value_type": "francs",
@@ -667,14 +678,15 @@
    "sgt1925",
    "sgt1926",
    "sgt1927",
+   "sgt1936",
    "sgt1939"
   ],
   "value_type": "francs",
   "illegible_printings_not_compared": 20
  },
  "commerce_navigation_by_port": {
-  "rows": 1444,
-  "checks": 857,
+  "rows": 1674,
+  "checks": 992,
   "failed": [
    "sgt1922 S.tonnage: sum of lines = Totaux: cells give 3227897, printed 3207897 (difference -20000)",
    "sgt1922 Tunis-Goulette tonnage: entries + exits = combined: cells give 2906962, printed 2886962 (difference -20000)",
@@ -696,6 +708,27 @@
    "sgt1927 Aghir passengers: entries + exits = combined: cells give 768, printed 759 (difference -9)",
    "sgt1927 R.livestock: sum of lines = Totaux: cells give 22958, printed 22953 (difference -5)",
    "sgt1927 Gabès livestock: entries + exits = combined: cells give 94, printed 99 (difference 5)",
+   "sgt1936 R.tonnage: sum of lines = Totaux: cells give 9781006, printed 9743006 (difference -38000)",
+   "sgt1936 Bizerte tonnage: entries + exits = combined: cells give 1454497, printed 1490497 (difference 36000)",
+   "sgt1936 Tunis tonnage: entries + exits = combined: cells give 3761932, printed 3763932 (difference 2000)",
+   "sgt1936 S.goods: sum of lines = Totaux: cells give 3053195, printed 305195 (difference -2748000)",
+   "sgt1936 R.goods: sum of lines = Totaux: cells give 3983080, printed 3980680 (difference -2400)",
+   "sgt1936 Kélibia goods: entries + exits = combined: cells give 769, printed 669 (difference -100)",
+   "sgt1936 Sfax goods: entries + exits = combined: cells give 1418025, printed 1420025 (difference 2000)",
+   "sgt1936 Marsa-Ksiba goods: entries + exits = combined: cells give 7373, printed 7873 (difference 500)",
+   "sgt1936 Totaux goods: entries + exits = combined: cells give 1232680, printed 3980680 (difference 2748000)",
+   "sgt1936 E.passengers: sum of lines = Totaux: cells give 71409, printed 71425 (difference 16)",
+   "sgt1936 R.passengers: sum of lines = Totaux: cells give 147183, printed 147450 (difference 267)",
+   "sgt1936 Sousse passengers: entries + exits = combined: cells give 96, printed 0 (difference -96)",
+   "sgt1936 Monastir passengers: entries + exits = combined: cells give 0, printed 96 (difference 96)",
+   "sgt1936 Mahdia passengers: entries + exits = combined: cells give 4, printed 0 (difference -4)",
+   "sgt1936 La Chebba passengers: entries + exits = combined: cells give 0, printed 4 (difference 4)",
+   "sgt1936 Sfax passengers: entries + exits = combined: cells give 227, printed 0 (difference -227)",
+   "sgt1936 Gabès passengers: entries + exits = combined: cells give 10, printed 0 (difference -10)",
+   "sgt1936 Zarzis passengers: entries + exits = combined: cells give 3, printed 0 (difference -3)",
+   "sgt1936 Houmt-Souk passengers: entries + exits = combined: cells give 201, printed 0 (difference -201)",
+   "sgt1936 Adjim passengers: entries + exits = combined: cells give 1, printed 0 (difference -1)",
+   "sgt1936 El-Kantara passengers: entries + exits = combined: cells give 10, printed 201 (difference 191)",
    "sgt1939 E.tonnage: sum of lines = Totaux: cells give 4210375, printed 4210411 (difference 36)",
    "sgt1939 S.tonnage: sum of lines = Totaux: cells give 4209786, printed 4209822 (difference 36)",
    "sgt1939 R.tonnage: sum of lines = Totaux: cells give 8420156, printed 8420233 (difference 77)",
@@ -726,6 +759,7 @@
    "sgt1925",
    "sgt1926",
    "sgt1927",
+   "sgt1936",
    "sgt1939"
   ],
   "value_type": "count"
@@ -784,17 +818,19 @@
    "sgt1925",
    "sgt1926",
    "sgt1927",
+   "sgt1936",
    "sgt1939"
   ],
   "value_type": "count"
  },
  "commerce_navigation_yearly": {
-  "rows": 114,
-  "checks": 41,
+  "rows": 132,
+  "checks": 47,
   "failed": [
-   "sgt1923 p.420 (f922) nav_yearly 1923 S.goods = TOTAUX of a) par port: cells give 3626904, printed 3616904 (difference -10000)"
+   "sgt1923 p.420 (f922) nav_yearly 1923 S.goods = TOTAUX of a) par port: cells give 3626904, printed 3616904 (difference -10000)",
+   "sgt1936 p.156 (f167) nav_yearly 1936 S.goods = TOTAUX of a) par port: cells give 305195, printed 3053195 (difference 2748000)"
   ],
-  "overlap_compared": 270,
+  "overlap_compared": 276,
   "overlap_diffs": [
    [
     [
@@ -818,14 +854,17 @@
    "sgt1925",
    "sgt1926",
    "sgt1927",
+   "sgt1936",
    "sgt1939"
   ],
   "value_type": "count"
  },
  "commerce_cabotage": {
-  "rows": 346,
-  "checks": 14,
-  "failed": [],
+  "rows": 392,
+  "checks": 16,
+  "failed": [
+   "sgt1936 p.157 (f168) cabotage dispatch: lines vs Totaux: cells give 1183310, printed 1180431 (difference -2879)"
+  ],
   "overlap_compared": 0,
   "overlap_diffs": [],
   "flagged": [],
@@ -836,18 +875,28 @@
    "sgt1925",
    "sgt1926",
    "sgt1927",
+   "sgt1936",
    "sgt1939"
   ],
   "value_type": "quintaux"
  },
  "commerce_fisheries": {
-  "rows": 592,
-  "checks": 247,
+  "rows": 677,
+  "checks": 262,
   "failed": [
    "sgt1926 p.442 (f1006) fisheries FR.tonnage: lines vs Totaux: cells give 61, printed 121 (difference 60)",
    "sgt1926 p.442 (f1006) fisheries Pêche en mer: R.ships = TN.ships + IT.ships + FR.ships + GR.ships + AM.ships: cells give 2940, printed 2943 (difference 3)",
    "sgt1926 p.442 (f1006) fisheries Totaux: R.ships = TN.ships + IT.ships + FR.ships + GR.ships + AM.ships: cells give 4111, printed 4114 (difference 3)",
    "sgt1926 p.442 (f1006) fisheries Pêche en mer: R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + GR.tonnage + AM.tonnage: cells give 5184, printed 5244 (difference 60)",
+   "sgt1936 p.158 (f169) fisheries Pêche de mer: R.ships = TN.ships + IT.ships + FR.ships + GR.ships + AM.ships: cells give 2648, printed 0 (difference -2648)",
+   "sgt1936 p.158 (f169) fisheries Éponges: R.ships = TN.ships + IT.ships + FR.ships + GR.ships + AM.ships: cells give 798, printed 2418550 (difference 2417752)",
+   "sgt1936 p.158 (f169) fisheries Thonaires: R.ships = TN.ships + IT.ships + FR.ships + GR.ships + AM.ships: cells give 0, printed 2879 (difference 2879)",
+   "sgt1936 p.158 (f169) fisheries Pêche de mer: R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + GR.tonnage + AM.tonnage: cells give 4490, printed 0 (difference -4490)",
+   "sgt1936 p.158 (f169) fisheries Éponges: R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + GR.tonnage + AM.tonnage: cells give 2491, printed 798 (difference -1693)",
+   "sgt1936 p.158 (f169) fisheries Thonaires: R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + GR.tonnage + AM.tonnage: cells give 0, printed 48 (difference 48)",
+   "sgt1936 p.158 (f169) fisheries Pêche de mer: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 9199, printed 0 (difference -9199)",
+   "sgt1936 p.158 (f169) fisheries Éponges: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 2879, printed 2491 (difference -388)",
+   "sgt1936 p.158 (f169) fisheries Thonaires: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 0, printed 448 (difference 448)",
    "sgt1939 p.142 (f148) fisheries Pêche en mer: R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + OT.tonnage: cells give 274, printed 0 (difference -274)",
    "sgt1939 p.142 (f148) fisheries Éponges: R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + OT.tonnage: cells give 2583, printed 2682 (difference 99)",
    "sgt1939 p.142 (f148) fisheries Pêche en mer: R.crew = TN.crew + IT.crew + FR.crew + OT.crew: cells give 10269, printed 10275 (difference 6)",
@@ -867,13 +916,14 @@
    "sgt1925",
    "sgt1926",
    "sgt1927",
+   "sgt1936",
    "sgt1939"
   ],
   "value_type": "count"
  },
  "commerce_slaughter_by_commune": {
-  "rows": 2738,
-  "checks": 460,
+  "rows": 2786,
+  "checks": 472,
   "failed": [
    "sgt1922 f404 Bizerte: total = sum of species: cells give 27399, printed 23799 (difference -3600)",
    "sgt1922 f404 A reporter goats = lines: cells give 67783, printed 68683 (difference 900)",
@@ -935,6 +985,10 @@
    "sgt1927 f440 Totaux goats = lines + Report: cells give 235915, printed 236317 (difference 402)",
    "sgt1927 f440 Totaux pigs = lines + Report: cells give 7517, printed 7415 (difference -102)",
    "sgt1927 f440 Totaux total = lines + Report: cells give 685286, printed 688136 (difference 2850)",
+   "sgt1936 f153 Bizerte: total = sum of species: cells give 32277, printed 32272 (difference -5)",
+   "sgt1936 f153 Sfax: total = sum of species: cells give 73896, printed 73897 (difference 1)",
+   "sgt1936 f153 Totaux cattle = lines: cells give 89399, printed 89595 (difference 196)",
+   "sgt1936 f153 Totaux sheep = lines: cells give 802800, printed 835967 (difference 33167)",
    "sgt1939 f130 Totaux cattle = lines: cells give 140779, printed 158448 (difference 17669)"
   ],
   "overlap_compared": 0,
@@ -951,6 +1005,7 @@
    "sgt1925",
    "sgt1926",
    "sgt1927",
+   "sgt1936",
    "sgt1939"
   ],
   "value_type": "count"
@@ -1095,6 +1150,7 @@
    "sgt1925",
    "sgt1926",
    "sgt1927",
+   "sgt1936",
    "sgt1939"
   ],
   "value_type": "count",
@@ -1183,6 +1239,7 @@
    "sgt1925",
    "sgt1926",
    "sgt1927",
+   "sgt1936",
    "sgt1939"
   ],
   "value_type": "count",
@@ -1236,6 +1293,7 @@
    "sgt1925",
    "sgt1926",
    "sgt1927",
+   "sgt1936",
    "sgt1939"
   ],
   "value_type": "count",
@@ -1660,6 +1718,7 @@
    "sgt1925",
    "sgt1926",
    "sgt1927",
+   "sgt1936",
    "sgt1939"
   ],
   "value_type": "francs"
@@ -1829,6 +1888,7 @@
    "sgt1925",
    "sgt1926",
    "sgt1927",
+   "sgt1936",
    "sgt1939"
   ],
   "value_type": "mixed (quantities in the printed units; values in francs)"
@@ -1858,6 +1918,7 @@
    "sgt1925",
    "sgt1926",
    "sgt1927",
+   "sgt1936",
    "sgt1939"
   ],
   "value_type": "mixed (counts; fees in francs)"
@@ -1893,6 +1954,7 @@
    "sgt1925",
    "sgt1926",
    "sgt1927",
+   "sgt1936",
    "sgt1939"
   ],
   "value_type": "counts"
@@ -4499,6 +4561,10 @@
    315,
    470
   ],
+  "sgt1936": [
+   146,
+   171
+  ],
   "sgt1939": [
    123,
    150
@@ -4511,6 +4577,7 @@
   "sgt1925",
   "sgt1926",
   "sgt1927",
+  "sgt1936",
   "sgt1939"
  ],
  "_passed_over": [

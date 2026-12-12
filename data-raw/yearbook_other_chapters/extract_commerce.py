@@ -28,11 +28,11 @@ from yb_tables import (COMMON, fmt_val, check_col_totals, check_row, EDITIONS, O
 CHAPTER = "Commerce et navigation"
 SCRIPT = "extract_commerce.py"
 PREFIX = "commerce"
-EDITIONS_DONE = ["sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1939"]
+EDITIONS_DONE = ["sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1936", "sgt1939"]
 
 # chapter title view .. last view before the next chapter (Colonisation), confirmed on the images
 CHAPTER_VIEWS = {"sgt1922": (281, 436), "sgt1923": (771, 926), "sgt1924": (1275, 1430), "sgt1925": (343, 498),
-                 "sgt1926": (853, 1008), "sgt1927": (315, 470), "sgt1939": (123, 150)}
+                 "sgt1926": (853, 1008), "sgt1927": (315, 470), "sgt1936": (146, 171), "sgt1939": (123, 150)}
 
 FLOW = {"import": "Importation", "export": "Exportation"}
 PRODUCT_CLASS = {"animal": "Matières animales", "vegetal": "Matières végétales", "mineral": "Matières minérales",

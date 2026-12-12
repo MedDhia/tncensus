@@ -2,13 +2,13 @@
 
 *Sea fisheries, by nationality and type of fishing.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 410, f434; sgt1923 (`bpt6k9105649x`): p. 422, f924; sgt1924 (`bpt6k9105649x`): p. 438, f1428; sgt1925 (`bpt6k9105650k`): p. 472, f496; sgt1926 (`bpt6k9105650k`): p. 442, f1006; sgt1927 (`bpt6k91056510`): p. 440, f468; sgt1939 (`bpt6k9105739w`): p. 142, f148.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 410, f434; sgt1923 (`bpt6k9105649x`): p. 422, f924; sgt1924 (`bpt6k9105649x`): p. 438, f1428; sgt1925 (`bpt6k9105650k`): p. 472, f496; sgt1926 (`bpt6k9105650k`): p. 442, f1006; sgt1927 (`bpt6k91056510`): p. 440, f468; sgt1936 (`bpt6k91056547`): p. 158, f169; sgt1939 (`bpt6k9105739w`): p. 142, f148.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 592. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1939.
+Rows: 677. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1936, 1939.
 
 Units: boats, tonneaux de jauge, persons, kg, francs, as printed. value_type: count (catch in kg and francs).
 
@@ -47,7 +47,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 247; passed: 239; failed: 8.
+- Checks against printed totals and identities: 262; passed: 245; failed: 17.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -55,6 +55,15 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1926 p.442 (f1006) fisheries Pêche en mer: R.ships = TN.ships + IT.ships + FR.ships + GR.ships + AM.ships: cells give 2940, printed 2943 (difference 3)
   - sgt1926 p.442 (f1006) fisheries Totaux: R.ships = TN.ships + IT.ships + FR.ships + GR.ships + AM.ships: cells give 4111, printed 4114 (difference 3)
   - sgt1926 p.442 (f1006) fisheries Pêche en mer: R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + GR.tonnage + AM.tonnage: cells give 5184, printed 5244 (difference 60)
+  - sgt1936 p.158 (f169) fisheries Pêche de mer: R.ships = TN.ships + IT.ships + FR.ships + GR.ships + AM.ships: cells give 2648, printed 0 (difference -2648)
+  - sgt1936 p.158 (f169) fisheries Éponges: R.ships = TN.ships + IT.ships + FR.ships + GR.ships + AM.ships: cells give 798, printed 2418550 (difference 2417752)
+  - sgt1936 p.158 (f169) fisheries Thonaires: R.ships = TN.ships + IT.ships + FR.ships + GR.ships + AM.ships: cells give 0, printed 2879 (difference 2879)
+  - sgt1936 p.158 (f169) fisheries Pêche de mer: R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + GR.tonnage + AM.tonnage: cells give 4490, printed 0 (difference -4490)
+  - sgt1936 p.158 (f169) fisheries Éponges: R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + GR.tonnage + AM.tonnage: cells give 2491, printed 798 (difference -1693)
+  - sgt1936 p.158 (f169) fisheries Thonaires: R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + GR.tonnage + AM.tonnage: cells give 0, printed 48 (difference 48)
+  - sgt1936 p.158 (f169) fisheries Pêche de mer: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 9199, printed 0 (difference -9199)
+  - sgt1936 p.158 (f169) fisheries Éponges: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 2879, printed 2491 (difference -388)
+  - sgt1936 p.158 (f169) fisheries Thonaires: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 0, printed 448 (difference 448)
   - sgt1939 p.142 (f148) fisheries Pêche en mer: R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + OT.tonnage: cells give 274, printed 0 (difference -274)
   - sgt1939 p.142 (f148) fisheries Éponges: R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + OT.tonnage: cells give 2583, printed 2682 (difference 99)
   - sgt1939 p.142 (f148) fisheries Pêche en mer: R.crew = TN.crew + IT.crew + FR.crew + OT.crew: cells give 10269, printed 10275 (difference 6)
@@ -70,6 +79,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (7 printings): sgt1922 f434, sgt1923 f924, sgt1924 f1428, sgt1925 f496, sgt1926 f1006, sgt1927 f468, sgt1939 f148.
+- Read cell by cell on the page images (8 printings): sgt1922 f434, sgt1923 f924, sgt1924 f1428, sgt1925 f496, sgt1926 f1006, sgt1927 f468, sgt1936 f169, sgt1939 f148.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

@@ -2,13 +2,13 @@
 
 *General information: trade with the different countries (value in francs).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 266, f290, p. 268, f292; sgt1923 (`bpt6k9105649x`): p. 278, f780, p. 280, f782; sgt1924 (`bpt6k9105649x`): p. 294, f1284, p. 296, f1286; sgt1925 (`bpt6k9105650k`): p. 328, f352, p. 330, f354; sgt1926 (`bpt6k9105650k`): p. 298, f862, p. 300, f864; sgt1927 (`bpt6k91056510`): p. 296, f324, p. 297, f325, p. 298, f326, p. 299, f327; sgt1939 (`bpt6k9105739w`): p. 121, f127, p. 122, f128.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 266, f290, p. 268, f292; sgt1923 (`bpt6k9105649x`): p. 278, f780, p. 280, f782; sgt1924 (`bpt6k9105649x`): p. 294, f1284, p. 296, f1286; sgt1925 (`bpt6k9105650k`): p. 328, f352, p. 330, f354; sgt1926 (`bpt6k9105650k`): p. 298, f862, p. 300, f864; sgt1927 (`bpt6k91056510`): p. 296, f324, p. 297, f325, p. 298, f326, p. 299, f327; sgt1936 (`bpt6k91056547`): p. 139, f150, p. 140, f151; sgt1939 (`bpt6k9105739w`): p. 121, f127, p. 122, f128.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 1050. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1937, 1938, 1939.
+Rows: 1230. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Unit: francs (current values; see the valuation footnote in `commerce_trade_by_class`). value_type: francs.
 
@@ -47,7 +47,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 1060; passed: 913; failed: 147.
+- Checks against printed totals and identities: 1066; passed: 916; failed: 150.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -197,6 +197,9 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1927 p.299 (f327) by_country average 1923-1927 bulgaria.import: printed average x 5 = sum of years: cells give 3563999, printed 2586165 (difference -977834)
   - sgt1927 p.299 (f327) by_country average 1923-1927 sweden.import: printed average x 5 = sum of years: cells give 30184257, printed 50284255 (difference 20099998)
   - sgt1927 p.299 (f327) by_country average 1923-1927 norway.export: printed average x 5 = sum of years: cells give 2407004, printed 2406005 (difference -999)
+  - sgt1936 p.140 (f151) by_country 1934: sum of countries, export = TOTAUX export: cells give 695591000, printed 674297000 (difference -21294000)
+  - sgt1936 p.140 (f151) by_country 1936: sum of countries, import = TOTAUX import: cells give 1012608000, printed 1013608000 (difference 1000000)
+  - sgt1936 p.140 (f151) by_country 1936: sum of countries, export = TOTAUX export: cells give 805378273, printed 840616000 (difference 35237727)
   - sgt1939 p.122 (f128) by_country 1937: sum of countries, import = TOTAUX import: cells give 1306312000, printed 1324312000 (difference 18000000)
 
 - Overlapping printings: 2541 cell comparisons with other editions printing the same cell; 0 differences.
@@ -208,6 +211,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (26 printings): sgt1922 f290, sgt1922 f291, sgt1922 f292, sgt1922 f293, sgt1923 f780, sgt1923 f781, sgt1923 f782, sgt1923 f783, sgt1924 f1284, sgt1924 f1285, sgt1924 f1286, sgt1924 f1287, sgt1925 f352, sgt1925 f353, sgt1925 f354, sgt1925 f355, sgt1926 f862, sgt1926 f863, sgt1926 f864, sgt1926 f865, sgt1927 f324, sgt1927 f325, sgt1927 f326, sgt1927 f327, sgt1939 f127, sgt1939 f128.
+- Read cell by cell on the page images (28 printings): sgt1922 f290, sgt1922 f291, sgt1922 f292, sgt1922 f293, sgt1923 f780, sgt1923 f781, sgt1923 f782, sgt1923 f783, sgt1924 f1284, sgt1924 f1285, sgt1924 f1286, sgt1924 f1287, sgt1925 f352, sgt1925 f353, sgt1925 f354, sgt1925 f355, sgt1926 f862, sgt1926 f863, sgt1926 f864, sgt1926 f865, sgt1927 f324, sgt1927 f325, sgt1927 f326, sgt1927 f327, sgt1936 f150, sgt1936 f151, sgt1939 f127, sgt1939 f128.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.
