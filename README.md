@@ -66,6 +66,7 @@ install.packages(c("sf", "ggplot2", "arrow"))
 | `rgph2004` | Mixed (Del/Gov/Nat) | 2004 | 289 × 54 | RGPH 2004 population, literacy, education, labor force, and unemployment by sex. |
 | `ins_demographics_annual` | National | 1995–2021 | 27 × 21 | Annual INS Yearbook demographic & vital statistics series (latest revised edition). |
 | `ins_demographics_editions` | National | 1995–2021 | 1,835 × 4 | Edition-level INS demographic vintages across all 18 Statistical Yearbooks (2001–2021). |
+| `ins_governorate_annual` | Governorate | 1994–2021 | 666 × 13 | Annual INS Yearbook governorate panel: July 1 population, births, deaths, CBR/CDR, & marriages. |
 
 ### 2. Post-Independence & Historical Censuses (1956–1984)
 

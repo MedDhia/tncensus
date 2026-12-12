@@ -48,3 +48,63 @@ test_that("ins_demographics_editions keeps every vintage", {
   tfr17 <- e$value[e$metric == "tfr" & e$year == 2017]
   expect_true(all(c(2.21, 2.29) %in% tfr17))
 })
+
+test_that("ins_governorate_annual covers 24 governorates across 1994-2021", {
+  data("ins_governorate_annual", package = "tncensus")
+  data("ins_demographics_annual", package = "tncensus")
+  g <- ins_governorate_annual
+
+  expect_equal(nrow(g), 666L)
+  expect_equal(ncol(g), 13L)
+  expect_equal(range(g$year), c(1994L, 2021L))
+  expect_equal(length(unique(g$governorate_code)), 24L)
+  expect_false(anyDuplicated(g[, c("governorate_code", "year")]) > 0)
+  expect_false(anyNA(g$governorate_name))
+  expect_false(anyNA(g$governorate_name_ar))
+  expect_false(anyNA(g$region_name))
+
+  # 24 governorates for 2001-2021 population
+  pop_counts <- table(g$year[!is.na(g$population_thousands)])
+  expect_equal(length(pop_counts), 21L)
+  expect_true(all(pop_counts == 24L))
+
+  # 24 governorates for 2000-2021 births and deaths; 23 for 1997-1999 (pre-Manouba)
+  bir_counts <- table(g$year[!is.na(g$births_thousands)])
+  expect_true(all(bir_counts[as.character(1997:1999)] == 23L))
+  expect_true(all(bir_counts[as.character(2000:2021)] == 24L))
+})
+
+test_that("ins_governorate_annual sums match national totals and internal rates", {
+  data("ins_governorate_annual", package = "tncensus")
+  data("ins_demographics_annual", package = "tncensus")
+  g <- ins_governorate_annual
+  nat <- ins_demographics_annual
+
+  # Population sums match national 2003-2021 within +/- 0.5 thousand
+  pop_sum <- aggregate(population_thousands ~ year, data = g, FUN = sum)
+  m_pop <- merge(pop_sum, nat[, c("year", "population_thousands")], by = "year", suffixes = c("_gov", "_nat"))
+  m_pop03 <- m_pop[m_pop$year >= 2003L, ]
+  expect_true(all(abs(m_pop03$population_thousands_gov - m_pop03$population_thousands_nat) <= 0.5))
+
+  # Marriage sums match national within +/- 2 across all 1995-2021
+  mar_sum <- aggregate(marriages ~ year, data = g, FUN = sum)
+  m_mar <- merge(mar_sum, nat[, c("year", "marriages")], by = "year", suffixes = c("_gov", "_nat"))
+  expect_true(all(abs(m_mar$marriages_gov - m_mar$marriages_nat) <= 2))
+
+  # Birth sums match national within +/- 350 births (rounding of 24 governorates at 0.1k)
+  bir_sum <- aggregate(births_thousands ~ year, data = g, FUN = sum)
+  m_bir <- merge(bir_sum, nat[, c("year", "births")], by = "year")
+  expect_true(all(abs(m_bir$births_thousands * 1000 - m_bir$births) <= 350))
+
+  # Internal CDR identity: deaths / population * 1000 ~= crude_death_rate (within 1.2/1000 for all 504 cells)
+  sub <- g[!is.na(g$population_thousands) & !is.na(g$deaths_thousands) & !is.na(g$crude_death_rate), ]
+  expect_equal(nrow(sub), 504L)
+  expect_true(all(abs(sub$deaths_thousands / sub$population_thousands * 1000 - sub$crude_death_rate) <= 1.2))
+  expect_true(median(abs(sub$deaths_thousands / sub$population_thousands * 1000 - sub$crude_death_rate)) <= 0.1)
+
+  # COVID-19 mortality spike in 2021 vs 2019 across Tunis
+  tunis19 <- g$crude_death_rate[g$governorate_code == 11L & g$year == 2019L]
+  tunis21 <- g$crude_death_rate[g$governorate_code == 11L & g$year == 2021L]
+  expect_equal(tunis19, 6.8)
+  expect_equal(tunis21, 9.6)
+})
