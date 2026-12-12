@@ -69,10 +69,10 @@ install.packages(c("sf", "ggplot2", "arrow"))
 | `ins_governorate_annual` | Governorate | 1994–2023 | 714 × 13 | Annual INS Yearbook governorate panel: July 1 population, births, deaths, CBR/CDR, & marriages. |
 | `load_ins_annuaire()` | National / Gov / Sector | 1994–2023 | 21 chapters (~597k cells) | Complete 21-chapter INS *Annuaire Statistique* corpus across all 22 editions (2001–2023); browse via `ins_annuaire_chapters()` & `ins_annuaire_tables()`. |
 | `ins_poverty_delegations` | Delegation | 2020 | 264 × 12 | Small-area poverty headcount rate, standard errors, & 95% CIs across all 264 delegations (INS/World Bank). |
-| `ins_population_estimates` | Delegation / Commune | 2025–2026 | 1,258 × 9 | Official INS Jan 1 population estimates for all 279 delegations & 350 municipalities (2025, 2026). |
-| `ins_regional_gdp` | Region × Sector | 2013, 2016 | 420 × 5 | Subnational GDP contribution & value-added structure across 7 regions × 30 economic sectors. |
+| `ins_population_estimates` | Delegation / Commune | 2025–2026 | 1,258 × 11 | Official INS Jan 1 population estimates for all 279 delegations (with `delegation_code`) & 350 municipalities. |
+| `ins_regional_gdp` | Region × Sector | 2013, 2016 | 420 × 7 | Subnational GDP contribution & value-added structure across 7 INS regions (with 6-region `region_code_6`) × 30 sectors. |
 | `ins_rne_governorates` | Governorate | 2005–2024 | 480 × 10 | National Business Registry (RNE): active private firms, entries, exits, & net creations by governorate. |
-| `ins_rne_delegations` | Delegation | 2005–2024 | 5,260 × 7 | 20-year annual panel of active private-sector enterprises across 263 delegations (RNE 2024). |
+| `ins_rne_delegations` | Delegation | 2005–2024 | 5,260 × 10 | 20-year annual panel of active private-sector enterprises across 263 delegations (with `delegation_code`, RNE 2024). |
 
 ### 2. Post-Independence & Historical Censuses (1956–1984)
 
@@ -86,7 +86,7 @@ install.packages(c("sf", "ggplot2", "arrow"))
 
 | Dataset | Admin Level | Period | Dimensions | Description |
 |:---|:---|:---:|:---:|:---|
-| `longitudinal_population` | Modern Delegation | 1891–2014 | 2,608 × 16 | Spatially harmonized colonial-to-modern population panel across 264 delegations (12 waves). |
+| `longitudinal_population` | Modern Delegation | 1891–2026 | 3,136 × 16 | Spatially harmonized colonial-to-modern population panel across 264 delegations (14 waves). |
 | `colonial_tunisian_pop` | Locality / Caidat | 1926–1956 | 871 × 26 | Tunisian Muslim & Jewish populations across 871 localities over 5 censuses. |
 | `colonial_european_pop` | Locality / Civil Control | 1891–1936 | 525 × 24 | French, Italian, Maltese, and other European populations over 8 censuses. |
 | `colonial_age_caidat_1931` | Caidat | 1931 | 37 × 14 | Age pyramid and sex breakdown of the Tunisian population by caidat. |

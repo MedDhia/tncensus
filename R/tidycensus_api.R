@@ -8,8 +8,12 @@
 #'   \code{2004}, or \code{1984}). Ignored when \code{dataset = "panel"}.
 #' @param dataset Character. Which dataset to inspect: \code{"auto"} (default,
 #'   selects based on \code{year}), \code{"panel"} (harmonized 2014-2024
-#'   delegation panel), \code{"rgph2024"}, \code{"rgph2014"}, \code{"rgph2004"},
-#'   or \code{"rgph1984"}.
+#'   delegation panel), \code{"longitudinal"} (1891-2026 delegation population),
+#'   \code{"rgph2024"}, \code{"rgph2014"}, \code{"rgph2004"}, \code{"rgph1984"},
+#'   \code{"poverty"} (2020 delegation poverty map), \code{"rne"} (2005-2024
+#'   National Business Registry), \code{"ins_annual"} (1994-2023 INS Yearbook
+#'   demographics), \code{"pop_estimates"} (2025-2026 delegation/commune
+#'   population), or \code{"regional_gdp"} (2013/2016 regional GDP).
 #'
 #' @return A \code{data.frame} with columns \code{name}, \code{label},
 #'   \code{concept}, \code{year}, and \code{dataset}.
@@ -29,7 +33,8 @@
 #' @export
 load_variables <- function(
     year = 2024,
-    dataset = c("auto", "panel", "longitudinal", "rgph2024", "rgph2014", "rgph2004", "rgph1984")
+    dataset = c("auto", "panel", "longitudinal", "rgph2024", "rgph2014", "rgph2004", "rgph1984",
+                "poverty", "rne", "ins_annual", "pop_estimates", "regional_gdp")
 ) {
   dataset <- match.arg(dataset)
   colonial_years <- c("1891", "1896", "1901", "1906", "1911", "1921", "1926", "1931", "1936", "1956")
@@ -66,11 +71,88 @@ load_variables <- function(
         "French population (1891-1936)",
         "Italian population (1911-1936)",
         "Total European population (1911-1936)",
-        "Total enumerated population (1891-2014)"
+        "Total enumerated population (1891-2026)"
       ),
-      concept = "Longitudinal Population (1891-2014)",
-      year = "1891-2014",
+      concept = "Longitudinal Population (1891-2026)",
+      year = "1891-2026",
       dataset = "longitudinal",
+      stringsAsFactors = FALSE
+    ))
+  }
+
+  if (dataset == "poverty") {
+    return(data.frame(
+      name = c("population_2014", "poverty_rate", "poverty_se", "poverty_ci95_low", "poverty_ci95_high"),
+      label = c(
+        "2014 census population used in small-area estimation",
+        "Estimated poverty headcount rate (%)",
+        "Standard error of poverty rate (proportion)",
+        "Lower 95% confidence bound (%)",
+        "Upper 95% confidence bound (%)"
+      ),
+      concept = "Poverty Map (2020)",
+      year = "2020",
+      dataset = "poverty",
+      stringsAsFactors = FALSE
+    ))
+  }
+
+  if (dataset == "rne") {
+    return(data.frame(
+      name = c("enterprises_active", "enterprises_entries", "enterprises_exits", "net_entries"),
+      label = c(
+        "Active private-sector enterprises (delegation & governorate)",
+        "Annual enterprise entries / creations (governorate)",
+        "Annual enterprise exits / closures (governorate)",
+        "Net enterprise creations (governorate)"
+      ),
+      concept = "National Business Registry (RNE 2005-2024)",
+      year = "2005-2024",
+      dataset = "rne",
+      stringsAsFactors = FALSE
+    ))
+  }
+
+  if (dataset == "ins_annual") {
+    return(data.frame(
+      name = c("population_thousands", "births_thousands", "crude_birth_rate",
+               "deaths_thousands", "crude_death_rate", "marriages"),
+      label = c(
+        "July 1 mid-year population (thousands)",
+        "Live births (thousands)",
+        "Crude birth rate (per 1,000)",
+        "Deaths (thousands)",
+        "Crude death rate (per 1,000)",
+        "Registered marriages"
+      ),
+      concept = "INS Statistical Yearbooks (1994-2023)",
+      year = "1994-2023",
+      dataset = "ins_annual",
+      stringsAsFactors = FALSE
+    ))
+  }
+
+  if (dataset == "pop_estimates") {
+    return(data.frame(
+      name = "population",
+      label = "Official INS Jan 1 estimated population (delegation & commune)",
+      concept = "Population Estimates (2025-2026)",
+      year = "2025-2026",
+      dataset = "pop_estimates",
+      stringsAsFactors = FALSE
+    ))
+  }
+
+  if (dataset == "regional_gdp") {
+    return(data.frame(
+      name = c("region_share_of_sector_pct", "sector_share_of_region_va_pct"),
+      label = c(
+        "Region share of national sector output (%)",
+        "Sector share of regional value added (%)"
+      ),
+      concept = "Regional GDP (2013, 2016)",
+      year = "2013, 2016",
+      dataset = "regional_gdp",
       stringsAsFactors = FALSE
     ))
   }
@@ -198,6 +280,11 @@ load_variables <- function(
 #'   \pkg{sf} package. Defaults to \code{FALSE}.
 #' @param keep_geo_vars Logical. If \code{TRUE} and \code{geometry = TRUE},
 #'   retains all multilingual GeoJSON metadata columns. Defaults to \code{FALSE}.
+#' @param dataset Character. Optional dataset selector: \code{"auto"} (default,
+#'   routes by \code{year}), \code{"poverty"} (2020 delegation poverty map),
+#'   \code{"rne"} (2005-2024 National Business Registry), \code{"ins_annual"}
+#'   (1994-2023 INS Statistical Yearbook demographics), or
+#'   \code{"pop_estimates"} (2025-2026 delegation population estimates).
 #'
 #' @return A \code{data.frame} (or \code{sf} spatial data frame if
 #'   \code{geometry = TRUE}).
@@ -233,13 +320,15 @@ get_tn_census <- function(
     region = NULL,
     output = c("tidy", "wide"),
     geometry = FALSE,
-    keep_geo_vars = FALSE
+    keep_geo_vars = FALSE,
+    dataset = c("auto", "poverty", "rne", "ins_annual", "pop_estimates")
 ) {
   # Normalize plural aliases
   geography <- tolower(as.character(geography[1L]))
   geography <- sub("s$", "", geography)
   geography <- match.arg(geography, c("delegation", "governorate", "region", "national", "sector"))
   output <- match.arg(output)
+  dataset <- match.arg(dataset)
 
   if (geometry && geography == "sector") {
     stop("GeoJSON geometries are not bundled for sector level.", call. = FALSE)
@@ -249,8 +338,19 @@ get_tn_census <- function(
          call. = FALSE)
   }
 
+  if (dataset != "auto") {
+    res <- .query_ins_dataset(
+      dataset = dataset, geography = geography, variables = variables,
+      year = year, governorate = governorate, region = region, output = output
+    )
+    if (geometry) {
+      res <- .attach_geometry(res, geography = geography, keep_geo_vars = keep_geo_vars)
+    }
+    return(res)
+  }
+
   colonial_years <- c(1891L, 1896L, 1901L, 1906L, 1911L, 1921L, 1926L, 1931L, 1936L, 1956L)
-  long_years <- c(colonial_years, 2004L, 2014L)
+  long_years <- c(colonial_years, 2004L, 2014L, 2025L, 2026L)
 
   if (identical(year, "all") || identical(year, "longitudinal")) {
     return(.query_longitudinal(
@@ -789,4 +889,111 @@ tn_delegations <- function(governorate = NULL, region = NULL) {
     geo <- geo[keep, , drop = FALSE]
   }
   geo
+}
+
+
+#' @noRd
+.query_ins_dataset <- function(dataset, geography, variables, year, governorate, region, output) {
+  env <- new.env(parent = emptyenv())
+  if (dataset == "poverty") {
+    if (geography != "delegation") {
+      stop("dataset = 'poverty' is only available at geography = 'delegation'.", call. = FALSE)
+    }
+    utils::data("ins_poverty_delegations", package = "tncensus", envir = env)
+    df <- env$ins_poverty_delegations
+    df$GEOID <- as.character(df$delegation_code)
+    df$NAME <- df$delegation_name
+    df$year <- 2020L
+    id_cols <- c("GEOID", "NAME", "year", "delegation_code", "delegation_name", "delegation_name_ar",
+                 "governorate_code", "governorate_name", "region_code", "region_name")
+  } else if (dataset == "rne") {
+    if (geography == "delegation") {
+      utils::data("ins_rne_delegations", package = "tncensus", envir = env)
+      df <- env$ins_rne_delegations
+      df$GEOID <- as.character(df$delegation_code)
+      df$NAME <- df$delegation_name
+      id_cols <- c("GEOID", "NAME", "year", "delegation_code", "delegation_name", "delegation_name_ar",
+                   "delegation_name_rne", "governorate_code", "governorate_name", "region_code", "region_name")
+    } else if (geography == "governorate") {
+      utils::data("ins_rne_governorates", package = "tncensus", envir = env)
+      df <- env$ins_rne_governorates
+      df$GEOID <- as.character(df$governorate_code)
+      df$NAME <- df$governorate_name
+      id_cols <- c("GEOID", "NAME", "year", "governorate_code", "governorate_name", "governorate_name_ar",
+                   "region_code", "region_name")
+    } else {
+      stop("dataset = 'rne' supports geography = 'delegation' or 'governorate'.", call. = FALSE)
+    }
+    if (!identical(year, "all") && !is.null(year)) {
+      df <- df[df$year %in% as.integer(year), , drop = FALSE]
+    }
+  } else if (dataset == "ins_annual") {
+    if (geography == "governorate") {
+      utils::data("ins_governorate_annual", package = "tncensus", envir = env)
+      df <- env$ins_governorate_annual
+      df$GEOID <- as.character(df$governorate_code)
+      df$NAME <- df$governorate_name
+      id_cols <- c("GEOID", "NAME", "year", "governorate_code", "governorate_name", "governorate_name_ar",
+                   "region_code", "region_name", "source_edition")
+    } else if (geography == "national") {
+      utils::data("ins_demographics_annual", package = "tncensus", envir = env)
+      df <- env$ins_demographics_annual
+      df$GEOID <- "TN"
+      df$NAME <- "Tunisia"
+      id_cols <- c("GEOID", "NAME", "year", "source_edition")
+    } else {
+      stop("dataset = 'ins_annual' supports geography = 'governorate' or 'national'.", call. = FALSE)
+    }
+    if (!identical(year, "all") && !is.null(year)) {
+      df <- df[df$year %in% as.integer(year), , drop = FALSE]
+    }
+  } else if (dataset == "pop_estimates") {
+    if (geography != "delegation") {
+      stop("dataset = 'pop_estimates' supports geography = 'delegation' (use ins_population_estimates directly for communes).", call. = FALSE)
+    }
+    utils::data("ins_population_estimates", package = "tncensus", envir = env)
+    df <- env$ins_population_estimates
+    df <- df[df$level == "delegation", , drop = FALSE]
+    df$GEOID <- as.character(df$delegation_code)
+    df$NAME <- df$delegation_name
+    id_cols <- c("GEOID", "NAME", "year", "level", "delegation_code", "delegation_name", "unit_name_ar",
+                 "governorate_code", "governorate_name", "governorate_name_ar", "region_code", "region_name")
+    if (!identical(year, "all") && !is.null(year)) {
+      yrs <- as.integer(year)
+      if (any(yrs %in% c(2025L, 2026L))) {
+        df <- df[df$year %in% yrs, , drop = FALSE]
+      }
+    }
+  }
+
+  if (!is.null(governorate) && "governorate_name" %in% names(df)) {
+    pat <- paste(governorate, collapse = "|")
+    keep <- grepl(pat, df$governorate_name, ignore.case = TRUE) |
+      (as.character(df$governorate_code) %in% as.character(governorate))
+    df <- df[keep, , drop = FALSE]
+  }
+  if (!is.null(region) && "region_name" %in% names(df)) {
+    pat <- .normalize_region_pattern(region)
+    keep <- grepl(pat, df$region_name, ignore.case = TRUE) |
+      ("region_code" %in% names(df) & as.character(df$region_code) %in% as.character(region))
+    df <- df[keep, , drop = FALSE]
+  }
+
+  sel <- .rename_and_select_vars(df, id_cols, variables)
+  var_names <- setdiff(names(sel$data), id_cols)
+  keep_id <- intersect(c("GEOID", "NAME", "year", "governorate_name", "region_name"), names(df))
+  wide <- cbind(df[, keep_id, drop = FALSE], sel$data[, var_names, drop = FALSE])
+  rownames(wide) <- NULL
+  if (output == "wide") return(wide)
+
+  # Reshape to tidy long format
+  parts <- lapply(var_names, function(vn) {
+    out <- wide[, keep_id, drop = FALSE]
+    out$variable <- vn
+    out$value <- as.numeric(wide[[vn]])
+    out
+  })
+  res <- do.call(rbind, parts)
+  rownames(res) <- NULL
+  res
 }

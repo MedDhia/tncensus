@@ -5,10 +5,12 @@
 \alias{ins_regional_gdp}
 \title{Regional GDP Contribution and Value-Added Structure by Sector (2013, 2016)}
 \format{
-A \code{data.frame} with 420 rows and 5 columns:
+A \code{data.frame} with 420 rows and 7 columns:
 \describe{
   \item{year}{Reference year (2013 or 2016)}
-  \item{region_name_fr}{French planning region name (7 regions)}
+  \item{region_name_fr}{French planning region name (7 INS regions)}
+  \item{region_code_6}{Harmonized 6-region GeoJSON code (\code{"TN1"}--\code{"TN6"}, merging Grand Tunis and Nord-Est into \code{"TN1"})}
+  \item{region_name_6}{Harmonized 6-region English name (\code{"North East"}--\code{"South West"})}
   \item{sector}{Economic sector or national accounts aggregate (30 categories)}
   \item{region_share_of_sector_pct}{Region's percentage share of national output in that sector (sums to 100\% across the 7 regions)}
   \item{sector_share_of_region_va_pct}{Sector's percentage share of total value added within that region}

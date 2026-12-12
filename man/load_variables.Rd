@@ -7,7 +7,7 @@
 load_variables(
   year = 2024,
   dataset = c("auto", "panel", "longitudinal", "rgph2024", "rgph2014", "rgph2004",
-    "rgph1984")
+    "rgph1984", "poverty", "rne", "ins_annual", "pop_estimates", "regional_gdp")
 )
 }
 \arguments{
@@ -16,8 +16,12 @@ load_variables(
 
 \item{dataset}{Character. Which dataset to inspect: \code{"auto"} (default,
 selects based on \code{year}), \code{"panel"} (harmonized 2014-2024
-delegation panel), \code{"rgph2024"}, \code{"rgph2014"}, \code{"rgph2004"},
-or \code{"rgph1984"}.}
+delegation panel), \code{"longitudinal"} (1891-2026 delegation population),
+\code{"rgph2024"}, \code{"rgph2014"}, \code{"rgph2004"}, \code{"rgph1984"},
+\code{"poverty"} (2020 delegation poverty map), \code{"rne"} (2005-2024
+National Business Registry), \code{"ins_annual"} (1994-2023 INS Yearbook
+demographics), \code{"pop_estimates"} (2025-2026 delegation/commune
+population), or \code{"regional_gdp"} (2013/2016 regional GDP).}
 }
 \value{
 A \code{data.frame} with columns \code{name}, \code{label},

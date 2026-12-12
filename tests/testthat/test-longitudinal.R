@@ -1,10 +1,10 @@
-test_that("longitudinal_population covers 1891-2014 across 264 modern delegations", {
+test_that("longitudinal_population covers 1891-2026 across 264 modern delegations", {
   data("longitudinal_population", package = "tncensus")
   expect_s3_class(longitudinal_population, "data.frame")
   expect_equal(ncol(longitudinal_population), 16L)
   expect_equal(length(unique(longitudinal_population$delegation_code)), 264L)
 
-  expected_years <- c(1891L, 1896L, 1901L, 1906L, 1911L, 1921L, 1926L, 1931L, 1936L, 1956L, 2004L, 2014L)
+  expected_years <- c(1891L, 1896L, 1901L, 1906L, 1911L, 1921L, 1926L, 1931L, 1936L, 1956L, 2004L, 2014L, 2025L, 2026L)
   expect_setequal(unique(longitudinal_population$year), expected_years)
 
   expect_true(all(validUTF8(longitudinal_population$delegation_name)))
@@ -45,7 +45,7 @@ test_that("get_tn_census queries colonial and contemporary waves seamlessly", {
   expect_equal(unique(df_gov$variable), "total_population")
 
   df_all <- get_tn_census(geography = "region", year = "all", output = "wide")
-  expect_equal(length(unique(df_all$year)), 12L)
+  expect_equal(length(unique(df_all$year)), 14L)
 })
 
 test_that("get_tn_census attaches sf geometry for colonial-to-modern queries", {

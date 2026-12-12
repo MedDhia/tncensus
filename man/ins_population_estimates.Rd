@@ -5,16 +5,18 @@
 \alias{ins_population_estimates}
 \title{Annual Population Estimates by Delegation and Commune (2025--2026)}
 \format{
-A \code{data.frame} with 1,258 rows and 9 columns:
+A \code{data.frame} with 1,258 rows and 11 columns:
 \describe{
   \item{year}{Reference year (2025 or 2026, as of January 1)}
   \item{level}{Administrative level: \code{"delegation"} (279 units) or \code{"commune"} (350 units)}
+  \item{delegation_code}{INS 4-digit delegation code (populated for all 279 delegations; \code{NA} for communes)}
+  \item{delegation_name}{Canonical French delegation name (for delegations)}
+  \item{unit_name_ar}{Delegation or commune name in Arabic as published by INS}
   \item{governorate_code}{INS 2-digit governorate code}
   \item{governorate_name}{Canonical French governorate name}
   \item{governorate_name_ar}{Arabic governorate name}
   \item{region_code}{INS economic region code}
   \item{region_name}{Economic region name}
-  \item{unit_name_ar}{Delegation or commune name in Arabic as published by INS}
   \item{population}{Estimated population (individuals)}
 }
 }

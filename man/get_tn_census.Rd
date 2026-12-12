@@ -12,7 +12,8 @@ get_tn_census(
   region = NULL,
   output = c("tidy", "wide"),
   geometry = FALSE,
-  keep_geo_vars = FALSE
+  keep_geo_vars = FALSE,
+  dataset = c("auto", "poverty", "rne", "ins_annual", "pop_estimates")
 )
 }
 \arguments{
@@ -48,6 +49,12 @@ name(s) (case-insensitive partial match).}
 
 \item{keep_geo_vars}{Logical. If \code{TRUE} and \code{geometry = TRUE},
 retains all multilingual GeoJSON metadata columns. Defaults to \code{FALSE}.}
+
+\item{dataset}{Character. Optional dataset selector: \code{"auto"} (default,
+routes by \code{year}), \code{"poverty"} (2020 delegation poverty map),
+\code{"rne"} (2005-2024 National Business Registry), \code{"ins_annual"}
+(1994-2023 INS Statistical Yearbook demographics), or
+\code{"pop_estimates"} (2025-2026 delegation population estimates).}
 }
 \value{
 A \code{data.frame} (or \code{sf} spatial data frame if

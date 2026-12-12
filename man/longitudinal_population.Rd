@@ -3,9 +3,9 @@
 \docType{data}
 \name{longitudinal_population}
 \alias{longitudinal_population}
-\title{Longitudinal Delegation Population Panel (1891--2014)}
+\title{Longitudinal Delegation Population Panel (1891--2026)}
 \format{
-A \code{data.frame} with 2,608 rows and 16 columns:
+A \code{data.frame} with 3,136 rows and 16 columns:
 \describe{
   \item{delegation_code}{Modern INS 4-digit delegation code}
   \item{delegation_id_merged}{Time-consistent merged delegation ID (1984--2014)}
@@ -14,8 +14,8 @@ A \code{data.frame} with 2,608 rows and 16 columns:
   \item{governorate_code}{INS 2-digit governorate code}
   \item{governorate_name}{Governorate name}
   \item{region_name}{Economic region name}
-  \item{year}{Census year (1891, 1896, 1901, 1906, 1911, 1921, 1926, 1931, 1936, 1956, 2004, 2014)}
-  \item{period}{Historical era (\code{"Colonial (1891-1936)"}, \code{"Independence (1956)"}, or \code{"Contemporary (2004-2014)"})}
+  \item{year}{Census or estimate year (1891, 1896, 1901, 1906, 1911, 1921, 1926, 1931, 1936, 1956, 2004, 2014, 2025, 2026)}
+  \item{period}{Historical era (\code{"Colonial (1891-1936)"}, \code{"Independence (1956)"}, or \code{"Contemporary (2004-2026)"})}
   \item{tunisian_muslims}{Tunisian Muslim population (1926--1956)}
   \item{tunisian_jews}{Tunisian Jewish population (1926--1956)}
   \item{total_tunisians}{Total Tunisian population (1926--1956)}
@@ -36,8 +36,9 @@ longitudinal_population
 }
 \description{
 Spatially harmonized longitudinal population series across 264 modern
-Tunisian delegations spanning 125 years from the colonial period
-(1891--1936), independence (1956), and contemporary censuses (2004, 2014).
+Tunisian delegations spanning 135 years from the colonial period
+(1891--1936), independence (1956), contemporary censuses (2004, 2014),
+and official INS January 1 estimates (2025, 2026).
 Colonial localities from \code{\link{colonial_tunisian_pop}} and
 \code{\link{colonial_european_pop}} are geolocated via
 \code{\link{historical_geonames}} and spatially joined into modern 2024

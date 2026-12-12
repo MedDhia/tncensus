@@ -663,17 +663,18 @@
 "colonial_place_crosswalk"
 
 
-#' Longitudinal Delegation Population Panel (1891--2014)
+#' Longitudinal Delegation Population Panel (1891--2026)
 #'
 #' Spatially harmonized longitudinal population series across 264 modern
-#' Tunisian delegations spanning 125 years from the colonial period
-#' (1891--1936), independence (1956), and contemporary censuses (2004, 2014).
+#' Tunisian delegations spanning 135 years from the colonial period
+#' (1891--1936), independence (1956), contemporary censuses (2004, 2014),
+#' and official INS January 1 estimates (2025, 2026).
 #' Colonial localities from \code{\link{colonial_tunisian_pop}} and
 #' \code{\link{colonial_european_pop}} are geolocated via
 #' \code{\link{historical_geonames}} and spatially joined into modern 2024
 #' delegation boundaries (\code{\link{load_geojson}}).
 #'
-#' @format A \code{data.frame} with 2,608 rows and 16 columns:
+#' @format A \code{data.frame} with 3,136 rows and 16 columns:
 #' \describe{
 #'   \item{delegation_code}{Modern INS 4-digit delegation code}
 #'   \item{delegation_id_merged}{Time-consistent merged delegation ID (1984--2014)}
@@ -682,8 +683,8 @@
 #'   \item{governorate_code}{INS 2-digit governorate code}
 #'   \item{governorate_name}{Governorate name}
 #'   \item{region_name}{Economic region name}
-#'   \item{year}{Census year (1891, 1896, 1901, 1906, 1911, 1921, 1926, 1931, 1936, 1956, 2004, 2014)}
-#'   \item{period}{Historical era (\code{"Colonial (1891-1936)"}, \code{"Independence (1956)"}, or \code{"Contemporary (2004-2014)"})}
+#'   \item{year}{Census or estimate year (1891, 1896, 1901, 1906, 1911, 1921, 1926, 1931, 1936, 1956, 2004, 2014, 2025, 2026)}
+#'   \item{period}{Historical era (\code{"Colonial (1891-1936)"}, \code{"Independence (1956)"}, or \code{"Contemporary (2004-2026)"})}
 #'   \item{tunisian_muslims}{Tunisian Muslim population (1926--1956)}
 #'   \item{tunisian_jews}{Tunisian Jewish population (1926--1956)}
 #'   \item{total_tunisians}{Total Tunisian population (1926--1956)}
@@ -865,16 +866,18 @@
 #' (\code{level = "delegation"}) and all 350 municipalities/communes
 #' (\code{level = "commune"}) for 2025 and 2026.
 #'
-#' @format A \code{data.frame} with 1,258 rows and 9 columns:
+#' @format A \code{data.frame} with 1,258 rows and 11 columns:
 #' \describe{
 #'   \item{year}{Reference year (2025 or 2026, as of January 1)}
 #'   \item{level}{Administrative level: \code{"delegation"} (279 units) or \code{"commune"} (350 units)}
+#'   \item{delegation_code}{INS 4-digit delegation code (populated for all 279 delegations; \code{NA} for communes)}
+#'   \item{delegation_name}{Canonical French delegation name (for delegations)}
+#'   \item{unit_name_ar}{Delegation or commune name in Arabic as published by INS}
 #'   \item{governorate_code}{INS 2-digit governorate code}
 #'   \item{governorate_name}{Canonical French governorate name}
 #'   \item{governorate_name_ar}{Arabic governorate name}
 #'   \item{region_code}{INS economic region code}
 #'   \item{region_name}{Economic region name}
-#'   \item{unit_name_ar}{Delegation or commune name in Arabic as published by INS}
 #'   \item{population}{Estimated population (individuals)}
 #' }
 #'
@@ -894,10 +897,12 @@
 #' (\emph{Grand Tunis, Nord-Est, Nord-Ouest, Centre-Est, Centre-Ouest, Sud-Est,
 #' Sud-Ouest}) and 30 economic sectors for 2013 and 2016.
 #'
-#' @format A \code{data.frame} with 420 rows and 5 columns:
+#' @format A \code{data.frame} with 420 rows and 7 columns:
 #' \describe{
 #'   \item{year}{Reference year (2013 or 2016)}
-#'   \item{region_name_fr}{French planning region name (7 regions)}
+#'   \item{region_name_fr}{French planning region name (7 INS regions)}
+#'   \item{region_code_6}{Harmonized 6-region GeoJSON code (\code{"TN1"}--\code{"TN6"}, merging Grand Tunis and Nord-Est into \code{"TN1"})}
+#'   \item{region_name_6}{Harmonized 6-region English name (\code{"North East"}--\code{"South West"})}
 #'   \item{sector}{Economic sector or national accounts aggregate (30 categories)}
 #'   \item{region_share_of_sector_pct}{Region's percentage share of national output in that sector (sums to 100\% across the 7 regions)}
 #'   \item{sector_share_of_region_va_pct}{Sector's percentage share of total value added within that region}
@@ -948,14 +953,17 @@
 #' Tunisian delegations (all 24 governorates) from the INS *Répertoire National
 #' des Entreprises* (RNE 2024).
 #'
-#' @format A \code{data.frame} with 5,260 rows and 7 columns:
+#' @format A \code{data.frame} with 5,260 rows and 10 columns:
 #' \describe{
 #'   \item{year}{Calendar year (2005--2024)}
+#'   \item{delegation_code}{Harmonized INS 4-digit delegation code}
+#'   \item{delegation_name}{Canonical French delegation name}
+#'   \item{delegation_name_ar}{Arabic delegation name}
+#'   \item{delegation_name_rne}{Delegation name as printed in RNE}
 #'   \item{governorate_code}{INS 2-digit governorate code}
 #'   \item{governorate_name}{Canonical French governorate name}
 #'   \item{region_code}{INS economic region code}
 #'   \item{region_name}{Economic region name}
-#'   \item{delegation_name_rne}{Delegation name as published in RNE}
 #'   \item{enterprises_active}{Total active private-sector enterprises}
 #' }
 #'

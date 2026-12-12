@@ -5,14 +5,17 @@
 \alias{ins_rne_delegations}
 \title{Private-Sector Enterprises by Delegation (RNE, 2005--2024)}
 \format{
-A \code{data.frame} with 5,260 rows and 7 columns:
+A \code{data.frame} with 5,260 rows and 10 columns:
 \describe{
   \item{year}{Calendar year (2005--2024)}
+  \item{delegation_code}{Harmonized INS 4-digit delegation code}
+  \item{delegation_name}{Canonical French delegation name}
+  \item{delegation_name_ar}{Arabic delegation name}
+  \item{delegation_name_rne}{Delegation name as printed in RNE}
   \item{governorate_code}{INS 2-digit governorate code}
   \item{governorate_name}{Canonical French governorate name}
   \item{region_code}{INS economic region code}
   \item{region_name}{Economic region name}
-  \item{delegation_name_rne}{Delegation name as published in RNE}
   \item{enterprises_active}{Total active private-sector enterprises}
 }
 }
