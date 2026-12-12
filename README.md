@@ -55,6 +55,7 @@ install.packages(c("sf", "ggplot2", "arrow"))
 | Dataset / Function | Admin Level | Period | Dimensions | Description |
 |:---|:---|:---:|:---:|:---|
 | `census_panel` | Delegation | 2014–2024 | 281 × 144 | Harmonized decadal panel across 45 indicators (`_2014`, `_2024`, `_change`). |
+| `census_panel_2004_2024` | Delegation | 2004–2024 | 264 × 62 | Three-wave 20-year panel (2004, 2014, 2024) across 9 education, literacy, & labor indicators + changes. |
 | `delegation_crosswalk` | Delegation | 2014–2024 | 263 × 5 | Crosswalk mapping 2014 delegation names to 2024 administrative equivalents. |
 | `codebook` | Metadata | 2014–2024 | 45 × 5 | Indicator descriptions, domains, units, and source formulas for the panel. |
 | `load_delegations()` | Delegation | 2024 | 279 × 46 | Full RGPH 2024 delegation-level socioeconomic indicators (Parquet-backed). |

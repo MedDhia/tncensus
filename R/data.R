@@ -974,3 +974,39 @@
 #' data(ins_rne_delegations)
 #' head(subset(ins_rne_delegations, year == 2024))
 "ins_rne_delegations"
+
+
+#' Three-Wave Harmonized Delegation Socioeconomic Panel (2004--2014--2024)
+#'
+#' Twenty-year harmonized panel linking the 2004 (\code{\link{rgph2004}}),
+#' 2014, and 2024 (\code{\link{census_panel}}) Tunisian population censuses
+#' across 264 delegations for 9 Education, Literacy, and Labor Force indicators,
+#' with decadal (\code{_change_04_14}, \code{_change_14_24}) and 20-year
+#' (\code{_change_04_24}) percentage-point changes.
+#'
+#' @format A \code{data.frame} with 264 rows and 62 columns:
+#' \describe{
+#'   \item{delegation_code}{INS 4-digit delegation code (1151--6356)}
+#'   \item{delegation_name}{Canonical French delegation name}
+#'   \item{delegation_name_ar}{Arabic delegation name}
+#'   \item{governorate_code}{INS 2-digit governorate code}
+#'   \item{governorate_name}{Canonical French governorate name}
+#'   \item{region_code}{INS economic region code (\code{"TN1"}--\code{"TN6"})}
+#'   \item{region_name}{Economic region name}
+#'   \item{pop_2004}{2004 enumerated population}
+#'   \item{*_2004, *_2014, *_2024}{Values in 2004, 2014, and 2024 for each of the 9 harmonized indicators: \code{pct_no_education}, \code{pct_primary_ed}, \code{pct_secondary_ed}, \code{pct_higher_ed}, \code{pct_illiterate_10plus}, \code{pct_enrollment_6_14}, \code{unemployment_rate}, \code{participation_rate}, and \code{employment_rate}.}
+#'   \item{*_change_04_14, *_change_14_24, *_change_04_24}{Percentage-point changes between 2004--2014, 2014--2024, and 2004--2024.}
+#' }
+#'
+#' @source Institut National de la Statistique (INS), RGPH 2004, RGPH 2014, and
+#'   RGPH 2024; 2004 series compiled in Ben Salah et al., 2024
+#'   (\doi{10.1016/j.jce.2024.09.002}).
+#'
+#' @seealso \code{\link{census_panel}}, \code{\link{rgph2004}}, \code{\link{load_geojson}}
+#'
+#' @examples
+#' data(census_panel_2004_2024)
+#' head(census_panel_2004_2024[, c("delegation_name", "pct_higher_ed_2004",
+#'                                 "pct_higher_ed_2014", "pct_higher_ed_2024",
+#'                                 "pct_higher_ed_change_04_24")])
+"census_panel_2004_2024"
