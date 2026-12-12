@@ -347,6 +347,18 @@ print(hist_trend)
   <img src="man/figures/plot_colonial_schooling_legacy.png" width="100%" alt="Colonial-to-Modern Schooling in Tunisia: 1919-1939 Expansion & 2024 Legacy" />
 </p>
 
+<p align="center">
+  <img src="man/figures/plot_poverty_vs_firms_delegations.png" width="100%" alt="Spatial Inequality in Tunisia: Local Poverty (2020) and Private-Sector Density (2024) Across 264 Delegations" />
+</p>
+
+<p align="center">
+  <img src="man/figures/plot_delegation_enterprises_2005_2024.png" width="100%" alt="Two Decades of Tunisian Private-Sector Dynamics Across 263 Delegations (2005-2024)" />
+</p>
+
+<p align="center">
+  <img src="man/figures/plot_vital_transition_1994_2023.png" width="100%" alt="Tunisia's Demographic Transition and COVID-19 Mortality Shock Across 24 Governorates (1997-2023)" />
+</p>
+
 ---
 
 ### 5. Historical Place Name Resolution & Geo-Harmonization
