@@ -108,3 +108,55 @@ test_that("ins_governorate_annual sums match national totals and internal rates"
   expect_equal(tunis19, 6.8)
   expect_equal(tunis21, 9.6)
 })
+
+test_that("full 21-chapter INS Annuaire Parquet corpus loads and passes spot checks", {
+  skip_if_not_installed("arrow")
+
+  chs <- ins_annuaire_chapters()
+  expect_equal(nrow(chs), 21L)
+  expect_true(all(c(
+    "population", "education_culture", "youth_sport", "health", "justice",
+    "employment_wages", "agriculture", "energy", "industry", "tourism",
+    "transport", "communications", "domestic_trade", "foreign_trade",
+    "money_banking", "state_budget", "national_accounts", "climatology",
+    "environment", "enterprises", "annex"
+  ) %in% chs$chapter))
+  expect_true(sum(chs$n_cells) > 450000)
+
+  # Catalog search and filtering
+  cat_ag21 <- ins_annuaire_tables(chapter = "agriculture", edition = 2021L)
+  expect_true(nrow(cat_ag21) >= 14L)
+  expect_true(all(cat_ag21$chapter == "agriculture"))
+  expect_true(all(cat_ag21$edition == 2021L))
+
+  cat_srch <- ins_annuaire_tables(search = "c.r.ales")
+  expect_true(nrow(cat_srch) >= 15L)
+
+  # Spot-check Agriculture 7.1 (2021): cereals production total == sum of components
+  ag71 <- load_ins_annuaire("agriculture", table_id = "7.1", edition = 2021L)
+  expect_equal(nrow(ag71), 25L)
+  ag20 <- ag71[ag71$year == 2020L, ]
+  tot20 <- ag20$value[ag20$is_total]
+  comp20 <- sum(ag20$value[!ag20$is_total])
+  expect_equal(tot20, 1534.1)
+  expect_equal(round(comp20, 1), 1534.1)
+
+  # Spot-check National Accounts 17.1 (2021): space-separated thousands parsed cleanly
+  na17 <- load_ins_annuaire("national_accounts", table_id = "17.1", edition = 2021L)
+  dem21 <- na17$value[na17$row_label == "Demande Int\u00e9rieure" & na17$year == 2021L]
+  expect_equal(dem21, 143644.5)
+
+  # Spot-check Climatology 18.1 (2021): negative temperatures preserved
+  cl18 <- load_ins_annuaire("climatology", table_id = "18.1", edition = 2021L)
+  biz21 <- cl18$value[cl18$row_label == "Bizerte" & cl18$year == 2021L]
+  expect_equal(biz21, -0.3)
+
+  # latest_only deduplication works across overlapping editions
+  en_all <- load_ins_annuaire("energy", table_id = "8.1", edition = 2019:2021)
+  en_lat <- load_ins_annuaire("energy", table_id = "8.1", edition = 2019:2021, latest_only = TRUE)
+  expect_true(nrow(en_lat) < nrow(en_all))
+  expect_false(anyDuplicated(en_lat[, c("table_id", "row_label", "col_header")]) > 0)
+
+  # Invalid chapter raises informative error
+  expect_error(load_ins_annuaire("nonexistent_chapter"), "Unknown INS Annuaire chapter")
+})

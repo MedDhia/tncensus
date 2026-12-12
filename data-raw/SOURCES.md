@@ -118,24 +118,24 @@ No volume was found for 1908, 1941–1943, 1947 and 1948.
 
 | Edition | Link | Size | Status |
 |---|---|---|---|
-| 2001 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2001.pdf) | 1.2 MB | Used (ins_demographics_annual, ins_governorate_annual) |
-| 2002 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2002.pdf) | 5.4 MB | Used (ins_demographics_annual, ins_governorate_annual) |
-| 2003 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2003.pdf) | 5.4 MB | Used (ins_demographics_annual, ins_governorate_annual) |
-| 2004 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2004.pdf) | 7.2 MB | Used (ins_demographics_annual, ins_governorate_annual) |
-| 2005 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2005.pdf) | 6.0 MB | Used (ins_demographics_annual, ins_governorate_annual) |
-| 2006 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire-2006.pdf) | 7.5 MB | Used (ins_demographics_annual, ins_governorate_annual) |
-| 2007 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire-2007.pdf) | 5.8 MB | Used (ins_demographics_annual, ins_governorate_annual) |
-| 2008 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire-2008.pdf) | 5.5 MB | Used (ins_demographics_annual, ins_governorate_annual) |
-| 2007-2011 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire-2011.pdf) | 3.8 MB | Used (ins_demographics_annual, ins_governorate_annual) |
-| 2008-2012 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire_2012.pdf) | 3.6 MB | Used (ins_demographics_annual, ins_governorate_annual) |
-| 2010-2014 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2014.pdf) | 20.0 MB | Used (ins_demographics_annual, ins_governorate_annual) |
-| 2011-2015 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/Annuaire-2015.pdf) | 16.4 MB | Used (ins_demographics_annual, ins_governorate_annual) |
-| 2012-2016 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2016.pdf) | 20.6 MB | Used (ins_demographics_annual, ins_governorate_annual) |
-| 2013-2017 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2017.pdf) | 8.3 MB | Used (ins_demographics_annual, ins_governorate_annual) |
-| 2014-2018 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2018%20.pdf) | 8.5 MB | Used (ins_demographics_annual, ins_governorate_annual) |
-| 2015-2019 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2019%20avec%20lien_2.pdf) | 13.2 MB | Used (ins_demographics_annual, ins_governorate_annual) |
-| 2016-2020 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2020%20avec%20lien_5.pdf) | 15.7 MB | Used (ins_demographics_annual, ins_governorate_annual) |
-| 2017-2021 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2021avec%20lien_3.pdf) | 6.9 MB | Used (ins_demographics_annual, ins_governorate_annual) |
+| 2001 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2001.pdf) | 1.2 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2002 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2002.pdf) | 5.4 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2003 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2003.pdf) | 5.4 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2004 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2004.pdf) | 7.2 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2005 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2005.pdf) | 6.0 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2006 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire-2006.pdf) | 7.5 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2007 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire-2007.pdf) | 5.8 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2008 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire-2008.pdf) | 5.5 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2007-2011 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire-2011.pdf) | 3.8 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2008-2012 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire_2012.pdf) | 3.6 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2010-2014 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2014.pdf) | 20.0 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2011-2015 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/Annuaire-2015.pdf) | 16.4 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2012-2016 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2016.pdf) | 20.6 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2013-2017 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2017.pdf) | 8.3 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2014-2018 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2018%20.pdf) | 8.5 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2015-2019 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2019%20avec%20lien_2.pdf) | 13.2 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2016-2020 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2020%20avec%20lien_5.pdf) | 15.7 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2017-2021 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2021avec%20lien_3.pdf) | 6.9 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
 
 ## Census volumes (used)
 

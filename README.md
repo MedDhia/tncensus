@@ -67,6 +67,7 @@ install.packages(c("sf", "ggplot2", "arrow"))
 | `ins_demographics_annual` | National | 1995–2021 | 27 × 21 | Annual INS Yearbook demographic & vital statistics series (latest revised edition). |
 | `ins_demographics_editions` | National | 1995–2021 | 1,835 × 4 | Edition-level INS demographic vintages across all 18 Statistical Yearbooks (2001–2021). |
 | `ins_governorate_annual` | Governorate | 1994–2021 | 666 × 13 | Annual INS Yearbook governorate panel: July 1 population, births, deaths, CBR/CDR, & marriages. |
+| `load_ins_annuaire()` | National / Gov / Sector | 1994–2021 | 21 chapters (~486k cells) | Complete 21-chapter INS *Annuaire Statistique* corpus across all 18 editions (2001–2021); browse via `ins_annuaire_chapters()` & `ins_annuaire_tables()`. |
 
 ### 2. Post-Independence & Historical Censuses (1956–1984)
 
