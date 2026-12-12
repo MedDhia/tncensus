@@ -12,7 +12,7 @@ Every known digitised source, with its link, size and whether the package uses i
 | Edition | Link | Size | Status |
 |---|---|---|---|
 | 1913 | [bc6p06z339b](https://www.bnsp.insee.fr/ark:/12148/bc6p06z339b) | 12 MB | Not used |
-| 1914 | [bc6p06z32vj](https://www.bnsp.insee.fr/ark:/12148/bc6p06z32vj) | 11 MB | Not used |
+| 1914 | [bc6p06z32vj](https://www.bnsp.insee.fr/ark:/12148/bc6p06z32vj) | 11 MB | Used (sgt1914: cens1911_*, expulsions_nationality_1901_1914) |
 | 1915 | [bc6p06xjjwk](https://www.bnsp.insee.fr/ark:/12148/bc6p06xjjwk) | 229 MB | Not used |
 | 1916 | [bc6p06xk9vb](https://www.bnsp.insee.fr/ark:/12148/bc6p06xk9vb) | 239 MB | Not used |
 | 1917 | [bc6p06xm9zn](https://www.bnsp.insee.fr/ark:/12148/bc6p06xm9zn) | 257 MB | Not used |
