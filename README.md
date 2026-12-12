@@ -360,6 +360,10 @@ print(hist_trend)
   <img src="man/figures/plot_vital_transition_1994_2023.png" width="100%" alt="Tunisia's Demographic Transition and COVID-19 Mortality Shock Across 24 Governorates (1997-2023)" />
 </p>
 
+<p align="center">
+  <img src="man/figures/plot_covid_causal_mortality_gov.png" width="100%" alt="Cross-Governorate Causal Effects of COVID-19 on Mortality in Tunisia (2017-2023)" />
+</p>
+
 ---
 
 ### 5. Historical Place Name Resolution & Geo-Harmonization
