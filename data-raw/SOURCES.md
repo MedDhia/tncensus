@@ -12,7 +12,7 @@ Every known digitised source, with its link, size and whether the package uses i
 | Edition | Link | Size | Status |
 |---|---|---|---|
 | 1913 | [bc6p06z339b](https://www.bnsp.insee.fr/ark:/12148/bc6p06z339b) | 12 MB | Not used |
-| 1914 | [bc6p06z32vj](https://www.bnsp.insee.fr/ark:/12148/bc6p06z32vj) | 11 MB | Used (sgt1914: cens1911_*, expulsions_nationality_1901_1914) |
+| 1914 | [bc6p06z32vj](https://www.bnsp.insee.fr/ark:/12148/bc6p06z32vj) | 11 MB | Used (sgt1914: cens1911_*, vital_indigenous_1910_1914, expulsions_nationality_1901_1914) |
 | 1915 | [bc6p06xjjwk](https://www.bnsp.insee.fr/ark:/12148/bc6p06xjjwk) | 229 MB | Not used |
 | 1916 | [bc6p06xk9vb](https://www.bnsp.insee.fr/ark:/12148/bc6p06xk9vb) | 239 MB | Not used |
 | 1917 | [bc6p06xm9zn](https://www.bnsp.insee.fr/ark:/12148/bc6p06xm9zn) | 257 MB | Not used |
@@ -53,7 +53,7 @@ Note: `bpt6k91056510` is labelled 1926-1927 in the original list; our transcript
 | 1953 | [bc6p06wqms9](https://www.bnsp.insee.fr/ark:/12148/bc6p06wqms9) | 165 MB | Not used |
 | 1954 | [bc6p06wqcg1](https://www.bnsp.insee.fr/ark:/12148/bc6p06wqcg1) | 159 MB | Not used |
 | 1955 | [bc6p06wqmv0](https://www.bnsp.insee.fr/ark:/12148/bc6p06wqmv0) | 170 MB | Not used |
-| 1956 | [bc6p06wqmwb](https://www.bnsp.insee.fr/ark:/12148/bc6p06wqmwb) | 180 MB | Not used |
+| 1956 | [bc6p06wqmwb](https://www.bnsp.insee.fr/ark:/12148/bc6p06wqmwb) | 180 MB | Used (ann1956: vital_tunisian_1956_governorate, tunis_mortality_rates_1940_1956) |
 
 ## *Documents statistiques sur le commerce de la Tunisie* (1907–1955)
 
