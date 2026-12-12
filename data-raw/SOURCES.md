@@ -141,6 +141,15 @@ No volume was found for 1908, 1941–1943, 1947 and 1948.
 | 2018-2022 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire_2022.pdf) | 15.0 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
 | 2019-2023 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2023avec%20lien.pdf) | 15.0 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
 
+## Granular Subnational INS Publications (2005–2026)
+
+| Document | Link | Status |
+|---|---|---|
+| Carte de la pauvreté en Tunisie (INS / World Bank, Sept 2020) | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/Carte%20de%20la%20pauvret%C3%A9%20en%20Tunisie_final_0.pdf) | Used (ins_poverty_delegations) |
+| Estimation de la population par délégation et commune (Jan 2025, Jan 2026) | [2025 PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/Estimation%20de%20la%20population%20Janvier%202025.pdf), [2026 PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/Estimation%20de%20la%20population%20Janvier%202026.pdf) | Used (ins_population_estimates) |
+| Estimation du PIB au niveau des grandes régions (2013, 2016) | [XLSX](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/Tableaux%20PIB%20r%C3%A9gional.xlsx) | Used (ins_regional_gdp) |
+| Répertoire National des Entreprises (RNE 2024, 2005–2024 panel) | [Excel ZIP](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/Fichiers%20Excel.zip) | Used (ins_rne_governorates, ins_rne_delegations) |
+
 ## Census volumes (used)
 
 | Document | Link | Status |

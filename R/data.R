@@ -825,3 +825,144 @@
 #' subset(ins_governorate_annual, year == 2021,
 #'        c(governorate_name, population_thousands, crude_birth_rate, crude_death_rate))
 "ins_governorate_annual"
+
+
+#' Delegation-Level Poverty Map of Tunisia (INS / World Bank, 2020)
+#'
+#' Small-area poverty headcount estimates and standard errors across all 264
+#' Tunisian delegations from the joint INS / World Bank *Carte de la pauvreté
+#' en Tunisie* (September 2020, Annex B Table A3), combining the 2015 EBCNV
+#' household survey with the 2014 RGPH census.
+#'
+#' @format A \code{data.frame} with 264 rows and 12 columns:
+#' \describe{
+#'   \item{delegation_code}{INS 4-digit delegation code (1151--6356)}
+#'   \item{delegation_name}{Canonical French delegation name}
+#'   \item{delegation_name_ar}{Arabic delegation name}
+#'   \item{governorate_code}{INS 2-digit governorate code}
+#'   \item{governorate_name}{Governorate name}
+#'   \item{region_code}{INS economic region code}
+#'   \item{region_name}{Economic region name}
+#'   \item{population_2014}{2014 census population used in small-area estimation}
+#'   \item{poverty_rate}{Estimated poverty headcount rate (\%)}
+#'   \item{poverty_se}{Standard error of the poverty rate (proportion scale)}
+#'   \item{poverty_ci95_low}{Lower 95\% confidence bound (\%)}
+#'   \item{poverty_ci95_high}{Upper 95\% confidence bound (\%)}
+#' }
+#'
+#' @source Institut National de la Statistique (INS) & World Bank, *Carte de la
+#'   pauvreté en Tunisie* (September 2020), <https://www.ins.tn/>.
+#'
+#' @examples
+#' data(ins_poverty_delegations)
+#' head(ins_poverty_delegations[order(-ins_poverty_delegations$poverty_rate), ])
+"ins_poverty_delegations"
+
+
+#' Annual Population Estimates by Delegation and Commune (2025--2026)
+#'
+#' Official INS January 1 population estimates across all 279 delegations
+#' (\code{level = "delegation"}) and all 350 municipalities/communes
+#' (\code{level = "commune"}) for 2025 and 2026.
+#'
+#' @format A \code{data.frame} with 1,258 rows and 9 columns:
+#' \describe{
+#'   \item{year}{Reference year (2025 or 2026, as of January 1)}
+#'   \item{level}{Administrative level: \code{"delegation"} (279 units) or \code{"commune"} (350 units)}
+#'   \item{governorate_code}{INS 2-digit governorate code}
+#'   \item{governorate_name}{Canonical French governorate name}
+#'   \item{governorate_name_ar}{Arabic governorate name}
+#'   \item{region_code}{INS economic region code}
+#'   \item{region_name}{Economic region name}
+#'   \item{unit_name_ar}{Delegation or commune name in Arabic as published by INS}
+#'   \item{population}{Estimated population (individuals)}
+#' }
+#'
+#' @source Institut National de la Statistique (INS), *Estimation de la
+#'   population par délégation et par commune au 1er janvier* (2025, 2026),
+#'   <https://www.ins.tn/>.
+#'
+#' @examples
+#' data(ins_population_estimates)
+#' aggregate(population ~ year + level, data = ins_population_estimates, FUN = sum)
+"ins_population_estimates"
+
+
+#' Regional GDP Contribution and Value-Added Structure by Sector (2013, 2016)
+#'
+#' Subnational economic accounts across Tunisia's 7 planning regions
+#' (\emph{Grand Tunis, Nord-Est, Nord-Ouest, Centre-Est, Centre-Ouest, Sud-Est,
+#' Sud-Ouest}) and 30 economic sectors for 2013 and 2016.
+#'
+#' @format A \code{data.frame} with 420 rows and 5 columns:
+#' \describe{
+#'   \item{year}{Reference year (2013 or 2016)}
+#'   \item{region_name_fr}{French planning region name (7 regions)}
+#'   \item{sector}{Economic sector or national accounts aggregate (30 categories)}
+#'   \item{region_share_of_sector_pct}{Region's percentage share of national output in that sector (sums to 100\% across the 7 regions)}
+#'   \item{sector_share_of_region_va_pct}{Sector's percentage share of total value added within that region}
+#' }
+#'
+#' @source Institut National de la Statistique (INS), *Estimation du Produit
+#'   Intérieur Brut au niveau des grandes régions*, <https://www.ins.tn/>.
+#'
+#' @examples
+#' data(ins_regional_gdp)
+#' subset(ins_regional_gdp, year == 2016 & grepl("P.I.B", sector))
+"ins_regional_gdp"
+
+
+#' Private-Sector Enterprises & Firm Demography by Governorate (RNE, 2005--2024)
+#'
+#' Twenty-year annual panel of active private-sector enterprises, firm entries
+#' (creations), firm exits (closures), and net entries across all 24 Tunisian
+#' governorates from the INS *Répertoire National des Entreprises* (RNE 2024).
+#'
+#' @format A \code{data.frame} with 480 rows and 10 columns:
+#' \describe{
+#'   \item{year}{Calendar year (2005--2024)}
+#'   \item{governorate_code}{INS 2-digit governorate code}
+#'   \item{governorate_name}{Canonical French governorate name}
+#'   \item{governorate_name_ar}{Arabic governorate name}
+#'   \item{region_code}{INS economic region code}
+#'   \item{region_name}{Economic region name}
+#'   \item{enterprises_active}{Total active private-sector enterprises}
+#'   \item{enterprises_entries}{New enterprise entries during the year}
+#'   \item{enterprises_exits}{Enterprise exits/closures during the year}
+#'   \item{net_entries}{Net firm creation (\code{enterprises_entries - enterprises_exits})}
+#' }
+#'
+#' @source Institut National de la Statistique (INS), *Statistiques issues du
+#'   Répertoire National des Entreprises (RNE 2024)*, <https://www.ins.tn/>.
+#'
+#' @examples
+#' data(ins_rne_governorates)
+#' subset(ins_rne_governorates, year == 2024,
+#'        c(governorate_name, enterprises_active, enterprises_entries, enterprises_exits))
+"ins_rne_governorates"
+
+
+#' Private-Sector Enterprises by Delegation (RNE, 2005--2024)
+#'
+#' Twenty-year annual panel of active private-sector enterprises across 263
+#' Tunisian delegations (all 24 governorates) from the INS *Répertoire National
+#' des Entreprises* (RNE 2024).
+#'
+#' @format A \code{data.frame} with 5,260 rows and 7 columns:
+#' \describe{
+#'   \item{year}{Calendar year (2005--2024)}
+#'   \item{governorate_code}{INS 2-digit governorate code}
+#'   \item{governorate_name}{Canonical French governorate name}
+#'   \item{region_code}{INS economic region code}
+#'   \item{region_name}{Economic region name}
+#'   \item{delegation_name_rne}{Delegation name as published in RNE}
+#'   \item{enterprises_active}{Total active private-sector enterprises}
+#' }
+#'
+#' @source Institut National de la Statistique (INS), *Statistiques issues du
+#'   Répertoire National des Entreprises (RNE 2024)*, <https://www.ins.tn/>.
+#'
+#' @examples
+#' data(ins_rne_delegations)
+#' head(subset(ins_rne_delegations, year == 2024))
+"ins_rne_delegations"
