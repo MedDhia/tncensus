@@ -44,10 +44,11 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 420; passed: 403; failed: 17.
+- Checks against printed totals and identities: 443; passed: 425; failed: 18.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1939 p.118 (f124) general 1921: Total = import + export: cells give 1394594041, printed 1395594041 (difference 1000000)
   - sgt1922 p.258 (f282) by_class 1915: vegetal Total = import + export: cells give 91423545, printed 91463545 (difference 40000)
   - sgt1922 p.258 (f282) by_class 1915: manufactures Total = import + export: cells give 54008633, printed 53968433 (difference -40200)
   - sgt1922 p.258 (f282) by_class 1915: sum of classes, import = a) Mouvement global import: cells give 107246704, printed 107246504 (difference -200)

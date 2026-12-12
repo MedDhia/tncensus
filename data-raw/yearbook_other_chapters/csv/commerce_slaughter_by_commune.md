@@ -2,13 +2,13 @@
 
 *Consumption: animals slaughtered, by commune.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 380, f404, p. 381, f405, p. 382, f406, p. 383, f407; sgt1923 (`bpt6k9105649x`): p. 392, f894, p. 393, f895, p. 394, f896, p. 395, f897; sgt1924 (`bpt6k9105649x`): p. 408, f1398, p. 409, f1399, p. 410, f1400, p. 411, f1401; sgt1925 (`bpt6k9105650k`): p. 442, f466, p. 443, f467, p. 444, f468, p. 445, f469; sgt1926 (`bpt6k9105650k`): p. 412, f976, p. 413, f977, p. 414, f978, p. 415, f979; sgt1927 (`bpt6k91056510`): p. 410, f438, p. 411, f439, p. 412, f440, p. 413, f441.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 380, f404, p. 381, f405, p. 382, f406, p. 383, f407; sgt1923 (`bpt6k9105649x`): p. 392, f894, p. 393, f895, p. 394, f896, p. 395, f897; sgt1924 (`bpt6k9105649x`): p. 408, f1398, p. 409, f1399, p. 410, f1400, p. 411, f1401; sgt1925 (`bpt6k9105650k`): p. 442, f466, p. 443, f467, p. 444, f468, p. 445, f469; sgt1926 (`bpt6k9105650k`): p. 412, f976, p. 413, f977, p. 414, f978, p. 415, f979; sgt1927 (`bpt6k91056510`): p. 410, f438, p. 411, f439, p. 412, f440, p. 413, f441; sgt1939 (`bpt6k9105739w`): p. 124, f130, p. 125, f131.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 2690. Years: 1922, 1923, 1924, 1925, 1926, 1927.
+Rows: 2738. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1939.
 
 Unit: head (number of animals), as printed. value_type: count.
 
@@ -45,7 +45,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 449; passed: 389; failed: 60.
+- Checks against printed totals and identities: 460; passed: 399; failed: 61.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -109,10 +109,11 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1927 f440 Totaux goats = lines + Report: cells give 235915, printed 236317 (difference 402)
   - sgt1927 f440 Totaux pigs = lines + Report: cells give 7517, printed 7415 (difference -102)
   - sgt1927 f440 Totaux total = lines + Report: cells give 685286, printed 688136 (difference 2850)
+  - sgt1939 f130 Totaux cattle = lines: cells give 140779, printed 158448 (difference 17669)
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
-- Flagged cells: not_applicable: 29, row_realigned: 2, total_mismatch: 1.
+- Flagged cells: not_applicable: 32, row_realigned: 2, total_mismatch: 1.
 
   - sgt1923 p.392 1923 Ksour-Essaf / cattle / animals_slaughtered / head = NA (not_applicable)
   - sgt1923 p.392 1923 Ksour-Essaf / calves / animals_slaughtered / head = NA (not_applicable)
@@ -146,9 +147,12 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1924 p.411 1924 Medjez-el-Bab / other / animals_slaughtered / head = NA (not_applicable)
   - sgt1924 p.410 1924 Tunis / cattle / animals_slaughtered / head = 37622 (row_realigned)
   - sgt1924 p.410 1924 Tozeur / cattle / animals_slaughtered / head = 228 (row_realigned)
+  - sgt1939 p.124 1939 Bizerte / calves / animals_slaughtered / head = NA (not_applicable)
+  - sgt1939 p.124 1939 Kairouan / calves / animals_slaughtered / head = NA (not_applicable)
+  - sgt1939 p.124 1939 Sfax / calves / animals_slaughtered / head = NA (not_applicable)
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (12 printings): sgt1922 f404, sgt1922 f406, sgt1923 f894, sgt1923 f896, sgt1924 f1398, sgt1924 f1400, sgt1925 f466, sgt1925 f468, sgt1926 f976, sgt1926 f978, sgt1927 f438, sgt1927 f440.
+- Read cell by cell on the page images (13 printings): sgt1922 f404, sgt1922 f406, sgt1923 f894, sgt1923 f896, sgt1924 f1398, sgt1924 f1400, sgt1925 f466, sgt1925 f468, sgt1926 f976, sgt1926 f978, sgt1927 f438, sgt1927 f440, sgt1939 f130.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

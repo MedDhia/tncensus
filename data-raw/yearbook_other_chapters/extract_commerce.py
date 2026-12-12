@@ -28,11 +28,11 @@ from yb_tables import (COMMON, fmt_val, check_col_totals, check_row, EDITIONS, O
 CHAPTER = "Commerce et navigation"
 SCRIPT = "extract_commerce.py"
 PREFIX = "commerce"
-EDITIONS_DONE = ["sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927"]
+EDITIONS_DONE = ["sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1939"]
 
 # chapter title view .. last view before the next chapter (Colonisation), confirmed on the images
 CHAPTER_VIEWS = {"sgt1922": (281, 436), "sgt1923": (771, 926), "sgt1924": (1275, 1430), "sgt1925": (343, 498),
-                 "sgt1926": (853, 1008), "sgt1927": (315, 470)}
+                 "sgt1926": (853, 1008), "sgt1927": (315, 470), "sgt1939": (123, 150)}
 
 FLOW = {"import": "Importation", "export": "Exportation"}
 PRODUCT_CLASS = {"animal": "Matières animales", "vegetal": "Matières végétales", "mineral": "Matières minérales",
@@ -573,6 +573,7 @@ COUNTRY = {
     "morocco": ("Morocco", "Maroc"), "greece": ("Greece", "Grèce"), "portugal": ("Portugal", "Portugal"),
     "switzerland": ("Switzerland", "Suisse"), "brazil": ("Brazil", "Brésil"), "china": ("China", "Chine"),
     "india": ("India: British settlements", "Indes : Comptoirs Anglais"), "netherlands": ("Netherlands", "Hollande"),
+    "british_colonies": ("British colonies", "Colonies Anglaises"), "french_colonies": ("French colonies", "Colonies Françaises"),
     "bulgaria": ("Bulgaria", "Bulgarie"), "sweden": ("Sweden", "Suède"), "norway": ("Norway", "Norvège"),
     "austria": ("Austria", "Autriche"), "germany": ("Germany", "Allemagne"), "russia": ("Russia", "Russie"),
     "turkey": ("Turkey", "Turquie"), "denmark": ("Denmark", "Danemark"), "belgium": ("Belgium", "Belgique"),
@@ -608,7 +609,7 @@ def build_country(secs, write):
         for c in sorted(years):
             for f in FLOW:
                 CHK.eq(T_CTY, f"{wh[c]} {c}: sum of countries, {f} = TOTAUX {f}",
-                       ssum(cells[c][f"{k}.{f}"] for k in COUNTRY), cells[c][f"Total.{f}"])
+                       ssum(cells[c][f"{k}.{f}"] for k in COUNTRY if f"{k}.{f}" in cells[c]), cells[c][f"Total.{f}"])
         for c in sorted(c for c in cells if c.startswith("A")):
             y0, y1 = map(int, c[1:].split("-"))
             for lab in cells[c]:
@@ -1065,7 +1066,7 @@ def nav_checks(topic, M, ed, label_of=lambda l: l, total="Totaux"):
                 CHK.eq(topic, f"{ed} {c}: sum of lines = {total}", ssum(M[l][c][0].value for l in lines),
                        M[total][c][0].value)
         for l in M:
-            if f"R.{m}" in M[l]:
+            if f"R.{m}" in M[l] and f"E.{m}" in M[l] and f"S.{m}" in M[l]:
                 CHK.eq(topic, f"{ed} {label_of(l)} {m}: entries + exits = combined",
                        ssum([M[l][f"E.{m}"][0].value, M[l][f"S.{m}"][0].value]), M[l][f"R.{m}"][0].value)
 
@@ -1362,7 +1363,7 @@ def build_cabotage(secs, write):
 
 T_FISH = "commerce_fisheries"
 FISH_NAT = {"TN": ("tunisia", "Tunisiens"), "IT": ("italy", "Italiens"), "FR": ("france", "Français"),
-            "GR": ("greece", "Grecs"), "AM": ("anglo_maltese", "Anglo-Maltais")}
+            "GR": ("greece", "Grecs"), "AM": ("anglo_maltese", "Anglo-Maltais"), "OT": ("other", "Divers")}
 FISH_MEASURE = {"ships": ("Navires", "boats"), "tonnage": ("Jauge", "tons register"),
                 "crew": ("Équipages", "persons"), "foot": ("Pêcheurs à pied", "persons"),
                 "kg": ("Produit de la pêche en kilogrammes", "kg"), "francs": ("Produit de la pêche en francs", "francs")}
@@ -1390,7 +1391,7 @@ def build_fisheries(secs, write):
         used.append(s)
         check_col_totals(CHK, T_FISH, s)
         for m in ("ships", "tonnage", "crew"):
-            check_row(CHK, T_FISH, s, f"R.{m}", [f"{n}.{m}" for n in FISH_NAT])
+            check_row(CHK, T_FISH, s, f"R.{m}", [f"{n}.{m}" for n in FISH_NAT if f"{n}.{m}" in s["cols"]])
         for r in s["rows"]:
             if r["label"] == "Totaux":
                 continue
