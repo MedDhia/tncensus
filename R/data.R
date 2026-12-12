@@ -705,11 +705,11 @@
 "longitudinal_population"
 
 
-#' Annual National Demographic & Vital Statistics Series (1995--2021)
+#' Annual National Demographic & Vital Statistics Series (1995--2023)
 #'
-#' Harmonized 27-year annual national demographic series extracted from the
-#' "Principales caractéristiques démographiques" table of all 18 editions of the
-#' INS *Annuaire statistique de la Tunisie* (2001--2021). Each edition reports
+#' Harmonized 29-year annual national demographic series extracted from the
+#' "Principales caractéristiques démographiques" table of all 22 editions of the
+#' INS *Annuaire statistique de la Tunisie* (2001--2023). Each edition reports
 #' five to seven years; where editions overlap, each indicator takes the value
 #' from the latest edition reporting it.
 #'
@@ -723,9 +723,9 @@
 #'   vintage. Registered and corrected deaths are kept separate: 2013--2015 have
 #'   only registered deaths and 2020--2021 only corrected deaths.
 #'
-#' @format A \code{data.frame} with 27 rows (years 1995--2021) and 21 columns:
+#' @format A \code{data.frame} with 29 rows (years 1995--2023) and 21 columns:
 #' \describe{
-#'   \item{year}{Calendar year (1995--2021)}
+#'   \item{year}{Calendar year (1995--2023)}
 #'   \item{source_edition}{Latest INS yearbook edition contributing to the row}
 #'   \item{population_thousands}{Estimated July 1 population (thousands)}
 #'   \item{pop_male_thousands}{Male population (thousands)}
@@ -757,13 +757,13 @@
 "ins_demographics_annual"
 
 
-#' Edition-Level INS Demographic Indicators (All Vintages, 1995--2021)
+#' Edition-Level INS Demographic Indicators (All Vintages, 1995--2023)
 #'
 #' Long-format table of every value read from the "Principales caractéristiques
 #' démographiques" table of each INS *Annuaire statistique de la Tunisie*
-#' edition (2001--2021), so revisions between editions can be traced.
+#' edition (2001--2023), so revisions between editions can be traced.
 #'
-#' @format A \code{data.frame} with 1,835 rows and 4 columns:
+#' @format A \code{data.frame} with 2,224 rows and 4 columns:
 #' \describe{
 #'   \item{metric}{Indicator name (same names as \code{\link{ins_demographics_annual}})}
 #'   \item{year}{Reference year}
@@ -779,27 +779,27 @@
 "ins_demographics_editions"
 
 
-#' Annual Governorate-Level Demographic & Vital Statistics Panel (1994--2021)
+#' Annual Governorate-Level Demographic & Vital Statistics Panel (1994--2023)
 #'
 #' Harmonized governorate-level annual demographic panel covering all 24
-#' Tunisian governorates across 28 years (1994--2021), extracted from all 18
-#' editions of the INS *Annuaire statistique de la Tunisie* (2001--2021).
+#' Tunisian governorates across 30 years (1994--2023), extracted from all 22
+#' editions of the INS *Annuaire statistique de la Tunisie* (2001--2023).
 #' Where editions overlap, each governorate-year cell takes the value from the
 #' latest edition reporting it.
 #'
 #' @details Manouba governorate was carved out of Ariana in 2000, so pre-2000
 #'   vital statistics (1994--1999 for births/deaths, 1994--2000 for marriages)
-#'   cover 23 governorates and 2000/2001--2021 cover all 24 governorates.
+#'   cover 23 governorates and 2000/2001--2023 cover all 24 governorates.
 #'   Mid-year population (`population_thousands`) comes from Table 1.5
-#'   (2011--2021 editions, covering 2007--2021) and Table 2.4 Ensemble Total
+#'   (2009--2023 editions, covering 2005--2023) and Table 2.4 Ensemble Total
 #'   (2001--2008 editions, covering 2001--2006). Births and crude birth rates
-#'   come from Table 2.7/1.6 (1997--2021); deaths and crude death rates come
-#'   from Table 2.14/1.15/1.12 (1997--2021); marriages come from Table
-#'   2.18/1.17/1.14 (1994--2021).
+#'   come from Table 2.7/1.6 (1997--2023); deaths and crude death rates come
+#'   from Table 2.14/1.15/1.12 (1997--2023); marriages come from Table
+#'   2.18/1.17/1.14 (1994--2023).
 #'
-#' @format A \code{data.frame} with 666 rows and 13 columns:
+#' @format A \code{data.frame} with 714 rows and 13 columns:
 #' \describe{
-#'   \item{year}{Calendar year (1994--2021)}
+#'   \item{year}{Calendar year (1994--2023)}
 #'   \item{governorate_code}{INS 2-digit governorate code (11--63)}
 #'   \item{governorate_name}{Canonical French governorate name}
 #'   \item{governorate_name_ar}{Arabic governorate name}

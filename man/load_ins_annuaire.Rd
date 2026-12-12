@@ -2,7 +2,7 @@
 % Please edit documentation in R/ins_annuaires.R
 \name{load_ins_annuaire}
 \alias{load_ins_annuaire}
-\title{Load Structured Tables from an INS Statistical Yearbook Chapter (2001--2021)}
+\title{Load Structured Tables from an INS Statistical Yearbook Chapter (2001--2023)}
 \usage{
 load_ins_annuaire(
   chapter,
@@ -36,7 +36,7 @@ A \code{data.frame} with columns:
 }
 \description{
 Reads one thematic chapter of the INS *Annuaire statistique de la Tunisie*
-(2001--2021) from its Parquet archive in tidy long format.
+(2001--2023) from its Parquet archive in tidy long format.
 }
 \examples{
 if (requireNamespace("arrow", quietly = TRUE)) {

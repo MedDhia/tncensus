@@ -114,7 +114,7 @@ No volume was found for 1908, 1941–1943, 1947 and 1948.
 | Statistiques démographiques de la Tunisie. Mouvement de la population : état civil année 1951 | [bc6p06xv9jf](https://www.bnsp.insee.fr/ark:/12148/bc6p06xv9jf) | 101 MB | Not used |
 | Statistiques démographiques de la Tunisie. Mouvement de la population : état civil année 1952 | [bc6p06xv9m4](https://www.bnsp.insee.fr/ark:/12148/bc6p06xv9m4) | 144 MB | Not used |
 
-## *Annuaire statistique de la Tunisie*, INS (2001–2021)
+## *Annuaire statistique de la Tunisie*, INS (2001–2023)
 
 | Edition | Link | Size | Status |
 |---|---|---|---|
@@ -126,6 +126,8 @@ No volume was found for 1908, 1941–1943, 1947 and 1948.
 | 2006 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire-2006.pdf) | 7.5 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
 | 2007 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire-2007.pdf) | 5.8 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
 | 2008 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire-2008.pdf) | 5.5 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2005-2009 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire-2009.pdf) | 4.2 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2006-2010 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire-2010.pdf) | 3.3 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
 | 2007-2011 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire-2011.pdf) | 3.8 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
 | 2008-2012 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire_2012.pdf) | 3.6 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
 | 2010-2014 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2014.pdf) | 20.0 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
@@ -136,6 +138,8 @@ No volume was found for 1908, 1941–1943, 1947 and 1948.
 | 2015-2019 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2019%20avec%20lien_2.pdf) | 13.2 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
 | 2016-2020 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2020%20avec%20lien_5.pdf) | 15.7 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
 | 2017-2021 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2021avec%20lien_3.pdf) | 6.9 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2018-2022 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire_2022.pdf) | 15.0 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
+| 2019-2023 | [PDF](https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2023avec%20lien.pdf) | 15.0 MB | Used (all 21 chapters via load_ins_annuaire(); ins_demographics_annual; ins_governorate_annual) |
 
 ## Census volumes (used)
 

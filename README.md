@@ -64,10 +64,10 @@ install.packages(c("sf", "ggplot2", "arrow"))
 | `rgph_master` | Delegation | 2014 | 264 × 169 | Primary 2014 census dataset covering demography, housing, and labor. |
 | `rgph_load_sheet()` | Various | 2014 | 28 sheets | Disaggregated 2014 tables by sex, milieu (communal/rural), and facility distance. |
 | `rgph2004` | Mixed (Del/Gov/Nat) | 2004 | 289 × 54 | RGPH 2004 population, literacy, education, labor force, and unemployment by sex. |
-| `ins_demographics_annual` | National | 1995–2021 | 27 × 21 | Annual INS Yearbook demographic & vital statistics series (latest revised edition). |
-| `ins_demographics_editions` | National | 1995–2021 | 1,835 × 4 | Edition-level INS demographic vintages across all 18 Statistical Yearbooks (2001–2021). |
-| `ins_governorate_annual` | Governorate | 1994–2021 | 666 × 13 | Annual INS Yearbook governorate panel: July 1 population, births, deaths, CBR/CDR, & marriages. |
-| `load_ins_annuaire()` | National / Gov / Sector | 1994–2021 | 21 chapters (~486k cells) | Complete 21-chapter INS *Annuaire Statistique* corpus across all 18 editions (2001–2021); browse via `ins_annuaire_chapters()` & `ins_annuaire_tables()`. |
+| `ins_demographics_annual` | National | 1995–2023 | 29 × 21 | Annual INS Yearbook demographic & vital statistics series (latest revised edition). |
+| `ins_demographics_editions` | National | 1995–2023 | 2,224 × 4 | Edition-level INS demographic vintages across all 22 Statistical Yearbooks (2001–2023). |
+| `ins_governorate_annual` | Governorate | 1994–2023 | 714 × 13 | Annual INS Yearbook governorate panel: July 1 population, births, deaths, CBR/CDR, & marriages. |
+| `load_ins_annuaire()` | National / Gov / Sector | 1994–2023 | 21 chapters (~597k cells) | Complete 21-chapter INS *Annuaire Statistique* corpus across all 22 editions (2001–2023); browse via `ins_annuaire_chapters()` & `ins_annuaire_tables()`. |
 
 ### 2. Post-Independence & Historical Censuses (1956–1984)
 

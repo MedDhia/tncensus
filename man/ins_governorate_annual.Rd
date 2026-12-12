@@ -3,11 +3,11 @@
 \docType{data}
 \name{ins_governorate_annual}
 \alias{ins_governorate_annual}
-\title{Annual Governorate-Level Demographic & Vital Statistics Panel (1994--2021)}
+\title{Annual Governorate-Level Demographic & Vital Statistics Panel (1994--2023)}
 \format{
-A \code{data.frame} with 666 rows and 13 columns:
+A \code{data.frame} with 714 rows and 13 columns:
 \describe{
-  \item{year}{Calendar year (1994--2021)}
+  \item{year}{Calendar year (1994--2023)}
   \item{governorate_code}{INS 2-digit governorate code (11--63)}
   \item{governorate_name}{Canonical French governorate name}
   \item{governorate_name_ar}{Arabic governorate name}
@@ -31,21 +31,21 @@ ins_governorate_annual
 }
 \description{
 Harmonized governorate-level annual demographic panel covering all 24
-Tunisian governorates across 28 years (1994--2021), extracted from all 18
-editions of the INS *Annuaire statistique de la Tunisie* (2001--2021).
+Tunisian governorates across 30 years (1994--2023), extracted from all 22
+editions of the INS *Annuaire statistique de la Tunisie* (2001--2023).
 Where editions overlap, each governorate-year cell takes the value from the
 latest edition reporting it.
 }
 \details{
 Manouba governorate was carved out of Ariana in 2000, so pre-2000
   vital statistics (1994--1999 for births/deaths, 1994--2000 for marriages)
-  cover 23 governorates and 2000/2001--2021 cover all 24 governorates.
+  cover 23 governorates and 2000/2001--2023 cover all 24 governorates.
   Mid-year population (`population_thousands`) comes from Table 1.5
-  (2011--2021 editions, covering 2007--2021) and Table 2.4 Ensemble Total
+  (2009--2023 editions, covering 2005--2023) and Table 2.4 Ensemble Total
   (2001--2008 editions, covering 2001--2006). Births and crude birth rates
-  come from Table 2.7/1.6 (1997--2021); deaths and crude death rates come
-  from Table 2.14/1.15/1.12 (1997--2021); marriages come from Table
-  2.18/1.17/1.14 (1994--2021).
+  come from Table 2.7/1.6 (1997--2023); deaths and crude death rates come
+  from Table 2.14/1.15/1.12 (1997--2023); marriages come from Table
+  2.18/1.17/1.14 (1994--2023).
 }
 \examples{
 data(ins_governorate_annual)

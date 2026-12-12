@@ -1,5 +1,5 @@
 # Loaders for the full 21-chapter INS Annuaire Statistique de la Tunisie
-# corpus (18 editions, 2001-2021) stored in inst/extdata/ins_annuaires/.
+# corpus (22 editions, 2001-2023) stored in inst/extdata/ins_annuaires/.
 
 .ins_annuaire_dir <- function() {
   d <- system.file("extdata", "ins_annuaires", package = "tncensus")
@@ -12,10 +12,10 @@
   d
 }
 
-#' List Available INS Statistical Yearbook Chapters (2001--2021)
+#' List Available INS Statistical Yearbook Chapters (2001--2023)
 #'
-#' Summarizes all 21 thematic chapters extracted from the 18 editions of the
-#' INS *Annuaire statistique de la Tunisie* (2001--2021), including edition
+#' Summarizes all 21 thematic chapters extracted from the 22 editions of the
+#' INS *Annuaire statistique de la Tunisie* (2001--2023), including edition
 #' span, table counts, cell counts, and reference-year coverage.
 #'
 #' @return A \code{data.frame} with one row per chapter and columns:
@@ -52,10 +52,10 @@ ins_annuaire_chapters <- function() {
   out
 }
 
-#' Browse or Search the INS Statistical Yearbook Table Catalog (2001--2021)
+#' Browse or Search the INS Statistical Yearbook Table Catalog (2001--2023)
 #'
-#' Returns the catalog of all extracted tables across all 21 chapters and 18
-#' editions of the INS *Annuaire statistique de la Tunisie* (2001--2021).
+#' Returns the catalog of all extracted tables across all 21 chapters and 22
+#' editions of the INS *Annuaire statistique de la Tunisie* (2001--2023).
 #'
 #' @param chapter Optional character vector of chapter slugs to filter by
 #'   (see \code{\link{ins_annuaire_chapters}}).
@@ -96,10 +96,10 @@ ins_annuaire_tables <- function(chapter = NULL, edition = NULL, search = NULL) {
   df
 }
 
-#' Load Structured Tables from an INS Statistical Yearbook Chapter (2001--2021)
+#' Load Structured Tables from an INS Statistical Yearbook Chapter (2001--2023)
 #'
 #' Reads one thematic chapter of the INS *Annuaire statistique de la Tunisie*
-#' (2001--2021) from its Parquet archive in tidy long format.
+#' (2001--2023) from its Parquet archive in tidy long format.
 #'
 #' @param chapter Character scalar naming one of the 21 chapters returned by
 #'   \code{\link{ins_annuaire_chapters}} (e.g., \code{"agriculture"},

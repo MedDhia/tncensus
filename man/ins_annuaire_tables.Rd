@@ -2,7 +2,7 @@
 % Please edit documentation in R/ins_annuaires.R
 \name{ins_annuaire_tables}
 \alias{ins_annuaire_tables}
-\title{Browse or Search the INS Statistical Yearbook Table Catalog (2001--2021)}
+\title{Browse or Search the INS Statistical Yearbook Table Catalog (2001--2023)}
 \usage{
 ins_annuaire_tables(chapter = NULL, edition = NULL, search = NULL)
 }
@@ -22,8 +22,8 @@ A \code{data.frame} listing matching tables with \code{chapter},
   \code{year_min}, and \code{year_max}.
 }
 \description{
-Returns the catalog of all extracted tables across all 21 chapters and 18
-editions of the INS *Annuaire statistique de la Tunisie* (2001--2021).
+Returns the catalog of all extracted tables across all 21 chapters and 22
+editions of the INS *Annuaire statistique de la Tunisie* (2001--2023).
 }
 \examples{
 if (requireNamespace("arrow", quietly = TRUE)) {

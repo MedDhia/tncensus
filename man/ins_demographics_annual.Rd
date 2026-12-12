@@ -3,11 +3,11 @@
 \docType{data}
 \name{ins_demographics_annual}
 \alias{ins_demographics_annual}
-\title{Annual National Demographic & Vital Statistics Series (1995--2021)}
+\title{Annual National Demographic & Vital Statistics Series (1995--2023)}
 \format{
-A \code{data.frame} with 27 rows (years 1995--2021) and 21 columns:
+A \code{data.frame} with 29 rows (years 1995--2023) and 21 columns:
 \describe{
-  \item{year}{Calendar year (1995--2021)}
+  \item{year}{Calendar year (1995--2023)}
   \item{source_edition}{Latest INS yearbook edition contributing to the row}
   \item{population_thousands}{Estimated July 1 population (thousands)}
   \item{pop_male_thousands}{Male population (thousands)}
@@ -38,9 +38,9 @@ Institut National de la Statistique (INS), *Annuaire statistique de
 ins_demographics_annual
 }
 \description{
-Harmonized 27-year annual national demographic series extracted from the
-"Principales caractéristiques démographiques" table of all 18 editions of the
-INS *Annuaire statistique de la Tunisie* (2001--2021). Each edition reports
+Harmonized 29-year annual national demographic series extracted from the
+"Principales caractéristiques démographiques" table of all 22 editions of the
+INS *Annuaire statistique de la Tunisie* (2001--2023). Each edition reports
 five to seven years; where editions overlap, each indicator takes the value
 from the latest edition reporting it.
 }

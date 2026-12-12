@@ -3,9 +3,9 @@
 \docType{data}
 \name{ins_demographics_editions}
 \alias{ins_demographics_editions}
-\title{Edition-Level INS Demographic Indicators (All Vintages, 1995--2021)}
+\title{Edition-Level INS Demographic Indicators (All Vintages, 1995--2023)}
 \format{
-A \code{data.frame} with 1,835 rows and 4 columns:
+A \code{data.frame} with 2,224 rows and 4 columns:
 \describe{
   \item{metric}{Indicator name (same names as \code{\link{ins_demographics_annual}})}
   \item{year}{Reference year}
@@ -22,7 +22,7 @@ ins_demographics_editions
 \description{
 Long-format table of every value read from the "Principales caractéristiques
 démographiques" table of each INS *Annuaire statistique de la Tunisie*
-edition (2001--2021), so revisions between editions can be traced.
+edition (2001--2023), so revisions between editions can be traced.
 }
 \examples{
 data(ins_demographics_editions)

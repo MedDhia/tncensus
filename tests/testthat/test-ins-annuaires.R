@@ -1,9 +1,9 @@
-test_that("ins_demographics_annual covers 1995-2021 with valid vital statistics", {
+test_that("ins_demographics_annual covers 1995-2023 with valid vital statistics", {
   data("ins_demographics_annual", package = "tncensus")
   d <- ins_demographics_annual
-  expect_equal(nrow(d), 27L)
+  expect_equal(nrow(d), 29L)
   expect_equal(ncol(d), 21L)
-  expect_equal(d$year, 1995L:2021L)
+  expect_equal(d$year, 1995L:2023L)
 
   expect_false(anyNA(d$population_thousands))
   expect_false(anyNA(d$births))
@@ -11,7 +11,7 @@ test_that("ins_demographics_annual covers 1995-2021 with valid vital statistics"
   expect_equal(d$infant_mortality_rate[d$year == 2002L], 22.1)
   expect_true(all(d$population_thousands > 8500 & d$population_thousands < 12500))
   expect_true(all(diff(d$population_thousands) > 0))
-  expect_true(all(d$tfr > 1.5 & d$tfr < 3.0))
+  expect_true(all(d$tfr > 1.4 & d$tfr < 3.0))
   expect_true(all(d$life_expectancy_total > 70 & d$life_expectancy_total < 80))
 })
 
@@ -38,40 +38,40 @@ test_that("ins_demographics_annual is internally consistent", {
 test_that("ins_demographics_editions keeps every vintage", {
   data("ins_demographics_editions", package = "tncensus")
   e <- ins_demographics_editions
-  expect_equal(length(unique(e$edition)), 18L)
-  expect_equal(sum(e$metric == "births"), 92L)
-  expect_equal(sum(e$metric == "population_thousands"), 92L)
-  expect_equal(sum(e$metric == "marriages"), 92L)
-  expect_equal(sum(e$metric == "infant_mortality_rate"), 92L)
+  expect_equal(length(unique(e$edition)), 22L)
+  expect_equal(sum(e$metric == "births"), 112L)
+  expect_equal(sum(e$metric == "population_thousands"), 112L)
+  expect_equal(sum(e$metric == "marriages"), 112L)
+  expect_equal(sum(e$metric == "infant_mortality_rate"), 112L)
   expect_false(anyDuplicated(e[, c("metric", "year", "edition")]) > 0)
   # documented revision: 2017 TFR revised from 2.21 to 2.29
   tfr17 <- e$value[e$metric == "tfr" & e$year == 2017]
   expect_true(all(c(2.21, 2.29) %in% tfr17))
 })
 
-test_that("ins_governorate_annual covers 24 governorates across 1994-2021", {
+test_that("ins_governorate_annual covers 24 governorates across 1994-2023", {
   data("ins_governorate_annual", package = "tncensus")
   data("ins_demographics_annual", package = "tncensus")
   g <- ins_governorate_annual
 
-  expect_equal(nrow(g), 666L)
+  expect_equal(nrow(g), 714L)
   expect_equal(ncol(g), 13L)
-  expect_equal(range(g$year), c(1994L, 2021L))
+  expect_equal(range(g$year), c(1994L, 2023L))
   expect_equal(length(unique(g$governorate_code)), 24L)
   expect_false(anyDuplicated(g[, c("governorate_code", "year")]) > 0)
   expect_false(anyNA(g$governorate_name))
   expect_false(anyNA(g$governorate_name_ar))
   expect_false(anyNA(g$region_name))
 
-  # 24 governorates for 2001-2021 population
+  # 24 governorates for 2001-2023 population
   pop_counts <- table(g$year[!is.na(g$population_thousands)])
-  expect_equal(length(pop_counts), 21L)
+  expect_equal(length(pop_counts), 23L)
   expect_true(all(pop_counts == 24L))
 
-  # 24 governorates for 2000-2021 births and deaths; 23 for 1997-1999 (pre-Manouba)
+  # 24 governorates for 2000-2023 births and deaths; 23 for 1997-1999 (pre-Manouba)
   bir_counts <- table(g$year[!is.na(g$births_thousands)])
   expect_true(all(bir_counts[as.character(1997:1999)] == 23L))
-  expect_true(all(bir_counts[as.character(2000:2021)] == 24L))
+  expect_true(all(bir_counts[as.character(2000:2023)] == 24L))
 })
 
 test_that("ins_governorate_annual sums match national totals and internal rates", {
@@ -96,9 +96,9 @@ test_that("ins_governorate_annual sums match national totals and internal rates"
   m_bir <- merge(bir_sum, nat[, c("year", "births")], by = "year")
   expect_true(all(abs(m_bir$births_thousands * 1000 - m_bir$births) <= 350))
 
-  # Internal CDR identity: deaths / population * 1000 ~= crude_death_rate (within 1.2/1000 for all 504 cells)
+  # Internal CDR identity: deaths / population * 1000 ~= crude_death_rate (within 1.2/1000 for all 552 cells)
   sub <- g[!is.na(g$population_thousands) & !is.na(g$deaths_thousands) & !is.na(g$crude_death_rate), ]
-  expect_equal(nrow(sub), 504L)
+  expect_equal(nrow(sub), 552L)
   expect_true(all(abs(sub$deaths_thousands / sub$population_thousands * 1000 - sub$crude_death_rate) <= 1.2))
   expect_true(median(abs(sub$deaths_thousands / sub$population_thousands * 1000 - sub$crude_death_rate)) <= 0.1)
 
@@ -121,7 +121,8 @@ test_that("full 21-chapter INS Annuaire Parquet corpus loads and passes spot che
     "money_banking", "state_budget", "national_accounts", "climatology",
     "environment", "enterprises", "annex"
   ) %in% chs$chapter))
-  expect_true(sum(chs$n_cells) > 450000)
+  expect_true(sum(chs$n_cells) > 580000)
+  expect_true(all(chs$edition_max >= 2023L))
 
   # Catalog search and filtering
   cat_ag21 <- ins_annuaire_tables(chapter = "agriculture", edition = 2021L)

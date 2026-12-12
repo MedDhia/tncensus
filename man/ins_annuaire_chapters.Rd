@@ -2,7 +2,7 @@
 % Please edit documentation in R/ins_annuaires.R
 \name{ins_annuaire_chapters}
 \alias{ins_annuaire_chapters}
-\title{List Available INS Statistical Yearbook Chapters (2001--2021)}
+\title{List Available INS Statistical Yearbook Chapters (2001--2023)}
 \usage{
 ins_annuaire_chapters()
 }
@@ -12,8 +12,8 @@ A \code{data.frame} with one row per chapter and columns:
   \code{n_tables}, \code{n_cells}, \code{year_min}, and \code{year_max}.
 }
 \description{
-Summarizes all 21 thematic chapters extracted from the 18 editions of the
-INS *Annuaire statistique de la Tunisie* (2001--2021), including edition
+Summarizes all 21 thematic chapters extracted from the 22 editions of the
+INS *Annuaire statistique de la Tunisie* (2001--2023), including edition
 span, table counts, cell counts, and reference-year coverage.
 }
 \examples{
