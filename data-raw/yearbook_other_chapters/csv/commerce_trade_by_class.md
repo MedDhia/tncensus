@@ -2,13 +2,13 @@
 
 *General information: imports and exports by class of products (value in francs).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1931, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 258, f282; sgt1923 (`bpt6k9105649x`): p. 270, f772; sgt1924 (`bpt6k9105649x`): p. 286, f1276; sgt1925 (`bpt6k9105650k`): p. 320, f344; sgt1926 (`bpt6k9105650k`): p. 290, f854; sgt1927 (`bpt6k91056510`): p. 288, f316, p. 289, f317.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 258, f282; sgt1923 (`bpt6k9105649x`): p. 270, f772; sgt1924 (`bpt6k9105649x`): p. 286, f1276; sgt1925 (`bpt6k9105650k`): p. 320, f344; sgt1926 (`bpt6k9105650k`): p. 290, f854; sgt1927 (`bpt6k91056510`): p. 288, f316; sgt1928 (`bpt6k91056510`): p. 292, f844; sgt1931 (`bc6p06z32h3`): p. 304, f259, p. 305, f259; sgt1935 (`bpt6k9105653t`): p. 166, f186, p. 167, f187.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 120. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927.
+Rows: 184. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935.
 
 Unit: francs (current values; see footnote on valuation from 1920). value_type: francs.
 
@@ -44,7 +44,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 469; passed: 448; failed: 21.
+- Checks against printed totals and identities: 679; passed: 648; failed: 31.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -69,8 +69,18 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1926 p.291 (f855) by_class 1924: sum of classes, export = a) Mouvement global export: cells give 582452535, printed 582353545 (difference -98990)
   - sgt1927 p.289 (f317) by_class 1924: sum of classes, import = a) Mouvement global import: cells give 929943922, printed 927943882 (difference -2000040)
   - sgt1927 p.289 (f317) by_class 1924: sum of classes, export = a) Mouvement global export: cells give 582452535, printed 582353545 (difference -98990)
+  - sgt1928 p.293 (f845) by_class 1924: sum of classes, import = a) Mouvement global import: cells give 929943922, printed 927943882 (difference -2000040)
+  - sgt1928 p.293 (f845) by_class 1924: sum of classes, export = a) Mouvement global export: cells give 582452535, printed 582353545 (difference -98990)
+  - sgt1931 p.304 (f259) by_class 1924: sum of classes, import = a) Mouvement global import: cells give 929943922, printed 927943882 (difference -2000040)
+  - sgt1931 p.304 (f259) by_class 1924: sum of classes, export = a) Mouvement global export: cells give 582452535, printed 582353545 (difference -98990)
+  - sgt1931 p.305 (f259) by_class 1930: sum of classes, export = a) Mouvement global export: cells give 1120233000, printed 1127233000 (difference 7000000)
+  - sgt1931 p.305 (f259) by_class 1931: sum of classes, import = a) Mouvement global import: cells give 1872524000, printed 1872524 (difference -1870651476)
+  - sgt1931 p.305 (f259) by_class 1931: sum of classes, export = a) Mouvement global export: cells give 835872000, printed 835872 (difference -835036128)
+  - sgt1935 p.167 (f187) by_class 1930: sum of classes, export = a) Mouvement global export: cells give 1120233000, printed 1127233000 (difference 7000000)
+  - sgt1935 p.167 (f187) by_class 1932: sum of classes, export = a) Mouvement global export: cells give 861031000, printed 861033000 (difference 2000)
+  - sgt1935 p.167 (f187) by_class 1935: sum of classes, import = a) Mouvement global import: cells give 1230894000, printed 1230624000 (difference -270000)
 
-- Overlapping printings: 360 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 536 cell comparisons with other editions printing the same cell; 0 differences.
 
 - Flagged cells: total_mismatch: 1.
 
@@ -78,6 +88,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (12 printings): sgt1922 f282, sgt1922 f283, sgt1923 f772, sgt1923 f773, sgt1924 f1276, sgt1924 f1277, sgt1925 f344, sgt1925 f345, sgt1926 f854, sgt1926 f855, sgt1927 f316, sgt1927 f317.
+- Read cell by cell on the page images (18 printings): sgt1922 f282, sgt1922 f283, sgt1923 f772, sgt1923 f773, sgt1924 f1276, sgt1924 f1277, sgt1925 f344, sgt1925 f345, sgt1926 f854, sgt1926 f855, sgt1927 f316, sgt1927 f317, sgt1928 f844, sgt1928 f845, sgt1931 f259, sgt1931 f259, sgt1935 f186, sgt1935 f187.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

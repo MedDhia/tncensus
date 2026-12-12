@@ -2,13 +2,13 @@
 
 *General information: imports and exports by category of products (value in francs).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 260, f284, p. 262, f286; sgt1923 (`bpt6k9105649x`): p. 272, f774, p. 274, f776; sgt1924 (`bpt6k9105649x`): p. 288, f1278, p. 290, f1280; sgt1925 (`bpt6k9105650k`): p. 322, f346, p. 324, f348; sgt1926 (`bpt6k9105650k`): p. 292, f856, p. 294, f858; sgt1927 (`bpt6k91056510`): p. 290, f318, p. 291, f319, p. 292, f320, p. 293, f321.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 260, f284, p. 262, f286; sgt1923 (`bpt6k9105649x`): p. 272, f774, p. 274, f776; sgt1924 (`bpt6k9105649x`): p. 288, f1278, p. 290, f1280; sgt1925 (`bpt6k9105650k`): p. 322, f346, p. 324, f348; sgt1926 (`bpt6k9105650k`): p. 292, f856, p. 294, f858; sgt1927 (`bpt6k91056510`): p. 290, f318, p. 292, f320; sgt1928 (`bpt6k91056510`): p. 294, f846, p. 295, f847, p. 296, f848, p. 297, f849.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 960. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927.
+Rows: 1024. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928.
 
 Unit: francs (current values). value_type: francs.
 
@@ -52,7 +52,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 565; passed: 488; failed: 77.
+- Checks against printed totals and identities: 665; passed: 573; failed: 92.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -133,18 +133,33 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1927 p.293 (f321) by_category 1925: categories of class vegetal, export = b) class line: cells give 412118313, printed 412120313 (difference 2000)
   - sgt1927 p.293 (f321) by_category 1926: sum of categories, export = TOTAUX export: cells give 1269724945, printed 1269724895 (difference -50)
   - sgt1927 p.293 (f321) by_category 1926: categories of class animal, export = b) class line: cells give 103237393, printed 103237343 (difference -50)
+  - sgt1928 p.296 (f848) by_category 1919: sum of categories, export = TOTAUX export: cells give 202019871, printed 202028871 (difference 9000)
+  - sgt1928 p.296 (f848) by_category 1919: categories of class vegetal, export = b) class line: cells give 122514705, printed 122523705 (difference 9000)
+  - sgt1928 p.297 (f849) by_category 1923: sum of categories, import = TOTAUX import: cells give 817457220, printed 817459220 (difference 2000)
+  - sgt1928 p.297 (f849) by_category 1923: categories of class animal, import = b) class line: cells give 46245152, printed 46247152 (difference 2000)
+  - sgt1928 p.297 (f849) by_category 1924: sum of categories, import = TOTAUX import: cells give 927943822, printed 927943882 (difference 60)
+  - sgt1928 p.297 (f849) by_category 1924: categories of class manufactures, import = b) class line: cells give 604302406, printed 606302506 (difference 2000100)
+  - sgt1928 p.297 (f849) by_category 1924: sum of categories, export = TOTAUX export: cells give 582343545, printed 582353545 (difference 10000)
+  - sgt1928 p.297 (f849) by_category 1924: categories of class animal, export = b) class line: cells give 54347670, printed 54347560 (difference -110)
+  - sgt1928 p.297 (f849) by_category 1924: categories of class manufactures, export = b) class line: cells give 44630178, printed 44739278 (difference 109100)
+  - sgt1928 p.297 (f849) by_category 1925: sum of categories, export = TOTAUX export: cells give 846223831, printed 846225831 (difference 2000)
+  - sgt1928 p.297 (f849) by_category 1925: categories of class vegetal, export = b) class line: cells give 412118313, printed 412120313 (difference 2000)
+  - sgt1928 p.297 (f849) by_category 1926: sum of categories, export = TOTAUX export: cells give 1269724945, printed 1269724895 (difference -50)
+  - sgt1928 p.297 (f849) by_category 1926: categories of class animal, export = b) class line: cells give 103237393, printed 103237343 (difference -50)
+  - sgt1928 p.297 (f849) by_category 1928: categories of class animal, import = b) class line: cells give 89953000, printed 89922000 (difference -31000)
+  - sgt1928 p.297 (f849) by_category 1928: categories of class vegetal, import = b) class line: cells give 351790000, printed 351821000 (difference 31000)
 
-- Overlapping printings: 2747 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 3323 cell comparisons with other editions printing the same cell; 0 differences.
 
 - Flagged cells: total_mismatch: 4.
 
   - sgt1925 p.324 1916 manufactures / pottery_glass / export / value / francs = 140527 (total_mismatch)
   - sgt1927 p.290 1918 vegetal / beverages / import / value / francs = 2604952 (total_mismatch)
   - sgt1927 p.292 1918 manufactures / yarns / export / value / francs = 36258 (total_mismatch)
-  - sgt1927 p.290 1919 vegetal / vegetal_misc / export / value / francs = 2780995 (total_mismatch)
+  - sgt1928 p.294 1919 vegetal / vegetal_misc / export / value / francs = 2780995 (total_mismatch)
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (24 printings): sgt1922 f284, sgt1922 f285, sgt1922 f286, sgt1922 f287, sgt1923 f774, sgt1923 f775, sgt1923 f776, sgt1923 f777, sgt1924 f1278, sgt1924 f1279, sgt1924 f1280, sgt1924 f1281, sgt1925 f346, sgt1925 f347, sgt1925 f348, sgt1925 f349, sgt1926 f856, sgt1926 f857, sgt1926 f858, sgt1926 f859, sgt1927 f318, sgt1927 f319, sgt1927 f320, sgt1927 f321.
+- Read cell by cell on the page images (28 printings): sgt1922 f284, sgt1922 f285, sgt1922 f286, sgt1922 f287, sgt1923 f774, sgt1923 f775, sgt1923 f776, sgt1923 f777, sgt1924 f1278, sgt1924 f1279, sgt1924 f1280, sgt1924 f1281, sgt1925 f346, sgt1925 f347, sgt1925 f348, sgt1925 f349, sgt1926 f856, sgt1926 f857, sgt1926 f858, sgt1926 f859, sgt1927 f318, sgt1927 f319, sgt1927 f320, sgt1927 f321, sgt1928 f846, sgt1928 f847, sgt1928 f848, sgt1928 f849.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

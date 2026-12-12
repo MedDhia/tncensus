@@ -2,13 +2,13 @@
 
 *Market prices (mercuriales): monthly minimum, maximum and average prices.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 392, f416, p. 393, f417, p. 394, f418, p. 395, f419, p. 396, f420, p. 397, f421; sgt1923 (`bpt6k9105649x`): p. 404, f906, p. 405, f907, p. 406, f908, p. 407, f909, p. 408, f910, p. 409, f911; sgt1924 (`bpt6k9105649x`): p. 420, f1410, p. 421, f1411, p. 422, f1412, p. 423, f1413, p. 424, f1414, p. 425, f1415; sgt1925 (`bpt6k9105650k`): p. 454, f478, p. 455, f479, p. 456, f480, p. 457, f481, p. 458, f482, p. 459, f483; sgt1926 (`bpt6k9105650k`): p. 424, f988, p. 425, f989, p. 426, f990, p. 427, f991, p. 428, f992, p. 429, f993; sgt1927 (`bpt6k91056510`): p. 422, f450, p. 423, f451, p. 424, f452, p. 425, f453, p. 426, f454, p. 427, f455.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 392, f416, p. 393, f417, p. 394, f418, p. 395, f419, p. 396, f420, p. 397, f421; sgt1923 (`bpt6k9105649x`): p. 404, f906, p. 405, f907, p. 406, f908, p. 407, f909, p. 408, f910, p. 409, f911; sgt1924 (`bpt6k9105649x`): p. 420, f1410, p. 421, f1411, p. 422, f1412, p. 423, f1413, p. 424, f1414, p. 425, f1415; sgt1925 (`bpt6k9105650k`): p. 454, f478, p. 455, f479, p. 456, f480, p. 457, f481, p. 458, f482, p. 459, f483; sgt1926 (`bpt6k9105650k`): p. 424, f988, p. 425, f989, p. 426, f990, p. 427, f991, p. 428, f992, p. 429, f993; sgt1927 (`bpt6k91056510`): p. 422, f450, p. 423, f451, p. 424, f452, p. 425, f453, p. 426, f454, p. 427, f455; sgt1936 (`bpt6k91056547`): p. 144, f155, p. 145, f156, p. 146, f157, p. 147, f158, p. 148, f159, p. 149, f160, p. 150, f161; sgt1939 (`bpt6k9105739w`): p. 126, f132, p. 127, f133, p. 128, f134, p. 129, f135, p. 130, f136, p. 131, f137, p. 132, f138.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 7812. Years: 1922, 1923, 1924, 1925, 1926, 1927.
+Rows: 8664. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1936, 1939.
 
 Unit: francs (with centimes) per unit as printed (see `unit`). value_type: francs.
 
@@ -49,7 +49,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 1855; passed: 1828; failed: 27.
+- Checks against printed totals and identities: 2214; passed: 2186; failed: 28.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -80,10 +80,11 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1927 f454 sousse pomace_oil month 6: minimum <= average <= maximum: printed 462.00, 484.00, 467.00
   - sgt1927 f453 tunis greasy_wool month 10: minimum <= average <= maximum: printed 849.00, 820.00, 791.00
   - sgt1927 f454 tunis oil_first_press month 2: minimum <= average <= maximum: printed 1097.00, 1162.00, 1127.00
+  - sgt1939 f136 tunis barley month 4: minimum <= maximum: printed 115.25, 112.50
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
-- Flagged cells: illegible: 15, not_applicable: 358, total_mismatch: 3.
+- Flagged cells: illegible: 18, not_applicable: 457, total_mismatch: 3.
 
   - sgt1922 p.395 1922 7 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
   - sgt1922 p.395 1922 7 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
@@ -461,9 +462,111 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1927 p.426 1927 12 / sousse / pomace_oil / minimum / francs_per_quintal = NA (not_applicable)
   - sgt1927 p.426 1927 12 / sousse / pomace_oil / maximum / francs_per_quintal = NA (not_applicable)
   - sgt1927 p.426 1927 12 / sousse / pomace_oil / average / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.146 1936 10 / tunis / cattle_hides / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.146 1936 10 / tunis / cattle_hides / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.146 1936 11 / tunis / cattle_hides / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.146 1936 11 / tunis / cattle_hides / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.146 1936 12 / tunis / cattle_hides / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.146 1936 12 / tunis / cattle_hides / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.147 1936 2 / tunis / greasy_wool / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.147 1936 2 / tunis / greasy_wool / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.147 1936 3 / tunis / greasy_wool / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.147 1936 3 / tunis / greasy_wool / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.147 1936 12 / tunis / greasy_wool / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.147 1936 12 / tunis / greasy_wool / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 3 / tunis / maize / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 3 / tunis / maize / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 4 / tunis / maize / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 4 / tunis / maize / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 5 / tunis / maize / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 5 / tunis / maize / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 6 / tunis / maize / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 6 / tunis / maize / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 6 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 6 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 7 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 7 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 1 / tunis / linseed / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 1 / tunis / linseed / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 2 / tunis / linseed / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 2 / tunis / linseed / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 3 / tunis / linseed / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 3 / tunis / linseed / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 4 / tunis / linseed / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 4 / tunis / linseed / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 5 / tunis / linseed / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 5 / tunis / linseed / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 9 / tunis / linseed / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.149 1936 9 / tunis / linseed / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.150 1936 10 / sfax / olive_oil_second_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1936 p.150 1936 10 / sfax / olive_oil_second_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.128 1939 7 / tunis / cattle_hides / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.128 1939 7 / tunis / cattle_hides / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.128 1939 8 / tunis / cattle_hides / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.128 1939 8 / tunis / cattle_hides / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.128 1939 10 / tunis / cattle_hides / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.128 1939 10 / tunis / cattle_hides / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.129 1939 9 / tunis / sheep_skins / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.129 1939 9 / tunis / sheep_skins / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.129 1939 10 / tunis / sheep_skins / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.129 1939 10 / tunis / sheep_skins / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.129 1939 11 / tunis / sheep_skins / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.129 1939 11 / tunis / sheep_skins / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.129 1939 12 / tunis / sheep_skins / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.129 1939 12 / tunis / sheep_skins / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.129 1939 4 / tunis / goat_skins / minimum / francs_per_dozen = NA (not_applicable)
+  - sgt1939 p.129 1939 4 / tunis / goat_skins / maximum / francs_per_dozen = NA (not_applicable)
+  - sgt1939 p.129 1939 9 / tunis / goat_skins / minimum / francs_per_dozen = NA (not_applicable)
+  - sgt1939 p.129 1939 9 / tunis / goat_skins / maximum / francs_per_dozen = NA (not_applicable)
+  - sgt1939 p.129 1939 10 / tunis / goat_skins / minimum / francs_per_dozen = NA (not_applicable)
+  - sgt1939 p.129 1939 10 / tunis / goat_skins / maximum / francs_per_dozen = NA (not_applicable)
+  - sgt1939 p.129 1939 11 / tunis / goat_skins / minimum / francs_per_dozen = NA (not_applicable)
+  - sgt1939 p.129 1939 11 / tunis / goat_skins / maximum / francs_per_dozen = NA (not_applicable)
+  - sgt1939 p.129 1939 12 / tunis / goat_skins / minimum / francs_per_dozen = NA (not_applicable)
+  - sgt1939 p.129 1939 12 / tunis / goat_skins / maximum / francs_per_dozen = NA (not_applicable)
+  - sgt1939 p.129 1939 4 / tunis / greasy_wool / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.129 1939 4 / tunis / greasy_wool / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.129 1939 7 / tunis / greasy_wool / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.129 1939 7 / tunis / greasy_wool / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.129 1939 9 / tunis / greasy_wool / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.129 1939 9 / tunis / greasy_wool / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.129 1939 10 / tunis / greasy_wool / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.129 1939 10 / tunis / greasy_wool / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.130 1939 7 / tunis / barley / maximum / francs_per_quintal = NA (illegible)
+  - sgt1939 p.130 1939 8 / tunis / barley / maximum / francs_per_quintal = NA (illegible)
+  - sgt1939 p.130 1939 12 / tunis / barley / maximum / francs_per_quintal = NA (illegible)
+  - sgt1939 p.131 1939 1 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 1 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 2 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 2 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 3 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 3 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 4 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 4 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 5 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 5 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 6 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 6 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 7 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 7 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 8 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 8 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 9 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 9 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 10 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 10 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 11 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 11 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 12 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 12 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 7 / tunis / fodder / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 7 / tunis / fodder / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 7 / tunis / straw / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.131 1939 7 / tunis / straw / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1939 p.132 1939 8 / sfax / olive_oil_first_pressing / average / francs_per_quintal = NA (not_applicable)
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (72 printings): sgt1922 f416, sgt1922 f417, sgt1922 f416, sgt1922 f417, sgt1922 f418, sgt1922 f419, sgt1922 f418, sgt1922 f419, sgt1922 f420, sgt1922 f420, sgt1922 f421, sgt1922 f421, sgt1923 f906, sgt1923 f907, sgt1923 f906, sgt1923 f907, sgt1923 f908, sgt1923 f909, sgt1923 f908, sgt1923 f909, sgt1923 f910, sgt1923 f910, sgt1923 f911, sgt1923 f911, sgt1924 f1410, sgt1924 f1411, sgt1924 f1410, sgt1924 f1411, sgt1924 f1412, sgt1924 f1413, sgt1924 f1412, sgt1924 f1413, sgt1924 f1414, sgt1924 f1414, sgt1924 f1415, sgt1924 f1415, sgt1925 f478, sgt1925 f479, sgt1925 f478, sgt1925 f479, sgt1925 f480, sgt1925 f481, sgt1925 f480, sgt1925 f481, sgt1925 f482, sgt1925 f482, sgt1925 f483, sgt1925 f483, sgt1926 f988, sgt1926 f989, sgt1926 f988, sgt1926 f989, sgt1926 f990, sgt1926 f991, sgt1926 f990, sgt1926 f991, sgt1926 f992, sgt1926 f992, sgt1926 f993, sgt1926 f993, sgt1927 f450, sgt1927 f451, sgt1927 f450, sgt1927 f451, sgt1927 f452, sgt1927 f453, sgt1927 f452, sgt1927 f453, sgt1927 f454, sgt1927 f454, sgt1927 f455, sgt1927 f455.
+- Read cell by cell on the page images (88 printings): sgt1922 f416, sgt1922 f417, sgt1922 f416, sgt1922 f417, sgt1922 f418, sgt1922 f419, sgt1922 f418, sgt1922 f419, sgt1922 f420, sgt1922 f420, sgt1922 f421, sgt1922 f421, sgt1923 f906, sgt1923 f907, sgt1923 f906, sgt1923 f907, sgt1923 f908, sgt1923 f909, sgt1923 f908, sgt1923 f909, sgt1923 f910, sgt1923 f910, sgt1923 f911, sgt1923 f911, sgt1924 f1410, sgt1924 f1411, sgt1924 f1410, sgt1924 f1411, sgt1924 f1412, sgt1924 f1413, sgt1924 f1412, sgt1924 f1413, sgt1924 f1414, sgt1924 f1414, sgt1924 f1415, sgt1924 f1415, sgt1925 f478, sgt1925 f479, sgt1925 f478, sgt1925 f479, sgt1925 f480, sgt1925 f481, sgt1925 f480, sgt1925 f481, sgt1925 f482, sgt1925 f482, sgt1925 f483, sgt1925 f483, sgt1926 f988, sgt1926 f989, sgt1926 f988, sgt1926 f989, sgt1926 f990, sgt1926 f991, sgt1926 f990, sgt1926 f991, sgt1926 f992, sgt1926 f992, sgt1926 f993, sgt1926 f993, sgt1927 f450, sgt1927 f451, sgt1927 f450, sgt1927 f451, sgt1927 f452, sgt1927 f453, sgt1927 f452, sgt1927 f453, sgt1927 f454, sgt1927 f454, sgt1927 f455, sgt1927 f455, sgt1936 f155, sgt1936 f156, sgt1936 f157, sgt1936 f158, sgt1936 f159, sgt1936 f160, sgt1936 f161, sgt1936 f161, sgt1939 f132, sgt1939 f133, sgt1939 f134, sgt1939 f135, sgt1939 f136, sgt1939 f137, sgt1939 f138, sgt1939 f138.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

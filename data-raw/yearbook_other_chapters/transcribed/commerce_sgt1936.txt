@@ -224,3 +224,203 @@ Pêche de mer | 2037 2997 7137 474 1281 1640 92 157 316 9 12 21 36 43 85 0 0 0 5
 Pêche dans les lacs | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 93600 5605720
 Éponges | 486 598 1590 304 1817 1130 0 0 0 8 76 159 0 0 0 2418550 798 2491 262370 908550
 Thonaires | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2879 48 448 9326400 24646120
+
+# Commerce chapter (chapter XII, Commerce et navigation), sgt1936 (ark bpt6k91056547) — extra tables:
+# Mercuriales (f155-f161, pp. 144-150) and Poids et mesures (f162-f163, pp. 151-152).
+# Format: see yb_tables.py. Every transcribed section read cell by cell on native-resolution crops of this
+# edition's own page images (img: all), no value copied from another edition's transcription.
+
+# ---- Mercuriales (prices), f155-f161, year 1936 (printed in spread headings).
+# Unlike sgt1922-1927: all price sub-tables print Minimum and Maximum only (no average column, no retail meat
+# table); live animals are quoted per quintal ('PRIX (le quintal) SUR PIED', coded beef_q, mutton_q, pork_q);
+# sheep skins are headed 'le quintal' (sheep_skins_q) and goat skins 'la douzaine' (goat_skins_doz).
+# Printed '»' in price cells (or footnote '(») Sans affaires' on f161) = no transactions ('-'), except in the
+# centimes sub-column of Vins (f161) where '»' means .00 francs (e.g. '3 »' = 3).
+
+@prices_live view=155 page=144 market=tunis
+img: all
+cols: beef_q.min beef_q.max
+01 | 160 225
+02 | 140 225
+03 | 150 225
+04 | 125 210
+05 | 130 200
+06 | 130 215
+07 | 125 200
+08 | 140 240
+09 | 150 290
+10 | 170 300
+11 | 200 370
+12 | 230 365
+
+@prices_live view=156 page=145 market=tunis
+img: all
+cols: mutton_q.min mutton_q.max pork_q.min pork_q.max
+01 | 160 250 220 300
+02 | 160 300 225 325
+03 | 180 300 270 350
+04 | 160 250 280 360
+05 | 140 240 290 400
+06 | 140 225 350 450
+07 | 130 200 350 450
+08 | 150 230 400 500
+09 | 160 250 400 480
+10 | 160 260 400 500
+11 | 200 300 400 500
+12 | 240 325 300 500
+
+# Dépouilles et produits animaux (peaux, laine en suint), f157|f158, Place de Tunis (1936).
+# Peaux de bœuf (le quintal): months 10-12 printed '»' (no transactions, '-').
+@prices_animal_products view=157 page=146 market=tunis
+img: all
+cols: cattle_hides.min cattle_hides.max
+01 | 170 275
+02 | 175 350
+03 | 260 360
+04 | 180 335
+05 | 225 335
+06 | 285 395
+07 | 200 350
+08 | 250 325
+09 | 250 325
+10 | - -
+11 | - -
+12 | - -
+
+# Peaux sèches de mouton (headed 'le quintal'): months 05-11 print '(a)' after every figure (e.g. '80 (a)',
+# '95 (a)'), though no footnote (a) is printed at the bottom of f157 or f158; by magnitude (45-100 vs 325-725
+# per quintal) these 7 months are evidently quoted in a different unit (likely per dozen, like goat skins).
+# Values transcribed as printed. Laine en suint months 02, 03, 12 printed '»' ('-').
+@prices_animal_products view=158 page=147 market=tunis
+img: all
+cols: sheep_skins_q.min sheep_skins_q.max goat_skins_doz.min goat_skins_doz.max greasy_wool.min greasy_wool.max
+01 | 360 360 45 45 300 400
+02 | 325 360 45 75 - -
+03 | 330 360 55 75 - -
+04 | 330 360 55 75 350 440
+05 | 80 95 65 75 325 400
+06 | 85 100 65 75 340 425
+07 | 45 85 65 75 280 380
+08 | 45 75 65 75 330 400
+09 | 45 75 60 75 300 420
+10 | 50 95 60 95 300 440
+11 | 60 95 85 115 450 450
+12 | 650 725 115 125 - -
+
+# Céréales (blé, orge, avoine, maïs, darris (sorgho blanc), fèves, graine de lin), f159|f160, Place de Tunis (1936).
+# All headings in normal 'minimum | maximum' order (no heading swap on daris).
+@prices_cereals view=159 page=148 market=tunis
+img: all
+cols: soft_wheat.min soft_wheat.max durum_wheat.min durum_wheat.max barley.min barley.max
+01 | 78 92 66 88 35 53
+02 | 90 103 75 90 46 56
+03 | 99 110 88 100 50 55
+04 | 97 110 85 100 50 55
+05 | 83 105 82 93 45 55
+06 | 88 110 83 115 44 65
+07 | 95 130 100 145 60 75
+08 | 120 135 125 145 73 76
+09 | 124 140 128 150 73 100
+10 | 146 146 151 151 95 100
+11 | 147 147 152 152 98 105
+12 | 148 148 153 153 97 105
+
+@prices_cereals view=160 page=149 market=tunis
+img: all
+cols: oats.min oats.max maize.min maize.max daris.min daris.max broad_beans.min broad_beans.max linseed.min linseed.max
+01 | 45 55 53 58 35 46 65 85 - -
+02 | 50 70 55 60 46 60 70 85 - -
+03 | 66 75 - - 60 70 75 130 - -
+04 | 70 75 - - 55 63 80 100 - -
+05 | 64 75 - - 68 70 70 100 - -
+06 | 60 67 - - - - 70 125 90 99.50
+07 | 68 74 120 120 - - 80 120 85 106.50
+08 | 70 75 90 105 83 85 90 120 99 105
+09 | 72 100 85 105 80 85 100 130 - -
+10 | 95 105 103 105 80 87 110 125 110 121
+11 | 98 105 100 100 77 82 110 125 130 130
+12 | 98 105 99 99 80 82 115 125 120 138
+
+# Huiles d'olive, Place de Sfax (f161, p. 150): 1re PRESSION, 2e PRESION [sic], MASRI LAMPANTE (francs per quintal).
+# Months 01-09 print identical min and max (single monthly rate). Month 10 2e pression printed '»' ('-', footnote
+# '(») Sans affaires' at bottom of f161).
+@prices_oils view=161 page=150 market=sfax
+img: all
+cols: oil_first_press.min oil_first_press.max oil_second_press.min oil_second_press.max oil_masri_lampante.min oil_masri_lampante.max
+01 | 288 288 275 275 256 256
+02 | 290 290 277 277 262.50 262.50
+03 | 300 300 282 282 268 268
+04 | 320 320 307.50 307.50 290 290
+05 | 340 340 327 327 305 305
+06 | 364 364 352 352 332 332
+07 | 418.50 418.50 406.70 406.70 387.50 387.50
+08 | 496.20 496.20 483.70 483.70 450 450
+09 | 495.50 495.50 474.65 474.65 417.85 417.85
+10 | 545.95 545.95 - - 481.20 481.20
+11 | 540 705 470 700 455 670
+12 | 921 945 890 930 670 710
+
+# Vins, Place de Tunis (f161, p. 150): Vin rouge and Vin blanc, prix du degré.
+# Francs and centimes separated by space; '»' in centimes column means .00 francs.
+@prices_wine view=161 page=150 market=tunis
+img: all
+cols: red_wine_deg.min red_wine_deg.max white_wine_deg.min white_wine_deg.max
+01 | 3 6.60 3.25 7.10
+02 | 3.25 7.25 3.75 7.50
+03 | 3.50 7.25 4.25 7.50
+04 | 3.75 7.25 4.50 7.75
+05 | 4.50 8.25 4.75 8
+06 | 5 9.75 5.50 9.75
+07 | 5.75 9.25 6.50 9.75
+08 | 5.75 9.25 6.50 9.50
+09 | 5.75 12.25 6.50 13
+10 | 9.25 13 10 14.50
+11 | 9.50 13 10.75 13.50
+12 | 10 13 11 13.50
+
+# ---------------------------------------------------------------- Poids et mesures (f162-f163, pp. 151-152)
+# a) Vérification première des instruments (f162, p. 151). Same columns as sgt1922-1927.
+# Tunis (Ville) and 1re-4e Tunis are bracketed into one line (new code: tunis_city_1_4).
+# Footnote (1) to importés: instruments verified first in France are exempt in Tunisia.
+# Checks: every column total and every row identity (made_tunisia + renovated + imported = admitted + refused)
+# passes with 0 difference.
+@weights_a view=162 page=151 active_year=1936
+img: all
+cols: makers_mark makers_active made_tunisia renovated imported admitted refused
+tunis_city_1_4 | 30 13 4900 5965 160 10805 220
+bizerte | 3 1 0 3705 0 3208 497
+sousse | 4 3 31 7583 2 7185 431
+sfax | 3 3 0 6792 0 6327 465
+Totaux | 40 20 4931 24045 162 27525 1613
+
+# b) Vérification périodique (f162, p. 151). Adds circonscription '4e Tunis' (new code: tunis_4) and column
+# 'Produit du décime' (new code: decime, unit francs).
+# Checks (every cell of failing columns re-read on 2x native-resolution crops of f162; printed values kept):
+#   - subjects: lines sum to 57.852, printed Totaux 67.852 (+10.000 misprint on Totaux; weights_c prints 57.852).
+#   - taxes: lines sum to 377.020,20, printed Totaux 377.022,20 (+2,00 gap, unlocated; weights_c repeats 377.022,20).
+#   - withdrawn: lines sum to 7.883, printed Totaux 7.892 (+9 gap, unlocated; weights_c repeats 7.892).
+# All other 6 columns (decime, stamp, civil, military, adjusted, reports) sum to printed Totaux with 0 difference.
+@weights_b view=162 page=151
+img: all
+cols: subjects taxes decime stamp civil military adjusted withdrawn reports
+tunis_city | 15125 96207.90 9514.29 1083 62 22 7065 895 11
+tunis_1 | 1825 15317.25 1467.48 170.05 45 13 1741 328 19
+tunis_2 | 3906 25184.15 2442.52 302 52 7 1776 439 34
+tunis_3 | 2401 18795.80 1750.97 187.60 36 7 1583 350 21
+tunis_4 | 2903 20208.35 1831.12 210.50 47 3 1328 582 0
+bizerte | 7403 55370.85 5266.56 584.70 130 194 5594 1811 118
+sousse | 13082 67635.80 6721.52 831.05 78 23 9076 1733 105
+sfax | 11207 78300.10 7728.29 903.30 138 44 5470 1745 31
+Totaux | 67852 377022.20 36722.75 4272.20 588 313 33633 7892 339
+
+# c) Résultats généraux (f163, p. 152), 1934-1936. Adds 'PRODUIT DU DECIME' (decime) as the last column.
+# Note: 1936 taxes prints '377.022 20' with the third '2' lightly inked/partly broken, matching weights_b and
+# sgt1939 weights_c.
+# Checks: 1936 row matches Totaux of weights_a and weights_b on 11 of 12 columns (only subjects differs: 57.852
+# here vs misprinted 67.852 in weights_b Totaux); matches sgt1939 weights_c (f141) 1936 row on all 12 columns.
+@weights_c view=163 page=152
+img: all
+cols: made_tunisia renovated imported subjects taxes stamp civil military adjusted withdrawn reports decime
+1934 | 6434 24171 1225 59732 377125 4283.25 591 301 34993 8309 493 37797.02
+1935 | 5736 24600 259 59090 373871.45 4253.80 589 304 33976 7817 503 36379.83
+1936 | 4931 24045 162 57852 377022.20 4272.20 588 313 33633 7892 339 36722.75

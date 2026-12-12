@@ -32,7 +32,8 @@ EDITIONS = {
     "sgt1922": "bpt6k9105649x", "sgt1923": "bpt6k9105649x", "sgt1924": "bpt6k9105649x",
     "sgt1925": "bpt6k9105650k", "sgt1926": "bpt6k9105650k", "sgt1927": "bpt6k91056510",
     "sgt1928": "bpt6k91056510", "sgt1929": "bpt6k9105652d", "sgt1930": "bpt6k9105652d",
-    "sgt1935": "bpt6k9105653t", "sgt1936": "bpt6k91056547", "sgt1939": "bpt6k9105739w",
+    "sgt1931": "bc6p06z32h3", "sgt1935": "bpt6k9105653t", "sgt1936": "bpt6k91056547",
+    "sgt1939": "bpt6k9105739w",
 }
 ORDER = list(EDITIONS)
 COMMON = ["census", "table_id", "gallica_ark", "source_page", "gallica_view", "year"]
