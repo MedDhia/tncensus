@@ -2,9 +2,9 @@
 
 *Cereals: imports and exports by commercial campaign.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 298, f160; sgt1920 (`bc6p06xn9c2`): p. 370, f197; sgt1921 (`bc6p06x1hnq`): p. 384, f203; sgt1922 (`bpt6k9105649x`): p. 384, f408; sgt1923 (`bpt6k9105649x`): p. 396, f898; sgt1924 (`bpt6k9105649x`): p. 412, f1402; sgt1925 (`bpt6k9105650k`): p. 446, f470; sgt1926 (`bpt6k9105650k`): p. 416, f980; sgt1927 (`bpt6k91056510`): p. 414, f442; sgt1931 (`bc6p06z32h3`): p. 430, f341; sgt1932 (`bc6p06xpg03`): p. 420, f224, p. 421, f224.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 298, f160; sgt1919 (`bc6p06x1hp2`): p. 342, f182; sgt1920 (`bc6p06xn9c2`): p. 370, f197; sgt1921 (`bc6p06x1hnq`): p. 384, f203; sgt1922 (`bpt6k9105649x`): p. 384, f408; sgt1923 (`bpt6k9105649x`): p. 396, f898; sgt1924 (`bpt6k9105649x`): p. 412, f1402; sgt1925 (`bpt6k9105650k`): p. 446, f470; sgt1926 (`bpt6k9105650k`): p. 416, f980; sgt1927 (`bpt6k91056510`): p. 414, f442; sgt1931 (`bc6p06z32h3`): p. 430, f341; sgt1932 (`bc6p06xpg03`): p. 420, f224, p. 421, f224.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
@@ -45,12 +45,14 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 1406; passed: 1253; failed: 153.
+- Checks against printed totals and identities: 1539; passed: 1382; failed: 157.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
   - sgt1918 1916-1917 maize: balance = import - export: cells give -16720, printed 16720 (difference 33440)
   - sgt1918 1915-1916 semolina_pasta: balance = import - export: cells give 2100, printed 2099 (difference -1)
+  - sgt1919 1916-1917 maize: balance = import - export: cells give -16720, printed 16720 (difference 33440)
+  - sgt1919 1915-1916 semolina_pasta: balance = import - export: cells give 2100, printed 2099 (difference -1)
   - sgt1920 1916-1917 maize: balance = import - export: cells give -16720, printed 16720 (difference 33440)
   - sgt1920 1915-1916 semolina_pasta: balance = import - export: cells give 2100, printed 2099 (difference -1)
   - sgt1921 1920-1921 flour: balance = import - export: cells give 855, printed 850 (difference -5)
@@ -111,6 +113,8 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1918 maize export: printed average 1913-1914/1917-1918 = mean of the years: cells give 7192, printed 71191 (difference 63999)
   - sgt1918 maize import: printed average 1908-1909/1912-1913 = mean of the years: cells give 226039, printed 225979 (difference -60)
   - sgt1918 maize import: printed average 1908-1909/1917-1918 = mean of the years: cells give 159815, printed 159784 (difference -31)
+  - sgt1919 maize balance: printed average 1909-1910/1918-1919 = mean of the years: cells give 139360, printed 136016 (difference -3344)
+  - sgt1919 maize balance: printed average 1914-1915/1918-1919 = mean of the years: cells give 64095, printed 57407 (difference -6688)
   - sgt1920 maize balance: printed average 1910-1911/1919-1920 = mean of the years: cells give 137596, printed 134252 (difference -3344)
   - sgt1920 maize balance: printed average 1915-1916/1919-1920 = mean of the years: cells give -2823, printed -9511 (difference -6688)
   - sgt1920 semolina_groats balance: printed average 1910-1911/1919-1920 = mean of the years: cells give 40776, printed 40781 (difference 5)
@@ -203,13 +207,14 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1932 semolina_pasta export: printed average 1922-1923/1926-1927 = mean of the years: cells give 796, printed 835 (difference 39)
   - sgt1932 semolina_pasta export: printed average 1922-1923/1931-1932 = mean of the years: cells give 929, printed 949 (difference 20)
 
-- Overlapping printings: 1781 cell comparisons with other editions printing the same cell; 12 differences.
+- Overlapping printings: 1991 cell comparisons with other editions printing the same cell; 13 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
 | 1911-1912 / maize / import | sgt1918 | 4403 | sgt1921 | 4103 |
 | 1911-1912 / maize / export | sgt1918 | 11463 | sgt1921 | 11163 |
 | 1913-1914 / semolina_pasta / import | sgt1918 | 3188 | sgt1923 | 3138 |
+| 1913-1914 / semolina_pasta / import | sgt1919 | 3188 | sgt1923 | 3138 |
 | 1913-1914 / semolina_pasta / import | sgt1920 | 3188 | sgt1923 | 3138 |
 | 1913-1914 / semolina_pasta / import | sgt1921 | 3188 | sgt1923 | 3138 |
 | 1919-1920 / wheat / export | sgt1920 | 312077 | sgt1927 | 311077 |
@@ -231,6 +236,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (22 printings): sgt1918 f160, sgt1918 f160, sgt1920 f197, sgt1920 f197, sgt1921 f203, sgt1921 f203, sgt1922 f408, sgt1922 f409, sgt1923 f898, sgt1923 f899, sgt1924 f1402, sgt1924 f1403, sgt1925 f470, sgt1925 f471, sgt1926 f980, sgt1926 f981, sgt1927 f442, sgt1927 f443, sgt1931 f341, sgt1931 f341, sgt1932 f224, sgt1932 f224.
+- Read cell by cell on the page images (24 printings): sgt1918 f160, sgt1918 f160, sgt1919 f182, sgt1919 f182, sgt1920 f197, sgt1920 f197, sgt1921 f203, sgt1921 f203, sgt1922 f408, sgt1922 f409, sgt1923 f898, sgt1923 f899, sgt1924 f1402, sgt1924 f1403, sgt1925 f470, sgt1925 f471, sgt1926 f980, sgt1926 f981, sgt1927 f442, sgt1927 f443, sgt1931 f341, sgt1931 f341, sgt1932 f224, sgt1932 f224.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

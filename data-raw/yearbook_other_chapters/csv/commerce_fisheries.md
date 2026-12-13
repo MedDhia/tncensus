@@ -2,13 +2,13 @@
 
 *Sea fisheries, by nationality and type of fishing.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 325, f173; sgt1920 (`bc6p06xn9c2`): p. 396, f210; sgt1921 (`bc6p06x1hnq`): p. 410, f216; sgt1922 (`bpt6k9105649x`): p. 410, f434; sgt1923 (`bpt6k9105649x`): p. 422, f924; sgt1924 (`bpt6k9105649x`): p. 438, f1428; sgt1925 (`bpt6k9105650k`): p. 472, f496; sgt1926 (`bpt6k9105650k`): p. 442, f1006; sgt1927 (`bpt6k91056510`): p. 440, f468; sgt1928 (`bpt6k91056510`): p. 444, f996; sgt1929 (`bpt6k9105652d`): p. 446, f474; sgt1930 (`bpt6k9105652d`): p. 452, f1010; sgt1931 (`bc6p06z32h3`): p. 456, f359; sgt1932 (`bc6p06xpg03`): p. 446, f237; sgt1933 (`bc6p06xpt1j`): p. 272, f149; sgt1935 (`bpt6k9105653t`): p. 268, f288; sgt1936 (`bpt6k91056547`): p. 158, f169; sgt1937 (`bc6p06xjj40`): p. 142, f74; sgt1938 (`bc6p06xkf8q`): p. 144, f75; sgt1939 (`bpt6k9105739w`): p. 142, f148.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 325, f173; sgt1919 (`bc6p06x1hp2`): p. 367, f194; sgt1920 (`bc6p06xn9c2`): p. 396, f210; sgt1921 (`bc6p06x1hnq`): p. 410, f216; sgt1922 (`bpt6k9105649x`): p. 410, f434; sgt1923 (`bpt6k9105649x`): p. 422, f924; sgt1924 (`bpt6k9105649x`): p. 438, f1428; sgt1925 (`bpt6k9105650k`): p. 472, f496; sgt1926 (`bpt6k9105650k`): p. 442, f1006; sgt1927 (`bpt6k91056510`): p. 440, f468; sgt1928 (`bpt6k91056510`): p. 444, f996; sgt1929 (`bpt6k9105652d`): p. 446, f474; sgt1930 (`bpt6k9105652d`): p. 452, f1010; sgt1931 (`bc6p06z32h3`): p. 456, f359; sgt1932 (`bc6p06xpg03`): p. 446, f237; sgt1933 (`bc6p06xpt1j`): p. 272, f149; sgt1935 (`bpt6k9105653t`): p. 268, f288; sgt1936 (`bpt6k91056547`): p. 158, f169; sgt1937 (`bc6p06xjj40`): p. 142, f74; sgt1938 (`bc6p06xkf8q`): p. 144, f75; sgt1939 (`bpt6k9105739w`): p. 142, f148.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 1627. Years: 1918, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1936, 1937, 1938, 1939.
+Rows: 1699. Years: 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1936, 1937, 1938, 1939.
 
 Units: boats, tonneaux de jauge, persons, kg, francs, as printed. value_type: count (catch in kg and francs).
 
@@ -47,13 +47,17 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 686; passed: 634; failed: 52.
+- Checks against printed totals and identities: 722; passed: 666; failed: 56.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
   - sgt1918 p.325 (f173) fisheries francs: lines vs Totaux: cells give 8125735, printed 8125705 (difference -30)
   - sgt1918 p.325 (f173) fisheries Pêches en mer et dans les lacs: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 5895, printed 6063 (difference 168)
   - sgt1918 p.325 (f173) fisheries Totaux: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 8724, printed 8892 (difference 168)
+  - sgt1919 p.367 (f194) fisheries AM.crew: lines vs Totaux: cells give 220, printed 213 (difference -7)
+  - sgt1919 p.367 (f194) fisheries Thonaires: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 727, printed 1002 (difference 275)
+  - sgt1919 p.367 (f194) fisheries Pêches en mer et dans les lacs: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 6251, printed 6486 (difference 235)
+  - sgt1919 p.367 (f194) fisheries Totaux: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 9031, printed 9548 (difference 517)
   - sgt1920 p.396 (f210) fisheries francs: lines vs Totaux: cells give 13810111, printed 13819116 (difference 9005)
   - sgt1920 p.396 (f210) fisheries Pêches en mer et dans les lacs: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 6559, printed 6801 (difference 242)
   - sgt1920 p.396 (f210) fisheries Thonaires: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 437, printed 925 (difference 488)
@@ -173,6 +177,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (21 printings): sgt1918 f173, sgt1920 f210, sgt1921 f216, sgt1922 f434, sgt1923 f924, sgt1924 f1428, sgt1925 f496, sgt1926 f1006, sgt1927 f468, sgt1928 f996, sgt1929 f474, sgt1930 f1010, sgt1931 f359, sgt1932 f237, sgt1933 f149, sgt1934 f147, sgt1935 f288, sgt1936 f169, sgt1937 f74, sgt1938 f75, sgt1939 f148.
+- Read cell by cell on the page images (22 printings): sgt1918 f173, sgt1919 f194, sgt1920 f210, sgt1921 f216, sgt1922 f434, sgt1923 f924, sgt1924 f1428, sgt1925 f496, sgt1926 f1006, sgt1927 f468, sgt1928 f996, sgt1929 f474, sgt1930 f1010, sgt1931 f359, sgt1932 f237, sgt1933 f149, sgt1934 f147, sgt1935 f288, sgt1936 f169, sgt1937 f74, sgt1938 f75, sgt1939 f148.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

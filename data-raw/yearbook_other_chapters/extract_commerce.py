@@ -28,12 +28,12 @@ from yb_tables import (COMMON, fmt_val, check_col_totals, check_row, is_total, E
 CHAPTER = "Commerce et navigation"
 SCRIPT = "extract_commerce.py"
 PREFIX = "commerce"
-EDITIONS_DONE = ["sgt1918", "sgt1920", "sgt1921", "sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927",
+EDITIONS_DONE = ["sgt1918", "sgt1919", "sgt1920", "sgt1921", "sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927",
                  "sgt1928", "sgt1929", "sgt1930", "sgt1931", "sgt1932", "sgt1933", "sgt1934", "sgt1935", "sgt1936",
                  "sgt1937", "sgt1938", "sgt1939"]
 
 # chapter title view .. last view before the next chapter (Colonisation), confirmed on the images
-CHAPTER_VIEWS = {"sgt1918": (111, 173), "sgt1920": (132, 211), "sgt1921": (139, 216),
+CHAPTER_VIEWS = {"sgt1918": (111, 173), "sgt1919": (124, 194), "sgt1920": (132, 211), "sgt1921": (139, 216),
                  "sgt1922": (281, 436), "sgt1923": (771, 926), "sgt1924": (1275, 1430), "sgt1925": (343, 498),
                  "sgt1926": (853, 1008), "sgt1927": (315, 470), "sgt1928": (843, 998), "sgt1929": (321, 476),
                  "sgt1930": (857, 1012), "sgt1931": (258, 360), "sgt1932": (162, 237), "sgt1933": (97, 149),
@@ -1201,7 +1201,7 @@ SHIP_FLAG = {"Français": "france", "Italien": "italy", "Anglais": "united_kingd
              "Dantzikois": "danzig", "Esthonien": "estonia", "Roumain": "romania", "Canadien": "canada",
              "Finlandais": "finland", "Bulgare": "bulgaria", "Turc": "turkey", "Panama": "panama",
              "Argentin": "argentina", "Persan": "persia", "Autrichien": "austria", "Brésilien": "brazil",
-             "Chinois": "china", "Interallié": "allied", "Intérallié": "allied",
+             "Chinois": "china", "Interallié": "allied", "Intérallié": "allied", "Urugayen": "uruguay",
              # sgt1925-27 print country names instead of adjectives
              "Italie": "italy", "France": "france", "Grande-Bretagne": "united_kingdom", "Espagne": "spain",
              "Norvège": "norway", "Allemagne": "germany", "Yougo-Slavie": "yugoslavia", "Tunisie": "tunisia",
@@ -2195,7 +2195,7 @@ PRI_TABLE = {"prices_live": "Animaux (viande sur pied)",
              "prices_oils": "Huiles végétales (huile d'olive; huile de grignons)", "prices_wine": "Vins"}
 PRI_MOYEN = {"prices_live"}  # average column headed 'moyen' (elsewhere 'moyenne')
 PRI_MOYEN_ED = (
-    {(ed, "sfax", "oil_masri_lampante") for ed in EDITIONS_DONE}
+    {(ed, "sfax", "oil_masri_lampante") for ed in EDITIONS_DONE if ed != "sgt1919"}
     | {("sgt1931", "sfax", p) for p in ("oil_first_press", "oil_second_press", "oil_edikh", "oil_masri_lampante")}
 )
 PRI_LABEL_ED = {("sgt1924", "veal_leg"): "Veau, 1re catégorie, cuissots"}
@@ -2364,6 +2364,7 @@ WH_KIND = {"general": "Magasins généraux", "bonded": "Entrepôt réel"}
 WH_PRODUCT = {
     "misc": "Marchandises diverses", "spirits": "Liqueurs et spiritueux", "food": "Produits alimentaires",
     "colonial": "Denrées coloniales", "dates": "Dattes", "dates_degla": "Dattes dégla",
+    "dates_degla_aliques": "Dattes degla et aliques",
     "silk_waste": "Soies et shappes", "seeds_grains": "Grains", "wood_tar": "Goudron végétal",
     "machines": "Machines", "hides": "Cuirs et peaux",
     "chemicals": "Produits chimiques", "cereals": "Céréales et grains", "wool": "Laines", "paper": "Papier",
@@ -2374,8 +2375,10 @@ WH_PRODUCT = {
     "flour": "Farines et semoules", "esparto_goods": "Sparteries", "almonds": "Amandes",
     "hoop_iron": "Feuillard", "tarpaulins": "Bâches", "marjoram": "Marjolaines",
     "caustic_soda": "Soude caustique", "orange_peel": "Ecorce d'oranges", "scrap_iron": "Ferraille",
-    "broad_beans": "Fèves", "esparto_ties": "Liens d'alfa", "carobs": "Caroubes", "pine_tar": "Goudron de pin",
-    "cask_wood": "Bois pour fûts", "green_soap": "Savon vert", "twine": "Ficelle", "flotsam": "Epaves maritimes",
+    "broad_beans": "Fèves", "esparto_ties": "Liens d'alfa", "esparto_ties_scourtins": "Liens d'alfa et scourtins",
+    "carobs": "Caroubes", "pine_tar": "Goudron de pin",
+    "cask_wood": "Bois pour fûts", "green_soap": "Savon vert", "textiles_wool": "Tissus et laine",
+    "twine": "Ficelle", "flotsam": "Epaves maritimes",
     "halters": "Licols", "copper": "Cuivre", "cast_iron": "Fonte",
     "oats": "Avoine", "durum_wheat": "Blé dur", "soft_wheat": "Blé tendre", "buttons": "Boutons",
     "coffee": "Café", "ropes": "Cordages", "linseed": "Graines de lin", "groats_flour": "Gruaux et farines",
@@ -2398,9 +2401,9 @@ WH_UNIT_SOUSSE = {"cereals": "kilo", "oils": "kilo", "wool": "kilo", "soap": "ki
                   "mineral_oil": "kilo", "sugar": "kilo", "tea": "kilo", "flour": "balles", "hoop_iron": "paquets",
                   "tarpaulins": "pièces", "colonial": "kilo", "hides": "kilo", "olive_oil": "kilo",
                   "caustic_soda": "barils", "orange_peel": "", "scrap_iron": "", "broad_beans": "quint.",
-                  "esparto_ties": "", "carobs": "kil.", "pine_tar": "kil.", "cask_wood": "carates",
-                  "green_soap": "kil.", "twine": "", "flotsam": "kil.", "halters": "", "copper": "",
-                  "cast_iron": ""}
+                  "esparto_ties": "", "esparto_ties_scourtins": "kil.", "carobs": "kil.", "pine_tar": "kil.",
+                  "cask_wood": "carates", "green_soap": "kil.", "textiles_wool": "kil.", "twine": "",
+                  "flotsam": "kil.", "halters": "", "copper": "", "cast_iron": ""}
 WH_UNIT_SOUSSE_KIND = {("general", "sacks"): "pièces", ("bonded", "sacks"): "balles"}
 # Sousse unit printed differently by an edition: (edition, warehouse, line) -> unit
 WH_UNIT_SOUSSE_ED = {("sgt1926", "bonded", "tea"): "caisses", ("sgt1927", "bonded", "tea"): "caisses"}
@@ -2737,7 +2740,7 @@ def build_weights(secs, write):
 T_CHEM = "commerce_chemistry_lab"
 CH_SAMPLE = {
     "alcohol": "Alcools", "denatured": "Alcools dénaturés et composants", "alcohol_denat": "Alcools et dénaturants",
-    "silver_alloys": "Alliages d'argent",
+    "alloys": "Alliages", "silver_alloys": "Alliages d'argent",
     "beets": "Betteraves", "coffee_tea": "Cafés et thés", "limestone": "Calcaire, chaux, ciments et mortiers",
     "chocolate": "Chocolat",
     "cereals": "Céréales et graines diverses", "glues": "Colles, gélatines, clarifiants", "fuels": "Combustibles",
@@ -2768,6 +2771,7 @@ CH_SAMPLE_ED = {
     ("sgt1923", "urines"): "Urines, analyses médicales", ("sgt1924", "urines"): "Urines, analyses médicales",
     ("sgt1924", "fertilisers"): "Engrais, phosphates", ("sgt1924", "petroleum"): "Pétroles, mazouts, essences",
     ("sgt1924", "prod_other"): "Produits : divers autres pour herboristes",
+    ("sgt1919", "chocolate"): "Chocolats",
     ("sgt1920", "chocolate"): "Chocolats",
 }
 CH_SERVICE = {"customs": "Douanes (échantillons reconnus)", "fraud_good": "Répression des fraudes : Bons",

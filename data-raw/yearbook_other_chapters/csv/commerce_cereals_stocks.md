@@ -2,13 +2,13 @@
 
 *Cereals: available stocks and average consumption.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 300, f161, p. 301, f161; sgt1920 (`bc6p06xn9c2`): p. 372, f198, p. 373, f198; sgt1921 (`bc6p06x1hnq`): p. 386, f204, p. 387, f204; sgt1922 (`bpt6k9105649x`): p. 386, f410, p. 387, f411; sgt1923 (`bpt6k9105649x`): p. 398, f900, p. 399, f901; sgt1924 (`bpt6k9105649x`): p. 414, f1404, p. 415, f1405; sgt1925 (`bpt6k9105650k`): p. 448, f472, p. 449, f473; sgt1926 (`bpt6k9105650k`): p. 418, f982, p. 419, f983; sgt1927 (`bpt6k91056510`): p. 416, f444, p. 417, f445; sgt1931 (`bc6p06z32h3`): p. 432, f342, p. 433, f343; sgt1932 (`bc6p06xpg03`): p. 422, f225, p. 423, f225.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 300, f161, p. 301, f161; sgt1919 (`bc6p06x1hp2`): p. 344, f183, p. 345, f183; sgt1920 (`bc6p06xn9c2`): p. 372, f198, p. 373, f198; sgt1921 (`bc6p06x1hnq`): p. 386, f204, p. 387, f204; sgt1922 (`bpt6k9105649x`): p. 386, f410, p. 387, f411; sgt1923 (`bpt6k9105649x`): p. 398, f900, p. 399, f901; sgt1924 (`bpt6k9105649x`): p. 414, f1404, p. 415, f1405; sgt1925 (`bpt6k9105650k`): p. 448, f472, p. 449, f473; sgt1926 (`bpt6k9105650k`): p. 418, f982, p. 419, f983; sgt1927 (`bpt6k91056510`): p. 416, f444, p. 417, f445; sgt1931 (`bc6p06z32h3`): p. 432, f342, p. 433, f343; sgt1932 (`bc6p06xpg03`): p. 422, f225, p. 423, f225.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 546. Years: 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931.
+Rows: 552. Years: 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931.
 
 Units: thousands of quintals (b), quintals and kilograms per inhabitant (c), as printed; value_type: count (quantity).
 
@@ -45,11 +45,12 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 910; passed: 879; failed: 31.
+- Checks against printed totals and identities: 993; passed: 961; failed: 32.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
   - sgt1918 1916 oats: production + campaign = remaining: cells give 83, printed 93 (difference 10)
+  - sgt1919 1916 oats: production + campaign = remaining: cells give 83, printed 93 (difference 10)
   - sgt1920 1916 oats: production + campaign = remaining: cells give 83, printed 93 (difference 10)
   - sgt1920 1919 oats: production + campaign = remaining: cells give 132, printed 148 (difference 16)
   - sgt1921 1916 oats: production + campaign = remaining: cells give 83, printed 93 (difference 10)
@@ -81,7 +82,7 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1926 maize: average consumption 1916-1925 = mean of the b) consumption column x 1000: cells give 137700, printed 137500 (difference -200)
   - sgt1927 maize: average consumption 1917-1926 = mean of the b) consumption column x 1000: cells give 155800, printed 115800 (difference -40000)
 
-- Overlapping printings: 1720 cell comparisons with other editions printing the same cell; 5 differences.
+- Overlapping printings: 1920 cell comparisons with other editions printing the same cell; 5 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
@@ -91,10 +92,12 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 | cereals_stocks / 1924 / wheat / campaign | sgt1931 | 531 | sgt1925 | 135 |
 | cereals_stocks / 1924 / wheat / campaign | sgt1932 | 531 | sgt1925 | 135 |
 
-- Flagged cells: not_applicable: 20, total_mismatch: 2.
+- Flagged cells: not_applicable: 22, total_mismatch: 2.
 
   - sgt1918 p.301 1917 1908-1917 / barley / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
   - sgt1918 p.301 1917 1908-1917 / maize / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
+  - sgt1919 p.345 1918 1909-1918 / barley / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
+  - sgt1919 p.345 1918 1909-1918 / maize / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
   - sgt1920 p.373 1919 1910-1919 / barley / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
   - sgt1920 p.373 1919 1910-1919 / maize / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
   - sgt1921 p.387 1920 1911-1920 / barley / avg_consumption_per_capita / kilograms_per_inhabitant = NA (not_applicable)
@@ -118,6 +121,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (33 printings): sgt1918 f161, sgt1918 f161, sgt1918 f161, sgt1920 f198, sgt1920 f198, sgt1920 f198, sgt1921 f204, sgt1921 f204, sgt1921 f204, sgt1922 f410, sgt1922 f411, sgt1922 f411, sgt1923 f900, sgt1923 f901, sgt1923 f901, sgt1924 f1404, sgt1924 f1405, sgt1924 f1405, sgt1925 f472, sgt1925 f473, sgt1925 f473, sgt1926 f982, sgt1926 f983, sgt1926 f983, sgt1927 f444, sgt1927 f445, sgt1927 f445, sgt1931 f342, sgt1931 f343, sgt1931 f343, sgt1932 f225, sgt1932 f225, sgt1932 f225.
+- Read cell by cell on the page images (36 printings): sgt1918 f161, sgt1918 f161, sgt1918 f161, sgt1919 f183, sgt1919 f183, sgt1919 f183, sgt1920 f198, sgt1920 f198, sgt1920 f198, sgt1921 f204, sgt1921 f204, sgt1921 f204, sgt1922 f410, sgt1922 f411, sgt1922 f411, sgt1923 f900, sgt1923 f901, sgt1923 f901, sgt1924 f1404, sgt1924 f1405, sgt1924 f1405, sgt1925 f472, sgt1925 f473, sgt1925 f473, sgt1926 f982, sgt1926 f983, sgt1926 f983, sgt1927 f444, sgt1927 f445, sgt1927 f445, sgt1931 f342, sgt1931 f343, sgt1931 f343, sgt1932 f225, sgt1932 f225, sgt1932 f225.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

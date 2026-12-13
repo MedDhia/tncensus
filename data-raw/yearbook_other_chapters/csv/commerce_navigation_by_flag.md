@@ -2,13 +2,13 @@
 
 *Navigation: movement of ships, by flag.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 322, f172, p. 323, f172; sgt1920 (`bc6p06xn9c2`): p. 392, f208, p. 393, f208; sgt1921 (`bc6p06x1hnq`): p. 406, f214, p. 407, f214; sgt1922 (`bpt6k9105649x`): p. 406, f430, p. 407, f431; sgt1923 (`bpt6k9105649x`): p. 418, f920, p. 419, f921; sgt1924 (`bpt6k9105649x`): p. 434, f1424, p. 435, f1425; sgt1925 (`bpt6k9105650k`): p. 468, f492, p. 469, f493; sgt1926 (`bpt6k9105650k`): p. 438, f1002, p. 439, f1003; sgt1927 (`bpt6k91056510`): p. 436, f464, p. 437, f465.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 322, f172, p. 323, f172; sgt1919 (`bc6p06x1hp2`): p. 364, f193, p. 365, f193; sgt1920 (`bc6p06xn9c2`): p. 392, f208, p. 393, f208; sgt1921 (`bc6p06x1hnq`): p. 406, f214, p. 407, f214; sgt1922 (`bpt6k9105649x`): p. 406, f430, p. 407, f431; sgt1923 (`bpt6k9105649x`): p. 418, f920, p. 419, f921; sgt1924 (`bpt6k9105649x`): p. 434, f1424, p. 435, f1425; sgt1925 (`bpt6k9105650k`): p. 468, f492, p. 469, f493; sgt1926 (`bpt6k9105650k`): p. 438, f1002, p. 439, f1003; sgt1927 (`bpt6k91056510`): p. 436, f464, p. 437, f465.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 2590. Years: 1918, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927.
+Rows: 2910. Years: 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927.
 
 Units: as printed (ships, tonneaux de jauge, tonnes, passengers, head). value_type: count.
 
@@ -48,7 +48,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 1609; passed: 1573; failed: 36.
+- Checks against printed totals and identities: 1804; passed: 1751; failed: 53.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -57,6 +57,23 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1918 Danois.voiliers tonnage: entries + exits = combined: cells give 965, printed 974 (difference 9)
   - sgt1918 S.goods: sum of lines = Totaux: cells give 1673224, printed 1673724 (difference 500)
   - sgt1918 Français.vapeurs goods: entries + exits = combined: cells give 306112, printed 306612 (difference 500)
+  - sgt1919 E.ships: sum of lines = Totaux: cells give 8664, printed 8615 (difference -49)
+  - sgt1919 R.ships: sum of lines = Totaux: cells give 17056, printed 17086 (difference 30)
+  - sgt1919 Français.mixtes ships: entries + exits = combined: cells give 52, printed 2 (difference -50)
+  - sgt1919 Français.voiliers ships: entries + exits = combined: cells give 96, printed 97 (difference 1)
+  - sgt1919 Grec.voiliers ships: entries + exits = combined: cells give 47, printed 17 (difference -30)
+  - sgt1919 E.tonnage: sum of lines = Totaux: cells give 1614196, printed 1614355 (difference 159)
+  - sgt1919 R.tonnage: sum of lines = Totaux: cells give 3202291, printed 3202332 (difference 41)
+  - sgt1919 Français.mixtes tonnage: entries + exits = combined: cells give 3256, printed 3226 (difference -30)
+  - sgt1919 Français.voiliers tonnage: entries + exits = combined: cells give 7879, printed 7877 (difference -2)
+  - sgt1919 Portugais.vapeurs tonnage: entries + exits = combined: cells give 35210, printed 35410 (difference 200)
+  - sgt1919 Grec.voiliers tonnage: entries + exits = combined: cells give 2981, printed 2931 (difference -50)
+  - sgt1919 S.goods: sum of lines = Totaux: cells give 1841314, printed 1841414 (difference 100)
+  - sgt1919 R.goods: sum of lines = Totaux: cells give 1682038, printed 2182038 (difference 500000)
+  - sgt1919 Anglais.vapeurs goods: entries + exits = combined: cells give 841682, printed 341682 (difference -500000)
+  - sgt1919 Italien.vapeurs goods: entries + exits = combined: cells give 174021, printed 174121 (difference 100)
+  - sgt1919 S.passengers: sum of lines = Totaux: cells give 67088, printed 67083 (difference -5)
+  - sgt1919 Italien.voiliers passengers: entries + exits = combined: cells give 1628, printed 1623 (difference -5)
   - sgt1921 R.ships: sum of lines = Totaux: cells give 19539, printed 19542 (difference 3)
   - sgt1921 Anglais.vapeurs ships: entries + exits = combined: cells give 284, printed 281 (difference -3)
   - sgt1922 E.ships: sum of lines = Totaux: cells give 9062, printed 9092 (difference 30)
@@ -105,6 +122,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (18 printings): sgt1918 f172, sgt1918 f172, sgt1920 f208, sgt1920 f208, sgt1921 f214, sgt1921 f214, sgt1922 f430, sgt1922 f431, sgt1923 f920, sgt1923 f921, sgt1924 f1424, sgt1924 f1425, sgt1925 f492, sgt1925 f493, sgt1926 f1002, sgt1926 f1003, sgt1927 f464, sgt1927 f465.
+- Read cell by cell on the page images (20 printings): sgt1918 f172, sgt1918 f172, sgt1919 f193, sgt1919 f193, sgt1920 f208, sgt1920 f208, sgt1921 f214, sgt1921 f214, sgt1922 f430, sgt1922 f431, sgt1923 f920, sgt1923 f921, sgt1924 f1424, sgt1924 f1425, sgt1925 f492, sgt1925 f493, sgt1926 f1002, sgt1926 f1003, sgt1927 f464, sgt1927 f465.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

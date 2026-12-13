@@ -2,13 +2,13 @@
 
 *Navigation: coastal trade, by port of dispatch and destination.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 324, f173; sgt1920 (`bc6p06xn9c2`): p. 395, f209; sgt1921 (`bc6p06x1hnq`): p. 409, f215; sgt1922 (`bpt6k9105649x`): p. 409, f433; sgt1923 (`bpt6k9105649x`): p. 421, f923; sgt1924 (`bpt6k9105649x`): p. 437, f1427; sgt1925 (`bpt6k9105650k`): p. 471, f495; sgt1926 (`bpt6k9105650k`): p. 441, f1005; sgt1927 (`bpt6k91056510`): p. 439, f467; sgt1928 (`bpt6k91056510`): p. 443, f995; sgt1929 (`bpt6k9105652d`): p. 445, f473; sgt1930 (`bpt6k9105652d`): p. 451, f1009; sgt1931 (`bc6p06z32h3`): p. 455, f358; sgt1932 (`bc6p06xpg03`): p. 445, f236; sgt1933 (`bc6p06xpt1j`): p. 271, f148; sgt1935 (`bpt6k9105653t`): p. 267, f287; sgt1936 (`bpt6k91056547`): p. 157, f168; sgt1937 (`bc6p06xjj40`): p. 140, f73; sgt1938 (`bc6p06xkf8q`): p. 142, f74; sgt1939 (`bpt6k9105739w`): p. 140, f146.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 324, f173; sgt1919 (`bc6p06x1hp2`): p. 366, f194; sgt1920 (`bc6p06xn9c2`): p. 395, f209; sgt1921 (`bc6p06x1hnq`): p. 409, f215; sgt1922 (`bpt6k9105649x`): p. 409, f433; sgt1923 (`bpt6k9105649x`): p. 421, f923; sgt1924 (`bpt6k9105649x`): p. 437, f1427; sgt1925 (`bpt6k9105650k`): p. 471, f495; sgt1926 (`bpt6k9105650k`): p. 441, f1005; sgt1927 (`bpt6k91056510`): p. 439, f467; sgt1928 (`bpt6k91056510`): p. 443, f995; sgt1929 (`bpt6k9105652d`): p. 445, f473; sgt1930 (`bpt6k9105652d`): p. 451, f1009; sgt1931 (`bc6p06z32h3`): p. 455, f358; sgt1932 (`bc6p06xpg03`): p. 445, f236; sgt1933 (`bc6p06xpt1j`): p. 271, f148; sgt1935 (`bpt6k9105653t`): p. 267, f287; sgt1936 (`bpt6k91056547`): p. 157, f168; sgt1937 (`bc6p06xjj40`): p. 140, f73; sgt1938 (`bc6p06xkf8q`): p. 142, f74; sgt1939 (`bpt6k9105739w`): p. 140, f146.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 980. Years: 1918, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1935, 1936, 1937, 1938, 1939.
+Rows: 1030. Years: 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1935, 1936, 1937, 1938, 1939.
 
 Unit: quintaux métriques (100 kg), as printed, not converted. value_type: quintaux.
 
@@ -39,10 +39,11 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 40; passed: 35; failed: 5.
+- Checks against printed totals and identities: 42; passed: 36; failed: 6.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1919 p.366 (f194) cabotage destination: lines vs Totaux: cells give 780521, printed 800521 (difference 20000)
   - sgt1935 p.267 (f287) cabotage destination: lines vs Totaux: cells give 978780, printed 928780 (difference -50000)
   - sgt1936 p.157 (f168) cabotage dispatch: lines vs Totaux: cells give 1183310, printed 1180431 (difference -2879)
   - sgt1937 p.140 (f73) cabotage destination: lines vs Totaux: cells give 562990, printed 562920 (difference -70)
@@ -55,6 +56,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (20 printings): sgt1918 f173, sgt1920 f209, sgt1921 f215, sgt1922 f433, sgt1923 f923, sgt1924 f1427, sgt1925 f495, sgt1926 f1005, sgt1927 f467, sgt1928 f995, sgt1929 f473, sgt1930 f1009, sgt1931 f358, sgt1932 f236, sgt1933 f148, sgt1935 f287, sgt1936 f168, sgt1937 f73, sgt1938 f74, sgt1939 f146.
+- Read cell by cell on the page images (21 printings): sgt1918 f173, sgt1919 f194, sgt1920 f209, sgt1921 f215, sgt1922 f433, sgt1923 f923, sgt1924 f1427, sgt1925 f495, sgt1926 f1005, sgt1927 f467, sgt1928 f995, sgt1929 f473, sgt1930 f1009, sgt1931 f358, sgt1932 f236, sgt1933 f148, sgt1935 f287, sgt1936 f168, sgt1937 f73, sgt1938 f74, sgt1939 f146.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

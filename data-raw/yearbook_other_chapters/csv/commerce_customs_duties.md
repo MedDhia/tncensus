@@ -2,9 +2,9 @@
 
 *General information: import duties collected, by category of products.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 214, f118; sgt1920 (`bc6p06xn9c2`): p. 254, f139; sgt1921 (`bc6p06x1hnq`): p. 270, f146; sgt1922 (`bpt6k9105649x`): p. 270, f294; sgt1923 (`bpt6k9105649x`): p. 270, f784; sgt1924 (`bpt6k9105649x`): p. 270, f1288; sgt1925 (`bpt6k9105650k`): p. 332, f356; sgt1926 (`bpt6k9105650k`): p. 302, f866; sgt1927 (`bpt6k91056510`): p. 300, f328; sgt1931 (`bc6p06z32h3`): p. 316, f265; sgt1932 (`bc6p06xpg03`): p. 310, f169, p. 311, f169.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 214, f118; sgt1919 (`bc6p06x1hp2`): p. 258, f140; sgt1920 (`bc6p06xn9c2`): p. 254, f139; sgt1921 (`bc6p06x1hnq`): p. 270, f146; sgt1922 (`bpt6k9105649x`): p. 270, f294; sgt1923 (`bpt6k9105649x`): p. 270, f784; sgt1924 (`bpt6k9105649x`): p. 270, f1288; sgt1925 (`bpt6k9105650k`): p. 332, f356; sgt1926 (`bpt6k9105650k`): p. 302, f866; sgt1927 (`bpt6k91056510`): p. 300, f328; sgt1931 (`bc6p06z32h3`): p. 316, f265; sgt1932 (`bc6p06xpg03`): p. 310, f169, p. 311, f169.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
@@ -44,13 +44,16 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 106; passed: 69; failed: 37.
+- Checks against printed totals and identities: 116; passed: 76; failed: 40.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
   - sgt1918 p.214 (f118) customs_duties 1910: sum of lines = TOTAL: cells give 4134716.21, printed 4134686.21 (difference -30.00)
   - sgt1918 p.214 (f118) customs_duties 1912: sum of lines = TOTAL: cells give 7838784.68, printed 7847784.68 (difference 9000.00)
   - sgt1918 p.215 (f118) customs_duties 1918: sum of lines = TOTAL: cells give 6181002.80, printed 6181022.80 (difference 20.00)
+  - sgt1919 p.258 (f140) customs_duties 1910: sum of lines = TOTAL: cells give 4134716.21, printed 4134686.21 (difference -30.00)
+  - sgt1919 p.258 (f140) customs_duties 1912: sum of lines = TOTAL: cells give 7838784.68, printed 7847784.68 (difference 9000.00)
+  - sgt1919 p.259 (f140) customs_duties 1918: sum of lines = TOTAL: cells give 6181302.80, printed 6181022.80 (difference -280.00)
   - sgt1920 p.254 (f139) customs_duties 1912: sum of lines = TOTAL: cells give 7838814.68, printed 7847784.68 (difference 8970.00)
   - sgt1920 p.255 (f139) customs_duties 1918: sum of lines = TOTAL: cells give 6181002.80, printed 6181022.80 (difference 20.00)
   - sgt1921 p.270 (f146) customs_duties 1912: sum of lines = TOTAL: cells give 7838784.98, printed 7847784.68 (difference 8999.70)
@@ -86,13 +89,17 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1932 p.311 (f169) customs_duties 1931: sum of lines = TOTAL: cells give 71193405, printed 71293405 (difference 100000)
   - sgt1932 p.311 (f169) customs_duties 1932: sum of lines = TOTAL: cells give 58488116, printed 58548116 (difference 60000)
 
-- Overlapping printings: 2976 cell comparisons with other editions printing the same cell; 6 differences.
+- Overlapping printings: 3326 cell comparisons with other editions printing the same cell; 10 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
 | 1912 / live_animals | sgt1920 | 2940.90 | sgt1921 | 2910.90 |
 | 1912 / fruits_seeds | sgt1918 | 222848.11 | sgt1921 | 222848.41 |
+| 1912 / fruits_seeds | sgt1919 | 222848.11 | sgt1921 | 222848.41 |
 | 1912 / fruits_seeds | sgt1920 | 222848.11 | sgt1921 | 222848.41 |
+| 1917 / fibres | sgt1919 | 1295.95 | sgt1926 | 4948.81 |
+| 1917 / dyes_tannins | sgt1919 | 4948.81 | sgt1926 | 1295.95 |
+| 1918 / glass | sgt1919 | 16477.77 | sgt1927 | 16177.77 |
 | 1922 / metal_goods | sgt1926 | 853792.61 | sgt1931 | 853702.61 |
 | 1923 / live_animals | sgt1923 | 33773 | sgt1932 | 23773 |
 | 1926 / compositions | sgt1927 | 874101.69 | sgt1932 | 874101.60 |
@@ -103,6 +110,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (22 printings): sgt1918 f118, sgt1918 f118, sgt1920 f139, sgt1920 f139, sgt1921 f146, sgt1921 f146, sgt1922 f294, sgt1922 f295, sgt1923 f784, sgt1923 f785, sgt1924 f1288, sgt1924 f1289, sgt1925 f356, sgt1925 f357, sgt1926 f866, sgt1926 f867, sgt1927 f328, sgt1927 f329, sgt1931 f265, sgt1931 f265, sgt1932 f169, sgt1932 f169.
+- Read cell by cell on the page images (24 printings): sgt1918 f118, sgt1918 f118, sgt1919 f140, sgt1919 f140, sgt1920 f139, sgt1920 f139, sgt1921 f146, sgt1921 f146, sgt1922 f294, sgt1922 f295, sgt1923 f784, sgt1923 f785, sgt1924 f1288, sgt1924 f1289, sgt1925 f356, sgt1925 f357, sgt1926 f866, sgt1926 f867, sgt1927 f328, sgt1927 f329, sgt1931 f265, sgt1931 f265, sgt1932 f169, sgt1932 f169.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

@@ -2,13 +2,13 @@
 
 *General (bonded) warehouses: movement of goods at Tunis, Sousse and Sfax.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 314, f168, p. 315, f168, p. 316, f169; sgt1920 (`bc6p06xn9c2`): p. 384, f204, p. 385, f204, p. 386, f205; sgt1921 (`bc6p06x1hnq`): p. 398, f210, p. 399, f210, p. 400, f211; sgt1922 (`bpt6k9105649x`): p. 398, f422, p. 399, f423, p. 400, f424; sgt1923 (`bpt6k9105649x`): p. 410, f912, p. 411, f913, p. 412, f914; sgt1924 (`bpt6k9105649x`): p. 426, f1416, p. 427, f1417, p. 428, f1418; sgt1925 (`bpt6k9105650k`): p. 460, f484, p. 461, f485, p. 462, f486; sgt1926 (`bpt6k9105650k`): p. 430, f994, p. 431, f995, p. 432, f996; sgt1927 (`bpt6k91056510`): p. 428, f456, p. 429, f457, p. 430, f458; sgt1931 (`bc6p06z32h3`): p. 444, f350, p. 446, f351, p. 448, f352; sgt1932 (`bc6p06xpg03`): p. 434, f231, p. 436, f232, p. 438, f233.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 314, f168, p. 315, f168, p. 316, f169; sgt1919 (`bc6p06x1hp2`): p. 356, f189, p. 357, f189, p. 358, f190; sgt1920 (`bc6p06xn9c2`): p. 384, f204, p. 385, f204, p. 386, f205; sgt1921 (`bc6p06x1hnq`): p. 398, f210, p. 399, f210, p. 400, f211; sgt1922 (`bpt6k9105649x`): p. 398, f422, p. 399, f423, p. 400, f424; sgt1923 (`bpt6k9105649x`): p. 410, f912, p. 411, f913, p. 412, f914; sgt1924 (`bpt6k9105649x`): p. 426, f1416, p. 427, f1417, p. 428, f1418; sgt1925 (`bpt6k9105650k`): p. 460, f484, p. 461, f485, p. 462, f486; sgt1926 (`bpt6k9105650k`): p. 430, f994, p. 431, f995, p. 432, f996; sgt1927 (`bpt6k91056510`): p. 428, f456, p. 429, f457, p. 430, f458; sgt1931 (`bc6p06z32h3`): p. 444, f350, p. 446, f351, p. 448, f352; sgt1932 (`bc6p06xpg03`): p. 434, f231, p. 436, f232, p. 438, f233.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 3968. Years: 1918, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1931, 1932.
+Rows: 4232. Years: 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1931, 1932.
 
 Units: quantities as printed (quintaux at Tunis and Sfax; the unit column at Sousse), values in francs; never converted. The TOTAL column (existing + entries) and the Tunis TOTAUX line are checks only, not stored. value_type: mixed.
 
@@ -42,7 +42,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 2636; passed: 2443; failed: 193.
+- Checks against printed totals and identities: 2882; passed: 2678; failed: 204.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -194,6 +194,17 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1931 p.448 (f352) warehouses coffee_tea: remaining.v = total - exits: cells give 966545, printed 966547 (difference 2)
   - sgt1931 p.448 (f352) warehouses almonds: remaining.q = total - exits: cells give 544.25, printed 535.25 (difference -9.00)
   - sgt1932 p.438 (f233) warehouses pulses: remaining.q = total - exits: cells give 53.74, printed 53.82 (difference 0.08)
+  - sfax general esparto_goods q: existing 1 Jan 1919 (sgt1919 f190) = remaining (sgt1918 f169): cells give 24, printed 0 (difference -24)
+  - sfax general esparto_goods v: existing 1 Jan 1919 (sgt1919 f190) = remaining (sgt1918 f169): cells give 216328, printed 216338 (difference 10)
+  - sfax general sponges q: existing 1 Jan 1919 (sgt1919 f190) = remaining (sgt1918 f169): cells give 6631, printed 66 (difference -6565)
+  - sousse general casks q: existing 1 Jan 1919 (sgt1919 f189) = remaining (sgt1918 f168): cells give 708, printed 700 (difference -8)
+  - sousse general wine q: existing 1 Jan 1919 (sgt1919 f189) = remaining (sgt1918 f168): cells give 60000, printed 600 (difference -59400)
+  - sfax general almonds q: existing 1 Jan 1920 (sgt1920 f205) = remaining (sgt1919 f190): cells give 1870, printed 0 (difference -1870)
+  - sfax general sponges q: existing 1 Jan 1920 (sgt1920 f205) = remaining (sgt1919 f190): cells give 4, printed 0 (difference -4)
+  - sousse general cereals q: existing 1 Jan 1920 (sgt1920 f204) = remaining (sgt1919 f189): cells give 17, printed 1700 (difference 1683)
+  - tunis general cereals v: existing 1 Jan 1920 (sgt1920 f204) = remaining (sgt1919 f189): cells give 15657714, printed 657714 (difference -15000000)
+  - tunis general food q: existing 1 Jan 1920 (sgt1920 f204) = remaining (sgt1919 f189): cells give 1301, printed 1011 (difference -290)
+  - tunis general food v: existing 1 Jan 1920 (sgt1920 f204) = remaining (sgt1919 f189): cells give 163210, printed 166210 (difference 3000)
   - sfax general pulses v: existing 1 Jan 1921 (sgt1921 f211) = remaining (sgt1920 f205): cells give 154600, printed 154000 (difference -600)
   - sousse general oils q: existing 1 Jan 1921 (sgt1921 f210) = remaining (sgt1920 f204): cells give 5171, printed 5471 (difference 300)
   - sousse general soap q: existing 1 Jan 1921 (sgt1921 f210) = remaining (sgt1920 f204): cells give 48518, printed 48548 (difference 30)
@@ -355,6 +366,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (44 printings): sgt1918 f168, sgt1918 f168, sgt1918 f168, sgt1918 f169, sgt1920 f204, sgt1920 f204, sgt1920 f204, sgt1920 f205, sgt1921 f210, sgt1921 f210, sgt1921 f210, sgt1921 f211, sgt1922 f422, sgt1922 f423, sgt1922 f423, sgt1922 f424, sgt1923 f912, sgt1923 f913, sgt1923 f913, sgt1923 f914, sgt1924 f1416, sgt1924 f1417, sgt1924 f1417, sgt1924 f1418, sgt1925 f484, sgt1925 f485, sgt1925 f485, sgt1925 f486, sgt1926 f994, sgt1926 f995, sgt1926 f995, sgt1926 f996, sgt1927 f456, sgt1927 f457, sgt1927 f457, sgt1927 f458, sgt1931 f350, sgt1931 f351, sgt1931 f351, sgt1931 f352, sgt1932 f231, sgt1932 f232, sgt1932 f232, sgt1932 f233.
+- Read cell by cell on the page images (48 printings): sgt1918 f168, sgt1918 f168, sgt1918 f168, sgt1918 f169, sgt1919 f189, sgt1919 f189, sgt1919 f189, sgt1919 f190, sgt1920 f204, sgt1920 f204, sgt1920 f204, sgt1920 f205, sgt1921 f210, sgt1921 f210, sgt1921 f210, sgt1921 f211, sgt1922 f422, sgt1922 f423, sgt1922 f423, sgt1922 f424, sgt1923 f912, sgt1923 f913, sgt1923 f913, sgt1923 f914, sgt1924 f1416, sgt1924 f1417, sgt1924 f1417, sgt1924 f1418, sgt1925 f484, sgt1925 f485, sgt1925 f485, sgt1925 f486, sgt1926 f994, sgt1926 f995, sgt1926 f995, sgt1926 f996, sgt1927 f456, sgt1927 f457, sgt1927 f457, sgt1927 f458, sgt1931 f350, sgt1931 f351, sgt1931 f351, sgt1931 f352, sgt1932 f231, sgt1932 f232, sgt1932 f232, sgt1932 f233.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

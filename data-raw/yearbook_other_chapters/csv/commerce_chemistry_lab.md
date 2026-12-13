@@ -2,13 +2,13 @@
 
 *Chemistry laboratory: analyses made, by nature of sample and service.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 319, f170; sgt1920 (`bc6p06xn9c2`): p. 389, f206; sgt1921 (`bc6p06x1hnq`): p. 403, f212; sgt1922 (`bpt6k9105649x`): p. 403, f427; sgt1923 (`bpt6k9105649x`): p. 415, f917; sgt1924 (`bpt6k9105649x`): p. 431, f1421; sgt1925 (`bpt6k9105650k`): p. 317, f341.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 319, f170; sgt1919 (`bc6p06x1hp2`): p. 361, f191; sgt1920 (`bc6p06xn9c2`): p. 389, f206; sgt1921 (`bc6p06x1hnq`): p. 403, f212; sgt1922 (`bpt6k9105649x`): p. 403, f427; sgt1923 (`bpt6k9105649x`): p. 415, f917; sgt1924 (`bpt6k9105649x`): p. 431, f1421; sgt1925 (`bpt6k9105650k`): p. 317, f341.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 2081. Years: 1918, 1920, 1921, 1922, 1923, 1924, 1925.
+Rows: 2409. Years: 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925.
 
 Unit: number of analyses. value_type: counts.
 
@@ -40,10 +40,12 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 360; passed: 337; failed: 23.
+- Checks against printed totals and identities: 411; passed: 386; failed: 25.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1919 p.361 (f191) chemistry oil_other: total = customs + fraud_good + fraud_suspect + excise + other_admin + studies + public + colonists: cells give 23, printed 13 (difference -10)
+  - sgt1919 p.361 (f191) chemistry Totaux: total = customs + fraud_good + fraud_suspect + excise + other_admin + studies + public + colonists: cells give 10999, printed 10989 (difference -10)
   - sgt1920 p.389 (f206) chemistry customs: lines vs Totaux: cells give 726, printed 686 (difference -40)
   - sgt1920 p.389 (f206) chemistry studies: lines vs Totaux: cells give 667, printed 567 (difference -100)
   - sgt1920 p.389 (f206) chemistry public: lines vs Totaux: cells give 1261, printed 1248 (difference -13)
@@ -79,6 +81,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (7 printings): sgt1918 f170, sgt1920 f206, sgt1921 f212, sgt1922 f427, sgt1923 f917, sgt1924 f1421, sgt1925 f341.
+- Read cell by cell on the page images (8 printings): sgt1918 f170, sgt1919 f191, sgt1920 f206, sgt1921 f212, sgt1922 f427, sgt1923 f917, sgt1924 f1421, sgt1925 f341.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

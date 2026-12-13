@@ -2,13 +2,13 @@
 
 *Weights and measures: first and periodic verification of instruments.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 317, f169, p. 318, f170; sgt1920 (`bc6p06xn9c2`): p. 387, f205, p. 388, f206; sgt1921 (`bc6p06x1hnq`): p. 401, f211, p. 402, f212; sgt1922 (`bpt6k9105649x`): p. 401, f425, p. 402, f426; sgt1923 (`bpt6k9105649x`): p. 413, f915, p. 414, f916; sgt1924 (`bpt6k9105649x`): p. 429, f1419, p. 430, f1420; sgt1925 (`bpt6k9105650k`): p. 463, f487, p. 464, f488; sgt1926 (`bpt6k9105650k`): p. 433, f997, p. 434, f998; sgt1927 (`bpt6k91056510`): p. 431, f459, p. 432, f460; sgt1931 (`bc6p06z32h3`): p. 449, f353, p. 450, f354; sgt1932 (`bc6p06xpg03`): p. 439, f233, p. 440, f234; sgt1933 (`bc6p06xpt1j`): p. 266, f146, p. 267, f146; sgt1934 (`bc6p06xk6pp`): p. 262, f144; sgt1935 (`bpt6k9105653t`): p. 262, f282, p. 263, f283; sgt1936 (`bpt6k91056547`): p. 151, f162; sgt1937 (`bc6p06xjj40`): p. 134, f70, p. 135, f70; sgt1938 (`bc6p06xkf8q`): p. 136, f71, p. 137, f71; sgt1939 (`bpt6k9105739w`): p. 134, f140, p. 135, f141.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 317, f169, p. 318, f170; sgt1919 (`bc6p06x1hp2`): p. 359, f190, p. 360, f191; sgt1920 (`bc6p06xn9c2`): p. 387, f205, p. 388, f206; sgt1921 (`bc6p06x1hnq`): p. 401, f211, p. 402, f212; sgt1922 (`bpt6k9105649x`): p. 401, f425, p. 402, f426; sgt1923 (`bpt6k9105649x`): p. 413, f915, p. 414, f916; sgt1924 (`bpt6k9105649x`): p. 429, f1419, p. 430, f1420; sgt1925 (`bpt6k9105650k`): p. 463, f487, p. 464, f488; sgt1926 (`bpt6k9105650k`): p. 433, f997, p. 434, f998; sgt1927 (`bpt6k91056510`): p. 431, f459, p. 432, f460; sgt1931 (`bc6p06z32h3`): p. 449, f353, p. 450, f354; sgt1932 (`bc6p06xpg03`): p. 439, f233, p. 440, f234; sgt1933 (`bc6p06xpt1j`): p. 266, f146, p. 267, f146; sgt1934 (`bc6p06xk6pp`): p. 262, f144; sgt1935 (`bpt6k9105653t`): p. 262, f282, p. 263, f283; sgt1936 (`bpt6k91056547`): p. 151, f162; sgt1937 (`bc6p06xjj40`): p. 134, f70, p. 135, f70; sgt1938 (`bc6p06xkf8q`): p. 136, f71, p. 137, f71; sgt1939 (`bpt6k9105739w`): p. 134, f140, p. 135, f141.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 1885. Years: 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
+Rows: 1961. Years: 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Units: counts as printed (see `unit`); fees and stamp duty in francs with centimes; never converted. value_type: mixed.
 
@@ -38,7 +38,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 572; passed: 548; failed: 24.
+- Checks against printed totals and identities: 603; passed: 579; failed: 24.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -67,7 +67,7 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1936 p.151 (f162) weights_b withdrawn: lines vs Totaux: cells give 7883, printed 7892 (difference 9)
   - sgt1936 p.152 (f163) weights_c 1936 subjects: c) = TOTAUX of a)/b) (sgt1936): cells give 67852, printed 57852 (difference -10000)
 
-- Overlapping printings: 1150 cell comparisons with other editions printing the same cell; 3 differences.
+- Overlapping printings: 1260 cell comparisons with other editions printing the same cell; 3 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
@@ -92,6 +92,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (54 printings): sgt1918 f169, sgt1918 f169, sgt1918 f170, sgt1920 f205, sgt1920 f205, sgt1920 f206, sgt1921 f211, sgt1921 f211, sgt1921 f212, sgt1922 f425, sgt1922 f425, sgt1922 f426, sgt1923 f915, sgt1923 f915, sgt1923 f916, sgt1924 f1419, sgt1924 f1419, sgt1924 f1420, sgt1925 f487, sgt1925 f487, sgt1925 f488, sgt1926 f997, sgt1926 f997, sgt1926 f998, sgt1927 f459, sgt1927 f459, sgt1927 f460, sgt1931 f353, sgt1931 f353, sgt1931 f354, sgt1932 f233, sgt1932 f233, sgt1932 f234, sgt1933 f146, sgt1933 f146, sgt1933 f146, sgt1934 f144, sgt1934 f144, sgt1934 f144, sgt1935 f282, sgt1935 f282, sgt1935 f283, sgt1936 f162, sgt1936 f162, sgt1936 f163, sgt1937 f70, sgt1937 f70, sgt1937 f70, sgt1938 f71, sgt1938 f71, sgt1938 f71, sgt1939 f140, sgt1939 f140, sgt1939 f141.
+- Read cell by cell on the page images (57 printings): sgt1918 f169, sgt1918 f169, sgt1918 f170, sgt1919 f190, sgt1919 f190, sgt1919 f191, sgt1920 f205, sgt1920 f205, sgt1920 f206, sgt1921 f211, sgt1921 f211, sgt1921 f212, sgt1922 f425, sgt1922 f425, sgt1922 f426, sgt1923 f915, sgt1923 f915, sgt1923 f916, sgt1924 f1419, sgt1924 f1419, sgt1924 f1420, sgt1925 f487, sgt1925 f487, sgt1925 f488, sgt1926 f997, sgt1926 f997, sgt1926 f998, sgt1927 f459, sgt1927 f459, sgt1927 f460, sgt1931 f353, sgt1931 f353, sgt1931 f354, sgt1932 f233, sgt1932 f233, sgt1932 f234, sgt1933 f146, sgt1933 f146, sgt1933 f146, sgt1934 f144, sgt1934 f144, sgt1934 f144, sgt1935 f282, sgt1935 f282, sgt1935 f283, sgt1936 f162, sgt1936 f162, sgt1936 f163, sgt1937 f70, sgt1937 f70, sgt1937 f70, sgt1938 f71, sgt1938 f71, sgt1938 f71, sgt1939 f140, sgt1939 f140, sgt1939 f141.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

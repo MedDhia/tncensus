@@ -2,13 +2,13 @@
 
 *Market prices (mercuriales): monthly minimum, maximum and average prices.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 306, f164, p. 307, f164, p. 309, f165, p. 313, f167; sgt1920 (`bc6p06xn9c2`): p. 378, f201, p. 379, f201, p. 380, f202, p. 381, f202, p. 382, f203, p. 383, f203; sgt1921 (`bc6p06x1hnq`): p. 392, f207, p. 393, f207, p. 394, f208, p. 395, f208, p. 396, f209, p. 397, f209; sgt1922 (`bpt6k9105649x`): p. 392, f416, p. 393, f417, p. 394, f418, p. 395, f419, p. 396, f420, p. 397, f421; sgt1923 (`bpt6k9105649x`): p. 404, f906, p. 405, f907, p. 406, f908, p. 407, f909, p. 408, f910, p. 409, f911; sgt1924 (`bpt6k9105649x`): p. 420, f1410, p. 421, f1411, p. 422, f1412, p. 423, f1413, p. 424, f1414, p. 425, f1415; sgt1925 (`bpt6k9105650k`): p. 454, f478, p. 455, f479, p. 456, f480, p. 457, f481, p. 458, f482, p. 459, f483; sgt1926 (`bpt6k9105650k`): p. 424, f988, p. 425, f989, p. 426, f990, p. 427, f991, p. 428, f992, p. 429, f993; sgt1927 (`bpt6k91056510`): p. 422, f450, p. 423, f451, p. 424, f452, p. 425, f453, p. 426, f454, p. 427, f455; sgt1931 (`bc6p06z32h3`): p. 438, f346, p. 439, f346, p. 440, f347, p. 441, f347, p. 442, f348, p. 443, f349; sgt1932 (`bc6p06xpg03`): p. 428, f228, p. 429, f228, p. 430, f229, p. 431, f229, p. 432, f230, p. 433, f230; sgt1933 (`bc6p06xpt1j`): p. 258, f142, p. 259, f142, p. 260, f143, p. 261, f143, p. 262, f144, p. 263, f144, p. 264, f145, p. 265, f145; sgt1934 (`bc6p06xk6pp`): p. 254, f140, p. 255, f140, p. 256, f141, p. 257, f141, p. 258, f142, p. 259, f142, p. 260, f143, p. 261, f143; sgt1935 (`bpt6k9105653t`): p. 254, f274, p. 255, f275, p. 256, f276, p. 257, f277, p. 258, f278, p. 259, f279, p. 260, f280, p. 261, f281; sgt1936 (`bpt6k91056547`): p. 144, f155, p. 145, f156, p. 146, f157, p. 147, f158, p. 148, f159, p. 149, f160, p. 150, f161; sgt1937 (`bc6p06xjj40`): p. 126, f66, p. 127, f66, p. 128, f67, p. 129, f67, p. 130, f68, p. 131, f68, p. 132, f69; sgt1938 (`bc6p06xkf8q`): p. 128, f67, p. 129, f67, p. 130, f68, p. 131, f68, p. 132, f69, p. 133, f69, p. 134, f70; sgt1939 (`bpt6k9105739w`): p. 126, f132, p. 127, f133, p. 128, f134, p. 129, f135, p. 130, f136, p. 131, f137, p. 132, f138.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 306, f164, p. 307, f164, p. 309, f165, p. 313, f167; sgt1919 (`bc6p06x1hp2`): p. 350, f186, p. 351, f186, p. 352, f187, p. 353, f187, p. 354, f188, p. 355, f188; sgt1920 (`bc6p06xn9c2`): p. 378, f201, p. 379, f201, p. 380, f202, p. 381, f202, p. 382, f203, p. 383, f203; sgt1921 (`bc6p06x1hnq`): p. 392, f207, p. 393, f207, p. 394, f208, p. 395, f208, p. 396, f209, p. 397, f209; sgt1922 (`bpt6k9105649x`): p. 392, f416, p. 393, f417, p. 394, f418, p. 395, f419, p. 396, f420, p. 397, f421; sgt1923 (`bpt6k9105649x`): p. 404, f906, p. 405, f907, p. 406, f908, p. 407, f909, p. 408, f910, p. 409, f911; sgt1924 (`bpt6k9105649x`): p. 420, f1410, p. 421, f1411, p. 422, f1412, p. 423, f1413, p. 424, f1414, p. 425, f1415; sgt1925 (`bpt6k9105650k`): p. 454, f478, p. 455, f479, p. 456, f480, p. 457, f481, p. 458, f482, p. 459, f483; sgt1926 (`bpt6k9105650k`): p. 424, f988, p. 425, f989, p. 426, f990, p. 427, f991, p. 428, f992, p. 429, f993; sgt1927 (`bpt6k91056510`): p. 422, f450, p. 423, f451, p. 424, f452, p. 425, f453, p. 426, f454, p. 427, f455; sgt1931 (`bc6p06z32h3`): p. 438, f346, p. 439, f346, p. 440, f347, p. 441, f347, p. 442, f348, p. 443, f349; sgt1932 (`bc6p06xpg03`): p. 428, f228, p. 429, f228, p. 430, f229, p. 431, f229, p. 432, f230, p. 433, f230; sgt1933 (`bc6p06xpt1j`): p. 258, f142, p. 259, f142, p. 260, f143, p. 261, f143, p. 262, f144, p. 263, f144, p. 264, f145, p. 265, f145; sgt1934 (`bc6p06xk6pp`): p. 254, f140, p. 255, f140, p. 256, f141, p. 257, f141, p. 258, f142, p. 259, f142, p. 260, f143, p. 261, f143; sgt1935 (`bpt6k9105653t`): p. 254, f274, p. 255, f275, p. 256, f276, p. 257, f277, p. 258, f278, p. 259, f279, p. 260, f280, p. 261, f281; sgt1936 (`bpt6k91056547`): p. 144, f155, p. 145, f156, p. 146, f157, p. 147, f158, p. 148, f159, p. 149, f160, p. 150, f161; sgt1937 (`bc6p06xjj40`): p. 126, f66, p. 127, f66, p. 128, f67, p. 129, f67, p. 130, f68, p. 131, f68, p. 132, f69; sgt1938 (`bc6p06xkf8q`): p. 128, f67, p. 129, f67, p. 130, f68, p. 131, f68, p. 132, f69, p. 133, f69, p. 134, f70; sgt1939 (`bpt6k9105739w`): p. 126, f132, p. 127, f133, p. 128, f134, p. 129, f135, p. 130, f136, p. 131, f137, p. 132, f138.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 16272. Years: 1918, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
+Rows: 17570. Years: 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Unit: francs (with centimes) per unit as printed (see `unit`). value_type: francs.
 
@@ -49,11 +49,12 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 4811; passed: 4775; failed: 36.
+- Checks against printed totals and identities: 5166; passed: 5129; failed: 37.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
   - sgt1918 f167 tunis red_wine_deg month 1: minimum <= average <= maximum: printed 3.44, 3.75, 3.71
+  - sgt1919 f188 sfax oil_first_press month 10: minimum <= average <= maximum: printed 453.00, 544.50, 456.00
   - sgt1920 f202 tunis broad_beans month 3: minimum <= average <= maximum: printed 74.50, 77.25, 50.00
   - sgt1921 f209 sfax oil_second_press month 4: minimum <= average <= maximum: printed 331.00, 286.00, 341.00
   - sgt1921 f208 tunis eggs month 6: minimum <= average <= maximum: printed 27.00, 23.00, 37.00
@@ -92,11 +93,62 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
-- Flagged cells: illegible: 18, not_applicable: 1287, total_mismatch: 4.
+- Flagged cells: illegible: 18, not_applicable: 1338, total_mismatch: 4.
 
   - sgt1918 p.306 1918 12 / tunis / beef_live / minimum / francs_per_kilogram = NA (not_applicable)
   - sgt1918 p.306 1918 12 / tunis / beef_live / maximum / francs_per_kilogram = NA (not_applicable)
   - sgt1918 p.306 1918 12 / tunis / beef_live / average / francs_per_kilogram = NA (not_applicable)
+  - sgt1919 p.353 1919 1 / tunis / greasy_wool / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.353 1919 1 / tunis / greasy_wool / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.353 1919 1 / tunis / greasy_wool / average / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.353 1919 2 / tunis / greasy_wool / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.353 1919 2 / tunis / greasy_wool / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.353 1919 2 / tunis / greasy_wool / average / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.353 1919 9 / tunis / greasy_wool / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.353 1919 9 / tunis / greasy_wool / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.353 1919 9 / tunis / greasy_wool / average / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.353 1919 8 / tunis / daris / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.353 1919 8 / tunis / daris / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.353 1919 8 / tunis / daris / average / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.353 1919 1 / tunis / linseed / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.353 1919 1 / tunis / linseed / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.353 1919 1 / tunis / linseed / average / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.353 1919 2 / tunis / linseed / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.353 1919 2 / tunis / linseed / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.353 1919 2 / tunis / linseed / average / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.353 1919 3 / tunis / linseed / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.353 1919 3 / tunis / linseed / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.353 1919 3 / tunis / linseed / average / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 6 / sousse / olive_oil_second_pressing / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 6 / sousse / olive_oil_second_pressing / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 6 / sousse / olive_oil_second_pressing / average / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 1 / sousse / olive_oil_masri_lampante / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 1 / sousse / olive_oil_masri_lampante / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 1 / sousse / olive_oil_masri_lampante / average / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 2 / sousse / olive_oil_masri_lampante / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 2 / sousse / olive_oil_masri_lampante / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 2 / sousse / olive_oil_masri_lampante / average / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 3 / sousse / olive_oil_masri_lampante / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 3 / sousse / olive_oil_masri_lampante / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 3 / sousse / olive_oil_masri_lampante / average / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 4 / sousse / olive_oil_masri_lampante / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 4 / sousse / olive_oil_masri_lampante / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 4 / sousse / olive_oil_masri_lampante / average / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 5 / sousse / olive_oil_masri_lampante / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 5 / sousse / olive_oil_masri_lampante / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 5 / sousse / olive_oil_masri_lampante / average / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 6 / sousse / olive_oil_masri_lampante / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 6 / sousse / olive_oil_masri_lampante / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 6 / sousse / olive_oil_masri_lampante / average / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 1 / sousse / pomace_oil / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 1 / sousse / pomace_oil / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.354 1919 1 / sousse / pomace_oil / average / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.355 1919 9 / sfax / pomace_oil / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.355 1919 9 / sfax / pomace_oil / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.355 1919 9 / sfax / pomace_oil / average / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.355 1919 10 / sfax / pomace_oil / minimum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.355 1919 10 / sfax / pomace_oil / maximum / francs_per_quintal = NA (not_applicable)
+  - sgt1919 p.355 1919 10 / sfax / pomace_oil / average / francs_per_quintal = NA (not_applicable)
   - sgt1920 p.380 1920 10 / tunis / barley / minimum / francs_per_quintal = NA (not_applicable)
   - sgt1920 p.380 1920 10 / tunis / barley / maximum / francs_per_quintal = NA (not_applicable)
   - sgt1920 p.380 1920 10 / tunis / barley / average / francs_per_quintal = NA (not_applicable)
@@ -1406,6 +1458,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (187 printings): sgt1918 f164, sgt1918 f164, sgt1918 f165, sgt1918 f165, sgt1918 f167, sgt1920 f201, sgt1920 f201, sgt1920 f201, sgt1920 f201, sgt1920 f202, sgt1920 f202, sgt1920 f202, sgt1920 f202, sgt1920 f203, sgt1920 f203, sgt1920 f203, sgt1920 f203, sgt1921 f207, sgt1921 f207, sgt1921 f207, sgt1921 f207, sgt1921 f208, sgt1921 f208, sgt1921 f208, sgt1921 f208, sgt1921 f209, sgt1921 f209, sgt1921 f209, sgt1921 f209, sgt1922 f416, sgt1922 f417, sgt1922 f416, sgt1922 f417, sgt1922 f418, sgt1922 f419, sgt1922 f418, sgt1922 f419, sgt1922 f420, sgt1922 f420, sgt1922 f421, sgt1922 f421, sgt1923 f906, sgt1923 f907, sgt1923 f906, sgt1923 f907, sgt1923 f908, sgt1923 f909, sgt1923 f908, sgt1923 f909, sgt1923 f910, sgt1923 f910, sgt1923 f911, sgt1923 f911, sgt1924 f1410, sgt1924 f1411, sgt1924 f1410, sgt1924 f1411, sgt1924 f1412, sgt1924 f1413, sgt1924 f1412, sgt1924 f1413, sgt1924 f1414, sgt1924 f1414, sgt1924 f1415, sgt1924 f1415, sgt1925 f478, sgt1925 f479, sgt1925 f478, sgt1925 f479, sgt1925 f480, sgt1925 f481, sgt1925 f480, sgt1925 f481, sgt1925 f482, sgt1925 f482, sgt1925 f483, sgt1925 f483, sgt1926 f988, sgt1926 f989, sgt1926 f988, sgt1926 f989, sgt1926 f990, sgt1926 f991, sgt1926 f990, sgt1926 f991, sgt1926 f992, sgt1926 f992, sgt1926 f993, sgt1926 f993, sgt1927 f450, sgt1927 f451, sgt1927 f450, sgt1927 f451, sgt1927 f452, sgt1927 f453, sgt1927 f452, sgt1927 f453, sgt1927 f454, sgt1927 f454, sgt1927 f455, sgt1927 f455, sgt1931 f346, sgt1931 f346, sgt1931 f346, sgt1931 f346, sgt1931 f347, sgt1931 f347, sgt1931 f347, sgt1931 f347, sgt1931 f348, sgt1931 f348, sgt1931 f349, sgt1931 f349, sgt1932 f228, sgt1932 f228, sgt1932 f228, sgt1932 f228, sgt1932 f229, sgt1932 f229, sgt1932 f229, sgt1932 f229, sgt1932 f230, sgt1932 f230, sgt1932 f230, sgt1932 f230, sgt1933 f142, sgt1933 f142, sgt1933 f143, sgt1933 f143, sgt1933 f144, sgt1933 f144, sgt1933 f145, sgt1933 f145, sgt1933 f145, sgt1933 f145, sgt1934 f140, sgt1934 f140, sgt1934 f141, sgt1934 f141, sgt1934 f142, sgt1934 f142, sgt1934 f143, sgt1934 f143, sgt1934 f143, sgt1934 f143, sgt1935 f274, sgt1935 f275, sgt1935 f276, sgt1935 f277, sgt1935 f278, sgt1935 f279, sgt1935 f280, sgt1935 f280, sgt1935 f281, sgt1935 f281, sgt1936 f155, sgt1936 f156, sgt1936 f157, sgt1936 f158, sgt1936 f159, sgt1936 f160, sgt1936 f161, sgt1936 f161, sgt1937 f66, sgt1937 f66, sgt1937 f67, sgt1937 f67, sgt1937 f68, sgt1937 f68, sgt1937 f69, sgt1937 f69, sgt1938 f67, sgt1938 f67, sgt1938 f68, sgt1938 f68, sgt1938 f69, sgt1938 f69, sgt1938 f70, sgt1938 f70, sgt1939 f132, sgt1939 f133, sgt1939 f134, sgt1939 f135, sgt1939 f136, sgt1939 f137, sgt1939 f138, sgt1939 f138.
+- Read cell by cell on the page images (199 printings): sgt1918 f164, sgt1918 f164, sgt1918 f165, sgt1918 f165, sgt1918 f167, sgt1919 f186, sgt1919 f186, sgt1919 f186, sgt1919 f186, sgt1919 f187, sgt1919 f187, sgt1919 f187, sgt1919 f187, sgt1919 f188, sgt1919 f188, sgt1919 f188, sgt1919 f188, sgt1920 f201, sgt1920 f201, sgt1920 f201, sgt1920 f201, sgt1920 f202, sgt1920 f202, sgt1920 f202, sgt1920 f202, sgt1920 f203, sgt1920 f203, sgt1920 f203, sgt1920 f203, sgt1921 f207, sgt1921 f207, sgt1921 f207, sgt1921 f207, sgt1921 f208, sgt1921 f208, sgt1921 f208, sgt1921 f208, sgt1921 f209, sgt1921 f209, sgt1921 f209, sgt1921 f209, sgt1922 f416, sgt1922 f417, sgt1922 f416, sgt1922 f417, sgt1922 f418, sgt1922 f419, sgt1922 f418, sgt1922 f419, sgt1922 f420, sgt1922 f420, sgt1922 f421, sgt1922 f421, sgt1923 f906, sgt1923 f907, sgt1923 f906, sgt1923 f907, sgt1923 f908, sgt1923 f909, sgt1923 f908, sgt1923 f909, sgt1923 f910, sgt1923 f910, sgt1923 f911, sgt1923 f911, sgt1924 f1410, sgt1924 f1411, sgt1924 f1410, sgt1924 f1411, sgt1924 f1412, sgt1924 f1413, sgt1924 f1412, sgt1924 f1413, sgt1924 f1414, sgt1924 f1414, sgt1924 f1415, sgt1924 f1415, sgt1925 f478, sgt1925 f479, sgt1925 f478, sgt1925 f479, sgt1925 f480, sgt1925 f481, sgt1925 f480, sgt1925 f481, sgt1925 f482, sgt1925 f482, sgt1925 f483, sgt1925 f483, sgt1926 f988, sgt1926 f989, sgt1926 f988, sgt1926 f989, sgt1926 f990, sgt1926 f991, sgt1926 f990, sgt1926 f991, sgt1926 f992, sgt1926 f992, sgt1926 f993, sgt1926 f993, sgt1927 f450, sgt1927 f451, sgt1927 f450, sgt1927 f451, sgt1927 f452, sgt1927 f453, sgt1927 f452, sgt1927 f453, sgt1927 f454, sgt1927 f454, sgt1927 f455, sgt1927 f455, sgt1931 f346, sgt1931 f346, sgt1931 f346, sgt1931 f346, sgt1931 f347, sgt1931 f347, sgt1931 f347, sgt1931 f347, sgt1931 f348, sgt1931 f348, sgt1931 f349, sgt1931 f349, sgt1932 f228, sgt1932 f228, sgt1932 f228, sgt1932 f228, sgt1932 f229, sgt1932 f229, sgt1932 f229, sgt1932 f229, sgt1932 f230, sgt1932 f230, sgt1932 f230, sgt1932 f230, sgt1933 f142, sgt1933 f142, sgt1933 f143, sgt1933 f143, sgt1933 f144, sgt1933 f144, sgt1933 f145, sgt1933 f145, sgt1933 f145, sgt1933 f145, sgt1934 f140, sgt1934 f140, sgt1934 f141, sgt1934 f141, sgt1934 f142, sgt1934 f142, sgt1934 f143, sgt1934 f143, sgt1934 f143, sgt1934 f143, sgt1935 f274, sgt1935 f275, sgt1935 f276, sgt1935 f277, sgt1935 f278, sgt1935 f279, sgt1935 f280, sgt1935 f280, sgt1935 f281, sgt1935 f281, sgt1936 f155, sgt1936 f156, sgt1936 f157, sgt1936 f158, sgt1936 f159, sgt1936 f160, sgt1936 f161, sgt1936 f161, sgt1937 f66, sgt1937 f66, sgt1937 f67, sgt1937 f67, sgt1937 f68, sgt1937 f68, sgt1937 f69, sgt1937 f69, sgt1938 f67, sgt1938 f67, sgt1938 f68, sgt1938 f68, sgt1938 f69, sgt1938 f69, sgt1938 f70, sgt1938 f70, sgt1939 f132, sgt1939 f133, sgt1939 f134, sgt1939 f135, sgt1939 f136, sgt1939 f137, sgt1939 f138, sgt1939 f138.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

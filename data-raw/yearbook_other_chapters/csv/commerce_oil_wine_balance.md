@@ -2,13 +2,13 @@
 
 *Olive oil and wine: imports and exports by commercial campaign, available stocks and average consumption.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 302, f162, p. 303, f162, p. 304, f163, p. 305, f163; sgt1920 (`bc6p06xn9c2`): p. 374, f199, p. 375, f199, p. 376, f200, p. 377, f200; sgt1921 (`bc6p06x1hnq`): p. 388, f205, p. 389, f205, p. 390, f206, p. 391, f206; sgt1922 (`bpt6k9105649x`): p. 388, f412, p. 389, f413, p. 390, f414, p. 391, f415; sgt1923 (`bpt6k9105649x`): p. 400, f902, p. 401, f903, p. 402, f904, p. 403, f905; sgt1924 (`bpt6k9105649x`): p. 416, f1406, p. 417, f1407, p. 418, f1408, p. 419, f1409; sgt1925 (`bpt6k9105650k`): p. 450, f474, p. 451, f475, p. 452, f476, p. 453, f477; sgt1926 (`bpt6k9105650k`): p. 420, f984, p. 421, f985, p. 422, f986, p. 423, f987; sgt1927 (`bpt6k91056510`): p. 418, f446, p. 419, f447, p. 420, f448, p. 421, f449; sgt1931 (`bc6p06z32h3`): p. 434, f344, p. 435, f344, p. 436, f345, p. 437, f345; sgt1932 (`bc6p06xpg03`): p. 424, f226, p. 425, f226, p. 426, f227, p. 427, f227.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 302, f162, p. 303, f162, p. 304, f163, p. 305, f163; sgt1919 (`bc6p06x1hp2`): p. 346, f184, p. 347, f184, p. 348, f185, p. 349, f185; sgt1920 (`bc6p06xn9c2`): p. 374, f199, p. 375, f199, p. 376, f200, p. 377, f200; sgt1921 (`bc6p06x1hnq`): p. 388, f205, p. 389, f205, p. 390, f206, p. 391, f206; sgt1922 (`bpt6k9105649x`): p. 388, f412, p. 389, f413, p. 390, f414, p. 391, f415; sgt1923 (`bpt6k9105649x`): p. 400, f902, p. 401, f903, p. 402, f904, p. 403, f905; sgt1924 (`bpt6k9105649x`): p. 416, f1406, p. 417, f1407, p. 418, f1408, p. 419, f1409; sgt1925 (`bpt6k9105650k`): p. 450, f474, p. 451, f475, p. 452, f476, p. 453, f477; sgt1926 (`bpt6k9105650k`): p. 420, f984, p. 421, f985, p. 422, f986, p. 423, f987; sgt1927 (`bpt6k91056510`): p. 418, f446, p. 419, f447, p. 420, f448, p. 421, f449; sgt1931 (`bc6p06z32h3`): p. 434, f344, p. 435, f344, p. 436, f345, p. 437, f345; sgt1932 (`bc6p06xpg03`): p. 424, f226, p. 425, f226, p. 426, f227, p. 427, f227.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 332. Years: 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931.
+Rows: 336. Years: 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931.
 
 Units as printed (see `unit`); value_type: count (quantity).
 
@@ -45,7 +45,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 878; passed: 854; failed: 24.
+- Checks against printed totals and identities: 958; passed: 934; failed: 24.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -74,11 +74,12 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1931 olive_oil: average consumption 1921-1930 = mean of the b) remaining column, in kilograms: cells give 13890000, printed 15860000 (difference 1970000)
   - sgt1932 wine: average consumption 1922-1931 = mean of the b) remaining column, in hectolitres: cells give 376500, printed 576500 (difference 200000)
 
-- Overlapping printings: 1031 cell comparisons with other editions printing the same cell; 2 differences.
+- Overlapping printings: 1151 cell comparisons with other editions printing the same cell; 3 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
 | oil_wine_stocks / wine / 1916 / remaining | sgt1918 | 238 | sgt1927 | 288 |
+| oil_wine_stocks / wine / 1916 / remaining | sgt1919 | 238 | sgt1927 | 288 |
 | oil_wine_stocks / wine / 1916 / remaining | sgt1920 | 238 | sgt1927 | 288 |
 
 - Flagged cells: row_realigned: 15.
@@ -101,6 +102,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (110 printings): sgt1918 f162, sgt1918 f162, sgt1918 f162, sgt1918 f162, sgt1918 f162, sgt1918 f163, sgt1918 f163, sgt1918 f163, sgt1918 f163, sgt1918 f163, sgt1920 f199, sgt1920 f199, sgt1920 f199, sgt1920 f199, sgt1920 f199, sgt1920 f200, sgt1920 f200, sgt1920 f200, sgt1920 f200, sgt1920 f200, sgt1921 f205, sgt1921 f205, sgt1921 f205, sgt1921 f205, sgt1921 f205, sgt1921 f206, sgt1921 f206, sgt1921 f206, sgt1921 f206, sgt1921 f206, sgt1922 f412, sgt1922 f413, sgt1922 f412, sgt1922 f413, sgt1922 f413, sgt1922 f414, sgt1922 f415, sgt1922 f414, sgt1922 f415, sgt1922 f415, sgt1923 f902, sgt1923 f903, sgt1923 f902, sgt1923 f903, sgt1923 f903, sgt1923 f904, sgt1923 f905, sgt1923 f904, sgt1923 f905, sgt1923 f905, sgt1924 f1406, sgt1924 f1407, sgt1924 f1406, sgt1924 f1407, sgt1924 f1407, sgt1924 f1408, sgt1924 f1409, sgt1924 f1408, sgt1924 f1409, sgt1924 f1409, sgt1925 f474, sgt1925 f475, sgt1925 f474, sgt1925 f475, sgt1925 f475, sgt1925 f476, sgt1925 f477, sgt1925 f476, sgt1925 f477, sgt1925 f477, sgt1926 f984, sgt1926 f985, sgt1926 f984, sgt1926 f985, sgt1926 f985, sgt1926 f986, sgt1926 f987, sgt1926 f986, sgt1926 f987, sgt1926 f987, sgt1927 f446, sgt1927 f447, sgt1927 f446, sgt1927 f447, sgt1927 f447, sgt1927 f448, sgt1927 f449, sgt1927 f448, sgt1927 f449, sgt1927 f449, sgt1931 f344, sgt1931 f344, sgt1931 f344, sgt1931 f344, sgt1931 f344, sgt1931 f345, sgt1931 f345, sgt1931 f345, sgt1931 f345, sgt1931 f345, sgt1932 f226, sgt1932 f226, sgt1932 f226, sgt1932 f226, sgt1932 f226, sgt1932 f227, sgt1932 f227, sgt1932 f227, sgt1932 f227, sgt1932 f227.
+- Read cell by cell on the page images (120 printings): sgt1918 f162, sgt1918 f162, sgt1918 f162, sgt1918 f162, sgt1918 f162, sgt1918 f163, sgt1918 f163, sgt1918 f163, sgt1918 f163, sgt1918 f163, sgt1919 f184, sgt1919 f184, sgt1919 f184, sgt1919 f184, sgt1919 f184, sgt1919 f185, sgt1919 f185, sgt1919 f185, sgt1919 f185, sgt1919 f185, sgt1920 f199, sgt1920 f199, sgt1920 f199, sgt1920 f199, sgt1920 f199, sgt1920 f200, sgt1920 f200, sgt1920 f200, sgt1920 f200, sgt1920 f200, sgt1921 f205, sgt1921 f205, sgt1921 f205, sgt1921 f205, sgt1921 f205, sgt1921 f206, sgt1921 f206, sgt1921 f206, sgt1921 f206, sgt1921 f206, sgt1922 f412, sgt1922 f413, sgt1922 f412, sgt1922 f413, sgt1922 f413, sgt1922 f414, sgt1922 f415, sgt1922 f414, sgt1922 f415, sgt1922 f415, sgt1923 f902, sgt1923 f903, sgt1923 f902, sgt1923 f903, sgt1923 f903, sgt1923 f904, sgt1923 f905, sgt1923 f904, sgt1923 f905, sgt1923 f905, sgt1924 f1406, sgt1924 f1407, sgt1924 f1406, sgt1924 f1407, sgt1924 f1407, sgt1924 f1408, sgt1924 f1409, sgt1924 f1408, sgt1924 f1409, sgt1924 f1409, sgt1925 f474, sgt1925 f475, sgt1925 f474, sgt1925 f475, sgt1925 f475, sgt1925 f476, sgt1925 f477, sgt1925 f476, sgt1925 f477, sgt1925 f477, sgt1926 f984, sgt1926 f985, sgt1926 f984, sgt1926 f985, sgt1926 f985, sgt1926 f986, sgt1926 f987, sgt1926 f986, sgt1926 f987, sgt1926 f987, sgt1927 f446, sgt1927 f447, sgt1927 f446, sgt1927 f447, sgt1927 f447, sgt1927 f448, sgt1927 f449, sgt1927 f448, sgt1927 f449, sgt1927 f449, sgt1931 f344, sgt1931 f344, sgt1931 f344, sgt1931 f344, sgt1931 f344, sgt1931 f345, sgt1931 f345, sgt1931 f345, sgt1931 f345, sgt1931 f345, sgt1932 f226, sgt1932 f226, sgt1932 f226, sgt1932 f226, sgt1932 f226, sgt1932 f227, sgt1932 f227, sgt1932 f227, sgt1932 f227, sgt1932 f227.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

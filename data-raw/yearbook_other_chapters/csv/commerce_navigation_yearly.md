@@ -2,9 +2,9 @@
 
 *Navigation: shipping on the coast, goods and passengers, by year.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1931, sgt1932, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1931, sgt1932, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 324, f173; sgt1920 (`bc6p06xn9c2`): p. 394, f209; sgt1921 (`bc6p06x1hnq`): p. 408, f215; sgt1922 (`bpt6k9105649x`): p. 408, f432; sgt1923 (`bpt6k9105649x`): p. 420, f922; sgt1924 (`bpt6k9105649x`): p. 436, f1426; sgt1925 (`bpt6k9105650k`): p. 470, f494; sgt1926 (`bpt6k9105650k`): p. 440, f1004; sgt1927 (`bpt6k91056510`): p. 438, f466; sgt1928 (`bpt6k91056510`): p. 442, f994; sgt1929 (`bpt6k9105652d`): p. 444, f472; sgt1931 (`bc6p06z32h3`): p. 454, f357; sgt1932 (`bc6p06xpg03`): p. 444, f236; sgt1934 (`bc6p06xk6pp`): p. 266, f146; sgt1935 (`bpt6k9105653t`): p. 266, f286; sgt1936 (`bpt6k91056547`): p. 156, f167; sgt1937 (`bc6p06xjj40`): p. 141, f73; sgt1938 (`bc6p06xkf8q`): p. 143, f74; sgt1939 (`bpt6k9105739w`): p. 141, f147.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 324, f173; sgt1919 (`bc6p06x1hp2`): p. 366, f194; sgt1920 (`bc6p06xn9c2`): p. 394, f209; sgt1921 (`bc6p06x1hnq`): p. 408, f215; sgt1922 (`bpt6k9105649x`): p. 408, f432; sgt1923 (`bpt6k9105649x`): p. 420, f922; sgt1924 (`bpt6k9105649x`): p. 436, f1426; sgt1925 (`bpt6k9105650k`): p. 470, f494; sgt1926 (`bpt6k9105650k`): p. 440, f1004; sgt1927 (`bpt6k91056510`): p. 438, f466; sgt1928 (`bpt6k91056510`): p. 442, f994; sgt1929 (`bpt6k9105652d`): p. 444, f472; sgt1931 (`bc6p06z32h3`): p. 454, f357; sgt1932 (`bc6p06xpg03`): p. 444, f236; sgt1934 (`bc6p06xk6pp`): p. 266, f146; sgt1935 (`bpt6k9105653t`): p. 266, f286; sgt1936 (`bpt6k91056547`): p. 156, f167; sgt1937 (`bc6p06xjj40`): p. 141, f73; sgt1938 (`bc6p06xkf8q`): p. 143, f74; sgt1939 (`bpt6k9105739w`): p. 141, f147.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
@@ -38,7 +38,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 125; passed: 120; failed: 5.
+- Checks against printed totals and identities: 131; passed: 126; failed: 5.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -48,12 +48,13 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1934 p.266 (f146) nav_yearly 1934 S.passengers = TOTAUX of a) par port: cells give 69759, printed 14608 (difference -55151)
   - sgt1936 p.156 (f167) nav_yearly 1936 S.goods = TOTAUX of a) par port: cells give 305195, printed 3053195 (difference 2748000)
 
-- Overlapping printings: 822 cell comparisons with other editions printing the same cell; 15 differences.
+- Overlapping printings: 882 cell comparisons with other editions printing the same cell; 16 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
 | 1911 / entries / goods | sgt1918 | 641857 | sgt1920 | 941857 |
 | 1918 / exits / passengers | sgt1918 | 38502 | sgt1927 | 38503 |
+| 1918 / exits / passengers | sgt1919 | 38502 | sgt1927 | 38503 |
 | 1918 / exits / passengers | sgt1920 | 38502 | sgt1927 | 38503 |
 | 1920 / exits / ships | sgt1920 | 8833 | sgt1929 | 8333 |
 | 1920 / exits / goods | sgt1920 | 2260849 | sgt1929 | 2260819 |
@@ -74,6 +75,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (21 printings): sgt1918 f173, sgt1920 f209, sgt1921 f215, sgt1922 f432, sgt1923 f922, sgt1924 f1426, sgt1925 f494, sgt1926 f1004, sgt1927 f466, sgt1928 f994, sgt1929 f472, sgt1930 f1008, sgt1931 f357, sgt1932 f236, sgt1933 f148, sgt1934 f146, sgt1935 f286, sgt1936 f167, sgt1937 f73, sgt1938 f74, sgt1939 f147.
+- Read cell by cell on the page images (22 printings): sgt1918 f173, sgt1919 f194, sgt1920 f209, sgt1921 f215, sgt1922 f432, sgt1923 f922, sgt1924 f1426, sgt1925 f494, sgt1926 f1004, sgt1927 f466, sgt1928 f994, sgt1929 f472, sgt1930 f1008, sgt1931 f357, sgt1932 f236, sgt1933 f148, sgt1934 f146, sgt1935 f286, sgt1936 f167, sgt1937 f73, sgt1938 f74, sgt1939 f147.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.
