@@ -2,13 +2,13 @@
 
 *General information: imports and exports by category of products (value in francs).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 204, f113, p. 206, f114; sgt1919 (`bc6p06x1hp2`): p. 230, f126, p. 232, f127; sgt1920 (`bc6p06xn9c2`): p. 244, f134, p. 246, f135; sgt1921 (`bc6p06x1hnq`): p. 260, f141, p. 262, f142; sgt1922 (`bpt6k9105649x`): p. 260, f284, p. 262, f286; sgt1923 (`bpt6k9105649x`): p. 272, f774, p. 274, f776; sgt1924 (`bpt6k9105649x`): p. 288, f1278, p. 290, f1280; sgt1925 (`bpt6k9105650k`): p. 322, f346, p. 324, f348; sgt1926 (`bpt6k9105650k`): p. 292, f856, p. 294, f858; sgt1927 (`bpt6k91056510`): p. 290, f318, p. 292, f320; sgt1928 (`bpt6k91056510`): p. 294, f846, p. 296, f848; sgt1929 (`bpt6k9105652d`): p. 296, f324, p. 298, f326; sgt1930 (`bpt6k9105652d`): p. 302, f860, p. 304, f862; sgt1931 (`bc6p06z32h3`): p. 306, f260, p. 308, f261; sgt1932 (`bc6p06xpg03`): p. 300, f164, p. 302, f165; sgt1933 (`bc6p06xpt1j`): p. 172, f99, p. 174, f100; sgt1934 (`bc6p06xk6pp`): p. 168, f97, p. 170, f98; sgt1935 (`bpt6k9105653t`): p. 168, f188, p. 169, f189, p. 170, f190, p. 171, f191.
+Pages and views of the stored values: sgt1917 (`bc6p06xm9zn`): p. 190, f106, p. 192, f107; sgt1918 (`bc6p06xkhhr`): p. 204, f113, p. 206, f114; sgt1919 (`bc6p06x1hp2`): p. 230, f126, p. 232, f127; sgt1920 (`bc6p06xn9c2`): p. 244, f134, p. 246, f135; sgt1921 (`bc6p06x1hnq`): p. 260, f141, p. 262, f142; sgt1922 (`bpt6k9105649x`): p. 260, f284, p. 262, f286; sgt1923 (`bpt6k9105649x`): p. 272, f774, p. 274, f776; sgt1924 (`bpt6k9105649x`): p. 288, f1278, p. 290, f1280; sgt1925 (`bpt6k9105650k`): p. 322, f346, p. 324, f348; sgt1926 (`bpt6k9105650k`): p. 292, f856, p. 294, f858; sgt1927 (`bpt6k91056510`): p. 290, f318, p. 292, f320; sgt1928 (`bpt6k91056510`): p. 294, f846, p. 296, f848; sgt1929 (`bpt6k9105652d`): p. 296, f324, p. 298, f326; sgt1930 (`bpt6k9105652d`): p. 302, f860, p. 304, f862; sgt1931 (`bc6p06z32h3`): p. 306, f260, p. 308, f261; sgt1932 (`bc6p06xpg03`): p. 300, f164, p. 302, f165; sgt1933 (`bc6p06xpt1j`): p. 172, f99, p. 174, f100; sgt1934 (`bc6p06xk6pp`): p. 168, f97, p. 170, f98; sgt1935 (`bpt6k9105653t`): p. 168, f188, p. 169, f189, p. 170, f190, p. 171, f191.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 1728. Years: 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935.
+Rows: 1792. Years: 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935.
 
 Unit: francs (current values). value_type: francs.
 
@@ -52,10 +52,22 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 1744; passed: 1484; failed: 260.
+- Checks against printed totals and identities: 1955; passed: 1683; failed: 272.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1914 p.198 (f171) by_category 1914: categories of class animal, import = b) class line: cells give 7199562, printed 7432618 (difference 233056)
+  - sgt1914 p.198 (f171) by_category 1914: categories of class manufactures, import = b) class line: cells give 53452475, printed 53720890 (difference 268415)
+  - sgt1914 p.198 (f171) by_category 1914: sum of categories, export = TOTAUX export: cells give 106623111, printed 106623141 (difference 30)
+  - sgt1914 p.198 (f171) by_category 1914: categories of class vegetal, export = b) class line: cells give 32500263, printed 22500263 (difference -10000000)
+  - sgt1915 p.204 (f113) by_category 1915: categories of class vegetal, import = b) class line: cells give 37546533, printed 37586533 (difference 40000)
+  - sgt1915 p.204 (f113) by_category 1915: categories of class manufactures, import = b) class line: cells give 45087412, printed 45047412 (difference -40000)
+  - sgt1917 p.192 (f107) by_category 1910: categories of class animal, import = b) class line: cells give 6126348, printed 6156348 (difference 30000)
+  - sgt1917 p.192 (f107) by_category 1911: sum of categories, export = TOTAUX export: cells give 143660813, printed 143660814 (difference 1)
+  - sgt1917 p.192 (f107) by_category 1911: categories of class animal, export = b) class line: cells give 13939689, printed 13939690 (difference 1)
+  - sgt1917 p.193 (f107) by_category 1913: sum of categories, import = TOTAUX import: cells give 181254678, printed 144254678 (difference -37000000)
+  - sgt1917 p.193 (f107) by_category 1913: categories of class animal, import = b) class line: cells give 49149781, printed 12149781 (difference -37000000)
+  - sgt1917 p.193 (f107) by_category 1915: categories of class manufactures, import = b) class line: cells give 45087412, printed 45087612 (difference 200)
   - sgt1918 p.206 (f114) by_category 1910: categories of class animal, import = b) class line: cells give 6126348, printed 6156348 (difference 30000)
   - sgt1918 p.206 (f114) by_category 1911: sum of categories, export = TOTAUX export: cells give 143660813, printed 143660814 (difference 1)
   - sgt1918 p.206 (f114) by_category 1911: categories of class animal, export = b) class line: cells give 13939689, printed 13939690 (difference 1)
@@ -317,19 +329,29 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1935 p.171 (f191) by_category 1935: sum of categories, import = TOTAUX import: cells give 1230944000, printed 1230624000 (difference -320000)
   - sgt1935 p.171 (f191) by_category 1935: categories of class manufactures, import = b) class line: cells give 872858000, printed 872808000 (difference -50000)
 
-- Overlapping printings: 9648 cell comparisons with other editions printing the same cell; 13 differences.
+- Overlapping printings: 10480 cell comparisons with other editions printing the same cell; 23 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
-| 1918 / beverages / import | sgt1918 | 1604952 | sgt1927 | 2604952 |
-| 1918 / beverages / import | sgt1919 | 1604952 | sgt1927 | 2604952 |
-| 1918 / beverages / import | sgt1920 | 1604952 | sgt1927 | 2604952 |
-| 1918 / beverages / import | sgt1921 | 1604952 | sgt1927 | 2604952 |
+| 1913 / animal_products / import | sgt1917 | 41085618 | sgt1922 | 4085618 |
+| 1913 / yarns / export | sgt1913 | 42454 | sgt1922 | 42154 |
+| 1913 / yarns / export | sgt1917 | 42454 | sgt1922 | 42154 |
+| 1913 / yarns / export | sgt1918 | 42454 | sgt1922 | 42154 |
+| 1914 / farinaceous_foods / export | sgt1914 | 2228410 | sgt1923 | 2858009 |
+| 1914 / fruits_seeds / export | sgt1914 | 2858009 | sgt1923 | 2228410 |
+| 1914 / colonial_goods / export | sgt1914 | 18044629 | sgt1923 | 269278 |
+| 1914 / oils_saps / export | sgt1914 | 60218 | sgt1923 | 18044629 |
+| 1914 / medicinal_plants / export | sgt1914 | 269278 | sgt1923 | 60248 |
+| 1916 / pottery_glass / export | sgt1916 | 104527 | sgt1925 | 140527 |
+| 1916 / pottery_glass / export | sgt1917 | 104527 | sgt1925 | 140527 |
 | 1916 / pottery_glass / export | sgt1918 | 104527 | sgt1925 | 140527 |
 | 1916 / pottery_glass / export | sgt1919 | 104527 | sgt1925 | 140527 |
 | 1916 / pottery_glass / export | sgt1920 | 104527 | sgt1925 | 140527 |
 | 1916 / pottery_glass / export | sgt1921 | 104527 | sgt1925 | 140527 |
-| 1913 / yarns / export | sgt1918 | 42454 | sgt1922 | 42154 |
+| 1918 / beverages / import | sgt1918 | 1604952 | sgt1927 | 2604952 |
+| 1918 / beverages / import | sgt1919 | 1604952 | sgt1927 | 2604952 |
+| 1918 / beverages / import | sgt1920 | 1604952 | sgt1927 | 2604952 |
+| 1918 / beverages / import | sgt1921 | 1604952 | sgt1927 | 2604952 |
 | 1918 / yarns / export | sgt1918 | 30258 | sgt1927 | 36258 |
 | 1918 / yarns / export | sgt1919 | 30258 | sgt1927 | 36258 |
 | 1918 / yarns / export | sgt1920 | 30258 | sgt1927 | 36258 |
@@ -345,6 +367,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (72 printings): sgt1918 f113, sgt1918 f113, sgt1918 f114, sgt1918 f114, sgt1919 f126, sgt1919 f126, sgt1919 f127, sgt1919 f127, sgt1920 f134, sgt1920 f134, sgt1920 f135, sgt1920 f135, sgt1921 f141, sgt1921 f141, sgt1921 f142, sgt1921 f142, sgt1922 f284, sgt1922 f285, sgt1922 f286, sgt1922 f287, sgt1923 f774, sgt1923 f775, sgt1923 f776, sgt1923 f777, sgt1924 f1278, sgt1924 f1279, sgt1924 f1280, sgt1924 f1281, sgt1925 f346, sgt1925 f347, sgt1925 f348, sgt1925 f349, sgt1926 f856, sgt1926 f857, sgt1926 f858, sgt1926 f859, sgt1927 f318, sgt1927 f319, sgt1927 f320, sgt1927 f321, sgt1928 f846, sgt1928 f847, sgt1928 f848, sgt1928 f849, sgt1929 f324, sgt1929 f325, sgt1929 f326, sgt1929 f327, sgt1930 f860, sgt1930 f861, sgt1930 f862, sgt1930 f863, sgt1931 f260, sgt1931 f260, sgt1931 f261, sgt1931 f261, sgt1932 f164, sgt1932 f164, sgt1932 f165, sgt1932 f165, sgt1933 f99, sgt1933 f99, sgt1933 f100, sgt1933 f100, sgt1934 f97, sgt1934 f97, sgt1934 f98, sgt1934 f98, sgt1935 f188, sgt1935 f189, sgt1935 f190, sgt1935 f191.
+- Read cell by cell on the page images (80 printings): sgt1913 f128, sgt1914 f171, sgt1915 f113, sgt1916 f105, sgt1917 f106, sgt1917 f106, sgt1917 f107, sgt1917 f107, sgt1918 f113, sgt1918 f113, sgt1918 f114, sgt1918 f114, sgt1919 f126, sgt1919 f126, sgt1919 f127, sgt1919 f127, sgt1920 f134, sgt1920 f134, sgt1920 f135, sgt1920 f135, sgt1921 f141, sgt1921 f141, sgt1921 f142, sgt1921 f142, sgt1922 f284, sgt1922 f285, sgt1922 f286, sgt1922 f287, sgt1923 f774, sgt1923 f775, sgt1923 f776, sgt1923 f777, sgt1924 f1278, sgt1924 f1279, sgt1924 f1280, sgt1924 f1281, sgt1925 f346, sgt1925 f347, sgt1925 f348, sgt1925 f349, sgt1926 f856, sgt1926 f857, sgt1926 f858, sgt1926 f859, sgt1927 f318, sgt1927 f319, sgt1927 f320, sgt1927 f321, sgt1928 f846, sgt1928 f847, sgt1928 f848, sgt1928 f849, sgt1929 f324, sgt1929 f325, sgt1929 f326, sgt1929 f327, sgt1930 f860, sgt1930 f861, sgt1930 f862, sgt1930 f863, sgt1931 f260, sgt1931 f260, sgt1931 f261, sgt1931 f261, sgt1932 f164, sgt1932 f164, sgt1932 f165, sgt1932 f165, sgt1933 f99, sgt1933 f99, sgt1933 f100, sgt1933 f100, sgt1934 f97, sgt1934 f97, sgt1934 f98, sgt1934 f98, sgt1935 f188, sgt1935 f189, sgt1935 f190, sgt1935 f191.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

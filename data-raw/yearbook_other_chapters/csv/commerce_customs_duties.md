@@ -2,13 +2,13 @@
 
 *General information: import duties collected, by category of products.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 214, f118; sgt1919 (`bc6p06x1hp2`): p. 258, f140; sgt1920 (`bc6p06xn9c2`): p. 254, f139; sgt1921 (`bc6p06x1hnq`): p. 270, f146; sgt1922 (`bpt6k9105649x`): p. 270, f294; sgt1923 (`bpt6k9105649x`): p. 270, f784; sgt1924 (`bpt6k9105649x`): p. 270, f1288; sgt1925 (`bpt6k9105650k`): p. 332, f356; sgt1926 (`bpt6k9105650k`): p. 302, f866; sgt1927 (`bpt6k91056510`): p. 300, f328; sgt1931 (`bc6p06z32h3`): p. 316, f265; sgt1932 (`bc6p06xpg03`): p. 310, f169, p. 311, f169.
+Pages and views of the stored values: sgt1917 (`bc6p06xm9zn`): p. 200, f111; sgt1918 (`bc6p06xkhhr`): p. 214, f118; sgt1919 (`bc6p06x1hp2`): p. 258, f140; sgt1920 (`bc6p06xn9c2`): p. 254, f139; sgt1921 (`bc6p06x1hnq`): p. 270, f146; sgt1922 (`bpt6k9105649x`): p. 270, f294; sgt1923 (`bpt6k9105649x`): p. 270, f784; sgt1924 (`bpt6k9105649x`): p. 270, f1288; sgt1925 (`bpt6k9105650k`): p. 332, f356; sgt1926 (`bpt6k9105650k`): p. 302, f866; sgt1927 (`bpt6k91056510`): p. 300, f328; sgt1928 (`bpt6k91056510`): p. 304, f856; sgt1929 (`bpt6k9105652d`): p. 306, f334; sgt1930 (`bpt6k9105652d`): p. 312, f870; sgt1931 (`bc6p06z32h3`): p. 316, f265; sgt1932 (`bc6p06xpg03`): p. 310, f169, p. 311, f169.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 840. Years: 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932.
+Rows: 875. Years: 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932.
 
 Unit: francs with centimes (current values). value_type: francs.
 
@@ -44,10 +44,16 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 116; passed: 76; failed: 40.
+- Checks against printed totals and identities: 198; passed: 139; failed: 59.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1913 p.134 (f127) customs_duties 1913.F: sum of lines = TOTAL: cells give 1432574.32, printed 1432274.32 (difference -300.00)
+  - sgt1913 p.134 (f127) customs_duties medicinal_plants: 1913.F + 1913.E = 1913: cells give 2834.15, printed 2534.15 (difference -300.00)
+  - sgt1914 p.196 (f170) customs_duties 1914: sum of lines = TOTAL: cells give 6227765.58, printed 7447569.67 (difference 1219804.09)
+  - sgt1915 p.242 (f132) customs_duties 1915: sum of lines = TOTAL: cells give 4817862.92, printed 4818965.92 (difference 1103.00)
+  - sgt1917 p.200 (f111) customs_duties 1910: sum of lines = TOTAL: cells give 4134716.21, printed 4134686.21 (difference -30.00)
+  - sgt1917 p.201 (f111) customs_duties 1912: sum of lines = TOTAL: cells give 7838784.68, printed 7847784.68 (difference 9000.00)
   - sgt1918 p.214 (f118) customs_duties 1910: sum of lines = TOTAL: cells give 4134716.21, printed 4134686.21 (difference -30.00)
   - sgt1918 p.214 (f118) customs_duties 1912: sum of lines = TOTAL: cells give 7838784.68, printed 7847784.68 (difference 9000.00)
   - sgt1918 p.215 (f118) customs_duties 1918: sum of lines = TOTAL: cells give 6181002.80, printed 6181022.80 (difference 20.00)
@@ -76,6 +82,19 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1927 p.301 (f329) customs_duties 1923: sum of lines = TOTAL: cells give 24380788.13, printed 24371783.13 (difference -9005.00)
   - sgt1927 p.301 (f329) customs_duties 1926: sum of lines = TOTAL: cells give 22440308.73, printed 22440308.64 (difference -0.09)
   - sgt1927 p.301 (f329) customs_duties 1927: sum of lines = TOTAL: cells give 47217829.60, printed 47217529.60 (difference -300.00)
+  - sgt1928 p.304 (f856) customs_duties 1922: sum of lines = TOTAL: cells give 17637371.75, printed 17637371.81 (difference 0.06)
+  - sgt1928 p.305 (f857) customs_duties 1923: sum of lines = TOTAL: cells give 24380788.13, printed 24371783.13 (difference -9005.00)
+  - sgt1928 p.305 (f857) customs_duties 1927: sum of lines = TOTAL: cells give 47217829.60, printed 47217529.60 (difference -300.00)
+  - sgt1928 p.305 (f857) customs_duties 1928: sum of lines = TOTAL: cells give 40767826, printed 40767827 (difference 1)
+  - sgt1929 p.306 (f334) customs_duties 1922: sum of lines = TOTAL: cells give 17637371.75, printed 17637371.81 (difference 0.06)
+  - sgt1929 p.306 (f334) customs_duties 1923: sum of lines = TOTAL: cells give 24380788.13, printed 24371783.13 (difference -9005.00)
+  - sgt1929 p.307 (f335) customs_duties 1927: sum of lines = TOTAL: cells give 47217829.60, printed 47217529.60 (difference -300.00)
+  - sgt1929 p.307 (f335) customs_duties 1928: sum of lines = TOTAL: cells give 40767826, printed 40767827 (difference 1)
+  - sgt1930 p.312 (f870) customs_duties 1922: sum of lines = TOTAL: cells give 17637371.75, printed 17637371.81 (difference 0.06)
+  - sgt1930 p.312 (f870) customs_duties 1923: sum of lines = TOTAL: cells give 24380788.13, printed 24371783.13 (difference -9005.00)
+  - sgt1930 p.313 (f871) customs_duties 1927: sum of lines = TOTAL: cells give 47217829.60, printed 47217529.60 (difference -300.00)
+  - sgt1930 p.313 (f871) customs_duties 1928: sum of lines = TOTAL: cells give 40767826, printed 40767827 (difference 1)
+  - sgt1930 p.313 (f871) customs_duties 1930: sum of lines = TOTAL: cells give 53103890, printed 53103910 (difference 20)
   - sgt1931 p.316 (f265) customs_duties 1922: sum of lines = TOTAL: cells give 17637371.75, printed 17637371.81 (difference 0.06)
   - sgt1931 p.316 (f265) customs_duties 1923: sum of lines = TOTAL: cells give 24380788.13, printed 24371783.13 (difference -9005.00)
   - sgt1931 p.317 (f265) customs_duties 1927: sum of lines = TOTAL: cells give 47217829.60, printed 47217529.60 (difference -300.00)
@@ -89,11 +108,19 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1932 p.311 (f169) customs_duties 1931: sum of lines = TOTAL: cells give 71193405, printed 71293405 (difference 100000)
   - sgt1932 p.311 (f169) customs_duties 1932: sum of lines = TOTAL: cells give 58488116, printed 58548116 (difference 60000)
 
-- Overlapping printings: 3326 cell comparisons with other editions printing the same cell; 10 differences.
+- Overlapping printings: 4831 cell comparisons with other editions printing the same cell; 18 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
+| 1914 / colonial_sugar | sgt1914 | 0 | sgt1923 | 128426.31 |
+| 1914 / colonial_other | sgt1914 | 128426.31 | sgt1923 | 1219804.09 |
+| 1915 / dyes_tannins | sgt1915 | 178.94 | sgt1924 | 278.94 |
+| 1915 / vegetal_misc | sgt1915 | 51775.80 | sgt1924 | 24442.83 |
+| 1915 / beverages | sgt1915 | 24442.83 | sgt1924 | 51775.80 |
+| 1915 / pottery | sgt1915 | 37701.84 | sgt1924 | 37704.84 |
+| 1915 / furniture | sgt1915 | 6503.46 | sgt1924 | 7503.46 |
 | 1912 / live_animals | sgt1920 | 2940.90 | sgt1921 | 2910.90 |
+| 1912 / fruits_seeds | sgt1917 | 222848.11 | sgt1921 | 222848.41 |
 | 1912 / fruits_seeds | sgt1918 | 222848.11 | sgt1921 | 222848.41 |
 | 1912 / fruits_seeds | sgt1919 | 222848.11 | sgt1921 | 222848.41 |
 | 1912 / fruits_seeds | sgt1920 | 222848.11 | sgt1921 | 222848.41 |
@@ -110,6 +137,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (24 printings): sgt1918 f118, sgt1918 f118, sgt1919 f140, sgt1919 f140, sgt1920 f139, sgt1920 f139, sgt1921 f146, sgt1921 f146, sgt1922 f294, sgt1922 f295, sgt1923 f784, sgt1923 f785, sgt1924 f1288, sgt1924 f1289, sgt1925 f356, sgt1925 f357, sgt1926 f866, sgt1926 f867, sgt1927 f328, sgt1927 f329, sgt1931 f265, sgt1931 f265, sgt1932 f169, sgt1932 f169.
+- Read cell by cell on the page images (36 printings): sgt1913 f127, sgt1914 f170, sgt1915 f132, sgt1916 f107, sgt1917 f111, sgt1917 f111, sgt1918 f118, sgt1918 f118, sgt1919 f140, sgt1919 f140, sgt1920 f139, sgt1920 f139, sgt1921 f146, sgt1921 f146, sgt1922 f294, sgt1922 f295, sgt1923 f784, sgt1923 f785, sgt1924 f1288, sgt1924 f1289, sgt1925 f356, sgt1925 f357, sgt1926 f866, sgt1926 f867, sgt1927 f328, sgt1927 f329, sgt1928 f856, sgt1928 f857, sgt1929 f334, sgt1929 f335, sgt1930 f870, sgt1930 f871, sgt1931 f265, sgt1931 f265, sgt1932 f169, sgt1932 f169.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

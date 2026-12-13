@@ -548,3 +548,1876 @@ Totaux | 2836 4227 10256 1089 4655 3588 44 173 166 8 94 165 104 645 405 606 4042
 #   duplicate -> candidates for FISH_MISPRINTS (Thonaires AM.ships, AM.tonnage, AM.crew; causes 6 of 7 failures).
 # - Pêche dans les lacs R.crew prints 119 whereas TN 87 + IT 46 + AM 6 = 139 (diff -20; R.crew Totaux 14.315 agrees
 #   with 119 while TN/IT/AM Totaux agree with 87/46/6; unlocated).
+
+# Commerce chapter (chapter XII, Commerce et navigation) + Laboratoire de chimie, sgt1930 (ark bpt6k9105652d)
+# Remaining non-product sections missing from commerce_sgt1930.txt (see that file for @general, @by_class,
+# @by_category, @by_origin_group, @by_country, @nav_port, @nav_yearly, @cabotage, @fisheries).
+# Every cell read directly on sgt1930's own page images and zoomed crops (img: all), no copying from other editions.
+# Format: see yb_tables.py. Tokens: '»' -> 0, '-' for blank/N/A, '?' for illegible, '.' for decimals, no thousands sep.
+#
+# Survey of views covered here (and verified absent):
+#   f855      (p. 297)       Laboratoire de chimie (Tunis), analyses effectuées en 1930 (outside ch. XII) -> @chemistry
+#   f856      (p. 298)       Laboratoire de chimie (Sfax), analyses effectuées en 1930 (outside ch. XII)  -> @chemistry
+#   f870|f871 (pp. 312-313)  f) Droits de douane perçus, Importation (1921-1930)                         -> @customs_duties
+#   f872|f873 (pp. 314-315)  Droits de sortie perçus, Exportation (1921-1930)                             -> @export_duties
+#   f874-f979 (pp. 316-421)  @country_products & principal products (handled separately; skipped here)
+#   f980-f983 (pp. 422-425)  Consommation : Animaux abattus (1930)                                        -> @slaughter
+#   f984|f985 (pp. 426-427)  Céréales : a) Importation et exportation par campagne commerciale (1920-1930)-> @cereals
+#   f986|f987 (pp. 428-429)  Céréales : b) Stocks disponibles (1920-1929), c) Consommation moyenne        -> @cereals_stocks, @cereals_consumption
+#   f988|f989 (pp. 430-431)  Huile d'olive : a) b) c) (1920-1930)                                         -> @oil_wine_trade, @oil_wine_stocks, @oil_wine_consumption
+#   f990|f991 (pp. 432-433)  Vins : a) b) c) (1920-1930)                                                  -> @oil_wine_trade, @oil_wine_stocks, @oil_wine_consumption
+#   f992|f993 (pp. 434-435)  Mercuriales : Animaux sur pied & Prix du kilog de viande (Tunis, 1930)       -> @prices_live, @prices_wholesale
+#   f994|f995 (pp. 436-437)  Mercuriales : Dépouilles et produits animaux & Céréales (Tunis, 1930)        -> @prices_animal_products, @prices_cereals
+#   f996|f997 (pp. 438-439)  Mercuriales : Huiles végétales (Tunis, Sousse, Sfax) & Vins (Tunis, 1930)    -> @prices_oils, @prices_wine
+#   f998      (p. 440)        Magasins généraux : a) Magasins de Tunis (1930)                            -> @warehouses
+#   f999      (p. 441)        Magasins généraux : b) Magasins de Sousse (1930)                           -> @warehouses
+#   f1000     (p. 442)        Magasins généraux : c) Magasins de Sfax (1930)                             -> @warehouses
+#   f1001     (p. 443)        Poids et mesures : a) Vérification première, b) Vérification périodique    -> @weights_a, @weights_b
+#   f1002     (p. 444)        Poids et mesures : c) Résultats généraux (1921-1930)                        -> @weights_c
+#   f1003     (p. 445)        Blank page
+#   f1006|f1007 (pp. 448-449) Navigation : b) Par puissances (1930)                                       -> @nav_flag
+#   f1012     (p. 454)        Blank page
+#   Verified absent: @prices_retail (replaced by @prices_wholesale, as in sgt1931).
+# ======================================================================= TRANSCRIPTION
+
+# ---- f) Droits de douane perçus, Importation (francs, with centimes). Spread f870|f871 (pp. 312-313).
+# Averages (1921-1925, 1926-1930, 1921-1930) not transcribed. 1928-1930 printed in whole francs.
+# Checks: 5/10 exact (1921, 1924, 1925, 1926, 1929). Printed mismatches (all verified on native-res crops):
+#   1922 (-0.06), 1923 (+9005.00), 1927 (furniture 156491.51 -> +300.00), 1928 (-1), 1930 (-20) vs Total.
+@customs_duties view=870 page=312 years=1921-1924
+img: all
+cols: 1921 1922 1923 1924
+live_animals | 2537.30 13642.80 23773 25658.48
+animal_products | 81435.46 116177.65 298186.07 306476.61
+fisheries | 67262.99 73750.65 81822.64 73516.70
+animal_medicinal | 27.28 40.40 178.50 229.91
+hard_materials | 0 0 0 0
+farinaceous_foods | 2373924.77 4479503.64 4926692.05 2763800.27
+fruits_seeds | 239854.85 298431.83 319460.88 362973.61
+colonial_sugar | 113710.44 518417.15 1057488.37 847791.07
+colonial_other | 2237585.51 3524031.19 4022641.22 3414871.26
+oils_saps | 62787.03 40185.88 116648.47 494850.61
+medicinal_plants | 2893.66 2638.65 3017.04 2471.35
+wood | 199488.98 280648.78 344496.10 340047.33
+fibres | 4890.46 7559.72 14700.59 17114.62
+dyes_tannins | 510.79 507.19 904.09 645.56
+vegetal_misc | 19919.99 52095.93 45253.02 56518.70
+beverages | 70691.36 93938.21 181205 202535.88
+stones_fuels | 1026987.31 1331395.74 1869008.03 2152263.77
+metals | 152730.87 245960.35 369337.03 116359.60
+chemicals | 89622.94 90943.71 190375.47 228508.13
+prepared_dyes | 8151.58 14386.75 40587.65 41880.36
+colours | 30023.46 35011.08 111706 117252.12
+compositions | 177053.73 246891.95 570942.08 831451.89
+pottery | 53972.89 85454.86 271634.68 351529.39
+glass | 59258.08 112337.50 272089.59 306197.44
+yarns | 115730.07 146497.41 329104.81 291541.29
+fabrics | 1758885.87 3084979.57 3788735.74 2138437.95
+paper | 115222.17 141581.98 386317.24 419563.58
+leather_goods | 186846.10 188464.26 611948.10 509251.21
+metal_goods | 778913.61 853702.61 1395806.29 1107180.78
+arms | 13253.23 18746.88 62658.11 68793.87
+furniture | 21743.04 42828.90 126175.56 102643.90
+wood_goods | 46351.92 61343.27 137366.76 143412.54
+musical_instruments | 21928.92 26434.21 101434.21 116922.29
+basketry | 30186.07 40788.02 119339.81 98297.77
+misc_goods | 942825.08 1368053.03 2189753.93 2576198.09
+Total | 11107207.81 17637371.81 24371783.13 20627187.93
+
+@customs_duties view=871 page=313 years=1925-1930
+img: all
+cols: 1925 1926 1927 1928 1929 1930
+live_animals | 22388.70 15345 13845.70 35514 92519 113517
+animal_products | 212289.14 242981.98 533704.35 464833 515844 630686
+fisheries | 78459.74 69238.32 165142.93 130352 279383 338593
+animal_medicinal | 750.84 161.44 296.92 249 77 379
+hard_materials | 179.81 0 0 0 0 0
+farinaceous_foods | 1590020.89 801701.37 11410748.90 1611853 3488908 5048559
+fruits_seeds | 388413.35 409671.68 746634.45 950980 1393616 1369962
+colonial_sugar | 717633 295882.54 332469.25 176355 35965 16178
+colonial_other | 4023519.69 4199402.29 6599172.69 6358384 8431849 10152487
+oils_saps | 620026.48 1786491.88 4363764.89 3063436 2084129 737157
+medicinal_plants | 3046.42 2888.01 3448.63 5281 7854 6830
+wood | 373954.66 368653.95 548515.51 591810 832245 813551
+fibres | 17467.82 16218.50 25703.48 35416 60440 49642
+dyes_tannins | 611.43 1647.31 1011.24 4504 3199 1307
+vegetal_misc | 45428.64 52923.64 94118.54 1100139 1218072 1429831
+beverages | 241474.48 327519.08 508339.46 295069 397021 386953
+stones_fuels | 2451699.75 3017376.80 5551604.17 7470818 9723419 10373109
+metals | 84556.87 37383.74 39375.48 28268 122935 220664
+chemicals | 241053.10 261854.29 375226.06 386087 492002 488902
+prepared_dyes | 38717.77 47829.01 106333.44 38515 18382 34606
+colours | 131690.28 147780.96 251517.37 218953 142582 153145
+compositions | 760448.56 874101.60 1725260.95 1188881 1160006 922994
+pottery | 335501.96 341987.59 513813.42 706394 897317 992661
+glass | 328841.44 420325.47 745914.18 818802 1027524 1098684
+yarns | 381308.06 389999.80 543901.30 583934 680096 683556
+fabrics | 2064894.78 1879130.74 1955457.70 1765719 3235898 3409224
+paper | 426467.82 535063.82 738368.55 920849 1092901 426651
+leather_goods | 553503.22 841237.35 1023223.34 913686 915127 629270
+metal_goods | 1539161.83 1457138.41 2666228.30 3409214 5638644 4299303
+arms | 69668.45 77315.32 145081.46 104422 119193 157493
+furniture | 128537.35 130250.95 156491.51 183983 324105 372228
+wood_goods | 127545.71 179781.88 213588.30 296434 380961 386658
+musical_instruments | 122898.74 68572.85 159480.84 401625 413869 486544
+basketry | 135261.55 106675.70 212115.06 351624 473856 396694
+misc_goods | 2850753.02 3035775.37 4747931.23 6155443 8586943 6475872
+Total | 21108175.35 22440308.64 47217529.60 40767827 54286881 53103910
+
+# ---- Droits de sortie perçus, Exportation (francs, with centimes). Spread f872|f873 (pp. 314-315).
+# Averages (1921-1925, 1926-1930, 1921-1930) not transcribed. 1928-1930 printed in whole francs.
+# Checks: 5/10 exact (1921, 1923, 1925, 1927, 1928). Printed mismatches (all verified on native-res crops):
+#   1922 (+3.00), 1924 (+203.74), 1926 (-0.10), 1929 (-4 vs Total 19603655), 1930 (+1198 vs Total 13640670).
+@export_duties view=872 page=314 years=1921-1924
+img: all
+cols: 1921 1922 1923 1924
+horses | 73200 77200 0 1187.50
+foals | 13600 3800 0 771.25
+mules | 8700 675 0 517.50
+donkeys | 17450 4450 0 0
+camels | 6450 12262.50 0 0
+piglets | 0 0 0 0
+hides_large | 133452.67 148280.05 177148.45 125034.16
+hides_sheep | 85348.08 101047.25 130574.28 154320.46
+hides_goat | 71092.43 88325.06 113421.72 111728.90
+animal_other | 0 0 0 0
+poultry | 0 0 0 3050.55
+poultry_dead | 0 0 0 0
+salted_meat | 0 0 0 171.60
+canned_meat | 0 0 0 172.60
+eggs | 0 0 0 4221.16
+butter_cheese | 0 2852.70 0 1811.16
+condensed_milk | 0 0 0 17.05
+octopus | 22179.50 9487.98 15996.49 25923.98
+tuna_salted | 0 0 0 0
+tuna_oil | 0 0 0 0
+boutargue | 0 0 0 0
+fresh_fish | 2214.50 2534.97 2734.82 5247.70
+fish_dried | 0 0 0 0
+fish_preserved | 0 0 0 0
+lobster | 0 0 0 0
+sponges_washed | 15217.08 18706.70 17187.18 18035.36
+sponges_unwashed | 270.25 231.11 515.30 776.69
+bones_hooves | 0 0 0 0
+dates_degla | 0 0 0 0
+dates_other | 0 0 0 0
+potatoes | 0 0 0 227.75
+dried_pulses | 0 0 0 579.35
+fruit_fresh | 0 0 0 169.75
+fruit_dried | 0 0 0 1642.50
+olives_fresh | 3.76 4.44 45.44 152.52
+pepper | 0 0 0 0
+colonial_goods | 0 0 0 0
+condensed_milk_sweet | 0 0 0 328.05
+olive_oil | 2212359.80 2560177.88 1035778.09 725013.42
+pomace_oil | 79205.72 101001.21 30825.81 31897.65
+resin_essences | 0 0 0 0
+charcoal | 0 0 0 666.50
+common_wood | 0 0 0 235.18
+alfa | 174639.65 196690.25 425890.34 730699.65
+vegetables_fresh | 0 0 0 1853.83
+fodder | 0 0 0 1475.62
+pomace | 128.60 17517.04 11599.51 719.09
+rags | 5814.19 5034.24 19711.90 47668.41
+cellulose_pulp | 1596.53 633.28 1582.94 1434.16
+sea_salt | 0 0 0 0
+lead_ore | 33145.77 0 0 0
+lead_metal | 0 0 0 0
+basketry | 7203.84 13525.31 15325.63 24613.02
+other_products | 0 0 0 0
+parcels_sponges | 26861.78 24345.92 20197.82 16190.79
+parcels_olive_oil | 12479.47 7992.38 6322.35 5117.36
+parcels_dates_degla | 0 0 0 0
+parcels_dates_other | 0 0 0 0
+parcels_other | 0 0 0 0
+horse_tax | 7300 16025 13325 12800
+Total | 3009913.62 3412803.27 2038183.07 2056675.96
+
+@export_duties view=873 page=315 years=1925-1930
+img: all
+cols: 1925 1926 1927 1928 1929 1930
+horses | 0 0 0 0 0 0
+foals | 0 0 0 0 0 0
+mules | 0 0 0 0 0 0
+donkeys | 0 0 0 0 0 0
+camels | 0 0 0 0 0 0
+piglets | 0 0 93 0 0 0
+hides_large | 108925.79 75163.41 113884.33 174974 134604 179279
+hides_sheep | 194729.56 140268.33 139183.04 199469 179980 131258
+hides_goat | 115007.60 135277.33 139553.92 147346 138828 137721
+animal_other | 0 136.17 119.18 0 0 0
+poultry | 5396.15 17909 7896.75 0 0 0
+poultry_dead | 0 0 195.90 0 0 0
+salted_meat | 206.50 442.90 109.50 0 0 0
+canned_meat | 297 1181.55 1159.50 0 0 0
+eggs | 7248.07 28497.40 16721.15 0 0 0
+butter_cheese | 1903.51 10957.13 3893.25 0 0 0
+condensed_milk | 22.80 0 0 0 0 0
+octopus | 30838.25 33104.72 30629.59 22191 23997 25668
+tuna_salted | 0 0 4445.80 5364 3224 5361
+tuna_oil | 0 0 43231.23 60251 41450 92564
+boutargue | 0 0 1481.70 585 1750 555
+fresh_fish | 6014.19 5141.42 25409.84 31985 12461 13565
+fish_dried | 0 0 44158.25 27155 7734 12255
+fish_preserved | 0 0 893.43 789 168 709
+lobster | 0 0 6250 7447 2253 1623
+sponges_washed | 14896.68 14202.14 70836.80 33344 22411 23949
+sponges_unwashed | 866.65 523.33 3527.75 2546 3682 776
+bones_hooves | 0 0 0 0 0 3388
+dates_degla | 0 0 415087.22 293191 195355 331834
+dates_other | 0 0 142382.30 183767 130466 257347
+potatoes | 0 0 0 0 0 0
+dried_pulses | 0 0 0 0 0 0
+fruit_fresh | 0 0 0 0 0 0
+fruit_dried | 0 0 0 0 0 0
+olives_fresh | 222.08 158.96 9.32 24 49 13
+pepper | 0 0 44736.89 74 0 0
+colonial_goods | 0 810.49 643.40 0 0 0
+condensed_milk_sweet | 1075.31 0 0 0 0 0
+olive_oil | 1491228.88 4064319.10 8573078.96 4207101 14929092 8310968
+pomace_oil | 27962.97 116412.49 95128.19 113916 433145 942433
+resin_essences | 3 0 0 0 0 0
+charcoal | 0 0 0 0 0 0
+common_wood | 633 4653.75 34518.69 7508 2356 1410
+alfa | 807495.35 2560553.21 2469360.72 1828890 2875147 2977767
+vegetables_fresh | 2233.60 7660.54 1876.66 0 0 0
+fodder | 0 40888.05 14130.90 0 0 0
+pomace | 186.95 241388.16 210031.95 19982 319014 1241
+rags | 68002.46 64302.60 33667.52 38764 31414 17016
+cellulose_pulp | 51.26 140.92 0 0 280 1390
+sea_salt | 0 0 44886.48 52414 25645 36794
+lead_ore | 0 0 0 0 0 0
+lead_metal | 0 0 0 0 0 0
+basketry | 17005.71 8673.64 5212.21 3249 3184 4311
+other_products | 0 0 232.23 318 6 20
+parcels_sponges | 16597.03 22619.68 76430.87 98597 68319 105628
+parcels_olive_oil | 4731.81 7656.63 9667.21 11388 5942 10633
+parcels_dates_degla | 0 0 1706.94 4721 7462 6688
+parcels_dates_other | 0 0 550.45 9766 2129 1896
+parcels_other | 1.62 2.82 279.10 2528 1087 562
+horse_tax | 14750 13375 5775 10475 1025 2850
+Total | 2938533.78 7616420.77 12833067.12 7600119 19603655 13640670
+
+# ---- Consommation : Animaux abattus by commune (year 1930, not printed). Spreads f980|f981 (pp. 422-423) and f982|f983 (pp. 424-425).
+# Footnote (1) on AUTRES: "Dans la colonne autres sont compris les bouvillons et génisses - dans la colonne porcs sont compris les sangliers."
+# Checks (slaughter): 65/83 pass; printed mismatches on A reporter (cattle -30, sheep +200, goats +1, pigs -50,
+#   camels -1, total +365), Report horses (blank '-'), row totals (Aïn-Draham +20, Mateur +10, Médenine -100,
+#   Nabeul +700, Sfax -10000, Souk-el-Arba -100, Tabarka +18, Zarzis -18), and Totaux (sheep -100, goats -420,
+#   other -4, total -1986; horses 2192 = A reporter 922 + Tunis 1270). All verified as printed.
+@slaughter view=980 page=422 year=1930
+img: all
+cols: cattle calves sheep goats pigs horses camels other total
+Aïn-Draham | 183 0 760 1659 0 0 0 0 2622
+Ariana | 377 20 2709 0 0 0 0 0 3106
+Bardo | 0 0 0 0 0 0 0 0 0
+Ben-Gardane | 16 7 2642 7093 0 0 0 111 9869
+Béja | 1120 96 10700 9483 99 0 11 0 21509
+Bizerte | 6636 161 14108 7952 704 6 4 0 29571
+Carthage | 0 0 0 0 0 0 0 0 0
+Djemmal | 246 293 7338 2792 0 0 104 0 10773
+Djerba | 13 3 3018 3860 1 0 0 29 6924
+Ebba-Ksour | 222 13 6163 6764 7 842 1 274 14286
+El Djem | 9 11 1894 1449 0 0 15 0 3378
+Ferryville | 1038 268 5989 365 292 0 0 87 8039
+Fériana | 52 0 1825 1825 0 0 6 0 3708
+Foum-Tataouine | 66 0 3661 7086 5 0 12 0 10830
+Gabès | 1337 202 15532 8449 1 0 17 0 25538
+Gafsa | 498 21 7351 6226 25 0 18 5 14144
+Gardimaou | 217 0 832 2048 19 0 0 64 3180
+Goulette (La) | 3211 68 3760 0 68 73 0 0 7180
+Grombalia | 590 1862 1653 29 0 1 0 0 4135
+Hadjeb-el-Aioun | 68 0 1691 4527 0 0 2 0 6288
+Hammam (El) | 17 22 3448 3539 0 0 12 0 7038
+Hammam-Lif | 353 23 2522 7 19 0 0 0 2924
+Kairouan | 1737 0 17180 19414 0 0 284 0 38615
+Kalaa-Kebira | 18 35 1860 1420 0 0 17 0 3350
+Kef (Le) | 854 45 9812 11428 38 0 1 2 22180
+Krib (Le) | 21 0 976 139 0 0 0 0 1136
+Ksour-Essaf | 13 1 6747 2249 0 0 48 0 9058
+Maharès | 3 0 334 236 0 0 1 0 574
+Mahdia | 76 195 6758 262 0 0 1 0 7292
+A reporter | 18961 3346 141463 110302 1228 922 553 572 277612
+
+@slaughter view=982 page=424 year=1930
+img: all
+cols: cattle calves sheep goats pigs horses camels other total
+# Report horses cell is blank ('-'); Totaux horses (2192) includes A reporter (922) + Tunis (1270).
+Report | 18961 3346 141463 110302 1228 - 553 572 277612
+Marsa (La) | 716 18 1252 0 0 0 0 0 1986
+Mateur | 435 42 7658 6310 83 0 0 14 14552
+Maxula-Radès | 300 67 3578 12 10 0 0 0 3967
+Médenine | 36 0 3796 9570 0 0 18 0 13320
+Medjez-el-Bab | 32 472 2352 3025 14 0 1 0 5896
+Menzel-bou-Zelfa | 41 3 5407 3209 0 0 1 0 8661
+Menzel-Temime | 180 95 5408 5255 0 0 9 0 10947
+Moknine | 220 420 6703 4171 0 0 38 0 11552
+Monastir | 688 30 4081 100 0 0 0 100 4999
+M'Saken | 9 14 598 204 0 0 8 0 833
+Nabeul | 1134 2 4263 440 0 0 12 0 6551
+Nefta | 16 0 1695 1697 0 0 137 0 3545
+Philippe Thomas | 0 0 0 0 0 0 0 0 0
+Saint Germain | 0 0 0 0 0 0 0 0 0
+Sfax | 3892 24 28675 30364 245 0 108 0 53308
+Sbeïtla | 43 37 2635 1537 0 0 0 4 4256
+Sidi-bou-Saïd | 697 15 1263 0 0 0 0 0 1975
+Soliman | 347 28 3494 3060 0 0 1 0 6930
+Souk-el-Arba | 307 149 3077 7680 6 0 2 0 11121
+Souk-el-Khemis | 447 45 4521 3493 15 0 0 0 8521
+Sousse | 4902 1232 22807 10297 170 0 29 7 39444
+Tabarka | 120 37 89 201 28 0 0 0 493
+Tébourba | 105 31 2273 1859 0 0 0 0 4268
+Tébousouk | 231 7 4101 3908 3 0 0 0 8250
+Thala | 63 4 3372 5369 5 0 0 0 8813
+Tozeur | 96 0 4961 3254 0 0 68 0 8379
+Tunis | 38197 1209 186960 70006 4154 1270 146 0 301942
+Zaghouan | 5 85 1378 9877 0 0 0 0 11345
+Zarzis | 26 0 2050 1550 0 0 18 18 3644
+Totaux | 72246 7412 459810 296330 5961 2192 1149 711 835124
+
+# ---- Céréales : a) Importation et exportation par campagne commerciale (quintaux). Spread f984|f985 (pp. 426-427).
+# Checks (cereals): printed balance mismatches 1920-21 wheat (497996 for 498096), flour (850 for 855), maize
+#   (463985 for 472985), 1925-26 semolina_groats (-18722 for -18902), 1926-27 semolina_pasta (-878 for -122),
+#   1929-30 semolina_groats (-9654 for -9651; export printed 13795 vs 13798 in sgt1931); barley balance averages
+#   printed '»' (0) and minor printed rounding/misprint diffs in averages (averages not stored).
+@cereals view=984 page=426 years=1921-1924
+img: all
+cols: 1920-1921 1921-1922 1922-1923 1923-1924
+wheat.import | 514530 101477 715609 79488
+wheat.export | 16434 500393 182570 974264
+wheat.balance | 497996 -398916 533039 -894776
+flour.import | 2129 273295 93356 153354
+flour.export | 1274 36266 32946 52847
+flour.balance | 850 237029 60410 100507
+semolina_groats.import | 19067 7747 20485 231298
+semolina_groats.export | 13 16501 2442 4102
+semolina_groats.balance | 19054 -8754 18043 227196
+semolina_pasta.import | 58 6963 1464 1386
+semolina_pasta.export | 2766 2543 1245 208
+semolina_pasta.balance | -2708 4420 219 1178
+barley.import | 66277 47702 277065 26802
+barley.export | 23533 1011119 95130 1497173
+barley.balance | 42744 -963417 181935 -1470371
+oats.import | 10222 205 6869 13
+oats.export | 167118 319981 66140 336725
+oats.balance | -156896 -319776 -59271 -336712
+maize.import | 476300 9113 208715 351
+maize.export | 3315 435 2430 16966
+maize.balance | 463985 8678 206285 -16615
+
+@cereals view=985 page=427 years=1925-1930
+img: all
+cols: 1924-1925 1925-1926 1926-1927 1927-1928 1928-1929 1929-1930 avg1921_1925 avg1926_1930 avg1921_1930
+wheat.import | 169776 112341 274031 302653 77670 44743 316176 162283 239232
+wheat.export | 134418 891613 498543 144258 1407820 1572862 361616 903019 632317
+wheat.balance | 35358 -779272 -224512 158395 -1330150 -1528119 -45440 -740731 -393085
+flour.import | 81156 39150 26707 25529 7807 2287 120657 20297 70477
+flour.export | 10759 31870 27375 25278 50985 67367 26818 40575 33697
+flour.balance | 70397 7280 -668 251 -43178 -65080 93839 -20278 36780
+semolina_groats.import | 2775 743 817 25849 2919 4144 56274 6894 61584
+semolina_groats.export | 451 19645 25785 13304 8816 13795 4702 16269 10485
+semolina_groats.balance | 2324 -18722 -24968 12545 -5897 -9654 51572 -9375 51099
+semolina_pasta.import | 1203 1438 1061 3504 2026 3167 2214 2219 2227
+semolina_pasta.export | 537 805 1183 861 1246 995 1450 1018 1240
+semolina_pasta.balance | 666 633 -878 2643 780 2172 764 1201 987
+barley.import | 112147 76825 42488 336942 9180 17297 105998 96546 101272
+barley.export | 71434 580469 814069 222504 1684619 1466229 539678 953590 746634
+barley.balance | 40713 -503644 -771581 114438 -1675439 -1448932 0 0 0
+oats.import | 17089 4108 13322 30099 33 48 6880 9722 8301
+oats.export | 109022 212186 152006 50895 325452 379462 199797 224000 211898
+oats.balance | -91933 -208078 -138684 -20796 -325419 -379414 -192917 -214278 -203597
+maize.import | 185982 69843 183780 214695 149 200 176092 93733 134913
+maize.export | 1983 5816 8829 89 4245 3292 5026 4454 4740
+maize.balance | 183999 64027 174951 214606 -4096 -3092 171066 89279 130173
+
+# ---- Céréales : b) Stocks disponibles (1.000 qt) and c) Consommation moyenne (1920-1929). Spread f986|f987 (pp. 428-429).
+# Checks (cereals_stocks & consumption): 81/83 pass; 1924 wheat (2710 + 531 = 3241 vs 2845) and 1927 oats
+#   (215 - 21 = 194 vs 174) are printed misprints recurring across editions.
+@cereals_stocks view=986 page=428 years=1920-1925
+img: all
+cols: production campaign remaining seed consumption
+1920.wheat | 1422 497 1919 421 1498
+1920.barley | 570 43 613 220 393
+1920.oats | 215 -157 58 36 22
+1920.maize | 28 464 492 10 482
+1921.wheat | 2438 -464 1974 351 1623
+1921.barley | 2500 -1504 996 159 837
+1921.oats | 600 -539 61 28 33
+1921.maize | 90 6 96 2 94
+1922.wheat | 1000 644 1644 456 1188
+1922.barley | 400 182 582 209 373
+1922.oats | 140 -59 81 29 52
+1922.maize | 8 206 214 7 207
+1923.wheat | 2700 -409 2291 368 1923
+1923.barley | 2500 -1470 1030 232 798
+1923.oats | 400 -337 63 26 37
+1923.maize | 60 -17 43 6 37
+1924.wheat | 2710 531 2845 529 2316
+1924.barley | 550 40 590 222 368
+1924.oats | 230 -92 138 34 104
+1924.maize | 52 184 236 8 228
+1925.wheat | 3200 -799 2401 516 1885
+1925.barley | 1500 -503 997 258 739
+1925.oats | 400 -208 192 22 170
+1925.maize | 57 64 121 7 114
+
+@cereals_stocks view=987 page=429 years=1926-1929
+img: all
+cols: production campaign remaining seed consumption
+1926.wheat | 3550 -266 3284 481 2803
+1926.barley | 1920 -772 1148 172 976
+1926.oats | 310 -139 171 23 148
+1926.maize | 32 175 207 5 202
+1927.wheat | 2200 -184 2016 585 1431
+1927.barley | 895 114 1009 263 746
+1927.oats | 215 -21 174 22 152
+1927.maize | 25 215 240 6 234
+1928.wheat | 3730 -1398 2332 554 1778
+1928.barley | 2700 -1675 1025 299 726
+1928.oats | 445 -325 120 35 85
+1928.maize | 65 -4 61 4 57
+1929.wheat | 3350 -1611 1739 574 1165
+1929.barley | 2500 -1449 1051 286 765
+1929.oats | 500 -379 121 29 92
+1929.maize | 65 -3 62 3 59
+
+@cereals_consumption view=987 page=429 period=1920-1929
+img: all
+cols: total per_capita
+wheat | 1761000 83
+barley | 672100 -
+maize | 171400 -
+
+# ---- Huile d'olive / Vins : a) Importation et exportation, b) Stocks disponibles, c) Consommation moyenne.
+# Olive oil: f988|f989 (pp. 430-431). Wine: f990|f991 (pp. 432-433).
+# Checks (oil_wine): 77/80 pass; wine 1929 campaign printed '519' without '-' sign; wine avg_consumption_total
+#   printed 420100 (remaining 1920-1929 average 350100). Verified on crops.
+@oil_wine_trade view=988 page=430 product=olive_oil
+img: all
+cols: 1920-1921 1921-1922 1922-1923 1923-1924
+import | 0 0 0 18
+export | 197 185 137 60
+balance | -197 -185 -137 -42
+
+@oil_wine_trade view=989 page=431 product=olive_oil
+img: all
+cols: 1924-1925 1925-1926 1926-1927 1927-1928 1928-1929 1929-1930 avg1921_1925 avg1926_1930 avg1921_1930
+import | 17 3 1 11 7 4 7 5 6
+export | 103 51 212 103 318 499 136 236 186
+balance | -86 -48 -211 -92 -311 -495 -129 -231 -180
+
+@oil_wine_stocks view=988 page=430 product=olive_oil
+img: all
+cols: production campaign remaining
+1920 | 450 -197 253
+1921 | 340 -185 155
+1922 | 180 -137 43
+1923 | 200 -42 158
+1924 | 220 -86 134
+
+@oil_wine_stocks view=989 page=431 product=olive_oil
+img: all
+cols: production campaign remaining
+1925 | 340 -48 292
+1926 | 400 -211 189
+1927 | 160 -92 68
+1928 | 450 -311 139
+1929 | 650 -495 155
+
+@oil_wine_consumption view=989 page=431 product=olive_oil period=1920-1929
+img: all
+cols: total per_capita
+olive_oil | 15860000 7.480
+
+@oil_wine_trade view=990 page=432 product=wine
+img: all
+cols: 1920-1921 1921-1922 1922-1923 1923-1924
+import | 0 0 0 1
+export | 127 185 192 410
+balance | -127 -185 -192 -409
+
+@oil_wine_trade view=991 page=433 product=wine
+img: all
+cols: 1924-1925 1925-1926 1926-1927 1927-1928 1928-1929 1929-1930 avg1921_1925 avg1926_1930 avg1921_1930
+import | 0 0 1 1 4 6 0 2 1
+export | 447 706 391 355 489 525 272 493 382
+balance | -447 -706 -390 -354 -485 -519 -272 -491 -381
+
+@oil_wine_stocks view=990 page=432 product=wine
+img: all
+cols: production campaign remaining
+1920 | 498 -127 371
+1921 | 283 -185 98
+1922 | 618 -192 426
+1923 | 781 -409 372
+1924 | 839 -447 392
+
+@oil_wine_stocks view=991 page=433 product=wine
+img: all
+cols: production campaign remaining
+1925 | 919 -706 213
+1926 | 737 -390 347
+1927 | 627 -354 273
+1928 | 934 -485 449
+# 1929 campaign printed without '-' sign ('519' instead of '- 519')
+1929 | 1079 519 560
+
+@oil_wine_consumption view=991 page=433 product=wine period=1920-1929
+img: all
+cols: total per_capita
+wine | 420100 257
+
+# ---- Mercuriales (prices), year 1930 (not printed). Spreads f992|f993 (pp. 434-435), f994|f995 (pp. 436-437), f996|f997 (pp. 438-439).
+# Same layout as sgt1931 (prices_live per quintal, prices_wholesale per kg, prices_animal_products per quintal, prices_cereals, prices_oils, prices_wine).
+# Lone '»' (no transactions) typed '-'.
+# Checks (prices): 295/298 pass; three printed min > max inversions (all verified on native-res crop of f996):
+#   Tunis Feb oil_first_press (443.33 > 436.66), Tunis Apr oil_masri_lampante (360 > 300.50),
+#   Sousse Sep pomace_oil (386.25 > 286.25).
+@prices_live view=992 page=434 market=tunis
+img: all
+cols: beef_q.min beef_q.max
+1 | 382.50 520
+2 | 340 495
+3 | 337.50 466.25
+4 | 323.25 390
+5 | 266.66 366.66
+6 | 216.25 315
+7 | 191.25 323.75
+8 | 253.33 353.33
+9 | 288.75 386.25
+10 | 306.25 467.50
+11 | 343.75 486.50
+12 | 339.25 468.75
+
+@prices_live view=993 page=435 market=tunis
+img: all
+cols: mutton_q.min mutton_q.max pork_q.min pork_q.max
+1 | 385 525 656.25 725
+2 | 390 535 606.25 706.25
+3 | 395 525 631.25 737.50
+4 | 375 435 625 750
+5 | 316.66 391.66 608.33 691.33
+6 | 300 351.25 600 665
+7 | 232.50 330 600 650
+8 | 291.66 356.66 600 650
+9 | 306.25 398.75 612.50 675
+10 | 328.75 467.50 600 718.75
+11 | 338.75 485 600 675
+12 | 320 457.50 500 518.75
+
+@prices_wholesale view=992 page=434 market=tunis
+img: all
+cols: beef_cat1.min beef_cat1.max beef_cat2.min beef_cat2.max
+1 | 9 9.50 8 8.50
+2 | 9.25 9.75 8.25 8.75
+3 | 8.75 9.50 7.75 8.50
+4 | 8.25 8.75 7.50 8
+5 | 7.50 8.25 6.75 7.75
+6 | - - - -
+7 | - - - -
+8 | 7.50 8 7 7
+9 | - - - -
+10 | 8 8.75 7.50 7.50
+11 | 8.50 9.75 7.75 7.75
+12 | - - - -
+
+@prices_wholesale view=993 page=435 market=tunis
+img: all
+cols: beef_cat3.min beef_cat3.max mutton_cat1.min mutton_cat1.max mutton_cat2.min mutton_cat2.max lamb.min lamb.max
+1 | 7.50 7.50 - - - - 11.50 12
+2 | 7.75 7.75 - - - - 11.50 12
+3 | 7 7 - - - - 10.50 11
+4 | 6.50 7 - - - - 10 10.50
+5 | 6.50 6.75 - - - - 8.50 9
+6 | - - - - - - - -
+7 | - - - - - - - -
+8 | - - - - - - 8 8.50
+9 | - - - - - - - -
+10 | - - - - - - - -
+11 | 6.50 6.50 8 8.50 7.50 7.50 9.25 9.75
+12 | 6.75 6.75 - - - - 10 10.75
+
+@prices_animal_products view=994 page=436 market=tunis
+img: all
+cols: cattle_hides.min cattle_hides.max
+1 | 500 600
+2 | 431.25 525
+3 | 381.25 456.25
+4 | 337.50 431.25
+5 | 300 440
+6 | 312.50 450
+7 | 375 518.75
+8 | 450 518.75
+9 | 400 450
+10 | 512.50 610
+11 | 500 587.50
+12 | 383.33 475
+
+@prices_animal_products view=995 page=437 market=tunis
+img: all
+cols: sheep_skins_q.min sheep_skins_q.max goat_skins_q.min goat_skins_q.max greasy_wool.min greasy_wool.max
+1 | 950 1000 2000 2150 1000 1125
+2 | 850 937.50 1931.25 2043.75 950 1050
+3 | 856.25 956.25 1943.50 2043.50 937.50 937.50
+4 | 800 875 1900 1975 725 812.50
+5 | 700 750 1633.33 1733.33 675 775
+6 | 700 800 1700 1850 712.50 825
+7 | 650 756.25 1850 1950 787.50 862.50
+8 | 703.33 800 1900 2000 716.66 800
+9 | 625 675 2000 2100 612.50 712.50
+10 | 612.50 700 2000 2100 637.50 750
+11 | 475 600 1875 1975 637.50 712.50
+12 | 425 525 1475 1575 612.50 700
+
+@prices_cereals view=994 page=436 market=tunis
+img: all
+cols: soft_wheat.min soft_wheat.max durum_wheat.min durum_wheat.max barley.min barley.max
+1 | 138 143.75 131.75 141.75 64.25 66.25
+2 | 135 140.50 134 140 61 64.25
+3 | 129.75 133 129.75 138 53.75 56.25
+4 | 124.25 128 122.75 133 53.75 55.75
+5 | 119.25 121.50 119.50 127.50 48.50 50.25
+6 | 116.75 117.25 128.33 133.33 46.50 49.12
+7 | 140.75 144.50 130.25 138.50 59.75 61.25
+8 | 156 160 132.66 142 60.33 62.33
+9 | 162.50 166.50 138.25 148.75 62 64.25
+10 | 159.50 163.75 143 151.25 61.75 64
+11 | 162.25 167 140.50 148.25 63 65
+12 | 171.40 174 152.20 161.20 68.60 70.80
+
+@prices_cereals view=995 page=437 market=tunis
+img: all
+cols: oats.min oats.max maize.min maize.max daris.min daris.max broad_beans.min broad_beans.max linseed.min linseed.max
+1 | 65.75 66.75 81.25 83.25 64.12 64.12 100.25 112.50 220 225
+2 | 61 62 80 82 56.25 56.25 99.50 108 207.50 217.75
+3 | 52.25 54 78.25 79.50 50.75 51 95.25 103.25 200 210
+4 | 51.25 52.37 71 74.25 55.50 56 93 97.25 180 190
+5 | 48.25 49.50 70 72 51.75 52.50 96 102 - -
+6 | 45.37 46.87 - - - - 85.25 89 189.50 200
+7 | 54.25 55.25 - - - - 99.25 105.50 187.50 192.50
+8 | 57.66 59.50 - - - - 101.25 105.33 193.33 198.33
+9 | 58.75 60 - - - - 95.75 103.75 191.25 221.25
+10 | 55.25 57.25 77.50 81 53.50 55 98.25 105.75 190.75 198.75
+11 | 55.75 57.50 72.66 77 55 57 95 97.75 183 195
+12 | 57 59 77 81.25 - - 93.60 98.80 191.60 200
+
+@prices_oils view=996 page=438 market=tunis
+img: all
+cols: oil_first_press.min oil_first_press.max oil_second_press.min oil_second_press.max oil_masri_lampante.min oil_masri_lampante.max
+1 | 450 472.50 415 432.50 392.50 406.25
+2 | 443.33 436.66 413.33 426.66 375 403.33
+3 | 456.66 480 418.33 433.33 296.66 411.66
+4 | 435 455 398.75 416.25 360 300.50
+5 | 430 457.50 381.25 416.25 360 375
+6 | - - 378.75 405 358.75 375
+7 | 520 528.33 456.25 467.50 425 428
+8 | 625 625 565 575 522.50 522.50
+9 | 620 620 557.50 567.50 527.50 537.50
+10 | 585 597.50 530 545 501.25 515
+11 | 560 585 526.66 546.66 501.66 518.33
+12 | 563.33 590 530 550 511.66 521.66
+
+@prices_oils view=996 page=438 market=sousse
+img: all
+cols: oil_first_press.min oil_first_press.max oil_second_press.min oil_second_press.max oil_masri_lampante.min oil_masri_lampante.max pomace_oil.min pomace_oil.max
+1 | 491.25 536.87 432 441.25 383.75 399.25 291.25 295
+2 | 450 485 426 447.50 387 398.50 280 285.50
+3 | 473 490 460 465 391 398 226 230
+4 | - - - - - - - -
+5 | 462.50 491.25 411.25 435.75 365 368.75 276.25 280
+6 | 430 437.50 402.37 407.50 355 360.62 281.25 281.25
+7 | 447.50 465 430 430 387.50 400.62 281.25 281.25
+8 | 555 560 525 525 492.50 503.75 283.75 295
+9 | 552.10 558.75 - - 478.75 487.50 386.25 286.25
+10 | 518 524 - - 477 480 278 278
+11 | 535 540 - - 508.75 510 276.25 276.25
+12 | - - - - - - - -
+
+@prices_oils view=997 page=439 market=sfax
+img: all
+cols: oil_first_press.avg oil_second_press.avg oil_edikh.avg oil_masri_lampante.avg
+# Needs sgt1930 in PRI_MOYEN_ED of extract_commerce.py (all four columns headed "Cours moyen")
+1 | 455 430 405 390
+2 | 475 455 425 405
+3 | 485 455 410 395
+4 | 465 445 390 365
+5 | 455 440 385 360
+6 | 445 430 380 360
+7 | 490 470 430 415
+8 | 600 570 525 505
+9 | 590 555 520 455
+10 | 570 535 500 470
+11 | 580 555 505 495
+12 | 575 545 495 480
+
+@prices_wine view=997 page=439 market=tunis
+img: all
+cols: red_wine_deg.min red_wine_deg.max white_wine_deg.min white_wine_deg.max
+1 | 7.50 8 8 9
+2 | 6 6.83 6.66 7.66
+3 | 5.50 6 6 7
+4 | 6 7 - -
+5 | 5.50 6 7 7.50
+6 | 5.75 6.50 7 8
+7 | 10.62 11.18 10.25 11
+8 | 14 14.56 14.08 14.62
+9 | 13.50 14.75 14 15.25
+10 | 14 15 14 15.50
+11 | 14 15 14.50 15.50
+12 | 13.25 14.25 14.50 15
+
+# ---- Magasins généraux : mouvement des marchandises (f998-f1000, pp. 440-442), year 1930.
+# Tunis: 12 lines (same as sgt1931). Note closing stock (remaining) matches sgt1931 opening stock (existing)!
+# Checks (warehouses): Tunis 100% pass (all lines & Totaux exact, and closing matches sgt1931 opening).
+#   Sousse (f999): soap exits.q 518 / rem.q 511 (-60, also in exits.q Totaux 84416); casks rem.v 44490 (-90 vs
+#   Totaux 4534901; sgt1931 opens 44400). Sfax (f1000): cereals rem.v 300462 (350462 in sgt1931); sponges
+#   total.q 37.205 (for 37.215); sugar total.v 1167580 (for 1166580); coffee_tea total.q 3137.40 (for 3137.41).
+@warehouses view=998 page=440 port=tunis warehouse=general
+img: all
+cols: existing.q existing.v entries.q entries.v total.q total.v exits.q exits.v remaining.q remaining.v
+misc | 510 883096 4524 2981000 5034 3864096 4018.21 3126196 1015.79 737900
+spirits | 14 36400 10 32000 24 68400 23.10 67125 0.90 1275
+food | 152 182150 895 546500 1047 728650 190.77 380424 856.23 348226
+colonial | 431 266200 4737 2395800 5168 2662000 2933.39 779645.60 2234.61 1882354.40
+dates | 175 26300 0 0 175 26300 175 26300 0 0
+machines | 0 0 14 26000 14 26000 0 0 14 26000
+hides | 57 58200 355 348000 412 406200 403.07 376517 8.93 29683
+cereals | 67988 7206728 123002 10310000 190990 17516728 179072 15566858.40 11918 1949869.60
+wool | 4 2863 0 0 4 2863 4 2863 0 0
+paper | 0 0 900 180000 900 180000 365.53 87575 534.47 92425
+oils | 63 37800 530 318000 593 355800 63 37800 530 318000
+textiles | 51 124105 495 795000 546 919105 71.53 38828 474.47 880277
+Totaux | 69445 8823842 135462 17932300 204907 26756142 187319.60 20490132 17587.40 6266010
+
+# Sousse (f999): headed "b) Magasins de Sousse (Magasins généraux et Entrepôt réel)" as one combined table.
+# Valeur columns for ENTRÉES, TOTAL, and SORTIES are not printed ('-'); ALL quantities printed in quintaux
+# ("Quantités en quintaux", so extract_commerce.py needs >= 1930 instead of >= 1931 for Sousse quintaux).
+# Needs new code oils_misc ("Huiles diverses") in WH_PRODUCT of extract_commerce.py.
+@warehouses view=999 page=441 port=sousse warehouse=general
+img: all
+cols: existing.q existing.v entries.q entries.v total.q total.v exits.q exits.v remaining.q remaining.v
+oats | 2076 145320 2301 - 4377 - 4027 - 350 24500
+durum_wheat | 2297 321580 14020 - 16317 - 15405 - 912 173343
+soft_wheat | 3074 430360 8632 - 11706 - 11706 - 0 0
+tarpaulins | 24 15000 109 - 133 - 128 - 5 7000
+coffee | 0 0 109 - 109 - 42 - 67 53704
+broad_beans | 163 17930 227 - 390 - 337 - 53 6360
+flour | 99 19800 1343 - 1442 - 970 - 472 118000
+casks | 240 60000 1664 - 1904 - 1613 - 291 44490
+oils_misc | 0 0 839 - 839 - 380 - 459 160867
+olive_oil | 391 195500 24688 - 25079 - 22017 - 3062 1836900
+wool | 24 55200 139 - 163 - 123 - 40 53986
+maize | 0 0 12917 - 12917 - 285 - 12632 1136841
+barley | 9040 632800 15004 - 24044 - 23153 - 891 80203
+peas | 0 0 480 - 480 - 162 - 318 25501
+chickpeas | 0 0 323 - 323 - 314 - 9 1870
+sacks | 135 135000 268 - 403 - 260 - 143 228624
+soap | 19 7980 1070 - 1089 - 518 - 511 178923
+tea | 113 339000 315 - 428 - 361 - 67 88470
+misc | 157 110546 590 - 747 - 512 - 235 90909
+scourtins | 1208 483200 1650 - 2858 - 2043 - 815 224500
+Totaux | 19060 2969216 86688 - 105748 - 84416 - 21332 4534901
+
+# Sfax (f1000): 13 lines (no Totaux). Printed units: textiles="metr.", scourtins="dz", others="qx"
+# (needs WH_UNIT_PORT_ED entries for ("sgt1930", "sfax", "textiles"): "mètres" and ("sgt1930", "sfax", "scourtins"): "douzaines").
+@warehouses view=1000 page=442 port=sfax warehouse=general
+img: all
+cols: existing.q existing.v entries.q entries.v total.q total.v exits.q exits.v remaining.q remaining.v
+olive_oil | 5533.14 1919884 60134.06 25000000 65667.20 26919884 48379.57 18237645 17287.63 8682239
+cereals | 4272.08 248568 9483.75 818775 13755.83 1067343 11248.03 716881 2507.80 300462
+sponges | 12.50 2500 24.715 365110 37.205 367610 19.911 21530 17.304 346080
+pulses | 53.90 9164 629.75 125679 683.65 134843 281.50 74167 402.15 60676
+flour | 454 80800 3030 677725 3484 758525 2944 630775 540 127750
+sugar | 705 120400 4776.70 1046180 5481.70 1167580 3133.50 667586 2348.20 499994
+coffee_tea | 896.75 1503500 2240.66 1914900 3137.40 3418400 2028.32 2375139 1109.09 1043261
+textiles | 11700 46800 0 0 11700 46800 11700 46800 0 0
+wool | 3.28 2664 0 0 3.28 2664 3.28 2664 0 0
+scourtins | 1391 69370 2662.20 1084500 4053.20 1153870 2134 482150 1919.20 671720
+almonds | 607.44 374954 3020.73 1384650 3628.17 1759604 2538.29 1237932 1089.88 521672
+marjoram | 0 0 134.40 36182 134.40 36182 61.30 17907 73.10 18275
+misc | 780.38 78000 2661.75 1075594 3442.13 1153594 1814.01 546337 1628.12 607257
+
+# ---- Poids et mesures (f1001-f1002, pp. 443-444)
+# Checks (weights): 29/31 pass; weights_a sfax renovated printed 3921 (for 3012 -> -909 in Totaux 12713 and sfax
+#   admitted 2795). weights_c 1922-1930 matches sgt1931 weights_c identically (0 diffs).
+@weights_a view=1001 page=443 active_year=1930
+img: all
+cols: makers_mark makers_active made_tunisia renovated imported admitted refused
+tunis_1_2_3 | 30 13 4658 3804 203 8516 149
+bizerte | 3 3 0 817 1 679 139
+sousse | 4 2 0 5080 104 4610 574
+sfax | 3 2 0 3921 5 2795 222
+Totaux | 40 20 4658 12713 313 16600 1084
+
+@weights_b view=1001 page=443
+img: all
+cols: subjects taxes stamp civil military adjusted withdrawn reports
+tunis_city | 14244 83797.55 896.10 57 23 6744 846 10
+tunis_1 | 1367 10923.30 108.15 42 10 1082 203 39
+tunis_2 | 3004 19153.10 210.15 47 7 1269 510 68
+tunis_3 | 2355 16526.45 161.55 25 0 1024 211 68
+bizerte | 7921 53372.15 531.30 136 155 5322 847 73
+sousse | 17581 89767.55 1010.05 142 27 13349 3507 313
+sfax | 9487 59756.30 666.90 112 38 3871 809 162
+Totaux | 55959 333296.40 3584.20 561 260 32661 6933 733
+
+@weights_c view=1002 page=444
+img: all
+cols: made_tunisia renovated imported subjects taxes stamp civil military adjusted withdrawn reports
+1921 | 9840 11670 176 41192 213806.50 3344.85 500 192 19597 1711 303
+1922 | 10466 11369 691 42893 223530.90 2424.25 507 196 18866 1792 316
+1923 | 12454 9667 1449 44430 236628.75 2564.95 500 197 19778 2971 320
+1924 | 11085 8732 5302 46799 250032.25 2730.35 517 204 22004 2940 397
+1925 | 11467 5639 2464 48172 263615.75 2862.35 528 215 25290 4173 471
+1926 | 14839 9919 1438 50881 279624.30 3056.70 531 214 24579 3262 624
+1927 | 9597 8306 333 51369 288910.05 3141.80 542 240 24149 3286 355
+1928 | 12789 9685 1245 53096 306863.55 3333.15 543 247 28185 4729 698
+1929 | 12874 12361 246 55135 325314.30 3506.95 553 250 31705 6084 819
+1930 | 4658 12713 313 55959 333296.40 3584.20 561 260 32661 6933 733
+
+# ---- Navigation : b) Par puissances (year 1930, not printed). Spread f1006|f1007 (pp. 448-449).
+# Country names in order of importance; all single-propulsion flags printed as "vapeurs" (not "ensemble").
+# Needs new SHIP_FLAG entries in extract_commerce.py:
+#   "Etats-Unis d'Amérique": "united_states", "Littonie": "latvia", "Egypte": "egypt",
+#   "Turquie": "turkey", "U.R.S.S.": "russia", "Albanie": "albania".
+# Checks (nav_flag): 188/205 pass (all verified on native-res crops of f1006|f1007):
+#   E.tonnage Totaux 4861829 (-24 vs lines 4861853); R.ships Totaux 17070 (-36: Yougo-Slavie.vapeurs 242 for 212,
+#   Roumanie.vapeurs 16 for 10); France.voiliers R.tonnage 3636 (+6); Danemark.vapeurs R.tonnage 102238 (-30);
+#   R.goods Totaux 5088823 (+58000: Italie.mixtes 11390 for 19390, Grèce.vapeurs 240480 for 290480; nav_port
+#   misprints 51088823); France.vapeurs S.passengers 57947 (-10 vs R 113604 and S Totaux 84310); Tunisie.vapeurs
+#   R.livestock 2011 (-6 vs Totaux 16985); Totaux R.tonnage printed '0.717.054' (dropped 9 of 9717054).
+@nav_flag view=1006 page=448 year=1930
+img: all
+cols: E.ships E.tonnage E.goods E.passengers E.livestock
+France.vapeurs | 1202 1700282 380783 55647 490
+France.voiliers | 71 1810 449 1 0
+Grande-Bretagne.vapeurs | 315 608460 77886 5291 1
+Italie.vapeurs | 939 1239943 97220 14563 623
+Italie.voiliers | 818 55996 42586 415 1
+Italie.mixtes | 26 10384 3559 0 0
+Espagne.vapeurs | 129 240335 59493 429 0
+Espagne.voiliers | 4 2310 255 0 0
+Grèce.vapeurs | 90 141699 75403 0 0
+Grèce.mixtes | 2 546 771 0 0
+Yougo-Slavie.vapeurs | 109 107013 34458 6 0
+Yougo-Slavie.voiliers | 2 764 410 0 0
+Tunisie.vapeurs | 226 67295 21342 74 18
+Tunisie.voiliers | 4220 65552 46896 6506 1934
+Tunisie.mixtes | 27 4401 6628 0 0
+Hollande.vapeurs | 48 84054 22952 303 0
+Norvège.vapeurs | 48 80340 21292 0 0
+Allemagne.vapeurs | 54 87223 15658 2417 0
+Suède.vapeurs | 53 60513 16793 0 0
+Danemark.vapeurs | 60 50477 22075 6 0
+Panama.vapeurs | 13 25837 12730 0 0
+Portugal.vapeurs | 12 23951 10 0 0
+Pologne.vapeurs | 11 20287 9337 0 0
+Belgique.vapeurs | 20 36069 2490 0 0
+Pérou.vapeurs | 3 6636 0 0 0
+Esthonie.vapeurs | 7 9851 2415 0 0
+Finlande.vapeurs | 3 4640 0 0 0
+Etats-Unis d'Amérique.vapeurs | 33 96818 1704 30 0
+Littonie.vapeurs | 3 4600 0 0 0
+Egypte.vapeurs | 3 7314 3222 0 0
+Roumanie.vapeurs | 5 7766 6175 0 0
+Turquie.vapeurs | 6 4210 541 0 0
+U.R.S.S..vapeurs | 2 4226 695 0 0
+Albanie.vapeurs | 1 251 340 0 0
+Totaux | 8565 4861829 986568 85688 3067
+
+@nav_flag view=1007 page=449 year=1930
+img: all
+cols: S.ships S.tonnage S.goods S.passengers S.livestock R.ships R.tonnage R.goods R.passengers R.livestock
+France.vapeurs | 1203 1704078 792359 57947 9747 2405 3404360 1173142 113604 10237
+France.voiliers | 71 1820 1434 0 3 142 3636 1883 1 3
+Grande-Bretagne.vapeurs | 316 611362 883437 4453 72 631 1219822 961323 9744 73
+Italie.vapeurs | 938 1231129 710406 11640 261 1877 2471072 807626 26203 884
+Italie.voiliers | 798 54366 56934 257 59 1616 110362 99520 672 60
+Italie.mixtes | 28 10796 15831 0 0 54 21180 11390 0 0
+Espagne.vapeurs | 134 242432 542498 429 0 263 482767 601991 858 0
+Espagne.voiliers | 4 2310 1700 0 0 8 4620 1955 0 0
+Grèce.vapeurs | 90 142857 215077 3 0 180 284556 240480 3 0
+Grèce.mixtes | 2 546 0 0 0 4 1092 771 0 0
+Yougo-Slavie.vapeurs | 103 103665 184587 0 0 242 210678 219045 6 0
+Yougo-Slavie.voiliers | 2 764 760 0 0 4 1528 1170 0 0
+Tunisie.vapeurs | 226 67295 26165 272 1999 452 134590 47507 346 2011
+Tunisie.voiliers | 4180 65151 52419 6462 1777 8400 130703 99315 12968 3711
+Tunisie.mixtes | 27 4401 57 0 0 54 8802 6685 0 0
+Hollande.vapeurs | 48 84054 101712 368 0 96 168108 124664 671 0
+Norvège.vapeurs | 49 78258 73873 1 0 97 158598 95165 1 0
+Allemagne.vapeurs | 54 87223 71580 2454 0 108 174446 87238 4871 0
+Suède.vapeurs | 51 60182 70058 0 0 104 120695 86851 0 0
+Danemark.vapeurs | 61 51791 55145 2 0 121 102238 77220 8 0
+Panama.vapeurs | 13 25837 59463 0 0 26 51674 72193 0 0
+Portugal.vapeurs | 12 23951 62409 0 0 24 47902 62419 0 0
+Pologne.vapeurs | 11 20287 36400 0 0 22 40574 45737 0 0
+Belgique.vapeurs | 19 34609 24943 0 0 39 70678 27433 0 0
+Pérou.vapeurs | 3 6636 16606 0 0 6 13272 16606 0 0
+Esthonie.vapeurs | 7 9851 10877 0 0 14 19702 13292 0 0
+Finlande.vapeurs | 3 4640 11820 0 0 6 9280 11820 0 0
+Etats-Unis d'Amérique.vapeurs | 33 96818 7897 12 0 66 193636 9601 42 0
+Littonie.vapeurs | 3 4600 8782 0 0 6 9200 8782 0 0
+Egypte.vapeurs | 3 7314 4850 0 0 6 14628 8072 0 0
+Roumanie.vapeurs | 5 7766 0 0 0 16 15532 6175 0 0
+Turquie.vapeurs | 6 4210 2176 0 0 12 8420 2717 0 0
+U.R.S.S..vapeurs | 2 4226 0 0 0 4 8452 695 0 0
+Albanie.vapeurs | 0 0 0 0 0 1 251 340 0 0
+Totaux | 8505 4855225 4102255 84310 13918 17070 0717054 5088823 169998 16985
+
+# ---- Laboratoire de chimie : analyses effectuées en 1930 (outside Chapter XII, just before chapter title f857).
+# Two laboratories printed: Tunis (f855, p. 297) and Sfax (f856, p. 298).
+# Tunis adds "CONTRIBUTIONS INDIRECTES (Echantillons reconnus : Bons | Suspects)" -> excise_good, excise_suspect
+# (new codes needed in CH_SERVICE, plus new sample code canned_food for "Conserves alimentaires", and lab dim).
+# Sfax needs new sample codes fertilisers_fungicides ("Engrais, produits anticryptogamiques") and
+# soaps_neutralisation ("Savons et pâtes de neutralisation").
+# Checks (chemistry): Tunis (f855) 100% pass; Sfax (f856) studies Totaux printed 185 (lines sum to 183;
+#   grand Totaux 2939 agrees with 183, making sum of col totals 2941 vs 2939).
+@chemistry view=855 page=297 lab=tunis
+img: all
+cols: customs fraud_good fraud_suspect excise_good excise_suspect other_admin studies public total
+alcohol_denat | 101 0 0 0 0 0 0 0 101
+coffee_tea | 1 33 40 0 0 0 0 0 74
+limestone | 2 0 0 0 0 0 0 16 18
+cereals | 0 5 21 0 0 0 0 1 27
+fuels | 0 0 0 0 0 0 0 42 42
+canned_food | 43 10 1 0 0 1 0 40 95
+colours | 109 0 1 0 0 0 0 10 120
+marine_insurance | 0 0 0 0 0 0 0 645 645
+waters | 2 0 0 0 0 30 0 80 112
+fertilisers | 1 0 0 0 0 0 7 27 35
+spices | 5 19 17 0 0 0 0 1 42
+flours | 21 46 0 0 0 0 5 5 77
+tars | 12 0 0 0 0 0 0 3 15
+grignons | 45 0 0 0 0 1 0 32 78
+oil_mineral | 6 0 0 0 0 3 0 64 73
+oil_olive | 827 11 5 0 0 0 100 84 1027
+oil_essential | 3 0 0 1 0 0 0 0 4
+milk_all | 42 84 86 0 0 0 0 20 232
+ores | 42 0 0 0 0 0 0 128 170
+musts | 0 0 0 4 1 0 0 156 161
+olives | 0 0 3 0 0 9 9 0 21
+perfumery | 9 0 0 0 0 0 0 2 11
+petroleum | 55 1 0 0 0 1 0 33 90
+prod_food | 59 24 3 0 0 0 0 10 96
+prod_chem | 40 2 3 0 0 5 0 28 78
+prod_pharma | 20 0 0 0 0 0 0 2 22
+prod_pharmacy | 0 0 0 0 0 0 0 24 24
+prod_other | 125 0 0 0 0 28 0 19 172
+soaps | 14 0 0 0 0 1 0 1 16
+salts | 1 0 0 0 0 1 0 16 18
+bran | 5 0 0 0 0 0 0 3 8
+sulphur | 2 0 0 0 0 0 0 8 10
+spirits | 39 0 0 0 14 0 0 25 78
+sugars | 564 5 0 0 0 0 10 18 597
+earths | 0 0 0 0 0 30 0 67 97
+textiles | 17 0 0 0 0 43 0 11 71
+urines | 0 0 0 0 0 0 33 10 43
+wines | 64 28 7 132 44 25 207 1245 1752
+vinegars | 1 5 17 1 5 0 0 2 31
+Totaux | 2277 273 204 138 64 178 371 2878 6383
+
+@chemistry view=856 page=298 lab=sfax
+img: all
+cols: customs fraud_good fraud_suspect other_admin studies public total
+alcohol_denat | 22 0 0 3 0 0 25
+fuels | 0 0 0 0 3 0 3
+tomato | 11 0 0 0 0 16 27
+waters | 0 0 0 8 4 10 22
+fertilisers_fungicides | 0 0 0 0 0 2 2
+spices | 0 1 0 0 0 0 1
+flours | 0 6 0 0 0 0 6
+grignons | 2 0 0 0 21 11 34
+oil_mineral | 0 0 0 0 0 0 0
+oil_olive | 2214 1 0 1 110 159 2485
+oil_other | 2 0 0 1 0 1 4
+milk_all | 0 8 6 0 7 0 21
+olives | 0 0 0 41 12 6 59
+prod_food | 91 1 0 8 0 5 105
+prod_other | 11 0 0 3 9 15 38
+soaps_neutralisation | 1 0 0 0 15 2 18
+earths | 0 0 0 1 0 4 5
+textiles | 6 0 0 0 0 1 7
+wines | 5 4 0 28 2 38 77
+Totaux | 2365 21 6 94 185 270 2939
+
+# Commerce chapter (chapter XII, Commerce et navigation), sgt1930 (ark bpt6k9105652d), views 874-901 (pp. 316-343)
+# @country_products (Relations commerciales avec les principaux pays de provenance et de destination, 1921-1930).
+# Every transcribed cell read on this edition's own page images and zoomed crops (img: all), no value copied
+# from another edition's transcription. Tokens: » -> 0, ? = illegible/dropped digit, - = blank/combined/N/A;
+# no thousands separators; . for decimals.
+
+@country_products view=874 page=316 country=france flow=import measure=quantity
+img: all
+# 1929-1930 braces: Espèce mulassière and Espèce asine are combined with a right brace (between 1928 and 1929)
+# into 43 (1929) and 25 (1930, Espèce mulassière blank); Gruau, semoules en gruau and Semoules en pâtes et pâtes
+# d'Italie are combined with a right brace into 2.344 (1929) and 2.032 (1930). Each braced pair is given on a
+# combined line with '-' in the separate rows for 1929-1930.
+# 1921 Graisses animales: last digit broken (101.35?), read 4. 1921 Lait concentré: last digit broken (28.27?), read 6.
+# 1923 Céréales en grains: middle digit faint (23.115), read 1; Riz: broken 6 (551.068).
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Espèce chevaline;Tête | 6 30 37 12 16 20 20 62 48 49
+Espèce mulassière;Tête | 14 0 21 0 1 14 38 64 - -
+Espèce asine;Tête | 1 7 0 9 4 7 8 6 - -
+Espèces mulassière et asine;Tête | - - - - - - - - 43 25
+Espèce bovine;Tête | 190 293 292 407 240 538 952 549 665 645
+Espèce ovine;Tête | 0 2 0 12 10 13 17 13 62 6
+Espèce caprine;Tête | 0 1 0 0 1 0 0 14 0 0
+Espèce porcine;Tête | 4 0 4 6 7 3 800 0 0 10
+Viandes fraîches, salées ou autrement conservées;Kilo | 84046 291004 541300 135505 325244 270060 311623 425400 589100 427300
+Peaux brutes, fraîches ou sèches;Quint | 202 228 280 399 436 274 389 290 116 54
+Laines en masse, peignées ou cardées;Quint | 379 1108 520 760 541 813 749 430 671 356
+Graisses animales (suifs, saindoux, margarines);Kilo | 101354 95911 119520 205735 136877 154468 49926 170600 191800 163700
+Fromages, beurre frais, fondu, salé;Kilo | 301858 167598 425223 492591 564271 615322 671459 740000 753100 817400
+Poissons frais;Kilo | 0 0 31 385 59 64 1558 0 0 0
+Poissons secs, salés, fumés, conservés, marinés ou autrement préparés;Kilo | 263806 279771 293906 310720 290256 424535 544301 376800 466600 653500
+Céréales en grains;Quint | 7959 36453 23115 58818 15812 54392 76280 576 62 2254
+Froment (farine de);Quint | 8150 78984 58030 47091 43210 22045 9380 4407 3091 86100
+Gruau, semoules en gruau;Quint | 10378 3046 6512 551 1738 81 253 550 - -
+Semoules en pâtes et pâtes d'Italie;Quint | 83 452 858 1011 1086 1180 1135 2117 - -
+Gruau, semoules en gruau et semoules en pâtes et pâtes d'Italie;Quint | - - - - - - - - 2344 2032
+Riz (Brisures, entier, farines et semoules);Kilo | 1534394 700600 551068 651875 607009 1144262 557793 880600 457500 303400
+Légumes secs et leurs farines;Kilo | 1264060 1491446 1073958 1139326 1036187 717869 808650 471400 371100 941400
+Pommes de terre;Quint | 53689 44977 56457 71221 86940 82020 96088 101584 105338 123585
+Fruits et graines;Kilo | 1040480 1190170 671969 769416 548372 482054 1005838 571400 1793000 382600
+Sucres bruts et raffinés;Kilo | 4908056 8386681 8329597 11212871 15639039 23254404 24814384 28192300 338373 374361
+Lait concentré pur et sucré et lait stérilisé;Kilo | 28276 23329 54783 69431 44652 78283 121772 164900 435500 640300
+Confitures au sucre et au miel;Kilo | 17580 50907 53039 58338 33837 35767 51249 65500 128300 134000
+Café (en fèves et en pellicules);Kilo | 8295 10427 85994 52949 2904 28108 46932 54600 116800 89800
+Chocolat;Kilo | 355633 419520 456958 426676 530864 416797 339108 379000 520800 550800
+Thé;Kilo | 802 664 2568 684 511 791 1064 100 0 0
+Huiles d'olive;Quint | 0 12 2 369 52 64 0 236 0 0
+Huiles de graines (sésame, arachides, colza);Kilo | 137492 51749 107641 540001 704855 1933419 3322027 2110400 2615500 1291500
+Espèces médicinales;Kilo | 75856 92409 78321 62410 42262 54318 51429 43700 78800 32600
+Bois;Quint | 170080 173910 192590 200561 189890 128750 161295 170020 163353 176884
+Teintures et tanins;Kilo | 51222 47646 44234 65605 59708 90099 65526 61900 88000 70400
+Légumes frais, salés, confits conservés ou desséchés;Kilo | 143348 451057 286273 306440 207787 378095 747220 308600 689600 863900
+Tourteaux;Kilo | 57612 290447 551192 284145 215450 139625 488953 131000 17400 59500
+Vins;Hecto | 2076 1694 2541 2485 2547 3856 3161 3829 4527 4953
+
+@country_products view=875 page=317 country=france flow=import measure=value
+img: all
+# 1929-1930 braces as on f874: Espèces mulassière et asine 98000 (1929), 69000 (1930); Gruau/Semoules 861000 (1929), 800000 (1930).
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Espèce chevaline | 52000 228000 249550 69240 123590 156760 104190 452000 310000 336000
+Espèce mulassière | 42000 0 46200 0 2510 36400 104120 182000 - -
+Espèce asine | 615 4235 0 5220 2800 5460 7750 6000 - -
+Espèces mulassière et asine | - - - - - - - - 98000 69000
+Espèce bovine | 248845 385570 280950 461430 417231 1220317 2149278 931000 1147000 1123000
+Espèce ovine | 0 400 0 1752 1710 2860 10336 5000 25000 1000
+Espèce caprine | 0 115 0 0 136 0 0 3000 0 0
+Espèce porcine | 3740 0 2460 4590 5670 2769 177400 0 0 10000
+Viandes fraîches, salées ou autrement conservées | 307854 1019370 1855539 882754 1989218 2041426 4512519 5378000 6348000 5479000
+Peaux brutes, fraîches ou sèches | 186917 217091 210512 307135 396753 266383 647989 500000 159000 81000
+Laines en masse, peignées ou cardées | 791280 2008901 738948 1651548 1818676 2982051 2868836 1224000 2304000 1029000
+Graisses animales (suifs, saindoux, margarines) | 268618 245463 363936 660785 610725 983906 325304 1093000 1162000 937000
+Fromages, beurre frais, fondu, salé | 3132630 3754547 4179932 5102192 6059064 7467686 9496190 10871000 11135000 10097000
+Poissons frais | 0 0 124 1444 245 243 6995 0 0 0
+Poissons secs, salés, fumés, conservés, marinés ou autrement préparés | 972950 1130597 1376696 1458859 1997063 2943922 3674689 2286000 3425000 3038000
+Céréales en grains | 710485 4710770 2178075 6168915 1785480 7024155 8762677 68000 11000 297000
+Froment (farine de) | 692750 7808400 5803000 5650920 5617300 3439020 2251200 1102000 769000 203000
+Gruau, semoules en gruau | 1349140 395980 716320 66120 269390 15390 58190 112000 - -
+Semoules en pâtes et pâtes d'Italie | 12516 67940 128816 212434 238975 330520 431524 834000 - -
+Gruau, semoules en gruau et semoules en pâtes et pâtes d'Italie | - - - - - - - - 861000 800000
+Riz (Brisures, entier, farines et semoules) | 3145508 1433646 810384 782250 900752 1538490 1050653 1153000 815000 520000
+Légumes secs et leurs farines | 1604707 1813978 1329143 1509630 1586530 1005289 1556370 1291000 1025000 2310000
+Pommes de terre | 3221342 2698674 3952033 4985481 7216086 4182980 11242376 15746000 16327000 9269000
+Fruits et graines | 1889598 2245438 1111252 1740796 1995897 2030441 3895845 2629000 5044000 2104000
+Sucres bruts et raffinés | 18393822 16637562 9864511 24593028 41974225 46064157 72580340 84124000 100899000 111795000
+Lait concentré pur et sucré et lait stérilisé | 117455 76986 229953 359606 208270 463485 836849 966000 2572000 4181000
+Confitures au sucre et au miel | 345480 305982 193592 218767 152266 184200 435616 589000 1153000 1159000
+Café (en fèves et en pellicules) | 51429 64647 309578 246213 23232 289512 703980 961000 2056000 1134000
+Chocolat | 2133798 2517120 3381489 3114735 4114196 4584767 4442315 3995000 5242000 5867000
+Thé | 6496 5512 18361 7182 6132 11707 23621 2000 0 0
+Huiles d'olive | 0 6295 877 184420 31225 37902 0 253000 0 0
+Huiles de graines (sésame, arachides, colza) | 645244 253092 309123 1714812 3101449 9692145 21975056 12695000 15757000 6676000
+Espèces médicinales | 479557 558567 303304 338638 265715 244932 373419 345000 587000 191000
+Bois | 4265950 4897135 3031665 3632181 4119982 3910996 4624217 4338000 5135000 5015000
+Teintures et tanins | 55750 161470 46726 143756 96176 1097176 411627 348000 325000 192000
+Légumes frais, salés, confits conservés ou desséchés | 245028 485203 447029 761224 570216 997949 1990240 846000 1729000 11000
+Tourteaux | 57682 290447 303156 213109 144351 100530 386273 121000 16000 61000
+Vins | 845558 778245 2017010 2126974 1969993 2904900 2523593 3846000 4584000 8476000
+
+@country_products view=876 page=318 country=france flow=import measure=quantity
+img: all
+# 1929 dropped sorts: Eaux-de-vie (11.8 5), Eaux minérales (18.53 ), Bières (12.03 ), Produits chimiques (14.350 10),
+# Poteries (7.848.30 ), Fils (421.40 ), Tissus de lin (28.39 ) -> typed '?'.
+# 1926 Carrosserie: last digit faint/missing (2.084.00?), typed '?'. 1921 Horlogerie: last digit broken (3.59?), read 1.
+# 1921 Peaux et pelleteries ouvrées: first digit faint (585.939), 1922: first digit broken (481.767), read 4.
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Vinaigres;Hect | 174 322 330 453 481 563 616 921 62 823
+Eaux-de-vie, esprits de toutes sortes, alcool pur et liqueurs;Hect | 1849 3380 7781 7750 10262 16884 8153 11611 ? 10825
+Eaux minérales;Hect | 3827 4340 4555 6694 5538 7674 9296 17790 ? 17985
+Bières;Hect | 10560 12249 12551 15698 15402 16799 12684 11371 ? 14555
+Matériaux de construction;Quint | 285688 353016 429467 584884 546386 652489 534587 659960 864090 767610
+Houille;Quint | 86898 136767 41632 76382 29937 136941 133300 97470 11415 81310
+Huiles de pétrole et de schiste;Hect | 1061 844 1120 1511 2736 3110 1971 1849 2504 6297
+Fer étiré en barres (à rainure, rails, fer à T, essieux et bandages bruts de forge, feuillard, etc.), aciers de toutes sortes;Kilo | 13341671 12360278 16976284 24641076 21993081 24234554 18290565 36979100 34666500 33349400
+Métaux (autres);Kilo | 904164 504273 856776 1671320 837797 1385382 693372 6041300 5614404 6495000
+Produits chimiques;Kilo | 7711009 4950074 4991376 7614885 10126928 8247144 7786258 11497300 ? 13230000
+Médicaments, parfumerie;Kilo | 165385 233577 190611 834229 270525 345030 354227 488900 340800 419150
+Couleurs et vernis;Kilo | 406802 536489 720983 804625 946113 948008 1021173 946800 1134900 1430400
+Poteries, verres et cristaux;Kilo | 2441531 3240944 4565742 5945313 6160168 6311082 4750084 6434800 ? 8506100
+Fils (de coton, de laine, de soie);Kilo | 113059 153867 197240 202395 244264 276370 236860 313500 ? 378000
+Ficelles, cordages et fils autres;Kilo | 463583 351226 789740 629877 710318 813927 812273 750900 1220202 810100
+Tissus de lin, de chanvre, de ramie et de jute;Quint | 2189 1388 2776 2682 19733 22071 25797 25073 ? 24758
+Chéchias ou bonnets rouges;Pièce | 4175 10728 27354 7400 17129 1880 0 288 410 0
+Tissus de coton;Quint | 13765 11937 20286 22401 29244 37169 31481 41361 47419 37440
+Tissus de laine;Quint | 617 990 972 1430 680 902 1235 1201 1538 1327
+Tissus de soie et de bourre de soie;Quint | 50 96 164 179 100 194 60 227 487 118
+Vêtements et lingerie;Kilo | 461415 347039 415948 269640 183454 175216 184432 276570 385200 333100
+Papier et ses applications;Kilo | 1894593 2808771 2884704 3294270 3157274 4057800 3513657 3959000 4368400 6330300
+Chaussures;Paire | 14695 50002 32223 29887 32698 43763 54658 79798 135315 202101
+Peaux et pelleteries ouvrées;Kilo | 585939 481767 627345 480264 544039 916369 545428 846700 824300 843500
+Montres;Pièce | 5888 9551 7781 10032 8697 12061 19215 16149 13713 16198
+Bijouterie d'or et d'argent, orfèvrerie;Gr | 974314 679094 503430 504384 498146 623868 570381 670000 654000 650000
+Horlogerie;Kilo | 3591 5816 5396 12662 11786 3106 34477 15000 46600 174500
+Machines et mécaniques et leurs pièces détachées;Quint | 38461 33975 48535 56354 53580 75011 94302 101348 111070 85491
+Outils;Kilo | 175013 283632 318287 372606 343190 1140091 56235 528000 23058200 15718900
+Meubles et ouvrages en bois;Kilo | 1245516 1487071 1566399 1236135 1482498 1478687 234415 1774400 1976600 2478600
+Carrosserie;Kilo | 867785 2416590 1885117 2628791 1993999 ? 3658868 3789700 5211800 4766400
+Ouvrages de sparterie, de vannerie et de corderie;Quint | 569 1067 960 101432 101629 111280 1196 1322 2087 1813
+Bimbeloterie;Kilo | 73386 118788 138649 163303 192263 231735 217986 309600 340800 14500
+Colis postaux;Kilo | 1270225 1613496 1927968 2007587 2159281 2272715 1987278 2714500 2978300 3644500
+Autres marchandises;Kilo | 0 0 0 0 0 0 0 0 0 0
+
+@country_products view=877 page=319 country=france flow=import measure=value
+img: all
+# 1928 Vinaigres: printed 214.00 (dropped trailing 0 -> '?'). 1924 Poteries: printed 12.18 .275 (dropped 2 -> '?').
+# 1929 Poteries: printed » (0). 1928 TOTAUX: printed 1.068.36 .000 (dropped 3 -> '?').
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Vinaigres | 26017 43339 49534 67983 76912 90622 123248 ? 164000 221000
+Eaux-de-vie, esprits de toutes sortes, alcool pur et liqueurs | 1697410 2872277 4414030 6149759 9265753 15660227 9833865 12335000 14607000 10516000
+Eaux minérales | 191346 217022 341630 502060 443036 575552 808149 2046000 2132000 2050000
+Bières | 740409 858845 880493 1406796 1391895 1343922 2587522 1194000 1264000 2853000
+Matériaux de construction | 4571959 6013912 9255103 6802013 6646344 8694629 9925460 16162000 21195000 18772000
+Houille | 3008064 3028248 352731 874997 324638 1341620 2107175 1449000 2110000 1141000
+Huiles de pétrole et de schiste | 101745 83750 111312 156922 288907 397747 399136 265000 372000 789000
+Fer étiré en barres (à rainure, rails, fer à T, essieux et bandages bruts de forge, feuillard, etc.), aciers de toutes sortes | 17259957 13780348 14390261 22023362 21367814 22549648 20092934 28990000 27328000 26412000
+Métaux (autres) | 5980517 3317300 2010140 4100480 4278097 6563996 7143565 10160000 14083000 11183000
+Produits chimiques | 5121752 5360522 5720286 10729607 10770891 12702670 14555976 15082000 20571000 22403000
+Médicaments, parfumerie | 2731910 1098062 3773735 2750798 8689071 15912840 19525945 19590000 16944000 26285000
+Couleurs et vernis | 1954817 2469315 2392086 2676503 4500303 4775562 6212942 6079000 8631000 15094000
+Poteries, verres et cristaux | 5971316 7717819 7217883 ? 18108261 18582218 17970318 23517000 0 33076000
+Fils (de coton, de laine, de soie) | 5723178 8179435 7308526 6299566 8927477 12348998 20039537 27077000 32085000 17085000
+Ficelles, cordages et fils autres | 3084707 3219695 5517254 5911199 9032573 8584365 9768714 7736000 12128000 6401000
+Tissus de lin, de chanvre, de ramie et de jute | 2407955 1358687 1669668 1689221 10080018 14093551 20336793 16030000 19201000 20706000
+Chéchias ou bonnets rouges | 20875 53640 164124 22200 34258 11280 0 4000 6000 0
+Tissus de coton | 37857665 34200115 43388832 56022492 82238984 106825386 110180830 138599000 165774000 161032000
+Tissus de laine | 3307850 5719584 4856624 8787250 5672001 8030953 11124264 10816000 13830000 9566000
+Tissus de soie et de bourre de soie | 1461605 3141725 4089988 6422698 1171492 6753673 2109156 8252000 18840000 5686000
+Vêtements et lingerie | 25360169 23392562 99449430 72446990 70264619 47302001 38137584 40315000 44818000 35150000
+Papier et ses applications | 9409448 13402652 14891422 18416318 22184162 32127800 34780488 30536000 33640000 54396000
+Chaussures | 367375 1475050 966690 1643785 2059974 1925572 4919220 7910000 13531000 20210000
+Peaux et pelleteries ouvrées | 8375150 7747188 10030506 7287968 10639537 22183584 22003961 32256000 29138000 31164000
+Montres | 273430 436310 351720 728520 835590 1388140 2617675 1818000 1671000 1450000
+Bijouterie d'or et d'argent, orfèvrerie | 2792082 2891799 2413942 2911789 3563724 3344516 4825375 7200000 7054000 8392000
+Horlogerie | 47518 143038 185849 479090 581806 671824 2708940 600000 2037000 8809000
+Machines et mécaniques et leurs pièces détachées | 21296020 26544312 27841311 30080177 38932632 60871262 84008306 72033000 81399000 88917000
+Outils | 680133 1148293 2629372 4471272 6863800 30367695 879113 5319000 85275000 79733000
+Meubles et ouvrages en bois | 1917192 2805299 3985854 4781726 5079911 5717997 3272332 11112000 16554000 23003000
+Carrosserie | 11860862 16109667 20847881 31717789 26216366 38547020 59928959 62838000 87925000 83468000
+Ouvrages de sparterie, de vannerie et de corderie | 552421 671875 805463 850634 1052538 1221003 1344464 1162000 1380000 1179000
+Bimbeloterie | 521069 835351 2969604 4773950 7009923 8537455 8791552 9629000 10630000 609000
+Colis postaux | 63510250 80674800 96398400 100379350 107964050 113685750 99363900 135735000 148915000 182225000
+Autres marchandises | 71206737 71746215 75471058 96138632 95658564 125460365 185476704 144408000 147153000 100326000
+TOTAUX | 367580359 412975529 517932096 602021286 692818659 867357369 995527304 ? 1293305000 1356502000
+
+@country_products view=878 page=320 country=france flow=export measure=quantity
+img: all
+# 1925 Laines en suint: 2.790; 1926: 3.658; 1929: 2.983.
+# 1926 Froment 1923: 747.707; 1927 Avoine: 635; 1929 Son: 12.958.900; 1929 Fèves: 27.185.000.
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Espèce chevaline;Tête | 76 199 107 98 214 11 40 2 5 320
+Espèce mulassière;Tête | 18 26 2 0 5 0 1 0 2 25
+Espèce asine;Tête | 15 4 7 84 200 11 40 4 14 3
+Espèce caméline;Tête | 0 6 2 6 1 12 0 4 0 0
+Espèce bovine;Tête | 94 2060 2361 627 683 9 23 32 42 3597
+Espèce ovine;Tête | 6786 38060 36182 11440 35679 0 2052 942 1179 2707
+Espèce caprine;Tête | 9 62 35 7 12 3 0 0 0 1
+Espèce porcine;Tête | 3513 3293 4829 2541 929 2207 20 0 0 2483
+Viandes fraîches, salées ou autrement conservées, charcuterie;Kilo | 439 6579 3468 1193 1886 989 497 1400 300 100
+Peaux brutes, fraîches ou sèches;Quint | 8872 11440 14605 15084 11681 10076 12470 16562 12072 13470
+Laines en suint;Quint | 1280 3656 6487 3633 2790 3658 3026 5524 2983 486
+Laines lavées;Quint | 45 299 1194 1854 2185 1955 1266 2005 924 180
+Cire animale brute;Kilo | 54839 64990 51660 46577 38664 63935 42463 39700 71000 106200
+Poissons frais;Kilo | 28649 8331 5197 1380 5542 5862 5271 3900 1400 2200
+Poissons secs, salés, fumés ou autrement conservés, thon et boutargues;Kilo | 85712 126042 147599 122784 114821 60878 60517 62600 56800 100600
+Eponges lavées;Kilo | 124354 147047 137683 116204 95969 114882 112633 109343 72523 9953
+Eponges non lavées;Kilo | 585 645 867 3257 5980 2476 4966 4100 5600 700
+Froment;Quint | 339734 74041 747707 202487 550381 785343 71572 926139 1486474 1057235
+Orge;Quint | 201361 9904 247523 91013 165053 146067 622 116976 297164 33735
+Avoine;Quint | 271992 95699 44710 43983 79701 23200 635 48954 271824 54778
+Maïs en grains;Quint | 1722 304 3428 6678 329 2021 0 447 268 1069
+Farine de froment;Quint | 24494 27495 33264 12729 6275 6825 10773 32671 44303 83534
+Gruaux, semoules en gruaux;Quint | 12815 1767 3544 625 2431 38804 1559 6605 8900 16476
+Semoules en pâtes et pâtes d'Italie;Quint | 2543 590 36 122 93 26 241 19 10 25
+Son;Kilo | 9319637 5272206 5327458 6938748 6497993 744290 5504400 6639900 12958900 3701500
+Fèves;Kilo | 8827971 1080712 8475249 2416705 18673791 9934771 2260652 20205200 27185000 9721200
+Pommes de terre;Kilo | 0 49488 660 25683 20739 4000 7720 6400 1600 1460
+Légumes verts, salés ou confits;Kilo | 9918 194642 60710 83877 17076 165797 7788 16500 91000 38100
+Dattes;Quint | 5412 8401 4241 5446 8160 16434 13458 30035 5757 13564
+Citrons et cédrats, oranges, mandarines;Kilo | 13364 45653 36728 41196 79057 130817 35267 7600 35700 30400
+Raisins (frais ou secs);Kilo | 5731 3700 3568 2253 0 1494 1849 3600 0 0
+Amandes;Quint | 7317 1987 4810 3458 3417 4901 5460 4530 3987 2317
+Caroubes;Kilo | 281273 25715 121021 277181 387647 41110 689914 157200 1287500 886900
+Dari;Kilo | 21010 0 202 85358 20000 100 0 1000 199200 109600
+Graine de lin;Quint | 20039 5574 8428 5126 10978 6213 9152 5278 4344 3187
+Marcs de raisins et moûts;Kilo | 425980 3006842 6270697 4140865 8177663 11644869 4904975 12165800 9126100 14648900
+
+@country_products view=879 page=321 country=france flow=export measure=value
+img: all
+# 1923 Espèce porcine: 1.786.730; 1926 Mistelles: 5.064.240; 1924 Dari: 20.546; 1927 Orge: printed 74.610.
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Espèce chevaline | 73400 116750 59300 63750 175800 13900 47900 3000 9000 567000
+Espèce mulassière | 18000 26000 2000 0 7500 0 3000 0 5000 58000
+Espèce asine | 1500 800 1260 21000 50000 3850 12000 2000 5000 1000
+Espèce caméline | 0 2400 1000 3000 800 12000 0 4000 0 0
+Espèce bovine | 81592 998550 1520255 400050 810400 13500 33900 29000 62000 5201000
+Espèce ovine | 676654 1808130 2394560 1086000 3696680 0 471590 179000 236000 402000
+Espèce caprine | 466 1984 1400 315 900 360 0 0 0 0
+Espèce porcine | 2107800 658600 1786730 1016400 418050 1103500 10000 0 0 1242000
+Viandes fraîches, salées ou autrement conservées, charcuterie | 1550 49909 48825 8365 29210 14802 8009 23000 5000 3000
+Peaux brutes, fraîches ou sèches | 5853923 3220662 6266750 7427641 7535722 9053413 12318240 21168000 14307000 13994000
+Laines en suint | 806835 1206724 2919541 2180100 2232112 3658390 2723886 4972000 2685000 389000
+Laines lavées | 37632 209853 1015265 1688591 2622144 3128464 2025120 3208000 1478000 270000
+Cire animale brute | 350970 324950 258300 326039 309312 575415 424630 397000 710000 106200
+Poissons frais | 117461 29159 24153 6210 32252 31476 52710 39000 14000 20000
+Poissons secs, salés, fumés ou autrement conservés, thon et boutargues | 509272 1063878 1740045 1226595 1427452 521582 936078 932000 1139000 1979000
+Eponges lavées | 5974160 17643240 6351470 5298780 15437100 17232300 26167000 26724000 17862000 2090000
+Eponges non lavées | 8190 32250 17340 97710 299000 198080 500475 478000 684000 73000
+Froment | 41787282 6515608 59816560 23286005 74301435 153141885 12525100 148182000 208106000 148013000
+Orge | 20136100 594240 12376150 7736105 14029505 16067370 74610 11698000 22882000 2092000
+Avoine | 23391312 5741940 2235500 2858895 6535482 2552000 76200 9895000 21202000 3013000
+Maïs en grains | 151536 18240 205680 534240 29610 212205 0 49000 24000 88000
+Farine de froment | 3674100 2886975 3659040 1654770 909875 1706250 2477790 7024000 8861000 17542000
+Gruaux, semoules en gruaux | 2242740 194400 389933 93880 486210 10283073 389813 1519000 1708000 3213000
+Semoules en pâtes et pâtes d'Italie | 495949 88511 5329 24366 23372 8230 72405 5000 2000 6000
+Son | 4193837 1845272 1864610 3469374 3898796 558217 4128300 4980000 9071000 2582000
+Fèves | 8827971 756498 7203962 2054199 18673791 16889111 3164913 25256000 27185000 9721000
+Pommes de terre | 0 29693 396 20546 20739 4800 9264 8000 2000 16000
+Légumes verts, salés ou confits | 10187 126518 54631 75608 25614 331765 23504 215000 359000 124000
+Dattes | 1312606 2475185 1086058 2128178 3242396 6346390 7039648 4664000 2010000 6023000
+Citrons et cédrats, oranges, mandarines | 8384 85069 47066 51729 113661 323669 116111 165000 126000 122000
+Raisins (frais ou secs) | 13468 5895 4888 5572 0 4567 5177 15000 0 0
+Amandes | 2597688 695639 1683517 1037295 1708815 4901440 5076072 4278000 2392000 1832000
+Caroubes | 120947 9000 36306 97013 193824 26721 551931 110000 901000 621000
+Dari | 25232 0 162 72554 20000 120 0 2000 229000 88000
+Graine de lin | 3807526 641076 969320 768918 1976062 1242606 1647319 950000 782000 606000
+Marcs de raisins et moûts | 264108 2104789 439388 3312692 8177663 16302817 7357462 18249000 10951000 14649000
+
+@country_products view=880 page=322 country=france flow=export measure=quantity
+img: all
+# Tapis de laine estampillés: UNITÉ column prints 'm2', footnotes '(1) En quintaux.' on 1928-1929 and '(2) En m².' on 1930.
+# Autres marchandises: no unit printed in UNITÉ column.
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Huiles d'olive;Quint | 140466 135128 76175 39662 53897 60956 68278 45397 88467 92163
+Huiles de grignons d'olives;Quint | 13614 24582 10789 12759 8326 11666 7140 14401 25158 15766
+Huiles volatiles ou essences de toutes sortes;Kilo | 2129 2994 2979 2717 7204 8056 8581 23700 3347 3805
+Espèces médicinales;Kilo | 92966 51882 205785 125107 243308 172249 32845 21900 119300 35800
+Liège brut, râpé ou en planches;Kilo | 417336 2047691 1359972 703620 372603 226240 0 0 296000 564000
+Alfa et diss;Quint | 10516 8549 22819 50295 12495 24697 18811 28107 19842 14817
+Teintures et tanins;Kilo | 9622 78871 23437 46992 11658 73760 120066 137200 102600 12400
+Vins ordinaires;Hect | 143015 196367 305516 350932 553545 521150 299909 478873 377949 787541
+Mistelles;Hect | 1947 31 1799 5405 4637 21101 8441 16408 21194 20996
+Vins de liqueur;Hect | 18 209 3388 5086 1792 8029 1584 2321 13082 6752
+Eau-de-vie;Hect | 0 6 3 7 1 1 1 1 5 78
+Phosphates;Quint | 5762775 10608629 11237212 9706220 10123066 10671809 10869882 16085951 12240750 10606870
+Fer (minerai);Quint | 127870 164750 1036610 1032300 1037600 1562400 1150727 1260040 1494450 1105150
+Plomb (minerai);Quint | 22753 23014 46621 46355 99398 65635 25234 12290 4040 130
+Plomb en masses, barres ou plaques;Quint | 87396 126788 177757 147099 155740 174308 151114 182773 161372 102850
+Zinc (minerai);Quint | 26000 24300 27193 41244 28926 47829 45027 22860 19230 17290
+Cuivre (minerai);Quint | 0 0 2010 3617 3 0 2 30 10 0
+Autres métaux (miner.);Quint | 0 0 10962 11102 17393 10976 64961 17920 12380 90
+Lies et tartres;Kilo | 4000 44400 35346 60 204780 113115 166952 206700 251500 142500
+Superphosphates;Quint | 0 0 120 60 0 0 0 0 5 0
+Savons;Quint | 191 173 95 348 7373 90 2 345 49 0
+Poteries;Kilo | 26907 17582 15330 28358 59454 81249 105298 23700 50900 12600
+Tissus de laine tapis et couvertures;Kilo | 16042 10801 12411 12767 16983 14074 13224 13300 14900 6000
+Tapis de laine estampillés;m2 | 0 2691 5917 11932 6773 7491 6290 202 237 5640
+Papier et carton de toutes sortes;Kilo | 21180 8142 15199 31578 24539 38578 33291 26700 29200 27200
+Peaux préparées, pelleteries et ouvrages en peau ou en cuir de toutes sortes;Quint | 159 154 214 91 61 162 162 78 98 52
+Ouvrages de sparterie et de vannerie;Quint | 5352 12545 13731 22453 14862 12427 8736 7499 6358 6645
+Colis postaux (autres que les huiles, les éponges et les dattes);Kilo | 297977 363092 380400 410748 439397 445309 278525 608800 468100 430000
+Autres marchandises; | 0 0 0 0 0 0 0 0 0 0
+
+@country_products view=881 page=323 country=france flow=export measure=value
+img: all
+# 1921 Savons: printed 60.43 (dropped trailing digit -> '?'). 1921 Autres marchandises: 9.093.970 (0 clipped at gutter).
+# 1921 TOTAUX: printed 80.757.631 (leading 2 clipped in gutter; commerce_trade_by_country prints 280.757.631).
+# 1929 TOTAUX: printed 669.705.000 (commerce_trade_by_country prints 665.763.000).
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Huiles d'olive | 60400514 43232117 32108060 23844293 37777298 67052271 75465188 45425000 61941000 56690000
+Huiles de grignons d'olives | 2382576 3441301 2697428 2465580 3330356 5833325 3569890 7200000 10063000 4730000
+Huiles volatiles ou essences de toutes sortes | 117095 179640 178740 163020 432249 116812 707932 615000 227000 304000
+Espèces médicinales | 404402 207528 823140 375351 450120 861245 197070 238000 417000 358000
+Liège brut, râpé ou en planches | 121583 1453415 679986 421780 297526 665600 0 0 592000 1015000
+Alfa et diss | 315480 128235 319466 804720 249900 740910 526708 984000 794000 548000
+Teintures et tanins | 24534 59637 45121 82017 10930 61162 86917 106000 75000 6000
+Vins ordinaires | 12871948 19637150 24521700 28075240 35881535 57329020 60013900 94789000 56692000 126007000
+Mistelles | 409385 5580 323820 1081060 834660 5064240 2701120 5743000 6358000 6272000
+Vins de liqueur | 3960 60760 983180 1526603 448560 3212900 793300 1279000 6541000 3376000
+Eau-de-vie | 0 3300 1350 3850 525 500 700 1000 3000 63000
+Phosphates | 39186870 55507460 67423272 58237320 55676863 64030854 73915198 65157090 73445000 63641000
+Fer (minerai) | 575415 741375 3109830 5161500 5707350 8593200 6904362 6930000 8219000 5526000
+Plomb (minerai) | 864614 1334812 2564155 6953250 14909700 11157950 3532760 1045000 384000 10000
+Plomb en masses, barres ou plaques | 20101080 15214560 20442055 36774750 59181200 81401836 30222800 42038000 42764000 18513000
+Zinc (minerai) | 650000 486000 543860 2062200 2314080 3826320 2251350 1029000 731000 528000
+Cuivre (minerai) | 0 0 301500 542550 90 0 100 15000 1000 0
+Autres métaux (miner.) | 0 0 258247 222040 355450 229837 2650410 254000 150000 3000
+Lies et tartres | 6600 26640 28277 1320 163824 124471 183647 269000 327000 185000
+Superphosphates | 0 0 2520 1320 0 0 0 0 110 0
+Savons | ? 28634 21447 104499 22649 40486 722 152000 20000 0
+Poteries | 71814 19208 27150 41610 105983 241269 300477 65000 142000 44000
+Tissus de laine tapis et couvertures | 699279 250159 519915 621650 822470 983980 1016785 1056000 847000 183000
+Tapis de laine estampillés | 0 148005 325435 596600 778895 1348380 1383800 1616000 2133000 1015000
+Papier et carton de toutes sortes | 63540 10178 21279 47367 30262 84870 99873 107000 146000 136000
+Peaux préparées, pelleteries et ouvrages en peau ou en cuir de toutes sortes | 607035 825636 598910 294270 420060 837440 755990 410000 550000 290000
+Ouvrages de sparterie et de vannerie | 853757 2509565 2402726 4490668 3120925 3106832 1747282 1500000 1907000 1661000
+Colis postaux (autres que les huiles, les éponges et les dattes) | 1191908 1815460 1902000 2053740 2856080 4252701 3955055 9603000 10392000 7740000
+Autres marchandises | 9093970 13776578 14408764 14197395 15382229 23383805 19548885 22125000 27869890 35374400
+TOTAUX | ? 213311320 293970023 262340078 414014053 611056484 383002288 605173000 669705000 578505000
+
+@country_products view=882 page=324 country=algeria flow=import measure=quantity
+img: all
+# 1929 Espèce bovine: printed 4 .37 (dropped hundreds digit -> '?'). 1922 Avoine: smudged '4'.
+# 1930 Plomb: printed 4.790.80 on f882 and 0.80 on f883 left gutter (trailing digit hidden in gutter -> '?').
+# 1930 Vins: 301 (confirmed on f883 left gutter).
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Espèce bovine;Tête | 1895 10489 9865 52 5059 2033 4249 3566 ? 4872
+Espèce ovine;Tête | 30134 16569 15511 9080 17578 97450 16516 29331 94654 112780
+Laines en masses, peignées ou cardées et laines teintes;Quint | 564 270 428 229 1730 1567 948 434 1281 1879
+Poisson frais, sec, salé;Kilo | 248418 196503 267414 262043 146405 137523 192524 349000 447900 403600
+Froment;Quint | 4821 5729 10853 2215 11631 10037 63 66120 15838 33539
+Avoine;Quint | 5 4 624 0 33 31 11022 22 48 3467
+Orge;Quint | 7384 8422 8952 14129 5923 0 173934 37013 11127 93717
+Maïs;Quint | 0 2 4 34 131 261 57 2663 150 125
+Farine de froment;Quint | 970 11671 5750 1957 2205 1789 1357 13689 4423 3498
+Gruaux, semoules en gruaux;Quint | 36 16008 21209 10773 3261 1437 1333 24932 1276 4418
+Semoules en pâtes et pâtes d'Italie;Quint | 26 455 273 295 179 93 421 1407 101 335
+Légumes secs et leurs farines;Kilo | 56576 18331 34150 56521 235112 121075 456916 318500 324000 245400
+Citrons, oranges et leurs variétés;Kilo | 3133 1773 881 2650 2278 3950 2134 113200 3300 30400
+Dattes;Quint | 12389 6631 4608 6311 4602 4437 2734 7386 4142 2156
+Figues;Quint | 3955 3917 3833 6053 4199 4441 4702 3441 3911 5718
+Huile d'olive;Quint | 3 5 3541 17777 16369 2539 134 10793 30 671
+Bois;Quint | 167850 73810 33640 106900 84780 67050 111120 50270 38020 21270
+Liège;Quint | 248 391 324 52 50 434 114 1680 5980 1260
+Charbon de bois;Kilo | 500973 95675 283714 83982 111926 52043 50752 47000 47000 21000
+Crin végétal;Kilo | 66782 145493 271932 379598 265220 479477 541806 399100 578500 647200
+Fourrages;Quint | 1420 388 6455 12907 7390 1036 18690 4731 1226 8815
+Vins;Hect | 308 238 227 166 208 266 203 209 547 301
+Plomb (minerai, en masses brutes, saumons, barres ou plaques);Kilo | 2727390 684797 757350 1375635 600047 1401583 5028695 906700 1066000 ?
+Zinc (laminé ou sous toute autre forme);Kilo | 11984 118 0 1750 533 170110 220 0 0 90
+Autres marchandises;Kilo | 0 0 0 0 0 0 0 0 0 0
+
+@country_products view=883 page=325 country=algeria flow=import measure=value
+img: all
+# 1921 Autres marchandises: second digit broken (2 .084.382), read 5.
+# 1930 Semoules en pâtes: printed 134.009.
+# 1930 TOTAUX: printed 174.711.000 (commerce_trade_by_country prints 147.711.000).
+# 1924 TOTAUX: printed 74.347.901 (commerce_trade_by_country prints 74.347.908).
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Espèce bovine | 2337290 15251970 10060735 96690 14464335 5164313 15346969 9446000 12052000 9023000
+Espèce ovine | 6026800 3313800 2040702 1323774 2989092 20938375 9986508 11676000 37131000 26880000
+Laines en masses, peignées ou cardées et laines teintes | 917816 439075 312328 367184 2336188 3468101 2691809 1076000 3322000 5107000
+Poisson frais, sec, salé | 902861 724967 1072743 261876 826596 620490 957149 1577000 2402000 2673000
+Froment | 650835 773415 1031035 232575 1349196 1354995 12285 14348000 3437000 6171000
+Avoine | 425 340 37440 0 2475 2790 1124244 3000 6000 409000
+Orge | 664560 757980 537120 918385 503455 0 20002110 4331000 1302000 12183000
+Maïs | 0 180 240 2550 11397 24700 6270 306000 17000 16000
+Farine de froment | 82450 1167100 575000 234840 286650 279084 325680 3422000 1106000 840000
+Gruaux, semoules en gruaux | 4630 2081040 2332990 1292760 505455 272650 306590 6233000 319000 1105000
+Semoules en pâtes et pâtes d'Italie | 3868 68249 41658 61960 39392 26228 159991 554000 40000 134009
+Légumes secs et leurs farines | 47776 24071 40142 70234 298542 134027 781144 835000 862000 581000
+Citrons, oranges et leurs variétés | 2036 1152 661 2915 2278 6716 2561 298000 9000 67000
+Dattes | 2725708 1458842 601326 1041315 1127426 1775020 1366920 3087000 1731000 699000
+Figues | 652690 646315 690003 1150176 986727 1065914 826691 935000 1095000 1387000
+Huile d'olive | 4328 2425 1735144 8888375 9739340 1485303 120681 11741000 32000 805000
+Bois | 2126271 1402742 607210 1447053 1609763 1370687 1813010 1964000 782000 688000
+Liège | 32762 51702 22309 5242 6255 58691 17673 252000 897000 189000
+Charbon de bois | 160311 28703 141857 41991 55963 22378 32989 20000 20000 10000
+Crin végétal | 29152 65472 108773 151839 119349 311660 352174 283000 411000 453000
+Fourrages | 69721 13639 193665 387210 236468 29002 542005 156000 41000 317000
+Vins | 81988 65768 75495 87786 126418 172809 142840 207000 464000 268000
+Plomb (minerai, en masses brutes, saumons, barres ou plaques) | 1454753 1308893 766097 1785524 1193599 2055973 8649501 997000 1173000 2346000
+Zinc (laminé ou sous toute autre forme) | 336173 366 0 4375 1759 569918 1250 0 0 3000
+Autres marchandises | 25084382 20670559 37489721 54330298 51225136 121029430 78679114 77930000 83030000 99469000
+TOTAUX | 44399736 50318765 60544394 74347901 91043254 162239254 154248158 151577000 151701000 174711000
+
+@country_products view=884 page=326 country=algeria flow=export measure=quantity
+img: all
+# 1921 Peaux brutes: last digit broken (99?), read 5. 1921 Fèves: last digit broken (7.45?), read 2.
+# 1921 Piment: last digit broken (48.55?), read 6. 1921 Teintures et tanins: last digit faint/broken (72.54?), typed '?'.
+# 1923 Pommes de terre: printed 1,5.
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Espèce bovine;Tête | 0 131 1768 2862 2876 665 2005 2753 2772 1072
+Espèce ovine;Tête | 0 3421 7560 29360 17647 5609 14425 18592 25508 15734
+Espèce caprine;Tête | 0 64 337 2724 1815 1262 5592 4550 3128 4422
+Peaux brutes fraîches ou sèches;Quint | 995 1938 2603 3620 5090 4488 3017 4104 2569 2001
+Laine en suint et laine lavée;Quint | 0 474 1097 1162 956 441 582 4580 1152 367
+Poisson sec, salé, fumé, ou autrement conservé;Kilo | 5190 17148 6916 9240 9810 3796 5930 2100 56800 2600
+Eponges;Kilo | 87 87 94 54 549 17 93 300 100 289
+Froment;Quint | 14866 73346 23676 13361 46409 9288 6962 43190 187479 27397
+Orge;Quint | 10206 33029 23020 1667 11775 333828 99462 23510 33545 12445
+Avoine;Quint | 4760 4013 721 7169 268 50124 8654 1048 9698 3920
+Farine de froment;Quint | 272 10843 11015 3571 8150 17989 15348 5446 12139 6595
+Pommes de terre;Quint | 13 0 1.5 0 900 0 71 0 6 79
+Gruaux, semoules en gruaux;Quint | 80 3237 459 73 258 2159 1176 225 219 79
+Semoules en pâtes et pâtes d'Italie;Quint | 0 12 7 4 5 3 12 113 206 994
+Fèves;Quint | 7452 10695 10190 43330 3599 4757 17927 26409 6444 6591
+Oranges, citrons et leurs variétés;Kilo | 5346 11203 12750 18867 6544 9949 15012 16600 11400 8100
+Dattes;Quint | 8378 22294 13228 15827 16430 24305 7261 2295 6023 17364
+Piment;Kilo | 48556 0 300000 36016 0 0 57025 79000 126800 104800
+Huiles d'olive;Quint | 106 321 243 168 40 293 185 87 226 786
+Liège brut, râpé ou en planches;Quint | 3312 7875 22082 39919 19796 36517 33167 39830 31580 26270
+Bois;Quint | 22700 3100 36961 42849 40523 24533 27878 60820 3070 3960
+Teintures et tanins;Kilo | ? 120871 102617 126352 125861 121346 115687 98800 627000 137600
+Vins;Hect | 38 2122 2579 66 60 6516 9837 9312 14333 3511
+Minerai de zinc;Quint | 0 0 0 0 0 0 0 0 0 0
+Minerai de plomb;Quint | 0 0 2 36 0 0 0 2020 5940 40
+Plomb en barres, masses ou plaques;Quint | 0 265 70 881 1099 1251 3489 3444 19223 32065
+Sel marin, sel de saline ou sel gemme;Quint | 20300 13100 12900 14500 13489 31300 16700 12203 30100 42900
+Poteries;Kilo | 314638 286663 204770 418061 190454 285808 688745 783100 600100 510800
+Tapis et couvertures de laine;Kilo | 9155 10198 15271 21213 19554 15958 18433 28000 23100 11500
+Ouvrages de sparterie et de vannerie;Quint | 410 500 681 56 64 151 766 573 535 741
+Colis postaux;Kilo | 54800 23669 9734 67290 60285 114782 101840 118500 96500 34500
+Autres marchandises;Kilo | 0 0 0 0 0 0 0 0 0 0
+
+@country_products view=885 page=327 country=algeria flow=export measure=value
+img: all
+# 1929 Gruaux, semoules en gruaux: second digit broken (4?.000), read 2. 1927 TOTAUX: printed 61 39 .927 (dropped 4 -> '?'; commerce_trade_by_country prints 61.394.927).
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Espèce bovine | 0 57200 1031135 1636100 2984850 984700 2258600 4055000 3879000 1478000
+Espèce ovine | 0 203160 532500 2912700 1918640 971750 1868020 3359000 4975000 2306000
+Espèce caprine | 0 1708 13420 120360 117075 124720 643950 434000 332000 410000
+Peaux brutes fraîches ou sèches | 865791 673259 1273660 2120482 3468572 4269611 3736297 6129000 3549000 2686000
+Laine en suint et laine lavée | 0 156605 510082 718386 778268 459430 523944 4165000 1044000 294000
+Poisson sec, salé, fumé, ou autrement conservé | 21701 51027 56542 131419 87332 15184 115164 11000 1180000 14000
+Eponges | 3080 10440 4700 3510 54900 2550 16600 48000 12000 51000
+Froment | 1826058 6454448 1894080 1536515 6265215 1811160 1218350 6910000 26247000 3835000
+Orge | 1080600 1981740 1151000 141695 1000875 36722080 11935440 2351000 2583000 772000
+Avoine | 410134 250780 36050 465985 21976 5513640 1038480 105000 756000 177000
+Farine de froment | 40800 1138515 1211650 464230 1181750 4497250 3530040 1171000 2428000 1385000
+Pommes de terre | 6898 0 90 0 900 0 8580 0 1000 9000
+Gruaux, semoules en gruaux | 13965 356110 50537 10953 51680 572268 294037 52000 42000 15000
+Semoules en pâtes et pâtes d'Italie | 0 1813 1082 854 1363 995 3507 29000 50000 218000
+Fèves | 745381 748644 866171 3683062 359891 808671 2509775 3301000 644000 659000
+Oranges, citrons et leurs variétés | 5067 16804 12750 18867 9107 28862 52542 75000 41000 32000
+Dattes | 861266 3572143 2116579 3165468 5452156 6118700 2201268 614000 1213000 5252000
+Piment | 137238 0 120380 144064 0 0 456200 474000 507000 419000
+Huiles d'olive | 45571 102787 97505 101161 28406 322938 203500 87000 180000 438000
+Liège brut, râpé ou en planches | 125824 546976 1099361 2284510 2592071 8751034 5621057 6484005 6260000 3955000
+Bois | 1124606 98482 926429 1081527 1017283 692339 1079962 2122000 422000 997000
+Teintures et tanins | 218067 332811 448345 586055 755166 1798854 1163029 1020000 2010000 553000
+Vins | 3978 218535 212980 6760 5610 716760 1971300 1781000 2163000 594000
+Minerai de zinc | 0 0 0 0 0 0 0 0 0 0
+Minerai de plomb | 0 0 110 5400 0 0 0 172000 564000 3000
+Plomb en barres, masses ou plaques | 0 31800 8050 220250 417620 261520 697800 792000 5094000 5772000
+Sel marin, sel de saline ou sel gemme | 182700 262000 25800 43500 40467 340826 60120 61000 139000 193000
+Poteries | 205447 232895 229035 382791 500309 526395 1186687 1184000 1230000 1069000
+Tapis et couvertures de laine | 218967 185291 542625 804050 869690 1015340 1316435 2046000 1623000 632000
+Ouvrages de sparterie et de vannerie | 63756 97246 121706 112982 135324 377928 153152 114000 120000 172000
+Colis postaux | 250200 118345 48670 336250 391852 1098757 1545650 2132000 2142000 618000
+Autres marchandises | 4106322 6721559 6393214 8380001 6748410 9432399 13985341 17482000 20983000 23673000
+TOTAUX | 12664309 24623123 21336238 31701282 37256758 88236661 ? 68760000 92413000 58681000
+
+@country_products view=886 page=328 country=england flow=import measure=quantity
+img: all
+# 1930 Machines et mécaniques: 1.325.600 (last 0 confirmed on f887 left gutter).
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Lait concentré et stérilisé;Kilo | 7500 11243 7684 1471 2481 8024 10365 8300 11900 0
+Houille;Quint | 1130455 1427555 2062789 2057958 2141460 1369976 1931327 2021440 2346000 2361710
+Huiles minérales lourdes;Kilo | 8335 4696 27471 41710 60440 122368 43062 22500 11400 64100
+Goudron minéral;Kilo | 7557429 5887829 1535241 2300 0 0 1657635 0 0 4753000
+Métaux (fers, tôles, aciers, etc.);Kilo | 365671 562438 585443 815856 500356 453786 193448 65700 725600 317100
+Produits chimiques;Kilo | 101176 232353 15178 48367 92954 27543 87511 77300 53200 145200
+Fils de coton, de laine et autres;Kilo | 81722 229646 55415 41635 30753 36442 68465 66800 57500 18100
+Tissus de lin, de chanvre ou de ramie, de jute;Quint | 191 277 183 712 208 377 241 32 146 510
+Tissus de coton (blanchis, teints, imprimés, écrus et autres);Quint | 9209 17530 5465 1581 1685 1212 780 243 285 210
+Tissus de laine;Quint | 66 63 9 24 9 2 5 22 50 77
+Autres tissus;Kilo | 2234 742 306 606 0 0 2031 200 0 223
+Machines et mécaniques;Kilo | 236139 447447 459606 760030 479957 296192 495080 605400 1081400 1325600
+Autres marchandises;Kilo | 0 0 0 0 0 0 0 0 0 0
+
+@country_products view=887 page=329 country=england flow=import measure=value
+img: all
+# 1924 TOTAUX: printed 38.344.042 (commerce_trade_by_country prints 39.344.042).
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Lait concentré et stérilisé | 27000 40475 33307 4090 4116 45674 45813 34000 80000 0
+Houille | 29252800 38044480 17566872 25607433 26672907 15563164 31313982 31420000 36575000 30466000
+Huiles minérales lourdes | 8752 4931 25548 91042 75550 159078 36603 25000 13000 69000
+Goudron minéral | 3476417 2708401 307048 1104 0 0 878600 0 0 3089000
+Métaux (fers, tôles, aciers, etc.) | 637183 1305101 641471 938996 747675 1537399 901142 1044000 2476000 1506000
+Produits chimiques | 147089 346263 27269 110200 184285 84786 179271 223000 151000 414000
+Fils de coton, de laine et autres | 1885969 3063025 1867078 1448812 1505929 2207143 3988296 2706000 2414000 1416000
+Tissus de lin, de chanvre ou de ramie, de jute | 126151 145789 47335 235722 122526 338016 276300 126000 266000 437000
+Tissus de coton (blanchis, teints, imprimés, écrus et autres) | 25852550 48807594 11426476 3918692 4763493 3315378 3290065 926000 1187000 1159000
+Tissus de laine | 533964 538153 66620 111291 65183 21520 46211 226000 515000 579000
+Autres tissus | 276470 99315 1158380 109050 0 0 692001 48000 0 46000
+Machines et mécaniques | 1522333 3131107 2385278 2658396 3087182 2407785 5582819 4928000 9184000 15385000
+Autres marchandises | 4789585 4538315 2120028 3109214 3137963 2513953 3993297 4753000 7089000 6959000
+TOTAUX | 68536263 102772949 37672710 38344042 40366809 28193896 51224400 46459000 59950000 61325000
+
+@country_products view=888 page=330 country=england flow=export measure=quantity
+img: all
+# Tapis de laine: UNITÉ column prints 'Kilo', footnote '(1) En m².' on 1930. Autres marchandises: no unit printed.
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Laine en suint et laine lavée;Kilo | 8 0 0 0 21506 0 0 12500 13800 0
+Peaux brutes, fraîches ou sèches;Kilo | 7 0 10 0 0 0 0 3700 1000 0
+Peaux préparées;Kilo | 0 0 0 0 0 0 0 0 0 0
+Eponges;Kilo | 289 2826 212 2363 470 489 71 0 0 0
+Orge en grains;Quint | 457348 0 343486 14224 172734 171148 0 284421 120720 0
+Alfa;Quint | 161597 191050 422486 715115 786178 813045 810626 600194 940434 752411
+Feuilles de lentisque moulues;Kilo | 0 0 279908 287500 50000 0 0 5000 0 78400
+Huiles d'olive;Kilo | 103159 515030 348216 241 83447 72057 11396 52600 64700 207000
+Phosphates;Quint | 843778 1479524 1227610 1961949 2101587 1618044 3149503 195628 2799800 2456100
+Minerai de fer;Quint | 1658086 2199810 3918747 3695410 2220090 1358550 4029429 3524240 3949400 3771890
+Minerai de plomb;Quint | 0 0 0 0 5 5 0 0 0 0
+Minerai de zinc;Quint | 0 0 0 2870 0 0 20 0 10000 570
+Plomb en masses, saumons;Quint | 450 0 0 0 0 0 0 1503 0 0
+Superphosphates;Quint | 0 0 0 0 0 0 0 0 0 0
+Tapis de laine;Kilo | 183 743 2972 3727 831 1299 312 200 100 110
+Autres marchandises; | 0 0 0 0 0 0 0 0 0 0
+
+@country_products view=889 page=331 country=england flow=export measure=value
+img: all
+# Column heads printed 1921 1922 1924 1924 1925 ...: third column (misprinted 1924) is 1923.
+# 1923 TOTAUX: printed 51.221.639 (commerce_trade_by_country prints 51.221.669).
+# 1927 TOTAUX: printed 71.077.327 (commerce_trade_by_country prints 71.149.725).
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Laine en suint et laine lavée | 80 0 0 0 190248 0 0 112000 124000 0
+Peaux brutes, fraîches ou sèches | 49 0 60 0 0 0 0 58000 15000 0
+Peaux préparées | 0 0 0 0 0 0 0 0 0 0
+Eponges | 11860 339120 9520 276780 48300 73350 14200 0 0 0
+Orge en grains | 45734300 0 17174300 1209040 14682390 18826280 0 28442000 9295000 0
+Alfa | 4847910 2865750 5915784 11441840 15723560 24391350 22697528 21007000 37617000 27839000
+Feuilles de lentisque moulues | 0 0 83972 86250 15000 0 0 3000 0 47000
+Huiles d'olive | 443584 1648096 1392864 1492 584120 792027 125356 526000 453000 1115000
+Phosphates | 5737650 8137382 7365660 11771694 11558729 9708264 21416620 11738000 16799000 14737000
+Minerai de fer | 7461387 9899145 11756241 18477050 12210495 7472025 24176574 19383000 21722000 18854000
+Minerai de plomb | 0 0 0 0 750 850 0 0 0 0
+Minerai de zinc | 0 0 0 143500 0 0 1000 0 380000 17000
+Plomb en masses, saumons | 103500 0 0 0 0 0 0 346000 0 0
+Superphosphates | 0 0 0 0 0 0 0 0 0 0
+Tapis de laine | 7046 14860 133740 186350 41550 90980 24960 16000 9000 15000
+Autres marchandises | 600196 354428 7389498 814057 4829222 4684542 2621089 2434000 6943000 1685000
+TOTAUX | 64947732 23258781 51221639 44408053 59884364 66039668 71077327 84065000 93357000 64309000
+
+@country_products view=890 page=332 country=italy flow=import measure=quantity
+img: all
+# Autres marchandises: ditto '-' under Colis postaux;Kilo.
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Viandes salées de porc, charcuterie fabriquée et conserves de viande;Kilo | 8536 21998 26806 26106 32560 25922 29975 40900 54300 74700
+Soies grèges;Quint | 63 191 216 246 231 240 230 168 141 46
+Lait concentré pur et sucré;Kilo | 695 21452 13994 50927 48551 14019 5505 100 5200 0
+Fromages;Kilo | 161370 80268 84392 94460 129354 76564 106099 122500 230200 240300
+Beurre;Quint | 0 24 17 1 4 1 5 7 21 0
+Poissons frais, secs ou autrement conservés;Kilo | 69953 145756 99110 103181 72994 51026 85266 60800 108800 108700
+Semoules en pâtes et pâtes d'Italie;Quint | 0 82 21 16 1923 17 5 0 17 65
+Légumes frais, salés, confits et conservés et légumes secs;Kilo | 388168 1939466 671767 2358113 765502 321184 726040 1249400 1222500 1629200
+Riz;Kilo | 112 448471 350696 241018 583931 394670 671627 329600 12600 439300
+Pommes de terre;Quint | 28697 29296 32274 24070 6326 14980 8356 7930 6086 4152
+Fruits de table frais et secs;Kilo | 2113424 1099319 1231606 1472256 1056619 660564 703221 674700 1122100 1007400
+Sucres;Kilo | 1485 880 0 0 5859 2503 2915 1700 0 0
+Chocolat;Kilo | 6433 7595 2540 4236 2774 4838 3992 3100 6400 9100
+Sumac, fustet et épinevinette moulus;Kilo | 266010 194900 193610 114980 123600 185230 140433 178700 198400 0
+Bois;Quint | 72090 32060 25400 35270 68370 37145 32580 29380 51630 0
+Marbres et pierres ouvrées;Quint | 77844 64126 44120 29110 48514 32638 31615 30334 33603 45308
+Matériaux de construction;Quint | 10800 2777 23247 52751 49703 9531 10785 12190 90160 149933
+Soufre;Kilo | 640079 1039962 1298879 1314105 1416412 1137802 718819 770000 1668000 1618000
+Produits chimiques;Kilo | 456130 284773 907671 124122 252573 85832 230270 97100 229900 440000
+Bougies;Kilo | 126870 370504 76355 189437 123393 107226 105453 140400 159800 90100
+Poteries, faïences et porcelaine;Kilo | 435892 334578 691490 907264 404749 411545 494946 993500 557500 36000
+Fils de coton;Kilo | 161975 169012 191706 168295 241770 376934 166427 179000 199600 223100
+Fils de lin, de chanvre et de ramie;Kilo | 5022 11654 16576 12530 22744 21355 26174 16700 27100 16600
+Ficelles et cordages;Kilo | 49750 75588 102125 50192 55917 38231 15724 13700 21600 37500
+Tissus de lin, de chanvre, de ramie et de jute;Quint | 53 195 228 140 14 19 15 24 114 135
+Tissus de coton de toutes sortes;Quint | 3261 5815 4230 2445 3079 2480 2100 1485 2018 1585
+Tissus de laine;Quint | 152 121 17 5 6 4 3 6 14 10
+Tissus de soie et de bourre de soie;Kilo | 3487 2953 118 950 1791 4352 1016 83783 18376 7547
+Papier et ses applications;Kilo | 206575 265199 113139 228138 360518 323413 270412 622600 781200 870400
+Métaux;Kilo | 40127 45534 28912 4758 9204 6348 2928 15700 233300 301400
+Machines et mécaniques;Kilo | 152323 229079 118761 118259 259217 106570 164245 146900 373200 314800
+Colis postaux;Kilo | 49525 58650 41230 35072 58377 23473 10639 22500 26700 34300
+Autres marchandises;Kilo | 0 0 0 0 0 0 0 0 0 0
+
+@country_products view=891 page=333 country=italy flow=import measure=value
+img: all
+# 1924 Fils de coton: printed 515.797 (CP_MISPRINTS). 1928 Soies grèges: printed 47.740.000 (+43.030.000 line residual vs TOTAUX 91.875.000).
+# 1927 Bois: printed 3.797.574 (sgt1927 read 3.707.574). 1921 Marbres: broken 6 (2.026.955). 1930 lines vs TOTAUX: +1.000.
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Viandes salées de porc, charcuterie fabriquée et conserves de viande | 37558 93784 232557 271502 317004 332499 493875 670000 901000 1029000
+Soies grèges | 1555239 4732273 4201394 6135492 5496977 6921897 8544472 47740000 3978000 1214000
+Lait concentré pur et sucré | 3762 115660 53854 203345 250037 81195 46297 5000 35000 0
+Fromages | 724795 573916 459936 661220 931349 727358 1164039 1116000 2097000 2158000
+Beurre | 0 28501 13121 1243 4879 2405 12369 12000 36000 0
+Poissons frais, secs ou autrement conservés | 201527 524664 255521 285038 291870 199196 351226 280000 508000 478000
+Semoules en pâtes et pâtes d'Italie | 0 11955 2700 2205 2980 4740 1243 0 5000 17000
+Légumes frais, salés, confits et conservés et légumes secs | 505067 2173746 714666 2175107 1197866 606993 1843907 4297000 4171000 5805000
+Riz | 824 896942 420835 325374 905093 628947 1430566 881000 34000 1050000
+Pommes de terre | 1578373 1611314 2259204 1083126 493459 527138 902491 1229000 943000 353000
+Fruits de table frais et secs | 1161526 1245964 1475959 1503760 1307535 1091264 1474020 1715000 3384000 2842000
+Sucres | 5717 1760 0 0 13241 4756 6763 4000 0 0
+Chocolat | 38598 45570 18542 30711 21221 53218 61477 53000 109000 133000
+Sumac, fustet et épinevinette moulus | 277210 204645 135567 114980 210120 370460 294279 273000 317000 0
+Bois | 1341057 2124192 1276482 1706584 5781541 2376478 3797574 2617000 4235000 0
+Marbres et pierres ouvrées | 2026955 2906113 2088538 1000793 3739428 1996822 2646418 2269000 3363000 5833000
+Matériaux de construction | 99054 11666 209403 491430 399087 260594 124880 106000 1100000 1951000
+Soufre | 786119 1110929 725653 809964 630169 395334 647117 645000 1416000 1265000
+Produits chimiques | 819230 953562 407659 269418 336913 212314 496870 274000 758000 1764000
+Bougies | 628006 1833995 366504 750170 556129 589743 506174 1202000 1369000 1059000
+Poteries, faïences et porcelaine | 431828 305951 370437 432137 370731 546251 973164 1065000 833000 236000
+Fils de coton | 3131694 4128207 3973566 515797 9373616 12766371 8640360 8478000 9145000 8528000
+Fils de lin, de chanvre et de ramie | 278413 554912 294364 360616 560687 434487 527377 563000 942000 443000
+Ficelles et cordages | 393991 557478 866578 430396 726386 494908 224556 126000 201000 453000
+Tissus de lin, de chanvre, de ramie et de jute | 50351 144052 81603 68080 18923 128454 52885 7000 128000 184000
+Tissus de coton de toutes sortes | 11329637 26468241 11085777 7223948 10495703 8522963 8544472 5517000 8504000 10788000
+Tissus de laine | 1052631 1071276 108166 46317 72484 33989 52885 59000 144000 73000
+Tissus de soie et de bourre de soie | 500190 399435 39000 189955 400425 1040215 477928 19929000 4363000 2499000
+Papier et ses applications | 605746 935566 516577 1128820 2311741 2842195 1942807 5361000 6655000 9744000
+Métaux | 22342 108375 20729 6113 17904 14998 22055 50000 292000 339000
+Machines et mécaniques | 1931294 1686877 764144 614255 1992944 1152706 1871746 1533000 4062000 4122000
+Colis postaux | 2476250 2932500 2061000 1803600 2918850 1173650 976950 1275000 335000 1715000
+Autres marchandises | 10688523 13345228 14046113 19294179 20026275 30188887 52115563 25554000 27468000 28713000
+TOTAUX | 43734117 73839249 48010577 53935676 72172547 76723425 101118767 91875000 91831000 94787000
+
+@country_products view=892 page=334 country=italy flow=export measure=quantity
+img: all
+# Column heads printed 1921 1922 1923 1914 1925 ...: fourth column (misprinted 1914) is 1924.
+# Bois is printed with a left brace over two lines, Liège and Autres. Fourrages UNITÉ printed 'Quin.'.
+# 1926 Laines en suint et laines lavées: 255.099 (last digit broken). 1929 Minerai de fer? No, 1921-1930 aligned.
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Espèce chevaline;Tête | 39 46 28 20 5 102 3 2 1 0
+Espèce mulassière;Tête | 0 3 7 0 0 20 97 1 0 0
+Espèce asine;Tête | 6 72 33 10 26 137 50 13 5 6
+Bestiaux;Tête | 12383 11344 6589 1323 3034 4082 406 178 413 300
+Volailles;Kilo | 0 0 9 4 0 20 20 0 0 100
+Œufs de volailles;Kilo | 0 0 15 25 0 59 30 0 0 1600
+Peaux brutes, fraîches ou sèches;Quint | 3160 3084 3768 813 3496 2188 2516 3911 4647 5456
+Laines en suint et laines lavées;Quint | 1100 344 518 95 1139 255099 1076 1673 754 733
+Poissons frais;Kilo | 77586 118415 133886 260290 295045 699 151701 196800 70100 213000
+Poissons secs, salés, fumés ou marinés;Kilo | 430840 464676 453111 808316 499410 355212 269005 168300 79500 71800
+Eponges lavées et non lavées;Kilo | 30008 32038 20028 30995 36846 41958 28718 12880 14850 12138
+Os, sabots et cornes de bétail;Kilo | 0 0 0 0 70542 137944 621 0 0 46400
+Céréales;Quint | 400195 33929 222316 102766 53590 111986 28532 2293 35076 239635
+Dattes;Quint | 10059 9579 10324 10720 12528 11142 13259 2820 10140 10321
+Graines de lin;Quint | 0 0 816 0 828 0 814 6926 4053 2782
+Huile d'olive;Quint | 84195 121794 24300 30943 89873 135386 159661 69326 283276 300876
+Huile de grignons d'olive;Quint | 1570 145 0 0 2859 5912 3916 225 192 98
+Bois, Liège;Quint | 681 0 292 576 198 92 0 0 160 0
+Bois, Autres;Quint | 414 313 3747 9668 6025 10548 2183 3080 1103 182
+Alfa et diss;Quint | 1099 3543 1271 2625 2070 10566 994 519 180 465
+Ecorces à tan;Quint | 40 22236 17637 6798 7245 6768 21948 731 2465 0
+Feuilles de lentisque moulues et non moulues;Kilo | 0 0 102 448012 567056 46000 51000 0 0 0
+Sumac;Kilo | 0 0 0 0 0 0 0 0 12200 0
+Son;Kilo | 707943 25321 1232857 162620 1869375 7516483 2245920 493500 748000 6538300
+Fourrages;Quin. | 303715 24700 35334 22992 15781 34389 3084 3611 13553 1586
+Phosphates;Quint | 5296120 5625130 6200090 7201630 7536965 7244803 6168482 452626 4957860 4298860
+Plomb (minerai);Quint | 5155 6132 20211 55280 0 22050 0 0 0 0
+Plomb en masses, barres ou plaques;Quint | 0 0 0 0 21 0 10386 0 579 0
+Lie de vin et tartre brut;Kilo | 326975 476440 35346 654118 637832 826684 553755 569400 427800 647500
+Superphosphates de chaux;Quint | 0 10123 20 50 0 0 0 0 20 0
+Poteries;Kilo | 419 11310 425 2542 3459 4911 253188 4600 100 1800
+Ouvrages de sparterie et de vannerie;Quint | 710 213 152 356 241 170 37 99 169 10
+Colis postaux;Kilo | 197 17411 16183 17910 20009 18966 7562 100 5200 16966
+Autres marchandises;Kilo | 0 0 0 0 0 0 0 0 0 0
+
+@country_products view=893 page=335 country=italy flow=export measure=value
+img: all
+# 1929 TOTAUX: printed 262.530.000 (commerce_trade_by_country prints 262.537.000). 1927 Autres marchandises: printed 11.647.833.
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Espèce chevaline | 36600 25750 14000 12000 3700 133400 5000 3000 2000 0
+Espèce mulassière | 0 3000 7000 0 0 50000 291000 2000 0 0
+Espèce asine | 600 14400 5940 2500 6500 47950 15000 5000 2000 2000
+Bestiaux | 8249390 4207075 3155005 579250 1982260 5386900 474790 207000 383000 302000
+Volailles | 0 0 63 32 0 200 290 0 0 1000
+Œufs de volailles | 0 0 67 125 0 354 360 0 0 14000
+Peaux brutes, fraîches ou sèches | 1650448 638076 1440312 380359 2113954 1811925 2018884 4989000 5141000 4755000
+Laines en suint et laines lavées | 693819 114074 238813 68951 967400 2040792 1123839 1543000 699000 587000
+Poissons frais | 318103 414556 602531 1171305 1770270 875870 1517010 1968000 701000 3357000
+Poissons secs, salés, fumés ou marinés | 1469653 3348874 4217005 4242296 2693643 1420848 1576020 757000 861000 367000
+Eponges lavées et non lavées | 1469744 3739700 780340 1767626 3829900 6164550 5547400 2961000 3042000 2497000
+Os, sabots et cornes de bétail | 0 0 0 0 42325 103290 435 0 0 37000
+Céréales | 42422604 2101372 11935640 7244450 4394380 12411280 3445015 240000 2749000 13390000
+Dattes | 2242097 2873910 2923068 4215014 4880982 9017790 6933345 5129000 4143000 5130000
+Graines de lin | 0 0 93858 0 149040 0 146520 1247000 730000 529000
+Huile d'olive | 36204968 38174723 9719956 18565662 62684198 148925007 175627859 69326000 198293000 165481000
+Huile de grignons d'olive | 274813 20402 0 0 1143608 2955870 1958065 112000 77000 29000
+Bois, Liège | 19146 0 10016 17273 9915 13890 0 0 160000 0
+Bois, Autres | 14425 7825 109431 263876 156875 282342 82108 82000 726000 455000
+Alfa et diss | 32970 53145 17794 42000 41400 316980 27832 18000 7000 17000
+Ecorces à tan | 1700 889454 705515 271943 326014 270737 877833 29000 111000 0
+Feuilles de lentisque moulues et non moulues | 0 0 26 113941 141764 27600 25500 0 0 0
+Sumac | 0 0 0 0 0 0 0 0 12000 0
+Son | 318574 8862 431500 81310 1121625 5637362 1684440 340000 524000 4577000
+Fourrages | 127560 7410 833351 574702 394526 1201517 185066 163000 474000 56000
+Phosphates | 35537616 30938215 37200540 43209780 41453307 43468818 41945677 27157000 29747000 25793000
+Plomb (minerai) | 195890 355656 1111605 8292000 0 3748500 0 0 0 0
+Plomb en masses, barres ou plaques | 0 0 0 0 7980 0 2077200 0 153000 0
+Lie de vin et tartre brut | 539509 285864 307405 654118 510266 909352 609142 740000 556000 842000
+Superphosphates de chaux | 0 607380 420 1100 0 0 0 0 1000 0
+Poteries | 247 8535 389 1959 2783 14548 408073 18000 250 8000
+Ouvrages de sparterie et de vannerie | 112764 40836 26738 11288 50274 42597 7510 20000 51000 3000
+Colis postaux | 70096 87055 80915 158950 130059 181125 195680 12000 115000 746000
+Autres marchandises | 5141025 7230006 5088279 9966121 13100286 13941833 11647833 13388000 13070000 10854000
+TOTAUX | 137414361 96196155 81057522 101969931 144109234 257433427 259525083 130465000 262530000 239819000
+
+@country_products view=894 page=336 country=usa flow=import measure=quantity
+img: all
+# 1930 Huile de pétrole (314.908), Huiles lourdes (3.629.700), Machines et mécaniques (4.397.900) confirmed on f895 left gutter.
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Lait concentré et stérilisé;Kilo | 23774 81016 169949 40531 71392 9901 534 800 0 0
+Charcuterie - Jambon et lard - Viande salée - Conserves de viande;Kilo | 73278 49546 54770 59784 29519 21249 47554 59200 59300 44200
+Saindoux;Kilo | 4671 13146 16592 12898 7262 5196 6060 3200 0 5100
+Froment en grains;quint | 241383 87883 74860 0 11368 0 31533 0 2679 0
+Bois;Tonne | 431 1159 2258 257 1690 419 1610 661 1337 1605
+Maïs en grains;Quint | 65333 53301 10891 56821 6441 251 0 0 0 0
+Sucres;Kilo | 384634 4848097 965709 680948 639419 100884 5000 0 0 0
+Huile de pétrole rafinée et essence;Hect | 138775 165369 128337 164706 195676 226524 210004 272946 350218 314908
+Houille;Quint | 137182 93000 124000 0 39732 40640 77243 0 0 0
+Huiles lourdes et résidus de pétrole;Kilo | 1592993 1571983 1991357 1874529 2338140 3299495 2799413 3331300 4266900 3629700
+Mazout;Kilo | 1078778 738596 2079091 2186436 1995477 139536 1063985 527600 0 9400
+Métaux bruts;Kilo | 179928 275499 93248 4247 10762 40593 676 7700 6000 7600
+Fils de toutes sortes;Kilo | 128320 5175 1628 22 6300 175 0 4000 0 0
+Papier et ses applications;Kilo | 2108 502 2681 742 945 1645 1184 1900 3700 4200
+Peaux préparées et ouvrages en peau;Kilo | 43668 52679 74878 15157 6797 13127 17191 400 17800 2600
+Ouvrages en métaux;Kilo | 186033 90466 179565 22959 76124 42656 25211 31011 117200 172500
+Machines et mécaniques;Kilo | 1726542 1357747 1039112 1978556 1377692 3021284 3380567 4443100 7249300 4397900
+Autres marchandises;Kilo | 0 0 0 0 0 0 0 0 0 0
+
+@country_products view=895 page=337 country=usa flow=import measure=value
+img: all
+# 1924 Huiles lourdes: printed 1.968.255 (CP_MISPRINTS).
+# 1924 TOTAUX: printed 4.980.127 (leading 3 dropped; commerce_trade_by_country prints 34.980.127).
+# 1925 TOTAUX: printed 36.821.474 (exact).
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Lait concentré et stérilisé | 99963 401295 685382 105381 321779 43429 4251 5000 0 0
+Charcuterie - Jambon et lard - Viande salée - Conserves de viande | 263561 187143 323770 350154 204731 144482 319404 579000 503000 426000
+Saindoux | 75881 44696 49776 56751 38125 34813 50904 21000 0 31000
+Froment en grains | 35000535 12743035 5240200 0 1216316 0 6148935 0 455000 0
+Bois | 287120 911239 1294335 179199 1144559 709166 1628368 847000 1864000 1331000
+Maïs en grains | 6531300 5830100 522768 3409260 508839 23092 0 0 0 0
+Sucres | 1428085 9691594 1109547 1498086 1445087 191686 11600 0 0 0
+Huile de pétrole rafinée et essence | 15379170 11514675 6762960 7615020 11703392 15497544 23932754 19644000 25161000 21016000
+Houille | 3429433 2325000 1054026 0 502919 467360 1262151 0 0 0
+Huiles lourdes et résidus de pétrole | 1672642 1650582 1851962 1968255 2922675 4288953 2379501 3731000 4779000 3884000
+Mazout | 1132717 775526 1933555 2295758 2494346 181397 404314 269000 0 4000
+Métaux bruts | 437103 469941 70593 8363 8929 123286 6108 23000 17000 18000
+Fils de toutes sortes | 577440 23288 5047 86 24255 2293 0 26000 0 0
+Papier et ses applications | 18408 5784 10317 10863 9780 27710 15259 19000 49000 43000
+Peaux préparées et ouvrages en peau | 621295 599358 956354 223397 95326 519342 457316 49000 437000 74000
+Ouvrages en métaux | 671107 487868 455534 210184 394372 479444 419246 225000 1125000 1043000
+Machines et mécaniques | 11148687 6861386 4412271 7654968 7919501 20831753 27479602 27714000 44271000 49256000
+Autres marchandises | 5410430 8461717 5052792 9494402 5867952 7486711 17349654 12265000 14336000 10935000
+TOTAUX | 84185877 62984227 32191189 4980127 36821474 51052461 81869367 65417000 92997000 88161000
+
+@country_products view=896 page=338 country=usa flow=export measure=quantity
+img: all
+# 1927 Minerai de fer: printed 1.196. 80 (dropped 4 -> '?'). 1929 Minerai de fer: broken 2 (382.500).
+# 1930 Peaux brutes (112.200), Poulpes (8.700), Huile d'olive (1.425.200), Huile de grignons (5.428.500) confirmed on f897 left gutter.
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Peaux brutes;Kilo | 0 0 5710 0 2927 17332 43033 187500 315200 112200
+Eponges;Kilo | 445 1834 193 900 964 647 0 0 0 0
+Poulpes;Kilo | 22935 44396 25769 0 21104 20320 7619 10100 9100 8700
+Dattes degla;Kilo | 65 1300 1200 0 0 5 0 2000 0 0
+Huile d'olive;Kilo | 165498 76866 142000 492053 867809 399614 718772 192200 911000 1425200
+Huile de grignons d'olives;Kilo | 1332596 1465881 153639 0 0 0 8323 387900 1382300 5428500
+Liège brut;Kilo | 0 1627763 1579632 3254000 2129000 2038000 2801000 1600000 1765000 0
+Minerai de fer;Quint | 0 1136000 1993150 561500 552250 438160 ? 861960 382500 182000
+Minerai de zinc;Quint | 0 0 0 0 0 0 0 0 0 0
+Sel marin;Quint | 60000 0 50150 160572 71000 48910 0 0 0 0
+Autres marchandises;Quint | 0 0 0 0 0 0 0 0 0 0
+
+@country_products view=897 page=339 country=usa flow=export measure=value
+img: all
+# 1923 TOTAUX: printed 7.807.208 (commerce_trade_by_country prints 7.897.708).
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Peaux brutes | 0 0 19985 0 17562 173110 469284 2325000 3980000 1100000
+Eponges | 17200 220000 9450 56465 188400 97050 0 0 0 0
+Poulpes | 103207 199783 122403 0 105520 101600 38095 50000 91000 56000
+Dattes degla | 162 3900 3600 0 0 25 0 16000 0 0
+Huile d'olive | 711641 245941 568040 2412318 6074663 4395754 7906492 1922000 6377000 7839000
+Huile de grignons d'olives | 2332039 2052233 384097 0 0 0 41615 1940000 5529000 16285000
+Liège brut | 0 1341482 473890 1339980 1153037 3377076 3149100 1332000 3530000 0
+Minerai de fer | 0 5112000 5979450 2807500 3037375 2409880 7179480 4741000 2104000 910000
+Minerai de zinc | 0 0 0 0 0 0 0 0 0 0
+Sel marin | 540000 0 100300 462716 213000 171185 0 0 0 0
+Autres marchandises | 16776 89093 145993 108374 271757 840135 984004 2114000 2692000 1377000
+TOTAUX | 3721025 9264432 7807208 7187353 11061314 11565815 19768070 14440000 24303000 27567000
+
+@country_products view=898 page=340 country=belgium flow=import measure=quantity
+img: all
+# Peaux et pelleteries: unit printed 'kilo' (lowercase).
+# Fils de coton: UNITÉ column prints 'en 1000 mètres', footnote '(1) Quintaux.' on 1930 ('145' confirmed on f899 left gutter).
+# 1930 column confirmed on f899 left gutter.
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Chocolat;Kilo | 3379 2079 12972 69987 86113 54620 74774 81100 62200 50000
+Sucres;Kilo | 580281 1155415 1544853 1694279 1677203 1125646 1145723 156000 35200 35200
+Métaux bruts;Quint | 12954 24038 25451 13300 6598 2798 2823 537 128603 9349
+Produits chimiques;Kilo | 144998 332982 675448 2301165 3303068 463433 334512 335700 571400 313000
+Verres, cristaux, verres à vitres;Kilo | 258931 449216 635371 687073 579328 651796 814443 760800 1086000 285900
+Fils de coton;en 1000 mètres | 182354 741674 585064 610376 598346 402025 555593 463450 511909 145
+Tissus de coton;Kilo | 25806 77809 92132 21446 35030 30018 45628 12900 5800 13500
+Papier et ses applications;Quint | 901 1028 847 1660 2504 251287 1709 1036 2396 2109
+Peaux et pelleteries;kilo | 34713 90184 189611 160732 160306 144037 178927 264000 238300 135700
+Machines et mécaniques;Kilo | 229610 340919 120804 150071 324866 162264 162522 139500 155900 148800
+Wagons;Kilo | 810036 919442 826303 409110 956549 13240 13896 21800 0 0
+Ouvrages en métaux;Kilo | 575231 288320 964570 165693 567659 115233 68850 33500 54900 103500
+Armes, poudres et munitions;Kilo | 10464 8853 19766 12681 4840 5296 3588 100 400 1400
+Autres marchandises;Kilo | 0 0 0 0 0 0 0 0 0 0
+
+@country_products view=899 page=341 country=belgium flow=import measure=value
+img: all
+# 1926 TOTAUX: printed 28.407.376 (commerce_trade_by_country prints 26.407.376).
+# 1928 TOTAUX: printed 28.983.000 (commerce_trade_by_country prints 28.983.090).
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Chocolat | 20274 12474 94696 507418 658764 600820 1151520 1386000 1033000 728000
+Sucres | 2234082 2310830 1796963 3708247 3799675 2100036 2659677 390000 88000 75000
+Métaux bruts | 1455482 3195394 2913022 1092568 632929 785269 376040 122000 2181000 2737000
+Produits chimiques | 261673 336023 391708 1020088 1098189 544035 696171 646000 618000 521000
+Verres, cristaux, verres à vitres | 592172 903958 909688 1322122 1209230 2051023 2892673 2223000 2848000 1366000
+Fils de coton | 100621 407921 409545 402848 209491 261316 616708 459000 507000 120000
+Tissus de coton | 709029 2719476 2181379 498592 934200 862540 1545187 448000 226000 982000
+Papier et ses applications | 373484 409883 413240 1068606 2143949 4369229 1326701 822000 2246000 1368000
+Peaux et pelleteries | 382710 1004162 2482380 2054976 2447906 2803922 4785769 6191000 6781000 3870000
+Machines et mécaniques | 1414834 1977612 550802 621783 2539350 2004857 1941727 1221000 1573000 1772000
+Wagons | 2025090 3218047 2161906 695487 2104342 29790 31266 50000 0 0
+Ouvrages en métaux | 1909659 1106088 1938849 457383 3063799 590428 562660 279000 632000 1110000
+Armes, poudres et munitions | 123230 230927 247517 131691 82940 208495 329314 8000 31000 68000
+Autres marchandises | 5241678 5974764 7191494 6283094 5668750 9194616 18706292 14138000 17287000 30736000
+TOTAUX | 16844018 23807559 23683189 19864903 26593514 28407376 37621705 28983000 36051000 45754000
+
+@country_products view=900 page=342 country=belgium flow=export measure=quantity
+img: all
+# Column head 1930 misprinted '1030'. Autres marchandises: no unit printed.
+# 1930 Peaux brutes (100), Eponges (96), Orge (43.071), Phosphates (2.470.270), Minerai de plomb (1.114),
+# Minerai de zinc (28.400), Sel (22.350) confirmed on f901 left gutter; Vins 1930: printed 2.93 on f900 and 2.93 on
+# f901 left gutter (last digit clipped in gutter -> '?').
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Peaux brutes et préparées;Kilo | 8942 32755 55660 3775 10994 5992 34745 31400 12400 100
+Eponges lavées ou non;Kilo | 36310 28258 24985 16409 19472 15972 2695 7200 160000 96
+Orge en grains;Quint | 60043 3000 256012 199974 75112 95985 0 284001 459050 43071
+Avoine en grains;Quint | 0 0 6010 0 0 0 0 76266 2441 0
+Liège;Kilo | 0 0 0 348000 909124 0 0 187000 6100 0
+Vins ordinaires et de liqueur;Hect | 2864 3089 1613 3708 3312 14944 6478 3527 372 ?
+Phosphates naturels;Quint | 725625 1075183 1267270 1744520 2184696 2241436 2691512 2430140 2936070 2470270
+Minerai de plomb et plomb;Quint | 67458 32751 11450 33886 20039 16298 36437 17014 2402 1114
+Minerai de zinc;Quint | 52120 25371 54333 88825 224127 216469 276575 70570 29350 28400
+Sel (marin, de saline ou gemme);Quint | 0 3154 900 106252 219550 270065 153084 81310 39000 22350
+Autres marchandises; | 0 0 0 0 0 0 0 0 0 0
+
+@country_products view=901 page=343 country=belgium flow=export measure=value
+img: all
+# 1924 Peaux brutes et préparées: printed garbled '.98861' -> '?'.
+# 1924 TOTAUX: printed 39.554.501 (commerce_trade_by_country prints 39.551.501).
+cols: 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930
+Peaux brutes et préparées | 71676 1437000 264914 ? 65964 86965 335656 463000 186000 1000
+Eponges lavées ou non | 1429052 2020092 1093530 995500 3695700 2395800 636450 1385000 336000 203000
+Orge en grains | 6004300 180000 12800600 16997790 6384520 10558350 0 28400000 35347000 2670000
+Avoine en grains | 0 0 300500 0 0 0 0 7627000 190000 0
+Liège | 0 0 0 148800 726609 0 0 256000 122000 0
+Vins ordinaires et de liqueur | 266232 314790 134380 260040 287015 1034320 1326200 722000 61000 471000
+Phosphates naturels | 4934434 5913506 7603620 10467120 12015828 13448616 18302282 14581000 17616000 14821000
+Minerai de plomb et plomb | 14939340 2023620 629750 5027500 3005850 2936980 5122900 1573000 489000 296000
+Minerai de zinc | 1303000 507420 1086660 4441250 17930160 17317520 13828750 3175000 1115000 845000
+Sel (marin, de saline ou gemme) | 0 63080 179909 348756 658650 945228 551103 407000 179000 101000
+Autres marchandises | 687745 399575 892318 850757 2089544 901883 1525501 3256000 3935000 2470000
+TOTAUX | 29635773 12859083 24986181 39554501 46859840 49625662 41628842 61845000 59576000 21878000

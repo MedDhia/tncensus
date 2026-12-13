@@ -28,12 +28,14 @@ from yb_tables import (COMMON, fmt_val, check_col_totals, check_row, is_total, E
 CHAPTER = "Commerce et navigation"
 SCRIPT = "extract_commerce.py"
 PREFIX = "commerce"
-EDITIONS_DONE = ["sgt1918", "sgt1919", "sgt1920", "sgt1921", "sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927",
+EDITIONS_DONE = ["sgt1913", "sgt1914", "sgt1915", "sgt1916", "sgt1917",
+                 "sgt1918", "sgt1919", "sgt1920", "sgt1921", "sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927",
                  "sgt1928", "sgt1929", "sgt1930", "sgt1931", "sgt1932", "sgt1933", "sgt1934", "sgt1935", "sgt1936",
                  "sgt1937", "sgt1938", "sgt1939"]
 
 # chapter title view .. last view before the next chapter (Colonisation), confirmed on the images
-CHAPTER_VIEWS = {"sgt1918": (111, 173), "sgt1919": (124, 194), "sgt1920": (132, 211), "sgt1921": (139, 216),
+CHAPTER_VIEWS = {"sgt1913": (121, 146), "sgt1914": (166, 199), "sgt1915": (111, 171), "sgt1916": (103, 176), "sgt1917": (104, 181),
+                 "sgt1918": (111, 173), "sgt1919": (124, 194), "sgt1920": (132, 211), "sgt1921": (139, 216),
                  "sgt1922": (281, 436), "sgt1923": (771, 926), "sgt1924": (1275, 1430), "sgt1925": (343, 498),
                  "sgt1926": (853, 1008), "sgt1927": (315, 470), "sgt1928": (843, 998), "sgt1929": (321, 476),
                  "sgt1930": (857, 1012), "sgt1931": (258, 360), "sgt1932": (162, 237), "sgt1933": (97, 149),
@@ -207,6 +209,24 @@ def check_by_category(secs, by_class):
     cells = defaultdict(dict)
     where_of = {}
     for s in secs:
+        if "year" in s and s["cols"] and "." in s["cols"][0]:
+            y = s["year"]
+            where_of[y] = where(s)
+            for lab, cs in rows_of(s).items():
+                prefix = "Total" if lab == "Totaux" else lab
+                for f in FLOW:
+                    cells[y][f"{prefix}.{f}"] = cs[f].value
+                CHK.eq(T_CAT, f"{where(s)} {lab}: import.F + E_via + E_dir = import",
+                       ssum([cs["import.F"].value, cs["import.E_via"].value, cs["import.E_dir"].value]),
+                       cs["import"].value)
+                CHK.eq(T_CAT, f"{where(s)} {lab}: export.F + E = export",
+                       ssum([cs["export.F"].value, cs["export.E"].value]), cs["export"].value)
+            for c in s["cols"]:
+                if c not in FLOW:
+                    CHK.eq(T_CAT, f"{where(s)} {c}: sum of categories = Totaux",
+                           ssum(cs[c].value for lab, cs in rows_of(s).items() if lab != "Totaux"),
+                           rows_of(s)["Totaux"][c].value)
+            continue
         for lab, cs in rows_of(s).items():
             for c in s["cols"]:
                 cells[c][lab] = cs[c].value
@@ -224,6 +244,23 @@ def check_by_category(secs, by_class):
 
 def records_cat(sec):
     out = []
+    if "year" in sec and sec["cols"] and "." in sec["cols"][0]:
+        c = sec["year"]
+        for lab, cells in rows_of(sec).items():
+            if lab == "Totaux":
+                continue
+            for f in FLOW:
+                cell = cells[f]
+                flag = cell.flag
+                if sec["ed"] in CAT_MISPRINTS.get((f"{lab}.{f}", c), ()) and not flag:
+                    flag = "total_mismatch"
+                out.append({"census": sec["ed"], "table_id": "general_c", "gallica_ark": sec["ark"],
+                            "source_page": sec["page"], "gallica_view": sec["view"], "year": int(c),
+                            "product_class": CATEGORY[lab][0], "product_class_fr": PRODUCT_CLASS[CATEGORY[lab][0]],
+                            "product_category": lab, "product_category_fr": CATEGORY[lab][1],
+                            "flow": f, "flow_fr": FLOW[f], "measure": "value", "measure_fr": "valeur",
+                            "unit": "francs", "value": cell.value, "flag": flag})
+        return out
     for lab, cells in rows_of(sec).items():
         if lab.startswith("Total"):
             continue
@@ -624,13 +661,23 @@ COUNTRY = {
     "bulgaria": ("Bulgaria", "Bulgarie"), "sweden": ("Sweden", "Suède"), "norway": ("Norway", "Norvège"),
     "austria": ("Austria", "Autriche"), "germany": ("Germany", "Allemagne"), "russia": ("Russia", "Russie"),
     "turkey": ("Turkey", "Turquie"), "denmark": ("Denmark", "Danemark"), "belgium": ("Belgium", "Belgique"),
-    "japan": ("Japan", "Japon"), "romania": ("Romania", "Roumanie"), "other": ("Other countries", "Autres pays"),
+    "japan": ("Japan", "Japon"), "romania": ("Romania", "Roumanie"),
+    "argentina": ("Argentina", "République Argentine"), "gibraltar": ("Gibraltar", "Gibraltar"),
+    "dutch_indies": ("Dutch Indies", "Indes, Comptoirs hollandais"), "zanzibar": ("Zanzibar", "Zanzibar"),
+    "canada": ("Canada", "Canada"), "albania": ("Albania", "Albanie"), "chile": ("Chile", "Chili"),
+    "australia": ("Australia", "Australie"), "persia": ("Persia", "Perse"),
+    "paraguay": ("Paraguay", "Paraguay"), "salonika": ("Salonika", "Salonique"), "serbia": ("Serbia", "Serbie"),
+    "ships_provisions": ("Ships' provisions", "Provisions de bord des navires"),
+    "other": ("Other countries", "Autres pays"),
 }
+COUNTRY_ALIAS = {"austria_hungary": "austria", "ships_stores": "ships_provisions"}
 
 
 def build_country(secs, write):
     recs, used = [], []
     avg_fail = []
+    ed_codes = defaultdict(set)
+    latest_ed_of_year = {}
     for ed in EDITIONS_DONE:
         es = [s for s in secs if s["table"] == "by_country" and s["ed"] == ed]
         if not es:
@@ -638,13 +685,40 @@ def build_country(secs, write):
         cells, wh = defaultdict(dict), {}
         for s in es:
             used.append(s)
+            if "year" in s and s["cols"] == ["import", "export", "total"]:
+                c = s["year"]
+                wh[c] = where(s)
+                latest_ed_of_year[int(c)] = ed
+                for lab, cs in rows_of(s).items():
+                    CHK.eq(T_CTY, f"{where(s)} {lab}: import + export = total",
+                           ssum([cs["import"].value, cs["export"].value]), cs["total"].value)
+                    if lab == "Totaux":
+                        for f in FLOW:
+                            cells[c][f"Total.{f}"] = cs[f].value
+                        continue
+                    k = COUNTRY_ALIAS.get(lab, lab)
+                    ed_codes[(ed, c)].add(k)
+                    for f in FLOW:
+                        cells[c][f"{k}.{f}"] = cs[f].value
+                        cell = cs[f]
+                        recs.append({"census": ed, "table_id": "general_e", "gallica_ark": s["ark"],
+                                     "source_page": s["page"], "gallica_view": s["view"], "year": int(c),
+                                     "country": COUNTRY[k][0], "country_fr": COUNTRY[k][1], "country_code": k,
+                                     "flow": f, "flow_fr": FLOW[f], "measure": "value", "measure_fr": "valeur",
+                                     "unit": "francs", "value": cell.value,
+                                     "flag": cell.flag or ("total_mismatch" if (ed, f"{k}.{f}", c) in CTY_MISPRINTS else "")})
+                continue
             for lab, cs in rows_of(s).items():
                 for c in s["cols"]:
-                    cells[c][lab] = cs[c].value
                     wh[c] = where(s)
                     if c.startswith("A") or lab.startswith("Total"):
+                        cells[c][lab] = cs[c].value
                         continue
                     k, f = lab.split(".")
+                    k = COUNTRY_ALIAS.get(k, k)
+                    cells[c][f"{k}.{f}"] = cs[c].value
+                    latest_ed_of_year[int(c)] = ed
+                    ed_codes[(ed, c)].add(k)
                     cell = cs[c]
                     recs.append({"census": ed, "table_id": "general_e", "gallica_ark": s["ark"],
                                  "source_page": s["page"], "gallica_view": s["view"], "year": int(c),
@@ -670,6 +744,7 @@ def build_country(secs, write):
                     avg_fail.append((ed, y0, y1, lab))
     key = ["year", "country_code", "flow"]
     kept, compared, diffs, n_ill = select_legible(recs, key, T_CTY)
+    kept = [r for r in kept if r["country_code"] in ed_codes[(latest_ed_of_year[r["year"]], str(r["year"]))]]
     order = list(COUNTRY)
     kept.sort(key=lambda r: (r["year"], order.index(r["country_code"]), r["flow"]))
     # an average failure is 'corroborated' when every year of its window was printed identically by every
@@ -836,6 +911,12 @@ def build_customs(secs, write):
         for c in s["cols"]:
             CHK.eq(T_CUS, f"{where(s)} {c}: sum of lines = TOTAL", ssum(R[k][c].value for k in DUTY_ROWS),
                    R["Total"][c].value)
+            if "." in c:
+                continue
+            if f"{c}.F" in s["cols"] and f"{c}.E" in s["cols"]:
+                for k in list(DUTY_ROWS) + ["Total"]:
+                    CHK.eq(T_CUS, f"{where(s)} {k}: {c}.F + {c}.E = {c}",
+                           ssum([R[k][f"{c}.F"].value, R[k][f"{c}.E"].value]), R[k][c].value)
             for k, (cl, fr) in DUTY_ROWS.items():
                 cell = R[k][c]
                 recs.append({"census": s["ed"], "table_id": "general_f", "gallica_ark": s["ark"],
@@ -987,6 +1068,12 @@ def build_export(secs, write):
         for c in s["cols"]:
             CHK.eq(T_EXP, f"{where(s)} {c}: sum of lines = TOTAL", ssum(R[k][c].value for k in lines),
                    R["Total"][c].value)
+            if "." in c:
+                continue
+            if f"{c}.F" in s["cols"] and f"{c}.E" in s["cols"]:
+                for k in lines + ["Total"]:
+                    CHK.eq(T_EXP, f"{where(s)} {k}: {c}.F + {c}.E = {c}",
+                           ssum([R[k][f"{c}.F"].value, R[k][f"{c}.E"].value]), R[k][c].value)
             for k in lines:
                 g, fr = EXPORT_ROWS[k]
                 cell = R[k][c]
@@ -1201,14 +1288,24 @@ SHIP_FLAG = {"Français": "france", "Italien": "italy", "Anglais": "united_kingd
              "Dantzikois": "danzig", "Esthonien": "estonia", "Roumain": "romania", "Canadien": "canada",
              "Finlandais": "finland", "Bulgare": "bulgaria", "Turc": "turkey", "Panama": "panama",
              "Argentin": "argentina", "Persan": "persia", "Autrichien": "austria", "Brésilien": "brazil",
-             "Chinois": "china", "Interallié": "allied", "Intérallié": "allied", "Urugayen": "uruguay",
+             "Chinois": "china", "Interallié": "allied", "Intérallié": "allied", "Urugayen": "uruguay", "Uragayen": "uruguay",
              # sgt1925-27 print country names instead of adjectives
              "Italie": "italy", "France": "france", "Grande-Bretagne": "united_kingdom", "Espagne": "spain",
              "Norvège": "norway", "Allemagne": "germany", "Yougo-Slavie": "yugoslavia", "Tunisie": "tunisia",
              "Grèce": "greece", "Hollande": "netherlands", "Danemark": "denmark", "Suède": "sweden",
              "Portugal": "portugal", "Belgique": "belgium", "Japon": "japan", "Etats-Unis": "united_states",
              "Finlande": "finland", "Tchéco-Slovaquie": "czechoslovakia", "Pologne": "poland",
-             "Roumanie": "romania", "Esthonie": "estonia", "Dantzig (Ville libre)": "danzig", "Pérou": "peru"}
+             "Roumanie": "romania", "Esthonie": "estonia", "Dantzig (Ville libre)": "danzig", "Pérou": "peru",
+             # sgt1913-1914 print feminine adjectives
+             "Française": "france", "Italienne": "italy", "Anglaise": "united_kingdom", "Espagnole": "spain",
+             "Grecque": "greece", "Danoise": "denmark", "Norvégienne": "norway", "Tunisienne": "tunisia",
+             "Hollandaise": "netherlands", "Américaine": "united_states", "Belge": "belgium",
+             "Allemande": "germany", "Suédoise": "sweden", "Russe": "russia", "Roumaine": "romania",
+             "Autrichienne": "austria", "Ottomane": "turkey", "Monténégrine": "montenegro", "Monégasque": "monaco",
+             # sgt1928-1930 country names
+             "Albanie": "albania", "Egypte": "egypt", "Etats-Unis d'Amérique": "united_states",
+             "Lithuanie": "lithuania", "Littonie": "latvia", "Maroc": "morocco", "Russie": "russia",
+             "Turquie": "turkey", "U.R.S.S.": "russia"}
 PROPULSION = {"vapeurs": "steam", "voiliers": "sail", "mixtes": "mixed", "ensemble": "all"}
 FLAG_MISPRINTS = {
     ("sgt1922", "Italien.mixtes", "E.tonnage"): "printed 8.534; combined - exits and the column TOTAUX give 6.534",
@@ -1240,7 +1337,7 @@ def build_nav_flag(secs, write):
     recs, used = [], []
 
     def dims(l):
-        f, p = l.split(".")
+        f, p = l.rsplit(".", 1)
         return {"ship_flag": SHIP_FLAG[f], "ship_flag_fr": f, "propulsion": PROPULSION[p], "propulsion_fr": p}
     for ed in EDITIONS_DONE:
         M, u = nav_matrix(secs, "nav_flag", ed)
@@ -1456,7 +1553,10 @@ def build_fisheries(secs, write):
         used.append(s)
         check_col_totals(CHK, T_FISH, s)
         for m in ("ships", "tonnage", "crew"):
-            check_row(CHK, T_FISH, s, f"R.{m}", [f"{n}.{m}" for n in FISH_NAT if f"{n}.{m}" in s["cols"]])
+            parts = [f"{n}.{m}" for n in FISH_NAT if f"{n}.{m}" in s["cols"]]
+            if m == "crew" and s["ed"] in ("sgt1913", "sgt1914", "sgt1915", "sgt1916", "sgt1917") and "foot" in s["cols"]:
+                parts.append("foot")
+            check_row(CHK, T_FISH, s, f"R.{m}", parts)
         for r in s["rows"]:
             if r["label"] == "Totaux":
                 continue
@@ -1525,7 +1625,7 @@ def build_fisheries(secs, write):
 
 T_SLA = "commerce_slaughter_by_commune"
 SLA_SPECIES = {"cattle": "Bœufs ou vaches", "calves": "Veaux", "sheep": "Moutons", "goats": "Chèvres",
-               "pigs": "Porcs", "horses": "Chevaux, mulets", "camels": "Chameaux", "other": "Autres"}
+               "pigs": "Porcs", "horses": "Chevaux, mulets", "donkeys": "Anes", "camels": "Chameaux", "other": "Autres"}
 SLA_SPECIES_1924 = {"cattle": "Bœufs, vaches", "sheep": "Moutons, agneaux", "goats": "Chèvres, chevreaux"}
 SLA_LEFT = ("cattle", "calves", "sheep")  # printed on the even (left) view; the rest on view + 1
 # (edition, commune) -> {column: realigned value}; printed values interchanged between two lines
@@ -1665,10 +1765,11 @@ def build_slaughter(secs, write):
 # ----------------------------------------------------------------- Céréales : a) importation et exportation
 
 T_CER = "commerce_cereals_balance"
-CER_PRODUCT = {"wheat": "Blés (dur et tendre)", "flour": "Farine", "semolina_groats": "Semoules en gruaux",
-               "semolina_pasta": "Semoules en pâtes", "barley": "Orge", "oats": "Avoine",
-               "maize": "Maïs et sorgho"}
-CER_FLOW = {"import": "Importation", "export": "Exportation", "balance": "Balance"}
+CER_PRODUCT = {"wheat": "Blés (dur et tendre)", "flour": "Farine", "rye": "Seigle", "rye_flour": "Farine de seigle",
+               "semolina_groats": "Semoules en gruaux", "semolina_pasta": "Semoules en pâtes", "barley": "Orge",
+               "barley_flour": "Farine d'orge", "oats": "Avoine", "oats_flour": "Farine d'avoine",
+               "maize": "Maïs et sorgho", "maize_flour": "Farine de maïs"}
+CER_FLOW = {"import": "Importation", "export": "Exportation", "balance": "Balance", "all": "Ensemble"}
 # printed sign contradicted by the import/export lines and by the printed five-year averages of the balance
 CER_MISPRINTS = {("1916-1917", "maize", "balance"), ("1919-1920", "wheat", "balance"),
                  ("1920-1921", "wheat", "balance"), ("1920-1921", "maize", "balance"),
@@ -1700,7 +1801,7 @@ def build_cereals(secs, write):
         used.append(s)
         ed = s["ed"]
         for r in s["rows"]:
-            prod, flow = r["label"].split(".")
+            prod, flow = r["label"].split(".") if "." in r["label"] else (r["label"], "all")
             for c, cell in r["cells"].items():
                 if c.startswith("avg"):
                     avgs[(ed, prod, flow, c)] = cell.value
@@ -1809,12 +1910,16 @@ def build_cereals(secs, write):
 # ----------------------------------------------------------------- Céréales : b) stocks, c) consommation moyenne
 
 T_CST = "commerce_cereals_stocks"
-CST_PRODUCT = {"wheat": "Blés (1)", "barley": "Orge", "oats": "Avoine", "maize": "Maïs et sorgho"}
+CST_PRODUCT = {"wheat": "Blés (1)", "barley": "Orge", "oats": "Avoine", "maize": "Maïs et sorgho",
+               "olive_oil": "Huile d'olive"}
 CST_MEASURE = {"production": ("Production", "thousand_quintals"),
                "campaign": ("Campagne commerciale consécutive", "thousand_quintals"),
+               "surplus_grain": ("Excédent du grain", "thousand_quintals"),
+               "surplus_flour": ("Excédent des farines et semoules", "thousand_quintals"),
                "remaining": ("Quantités restant dans le pays", "thousand_quintals"),
                "seed": ("Quantités prélevées pour les semences", "thousand_quintals"),
                "consumption": ("Quantités restant pour la consommation", "thousand_quintals"),
+               "per_capita": ("Consommation par habitant", "kilograms_per_inhabitant"),
                "avg_consumption_total": ("Consommation moyenne totale", "quintals"),
                "avg_consumption_per_capita": ("Consommation moyenne par habitant", "kilograms_per_inhabitant")}
 # printed average omits one year of the b) column (see notes)
@@ -1848,7 +1953,11 @@ def build_cereals_stocks(secs, write):
         for r in s["rows"]:
             if s["table"] == "cereals_stocks":
                 y, prod = r["label"].split(".")
-                year, period = int(y), y
+                if "-" in y:
+                    yy = y[5:] if ed == "sgt1915" else y[:4]
+                    year, period = int(yy), yy
+                else:
+                    year, period = int(y), y
             else:
                 prod, period = r["label"], s["period"]
                 year = int(period[5:])
@@ -1856,28 +1965,51 @@ def build_cereals_stocks(secs, write):
                 m = c if s["table"] == "cereals_stocks" else "avg_consumption_" + c
                 if s["table"] == "cereals_stocks":
                     b[(ed, year, prod, c)] = cell.value
+                unit = s.get("unit", CST_MEASURE[m][1]) if s["table"] == "cereals_consumption" and c == "total" else CST_MEASURE[m][1]
                 recs.append({"census": ed, "table_id": s["table"], "gallica_ark": s["ark"], "source_page": s["page"],
                              "gallica_view": s["view"], "year": year, "period": period, "product": prod,
                              "product_fr": CST_PRODUCT[prod] if s["table"] == "cereals_stocks"
                              else {"wheat": "Blé (1)"}.get(prod, CST_PRODUCT[prod]),
-                             "measure": m, "measure_fr": CST_MEASURE[m][0], "unit": CST_MEASURE[m][1],
+                             "measure": m, "measure_fr": CST_MEASURE[m][0], "unit": unit,
                              "value": cell.value,
                              "flag": "total_mismatch" if (ed, prod, m) in CST_MISPRINTS else cell.flag})
     for (ed, y, prod, c), val in sorted(b.items()):
-        if c == "remaining":
-            CHK.eq(T_CST, f"{ed} {y} {prod}: production + campaign = remaining",
-                   b[(ed, y, prod, "production")] + b[(ed, y, prod, "campaign")], val)
-        if c == "consumption":
-            CHK.eq(T_CST, f"{ed} {y} {prod}: remaining - seed = consumption",
-                   b[(ed, y, prod, "remaining")] - b[(ed, y, prod, "seed")], val)
+        if c == "remaining" and val is not None:
+            if (ed, y, prod, "campaign") in b:
+                CHK.eq(T_CST, f"{ed} {y} {prod}: production + campaign = remaining",
+                       ssum([b[(ed, y, prod, "production")], b[(ed, y, prod, "campaign")]]), val)
+            elif (ed, y, prod, "surplus_grain") in b:
+                p, sd, sg, sf = b[(ed, y, prod, "production")], b[(ed, y, prod, "seed")], b[(ed, y, prod, "surplus_grain")], b[(ed, y, prod, "surplus_flour")]
+                if None not in (p, sd, sg, sf):
+                    CHK.eq(T_CST, f"{ed} {y} {prod}: production - seed + surplus_grain + surplus_flour = remaining",
+                           p - sd + sg + sf, val)
+        if c == "consumption" and val is not None:
+            if (ed, y, prod, "remaining") in b:
+                CHK.eq(T_CST, f"{ed} {y} {prod}: remaining - seed = consumption",
+                       b[(ed, y, prod, "remaining")] - b[(ed, y, prod, "seed")], val)
+            elif (ed, y, prod, "surplus_grain") in b:
+                p, sd, sg, sf = b[(ed, y, prod, "production")], b[(ed, y, prod, "seed")], b[(ed, y, prod, "surplus_grain")], b[(ed, y, prod, "surplus_flour")]
+                if None not in (p, sd, sg, sf):
+                    CHK.eq(T_CST, f"{ed} {y} {prod}: production - seed + surplus_grain + surplus_flour = consumption",
+                           p - sd + sg + sf, val)
     for r in recs:
-        if r["measure"] == "avg_consumption_total":
+        if r["measure"] == "avg_consumption_total" and r["value"] is not None:
             y0, y1 = int(r["period"][:4]), int(r["period"][5:])
-            vals = [b[(r["census"], y, r["product"], "consumption")] for y in range(y0, y1 + 1)
-                    if (r["census"], y, r["product"], "consumption") in b]
-            if len(vals) == y1 - y0 + 1:
-                CHK.eq(T_CST, f"{r['census']} {r['product']}: average consumption {r['period']} = mean of the b) "
-                       f"consumption column x 1000", sum(vals) * 1000 / len(vals), r["value"])
+            if r["unit"] == "thousand_quintals":
+                vals = [b[(r["census"], y, r["product"], "consumption")] if (r["census"], y, r["product"], "consumption") in b
+                        else b[(r["census"], y, r["product"], "remaining")]
+                        for y in range(y0, y1)
+                        if (r["census"], y, r["product"], "consumption") in b or (r["census"], y, r["product"], "remaining") in b]
+                if len(vals) == y1 - y0 and None not in vals:
+                    CHK.eq(T_CST, f"{r['census']} {r['product']}: average consumption {r['period']} = mean of the b) "
+                           f"consumption column", (sum(vals) / len(vals)).quantize(Decimal(1)), r["value"],
+                           tol=Decimal(1))
+            else:
+                vals = [b[(r["census"], y, r["product"], "consumption")] for y in range(y0, y1 + 1)
+                        if (r["census"], y, r["product"], "consumption") in b]
+                if len(vals) == y1 - y0 + 1 and None not in vals:
+                    CHK.eq(T_CST, f"{r['census']} {r['product']}: average consumption {r['period']} = mean of the b) "
+                           f"consumption column x 1000", sum(vals) * 1000 / len(vals), r["value"])
     kept, compared, diffs, n_ill = select_legible(recs, ["table_id", "period", "product", "measure"], T_CST)
     kept.sort(key=lambda r: (r["table_id"] != "cereals_stocks", r["year"], list(CST_PRODUCT).index(r["product"]),
                              list(CST_MEASURE).index(r["measure"])))
@@ -1986,7 +2118,9 @@ OW_REALIGN = {("sgt1925", "wine", 1915): 1919, ("sgt1925", "wine", 1916): 1915, 
               ("sgt1925", "wine", 1918): 1917, ("sgt1925", "wine", 1919): 1918,
               ("sgt1926", "wine", 1916): 1915, ("sgt1926", "wine", 1917): 1916, ("sgt1926", "wine", 1918): 1917,
               ("sgt1926", "wine", 1919): 1918,
-              ("sgt1927", "wine", 1917): 1916, ("sgt1927", "wine", 1918): 1917, ("sgt1927", "wine", 1919): 1918}
+              ("sgt1927", "wine", 1917): 1916, ("sgt1927", "wine", 1918): 1917, ("sgt1927", "wine", 1919): 1918,
+              ("sgt1928", "wine", 1918): 1917, ("sgt1928", "wine", 1919): 1918,
+              ("sgt1929", "wine", 1919): 1918}
 # printings misprinted in the latest edition and passed over in the selection (checked, compared in the notes):
 # sgt1927 f447 olive oil 1922 production printed 480 (480 - 137 = 343, remaining printed 43); sgt1923-1926 print 180.
 OW_SKIP = {("sgt1927", "olive_oil", "production", 1922)}
@@ -2015,7 +2149,8 @@ def build_oil_wine(secs, write):
                     if (ed, prod, m, year) in OW_SKIP:
                         continue
                 else:
-                    m, period, year, unit = "avg_consumption_" + c, s["period"], int(s["period"][5:]), OW_UNIT[(prod, c)]
+                    m, period, year = "avg_consumption_" + c, s["period"], int(s["period"][5:])
+                    unit = s.get("unit", OW_UNIT[(prod, c)]) if c == "total" else OW_UNIT[(prod, c)]
                 recs.append({"census": ed, "table_id": tab, "gallica_ark": s["ark"], "source_page": s["page"],
                              "gallica_view": s["view"], "year": year, "period": period, "product": prod,
                              "product_fr": OW_PRODUCT[prod], "measure": m, "measure_fr": OW_MEASURE[m],
@@ -2038,12 +2173,20 @@ def build_oil_wine(secs, write):
         if m == "campaign" and (ed, prod, "balance", y) in a:
             CHK.eq(T_OW, f"{ed} {prod} {y}: b) campaign = a) balance {y}-{y + 1}", a[(ed, prod, "balance", y)], v)
     for r in recs:
-        if r["measure"] == "avg_consumption_total":
+        if r["measure"] == "avg_consumption_total" and r["value"] is not None:
             y0, y1 = int(r["period"][:4]), int(r["period"][5:])
-            vals = [bp[(r["census"], r["product"], "remaining", y)] for y in range(y0, y1 + 1)]
-            mult = 100000 if r["product"] == "olive_oil" else 1000
-            CHK.eq(T_OW, f"{r['census']} {r['product']}: average consumption {r['period']} = mean of the b) "
-                   f"remaining column, in {r['unit']}", sum(vals) * mult / len(vals), r["value"])
+            if r["unit"] in ("thousand_quintals", "thousand_hectolitres"):
+                yrs = [y for y in range(y0, y1) if (r["census"], r["product"], "remaining", y) in bp]
+                vals = [bp[(r["census"], r["product"], "remaining", y)] for y in yrs]
+                if len(vals) == y1 - y0 and None not in vals:
+                    CHK.eq(T_OW, f"{r['census']} {r['product']}: average consumption {r['period']} = mean of the b) "
+                           f"remaining column, in {r['unit']}", (sum(vals) / len(vals)).quantize(Decimal(1)),
+                           r["value"], tol=Decimal(1))
+            else:
+                vals = [bp[(r["census"], r["product"], "remaining", y)] for y in range(y0, y1 + 1)]
+                mult = 100000 if r["product"] == "olive_oil" else 1000
+                CHK.eq(T_OW, f"{r['census']} {r['product']}: average consumption {r['period']} = mean of the b) "
+                       f"remaining column, in {r['unit']}", sum(vals) * mult / len(vals), r["value"])
     kept, compared, diffs, n_ill = select_legible(recs, ["table_id", "product", "period", "measure"], T_OW)
     kept.sort(key=lambda r: (list(OW_PRODUCT).index(r["product"]),
                              ["oil_wine_trade", "oil_wine_stocks", "oil_wine_consumption"].index(r["table_id"]),
@@ -2164,6 +2307,7 @@ PRI_PRODUCT = {
     "goat_skins": ("goat_skins", "Peaux de chèvre", "francs_per_piece"),
     "greasy_wool": ("greasy_wool", "Laines en suint", _Q),
     "eggs": ("eggs", "Œufs", "francs_per_hundred"),
+    "durum_wheat_machine": ("durum_wheat_machine", "Blé dur (machine)", _Q),
     "durum_wheat": ("durum_wheat", "Blé dur", _Q), "soft_wheat": ("soft_wheat", "Blé tendre", _Q),
     "barley": ("barley", "Orge", _Q), "oats": ("oats", "Avoine", _Q), "maize": ("maize", "Maïs", _Q),
     "daris": ("daris", "Daris (sorgho blanc)", _Q), "broad_beans": ("broad_beans", "Fèves et fèverolles", _Q),
@@ -2173,6 +2317,8 @@ PRI_PRODUCT = {
     "oil_edikh": ("olive_oil_edikh", "Huile d'olive, Edikh", _Q),
     "oil_masri_lampante": ("olive_oil_masri_lampante", "Huile d'olive, masri lampante", _Q),
     "pomace_oil": ("pomace_oil", "Huile de grignons", _Q),
+    "green_soap": ("green_soap", "Savon vert", _Q),
+    "white_soap": ("white_soap", "Savon blanc", _Q),
     "red_wine_deg": ("red_wine", "Vin rouge", "francs_per_degree"),
     "red_wine_hl": ("red_wine", "Vin rouge", "francs_per_hectolitre"),
     "white_wine_deg": ("white_wine", "Vin blanc", "francs_per_degree"),
@@ -2298,7 +2444,7 @@ def build_prices(secs, write):
     recs, used = [], []
     trip = defaultdict(dict)
     for s in secs:
-        if not s["table"].startswith("prices_"):
+        if s["table"] not in PRI_TABLE:
             continue
         used.append(s)
         ed, mk = s["ed"], s["market"]
@@ -2386,6 +2532,10 @@ WH_PRODUCT = {
     "oil_mill_materials": "Matériel d'huilerie", "millstones": "Meules", "chickpeas": "Pois chiches",
     "peas": "Petits pois", "rivets": "Rivets", "bagging": "Toile d'emballage",
     "scourtins_spanish": "Scourtins d'Espagne", "scourtins_hergla": "Scourtins de Hergla", "semolina": "Semoules",
+    "dates_bassorah": "Dattes « Bassorah »", "silk_schappe": "Soies et schappes", "seeds": "Graines", "ores": "Minerais",
+    "salt": "Sel", "broad_beans_peas": "Fèves et petits pois",
+    "sousse_grouped_goods": "Bâches, thé, savon, scourtins, futailles, cotons, laines, farine",
+    "oils_misc": "Huiles diverses",
     "bran": "Sons", "bottles": "Bouteilles", "capers": "Câpres", "belts": "Courroies", "leather": "Cuir",
     "fishing_nets": "Filets de pêche", "peanut_oil": "Huile d'arachide", "engines": "Moteurs",
     "tapis": "Tapis", "utensils": "Ustensiles"}
@@ -2406,8 +2556,29 @@ WH_UNIT_SOUSSE = {"cereals": "kilo", "oils": "kilo", "wool": "kilo", "soap": "ki
                   "flotsam": "kil.", "halters": "", "copper": "", "cast_iron": ""}
 WH_UNIT_SOUSSE_KIND = {("general", "sacks"): "pièces", ("bonded", "sacks"): "balles"}
 # Sousse unit printed differently by an edition: (edition, warehouse, line) -> unit
-WH_UNIT_SOUSSE_ED = {("sgt1926", "bonded", "tea"): "caisses", ("sgt1927", "bonded", "tea"): "caisses"}
-WH_UNIT_PORT_ED = {("sgt1918", "sfax", "esparto_goods"): "millions"}
+WH_UNIT_SOUSSE_ED = {
+    ("sgt1916", "general", "misc"): "fûts vides", ("sgt1916", "general", "food"): "caiss.",
+    ("sgt1916", "general", "colonial"): "quint.", ("sgt1916", "general", "cereals"): "quint.",
+    ("sgt1916", "general", "seeds"): "quint.", ("sgt1916", "general", "ores"): "tonn.",
+    ("sgt1916", "general", "spirits"): "", ("sgt1916", "general", "dates_bassorah"): "",
+    ("sgt1916", "general", "machines"): "", ("sgt1916", "general", "silk_schappe"): "",
+    ("sgt1916", "general", "chemicals"): "", ("sgt1916", "general", "paper"): "",
+    ("sgt1916", "general", "salt"): "",
+    ("sgt1917", "general", "ores"): "tonn.", ("sgt1917", "general", "olive_oil"): "kil.",
+    ("sgt1917", "general", "esparto_ties"): "kil.", ("sgt1917", "general", "carobs"): "quint.",
+    ("sgt1917", "general", "wine"): "litre", ("sgt1917", "general", "candles"): "caiss.",
+    ("sgt1917", "general", "textiles"): "caiss.", ("sgt1917", "bonded", "sacks"): "balle 100 sacs",
+    ("sgt1917", "general", "twine"): "quint.", ("sgt1917", "general", "halters"): "kil.",
+    ("sgt1926", "bonded", "tea"): "caisses", ("sgt1927", "bonded", "tea"): "caisses",
+    ("sgt1928", "bonded", "tea"): "caisses",
+}
+WH_UNIT_PORT_ED = {
+    ("sgt1917", "sfax", "cereals"): "sacs", ("sgt1917", "sfax", "flour"): "sacs",
+    ("sgt1917", "sfax", "esparto_goods"): "millions",
+    ("sgt1918", "sfax", "esparto_goods"): "millions",
+    ("sgt1929", "sfax", "textiles"): "mètres", ("sgt1929", "sfax", "scourtins"): "douzaines",
+    ("sgt1930", "sfax", "textiles"): "mètres", ("sgt1930", "sfax", "scourtins"): "douzaines",
+}
 WH_MEASURE = {"existing": "Existant en magasin au 1er janvier", "entries": "Entrées pendant l'année",
               "exits": "Sorties pendant l'année", "remaining": "Restant en magasin au 1er janvier (année suivante)"}
 WH_QV = {"q": ("quantity", "Quantités"), "v": ("value", "Valeur")}
@@ -2448,7 +2619,7 @@ def build_warehouses(secs, write):
             continue
         used.append(s)
         ed, port, kind = s["ed"], s["port"], s["warehouse"]
-        year = int(ed[3:])
+        year = int(s.get("year", ed[3:]))
         sub, port_fr = WH_PORT[port]
         if port == "tunis":
             check_col_totals(CHK, T_WH, s)
@@ -2456,17 +2627,19 @@ def build_warehouses(secs, write):
             c = {k: x.value for k, x in r["cells"].items()}
             lab = r["label"]
             for qv in "qv":
-                if c[f"existing.{qv}"] is not None and c[f"entries.{qv}"] is not None and c[f"total.{qv}"] is not None:
+                if c.get(f"existing.{qv}") is not None and c.get(f"entries.{qv}") is not None and c.get(f"total.{qv}") is not None:
                     CHK.eq(T_WH, f"{where(s)} {lab}: total.{qv} = existing + entries",
                            ssum([c[f"existing.{qv}"], c[f"entries.{qv}"]]), c[f"total.{qv}"])
-                if c[f"total.{qv}"] is not None and c[f"exits.{qv}"] is not None and c[f"remaining.{qv}"] is not None:
+                if c.get(f"total.{qv}") is not None and c.get(f"exits.{qv}") is not None and c.get(f"remaining.{qv}") is not None:
                     CHK.eq(T_WH, f"{where(s)} {lab}: remaining.{qv} = total - exits",
                            c[f"total.{qv}"] - c[f"exits.{qv}"], c[f"remaining.{qv}"])
             if is_total(lab):
                 continue
             for qv in "qv":
-                stock[(year, port, kind, lab, "existing", qv)] = (c[f"existing.{qv}"], f"{ed} f{s['view']}")
-                stock[(year, port, kind, lab, "remaining", qv)] = (c[f"remaining.{qv}"], f"{ed} f{s['view']}")
+                if f"existing.{qv}" in c:
+                    stock[(year, port, kind, lab, "existing", qv)] = (c[f"existing.{qv}"], f"{ed} f{s['view']}")
+                if f"remaining.{qv}" in c:
+                    stock[(year, port, kind, lab, "remaining", qv)] = (c[f"remaining.{qv}"], f"{ed} f{s['view']}")
             for col, cell in r["cells"].items():
                 m, qv = col.split(".")
                 if m == "total":
@@ -2474,11 +2647,11 @@ def build_warehouses(secs, write):
                 if qv == "v":
                     unit = "francs"
                 elif port == "sousse":
-                    unit = ("quintaux" if int(ed[3:]) >= 1931 else
+                    unit = ("quintaux" if int(ed[3:]) >= 1929 else
                             WH_UNIT_SOUSSE_ED.get((ed, kind, lab),
                                                   WH_UNIT_SOUSSE_KIND.get((kind, lab), WH_UNIT_SOUSSE.get(lab))))
                 else:
-                    unit = WH_UNIT_PORT_ED.get((ed, port, lab), "quintaux")
+                    unit = "kilo" if ed in ("sgt1914", "sgt1915") and port == "tunis" else WH_UNIT_PORT_ED.get((ed, port, lab), "quintaux")
                 flag = cell.flag or ("total_mismatch" if (ed, port, kind, lab, col) in WH_MISPRINTS else "")
                 recs.append({"census": ed, "table_id": f"warehouses_{sub}", "gallica_ark": s["ark"],
                              "source_page": s["page"], "gallica_view": s["view"], "year": year, "port": port,
@@ -2762,6 +2935,18 @@ CH_SAMPLE = {
     "sulphur": "Soufres, produits anticryptogamiques", "sugars": "Sucres, miels, confiseries, confitures",
     "tartars": "Tartres et lies", "earths": "Terres", "textiles": "Tissus, textiles, bonneterie", "urines": "Urines analyses médicales",
     "wines": "Vins, boissons alcooliques", "vinegars": "Vinaigres",
+    "benzine_tar": "Benzine et dérivés du goudron", "benzine": "Benzine et dérivés du goudron",
+    "chicory": "Chicorée", "chocolate_confectionery": "Chocolat et confiseries",
+    "drugs_medicines": "Drogues et médicaments", "drugs": "Drogues et médicaments",
+    "mastic": "Mastic", "paper": "Papiers, cartons", "prod_ceramic": "Produits : céramiques",
+    "earths_arts": "Terres servant aux arts", "oilcakes": "Tourteaux",
+    "rubber": "Caoutchouc et succédanés", "prod_food_canned": "Produits alimentaires : conserves",
+    "prod_canned": "Produits alimentaires : conserves", "canned_food": "Conserves alimentaires",
+    "prod_chem_soda": "Produits chimiques : carbonate de soude",
+    "soda_carbonate": "Produits chimiques : carbonate de soude",
+    "prod_chem_hypochlorite": "Produits chimiques : hypochlorite",
+    "coal_gas": "Gaz d'éclairage", "tannins": "Tanins",
+    "fertilisers_anticryptogamic": "Engrais, produits anticryptogamiques",
 }
 # designations printed differently in the later editions
 CH_SAMPLE_ED = {
@@ -2776,6 +2961,7 @@ CH_SAMPLE_ED = {
 }
 CH_SERVICE = {"customs": "Douanes (échantillons reconnus)", "fraud_good": "Répression des fraudes : Bons",
               "fraud_suspect": "Répression des fraudes : Suspects", "excise": "Contributions",
+              "excise_good": "Contributions indirectes : Bons", "excise_suspect": "Contributions indirectes : Suspects",
               "other_admin": "Autres administrations", "studies": "Études et recherches",
               "public": "Analyses payantes pour le public",
               "colonists": "Analyses gratuites pour les colons"}
@@ -2822,7 +3008,7 @@ CH_PARAS = [
 def build_chemistry(secs, write):
     recs, used = [], []
     for s in secs:
-        if s["table"] != "chemistry":
+        if s["table"] != "chemistry" or s.get("lab") == "sfax":
             continue
         used.append(s)
         ed = s["ed"]
@@ -2878,7 +3064,9 @@ CP_HARMONISE = {"Papier et ses applications en 1923": "Papier et ses application
                 "OEufs de volailles": "Œufs de volailles",
                 "Poissons secs, salés, fumés ou autrement conservés": "Poissons frais, secs ou autrement conservés",
                 "Riz (brisures, entier, farines et semoules)": "Riz",
-                "Sumac, fustet et épine-vinette moulus": "Sumac, fustet et épine-vinette (écorces, feuilles, brindilles)"}
+                "Sumac, fustet et épine-vinette moulus": "Sumac, fustet et épine-vinette (écorces, feuilles, brindilles)",
+                "Colis postaux (autres que les huiles, les éponges et les dattes)": "Colis postaux (autres que les huiles et les éponges)",
+                "Tissus de laine tapis et couvertures": "Tissus de laine (tapis et couvertures)"}
 
 
 def cp_slug(label):
@@ -2918,7 +3106,7 @@ def build_country_products(secs, write):
             order.setdefault((k, f, prod_fr), len(order))
             for c in s["cols"]:
                 cell = r["cells"][c]
-                if m == "value":
+                if m == "value" and cell.flag != "not_applicable":
                     vals[(ed, k, f, c)][prod_fr] = cell.value
                 recs.append({"census": ed, "table_id": "country_products", "gallica_ark": s["ark"],
                              "source_page": s["page"], "gallica_view": s["view"], "year": int(c),
@@ -2967,8 +3155,7 @@ def build_country_products(secs, write):
     return res
 
 
-CP_DONE = ("sgt1922 to sgt1927, all six countries (f298-325, f788-815, f1292-1319, f360-387, f870-897, "
-           "f332-359)")
+CP_DONE = ("sgt1922 to sgt1930, all six countries")
 # single misprinted cells identified by the TOTAUX check (printed value kept, flagged in every printing):
 # (year, country, flow, product, measure)
 CP_MISPRINTS = {(1920, "england", "export", "alfa", "value"),

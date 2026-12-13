@@ -1,0 +1,1153 @@
+# Commerce chapter (chapter XII, Commerce et navigation), sgt1915 (BnSP ark bc6p06xjjwk), PDF views 111-171
+# (v111 right page = p. 201 chapter title; v171 = pp. 320-321; v172 left p. 322 blank, right p. 323 Chapter XIII Colonisation).
+# In this BnSP PDF, each view is a two-page spread (left even page, right odd page). Format: see yb_tables.py.
+# Every section read cell by cell on 200-400 DPI crops (and 600 DPI zoomed crops for tight/mismatching cells) of this
+# edition's own PDF pages (img: all).
+# Ten-year window: 1906-1915 (commercial campaigns 1905-1906 to 1914-1915; 1895-1915 for Navigation sur le littoral).
+#
+# ======================================================================= SURVEY (PDF views 111-171, pp. 201-321)
+#   v111 (pp. 200-201)     Left (p. 200) blank; Right (p. 201) Chapter XII title COMMERCE ET NAVIGATION.
+#   v112 (pp. 202-203)     Mouvement commercial de la Tunisie (1906-1915): a) Résumé général, b) par classes de produits.
+#                          Left p. 202 = 1906-1908, Right p. 203 = 1909-1915. -> @general, @by_class
+#   v113 (pp. 204-205)     c) Résumé par catégories de marchandises (1915, 32 categories, origin split F / E_via / E_dir / Total
+#                          for import; F / E / Total for export; no separate @by_origin_group). -> @by_category, @by_category_origin
+#   v114 (pp. 206-207)     d) Résumé des relations commerciales avec les différents pays (1915, 36 named countries + Autres pays).
+#                          -> @by_country
+#   v115-131 (208-241)     e) Développement des importations et des exportations (1915 item-level customs table; skipped).
+#   v132 (pp. 242-243)     f) Droits de douane perçus par nature de produits (1915, split by F / E / Total):
+#                          p. 242 Importation (35 lines) -> @customs_duties, @customs_duties_origin;
+#                          p. 243 Exportation (15 lines) -> @export_duties, @export_duties_origin.
+#   v133-156 top (244-291) Commerce des principaux produits (1906-1915): Animaux/dépouilles (v133-141), Produits végétaux
+#                          a/b/c (v142-156 top), Produits de pêches (v158), Produits miniers (v159-161); skipped.
+#   v156 bot (pp. 290-291) Produits végétaux d) Importation et exportation par campagne commerciale (1905-1906 à 1914-1915
+#                          + 3 averages). -> @cereals
+#   v157 (pp. 292-293)     e) Stocks disponibles (1905-1906 à 1914-1915; 4 cereals + olive_oil; no per_capita). -> @cereals_stocks
+#                          f) Consommation (1904-1905 à 1913-1914, 3 periods; 4 cereals + olive_oil). -> @cereals_consumption
+#   v162 (pp. 302-303)     Mercuriales: a) Animaux abattus (1915, 38 communes, 8 species incl. Anes + Total). -> @slaughter
+#   v163 (pp. 304-305)     Mercuriales: b) Prix moyens de la viande sur pied et de la viande nette (1915, 38 communes).
+#                          -> @prices_live_commune
+#   v164 (pp. 306-307)     Mercuriales: c) Prix moyens de la viande par espèce et par qualité (1915, 38 communes).
+#                          -> @prices_retail_commune
+#   v165 (pp. 308-309)     Mercuriales (monthly 1915): d) Peaux/laines/œufs Tunis (p. 308 top), e) Huiles d'olive Sousse/Tunis/Sfax
+#                          (pp. 308-309), f) Huiles de grignons & savons blancs/verts Sousse/Sfax (p. 309), g) Vins Tunis (p. 309).
+#                          -> @prices_animal_products, @prices_oils, @prices_wine
+#   v166 (pp. 310-311)     Mercuriales (monthly 1915): h) Cours moyen des céréales et graines diverses Place de Tunis. -> @prices_cereals
+#   v167 (pp. 312-313)     Magasins généraux de Tunis: Mouvement des marchandises (1915, 18 lines incl. Sel; Tunis only, no Totaux).
+#                          -> @warehouses
+#   v168 (pp. 314-315)     p. 314: Poids et mesures a) Vérification première, b) Vérification périodique, c) Résultats généraux
+#                          (1906-1915). -> @weights_a, @weights_b, @weights_c
+#                          p. 315: Laboratoire de chimie: analyses effectuées (8 service cols incl. colons). -> @chemistry
+#   v169 (pp. 316-317)     Navigation: Mouvement des navires par ports (1915, 23 ports, Tunis & La Goulette separate). -> @nav_port
+#   v170 (pp. 318-319)     Navigation: Mouvement des navires par nationalités (1915, 17 flags / 19 lines). -> @nav_flag
+#   v171 (pp. 320-321)     p. 320 top: Sur le littoral tunisien (1895-1915, 21 years). -> @nav_yearly
+#                          p. 320 bot: Cabotage (1915, 25 ports). -> @cabotage
+#                          p. 321: Pêches maritimes (1915, transposed layout). -> @fisheries
+#
+# ======================================================================= TRANSCRIPTION
+
+# Spread v112 (pp. 202-203): Mouvement commercial de la Tunisie (Valeurs en francs), 1906-1915.
+# Footnote (1): "Extrait des documents statistiques sur le commerce de la Tunisie publiés par la Direction générale des Finances."
+@general view=112 page=202 years=1906-1908
+# Note: 1908 Total@vegetal printed 71.714.922 (38.073.567 + 33.638.355 = 71.711.922, +3.000 misprint).
+# Note: p. 203 prints 1909 Total@manufactures as 60.017.593 (sum=60.193.558) and 1915 vegetal.import as 37.586.533 (+40.000 vs c))
+# and manufactures.import as 45.047.412 (-40.000 vs c)), making all 1915 class Totals exact here.
+img: all
+cols: 1906 1907 1908
+import | 89349456 102860220 123028142
+export | 80595121 103361060 94155005
+Total | 169944577 206221280 217183147
+
+@general view=112 page=203 years=1909-1915
+img: all
+cols: 1909 1910 1911 1912 1913 1914 1915
+import | 114446768 105497298 121683425 156293999 144254678 132487834 107246504
+export | 109166035 120401084 143660814 154655189 178663605 106623141 125536674
+Total | 223612803 225898382 265344239 310949188 322918283 239110975 232783178
+
+@by_class view=112 page=202 years=1906-1908
+img: all
+cols: 1906 1907 1908
+animal.import | 4740315 6684052 7183746
+animal.export | 15538516 13125387 10806757
+Total@animal | 20278831 19809439 17990503
+vegetal.import | 28579147 24289447 38073567
+vegetal.export | 34465446 49856134 33638355
+Total@vegetal | 63044593 74145581 71714922
+mineral.import | 10355923 13328397 14348111
+mineral.export | 24627367 33003311 41788757
+Total@mineral | 34983290 46331708 56136868
+manufactures.import | 45674071 58558324 63419718
+manufactures.export | 5963792 7376228 7921136
+Total@manufactures | 51637863 65934552 71340854
+
+@by_class view=112 page=203 years=1909-1915
+img: all
+cols: 1909 1910 1911 1912 1913 1914 1915
+animal.import | 6676328 6156348 6029110 8182263 12149781 7199562 11366139
+animal.export | 14716304 17673919 13939690 20507575 25454890 14958649 25242530
+Total@animal | 21392632 23830267 19968800 28689838 37604671 22158211 36608669
+vegetal.import | 41328322 32582063 35053200 56071160 39479531 53677021 37586533
+vegetal.export | 43035549 47323695 65444349 53183521 66609847 32500293 53877012
+Total@vegetal | 84363871 79905758 100497549 109254681 106089378 86177314 91463545
+mineral.import | 12266153 12369586 14950660 16843765 22188847 18158776 13246420
+mineral.export | 45396589 46726362 54968103 69016118 73881153 47519810 37496111
+Total@mineral | 57662742 59095948 69918763 85859883 96070000 65678586 50742531
+manufactures.import | 54175965 54389301 65650455 75196811 70436519 53452475 45047412
+manufactures.export | 6017593 8677108 9308672 11947975 12717715 11644389 8921021
+Total@manufactures | 60017593 63066409 74959127 87144786 83154234 65096864 53968433
+
+# Spread v113 (pp. 204-205): c) Résumé par catégories de marchandises (Importations et exportations, 1915).
+# Single-year origin-split table (32 categories); no separate @by_origin_group table in sgt1915.
+@by_category view=113 page=204 years=1915
+img: all
+cols: 1915
+live_animals.import | 6064860
+live_animals.export | 10963227
+animal_products.import | 4444761
+animal_products.export | 7995867
+fisheries.import | 481633
+fisheries.export | 2812217
+animal_medicinal.import | 373887
+animal_medicinal.export | 3428379
+hard_materials.import | 998
+hard_materials.export | 42840
+farinaceous_foods.import | 18009413
+farinaceous_foods.export | 34196668
+fruits_seeds.import | 2001154
+fruits_seeds.export | 2798580
+colonial_goods.import | 12374040
+colonial_goods.export | 364842
+# Note: p. 205 oils_saps export.total prints 9.652.265 (6.907.291 + 2.744.971 = 9.652.262, +3; export.F Totaux=65.348.895 also +3).
+oils_saps.import | 1032999
+oils_saps.export | 9652265
+medicinal_plants.import | 126872
+medicinal_plants.export | 173224
+wood.import | 1372682
+wood.export | 692925
+fibres.import | 268210
+fibres.export | 2426840
+dyes_tannins.import | 296513
+dyes_tannins.export | 485294
+vegetal_misc.import | 477120
+vegetal_misc.export | 1088269
+beverages.import | 1587530
+beverages.export | 1998105
+stones_fuels.import | 10890795
+stones_fuels.export | 25884669
+metals.import | 2355625
+metals.export | 11611442
+chemicals.import | 1232410
+chemicals.export | 1658568
+prepared_dyes.import | 124503
+prepared_dyes.export | 22680
+colours.import | 371067
+colours.export | 12580
+compositions.import | 2719145
+compositions.export | 770452
+pottery_glass.import | 875463
+pottery_glass.export | 98233
+yarns.import | 2104381
+yarns.export | 45034
+fabrics.import | 18675686
+fabrics.export | 2300898
+paper.import | 1611263
+paper.export | 24610
+leather_goods.import | 3468500
+leather_goods.export | 314813
+metal_goods.import | 5272177
+metal_goods.export | 661523
+arms.import | 580626
+arms.export | 183280
+furniture.import | 511364
+furniture.export | 124461
+musical_instruments.import | 87755
+musical_instruments.export | 8755
+basketry.import | 413412
+basketry.export | 361245
+misc_goods.import | 7039660
+misc_goods.export | 2333889
+Total.import | 107246504
+Total.export | 125536674
+
+@by_category_origin view=113 page=204 years=1915
+img: all
+cols: import.F import.E_via import.E_dir import.total export.F export.E export.total
+live_animals | 6033270 0 31590 6064860 7760490 3202737 10963227
+animal_products | 2796795 899055 748911 4444761 5015655 2980212 7995867
+fisheries | 216753 27238 237642 481633 92466 2719751 2812217
+animal_medicinal | 37322 0 336565 373887 2741399 686980 3428379
+hard_materials | 482 0 516 998 26296 16544 42840
+farinaceous_foods | 14710777 880209 2418427 18009413 21812241 12384427 34196668
+fruits_seeds | 854519 279126 867509 2001154 1955476 843104 2798580
+colonial_goods | 4349772 4010387 4013881 12374040 132229 232613 364842
+oils_saps | 926844 94417 11738 1032999 6907291 2744971 9652265
+medicinal_plants | 105465 9430 11977 126872 89432 83792 173224
+wood | 834746 271162 266774 1372682 417342 275583 692925
+fibres | 205240 13530 49440 268210 34770 2392070 2426840
+dyes_tannins | 33373 52979 210161 296513 50000 435294 485294
+vegetal_misc | 326045 50050 101025 477120 598355 489914 1088269
+beverages | 1486696 10685 90149 1587530 1963215 34890 1998105
+stones_fuels | 1508125 369274 9013396 10890795 8114295 17770374 25884669
+metals | 1894963 93073 367589 2355625 2531456 9079986 11611442
+chemicals | 903277 111976 217157 1232410 374107 1284461 1658568
+prepared_dyes | 108967 9021 6515 124503 0 22680 22680
+colours | 351752 7974 11341 371067 9200 3380 12580
+compositions | 2301345 6162 411638 2719145 111852 658600 770452
+pottery_glass | 542110 45342 288011 875463 43123 55110 98233
+yarns | 942206 405707 756468 2104381 8376 36658 45034
+fabrics | 5417734 1032692 12225260 18675686 1127818 1173080 2300898
+paper | 967079 85401 558783 1611263 21345 3265 24610
+leather_goods | 2902661 450862 114977 3468500 275068 39745 314813
+metal_goods | 4077407 564572 630198 5272177 426077 235446 661523
+arms | 483366 1482 95778 580626 183280 0 183280
+furniture | 195391 13159 302814 511364 76224 48237 124461
+musical_instruments | 63341 5687 18727 87755 1355 7400 8755
+basketry | 111591 174683 127138 413412 347481 13764 361245
+misc_goods | 5942478 503649 593533 7039660 2101178 232711 2333889
+Total | 61631892 10478984 35135628 107246504 65348895 60187779 125536674
+
+# Spread v114 (pp. 206-207): d) Résumé des relations commerciales de la Tunisie avec les différents pays (1915).
+# Single-year table (1915), 36 named countries + Autres pays + TOTAUX (p. 206 prints A reporter = 105178304 / 124645612 / 129823916).
+# New country codes needed vs extract_commerce.py COUNTRY: serbia ("Serbie"), paraguay ("Paraguay"), plus sgt1914 extras
+# (gibraltar, french_colonies, argentina, dutch_indies, zanzibar, ships_provisions).
+@by_country view=114 page=206 years=1915
+img: all
+cols: 1915
+france.import | 47955126
+france.export | 62182418
+algeria.import | 13676766
+algeria.export | 3166477
+england.import | 13255907
+england.export | 22592801
+italy.import | 16244510
+italy.export | 18347154
+tripoli.import | 1060481
+tripoli.export | 4286316
+spain.import | 1537339
+spain.export | 3180032
+malta.import | 384037
+malta.export | 3661097
+usa.import | 3493214
+usa.export | 180184
+egypt.import | 280331
+egypt.export | 2705875
+morocco.import | 1796545
+morocco.export | 365948
+greece.import | 588790
+greece.export | 906748
+portugal.import | 147427
+portugal.export | 1332206
+switzerland.import | 1352684
+switzerland.export | 12363
+brazil.import | 1315172
+brazil.export | 0
+denmark.import | 220
+denmark.export | 1133734
+china.import | 946539
+china.export | 0
+india.import | 928364
+india.export | 0
+gibraltar.import | 0
+gibraltar.export | 434700
+netherlands.import | 214852
+netherlands.export | 157559
+french_colonies.import | 364795
+french_colonies.export | 0
+sweden.import | 206435
+sweden.export | 105156
+austria.import | 234144
+austria.export | 0
+norway.import | 137727
+norway.export | 68382
+russia.import | 199358
+russia.export | 0
+serbia.import | 0
+serbia.export | 174569
+turkey.import | 135239
+turkey.export | 0
+germany.import | 84947
+germany.export | 0
+paraguay.import | 55000
+paraguay.export | 0
+argentina.import | 44015
+argentina.export | 0
+japan.import | 32683
+japan.export | 282
+belgium.import | 30794
+belgium.export | 0
+dutch_indies.import | 26718
+dutch_indies.export | 0
+romania.import | 26174
+romania.export | 0
+zanzibar.import | 24793
+zanzibar.export | 0
+bulgaria.import | 0
+bulgaria.export | 16000
+ships_provisions.import | 0
+ships_provisions.export | 521478
+other.import | 465378
+other.export | 5195
+Total.import | 107246504
+Total.export | 125536674
+
+# Spread v132 (pp. 242-243): f) Droits de douane perçus par nature de produits (1915), Importation & Exportation.
+# Confirmed original printing misprints on p. 242: fisheries 13.232,12 + 21.232,12 = 34.464,24 (printed 34.571,85);
+# dyes_tannins printed 178,94 (for 278,94); vegetal_misc (51.775,80) and beverages (24.442,83) TOTALs swapped;
+# pottery printed 37.701,84 (for 37.704,84); furniture printed 6.503,46 (for 7.503,46).
+@customs_duties view=132 page=242 years=1915
+img: all
+cols: 1915
+live_animals | 378.70
+animal_products | 146117.69
+fisheries | 34571.85
+animal_medicinal | 26.39
+hard_materials | 0
+farinaceous_foods | 490566.94
+fruits_seeds | 186566.18
+colonial_sugar | 354028.83
+colonial_other | 1388897.88
+oils_saps | 15159.45
+medicinal_plants | 2163.14
+wood | 65652.18
+fibres | 4874.02
+dyes_tannins | 178.94
+vegetal_misc | 51775.80
+beverages | 24442.83
+stones_fuels | 250534.06
+metals | 43970.45
+chemicals | 34733.87
+prepared_dyes | 3343.72
+colours | 17902.37
+compositions | 154214.46
+pottery | 37701.84
+glass | 26972.50
+yarns | 88831.31
+fabrics | 736580.34
+paper | 100368.87
+leather_goods | 149533.48
+metal_goods | 67593.02
+arms | 13335.16
+furniture | 6503.46
+wood_goods | 19632.84
+musical_instruments | 4828.07
+basketry | 28366.17
+misc_goods | 267516.11
+Total | 4818965.92
+
+@customs_duties_origin view=132 page=242 years=1915
+img: all
+cols: 1915.F 1915.E 1915
+live_animals | 0 378.70 378.70
+animal_products | 79110.87 67006.82 146117.69
+fisheries | 13232.12 21232.12 34571.85
+animal_medicinal | 26.39 0 26.39
+hard_materials | 0 0 0
+farinaceous_foods | 83339.07 407227.87 490566.94
+fruits_seeds | 89653.06 96913.12 186566.18
+colonial_sugar | 0 354028.83 354028.83
+colonial_other | 41177.05 1347720.83 1388897.88
+oils_saps | 11238.39 3921.06 15159.45
+medicinal_plants | 1807.06 356.08 2163.14
+wood | 39641.25 26010.93 65652.18
+fibres | 2623.96 2250.06 4874.02
+dyes_tannins | 276.94 2 178.94
+vegetal_misc | 14091.59 10351.24 51775.80
+beverages | 41214.16 10561.64 24442.83
+stones_fuels | 69857.49 180676.57 250534.06
+metals | 478.98 43491.47 43970.45
+chemicals | 24588.64 10145.23 34733.87
+prepared_dyes | 3238.20 105.52 3343.72
+colours | 16673.25 1229.12 17902.37
+compositions | 118551.66 35662.80 154214.46
+pottery | 22261.26 15443.58 37701.84
+glass | 17427.68 9544.82 26972.50
+yarns | 0 88831.31 88831.31
+fabrics | 25.15 736555.19 736580.34
+paper | 54623.36 45745.51 100368.87
+leather_goods | 118720.36 30813.12 149533.48
+metal_goods | 2068.73 65524.29 67593.02
+arms | 3800.43 9534.73 13335.16
+furniture | 3179.26 4324.20 6503.46
+wood_goods | 5533.85 14098.99 19632.84
+musical_instruments | 3514.48 1313.59 4828.07
+basketry | 8611.45 19754.72 28366.17
+misc_goods | 171872.59 95643.52 267516.11
+Total | 1062458.73 3756507.19 4818965.92
+
+# Confirmed original printing misprints on p. 243: octopus TOTAL printed 7.906,90 (for 7.806,90, -100,00 in TOTAL col);
+# rags TOTAL 21.047,25 vs 12.928,62 + 8.111,63 = 21.040,25 (+7,00 in E col).
+@export_duties view=132 page=243 years=1915
+img: all
+cols: 1915
+hides_large | 29469.61
+hides_sheep | 31172.29
+hides_goat | 23039.56
+octopus | 7906.90
+fresh_fish | 783.72
+sponges_washed | 26177.60
+sponges_unwashed | 706.23
+olives_fresh | 3
+olive_oil | 522824.39
+pomace_oil | 4910.77
+pomace | 6991.23
+rags | 21047.25
+parcels_sponges | 346.33
+parcels_olive_oil | 2726.27
+horse_tax | 1875
+Total | 679880.15
+
+@export_duties_origin view=132 page=243 years=1915
+img: all
+cols: 1915.F 1915.E 1915
+hides_large | 21324.81 8144.80 29469.61
+hides_sheep | 19873.29 11299 31172.29
+hides_goat | 22822.92 216.64 23039.56
+octopus | 0 7806.90 7906.90
+fresh_fish | 183.44 600.28 783.72
+sponges_washed | 21376.60 4801 26177.60
+sponges_unwashed | 224.73 481.50 706.23
+olives_fresh | 2.20 0.80 3
+olive_oil | 379849.52 142974.87 522824.39
+pomace_oil | 4910.77 0 4910.77
+pomace | 0 6991.23 6991.23
+rags | 12928.62 8111.63 21047.25
+parcels_sponges | 303.53 42.80 346.33
+parcels_olive_oil | 2726.27 0 2726.27
+horse_tax | 550 1325 1875
+Total | 487076.70 192803.45 679880.15
+
+# Spread v156 bottom (pp. 290-291): Produits végétaux — d) Importation et exportation par campagne commerciale
+# (1905-1906 à 1914-1915 + 3 averages, quintaux). No balance rows; includes rye / *_flour; Seigle (rye) printed on one unsplit line.
+# Confirmed original printing misprints on p. 291: barley.export avg1906_1915 printed 15.281 (dropped leading 5 from 515.281);
+# oats.import avg1906_1915 printed 7 (mean is 625).
+@cereals view=156 page=290 years=1906-1910
+img: all
+cols: 1905-1906 1906-1907 1907-1908 1908-1909 1909-1910
+wheat.import | 254964 95078 57705 374223 71475
+wheat.export | 53003 158906 162324 98125 185499
+flour.import | 215504 175900 171262 283794 195039
+flour.export | 389 17699 28132 3932 26053
+rye | 0 0 0 0 0
+rye_flour.import | 4 3 2 5 9
+rye_flour.export | 0 0 0 0 0
+barley.import | 268457 9332 17515 150180 14019
+barley.export | 99778 759938 781300 113871 806390
+barley_flour.import | 18 9 15 12 26
+barley_flour.export | 7 2 3 2 1
+oats.import | 1285 92 273 428 19
+oats.export | 217070 307597 416416 393681 360375
+oats_flour.import | 10 10 9 7 14
+oats_flour.export | 0 0 0 0 0
+maize.import | 80692 8642 456 177793 1011
+maize.export | 7 10 1950 4512 153
+maize_flour.import | 46 60 192 149 132
+maize_flour.export | 0 0 0 0 0
+
+@cereals view=156 page=291 years=1911-1915
+img: all
+cols: 1910-1911 1911-1912 1912-1913 1913-1914 1914-1915 avg1906_1910 avg1911_1915 avg1906_1915
+wheat.import | 150865 33580 468839 323534 226004 170689 240564 205626
+wheat.export | 141267 651196 72943 81788 32783 131571 195996 163784
+flour.import | 167048 213886 217492 170746 174900 208299 188814 198557
+flour.export | 11707 18776 39482 30111 579 15241 20131 17686
+rye | 0 0 0 0 961 0 192 96
+rye_flour.import | 10 12 0 0 0 4 4 4
+rye_flour.export | 0 0 0 0 0 0 0 0
+barley.import | 95421 10929 152243 84601 170410 91900 102720 97310
+barley.export | 239825 1396847 201085 682078 71700 512255 518307 15281
+barley_flour.import | 36 28 0 0 204 16 53 34
+barley_flour.export | 0 4 0 0 120 3 24 13
+oats.import | 76 337 581 182 2977 419 830 7
+oats.export | 456904 604996 339813 324771 158098 339027 376916 357972
+oats_flour.import | 31 20 0 0 3 10 10 10
+oats_flour.export | 0 0 0 0 0 0 0 0
+maize.import | 148416 28672 222642 159575 313379 53718 174536 114127
+maize.export | 45 9394 120 57 0 1326 1923 1624
+maize_flour.import | 84 55 0 0 0 115 27 71
+maize_flour.export | 0 0 0 0 0 0 0 0
+
+# Spread v157 (pp. 292-293): e) Stocks disponibles (1.000 qt) and f) Consommation.
+# Schema differences vs sgt1914 and sgt1922:
+#   - e) includes Huile d'olive (olive_oil) as 5th product of each campaign; columns are production, seed, surplus_grain,
+#     surplus_flour, remaining (no per_capita column).
+#   - 1913-1914 and 1914-1915 production cells carry '*' ("Chiffres provisoires").
+# Note: negative balances (1907-1908 oats/maize, 1909-1910 barley, 1911-1912 barley/oats, 1913-1914 barley/oats) printed '»' (0).
+# Confirmed print misprints: 1908-1909.oats remaining printed 364 (790-42-394=354); 1913-1914.maize surplus_grain printed -160
+# (for +160, matching 20-57+160=123); 1914-1915.barley remaining printed 1.567 (2.500-250-98=2.152).
+@cereals_stocks view=157 page=292 years=1906-1911
+img: all
+cols: production seed surplus_grain surplus_flour remaining
+1905-1906.wheat | 1383 337 +202 +216 1464
+1905-1906.barley | 1823 283 +168 0 1708
+1905-1906.oats | 375 31 -216 0 128
+1905-1906.maize | 80 50 +81 0 111
+1905-1906.olive_oil | 267 0 -112 0 155
+1906-1907.wheat | 1780 325 -63 +158 1550
+1906-1907.barley | 2010 272 -751 0 987
+1906-1907.oats | 555 32 -308 0 215
+1906-1907.maize | 63 45 +86 0 104
+1906-1907.olive_oil | 254 0 -160 0 94
+1907-1908.wheat | 1000 300 -104 +143 739
+1907-1908.barley | 1401 280 -663 0 458
+1907-1908.oats | 252 51 -416 0 0
+1907-1908.maize | 38 50 0 0 0
+1907-1908.olive_oil | 428 0 -97 0 331
+1908-1909.wheat | 1750 364 +276 +280 1942
+1908-1909.barley | 2000 317 -136 0 1547
+1908-1909.oats | 790 42 -394 0 364
+1908-1909.maize | 63 50 +173 0 186
+1908-1909.olive_oil | 74 0 -21 0 53
+1909-1910.wheat | 1100 421 -114 +169 734
+1909-1910.barley | 900 300 -792 0 0
+1909-1910.oats | 489 62 -360 0 67
+1909-1910.maize | 62 50 +10 0 22
+1909-1910.olive_oil | 600 0 -88 0 512
+1910-1911.wheat | 2350 422 -617 +195 1506
+1910-1911.barley | 2900 298 -145 0 2457
+1910-1911.oats | 675 42 -457 0 176
+1910-1911.maize | 69 45 +148 0 172
+1910-1911.olive_oil | 55 0 -13 0 42
+
+@cereals_stocks view=157 page=293 years=1912-1915
+img: all
+cols: production seed surplus_grain surplus_flour remaining
+1911-1912.wheat | 1050 455 +195 -617 173
+1911-1912.barley | 670 344 -1386 0 0
+1911-1912.oats | 360 46 -605 0 0
+1911-1912.maize | 65 25 +20 0 60
+1911-1912.olive_oil | 459 0 -115 0 344
+1912-1913.wheat | 2220 300 +396 +178 2494
+1912-1913.barley | 2050 198 -49 0 1803
+1912-1913.oats | 420 34 -339 0 47
+1912-1913.maize | 30 45 +223 0 208
+1912-1913.olive_oil | 224 0 -131 0 93
+1913-1914.wheat | 600 405 +242 +141 578
+1913-1914.barley | 700 277 -598 0 0
+1913-1914.oats | 100 51 -325 0 0
+1913-1914.maize | 20 57 -160 0 123
+1913-1914.olive_oil | 327 0 -128 0 199
+1914-1915.wheat | 3000 360 +193 +174 3007
+1914-1915.barley | 2500 250 -98 0 1567
+1914-1915.oats | 500 45 -155 0 300
+1914-1915.maize | 70 45 +313 0 338
+1914-1915.olive_oil | 181 0 -65 0 116
+
+# f) Consommation (p. 293 bottom): periods 1904-1909, 1909-1914, 1904-1914 (1.000 qt. and Kg.), 4 cereals + olive_oil.
+@cereals_consumption view=157 page=293 period=1904-1909 unit=thousand_quintals
+img: all
+cols: total per_capita
+wheat | 1286 66.3
+barley | 842 43.4
+oats | 112 5.7
+maize | 98 5.0
+olive_oil | 229 11.8
+
+@cereals_consumption view=157 page=293 period=1909-1914 unit=thousand_quintals
+img: all
+cols: total per_capita
+wheat | 1553 80.0
+barley | 918 47.8
+oats | 0 0
+maize | 180 9.2
+olive_oil | 159 8.2
+
+@cereals_consumption view=157 page=293 period=1904-1914 unit=thousand_quintals
+img: all
+cols: total per_capita
+wheat | 1419 73.1
+barley | 880 45.4
+oats | 51 2.8
+maize | 139 7.1
+olive_oil | 194 10.0
+
+# Spread v162 (pp. 302-303): Mercuriales — a) Animaux abattus (year 1915, 38 communes, 8 species incl. Anes + Total).
+# Schema difference vs sgt1918: includes horses ("Chevaux et mulets") and donkeys ("Anes", NEW species code 'donkeys')
+# and no 'other' column.
+@slaughter view=162 page=302 year=1915
+img: all
+cols: cattle calves sheep goats pigs horses donkeys camels total
+Aïn-Draham | 447 0 688 596 85 0 0 0 1816
+Bardo | 0 0 0 0 0 0 0 0 0
+Béja | 971 35 10021 5500 137 0 0 0 16664
+Ben-Gardane | 405 1 4353 5566 0 0 0 73 10398
+Bizerte | 8430 187 17506 3272 1720 0 0 4 31119
+Djerba | 61 63 4580 1242 6 0 0 27 5979
+El-Ariana | 514 16 844 3 0 0 0 0 1377
+Ferryville | 1941 847 6358 0 1555 0 0 0 10701
+Gabès | 1899 0 11593 14715 65 0 0 0 28272
+Gafsa | 397 72 7238 2486 0 0 0 0 10193
+Ghardimaou | 65 40 535 983 33 0 0 0 1656
+Goulette (La) | 1965 93 2289 10 44 0 0 0 4401
+Hammam-Lif | 342 0 462 35 16 0 0 0 855
+Kairouan | 2273 9 20058 8128 18 0 0 189 30675
+Kef | 1147 125 8208 4827 110 0 0 1 14418
+Mahdia | 457 10 4879 491 3 0 0 0 5840
+Marsa | 0 0 0 0 0 0 0 0 0
+Mateur | 418 31 5715 5139 114 0 0 0 11417
+# Note: Médenine calves is a smudged '»' (0), matching 581+11341=11922 and calves Totaux=3684.
+# Confirmed misprint: Philippe-Thomas total printed 5.603 (row sum=5.503, explaining +100 in total col sum 518.989 vs Totaux 518.889).
+Médenine | 581 0 11341 0 0 0 0 0 11922
+Maxula-Radès | 0 0 0 0 0 0 0 0 0
+Medjez-el-Bab | 225 14 1365 1753 0 0 0 0 3357
+Monastir | 787 2 3797 202 1 0 0 0 4789
+Nabeul | 886 0 4836 624 16 0 0 0 6362
+Philippe-Thomas | 312 0 3839 1352 0 0 0 0 5603
+Saint-Germain | 0 0 0 0 0 0 0 0 0
+Sfax | 1716 927 32287 6118 297 0 0 0 41345
+Sidi-bou-Saïd | 388 118 3769 2606 36 0 0 0 6917
+Souk-el-Arba | 0 0 0 0 0 0 0 0 0
+Souk-el-Khémis | 247 77 3354 1936 38 0 0 0 5652
+Sousse | 3925 0 21166 6412 273 0 0 0 31776
+Tabarka | 139 223 274 1049 91 0 0 0 1776
+Thala | 112 0 2853 3940 3 0 0 0 6908
+Tébourba | 23 50 1072 2064 15 0 0 0 3224
+Téboursouk | 457 0 3558 4461 26 0 0 0 8502
+Tozeur | 98 3 4826 1779 0 0 0 0 6706
+Tunis | 28518 741 121233 21639 4022 210 109 33 176505
+Zaghouan | 198 0 1242 4481 4 0 0 0 5925
+Zarzis | 157 0 3915 1867 0 0 0 0 5939
+Totaux | 60501 3684 330054 115276 8728 210 109 327 518889
+
+# Spread v163 (pp. 304-305): Mercuriales — b) Prix moyens de la viande sur pied et de la viande nette (year 1915, 38 communes).
+# Schema difference vs sgt1918+: commune-level annual average prices (francs per kg) rather than monthly Tunis market prices.
+@prices_live_commune view=163 page=304 year=1915
+img: all
+cols: beef.live beef.net veal.live veal.net mutton.live mutton.net goats.live goats.net pork.live pork.net horses.live horses.net donkeys.live donkeys.net camels.live camels.net
+Aïn-Draham | 0.80 1.60 0 0 0.70 1.50 0.65 1.35 0.50 1.65 0 0 0 0 0 0
+Bardo | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Béja | 1.45 0 0 2.65 0 1.20 0 0.95 0 1.90 0 0 0 0 0 0
+Ben-Gardane | 0 1.80 0 1.50 0 1 0 0.70 0 0 0 0 0 0 0 0.50
+Bizerte | 1.10 1.55 1.10 1.55 1.05 1.45 0.90 1.20 2.25 2.50 0 0 0 0 0 0
+Djerba | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.60 0.80
+El-Ariana | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Ferryville | 0 1.55 0 1.55 0 1.55 0 0 0 1.45 0 0 0 0 0 0
+Gabès | 1 1.55 1 1.60 0.80 1.55 0.65 1.10 1.20 2.50 0 0 0 0 0 0
+Gafsa | 0 1.50 0 0 0 1.30 0 0.85 0 0 0 0 0 0 0 0
+Ghardimaou | 0 1.60 0 1.75 0 1.50 0 1.35 0 1.90 0 0 0 0 0 0
+Goulette (La) | 0.80 1.70 1.05 1.70 0.60 1.80 0.56 0 0.95 2.20 0 0 0 0 0 0
+Hammam-Lif | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Kairouan | 0.55 1.15 0 0 0.55 1.10 0.40 0.75 1 1.45 0 0 0 0 0 0
+Kef | 0 1.45 0 1.90 0 1.35 0 1.15 0 2.30 0 0 0 0 0 0
+Mahdia | 0 1.30 0 0 0 1.30 0 0 0 0 0 0 0 0 0 0
+Marsa | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Mateur | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Médenine | 0.90 1.45 0 1.45 0.75 1 0.55 0.80 0 0 0 0 0 0 0 0
+Maxula-Radès | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Medjez-el-Bab | 0 1.65 0 2.25 0 1.25 0 0.85 0 2 0 0 0 0 0 0
+Monastir | 0 1.25 0 0 0 1.25 0 0.85 0 0 0 0 0 0 0 0
+Nabeul | 0.75 1.10 0.85 1.20 0.60 1.05 0.40 0.65 0 2 0 0 0 0 0 0
+Philippe-Thomas | 0 1.20 0 0 0 1 0 0.40 0 0 0 0 0 0 0 0
+Saint-Germain | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Sfax | 0.95 1.70 1.05 2 0.90 1.30 0.80 0.70 1.50 2.50 0 0 0 0 0 0
+Sidi-bou-Saïd | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Souk-el-Arba | 0.75 1.15 0.75 1.15 0.65 1 0.50 0.75 1 1.60 0 0 0 0 0 0
+Souk-el-Khémis | 0 1.65 0 2.30 0 1.70 0 1.15 0 2.15 0 0 0 0 0 0
+Sousse | 0.85 1.65 0 1.80 0.55 1.30 0.50 0.90 1.10 1.90 0 0 0 0 0 0
+Tabarka | 0 1.30 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Thala | 0 1.30 0 0 0 1.25 0 0.85 0 0 0 0 0 0 0 0
+Tébourba | 0.85 1.60 1.10 1.70 1.05 1.40 0.75 1.05 1.40 2.10 0 0 0 0 0 0
+Téboursouk | 0.85 1.60 0 0 1.05 1.80 0.60 1.15 1.05 1.85 0 0 0 0 0 0
+Tozeur | 0 1.30 0 1.30 0 1 0 0.65 0 0 0 0 0 0 0 0
+Tunis | 0.85 1.65 1.05 2.05 0.70 1.35 0.60 1.25 1 1.60 0 0 0 0 0 0
+Zaghouan | 0 1.45 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Zarzis | 1.60 1.60 0 1.85 0 1.30 0 0.85 0 0 0 0 0 0 0 0
+
+# Spread v164 (pp. 306-307): Mercuriales — c) Prix moyens de la viande par espèce et par qualité (year 1915, 38 communes).
+# Schema difference vs sgt1918+: commune-level annual average meat prices by quality (1re/2e/3e qualité).
+@prices_retail_commune view=164 page=306 year=1915
+img: all
+cols: beef.q1 beef.q2 beef.q3 veal.q1 veal.q2 mutton.q1 mutton.q2 goats.q1 goats.q2 pork.q1 pork.q2 horses.q1 horses.q2 donkeys.q1 donkeys.q2 camels.q1 camels.q2
+Aïn-Draham | 1.60 0 0 0 0 1.50 0 1.35 0 1.65 0 0 0 0 0 0 0
+Bardo | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Béja | 1.55 1.45 0 3 2.25 1.25 1.15 0.95 0.85 1.90 0 0 0 0 0 0 0
+Ben-Gardane | 0 1.80 0 0 1.50 0 1 0 0.70 0 0 0 0 0 0 0 0.50
+Bizerte | 1.80 1.30 110 3 2.50 1.80 1.30 1 0.60 2.80 2.40 0 0 0 0 0 0
+Djerba | 0 1.55 0 0 1.55 0 1.75 0 1.25 0 2.50 0 0 0 0 0 0
+El-Ariana | 2.30 1.60 0 2.30 1.60 1.90 1.45 0.95 0 0 0 0 0 0 0 0 0
+Ferryville | 1.90 1.70 1.50 2.10 1.90 1.65 0 0 0 2.20 0 0 0 0 0 0 0
+Gabès | 0 1.60 0 0 1.60 0 1.60 0 1.60 0 2.50 0 0 0 0 0 0
+Gafsa | 1.60 1.50 0 1.60 1.50 1.25 1.40 0.90 0 0 0 0 0 0 0 0 0
+Ghardimaou | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Goulette (La) | 1.90 1.70 1.50 0 0 1.90 1.70 0 0 2.40 2 0 0 0 0 0 0
+Hammam-Lif | 1.50 1.40 1.30 0 0 1.50 1.40 0 0.80 2.20 2 0 0 0 0 0 0
+Kairouan | 1.20 1.05 0 1.20 1.05 1 0 0.70 0 1.80 0 0 0 0 0 0 0
+Kef | 1.52 1.42 1.35 2 1.80 1.25 1.25 1.10 1 2.25 2 0 0 0 0 0 0
+Mahdia | 1.30 0 0 1.30 0 1.15 0 0 0 0 0 0 0 0 0 0 0
+Marsa | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Mateur | 2.25 1.95 1.60 2.25 1.75 1.75 1.40 1.35 0.95 2.20 1.90 0 0 0 0 0 0
+Médenine | 1.42 0 0 0 0 1.03 0 0.80 0 0 0 0 0 0 0 0 0
+Maxula-Radès | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Medjez-el-Bab | 1.62 1.62 1.62 4 0 1.27 0 0.85 0 2 0 0 0 0 0 0 0
+Monastir | 0 1.30 1.15 0 0 1.40 1.25 0.90 0.80 0 0 0 0 0 0 0 0
+Nabeul | 1.35 1.25 1.15 1.40 1.30 1.25 1.10 0.85 0.75 2 0 0 0 0 0 0 0
+Philippe-Thomas | 2 1.80 1.60 0 0 1.40 1.30 1.20 1.10 0 0 0 0 0 0 0 0
+Saint-Germain | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Sfax | 2.10 1.85 1.45 2.35 1.95 1.45 1.20 0.85 0 2.50 2.40 0 0 0 0 0 0
+Sidi-bou-Saïd | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Souk-el-Arba | 1.45 1.35 0 1.45 1.35 1.25 0 0.90 0 2 0 0 0 0 0 0 0
+Souk-el-Khémis | 1.85 1.65 1.55 2.35 2.25 1.75 1.65 1.35 1.20 2.20 2.10 0 0 0 0 0 0
+Sousse | 1.90 1.60 1.50 2 1.80 1.50 1.30 1.10 1 2 1.90 0 0 0 0 0 0
+Tabarka | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Thala | 1.50 1.30 1.20 0 0 1.07 0.95 0.87 0.75 0 0 0 0 0 0 0 0
+Tébourba | 1.75 1.55 1.45 1.80 1.60 1.55 1.45 1.10 1 2.20 2 0 0 0 0 0 0
+Téboursouk | 0 1.62 0 0 0 0 1.82 0 1.12 0 1.90 0 0 0 0 0 0
+Tozeur | 1.45 0 0 1.45 0 0 1.35 0 0.80 0 0 0 0 0 0 0 0
+Tunis | 2.35 2.15 1.85 2.45 2.05 2 1.45 1.15 0 2.30 2.10 0 0 0 0 0 0
+Zaghouan | 1.80 1.45 1.25 0 0 1.50 1.30 0.85 0 1.75 1.60 0 0 0 0 0 0
+Zarzis | 1.83 1.63 1.43 2 1.80 1.30 1.25 0.85 0.70 0 0 0 0 0 0 0 0
+
+# Spreads v165 (pp. 308-309) and v166 (pp. 310-311): Monthly Mercuriales (1915).
+# Schema differences vs sgt1922:
+#   - p. 309 f) prints "Huiles de grignon — Sousse" (pomace_oil, single price column), "Savons blancs (Sfax)" (white_soap, NEW),
+#     and "Savons verts (Sousse)" (green_soap, NEW).
+#   - p. 309 g) Vins prints degree prices only (no per-hl columns).
+#   - p. 311 h) Céréales includes chickpeas ("Pois chiches") and Daris columns are in normal min/max/avg order.
+# Note: confirmed print anomalies in monthly Mercuriales (pp. 308-311):
+#   - p. 308: tunis eggs m01 max printed 5.20 (min 7.50, avg 7.85; for 8.20); sousse oil_second_press m07 avg 135.20 (136.20/136.20);
+#     sousse oil_masri_lampante m07 avg 134.10 (121.40/126.89); tunis oil_second_press m04 avg 116.80 (104.40/109.20) & m07 avg 137.75 (126.70/128.80).
+#   - p. 309: sfax oil_second_press m02/m06/m11 (min>max or avg>max); sfax white_soap m09 min 110.60 (max/avg 110).
+#   - p. 311: tunis broad_beans m01/m05 avg>max; chickpeas m02 avg<min & m10 min>max; maize m01 avg>max.
+@prices_animal_products view=165 page=308 market=tunis
+img: all
+cols: cattle_hides.min cattle_hides.max cattle_hides.avg sheep_skins.min sheep_skins.max sheep_skins.avg goat_skins.min goat_skins.max goat_skins.avg greasy_wool.min greasy_wool.max greasy_wool.avg eggs.min eggs.max eggs.avg
+01 | 120 125 122.25 2 2.25 2.12 1.75 2 1.85 0 0 0 7.50 5.20 7.85
+02 | 117.50 123.75 120.62 2.68 3.43 3.05 1.56 2.37 1.96 0 0 0 8.15 8.81 8.48
+03 | 120 125 122.50 3.12 4 3.56 1.50 2.50 2 0 0 0 8 8 8
+04 | 116 121 118.50 3.40 4.40 3.90 1.60 2.60 2.10 0 0 0 8 8 8
+05 | 128.75 135 131.87 4.37 5 4.68 1.56 2.55 2.05 152.25 157.50 154.85 6 7 6.50
+06 | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+07 | 140 145 142.50 0 0 0 1.50 2.50 2 160 160 160 10 10.85 10.42
+08 | 155 170 162.50 2.25 3.25 2.75 1.50 2.50 2 166.65 190 178.33 7.75 9 8.37
+09 | 150 170 160 2.50 3.30 2.90 1.50 2.50 2 180 210 195 7.50 9.25 8.37
+10 | 130 135 132.50 4.50 5 4.75 1.50 2.50 2 0 0 0 0 0 0
+11 | 140 145 142.50 5 5.50 5.25 1.75 2 1.87 0 0 0 0 0 0
+12 | 150 160 155 2.75 4 3.37 1.75 2.50 2.12 0 0 0 9 9.75 9.37
+
+@prices_oils view=165 page=308 market=sousse
+img: all
+cols: oil_first_press.min oil_first_press.max oil_first_press.avg oil_second_press.min oil_second_press.max oil_second_press.avg oil_masri_lampante.min oil_masri_lampante.max oil_masri_lampante.avg
+01 | 114.40 120.80 117.60 104.04 109.60 107 92.40 97.60 96
+02 | 118 123 120.50 107.25 111.50 109.87 93 98 95.50
+03 | 118.50 122.50 120.50 108.50 111.50 110 93 100.50 96.75
+04 | 117 120.50 118.75 107 110 108.50 91 102 96.50
+05 | 116 120 118 106 110 108 90 102 96
+06 | 138.75 142.50 140.50 127.50 131.71 129.62 105 114.25 109.62
+07 | 144 149.20 146.60 136.20 136.20 135.20 121.40 126.89 134.10
+08 | 143.75 149.50 146.62 135.50 137.25 136.37 122.50 128.50 125.50
+09 | 139 143.25 141.12 133.75 138 135.87 117.50 123.25 120.37
+10 | 143.40 147 145.20 136 140.40 138.20 118.80 124.80 121.80
+11 | 145.50 152 148.75 144 147 145.50 123 127.50 125.25
+12 | 150.75 155 152.87 145 147.25 146.12 139.75 141.25 140
+
+@prices_oils view=165 page=308 market=tunis
+img: all
+cols: oil_first_press.min oil_first_press.max oil_first_press.avg oil_second_press.min oil_second_press.max oil_second_press.avg oil_masri_lampante.min oil_masri_lampante.max oil_masri_lampante.avg
+01 | 105.25 112.75 109 99.75 105 102.37 96.25 102 99.12
+02 | 110 115 112.50 104.25 107.5 105.87 100.25 104.50 102.37
+03 | 106 113 109.50 102 106.25 104.12 96.75 101.75 99.25
+04 | 110.80 115.20 113 104.40 109.20 116.80 100 103.40 101.70
+05 | 120.25 123.75 122 116.75 121.25 119 114 120 117
+06 | 127.25 131.25 129.25 124 125.75 124.87 120.50 123.25 121.87
+07 | 128.60 134.40 131.50 126.70 128.80 137.75 121.60 124.80 123.20
+08 | 138 144.12 141.06 132.75 138.37 135.56 129 133 131
+09 | 135.40 140.60 138 130 135.40 132.70 127 131.20 129.20
+10 | 129 132.75 130.87 126.25 129.95 128 123.50 126.50 125
+11 | 126 130 128 123.50 126.25 124.87 120.50 124 122.25
+12 | 139.40 151.80 145.60 133.20 140.40 136.80 126.20 132.20 129.20
+
+@prices_oils view=165 page=309 market=sfax
+img: all
+cols: oil_first_press.min oil_first_press.max oil_first_press.avg oil_second_press.min oil_second_press.max oil_second_press.avg oil_masri_lampante.min oil_masri_lampante.max oil_masri_lampante.avg
+01 | 82 93.25 92.62 83 84.25 83.62 81.50 82.75 82.12
+02 | 122 184 128 118 115 114 102 104 103
+03 | 116.83 118.66 117.49 107 109 108 98 100 99
+04 | 118.60 120.60 119.60 108.60 110.50 109.50 99 101 100
+05 | 128.75 130.75 129.75 120.75 122.75 121.75 114.50 115.50 114.50
+06 | 131.25 138.25 132.25 126 120 127 120.25 122.25 121.25
+07 | 130 132 131 0 0 0 122 126 125
+08 | 132 134 133 0 0 0 125 127 126
+09 | 130 130 130 130 133.50 131.25 125 125.90 125.45
+10 | 130 132 131 119 119 119 126 127.50 126.75
+11 | 128.50 134 130 130 122 127 118 124.50 120.40
+12 | 130 145 139.15 135 135 135 127.75 130.50 129.05
+
+@prices_oils view=165 page=309 market=sousse
+img: all
+cols: pomace_oil green_soap.min green_soap.max green_soap.avg
+01 | 60 54 62 58
+02 | 60 54 62 58
+03 | 60 54 62 58
+04 | 64 54 62 58
+05 | 67 54 62 58
+06 | 67 54 62 58
+07 | 70 56 65 60
+08 | 75 61 77 69
+09 | 80 61 87 74
+10 | 85 82 92 87
+11 | 95 82 92 87
+12 | 113.50 82 92 87
+
+@prices_oils view=165 page=309 market=sfax
+img: all
+cols: white_soap.min white_soap.max white_soap.avg
+01 | 90 90 90
+02 | 90 90 90
+03 | 90 90 90
+04 | 85 85 85
+05 | 85 85 85
+06 | 85 85 85
+07 | 100 100 100
+08 | 100 100 100
+09 | 110.60 110 110
+10 | 110 110 110
+11 | 110 110 110
+12 | 115 115 115
+
+@prices_wine view=165 page=309 market=tunis
+img: all
+cols: red_wine_deg.min red_wine_deg.max red_wine_deg.avg white_wine_deg.min white_wine_deg.max white_wine_deg.avg
+01 | 0.81 0.96 0.88 0.88 1.11 0.99
+02 | 0.70 0.75 0.72 0.81 1.06 0.99
+03 | 0.71 0.80 0.75 0.82 1.10 0.96
+04 | 0.72 0.87 0.79 0.85 1 0.92
+05 | 0.70 0.90 0.80 0.90 1 0.95
+06 | 0.93 1.05 0.99 1.16 1.27 1.21
+07 | 1.38 1.55 1.46 1.70 1.86 1.78
+08 | 2.75 2.90 2.82 3 3.10 3.05
+09 | 3.20 3.35 3.27 3.47 3.63 3.55
+10 | 3.54 3.77 3.65 4.18 4.35 4.26
+11 | 4.07 4.18 4.12 4.26 4.45 4.35
+12 | 4.16 4.27 4.21 4.43 4.57 4.50
+
+@prices_cereals view=166 page=310 market=tunis
+img: all
+cols: durum_wheat.min durum_wheat.max durum_wheat.avg soft_wheat.min soft_wheat.max soft_wheat.avg barley.min barley.max barley.avg
+01 | 36.66 37.33 36.99 33.25 33.68 33.46 25.16 25.33 25.24
+02 | 39.87 40.50 40.18 35.16 35.83 35.49 26 26.37 26.18
+03 | 41.25 43 42.12 35.75 36.50 36.12 27 27.50 27.25
+04 | 42 43.40 42.70 37.60 38.40 38 27.30 28 27.65
+05 | 48 49 48.50 36.37 37.75 37.06 22 22.87 22.43
+06 | 39.25 40.37 39.81 33 33.87 33.43 17.75 19 18.27
+07 | 0 0 0 30.30 31.40 30.70 0 0 0
+08 | 30.50 31.56 31.03 30.25 30.68 30.46 18.55 18.63 18.59
+09 | 30.37 31.25 30.81 31 31.30 31.15 19.46 19.62 19.54
+10 | 30.40 31.50 30.95 31 31.62 31.31 20.13 20.25 20.19
+11 | 31.12 32.25 31.68 31.50 32.25 31.87 21.25 22.41 21.83
+12 | 33 33.95 33.47 34.10 34.60 34.35 22.88 23.20 23.04
+
+@prices_cereals view=166 page=311 market=tunis
+img: all
+cols: oats.min oats.max oats.avg maize.min maize.max maize.avg daris.min daris.max daris.avg broad_beans.min broad_beans.max broad_beans.avg linseed.min linseed.max linseed.avg chickpeas.min chickpeas.max chickpeas.avg
+01 | 20.50 21 20.75 20.87 21.66 21.96 30 30.87 30.43 23.40 25 29.20 30 31 30.50 35.80 37 36.40
+02 | 21.93 22.50 22.21 25.08 26 25.54 32.33 33.33 32.88 25 27 26 30.33 31.33 30.83 38 40 37.33
+03 | 23.43 24.25 23.84 25.62 26.50 26.06 35 36 35.50 23.50 24.62 24.06 30.75 31.75 30.87 39.25 41 40.12
+04 | 22.70 23.20 22.95 27.12 27.62 27.37 37.50 38.50 38 23 23.75 23.37 30.75 31.75 30.87 41 42.75 41.87
+05 | 24.50 25.25 24.87 27 28 27.50 31.40 32.40 31.90 22.80 23.80 25.80 30.60 31.60 31.10 37.20 38.80 38
+06 | 22.12 22.62 22.37 24.75 25.75 25.25 30.25 31.25 30.75 22.25 23.75 23 32 33.75 32.62 31.75 32.75 32.25
+07 | 0 0 0 22.20 23.10 22.65 30 31 30.50 21.75 22.60 22.17 31.80 33.10 32.45 29.80 30.80 29.80
+08 | 19 20.15 19.57 20.25 20.81 20.53 27.50 28.37 27.93 21.93 22.62 22.27 33.12 33.87 33.49 32.25 33.25 32.75
+09 | 19.62 20.37 19.95 21.12 21.56 21.34 16.25 17.25 16.75 25.25 26.25 25.75 40.75 42 41.37 42.75 43.75 43.25
+10 | 19.75 19.95 19.85 21 21.80 21.40 16.20 17.20 16.70 27.60 28.80 28.20 41.80 43.80 42.80 48.80 45.40 44.60
+11 | 19.50 20.37 19.93 21.22 22.22 21.72 17.50 21.75 19.62 26 28 27 43.25 44.50 43.87 47.50 49 48.25
+12 | 21.20 21.85 21.52 21.25 22 21.62 17.75 20.75 19.25 27 29 28 43.50 45.25 44.37 48 49.50 48.75
+
+# Spread v167 (pp. 312-313): Magasins généraux de Tunis — Mouvement des marchandises (year 1915, 18 lines, Tunis only, no Totaux).
+# Note: closing stock headed "au 31 décembre 1915". Quantities appear in kg (matching sgt1914); adds "Sel" (salt, NEW WH_PRODUCT).
+# Note: confirmed print misprints: spirits total.v 83.952 (54.610+29.382=83.992); wine total.q omits existing.q and exits.v
+# prints 5.00 (for 5.000); wool remaining.v 710 (211.615-200.905=10.710); salt exits/remaining printed '»' (0) despite entries 47.232.987 / 472.320.
+@warehouses view=167 page=312 port=tunis warehouse=general
+img: all
+cols: existing.q existing.v entries.q entries.v total.q total.v exits.q exits.v remaining.q remaining.v
+misc | 1535375 733550 1727802 400460 3263177 1134010 2027974 385045 1235203 748965
+spirits | 57458 54610 15329 29382 72787 83952 10997 18690 61790 65302
+food | 24931 24950 32631 14400 57562 39350 36872 20100 20690 19250
+colonial | 11930 13400 4049445 2113370 4061375 2126770 3068845 1322790 992530 803980
+wine | 850 3400 3021 1600 3021 5000 3021 5.00 0 0
+dates_bassorah | 1270 500 158668 60000 159938 60500 81827 55500 78111 5000
+machines | 5720 13900 1700 5000 7420 18900 7420 18900 0 0
+silk_waste | 870 14500 0 0 870 14500 870 14500 0 0
+hides | 7700 31800 8221 26000 15921 57800 10200 23870 5721 33930
+chemicals | 7636 2830 5987 1000 13623 3830 6277 2200 7346 1630
+cereals | 11049820 3663500 23050295 4377241 34100115 8040741 31844448 6105052 2255667 1935689
+wool | 2960 3830 131851 207785 134811 211615 127288 200905 7523 710
+paper | 8550 4130 579 400 9129 4530 2284 1710 6845 2820
+seeds_grains | 32299 12080 66155 23500 98454 35580 68109 24100 30345 11480
+olive_oil | 159097 193840 65765 75560 224862 269400 80565 86970 144297 182430
+textiles | 6128 24495 13143 32400 19271 56895 17354 49300 1917 7595
+ores | 734000 125000 2777600 280000 3511600 405000 3511600 405000 0 0
+salt | 0 0 47232987 472320 47232987 472320 0 0 0 0
+
+# Spread v168 left (p. 314): Poids et mesures — a) Vérification première, b) Vérification périodique, c) Résultats généraux (1906-1915).
+# Footnote (1): "Depuis le 1er Août 1909, les poids et mesures qui ont subi la vérification première en France en sont dispensés
+# en Tunisie. Cela explique la diminution, à partir de cette date, du nombre des instruments importés soumis au contrôle primitif."
+# Layout note: b) brackets 1re and 2e Tunis into tunis_1_2 (as in sgt1914).
+@weights_a view=168 page=314 active_year=1915
+img: all
+cols: makers_mark makers_active made_tunisia renovated imported admitted refused
+tunis_1_2 | 20 6 11122 1776 34 12571 361
+bizerte | 1 0 0 103 122 189 36
+sousse | 3 3 510 4817 0 5064 263
+sfax | 3 1 0 812 0 725 87
+Totaux | 27 10 11632 7508 156 18549 747
+
+@weights_b view=168 page=314
+img: all
+cols: subjects taxes stamp civil military adjusted withdrawn reports
+tunis_1_2 | 13736 27921.20 427.05 186 29 4233 784 10
+bizerte | 4880 10755.20 148 141 111 1352 437 6
+sousse | 7657 14561.25 218.10 124 13 3689 357 82
+sfax | 7920 15677.85 248.55 157 40 3458 619 22
+Totaux | 34193 68915.50 1041.70 608 193 12732 2197 120
+
+@weights_c view=168 page=314
+img: all
+cols: made_tunisia renovated imported subjects taxes stamp civil military adjusted withdrawn reports
+1906 | 14052 2614 55600 28332 46131.90 798.15 452 62 9664 2457 230
+1907 | 17240 3108 63587 29024 48051.70 829.80 431 81 9584 2779 166
+1908 | 12378 3510 59139 31116 52458.50 891.60 432 90 12880 3619 209
+1909 | 18515 3915 20437 32544 55488.25 923.80 479 105 13590 3238 215
+1910 | 14950 4833 45 32823 60639.15 971.45 489 123 13141 3356 161
+1911 | 15343 4127 94 34157 63855.90 1009.90 517 145 12912 3292 175
+1912 | 19960 4192 176 34819 65837.55 1025.40 533 147 13080 3305 126
+1913 | 21249 2183 4327 36678 70381.85 1089.35 585 184 14487 3541 122
+1914 | 19015 6384 393 36196 70665.05 1071.55 616 208 17818 4821 58
+1915 | 11632 7508 156 34193 68915.50 1041.70 608 193 12732 2197 120
+
+# Spread v168 right (p. 315): Laboratoire de chimie — Analyses effectuées (year 1915, 8 service columns incl. colonists).
+# New sample codes vs CH_SAMPLE: benzine_tar ("Benzine et dérivés du goudron"), chicory ("Chicorée"),
+#   chocolate_confectionery ("Chocolat et confiseries"), drugs_medicines ("Drogues et médicaments"),
+#   mastic ("Mastic"), paper ("Papiers, cartons"), prod_ceramic ("Produits : céramiques"),
+#   earths_arts ("Terres servant aux arts"), oilcakes ("Tourteaux").
+# Confirmed print misprints on p. 315: sulphur public printed 19 vs total 12 (public col sum 324 vs Totaux 317);
+# colonists Totaux printed 212 (col sum 206, +6) and grand total 3.856 (row sums 3.850, +6).
+@chemistry view=168 page=315 contrib="Contributions diverses"
+img: all
+cols: customs fraud_good fraud_suspect excise other_admin studies public colonists total
+denatured | 0 0 0 98 0 0 1 0 99
+benzine_tar | 5 0 0 18 0 0 0 0 23
+coffee_tea | 0 42 14 0 0 0 1 0 57
+limestone | 9 0 0 0 0 0 3 0 12
+chicory | 8 26 0 0 0 0 23 0 57
+chocolate_confectionery | 4 5 2 0 0 0 0 0 11
+glues | 11 0 0 0 0 0 0 0 11
+fuels | 1 0 0 0 0 0 9 0 10
+colours | 56 0 0 0 0 0 3 0 59
+marine_insurance | 0 0 0 0 0 0 62 0 62
+drugs_medicines | 15 0 0 0 0 0 0 0 15
+waters | 0 0 0 0 0 24 4 26 54
+fertilisers | 2 0 0 0 0 0 12 0 14
+spices | 35 6 2 0 1 0 2 0 46
+flours | 10 262 29 0 2 20 40 0 363
+food_fats | 14 0 0 0 0 0 0 0 14
+mineral_greases | 24 0 0 0 0 0 0 0 24
+grignons | 0 0 0 0 0 0 10 0 10
+oil_linseed | 94 0 0 0 9 0 0 0 103
+oil_mineral | 170 0 0 0 0 0 0 0 170
+oil_olive | 42 19 0 0 215 0 0 0 276
+oil_essential | 1 0 0 10 0 54 2 0 67
+milk | 1 239 71 0 1 0 9 0 321
+lemonades | 0 58 4 0 0 0 1 0 63
+mastic | 18 0 0 0 0 0 2 0 20
+metals | 31 0 0 0 0 0 0 0 31
+ores | 0 0 0 0 2 0 29 0 31
+olives | 0 0 0 0 0 76 0 0 76
+paper | 25 0 0 0 0 0 0 0 25
+petroleum | 16 1 0 0 0 0 0 0 17
+prod_food | 8 34 0 0 1 0 0 0 43
+prod_ceramic | 16 0 0 0 0 0 0 0 16
+prod_chem | 25 0 0 0 0 0 2 0 27
+prod_other | 29 0 0 0 20 0 8 0 57
+sulphur | 0 0 0 0 0 0 19 0 12
+spirits | 7 3 2 200 0 313 1 0 526
+sugars | 43 3 0 0 0 0 0 0 46
+earths | 0 0 0 0 3 190 4 13 210
+earths_arts | 9 0 0 0 0 0 2 0 11
+textiles | 99 0 0 0 0 0 20 0 119
+oilcakes | 20 0 0 0 0 0 1 0 21
+wines | 33 231 36 0 37 0 50 167 554
+vinegars | 6 18 39 0 0 0 4 0 67
+Totaux | 887 947 199 326 291 677 317 212 3856
+
+# Spread v169 (pp. 316-317): Navigation — Mouvement des navires par ports (year 1915, 23 ports; Tunis and La Goulette separate).
+@nav_port view=169 page=316 year=1915
+img: all
+cols: E.ships E.tonnage E.goods E.passengers E.livestock
+La Galite | 32 469 138 74 7
+Tabarka | 128 4527 2031 5 0
+Bizerte | 479 244731 99369 15737 0
+Porto-Farina | 1 9 8 2 0
+La Goulette | 390 157560 18283 57 0
+# Confirmed print misprints on pp. 316-317: Monastir S.tonnage printed 53.101 (R=107.135 and S.tonnage Totaux=2.004.059 need 53.161);
+# El-Biban S.goods printed 2.407 (R.goods=5.807 and S.goods Totaux=1.780.274 need 2.107).
+Tunis | 1193 628645 144579 26707 40
+Sidi-Daoud | 154 3972 2183 496 2
+Kélibia | 264 3951 941 57 0
+Nabeul | 129 856 390 4 8
+Hammamet | 137 857 96 3 7
+Sousse | 871 172570 31731 217 0
+Monastir | 370 53974 2172 139 30
+Mehdia | 376 42965 2745 135 4
+La Chebba | 199 1110 474 276 0
+Sfax | 2017 541380 73700 3819 821
+La Skira | 45 335 360 6 0
+Gabès | 765 59234 14463 1680 22
+Zarzis | 541 21326 2163 1074 149
+Houmt-Souk | 608 57117 6185 3237 222
+Adjim | 400 4066 1223 557 429
+El-Kantara | 38 355 14 4 13
+Aghir | 405 2799 1460 1332 1099
+El-Biban | 584 6994 3700 1109 27
+Totaux | 10126 2009802 408408 56727 2880
+
+@nav_port view=169 page=317 year=1915
+img: all
+cols: S.ships S.tonnage S.goods S.passengers S.livestock R.ships R.tonnage R.goods R.passengers R.livestock
+La Galite | 32 469 166 71 3 64 938 304 145 10
+Tabarka | 132 4527 5093 47 10 260 9054 7124 52 10
+Bizerte | 479 244731 29936 20414 0 958 489462 129305 36151 0
+Porto-Farina | 1 9 0 0 0 2 18 8 2 0
+La Goulette | 398 158624 274795 229 1485 788 316184 293078 286 1485
+Tunis | 1185 624944 432179 34412 161742 2378 1253589 576758 61119 161782
+Sidi-Daoud | 151 3821 1926 529 0 305 7793 4109 1025 2
+Kélibia | 261 3930 5998 54 5 525 7881 6939 111 5
+Nabeul | 129 858 525 3 0 258 1714 915 7 8
+Hammamet | 133 826 472 3 0 270 1683 568 6 7
+Sousse | 877 171040 95988 314 276 1748 343610 127719 531 276
+Monastir | 367 53101 24351 172 1 737 107135 26523 311 31
+Mehdia | 376 42928 8763 129 15 752 85893 11508 264 19
+La Chebba | 185 1098 690 267 39 384 2208 1164 543 39
+Sfax | 2007 540677 883584 3533 842 4024 1082057 957284 7352 1663
+La Skira | 45 335 220 3 0 90 670 580 9 0
+Gabès | 765 59254 6422 1237 587 1530 118488 20885 2917 609
+Zarzis | 534 21387 1791 1089 77 1075 42713 3954 2163 226
+Houmt-Souk | 607 57202 2620 3072 48 1215 114319 8805 6309 270
+Adjim | 403 4066 1870 435 15 803 8132 3093 992 444
+El-Kantara | 39 363 144 17 0 77 718 158 21 13
+Aghir | 397 2863 634 1484 64 802 5662 2094 2816 1163
+El-Biban | 585 6946 2407 1199 1016 1169 13940 5807 2308 1043
+Totaux | 10088 2004059 1780274 68713 166225 20214 4013861 2188682 125440 169105
+
+# Spread v170 (pp. 318-319): Navigation — Mouvement des navires par nationalités (year 1915, 17 flags / 19 lines).
+# Note: Tunisien is printed "Tunisien... vapeurs" (6491 ships / 70017 tonnes, misprinted propulsion for voiliers); kept as printed.
+# Confirmed print misprints on pp. 318-319: Norvégien S.goods 43.161 (R=49.576 & Totaux need 48.161); Espagnol R.goods 99.008
+# (26.360+72.684=99.044); Italien.voiliers R.passengers 908 (436+470=906) and E.passengers Totaux 56.727 (+2) / S.passengers Totaux 68.713 (-5);
+# R.livestock misprints on Italien.vapeurs (12.032 vs 12.023), Italien.voiliers (526 vs 552), Anglais (3.453 vs 3.412), Grec (912 vs 963), Totaux 169.105 (+27).
+@nav_flag view=170 page=318 year=1915
+img: all
+cols: E.ships E.tonnage E.goods E.passengers E.livestock
+Français.vapeurs | 979 656183 144272 42069 46
+Français.voiliers | 21 1088 335 1 0
+Italien.vapeurs | 746 610126 47008 7490 525
+Italien.voiliers | 1426 89479 41971 436 21
+Anglais.vapeurs | 146 244337 38078 24 0
+Grec.vapeurs | 129 149099 31231 7 0
+Grec.voiliers | 17 1635 1748 22 0
+Danois.vapeurs | 78 77164 13738 11 0
+Norvégien.vapeurs | 25 26609 1415 0 0
+Hollandais.vapeurs | 2 2577 0 0 0
+Tunisien.vapeurs | 6491 70017 51930 6665 2288
+Suédois.vapeurs | 5 4931 1300 0 0
+Belge.vapeurs | 19 21910 5362 0 0
+Espagnol.vapeurs | 29 37143 26360 0 0
+Russe.vapeurs | 2 2388 0 0 0
+Américain.vapeurs | 3 8404 3660 0 0
+Japonais.vapeurs | 1 2822 0 0 0
+Portugais.vapeurs | 6 2964 0 0 0
+Persan.vapeurs | 1 926 0 0 0
+Totaux | 10126 2009802 408408 56727 2880
+
+@nav_flag view=170 page=319 year=1915
+img: all
+cols: S.ships S.tonnage S.goods S.passengers S.livestock R.ships R.tonnage R.goods R.passengers R.livestock
+Français.vapeurs | 980 654515 213027 48964 147107 1959 1310698 357299 91033 147153
+Français.voiliers | 20 1067 862 0 10 41 2155 1197 1 10
+Italien.vapeurs | 746 609674 466884 12589 11498 1492 1219800 513892 20079 12032
+Italien.voiliers | 1423 89718 122268 470 531 2849 179197 164239 908 526
+Anglais.vapeurs | 147 245437 353828 372 3412 293 489774 391906 396 3453
+Grec.vapeurs | 128 148269 239571 16 963 257 297368 270802 23 912
+Grec.voiliers | 15 1428 1025 10 0 32 3063 2773 32 0
+Danois.vapeurs | 78 77164 154383 7 0 156 154328 168121 18 0
+Norvégien.vapeurs | 25 26609 43161 4 0 50 53218 49576 4 0
+Hollandais.vapeurs | 2 2577 5161 0 0 4 5154 5161 0 0
+Tunisien.vapeurs | 6460 69183 52643 6281 2704 12951 139200 104573 12946 4992
+Suédois.vapeurs | 4 4171 5850 0 0 9 9102 7150 0 0
+Belge.vapeurs | 17 19599 32633 0 0 36 41509 37995 0 0
+Espagnol.vapeurs | 30 37144 72684 5 0 59 74287 99008 5 0
+Russe.vapeurs | 2 2388 3150 0 0 4 4776 3150 0 0
+Américain.vapeurs | 3 8404 0 0 0 6 16808 3660 0 0
+Japonais.vapeurs | 1 2822 0 0 0 2 5644 0 0 0
+Portugais.vapeurs | 6 2964 6090 0 0 12 5928 6090 0 0
+Persan.vapeurs | 1 926 2100 0 0 2 1852 2100 0 0
+Totaux | 10088 2004059 1780274 68713 166225 20214 4013861 2188682 125440 169105
+
+# Spread v171 left top (p. 320): Mouvement des navires sur le littoral tunisien, Marchandises et passagers (1895-1915, 21 years).
+# Note: p. 320 nav_yearly 1915 S.goods printed 1.708.274 (transposed digits vs 1.780.274 in a) par port and b) par nationalités).
+@nav_yearly view=171 page=320 years=1895-1915
+img: all
+cols: E.ships E.goods E.passengers S.ships S.goods S.passengers
+1895 | 9573 272061 54766 9607 236429 48570
+1896 | 8389 289306 52068 8364 171560 47509
+1897 | 9540 337052 49122 9535 199056 47249
+1898 | 9377 309221 50041 9374 253020 48490
+1899 | 11489 331535 61272 11456 305809 56212
+1900 | 11751 332641 65039 11754 382527 58715
+1901 | 10852 351353 64225 10726 366876 59345
+1902 | 11993 447415 64903 11851 478602 61472
+1903 | 11542 466827 62511 11520 746155 61473
+1904 | 12731 432620 65337 12709 839914 62637
+1905 | 12815 499906 69080 12701 764748 65871
+1906 | 13416 506838 72274 13287 1077891 72221
+1907 | 13228 516074 72460 13106 503982 74508
+1908 | 13140 640494 82369 12968 1678352 82096
+1909 | 12609 577736 80053 12477 1893590 80194
+1910 | 12297 555065 72481 12211 2034951 77832
+1911 | 11994 641857 74121 11958 2508278 79448
+1912 | 12964 739675 84294 12962 2892091 85258
+1913 | 12287 748975 82816 12138 3165905 89302
+1914 | 11228 676999 73715 11207 2275775 90092
+1915 | 10126 408408 56727 10088 1708274 68713
+
+# Spread v171 left bottom (p. 320): Cabotage — Mouvement par ports d'expédition et de destination (year 1915, quint. mét., 25 ports).
+@cabotage view=171 page=320 year=1915
+img: all
+cols: dispatch destination
+Tabarka | 2109 505
+Bizerte | 17389 13236
+Tunis | 59291 42041
+La Goulette | 298090 326496
+Sidi-Daoud | 112681 53565
+Kélibia | 12247 8632
+Nabeul | 61865 6834
+Hammamet | 5102 3255
+Sousse | 3271 530
+Monastir | 60823 129065
+Mehdia | 28102 18424
+La Chebba | 22778 24183
+Sfax | 2623 2878
+La Skira | 115027 195009
+Gabès | 1485 476
+Houmt-Souk | 43313 123109
+Aghir | 24560 54886
+Adjim | 5339 14188
+# Note: p. 320 cabotage destination lines sum to 1.109.246 vs printed Totaux 1.109.247 (+1).
+El Kantara | 13549 10484
+Zarzis | 621 146
+El Bihan | 19275 21179
+Marsa-Ksiba | 6225 311
+Ports non occupés | 15670 35039
+La Galite | 177808 24775
+Porto-Farina | 4 0
+Totaux | 1109247 1109247
+
+# Spread v171 right (p. 321): Pêches — Pêches maritimes par nationalité et par genre de pêche (year 1915, transposed layout in print).
+# Note: printed R.crew on Thonaires (847) and Totaux (10963) includes foot fishers (556 and 754); boat crew only = 291 and 10209.
+@fisheries view=171 page=321 year=1915
+img: all
+cols: TN.ships TN.tonnage TN.crew IT.ships IT.tonnage IT.crew FR.ships FR.tonnage FR.crew GR.ships GR.tonnage GR.crew AM.ships AM.tonnage AM.crew foot R.ships R.tonnage R.crew kg francs
+Sardines, Anchois, Allaches | 17 34 72 125 456 606 0 0 0 0 0 0 0 0 0 0 142 490 678 336840 115900
+Pêche en mer et dans les lacs | 1614 2479 5179 332 1215 1380 21 25 62 1 1 5 99 105 255 198 2067 3825 7079 3830300 2538210
+# Confirmed print misprints on p. 321: Éponges IT.ships printed 940 (for 340, accounting for -600 in IT.ships Totaux 871 and -600 of -609 in Éponges R.ships 620);
+# R.ships Totaux printed 2.912 (rows sum 2.903, +9); Totaux francs printed 4.820.710 (rows sum 4.820.770, -60).
+Éponges | 256 368 768 940 2159 1202 0 0 0 32 240 385 1 16 4 0 620 2783 2359 92980 1557490
+Thonaires | 0 0 25 74 627 266 0 0 0 0 0 0 0 0 0 556 74 627 847 1255760 609170
+Totaux | 1887 2881 6044 871 4457 3454 21 25 62 33 241 390 100 121 259 754 2912 7725 10963 5515880 4820710

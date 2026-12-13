@@ -2,13 +2,13 @@
 
 *General information: trade with the different countries (value in francs).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 210, f116, p. 212, f117; sgt1919 (`bc6p06x1hp2`): p. 236, f129, p. 238, f130; sgt1920 (`bc6p06xn9c2`): p. 250, f137, p. 252, f138; sgt1921 (`bc6p06x1hnq`): p. 266, f144, p. 268, f145; sgt1922 (`bpt6k9105649x`): p. 266, f290, p. 268, f292; sgt1923 (`bpt6k9105649x`): p. 278, f780, p. 280, f782; sgt1924 (`bpt6k9105649x`): p. 294, f1284, p. 296, f1286; sgt1925 (`bpt6k9105650k`): p. 328, f352, p. 330, f354; sgt1926 (`bpt6k9105650k`): p. 298, f862, p. 300, f864; sgt1927 (`bpt6k91056510`): p. 296, f324, p. 298, f326; sgt1928 (`bpt6k91056510`): p. 300, f852, p. 302, f854, p. 303, f855; sgt1929 (`bpt6k9105652d`): p. 302, f330, p. 304, f332; sgt1930 (`bpt6k9105652d`): p. 308, f866, p. 310, f868; sgt1931 (`bc6p06z32h3`): p. 312, f263, p. 313, f263, p. 314, f264, p. 315, f264; sgt1932 (`bc6p06xpg03`): p. 306, f167, p. 307, f167, p. 308, f168, p. 309, f168; sgt1933 (`bc6p06xpt1j`): p. 177, f101, p. 178, f102; sgt1934 (`bc6p06xk6pp`): p. 173, f99, p. 174, f100; sgt1935 (`bpt6k9105653t`): p. 173, f193, p. 174, f194; sgt1936 (`bpt6k91056547`): p. 139, f150, p. 140, f151; sgt1937 (`bc6p06xjj40`): p. 121, f63, p. 122, f64; sgt1938 (`bc6p06xkf8q`): p. 123, f64, p. 124, f65; sgt1939 (`bpt6k9105739w`): p. 121, f127, p. 122, f128.
+Pages and views of the stored values: sgt1917 (`bc6p06xm9zn`): p. 196, f109, p. 198, f110; sgt1918 (`bc6p06xkhhr`): p. 210, f116, p. 212, f117; sgt1919 (`bc6p06x1hp2`): p. 236, f129, p. 238, f130; sgt1920 (`bc6p06xn9c2`): p. 250, f137, p. 252, f138; sgt1921 (`bc6p06x1hnq`): p. 266, f144, p. 268, f145; sgt1922 (`bpt6k9105649x`): p. 266, f290, p. 268, f292; sgt1923 (`bpt6k9105649x`): p. 278, f780, p. 280, f782; sgt1924 (`bpt6k9105649x`): p. 294, f1284, p. 296, f1286; sgt1925 (`bpt6k9105650k`): p. 328, f352, p. 330, f354; sgt1926 (`bpt6k9105650k`): p. 298, f862, p. 300, f864; sgt1927 (`bpt6k91056510`): p. 296, f324, p. 298, f326; sgt1928 (`bpt6k91056510`): p. 300, f852, p. 302, f854, p. 303, f855; sgt1929 (`bpt6k9105652d`): p. 302, f330, p. 304, f332; sgt1930 (`bpt6k9105652d`): p. 308, f866, p. 310, f868; sgt1931 (`bc6p06z32h3`): p. 312, f263, p. 313, f263, p. 314, f264, p. 315, f264; sgt1932 (`bc6p06xpg03`): p. 306, f167, p. 307, f167, p. 308, f168, p. 309, f168; sgt1933 (`bc6p06xpt1j`): p. 177, f101, p. 178, f102; sgt1934 (`bc6p06xk6pp`): p. 173, f99, p. 174, f100; sgt1935 (`bpt6k9105653t`): p. 173, f193, p. 174, f194; sgt1936 (`bpt6k91056547`): p. 139, f150, p. 140, f151; sgt1937 (`bc6p06xjj40`): p. 121, f63, p. 122, f64; sgt1938 (`bc6p06xkf8q`): p. 123, f64, p. 124, f65; sgt1939 (`bpt6k9105739w`): p. 121, f127, p. 122, f128.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 1810. Years: 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
+Rows: 1868. Years: 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Unit: francs (current values; see the valuation footnote in `commerce_trade_by_class`). value_type: francs.
 
@@ -47,10 +47,22 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 2806; passed: 2370; failed: 436.
+- Checks against printed totals and identities: 3053; passed: 2605; failed: 448.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1917 p.198 (f110) by_country 1911: sum of countries, import = TOTAUX import: cells give 121683428, printed 121683425 (difference -3)
+  - sgt1917 p.199 (f110) by_country 1912: sum of countries, export = TOTAUX export: cells give 154655186, printed 154655189 (difference 3)
+  - sgt1917 p.199 (f110) by_country average 1908-1912 greece.import: printed average x 5 = sum of years: cells give 2467586, printed 2467580 (difference -6)
+  - sgt1917 p.199 (f110) by_country average 1908-1912 sweden.import: printed average x 5 = sum of years: cells give 3759790, printed 3755 (difference -3756035)
+  - sgt1917 p.199 (f110) by_country average 1908-1912 austria.import: printed average x 5 = sum of years: cells give 8052015, printed 8007015 (difference -45000)
+  - sgt1917 p.199 (f110) by_country average 1908-1912 Total.import: printed average x 5 = sum of years: cells give 620949632, printed 620949580 (difference -52)
+  - sgt1917 p.199 (f110) by_country average 1908-1912 Total.export: printed average x 5 = sum of years: cells give 622038127, printed 622038055 (difference -72)
+  - sgt1917 p.199 (f110) by_country average 1908-1917 Total.import: printed average x 10 = sum of years: cells give 1281235649, printed 1281235500 (difference -149)
+  - sgt1917 p.199 (f110) by_country average 1908-1917 Total.export: printed average x 10 = sum of years: cells give 1277328572, printed 1277328460 (difference -112)
+  - sgt1917 p.199 (f110) by_country average 1913-1917 romania.export: printed average x 5 = sum of years: cells give 192423, printed 192920 (difference 497)
+  - sgt1917 p.199 (f110) by_country average 1913-1917 Total.import: printed average x 5 = sum of years: cells give 660286017, printed 660285970 (difference -47)
+  - sgt1917 p.199 (f110) by_country average 1913-1917 Total.export: printed average x 5 = sum of years: cells give 655290445, printed 655290880 (difference 435)
   - sgt1918 p.212 (f117) by_country 1911: sum of countries, import = TOTAUX import: cells give 121683428, printed 121683425 (difference -3)
   - sgt1918 p.212 (f117) by_country 1912: sum of countries, export = TOTAUX export: cells give 154655186, printed 154655189 (difference 3)
   - sgt1918 p.213 (f117) by_country 1915: sum of countries, import = TOTAUX import: cells give 106062849, printed 107246504 (difference 1183655)
@@ -488,18 +500,32 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1938 p.124 (f65) by_country 1937: sum of countries, import = TOTAUX import: cells give 1280742100, printed 1324312000 (difference 43569900)
   - sgt1939 p.122 (f128) by_country 1937: sum of countries, import = TOTAUX import: cells give 1306312000, printed 1324312000 (difference 18000000)
 
-- Overlapping printings: 8021 cell comparisons with other editions printing the same cell; 35 differences.
+- Overlapping printings: 8773 cell comparisons with other editions printing the same cell; 49 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
-| 1912 / tripoli / export | sgt1918 | 7257323 | sgt1921 | 7257326 |
-| 1911 / greece / import | sgt1918 | 653244 | sgt1920 | 653241 |
+| 1913 / other / import | sgt1913 | 191873 | sgt1922 | 2424027 |
+| 1913 / other / export | sgt1913 | 42643 | sgt1922 | 437017 |
+| 1914 / other / import | sgt1914 | 159216 | sgt1923 | 3299325 |
+| 1914 / other / export | sgt1914 | 22391 | sgt1923 | 238222 |
 | 1915 / france / export | sgt1920 | 62482418 | sgt1924 | 62182418 |
+| 1915 / england / import | sgt1915 | 13255907 | sgt1924 | 16244510 |
+| 1915 / england / export | sgt1915 | 22592801 | sgt1924 | 18347154 |
+| 1915 / italy / import | sgt1915 | 16244510 | sgt1924 | 13255907 |
+| 1915 / italy / export | sgt1915 | 18347154 | sgt1924 | 22592801 |
+| 1915 / brazil / import | sgt1918 | 131517 | sgt1924 | 1315172 |
+| 1915 / other / import | sgt1915 | 465378 | sgt1924 | 980699 |
+| 1915 / other / export | sgt1915 | 5195 | sgt1924 | 1135942 |
 | 1916 / spain / export | sgt1921 | 3561260 | sgt1925 | 3561269 |
+| 1916 / austria / import | sgt1921 | 283548 | sgt1925 | 286548 |
+| 1916 / other / import | sgt1916 | 101467 | sgt1925 | 402665 |
+| 1916 / other / export | sgt1916 | 62741 | sgt1925 | 7244961 |
+| 1911 / greece / import | sgt1917 | 653244 | sgt1920 | 653241 |
+| 1911 / greece / import | sgt1918 | 653244 | sgt1920 | 653241 |
+| 1912 / tripoli / export | sgt1917 | 7257323 | sgt1921 | 7257326 |
+| 1912 / tripoli / export | sgt1918 | 7257323 | sgt1921 | 7257326 |
 | 1918 / egypt / import | sgt1919 | 7194990 | sgt1927 | 7194900 |
 | 1918 / egypt / import | sgt1920 | 7194990 | sgt1927 | 7194900 |
-| 1915 / brazil / import | sgt1918 | 131517 | sgt1924 | 1315172 |
-| 1916 / austria / import | sgt1921 | 283548 | sgt1925 | 286548 |
 | 1919 / belgium / export | sgt1919 | 7610373 | sgt1928 | 7010373 |
 | 1928 / france / import | sgt1931 | 1068263000 | sgt1932 | 1068363000 |
 | 1928 / belgium / import | sgt1928 | 28983090 | sgt1932 | 28983000 |
@@ -537,6 +563,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (74 printings): sgt1918 f116, sgt1918 f116, sgt1918 f117, sgt1918 f117, sgt1919 f129, sgt1919 f129, sgt1919 f130, sgt1919 f130, sgt1920 f137, sgt1920 f137, sgt1920 f138, sgt1920 f138, sgt1921 f144, sgt1921 f144, sgt1921 f145, sgt1921 f145, sgt1922 f290, sgt1922 f291, sgt1922 f292, sgt1922 f293, sgt1923 f780, sgt1923 f781, sgt1923 f782, sgt1923 f783, sgt1924 f1284, sgt1924 f1285, sgt1924 f1286, sgt1924 f1287, sgt1925 f352, sgt1925 f353, sgt1925 f354, sgt1925 f355, sgt1926 f862, sgt1926 f863, sgt1926 f864, sgt1926 f865, sgt1927 f324, sgt1927 f325, sgt1927 f326, sgt1927 f327, sgt1928 f852, sgt1928 f853, sgt1928 f854, sgt1928 f855, sgt1929 f330, sgt1929 f331, sgt1929 f332, sgt1929 f333, sgt1930 f866, sgt1930 f867, sgt1930 f868, sgt1930 f869, sgt1931 f263, sgt1931 f263, sgt1931 f264, sgt1931 f264, sgt1932 f167, sgt1932 f167, sgt1932 f168, sgt1932 f168, sgt1933 f101, sgt1933 f102, sgt1934 f99, sgt1934 f100, sgt1935 f193, sgt1935 f194, sgt1936 f150, sgt1936 f151, sgt1937 f63, sgt1937 f64, sgt1938 f64, sgt1938 f65, sgt1939 f127, sgt1939 f128.
+- Read cell by cell on the page images (82 printings): sgt1913 f123, sgt1914 f168, sgt1915 f114, sgt1916 f106, sgt1917 f109, sgt1917 f109, sgt1917 f110, sgt1917 f110, sgt1918 f116, sgt1918 f116, sgt1918 f117, sgt1918 f117, sgt1919 f129, sgt1919 f129, sgt1919 f130, sgt1919 f130, sgt1920 f137, sgt1920 f137, sgt1920 f138, sgt1920 f138, sgt1921 f144, sgt1921 f144, sgt1921 f145, sgt1921 f145, sgt1922 f290, sgt1922 f291, sgt1922 f292, sgt1922 f293, sgt1923 f780, sgt1923 f781, sgt1923 f782, sgt1923 f783, sgt1924 f1284, sgt1924 f1285, sgt1924 f1286, sgt1924 f1287, sgt1925 f352, sgt1925 f353, sgt1925 f354, sgt1925 f355, sgt1926 f862, sgt1926 f863, sgt1926 f864, sgt1926 f865, sgt1927 f324, sgt1927 f325, sgt1927 f326, sgt1927 f327, sgt1928 f852, sgt1928 f853, sgt1928 f854, sgt1928 f855, sgt1929 f330, sgt1929 f331, sgt1929 f332, sgt1929 f333, sgt1930 f866, sgt1930 f867, sgt1930 f868, sgt1930 f869, sgt1931 f263, sgt1931 f263, sgt1931 f264, sgt1931 f264, sgt1932 f167, sgt1932 f167, sgt1932 f168, sgt1932 f168, sgt1933 f101, sgt1933 f102, sgt1934 f99, sgt1934 f100, sgt1935 f193, sgt1935 f194, sgt1936 f150, sgt1936 f151, sgt1937 f63, sgt1937 f64, sgt1938 f64, sgt1938 f65, sgt1939 f127, sgt1939 f128.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

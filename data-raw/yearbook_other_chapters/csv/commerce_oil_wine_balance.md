@@ -2,13 +2,13 @@
 
 *Olive oil and wine: imports and exports by commercial campaign, available stocks and average consumption.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 302, f162, p. 303, f162, p. 304, f163, p. 305, f163; sgt1919 (`bc6p06x1hp2`): p. 346, f184, p. 347, f184, p. 348, f185, p. 349, f185; sgt1920 (`bc6p06xn9c2`): p. 374, f199, p. 375, f199, p. 376, f200, p. 377, f200; sgt1921 (`bc6p06x1hnq`): p. 388, f205, p. 389, f205, p. 390, f206, p. 391, f206; sgt1922 (`bpt6k9105649x`): p. 388, f412, p. 389, f413, p. 390, f414, p. 391, f415; sgt1923 (`bpt6k9105649x`): p. 400, f902, p. 401, f903, p. 402, f904, p. 403, f905; sgt1924 (`bpt6k9105649x`): p. 416, f1406, p. 417, f1407, p. 418, f1408, p. 419, f1409; sgt1925 (`bpt6k9105650k`): p. 450, f474, p. 451, f475, p. 452, f476, p. 453, f477; sgt1926 (`bpt6k9105650k`): p. 420, f984, p. 421, f985, p. 422, f986, p. 423, f987; sgt1927 (`bpt6k91056510`): p. 418, f446, p. 419, f447, p. 420, f448, p. 421, f449; sgt1931 (`bc6p06z32h3`): p. 434, f344, p. 435, f344, p. 436, f345, p. 437, f345; sgt1932 (`bc6p06xpg03`): p. 424, f226, p. 425, f226, p. 426, f227, p. 427, f227.
+Pages and views of the stored values: sgt1916 (`bc6p06xk9vb`): p. 306, f165, p. 307, f165, p. 308, f166, p. 309, f166; sgt1917 (`bc6p06xm9zn`): p. 318, f170, p. 319, f170, p. 320, f171, p. 321, f171; sgt1918 (`bc6p06xkhhr`): p. 302, f162, p. 303, f162, p. 304, f163, p. 305, f163; sgt1919 (`bc6p06x1hp2`): p. 346, f184, p. 347, f184, p. 348, f185, p. 349, f185; sgt1920 (`bc6p06xn9c2`): p. 374, f199, p. 375, f199, p. 376, f200, p. 377, f200; sgt1921 (`bc6p06x1hnq`): p. 388, f205, p. 389, f205, p. 390, f206, p. 391, f206; sgt1922 (`bpt6k9105649x`): p. 388, f412, p. 389, f413, p. 390, f414, p. 391, f415; sgt1923 (`bpt6k9105649x`): p. 400, f902, p. 401, f903, p. 402, f904, p. 403, f905; sgt1924 (`bpt6k9105649x`): p. 416, f1406, p. 417, f1407, p. 418, f1408, p. 419, f1409; sgt1925 (`bpt6k9105650k`): p. 450, f474, p. 451, f475, p. 452, f476, p. 453, f477; sgt1926 (`bpt6k9105650k`): p. 420, f984, p. 421, f985, p. 422, f986, p. 423, f987; sgt1927 (`bpt6k91056510`): p. 418, f446, p. 419, f447, p. 420, f448, p. 421, f449; sgt1928 (`bpt6k91056510`): p. 422, f974, p. 423, f975, p. 424, f976, p. 425, f977; sgt1929 (`bpt6k9105652d`): p. 424, f452, p. 425, f453, p. 426, f454, p. 427, f455; sgt1930 (`bpt6k9105652d`): p. 430, f988, p. 431, f989, p. 432, f990, p. 433, f991; sgt1931 (`bc6p06z32h3`): p. 434, f344, p. 435, f344, p. 436, f345, p. 437, f345; sgt1932 (`bc6p06xpg03`): p. 424, f226, p. 425, f226, p. 426, f227, p. 427, f227.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 336. Years: 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931.
+Rows: 388. Years: 1906, 1907, 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931.
 
 Units as printed (see `unit`); value_type: count (quantity).
 
@@ -45,13 +45,22 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 958; passed: 934; failed: 24.
+- Checks against printed totals and identities: 1360; passed: 1321; failed: 39.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1917 wine balance: printed average 1907-1908/1911-1912 = mean of the campaigns: cells give -149.8, printed -148 (difference 1.8)
+  - sgt1917 wine balance: printed average 1907-1908/1916-1917 = mean of the campaigns: cells give -131.1, printed -130 (difference 1.1)
+  - sgt1917 wine export: printed average 1907-1908/1911-1912 = mean of the campaigns: cells give 151, printed 149 (difference -2)
+  - sgt1917 wine export: printed average 1907-1908/1916-1917 = mean of the campaigns: cells give 132.1, printed 131 (difference -1.1)
+  - sgt1917 wine export: printed average 1912-1913/1916-1917 = mean of the campaigns: cells give 113.2, printed 112 (difference -1.2)
   - sgt1923 olive_oil balance: printed average 1913-1914/1917-1918 = mean of the campaigns: cells give -126.8, printed -128 (difference -1.2)
   - sgt1923 olive_oil import: printed average 1913-1914/1917-1918 = mean of the campaigns: cells give 2.4, printed 1 (difference -1.4)
   - sgt1923 olive_oil import: printed average 1913-1914/1922-1923 = mean of the campaigns: cells give 1.2, printed 0 (difference -1.2)
+  - sgt1928 wine balance: printed average 1918-1919/1927-1928 = mean of the campaigns: cells give -316.8, printed -371 (difference -54.2)
+  - sgt1928 wine balance: printed average 1923-1924/1927-1928 = mean of the campaigns: cells give -461.2, printed -402 (difference 59.2)
+  - sgt1928 wine export: printed average 1918-1919/1927-1928 = mean of the campaigns: cells give 317.1, printed 371 (difference 53.9)
+  - sgt1928 wine export: printed average 1923-1924/1927-1928 = mean of the campaigns: cells give 461.8, printed 402 (difference -59.8)
   - sgt1931 wine balance: printed average 1921-1922/1930-1931 = mean of the campaigns: cells give -433.1, printed -432 (difference 1.1)
   - sgt1920 olive_oil 1919: production + campaign = remaining: cells give 145, printed 135 (difference -10)
   - sgt1921 olive_oil 1919: production + campaign = remaining: cells give 145, printed 135 (difference -10)
@@ -69,18 +78,35 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1927 olive_oil 1919: production + campaign = remaining: cells give 145, printed 135 (difference -10)
   - sgt1927 olive_oil 1922: production + campaign = remaining: cells give 343, printed 43 (difference -300)
   - sgt1927 wine 1916: production + campaign = remaining: cells give 238, printed 288 (difference 50)
+  - sgt1928 olive_oil 1919: production + campaign = remaining: cells give 145, printed 135 (difference -10)
+  - sgt1930 wine 1929: b) campaign = a) balance 1929-1930: cells give -519, printed 519 (difference 1038)
+  - sgt1930 wine 1929: production + campaign = remaining: cells give 1598, printed 560 (difference -1038)
+  - sgt1917 wine: average consumption 1907-1916 = mean of the b) remaining column, in hectolitres: cells give 189600, printed 189000 (difference -600)
   - sgt1921 wine: average consumption 1911-1920 = mean of the b) remaining column, in hectolitres: cells give 240500, printed 235000 (difference -5500)
   - sgt1922 wine: average consumption 1912-1921 = mean of the b) remaining column, in hectolitres: cells give 226000, printed 218800 (difference -7200)
+  - sgt1929 olive_oil: average consumption 1919-1928 = mean of the b) remaining column, in kilograms: cells give 15760000, printed 15600000 (difference -160000)
+  - sgt1930 wine: average consumption 1920-1929 = mean of the b) remaining column, in hectolitres: cells give 350100, printed 420100 (difference 70000)
   - sgt1931 olive_oil: average consumption 1921-1930 = mean of the b) remaining column, in kilograms: cells give 13890000, printed 15860000 (difference 1970000)
   - sgt1932 wine: average consumption 1922-1931 = mean of the b) remaining column, in hectolitres: cells give 376500, printed 576500 (difference 200000)
 
-- Overlapping printings: 1151 cell comparisons with other editions printing the same cell; 3 differences.
+- Overlapping printings: 1727 cell comparisons with other editions printing the same cell; 14 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
+| oil_wine_stocks / wine / 1916 / remaining | sgt1917 | 238 | sgt1927 | 288 |
 | oil_wine_stocks / wine / 1916 / remaining | sgt1918 | 238 | sgt1927 | 288 |
 | oil_wine_stocks / wine / 1916 / remaining | sgt1919 | 238 | sgt1927 | 288 |
 | oil_wine_stocks / wine / 1916 / remaining | sgt1920 | 238 | sgt1927 | 288 |
+| oil_wine_stocks / olive_oil / 1919 / remaining | sgt1920 | 135 | sgt1929 | 145 |
+| oil_wine_stocks / olive_oil / 1919 / remaining | sgt1921 | 135 | sgt1929 | 145 |
+| oil_wine_stocks / olive_oil / 1919 / remaining | sgt1922 | 135 | sgt1929 | 145 |
+| oil_wine_stocks / olive_oil / 1919 / remaining | sgt1923 | 135 | sgt1929 | 145 |
+| oil_wine_stocks / olive_oil / 1919 / remaining | sgt1924 | 135 | sgt1929 | 145 |
+| oil_wine_stocks / olive_oil / 1919 / remaining | sgt1925 | 135 | sgt1929 | 145 |
+| oil_wine_stocks / olive_oil / 1919 / remaining | sgt1926 | 135 | sgt1929 | 145 |
+| oil_wine_stocks / olive_oil / 1919 / remaining | sgt1927 | 135 | sgt1929 | 145 |
+| oil_wine_stocks / olive_oil / 1919 / remaining | sgt1928 | 135 | sgt1929 | 145 |
+| oil_wine_stocks / wine / 1929 / campaign | sgt1930 | 519 | sgt1932 | -519 |
 
 - Flagged cells: row_realigned: 15.
 
@@ -90,18 +116,18 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1927 p.420 1916 1916 / wine / production / thousand_hectolitres = 450 (row_realigned)
   - sgt1927 p.420 1916 1916 / wine / campaign / thousand_hectolitres = -212 (row_realigned)
   - sgt1927 p.420 1916 1916 / wine / remaining / thousand_hectolitres = 288 (row_realigned)
-  - sgt1927 p.420 1917 1917 / wine / production / thousand_hectolitres = 432 (row_realigned)
-  - sgt1927 p.420 1917 1917 / wine / campaign / thousand_hectolitres = -188 (row_realigned)
-  - sgt1927 p.420 1917 1917 / wine / remaining / thousand_hectolitres = 244 (row_realigned)
-  - sgt1927 p.420 1918 1918 / wine / production / thousand_hectolitres = 608 (row_realigned)
-  - sgt1927 p.420 1918 1918 / wine / campaign / thousand_hectolitres = -206 (row_realigned)
-  - sgt1927 p.420 1918 1918 / wine / remaining / thousand_hectolitres = 402 (row_realigned)
+  - sgt1928 p.424 1917 1917 / wine / production / thousand_hectolitres = 432 (row_realigned)
+  - sgt1928 p.424 1917 1917 / wine / campaign / thousand_hectolitres = -188 (row_realigned)
+  - sgt1928 p.424 1917 1917 / wine / remaining / thousand_hectolitres = 244 (row_realigned)
+  - sgt1929 p.426 1918 1918 / wine / production / thousand_hectolitres = 608 (row_realigned)
+  - sgt1929 p.426 1918 1918 / wine / campaign / thousand_hectolitres = -206 (row_realigned)
+  - sgt1929 p.426 1918 1918 / wine / remaining / thousand_hectolitres = 402 (row_realigned)
   - sgt1925 p.452 1919 1919 / wine / production / thousand_hectolitres = 444 (row_realigned)
   - sgt1925 p.452 1919 1919 / wine / campaign / thousand_hectolitres = -152 (row_realigned)
   - sgt1925 p.452 1919 1919 / wine / remaining / thousand_hectolitres = 292 (row_realigned)
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (120 printings): sgt1918 f162, sgt1918 f162, sgt1918 f162, sgt1918 f162, sgt1918 f162, sgt1918 f163, sgt1918 f163, sgt1918 f163, sgt1918 f163, sgt1918 f163, sgt1919 f184, sgt1919 f184, sgt1919 f184, sgt1919 f184, sgt1919 f184, sgt1919 f185, sgt1919 f185, sgt1919 f185, sgt1919 f185, sgt1919 f185, sgt1920 f199, sgt1920 f199, sgt1920 f199, sgt1920 f199, sgt1920 f199, sgt1920 f200, sgt1920 f200, sgt1920 f200, sgt1920 f200, sgt1920 f200, sgt1921 f205, sgt1921 f205, sgt1921 f205, sgt1921 f205, sgt1921 f205, sgt1921 f206, sgt1921 f206, sgt1921 f206, sgt1921 f206, sgt1921 f206, sgt1922 f412, sgt1922 f413, sgt1922 f412, sgt1922 f413, sgt1922 f413, sgt1922 f414, sgt1922 f415, sgt1922 f414, sgt1922 f415, sgt1922 f415, sgt1923 f902, sgt1923 f903, sgt1923 f902, sgt1923 f903, sgt1923 f903, sgt1923 f904, sgt1923 f905, sgt1923 f904, sgt1923 f905, sgt1923 f905, sgt1924 f1406, sgt1924 f1407, sgt1924 f1406, sgt1924 f1407, sgt1924 f1407, sgt1924 f1408, sgt1924 f1409, sgt1924 f1408, sgt1924 f1409, sgt1924 f1409, sgt1925 f474, sgt1925 f475, sgt1925 f474, sgt1925 f475, sgt1925 f475, sgt1925 f476, sgt1925 f477, sgt1925 f476, sgt1925 f477, sgt1925 f477, sgt1926 f984, sgt1926 f985, sgt1926 f984, sgt1926 f985, sgt1926 f985, sgt1926 f986, sgt1926 f987, sgt1926 f986, sgt1926 f987, sgt1926 f987, sgt1927 f446, sgt1927 f447, sgt1927 f446, sgt1927 f447, sgt1927 f447, sgt1927 f448, sgt1927 f449, sgt1927 f448, sgt1927 f449, sgt1927 f449, sgt1931 f344, sgt1931 f344, sgt1931 f344, sgt1931 f344, sgt1931 f344, sgt1931 f345, sgt1931 f345, sgt1931 f345, sgt1931 f345, sgt1931 f345, sgt1932 f226, sgt1932 f226, sgt1932 f226, sgt1932 f226, sgt1932 f226, sgt1932 f227, sgt1932 f227, sgt1932 f227, sgt1932 f227, sgt1932 f227.
+- Read cell by cell on the page images (174 printings): sgt1916 f165, sgt1916 f165, sgt1916 f165, sgt1916 f165, sgt1916 f165, sgt1916 f165, sgt1916 f165, sgt1916 f166, sgt1916 f166, sgt1916 f166, sgt1916 f166, sgt1916 f166, sgt1916 f166, sgt1916 f166, sgt1917 f170, sgt1917 f170, sgt1917 f170, sgt1917 f170, sgt1917 f170, sgt1917 f171, sgt1917 f171, sgt1917 f171, sgt1917 f171, sgt1917 f171, sgt1918 f162, sgt1918 f162, sgt1918 f162, sgt1918 f162, sgt1918 f162, sgt1918 f163, sgt1918 f163, sgt1918 f163, sgt1918 f163, sgt1918 f163, sgt1919 f184, sgt1919 f184, sgt1919 f184, sgt1919 f184, sgt1919 f184, sgt1919 f185, sgt1919 f185, sgt1919 f185, sgt1919 f185, sgt1919 f185, sgt1920 f199, sgt1920 f199, sgt1920 f199, sgt1920 f199, sgt1920 f199, sgt1920 f200, sgt1920 f200, sgt1920 f200, sgt1920 f200, sgt1920 f200, sgt1921 f205, sgt1921 f205, sgt1921 f205, sgt1921 f205, sgt1921 f205, sgt1921 f206, sgt1921 f206, sgt1921 f206, sgt1921 f206, sgt1921 f206, sgt1922 f412, sgt1922 f413, sgt1922 f412, sgt1922 f413, sgt1922 f413, sgt1922 f414, sgt1922 f415, sgt1922 f414, sgt1922 f415, sgt1922 f415, sgt1923 f902, sgt1923 f903, sgt1923 f902, sgt1923 f903, sgt1923 f903, sgt1923 f904, sgt1923 f905, sgt1923 f904, sgt1923 f905, sgt1923 f905, sgt1924 f1406, sgt1924 f1407, sgt1924 f1406, sgt1924 f1407, sgt1924 f1407, sgt1924 f1408, sgt1924 f1409, sgt1924 f1408, sgt1924 f1409, sgt1924 f1409, sgt1925 f474, sgt1925 f475, sgt1925 f474, sgt1925 f475, sgt1925 f475, sgt1925 f476, sgt1925 f477, sgt1925 f476, sgt1925 f477, sgt1925 f477, sgt1926 f984, sgt1926 f985, sgt1926 f984, sgt1926 f985, sgt1926 f985, sgt1926 f986, sgt1926 f987, sgt1926 f986, sgt1926 f987, sgt1926 f987, sgt1927 f446, sgt1927 f447, sgt1927 f446, sgt1927 f447, sgt1927 f447, sgt1927 f448, sgt1927 f449, sgt1927 f448, sgt1927 f449, sgt1927 f449, sgt1928 f974, sgt1928 f975, sgt1928 f974, sgt1928 f975, sgt1928 f975, sgt1928 f976, sgt1928 f977, sgt1928 f976, sgt1928 f977, sgt1928 f977, sgt1929 f452, sgt1929 f453, sgt1929 f452, sgt1929 f453, sgt1929 f453, sgt1929 f454, sgt1929 f455, sgt1929 f454, sgt1929 f455, sgt1929 f455, sgt1930 f988, sgt1930 f989, sgt1930 f988, sgt1930 f989, sgt1930 f989, sgt1930 f990, sgt1930 f991, sgt1930 f990, sgt1930 f991, sgt1930 f991, sgt1931 f344, sgt1931 f344, sgt1931 f344, sgt1931 f344, sgt1931 f344, sgt1931 f345, sgt1931 f345, sgt1931 f345, sgt1931 f345, sgt1931 f345, sgt1932 f226, sgt1932 f226, sgt1932 f226, sgt1932 f226, sgt1932 f226, sgt1932 f227, sgt1932 f227, sgt1932 f227, sgt1932 f227, sgt1932 f227.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

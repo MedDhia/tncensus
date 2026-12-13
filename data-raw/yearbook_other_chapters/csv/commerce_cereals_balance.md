@@ -2,13 +2,13 @@
 
 *Cereals: imports and exports by commercial campaign.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1914, sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 298, f160; sgt1919 (`bc6p06x1hp2`): p. 342, f182; sgt1920 (`bc6p06xn9c2`): p. 370, f197; sgt1921 (`bc6p06x1hnq`): p. 384, f203; sgt1922 (`bpt6k9105649x`): p. 384, f408; sgt1923 (`bpt6k9105649x`): p. 396, f898; sgt1924 (`bpt6k9105649x`): p. 412, f1402; sgt1925 (`bpt6k9105650k`): p. 446, f470; sgt1926 (`bpt6k9105650k`): p. 416, f980; sgt1927 (`bpt6k91056510`): p. 414, f442; sgt1931 (`bc6p06z32h3`): p. 430, f341; sgt1932 (`bc6p06xpg03`): p. 420, f224, p. 421, f224.
+Pages and views of the stored values: sgt1914 (`bc6p06z32vj`): p. 230, f187; sgt1915 (`bc6p06xjjwk`): p. 290, f156, p. 291, f156; sgt1916 (`bc6p06xk9vb`): p. 302, f163; sgt1917 (`bc6p06xm9zn`): p. 314, f168; sgt1918 (`bc6p06xkhhr`): p. 298, f160; sgt1919 (`bc6p06x1hp2`): p. 342, f182; sgt1920 (`bc6p06xn9c2`): p. 370, f197; sgt1921 (`bc6p06x1hnq`): p. 384, f203; sgt1922 (`bpt6k9105649x`): p. 384, f408; sgt1923 (`bpt6k9105649x`): p. 396, f898; sgt1924 (`bpt6k9105649x`): p. 412, f1402; sgt1925 (`bpt6k9105650k`): p. 446, f470; sgt1926 (`bpt6k9105650k`): p. 416, f980; sgt1927 (`bpt6k91056510`): p. 414, f442; sgt1928 (`bpt6k91056510`): p. 418, f970; sgt1929 (`bpt6k9105652d`): p. 420, f448; sgt1930 (`bpt6k9105652d`): p. 426, f984; sgt1931 (`bc6p06z32h3`): p. 430, f341; sgt1932 (`bc6p06xpg03`): p. 420, f224, p. 421, f224.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 504. Years: 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932.
+Rows: 684. Years: 1905, 1906, 1907, 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932.
 
 Unit: metric quintals, as printed. value_type: count (quantity).
 
@@ -45,10 +45,13 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 1539; passed: 1382; failed: 157.
+- Checks against printed totals and identities: 2321; passed: 2072; failed: 249.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1916 1915-1916 semolina_pasta: balance = import - export: cells give 2100, printed 2099 (difference -1)
+  - sgt1917 1916-1917 maize: balance = import - export: cells give -16720, printed 16720 (difference 33440)
+  - sgt1917 1915-1916 semolina_pasta: balance = import - export: cells give 2100, printed 2099 (difference -1)
   - sgt1918 1916-1917 maize: balance = import - export: cells give -16720, printed 16720 (difference 33440)
   - sgt1918 1915-1916 semolina_pasta: balance = import - export: cells give 2100, printed 2099 (difference -1)
   - sgt1919 1916-1917 maize: balance = import - export: cells give -16720, printed 16720 (difference 33440)
@@ -100,12 +103,57 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1927 1926-1927 semolina_pasta: balance = import - export: cells give -122, printed 878 (difference 1000)
   - sgt1927 1919-1920 wheat: balance = import - export: cells give -310374, printed -311374 (difference -1000)
   - sgt1927 1920-1921 wheat: balance = import - export: cells give 498096, printed 497996 (difference -100)
+  - sgt1928 1920-1921 flour: balance = import - export: cells give 855, printed 850 (difference -5)
+  - sgt1928 1920-1921 maize: balance = import - export: cells give 472985, printed 463985 (difference -9000)
+  - sgt1928 1925-1926 semolina_groats: balance = import - export: cells give -18902, printed -18722 (difference 180)
+  - sgt1928 1926-1927 semolina_pasta: balance = import - export: cells give -122, printed 878 (difference 1000)
+  - sgt1928 1919-1920 wheat: balance = import - export: cells give -310374, printed -311374 (difference -1000)
+  - sgt1928 1920-1921 wheat: balance = import - export: cells give 498096, printed 497996 (difference -100)
+  - sgt1929 1920-1921 flour: balance = import - export: cells give 855, printed 850 (difference -5)
+  - sgt1929 1920-1921 maize: balance = import - export: cells give 472985, printed 463985 (difference -9000)
+  - sgt1929 1925-1926 semolina_groats: balance = import - export: cells give -18902, printed -18722 (difference 180)
+  - sgt1929 1926-1927 semolina_pasta: balance = import - export: cells give -122, printed -878 (difference -756)
+  - sgt1929 1919-1920 wheat: balance = import - export: cells give -310374, printed -311374 (difference -1000)
+  - sgt1929 1920-1921 wheat: balance = import - export: cells give 498096, printed 497996 (difference -100)
+  - sgt1930 1920-1921 flour: balance = import - export: cells give 855, printed 850 (difference -5)
+  - sgt1930 1920-1921 maize: balance = import - export: cells give 472985, printed 463985 (difference -9000)
+  - sgt1930 1925-1926 semolina_groats: balance = import - export: cells give -18902, printed -18722 (difference 180)
+  - sgt1930 1929-1930 semolina_groats: balance = import - export: cells give -9651, printed -9654 (difference -3)
+  - sgt1930 1926-1927 semolina_pasta: balance = import - export: cells give -122, printed -878 (difference -756)
+  - sgt1930 1920-1921 wheat: balance = import - export: cells give 498096, printed 497996 (difference -100)
   - sgt1931 1925-1926 semolina_groats: balance = import - export: cells give -18902, printed -18722 (difference 180)
   - sgt1931 1926-1927 semolina_pasta: balance = import - export: cells give -122, printed -878 (difference -756)
   - sgt1932 1931-1932 flour: balance = import - export: cells give -40322, printed -39322 (difference 1000)
   - sgt1932 1925-1926 semolina_groats: balance = import - export: cells give -18902, printed -18722 (difference 180)
   - sgt1932 1929-1930 semolina_groats: balance = import - export: cells give -9651, printed -9654 (difference -3)
   - sgt1932 1926-1927 semolina_pasta: balance = import - export: cells give -122, printed -878 (difference -756)
+  - sgt1914 barley export: printed average 1904-1905/1908-1909 = mean of the years: cells give 508402, printed 598394 (difference 89992)
+  - sgt1914 barley export: printed average 1904-1905/1913-1914 = mean of the years: cells give 586824, printed 586820 (difference -4)
+  - sgt1914 barley import: printed average 1904-1905/1908-1909 = mean of the years: cells give 91966, printed 93760 (difference 1794)
+  - sgt1914 barley import: printed average 1904-1905/1913-1914 = mean of the years: cells give 81704, printed 82601 (difference 897)
+  - sgt1914 barley_flour import: printed average 1904-1905/1913-1914 = mean of the years: cells give 15, printed 19 (difference 4)
+  - sgt1914 barley_flour import: printed average 1909-1910/1913-1914 = mean of the years: cells give 18, printed 30 (difference 12)
+  - sgt1914 maize_flour import: printed average 1904-1905/1913-1914 = mean of the years: cells give 77, printed 87 (difference 10)
+  - sgt1914 maize_flour import: printed average 1909-1910/1913-1914 = mean of the years: cells give 54, printed 95 (difference 41)
+  - sgt1914 oats export: printed average 1904-1905/1908-1909 = mean of the years: cells give 318624, printed 318804 (difference 180)
+  - sgt1914 oats export: printed average 1904-1905/1913-1914 = mean of the years: cells give 367998, printed 368088 (difference 90)
+  - sgt1914 oats_flour import: printed average 1904-1905/1913-1914 = mean of the years: cells give 11, printed 15 (difference 4)
+  - sgt1914 oats_flour import: printed average 1909-1910/1913-1914 = mean of the years: cells give 13, printed 22 (difference 9)
+  - sgt1914 rye_flour import: printed average 1909-1910/1913-1914 = mean of the years: cells give 6, printed 10 (difference 4)
+  - sgt1915 barley export: printed average 1905-1906/1914-1915 = mean of the years: cells give 515281, printed 15281 (difference -500000)
+  - sgt1915 oats import: printed average 1905-1906/1914-1915 = mean of the years: cells give 625, printed 7 (difference -618)
+  - sgt1916 maize balance: printed average 1906-1907/1910-1911 = mean of the years: cells give 73192, printed 71192 (difference -2000)
+  - sgt1916 maize balance: printed average 1906-1907/1915-1916 = mean of the years: cells give 156692, printed 155692 (difference -1000)
+  - sgt1916 maize export: printed average 1906-1907/1915-1916 = mean of the years: cells give 4527, printed 4496 (difference -31)
+  - sgt1916 maize export: printed average 1911-1912/1915-1916 = mean of the years: cells give 5518, printed 5458 (difference -60)
+  - sgt1916 maize import: printed average 1906-1907/1910-1911 = mean of the years: cells give 76728, printed 74727 (difference -2001)
+  - sgt1916 maize import: printed average 1906-1907/1915-1916 = mean of the years: cells give 161218, printed 160188 (difference -1030)
+  - sgt1916 maize import: printed average 1911-1912/1915-1916 = mean of the years: cells give 245709, printed 245649 (difference -60)
+  - sgt1916 semolina_pasta export: printed average 1906-1907/1915-1916 = mean of the years: cells give 381, printed 3882 (difference 3501)
+  - sgt1917 maize balance: printed average 1907-1908/1916-1917 = mean of the years: cells give 157217, printed 153872 (difference -3345)
+  - sgt1917 maize balance: printed average 1912-1913/1916-1917 = mean of the years: cells give 244947, printed 238259 (difference -6688)
+  - sgt1917 wheat export: printed average 1907-1908/1911-1912 = mean of the years: cells give 256504, printed 256840 (difference 336)
+  - sgt1917 wheat export: printed average 1912-1913/1916-1917 = mean of the years: cells give 92697, printed 98696 (difference 5999)
   - sgt1918 maize balance: printed average 1908-1909/1917-1918 = mean of the years: cells give 156849, printed 121505 (difference -35344)
   - sgt1918 maize balance: printed average 1913-1914/1917-1918 = mean of the years: cells give 93087, printed 22399 (difference -70688)
   - sgt1918 maize export: printed average 1908-1909/1912-1913 = mean of the years: cells give 5429, printed 5368 (difference -61)
@@ -185,6 +233,50 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1927 semolina_pasta balance: printed average 1922-1923/1926-1927 = mean of the years: cells give 715, printed 515 (difference -200)
   - sgt1927 wheat balance: printed average 1917-1918/1921-1922 = mean of the years: cells give -204298, printed -204078 (difference 220)
   - sgt1927 wheat balance: printed average 1917-1918/1926-1927 = mean of the years: cells give -235165, printed -235055 (difference 110)
+  - sgt1928 maize balance: printed average 1918-1919/1922-1923 = mean of the years: cells give 132377, printed 134197 (difference 1820)
+  - sgt1928 maize balance: printed average 1918-1919/1927-1928 = mean of the years: cells give 128285, printed 129195 (difference 910)
+  - sgt1928 maize import: printed average 1918-1919/1922-1923 = mean of the years: cells give 138826, printed 138846 (difference 20)
+  - sgt1928 maize import: printed average 1918-1919/1927-1928 = mean of the years: cells give 134878, printed 134888 (difference 10)
+  - sgt1928 semolina_groats balance: printed average 1918-1919/1927-1928 = mean of the years: cells give 17521, printed 17503 (difference -18)
+  - sgt1928 semolina_groats balance: printed average 1923-1924/1927-1928 = mean of the years: cells give 39675, printed 39639 (difference -36)
+  - sgt1928 semolina_pasta balance: printed average 1918-1919/1927-1928 = mean of the years: cells give -1769, printed -1869 (difference -100)
+  - sgt1928 semolina_pasta balance: printed average 1923-1924/1927-1928 = mean of the years: cells give 1200, printed 999 (difference -201)
+  - sgt1928 wheat balance: printed average 1918-1919/1922-1923 = mean of the years: cells give -92621, printed -92419 (difference 202)
+  - sgt1928 wheat balance: printed average 1918-1919/1927-1928 = mean of the years: cells give -216791, printed -216682 (difference 109)
+  - sgt1928 wheat balance: printed average 1923-1924/1927-1928 = mean of the years: cells give -340961, printed -340963 (difference -2)
+  - sgt1928 wheat import: printed average 1923-1924/1927-1928 = mean of the years: cells give 187658, printed 187656 (difference -2)
+  - sgt1929 barley import: printed average 1919-1920/1928-1929 = mean of the years: cells give 99662, printed 99062 (difference -600)
+  - sgt1929 maize balance: printed average 1919-1920/1923-1924 = mean of the years: cells give 129538, printed 131338 (difference 1800)
+  - sgt1929 maize balance: printed average 1919-1920/1928-1929 = mean of the years: cells give 128118, printed 128918 (difference 800)
+  - sgt1929 oats balance: printed average 1919-1920/1928-1929 = mean of the years: cells give -197555, printed -196555 (difference 1000)
+  - sgt1929 semolina_groats balance: printed average 1919-1920/1928-1929 = mean of the years: cells give 20131, printed 20113 (difference -18)
+  - sgt1929 semolina_groats balance: printed average 1924-1925/1928-1929 = mean of the years: cells give -6944, printed 6980 (difference 13924)
+  - sgt1929 semolina_pasta balance: printed average 1919-1920/1928-1929 = mean of the years: cells give -1673, printed -1597 (difference 76)
+  - sgt1929 semolina_pasta balance: printed average 1924-1925/1928-1929 = mean of the years: cells give 769, printed 920 (difference 151)
+  - sgt1929 wheat balance: printed average 1919-1920/1923-1924 = mean of the years: cells give -114806, printed -114586 (difference 220)
+  - sgt1929 wheat balance: printed average 1919-1920/1928-1929 = mean of the years: cells give -271421, printed -271311 (difference 110)
+  - sgt1930 barley balance: printed average 1920-1921/1924-1925 = mean of the years: cells give -433679, printed 0 (difference 433679)
+  - sgt1930 barley balance: printed average 1920-1921/1929-1930 = mean of the years: cells give -645355, printed 0 (difference 645355)
+  - sgt1930 barley balance: printed average 1925-1926/1929-1930 = mean of the years: cells give -857032, printed 0 (difference 857032)
+  - sgt1930 barley export: printed average 1920-1921/1929-1930 = mean of the years: cells give 746628, printed 746634 (difference 6)
+  - sgt1930 barley export: printed average 1925-1926/1929-1930 = mean of the years: cells give 953578, printed 953590 (difference 12)
+  - sgt1930 maize balance: printed average 1920-1921/1924-1925 = mean of the years: cells give 169266, printed 171066 (difference 1800)
+  - sgt1930 maize balance: printed average 1920-1921/1929-1930 = mean of the years: cells give 129273, printed 130173 (difference 900)
+  - sgt1930 oats balance: printed average 1920-1921/1929-1930 = mean of the years: cells give -203698, printed -203597 (difference 101)
+  - sgt1930 oats balance: printed average 1925-1926/1929-1930 = mean of the years: cells give -214478, printed -214278 (difference 200)
+  - sgt1930 oats import: printed average 1920-1921/1929-1930 = mean of the years: cells give 8201, printed 8301 (difference 100)
+  - sgt1930 oats import: printed average 1925-1926/1929-1930 = mean of the years: cells give 9522, printed 9722 (difference 200)
+  - sgt1930 semolina_groats balance: printed average 1920-1921/1929-1930 = mean of the years: cells give 21117, printed 51099 (difference 29982)
+  - sgt1930 semolina_groats balance: printed average 1925-1926/1929-1930 = mean of the years: cells give -9339, printed -9375 (difference -36)
+  - sgt1930 semolina_groats import: printed average 1920-1921/1929-1930 = mean of the years: cells give 31584, printed 61584 (difference 30000)
+  - sgt1930 semolina_pasta balance: printed average 1920-1921/1924-1925 = mean of the years: cells give 755, printed 764 (difference 9)
+  - sgt1930 semolina_pasta balance: printed average 1920-1921/1929-1930 = mean of the years: cells give 912, printed 987 (difference 75)
+  - sgt1930 semolina_pasta balance: printed average 1925-1926/1929-1930 = mean of the years: cells give 1070, printed 1201 (difference 131)
+  - sgt1930 semolina_pasta export: printed average 1920-1921/1924-1925 = mean of the years: cells give 1460, printed 1450 (difference -10)
+  - sgt1930 semolina_pasta import: printed average 1925-1926/1929-1930 = mean of the years: cells give 2239, printed 2219 (difference -20)
+  - sgt1930 wheat balance: printed average 1920-1921/1924-1925 = mean of the years: cells give -45460, printed -45440 (difference 20)
+  - sgt1930 wheat balance: printed average 1920-1921/1929-1930 = mean of the years: cells give -393096, printed -393085 (difference 11)
+  - sgt1930 wheat import: printed average 1925-1926/1929-1930 = mean of the years: cells give 162288, printed 162283 (difference -5)
   - sgt1931 barley balance: printed average 1921-1922/1930-1931 = mean of the years: cells give -643674, printed -644674 (difference -1000)
   - sgt1931 barley export: printed average 1921-1922/1930-1931 = mean of the years: cells give 757784, printed 758784 (difference 1000)
   - sgt1931 flour balance: printed average 1921-1922/1925-1926 = mean of the years: cells give 95125, printed 95025 (difference -100)
@@ -207,35 +299,148 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1932 semolina_pasta export: printed average 1922-1923/1926-1927 = mean of the years: cells give 796, printed 835 (difference 39)
   - sgt1932 semolina_pasta export: printed average 1922-1923/1931-1932 = mean of the years: cells give 929, printed 949 (difference 20)
 
-- Overlapping printings: 1991 cell comparisons with other editions printing the same cell; 13 differences.
+- Overlapping printings: 3251 cell comparisons with other editions printing the same cell; 126 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
+| 1910-1911 / wheat / import | sgt1914 | 150865 | sgt1920 | 159576 |
+| 1910-1911 / wheat / import | sgt1915 | 150865 | sgt1920 | 159576 |
+| 1911-1912 / wheat / import | sgt1914 | 33580 | sgt1921 | 6344 |
+| 1911-1912 / wheat / import | sgt1915 | 33580 | sgt1921 | 6344 |
+| 1912-1913 / wheat / import | sgt1914 | 468839 | sgt1922 | 889184 |
+| 1912-1913 / wheat / import | sgt1915 | 468839 | sgt1922 | 889184 |
+| 1913-1914 / wheat / import | sgt1914 | 323534 | sgt1923 | 227567 |
+| 1913-1914 / wheat / import | sgt1915 | 323534 | sgt1923 | 227567 |
+| 1910-1911 / wheat / export | sgt1914 | 141267 | sgt1920 | 66272 |
+| 1910-1911 / wheat / export | sgt1915 | 141267 | sgt1920 | 66272 |
+| 1911-1912 / wheat / export | sgt1914 | 651196 | sgt1921 | 770300 |
+| 1911-1912 / wheat / export | sgt1915 | 651196 | sgt1921 | 770300 |
+| 1912-1913 / wheat / export | sgt1914 | 72948 | sgt1922 | 50020 |
+| 1912-1913 / wheat / export | sgt1915 | 72943 | sgt1922 | 50020 |
+| 1913-1914 / wheat / export | sgt1914 | 81788 | sgt1923 | 142564 |
+| 1913-1914 / wheat / export | sgt1915 | 81788 | sgt1923 | 142564 |
+| 1910-1911 / flour / import | sgt1914 | 167048 | sgt1920 | 175722 |
+| 1910-1911 / flour / import | sgt1915 | 167048 | sgt1920 | 175722 |
+| 1911-1912 / flour / import | sgt1914 | 213886 | sgt1921 | 192585 |
+| 1911-1912 / flour / import | sgt1915 | 213886 | sgt1921 | 192585 |
+| 1912-1913 / flour / import | sgt1914 | 217492 | sgt1922 | 596204 |
+| 1912-1913 / flour / import | sgt1915 | 217492 | sgt1922 | 596204 |
+| 1913-1914 / flour / import | sgt1914 | 170746 | sgt1923 | 157968 |
+| 1913-1914 / flour / import | sgt1915 | 170746 | sgt1923 | 157968 |
+| 1910-1911 / flour / export | sgt1914 | 11707 | sgt1920 | 11546 |
+| 1910-1911 / flour / export | sgt1915 | 11707 | sgt1920 | 11546 |
+| 1911-1912 / flour / export | sgt1914 | 18776 | sgt1921 | 19801 |
+| 1911-1912 / flour / export | sgt1915 | 18776 | sgt1921 | 19801 |
+| 1912-1913 / flour / export | sgt1914 | 39482 | sgt1922 | 33024 |
+| 1912-1913 / flour / export | sgt1915 | 39482 | sgt1922 | 33024 |
+| 1913-1914 / flour / export | sgt1914 | 30111 | sgt1923 | 33429 |
+| 1913-1914 / flour / export | sgt1915 | 30111 | sgt1923 | 33429 |
+| 1907-1908 / barley / import | sgt1914 | 17545 | sgt1917 | 17515 |
+| 1910-1911 / barley / import | sgt1914 | 95421 | sgt1920 | 106204 |
+| 1910-1911 / barley / import | sgt1915 | 95421 | sgt1920 | 106204 |
+| 1911-1912 / barley / import | sgt1914 | 10929 | sgt1921 | 8478 |
+| 1911-1912 / barley / import | sgt1915 | 10929 | sgt1921 | 8478 |
+| 1912-1913 / barley / import | sgt1914 | 152243 | sgt1922 | 162189 |
+| 1912-1913 / barley / import | sgt1915 | 152243 | sgt1922 | 162189 |
+| 1913-1914 / barley / import | sgt1914 | 84601 | sgt1923 | 34240 |
+| 1913-1914 / barley / import | sgt1915 | 84601 | sgt1923 | 34240 |
+| 1907-1908 / barley / export | sgt1914 | 781340 | sgt1917 | 781300 |
+| 1910-1911 / barley / export | sgt1914 | 239825 | sgt1920 | 137890 |
+| 1910-1911 / barley / export | sgt1915 | 239825 | sgt1920 | 137890 |
+| 1911-1912 / barley / export | sgt1914 | 1396847 | sgt1921 | 1644533 |
+| 1911-1912 / barley / export | sgt1915 | 1396847 | sgt1921 | 1644533 |
+| 1912-1913 / barley / export | sgt1914 | 201085 | sgt1922 | 81833 |
+| 1912-1913 / barley / export | sgt1915 | 201085 | sgt1922 | 81833 |
+| 1913-1914 / barley / export | sgt1914 | 682078 | sgt1923 | 832892 |
+| 1913-1914 / barley / export | sgt1915 | 682078 | sgt1923 | 832892 |
+| 1910-1911 / oats / import | sgt1914 | 76 | sgt1920 | 88 |
+| 1910-1911 / oats / import | sgt1915 | 76 | sgt1920 | 88 |
+| 1911-1912 / oats / import | sgt1914 | 337 | sgt1921 | 313 |
+| 1911-1912 / oats / import | sgt1915 | 337 | sgt1921 | 313 |
+| 1912-1913 / oats / import | sgt1914 | 581 | sgt1922 | 79 |
+| 1912-1913 / oats / import | sgt1915 | 581 | sgt1922 | 79 |
+| 1913-1914 / oats / import | sgt1914 | 182 | sgt1923 | 174 |
+| 1913-1914 / oats / import | sgt1915 | 182 | sgt1923 | 174 |
+| 1910-1911 / oats / export | sgt1914 | 456904 | sgt1920 | 408543 |
+| 1910-1911 / oats / export | sgt1915 | 456904 | sgt1920 | 408543 |
+| 1911-1912 / oats / export | sgt1914 | 604996 | sgt1921 | 649925 |
+| 1911-1912 / oats / export | sgt1915 | 604996 | sgt1921 | 649925 |
+| 1912-1913 / oats / export | sgt1914 | 339813 | sgt1922 | 305072 |
+| 1912-1913 / oats / export | sgt1915 | 339813 | sgt1922 | 305072 |
+| 1913-1914 / oats / export | sgt1914 | 324771 | sgt1923 | 460502 |
+| 1913-1914 / oats / export | sgt1915 | 324771 | sgt1923 | 460502 |
+| 1906-1907 / maize / import | sgt1914 | 8642 | sgt1916 | 11539 |
+| 1906-1907 / maize / import | sgt1915 | 8642 | sgt1916 | 11539 |
+| 1907-1908 / maize / import | sgt1914 | 456 | sgt1917 | 4456 |
+| 1907-1908 / maize / import | sgt1915 | 456 | sgt1917 | 4456 |
+| 1908-1909 / maize / import | sgt1914 | 177793 | sgt1918 | 178900 |
+| 1908-1909 / maize / import | sgt1915 | 177793 | sgt1918 | 178900 |
+| 1909-1910 / maize / import | sgt1914 | 1011 | sgt1919 | 8931 |
+| 1909-1910 / maize / import | sgt1915 | 1011 | sgt1919 | 8931 |
+| 1910-1911 / maize / import | sgt1914 | 148416 | sgt1920 | 179812 |
+| 1910-1911 / maize / import | sgt1915 | 148416 | sgt1920 | 179812 |
+| 1911-1912 / maize / import | sgt1914 | 28672 | sgt1921 | 4103 |
+| 1911-1912 / maize / import | sgt1915 | 28672 | sgt1921 | 4103 |
+| 1911-1912 / maize / import | sgt1916 | 4403 | sgt1921 | 4103 |
 | 1911-1912 / maize / import | sgt1918 | 4403 | sgt1921 | 4103 |
+| 1912-1913 / maize / import | sgt1914 | 222642 | sgt1922 | 758150 |
+| 1912-1913 / maize / import | sgt1915 | 222642 | sgt1922 | 758150 |
+| 1913-1914 / maize / import | sgt1914 | 159575 | sgt1923 | 142843 |
+| 1913-1914 / maize / import | sgt1915 | 159575 | sgt1923 | 142843 |
+| 1906-1907 / maize / export | sgt1914 | 10 | sgt1916 | 72 |
+| 1906-1907 / maize / export | sgt1915 | 10 | sgt1916 | 72 |
+| 1907-1908 / maize / export | sgt1914 | 1950 | sgt1917 | 4506 |
+| 1907-1908 / maize / export | sgt1915 | 1950 | sgt1917 | 4506 |
+| 1908-1909 / maize / export | sgt1914 | 4512 | sgt1918 | 6439 |
+| 1908-1909 / maize / export | sgt1915 | 4512 | sgt1918 | 6439 |
+| 1909-1910 / maize / export | sgt1914 | 153 | sgt1919 | 5928 |
+| 1909-1910 / maize / export | sgt1915 | 153 | sgt1919 | 5928 |
+| 1910-1911 / maize / export | sgt1914 | 45 | sgt1920 | 733 |
+| 1910-1911 / maize / export | sgt1915 | 45 | sgt1920 | 733 |
+| 1911-1912 / maize / export | sgt1914 | 9394 | sgt1921 | 11163 |
+| 1911-1912 / maize / export | sgt1915 | 9394 | sgt1921 | 11163 |
+| 1911-1912 / maize / export | sgt1916 | 11463 | sgt1921 | 11163 |
 | 1911-1912 / maize / export | sgt1918 | 11463 | sgt1921 | 11163 |
+| 1912-1913 / maize / export | sgt1914 | 120 | sgt1922 | 2580 |
+| 1912-1913 / maize / export | sgt1915 | 120 | sgt1922 | 2580 |
+| 1913-1914 / maize / export | sgt1914 | 57 | sgt1923 | 304 |
+| 1913-1914 / maize / export | sgt1915 | 57 | sgt1923 | 304 |
+| 1914-1915 / wheat / import | sgt1915 | 226004 | sgt1924 | 314929 |
+| 1914-1915 / wheat / export | sgt1915 | 32783 | sgt1924 | 3726 |
+| 1914-1915 / flour / import | sgt1915 | 174900 | sgt1924 | 187447 |
+| 1914-1915 / flour / export | sgt1915 | 579 | sgt1924 | 2298 |
+| 1914-1915 / barley / import | sgt1915 | 170410 | sgt1924 | 214609 |
+| 1914-1915 / barley / export | sgt1915 | 71700 | sgt1924 | 11835 |
+| 1914-1915 / oats / import | sgt1915 | 2977 | sgt1924 | 3010 |
+| 1914-1915 / oats / export | sgt1915 | 158098 | sgt1924 | 83344 |
+| 1914-1915 / maize / import | sgt1915 | 313379 | sgt1924 | 319947 |
+| 1914-1915 / maize / export | sgt1915 | 0 | sgt1924 | 2 |
+| 1913-1914 / semolina_pasta / import | sgt1916 | 3188 | sgt1923 | 3138 |
+| 1913-1914 / semolina_pasta / import | sgt1917 | 3188 | sgt1923 | 3138 |
 | 1913-1914 / semolina_pasta / import | sgt1918 | 3188 | sgt1923 | 3138 |
 | 1913-1914 / semolina_pasta / import | sgt1919 | 3188 | sgt1923 | 3138 |
 | 1913-1914 / semolina_pasta / import | sgt1920 | 3188 | sgt1923 | 3138 |
 | 1913-1914 / semolina_pasta / import | sgt1921 | 3188 | sgt1923 | 3138 |
-| 1919-1920 / wheat / export | sgt1920 | 312077 | sgt1927 | 311077 |
+| 1919-1920 / wheat / export | sgt1920 | 312077 | sgt1929 | 311077 |
 | 1921-1922 / maize / balance | sgt1923 | 8673 | sgt1931 | 8678 |
 | 1921-1922 / maize / balance | sgt1925 | 8673 | sgt1931 | 8678 |
 | 1925-1926 / wheat / import | sgt1931 | 112541 | sgt1932 | 112341 |
 | 1925-1926 / wheat / export | sgt1931 | 891813 | sgt1932 | 891613 |
 | 1926-1927 / semolina_pasta / balance | sgt1927 | 878 | sgt1932 | -878 |
+| 1926-1927 / semolina_pasta / balance | sgt1928 | 878 | sgt1932 | -878 |
 | 1929-1930 / semolina_groats / export | sgt1931 | 13798 | sgt1932 | 13795 |
 
 - Flagged cells: row_realigned: 1, total_mismatch: 5.
 
   - sgt1922 p.384 1913 1912-1913 / flour / import / quantity / quintals = 596204 (row_realigned)
   - sgt1926 p.416 1917 1916-1917 / maize / balance / quantity / quintals = 16720 (total_mismatch)
-  - sgt1927 p.414 1920 1919-1920 / wheat / balance / quantity / quintals = -311374 (total_mismatch)
-  - sgt1927 p.414 1921 1920-1921 / wheat / balance / quantity / quintals = 497996 (total_mismatch)
-  - sgt1927 p.414 1921 1920-1921 / maize / balance / quantity / quintals = 463985 (total_mismatch)
+  - sgt1929 p.420 1920 1919-1920 / wheat / balance / quantity / quintals = -311374 (total_mismatch)
+  - sgt1930 p.426 1921 1920-1921 / wheat / balance / quantity / quintals = 497996 (total_mismatch)
+  - sgt1930 p.426 1921 1920-1921 / maize / balance / quantity / quintals = 463985 (total_mismatch)
   - sgt1932 p.421 1927 1926-1927 / semolina_pasta / balance / quantity / quintals = -878 (total_mismatch)
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (24 printings): sgt1918 f160, sgt1918 f160, sgt1919 f182, sgt1919 f182, sgt1920 f197, sgt1920 f197, sgt1921 f203, sgt1921 f203, sgt1922 f408, sgt1922 f409, sgt1923 f898, sgt1923 f899, sgt1924 f1402, sgt1924 f1403, sgt1925 f470, sgt1925 f471, sgt1926 f980, sgt1926 f981, sgt1927 f442, sgt1927 f443, sgt1931 f341, sgt1931 f341, sgt1932 f224, sgt1932 f224.
+- Read cell by cell on the page images (37 printings): sgt1914 f187, sgt1915 f156, sgt1915 f156, sgt1916 f163, sgt1916 f163, sgt1917 f168, sgt1917 f168, sgt1918 f160, sgt1918 f160, sgt1919 f182, sgt1919 f182, sgt1920 f197, sgt1920 f197, sgt1921 f203, sgt1921 f203, sgt1922 f408, sgt1922 f409, sgt1923 f898, sgt1923 f899, sgt1924 f1402, sgt1924 f1403, sgt1925 f470, sgt1925 f471, sgt1926 f980, sgt1926 f981, sgt1927 f442, sgt1927 f443, sgt1928 f970, sgt1928 f971, sgt1929 f448, sgt1929 f449, sgt1930 f984, sgt1930 f985, sgt1931 f341, sgt1931 f341, sgt1932 f224, sgt1932 f224.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.
