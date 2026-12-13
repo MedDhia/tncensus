@@ -2,13 +2,13 @@
 
 *Cereals: imports and exports by commercial campaign.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 384, f408; sgt1923 (`bpt6k9105649x`): p. 396, f898; sgt1924 (`bpt6k9105649x`): p. 412, f1402; sgt1925 (`bpt6k9105650k`): p. 446, f470; sgt1926 (`bpt6k9105650k`): p. 416, f980; sgt1927 (`bpt6k91056510`): p. 414, f442, p. 415, f443.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 298, f160; sgt1920 (`bc6p06xn9c2`): p. 370, f197; sgt1921 (`bc6p06x1hnq`): p. 384, f203; sgt1922 (`bpt6k9105649x`): p. 384, f408; sgt1923 (`bpt6k9105649x`): p. 396, f898; sgt1924 (`bpt6k9105649x`): p. 412, f1402; sgt1925 (`bpt6k9105650k`): p. 446, f470; sgt1926 (`bpt6k9105650k`): p. 416, f980; sgt1927 (`bpt6k91056510`): p. 414, f442; sgt1931 (`bc6p06z32h3`): p. 430, f341; sgt1932 (`bc6p06xpg03`): p. 420, f224, p. 421, f224.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 315. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927.
+Rows: 504. Years: 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932.
 
 Unit: metric quintals, as printed. value_type: count (quantity).
 
@@ -45,10 +45,20 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 741; passed: 646; failed: 95.
+- Checks against printed totals and identities: 1406; passed: 1253; failed: 153.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1918 1916-1917 maize: balance = import - export: cells give -16720, printed 16720 (difference 33440)
+  - sgt1918 1915-1916 semolina_pasta: balance = import - export: cells give 2100, printed 2099 (difference -1)
+  - sgt1920 1916-1917 maize: balance = import - export: cells give -16720, printed 16720 (difference 33440)
+  - sgt1920 1915-1916 semolina_pasta: balance = import - export: cells give 2100, printed 2099 (difference -1)
+  - sgt1921 1920-1921 flour: balance = import - export: cells give 855, printed 850 (difference -5)
+  - sgt1921 1916-1917 maize: balance = import - export: cells give -16720, printed 16720 (difference 33440)
+  - sgt1921 1920-1921 maize: balance = import - export: cells give 472985, printed 463985 (difference -9000)
+  - sgt1921 1915-1916 semolina_pasta: balance = import - export: cells give 2100, printed 2099 (difference -1)
+  - sgt1921 1919-1920 wheat: balance = import - export: cells give -310374, printed -311374 (difference -1000)
+  - sgt1921 1920-1921 wheat: balance = import - export: cells give 498096, printed 497996 (difference -100)
   - sgt1922 1920-1921 flour: balance = import - export: cells give 855, printed 850 (difference -5)
   - sgt1922 1916-1917 maize: balance = import - export: cells give -16720, printed 16720 (difference 33440)
   - sgt1922 1920-1921 maize: balance = import - export: cells give 472985, printed 463985 (difference -9000)
@@ -88,6 +98,33 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1927 1926-1927 semolina_pasta: balance = import - export: cells give -122, printed 878 (difference 1000)
   - sgt1927 1919-1920 wheat: balance = import - export: cells give -310374, printed -311374 (difference -1000)
   - sgt1927 1920-1921 wheat: balance = import - export: cells give 498096, printed 497996 (difference -100)
+  - sgt1931 1925-1926 semolina_groats: balance = import - export: cells give -18902, printed -18722 (difference 180)
+  - sgt1931 1926-1927 semolina_pasta: balance = import - export: cells give -122, printed -878 (difference -756)
+  - sgt1932 1931-1932 flour: balance = import - export: cells give -40322, printed -39322 (difference 1000)
+  - sgt1932 1925-1926 semolina_groats: balance = import - export: cells give -18902, printed -18722 (difference 180)
+  - sgt1932 1929-1930 semolina_groats: balance = import - export: cells give -9651, printed -9654 (difference -3)
+  - sgt1932 1926-1927 semolina_pasta: balance = import - export: cells give -122, printed -878 (difference -756)
+  - sgt1918 maize balance: printed average 1908-1909/1917-1918 = mean of the years: cells give 156849, printed 121505 (difference -35344)
+  - sgt1918 maize balance: printed average 1913-1914/1917-1918 = mean of the years: cells give 93087, printed 22399 (difference -70688)
+  - sgt1918 maize export: printed average 1908-1909/1912-1913 = mean of the years: cells give 5429, printed 5368 (difference -61)
+  - sgt1918 maize export: printed average 1908-1909/1917-1918 = mean of the years: cells give 6310, printed 38279 (difference 31969)
+  - sgt1918 maize export: printed average 1913-1914/1917-1918 = mean of the years: cells give 7192, printed 71191 (difference 63999)
+  - sgt1918 maize import: printed average 1908-1909/1912-1913 = mean of the years: cells give 226039, printed 225979 (difference -60)
+  - sgt1918 maize import: printed average 1908-1909/1917-1918 = mean of the years: cells give 159815, printed 159784 (difference -31)
+  - sgt1920 maize balance: printed average 1910-1911/1919-1920 = mean of the years: cells give 137596, printed 134252 (difference -3344)
+  - sgt1920 maize balance: printed average 1915-1916/1919-1920 = mean of the years: cells give -2823, printed -9511 (difference -6688)
+  - sgt1920 semolina_groats balance: printed average 1910-1911/1919-1920 = mean of the years: cells give 40776, printed 40781 (difference 5)
+  - sgt1920 semolina_groats import: printed average 1910-1911/1919-1920 = mean of the years: cells give 46813, printed 46818 (difference 5)
+  - sgt1921 barley import: printed average 1916-1917/1920-1921 = mean of the years: cells give 16107, printed 46107 (difference 30000)
+  - sgt1921 flour import: printed average 1916-1917/1920-1921 = mean of the years: cells give 19204, printed 19207 (difference 3)
+  - sgt1921 maize balance: printed average 1911-1912/1920-1921 = mean of the years: cells give 166086, printed 162744 (difference -3342)
+  - sgt1921 maize balance: printed average 1916-1917/1920-1921 = mean of the years: cells give 91982, printed 85294 (difference -6688)
+  - sgt1921 maize import: printed average 1911-1912/1920-1921 = mean of the years: cells give 170651, printed 169752 (difference -899)
+  - sgt1921 maize import: printed average 1916-1917/1920-1921 = mean of the years: cells give 95652, printed 93852 (difference -1800)
+  - sgt1921 wheat export: printed average 1911-1912/1920-1921 = mean of the years: cells give 237600, printed 237700 (difference 100)
+  - sgt1921 wheat export: printed average 1916-1917/1920-1921 = mean of the years: cells give 238787, printed 238986 (difference 199)
+  - sgt1921 wheat import: printed average 1911-1912/1920-1921 = mean of the years: cells give 203306, printed 203295 (difference -11)
+  - sgt1921 wheat import: printed average 1916-1917/1920-1921 = mean of the years: cells give 117419, printed 117399 (difference -20)
   - sgt1922 flour balance: printed average 1912-1913/1916-1917 = mean of the years: cells give 209156, printed 200150 (difference -9006)
   - sgt1922 flour balance: printed average 1912-1913/1921-1922 = mean of the years: cells give 121675, printed 121673 (difference -2)
   - sgt1922 flour import: printed average 1912-1913/1916-1917 = mean of the years: cells give 227626, printed 227620 (difference -6)
@@ -144,13 +181,44 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1927 semolina_pasta balance: printed average 1922-1923/1926-1927 = mean of the years: cells give 715, printed 515 (difference -200)
   - sgt1927 wheat balance: printed average 1917-1918/1921-1922 = mean of the years: cells give -204298, printed -204078 (difference 220)
   - sgt1927 wheat balance: printed average 1917-1918/1926-1927 = mean of the years: cells give -235165, printed -235055 (difference 110)
+  - sgt1931 barley balance: printed average 1921-1922/1930-1931 = mean of the years: cells give -643674, printed -644674 (difference -1000)
+  - sgt1931 barley export: printed average 1921-1922/1930-1931 = mean of the years: cells give 757784, printed 758784 (difference 1000)
+  - sgt1931 flour balance: printed average 1921-1922/1925-1926 = mean of the years: cells give 95125, printed 95025 (difference -100)
+  - sgt1931 maize balance: printed average 1926-1927/1930-1931 = mean of the years: cells give 108612, printed 108614 (difference 2)
+  - sgt1931 maize export: printed average 1926-1927/1930-1931 = mean of the years: cells give 4028, printed 4026 (difference -2)
+  - sgt1931 semolina_groats balance: printed average 1921-1922/1925-1926 = mean of the years: cells give 44017, printed 43981 (difference -36)
+  - sgt1931 semolina_groats balance: printed average 1921-1922/1930-1931 = mean of the years: cells give 18445, printed 18428 (difference -17)
+  - sgt1931 semolina_pasta balance: printed average 1921-1922/1930-1931 = mean of the years: cells give 1303, printed 1379 (difference 76)
+  - sgt1931 semolina_pasta balance: printed average 1926-1927/1930-1931 = mean of the years: cells give 1183, printed 1335 (difference 152)
+  - sgt1931 wheat export: printed average 1921-1922/1925-1926 = mean of the years: cells give 536692, printed 536651 (difference -41)
+  - sgt1931 wheat export: printed average 1921-1922/1930-1931 = mean of the years: cells give 785674, printed 785653 (difference -21)
+  - sgt1931 wheat import: printed average 1921-1922/1925-1926 = mean of the years: cells give 235778, printed 235738 (difference -40)
+  - sgt1931 wheat import: printed average 1921-1922/1930-1931 = mean of the years: cells give 212534, printed 212514 (difference -20)
+  - sgt1932 flour balance: printed average 1922-1923/1931-1932 = mean of the years: cells give -1975, printed -2075 (difference -100)
+  - sgt1932 flour balance: printed average 1927-1928/1931-1932 = mean of the years: cells give -51536, printed -51736 (difference -200)
+  - sgt1932 semolina_groats balance: printed average 1922-1923/1926-1927 = mean of the years: cells give 40775, printed 40738 (difference -37)
+  - sgt1932 semolina_groats balance: printed average 1922-1923/1931-1932 = mean of the years: cells give 18206, printed 18189 (difference -17)
+  - sgt1932 semolina_pasta balance: printed average 1922-1923/1926-1927 = mean of the years: cells give 364, printed 575 (difference 211)
+  - sgt1932 semolina_pasta balance: printed average 1922-1923/1931-1932 = mean of the years: cells give 1030, printed 1086 (difference 56)
+  - sgt1932 semolina_pasta export: printed average 1922-1923/1926-1927 = mean of the years: cells give 796, printed 835 (difference 39)
+  - sgt1932 semolina_pasta export: printed average 1922-1923/1931-1932 = mean of the years: cells give 929, printed 949 (difference 20)
 
-- Overlapping printings: 920 cell comparisons with other editions printing the same cell; 2 differences.
+- Overlapping printings: 1781 cell comparisons with other editions printing the same cell; 12 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
-| 1921-1922 / maize / balance | sgt1923 | 8673 | sgt1927 | 8678 |
-| 1921-1922 / maize / balance | sgt1925 | 8673 | sgt1927 | 8678 |
+| 1911-1912 / maize / import | sgt1918 | 4403 | sgt1921 | 4103 |
+| 1911-1912 / maize / export | sgt1918 | 11463 | sgt1921 | 11163 |
+| 1913-1914 / semolina_pasta / import | sgt1918 | 3188 | sgt1923 | 3138 |
+| 1913-1914 / semolina_pasta / import | sgt1920 | 3188 | sgt1923 | 3138 |
+| 1913-1914 / semolina_pasta / import | sgt1921 | 3188 | sgt1923 | 3138 |
+| 1919-1920 / wheat / export | sgt1920 | 312077 | sgt1927 | 311077 |
+| 1921-1922 / maize / balance | sgt1923 | 8673 | sgt1931 | 8678 |
+| 1921-1922 / maize / balance | sgt1925 | 8673 | sgt1931 | 8678 |
+| 1925-1926 / wheat / import | sgt1931 | 112541 | sgt1932 | 112341 |
+| 1925-1926 / wheat / export | sgt1931 | 891813 | sgt1932 | 891613 |
+| 1926-1927 / semolina_pasta / balance | sgt1927 | 878 | sgt1932 | -878 |
+| 1929-1930 / semolina_groats / export | sgt1931 | 13798 | sgt1932 | 13795 |
 
 - Flagged cells: row_realigned: 1, total_mismatch: 5.
 
@@ -159,10 +227,10 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1927 p.414 1920 1919-1920 / wheat / balance / quantity / quintals = -311374 (total_mismatch)
   - sgt1927 p.414 1921 1920-1921 / wheat / balance / quantity / quintals = 497996 (total_mismatch)
   - sgt1927 p.414 1921 1920-1921 / maize / balance / quantity / quintals = 463985 (total_mismatch)
-  - sgt1927 p.415 1927 1926-1927 / semolina_pasta / balance / quantity / quintals = 878 (total_mismatch)
+  - sgt1932 p.421 1927 1926-1927 / semolina_pasta / balance / quantity / quintals = -878 (total_mismatch)
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (12 printings): sgt1922 f408, sgt1922 f409, sgt1923 f898, sgt1923 f899, sgt1924 f1402, sgt1924 f1403, sgt1925 f470, sgt1925 f471, sgt1926 f980, sgt1926 f981, sgt1927 f442, sgt1927 f443.
+- Read cell by cell on the page images (22 printings): sgt1918 f160, sgt1918 f160, sgt1920 f197, sgt1920 f197, sgt1921 f203, sgt1921 f203, sgt1922 f408, sgt1922 f409, sgt1923 f898, sgt1923 f899, sgt1924 f1402, sgt1924 f1403, sgt1925 f470, sgt1925 f471, sgt1926 f980, sgt1926 f981, sgt1927 f442, sgt1927 f443, sgt1931 f341, sgt1931 f341, sgt1932 f224, sgt1932 f224.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

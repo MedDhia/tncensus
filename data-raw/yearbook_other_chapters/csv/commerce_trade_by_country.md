@@ -2,13 +2,13 @@
 
 *General information: trade with the different countries (value in francs).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 266, f290, p. 268, f292; sgt1923 (`bpt6k9105649x`): p. 278, f780, p. 280, f782; sgt1924 (`bpt6k9105649x`): p. 294, f1284, p. 296, f1286; sgt1925 (`bpt6k9105650k`): p. 328, f352, p. 330, f354; sgt1926 (`bpt6k9105650k`): p. 298, f862, p. 300, f864; sgt1927 (`bpt6k91056510`): p. 296, f324, p. 298, f326; sgt1928 (`bpt6k91056510`): p. 300, f852, p. 302, f854, p. 303, f855; sgt1929 (`bpt6k9105652d`): p. 302, f330, p. 304, f332; sgt1930 (`bpt6k9105652d`): p. 308, f866, p. 310, f868; sgt1931 (`bc6p06z32h3`): p. 312, f263, p. 313, f263, p. 314, f264, p. 315, f264; sgt1932 (`bc6p06xpg03`): p. 306, f167, p. 307, f167, p. 308, f168, p. 309, f168; sgt1935 (`bpt6k9105653t`): p. 173, f193, p. 174, f194; sgt1936 (`bpt6k91056547`): p. 139, f150, p. 140, f151; sgt1937 (`bc6p06xjj40`): p. 121, f63, p. 122, f64; sgt1938 (`bc6p06xkf8q`): p. 123, f64, p. 124, f65; sgt1939 (`bpt6k9105739w`): p. 121, f127, p. 122, f128.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 210, f116, p. 212, f117; sgt1920 (`bc6p06xn9c2`): p. 250, f137, p. 252, f138; sgt1921 (`bc6p06x1hnq`): p. 266, f144, p. 268, f145; sgt1922 (`bpt6k9105649x`): p. 266, f290, p. 268, f292; sgt1923 (`bpt6k9105649x`): p. 278, f780, p. 280, f782; sgt1924 (`bpt6k9105649x`): p. 294, f1284, p. 296, f1286; sgt1925 (`bpt6k9105650k`): p. 328, f352, p. 330, f354; sgt1926 (`bpt6k9105650k`): p. 298, f862, p. 300, f864; sgt1927 (`bpt6k91056510`): p. 296, f324, p. 298, f326; sgt1928 (`bpt6k91056510`): p. 300, f852, p. 302, f854, p. 303, f855; sgt1929 (`bpt6k9105652d`): p. 302, f330, p. 304, f332; sgt1930 (`bpt6k9105652d`): p. 308, f866, p. 310, f868; sgt1931 (`bc6p06z32h3`): p. 312, f263, p. 313, f263, p. 314, f264, p. 315, f264; sgt1932 (`bc6p06xpg03`): p. 306, f167, p. 307, f167, p. 308, f168, p. 309, f168; sgt1933 (`bc6p06xpt1j`): p. 177, f101, p. 178, f102; sgt1934 (`bc6p06xk6pp`): p. 173, f99, p. 174, f100; sgt1935 (`bpt6k9105653t`): p. 173, f193, p. 174, f194; sgt1936 (`bpt6k91056547`): p. 139, f150, p. 140, f151; sgt1937 (`bc6p06xjj40`): p. 121, f63, p. 122, f64; sgt1938 (`bc6p06xkf8q`): p. 123, f64, p. 124, f65; sgt1939 (`bpt6k9105739w`): p. 121, f127, p. 122, f128.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 1578. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
+Rows: 1810. Years: 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Unit: francs (current values; see the valuation footnote in `commerce_trade_by_class`). value_type: francs.
 
@@ -47,10 +47,86 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 1994; passed: 1654; failed: 340.
+- Checks against printed totals and identities: 2606; passed: 2184; failed: 422.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1918 p.212 (f117) by_country 1911: sum of countries, import = TOTAUX import: cells give 121683428, printed 121683425 (difference -3)
+  - sgt1918 p.212 (f117) by_country 1912: sum of countries, export = TOTAUX export: cells give 154655186, printed 154655189 (difference 3)
+  - sgt1918 p.213 (f117) by_country 1915: sum of countries, import = TOTAUX import: cells give 106062849, printed 107246504 (difference 1183655)
+  - sgt1918 p.213 (f117) by_country 1918: sum of countries, import = TOTAUX import: cells give 207442158, printed 207442588 (difference 430)
+  - sgt1918 p.213 (f117) by_country average 1909-1913 malta.import: printed average x 5 = sum of years: cells give 1197685, printed 1197660 (difference -25)
+  - sgt1918 p.213 (f117) by_country average 1909-1913 switzerland.import: printed average x 5 = sum of years: cells give 7625538, printed 7635535 (difference 9997)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 france.import: printed average x 10 = sum of years: cells give 634138341, printed 634138330 (difference -11)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 france.export: printed average x 10 = sum of years: cells give 634962693, printed 634762690 (difference -200003)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 tripoli.import: printed average x 10 = sum of years: cells give 8044002, printed 8043940 (difference -62)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 tripoli.export: printed average x 10 = sum of years: cells give 38065491, printed 38035490 (difference -30001)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 spain.import: printed average x 10 = sum of years: cells give 14738011, printed 14638000 (difference -100011)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 spain.export: printed average x 10 = sum of years: cells give 20469114, printed 20469310 (difference 196)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 malta.import: printed average x 10 = sum of years: cells give 3120369, printed 3120340 (difference -29)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 egypt.import: printed average x 10 = sum of years: cells give 20521326, printed 20521410 (difference 84)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 egypt.export: printed average x 10 = sum of years: cells give 21348707, printed 21348200 (difference -507)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 morocco.export: printed average x 10 = sum of years: cells give 4028934, printed 4048930 (difference 19996)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 switzerland.import: printed average x 10 = sum of years: cells give 15849477, printed 15859970 (difference 10493)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 brazil.import: printed average x 10 = sum of years: cells give 17150781, printed 18834430 (difference 1683649)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 brazil.export: printed average x 10 = sum of years: cells give 38075, printed 38570 (difference 495)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 bulgaria.import: printed average x 10 = sum of years: cells give 6012832, printed 6012820 (difference -12)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 bulgaria.export: printed average x 10 = sum of years: cells give 123295, printed 447290 (difference 323995)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 norway.import: printed average x 10 = sum of years: cells give 3572593, printed 3571230 (difference -1363)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 norway.export: printed average x 10 = sum of years: cells give 1423462, printed 1423450 (difference -12)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 germany.export: printed average x 10 = sum of years: cells give 22991732, printed 22991720 (difference -12)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 russia.export: printed average x 10 = sum of years: cells give 2295246, printed 2294990 (difference -256)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 japan.import: printed average x 10 = sum of years: cells give 409458, printed 49450 (difference -360008)
+  - sgt1918 p.213 (f117) by_country average 1909-1918 japan.export: printed average x 10 = sum of years: cells give 5249016, printed 5249110 (difference 94)
+  - sgt1918 p.213 (f117) by_country average 1914-1918 france.export: printed average x 5 = sum of years: cells give 310844373, printed 310644370 (difference -200003)
+  - sgt1918 p.213 (f117) by_country average 1914-1918 spain.import: printed average x 5 = sum of years: cells give 10240083, printed 10140080 (difference -100003)
+  - sgt1918 p.213 (f117) by_country average 1914-1918 spain.export: printed average x 5 = sum of years: cells give 10231059, printed 10231255 (difference 196)
+  - sgt1918 p.213 (f117) by_country average 1914-1918 egypt.import: printed average x 5 = sum of years: cells give 18565322, printed 18565410 (difference 88)
+  - sgt1918 p.213 (f117) by_country average 1914-1918 greece.export: printed average x 5 = sum of years: cells give 3647742, printed 3647590 (difference -152)
+  - sgt1918 p.213 (f117) by_country average 1914-1918 brazil.import: printed average x 5 = sum of years: cells give 10661078, printed 11844730 (difference 1183652)
+  - sgt1918 p.213 (f117) by_country average 1914-1918 bulgaria.export: printed average x 5 = sum of years: cells give 36000, printed 360000 (difference 324000)
+  - sgt1918 p.213 (f117) by_country average 1914-1918 germany.export: printed average x 5 = sum of years: cells give 3436561, printed 3436550 (difference -11)
+  - sgt1918 p.213 (f117) by_country average 1914-1918 japan.export: printed average x 5 = sum of years: cells give 539799, printed 539895 (difference 96)
+  - sgt1920 p.253 (f138) by_country 1915: sum of countries, export = TOTAUX export: cells give 125836674, printed 125536674 (difference -300000)
+  - sgt1920 p.253 (f138) by_country 1918: sum of countries, import = TOTAUX import: cells give 207442248, printed 207442588 (difference 340)
+  - sgt1920 p.253 (f138) by_country 1919: sum of countries, export = TOTAUX export: cells give 201428869, printed 202028871 (difference 600002)
+  - sgt1920 p.253 (f138) by_country 1920: sum of countries, import = TOTAUX import: cells give 634894868, printed 635562552 (difference 667684)
+  - sgt1920 p.253 (f138) by_country average 1911-1915 france.export: printed average x 5 = sum of years: cells give 310613177, printed 310313175 (difference -300002)
+  - sgt1920 p.253 (f138) by_country average 1911-1915 italy.export: printed average x 5 = sum of years: cells give 117007023, printed 116967020 (difference -40003)
+  - sgt1920 p.253 (f138) by_country average 1911-1920 france.export: printed average x 10 = sum of years: cells give 832271488, printed 831971480 (difference -300008)
+  - sgt1920 p.253 (f138) by_country average 1911-1920 italy.export: printed average x 10 = sum of years: cells give 211439615, printed 211399610 (difference -40005)
+  - sgt1920 p.253 (f138) by_country average 1911-1920 spain.import: printed average x 10 = sum of years: cells give 25956572, printed 25960570 (difference 3998)
+  - sgt1920 p.253 (f138) by_country average 1911-1920 usa.import: printed average x 10 = sum of years: cells give 168509129, printed 168409130 (difference -99999)
+  - sgt1920 p.253 (f138) by_country average 1911-1920 belgium.export: printed average x 10 = sum of years: cells give 46773058, printed 47373060 (difference 600002)
+  - sgt1920 p.253 (f138) by_country average 1916-1920 england.export: printed average x 5 = sum of years: cells give 113093424, printed 113092425 (difference -999)
+  - sgt1920 p.253 (f138) by_country average 1916-1920 spain.import: printed average x 5 = sum of years: cells give 20307710, printed 20311710 (difference 4000)
+  - sgt1920 p.253 (f138) by_country average 1916-1920 switzerland.import: printed average x 5 = sum of years: cells give 15476898, printed 15466895 (difference -10003)
+  - sgt1920 p.253 (f138) by_country average 1916-1920 china.import: printed average x 5 = sum of years: cells give 20210008, printed 20200005 (difference -10003)
+  - sgt1920 p.253 (f138) by_country average 1916-1920 belgium.export: printed average x 5 = sum of years: cells give 16586889, printed 17186890 (difference 600001)
+  - sgt1921 p.269 (f145) by_country 1916: sum of countries, import = TOTAUX import: cells give 134252316, printed 134255316 (difference 3000)
+  - sgt1921 p.269 (f145) by_country 1916: sum of countries, export = TOTAUX export: cells give 118794937, printed 118794946 (difference 9)
+  - sgt1921 p.269 (f145) by_country 1918: sum of countries, import = TOTAUX import: cells give 207442158, printed 207442588 (difference 430)
+  - sgt1921 p.269 (f145) by_country 1919: sum of countries, export = TOTAUX export: cells give 201428869, printed 202028871 (difference 600002)
+  - sgt1921 p.269 (f145) by_country 1920: sum of countries, import = TOTAUX import: cells give 634894868, printed 635562552 (difference 667684)
+  - sgt1921 p.269 (f145) by_country 1921: sum of countries, import = TOTAUX import: cells give 721699855, printed 721700155 (difference 300)
+  - sgt1921 p.269 (f145) by_country average 1912-1916 spain.export: printed average x 5 = sum of years: cells give 14687021, printed 14687030 (difference 9)
+  - sgt1921 p.269 (f145) by_country average 1912-1916 malta.import: printed average x 5 = sum of years: cells give 1400601, printed 1400770 (difference 169)
+  - sgt1921 p.269 (f145) by_country average 1912-1916 switzerland.import: printed average x 5 = sum of years: cells give 8748377, printed 8748325 (difference -52)
+  - sgt1921 p.269 (f145) by_country average 1912-1916 austria.import: printed average x 5 = sum of years: cells give 6866735, printed 6894735 (difference 28000)
+  - sgt1921 p.269 (f145) by_country average 1912-1916 turkey.import: printed average x 5 = sum of years: cells give 4152367, printed 4172365 (difference 19998)
+  - sgt1921 p.269 (f145) by_country average 1912-1921 italy.import: printed average x 10 = sum of years: cells give 196394532, printed 206394530 (difference 9999998)
+  - sgt1921 p.269 (f145) by_country average 1912-1921 malta.import: printed average x 10 = sum of years: cells give 6995886, printed 6995850 (difference -36)
+  - sgt1921 p.269 (f145) by_country average 1912-1921 egypt.import: printed average x 10 = sum of years: cells give 24464142, printed 24464230 (difference 88)
+  - sgt1921 p.269 (f145) by_country average 1912-1921 switzerland.import: printed average x 10 = sum of years: cells give 33927967, printed 33927910 (difference -57)
+  - sgt1921 p.269 (f145) by_country average 1912-1921 austria.import: printed average x 10 = sum of years: cells give 16254186, printed 16257180 (difference 2994)
+  - sgt1921 p.269 (f145) by_country average 1912-1921 germany.export: printed average x 10 = sum of years: cells give 41632722, printed 26616380 (difference -15016342)
+  - sgt1921 p.269 (f145) by_country average 1912-1921 turkey.import: printed average x 10 = sum of years: cells give 5622149, printed 5642140 (difference 19991)
+  - sgt1921 p.269 (f145) by_country average 1912-1921 romania.import: printed average x 10 = sum of years: cells give 26995709, printed 27005710 (difference 10001)
+  - sgt1921 p.269 (f145) by_country average 1917-1921 england.import: printed average x 5 = sum of years: cells give 298519086, printed 298819085 (difference 299999)
+  - sgt1921 p.269 (f145) by_country average 1917-1921 spain.export: printed average x 5 = sum of years: cells give 56191152, printed 66191150 (difference 9999998)
+  - sgt1921 p.269 (f145) by_country average 1917-1921 egypt.import: printed average x 5 = sum of years: cells give 18503130, printed 18503220 (difference 90)
+  - sgt1921 p.269 (f145) by_country average 1917-1921 japan.export: printed average x 5 = sum of years: cells give 1791365, printed 1991365 (difference 200000)
+  - sgt1921 p.269 (f145) by_country average 1917-1921 other.import: printed average x 5 = sum of years: cells give 44376781, printed 44377780 (difference 999)
   - sgt1922 p.269 (f293) by_country 1918: sum of countries, import = TOTAUX import: cells give 207442158, printed 207442588 (difference 430)
   - sgt1922 p.269 (f293) by_country 1919: sum of countries, export = TOTAUX export: cells give 201428869, printed 202028871 (difference 600002)
   - sgt1922 p.269 (f293) by_country 1920: sum of countries, import = TOTAUX import: cells give 634894868, printed 635562552 (difference 667684)
@@ -377,6 +453,12 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1932 p.309 (f168) by_country average 1928-1932 romania.export: printed average x 5 = sum of years: cells give 113000, printed 91000 (difference -22000)
   - sgt1932 p.309 (f168) by_country average 1928-1932 other.import: printed average x 5 = sum of years: cells give 370667000, printed 370665000 (difference -2000)
   - sgt1932 p.309 (f168) by_country average 1928-1932 other.export: printed average x 5 = sum of years: cells give 33018500, printed 58871000 (difference 25852500)
+  - sgt1933 p.178 (f102) by_country 1932: sum of countries, import = TOTAUX import: cells give 1754902000, printed 1771517000 (difference 16615000)
+  - sgt1933 p.178 (f102) by_country 1932: sum of countries, export = TOTAUX export: cells give 858619000, printed 861033000 (difference 2414000)
+  - sgt1934 p.174 (f100) by_country 1932: sum of countries, import = TOTAUX import: cells give 1754902000, printed 1771517000 (difference 16615000)
+  - sgt1934 p.174 (f100) by_country 1932: sum of countries, export = TOTAUX export: cells give 858619000, printed 861033000 (difference 2414000)
+  - sgt1934 p.174 (f100) by_country 1934: sum of countries, import = TOTAUX import: cells give 1250067000, printed 1250272000 (difference 205000)
+  - sgt1934 p.174 (f100) by_country 1934: sum of countries, export = TOTAUX export: cells give 674949000, printed 674297000 (difference -652000)
   - sgt1935 p.174 (f194) by_country 1934: sum of countries, import = TOTAUX import: cells give 1250067000, printed 1250272000 (difference 205000)
   - sgt1935 p.174 (f194) by_country 1934: sum of countries, export = TOTAUX export: cells give 674949000, printed 674297000 (difference -652000)
   - sgt1935 p.174 (f194) by_country 1935: sum of countries, import = TOTAUX import: cells give 1169249000, printed 389822000 (difference -779427000)
@@ -392,10 +474,17 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1938 p.124 (f65) by_country 1937: sum of countries, import = TOTAUX import: cells give 1280742100, printed 1324312000 (difference 43569900)
   - sgt1939 p.122 (f128) by_country 1937: sum of countries, import = TOTAUX import: cells give 1306312000, printed 1324312000 (difference 18000000)
 
-- Overlapping printings: 5585 cell comparisons with other editions printing the same cell; 23 differences.
+- Overlapping printings: 7441 cell comparisons with other editions printing the same cell; 33 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
+| 1912 / tripoli / export | sgt1918 | 7257323 | sgt1921 | 7257326 |
+| 1911 / greece / import | sgt1918 | 653244 | sgt1920 | 653241 |
+| 1915 / france / export | sgt1920 | 62482418 | sgt1924 | 62182418 |
+| 1916 / spain / export | sgt1921 | 3561260 | sgt1925 | 3561269 |
+| 1918 / egypt / import | sgt1920 | 7194990 | sgt1927 | 7194900 |
+| 1915 / brazil / import | sgt1918 | 131517 | sgt1924 | 1315172 |
+| 1916 / austria / import | sgt1921 | 283548 | sgt1925 | 286548 |
 | 1928 / france / import | sgt1931 | 1068263000 | sgt1932 | 1068363000 |
 | 1928 / belgium / import | sgt1928 | 28983090 | sgt1932 | 28983000 |
 | 1928 / belgium / import | sgt1929 | 28983090 | sgt1932 | 28983000 |
@@ -404,14 +493,17 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 | 1929 / other / import | sgt1931 | 7402100 | sgt1932 | 74021000 |
 | 1930 / netherlands / export | sgt1931 | 32968000 | sgt1932 | 32668000 |
 | 1930 / turkey / import | sgt1931 | 6905000 | sgt1932 | 6935000 |
-| 1931 / turkey / import | sgt1931 | 5281000 | sgt1932 | 5381000 |
-| 1931 / romania / import | sgt1931 | 56632000 | sgt1932 | 56603000 |
+| 1931 / turkey / import | sgt1931 | 5281000 | sgt1933 | 5381000 |
+| 1931 / romania / import | sgt1931 | 56632000 | sgt1933 | 56603000 |
+| 1934 / italy / import | sgt1934 | 54632000 | sgt1936 | 54638000 |
 | 1934 / italy / import | sgt1935 | 54632000 | sgt1936 | 54638000 |
+| 1934 / other / import | sgt1934 | 45121000 | sgt1936 | 43631000 |
+| 1934 / other / import | sgt1935 | 45121000 | sgt1936 | 43631000 |
+| 1934 / other / export | sgt1934 | 3018000 | sgt1936 | 23660000 |
+| 1934 / other / export | sgt1935 | 3018000 | sgt1936 | 23660000 |
 | 1935 / usa / import | sgt1935 | 50531000 | sgt1937 | 50530000 |
 | 1935 / india / import | sgt1935 | 5319000 | sgt1937 | 11880000 |
-| 1934 / other / import | sgt1935 | 45121000 | sgt1936 | 43631000 |
 | 1935 / other / import | sgt1935 | 5306000 | sgt1937 | 59419000 |
-| 1934 / other / export | sgt1935 | 3018000 | sgt1936 | 23660000 |
 | 1935 / other / export | sgt1935 | 4153000 | sgt1937 | 7074000 |
 | 1937 / french_colonies / import | sgt1937 | 2841100 | sgt1939 | 28411000 |
 | 1937 / french_colonies / import | sgt1938 | 2841100 | sgt1939 | 28411000 |
@@ -429,6 +521,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (54 printings): sgt1922 f290, sgt1922 f291, sgt1922 f292, sgt1922 f293, sgt1923 f780, sgt1923 f781, sgt1923 f782, sgt1923 f783, sgt1924 f1284, sgt1924 f1285, sgt1924 f1286, sgt1924 f1287, sgt1925 f352, sgt1925 f353, sgt1925 f354, sgt1925 f355, sgt1926 f862, sgt1926 f863, sgt1926 f864, sgt1926 f865, sgt1927 f324, sgt1927 f325, sgt1927 f326, sgt1927 f327, sgt1928 f852, sgt1928 f853, sgt1928 f854, sgt1928 f855, sgt1929 f330, sgt1929 f331, sgt1929 f332, sgt1929 f333, sgt1930 f866, sgt1930 f867, sgt1930 f868, sgt1930 f869, sgt1931 f263, sgt1931 f263, sgt1931 f264, sgt1931 f264, sgt1932 f167, sgt1932 f167, sgt1932 f168, sgt1932 f168, sgt1935 f193, sgt1935 f194, sgt1936 f150, sgt1936 f151, sgt1937 f63, sgt1937 f64, sgt1938 f64, sgt1938 f65, sgt1939 f127, sgt1939 f128.
+- Read cell by cell on the page images (70 printings): sgt1918 f116, sgt1918 f116, sgt1918 f117, sgt1918 f117, sgt1920 f137, sgt1920 f137, sgt1920 f138, sgt1920 f138, sgt1921 f144, sgt1921 f144, sgt1921 f145, sgt1921 f145, sgt1922 f290, sgt1922 f291, sgt1922 f292, sgt1922 f293, sgt1923 f780, sgt1923 f781, sgt1923 f782, sgt1923 f783, sgt1924 f1284, sgt1924 f1285, sgt1924 f1286, sgt1924 f1287, sgt1925 f352, sgt1925 f353, sgt1925 f354, sgt1925 f355, sgt1926 f862, sgt1926 f863, sgt1926 f864, sgt1926 f865, sgt1927 f324, sgt1927 f325, sgt1927 f326, sgt1927 f327, sgt1928 f852, sgt1928 f853, sgt1928 f854, sgt1928 f855, sgt1929 f330, sgt1929 f331, sgt1929 f332, sgt1929 f333, sgt1930 f866, sgt1930 f867, sgt1930 f868, sgt1930 f869, sgt1931 f263, sgt1931 f263, sgt1931 f264, sgt1931 f264, sgt1932 f167, sgt1932 f167, sgt1932 f168, sgt1932 f168, sgt1933 f101, sgt1933 f102, sgt1934 f99, sgt1934 f100, sgt1935 f193, sgt1935 f194, sgt1936 f150, sgt1936 f151, sgt1937 f63, sgt1937 f64, sgt1938 f64, sgt1938 f65, sgt1939 f127, sgt1939 f128.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

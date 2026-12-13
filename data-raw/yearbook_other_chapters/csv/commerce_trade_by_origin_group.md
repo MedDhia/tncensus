@@ -2,13 +2,13 @@
 
 *General information: products by country group of provenance and destination (value in francs).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 264, f288, p. 265, f289; sgt1923 (`bpt6k9105649x`): p. 276, f778; sgt1924 (`bpt6k9105649x`): p. 292, f1282; sgt1925 (`bpt6k9105650k`): p. 326, f350; sgt1926 (`bpt6k9105650k`): p. 296, f860; sgt1927 (`bpt6k91056510`): p. 294, f322; sgt1928 (`bpt6k91056510`): p. 298, f850, p. 299, f851; sgt1929 (`bpt6k9105652d`): p. 300, f328; sgt1930 (`bpt6k9105652d`): p. 306, f864; sgt1931 (`bc6p06z32h3`): p. 310, f262, p. 311, f262; sgt1932 (`bc6p06xpg03`): p. 304, f166, p. 305, f166; sgt1935 (`bpt6k9105653t`): p. 172, f192.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 208, f115; sgt1920 (`bc6p06xn9c2`): p. 248, f136; sgt1921 (`bc6p06x1hnq`): p. 264, f143; sgt1922 (`bpt6k9105649x`): p. 264, f288, p. 265, f289; sgt1923 (`bpt6k9105649x`): p. 276, f778; sgt1924 (`bpt6k9105649x`): p. 292, f1282; sgt1925 (`bpt6k9105650k`): p. 326, f350; sgt1926 (`bpt6k9105650k`): p. 296, f860; sgt1927 (`bpt6k91056510`): p. 294, f322; sgt1928 (`bpt6k91056510`): p. 298, f850, p. 299, f851; sgt1929 (`bpt6k9105652d`): p. 300, f328; sgt1930 (`bpt6k9105652d`): p. 306, f864; sgt1931 (`bc6p06z32h3`): p. 310, f262, p. 311, f262; sgt1932 (`bc6p06xpg03`): p. 304, f166, p. 305, f166; sgt1933 (`bc6p06xpt1j`): p. 176, f101; sgt1934 (`bc6p06xk6pp`): p. 172, f99; sgt1935 (`bpt6k9105653t`): p. 172, f192.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 368. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935.
+Rows: 432. Years: 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935.
 
 Unit: francs (current values). value_type: francs.
 
@@ -46,10 +46,32 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 1567; passed: 1314; failed: 253.
+- Checks against printed totals and identities: 2071; passed: 1771; failed: 300.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1918 p.208 (f115) by_origin_group 1909.F: classes, export = Récapitulation: cells give 54097240, printed 54958878 (difference 861638)
+  - sgt1918 p.208 (f115) by_origin_group 1909.E: classes, export = Récapitulation: cells give 65834247, printed 54207157 (difference -11627090)
+  - sgt1918 p.208 (f115) by_origin_group 1909: manufactures export, France-Algérie + Étranger = b) class line: cells give 16783045, printed 6017593 (difference -10765452)
+  - sgt1918 p.208 (f115) by_origin_group 1910: animal import, France-Algérie + Étranger = b) class line: cells give 6126348, printed 6156348 (difference 30000)
+  - sgt1918 p.209 (f115) by_origin_group 1915.E: classes, import = Récapitulation: cells give 45614812, printed 45614612 (difference -200)
+  - sgt1918 p.209 (f115) by_origin_group 1918.F: classes, import = Récapitulation: cells give 74609140, printed 75609140 (difference 1000000)
+  - sgt1918 p.209 (f115) by_origin_group 1918.E: classes, import = Récapitulation: cells give 131560448, printed 131833448 (difference 273000)
+  - sgt1918 p.209 (f115) by_origin_group 1918: animal import, France-Algérie + Étranger = b) class line: cells give 7033067, printed 8036067 (difference 1003000)
+  - sgt1918 p.209 (f115) by_origin_group 1918: mineral import, France-Algérie + Étranger = b) class line: cells give 34285833, printed 34285831 (difference -2)
+  - sgt1918 p.209 (f115) by_origin_group 1918: manufactures import, France-Algérie + Étranger = b) class line: cells give 112281417, printed 112551419 (difference 270002)
+  - sgt1920 p.248 (f136) by_origin_group 1915.E: classes, import = Récapitulation: cells give 45614812, printed 45614612 (difference -200)
+  - sgt1920 p.249 (f136) by_origin_group 1918.F: classes, import = Récapitulation: cells give 74609140, printed 75609140 (difference 1000000)
+  - sgt1920 p.249 (f136) by_origin_group 1918.E: classes, import = Récapitulation: cells give 131560448, printed 131833448 (difference 273000)
+  - sgt1920 p.249 (f136) by_origin_group 1918: animal import, France-Algérie + Étranger = b) class line: cells give 7033067, printed 8036067 (difference 1003000)
+  - sgt1920 p.249 (f136) by_origin_group 1918: mineral import, France-Algérie + Étranger = b) class line: cells give 34285833, printed 34285831 (difference -2)
+  - sgt1920 p.249 (f136) by_origin_group 1918: manufactures import, France-Algérie + Étranger = b) class line: cells give 112281417, printed 112551419 (difference 270002)
+  - sgt1921 p.264 (f143) by_origin_group 1915.E: classes, import = Récapitulation: cells give 45614812, printed 45614612 (difference -200)
+  - sgt1921 p.265 (f143) by_origin_group 1918.F: classes, import = Récapitulation: cells give 74609140, printed 75609140 (difference 1000000)
+  - sgt1921 p.265 (f143) by_origin_group 1918.E: classes, import = Récapitulation: cells give 131560448, printed 131833448 (difference 273000)
+  - sgt1921 p.265 (f143) by_origin_group 1918: animal import, France-Algérie + Étranger = b) class line: cells give 7033067, printed 8036067 (difference 1003000)
+  - sgt1921 p.265 (f143) by_origin_group 1918: mineral import, France-Algérie + Étranger = b) class line: cells give 34285833, printed 34285831 (difference -2)
+  - sgt1921 p.265 (f143) by_origin_group 1918: manufactures import, France-Algérie + Étranger = b) class line: cells give 112281417, printed 112551419 (difference 270002)
   - sgt1922 p.264 (f288) by_origin_group 1915.E: classes, import = Récapitulation: cells give 45614812, printed 45614612 (difference -200)
   - sgt1922 p.265 (f289) by_origin_group 1918.F: classes, import = Récapitulation: cells give 74609140, printed 75609140 (difference 1000000)
   - sgt1922 p.265 (f289) by_origin_group 1918.E: classes, import = Récapitulation: cells give 131560448, printed 131833448 (difference 273000)
@@ -287,6 +309,31 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1932 p.305 (f166) by_origin_group 1932: mineral export, France-Algérie + Étranger = b) class line: cells give 107127000, printed 107125000 (difference -2000)
   - sgt1932 p.305 (f166) by_origin_group 1932: manufactures import, France-Algérie + Étranger = b) class line: cells give 989060496, printed 1141404000 (difference 152343504)
   - sgt1932 p.305 (f166) by_origin_group 1932: manufactures export, France-Algérie + Étranger = b) class line: cells give 43946490, printed 58422000 (difference 14475510)
+  - sgt1933 p.176 (f101) by_origin_group 1931.E: classes, import = Récapitulation: cells give 467900000, printed 547900000 (difference 80000000)
+  - sgt1933 p.176 (f101) by_origin_group 1932.E: classes, import = Récapitulation: cells give 163373458, printed 458536000 (difference 295162542)
+  - sgt1933 p.176 (f101) by_origin_group 1932.E: classes, export = Récapitulation: cells give 170618490, printed 185094000 (difference 14475510)
+  - sgt1933 p.176 (f101) by_origin_group 1931: vegetal import, France-Algérie + Étranger = b) class line: cells give 336053000, printed 416053000 (difference 80000000)
+  - sgt1933 p.176 (f101) by_origin_group 1932: vegetal import, France-Algérie + Étranger = b) class line: cells give 183751962, printed 326571000 (difference 142819038)
+  - sgt1933 p.176 (f101) by_origin_group 1932: mineral export, France-Algérie + Étranger = b) class line: cells give 107127000, printed 107125000 (difference -2000)
+  - sgt1933 p.176 (f101) by_origin_group 1932: manufactures import, France-Algérie + Étranger = b) class line: cells give 989060496, printed 1141404000 (difference 152343504)
+  - sgt1933 p.176 (f101) by_origin_group 1932: manufactures export, France-Algérie + Étranger = b) class line: cells give 43946490, printed 58422000 (difference 14475510)
+  - sgt1933 p.176 (f101) by_origin_group 1933: vegetal export, France-Algérie + Étranger = b) class line: cells give 357381000, printed 477381000 (difference 120000000)
+  - sgt1933 p.176 (f101) by_origin_group 1933: mineral export, France-Algérie + Étranger = b) class line: cells give 133928000, printed 123928000 (difference -10000000)
+  - sgt1934 p.172 (f99) by_origin_group 1932.E: classes, import = Récapitulation: cells give 163373458, printed 458536000 (difference 295162542)
+  - sgt1934 p.172 (f99) by_origin_group 1932.E: classes, export = Récapitulation: cells give 170618490, printed 185094000 (difference 14475510)
+  - sgt1934 p.172 (f99) by_origin_group 1934.F: classes, import = Récapitulation: cells give 941125000, printed 932041000 (difference -9084000)
+  - sgt1934 p.172 (f99) by_origin_group 1934.F: classes, export = Récapitulation: cells give 406901000, printed 416192000 (difference 9291000)
+  - sgt1934 p.172 (f99) by_origin_group 1934.F: Récapitulation import + export = Total: cells give 1348233000, printed 1138942000 (difference -209291000)
+  - sgt1934 p.172 (f99) by_origin_group 1934.E: classes, import = Récapitulation: cells give 298051000, printed 318231000 (difference 20180000)
+  - sgt1934 p.172 (f99) by_origin_group 1932: vegetal import, France-Algérie + Étranger = b) class line: cells give 183751962, printed 326571000 (difference 142819038)
+  - sgt1934 p.172 (f99) by_origin_group 1932: mineral export, France-Algérie + Étranger = b) class line: cells give 107127000, printed 107125000 (difference -2000)
+  - sgt1934 p.172 (f99) by_origin_group 1932: manufactures import, France-Algérie + Étranger = b) class line: cells give 989060496, printed 1141404000 (difference 152343504)
+  - sgt1934 p.172 (f99) by_origin_group 1932: manufactures export, France-Algérie + Étranger = b) class line: cells give 43946490, printed 58422000 (difference 14475510)
+  - sgt1934 p.172 (f99) by_origin_group 1933: vegetal export, France-Algérie + Étranger = b) class line: cells give 357381000, printed 477381000 (difference 120000000)
+  - sgt1934 p.172 (f99) by_origin_group 1933: mineral export, France-Algérie + Étranger = b) class line: cells give 133928000, printed 123928000 (difference -10000000)
+  - sgt1934 p.172 (f99) by_origin_group 1934: animal import, France-Algérie + Étranger = b) class line: cells give 52690000, printed 52090000 (difference -600000)
+  - sgt1934 p.172 (f99) by_origin_group 1934: vegetal import, France-Algérie + Étranger = b) class line: cells give 258656000, printed 258756000 (difference 100000)
+  - sgt1934 p.172 (f99) by_origin_group 1934: manufactures import, France-Algérie + Étranger = b) class line: cells give 804146000, printed 815742000 (difference 11596000)
   - sgt1935 p.172 (f192) by_origin_group 1934.F: classes, import = Récapitulation: cells give 941125000, printed 932041000 (difference -9084000)
   - sgt1935 p.172 (f192) by_origin_group 1934.F: classes, export = Récapitulation: cells give 406901000, printed 416192000 (difference 9291000)
   - sgt1935 p.172 (f192) by_origin_group 1934.F: Récapitulation import + export = Total: cells give 1348233000, printed 1138942000 (difference -209291000)
@@ -304,7 +351,7 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1935 p.172 (f192) by_origin_group 1934: manufactures import, France-Algérie + Étranger = b) class line: cells give 804146000, printed 815742000 (difference 11596000)
   - sgt1935 p.172 (f192) by_origin_group 1935: manufactures export, France-Algérie + Étranger = b) class line: cells give 34591000, printed 34621000 (difference 30000)
 
-- Overlapping printings: 1431 cell comparisons with other editions printing the same cell; 24 differences.
+- Overlapping printings: 1943 cell comparisons with other editions printing the same cell; 24 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
@@ -341,13 +388,13 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1932 p.304 1923 manufactures / foreign_colonies / import / value / francs = 95088696 (total_mismatch)
   - sgt1932 p.304 1923 manufactures / france_algeria / import / value / francs = 452548838 (total_mismatch)
   - sgt1932 p.305 1930 manufactures / france_algeria / export / value / francs = 60390000 (total_mismatch)
-  - sgt1932 p.305 1931 vegetal / foreign_colonies / import / value / francs = 108930000 (total_mismatch)
-  - sgt1932 p.305 1932 vegetal / foreign_colonies / import / value / francs = 142962 (total_mismatch)
-  - sgt1932 p.305 1932 manufactures / foreign_colonies / export / value / francs = 14490 (total_mismatch)
-  - sgt1932 p.305 1932 manufactures / foreign_colonies / import / value / francs = 152496 (total_mismatch)
+  - sgt1933 p.176 1931 vegetal / foreign_colonies / import / value / francs = 108930000 (total_mismatch)
+  - sgt1934 p.172 1932 vegetal / foreign_colonies / import / value / francs = 142962 (total_mismatch)
+  - sgt1934 p.172 1932 manufactures / foreign_colonies / export / value / francs = 14490 (total_mismatch)
+  - sgt1934 p.172 1932 manufactures / foreign_colonies / import / value / francs = 152496 (total_mismatch)
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (23 printings): sgt1922 f288, sgt1922 f289, sgt1923 f778, sgt1923 f779, sgt1924 f1282, sgt1924 f1283, sgt1925 f350, sgt1925 f351, sgt1926 f860, sgt1926 f861, sgt1927 f322, sgt1927 f323, sgt1928 f850, sgt1928 f851, sgt1929 f328, sgt1929 f329, sgt1930 f864, sgt1930 f865, sgt1931 f262, sgt1931 f262, sgt1932 f166, sgt1932 f166, sgt1935 f192.
+- Read cell by cell on the page images (31 printings): sgt1918 f115, sgt1918 f115, sgt1920 f136, sgt1920 f136, sgt1921 f143, sgt1921 f143, sgt1922 f288, sgt1922 f289, sgt1923 f778, sgt1923 f779, sgt1924 f1282, sgt1924 f1283, sgt1925 f350, sgt1925 f351, sgt1926 f860, sgt1926 f861, sgt1927 f322, sgt1927 f323, sgt1928 f850, sgt1928 f851, sgt1929 f328, sgt1929 f329, sgt1930 f864, sgt1930 f865, sgt1931 f262, sgt1931 f262, sgt1932 f166, sgt1932 f166, sgt1933 f101, sgt1934 f99, sgt1935 f192.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

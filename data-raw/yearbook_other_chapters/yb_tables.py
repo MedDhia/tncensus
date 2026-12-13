@@ -29,12 +29,13 @@ TR = HERE / "transcribed"
 OUT = HERE / "csv"
 
 EDITIONS = {
+    "sgt1918": "bc6p06xkhhr", "sgt1920": "bc6p06xn9c2", "sgt1921": "bc6p06x1hnq",
     "sgt1922": "bpt6k9105649x", "sgt1923": "bpt6k9105649x", "sgt1924": "bpt6k9105649x",
     "sgt1925": "bpt6k9105650k", "sgt1926": "bpt6k9105650k", "sgt1927": "bpt6k91056510",
     "sgt1928": "bpt6k91056510", "sgt1929": "bpt6k9105652d", "sgt1930": "bpt6k9105652d",
-    "sgt1931": "bc6p06z32h3", "sgt1932": "bc6p06xpg03", "sgt1935": "bpt6k9105653t",
-    "sgt1936": "bpt6k91056547", "sgt1937": "bc6p06xjj40", "sgt1938": "bc6p06xkf8q",
-    "sgt1939": "bpt6k9105739w",
+    "sgt1931": "bc6p06z32h3", "sgt1932": "bc6p06xpg03", "sgt1933": "bc6p06xpt1j",
+    "sgt1934": "bc6p06xk6pp", "sgt1935": "bpt6k9105653t", "sgt1936": "bpt6k91056547",
+    "sgt1937": "bc6p06xjj40", "sgt1938": "bc6p06xkf8q", "sgt1939": "bpt6k9105739w",
 }
 ORDER = list(EDITIONS)
 COMMON = ["census", "table_id", "gallica_ark", "source_page", "gallica_view", "year"]

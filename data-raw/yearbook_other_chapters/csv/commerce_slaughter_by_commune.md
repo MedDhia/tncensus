@@ -2,13 +2,13 @@
 
 *Consumption: animals slaughtered, by commune.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1935, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1931, sgt1932, sgt1934, sgt1935, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 380, f404, p. 381, f405, p. 382, f406, p. 383, f407; sgt1923 (`bpt6k9105649x`): p. 392, f894, p. 393, f895, p. 394, f896, p. 395, f897; sgt1924 (`bpt6k9105649x`): p. 408, f1398, p. 409, f1399, p. 410, f1400, p. 411, f1401; sgt1925 (`bpt6k9105650k`): p. 442, f466, p. 443, f467, p. 444, f468, p. 445, f469; sgt1926 (`bpt6k9105650k`): p. 412, f976, p. 413, f977, p. 414, f978, p. 415, f979; sgt1927 (`bpt6k91056510`): p. 410, f438, p. 411, f439, p. 412, f440, p. 413, f441; sgt1935 (`bpt6k9105653t`): p. 252, f272, p. 253, f273; sgt1937 (`bc6p06xjj40`): p. 124, f65, p. 125, f65; sgt1938 (`bc6p06xkf8q`): p. 126, f66, p. 127, f66; sgt1939 (`bpt6k9105739w`): p. 124, f130, p. 125, f131.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 296, f159, p. 297, f159; sgt1920 (`bc6p06xn9c2`): p. 368, f196, p. 369, f196; sgt1921 (`bc6p06x1hnq`): p. 380, f201, p. 381, f201, p. 382, f202, p. 383, f202; sgt1922 (`bpt6k9105649x`): p. 380, f404, p. 381, f405, p. 382, f406, p. 383, f407; sgt1923 (`bpt6k9105649x`): p. 392, f894, p. 393, f895, p. 394, f896, p. 395, f897; sgt1924 (`bpt6k9105649x`): p. 408, f1398, p. 409, f1399, p. 410, f1400, p. 411, f1401; sgt1925 (`bpt6k9105650k`): p. 442, f466, p. 443, f467, p. 444, f468, p. 445, f469; sgt1926 (`bpt6k9105650k`): p. 412, f976, p. 413, f977, p. 414, f978, p. 415, f979; sgt1927 (`bpt6k91056510`): p. 410, f438, p. 411, f439, p. 412, f440, p. 413, f441; sgt1931 (`bc6p06z32h3`): p. 426, f339, p. 427, f339, p. 428, f340, p. 429, f340; sgt1932 (`bc6p06xpg03`): p. 416, f222, p. 417, f222; sgt1934 (`bc6p06xk6pp`): p. 252, f139, p. 253, f139; sgt1935 (`bpt6k9105653t`): p. 252, f272, p. 253, f273; sgt1937 (`bc6p06xjj40`): p. 124, f65, p. 125, f65; sgt1938 (`bc6p06xkf8q`): p. 126, f66, p. 127, f66; sgt1939 (`bpt6k9105739w`): p. 124, f130, p. 125, f131.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 2882. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1935, 1936, 1938, 1939.
+Rows: 4803. Years: 1918, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1931, 1932, 1933, 1935, 1936, 1938, 1939.
 
 Unit: head (number of animals), as printed. value_type: count.
 
@@ -45,10 +45,13 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 506; passed: 435; failed: 71.
+- Checks against printed totals and identities: 826; passed: 725; failed: 101.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1918 f159 Tébourba: total = sum of species: cells give 3133, printed 3138 (difference 5)
+  - sgt1918 f159 Totaux pigs = lines: cells give 8248, printed 8253 (difference 5)
+  - sgt1921 f202 Totaux total = lines + Report: cells give 698293, printed 699293 (difference 1000)
   - sgt1922 f404 Bizerte: total = sum of species: cells give 27399, printed 23799 (difference -3600)
   - sgt1922 f404 A reporter goats = lines: cells give 67783, printed 68683 (difference 900)
   - sgt1922 f404 A reporter total = lines: cells give 242132, printed 246632 (difference 4500)
@@ -109,6 +112,33 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1927 f440 Totaux goats = lines + Report: cells give 235915, printed 236317 (difference 402)
   - sgt1927 f440 Totaux pigs = lines + Report: cells give 7517, printed 7415 (difference -102)
   - sgt1927 f440 Totaux total = lines + Report: cells give 685286, printed 688136 (difference 2850)
+  - sgt1931 f340 Menzel-Temime: total = sum of species: cells give 10246, printed 10247 (difference 1)
+  - sgt1931 f340 Souk-el-Khemis: total = sum of species: cells give 8053, printed 8047 (difference -6)
+  - sgt1931 f340 Total cattle = lines: cells give 57914, printed 77345 (difference 19431)
+  - sgt1931 f340 Total calves = lines: cells give 5765, printed 7788 (difference 2023)
+  - sgt1931 f340 Total sheep = lines: cells give 344016, printed 473362 (difference 129346)
+  - sgt1931 f340 Total goats = lines: cells give 75257, printed 177486 (difference 102229)
+  - sgt1931 f340 Total pigs = lines: cells give 6828, printed 9054 (difference 2226)
+  - sgt1931 f340 Total horses = lines: cells give 1396, printed 1455 (difference 59)
+  - sgt1931 f340 Total camels = lines: cells give 584, printed 1230 (difference 646)
+  - sgt1931 f340 Total other = lines: cells give 179, printed 3399 (difference 3220)
+  - sgt1931 f340 Total total = lines: cells give 491934, printed 751119 (difference 259185)
+  - sgt1932 f222 Ghardimaou: total = sum of species: cells give 4108, printed 4109 (difference 1)
+  - sgt1932 f222 Hammam-Lif: total = sum of species: cells give 5202, printed 5302 (difference 100)
+  - sgt1932 f222 Sfax: total = sum of species: cells give 79821, printed 79824 (difference 3)
+  - sgt1932 f222 Thala: total = sum of species: cells give 8058, printed 7958 (difference -100)
+  - sgt1932 f222 Tunis: total = sum of species: cells give 594722, printed 325729 (difference -268993)
+  - sgt1932 f222 Totaux cattle = lines: cells give 88054, printed 62945 (difference -25109)
+  - sgt1932 f222 Totaux calves = lines: cells give 13939, printed 13767 (difference -172)
+  - sgt1932 f222 Totaux sheep = lines: cells give 607703, printed 300937 (difference -306766)
+  - sgt1932 f222 Totaux goats = lines: cells give 420355, printed 205562 (difference -214793)
+  - sgt1932 f222 Totaux pigs = lines: cells give 9609, printed 7102 (difference -2507)
+  - sgt1932 f222 Totaux horses = lines: cells give 958, printed 898 (difference -60)
+  - sgt1932 f222 Totaux camels = lines: cells give 1329, printed 539 (difference -790)
+  - sgt1932 f222 Totaux other = lines: cells give 5072, printed 854 (difference -4218)
+  - sgt1932 f222 Totaux total = lines: cells give 878030, printed 592154 (difference -285876)
+  - sgt1933 f141 Totaux sheep = lines: cells give 728239, printed 782011 (difference 53772)
+  - sgt1934 f139 Totaux sheep = lines: cells give 728239, printed 782011 (difference 53772)
   - sgt1935 f272 Totaux sheep = lines: cells give 297470, printed 328056 (difference 30586)
   - sgt1936 f153 Bizerte: total = sum of species: cells give 32277, printed 32272 (difference -5)
   - sgt1936 f153 Sfax: total = sum of species: cells give 73896, printed 73897 (difference 1)
@@ -121,9 +151,9 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1938 f66 Totaux cattle = lines: cells give 90564, printed 94221 (difference 3657)
   - sgt1939 f130 Totaux cattle = lines: cells give 140779, printed 158448 (difference 17669)
 
-- Overlapping printings: 48 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 96 cell comparisons with other editions printing the same cell; 0 differences.
 
-- Flagged cells: not_applicable: 39, row_realigned: 2, total_mismatch: 1.
+- Flagged cells: not_applicable: 52, row_realigned: 2, total_mismatch: 1.
 
   - sgt1923 p.392 1923 Ksour-Essaf / cattle / animals_slaughtered / head = NA (not_applicable)
   - sgt1923 p.392 1923 Ksour-Essaf / calves / animals_slaughtered / head = NA (not_applicable)
@@ -157,6 +187,19 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1924 p.411 1924 Medjez-el-Bab / other / animals_slaughtered / head = NA (not_applicable)
   - sgt1924 p.410 1924 Tunis / cattle / animals_slaughtered / head = 37622 (row_realigned)
   - sgt1924 p.410 1924 Tozeur / cattle / animals_slaughtered / head = 228 (row_realigned)
+  - sgt1931 p.427 1931 Krib (Le) / goats / animals_slaughtered / head = NA (not_applicable)
+  - sgt1931 p.429 1931 Menzel-bou-Zelfa / goats / animals_slaughtered / head = NA (not_applicable)
+  - sgt1931 p.429 1931 Tunis / goats / animals_slaughtered / head = NA (not_applicable)
+  - sgt1932 p.416 1932 Marsa (La) / cattle / animals_slaughtered / head = NA (not_applicable)
+  - sgt1932 p.416 1932 Marsa (La) / calves / animals_slaughtered / head = NA (not_applicable)
+  - sgt1932 p.416 1932 Marsa (La) / sheep / animals_slaughtered / head = NA (not_applicable)
+  - sgt1932 p.417 1932 Marsa (La) / goats / animals_slaughtered / head = NA (not_applicable)
+  - sgt1932 p.417 1932 Marsa (La) / pigs / animals_slaughtered / head = NA (not_applicable)
+  - sgt1932 p.417 1932 Marsa (La) / horses / animals_slaughtered / head = NA (not_applicable)
+  - sgt1932 p.417 1932 Marsa (La) / camels / animals_slaughtered / head = NA (not_applicable)
+  - sgt1932 p.417 1932 Marsa (La) / other / animals_slaughtered / head = NA (not_applicable)
+  - sgt1934 p.253 1933 Tunis / goats / animals_slaughtered / head = NA (not_applicable)
+  - sgt1934 p.253 1933 Autres communes / goats / animals_slaughtered / head = NA (not_applicable)
   - sgt1935 p.253 1935 Tunis / goats / animals_slaughtered / head = NA (not_applicable)
   - sgt1935 p.253 1935 Autres communes / goats / animals_slaughtered / head = NA (not_applicable)
   - sgt1937 p.125 1936 Tunis / goats / animals_slaughtered / head = NA (not_applicable)
@@ -170,6 +213,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (17 printings): sgt1922 f404, sgt1922 f406, sgt1923 f894, sgt1923 f896, sgt1924 f1398, sgt1924 f1400, sgt1925 f466, sgt1925 f468, sgt1926 f976, sgt1926 f978, sgt1927 f438, sgt1927 f440, sgt1935 f272, sgt1936 f153, sgt1937 f65, sgt1938 f66, sgt1939 f130.
+- Read cell by cell on the page images (26 printings): sgt1918 f159, sgt1920 f196, sgt1921 f201, sgt1921 f202, sgt1922 f404, sgt1922 f406, sgt1923 f894, sgt1923 f896, sgt1924 f1398, sgt1924 f1400, sgt1925 f466, sgt1925 f468, sgt1926 f976, sgt1926 f978, sgt1927 f438, sgt1927 f440, sgt1931 f339, sgt1931 f340, sgt1932 f222, sgt1933 f141, sgt1934 f139, sgt1935 f272, sgt1936 f153, sgt1937 f65, sgt1938 f66, sgt1939 f130.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

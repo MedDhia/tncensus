@@ -2,13 +2,13 @@
 
 *Navigation: movement of ships, by flag.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 406, f430, p. 407, f431; sgt1923 (`bpt6k9105649x`): p. 418, f920, p. 419, f921; sgt1924 (`bpt6k9105649x`): p. 434, f1424, p. 435, f1425; sgt1925 (`bpt6k9105650k`): p. 468, f492, p. 469, f493; sgt1926 (`bpt6k9105650k`): p. 438, f1002, p. 439, f1003; sgt1927 (`bpt6k91056510`): p. 436, f464, p. 437, f465.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 322, f172, p. 323, f172; sgt1920 (`bc6p06xn9c2`): p. 392, f208, p. 393, f208; sgt1921 (`bc6p06x1hnq`): p. 406, f214, p. 407, f214; sgt1922 (`bpt6k9105649x`): p. 406, f430, p. 407, f431; sgt1923 (`bpt6k9105649x`): p. 418, f920, p. 419, f921; sgt1924 (`bpt6k9105649x`): p. 434, f1424, p. 435, f1425; sgt1925 (`bpt6k9105650k`): p. 468, f492, p. 469, f493; sgt1926 (`bpt6k9105650k`): p. 438, f1002, p. 439, f1003; sgt1927 (`bpt6k91056510`): p. 436, f464, p. 437, f465.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 1770. Years: 1922, 1923, 1924, 1925, 1926, 1927.
+Rows: 2590. Years: 1918, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927.
 
 Units: as printed (ships, tonneaux de jauge, tonnes, passengers, head). value_type: count.
 
@@ -48,10 +48,17 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 1094; passed: 1065; failed: 29.
+- Checks against printed totals and identities: 1609; passed: 1573; failed: 36.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1918 E.tonnage: sum of lines = Totaux: cells give 1087977, printed 1087976 (difference -1)
+  - sgt1918 R.tonnage: sum of lines = Totaux: cells give 2172356, printed 2172346 (difference -10)
+  - sgt1918 Danois.voiliers tonnage: entries + exits = combined: cells give 965, printed 974 (difference 9)
+  - sgt1918 S.goods: sum of lines = Totaux: cells give 1673224, printed 1673724 (difference 500)
+  - sgt1918 Français.vapeurs goods: entries + exits = combined: cells give 306112, printed 306612 (difference 500)
+  - sgt1921 R.ships: sum of lines = Totaux: cells give 19539, printed 19542 (difference 3)
+  - sgt1921 Anglais.vapeurs ships: entries + exits = combined: cells give 284, printed 281 (difference -3)
   - sgt1922 E.ships: sum of lines = Totaux: cells give 9062, printed 9092 (difference 30)
   - sgt1922 Totaux ships: entries + exits = combined: cells give 18068, printed 18038 (difference -30)
   - sgt1922 E.tonnage: sum of lines = Totaux: cells give 3225861, printed 3223861 (difference -2000)
@@ -98,6 +105,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (12 printings): sgt1922 f430, sgt1922 f431, sgt1923 f920, sgt1923 f921, sgt1924 f1424, sgt1924 f1425, sgt1925 f492, sgt1925 f493, sgt1926 f1002, sgt1926 f1003, sgt1927 f464, sgt1927 f465.
+- Read cell by cell on the page images (18 printings): sgt1918 f172, sgt1918 f172, sgt1920 f208, sgt1920 f208, sgt1921 f214, sgt1921 f214, sgt1922 f430, sgt1922 f431, sgt1923 f920, sgt1923 f921, sgt1924 f1424, sgt1924 f1425, sgt1925 f492, sgt1925 f493, sgt1926 f1002, sgt1926 f1003, sgt1927 f464, sgt1927 f465.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

@@ -2,13 +2,13 @@
 
 *Sea fisheries, by nationality and type of fishing.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 410, f434; sgt1923 (`bpt6k9105649x`): p. 422, f924; sgt1924 (`bpt6k9105649x`): p. 438, f1428; sgt1925 (`bpt6k9105650k`): p. 472, f496; sgt1926 (`bpt6k9105650k`): p. 442, f1006; sgt1927 (`bpt6k91056510`): p. 440, f468; sgt1928 (`bpt6k91056510`): p. 444, f996; sgt1929 (`bpt6k9105652d`): p. 446, f474; sgt1930 (`bpt6k9105652d`): p. 452, f1010; sgt1931 (`bc6p06z32h3`): p. 456, f359; sgt1932 (`bc6p06xpg03`): p. 446, f237; sgt1935 (`bpt6k9105653t`): p. 268, f288; sgt1936 (`bpt6k91056547`): p. 158, f169; sgt1937 (`bc6p06xjj40`): p. 142, f74; sgt1938 (`bc6p06xkf8q`): p. 144, f75; sgt1939 (`bpt6k9105739w`): p. 142, f148.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 325, f173; sgt1920 (`bc6p06xn9c2`): p. 396, f210; sgt1921 (`bc6p06x1hnq`): p. 410, f216; sgt1922 (`bpt6k9105649x`): p. 410, f434; sgt1923 (`bpt6k9105649x`): p. 422, f924; sgt1924 (`bpt6k9105649x`): p. 438, f1428; sgt1925 (`bpt6k9105650k`): p. 472, f496; sgt1926 (`bpt6k9105650k`): p. 442, f1006; sgt1927 (`bpt6k91056510`): p. 440, f468; sgt1928 (`bpt6k91056510`): p. 444, f996; sgt1929 (`bpt6k9105652d`): p. 446, f474; sgt1930 (`bpt6k9105652d`): p. 452, f1010; sgt1931 (`bc6p06z32h3`): p. 456, f359; sgt1932 (`bc6p06xpg03`): p. 446, f237; sgt1933 (`bc6p06xpt1j`): p. 272, f149; sgt1935 (`bpt6k9105653t`): p. 268, f288; sgt1936 (`bpt6k91056547`): p. 158, f169; sgt1937 (`bc6p06xjj40`): p. 142, f74; sgt1938 (`bc6p06xkf8q`): p. 144, f75; sgt1939 (`bpt6k9105739w`): p. 142, f148.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 1357. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1934, 1936, 1937, 1938, 1939.
+Rows: 1627. Years: 1918, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1936, 1937, 1938, 1939.
 
 Units: boats, tonneaux de jauge, persons, kg, francs, as printed. value_type: count (catch in kg and francs).
 
@@ -47,10 +47,17 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 506; passed: 465; failed: 41.
+- Checks against printed totals and identities: 686; passed: 634; failed: 52.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1918 p.325 (f173) fisheries francs: lines vs Totaux: cells give 8125735, printed 8125705 (difference -30)
+  - sgt1918 p.325 (f173) fisheries Pêches en mer et dans les lacs: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 5895, printed 6063 (difference 168)
+  - sgt1918 p.325 (f173) fisheries Totaux: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 8724, printed 8892 (difference 168)
+  - sgt1920 p.396 (f210) fisheries francs: lines vs Totaux: cells give 13810111, printed 13819116 (difference 9005)
+  - sgt1920 p.396 (f210) fisheries Pêches en mer et dans les lacs: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 6559, printed 6801 (difference 242)
+  - sgt1920 p.396 (f210) fisheries Thonaires: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 437, printed 925 (difference 488)
+  - sgt1920 p.396 (f210) fisheries Totaux: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 10206, printed 10936 (difference 730)
   - sgt1926 p.442 (f1006) fisheries FR.tonnage: lines vs Totaux: cells give 61, printed 121 (difference 60)
   - sgt1926 p.442 (f1006) fisheries Pêche en mer: R.ships = TN.ships + IT.ships + FR.ships + GR.ships + AM.ships: cells give 2940, printed 2943 (difference 3)
   - sgt1926 p.442 (f1006) fisheries Totaux: R.ships = TN.ships + IT.ships + FR.ships + GR.ships + AM.ships: cells give 4111, printed 4114 (difference 3)
@@ -62,6 +69,10 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1930 p.452 (f1010) fisheries Pêche dans les lacs: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 139, printed 119 (difference -20)
   - sgt1930 p.452 (f1010) fisheries Thonaires: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 490, printed 245 (difference -245)
   - sgt1930 p.452 (f1010) fisheries Totaux: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 14580, printed 14315 (difference -265)
+  - sgt1934 p.268 (f147) fisheries TN.tonnage: lines vs Totaux: cells give 3925, printed 3926 (difference 1)
+  - sgt1934 p.268 (f147) fisheries AM.crew: lines vs Totaux: cells give 171, printed 167 (difference -4)
+  - sgt1934 p.268 (f147) fisheries Eponges: R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + GR.tonnage + AM.tonnage: cells give 2233, printed 2234 (difference 1)
+  - sgt1934 p.268 (f147) fisheries Sardines, anchois, allaches: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 663, printed 659 (difference -4)
   - sgt1935 p.268 (f288) fisheries kg: lines vs Totaux: cells give 7790350, printed 7790359 (difference 9)
   - sgt1935 p.268 (f288) fisheries francs: lines vs Totaux: cells give 23998449, printed 24058449 (difference 60000)
   - sgt1935 p.268 (f288) fisheries Pêche en mer: R.ships = TN.ships + IT.ships + FR.ships + GR.ships + AM.ships: cells give 1606, printed 0 (difference -1606)
@@ -93,7 +104,63 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1939 p.142 (f148) fisheries Pêche en mer: R.crew = TN.crew + IT.crew + FR.crew + OT.crew: cells give 10269, printed 10275 (difference 6)
   - sgt1939 p.142 (f148) fisheries Éponges: R.crew = TN.crew + IT.crew + FR.crew + OT.crew: cells give 2286, printed 2285 (difference -1)
 
-- Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 90 cell comparisons with other editions printing the same cell; 53 differences.
+
+| cell | edition | printed | stored from | printed |
+|---|---|---|---|---|
+| 1934 / Sardines, anchois, allaches / tunisia / boats | sgt1934 | 39 | sgt1935 | 61 |
+| 1934 / Sardines, anchois, allaches / tunisia / tonnage | sgt1934 | 69 | sgt1935 | 98 |
+| 1934 / Sardines, anchois, allaches / tunisia / crew | sgt1934 | 325 | sgt1935 | 230 |
+| 1934 / Sardines, anchois, allaches / italy / boats | sgt1934 | 64 | sgt1935 | 51 |
+| 1934 / Sardines, anchois, allaches / italy / tonnage | sgt1934 | 844 | sgt1935 | 142 |
+| 1934 / Sardines, anchois, allaches / italy / crew | sgt1934 | 247 | sgt1935 | 216 |
+| 1934 / Sardines, anchois, allaches / france / boats | sgt1934 | 19 | sgt1935 | 22 |
+| 1934 / Sardines, anchois, allaches / france / tonnage | sgt1934 | 42 | sgt1935 | 48 |
+| 1934 / Sardines, anchois, allaches / france / crew | sgt1934 | 87 | sgt1935 | 112 |
+| 1934 / Sardines, anchois, allaches / anglo_maltese / crew | sgt1934 | 4 | sgt1935 | 0 |
+| 1934 / Sardines, anchois, allaches / all / catch_weight | sgt1934 | 1157406 | sgt1935 | 1235650 |
+| 1934 / Sardines, anchois, allaches / all / catch_value | sgt1934 | 1026801 | sgt1935 | 827825 |
+| 1934 / Pêche en mer / tunisia / boats | sgt1934 | 2165 | sgt1935 | 1317 |
+| 1934 / Pêche en mer / tunisia / tonnage | sgt1934 | 3276 | sgt1935 | 1969 |
+| 1934 / Pêche en mer / tunisia / crew | sgt1934 | 7754 | sgt1935 | 5118 |
+| 1934 / Pêche en mer / italy / boats | sgt1934 | 473 | sgt1935 | 206 |
+| 1934 / Pêche en mer / italy / tonnage | sgt1934 | 1376 | sgt1935 | 841 |
+| 1934 / Pêche en mer / italy / crew | sgt1934 | 1810 | sgt1935 | 805 |
+| 1934 / Pêche en mer / france / boats | sgt1934 | 52 | sgt1935 | 41 |
+| 1934 / Pêche en mer / france / tonnage | sgt1934 | 92 | sgt1935 | 97 |
+| 1934 / Pêche en mer / france / crew | sgt1934 | 174 | sgt1935 | 120 |
+| 1934 / Pêche en mer / anglo_maltese / boats | sgt1934 | 55 | sgt1935 | 42 |
+| 1934 / Pêche en mer / anglo_maltese / tonnage | sgt1934 | 77 | sgt1935 | 54 |
+| 1934 / Pêche en mer / anglo_maltese / crew | sgt1934 | 167 | sgt1935 | 116 |
+| 1934 / Pêche en mer / all / foot_fishers | sgt1934 | 126 | sgt1935 | 0 |
+| 1934 / Pêche en mer / all / catch_weight | sgt1934 | 6552594 | sgt1935 | 5416289 |
+| 1934 / Pêche en mer / all / catch_value | sgt1934 | 18255062 | sgt1935 | 13430711 |
+| 1934 / Pêche dans les lacs / tunisia / boats | sgt1934 | 46 | sgt1935 | 0 |
+| 1934 / Pêche dans les lacs / tunisia / tonnage | sgt1934 | 75 | sgt1935 | 0 |
+| 1934 / Pêche dans les lacs / tunisia / crew | sgt1934 | 142 | sgt1935 | 0 |
+| 1934 / Pêche dans les lacs / france / boats | sgt1934 | 1 | sgt1935 | 0 |
+| 1934 / Pêche dans les lacs / france / tonnage | sgt1934 | 2 | sgt1935 | 0 |
+| 1934 / Pêche dans les lacs / france / crew | sgt1934 | 2 | sgt1935 | 0 |
+| 1934 / Pêche dans les lacs / all / catch_weight | sgt1934 | 472030 | sgt1935 | 695679 |
+| 1934 / Pêche dans les lacs / all / catch_value | sgt1934 | 2333343 | sgt1935 | 2671758 |
+| 1934 / Eponges / tunisia / boats | sgt1934 | 406 | sgt1935 | 415 |
+| 1934 / Eponges / tunisia / tonnage | sgt1934 | 505 | sgt1935 | 543 |
+| 1934 / Eponges / tunisia / crew | sgt1934 | 1468 | sgt1935 | 1417 |
+| 1934 / Eponges / italy / boats | sgt1934 | 243 | sgt1935 | 180 |
+| 1934 / Eponges / italy / tonnage | sgt1934 | 1677 | sgt1935 | 1600 |
+| 1934 / Eponges / italy / crew | sgt1934 | 564 | sgt1935 | 678 |
+| 1934 / Eponges / greece / boats | sgt1934 | 5 | sgt1935 | 8 |
+| 1934 / Eponges / greece / tonnage | sgt1934 | 51 | sgt1935 | 65 |
+| 1934 / Eponges / greece / crew | sgt1934 | 115 | sgt1935 | 146 |
+| 1934 / Eponges / all / catch_weight | sgt1934 | 165100 | sgt1935 | 107102 |
+| 1934 / Eponges / all / catch_value | sgt1934 | 6399427 | sgt1935 | 5389960 |
+| 1934 / Thonaires / tunisia / crew | sgt1934 | 8 | sgt1935 | 0 |
+| 1934 / Thonaires / italy / boats | sgt1934 | 40 | sgt1935 | 0 |
+| 1934 / Thonaires / italy / tonnage | sgt1934 | 379 | sgt1935 | 0 |
+| 1934 / Thonaires / italy / crew | sgt1934 | 214 | sgt1935 | 0 |
+| 1934 / Thonaires / all / foot_fishers | sgt1934 | 241 | sgt1935 | 0 |
+| 1934 / Thonaires / all / catch_weight | sgt1934 | 693489 | sgt1935 | 335630 |
+| 1934 / Thonaires / all / catch_value | sgt1934 | 3112054 | sgt1935 | 1678195 |
 
 - Flagged cells: not_applicable: 2, total_mismatch: 4.
 
@@ -106,6 +173,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (16 printings): sgt1922 f434, sgt1923 f924, sgt1924 f1428, sgt1925 f496, sgt1926 f1006, sgt1927 f468, sgt1928 f996, sgt1929 f474, sgt1930 f1010, sgt1931 f359, sgt1932 f237, sgt1935 f288, sgt1936 f169, sgt1937 f74, sgt1938 f75, sgt1939 f148.
+- Read cell by cell on the page images (21 printings): sgt1918 f173, sgt1920 f210, sgt1921 f216, sgt1922 f434, sgt1923 f924, sgt1924 f1428, sgt1925 f496, sgt1926 f1006, sgt1927 f468, sgt1928 f996, sgt1929 f474, sgt1930 f1010, sgt1931 f359, sgt1932 f237, sgt1933 f149, sgt1934 f147, sgt1935 f288, sgt1936 f169, sgt1937 f74, sgt1938 f75, sgt1939 f148.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

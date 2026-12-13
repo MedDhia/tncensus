@@ -1,0 +1,657 @@
+# Commerce chapter (chapter XII, Commerce et navigation), sgt1934 (BnSP ark bc6p06xk6pp), PDF views 95-147
+# (printed pp. 165-269; view 95 right = p. 165 chapter title; next chapter XIII Colonisation starts at view 148 p. 271).
+# In this BnSP PDF, every PDF page is a double-page landscape spread (one view = two facing printed pages).
+# Format: see yb_tables.py. Every transcribed section read cell by cell on high-resolution (350-600 DPI) crops of
+# this edition's own PDF pages (img: all), no value copied from another edition's transcription.
+#
+# ======================================================================= SURVEY (PDF views 95-147, pp. 165-269)
+#   f095 (pp. 164-165)  Left p. 164: Laboratoire de chimie (Sfax) (end of Ch. XI Agriculture);
+#                       Right p. 165: Chapter title CHAPITRE XII COMMERCE ET NAVIGATION.
+#   f096 (pp. 166-167)  Renseignements généraux (1925-1934): a) Mouvement global, b) par classe (3 + 7 years;
+#                       1928-1934 rounded to thousands of francs).                     -> general, by_class
+#   f097-098 (168-171)  c) Résumé par catégorie de produits (1925-1934), two spreads (4 + 6 years + 3 averages).
+#                                                                                       -> by_category
+#   f099 (pp. 172-173)  Left p. 172: d) Classement des produits par pays de provenance et de destination
+#                       (1932-1934, valeur en francs).                                  -> by_origin_group
+#                       Right p. 173: e) Résumé des relations commerciales avec les différents pays
+#                       (1932-1934 + averages 1929-1933, 1924-1933), part 1 (France..Chine). -> by_country
+#   f100 (pp. 174-175)  Left p. 174: e) Résumé des relations commerciales, part 2 (Indes..Autres pays + TOTAUX). -> by_country
+#                       Right p. 175: f) Droits de douane perçus (1932-1934 + averages; summary by 4 classes + total export).
+#   f101-107 (176-189)  Relations commerciales avec les principaux pays (1932-1934): France (176-179),
+#                       Algérie (180-181), Angleterre (182-183), Italie (184-185), Etats-Unis (186-187), Belgique (188-189).
+#   f108-138 (190-251)  Commerce des principaux produits (1932-1934).
+#   f139 (pp. 252-253)  Consommation: Animaux abattus (headed 1933), 5 main communes + Autres communes + Total. -> slaughter
+#   f140-143 (254-261)  Mercuriales (1934): animaux sur pied (254-255), dépouilles/laines (256-257),
+#                       céréales (258-259), huiles végétales Tunis/Sousse/Sfax & vins Tunis (260-261). -> prices_*
+#   f144 (pp. 262-263)  Poids et mesures: a) Vérification première, b) Vérification périodique (p. 262);
+#                       c) Résultats généraux (1932-1934, p. 263).                      -> weights_a, weights_b, weights_c
+#   f145 (pp. 264-265)  Navigation: Mouvement des navires, a) Par port (1934), 22 numbered numbers (Tunis & La Goulette
+#                       bracketed under #1, 23 rows) + Totaux.                          -> nav_port
+#   f146 (pp. 266-267)  Left p. 266: b) Sur le littoral; marchandises et passagers (1931-1934). -> nav_yearly
+#                       Right p. 267: Blank (no c) Cabotage table in sgt1934).
+#   f147 (pp. 268-269)  Pêches maritimes par nationalité et par genre de pêche (1934).  -> fisheries
+#   f148 (pp. 270-271)  Blank left (p. 270); CHAPITRE XIII COLONISATION (p. 271).
+#
+# ======================================================================= TRANSCRIPTION
+
+# Spread f096 (pp. 166-167): Renseignements généraux (1925-1934), a) Mouvement global and b) par classe.
+# 1928-1934 values are rounded to thousands of francs.
+# Checks (a) general & b) by_class): general 10/10 exact. by_class: 40/40 class Totals exact; sum of classes vs
+# general exact for 1925-1929, 1930 import, 1931, 1932 import, 1933-1934; 1930 export fails by +7.000.000 (mineral.export
+# printed 221.015.000 vs c)/d) 228.015.000) and 1932 export fails by +2.000 (mineral.export printed 107.125.000 vs c)/d)
+# 107.127.000), both matching sgt1932 and sgt1935.
+@general view=96 page=166 years=1925-1927
+img: all
+cols: 1925 1926 1927
+import | 1086270752 1360331544 1771629439
+export | 846225831 1269724895 1026673482
+Total | 1932496583 2630056439 2798302921
+
+@general view=96 page=167 years=1928-1934
+img: all
+cols: 1928 1929 1930 1931 1932 1933 1934
+import | 1680175000 1984455000 2107455000 1872524000 1771517000 1368917000 1250272000
+export | 1233352000 1408443000 1127233000 835872000 861033000 685886000 674297000
+Total | 2913527000 3392898000 3234688000 2708396000 2632550000 2054803000 1924569000
+
+@by_class view=96 page=166 years=1925-1927
+img: all
+cols: 1925 1926 1927
+animal.import | 59181296 82048863 103017129
+animal.export | 83761961 103237343 79403532
+Total@animal | 142943257 185286206 182420661
+vegetal.import | 227245919 232727824 499769266
+vegetal.export | 412120313 756974413 507547416
+Total@vegetal | 639366232 989702237 1007316682
+mineral.import | 102256677 119068715 158687299
+mineral.export | 288624192 332775860 353335713
+Total@mineral | 390880869 451844575 512023012
+manufactures.import | 697586860 926486142 1010155745
+manufactures.export | 61719365 76737279 86386821
+Total@manufactures | 759306225 1003223421 1096542566
+
+@by_class view=96 page=167 years=1928-1934
+img: all
+cols: 1928 1929 1930 1931 1932 1933 1934
+animal.import | 89922000 139394000 135694000 126195000 94117000 59325000 52090000
+animal.export | 104393000 77669000 65955000 50436000 42246000 36024000 42766000
+Total@animal | 194315000 217063000 201649000 176631000 136363000 95349000 94856000
+vegetal.import | 351821000 361323000 370151000 416053000 326571000 259582000 258756000
+vegetal.export | 761089000 944932000 744616000 553254000 653238000 477381000 453626000
+Total@vegetal | 1112910000 1306255000 1114767000 969307000 979809000 736963000 712382000
+mineral.import | 165750000 197124000 201492000 214845000 209425000 155331000 123684000
+mineral.export | 269220000 301208000 221015000 163905000 107125000 123928000 132310000
+Total@mineral | 434970000 498332000 422507000 378750000 316550000 279259000 255994000
+manufactures.import | 1072682000 1286614000 1400118000 1115431000 1141404000 894679000 815742000
+manufactures.export | 98650000 84634000 88647000 68277000 58422000 48553000 45595000
+Total@manufactures | 1171332000 1371248000 1488765000 1183708000 1199826000 943232000 861337000
+
+# Spreads f097 (pp. 168-169) and f098 (pp. 170-171): c) Résumé des importations et des exportations par catégorie de produits (valeur en francs), 1925-1934.
+# 1928-1934 values rounded to thousands of francs. Printed averages (1924-1928, 1929-1933, 1924-1933) not transcribed.
+# Checks (by_category, 99/120 pass; failing cells verified on 600 DPI crops):
+#   - 1925 vegetal.export sums to 412.118.313 (-2.000 vs b) and TOTAUX 412.120.313);
+#   - 1926-1934 failures match sgt1935 identically: 1926 animal.export (+50), 1928 animal/vegetal import (+/-31.000),
+#     1929 mineral.import (+200.000), 1930 vegetal.import (+20.000), 1930 export (vegetal -847.000, mineral +7.000.000,
+#     manufactures +100.000), 1931 manufactures.export (+2.000), 1932 mineral.export (+2.000), 1933 vegetal.export (-5.000.000),
+#     1934 animal.import (+600.000) / manufactures.import (-600.000).
+@by_category view=97 page=168 years=1925-1928
+img: all
+cols: 1925 1926 1927 1928
+live_animals.import | 22348443 33035720 35711223 29578000
+live_animals.export | 36476130 48040620 21947718 29959000
+animal_products.import | 30352731 42144729 56796700 50901000
+animal_products.export | 25733313 35073815 35492391 60018000
+fisheries.import | 4531725 5126979 7538550 6549000
+fisheries.export | 12644642 8291883 6544077 6681000
+animal_medicinal.import | 1906039 1707839 2937718 2894000
+animal_medicinal.export | 8262037 11447417 14900470 7349000
+hard_materials.import | 42358 33596 32938 31000
+hard_materials.export | 645839 383658 518876 386000
+farinaceous_foods.import | 38889170 30525567 200381352 69705000
+farinaceous_foods.export | 181332240 335614260 67972686 417968000
+fruits_seeds.import | 16546849 16908747 25833523 29778000
+fruits_seeds.export | 29078979 43801631 34365235 43270000
+colonial_goods.import | 106270582 107871085 162416786 151288000
+colonial_goods.export | 2596635 1904787 1663090 4616000
+oils_saps.import | 20423790 22303394 45078013 39929000
+oils_saps.export | 115294870 234410986 276751060 130951000
+medicinal_plants.import | 467990 629925 1015422 1419000
+medicinal_plants.export | 999690 1442220 886794 443000
+wood.import | 22771307 21784059 32176664 26329000
+wood.export | 11521492 18838038 14374075 16186000
+fibres.import | 1412772 1801558 1592269 1748000
+fibres.export | 16524873 27198981 23913355 22392000
+dyes_tannins.import | 1146274 2453189 1860521 1519000
+dyes_tannins.export | 2371753 2725313 2589522 1466000
+vegetal_misc.import | 3317006 4561789 7553959 7603000
+vegetal_misc.export | 14104701 21603167 15605989 17034000
+beverages.import | 16000179 23888511 21860757 22472000
+beverages.export | 38293080 69435030 69425610 106763000
+stones_fuels.import | 71427692 79531470 116731904 122134000
+stones_fuels.export | 146049647 178169765 225546617 161990000
+metals.import | 30828985 39537245 41955395 43616000
+metals.export | 142574545 154606095 127789096 107230000
+
+@by_category view=97 page=169 years=1929-1934
+img: all
+cols: 1929 1930 1931 1932 1933 1934
+live_animals.import | 69577000 74495000 72287000 41104000 10357000 5500000
+live_animals.export | 21874000 19069000 19167000 18324000 14128000 18889000
+animal_products.import | 56878000 48223000 39232000 40698000 38724000 38287000
+animal_products.export | 44620000 32933000 18527000 14976000 13909000 15534000
+fisheries.import | 9804000 11109000 13805000 10510000 7567000 8331000
+fisheries.export | 5506000 8143000 10142000 7502000 6341000 6407000
+animal_medicinal.import | 3106000 1849000 855000 1771000 2651000 541000
+animal_medicinal.export | 5470000 5526000 2536000 1444000 1646000 1927000
+hard_materials.import | 29000 18000 16000 34000 26000 31000
+hard_materials.export | 199000 284000 64000 0 0 9000
+farinaceous_foods.import | 53179000 54662000 120541000 55370000 62355000 95932000
+farinaceous_foods.export | 451976000 236085000 356384000 395458000 133429000 128706000
+fruits_seeds.import | 28269000 25738000 32122000 42522000 24791000 30303000
+fruits_seeds.export | 27869000 38906000 20541000 37402000 28311000 23208000
+colonial_goods.import | 177934000 196776000 164931000 135947000 107049000 66557000
+colonial_goods.export | 10964000 12251000 15319000 17344000 19885000 29204000
+oils_saps.import | 23587000 13311000 22700000 17155000 7397000 15260000
+oils_saps.export | 292266000 257087000 62036000 87335000 179729000 164440000
+medicinal_plants.import | 1311000 794000 966000 1359000 1120000 712000
+medicinal_plants.export | 1081000 2151000 1160000 1304000 1418000 1490000
+wood.import | 37179000 34680000 29105000 28903000 20454000 17363000
+wood.export | 18957000 10382000 4596000 611000 3330000 1726000
+fibres.import | 3846000 2376000 4883000 2548000 2513000 2125000
+fibres.export | 39266000 27868000 30052000 18488000 14704000 21048000
+dyes_tannins.import | 1617000 1420000 1484000 1165000 685000 695000
+dyes_tannins.export | 2394000 866000 630000 315000 309000 447000
+vegetal_misc.import | 8009000 11711000 15187000 14579000 13102000 11362000
+vegetal_misc.export | 26171000 17790000 8193000 7188000 11034000 30647000
+beverages.import | 26392000 28703000 24134000 27023000 20116000 18447000
+beverages.export | 73988000 140383000 54343000 87793000 80232000 52710000
+stones_fuels.import | 148407000 148393000 147933000 156332000 103636000 85247000
+stones_fuels.export | 191078000 160946000 108328000 85034000 98329000 99976000
+metals.import | 48917000 53099000 66912000 53093000 51695000 38437000
+metals.export | 110130000 67069000 55577000 22093000 25599000 32334000
+
+@by_category view=98 page=170 years=1925-1928
+img: all
+cols: 1925 1926 1927 1928
+chemicals.import | 21236521 57900920 18976521 22251000
+chemicals.export | 7007879 8822131 6293548 8475000
+prepared_dyes.import | 828499 3303058 3097259 1641000
+prepared_dyes.export | 37755 43230 11000 4000
+colours.import | 4096990 5460358 7499621 7199000
+colours.export | 20388 7526 15171 197000
+compositions.import | 29554331 41681768 61144322 46881000
+compositions.export | 4196730 7182446 7816639 7571000
+pottery_glass.import | 23830216 25927521 28824066 35381000
+pottery_glass.export | 1100255 1305958 2312224 2097000
+yarns.import | 33539229 49252756 67100231 60865000
+yarns.export | 509170 1514750 2179770 2405000
+fabrics.import | 213269738 242068348 251511705 285593000
+fabrics.export | 17277079 20997358 28680757 25656000
+paper.import | 31750949 45182470 44218373 45528000
+paper.export | 45004 97140 118515 195000
+leather_goods.import | 19316814 36184331 41799968 55770000
+leather_goods.export | 2093160 3373640 3772790 3105000
+metal_goods.import | 118907514 197154878 216575072 212409000
+metal_goods.export | 3157771 3413679 5479005 6118000
+arms.import | 5826690 4946221 8323354 5072000
+arms.export | 166276 3315 480 40000
+furniture.import | 9729616 11844210 14943102 16216000
+furniture.export | 200868 604514 695272 936000
+musical_instruments.import | 2980805 3665098 7041741 4831000
+musical_instruments.export | 25256 119200 41964 45000
+basketry.import | 3160554 3067317 4575236 5376000
+basketry.export | 3588451 3824441 2162376 1811000
+misc_goods.import | 179558394 198846888 234525174 267669000
+misc_goods.export | 22293323 25427951 26807310 39995000
+Total.import | 1086270752 1360331544 1771629439 1680175000
+Total.export | 846225831 1269724895 1026673482 1233352000
+
+@by_category view=98 page=171 years=1929-1934
+img: all
+cols: 1929 1930 1931 1932 1933 1934
+chemicals.import | 28859000 28663000 26705000 23928000 18308000 17968000
+chemicals.export | 5503000 8042000 4814000 3238000 2925000 3000000
+prepared_dyes.import | 2366000 2285000 2302000 2051000 2998000 2842000
+prepared_dyes.export | 0 0 0 2000 2000 0
+colours.import | 9811000 14750000 10289000 10204000 9238000 7747000
+colours.export | 2000 20000 162000 10000 7000 12000
+compositions.import | 50620000 43935000 44876000 39269000 34754000 30507000
+compositions.export | 7136000 6029000 5615000 4716000 3298000 2599000
+pottery_glass.import | 49457000 58180000 49954000 39092000 31522000 39455000
+pottery_glass.export | 1849000 1583000 1025000 599000 732000 820000
+yarns.import | 73036000 37846000 36920000 37060000 25187000 22930000
+yarns.export | 2780000 2853000 575000 1129000 300000 49000
+fabrics.import | 315008000 364139000 258769000 279304000 201158000 185713000
+fabrics.export | 21327000 20483000 20187000 16340000 9601000 7192000
+paper.import | 53656000 73049000 36368000 43422000 28833000 28473000
+paper.export | 178000 226000 86000 104000 206000 108000
+leather_goods.import | 68853000 68909000 48314000 51323000 30247000 26691000
+leather_goods.export | 5168000 1870000 649000 488000 567000 739000
+metal_goods.import | 281633000 303902000 218377000 198911000 129711000 123977000
+metal_goods.export | 4867000 6112000 4567000 5541000 3927000 8921000
+arms.import | 5778000 7120000 5072000 2879000 3888000 3451000
+arms.export | 1000 49000 74000 1000 0 3000
+furniture.import | 25486000 33111000 24889000 108547000 66990000 53073000
+furniture.export | 531000 674000 453000 903000 811000 801000
+musical_instruments.import | 7015000 7865000 5734000 3052000 1692000 1449000
+musical_instruments.export | 15000 51000 12000 11000 23000 15000
+basketry.import | 7128000 6342000 5246000 3223000 3927000 3270000
+basketry.export | 2308000 2148000 2328000 953000 802000 653000
+misc_goods.import | 307908000 350022000 341616000 299139000 306226000 267596000
+misc_goods.export | 32969000 38607000 27732000 24387000 25352000 20683000
+Total.import | 1984455000 2107455000 1872524000 1771517000 1368917000 1250272000
+Total.export | 1408443000 1127233000 835872000 861033000 685886000 674297000
+
+# Spread f099 (p. 172): d) Classement des produits par pays de provenance et par pays de destination (valeur en francs), 1932-1934.
+# Checks (27/42 pass):
+#   - 1932.E: vegetal.import (142.962), manufactures.import (152.496), manufactures.export (14.490) omit trailing .000
+#     (identical to sgt1932); mineral.export F+E = 107.127.000 vs b) 107.125.000.
+#   - 1933-1934: identical to sgt1935 (including 1934.F Total printed 1.138.942.000 vs Recap sum 1.348.233.000).
+@by_origin_group view=99 page=172 years=1932-1934
+img: all
+cols: 1932.F 1932.E 1933.F 1933.E 1934.F 1934.E
+animal.import | 66419000 27698000 30706000 28619000 30885000 21805000
+animal.export | 27810000 14436000 22021000 14003000 29218000 13548000
+vegetal.import | 183609000 142962 170396000 89186000 168898000 89758000
+vegetal.export | 557613000 95625000 197815000 159566000 291813000 161813000
+mineral.import | 74045000 135380000 47175000 108156000 41356000 82328000
+mineral.export | 46584000 60543000 59809000 74119000 52281000 80029000
+manufactures.import | 988908000 152496 784210000 110469000 699986000 104160000
+manufactures.export | 43932000 14490 37820000 10733000 33589000 12006000
+Recap.import | 1312981000 458536000 1032487000 336430000 932041000 318231000
+Recap.export | 675939000 185094000 317465000 258421000 416192000 267396000
+Total | 1988920000 643630000 1349952000 594851000 1138942000 585627000
+
+# f099 (p. 173) and f100 (p. 174): e) Résumé des relations commerciales avec les différents pays (valeur en francs), 1932-1934.
+# Printed averages (1929-1933, 1924-1933) not transcribed (preceding years not printed here).
+# Checks (by_country): 1933 import/export exact (0 diff); 1932 (+16.615.000 import, +2.414.000 export) matches sgt1932;
+# 1934 (+205.000 import, -652.000 export) matches sgt1935.
+@by_country view=99 page=173 years=1932-1934
+img: all
+cols: 1932 1933 1934
+france.import | 1188822000 942693000 823980000
+france.export | 613615000 372996000 344124000
+algeria.import | 124159000 89794000 108061000
+algeria.export | 62324000 54469000 62697000
+england.import | 34273000 28986000 26597000
+england.export | 38795000 36235000 51900000
+italy.import | 72065000 62396000 54632000
+italy.export | 64659000 130518000 131188000
+tripoli.import | 13181000 4637000 7694000
+tripoli.export | 23763000 19253000 21996000
+spain.import | 14275000 11806000 12863000
+spain.export | 5823000 9099000 7063000
+malta.import | 1554000 1129000 1086000
+malta.export | 9900000 4554000 4190000
+usa.import | 34915000 16266000 17135000
+usa.export | 8630000 11933000 10444000
+egypt.import | 1669000 1468000 1660000
+egypt.export | 1523000 1992000 2549000
+morocco.import | 2222000 2458000 1939000
+morocco.export | 334000 3666000 1408000
+greece.import | 5129000 19862000 14775000
+greece.export | 1458000 1618000 5153000
+portugal.import | 1506000 956000 961000
+portugal.export | 2893000 6492000 4586000
+switzerland.import | 5496000 3251000 3727000
+switzerland.export | 85000 100000 126000
+brazil.import | 8806000 9342000 6720000
+brazil.export | 0 0 0
+china.import | 19029000 9488000 7175000
+china.export | 0 0 0
+
+@by_country view=100 page=174 years=1932-1934
+img: all
+cols: 1932 1933 1934
+india.import | 12294000 8041000 10025000
+india.export | 0 0 0
+netherlands.import | 6984000 9472000 11791000
+netherlands.export | 10063000 10633000 11680000
+bulgaria.import | 0 1309000 0
+bulgaria.export | 0 0 0
+sweden.import | 15118000 6668000 7922000
+sweden.export | 828000 376000 419000
+norway.import | 1608000 1971000 2463000
+norway.export | 183000 1058000 647000
+austria.import | 3268000 2624000 3010000
+austria.export | 0 1242000 0
+germany.import | 16693000 12478000 14394000
+germany.export | 1169000 2735000 3671000
+russia.import | 0 9930000 5405000
+russia.export | 0 1000 0
+turkey.import | 4225000 3081000 4668000
+turkey.export | 270000 48000 88000
+denmark.import | 4356000 2135000 5298000
+denmark.export | 70000 903000 504000
+belgium.import | 25983000 23736000 19068000
+belgium.export | 10806000 9173000 7358000
+japan.import | 3674000 2227000 3907000
+japan.export | 361000 4226000 117000
+romania.import | 53271000 19693000 27990000
+romania.export | 22000 15000 23000
+other.import | 80327000 61020000 45121000
+other.export | 1045000 2551000 3018000
+Total.import | 1771517000 1368917000 1250272000
+Total.export | 861033000 685886000 674297000
+
+# Spread f139 (pp. 252-253): Consommation — Animaux abattus (1933).
+# Note: spread heading explicitly prints 'Animaux abattus (1933)'.
+# Tunis and Autres communes merge sheep & goats into one column; Totaux prints combined 782.011.
+# Footnote (1) on AUTRES: "Dans la colonne autres sont compris les bouvillons et les génisses — dans la colonne porcs sont compris les sanglires".
+@slaughter view=139 page=252 year=1933
+img: all
+cols: cattle calves sheep goats pigs horses camels other total
+Bizerte | 6021 277 22502 6691 848 0 10 4342 40691
+Kairouan | 2562 0 22183 13696 5 0 254 0 38700
+Sfax | 4254 918 44034 26441 253 3 8 0 75911
+Sousse | 6231 1418 26251 6944 195 0 8 0 41047
+Tunis | 49054 3613 274416 - 5111 896 92 356 333538
+Autres communes | 22983 7371 338853 - 1496 50 888 223 371864
+Totaux | 91105 13597 782011 - 7908 949 1260 4921 901751
+
+# ---- Mercuriales (prices), f140-f143 (pp. 254-261), year 1934.
+# All sub-tables print Minimum and Maximum only (no average column, no retail meat table).
+# Live animals quoted per quintal ('PRIX (le quintal) SUR PIED', coded beef_q, mutton_q, pork_q).
+# Printed '»' in centimes sub-column (f140, f141, f143 Tunis/Sousse oils, f143 wine) = .00 francs;
+# lone '»' in price cells (footnotes '(») Aucune transaction.' on f142, '(») Sans affaires.' on f143) = no transactions ('-').
+
+@prices_live view=140 page=254 market=tunis
+img: all
+cols: beef_q.min beef_q.max
+01 | 200 325
+02 | 175 325
+03 | 175 300
+04 | 140 225
+05 | 115 200
+06 | 100 200
+07 | 125 210
+08 | 120 210
+09 | 125 250
+10 | 160 240
+11 | 160 270
+12 | 150 235
+
+@prices_live view=140 page=255 market=tunis
+img: all
+cols: mutton_q.min mutton_q.max pork_q.min pork_q.max
+01 | 250 375 350 475
+02 | 200 350 350 415
+03 | 170 325 300 400
+04 | 175 275 275 350
+05 | 140 275 300 325
+06 | 130 250 300 340
+07 | 140 230 250 340
+08 | 140 225 250 300
+09 | 140 240 250 325
+10 | 180 250 275 350
+11 | 175 320 250 350
+12 | 150 300 240 325
+
+# Dépouilles et produits animaux (peaux, laine en suint), f141 (pp. 256-257), Place de Tunis (1934).
+# Note: PEAUX SÈCHES DE CHÈVRE prints 'le quintal' in the column sub-header (coded goat_skins_q; new code needed in
+# PRI_PRODUCT of extract_commerce.py). Sheep and goat skins have transactions only in month 09 (all other months '»' = '-').
+@prices_animal_products view=141 page=256 market=tunis
+img: all
+cols: cattle_hides.min cattle_hides.max
+01 | 250 325
+02 | 250 325
+03 | 140 325
+04 | 175 225
+05 | 200 300
+06 | 200 275
+07 | 160 235
+08 | 150 230
+09 | 150 230
+10 | 150 230
+11 | 195 260
+12 | 160 230
+
+@prices_animal_products view=141 page=257 market=tunis
+img: all
+cols: sheep_skins_q.min sheep_skins_q.max goat_skins_q.min goat_skins_q.max greasy_wool.min greasy_wool.max
+01 | - - - - 350 400
+02 | - - - - 350 450
+03 | - - - - 350 400
+04 | - - - - 350 410
+05 | - - - - 350 450
+06 | - - - - 330 420
+07 | - - - - 300 400
+08 | - - - - 350 400
+09 | 40 60 36.50 40 350 400
+10 | - - - - 350 400
+11 | - - - - 350 400
+12 | - - - - 330 380
+
+# Céréales (blé, orge, avoine, maïs, daris (sorgho blanc), fèves, graine de lin), f142 (pp. 258-259), Place de Tunis (1934).
+# Footnote on p. 259: '(») Aucune transaction.' (maize and daris have '»' in all 12 months).
+@prices_cereals view=142 page=258 market=tunis
+img: all
+cols: soft_wheat.min soft_wheat.max durum_wheat.min durum_wheat.max barley.min barley.max
+01 | 124 128 124 130 46 58
+02 | 125.50 127 125.50 130 55 65
+03 | 126 127 127 135 64 73
+04 | 126 128.50 127 140 62.50 70
+05 | 125 130 125 130 46 60
+06 | 131.50 131.50 131.50 131.50 37 48.50
+07 | 104 133 104 133 38 48
+08 | 104 108 104 104 40 47
+09 | 104 104 104 104 44 48
+10 | 104 104 104 104 40 49
+11 | 105 105 105 105 40 47
+12 | 106 106 106 106 43 51
+
+@prices_cereals view=142 page=259 market=tunis
+img: all
+cols: oats.min oats.max maize.min maize.max daris.min daris.max broad_beans.min broad_beans.max linseed.min linseed.max
+01 | 46 56 - - - - 53 76 110 130
+02 | 45 52 - - - - 76 120 110 120
+03 | 45 54 - - - - 76 120 110 120
+04 | 45 53 - - - - 75 120 110 120
+05 | 44 50 - - - - 63 110 105 120
+06 | 37 42 - - - - 44 75 86 105
+07 | 38 42 - - - - 48 75 95 102
+08 | 37 39 - - - - 45 90 95 105
+09 | 39 41.50 - - - - 62 90 95 100
+10 | 40 42 - - - - 65 75 90 100
+11 | 36 38 - - - - 65 75 95 100
+12 | 36 41.50 - - - - 60 75 90 100
+
+# Huiles végétales (huile d'olive; huile de grignons), f143 (pp. 260-261), year 1934:
+# a) Place de Tunis (p. 260 top), b) Place de Sousse (p. 260 bottom), c) Place de Sfax (p. 261 top).
+# Footnote '(») Sans affaires.' on both p. 260 and p. 261.
+@prices_oils view=143 page=260 market=tunis
+img: all
+cols: oil_first_press.min oil_first_press.max oil_second_press.min oil_second_press.max oil_masri_lampante.min oil_masri_lampante.max
+01 | 300 340 280 320 265 305
+02 | 320 330 305 315 295 300
+03 | 320 335 305 320 295 300
+04 | 340 355 320 335 305 315
+05 | 340 360 320 340 305 315
+06 | 330 350 315 330 300 310
+07 | 330 350 310 325 295 310
+08 | 300 330 300 320 300 320
+09 | 320 350 300 340 295 300
+10 | 350 360 340 340 295 300
+11 | 310 350 295 320 280 300
+12 | 290 300 275 295 265 290
+
+@prices_oils view=143 page=260 market=sousse
+img: all
+cols: oil_first_press.min oil_first_press.max oil_second_press.min oil_second_press.max oil_masri_lampante.min oil_masri_lampante.max pomace_oil.min pomace_oil.max
+01 | 325 335 305 315 305 315 160 170
+02 | 335 345 - - 305 315 - -
+03 | 325 330 315 320 290 295 - -
+04 | 340 360 325 330 300 305 170 175
+05 | 320 325 315 320 285 290 - -
+06 | - - - - - - - -
+07 | - - - - - - - -
+08 | 320 325 315 320 305 310 - -
+09 | 340 350 335 340 305 310 - -
+10 | 325 330 - - - - - -
+11 | 280 285 275 280 - - - -
+12 | 280 280 270 275 - - - -
+
+@prices_oils view=143 page=261 market=sfax
+img: all
+cols: oil_first_press.min oil_first_press.max oil_second_press.min oil_second_press.max oil_masri_lampante.min oil_masri_lampante.max
+01 | 315 325 295 305 280 290
+02 | 325 335 310 315 300 305
+03 | 325 335 320 325 295 300
+04 | - - 325 330 295 305
+05 | 320 330 315 320 285 290
+06 | - - - - - -
+07 | - - - - - -
+08 | 315 320 310 315 280 285
+09 | 325 330 320 325 280 285
+10 | 320 325 315 320 280 285
+11 | 290 300 285 290 275 280
+12 | 290 300 285 290 275 280
+
+# Vins, Place de Tunis (f143, p. 261): Vin rouge and Vin blanc, prix du degré.
+@prices_wine view=143 page=261 market=tunis
+img: all
+cols: red_wine_deg.min red_wine_deg.max white_wine_deg.min white_wine_deg.max
+01 | 9.50 10.75 - -
+02 | 9 10 9.50 10.50
+03 | 8.50 9.25 - -
+04 | 8.25 8.50 - -
+05 | 7.50 7.75 - -
+06 | 8.25 8.75 - -
+07 | 7.50 8.75 - -
+08 | 6.75 7.50 - -
+09 | 5.25 5.75 - -
+10 | 3 4.75 4 4.75
+11 | 3 4.75 - -
+12 | 3.50 4.50 4 5
+
+# ---- Poids et mesures (f144, pp. 262-263)
+# a) Vérification première des instruments (f144, p. 262).
+# Tunis (Ville) and 1re-3e Tunis bracketed into one line (tunis_city_1_3);
+# 1re Sousse and 2e Sousse bracketed into one line (new code needed in WM_PLACE: sousse_1_2).
+# Column heading prints 'exercé leur profession en 1933' (active_year=1933).
+# Footnote (1) to Importés: 'Les poids et mesures qui ont subi la vérification première en France en sont dispensés en Tunisie'.
+@weights_a view=144 page=262 active_year=1933
+img: all
+cols: makers_mark makers_active made_tunisia renovated imported admitted refused
+tunis_city_1_3 | 30 13 5451 4866 1155 10774 698
+bizerte | 3 1 0 4098 11 3584 525
+sousse_1_2 | 4 3 983 7734 57 8057 717
+sfax | 3 3 0 7473 2 7167 308
+Totaux | 40 20 6434 24171 1225 29582 2248
+
+# b) Vérification périodique (f144, p. 262).
+# Splits Sousse into '1re Sousse' (new code: sousse_1) and '2e —' (new code: sousse_2).
+# Heading prints 'PRODUIT DU DÉCIME (1)' (no footnote text printed below table b).
+# Checks (weights_a, weights_b, weights_c): 32/33 pass; weights_b decime lines sum to 36.630,13 vs printed Totaux
+# 37.797,02 (+1.166,89 gap, verified on 600 DPI crop; weights_c 1934 repeats 37.797,02). All other columns & weights_a
+# row identities pass with 0 diff; weights_c 1934 matches Totaux of a) and b) on all 12 columns.
+@weights_b view=144 page=262
+img: all
+cols: subjects taxes decime stamp civil military adjusted withdrawn reports
+tunis_city | 15500 98385.65 9735.25 1101.45 62 22 8341 1386 1
+tunis_1 | 2734 20764.45 1969.67 226.45 53 14 1818 593 22
+tunis_2 | 3318 20100.50 1943.34 237.95 43 6 1103 629 38
+tunis_3 | 2525 18946.30 1750.86 196.05 38 7 1346 510 43
+bizerte | 7631 55837.50 5278.54 583.85 129 184 5096 2223 85
+sousse_1 | 9886 48369.70 4790.92 610.60 60 17 5770 758 143
+sousse_2 | 8501 48202.35 4588.38 538.85 89 12 6388 1229 106
+sfax | 9637 66518.55 6573.17 788.05 117 39 5131 981 55
+Totaux | 59732 377125.00 37797.02 4283.25 591 301 34993 8309 493
+
+# c) Résultats généraux (f144, p. 263), 1932-1934.
+@weights_c view=144 page=263
+img: all
+cols: made_tunisia renovated imported subjects taxes stamp civil military adjusted withdrawn reports decime
+1932 | 6694 24274 793 58861 364976.60 4068.10 578 291 39509 8784 765 22737.71
+1933 | 5598 21733 1429 59766 369928.90 4211.85 587 296 36378 8837 675 37070.41
+1934 | 6434 24171 1225 59732 377125 4283.25 591 301 34993 8309 493 37797.02
+
+# Spread f145 (pp. 264-265): Navigation — Mouvement des navires, a) Par port (1934).
+# 22 numbered ports, with Tunis and La Goulette bracketed under #1 (23 port rows) + Totaux.
+# La Chebba R.livestock prints '«' (0); Hammamet S.goods and R.livestock print '»' (0).
+# Checks (nav_port, 131/135 pass; failing cells verified on 600 DPI crops):
+#   - La Goulette R.goods prints 338.682 (E 112.523 + S 426.159 = 538.682; R.goods Totaux 3.771.220 agrees with 538.682).
+#   - Totaux R.tonnage prints 9.304.633 (lines and E+S both give 9.304.643, -10 misprint on Totaux).
+@nav_port view=145 page=264 year=1934
+img: all
+cols: E.ships E.tonnage E.goods E.passengers E.livestock
+Tunis | 1484 1791199 368864 47447 444
+La Goulette | 250 383216 112523 1350 0
+Sfax | 1545 972680 154780 1197 48
+Bizerte | 444 677939 160786 14629 0
+Sousse | 652 567163 61201 965 0
+Gabès | 473 57940 20844 131 0
+Houmt-Souk | 551 126826 18222 863 930
+Zarzis | 270 28419 2444 232 344
+Adjim | 366 5745 4498 92 155
+Mahdia | 155 17526 1630 133 8
+Marsa-Ksiba | 275 2413 3122 297 64
+Aghir | 124 1250 1155 225 226
+Monastir | 37 6615 242 14 0
+Kélibia | 89 3584 87 41 0
+Tabarka | 30 11041 63 3 0
+Sidi-Daoud | 95 2185 1249 190 0
+La Galite | 47 556 100 0 2
+Kerkennah | 87 787 44 0 0
+El-Kantara | 77 550 110 36 4
+La Chebba | 40 444 254 8 0
+La Skira | 13 106 26 3 0
+Hammamet | 4 48 8 4 0
+Nabeul | 2 35 10 4 0
+Totaux | 7110 4658267 912262 67864 2225
+
+@nav_port view=145 page=265 year=1934
+img: all
+cols: S.ships S.tonnage S.goods S.passengers S.livestock R.ships R.tonnage R.goods R.passengers R.livestock
+Tunis | 1480 1789656 512422 47304 11869 2964 3580855 881286 94751 12313
+La Goulette | 248 377578 426159 1423 0 498 760794 338682 2773 0
+Sfax | 1540 970174 1435419 1695 1282 3085 1942854 1590199 2892 1330
+Bizerte | 443 677918 96328 15487 929 887 1355857 257114 30116 929
+Sousse | 649 565068 350555 1365 126 1301 1132231 411756 2330 126
+Gabès | 472 57948 1671 84 39 945 115888 22515 215 39
+Houmt-Souk | 550 125469 3162 933 52 1101 252295 21384 1796 982
+Zarzis | 268 28418 1142 224 27 538 56837 3586 456 371
+Adjim | 362 5576 1961 212 5 728 11321 6459 304 160
+Mahdia | 154 18963 8849 122 8 309 36489 10479 255 16
+Marsa-Ksiba | 276 2422 1711 298 262 551 4835 4833 595 326
+Aghir | 126 1266 319 211 9 250 2516 1474 436 235
+Monastir | 39 6640 12401 19 0 76 13255 12643 33 0
+Kélibia | 71 3192 1767 72 0 160 6776 1854 113 0
+Tabarka | 31 11330 3353 0 0 61 22371 3416 3 0
+Sidi-Daoud | 102 2144 1023 255 0 197 4329 2272 445 0
+La Galite | 53 575 371 0 0 100 1131 471 0 2
+Kerkennah | 77 828 0 0 0 164 1615 44 0 0
+El-Kantara | 90 573 204 46 0 167 1123 314 82 4
+La Chebba | 40 449 87 7 0 80 893 341 15 0
+La Skira | 13 106 44 2 0 26 212 70 5 0
+Hammamet | 4 48 0 0 0 8 96 8 4 0
+Nabeul | 3 35 10 0 0 5 70 20 4 0
+Totaux | 7091 4646376 2858958 69759 14608 14201 9304633 3771220 137623 16833
+
+# Spread f146 (p. 266; p. 267 blank, no Cabotage table): Navigation — b) Sur le littoral; marchandises et passagers (1931-1934).
+# Checks (nav_yearly): 5/6 match nav_port Totaux; 1934 S.passengers prints 14.608 (copied from S.livestock Totaux
+# instead of 69.759 S.passengers; corrected to 69.759 in sgt1935).
+@nav_yearly view=146 page=266 years=1931-1934
+img: all
+cols: E.ships E.goods E.passengers S.ships S.goods S.passengers
+1931 | 7910 950688 84627 7902 2859959 83437
+1932 | 7382 854122 77283 7314 2687530 77050
+1933 | 7056 889079 72649 7025 2653329 74705
+1934 | 7110 912262 67864 7091 2858958 14608
+
+# Spread f147 (pp. 268-269): Pêches maritimes par nationalité et par genre de pêche (1934).
+# Footnote (1) on f147: "Dont 39.180 kilogs de maquereaux à 18.360 francs."
+# Note: Eponges R.ships prints 654 (handwritten pencil '701' underneath); kept as printed (654).
+# Checks (fisheries, 35/39 pass; verified on 600 DPI crops):
+#   - Eponges TN.tonnage prints 505 while TN.tonnage Totaux (3.926) and Eponges R.tonnage (2.234) both imply 506 (diff +1).
+#   - Sardines AM.crew prints 4 (with AM.ships=0, AM.tonnage=0) while Sardines R.crew (659) and AM.crew Totaux (167)
+#     both imply 0 (diff -4).
+@fisheries view=147 page=268 year=1934
+img: all
+cols: TN.ships TN.tonnage TN.crew IT.ships IT.tonnage IT.crew FR.ships FR.tonnage FR.crew GR.ships GR.tonnage GR.crew AM.ships AM.tonnage AM.crew R.ships R.tonnage R.crew foot kg francs
+Sardines, anchois, allaches | 39 69 325 64 844 247 19 42 87 0 0 0 0 0 4 122 955 659 0 1157406 1026801
+Pêche en mer | 2165 3276 7754 473 1376 1810 52 92 174 0 0 0 55 77 167 2745 4821 9905 126 6552594 18255062
+Pêche dans les lacs | 46 75 142 0 0 0 1 2 2 0 0 0 0 0 0 47 77 144 0 472030 2333343
+Eponges | 406 505 1468 243 1677 564 0 0 0 5 51 115 0 0 0 654 2234 2147 0 165100 6399427
+Thonaires | 0 0 8 40 379 214 0 0 0 0 0 0 0 0 0 40 379 222 241 693489 3112054
+Totaux | 2656 3926 9697 820 4276 2835 72 136 263 5 51 115 55 77 167 3608 8466 13077 367 9040619 31126687

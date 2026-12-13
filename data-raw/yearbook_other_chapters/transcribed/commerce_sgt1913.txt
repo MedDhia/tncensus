@@ -1,0 +1,483 @@
+# Commerce chapter (chapter XII, Commerce et navigation), sgt1913 (ark bc6p06z339b), views 121-146
+# (121 chapter title and TOC; 122 blank; 125 foldout verso blank; 143-144 graphical charts; 147 = chapter XIII Colonisation).
+# Format: see yb_tables.py. Every transcribed section read cell by cell on 300-dpi crops of this edition's own
+# page images (img: all). Printed » -> 0; no thousands separators; '.' for decimals.
+#
+# ======================================================================= SURVEY (page by page, f121-f146)
+# Printed pages 127-156 (f121 = p. 127; f122 = p. 128 blank; f125 = p. 131 blank verso of foldout; f146 = p. 156).
+#   f121 (p. 127)       Chapter title CHAPITRE XII COMMERCE ET NAVIGATION and chapter TOC.
+#   f122 (p. 128)       Blank.
+#   f123 (p. 129)       I. Commerce. Top: Résumé général du Mouvement commercial de la Régence en 1913
+#                       (4 product classes + Total, import/export/total, francs).                 -> general, by_class
+#                       Bottom: Résumé général des relations commerciales de la Tunisie en 1913
+#                       (37 countries + Autres pays + Totaux, import/export/total, francs).      -> by_country
+#   f124 (p. 130)       Résumé des droits de douane perçus de 1904 à 1913 inclus (import/export
+#                       totals, francs with centimes).                                          -> customs_duties_summary
+#   f125 (p. 131)       Blank verso of foldout.
+#   f126 (pp. 132-133)  Double-page foldout: Résumé du Mouvement commercial de la Régence de 1904 à 1913
+#                       (a) Importations, b) Exportations; 8 country groups + Totaux, value & %).-> by_country_10y
+#   f127 (pp. 134-135)  Double-page spread: Tableau des droits de douane, par nature de produits,
+#                       perçus à l'Importation (p. 134, 35 lines) et à l'Exportation (p. 135,
+#                       15 lines), pendant l'année 1913 (France-Algérie / Étranger / Total).    -> customs_duties, export_duties
+#   f128 (pp. 136-137)  Double-page spread: Récapitulation des valeurs par catégories de
+#                       marchandises (Importations et Exportations en 1913), 32 categories +
+#                       Totaux, with origin split (F / E_via / E_dir for import; F / E for
+#                       export). Replaces both @by_category and @by_origin_group in 1913.       -> by_category
+#   f129-f139 (138-149) Développement des Importations et des Exportations par catégories de
+#                       marchandises (1913 item-level customs table in quantities and mille fr.;
+#                       not in extract_commerce.py).
+#   f140 (p. 150)       Exportation des principaux produits agricoles (1904-1913): Huile d'olive,
+#                       Vins, Blé, Orge (France / Algérie / Autres pays, qty, %, total, francs).-> agri_exports
+#   f141 (p. 151)       II. Navigation: Mouvement des navires dans les ports de la Tunisie
+#                       pendant l'année 1913 (par ports), 22 ports + Totaux, Entrées/Sorties/
+#                       Réunies on one page.                                                    -> nav_port
+#   f142 (p. 152)       Mouvement des navires dans les ports de la Tunisie pendant l'année 1913
+#                       (par nationalité), 18 flag/propulsion lines + Totaux, E/S/R on one page.-> nav_flag
+#   f143 (p. 153)       Chart: Nombre de navires entrés annuellement dans les ports de la Régence
+#                       (1893-1913, graphical).
+#   f144 (p. 154)       Chart: Coefficient de chargement (1893-1913, graphical).
+#   f145 (p. 155)       Top: Tableau du mouvement des navires, marchandises et passagers sur le
+#                       littoral tunisien depuis l'année 1891 (1891-1913, 23 years).            -> nav_yearly
+#                       Bottom: III. Cabotage: Résumé par ports d'expédition et de destination
+#                       pendant l'année 1913 (23 lines + Totaux, quintaux métriques).           -> cabotage
+#   f146 (p. 156)       IV. Pêches: Tableau récapitulatif des pêches maritimes de la Tunisie
+#                       pendant l'année 1913 (printed transposed vs sgt1922; transcribed in
+#                       extract_commerce.py orientation).                                       -> fisheries
+#
+# Sections in extract_commerce.py NOT present in sgt1913:
+#   - @by_origin_group (4-class x F/E table; instead f128 gives F/E at the 32-category level)
+#   - @slaughter, @cereals, @cereals_stocks, @cereals_consumption, @oil_wine_*, @prices_*,
+#     @warehouses, @weights_*, @chemistry, @country_products, @product_trade, @product_by_country
+#
+# ======================================================================= TRANSCRIPTION
+
+# f123 (p. 129) top: Résumé général du Mouvement commercial de la Régence en 1913 (valeur en francs).
+# Derived from the TOTAL row of the Résumé général table; see @by_class below for the four product classes.
+@general view=123 page=129 years=1913
+img: all
+cols: 1913
+import | 144254678
+export | 178663605
+Total | 322918283
+
+@by_class view=123 page=129 years=1913
+img: all
+cols: 1913
+animal.import | 12149781
+animal.export | 25454890
+Total@animal | 37604671
+vegetal.import | 39479531
+vegetal.export | 66609847
+Total@vegetal | 106089378
+mineral.import | 22188847
+mineral.export | 73881153
+Total@mineral | 96070000
+manufactures.import | 70436519
+manufactures.export | 12717715
+Total@manufactures | 83154234
+
+# f123 (p. 129) bottom: Résumé général des relations commerciales de la Tunisie en 1913 (valeur en francs).
+# Schema difference vs sgt1922: single year (1913), 3 columns (import, export, total) on one page, 38 country lines.
+# New country codes needed in extract_commerce.py COUNTRY: austria_hungary (Autriche-Hongrie), argentina
+# (République Argentine), gibraltar (Gibraltar), dutch_indies (Indes, Comptoirs hollandais), zanzibar (Zanzibar),
+# canada (Canada), albania (Albanie), chile (Chili), ships_stores (Provisions de bord des navires).
+@by_country view=123 page=129 year=1913
+img: all
+cols: import export total
+france | 76215271 73110715 149325986
+algeria | 14069188 8308591 22377779
+italy | 9128702 25815179 34943881
+england | 14398581 15589111 29987692
+tripoli | 554763 12173761 12728524
+belgium | 2376387 9314058 11690445
+germany | 3209146 7207098 10416244
+usa | 7117039 278775 7395814
+netherlands | 233049 6594888 6827937
+spain | 1052456 3910323 4962779
+austria_hungary | 2542996 2038660 4581656
+egypt | 952559 2324680 3277239
+malta | 242727 2623351 2866078
+morocco | 157982 2418786 2576768
+greece | 504777 1993503 2498280
+switzerland | 2206546 7511 2214057
+argentina | 1875337 0 1875337
+japan | 18031 1673350 1691381
+russia | 1140432 492403 1632835
+brazil | 1557217 1315 1558532
+sweden | 1039162 442000 1481162
+turkey | 1269681 132073 1401754
+portugal | 61555 1111781 1173336
+romania | 461692 185573 647265
+china | 635423 0 635423
+india | 571825 500 572325
+denmark | 2639 312097 314736
+norway | 104842 138248 243090
+french_colonies | 226531 0 226531
+gibraltar | 0 70604 70604
+dutch_indies | 60939 0 60939
+zanzibar | 37476 0 37476
+bulgaria | 5983 28258 34241
+canada | 432 19830 20262
+albania | 17939 0 17939
+chile | 13500 0 13500
+ships_stores | 0 303940 303940
+other | 191873 42643 234516
+Totaux | 144254678 178663605 322918283
+
+# f124 (p. 130): Résumé des droits de douane perçus de 1904 à 1913 inclus (francs with centimes).
+# Cols: import_duties = Droits de douane à l'importation sur les marchandises de toute origine,
+# export_duties = Droits de douane à l'exportation.
+@customs_duties_summary view=124 page=130 years=1904-1913
+img: all
+cols: import_duties export_duties
+1904 | 3799604.94 982104.36
+1905 | 5321260.42 735165.12
+1906 | 4230400.55 893291.34
+1907 | 4282063.11 1175583.97
+1908 | 4237606.46 1024464.67
+1909 | 4824240.85 388258.74
+1910 | 4184686.21 942656.29
+1911 | 4873952.63 300756.02
+1912 | 7847784.68 1124453.21
+1913 | 6661095.34 1195494
+
+# f126 (pp. 132-133) double-page foldout: Résumé du Mouvement commercial de la Régence de 1904 à 1913.
+# Two blocks: a) IMPORTATIONS, b) EXPORTATIONS; 8 country groups (england_malta = Angleterre et Malte) + Totaux.
+# Columns per year: <year>.val (francs) and <year>.pct (Pour cent).
+@by_country_10y view=126 page=132 years=1904-1907
+img: all
+cols: 1904.val 1904.pct 1905.val 1905.pct 1906.val 1906.pct 1907.val 1907.pct
+france.import | 46420289 55.67 47903076 52.67 52916119 59.22 62032058 60.30
+algeria.import | 6545575 7.85 8798263 9.67 5768919 6.46 6870416 6.68
+england_malta.import | 8558340 10.26 7900185 8.70 9018398 10.10 9994118 9.72
+italy.import | 5910916 7.09 5385058 5.92 4896017 5.48 6107958 5.95
+tripoli.import | 1393105 1.67 1546110 1.71 1246934 1.40 871481 0.84
+belgium.import | 1988447 2.39 1713968 1.88 1549106 1.73 2290836 2.23
+germany.import | 1278800 1.53 1591296 1.72 1643477 1.83 2053784 1.99
+other.import | 11288965 13.54 16116662 17.73 12310486 13.78 12639569 12.29
+Total.import | 83384437 - 90954618 - 89349456 - 102860220 -
+france.export | 41769519 54.37 24632888 42.27 41200202 51.12 51239690 49.58
+algeria.export | 7935157 10.33 6744184 11.57 5117723 6.35 5523874 5.34
+england_malta.export | 9635219 12.54 8382700 14.39 11055646 13.72 17035093 16.48
+italy.export | 9141575 11.89 9886396 16.97 14853105 18.43 17345782 16.78
+tripoli.export | 708068 0.92 887410 1.52 687563 0.86 902672 0.88
+belgium.export | 2651853 3.45 2686757 4.61 2191254 2.71 3692182 3.57
+germany.export | 1028901 1.34 1485628 2.55 1638665 2.03 2423691 2.34
+other.export | 3961495 5.16 3570614 6.12 3850963 4.78 5198076 5.03
+Total.export | 76831787 - 58276577 - 80595121 - 103361060 -
+
+@by_country_10y view=126 page=133 years=1908-1913
+img: all
+cols: 1908.val 1908.pct 1909.val 1909.pct 1910.val 1910.pct 1911.val 1911.pct 1912.val 1912.pct 1913.val 1913.pct
+france.import | 68788560 55.92 69380382 60.63 59254925 56.17 69287990 56.94 80264996 51.36 76215271 52.84
+algeria.import | 16414238 13.34 9364680 8.18 12360430 11.72 12011272 9.87 17834082 11.41 14069188 9.75
+england_malta.import | 10298176 8.37 9618172 8.41 11218489 10.63 13322205 10.95 14800642 9.47 14641308 10.15
+italy.import | 6269436 5.09 5417784 4.73 5873792 5.57 6234282 5.12 8972131 5.74 9128702 6.32
+tripoli.import | 786454 0.64 794665 0.69 777341 0.74 1085658 0.89 468227 0.29 554763 0.38
+belgium.import | 4252115 3.46 2238065 1.96 2428228 2.30 2015069 1.66 3281545 2.10 2376387 1.65
+germany.import | 3563871 2.89 3415173 2.98 2260959 2.14 2891503 2.38 3405853 2.18 3209146 2.23
+other.import | 12655292 10.29 14217847 12.42 11323134 10.73 14835446 12.19 27266523 17.45 24059913 16.68
+Total.import | 123028142 - 114446768 - 105497298 - 121683425 - 156293999 - 144254678 -
+france.export | 42143189 44.76 50279918 46.05 59378908 49.32 73575371 51.22 67773408 43.82 73110715 40.92
+algeria.export | 4643353 4.93 4678960 4.29 6329790 5.26 5966538 4.16 7738211 5.00 8308591 4.65
+england_malta.export | 12563917 13.34 17943072 16.43 12222390 10.15 21653536 15.07 16130289 10.43 18212462 10.19
+italy.export | 19283675 20.49 18743888 17.18 21981345 18.26 17365814 12.08 25256008 16.33 25815179 14.45
+tripoli.export | 686857 0.73 511454 0.47 653701 0.54 1948623 1.36 7257326 4.69 12173761 6.81
+belgium.export | 5175382 5.50 6142912 5.63 7140946 5.93 7244365 5.04 9057351 5.86 9314058 5.22
+germany.export | 2363849 2.51 2626684 2.41 2628163 2.18 3232589 2.25 3860637 2.50 7207098 4.04
+other.export | 7294783 7.74 8239147 7.54 10065841 8.36 12673978 8.82 17581959 11.37 24521741 13.72
+Total.export | 94155005 - 109166035 - 120401084 - 143660814 - 154655189 - 178663605 -
+
+# f127 (p. 134) left of spread: Tableau des droits de douane perçus à l'Importation, 1913 (francs with centimes).
+# Schema difference vs sgt1922: single year (1913) split into F (de France et d'Algérie), E (de l'Etranger ou des
+# Colonies françaises, l'Algérie exceptée) and Total. All 35 lines match DUTY_ROWS in extract_commerce.py.
+# Confirmed original printing misprint: medicinal_plants 1913.E is printed 952.36 (1881.79 + 952.36 = 2834.15 vs
+# printed Total 2534.15, diff -300.00), while 1913.E lines sum to 5228821.02 (exact) and 1913.F lines sum to
+# 1432574.32 vs printed Total 1432274.32 (diff -300.00).
+@customs_duties view=127 page=134 year=1913
+img: all
+cols: 1913.F 1913.E 1913
+live_animals | 35.50 6964.10 6999.60
+animal_products | 67004.28 81039.05 148043.33
+fisheries | 20469.17 30006.11 50475.28
+animal_medicinal | 128.31 73.76 202.07
+hard_materials | 0 0 0
+farinaceous_foods | 54840.84 1439655.50 1494496.34
+fruits_seeds | 80663.57 113018.76 193682.33
+colonial_sugar | 0 737.76 737.76
+colonial_other | 44020.45 1306293.49 1350313.94
+oils_saps | 11919.95 14913.80 26833.75
+medicinal_plants | 1881.79 952.36 2534.15
+wood | 78816.01 266946 345762.01
+fibres | 1266.08 6056.77 7322.85
+dyes_tannins | 328.40 188.38 516.78
+vegetal_misc | 14758.96 43586.51 58345.47
+beverages | 57339.83 15745.53 73085.36
+stones_fuels | 140129.46 313927.38 454056.84
+metals | 28.98 57218.49 57247.47
+chemicals | 32137.30 11195.62 43332.92
+prepared_dyes | 2281.64 10225.30 12506.94
+colours | 23468.88 4416.80 27885.68
+compositions | 123343.64 34215.86 157559.50
+pottery | 44329.88 33310.56 77640.44
+glass | 40059.78 33631.01 73690.79
+yarns | 122.10 91951.29 92073.39
+fabrics | 97 507860.64 507957.64
+paper | 83904.11 24540.92 108445.03
+leather_goods | 145292.64 99264.86 244557.50
+metal_goods | 4915.22 420761.53 425676.75
+arms | 13705.61 4465.45 18171.06
+furniture | 16131.30 17395.30 33526.60
+wood_goods | 16915.06 25190.25 42105.31
+musical_instruments | 8950 2250 11200
+basketry | 13226.31 30716.39 43942.70
+misc_goods | 290062.27 180105.49 470167.76
+Total | 1432274.32 5228821.02 6661095.34
+
+# f127 (p. 135) right of spread: Tableau des droits de douane perçus à l'Exportation, 1913 (francs with centimes).
+# Schema difference vs sgt1922: single year (1913) split into F (à destination de la France et de l'Algérie), E (à
+# destination de l'Etranger ou des Colonies Françaises, l'Algérie exceptée) and Total. All 15 lines in EXPORT_ROWS.
+@export_duties view=127 page=135 year=1913
+img: all
+cols: 1913.F 1913.E 1913
+hides_large | 11331.68 10615.72 21947.40
+hides_sheep | 16507.80 17073.89 33581.69
+hides_goat | 24205.55 1063.86 25269.41
+octopus | 0 26725.44 26725.44
+fresh_fish | 1734.88 8737.57 10472.45
+sponges_washed | 25507.55 15106.91 40614.46
+sponges_unwashed | 393.90 757.50 1151.40
+olives_fresh | 19.60 0.40 20
+olive_oil | 544285.12 435739.54 980024.66
+pomace_oil | 27398.05 11062.67 38460.72
+pomace | 0 0 0
+rags | 5732.30 5379.57 11111.87
+parcels_sponges | 310.40 142.30 452.70
+parcels_olive_oil | 3510.82 0.98 3511.80
+horse_tax | 900 1250 2150
+Total | 661837.65 533656.35 1195494
+
+# f128 (pp. 136-137) double-page spread: Récapitulation des valeurs par catégories de marchandises (1913, francs).
+# Schema difference vs sgt1922: single year (1913), combines @by_category and @by_origin_group (import split into
+# F = de France et d'Algérie, E_via = de l'Etranger... par voie de France ou d'Algérie, E_dir = Directement,
+# Total; export split into F = à destination de la France et de l'Algérie, E = à destination de l'Etranger...,
+# Total). All 32 categories match CATEGORY in extract_commerce.py.
+@by_category view=128 page=136 year=1913
+img: all
+cols: import.F import.E_via import.E_dir import export.F export.E export
+live_animals | 6810861 154 397381 7208396 3596402 8525320 12121722
+animal_products | 2100288 853342 1131988 4085618 3150987 2392719 5543706
+fisheries | 274468 65276 311030 650774 166705 2335781 2502486
+animal_medicinal | 35406 100 167512 203018 3215571 1993593 5209164
+hard_materials | 315 1150 510 1975 21192 56620 77812
+farinaceous_foods | 9971886 419445 6656233 17047564 23694946 7474209 31169155
+fruits_seeds | 802249 414283 824857 2041389 2303968 632603 2936571
+colonial_goods | 6013328 3290520 1545012 10848860 144463 123766 268229
+oils_saps | 430062 163982 52081 646125 10752350 8132127 18884477
+medicinal_plants | 97995 24242 17747 139984 22095 114926 137021
+wood | 1154319 35463 3381503 4571285 1901796 1371385 3273181
+fibres | 91060 0 105164 196224 362930 3338700 3701630
+dyes_tannins | 19731 115970 141221 276922 29957 575525 605482
+vegetal_misc | 359235 68595 495172 923002 613840 819617 1433457
+beverages | 2638011 24927 125238 2788176 4059140 141504 4200644
+stones_fuels | 3614362 371290 9542574 13528226 17685846 32482423 50168269
+metals | 8238606 129456 292559 8660621 3065861 20647023 23712884
+chemicals | 1068597 82512 245385 1396494 186182 1487188 1673370
+prepared_dyes | 84519 116756 65616 266891 100 330 430
+colours | 346645 9969 47152 403766 899 1032 1931
+compositions | 2050997 6949 363591 2421537 26629 616025 642654
+pottery_glass | 1059379 96282 684444 1840105 133188 61895 195083
+yarns | 1547487 100829 728394 2376710 7758 34696 42454
+fabrics | 10999589 985211 8233557 20218357 700229 2420628 3120857
+paper | 1234828 34053 317731 1586612 37826 14407 52233
+leather_goods | 1903007 551993 796825 3251825 56324 154928 211252
+metal_goods | 13070349 2313676 4045250 19429275 267907 231082 498989
+arms | 777638 42653 36483 856774 2581 1154 3735
+furniture | 510832 49549 489307 1049688 264708 101557 366265
+musical_instruments | 171103 10300 32625 214028 3550 7050 10600
+basketry | 205222 125698 235971 566891 542346 27934 570280
+misc_goods | 12602085 703045 1252436 14557566 4401030 926552 5327582
+Totaux | 90284459 11207670 42762549 144254678 81419306 97244299 178663605
+
+# f140 (p. 150): Exportation des principaux produits agricoles (1904-1913) — Part revenant à la France, à l'Algérie
+# et aux autres pays. Products: olive_oil (kg), wine (hl), wheat (quintaux métriques), barley (quintaux métriques).
+# Cols: france.qty, france.pct, algeria.qty, algeria.pct, other.qty, other.pct, total.qty, value (francs).
+@agri_exports view=140 page=150 years=1904-1913
+img: all
+cols: france.qty france.pct algeria.qty algeria.pct other.qty other.pct total.qty value
+1904.olive_oil | 11294283 82.09 189533 1.37 2275698 16.54 13759514 8530899
+1905.olive_oil | 6368325 68.45 73571 0.79 2862203 30.76 9304099 5768541
+1906.olive_oil | 8566592 76.17 214055 1.90 2466022 21.93 11246669 6972935
+1907.olive_oil | 11937119 74.41 524219 3.27 3580085 22.32 16041423 9945682
+1908.olive_oil | 11159868 79.74 65270 0.47 2770113 19.79 13995251 13995251
+1909.olive_oil | 2500261 77.06 23713 0.74 720387 22.20 3244361 3244361
+1910.olive_oil | 7145964 71.20 19242 0.20 2870829 28.60 10036035 15054052
+1911.olive_oil | 1657720 77.48 11990 0.56 469913 21.96 2139623 3209434
+1912.olive_oil | 8710122 70.48 57126 0.46 3591176 29.06 12358424 18537636
+1913.olive_oil | 7123017 54.51 133944 1.02 5809664 44.47 13066625 16986612
+1904.wine | 116439 99.43 35 0.03 631 0.54 117105 1926880
+1905.wine | 25190 97.02 45 0.17 730 2.81 25965 413977
+1906.wine | 31143 80.44 18 0.04 7556 19.52 38717 567165
+1907.wine | 51040 57.83 101 0.12 37113 42.05 88254 1629642
+1908.wine | 94342 94.34 43 0.04 5620 5.62 100005 1425180
+1909.wine | 114661 95.77 29 0.03 5030 4.20 119720 1444740
+1910.wine | 237902 98.29 264 0.11 3886 1.60 242052 7621245
+1911.wine | 157886 96.61 25 0.02 5518 3.37 163429 3848626
+1912.wine | 193934 90.13 10208 4.74 11035 5.13 215177 5704670
+1913.wine | 126736 93.66 4976 3.68 3598 2.66 135310 4178500
+1904.wheat | 424307 89.17 50823 10.68 697 0.15 475827 8802799
+1905.wheat | 57148 89.35 6805 10.64 5 0.01 63958 1503013
+1906.wheat | 151217 97.25 4261 2.74 18 0.01 155496 3654156
+1907.wheat | 168141 93.95 10810 6.04 13 0.01 178964 4205654
+1908.wheat | 16487 36.17 29056 63.74 45 0.09 45588 1139700
+1909.wheat | 185796 94.35 10842 5.51 276 0.14 196914 4922850
+1910.wheat | 87235 97.75 1801 2.02 206 0.23 89242 2231050
+1911.wheat | 594992 97.31 14947 2.44 1525 0.25 611464 14063672
+1912.wheat | 158361 98.16 2242 1.39 713 0.45 161316 4032900
+1913.wheat | 116205 83.96 20364 14.71 1836 1.33 138405 4152150
+1904.barley | 551662 63.04 128701 14.71 194802 22.25 875165 10326947
+1905.barley | 111173 56.91 76646 39.24 7518 3.85 195337 3076558
+1906.barley | 429503 72.26 9922 1.67 154920 26.07 594345 9360934
+1907.barley | 476612 47.34 19740 1.96 510441 50.70 1006793 15856990
+1908.barley | 20696 46.45 5288 11.86 18573 41.69 44557 757469
+1909.barley | 485424 61.14 14498 1.82 294072 37.04 793994 13497898
+1910.barley | 156048 81.12 3434 1.79 32873 17.09 192355 3270035
+1911.barley | 673520 51.22 7339 0.56 634157 48.22 1315016 20711502
+1912.barley | 192274 71.03 5697 2.10 72743 26.87 270714 4872852
+1913.barley | 457710 54.85 15992 1.92 360827 43.23 834529 14604257
+
+# f141 (p. 151): II. Navigation — Mouvement des navires dans les ports de la Tunisie pendant l'année 1913 (par ports).
+# Schema difference vs sgt1922: Entrées, Sorties, and Entrées et sorties réunies are stacked vertically on a single
+# page (with numbered ports 1-22; El-Biban and Porto-Farina present, La Galite absent).
+@nav_port view=141 page=151 year=1913
+img: all
+cols: E.ships E.tonnage E.goods E.passengers E.livestock S.ships S.tonnage S.goods S.passengers S.livestock R.ships R.tonnage R.goods R.passengers R.livestock
+Tunis-La Goulette | 2434 1840195 354943 48586 2032 2414 1837976 1402314 53078 125130 4848 3678171 1757257 101664 127162
+Sfax | 2107 893734 112311 6540 557 2063 888226 1264288 8583 3120 4170 1781960 1376599 15123 3677
+Sousse | 881 488157 55760 1592 4 880 489014 334978 1512 3 1761 977171 390738 3104 7
+Bizerte | 800 562875 177159 6634 0 798 559097 72892 8532 34 1598 1121972 250051 15166 34
+Mehdia | 729 180549 4162 162 0 730 180567 27100 309 14 1459 361116 31262 471 14
+Tabarka | 177 73005 5279 8 0 177 73005 20323 36 0 354 146010 25602 44 0
+Monastir | 590 180414 6156 267 72 586 180372 18363 237 0 1176 360786 24519 504 72
+Gabès | 774 193828 12395 7297 123 773 193810 10485 5414 2255 1547 387638 22880 12711 2378
+Houmt-Souk | 796 195338 8958 4766 118 788 195285 2589 4996 250 1584 390623 11547 9762 368
+Adjim | 530 4956 1782 954 463 499 4676 2083 690 79 1029 9632 3865 1644 542
+Zarzis | 552 26565 1690 1592 0 548 26505 1963 1119 13 1100 53070 3653 2711 13
+Kélibia | 129 2244 1742 65 0 129 2144 1750 57 0 258 4388 3492 122 0
+Sidi-Daoud | 105 5017 1710 574 0 105 5031 1173 672 1 210 10048 2883 1246 1
+La Skira | 97 3465 960 31 0 97 3465 1868 33 2 194 6930 2828 64 2
+Aghir | 465 3379 1636 2025 204 467 3261 624 2400 159 932 6640 2260 4425 363
+El-Biban | 226 6621 1249 893 77 211 6560 427 771 74 437 13181 1676 1664 151
+La Chebba | 295 1199 376 539 13 289 1155 1181 527 17 584 2354 1557 1066 30
+Hammamet | 175 1139 144 33 14 157 995 653 43 0 332 2134 797 76 14
+Kerkenna | 274 2359 411 204 13 274 2359 227 244 1 548 4718 638 448 14
+Nabeul | 100 786 95 34 0 100 786 533 29 0 200 1572 628 63 0
+El-Kantara | 48 363 32 12 0 50 401 91 12 0 98 764 123 24 0
+Porto-Farina | 3 32 25 8 0 3 32 0 8 0 6 64 25 16 0
+Totaux | 12287 4666220 748975 82816 3690 12138 4654722 3165905 89302 131152 24425 9320942 3914880 172118 134842
+
+# f142 (p. 152): Mouvement des navires dans les ports de la Tunisie pendant l'année 1913 (par nationalité).
+# Schema difference vs sgt1922: E, S, R stacked on a single page; adjectives in feminine form (Française, Anglaise, ...).
+# New flag codes needed in extract_commerce.py SHIP_FLAG: Autrichienne (austria_hungary / austria),
+# Monténégrine (montenegro), Monégasque (monaco), plus feminine adjective keys for Française, Anglaise, Italienne,
+# Grecque, Allemande, Danoise, Norvégienne, Hollandaise, Tunisienne, Suédoise, Belge, Espagnole, Russe, Roumaine.
+@nav_flag view=142 page=152 year=1913
+img: all
+cols: E.ships E.tonnage E.goods E.passengers E.livestock S.ships S.tonnage S.goods S.passengers S.livestock R.ships R.tonnage R.goods R.passengers R.livestock
+Française.vapeurs | 2059 1920763 344008 56309 1055 2057 1917202 582679 59185 106845 4116 3837965 926687 115494 107900
+Française.voiliers | 43 1067 744 6 0 43 1067 220 12 0 86 2134 964 18 0
+Anglaise.vapeurs | 370 648560 83796 482 0 373 650400 838381 1200 253 743 1298960 922177 1682 253
+Italienne.vapeurs | 1186 1133535 71394 15053 1070 1179 1127507 558179 16010 19926 2365 2261042 629573 31063 20996
+Italienne.voiliers | 1666 77639 65227 341 20 1620 76321 80849 454 2067 3286 153960 146076 795 2087
+Grecque.vapeurs | 164 217806 29232 1 0 167 221090 311660 0 0 331 438896 340892 1 0
+Grecque.voiliers | 15 2353 1929 0 0 14 2256 727 0 0 29 4609 2656 0 0
+Allemande.vapeurs | 125 172121 23860 288 8 122 169047 171311 381 269 247 341168 195171 669 277
+Danoise.vapeurs | 103 105475 22273 2 0 101 102972 172577 6 1 204 208447 194850 8 1
+Norvégienne.vapeurs | 51 62081 25153 0 0 53 64046 99915 1 2 104 126127 125068 1 2
+Hollandaise.vapeurs | 41 57443 4806 10 0 41 57132 107190 10 0 82 114575 111996 20 0
+Tunisienne.voiliers | 6279 63483 43695 8910 1537 6185 62248 39720 8686 1786 12464 125731 83415 17596 3323
+Autrichienne.vapeurs | 91 96245 11237 1414 0 92 97236 59290 3352 3 183 193481 70527 4766 3
+Suédoise.vapeurs | 35 40679 14991 0 0 33 38595 49393 0 0 68 79274 64384 0 0
+Belge.vapeurs | 32 40946 0 0 0 32 40946 57395 5 0 64 81892 57395 5 0
+Espagnole.vapeurs | 14 15485 170 0 0 14 16276 28187 0 0 28 31761 28357 0 0
+Russe.vapeurs | 4 5139 3490 0 0 4 5139 7341 0 0 8 10278 10831 0 0
+Roumaine.vapeurs | 3 4052 2430 0 0 3 4052 0 0 0 6 8104 2430 0 0
+Monténégrine.voiliers | 5 858 540 0 0 4 700 205 0 0 9 1558 745 0 0
+Monégasque.voiliers | 1 490 0 0 0 1 490 686 0 0 2 980 686 0 0
+Totaux | 12287 4666220 748975 82816 3690 12138 4654722 3165905 89302 131152 24425 9320942 3914880 172118 134842
+
+# f145 (p. 155) top: Tableau du mouvement des navires, marchandises et passagers sur le littoral tunisien depuis l'année 1891.
+# Covers 23 years (1891-1913).
+@nav_yearly view=145 page=155 years=1891-1913
+img: all
+cols: E.ships E.goods E.passengers S.ships S.goods S.passengers
+1891 | 8709 188805 52345 8774 243780 51985
+1892 | 9442 207160 58166 9376 177835 56617
+1893 | 9171 227213 52528 9083 116402 47949
+1894 | 9088 244009 50933 9074 188862 47688
+1895 | 9573 272061 54766 9607 236429 48570
+1896 | 8389 289306 52068 8364 171560 47509
+1897 | 9540 337052 49122 9535 199056 47249
+1898 | 9377 309221 50041 9374 253020 48490
+1899 | 11489 331535 61272 11456 305809 56212
+1900 | 11751 332641 65039 11754 382527 58715
+1901 | 10852 351353 64225 10726 366876 59345
+1902 | 11993 447415 64903 11851 478602 61472
+1903 | 11542 466827 62511 11520 746155 61473
+1904 | 12731 432620 65337 12709 839914 62637
+1905 | 12815 499906 69080 12701 764748 65871
+1906 | 13416 506838 72274 13287 1077891 72221
+1907 | 13228 516074 72469 13106 503982 74508
+1908 | 13140 640494 82369 12968 1678352 82096
+1909 | 12600 577736 80053 12477 1893590 80194
+1910 | 12297 555065 72481 12211 2034951 77832
+1911 | 11994 641857 74121 11958 2508278 79448
+1912 | 12964 739675 84294 12962 2892091 85258
+1913 | 12287 748975 82816 12138 3165905 89302
+
+# f145 (p. 155) bottom: III. Cabotage — Résumé par ports d'expédition et de destination des mouvements du cabotage
+# côtier pendant l'année 1913 (quintaux métriques). Note: El Bihan printed as "El Bihan" (El-Biban in nav_port).
+@cabotage view=145 page=155 year=1913
+img: all
+cols: dispatch destination
+Tabarka | 42216 14975
+Bizerte | 54478 101082
+Tunis | 250783 355350
+La Goulette | 140496 79980
+Sidi-Daoud | 6736 4624
+Kélibia | 14069 15065
+Nabeul | 4458 754
+Hammamet | 3028 1289
+Sousse | 66819 60517
+Monastir | 8584 56867
+Mehdia | 54585 29453
+La Chebba | 6505 4830
+Sfax | 101451 179176
+La Skira | 1623 4842
+Gabès | 47065 72032
+Houmt-Souk | 14339 62793
+Aghir | 11614 15769
+Adjim | 22419 17283
+El Kantara | 792 237
+Zarzis | 14272 16341
+El Bihan | 14843 29349
+Marsa-Ksiba | 0 616
+Ports non occupés | 287354 45305
+Totaux | 1168529 1168529
+
+# f146 (p. 156): IV. Pêches — Tableau récapitulatif des pêches maritimes de la Tunisie pendant l'année 1913.
+# Schema difference vs sgt1922: printed transposed (rows = nationalities + Pêcheurs à pied + Totaux + Produit de la
+# pêche; columns = 4 fishing types + Récapitulation), and Récapitulation Equipages (R.crew) INCLUDES Pêcheurs à
+# pied (foot): e.g. Pêche en mer R.crew = 5450+1944+214+6+165 + 535(foot) = 8314; Thonaires R.crew = 485 + 553(foot)
+# = 1038; Totaux R.crew = 12131(boats) + 1088(foot) = 13219. Transcribed in extract_commerce.py orientation.
+# Note: Anglo-Maltais column printed "Anglo-Maltais et divers" (code AM).
+# Confirmed original printing misprint: Produit de la pêche Francs Totaux printed 6835100 vs sum of four fishing
+# types 155500 + 2950000 + 3314700 + 444900 = 6865100 (difference -30000).
+@fisheries view=146 page=156 year=1913
+img: all
+cols: TN.ships TN.tonnage TN.crew IT.ships IT.tonnage IT.crew FR.ships FR.tonnage FR.crew GR.ships GR.tonnage GR.crew AM.ships AM.tonnage AM.crew foot R.ships R.tonnage R.crew kg francs
+Sardines, Anchois, Allaches | 2 4 9 138 575 674 6 15 31 0 0 0 0 0 0 0 146 594 714 642500 155500
+Pêche en mer et dans les lacs | 1690 3100 5450 421 1557 1944 84 168 214 2 2 6 64 79 165 535 2261 4906 8314 4702800 2950000
+Éponges | 412 650 1281 414 3161 1495 0 0 0 33 315 372 1 17 5 0 860 4143 3153 154000 3314700
+Thonaires | 0 0 0 89 734 485 0 0 0 0 0 0 0 0 0 553 89 734 1038 756400 444900
+Totaux | 2104 3754 6740 1062 6027 4598 90 183 245 35 317 378 65 96 170 1088 3356 10377 13219 6255700 6835100

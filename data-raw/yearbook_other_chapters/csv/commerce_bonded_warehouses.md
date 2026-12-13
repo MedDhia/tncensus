@@ -2,13 +2,13 @@
 
 *General (bonded) warehouses: movement of goods at Tunis, Sousse and Sfax.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1918, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 398, f422, p. 399, f423, p. 400, f424; sgt1923 (`bpt6k9105649x`): p. 410, f912, p. 411, f913, p. 412, f914; sgt1924 (`bpt6k9105649x`): p. 426, f1416, p. 427, f1417, p. 428, f1418; sgt1925 (`bpt6k9105650k`): p. 460, f484, p. 461, f485, p. 462, f486; sgt1926 (`bpt6k9105650k`): p. 430, f994, p. 431, f995, p. 432, f996; sgt1927 (`bpt6k91056510`): p. 428, f456, p. 429, f457, p. 430, f458.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 314, f168, p. 315, f168, p. 316, f169; sgt1920 (`bc6p06xn9c2`): p. 384, f204, p. 385, f204, p. 386, f205; sgt1921 (`bc6p06x1hnq`): p. 398, f210, p. 399, f210, p. 400, f211; sgt1922 (`bpt6k9105649x`): p. 398, f422, p. 399, f423, p. 400, f424; sgt1923 (`bpt6k9105649x`): p. 410, f912, p. 411, f913, p. 412, f914; sgt1924 (`bpt6k9105649x`): p. 426, f1416, p. 427, f1417, p. 428, f1418; sgt1925 (`bpt6k9105650k`): p. 460, f484, p. 461, f485, p. 462, f486; sgt1926 (`bpt6k9105650k`): p. 430, f994, p. 431, f995, p. 432, f996; sgt1927 (`bpt6k91056510`): p. 428, f456, p. 429, f457, p. 430, f458; sgt1931 (`bc6p06z32h3`): p. 444, f350, p. 446, f351, p. 448, f352; sgt1932 (`bc6p06xpg03`): p. 434, f231, p. 436, f232, p. 438, f233.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 1976. Years: 1922, 1923, 1924, 1925, 1926, 1927.
+Rows: 3968. Years: 1918, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1931, 1932.
 
 Units: quantities as printed (quintaux at Tunis and Sfax; the unit column at Sousse), values in francs; never converted. The TOTAL column (existing + entries) and the Tunis TOTAUX line are checks only, not stored. value_type: mixed.
 
@@ -42,10 +42,40 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 1468; passed: 1331; failed: 137.
+- Checks against printed totals and identities: 2636; passed: 2443; failed: 193.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1918 p.314 (f168) warehouses colonial: remaining.v = total - exits: cells give 567563, printed 685483 (difference 117920)
+  - sgt1918 p.314 (f168) warehouses cereals: remaining.v = total - exits: cells give 18078780, printed 18078094 (difference -686)
+  - sgt1918 p.315 (f168) warehouses olive_oil: total.v = existing + entries: cells give 951400, printed 933400 (difference -18000)
+  - sgt1918 p.315 (f168) warehouses hides: total.q = existing + entries: cells give 49, printed 0 (difference -49)
+  - sgt1918 p.315 (f168) warehouses hides: remaining.q = total - exits: cells give -49, printed 0 (difference 49)
+  - sgt1918 p.315 (f168) warehouses hides: total.v = existing + entries: cells give 13000, printed 0 (difference -13000)
+  - sgt1918 p.315 (f168) warehouses hides: remaining.v = total - exits: cells give -13000, printed 0 (difference 13000)
+  - sgt1918 p.315 (f168) warehouses broad_beans: total.q = existing + entries: cells give 416, printed 0 (difference -416)
+  - sgt1918 p.315 (f168) warehouses broad_beans: remaining.q = total - exits: cells give -416, printed 0 (difference 416)
+  - sgt1918 p.315 (f168) warehouses broad_beans: total.v = existing + entries: cells give 20800, printed 0 (difference -20800)
+  - sgt1918 p.315 (f168) warehouses broad_beans: remaining.v = total - exits: cells give -20800, printed 0 (difference 20800)
+  - sgt1918 p.315 (f168) warehouses green_soap: remaining.q = total - exits: cells give -18001, printed 0 (difference 18001)
+  - sgt1918 p.315 (f168) warehouses flotsam: total.q = existing + entries: cells give 4232, printed 4932 (difference 700)
+  - sgt1918 p.316 (f169) warehouses flour: total.q = existing + entries: cells give 51286, printed 51826 (difference 540)
+  - sgt1918 p.316 (f169) warehouses flour: remaining.q = total - exits: cells give 729, printed 189 (difference -540)
+  - sgt1920 p.384 (f204) warehouses cereals: total.v = existing + entries: cells give 23832776, printed 38832776 (difference 15000000)
+  - sgt1920 p.384 (f204) warehouses cereals: remaining.v = total - exits: cells give 10369274, printed 10669274 (difference 300000)
+  - sgt1920 p.384 (f204) warehouses wool: total.q = existing + entries: cells give 496, printed 495 (difference -1)
+  - sgt1920 p.384 (f204) warehouses wool: remaining.q = total - exits: cells give 495, printed 496 (difference 1)
+  - sgt1920 p.384 (f204) warehouses wool: total.v = existing + entries: cells give 119200, printed 199200 (difference 80000)
+  - sgt1920 p.385 (f204) warehouses oils: remaining.v = total - exits: cells give 20484, printed 20684 (difference 200)
+  - sgt1920 p.385 (f204) warehouses soap: remaining.v = total - exits: cells give 194092, printed 194072 (difference -20)
+  - sgt1920 p.385 (f204) warehouses metals: remaining.v = total - exits: cells give 17201, printed 17403 (difference 202)
+  - sgt1921 p.398 (f210) warehouses hides: remaining.q = total - exits: cells give 94, printed 44 (difference -50)
+  - sgt1921 p.398 (f210) warehouses chemicals: total.v = existing + entries: cells give 443230, printed 443260 (difference 30)
+  - sgt1921 p.398 (f210) warehouses paper: total.q = existing + entries: cells give 515, printed 565 (difference 50)
+  - sgt1921 p.399 (f210) warehouses oils: total.q = existing + entries: cells give 305092, printed 304792 (difference -300)
+  - sgt1921 p.399 (f210) warehouses soap: total.q = existing + entries: cells give 73218, printed 73188 (difference -30)
+  - sgt1921 p.400 (f211) warehouses pulses: total.v = existing + entries: cells give 348000, printed 348600 (difference 600)
+  - sgt1921 p.400 (f211) warehouses wool: remaining.q = total - exits: cells give 0, printed 100 (difference 100)
   - sgt1922 p.398 (f422) warehouses total.v: lines vs Totaux: cells give 25457568, printed 25457478 (difference -90)
   - sgt1922 p.398 (f422) warehouses cereals: total.v = existing + entries: cells give 11573015, printed 11573105 (difference 90)
   - sgt1922 p.398 (f422) warehouses cereals: remaining.v = total - exits: cells give 1817913, printed 1817823 (difference -90)
@@ -153,6 +183,26 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1927 p.429 (f457) warehouses tea: remaining.v = total - exits: cells give 0, printed 52500 (difference 52500)
   - sgt1927 p.430 (f458) warehouses cereals: remaining.q = total - exits: cells give 5816.08, printed 5815.08 (difference -1.00)
   - sgt1927 p.430 (f458) warehouses almonds: remaining.q = total - exits: cells give 10.31, printed 1031 (difference 1020.69)
+  - sgt1931 p.444 (f350) warehouses exits.v: lines vs Total: cells give 21920811.20, printed 21920911.20 (difference 100.00)
+  - sgt1931 p.444 (f350) warehouses Total: remaining.v = total - exits: cells give 8851739.00, printed 8851839 (difference 100.00)
+  - sgt1931 p.446 (f351) warehouses misc: total.v = existing + entries: cells give 7299117, printed 7290117 (difference -9000)
+  - sgt1931 p.446 (f351) warehouses misc: remaining.v = total - exits: cells give 1031503, printed 1040503 (difference 9000)
+  - sgt1931 p.448 (f352) warehouses olive_oil: total.q = existing + entries: cells give 29094.90, printed 29103.90 (difference 9.00)
+  - sgt1931 p.448 (f352) warehouses flour: remaining.v = total - exits: cells give 205690, printed 205685 (difference -5)
+  - sgt1931 p.448 (f352) warehouses coffee_tea: total.q = existing + entries: cells give 3014.328, printed 2714.328 (difference -300.000)
+  - sgt1931 p.448 (f352) warehouses coffee_tea: total.v = existing + entries: cells give 2189065, printed 2189063 (difference -2)
+  - sgt1931 p.448 (f352) warehouses coffee_tea: remaining.v = total - exits: cells give 966545, printed 966547 (difference 2)
+  - sgt1931 p.448 (f352) warehouses almonds: remaining.q = total - exits: cells give 544.25, printed 535.25 (difference -9.00)
+  - sgt1932 p.438 (f233) warehouses pulses: remaining.q = total - exits: cells give 53.74, printed 53.82 (difference 0.08)
+  - sfax general pulses v: existing 1 Jan 1921 (sgt1921 f211) = remaining (sgt1920 f205): cells give 154600, printed 154000 (difference -600)
+  - sousse general oils q: existing 1 Jan 1921 (sgt1921 f210) = remaining (sgt1920 f204): cells give 5171, printed 5471 (difference 300)
+  - sousse general soap q: existing 1 Jan 1921 (sgt1921 f210) = remaining (sgt1920 f204): cells give 48518, printed 48548 (difference 30)
+  - tunis general chemicals v: existing 1 Jan 1921 (sgt1921 f210) = remaining (sgt1920 f204): cells give 18330, printed 18300 (difference -30)
+  - tunis general paper q: existing 1 Jan 1921 (sgt1921 f210) = remaining (sgt1920 f204): cells give 180, printed 130 (difference -50)
+  - sfax general almonds q: existing 1 Jan 1922 (sgt1922 f424) = remaining (sgt1921 f211): cells give 0, printed 96 (difference 96)
+  - sfax general coffee_tea q: existing 1 Jan 1922 (sgt1922 f424) = remaining (sgt1921 f211): cells give 0, printed 300 (difference 300)
+  - sfax general sponges q: existing 1 Jan 1922 (sgt1922 f424) = remaining (sgt1921 f211): cells give 0, printed 12.50 (difference 12.50)
+  - sousse general oils v: existing 1 Jan 1922 (sgt1922 f423) = remaining (sgt1921 f210): cells give 30646, printed 30640 (difference -6)
   - sfax general olive_oil q: existing 1 Jan 1924 (sgt1924 f1418) = remaining (sgt1923 f914): cells give 8133, printed 2133 (difference -6000)
   - sfax general textiles v: existing 1 Jan 1924 (sgt1924 f1418) = remaining (sgt1923 f914): cells give 56181, printed 56186 (difference 5)
   - tunis general cereals v: existing 1 Jan 1924 (sgt1924 f1416) = remaining (sgt1923 f912): cells give 3111723, printed 341723 (difference -2770000)
@@ -183,10 +233,16 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - tunis general textiles v: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 100538, printed 225000 (difference 124462)
   - tunis general wool q: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 0, printed 20 (difference 20)
   - tunis general wool v: existing 1 Jan 1926 (sgt1926 f994) = remaining (sgt1925 f484): cells give 0, printed 20000 (difference 20000)
+  - sfax general sponges q: existing 1 Jan 1932 (sgt1932 f233) = remaining (sgt1931 f352): cells give 3538, printed 3.538 (difference -3534.462)
+  - sousse general casks q: existing 1 Jan 1932 (sgt1932 f232) = remaining (sgt1931 f351): cells give 104, printed 164 (difference 60)
+  - sousse general olive_oil q: existing 1 Jan 1932 (sgt1932 f232) = remaining (sgt1931 f351): cells give 19.14, printed 0 (difference -19.14)
+  - sousse general olive_oil v: existing 1 Jan 1932 (sgt1932 f232) = remaining (sgt1931 f351): cells give 4020, printed 0 (difference -4020)
+  - sousse general sacks q: existing 1 Jan 1932 (sgt1932 f232) = remaining (sgt1931 f351): cells give 136.58, printed 8.56 (difference -128.02)
+  - sousse general sacks v: existing 1 Jan 1932 (sgt1932 f232) = remaining (sgt1931 f351): cells give 109264, printed 6848 (difference -102416)
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
-- Flagged cells: total_mismatch: 12.
+- Flagged cells: not_applicable: 96, total_mismatch: 12.
 
   - sgt1922 p.399 1922 sousse / general / coffee_tea / entries_value / francs = 532048 (total_mismatch)
   - sgt1922 p.399 1922 sousse / general / wine / remaining_quantity / hectolitres = 16 (total_mismatch)
@@ -200,9 +256,105 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1926 p.430 1926 tunis / general / cereals / entries_value / francs = 16950000 (total_mismatch)
   - sgt1926 p.431 1926 sousse / general / oils / existing_value / francs = 1587392 (total_mismatch)
   - sgt1927 p.430 1927 sfax / general / almonds / remaining_quantity / quintaux = 1031 (total_mismatch)
+  - sgt1932 p.436 1932 sousse / general / almonds / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / almonds / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / oats / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / oats / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / durum_wheat / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / durum_wheat / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / soft_wheat / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / soft_wheat / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / buttons / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / buttons / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / coffee / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / coffee / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / ropes / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / ropes / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / flour / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / flour / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / hoop_iron / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / hoop_iron / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / broad_beans / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / broad_beans / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / casks / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / casks / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / linseed / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / linseed / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / groats_flour / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / groats_flour / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / pomace_oil / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / pomace_oil / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / olive_oil / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / olive_oil / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / palm_oil / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / palm_oil / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / barley / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / barley / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / wool / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / wool / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / maize / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / maize / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / oil_mill_materials / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / oil_mill_materials / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / millstones / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / millstones / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / paper / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / paper / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / chickpeas / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / chickpeas / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / rivets / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / rivets / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / sacks / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / sacks / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / bagging / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / bagging / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / soap / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / soap / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / scourtins_spanish / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / scourtins_spanish / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / scourtins_hergla / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / scourtins_hergla / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / semolina / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / semolina / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / caustic_soda / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / caustic_soda / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / bran / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / bran / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / textiles / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / general / textiles / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / tarpaulins / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / tarpaulins / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / bottles / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / bottles / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / coffee / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / coffee / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / capers / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / capers / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / belts / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / belts / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / leather / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / leather / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / fishing_nets / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / fishing_nets / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / peanut_oil / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / peanut_oil / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / barley / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / barley / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / maize / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / maize / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / engines / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / engines / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / scourtins / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / scourtins / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / tapis / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / tapis / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / tea / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / tea / exits_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / utensils / entries_value / francs = NA (not_applicable)
+  - sgt1932 p.436 1932 sousse / bonded / utensils / exits_value / francs = NA (not_applicable)
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (24 printings): sgt1922 f422, sgt1922 f423, sgt1922 f423, sgt1922 f424, sgt1923 f912, sgt1923 f913, sgt1923 f913, sgt1923 f914, sgt1924 f1416, sgt1924 f1417, sgt1924 f1417, sgt1924 f1418, sgt1925 f484, sgt1925 f485, sgt1925 f485, sgt1925 f486, sgt1926 f994, sgt1926 f995, sgt1926 f995, sgt1926 f996, sgt1927 f456, sgt1927 f457, sgt1927 f457, sgt1927 f458.
+- Read cell by cell on the page images (44 printings): sgt1918 f168, sgt1918 f168, sgt1918 f168, sgt1918 f169, sgt1920 f204, sgt1920 f204, sgt1920 f204, sgt1920 f205, sgt1921 f210, sgt1921 f210, sgt1921 f210, sgt1921 f211, sgt1922 f422, sgt1922 f423, sgt1922 f423, sgt1922 f424, sgt1923 f912, sgt1923 f913, sgt1923 f913, sgt1923 f914, sgt1924 f1416, sgt1924 f1417, sgt1924 f1417, sgt1924 f1418, sgt1925 f484, sgt1925 f485, sgt1925 f485, sgt1925 f486, sgt1926 f994, sgt1926 f995, sgt1926 f995, sgt1926 f996, sgt1927 f456, sgt1927 f457, sgt1927 f457, sgt1927 f458, sgt1931 f350, sgt1931 f351, sgt1931 f351, sgt1931 f352, sgt1932 f231, sgt1932 f232, sgt1932 f232, sgt1932 f233.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

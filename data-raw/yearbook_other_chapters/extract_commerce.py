@@ -22,20 +22,23 @@ from decimal import Decimal
 from pathlib import Path as _Path
 
 sys.path.insert(0, str(_Path(__file__).resolve().parent))  # shared helper yb_tables.py
-from yb_tables import (COMMON, fmt_val, check_col_totals, check_row, EDITIONS, ORDER, OUT, TR, Checks, coverage_lines, parse, select_latest, ssum, where,
+from yb_tables import (COMMON, fmt_val, check_col_totals, check_row, is_total, EDITIONS, ORDER, OUT, TR, Checks, coverage_lines, parse, select_latest, ssum, where,
                        write_csv, write_notes, write_validation)
 
 CHAPTER = "Commerce et navigation"
 SCRIPT = "extract_commerce.py"
 PREFIX = "commerce"
-EDITIONS_DONE = ["sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1929", "sgt1930",
-                 "sgt1931", "sgt1932", "sgt1935", "sgt1936", "sgt1937", "sgt1938", "sgt1939"]
+EDITIONS_DONE = ["sgt1918", "sgt1920", "sgt1921", "sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927",
+                 "sgt1928", "sgt1929", "sgt1930", "sgt1931", "sgt1932", "sgt1933", "sgt1934", "sgt1935", "sgt1936",
+                 "sgt1937", "sgt1938", "sgt1939"]
 
 # chapter title view .. last view before the next chapter (Colonisation), confirmed on the images
-CHAPTER_VIEWS = {"sgt1922": (281, 436), "sgt1923": (771, 926), "sgt1924": (1275, 1430), "sgt1925": (343, 498),
+CHAPTER_VIEWS = {"sgt1918": (111, 173), "sgt1920": (132, 211), "sgt1921": (139, 216),
+                 "sgt1922": (281, 436), "sgt1923": (771, 926), "sgt1924": (1275, 1430), "sgt1925": (343, 498),
                  "sgt1926": (853, 1008), "sgt1927": (315, 470), "sgt1928": (843, 998), "sgt1929": (321, 476),
-                 "sgt1930": (857, 1012), "sgt1931": (258, 360), "sgt1932": (162, 237), "sgt1935": (185, 290),
-                 "sgt1936": (146, 171), "sgt1937": (61, 74), "sgt1938": (62, 75), "sgt1939": (123, 150)}
+                 "sgt1930": (857, 1012), "sgt1931": (258, 360), "sgt1932": (162, 237), "sgt1933": (97, 149),
+                 "sgt1934": (95, 147), "sgt1935": (185, 290), "sgt1936": (146, 171), "sgt1937": (61, 74),
+                 "sgt1938": (62, 75), "sgt1939": (123, 150)}
 
 FLOW = {"import": "Importation", "export": "Exportation"}
 PRODUCT_CLASS = {"animal": "Matières animales", "vegetal": "Matières végétales", "mineral": "Matières minérales",
@@ -59,9 +62,9 @@ MISPRINTS = {
     ("sgt1930", "by_class", "animal.import", "1928"): "printed 89.922.000 (-31.000); c) and d) give 89.953.000",
     ("sgt1930", "by_class", "vegetal.import", "1928"): "printed 351.821.000 (+31.000); c) and d) give 351.790.000",
     **{(ed, "by_class", "mineral.export", "1930"): "printed 221.015.000 (-7.000.000); c) and d) give 228.015.000"
-       for ed in ("sgt1930", "sgt1931", "sgt1932", "sgt1935")},
+       for ed in ("sgt1930", "sgt1931", "sgt1932", "sgt1933", "sgt1934", "sgt1935")},
     **{(ed, "by_class", "mineral.export", "1932"): "printed 107.125.000 (-2.000); c) and d) give 107.127.000"
-       for ed in ("sgt1932", "sgt1935")},
+       for ed in ("sgt1932", "sgt1933", "sgt1934", "sgt1935")},
 }
 
 
@@ -195,7 +198,7 @@ CAT_MISPRINTS = {
     ("vegetal_misc.export", "1919"): ("sgt1922", "sgt1923", "sgt1924", "sgt1926", "sgt1927", "sgt1928"),
     ("pottery_glass.export", "1916"): ("sgt1922", "sgt1923", "sgt1924", "sgt1925"),
     ("yarns.export", "1918"): ("sgt1922", "sgt1923", "sgt1925", "sgt1926", "sgt1927"),
-    ("metals.import", "1929"): ("sgt1929", "sgt1930", "sgt1935"),
+    ("metals.import", "1929"): ("sgt1929", "sgt1930", "sgt1933", "sgt1934", "sgt1935"),
 }
 
 
@@ -315,11 +318,10 @@ PASS_OVER = {
     ("sgt1927", "commerce_cereals_stocks", ("cereals_stocks", "1924", "wheat", "production")):
         "third digit broken, read 2.740; sgt1925 and sgt1926 print 2.710, and sgt1925 2.710 + 135 = 2.845 closes "
         "the identity with the printed remaining",
-    ("sgt1926", "commerce_cereals_stocks", ("cereals_stocks", "1924", "wheat", "campaign")):
-        "printed +531 (digits of +135 transposed); sgt1925 +135 closes production + campaign = remaining (2.710 + "
-        "135 = 2.845) and agrees with the a) 1924-1925 balances of wheat, flour and semolina in grain equivalent",
-    ("sgt1927", "commerce_cereals_stocks", ("cereals_stocks", "1924", "wheat", "campaign")):
-        "printed +531 as in sgt1926; see the sgt1926 entry",
+    **{(ed, "commerce_cereals_stocks", ("cereals_stocks", "1924", "wheat", "campaign")):
+       "printed +531 (digits of +135 transposed); sgt1925 +135 closes production + campaign = remaining (2.710 + "
+       "135 = 2.845) and agrees with the a) 1924-1925 balances of wheat, flour and semolina in grain equivalent"
+       for ed in ("sgt1926", "sgt1927", "sgt1931", "sgt1932")},
     ("sgt1927", "commerce_country_products",
      (1920, "algeria", "import", "laines_en_masses_peignees_ou_cardees_et_laines_teintes", "value")):
         "tens digit a broken sort, read 1.791.951; sgt1922-1925 print 1.791.931 (sgt1926 illegible)",
@@ -467,10 +469,10 @@ ORG_MISPRINTS = {
     ("mineral.export", "1928.E"): ("sgt1929", "sgt1930", "sgt1931", "sgt1932"),
     ("manufactures.import", "1929.E"): ("sgt1929", "sgt1930", "sgt1932"),
     ("manufactures.export", "1930.F"): ("sgt1930", "sgt1931", "sgt1932"),
-    ("vegetal.import", "1931.E"): ("sgt1931", "sgt1932"),
-    ("vegetal.import", "1932.E"): ("sgt1932",),
-    ("manufactures.import", "1932.E"): ("sgt1932",),
-    ("manufactures.export", "1932.E"): ("sgt1932",),
+    ("vegetal.import", "1931.E"): ("sgt1931", "sgt1932", "sgt1933", "sgt1934"),
+    ("vegetal.import", "1932.E"): ("sgt1932", "sgt1933", "sgt1934"),
+    ("manufactures.import", "1932.E"): ("sgt1932", "sgt1933", "sgt1934"),
+    ("manufactures.export", "1932.E"): ("sgt1932", "sgt1933", "sgt1934"),
 }
 
 
@@ -929,6 +931,7 @@ EXPORT_ROWS = {
     "fresh_fish": ("", "Poissons frais autres que le thon et la boutargue"),
     "sponges_washed": ("Eponges", "lavées"),
     "sponges_unwashed": ("Eponges", "non lavées"),
+    "bones_hooves": ("", "Os et sabots de bétail"),
     "potatoes": ("", "Pommes de terre"),
     "dried_pulses": ("", "Légumes secs"),
     "fruit_fresh": ("Fruits de table", "frais"),
@@ -1197,7 +1200,8 @@ SHIP_FLAG = {"Français": "france", "Italien": "italy", "Anglais": "united_kingd
              "Japonais": "japan", "Péruvien": "peru", "Egyptien": "egypt", "Marocain": "morocco",
              "Dantzikois": "danzig", "Esthonien": "estonia", "Roumain": "romania", "Canadien": "canada",
              "Finlandais": "finland", "Bulgare": "bulgaria", "Turc": "turkey", "Panama": "panama",
-             "Argentin": "argentina", "Persan": "persia",
+             "Argentin": "argentina", "Persan": "persia", "Autrichien": "austria", "Brésilien": "brazil",
+             "Chinois": "china", "Interallié": "allied", "Intérallié": "allied",
              # sgt1925-27 print country names instead of adjectives
              "Italie": "italy", "France": "france", "Grande-Bretagne": "united_kingdom", "Espagne": "spain",
              "Norvège": "norway", "Allemagne": "germany", "Yougo-Slavie": "yugoslavia", "Tunisie": "tunisia",
@@ -1526,7 +1530,7 @@ SLA_SPECIES_1924 = {"cattle": "Bœufs, vaches", "sheep": "Moutons, agneaux", "go
 SLA_LEFT = ("cattle", "calves", "sheep")  # printed on the even (left) view; the rest on view + 1
 # (edition, commune) -> {column: realigned value}; printed values interchanged between two lines
 SLA_REALIGN = {("sgt1924", "Tunis"): {"cattle": Decimal(37622)}, ("sgt1924", "Tozeur"): {"cattle": Decimal(228)}}
-SLA_NONTOTAL = ("A reporter", "Report", "Totaux")
+SLA_NONTOTAL = ("A reporter", "Report", "Totaux", "Total")
 SLA_DOC = {
     "census": "edition (each prints one year; no overlap)",
     "table_id": "`slaughter` (Consommation : animaux abattus)",
@@ -1561,11 +1565,13 @@ def build_slaughter(secs, write):
             CHK.eq(T_SLA, f"{ed} f{s['view']} {r['label']}: total = sum of species", ssum(vals[c] for c in sp),
                    vals["total"])
         rep = [r for r in s["rows"] if r["label"] == "Report"]
-        tot = [r for r in s["rows"] if r["label"] in ("A reporter", "Totaux")][0]
-        for c in s["cols"]:
-            got = ssum([v[c] for _, v in realigned if v[c] is not None] + [r["cells"][c].value for r in rep])
-            CHK.eq(T_SLA, f"{ed} f{s['view']} {tot['label']} {c} = lines" + (" + Report" if rep else ""), got,
-                   tot["cells"][c].value)
+        tot_rows = [r for r in s["rows"] if r["label"] in ("A reporter", "Totaux", "Total")]
+        if tot_rows:
+            tot = tot_rows[0]
+            for c in s["cols"]:
+                got = ssum([v[c] for _, v in realigned if v[c] is not None] + [r["cells"][c].value for r in rep])
+                CHK.eq(T_SLA, f"{ed} f{s['view']} {tot['label']} {c} = lines" + (" + Report" if rep else ""), got,
+                       tot["cells"][c].value)
         for r, vals in realigned:
             for c in sp:
                 cell = r["cells"][c]
@@ -1867,9 +1873,11 @@ def build_cereals_stocks(secs, write):
     for r in recs:
         if r["measure"] == "avg_consumption_total":
             y0, y1 = int(r["period"][:4]), int(r["period"][5:])
-            vals = [b[(r["census"], y, r["product"], "consumption")] for y in range(y0, y1 + 1)]
-            CHK.eq(T_CST, f"{r['census']} {r['product']}: average consumption {r['period']} = mean of the b) "
-                   f"consumption column x 1000", sum(vals) * 1000 / len(vals), r["value"])
+            vals = [b[(r["census"], y, r["product"], "consumption")] for y in range(y0, y1 + 1)
+                    if (r["census"], y, r["product"], "consumption") in b]
+            if len(vals) == y1 - y0 + 1:
+                CHK.eq(T_CST, f"{r['census']} {r['product']}: average consumption {r['period']} = mean of the b) "
+                       f"consumption column x 1000", sum(vals) * 1000 / len(vals), r["value"])
     kept, compared, diffs, n_ill = select_legible(recs, ["table_id", "period", "product", "measure"], T_CST)
     kept.sort(key=lambda r: (r["table_id"] != "cereals_stocks", r["year"], list(CST_PRODUCT).index(r["product"]),
                              list(CST_MEASURE).index(r["measure"])))
@@ -2108,12 +2116,23 @@ def build_oil_wine(secs, write):
 
 
 T_PRI = "commerce_prices"
-PRI_MARKET = {"tunis": "Place de Tunis", "sousse": "Place de Sousse", "sfax": "Place de Sfax"}
+PRI_MARKET = {"tunis": "Place de Tunis", "sousse": "Place de Sousse", "sfax": "Place de Sfax",
+              "bizerte": "Place de Bizerte"}
 # column code -> (product, product_fr as printed, unit as printed)
 _KG, _Q = "francs_per_kilogram", "francs_per_quintal"
 PRI_PRODUCT = {
     "beef": ("beef_live", "Bœuf, sur pied", _KG), "veal": ("veal_live", "Veau, sur pied", _KG),
     "mutton": ("mutton_live", "Mouton, sur pied", _KG), "pork": ("pork_live", "Porc, sur pied", _KG),
+    "beef_slaughtered": ("beef_slaughtered", "Bœuf, viande abattue", _KG),
+    "veal_slaughtered": ("veal_slaughtered", "Veau, viande abattue", _KG),
+    "mutton_slaughtered": ("mutton_slaughtered", "Mouton, viande abattue", _KG),
+    "pork_slaughtered": ("pork_slaughtered", "Porc, viande abattue", _KG),
+    "beef_cat1": ("beef_cat1", "Bœuf, 1re catégorie", _KG),
+    "beef_cat2": ("beef_cat2", "Bœuf, 2e catégorie", _KG),
+    "beef_cat3": ("beef_cat3", "Bœuf, 3e catégorie", _KG),
+    "mutton_cat1": ("mutton_cat1", "Mouton, 1re catégorie", _KG),
+    "mutton_cat2": ("mutton_cat2", "Mouton, 2e catégorie", _KG),
+    "lamb": ("lamb", "Agneau", _KG),
     "beef_fillet": ("beef_fillet", "Bœuf, 1re catégorie, filets", _KG),
     "beef_sirloin": ("beef_sirloin", "Bœuf, 1re catégorie, aloyaux", _KG),
     "beef_thigh": ("beef_thigh", "Bœuf, 1re catégorie, cuisses", _KG),
@@ -2151,6 +2170,7 @@ PRI_PRODUCT = {
     "chickpeas": ("chickpeas", "Pois chiches", _Q), "linseed": ("linseed", "Graines de lin", _Q),
     "oil_first_press": ("olive_oil_first_pressing", "Huile d'olive, 1re pression", _Q),
     "oil_second_press": ("olive_oil_second_pressing", "Huile d'olive, 2e pression", _Q),
+    "oil_edikh": ("olive_oil_edikh", "Huile d'olive, Edikh", _Q),
     "oil_masri_lampante": ("olive_oil_masri_lampante", "Huile d'olive, masri lampante", _Q),
     "pomace_oil": ("pomace_oil", "Huile de grignons", _Q),
     "red_wine_deg": ("red_wine", "Vin rouge", "francs_per_degree"),
@@ -2162,17 +2182,22 @@ PRI_PRODUCT = {
     "pork_q": ("pork_live", "Porc, sur pied", _Q),
     "sheep_skins_q": ("sheep_skins", "Peaux de mouton", _Q),
     "goat_skins_doz": ("goat_skins", "Peaux de chèvre", "francs_per_dozen"),
+    "goat_skins_q": ("goat_skins", "Peaux sèches de chèvre", _Q),
     "fodder": ("fodder", "Fourrages", _Q),
     "straw": ("straw", "Paille", _Q),
 }
 PRI_MEASURE = {"min": ("minimum", "minimum"), "max": ("maximum", "maximum"), "avg": ("average", "moyenne")}
 PRI_TABLE = {"prices_live": "Animaux (viande sur pied)",
              "prices_retail": "Prix moyen mensuel du kilogr. de viande au détail par catégories et par espèces",
+             "prices_wholesale": "Prix du kilog de viande par espèces et par catégories, à Tunis (Prix d'achat à la cheville ou prix de revient à l'étal)",
              "prices_animal_products": "Dépouilles et produits animaux (peaux, laine en suint et œufs)",
              "prices_cereals": "Céréales (blé; orge; avoine; maïs; sorgho; fèves, pois chiches; graine de lin)",
              "prices_oils": "Huiles végétales (huile d'olive; huile de grignons)", "prices_wine": "Vins"}
 PRI_MOYEN = {"prices_live"}  # average column headed 'moyen' (elsewhere 'moyenne')
-PRI_MOYEN_ED = {(ed, "sfax", "oil_masri_lampante") for ed in EDITIONS_DONE}
+PRI_MOYEN_ED = (
+    {(ed, "sfax", "oil_masri_lampante") for ed in EDITIONS_DONE}
+    | {("sgt1931", "sfax", p) for p in ("oil_first_press", "oil_second_press", "oil_edikh", "oil_masri_lampante")}
+)
 PRI_LABEL_ED = {("sgt1924", "veal_leg"): "Veau, 1re catégorie, cuissots"}
 # cells printed with their hundreds digit missing (located by the minimum / average / maximum of the line)
 PRI_MISPRINTS = {
@@ -2285,14 +2310,14 @@ def build_prices(secs, write):
                 prod, prod_fr, unit = PRI_PRODUCT[code]
                 prod_fr = PRI_LABEL_ED.get((ed, code), prod_fr)
                 m, m_fr = PRI_MEASURE[stat]
-                if s["table"] == "prices_retail":
+                if s["table"] == "prices_retail" and "." not in c:
                     m_fr = "prix moyen mensuel"
                 elif s["table"] in PRI_MOYEN or (ed, mk, code) in PRI_MOYEN_ED:
                     m_fr = "moyen" if stat == "avg" else m_fr
                 if code == swap and stat in ("min", "max"):
                     m_fr = {"min": "maximum", "max": "minimum"}[stat]
                 val = None if cell.value is None else cell.value.quantize(Decimal("0.01"))
-                if s["table"] != "prices_retail":
+                if "." in c:
                     trip[(ed, mk, code, month, f"f{s['view']}")][stat] = val
                 recs.append({"census": ed, "table_id": s["table"], "gallica_ark": s["ark"], "source_page": s["page"],
                              "gallica_view": s["view"], "year": int(ed[3:]), "month": month, "market": mk,
@@ -2338,14 +2363,29 @@ WH_PORT = {"tunis": ("a", "Magasins de Tunis"), "sousse": ("b", "Magasins de Sou
 WH_KIND = {"general": "Magasins généraux", "bonded": "Entrepôt réel"}
 WH_PRODUCT = {
     "misc": "Marchandises diverses", "spirits": "Liqueurs et spiritueux", "food": "Produits alimentaires",
-    "colonial": "Denrées coloniales", "dates": "Dattes", "machines": "Machines", "hides": "Cuirs et peaux",
+    "colonial": "Denrées coloniales", "dates": "Dattes", "dates_degla": "Dattes dégla",
+    "silk_waste": "Soies et shappes", "seeds_grains": "Grains", "wood_tar": "Goudron végétal",
+    "machines": "Machines", "hides": "Cuirs et peaux",
     "chemicals": "Produits chimiques", "cereals": "Céréales et grains", "wool": "Laines", "paper": "Papier",
     "oils": "Huiles", "textiles": "Tissus et cotonnades", "soap": "Savons", "coffee_tea": "Café et thé",
     "drugs": "Drogueries", "scourtins": "Scourtins", "metals": "Métaux", "casks": "Futailles",
     "sacks": "Sacs vides", "candles": "Bougies", "wine": "Vins", "mineral_oil": "Huile minérale", "sugar": "Sucre",
     "tea": "Thé", "olive_oil": "Huiles d'olive", "sponges": "Eponges", "pulses": "Légumes secs",
     "flour": "Farines et semoules", "esparto_goods": "Sparteries", "almonds": "Amandes",
-    "hoop_iron": "Feuillard", "tarpaulins": "Bâches"}
+    "hoop_iron": "Feuillard", "tarpaulins": "Bâches", "marjoram": "Marjolaines",
+    "caustic_soda": "Soude caustique", "orange_peel": "Ecorce d'oranges", "scrap_iron": "Ferraille",
+    "broad_beans": "Fèves", "esparto_ties": "Liens d'alfa", "carobs": "Caroubes", "pine_tar": "Goudron de pin",
+    "cask_wood": "Bois pour fûts", "green_soap": "Savon vert", "twine": "Ficelle", "flotsam": "Epaves maritimes",
+    "halters": "Licols", "copper": "Cuivre", "cast_iron": "Fonte",
+    "oats": "Avoine", "durum_wheat": "Blé dur", "soft_wheat": "Blé tendre", "buttons": "Boutons",
+    "coffee": "Café", "ropes": "Cordages", "linseed": "Graines de lin", "groats_flour": "Gruaux et farines",
+    "pomace_oil": "Huile de grignons", "palm_oil": "Huile de palme", "barley": "Orge", "maize": "Maïs",
+    "oil_mill_materials": "Matériel d'huilerie", "millstones": "Meules", "chickpeas": "Pois chiches",
+    "peas": "Petits pois", "rivets": "Rivets", "bagging": "Toile d'emballage",
+    "scourtins_spanish": "Scourtins d'Espagne", "scourtins_hergla": "Scourtins de Hergla", "semolina": "Semoules",
+    "bran": "Sons", "bottles": "Bouteilles", "capers": "Câpres", "belts": "Courroies", "leather": "Cuir",
+    "fishing_nets": "Filets de pêche", "peanut_oil": "Huile d'arachide", "engines": "Moteurs",
+    "tapis": "Tapis", "utensils": "Ustensiles"}
 # designations printed differently by port
 WH_PRODUCT_PORT = {("sousse", "flour"): "Farine et Semoule", ("sousse", "cereals"): "Céréales", ("sousse", "textiles"): "Tissus",
                    ("sousse", "misc"): "Articles divers", ("sfax", "cereals"): "Céréales",
@@ -2356,10 +2396,15 @@ WH_UNIT_SOUSSE = {"cereals": "kilo", "oils": "kilo", "wool": "kilo", "soap": "ki
                   "coffee_tea": "kilo", "drugs": "kilo", "scourtins": "douzaines", "metals": "kilo",
                   "casks": "pièces", "candles": "caisses", "wine": "hectolitres", "misc": "",
                   "mineral_oil": "kilo", "sugar": "kilo", "tea": "kilo", "flour": "balles", "hoop_iron": "paquets",
-                  "tarpaulins": "pièces"}
+                  "tarpaulins": "pièces", "colonial": "kilo", "hides": "kilo", "olive_oil": "kilo",
+                  "caustic_soda": "barils", "orange_peel": "", "scrap_iron": "", "broad_beans": "quint.",
+                  "esparto_ties": "", "carobs": "kil.", "pine_tar": "kil.", "cask_wood": "carates",
+                  "green_soap": "kil.", "twine": "", "flotsam": "kil.", "halters": "", "copper": "",
+                  "cast_iron": ""}
 WH_UNIT_SOUSSE_KIND = {("general", "sacks"): "pièces", ("bonded", "sacks"): "balles"}
 # Sousse unit printed differently by an edition: (edition, warehouse, line) -> unit
 WH_UNIT_SOUSSE_ED = {("sgt1926", "bonded", "tea"): "caisses", ("sgt1927", "bonded", "tea"): "caisses"}
+WH_UNIT_PORT_ED = {("sgt1918", "sfax", "esparto_goods"): "millions"}
 WH_MEASURE = {"existing": "Existant en magasin au 1er janvier", "entries": "Entrées pendant l'année",
               "exits": "Sorties pendant l'année", "remaining": "Restant en magasin au 1er janvier (année suivante)"}
 WH_QV = {"q": ("quantity", "Quantités"), "v": ("value", "Valeur")}
@@ -2408,11 +2453,13 @@ def build_warehouses(secs, write):
             c = {k: x.value for k, x in r["cells"].items()}
             lab = r["label"]
             for qv in "qv":
-                CHK.eq(T_WH, f"{where(s)} {lab}: total.{qv} = existing + entries",
-                       ssum([c[f"existing.{qv}"], c[f"entries.{qv}"]]), c[f"total.{qv}"])
-                CHK.eq(T_WH, f"{where(s)} {lab}: remaining.{qv} = total - exits",
-                       c[f"total.{qv}"] - c[f"exits.{qv}"], c[f"remaining.{qv}"])
-            if lab == "Totaux":
+                if c[f"existing.{qv}"] is not None and c[f"entries.{qv}"] is not None and c[f"total.{qv}"] is not None:
+                    CHK.eq(T_WH, f"{where(s)} {lab}: total.{qv} = existing + entries",
+                           ssum([c[f"existing.{qv}"], c[f"entries.{qv}"]]), c[f"total.{qv}"])
+                if c[f"total.{qv}"] is not None and c[f"exits.{qv}"] is not None and c[f"remaining.{qv}"] is not None:
+                    CHK.eq(T_WH, f"{where(s)} {lab}: remaining.{qv} = total - exits",
+                           c[f"total.{qv}"] - c[f"exits.{qv}"], c[f"remaining.{qv}"])
+            if is_total(lab):
                 continue
             for qv in "qv":
                 stock[(year, port, kind, lab, "existing", qv)] = (c[f"existing.{qv}"], f"{ed} f{s['view']}")
@@ -2424,10 +2471,11 @@ def build_warehouses(secs, write):
                 if qv == "v":
                     unit = "francs"
                 elif port == "sousse":
-                    unit = WH_UNIT_SOUSSE_ED.get((ed, kind, lab),
-                                                 WH_UNIT_SOUSSE_KIND.get((kind, lab), WH_UNIT_SOUSSE.get(lab)))
+                    unit = ("quintaux" if int(ed[3:]) >= 1931 else
+                            WH_UNIT_SOUSSE_ED.get((ed, kind, lab),
+                                                  WH_UNIT_SOUSSE_KIND.get((kind, lab), WH_UNIT_SOUSSE.get(lab))))
                 else:
-                    unit = "quintaux"
+                    unit = WH_UNIT_PORT_ED.get((ed, port, lab), "quintaux")
                 flag = cell.flag or ("total_mismatch" if (ed, port, kind, lab, col) in WH_MISPRINTS else "")
                 recs.append({"census": ed, "table_id": f"warehouses_{sub}", "gallica_ark": s["ark"],
                              "source_page": s["page"], "gallica_view": s["view"], "year": year, "port": port,
@@ -2547,8 +2595,9 @@ WM_PLACE = {"tunis_1_2": "1re et 2e Tunis", "tunis_1_2_3": "1re, 2e et 3e Tunis"
             "tunis_city_1_3": "Tunis (Ville), 1re, 2e et 3e Tunis",
             "tunis_city_1_4": "Tunis (Ville), 1re, 2e, 3e et 4e Tunis", "tunis": "Circonscriptions de Tunis",
             "tunis_city": "Tunis (ville)", "tunis_1": "1re Tunis", "tunis_2": "2e Tunis", "tunis_3": "3e Tunis",
-            "tunis_4": "4e Tunis", "bizerte": "Bizerte", "sousse": "Sousse", "sfax": "Sfax",
-            "all": "Ensemble (résultats généraux)"}
+            "tunis_4": "4e Tunis", "bizerte": "Bizerte",
+            "sousse_1_2": "1re et 2e Sousse", "sousse_1": "1re Sousse", "sousse_2": "2e Sousse",
+            "sousse": "Sousse", "sfax": "Sfax", "all": "Ensemble (résultats généraux)"}
 _PRES = "Nombre d'instruments présentés : "
 _VER = "Vérification première, nombre d'instruments vérifiés : "
 # column code -> (measure_fr in a)/b), measure_fr in c), unit)
@@ -2644,7 +2693,7 @@ def build_weights(secs, write):
                     check_row(CHK, T_WM, s, "total_presented", ["admitted", "refused_adjust", "refused_withdrawn"])
         for r in s["rows"]:
             lab = r["label"]
-            if lab == "Totaux":
+            if is_total(lab):
                 tot.update({(ed, c): x.value for c, x in r["cells"].items()})
                 continue
             year, place = (int(lab), "all") if tid == "weights_c" else (int(ed[3:]), lab)
@@ -2688,15 +2737,20 @@ def build_weights(secs, write):
 T_CHEM = "commerce_chemistry_lab"
 CH_SAMPLE = {
     "alcohol": "Alcools", "denatured": "Alcools dénaturés et composants", "alcohol_denat": "Alcools et dénaturants",
+    "silver_alloys": "Alliages d'argent",
     "beets": "Betteraves", "coffee_tea": "Cafés et thés", "limestone": "Calcaire, chaux, ciments et mortiers",
+    "chocolate": "Chocolat",
     "cereals": "Céréales et graines diverses", "glues": "Colles, gélatines, clarifiants", "fuels": "Combustibles",
     "tomato": "Conserves de tomates", "colours": "Couleurs",
     "marine_insurance": "Divers pour expertises assurances maritimes", "waters": "Eaux", "fertilisers": "Engrais",
     "spices": "Epices", "flours": "Farines et farineux alimentaires", "tars": "Goudrons, huiles de goudrons, résines",
+    "vegetable_tars": "Goudrons végétaux", "resins": "Résines, poix",
+    "food_fats": "Graisses alimentaires", "mineral_greases": "Graisses minérales",
     "grignons": "Grignons, huiles de grignons", "oil_linseed": "Huiles : de lin", "oil_mineral": "Huiles : minérales",
     "oil_olive": "Huiles : d'olive", "oil_other": "Huiles : autres", "oil_essential": "Huiles : essentielles",
     "milk": "Laits", "milk_condensed": "Laits condensés", "milk_all": "Laits et laits condensés",
-    "lyes": "Lessives", "ores": "Minerais et métaux", "musts": "Moûts mutés", "olives": "Olives",
+    "lyes": "Lessives", "lemonades": "Limonades et sirops", "metals": "Métaux et objets métalliques",
+    "ores": "Minerais et métaux", "musts": "Moûts mutés", "olives": "Olives",
     "perfumery": "Parfumerie et extraits alcooliques", "petroleum": "Pétroles, mazouts", "phosphates": "Phosphates",
     "prod_food": "Produits : alimentaires divers", "prod_chem": "Produits : chimiques",
     "prod_pharma": "Produits : pharmaceutiques", "prod_pharmacy": "Produits : divers pour pharmacies",
@@ -2714,11 +2768,13 @@ CH_SAMPLE_ED = {
     ("sgt1923", "urines"): "Urines, analyses médicales", ("sgt1924", "urines"): "Urines, analyses médicales",
     ("sgt1924", "fertilisers"): "Engrais, phosphates", ("sgt1924", "petroleum"): "Pétroles, mazouts, essences",
     ("sgt1924", "prod_other"): "Produits : divers autres pour herboristes",
+    ("sgt1920", "chocolate"): "Chocolats",
 }
 CH_SERVICE = {"customs": "Douanes (échantillons reconnus)", "fraud_good": "Répression des fraudes : Bons",
               "fraud_suspect": "Répression des fraudes : Suspects", "excise": "Contributions",
               "other_admin": "Autres administrations", "studies": "Études et recherches",
-              "public": "Analyses payantes pour le public"}
+              "public": "Analyses payantes pour le public",
+              "colonists": "Analyses gratuites pour les colons"}
 # cells located by a failing line total and a failing column total of the same size; printed value kept, flagged
 CH_MISPRINTS = {
     ("sgt1922", "marine_insurance", "public"): "printed », line TOTAL 216; the public column is short by 216 + 20",
@@ -2810,7 +2866,15 @@ CP_MEASURE = {"quantity": "quantité", "value": "valeur"}
 
 # product lines printed differently by the editions -> one code (the label of the earlier editions)
 CP_HARMONISE = {"Papier et ses applications en 1923": "Papier et ses applications",
-                "Métaux en 1923": "Métaux"}
+                "Métaux en 1923": "Métaux",
+                "Armes et munitions": "Armes, poudres et munitions",
+                "Bijouterie, orfèvrerie, etc.": "Bijouterie et horlogerie",
+                "Glaces, verres, cristaux, verres à vitres": "Glaces, verres, cristaux, bouteilles",
+                "Laines en suint et laine lavée": "Laines en masse, peignées ou cardées",
+                "OEufs de volailles": "Œufs de volailles",
+                "Poissons secs, salés, fumés ou autrement conservés": "Poissons frais, secs ou autrement conservés",
+                "Riz (brisures, entier, farines et semoules)": "Riz",
+                "Sumac, fustet et épine-vinette moulus": "Sumac, fustet et épine-vinette (écorces, feuilles, brindilles)"}
 
 
 def cp_slug(label):
