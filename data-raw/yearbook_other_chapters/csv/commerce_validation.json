@@ -1,11 +1,16 @@
 {
  "commerce_trade_by_class": {
   "rows": 184,
-  "checks": 679,
+  "checks": 933,
   "failed": [
    "sgt1936 p.136 (f147) general 1883: Total = import + export: cells give 44792898, printed 44792878 (difference -20)",
    "sgt1936 p.136 (f147) general 1903: Total = import + export: cells give 155011420, printed 155011520 (difference 100)",
    "sgt1936 p.136 (f147) general 1921: Total = import + export: cells give 1394594041, printed 1395594041 (difference 1000000)",
+   "sgt1937 p.118 (f62) general 1883: Total = import + export: cells give 44792898, printed 44792878 (difference -20)",
+   "sgt1937 p.118 (f62) general 1903: Total = import + export: cells give 155011420, printed 155011520 (difference 100)",
+   "sgt1937 p.118 (f62) general 1921: Total = import + export: cells give 1394594041, printed 1395594041 (difference 1000000)",
+   "sgt1938 p.120 (f63) general 1903: Total = import + export: cells give 155011420, printed 155011520 (difference 100)",
+   "sgt1938 p.120 (f63) general 1921: Total = import + export: cells give 1394594041, printed 1395594041 (difference 1000000)",
    "sgt1939 p.118 (f124) general 1921: Total = import + export: cells give 1394594041, printed 1395594041 (difference 1000000)",
    "sgt1922 p.258 (f282) by_class 1915: vegetal Total = import + export: cells give 91423545, printed 91463545 (difference 40000)",
    "sgt1922 p.258 (f282) by_class 1915: manufactures Total = import + export: cells give 54008633, printed 53968433 (difference -40200)",
@@ -26,19 +31,43 @@
    "sgt1927 p.289 (f317) by_class 1924: sum of classes, export = a) Mouvement global export: cells give 582452535, printed 582353545 (difference -98990)",
    "sgt1928 p.293 (f845) by_class 1924: sum of classes, import = a) Mouvement global import: cells give 929943922, printed 927943882 (difference -2000040)",
    "sgt1928 p.293 (f845) by_class 1924: sum of classes, export = a) Mouvement global export: cells give 582452535, printed 582353545 (difference -98990)",
+   "sgt1929 p.295 (f323) by_class 1924: sum of classes, import = a) Mouvement global import: cells give 929943922, printed 927943882 (difference -2000040)",
+   "sgt1929 p.295 (f323) by_class 1924: sum of classes, export = a) Mouvement global export: cells give 582452535, printed 582353545 (difference -98990)",
+   "sgt1930 p.301 (f859) by_class 1924: sum of classes, import = a) Mouvement global import: cells give 929943922, printed 927943882 (difference -2000040)",
+   "sgt1930 p.301 (f859) by_class 1924: sum of classes, export = a) Mouvement global export: cells give 582452535, printed 582353545 (difference -98990)",
+   "sgt1930 p.301 (f859) by_class 1930: sum of classes, export = a) Mouvement global export: cells give 1120233000, printed 1127233000 (difference 7000000)",
    "sgt1931 p.304 (f259) by_class 1924: sum of classes, import = a) Mouvement global import: cells give 929943922, printed 927943882 (difference -2000040)",
    "sgt1931 p.304 (f259) by_class 1924: sum of classes, export = a) Mouvement global export: cells give 582452535, printed 582353545 (difference -98990)",
    "sgt1931 p.305 (f259) by_class 1930: sum of classes, export = a) Mouvement global export: cells give 1120233000, printed 1127233000 (difference 7000000)",
    "sgt1931 p.305 (f259) by_class 1931: sum of classes, import = a) Mouvement global import: cells give 1872524000, printed 1872524 (difference -1870651476)",
    "sgt1931 p.305 (f259) by_class 1931: sum of classes, export = a) Mouvement global export: cells give 835872000, printed 835872 (difference -835036128)",
+   "sgt1932 p.298 (f163) by_class 1924: sum of classes, import = a) Mouvement global import: cells give 929943922, printed 927943882 (difference -2000040)",
+   "sgt1932 p.298 (f163) by_class 1924: sum of classes, export = a) Mouvement global export: cells give 582452535, printed 582353545 (difference -98990)",
+   "sgt1932 p.299 (f163) by_class 1929: animal Total = import + export: cells give 217063000, printed 217063 (difference -216845937)",
+   "sgt1932 p.299 (f163) by_class 1930: sum of classes, export = a) Mouvement global export: cells give 1120233000, printed 1127233000 (difference 7000000)",
+   "sgt1932 p.299 (f163) by_class 1932: sum of classes, export = a) Mouvement global export: cells give 861031000, printed 861033000 (difference 2000)",
    "sgt1935 p.167 (f187) by_class 1930: sum of classes, export = a) Mouvement global export: cells give 1120233000, printed 1127233000 (difference 7000000)",
    "sgt1935 p.167 (f187) by_class 1932: sum of classes, export = a) Mouvement global export: cells give 861031000, printed 861033000 (difference 2000)",
    "sgt1935 p.167 (f187) by_class 1935: sum of classes, import = a) Mouvement global import: cells give 1230894000, printed 1230624000 (difference -270000)"
   ],
-  "overlap_compared": 536,
-  "overlap_diffs": [],
+  "overlap_compared": 776,
+  "overlap_diffs": [
+   [
+    [
+     1929,
+     "vegetal",
+     "export"
+    ],
+    "sgt1932",
+    null,
+    "sgt1935",
+    "944932000"
+   ]
+  ],
   "flagged": [
-   "sgt1924 1915 manufactures import"
+   "sgt1924 1915 manufactures import",
+   "sgt1935 1930 mineral export",
+   "sgt1935 1932 mineral export"
   ],
   "editions": [
    "sgt1922",
@@ -48,16 +77,21 @@
    "sgt1926",
    "sgt1927",
    "sgt1928",
+   "sgt1929",
+   "sgt1930",
    "sgt1931",
+   "sgt1932",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ],
   "value_type": "francs"
  },
  "commerce_trade_by_category": {
-  "rows": 1024,
-  "checks": 665,
+  "rows": 1472,
+  "checks": 959,
   "failed": [
    "sgt1922 p.262 (f286) by_category 1913: sum of categories, export = TOTAUX export: cells give 178663305, printed 178663605 (difference 300)",
    "sgt1922 p.262 (f286) by_category 1913: categories of class manufactures, export = b) class line: cells give 12717415, printed 12717715 (difference 300)",
@@ -150,15 +184,72 @@
    "sgt1928 p.297 (f849) by_category 1926: sum of categories, export = TOTAUX export: cells give 1269724945, printed 1269724895 (difference -50)",
    "sgt1928 p.297 (f849) by_category 1926: categories of class animal, export = b) class line: cells give 103237393, printed 103237343 (difference -50)",
    "sgt1928 p.297 (f849) by_category 1928: categories of class animal, import = b) class line: cells give 89953000, printed 89922000 (difference -31000)",
-   "sgt1928 p.297 (f849) by_category 1928: categories of class vegetal, import = b) class line: cells give 351790000, printed 351821000 (difference 31000)"
+   "sgt1928 p.297 (f849) by_category 1928: categories of class vegetal, import = b) class line: cells give 351790000, printed 351821000 (difference 31000)",
+   "sgt1929 p.298 (f326) by_category 1923: sum of categories, import = TOTAUX import: cells give 817457220, printed 817459220 (difference 2000)",
+   "sgt1929 p.298 (f326) by_category 1923: categories of class animal, import = b) class line: cells give 46245152, printed 46247152 (difference 2000)",
+   "sgt1929 p.299 (f327) by_category 1924: sum of categories, import = TOTAUX import: cells give 927943822, printed 927943882 (difference 60)",
+   "sgt1929 p.299 (f327) by_category 1924: categories of class manufactures, import = b) class line: cells give 604302406, printed 606302506 (difference 2000100)",
+   "sgt1929 p.299 (f327) by_category 1924: sum of categories, export = TOTAUX export: cells give 582343545, printed 582353545 (difference 10000)",
+   "sgt1929 p.299 (f327) by_category 1924: categories of class animal, export = b) class line: cells give 54347670, printed 54347560 (difference -110)",
+   "sgt1929 p.299 (f327) by_category 1924: categories of class manufactures, export = b) class line: cells give 44630178, printed 44739278 (difference 109100)",
+   "sgt1929 p.299 (f327) by_category 1925: sum of categories, export = TOTAUX export: cells give 846223831, printed 846225831 (difference 2000)",
+   "sgt1929 p.299 (f327) by_category 1925: categories of class vegetal, export = b) class line: cells give 412118313, printed 412120313 (difference 2000)",
+   "sgt1929 p.299 (f327) by_category 1926: sum of categories, export = TOTAUX export: cells give 1269724945, printed 1269724895 (difference -50)",
+   "sgt1929 p.299 (f327) by_category 1926: categories of class animal, export = b) class line: cells give 103237393, printed 103237343 (difference -50)",
+   "sgt1929 p.299 (f327) by_category 1928: categories of class animal, import = b) class line: cells give 89953000, printed 89922000 (difference -31000)",
+   "sgt1929 p.299 (f327) by_category 1928: categories of class vegetal, import = b) class line: cells give 351790000, printed 351821000 (difference 31000)",
+   "sgt1929 p.299 (f327) by_category 1929: sum of categories, import = TOTAUX import: cells give 1984655000, printed 1984455000 (difference -200000)",
+   "sgt1929 p.299 (f327) by_category 1929: categories of class mineral, import = b) class line: cells give 197324000, printed 197124000 (difference -200000)",
+   "sgt1930 p.304 (f862) by_category 1923: sum of categories, import = TOTAUX import: cells give 817457220, printed 817459220 (difference 2000)",
+   "sgt1930 p.304 (f862) by_category 1923: categories of class animal, import = b) class line: cells give 46245152, printed 46247152 (difference 2000)",
+   "sgt1930 p.304 (f862) by_category 1924: sum of categories, import = TOTAUX import: cells give 927943822, printed 927943882 (difference 60)",
+   "sgt1930 p.304 (f862) by_category 1924: categories of class manufactures, import = b) class line: cells give 604302406, printed 606302506 (difference 2000100)",
+   "sgt1930 p.304 (f862) by_category 1924: sum of categories, export = TOTAUX export: cells give 582343545, printed 582353545 (difference 10000)",
+   "sgt1930 p.304 (f862) by_category 1924: categories of class animal, export = b) class line: cells give 54347670, printed 54347560 (difference -110)",
+   "sgt1930 p.304 (f862) by_category 1924: categories of class manufactures, export = b) class line: cells give 44630178, printed 44739278 (difference 109100)",
+   "sgt1930 p.305 (f863) by_category 1925: sum of categories, export = TOTAUX export: cells give 846223831, printed 846225831 (difference 2000)",
+   "sgt1930 p.305 (f863) by_category 1925: categories of class vegetal, export = b) class line: cells give 412118313, printed 412120313 (difference 2000)",
+   "sgt1930 p.305 (f863) by_category 1926: sum of categories, export = TOTAUX export: cells give 1269724945, printed 1269724895 (difference -50)",
+   "sgt1930 p.305 (f863) by_category 1926: categories of class animal, export = b) class line: cells give 103237393, printed 103237343 (difference -50)",
+   "sgt1930 p.305 (f863) by_category 1928: categories of class vegetal, import = b) class line: cells give 351790000, printed 351821000 (difference 31000)",
+   "sgt1930 p.305 (f863) by_category 1929: sum of categories, import = TOTAUX import: cells give 1984655000, printed 1984455000 (difference -200000)",
+   "sgt1930 p.305 (f863) by_category 1929: categories of class mineral, import = b) class line: cells give 197324000, printed 197124000 (difference -200000)",
+   "sgt1930 p.305 (f863) by_category 1930: sum of categories, import = TOTAUX import: cells give 2107475000, printed 2107455000 (difference -20000)",
+   "sgt1930 p.305 (f863) by_category 1930: categories of class vegetal, import = b) class line: cells give 370171000, printed 370151000 (difference -20000)",
+   "sgt1930 p.305 (f863) by_category 1930: sum of categories, export = TOTAUX export: cells give 1126486000, printed 1127233000 (difference 747000)",
+   "sgt1930 p.305 (f863) by_category 1930: categories of class vegetal, export = b) class line: cells give 743769000, printed 744616000 (difference 847000)",
+   "sgt1930 p.305 (f863) by_category 1930: categories of class mineral, export = b) class line: cells give 228015000, printed 221015000 (difference -7000000)",
+   "sgt1930 p.305 (f863) by_category 1930: categories of class manufactures, export = b) class line: cells give 88747000, printed 88647000 (difference -100000)",
+   "sgt1935 p.170 (f190) by_category 1926: sum of categories, export = TOTAUX export: cells give 1269724945, printed 1269724895 (difference -50)",
+   "sgt1935 p.170 (f190) by_category 1926: categories of class animal, export = b) class line: cells give 103237393, printed 103237343 (difference -50)",
+   "sgt1935 p.170 (f190) by_category 1928: categories of class animal, import = b) class line: cells give 89953000, printed 89922000 (difference -31000)",
+   "sgt1935 p.170 (f190) by_category 1928: categories of class vegetal, import = b) class line: cells give 351790000, printed 351821000 (difference 31000)",
+   "sgt1935 p.170 (f190) by_category 1929: sum of categories, import = TOTAUX import: cells give 1984655000, printed 1984455000 (difference -200000)",
+   "sgt1935 p.170 (f190) by_category 1929: categories of class mineral, import = b) class line: cells give 197324000, printed 197124000 (difference -200000)",
+   "sgt1935 p.171 (f191) by_category 1930: sum of categories, import = TOTAUX import: cells give 2107475000, printed 2107455000 (difference -20000)",
+   "sgt1935 p.171 (f191) by_category 1930: categories of class vegetal, import = b) class line: cells give 370171000, printed 370151000 (difference -20000)",
+   "sgt1935 p.171 (f191) by_category 1930: sum of categories, export = TOTAUX export: cells give 1126486000, printed 1127233000 (difference 747000)",
+   "sgt1935 p.171 (f191) by_category 1930: categories of class vegetal, export = b) class line: cells give 743769000, printed 744616000 (difference 847000)",
+   "sgt1935 p.171 (f191) by_category 1930: categories of class mineral, export = b) class line: cells give 228015000, printed 221015000 (difference -7000000)",
+   "sgt1935 p.171 (f191) by_category 1930: categories of class manufactures, export = b) class line: cells give 88747000, printed 88647000 (difference -100000)",
+   "sgt1935 p.171 (f191) by_category 1931: sum of categories, export = TOTAUX export: cells give 835874000, printed 835872000 (difference -2000)",
+   "sgt1935 p.171 (f191) by_category 1931: categories of class manufactures, export = b) class line: cells give 68279000, printed 68277000 (difference -2000)",
+   "sgt1935 p.171 (f191) by_category 1932: categories of class mineral, export = b) class line: cells give 107127000, printed 107125000 (difference -2000)",
+   "sgt1935 p.171 (f191) by_category 1933: sum of categories, export = TOTAUX export: cells give 680886000, printed 685886000 (difference 5000000)",
+   "sgt1935 p.171 (f191) by_category 1933: categories of class vegetal, export = b) class line: cells give 472381000, printed 477381000 (difference 5000000)",
+   "sgt1935 p.171 (f191) by_category 1934: categories of class animal, import = b) class line: cells give 52690000, printed 52090000 (difference -600000)",
+   "sgt1935 p.171 (f191) by_category 1934: categories of class manufactures, import = b) class line: cells give 815142000, printed 815742000 (difference 600000)",
+   "sgt1935 p.171 (f191) by_category 1935: sum of categories, import = TOTAUX import: cells give 1230944000, printed 1230624000 (difference -320000)",
+   "sgt1935 p.171 (f191) by_category 1935: categories of class manufactures, import = b) class line: cells give 872858000, printed 872808000 (difference -50000)"
   ],
-  "overlap_compared": 3323,
+  "overlap_compared": 4792,
   "overlap_diffs": [],
   "flagged": [
    "sgt1925 1916 pottery_glass export",
    "sgt1927 1918 beverages import",
    "sgt1927 1918 yarns export",
-   "sgt1928 1919 vegetal_misc export"
+   "sgt1928 1919 vegetal_misc export",
+   "sgt1935 1929 metals import"
   ],
   "editions": [
    "sgt1922",
@@ -168,17 +259,22 @@
    "sgt1926",
    "sgt1927",
    "sgt1928",
+   "sgt1929",
+   "sgt1930",
    "sgt1931",
+   "sgt1932",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ],
   "value_type": "francs",
-  "illegible_printings_not_compared": 133
+  "illegible_printings_not_compared": 136
  },
  "commerce_trade_by_origin_group": {
-  "rows": 352,
-  "checks": 1148,
+  "rows": 368,
+  "checks": 1567,
   "failed": [
    "sgt1922 p.264 (f288) by_origin_group 1915.E: classes, import = Récapitulation: cells give 45614812, printed 45614612 (difference -200)",
    "sgt1922 p.265 (f289) by_origin_group 1918.F: classes, import = Récapitulation: cells give 74609140, printed 75609140 (difference 1000000)",
@@ -302,6 +398,59 @@
    "sgt1928 p.299 (f851) by_origin_group 1924: manufactures export, France-Algérie + Étranger = b) class line: cells give 44640178, printed 44739278 (difference 99100)",
    "sgt1928 p.299 (f851) by_origin_group 1928: animal import, France-Algérie + Étranger = b) class line: cells give 89953000, printed 89922000 (difference -31000)",
    "sgt1928 p.299 (f851) by_origin_group 1928: vegetal import, France-Algérie + Étranger = b) class line: cells give 351790000, printed 351821000 (difference 31000)",
+   "sgt1929 p.300 (f328) by_origin_group 1920.F: classes, import = Récapitulation: cells give 329178447, printed 328746447 (difference -432000)",
+   "sgt1929 p.300 (f328) by_origin_group 1920.E: classes, export = Récapitulation: cells give 124899538, printed 134899538 (difference 10000000)",
+   "sgt1929 p.300 (f328) by_origin_group 1923.F: classes, import = Récapitulation: cells give 572476490, printed 578476490 (difference 6000000)",
+   "sgt1929 p.300 (f328) by_origin_group 1923.E: classes, import = Récapitulation: cells give 238982820, printed 238982730 (difference -90)",
+   "sgt1929 p.300 (f328) by_origin_group 1924.F: classes, import = Récapitulation: cells give 676369197, printed 676369187 (difference -10)",
+   "sgt1929 p.300 (f328) by_origin_group 1924.F: Récapitulation import + export = Total: cells give 970410547, printed 970408547 (difference -2000)",
+   "sgt1929 p.300 (f328) by_origin_group 1924.E: classes, import = Récapitulation: cells give 251774605, printed 251574695 (difference -199910)",
+   "sgt1929 p.300 (f328) by_origin_group 1924.E: classes, export = Récapitulation: cells give 288312181, printed 288312185 (difference 4)",
+   "sgt1929 p.300 (f328) by_origin_group 1920: manufactures import, France-Algérie + Étranger = b) class line: cells give 401492263, printed 401060263 (difference -432000)",
+   "sgt1929 p.300 (f328) by_origin_group 1920: manufactures export, France-Algérie + Étranger = b) class line: cells give 22883665, printed 32883665 (difference 10000000)",
+   "sgt1929 p.300 (f328) by_origin_group 1923: manufactures import, France-Algérie + Étranger = b) class line: cells give 547637534, printed 553637444 (difference 5999910)",
+   "sgt1929 p.300 (f328) by_origin_group 1924: animal import, France-Algérie + Étranger = b) class line: cells give 39641922, printed 39541922 (difference -100000)",
+   "sgt1929 p.300 (f328) by_origin_group 1924: animal export, France-Algérie + Étranger = b) class line: cells give 54347670, printed 54347560 (difference -110)",
+   "sgt1929 p.300 (f328) by_origin_group 1924: vegetal import, France-Algérie + Étranger = b) class line: cells give 190896469, printed 190796469 (difference -100000)",
+   "sgt1929 p.300 (f328) by_origin_group 1924: vegetal export, France-Algérie + Étranger = b) class line: cells give 225896478, printed 225896482 (difference 4)",
+   "sgt1929 p.300 (f328) by_origin_group 1924: manufactures import, France-Algérie + Étranger = b) class line: cells give 604302386, printed 606302506 (difference 2000120)",
+   "sgt1929 p.300 (f328) by_origin_group 1924: manufactures export, France-Algérie + Étranger = b) class line: cells give 44640178, printed 44739278 (difference 99100)",
+   "sgt1929 p.301 (f329) by_origin_group 1928.E: classes, import = Récapitulation: cells give 368311900, printed 460435000 (difference 92123100)",
+   "sgt1929 p.301 (f329) by_origin_group 1928.E: classes, export = Récapitulation: cells give 423361600, printed 559429000 (difference 136067400)",
+   "sgt1929 p.301 (f329) by_origin_group 1929.E: classes, import = Récapitulation: cells give 539449600, printed 539449000 (difference -600)",
+   "sgt1929 p.301 (f329) by_origin_group 1928: animal import, France-Algérie + Étranger = b) class line: cells give 89953000, printed 89922000 (difference -31000)",
+   "sgt1929 p.301 (f329) by_origin_group 1928: vegetal import, France-Algérie + Étranger = b) class line: cells give 351790000, printed 351821000 (difference 31000)",
+   "sgt1929 p.301 (f329) by_origin_group 1928: mineral import, France-Algérie + Étranger = b) class line: cells give 73626900, printed 165750000 (difference 92123100)",
+   "sgt1929 p.301 (f329) by_origin_group 1928: mineral export, France-Algérie + Étranger = b) class line: cells give 133152600, printed 269220000 (difference 136067400)",
+   "sgt1929 p.301 (f329) by_origin_group 1929: manufactures import, France-Algérie + Étranger = b) class line: cells give 1286614600, printed 1286614000 (difference -600)",
+   "sgt1930 p.306 (f864) by_origin_group 1923.F: classes, import = Récapitulation: cells give 572476490, printed 578476490 (difference 6000000)",
+   "sgt1930 p.306 (f864) by_origin_group 1923.E: classes, import = Récapitulation: cells give 238982820, printed 238982730 (difference -90)",
+   "sgt1930 p.306 (f864) by_origin_group 1923.E: Récapitulation import + export = Total: cells give 477690853, printed 477690538 (difference -315)",
+   "sgt1930 p.306 (f864) by_origin_group 1924.F: classes, import = Récapitulation: cells give 676369197, printed 676369187 (difference -10)",
+   "sgt1930 p.306 (f864) by_origin_group 1924.F: Récapitulation import + export = Total: cells give 970410547, printed 970408547 (difference -2000)",
+   "sgt1930 p.306 (f864) by_origin_group 1924.E: classes, import = Récapitulation: cells give 251774605, printed 251574695 (difference -199910)",
+   "sgt1930 p.306 (f864) by_origin_group 1924.E: classes, export = Récapitulation: cells give 288312181, printed 288312185 (difference 4)",
+   "sgt1930 p.306 (f864) by_origin_group 1925.E: classes, export = Récapitulation: cells give 394959020, printed 394955020 (difference -4000)",
+   "sgt1930 p.306 (f864) by_origin_group 1923: manufactures import, France-Algérie + Étranger = b) class line: cells give 547637534, printed 553637444 (difference 5999910)",
+   "sgt1930 p.306 (f864) by_origin_group 1924: animal import, France-Algérie + Étranger = b) class line: cells give 39641922, printed 39541922 (difference -100000)",
+   "sgt1930 p.306 (f864) by_origin_group 1924: animal export, France-Algérie + Étranger = b) class line: cells give 54347670, printed 54347560 (difference -110)",
+   "sgt1930 p.306 (f864) by_origin_group 1924: vegetal import, France-Algérie + Étranger = b) class line: cells give 190896469, printed 190796469 (difference -100000)",
+   "sgt1930 p.306 (f864) by_origin_group 1924: vegetal export, France-Algérie + Étranger = b) class line: cells give 225896478, printed 225896482 (difference 4)",
+   "sgt1930 p.306 (f864) by_origin_group 1924: manufactures import, France-Algérie + Étranger = b) class line: cells give 604302386, printed 606302506 (difference 2000120)",
+   "sgt1930 p.306 (f864) by_origin_group 1924: manufactures export, France-Algérie + Étranger = b) class line: cells give 44640178, printed 44739278 (difference 99100)",
+   "sgt1930 p.306 (f864) by_origin_group 1925: animal export, France-Algérie + Étranger = b) class line: cells give 83765961, printed 83761961 (difference -4000)",
+   "sgt1930 p.307 (f865) by_origin_group 1928.E: classes, import = Récapitulation: cells give 368311900, printed 460435000 (difference 92123100)",
+   "sgt1930 p.307 (f865) by_origin_group 1928.E: classes, export = Récapitulation: cells give 423361600, printed 559429000 (difference 136067400)",
+   "sgt1930 p.307 (f865) by_origin_group 1929.E: classes, import = Récapitulation: cells give 539449600, printed 539449000 (difference -600)",
+   "sgt1930 p.307 (f865) by_origin_group 1930.F: classes, export = Récapitulation: cells give 637486000, printed 637386000 (difference -100000)",
+   "sgt1930 p.307 (f865) by_origin_group 1928: animal import, France-Algérie + Étranger = b) class line: cells give 89953000, printed 89922000 (difference -31000)",
+   "sgt1930 p.307 (f865) by_origin_group 1928: vegetal import, France-Algérie + Étranger = b) class line: cells give 351790000, printed 351821000 (difference 31000)",
+   "sgt1930 p.307 (f865) by_origin_group 1928: mineral import, France-Algérie + Étranger = b) class line: cells give 73626900, printed 165750000 (difference 92123100)",
+   "sgt1930 p.307 (f865) by_origin_group 1928: mineral export, France-Algérie + Étranger = b) class line: cells give 133152600, printed 269220000 (difference 136067400)",
+   "sgt1930 p.307 (f865) by_origin_group 1929: manufactures import, France-Algérie + Étranger = b) class line: cells give 1286614600, printed 1286614000 (difference -600)",
+   "sgt1930 p.307 (f865) by_origin_group 1930: vegetal export, France-Algérie + Étranger = b) class line: cells give 744516000, printed 744616000 (difference 100000)",
+   "sgt1930 p.307 (f865) by_origin_group 1930: mineral export, France-Algérie + Étranger = b) class line: cells give 228015000, printed 221015000 (difference -7000000)",
+   "sgt1930 p.307 (f865) by_origin_group 1930: manufactures export, France-Algérie + Étranger = b) class line: cells give 88747000, printed 88647000 (difference -100000)",
    "sgt1931 p.310 (f262) by_origin_group 1923.F: classes, import = Récapitulation: cells give 572476490, printed 578476490 (difference 6000000)",
    "sgt1931 p.310 (f262) by_origin_group 1923.E: classes, import = Récapitulation: cells give 238982820, printed 238982730 (difference -90)",
    "sgt1931 p.310 (f262) by_origin_group 1924.F: classes, import = Récapitulation: cells give 676369197, printed 676369187 (difference -10)",
@@ -328,6 +477,42 @@
    "sgt1931 p.311 (f262) by_origin_group 1930: mineral export, France-Algérie + Étranger = b) class line: cells give 228015000, printed 221015000 (difference -7000000)",
    "sgt1931 p.311 (f262) by_origin_group 1930: manufactures export, France-Algérie + Étranger = b) class line: cells give 88747000, printed 88647000 (difference -100000)",
    "sgt1931 p.311 (f262) by_origin_group 1931: vegetal import, France-Algérie + Étranger = b) class line: cells give 336053000, printed 416053000 (difference 80000000)",
+   "sgt1932 p.304 (f166) by_origin_group 1923.F: classes, import = Récapitulation: cells give 572476490, printed 578476490 (difference 6000000)",
+   "sgt1932 p.304 (f166) by_origin_group 1923.E: classes, import = Récapitulation: cells give 238982820, printed 238982730 (difference -90)",
+   "sgt1932 p.304 (f166) by_origin_group 1923.E: Récapitulation import + export = Total: cells give 477690853, printed 477690538 (difference -315)",
+   "sgt1932 p.304 (f166) by_origin_group 1924.F: classes, import = Récapitulation: cells give 676369197, printed 676369187 (difference -10)",
+   "sgt1932 p.304 (f166) by_origin_group 1924.F: Récapitulation import + export = Total: cells give 970410547, printed 970408547 (difference -2000)",
+   "sgt1932 p.304 (f166) by_origin_group 1924.E: classes, import = Récapitulation: cells give 251774605, printed 251574695 (difference -199910)",
+   "sgt1932 p.304 (f166) by_origin_group 1924.E: classes, export = Récapitulation: cells give 288312181, printed 288312185 (difference 4)",
+   "sgt1932 p.304 (f166) by_origin_group 1925.E: classes, export = Récapitulation: cells give 394959020, printed 394955020 (difference -4000)",
+   "sgt1932 p.304 (f166) by_origin_group 1923: manufactures import, France-Algérie + Étranger = b) class line: cells give 547637534, printed 553637444 (difference 5999910)",
+   "sgt1932 p.304 (f166) by_origin_group 1924: animal import, France-Algérie + Étranger = b) class line: cells give 39641922, printed 39541922 (difference -100000)",
+   "sgt1932 p.304 (f166) by_origin_group 1924: animal export, France-Algérie + Étranger = b) class line: cells give 54347670, printed 54347560 (difference -110)",
+   "sgt1932 p.304 (f166) by_origin_group 1924: vegetal import, France-Algérie + Étranger = b) class line: cells give 190896469, printed 190796469 (difference -100000)",
+   "sgt1932 p.304 (f166) by_origin_group 1924: vegetal export, France-Algérie + Étranger = b) class line: cells give 225896478, printed 225896482 (difference 4)",
+   "sgt1932 p.304 (f166) by_origin_group 1924: manufactures import, France-Algérie + Étranger = b) class line: cells give 604302386, printed 606302506 (difference 2000120)",
+   "sgt1932 p.304 (f166) by_origin_group 1924: manufactures export, France-Algérie + Étranger = b) class line: cells give 44640178, printed 44739278 (difference 99100)",
+   "sgt1932 p.304 (f166) by_origin_group 1925: animal export, France-Algérie + Étranger = b) class line: cells give 83765961, printed 83761961 (difference -4000)",
+   "sgt1932 p.305 (f166) by_origin_group 1928.E: classes, import = Récapitulation: cells give 368311900, printed 460435000 (difference 92123100)",
+   "sgt1932 p.305 (f166) by_origin_group 1928.E: classes, export = Récapitulation: cells give 423361600, printed 559429000 (difference 136067400)",
+   "sgt1932 p.305 (f166) by_origin_group 1929.E: classes, import = Récapitulation: cells give 539449600, printed 539449000 (difference -600)",
+   "sgt1932 p.305 (f166) by_origin_group 1930.F: classes, export = Récapitulation: cells give 637486000, printed 637386000 (difference -100000)",
+   "sgt1932 p.305 (f166) by_origin_group 1931.E: classes, import = Récapitulation: cells give 467900000, printed 547900000 (difference 80000000)",
+   "sgt1932 p.305 (f166) by_origin_group 1932.E: classes, import = Récapitulation: cells give 163373458, printed 458536000 (difference 295162542)",
+   "sgt1932 p.305 (f166) by_origin_group 1932.E: classes, export = Récapitulation: cells give 170618490, printed 185094000 (difference 14475510)",
+   "sgt1932 p.305 (f166) by_origin_group 1928: animal import, France-Algérie + Étranger = b) class line: cells give 89953000, printed 89922000 (difference -31000)",
+   "sgt1932 p.305 (f166) by_origin_group 1928: vegetal import, France-Algérie + Étranger = b) class line: cells give 351790000, printed 351821000 (difference 31000)",
+   "sgt1932 p.305 (f166) by_origin_group 1928: mineral import, France-Algérie + Étranger = b) class line: cells give 73626900, printed 165750000 (difference 92123100)",
+   "sgt1932 p.305 (f166) by_origin_group 1928: mineral export, France-Algérie + Étranger = b) class line: cells give 133152600, printed 269220000 (difference 136067400)",
+   "sgt1932 p.305 (f166) by_origin_group 1929: manufactures import, France-Algérie + Étranger = b) class line: cells give 1286614600, printed 1286614000 (difference -600)",
+   "sgt1932 p.305 (f166) by_origin_group 1930: vegetal export, France-Algérie + Étranger = b) class line: cells give 744516000, printed 744616000 (difference 100000)",
+   "sgt1932 p.305 (f166) by_origin_group 1930: mineral export, France-Algérie + Étranger = b) class line: cells give 228015000, printed 221015000 (difference -7000000)",
+   "sgt1932 p.305 (f166) by_origin_group 1930: manufactures export, France-Algérie + Étranger = b) class line: cells give 88747000, printed 88647000 (difference -100000)",
+   "sgt1932 p.305 (f166) by_origin_group 1931: vegetal import, France-Algérie + Étranger = b) class line: cells give 336053000, printed 416053000 (difference 80000000)",
+   "sgt1932 p.305 (f166) by_origin_group 1932: vegetal import, France-Algérie + Étranger = b) class line: cells give 183751962, printed 326571000 (difference 142819038)",
+   "sgt1932 p.305 (f166) by_origin_group 1932: mineral export, France-Algérie + Étranger = b) class line: cells give 107127000, printed 107125000 (difference -2000)",
+   "sgt1932 p.305 (f166) by_origin_group 1932: manufactures import, France-Algérie + Étranger = b) class line: cells give 989060496, printed 1141404000 (difference 152343504)",
+   "sgt1932 p.305 (f166) by_origin_group 1932: manufactures export, France-Algérie + Étranger = b) class line: cells give 43946490, printed 58422000 (difference 14475510)",
    "sgt1935 p.172 (f192) by_origin_group 1934.F: classes, import = Récapitulation: cells give 941125000, printed 932041000 (difference -9084000)",
    "sgt1935 p.172 (f192) by_origin_group 1934.F: classes, export = Récapitulation: cells give 406901000, printed 416192000 (difference 9291000)",
    "sgt1935 p.172 (f192) by_origin_group 1934.F: Récapitulation import + export = Total: cells give 1348233000, printed 1138942000 (difference -209291000)",
@@ -345,7 +530,7 @@
    "sgt1935 p.172 (f192) by_origin_group 1934: manufactures import, France-Algérie + Étranger = b) class line: cells give 804146000, printed 815742000 (difference 11596000)",
    "sgt1935 p.172 (f192) by_origin_group 1935: manufactures export, France-Algérie + Étranger = b) class line: cells give 34591000, printed 34621000 (difference 30000)"
   ],
-  "overlap_compared": 967,
+  "overlap_compared": 1431,
   "overlap_diffs": [
    [
     [
@@ -445,6 +630,114 @@
    ],
    [
     [
+     1920,
+     "manufactures",
+     "france_algeria",
+     "import"
+    ],
+    "sgt1929",
+    "241507431",
+    "sgt1922",
+    "241075431"
+   ],
+   [
+    [
+     1920,
+     "manufactures",
+     "foreign_colonies",
+     "export"
+    ],
+    "sgt1929",
+    "4794383",
+    "sgt1927",
+    "14794383"
+   ],
+   [
+    [
+     1928,
+     "mineral",
+     "foreign_colonies",
+     "import"
+    ],
+    "sgt1929",
+    "10235900",
+    "sgt1928",
+    "102359000"
+   ],
+   [
+    [
+     1928,
+     "mineral",
+     "foreign_colonies",
+     "export"
+    ],
+    "sgt1929",
+    "15118600",
+    "sgt1928",
+    "151186000"
+   ],
+   [
+    [
+     1929,
+     "manufactures",
+     "foreign_colonies",
+     "import"
+    ],
+    "sgt1929",
+    "239213600",
+    "sgt1931",
+    "239213000"
+   ],
+   [
+    [
+     1925,
+     "animal",
+     "foreign_colonies",
+     "export"
+    ],
+    "sgt1930",
+    "46240384",
+    "sgt1931",
+    "46236384"
+   ],
+   [
+    [
+     1928,
+     "mineral",
+     "foreign_colonies",
+     "import"
+    ],
+    "sgt1930",
+    "10235900",
+    "sgt1928",
+    "102359000"
+   ],
+   [
+    [
+     1928,
+     "mineral",
+     "foreign_colonies",
+     "export"
+    ],
+    "sgt1930",
+    "15118600",
+    "sgt1928",
+    "151186000"
+   ],
+   [
+    [
+     1929,
+     "manufactures",
+     "foreign_colonies",
+     "import"
+    ],
+    "sgt1930",
+    "239213600",
+    "sgt1931",
+    "239213000"
+   ],
+   [
+    [
      1928,
      "vegetal",
      "france_algeria",
@@ -452,7 +745,7 @@
     ],
     "sgt1931",
     "21957400",
-    "sgt1928",
+    "sgt1932",
     "219574000"
    ],
    [
@@ -478,16 +771,67 @@
     "15118600",
     "sgt1928",
     "151186000"
+   ],
+   [
+    [
+     1925,
+     "animal",
+     "foreign_colonies",
+     "export"
+    ],
+    "sgt1932",
+    "46240384",
+    "sgt1931",
+    "46236384"
+   ],
+   [
+    [
+     1928,
+     "mineral",
+     "foreign_colonies",
+     "import"
+    ],
+    "sgt1932",
+    "10235900",
+    "sgt1928",
+    "102359000"
+   ],
+   [
+    [
+     1928,
+     "mineral",
+     "foreign_colonies",
+     "export"
+    ],
+    "sgt1932",
+    "15118600",
+    "sgt1928",
+    "151186000"
+   ],
+   [
+    [
+     1929,
+     "manufactures",
+     "foreign_colonies",
+     "import"
+    ],
+    "sgt1932",
+    "239213600",
+    "sgt1931",
+    "239213000"
    ]
   ],
   "flagged": [
    "sgt1924 1915 manufactures foreign_colonies import",
    "sgt1927 1918 animal france_algeria import",
    "sgt1927 1918 manufactures foreign_colonies import",
-   "sgt1931 1923 manufactures foreign_colonies import",
-   "sgt1931 1923 manufactures france_algeria import",
-   "sgt1931 1930 manufactures france_algeria export",
-   "sgt1931 1931 vegetal foreign_colonies import"
+   "sgt1932 1923 manufactures foreign_colonies import",
+   "sgt1932 1923 manufactures france_algeria import",
+   "sgt1932 1930 manufactures france_algeria export",
+   "sgt1932 1931 vegetal foreign_colonies import",
+   "sgt1932 1932 vegetal foreign_colonies import",
+   "sgt1932 1932 manufactures foreign_colonies export",
+   "sgt1932 1932 manufactures foreign_colonies import"
   ],
   "editions": [
    "sgt1922",
@@ -497,17 +841,22 @@
    "sgt1926",
    "sgt1927",
    "sgt1928",
+   "sgt1929",
+   "sgt1930",
    "sgt1931",
+   "sgt1932",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ],
   "value_type": "francs",
   "illegible_printings_not_compared": 9
  },
  "commerce_trade_by_country": {
-  "rows": 1520,
-  "checks": 1472,
+  "rows": 1578,
+  "checks": 1994,
   "failed": [
    "sgt1922 p.269 (f293) by_country 1918: sum of countries, import = TOTAUX import: cells give 207442158, printed 207442588 (difference 430)",
    "sgt1922 p.269 (f293) by_country 1919: sum of countries, export = TOTAUX export: cells give 201428869, printed 202028871 (difference 600002)",
@@ -679,6 +1028,89 @@
    "sgt1928 p.303 (f855) by_country average 1924-1928 india.export: printed average x 5 = sum of years: cells give 2447145, printed 947145 (difference -1500000)",
    "sgt1928 p.303 (f855) by_country average 1924-1928 belgium.import: printed average x 5 = sum of years: cells give 139470588, printed 139470495 (difference -93)",
    "sgt1928 p.303 (f855) by_country average 1924-1928 Total.import: printed average x 5 = sum of years: cells give 6826350617, printed 6826050615 (difference -300002)",
+   "sgt1929 p.304 (f332) by_country 1920: sum of countries, import = TOTAUX import: cells give 634894868, printed 635562552 (difference 667684)",
+   "sgt1929 p.304 (f332) by_country 1921: sum of countries, import = TOTAUX import: cells give 721699855, printed 721700155 (difference 300)",
+   "sgt1929 p.304 (f332) by_country 1922: sum of countries, import = TOTAUX import: cells give 855689500, printed 856377102 (difference 687602)",
+   "sgt1929 p.304 (f332) by_country 1922: sum of countries, export = TOTAUX export: cells give 445298584, printed 444679644 (difference -618940)",
+   "sgt1929 p.304 (f332) by_country 1923: sum of countries, import = TOTAUX import: cells give 820459210, printed 817459220 (difference -2999990)",
+   "sgt1929 p.304 (f332) by_country 1923: sum of countries, export = TOTAUX export: cells give 554014882, printed 554014384 (difference -498)",
+   "sgt1929 p.305 (f333) by_country 1924: sum of countries, import = TOTAUX import: cells give 927944788, printed 927943882 (difference -906)",
+   "sgt1929 p.305 (f333) by_country 1924: sum of countries, export = TOTAUX export: cells give 582329809, printed 582353545 (difference 23736)",
+   "sgt1929 p.305 (f333) by_country 1927: sum of countries, export = TOTAUX export: cells give 1024232122, printed 1026673482 (difference 2441360)",
+   "sgt1929 p.305 (f333) by_country 1928: sum of countries, import = TOTAUX import: cells give 1680175090, printed 1680175000 (difference -90)",
+   "sgt1929 p.305 (f333) by_country 1928: sum of countries, export = TOTAUX export: cells give 1207499500, printed 1233352000 (difference 25852500)",
+   "sgt1929 p.305 (f333) by_country average 1920-1924 italy.export: printed average x 5 = sum of years: cells give 462451173, printed 462251170 (difference -200003)",
+   "sgt1929 p.305 (f333) by_country average 1920-1924 tripoli.export: printed average x 5 = sum of years: cells give 41514843, printed 41514890 (difference 47)",
+   "sgt1929 p.305 (f333) by_country average 1920-1924 china.import: printed average x 5 = sum of years: cells give 31809357, printed 31806855 (difference -2502)",
+   "sgt1929 p.305 (f333) by_country average 1920-1929 tripoli.export: printed average x 10 = sum of years: cells give 189607184, printed 189607230 (difference 46)",
+   "sgt1929 p.305 (f333) by_country average 1920-1929 spain.import: printed average x 10 = sum of years: cells give 52491113, printed 52491210 (difference 97)",
+   "sgt1929 p.305 (f333) by_country average 1920-1929 usa.export: printed average x 10 = sum of years: cells give 109655482, printed 109255480 (difference -400002)",
+   "sgt1929 p.305 (f333) by_country average 1920-1929 switzerland.export: printed average x 10 = sum of years: cells give 7299394, printed 7399390 (difference 99996)",
+   "sgt1929 p.305 (f333) by_country average 1920-1929 brazil.import: printed average x 10 = sum of years: cells give 101399686, printed 101399580 (difference -106)",
+   "sgt1929 p.305 (f333) by_country average 1920-1929 denmark.export: printed average x 10 = sum of years: cells give 4698361, printed 4608360 (difference -90001)",
+   "sgt1929 p.305 (f333) by_country average 1920-1929 other.export: printed average x 10 = sum of years: cells give 110520981, printed 136373480 (difference 25852499)",
+   "sgt1929 p.305 (f333) by_country average 1920-1929 Total.export: printed average x 10 = sum of years: cells give 8375417955, printed 8375418150 (difference 195)",
+   "sgt1929 p.305 (f333) by_country average 1925-1929 spain.import: printed average x 5 = sum of years: cells give 32324163, printed 32324260 (difference 97)",
+   "sgt1929 p.305 (f333) by_country average 1925-1929 austria.export: printed average x 5 = sum of years: cells give 2516450, printed 2526450 (difference 10000)",
+   "sgt1929 p.305 (f333) by_country average 1925-1929 other.export: printed average x 5 = sum of years: cells give 83223827, printed 109076325 (difference 25852498)",
+   "sgt1929 p.305 (f333) by_country average 1925-1929 Total.import: printed average x 5 = sum of years: cells give 7882861735, printed 7882861625 (difference -110)",
+   "sgt1929 p.305 (f333) by_country average 1925-1929 Total.export: printed average x 5 = sum of years: cells give 5784419008, printed 5784419210 (difference 202)",
+   "sgt1930 p.310 (f868) by_country 1921: sum of countries, import = TOTAUX import: cells give 721699855, printed 721700155 (difference 300)",
+   "sgt1930 p.310 (f868) by_country 1922: sum of countries, import = TOTAUX import: cells give 855689500, printed 856377102 (difference 687602)",
+   "sgt1930 p.310 (f868) by_country 1922: sum of countries, export = TOTAUX export: cells give 445298584, printed 444679644 (difference -618940)",
+   "sgt1930 p.310 (f868) by_country 1923: sum of countries, import = TOTAUX import: cells give 820459210, printed 817459220 (difference -2999990)",
+   "sgt1930 p.310 (f868) by_country 1923: sum of countries, export = TOTAUX export: cells give 554014882, printed 554014384 (difference -498)",
+   "sgt1930 p.310 (f868) by_country 1924: sum of countries, import = TOTAUX import: cells give 927944788, printed 927943882 (difference -906)",
+   "sgt1930 p.310 (f868) by_country 1924: sum of countries, export = TOTAUX export: cells give 582329809, printed 582353545 (difference 23736)",
+   "sgt1930 p.311 (f869) by_country 1927: sum of countries, export = TOTAUX export: cells give 1024232122, printed 1026673482 (difference 2441360)",
+   "sgt1930 p.311 (f869) by_country 1928: sum of countries, import = TOTAUX import: cells give 1680175090, printed 1680175000 (difference -90)",
+   "sgt1930 p.311 (f869) by_country 1928: sum of countries, export = TOTAUX export: cells give 1207499500, printed 1233352000 (difference 25852500)",
+   "sgt1930 p.311 (f869) by_country 1930: sum of countries, import = TOTAUX import: cells give 2080365000, printed 2107455000 (difference 27090000)",
+   "sgt1930 p.311 (f869) by_country 1930: sum of countries, export = TOTAUX export: cells give 1132061000, printed 1127233000 (difference -4828000)",
+   "sgt1930 p.311 (f869) by_country average 1921-1925 france.export: printed average x 5 = sum of years: cells give 1464393105, printed 1474393105 (difference 10000000)",
+   "sgt1930 p.311 (f869) by_country average 1921-1925 england.export: printed average x 5 = sum of years: cells give 243720599, printed 243725595 (difference 4996)",
+   "sgt1930 p.311 (f869) by_country average 1921-1925 tripoli.import: printed average x 5 = sum of years: cells give 39549724, printed 39547220 (difference -2504)",
+   "sgt1930 p.311 (f869) by_country average 1921-1925 switzerland.import: printed average x 5 = sum of years: cells give 36750573, printed 36750585 (difference 12)",
+   "sgt1930 p.311 (f869) by_country average 1921-1925 switzerland.export: printed average x 5 = sum of years: cells give 6287285, printed 5987285 (difference -300000)",
+   "sgt1930 p.311 (f869) by_country average 1921-1925 austria.export: printed average x 5 = sum of years: cells give 595254, printed 595050 (difference -204)",
+   "sgt1930 p.311 (f869) by_country average 1921-1925 turkey.import: printed average x 5 = sum of years: cells give 8491364, printed 8591360 (difference 99996)",
+   "sgt1930 p.311 (f869) by_country average 1921-1925 belgium.import: printed average x 5 = sum of years: cells give 110793183, printed 113793180 (difference 2999997)",
+   "sgt1930 p.311 (f869) by_country average 1921-1925 japan.export: printed average x 5 = sum of years: cells give 3061568, printed 3061555 (difference -13)",
+   "sgt1930 p.311 (f869) by_country average 1921-1925 Total.export: printed average x 5 = sum of years: cells give 3100167090, printed 3100366375 (difference 199285)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 france.export: printed average x 10 = sum of years: cells give 4308192877, printed 4318192870 (difference 9999993)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 tripoli.import: printed average x 10 = sum of years: cells give 91764533, printed 91764520 (difference -13)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 spain.export: printed average x 10 = sum of years: cells give 151430245, printed 151430230 (difference -15)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 usa.export: printed average x 10 = sum of years: cells give 136775717, printed 196775710 (difference 59999993)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 morocco.import: printed average x 10 = sum of years: cells give 27333930, printed 27353930 (difference 20000)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 portugal.export: printed average x 10 = sum of years: cells give 57320631, printed 57320620 (difference -11)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 switzerland.export: printed average x 10 = sum of years: cells give 6851739, printed 6551730 (difference -300009)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 india.import: printed average x 10 = sum of years: cells give 53154959, printed 53153450 (difference -1509)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 netherlands.import: printed average x 10 = sum of years: cells give 62130924, printed 61130920 (difference -1000004)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 netherlands.export: printed average x 10 = sum of years: cells give 265744786, printed 265744760 (difference -26)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 bulgaria.import: printed average x 10 = sum of years: cells give 5977147, printed 5975140 (difference -2007)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 norway.import: printed average x 10 = sum of years: cells give 25520621, printed 25510620 (difference -10001)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 austria.export: printed average x 10 = sum of years: cells give 3107104, printed 3106900 (difference -204)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 germany.import: printed average x 10 = sum of years: cells give 112864822, printed 110864820 (difference -2000002)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 russia.export: printed average x 10 = sum of years: cells give 1336104, printed 1336130 (difference 26)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 turkey.import: printed average x 10 = sum of years: cells give 39528032, printed 39628030 (difference 99998)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 denmark.export: printed average x 10 = sum of years: cells give 5445361, printed 5445350 (difference -11)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 belgium.import: printed average x 10 = sum of years: cells give 285610354, printed 288610350 (difference 2999996)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 belgium.export: printed average x 10 = sum of years: cells give 388449882, printed 389449870 (difference 999988)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 japan.import: printed average x 10 = sum of years: cells give 5722594, printed 5722530 (difference -64)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 japan.export: printed average x 10 = sum of years: cells give 4153848, printed 4253830 (difference 99982)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 other.export: printed average x 10 = sum of years: cells give 111268105, printed 137120600 (difference 25852495)",
+   "sgt1930 p.311 (f869) by_country average 1921-1930 Total.export: printed average x 10 = sum of years: cells give 9165593467, printed 9165793460 (difference 199993)",
+   "sgt1930 p.311 (f869) by_country average 1926-1930 tripoli.export: printed average x 5 = sum of years: cells give 166428013, printed 166428030 (difference 17)",
+   "sgt1930 p.311 (f869) by_country average 1926-1930 spain.export: printed average x 5 = sum of years: cells give 75978861, printed 75978850 (difference -11)",
+   "sgt1930 p.311 (f869) by_country average 1926-1930 netherlands.import: printed average x 5 = sum of years: cells give 46072452, printed 45072450 (difference -1000002)",
+   "sgt1930 p.311 (f869) by_country average 1926-1930 sweden.export: printed average x 5 = sum of years: cells give 4104336, printed 4104325 (difference -11)",
+   "sgt1930 p.311 (f869) by_country average 1926-1930 norway.import: printed average x 5 = sum of years: cells give 16339515, printed 16329515 (difference -10000)",
+   "sgt1930 p.311 (f869) by_country average 1926-1930 germany.import: printed average x 5 = sum of years: cells give 94618891, printed 92618880 (difference -2000011)",
+   "sgt1930 p.311 (f869) by_country average 1926-1930 russia.import: printed average x 5 = sum of years: cells give 46077756, printed 46077805 (difference 49)",
+   "sgt1930 p.311 (f869) by_country average 1926-1930 japan.export: printed average x 5 = sum of years: cells give 1092280, printed 1192280 (difference 100000)",
+   "sgt1930 p.311 (f869) by_country average 1926-1930 romania.import: printed average x 5 = sum of years: cells give 150555167, printed 150555190 (difference 23)",
+   "sgt1930 p.311 (f869) by_country average 1926-1930 other.export: printed average x 5 = sum of years: cells give 83086229, printed 108938735 (difference 25852506)",
+   "sgt1930 p.311 (f869) by_country average 1926-1930 Total.import: printed average x 5 = sum of years: cells give 8904045983, printed 8904045990 (difference 7)",
    "sgt1931 p.314 (f264) by_country 1922: sum of countries, import = TOTAUX import: cells give 855689500, printed 856377102 (difference 687602)",
    "sgt1931 p.314 (f264) by_country 1922: sum of countries, export = TOTAUX export: cells give 445298584, printed 444679644 (difference -618940)",
    "sgt1931 p.314 (f264) by_country 1923: sum of countries, import = TOTAUX import: cells give 820459210, printed 817459220 (difference -2999990)",
@@ -724,6 +1156,34 @@
    "sgt1931 p.315 (f264) by_country average 1927-1931 other.export: printed average x 5 = sum of years: cells give 61156973, printed 87009370 (difference 25852397)",
    "sgt1931 p.315 (f264) by_country average 1927-1931 Total.import: printed average x 5 = sum of years: cells give 9416238439, printed 9416248440 (difference 10001)",
    "sgt1931 p.315 (f264) by_country average 1927-1931 Total.export: printed average x 5 = sum of years: cells give 5631573482, printed 5630573480 (difference -1000002)",
+   "sgt1932 p.308 (f168) by_country 1923: sum of countries, import = TOTAUX import: cells give 820459210, printed 817459220 (difference -2999990)",
+   "sgt1932 p.308 (f168) by_country 1923: sum of countries, export = TOTAUX export: cells give 554014882, printed 554014384 (difference -498)",
+   "sgt1932 p.308 (f168) by_country 1924: sum of countries, import = TOTAUX import: cells give 927944788, printed 927943882 (difference -906)",
+   "sgt1932 p.308 (f168) by_country 1924: sum of countries, export = TOTAUX export: cells give 582329809, printed 582353545 (difference 23736)",
+   "sgt1932 p.309 (f168) by_country 1927: sum of countries, export = TOTAUX export: cells give 1024232122, printed 1026673482 (difference 2441360)",
+   "sgt1932 p.309 (f168) by_country 1928: sum of countries, export = TOTAUX export: cells give 1207499500, printed 1233352000 (difference 25852500)",
+   "sgt1932 p.309 (f168) by_country 1930: sum of countries, import = TOTAUX import: cells give 2080365000, printed 2107455000 (difference 27090000)",
+   "sgt1932 p.309 (f168) by_country 1930: sum of countries, export = TOTAUX export: cells give 1132061000, printed 1127233000 (difference -4828000)",
+   "sgt1932 p.309 (f168) by_country 1932: sum of countries, import = TOTAUX import: cells give 1754902000, printed 1771517000 (difference 16615000)",
+   "sgt1932 p.309 (f168) by_country 1932: sum of countries, export = TOTAUX export: cells give 858619000, printed 861033000 (difference 2414000)",
+   "sgt1932 p.309 (f168) by_country average 1923-1927 algeria.export: printed average x 5 = sum of years: cells give 239925866, printed 178530925 (difference -61394941)",
+   "sgt1932 p.309 (f168) by_country average 1923-1927 netherlands.export: printed average x 5 = sum of years: cells give 121392861, printed 121392660 (difference -201)",
+   "sgt1932 p.309 (f168) by_country average 1923-1932 france.import: printed average x 10 = sum of years: cells give 9719632714, printed 9719623710 (difference -9004)",
+   "sgt1932 p.309 (f168) by_country average 1923-1932 algeria.export: printed average x 10 = sum of years: cells give 609492866, printed 547597920 (difference -61894946)",
+   "sgt1932 p.309 (f168) by_country average 1923-1932 netherlands.export: printed average x 10 = sum of years: cells give 264506861, printed 264506660 (difference -201)",
+   "sgt1932 p.309 (f168) by_country average 1923-1932 norway.import: printed average x 10 = sum of years: cells give 26915846, printed 26906840 (difference -9006)",
+   "sgt1932 p.309 (f168) by_country average 1923-1932 norway.export: printed average x 10 = sum of years: cells give 6943004, printed 6944000 (difference 996)",
+   "sgt1932 p.309 (f168) by_country average 1923-1932 romania.export: printed average x 10 = sum of years: cells give 113000, printed 91000 (difference -22000)",
+   "sgt1932 p.309 (f168) by_country average 1928-1932 france.import: printed average x 5 = sum of years: cells give 6043978000, printed 6043975 (difference -6037934025)",
+   "sgt1932 p.309 (f168) by_country average 1928-1932 england.export: printed average x 5 = sum of years: cells give 336618000, printed 336528000 (difference -90000)",
+   "sgt1932 p.309 (f168) by_country average 1928-1932 malta.import: printed average x 5 = sum of years: cells give 12541000, printed 12501000 (difference -40000)",
+   "sgt1932 p.309 (f168) by_country average 1928-1932 usa.import: printed average x 5 = sum of years: cells give 341118000, printed 341180000 (difference 62000)",
+   "sgt1932 p.309 (f168) by_country average 1928-1932 china.import: printed average x 5 = sum of years: cells give 137587000, printed 37587000 (difference -100000000)",
+   "sgt1932 p.309 (f168) by_country average 1928-1932 sweden.import: printed average x 5 = sum of years: cells give 58229000, printed 58479000 (difference 250000)",
+   "sgt1932 p.309 (f168) by_country average 1928-1932 norway.import: printed average x 5 = sum of years: cells give 10475000, printed 10466000 (difference -9000)",
+   "sgt1932 p.309 (f168) by_country average 1928-1932 romania.export: printed average x 5 = sum of years: cells give 113000, printed 91000 (difference -22000)",
+   "sgt1932 p.309 (f168) by_country average 1928-1932 other.import: printed average x 5 = sum of years: cells give 370667000, printed 370665000 (difference -2000)",
+   "sgt1932 p.309 (f168) by_country average 1928-1932 other.export: printed average x 5 = sum of years: cells give 33018500, printed 58871000 (difference 25852500)",
    "sgt1935 p.174 (f194) by_country 1934: sum of countries, import = TOTAUX import: cells give 1250067000, printed 1250272000 (difference 205000)",
    "sgt1935 p.174 (f194) by_country 1934: sum of countries, export = TOTAUX export: cells give 674949000, printed 674297000 (difference -652000)",
    "sgt1935 p.174 (f194) by_country 1935: sum of countries, import = TOTAUX import: cells give 1169249000, printed 389822000 (difference -779427000)",
@@ -731,9 +1191,15 @@
    "sgt1936 p.140 (f151) by_country 1934: sum of countries, export = TOTAUX export: cells give 695591000, printed 674297000 (difference -21294000)",
    "sgt1936 p.140 (f151) by_country 1936: sum of countries, import = TOTAUX import: cells give 1012608000, printed 1013608000 (difference 1000000)",
    "sgt1936 p.140 (f151) by_country 1936: sum of countries, export = TOTAUX export: cells give 805378273, printed 840616000 (difference 35237727)",
+   "sgt1937 p.122 (f64) by_country 1936: sum of countries, import = TOTAUX import: cells give 1012608000, printed 1013608000 (difference 1000000)",
+   "sgt1937 p.122 (f64) by_country 1936: sum of countries, export = TOTAUX export: cells give 805378273, printed 840616000 (difference 35237727)",
+   "sgt1937 p.122 (f64) by_country 1937: sum of countries, import = TOTAUX import: cells give 1280742100, printed 1324312000 (difference 43569900)",
+   "sgt1938 p.124 (f65) by_country 1936: sum of countries, import = TOTAUX import: cells give 1012608000, printed 1013608000 (difference 1000000)",
+   "sgt1938 p.124 (f65) by_country 1936: sum of countries, export = TOTAUX export: cells give 805378273, printed 840616000 (difference 35237727)",
+   "sgt1938 p.124 (f65) by_country 1937: sum of countries, import = TOTAUX import: cells give 1280742100, printed 1324312000 (difference 43569900)",
    "sgt1939 p.122 (f128) by_country 1937: sum of countries, import = TOTAUX import: cells give 1306312000, printed 1324312000 (difference 18000000)"
   ],
-  "overlap_compared": 3585,
+  "overlap_compared": 5585,
   "overlap_diffs": [
    [
     [
@@ -741,10 +1207,10 @@
      "france",
      "import"
     ],
-    "sgt1928",
-    "1068363000",
     "sgt1931",
-    "1068263000"
+    "1068263000",
+    "sgt1932",
+    "1068363000"
    ],
    [
     [
@@ -754,8 +1220,96 @@
     ],
     "sgt1928",
     "28983090",
-    "sgt1931",
+    "sgt1932",
     "28983000"
+   ],
+   [
+    [
+     1928,
+     "belgium",
+     "import"
+    ],
+    "sgt1929",
+    "28983090",
+    "sgt1932",
+    "28983000"
+   ],
+   [
+    [
+     1928,
+     "belgium",
+     "import"
+    ],
+    "sgt1930",
+    "28983090",
+    "sgt1932",
+    "28983000"
+   ],
+   [
+    [
+     1929,
+     "turkey",
+     "import"
+    ],
+    "sgt1931",
+    "5899000",
+    "sgt1932",
+    "5820000"
+   ],
+   [
+    [
+     1929,
+     "other",
+     "import"
+    ],
+    "sgt1931",
+    "7402100",
+    "sgt1932",
+    "74021000"
+   ],
+   [
+    [
+     1930,
+     "netherlands",
+     "export"
+    ],
+    "sgt1931",
+    "32968000",
+    "sgt1932",
+    "32668000"
+   ],
+   [
+    [
+     1930,
+     "turkey",
+     "import"
+    ],
+    "sgt1931",
+    "6905000",
+    "sgt1932",
+    "6935000"
+   ],
+   [
+    [
+     1931,
+     "turkey",
+     "import"
+    ],
+    "sgt1931",
+    "5281000",
+    "sgt1932",
+    "5381000"
+   ],
+   [
+    [
+     1931,
+     "romania",
+     "import"
+    ],
+    "sgt1931",
+    "56632000",
+    "sgt1932",
+    "56603000"
    ],
    [
     [
@@ -776,7 +1330,7 @@
     ],
     "sgt1935",
     "50531000",
-    "sgt1936",
+    "sgt1937",
     "50530000"
    ],
    [
@@ -787,7 +1341,7 @@
     ],
     "sgt1935",
     "5319000",
-    "sgt1936",
+    "sgt1937",
     "11880000"
    ],
    [
@@ -809,7 +1363,7 @@
     ],
     "sgt1935",
     "5306000",
-    "sgt1936",
+    "sgt1937",
     "59419000"
    ],
    [
@@ -831,8 +1385,52 @@
     ],
     "sgt1935",
     "4153000",
-    "sgt1936",
+    "sgt1937",
     "7074000"
+   ],
+   [
+    [
+     1937,
+     "french_colonies",
+     "import"
+    ],
+    "sgt1937",
+    "2841100",
+    "sgt1939",
+    "28411000"
+   ],
+   [
+    [
+     1937,
+     "french_colonies",
+     "import"
+    ],
+    "sgt1938",
+    "2841100",
+    "sgt1939",
+    "28411000"
+   ],
+   [
+    [
+     1928,
+     "other",
+     "export"
+    ],
+    "sgt1929",
+    "2872500",
+    "sgt1928",
+    "28725000"
+   ],
+   [
+    [
+     1928,
+     "other",
+     "export"
+    ],
+    "sgt1930",
+    "2872500",
+    "sgt1928",
+    "28725000"
    ],
    [
     [
@@ -844,12 +1442,24 @@
     "2872500",
     "sgt1928",
     "28725000"
+   ],
+   [
+    [
+     1928,
+     "other",
+     "export"
+    ],
+    "sgt1932",
+    "2872500",
+    "sgt1928",
+    "28725000"
    ]
   ],
   "flagged": [
-   "sgt1931 1924 tripoli export",
-   "sgt1931 1924 egypt import",
-   "sgt1931 1929 other import"
+   "sgt1932 1924 tripoli export",
+   "sgt1932 1924 egypt import",
+   "sgt1938 1936 algeria export",
+   "sgt1939 1937 netherlands import"
   ],
   "editions": [
    "sgt1922",
@@ -859,13 +1469,18 @@
    "sgt1926",
    "sgt1927",
    "sgt1928",
+   "sgt1929",
+   "sgt1930",
    "sgt1931",
+   "sgt1932",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ],
   "value_type": "francs",
-  "illegible_printings_not_compared": 69
+  "illegible_printings_not_compared": 111
  },
  "commerce_customs_duties": {
   "rows": 525,
@@ -935,9 +1550,14 @@
    "sgt1926",
    "sgt1927",
    "sgt1928",
+   "sgt1929",
+   "sgt1930",
    "sgt1931",
+   "sgt1932",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ],
   "value_type": "francs",
@@ -1027,17 +1647,22 @@
    "sgt1926",
    "sgt1927",
    "sgt1928",
+   "sgt1929",
+   "sgt1930",
    "sgt1931",
+   "sgt1932",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ],
   "value_type": "francs",
   "illegible_printings_not_compared": 20
  },
  "commerce_navigation_by_port": {
-  "rows": 2334,
-  "checks": 1382,
+  "rows": 3454,
+  "checks": 2042,
   "failed": [
    "sgt1922 S.tonnage: sum of lines = Totaux: cells give 3227897, printed 3207897 (difference -20000)",
    "sgt1922 Tunis-Goulette tonnage: entries + exits = combined: cells give 2906962, printed 2886962 (difference -20000)",
@@ -1068,6 +1693,8 @@
    "sgt1928 R.livestock: sum of lines = Totaux: cells give 44506, printed 44551 (difference 45)",
    "sgt1928 Tunis-Goulette livestock: entries + exits = combined: cells give 34498, printed 34493 (difference -5)",
    "sgt1928 Gabès livestock: entries + exits = combined: cells give 40, printed 0 (difference -40)",
+   "sgt1930 R.goods: sum of lines = Totaux: cells give 5088823, printed 51088823 (difference 46000000)",
+   "sgt1930 Totaux goods: entries + exits = combined: cells give 5088823, printed 51088823 (difference 46000000)",
    "sgt1935 R.ships: sum of lines = Totaux: cells give 14049, printed 14149 (difference 100)",
    "sgt1935 Houmt-Souk ships: entries + exits = combined: cells give 1201, printed 1101 (difference -100)",
    "sgt1935 E.tonnage: sum of lines = Totaux: cells give 4748638, printed 4748633 (difference -5)",
@@ -1101,6 +1728,42 @@
    "sgt1936 Houmt-Souk passengers: entries + exits = combined: cells give 201, printed 0 (difference -201)",
    "sgt1936 Adjim passengers: entries + exits = combined: cells give 1, printed 0 (difference -1)",
    "sgt1936 El-Kantara passengers: entries + exits = combined: cells give 10, printed 201 (difference 191)",
+   "sgt1937 E.tonnage: sum of lines = Totaux: cells give 4735297, printed 4735325 (difference 28)",
+   "sgt1937 R.tonnage: sum of lines = Totaux: cells give 9472803, printed 9472771 (difference -32)",
+   "sgt1937 Nabeul tonnage: entries + exits = combined: cells give 124, printed 184 (difference 60)",
+   "sgt1937 S.goods: sum of lines = Totaux: cells give 3714479, printed 3714446 (difference -33)",
+   "sgt1937 Nabeul goods: entries + exits = combined: cells give 91, printed 58 (difference -33)",
+   "sgt1937 R.passengers: sum of lines = Totaux: cells give 170948, printed 170978 (difference 30)",
+   "sgt1937 Nabeul passengers: entries + exits = combined: cells give 30, printed 0 (difference -30)",
+   "sgt1938 R.ships: sum of lines = Totaux: cells give 14576, printed 14676 (difference 100)",
+   "sgt1938 La Galite ships: entries + exits = combined: cells give 114, printed 14 (difference -100)",
+   "sgt1938 E.tonnage: sum of lines = Totaux: cells give 5066868, printed 5066873 (difference 5)",
+   "sgt1938 S.tonnage: sum of lines = Totaux: cells give 4470539, printed 5060102 (difference 589563)",
+   "sgt1938 R.tonnage: sum of lines = Totaux: cells give 10126970, printed 10126975 (difference 5)",
+   "sgt1938 Sousse tonnage: entries + exits = combined: cells give 718156, printed 1307719 (difference 589563)",
+   "sgt1938 S.goods: sum of lines = Totaux: cells give 3114793, printed 3164793 (difference 50000)",
+   "sgt1938 Totaux goods: entries + exits = combined: cells give 4110197, printed 4060197 (difference -50000)",
+   "sgt1938 E.passengers: sum of lines = Totaux: cells give 78606, printed 78326 (difference -280)",
+   "sgt1938 S.passengers: sum of lines = Totaux: cells give 77932, printed 77675 (difference -257)",
+   "sgt1938 R.passengers: sum of lines = Totaux: cells give 156011, printed 256011 (difference 100000)",
+   "sgt1938 Tunis passengers: entries + exits = combined: cells give 103205, printed 102935 (difference -270)",
+   "sgt1938 Sidi-Daoud passengers: entries + exits = combined: cells give 245, printed 0 (difference -245)",
+   "sgt1938 Nabeul passengers: entries + exits = combined: cells give 12, printed 0 (difference -12)",
+   "sgt1938 Totaux passengers: entries + exits = combined: cells give 156001, printed 256011 (difference 100010)",
+   "sgt1938 S.livestock: sum of lines = Totaux: cells give 7284, printed 7292 (difference 8)",
+   "sgt1938 Sidi-Daoud livestock: entries + exits = combined: cells give 0, printed 2 (difference 2)",
+   "sgt1938 La Chebba livestock: entries + exits = combined: cells give 178, printed 0 (difference -178)",
+   "sgt1938 Sfax livestock: entries + exits = combined: cells give 0, printed 1691 (difference 1691)",
+   "sgt1938 Kerkennah livestock: entries + exits = combined: cells give 0, printed 3 (difference 3)",
+   "sgt1938 La Skhira livestock: entries + exits = combined: cells give 0, printed 32 (difference 32)",
+   "sgt1938 Gabès livestock: entries + exits = combined: cells give 0, printed 69 (difference 69)",
+   "sgt1938 Zarzis livestock: entries + exits = combined: cells give 0, printed 3256 (difference 3256)",
+   "sgt1938 Houmt-Souk livestock: entries + exits = combined: cells give 0, printed 8565 (difference 8565)",
+   "sgt1938 Adjim livestock: entries + exits = combined: cells give 0, printed 316 (difference 316)",
+   "sgt1938 El-Kantara livestock: entries + exits = combined: cells give 0, printed 3 (difference 3)",
+   "sgt1938 Aghir livestock: entries + exits = combined: cells give 0, printed 120 (difference 120)",
+   "sgt1938 Marsa-Ksiba livestock: entries + exits = combined: cells give 0, printed 48 (difference 48)",
+   "sgt1938 Totaux livestock: entries + exits = combined: cells give 7706, printed 21625 (difference 13919)",
    "sgt1939 E.tonnage: sum of lines = Totaux: cells give 4210375, printed 4210411 (difference 36)",
    "sgt1939 S.tonnage: sum of lines = Totaux: cells give 4209786, printed 4209822 (difference 36)",
    "sgt1939 R.tonnage: sum of lines = Totaux: cells give 8420156, printed 8420233 (difference 77)",
@@ -1126,7 +1789,9 @@
    "sgt1928 Tabarka exits tonnage",
    "sgt1928 La Chebba entries tonnage",
    "sgt1935 Adjim entries livestock",
-   "sgt1935 Aghir entries tonnage"
+   "sgt1935 Aghir entries tonnage",
+   "sgt1937 Nabeul exits goods",
+   "sgt1938 Sousse exits tonnage"
   ],
   "editions": [
    "sgt1922",
@@ -1136,9 +1801,14 @@
    "sgt1926",
    "sgt1927",
    "sgt1928",
+   "sgt1929",
+   "sgt1930",
    "sgt1931",
+   "sgt1932",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ],
   "value_type": "count"
@@ -1198,21 +1868,26 @@
    "sgt1926",
    "sgt1927",
    "sgt1928",
+   "sgt1929",
+   "sgt1930",
    "sgt1931",
+   "sgt1932",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ],
   "value_type": "count"
  },
  "commerce_navigation_yearly": {
   "rows": 162,
-  "checks": 65,
+  "checks": 95,
   "failed": [
    "sgt1923 p.420 (f922) nav_yearly 1923 S.goods = TOTAUX of a) par port: cells give 3626904, printed 3616904 (difference -10000)",
    "sgt1936 p.156 (f167) nav_yearly 1936 S.goods = TOTAUX of a) par port: cells give 305195, printed 3053195 (difference 2748000)"
   ],
-  "overlap_compared": 396,
+  "overlap_compared": 624,
   "overlap_diffs": [
    [
     [
@@ -1222,7 +1897,7 @@
     ],
     "sgt1923",
     "3616904",
-    "sgt1931",
+    "sgt1932",
     "3626904"
    ],
    [
@@ -1242,10 +1917,10 @@
      "entries",
      "goods"
     ],
-    "sgt1935",
-    "912262",
     "sgt1936",
-    "912562"
+    "912562",
+    "sgt1937",
+    "912262"
    ],
    [
     [
@@ -1253,10 +1928,10 @@
      "entries",
      "passengers"
     ],
-    "sgt1935",
-    "67864",
     "sgt1936",
-    "67354"
+    "67354",
+    "sgt1937",
+    "67864"
    ],
    [
     [
@@ -1264,10 +1939,10 @@
      "entries",
      "goods"
     ],
-    "sgt1935",
-    "791165",
     "sgt1936",
-    "791465"
+    "791465",
+    "sgt1938",
+    "791165"
    ],
    [
     [
@@ -1275,14 +1950,14 @@
      "entries",
      "passengers"
     ],
-    "sgt1935",
-    "63027",
     "sgt1936",
-    "63927"
+    "63927",
+    "sgt1938",
+    "63027"
    ]
   ],
   "flagged": [
-   "sgt1931 1923 exits goods"
+   "sgt1932 1923 exits goods"
   ],
   "editions": [
    "sgt1922",
@@ -1292,19 +1967,27 @@
    "sgt1926",
    "sgt1927",
    "sgt1928",
+   "sgt1929",
+   "sgt1930",
    "sgt1931",
+   "sgt1932",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ],
   "value_type": "count"
  },
  "commerce_cabotage": {
-  "rows": 538,
-  "checks": 22,
+  "rows": 780,
+  "checks": 32,
   "failed": [
    "sgt1935 p.267 (f287) cabotage destination: lines vs Totaux: cells give 978780, printed 928780 (difference -50000)",
-   "sgt1936 p.157 (f168) cabotage dispatch: lines vs Totaux: cells give 1183310, printed 1180431 (difference -2879)"
+   "sgt1936 p.157 (f168) cabotage dispatch: lines vs Totaux: cells give 1183310, printed 1180431 (difference -2879)",
+   "sgt1937 p.140 (f73) cabotage destination: lines vs Totaux: cells give 562990, printed 562920 (difference -70)",
+   "sgt1938 p.142 (f74) cabotage destination: lines vs Totaux: cells give 584598, printed 680430 (difference 95832)",
+   "sgt1938 p.142 (f74) cabotage dispatch: lines vs Totaux: cells give 744060, printed 759910 (difference 15850)"
   ],
   "overlap_compared": 0,
   "overlap_diffs": [],
@@ -1317,21 +2000,33 @@
    "sgt1926",
    "sgt1927",
    "sgt1928",
+   "sgt1929",
+   "sgt1930",
    "sgt1931",
+   "sgt1932",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ],
   "value_type": "quintaux"
  },
  "commerce_fisheries": {
-  "rows": 947,
-  "checks": 357,
+  "rows": 1357,
+  "checks": 506,
   "failed": [
    "sgt1926 p.442 (f1006) fisheries FR.tonnage: lines vs Totaux: cells give 61, printed 121 (difference 60)",
    "sgt1926 p.442 (f1006) fisheries Pêche en mer: R.ships = TN.ships + IT.ships + FR.ships + GR.ships + AM.ships: cells give 2940, printed 2943 (difference 3)",
    "sgt1926 p.442 (f1006) fisheries Totaux: R.ships = TN.ships + IT.ships + FR.ships + GR.ships + AM.ships: cells give 4111, printed 4114 (difference 3)",
    "sgt1926 p.442 (f1006) fisheries Pêche en mer: R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + GR.tonnage + AM.tonnage: cells give 5184, printed 5244 (difference 60)",
+   "sgt1930 p.452 (f1010) fisheries Thonaires: R.ships = TN.ships + IT.ships + FR.ships + GR.ships + AM.ships: cells give 78, printed 39 (difference -39)",
+   "sgt1930 p.452 (f1010) fisheries Totaux: R.ships = TN.ships + IT.ships + FR.ships + GR.ships + AM.ships: cells give 4081, printed 4042 (difference -39)",
+   "sgt1930 p.452 (f1010) fisheries Thonaires: R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + GR.tonnage + AM.tonnage: cells give 1120, printed 560 (difference -560)",
+   "sgt1930 p.452 (f1010) fisheries Totaux: R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + GR.tonnage + AM.tonnage: cells give 9794, printed 9234 (difference -560)",
+   "sgt1930 p.452 (f1010) fisheries Pêche dans les lacs: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 139, printed 119 (difference -20)",
+   "sgt1930 p.452 (f1010) fisheries Thonaires: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 490, printed 245 (difference -245)",
+   "sgt1930 p.452 (f1010) fisheries Totaux: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 14580, printed 14315 (difference -265)",
    "sgt1935 p.268 (f288) fisheries kg: lines vs Totaux: cells give 7790350, printed 7790359 (difference 9)",
    "sgt1935 p.268 (f288) fisheries francs: lines vs Totaux: cells give 23998449, printed 24058449 (difference 60000)",
    "sgt1935 p.268 (f288) fisheries Pêche en mer: R.ships = TN.ships + IT.ships + FR.ships + GR.ships + AM.ships: cells give 1606, printed 0 (difference -1606)",
@@ -1350,6 +2045,14 @@
    "sgt1936 p.158 (f169) fisheries Pêche de mer: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 9199, printed 0 (difference -9199)",
    "sgt1936 p.158 (f169) fisheries Éponges: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 2879, printed 2491 (difference -388)",
    "sgt1936 p.158 (f169) fisheries Thonaires: R.crew = TN.crew + IT.crew + FR.crew + GR.crew + AM.crew: cells give 0, printed 448 (difference 448)",
+   "sgt1937 p.142 (f74) fisheries Thonaires: R.ships = TN.ships + IT.ships + FR.ships + OT.ships: cells give 0, printed 58 (difference 58)",
+   "sgt1937 p.142 (f74) fisheries Pêche de mer: R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + OT.tonnage: cells give 3137, printed 3136.4 (difference -0.6)",
+   "sgt1937 p.142 (f74) fisheries Thonaires: R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + OT.tonnage: cells give 0, printed 588 (difference 588)",
+   "sgt1937 p.142 (f74) fisheries Éponges: R.crew = TN.crew + IT.crew + FR.crew + OT.crew: cells give 2822, printed 2820 (difference -2)",
+   "sgt1937 p.142 (f74) fisheries Thonaires: R.crew = TN.crew + IT.crew + FR.crew + OT.crew: cells give 0, printed 516 (difference 516)",
+   "sgt1938 p.144 (f75) fisheries Pêche en mer (y compris thon et sardines): R.ships = TN.ships + IT.ships + FR.ships + OT.ships: cells give 2772, printed 2771 (difference -1)",
+   "sgt1938 p.144 (f75) fisheries Pêche en mer (y compris thon et sardines): R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + OT.tonnage: cells give 4636, printed 4836 (difference 200)",
+   "sgt1938 p.144 (f75) fisheries Eponges: R.crew = TN.crew + IT.crew + FR.crew + OT.crew: cells give 3067, printed 3107 (difference 40)",
    "sgt1939 p.142 (f148) fisheries Pêche en mer: R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + OT.tonnage: cells give 274, printed 0 (difference -274)",
    "sgt1939 p.142 (f148) fisheries Éponges: R.tonnage = TN.tonnage + IT.tonnage + FR.tonnage + OT.tonnage: cells give 2583, printed 2682 (difference 99)",
    "sgt1939 p.142 (f148) fisheries Pêche en mer: R.crew = TN.crew + IT.crew + FR.crew + OT.crew: cells give 10269, printed 10275 (difference 6)",
@@ -1360,7 +2063,10 @@
   "flagged": [
    "sgt1922 Pêches en mer et dans les lacs catch_value",
    "sgt1922 Thonaires catch_value",
-   "sgt1926 Pêche en mer tonnage"
+   "sgt1926 Pêche en mer tonnage",
+   "sgt1930 Thonaires boats",
+   "sgt1930 Thonaires tonnage",
+   "sgt1930 Thonaires crew"
   ],
   "editions": [
    "sgt1922",
@@ -1370,16 +2076,21 @@
    "sgt1926",
    "sgt1927",
    "sgt1928",
+   "sgt1929",
+   "sgt1930",
    "sgt1931",
+   "sgt1932",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ],
   "value_type": "count"
  },
  "commerce_slaughter_by_commune": {
-  "rows": 2834,
-  "checks": 483,
+  "rows": 2882,
+  "checks": 506,
   "failed": [
    "sgt1922 f404 Bizerte: total = sum of species: cells give 27399, printed 23799 (difference -3600)",
    "sgt1922 f404 A reporter goats = lines: cells give 67783, printed 68683 (difference 900)",
@@ -1446,9 +2157,14 @@
    "sgt1936 f153 Sfax: total = sum of species: cells give 73896, printed 73897 (difference 1)",
    "sgt1936 f153 Totaux cattle = lines: cells give 89399, printed 89595 (difference 196)",
    "sgt1936 f153 Totaux sheep = lines: cells give 802800, printed 835967 (difference 33167)",
+   "sgt1937 f65 Bizerte: total = sum of species: cells give 32277, printed 32272 (difference -5)",
+   "sgt1937 f65 Sfax: total = sum of species: cells give 73896, printed 73897 (difference 1)",
+   "sgt1937 f65 Totaux cattle = lines: cells give 89399, printed 89595 (difference 196)",
+   "sgt1937 f65 Totaux sheep = lines: cells give 802800, printed 835967 (difference 33167)",
+   "sgt1938 f66 Totaux cattle = lines: cells give 90564, printed 94221 (difference 3657)",
    "sgt1939 f130 Totaux cattle = lines: cells give 140779, printed 158448 (difference 17669)"
   ],
-  "overlap_compared": 0,
+  "overlap_compared": 48,
   "overlap_diffs": [],
   "flagged": [
    "sgt1923 Sfax pigs total_mismatch",
@@ -1463,9 +2179,14 @@
    "sgt1926",
    "sgt1927",
    "sgt1928",
+   "sgt1929",
+   "sgt1930",
    "sgt1931",
+   "sgt1932",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ],
   "value_type": "count"
@@ -1611,9 +2332,14 @@
    "sgt1926",
    "sgt1927",
    "sgt1928",
+   "sgt1929",
+   "sgt1930",
    "sgt1931",
+   "sgt1932",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ],
   "value_type": "count",
@@ -1703,9 +2429,14 @@
    "sgt1926",
    "sgt1927",
    "sgt1928",
+   "sgt1929",
+   "sgt1930",
    "sgt1931",
+   "sgt1932",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ],
   "value_type": "count",
@@ -1760,17 +2491,22 @@
    "sgt1926",
    "sgt1927",
    "sgt1928",
+   "sgt1929",
+   "sgt1930",
    "sgt1931",
+   "sgt1932",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ],
   "value_type": "count",
   "illegible_printings_skipped": 0
  },
  "commerce_prices": {
-  "rows": 8664,
-  "checks": 2214,
+  "rows": 10128,
+  "checks": 2880,
   "failed": [
    "sgt1922 f421 sfax oil_masri_lampante month 2: minimum <= average <= maximum: printed 202.50, 236.25, 210.00",
    "sgt1922 f418 tunis cattle_hides month 8: minimum <= average <= maximum: printed 218.00, 233.00, 48.00",
@@ -1799,6 +2535,8 @@
    "sgt1927 f454 sousse pomace_oil month 6: minimum <= average <= maximum: printed 462.00, 484.00, 467.00",
    "sgt1927 f453 tunis greasy_wool month 10: minimum <= average <= maximum: printed 849.00, 820.00, 791.00",
    "sgt1927 f454 tunis oil_first_press month 2: minimum <= average <= maximum: printed 1097.00, 1162.00, 1127.00",
+   "sgt1935 f280 sousse oil_second_press month 2: minimum <= maximum: printed 309.00, 308.00",
+   "sgt1938 f69 tunis daris month 3: minimum <= maximum: printed 113.80, 11.60",
    "sgt1939 f136 tunis barley month 4: minimum <= maximum: printed 115.25, 112.50"
   ],
   "overlap_compared": 0,
@@ -2180,6 +2918,87 @@
    "sgt1927 sousse pomace_oil 12 minimum not_applicable",
    "sgt1927 sousse pomace_oil 12 maximum not_applicable",
    "sgt1927 sousse pomace_oil 12 average not_applicable",
+   "sgt1935 tunis sheep_skins 1 minimum not_applicable",
+   "sgt1935 tunis sheep_skins 1 maximum not_applicable",
+   "sgt1935 tunis sheep_skins 4 minimum not_applicable",
+   "sgt1935 tunis sheep_skins 4 maximum not_applicable",
+   "sgt1935 tunis goat_skins 1 minimum not_applicable",
+   "sgt1935 tunis goat_skins 1 maximum not_applicable",
+   "sgt1935 tunis goat_skins 7 minimum not_applicable",
+   "sgt1935 tunis goat_skins 7 maximum not_applicable",
+   "sgt1935 tunis goat_skins 8 minimum not_applicable",
+   "sgt1935 tunis goat_skins 8 maximum not_applicable",
+   "sgt1935 tunis goat_skins 9 minimum not_applicable",
+   "sgt1935 tunis goat_skins 9 maximum not_applicable",
+   "sgt1935 tunis goat_skins 10 minimum not_applicable",
+   "sgt1935 tunis goat_skins 10 maximum not_applicable",
+   "sgt1935 tunis maize 1 minimum not_applicable",
+   "sgt1935 tunis maize 1 maximum not_applicable",
+   "sgt1935 tunis maize 2 minimum not_applicable",
+   "sgt1935 tunis maize 2 maximum not_applicable",
+   "sgt1935 tunis maize 4 minimum not_applicable",
+   "sgt1935 tunis maize 4 maximum not_applicable",
+   "sgt1935 tunis maize 5 minimum not_applicable",
+   "sgt1935 tunis maize 5 maximum not_applicable",
+   "sgt1935 tunis maize 6 minimum not_applicable",
+   "sgt1935 tunis maize 6 maximum not_applicable",
+   "sgt1935 tunis maize 7 minimum not_applicable",
+   "sgt1935 tunis maize 7 maximum not_applicable",
+   "sgt1935 tunis maize 8 minimum not_applicable",
+   "sgt1935 tunis maize 8 maximum not_applicable",
+   "sgt1935 tunis maize 9 minimum not_applicable",
+   "sgt1935 tunis maize 9 maximum not_applicable",
+   "sgt1935 tunis maize 11 minimum not_applicable",
+   "sgt1935 tunis maize 11 maximum not_applicable",
+   "sgt1935 tunis maize 12 minimum not_applicable",
+   "sgt1935 tunis maize 12 maximum not_applicable",
+   "sgt1935 tunis daris 1 minimum not_applicable",
+   "sgt1935 tunis daris 1 maximum not_applicable",
+   "sgt1935 tunis daris 3 minimum not_applicable",
+   "sgt1935 tunis daris 3 maximum not_applicable",
+   "sgt1935 tunis daris 6 minimum not_applicable",
+   "sgt1935 tunis daris 6 maximum not_applicable",
+   "sgt1935 tunis daris 7 minimum not_applicable",
+   "sgt1935 tunis daris 7 maximum not_applicable",
+   "sgt1935 tunis daris 8 minimum not_applicable",
+   "sgt1935 tunis daris 8 maximum not_applicable",
+   "sgt1935 tunis daris 9 minimum not_applicable",
+   "sgt1935 tunis daris 9 maximum not_applicable",
+   "sgt1935 tunis daris 10 minimum not_applicable",
+   "sgt1935 tunis daris 10 maximum not_applicable",
+   "sgt1935 tunis daris 11 minimum not_applicable",
+   "sgt1935 tunis daris 11 maximum not_applicable",
+   "sgt1935 tunis daris 12 minimum not_applicable",
+   "sgt1935 tunis daris 12 maximum not_applicable",
+   "sgt1935 tunis linseed 6 minimum not_applicable",
+   "sgt1935 tunis linseed 6 maximum not_applicable",
+   "sgt1935 tunis linseed 7 minimum not_applicable",
+   "sgt1935 tunis linseed 7 maximum not_applicable",
+   "sgt1935 tunis linseed 10 minimum not_applicable",
+   "sgt1935 tunis linseed 10 maximum not_applicable",
+   "sgt1935 tunis linseed 11 minimum not_applicable",
+   "sgt1935 tunis linseed 11 maximum not_applicable",
+   "sgt1935 tunis linseed 12 minimum not_applicable",
+   "sgt1935 tunis linseed 12 maximum not_applicable",
+   "sgt1935 sousse olive_oil_first_pressing 6 minimum not_applicable",
+   "sgt1935 sousse olive_oil_first_pressing 6 maximum not_applicable",
+   "sgt1935 sousse olive_oil_second_pressing 7 minimum not_applicable",
+   "sgt1935 sousse olive_oil_second_pressing 7 maximum not_applicable",
+   "sgt1935 sousse olive_oil_second_pressing 8 minimum not_applicable",
+   "sgt1935 sousse olive_oil_second_pressing 8 maximum not_applicable",
+   "sgt1935 sousse olive_oil_second_pressing 10 minimum not_applicable",
+   "sgt1935 sousse olive_oil_second_pressing 10 maximum not_applicable",
+   "sgt1935 sousse pomace_oil 1 minimum not_applicable",
+   "sgt1935 sousse pomace_oil 1 maximum not_applicable",
+   "sgt1935 sousse pomace_oil 3 minimum not_applicable",
+   "sgt1935 sousse pomace_oil 3 maximum not_applicable",
+   "sgt1935 sousse pomace_oil 4 minimum not_applicable",
+   "sgt1935 sousse pomace_oil 4 maximum not_applicable",
+   "sgt1935 sousse pomace_oil 5 minimum not_applicable",
+   "sgt1935 sousse pomace_oil 5 maximum not_applicable",
+   "sgt1935 sousse pomace_oil 6 minimum not_applicable",
+   "sgt1935 sousse pomace_oil 6 maximum not_applicable",
+   "sgt1935 sfax olive_oil_masri_lampante 10 maximum not_applicable",
    "sgt1936 tunis cattle_hides 10 minimum not_applicable",
    "sgt1936 tunis cattle_hides 10 maximum not_applicable",
    "sgt1936 tunis cattle_hides 11 minimum not_applicable",
@@ -2218,6 +3037,56 @@
    "sgt1936 tunis linseed 9 maximum not_applicable",
    "sgt1936 sfax olive_oil_second_pressing 10 minimum not_applicable",
    "sgt1936 sfax olive_oil_second_pressing 10 maximum not_applicable",
+   "sgt1937 tunis cattle_hides 10 minimum not_applicable",
+   "sgt1937 tunis cattle_hides 10 maximum not_applicable",
+   "sgt1937 tunis cattle_hides 11 minimum not_applicable",
+   "sgt1937 tunis cattle_hides 11 maximum not_applicable",
+   "sgt1937 tunis cattle_hides 12 minimum not_applicable",
+   "sgt1937 tunis cattle_hides 12 maximum not_applicable",
+   "sgt1937 tunis sheep_skins 10 minimum not_applicable",
+   "sgt1937 tunis maize 3 minimum not_applicable",
+   "sgt1937 tunis maize 3 maximum not_applicable",
+   "sgt1937 tunis maize 4 minimum not_applicable",
+   "sgt1937 tunis maize 4 maximum not_applicable",
+   "sgt1937 tunis maize 5 minimum not_applicable",
+   "sgt1937 tunis maize 5 maximum not_applicable",
+   "sgt1937 tunis maize 6 minimum not_applicable",
+   "sgt1937 tunis maize 6 maximum not_applicable",
+   "sgt1937 tunis daris 6 minimum not_applicable",
+   "sgt1937 tunis daris 6 maximum not_applicable",
+   "sgt1937 tunis daris 7 minimum not_applicable",
+   "sgt1937 tunis daris 7 maximum not_applicable",
+   "sgt1937 tunis linseed 1 minimum not_applicable",
+   "sgt1937 tunis linseed 1 maximum not_applicable",
+   "sgt1937 tunis linseed 2 minimum not_applicable",
+   "sgt1937 tunis linseed 2 maximum not_applicable",
+   "sgt1937 tunis linseed 3 minimum not_applicable",
+   "sgt1937 tunis linseed 3 maximum not_applicable",
+   "sgt1937 tunis linseed 4 minimum not_applicable",
+   "sgt1937 tunis linseed 4 maximum not_applicable",
+   "sgt1937 tunis linseed 5 minimum not_applicable",
+   "sgt1937 tunis linseed 5 maximum not_applicable",
+   "sgt1937 tunis linseed 9 minimum not_applicable",
+   "sgt1937 tunis linseed 9 maximum not_applicable",
+   "sgt1938 tunis daris 3 maximum total_mismatch",
+   "sgt1938 tunis daris 4 minimum not_applicable",
+   "sgt1938 tunis daris 4 maximum not_applicable",
+   "sgt1938 tunis daris 5 minimum not_applicable",
+   "sgt1938 tunis daris 5 maximum not_applicable",
+   "sgt1938 tunis daris 6 minimum not_applicable",
+   "sgt1938 tunis daris 6 maximum not_applicable",
+   "sgt1938 tunis daris 7 minimum not_applicable",
+   "sgt1938 tunis daris 7 maximum not_applicable",
+   "sgt1938 tunis daris 8 minimum not_applicable",
+   "sgt1938 tunis daris 8 maximum not_applicable",
+   "sgt1938 tunis daris 9 minimum not_applicable",
+   "sgt1938 tunis daris 9 maximum not_applicable",
+   "sgt1938 tunis daris 10 minimum not_applicable",
+   "sgt1938 tunis daris 10 maximum not_applicable",
+   "sgt1938 tunis daris 11 minimum not_applicable",
+   "sgt1938 tunis daris 11 maximum not_applicable",
+   "sgt1938 tunis daris 12 minimum not_applicable",
+   "sgt1938 tunis daris 12 maximum not_applicable",
    "sgt1939 tunis cattle_hides 7 minimum not_applicable",
    "sgt1939 tunis cattle_hides 7 maximum not_applicable",
    "sgt1939 tunis cattle_hides 8 minimum not_applicable",
@@ -2291,9 +3160,14 @@
    "sgt1926",
    "sgt1927",
    "sgt1928",
+   "sgt1929",
+   "sgt1930",
    "sgt1931",
+   "sgt1932",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ],
   "value_type": "francs"
@@ -2464,16 +3338,21 @@
    "sgt1926",
    "sgt1927",
    "sgt1928",
+   "sgt1929",
+   "sgt1930",
    "sgt1931",
+   "sgt1932",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ],
   "value_type": "mixed (quantities in the printed units; values in francs)"
  },
  "commerce_weights_measures": {
-  "rows": 889,
-  "checks": 257,
+  "rows": 1168,
+  "checks": 349,
   "failed": [
    "sgt1922 p.401 (f425) weights_a admitted: lines vs Totaux: cells give 20918, printed 21021 (difference 103)",
    "sgt1922 p.401 (f425) weights_a tunis_1_2: admitted = made_tunisia + renovated + imported + -refused: cells give 13176, printed 13073 (difference -103)",
@@ -2482,16 +3361,23 @@
    "sgt1924 p.429 (f1419) weights_b adjusted: lines vs Totaux: cells give 22005, printed 22004 (difference -1)",
    "sgt1925 p.463 (f487) weights_b taxes: lines vs Totaux: cells give 263613.75, printed 263615.75 (difference 2.00)",
    "sgt1926 p.433 (f997) weights_b taxes: lines vs Totaux: cells give 279624.19, printed 279624.30 (difference 0.11)",
+   "sgt1935 p.262 (f282) weights_a admitted: lines vs Totaux: cells give 28868, printed 28913 (difference 45)",
+   "sgt1935 p.262 (f282) weights_a sousse: admitted = made_tunisia + renovated + imported + -refused: cells give 9494, printed 9449 (difference -45)",
+   "sgt1935 p.262 (f282) weights_b taxes: lines vs Totaux: cells give 373871.20, printed 373871.45 (difference 0.25)",
+   "sgt1935 p.262 (f282) weights_b adjusted: lines vs Totaux: cells give 32976, printed 33976 (difference 1000)",
+   "sgt1935 p.262 (f282) weights_b withdrawn: lines vs Totaux: cells give 7817, printed 7187 (difference -630)",
+   "sgt1935 p.262 (f282) weights_b reports: lines vs Totaux: cells give 502, printed 503 (difference 1)",
    "sgt1936 p.151 (f162) weights_b subjects: lines vs Totaux: cells give 57852, printed 67852 (difference 10000)",
    "sgt1936 p.151 (f162) weights_b taxes: lines vs Totaux: cells give 377020.20, printed 377022.20 (difference 2.00)",
    "sgt1936 p.151 (f162) weights_b withdrawn: lines vs Totaux: cells give 7883, printed 7892 (difference 9)",
    "sgt1936 p.152 (f163) weights_c 1936 subjects: c) = TOTAUX of a)/b) (sgt1936): cells give 67852, printed 57852 (difference -10000)"
   ],
-  "overlap_compared": 507,
+  "overlap_compared": 615,
   "overlap_diffs": [],
   "flagged": [
    "sgt1922 weights_a tunis_1_2 admitted total_mismatch",
-   "sgt1923 weights_a tunis_1_2 renovated total_mismatch"
+   "sgt1923 weights_a tunis_1_2 renovated total_mismatch",
+   "sgt1935 weights_a sousse admitted total_mismatch"
   ],
   "editions": [
    "sgt1922",
@@ -2501,9 +3387,14 @@
    "sgt1926",
    "sgt1927",
    "sgt1928",
+   "sgt1929",
+   "sgt1930",
    "sgt1931",
+   "sgt1932",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ],
   "value_type": "mixed (counts; fees in francs)"
@@ -2540,9 +3431,14 @@
    "sgt1926",
    "sgt1927",
    "sgt1928",
+   "sgt1929",
+   "sgt1930",
    "sgt1931",
+   "sgt1932",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ],
   "value_type": "counts"
@@ -5153,9 +6049,21 @@
    843,
    998
   ],
+  "sgt1929": [
+   321,
+   476
+  ],
+  "sgt1930": [
+   857,
+   1012
+  ],
   "sgt1931": [
    258,
    360
+  ],
+  "sgt1932": [
+   162,
+   237
   ],
   "sgt1935": [
    185,
@@ -5164,6 +6072,14 @@
   "sgt1936": [
    146,
    171
+  ],
+  "sgt1937": [
+   61,
+   74
+  ],
+  "sgt1938": [
+   62,
+   75
   ],
   "sgt1939": [
    123,
@@ -5178,9 +6094,14 @@
   "sgt1926",
   "sgt1927",
   "sgt1928",
+  "sgt1929",
+  "sgt1930",
   "sgt1931",
+  "sgt1932",
   "sgt1935",
   "sgt1936",
+  "sgt1937",
+  "sgt1938",
   "sgt1939"
  ],
  "_passed_over": [
@@ -5252,7 +6173,7 @@
     "france_algeria",
     "import"
    ],
-   "printed 241.507.431 by sgt1923-1928; sgt1922 prints 241.075.431, which closes the Récapitulation and the b) class line"
+   "printed 241.507.431 by sgt1923-1929; sgt1922 prints 241.075.431, which closes the Récapitulation and the b) class line"
   ],
   [
    "sgt1924",
@@ -5263,7 +6184,7 @@
     "france_algeria",
     "import"
    ],
-   "printed 241.507.431 by sgt1923-1928; sgt1922 prints 241.075.431, which closes the Récapitulation and the b) class line"
+   "printed 241.507.431 by sgt1923-1929; sgt1922 prints 241.075.431, which closes the Récapitulation and the b) class line"
   ],
   [
    "sgt1925",
@@ -5274,7 +6195,7 @@
     "france_algeria",
     "import"
    ],
-   "printed 241.507.431 by sgt1923-1928; sgt1922 prints 241.075.431, which closes the Récapitulation and the b) class line"
+   "printed 241.507.431 by sgt1923-1929; sgt1922 prints 241.075.431, which closes the Récapitulation and the b) class line"
   ],
   [
    "sgt1926",
@@ -5285,7 +6206,7 @@
     "france_algeria",
     "import"
    ],
-   "printed 241.507.431 by sgt1923-1928; sgt1922 prints 241.075.431, which closes the Récapitulation and the b) class line"
+   "printed 241.507.431 by sgt1923-1929; sgt1922 prints 241.075.431, which closes the Récapitulation and the b) class line"
   ],
   [
    "sgt1927",
@@ -5296,7 +6217,7 @@
     "france_algeria",
     "import"
    ],
-   "printed 241.507.431 by sgt1923-1928; sgt1922 prints 241.075.431, which closes the Récapitulation and the b) class line"
+   "printed 241.507.431 by sgt1923-1929; sgt1922 prints 241.075.431, which closes the Récapitulation and the b) class line"
   ],
   [
    "sgt1928",
@@ -5307,7 +6228,18 @@
     "france_algeria",
     "import"
    ],
-   "printed 241.507.431 by sgt1923-1928; sgt1922 prints 241.075.431, which closes the Récapitulation and the b) class line"
+   "printed 241.507.431 by sgt1923-1929; sgt1922 prints 241.075.431, which closes the Récapitulation and the b) class line"
+  ],
+  [
+   "sgt1929",
+   "commerce_trade_by_origin_group",
+   [
+    1920,
+    "manufactures",
+    "france_algeria",
+    "import"
+   ],
+   "printed 241.507.431 by sgt1923-1929; sgt1922 prints 241.075.431, which closes the Récapitulation and the b) class line"
   ],
   [
    "sgt1928",
@@ -5321,6 +6253,39 @@
    "printed 4.794.383 (missing leading 1); sgt1922-1927 print 14.794.383, which closes the Récapitulation and b) class line"
   ],
   [
+   "sgt1929",
+   "commerce_trade_by_origin_group",
+   [
+    1920,
+    "manufactures",
+    "foreign_colonies",
+    "export"
+   ],
+   "printed 4.794.383 (missing leading 1); sgt1922-1927 print 14.794.383, which closes the Récapitulation and b) class line"
+  ],
+  [
+   "sgt1930",
+   "commerce_trade_by_origin_group",
+   [
+    1925,
+    "animal",
+    "foreign_colonies",
+    "export"
+   ],
+   "printed 46.240.384 (+4.000); sgt1925-1929 and sgt1931 print 46.236.384, which closes Récapitulation and b) class line"
+  ],
+  [
+   "sgt1932",
+   "commerce_trade_by_origin_group",
+   [
+    1925,
+    "animal",
+    "foreign_colonies",
+    "export"
+   ],
+   "printed 46.240.384 (+4.000); sgt1925-1929 and sgt1931 print 46.236.384, which closes Récapitulation and b) class line"
+  ],
+  [
    "sgt1931",
    "commerce_trade_by_origin_group",
    [
@@ -5329,10 +6294,21 @@
     "france_algeria",
     "import"
    ],
-   "printed 219.574 00 (missing trailing 0); sgt1928 prints 219.574.000, which closes Récapitulation"
+   "printed 219.574 00 (missing trailing 0); sgt1928/1930/1932 print 219.574.000, which closes Récapitulation"
   ],
   [
-   "sgt1931",
+   "sgt1929",
+   "commerce_trade_by_origin_group",
+   [
+    1928,
+    "mineral",
+    "foreign_colonies",
+    "import"
+   ],
+   "printed 102.359.00 (missing trailing 0); sgt1928 prints 102.359.000, which closes Récapitulation and b) class line"
+  ],
+  [
+   "sgt1930",
    "commerce_trade_by_origin_group",
    [
     1928,
@@ -5349,12 +6325,130 @@
     1928,
     "mineral",
     "foreign_colonies",
+    "import"
+   ],
+   "printed 102.359.00 (missing trailing 0); sgt1928 prints 102.359.000, which closes Récapitulation and b) class line"
+  ],
+  [
+   "sgt1932",
+   "commerce_trade_by_origin_group",
+   [
+    1928,
+    "mineral",
+    "foreign_colonies",
+    "import"
+   ],
+   "printed 102.359.00 (missing trailing 0); sgt1928 prints 102.359.000, which closes Récapitulation and b) class line"
+  ],
+  [
+   "sgt1929",
+   "commerce_trade_by_origin_group",
+   [
+    1928,
+    "mineral",
+    "foreign_colonies",
+    "export"
+   ],
+   "printed 151.186.00 (missing trailing 0); sgt1928 prints 151.186.000, which closes Récapitulation and b) class line"
+  ],
+  [
+   "sgt1930",
+   "commerce_trade_by_origin_group",
+   [
+    1928,
+    "mineral",
+    "foreign_colonies",
     "export"
    ],
    "printed 151.186.00 (missing trailing 0); sgt1928 prints 151.186.000, which closes Récapitulation and b) class line"
   ],
   [
    "sgt1931",
+   "commerce_trade_by_origin_group",
+   [
+    1928,
+    "mineral",
+    "foreign_colonies",
+    "export"
+   ],
+   "printed 151.186.00 (missing trailing 0); sgt1928 prints 151.186.000, which closes Récapitulation and b) class line"
+  ],
+  [
+   "sgt1932",
+   "commerce_trade_by_origin_group",
+   [
+    1928,
+    "mineral",
+    "foreign_colonies",
+    "export"
+   ],
+   "printed 151.186.00 (missing trailing 0); sgt1928 prints 151.186.000, which closes Récapitulation and b) class line"
+  ],
+  [
+   "sgt1929",
+   "commerce_trade_by_origin_group",
+   [
+    1929,
+    "manufactures",
+    "foreign_colonies",
+    "import"
+   ],
+   "printed 239.213.600 (+600); sgt1931 prints 239.213.000, which closes Récapitulation and b) class line"
+  ],
+  [
+   "sgt1930",
+   "commerce_trade_by_origin_group",
+   [
+    1929,
+    "manufactures",
+    "foreign_colonies",
+    "import"
+   ],
+   "printed 239.213.600 (+600); sgt1931 prints 239.213.000, which closes Récapitulation and b) class line"
+  ],
+  [
+   "sgt1932",
+   "commerce_trade_by_origin_group",
+   [
+    1929,
+    "manufactures",
+    "foreign_colonies",
+    "import"
+   ],
+   "printed 239.213.600 (+600); sgt1931 prints 239.213.000, which closes Récapitulation and b) class line"
+  ],
+  [
+   "sgt1929",
+   "commerce_trade_by_country",
+   [
+    1928,
+    "other",
+    "export"
+   ],
+   "printed 28.725 00 (missing trailing 0); sgt1928 prints 28.725.000, which closes 1928 export TOTAUX exactly"
+  ],
+  [
+   "sgt1930",
+   "commerce_trade_by_country",
+   [
+    1928,
+    "other",
+    "export"
+   ],
+   "printed 28.725 00 (missing trailing 0); sgt1928 prints 28.725.000, which closes 1928 export TOTAUX exactly"
+  ],
+  [
+   "sgt1931",
+   "commerce_trade_by_country",
+   [
+    1928,
+    "other",
+    "export"
+   ],
+   "printed 28.725 00 (missing trailing 0); sgt1928 prints 28.725.000, which closes 1928 export TOTAUX exactly"
+  ],
+  [
+   "sgt1932",
    "commerce_trade_by_country",
    [
     1928,

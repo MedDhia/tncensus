@@ -1,0 +1,441 @@
+# Commerce chapter (chapter XII, Commerce et navigation), sgt1937 (BnSP ark bc6p06xjj40), PDF views 61-74
+# (printed pp. 117-143; view 61 chapter title on right half p. 117; view 71 section title Mouvement des navires
+# et pêches maritimes on right half p. 137; next chapter Colonisation starts at view 75 right half p. 145).
+# In this BnSP PDF, every PDF page is a double-page landscape spread (one view = two facing printed pages).
+# Format: see yb_tables.py. Every transcribed section read cell by cell on high-resolution renders of this
+# edition's own PDF pages (img: all), no value copied from another edition's transcription.
+#
+# ======================================================================= SURVEY (PDF views 61-74, pp. 117-143)
+#   f61 (p. 116 blank | p. 117) Chapter title CHAPITRE XII COMMERCE ET NAVIGATION.
+#   f62 (p. 118 | p. 119)       p. 118: Top: Tonnage global des exportations et des importations tunisiennes
+#                                       (1928-1937, tonnes).
+#                                       Bottom: Balance Commerciale de la Tunisie (valeur en francs),
+#                                       1883, 1903, 1913, 1914, 1919-1937.                               -> general
+#                               p. 119: Principales importations (quantities, 1937 France+Algérie / Étranger /
+#                                       TOTAL; 1936 TOTAL; 1935 TOTAL).
+#   f63 (p. 120 | p. 121)       p. 120: Principales exportations (quantities, 1937 France+Algérie / Étranger /
+#                                       TOTAL; 1936 TOTAL; 1935 TOTAL).
+#                               p. 121: Résumé des relations commerciales avec les différents pays
+#                                       (1935-1937, francs), part 1 (France..Chine).                     -> by_country
+#   f64 (p. 122 | p. 123)       p. 122: Résumé des relations commerciales avec les différents pays
+#                                       (1935-1937, francs), part 2 (Inde Anglaise..Autres pays + TOTAUX). -> by_country
+#                               p. 123: Droits de douane perçus (1935-1937, summary by 4 classes + total
+#                                       import / total général export).
+#   f65 (pp. 124-125)           Consommation: Animaux abattus (1936) [reprints 1936 table], 5 main communes
+#                               + Autres communes + Total.                                               -> slaughter
+#   f66 (pp. 126-127)           Mercuriales: Animaux sur pied, Place de Tunis (1937).                    -> prices_live
+#   f67 (pp. 128-129)           Mercuriales: Dépouilles et produits animaux, Place de Tunis (1937).      -> prices_animal_products
+#   f68 (pp. 130-131)           Mercuriales: Céréales, Place de Tunis (1937).                            -> prices_cereals
+#   f69 (p. 132 | p. 133)       p. 132: Mercuriales: Huiles d'olive (Sfax) et Vins (Tunis) (1937).       -> prices_oils, prices_wine
+#                               p. 133: Inscriptions au Registre du Commerce (Sousse & Tunis, 1934-1936).
+#   f70 (p. 134 | p. 135)       p. 134: Poids et mesures: a) Vérification première, b) Vérification périodique. -> weights_a, weights_b
+#                               p. 135: Poids et mesures: Résultats généraux (1934-1937).                -> weights_c
+#   f71 (p. 136 blank | p. 137) Section divider MOUVEMENT DES NAVIRES ET PÊCHES MARITIMES.
+#   f72 (pp. 138-139)           Navigation: Mouvement des navires, a) Par port (1937), 23 ports + Total. -> nav_port
+#   f73 (p. 140 | p. 141)       p. 140: c) Navigation (cabotage) mouvement par port des entrées et sorties
+#                                       (1937, quintaux), 23 ports + Total.                              -> cabotage
+#                               p. 141: c) Sur la totalité du littoral; marchandises et passagers (1934-1937). -> nav_yearly
+#   f74 (pp. 142-143)           Pêche maritime par nationalité et par genre de pêche (1937).             -> fisheries
+#
+# ======================================================================= TRANSCRIPTION
+
+# f62 (p. 118): Balance Commerciale de la Tunisie (valeur en francs), 1883, 1903, 1913, 1914, 1919-1937.
+# Note: 1928-1937 values are rounded to thousands of francs in the printed table.
+# Printed Total misprints (same as sgt1936/sgt1939): 1883 (-20), 1903 (+100), 1921 (+1.000.000).
+@general view=62 page=118 years=1883-1937
+img: all
+cols: 1883 1903 1913 1914 1919 1920 1921 1922 1923 1924 1925 1926 1927 1928 1929 1930 1931 1932 1933 1934 1935 1936 1937
+import | 26965554 83612877 144254678 132487834 285761022 635562552 721700155 856377102 817459220 927943882 1086270752 1360331544 1771629439 1680175000 1984455000 2107455000 1872524000 1771517000 1368917000 1250272000 1230624000 1013608000 1324312000
+export | 17827344 71398543 178663605 106623141 202028871 337057488 672893886 444679644 554014384 582353545 846225831 1269724895 1026673482 1233352000 1408443000 1127233000 835872000 861033000 685886000 674297000 772255000 840616000 1140876000
+Total | 44792878 155011520 322918283 239110975 487789893 972620040 1395594041 1301056746 1371473604 1510297427 1932496583 2630056439 2798302921 2913527000 3392898000 3234688000 2708396000 2632550000 2054803000 1924569000 2002879000 1854224000 2465188000
+
+# f63-f64 (pp. 121-122): Résumé des relations commerciales avec les différents pays (valeurs en francs), 1935-1937.
+# Note: f64 prints 'Inde Anglaise' (coded india; same 1935-1936 series as sgt1936 Indes: Comptoirs Anglais,
+# and same 1937 values as sgt1939 Colonies Anglaises), 'Auriche' [sic] (austria), 'U.R.S.S.' (russia).
+# Confirmed printed misprints (re-read on 4x crops):
+#   - 1936 import: country lines sum to 1.012.608.000 vs printed TOTAUX 1.013.608.000 (+1.000.000, identical to sgt1936).
+#   - 1936 export: Algérie printed 35.273 (missing .000 for 35.273.000; diff +35.237.727, identical to sgt1936).
+#   - 1937 import: Hollande printed 2.879.000 (missing 0 for 20.879.000, same as sgt1939; -18.000.000) and Colonies Françaises
+#     printed 28.411.00 (missing trailing 0 for 28.411.000, corrected in sgt1939; -25.569.900); together these two explain
+#     the entire 43.569.900 column gap exactly. 1935 import, 1935 export, and 1937 export sum to TOTAUX with 0 diff.
+@by_country view=63 page=121 years=1935-1937
+img: all
+cols: 1935 1936 1937
+france.import | 790589000 631122000 793398000
+france.export | 425054000 564624000 653323000
+algeria.import | 50213000 80913000 66286000
+algeria.export | 52980000 35273 55809000
+england.import | 33556000 28016000 45586000
+england.export | 69468000 72688000 156321000
+italy.import | 76252000 13610000 40820000
+italy.export | 113729000 50785000 105570000
+tripoli.import | 8474000 510000 1735000
+tripoli.export | 18805000 15187000 24112000
+spain.import | 13978000 6057000 3814000
+spain.export | 8833000 5990000 9050000
+malta.import | 457000 442000 403000
+malta.export | 6672000 2692000 3128000
+usa.import | 50530000 34077000 53399000
+usa.export | 21262000 19639000 28675000
+egypt.import | 1840000 5887000 12043000
+egypt.export | 1547000 1770000 3554000
+morocco.import | 2468000 9060000 11068000
+morocco.export | 2152000 434000 15935000
+greece.import | 13622000 1290000 831000
+greece.export | 15055000 4083000 2706000
+portugal.import | 627000 681000 464000
+portugal.export | 4013000 2003000 7002000
+switzerland.import | 3209000 2087000 4573000
+switzerland.export | 111000 424000 686000
+brazil.import | 6351000 5551000 8456000
+brazil.export | 0 5000 79000
+china.import | 6255000 6289000 7673000
+china.export | 256000 0 0
+
+@by_country view=64 page=122 years=1935-1937
+img: all
+cols: 1935 1936 1937
+india.import | 11880000 13363000 36392000
+india.export | 0 368000 197000
+netherlands.import | 16703000 13757000 2879000
+netherlands.export | 13171000 17892000 25408000
+bulgaria.import | 0 2064000 2494000
+bulgaria.export | 0 6000 261000
+sweden.import | 5123000 6037000 10779000
+sweden.export | 454000 475000 1120000
+norway.import | 1843000 1125000 2655000
+norway.export | 1235000 4511000 5874000
+austria.import | 3852000 1469000 1372000
+austria.export | 0 145000 123000
+germany.import | 17960000 11607000 21688000
+germany.export | 1757000 9826000 7793000
+russia.import | 5010000 7163000 121000
+russia.export | 0 0 0
+turkey.import | 1772000 474000 878000
+turkey.export | 95000 0 0
+denmark.import | 4913000 4437000 7335000
+denmark.export | 4000 1498000 997000
+belgium.import | 19917000 15903000 17407000
+belgium.export | 8509000 22300000 12207000
+japan.import | 7903000 3099000 3774000
+japan.export | 17000 6000 4383000
+romania.import | 15206000 48224000 46208000
+romania.export | 0 0 8000
+french_colonies.import | 702000 4306000 2841100
+french_colonies.export | 2000 240000 1303000
+other.import | 59419000 53988000 73370000
+other.export | 7074000 7752000 15252000
+Total.import | 1230624000 1013608000 1324312000
+Total.export | 772255000 840616000 1140876000
+
+# f65 (pp. 124-125): Consommation — Animaux abattus (1936).
+# Note: explicitly headed 'Animaux abattus (1936)' in sgt1937 (reprints the 1936 table identically to sgt1936).
+# Tunis and Autres communes merge sheep & goats into one column; Totaux prints combined 835.967.
+@slaughter view=65 page=124 year=1936
+img: all
+cols: cattle calves sheep goats pigs horses camels other total
+Bizerte | 8860 0 21549 1863 0 0 0 5 32272
+Kairouan | 2135 15 21081 9836 0 0 406 0 33473
+Sfax | 6089 0 50109 17331 296 0 71 0 73897
+Sousse | 4871 3636 33274 4137 273 0 36 0 46227
+Tunis | 45763 1686 321630 - 5732 1296 67 0 376174
+Autres communes | 21681 4887 355157 - 3321 0 1016 0 386262
+Totaux | 89595 10224 835967 - 9622 1296 1596 5 948305
+
+# f72 (pp. 138-139): Navigation — Mouvement des navires, a) Par port (1937).
+# Confirmed printed misprints (all re-read on 4x crops of f72; printed values kept):
+#   - Nabeul: E.tonnage printed 32 vs S.tonnage 92 and R.tonnage 184 (E+S=124 vs R=184, diff +60; likely 92 misprinted as 32);
+#     E.tonnage col sum 4.735.297 vs TOTAL 4.735.325 (+28), R.tonnage col sum 9.472.803 vs TOTAL 9.472.771 (-32; S.tonnage exact).
+#   - Nabeul: S.goods printed 58 (same as R.goods 58; E.goods 33 + S.goods 58 = 91 vs R.goods 58, diff -33) and S.goods col sum
+#     3.714.479 vs TOTAL 3.714.446 (-33), locating Nabeul S.goods=58 as a misprint for 25 (33 + 25 = 58).
+#   - Nabeul: R.passengers printed » (0) vs E 18 + S 12 = 30 (-30), and R.passengers col sum 170.948 vs TOTAL 170.978 (+30).
+#   - Zarzis R.goods printed '1.0088' (misplaced thousands dot for 10.088; 8.093 + 1.995 = 10.088 exact).
+#   - All ships and livestock checks (col totals and E+S=R) and E.goods, E.passengers, S.tonnage, S.passengers pass with 0 diff.
+@nav_port view=72 page=138 year=1937
+img: all
+cols: E.ships E.tonnage E.goods E.passengers E.livestock
+La Galite | 80 850 211 0 3
+Tabarka | 50 25268 106 0 0
+Bizerte | 417 712216 157285 24302 0
+La Goulette | 292 500822 132445 1670 0
+Tunis | 1401 1807056 416184 57606 0
+Sidi-Daoud | 108 2549 1142 181 0
+Kélibia | 36 742 53 0 0
+Nabeul | 4 32 33 18 0
+Hammamet | 1 32 13 0 0
+Sousse | 587 519983 46922 31 0
+Monastir | 44 18522 455 0 2
+Mahdia | 98 13547 860 31 0
+La Chebba | 55 488 136 0 0
+Sfax | 1665 930504 149652 231 170
+Kerkennah | 102 929 57 0 16
+La Skhira | 13 124 45 0 0
+Gabès | 309 41159 16244 0 0
+Zarzis | 472 38002 8093 0 0
+Houmt-Souk | 445 112595 12311 336 0
+Adjim | 270 4132 1761 0 0
+El-Kantara | 113 803 77 0 0
+Aghir | 86 924 484 0 0
+Marsa-Ksiba | 363 4018 6356 0 0
+Totaux | 7011 4735325 950925 84406 191
+
+@nav_port view=72 page=139 year=1937
+img: all
+cols: S.ships S.tonnage S.goods S.passengers S.livestock R.ships R.tonnage R.goods R.passengers R.livestock
+La Galite | 80 850 301 48 0 160 1700 512 48 3
+Tabarka | 50 25268 5627 0 0 100 50536 5733 0 0
+Bizerte | 420 713436 217863 24993 0 837 1425652 375148 49295 0
+La Goulette | 291 502403 772683 1662 0 583 1003225 905128 3332 0
+Tunis | 1401 1807056 711288 58707 0 2802 3614112 1127472 116313 0
+Sidi-Daoud | 108 2549 1077 245 0 216 5098 2219 426 0
+Kélibia | 36 742 1316 0 0 72 1484 1369 0 0
+Nabeul | 4 92 58 12 0 8 184 58 0 0
+Hammamet | 1 32 0 0 0 2 64 13 0 0
+Sousse | 590 518736 447581 131 0 1177 1038719 494503 162 0
+Monastir | 44 18522 31600 0 0 88 37044 32055 0 2
+Mahdia | 98 13547 24276 23 0 196 27094 25136 54 0
+La Chebba | 54 469 42 0 0 109 957 178 0 0
+Sfax | 1668 931003 1490225 570 16140 3333 1861507 1639877 801 16310
+Kerkennah | 89 808 17 0 0 191 1737 74 0 16
+La Skhira | 13 124 15 0 53 26 248 60 0 53
+Gabès | 307 41135 1945 0 191 616 82294 18189 0 191
+Zarzis | 468 37952 1995 0 5550 940 75954 10088 0 5550
+Houmt-Souk | 447 112603 3005 179 8722 892 225198 15316 515 8722
+Adjim | 278 4375 2226 0 481 548 8507 3987 0 481
+El-Kantara | 114 824 335 2 23 227 1627 412 2 23
+Aghir | 83 911 143 0 362 169 1835 627 0 362
+Marsa-Ksiba | 362 4009 861 0 50 725 8027 7217 0 50
+Totaux | 7006 4737446 3714446 86572 31572 14017 9472771 4665371 170978 31763
+
+# f73 (p. 140): Navigation — c) Navigation (cabotage) mouvement par port des entrées et sorties (1937, quintaux).
+# Re-read on 4x crop of f73: dispatch sums to TOTAL 601.420 (exact); destination sums to 562.990 vs printed TOTAL 562.920 (-70).
+@cabotage view=73 page=140 year=1937
+img: all
+cols: destination dispatch
+La Galite | 2040 2620
+Tabarka | 70 20
+Bizerte | 34360 78650
+La Goulette | 12050 43480
+Tunis | 48760 110280
+Sidi-Daoud | 11420 10770
+Kélibia | 530 13160
+Nabeul | 330 580
+Hammamet | 130 0
+Sousse | 58340 38360
+Monastir | 3940 6060
+Mahdia | 8380 8160
+La Chebba | 1360 420
+Sfax | 97920 174760
+Kerkennah | 570 170
+La Skira | 450 150
+Gabès | 73470 19450
+Zarzis | 42740 15430
+Houmt-Souk | 79350 28100
+Adjim | 17610 18470
+El-Kantara | 770 22290
+Aghir | 4840 1430
+Marsa-Ksiba | 63560 8610
+Totaux | 562920 601420
+
+# f73 (p. 141): Navigation — c) Sur la totalité du littoral; marchandises et passagers (1934-1937).
+# Checks: 1937 matches nav_port Totaux on all 6 columns; 1934-1935 match sgt1935 identically (differing from sgt1936 on
+# 1934 E.goods 912.262 vs 912.562, 1934 E.passengers 67.864 vs 67.354, 1935 E.goods 791.165 vs 791.465, 1935 E.passengers
+# 63.027 vs 63.927); 1936-1937 match sgt1939 identically on all 12 cells.
+@nav_yearly view=73 page=141 years=1934-1937
+img: all
+cols: E.ships E.goods E.passengers S.ships S.goods S.passengers
+1934 | 7110 912262 67864 7091 2858958 69759
+1935 | 7082 791165 63027 7067 2835442 66783
+1936 | 7430 927485 71425 7423 3053195 76025
+1937 | 7011 950925 84406 7006 3714446 86572
+
+# f74 (pp. 142-143): Pêche maritime par nationalité et par genre de pêche (1937).
+# Note: columns are Tunisiens (TN), Italiens (IT), Français (FR), Divers (OT), Récapitulation (R), kg, francs.
+# No Totaux row printed. Re-read on 4x crops of f74:
+#   - Sardines TN.tonnage printed '77.200' (= 77.200 tonnes, since 77.200 + 81.35 + 42 = 200.55 exact).
+#   - Pêche de mer R.tonnage printed '3.136.4' (= 3136.4 tonnes vs integer nationality sum 3137, diff -0.6).
+#   - Éponges R.crew printed 2.820 vs nationality sum 2.822 (1524 + 1151 + 11 + 136, diff -2).
+#   - Thonaires prints boats/tonnage/crew in Récapitulation only (58 / 588 / 516; all nationality cells printed »).
+@fisheries view=74 page=142 year=1937
+img: all
+cols: TN.ships TN.tonnage TN.crew IT.ships IT.tonnage IT.crew FR.ships FR.tonnage FR.crew OT.ships OT.tonnage OT.crew R.ships R.tonnage R.crew kg francs
+Sardines, anchois, allaches et maquereaux | 58 77.200 224 58 81.35 252 12 42 60 0 0 0 128 200.55 536 1689542 1483828
+Pêche de mer | 1807 2542 6666 180 379 676 112 151 367 49 65 142 2148 3136.4 7851 7731519 17161147
+Pêches dans les lacs | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1027999 4979451
+Éponges | 441 649 1524 345 2080 1151 3 24 11 7 54 136 796 2807 2820 106205 8468565
+Thonaires | 0 0 0 0 0 0 0 0 0 0 0 0 58 588 516 1002357 3338988
+
+# ---- Mercuriales (prices), f66-f69 (pp. 126-132), year 1937.
+# Same compact min/max layout as sgt1936: live animals per quintal (beef_q, mutton_q, pork_q);
+# cattle hides per quintal, sheep skins per quintal, goat skins per dozen, greasy wool per quintal;
+# cereals per quintal; Sfax olive oil 1re pression min/max; Tunis red wine per degree min/max.
+# Printed '»' = no transactions ('-').
+
+@prices_live view=66 page=126 market=tunis
+img: all
+cols: beef_q.min beef_q.max
+01 | 232.5 350
+02 | 200 295
+03 | 192.50 257.50
+04 | 171 246
+05 | 180 293.75
+06 | 197.5 287.5
+07 | 206 319
+08 | 222.50 326.25
+09 | 257 348
+10 | 366 466
+11 | 368.75 502.25
+12 | 360 505
+
+@prices_live view=66 page=127 market=tunis
+img: all
+cols: mutton_q.min mutton_q.max pork_q.min pork_q.max
+01 | 245 365 393.75 487.5
+02 | 190 317 367 458
+03 | 185 271.25 300 395
+04 | 169 260 350 405
+05 | 177.50 263.75 350 406.25
+06 | 195 267.5 350 400
+07 | 187 286 365 450
+08 | 217.50 306.25 418.75 493.75
+09 | 255 343 425 500
+10 | 350 408 408 487
+11 | 368.75 437.50 393.75 468.75
+12 | 340 445 380 510
+
+# Dépouilles et produits animaux (peaux, laine en suint), f67 (pp. 128-129), Place de Tunis (1937).
+# Note: Peaux de bœuf (p. 128) is identical in all 12 months to sgt1936 (apparently not updated by the printer).
+# Footnote '(a) La douzaine.' printed at bottom of p. 128 applies to month 10 sheep_skins_q max ('95 (a)' on p. 129).
+@prices_animal_products view=67 page=128 market=tunis
+img: all
+cols: cattle_hides.min cattle_hides.max
+01 | 170 275
+02 | 175 350
+03 | 260 360
+04 | 180 335
+05 | 225 335
+06 | 285 395
+07 | 200 350
+08 | 250 325
+09 | 250 325
+10 | - -
+11 | - -
+12 | - -
+
+@prices_animal_products view=67 page=129 market=tunis
+img: all
+cols: sheep_skins_q.min sheep_skins_q.max goat_skins_doz.min goat_skins_doz.max greasy_wool.min greasy_wool.max
+01 | 817.50 843.75 112.50 142.50 600 725
+02 | 818.50 837.5 127.5 140 600 717
+03 | 806.25 831.25 121.25 128.75 525 662.5
+04 | 812.50 842.50 117.5 131.25 610 745
+05 | 806.25 831.25 113.75 133.75 575 712.50
+06 | 668.75 693.75 122.50 133.75 600 731.25
+07 | 805 870 128 140 650 770
+08 | 875 975 150 157.5 650 780
+09 | 922.50 987.5 146.25 162.50 677 842
+10 | - 95 60 95 767 900
+11 | 934 952 135 153 837.5 937.50
+12 | 810 833.75 113.75 128.75 700 834
+
+# Céréales (blé, orge, avoine, maïs, darris (sorgho blanc), fèves, graine de lin), f68 (pp. 130-131), Place de Tunis (1937).
+@prices_cereals view=68 page=130 market=tunis
+img: all
+cols: soft_wheat.min soft_wheat.max durum_wheat.min durum_wheat.max barley.min barley.max
+01 | 149 149 154 154 98 106.5
+02 | 150.50 150.50 155.50 155.50 106.75 112.5
+03 | 152 152 157 157 110.50 117
+04 | 148.80 148.80 157 157 116.20 126.40
+05 | 155 155 160 160 93.5 103.75
+06 | 151.50 151.50 156.5 156.50 91 94
+07 | 153 153 158 158 104 108
+08 | 180 180 169 169 105.5 108
+09 | 178 178 171 171 116.4 122
+10 | 179 181.2 172 174 122 126
+11 | 180 182.25 174 177 119 123
+12 | 181 183.25 177 180 118 124
+
+@prices_cereals view=68 page=131 market=tunis
+img: all
+cols: oats.min oats.max maize.min maize.max daris.min daris.max broad_beans.min broad_beans.max linseed.min linseed.max
+01 | 98 105 53 58 35 46 110 125 - -
+02 | 100 110 55 60 46 60 111.25 126.25 - -
+03 | 98.50 110 - - 60 70 111.25 123.75 - -
+04 | 98.40 104.80 - - 55 63 108 124 - -
+05 | 95.50 97.75 - - 68 70 108.75 118.75 - -
+06 | 84 87 - - - - 108 120 90 99.50
+07 | 94 96 120 120 - - 116 130 85 106.50
+08 | 93 95.75 90 105 83 85 120 135 99 105
+09 | 104 108 85 105 80 85 125 140 - -
+10 | 105 126 121 123.5 102 109 140 152.75 110 121
+11 | 105 107 110 118 99 102 140 150 130 130
+12 | 103 106 120 125 99 103 138 148.75 120 138
+
+# Huiles d'olive, Place de Sfax (f69, p. 132): 1re PRESSION, Minimum & Maximum (francs per quintal).
+@prices_oils view=69 page=132 market=sfax
+img: all
+cols: oil_first_press.min oil_first_press.max
+01 | 816 900
+02 | 816 900
+03 | 862 910
+04 | 813 824
+05 | 887 900
+06 | 895 904
+07 | 904 950
+08 | 928 977
+09 | 935 952
+10 | 799.33 799.33
+11 | 656.58 660
+12 | 660.95 660.95
+
+# Vins, Place de Tunis (f69, p. 132): Vin rouge, prix du degré, minimum & maximum.
+@prices_wine view=69 page=132 market=tunis
+img: all
+cols: red_wine_deg.min red_wine_deg.max
+01 | 10.50 13.40
+02 | 10.55 13.20
+03 | 10.50 12.45
+04 | 10.40 12.15
+05 | 10 10.95
+06 | 10 10.55
+07 | 9.50 10.25
+08 | 10.10 10.75
+09 | 10.65 11.30
+10 | 9.60 11.30
+11 | 9.50 11.45
+12 | 9 11.10
+
+# ---------------------------------------------------------------- Poids et mesures (f70, pp. 134-135)
+# a) Vérification première des instruments (f70, p. 134). Same layout as sgt1936; heading prints 'exercé leur profession en 1936'.
+# Footnote (1) to importés: instruments verified first in France are exempt in Tunisia.
+@weights_a view=70 page=134 active_year=1936
+img: all
+cols: makers_mark makers_active made_tunisia renovated imported admitted refused
+tunis_city_1_4 | 30 13 6036 8712 593 14720 621
+bizerte | 3 1 0 4766 2 4204 564
+sousse | 4 3 1 9375 0 9027 349
+sfax | 3 3 0 4424 24 4303 145
+Totaux | 40 20 6037 27277 619 32254 1679
+
+# b) Vérification périodique (f70, p. 134). Same layout and 8 circonscriptions as sgt1936.
+@weights_b view=70 page=134
+img: all
+cols: subjects taxes decime stamp civil military adjusted withdrawn reports
+tunis_city | 14895 96760.65 9549.69 1622.20 65 25 8688 780 18
+tunis_1 | 1755 15146.50 1462.92 241.15 42 10 1998 359 13
+tunis_2 | 3801 25847.35 2510.68 470.45 54 7 2505 450 20
+tunis_3 | 2483 19097.50 1767.98 306.90 37 7 1439 461 13
+tunis_4 | 3019 21140.00 1926.82 353.15 56 3 4167 561 28
+bizerte | 7493 56187.95 5335.99 897.10 130 198 6293 1957 127
+sousse | 12235 65297.95 6486.02 882.20 80 23 8471 1951 133
+sfax | 11256 80255.35 7928.15 1396.30 141 41 5595 1669 32
+Totaux | 56937 379733.25 36968.25 6169.45 605 314 39156 8188 384
+
+# c) Résultats généraux (f70, p. 135), 1934-1937.
+@weights_c view=70 page=135
+img: all
+cols: made_tunisia renovated imported subjects taxes stamp civil military adjusted withdrawn reports decime
+1934 | 6434 24171 1225 59732 377125 4283.25 591 301 34993 8309 493 37797.02
+1935 | 5736 24600 259 59090 373871.45 4253.80 589 304 33976 7817 503 36379.83
+1936 | 4931 24045 162 57852 377022.20 4272.20 588 313 33633 7892 339 36722.75
+1937 | 6037 27277 619 56937 379733.25 6169.45 605 314 39156 8188 384 36968.25

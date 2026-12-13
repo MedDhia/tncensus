@@ -32,7 +32,8 @@ EDITIONS = {
     "sgt1922": "bpt6k9105649x", "sgt1923": "bpt6k9105649x", "sgt1924": "bpt6k9105649x",
     "sgt1925": "bpt6k9105650k", "sgt1926": "bpt6k9105650k", "sgt1927": "bpt6k91056510",
     "sgt1928": "bpt6k91056510", "sgt1929": "bpt6k9105652d", "sgt1930": "bpt6k9105652d",
-    "sgt1931": "bc6p06z32h3", "sgt1935": "bpt6k9105653t", "sgt1936": "bpt6k91056547",
+    "sgt1931": "bc6p06z32h3", "sgt1932": "bc6p06xpg03", "sgt1935": "bpt6k9105653t",
+    "sgt1936": "bpt6k91056547", "sgt1937": "bc6p06xjj40", "sgt1938": "bc6p06xkf8q",
     "sgt1939": "bpt6k9105739w",
 }
 ORDER = list(EDITIONS)

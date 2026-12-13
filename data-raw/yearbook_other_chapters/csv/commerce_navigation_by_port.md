@@ -2,13 +2,13 @@
 
 *Navigation: movement of ships, by port.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1931, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 404, f428, p. 405, f429; sgt1923 (`bpt6k9105649x`): p. 416, f918, p. 417, f919; sgt1924 (`bpt6k9105649x`): p. 432, f1422, p. 433, f1423; sgt1925 (`bpt6k9105650k`): p. 466, f490, p. 467, f491; sgt1926 (`bpt6k9105650k`): p. 436, f1000, p. 437, f1001; sgt1927 (`bpt6k91056510`): p. 434, f462, p. 435, f463; sgt1928 (`bpt6k91056510`): p. 438, f990, p. 439, f991; sgt1931 (`bc6p06z32h3`): p. 452, f356, p. 453, f356; sgt1935 (`bpt6k9105653t`): p. 264, f284, p. 265, f285; sgt1936 (`bpt6k91056547`): p. 154, f165, p. 155, f166; sgt1939 (`bpt6k9105739w`): p. 138, f144, p. 139, f145.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 404, f428, p. 405, f429; sgt1923 (`bpt6k9105649x`): p. 416, f918, p. 417, f919; sgt1924 (`bpt6k9105649x`): p. 432, f1422, p. 433, f1423; sgt1925 (`bpt6k9105650k`): p. 466, f490, p. 467, f491; sgt1926 (`bpt6k9105650k`): p. 436, f1000, p. 437, f1001; sgt1927 (`bpt6k91056510`): p. 434, f462, p. 435, f463; sgt1928 (`bpt6k91056510`): p. 438, f990, p. 439, f991; sgt1929 (`bpt6k9105652d`): p. 440, f468, p. 441, f469; sgt1930 (`bpt6k9105652d`): p. 446, f1004, p. 447, f1005; sgt1931 (`bc6p06z32h3`): p. 452, f356, p. 453, f356; sgt1932 (`bc6p06xpg03`): p. 442, f235, p. 443, f235; sgt1935 (`bpt6k9105653t`): p. 264, f284, p. 265, f285; sgt1936 (`bpt6k91056547`): p. 154, f165, p. 155, f166; sgt1937 (`bc6p06xjj40`): p. 138, f72, p. 139, f72; sgt1938 (`bc6p06xkf8q`): p. 140, f73, p. 141, f73; sgt1939 (`bpt6k9105739w`): p. 138, f144, p. 139, f145.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 2334. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1931, 1935, 1936, 1939.
+Rows: 3454. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1935, 1936, 1937, 1938, 1939.
 
 Units: as printed (ships, tonneaux de jauge, tonnes, passengers, head). value_type: count.
 
@@ -37,13 +37,13 @@ Year: the heading prints no year. Each edition prints the movement of its refere
 
 Gutter: the entries livestock column (Têtes de bétail) lies against the binding on the left page (repeated, cut, at the edge of the right page in sgt1923, sgt1924 and sgt1927); every cell was read on the crop and equals combined minus exits. sgt1922: the exits ships TOTAUX is partly hidden (`?` in the transcription; check only).
 
-Explanation of the failed checks (each cell re-read on a zoomed native-resolution crop; in every case the line check and the column check fail by the same amount, which locates the misprint, flagged `total_mismatch`): sgt1922 Tunis-Goulette S.tonnage: printed 1.454.848; entries + exits = combined and the column TOTAUX both give 1.434.848; sgt1923 Tabarka S.goods: printed 9.550; the combined line and the column TOTAUX both give 9.553; sgt1924 Sfax S.tonnage: printed 353.802; the combined line and the column TOTAUX both give 953.802; sgt1924 Bizerte E.passengers: printed 3.303; the combined line and the column TOTAUX both give 8.303; sgt1925 Sousse E.ships: printed 569; the combined line (1.330 - 661) and the column TOTAUX (9.782) both give 669; sgt1927 Bizerte S.ships: printed 600; the combined line (1.012 - 512) gives 500, and with the next cell the column TOTAUX (9.325) is reached; sgt1928 La Chebba E.tonnage: printed 763; entries + exits = combined and column TOTAUX both give 762; sgt1928 Tabarka S.tonnage: printed 33.852; entries + exits = combined and column TOTAUX both give 33.872; sgt1935 Aghir E.tonnage: printed 1.268; entries + exits = combined (2.409 - 1.146) and column TOTAUX both give 1.263; sgt1935 Adjim E.livestock: printed 968; entries + exits = combined (969) and column TOTAUX (2.588) both give 969; sgt1927 Houmt-Souk S.ships: printed 667; the combined line (1.339 - 678) gives 661 (column TOTAUX: see the previous cell); sgt1927 Houmt-Souk E.tonnage: printed 89.064; the combined line (168.004 - 83.940) and the column TOTAUX both give 84.064; sgt1927 Mahdia S.passengers: printed 167; the combined line (366 - 179) gives 187, and with the next cell the column TOTAUX (73.486) is reached; sgt1927 Aghir S.passengers: printed 509; the combined line (759 - 259) gives 500 (column TOTAUX: see the previous cell). sgt1927 Gabès: the combined livestock is printed 99 while entries 16 (re-read on both facing pages) + exits 78 = 94, and the combined TOTAUX (22.953) agrees with 94: a misprint in the combined block (not stored). sgt1926 passes every check.
+Explanation of the failed checks (each cell re-read on a zoomed native-resolution crop; in every case the line check and the column check fail by the same amount, which locates the misprint, flagged `total_mismatch`): sgt1922 Tunis-Goulette S.tonnage: printed 1.454.848; entries + exits = combined and the column TOTAUX both give 1.434.848; sgt1923 Tabarka S.goods: printed 9.550; the combined line and the column TOTAUX both give 9.553; sgt1924 Sfax S.tonnage: printed 353.802; the combined line and the column TOTAUX both give 953.802; sgt1924 Bizerte E.passengers: printed 3.303; the combined line and the column TOTAUX both give 8.303; sgt1925 Sousse E.ships: printed 569; the combined line (1.330 - 661) and the column TOTAUX (9.782) both give 669; sgt1927 Bizerte S.ships: printed 600; the combined line (1.012 - 512) gives 500, and with the next cell the column TOTAUX (9.325) is reached; sgt1928 La Chebba E.tonnage: printed 763; entries + exits = combined and column TOTAUX both give 762; sgt1928 Tabarka S.tonnage: printed 33.852; entries + exits = combined and column TOTAUX both give 33.872; sgt1935 Aghir E.tonnage: printed 1.268; entries + exits = combined (2.409 - 1.146) and column TOTAUX both give 1.263; sgt1935 Adjim E.livestock: printed 968; entries + exits = combined (969) and column TOTAUX (2.588) both give 969; sgt1937 Nabeul S.goods: printed 58 (repeated from R.goods); row (58 - 33) and S.goods TOTAUX both give 25; sgt1938 Sousse S.tonnage: printed 65.507 (missing trailing 0); row (1.307.719 - 652.649) and S.tonnage TOTAUX both give 655.070; sgt1927 Houmt-Souk S.ships: printed 667; the combined line (1.339 - 678) gives 661 (column TOTAUX: see the previous cell); sgt1927 Houmt-Souk E.tonnage: printed 89.064; the combined line (168.004 - 83.940) and the column TOTAUX both give 84.064; sgt1927 Mahdia S.passengers: printed 167; the combined line (366 - 179) gives 187, and with the next cell the column TOTAUX (73.486) is reached; sgt1927 Aghir S.passengers: printed 509; the combined line (759 - 259) gives 500 (column TOTAUX: see the previous cell). sgt1927 Gabès: the combined livestock is printed 99 while entries 16 (re-read on both facing pages) + exits 78 = 94, and the combined TOTAUX (22.953) agrees with 94: a misprint in the combined block (not stored). sgt1926 passes every check.
 
 Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 1382; passed: 1312; failed: 70.
+- Checks against printed totals and identities: 2042; passed: 1934; failed: 108.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -76,6 +76,8 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1928 R.livestock: sum of lines = Totaux: cells give 44506, printed 44551 (difference 45)
   - sgt1928 Tunis-Goulette livestock: entries + exits = combined: cells give 34498, printed 34493 (difference -5)
   - sgt1928 Gabès livestock: entries + exits = combined: cells give 40, printed 0 (difference -40)
+  - sgt1930 R.goods: sum of lines = Totaux: cells give 5088823, printed 51088823 (difference 46000000)
+  - sgt1930 Totaux goods: entries + exits = combined: cells give 5088823, printed 51088823 (difference 46000000)
   - sgt1935 R.ships: sum of lines = Totaux: cells give 14049, printed 14149 (difference 100)
   - sgt1935 Houmt-Souk ships: entries + exits = combined: cells give 1201, printed 1101 (difference -100)
   - sgt1935 E.tonnage: sum of lines = Totaux: cells give 4748638, printed 4748633 (difference -5)
@@ -109,6 +111,42 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1936 Houmt-Souk passengers: entries + exits = combined: cells give 201, printed 0 (difference -201)
   - sgt1936 Adjim passengers: entries + exits = combined: cells give 1, printed 0 (difference -1)
   - sgt1936 El-Kantara passengers: entries + exits = combined: cells give 10, printed 201 (difference 191)
+  - sgt1937 E.tonnage: sum of lines = Totaux: cells give 4735297, printed 4735325 (difference 28)
+  - sgt1937 R.tonnage: sum of lines = Totaux: cells give 9472803, printed 9472771 (difference -32)
+  - sgt1937 Nabeul tonnage: entries + exits = combined: cells give 124, printed 184 (difference 60)
+  - sgt1937 S.goods: sum of lines = Totaux: cells give 3714479, printed 3714446 (difference -33)
+  - sgt1937 Nabeul goods: entries + exits = combined: cells give 91, printed 58 (difference -33)
+  - sgt1937 R.passengers: sum of lines = Totaux: cells give 170948, printed 170978 (difference 30)
+  - sgt1937 Nabeul passengers: entries + exits = combined: cells give 30, printed 0 (difference -30)
+  - sgt1938 R.ships: sum of lines = Totaux: cells give 14576, printed 14676 (difference 100)
+  - sgt1938 La Galite ships: entries + exits = combined: cells give 114, printed 14 (difference -100)
+  - sgt1938 E.tonnage: sum of lines = Totaux: cells give 5066868, printed 5066873 (difference 5)
+  - sgt1938 S.tonnage: sum of lines = Totaux: cells give 4470539, printed 5060102 (difference 589563)
+  - sgt1938 R.tonnage: sum of lines = Totaux: cells give 10126970, printed 10126975 (difference 5)
+  - sgt1938 Sousse tonnage: entries + exits = combined: cells give 718156, printed 1307719 (difference 589563)
+  - sgt1938 S.goods: sum of lines = Totaux: cells give 3114793, printed 3164793 (difference 50000)
+  - sgt1938 Totaux goods: entries + exits = combined: cells give 4110197, printed 4060197 (difference -50000)
+  - sgt1938 E.passengers: sum of lines = Totaux: cells give 78606, printed 78326 (difference -280)
+  - sgt1938 S.passengers: sum of lines = Totaux: cells give 77932, printed 77675 (difference -257)
+  - sgt1938 R.passengers: sum of lines = Totaux: cells give 156011, printed 256011 (difference 100000)
+  - sgt1938 Tunis passengers: entries + exits = combined: cells give 103205, printed 102935 (difference -270)
+  - sgt1938 Sidi-Daoud passengers: entries + exits = combined: cells give 245, printed 0 (difference -245)
+  - sgt1938 Nabeul passengers: entries + exits = combined: cells give 12, printed 0 (difference -12)
+  - sgt1938 Totaux passengers: entries + exits = combined: cells give 156001, printed 256011 (difference 100010)
+  - sgt1938 S.livestock: sum of lines = Totaux: cells give 7284, printed 7292 (difference 8)
+  - sgt1938 Sidi-Daoud livestock: entries + exits = combined: cells give 0, printed 2 (difference 2)
+  - sgt1938 La Chebba livestock: entries + exits = combined: cells give 178, printed 0 (difference -178)
+  - sgt1938 Sfax livestock: entries + exits = combined: cells give 0, printed 1691 (difference 1691)
+  - sgt1938 Kerkennah livestock: entries + exits = combined: cells give 0, printed 3 (difference 3)
+  - sgt1938 La Skhira livestock: entries + exits = combined: cells give 0, printed 32 (difference 32)
+  - sgt1938 Gabès livestock: entries + exits = combined: cells give 0, printed 69 (difference 69)
+  - sgt1938 Zarzis livestock: entries + exits = combined: cells give 0, printed 3256 (difference 3256)
+  - sgt1938 Houmt-Souk livestock: entries + exits = combined: cells give 0, printed 8565 (difference 8565)
+  - sgt1938 Adjim livestock: entries + exits = combined: cells give 0, printed 316 (difference 316)
+  - sgt1938 El-Kantara livestock: entries + exits = combined: cells give 0, printed 3 (difference 3)
+  - sgt1938 Aghir livestock: entries + exits = combined: cells give 0, printed 120 (difference 120)
+  - sgt1938 Marsa-Ksiba livestock: entries + exits = combined: cells give 0, printed 48 (difference 48)
+  - sgt1938 Totaux livestock: entries + exits = combined: cells give 7706, printed 21625 (difference 13919)
   - sgt1939 E.tonnage: sum of lines = Totaux: cells give 4210375, printed 4210411 (difference 36)
   - sgt1939 S.tonnage: sum of lines = Totaux: cells give 4209786, printed 4209822 (difference 36)
   - sgt1939 R.tonnage: sum of lines = Totaux: cells give 8420156, printed 8420233 (difference 77)
@@ -120,7 +158,7 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
-- Flagged cells: total_mismatch: 14.
+- Flagged cells: total_mismatch: 16.
 
   - sgt1922 p.405 1922 Tunis-Goulette / exits / tonnage / tons register = 1454848 (total_mismatch)
   - sgt1923 p.417 1923 Tabarka / exits / goods / tonnes = 9550 (total_mismatch)
@@ -136,9 +174,11 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1928 p.438 1928 La Chebba / entries / tonnage / tons register = 763 (total_mismatch)
   - sgt1935 p.264 1935 Adjim / entries / livestock / head = 968 (total_mismatch)
   - sgt1935 p.264 1935 Aghir / entries / tonnage / tons register = 1268 (total_mismatch)
+  - sgt1937 p.139 1937 Nabeul / exits / goods / tonnes = 58 (total_mismatch)
+  - sgt1938 p.141 1938 Sousse / exits / tonnage / tons register = 65507 (total_mismatch)
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (22 printings): sgt1922 f428, sgt1922 f429, sgt1923 f918, sgt1923 f919, sgt1924 f1422, sgt1924 f1423, sgt1925 f490, sgt1925 f491, sgt1926 f1000, sgt1926 f1001, sgt1927 f462, sgt1927 f463, sgt1928 f990, sgt1928 f991, sgt1931 f356, sgt1931 f356, sgt1935 f284, sgt1935 f285, sgt1936 f165, sgt1936 f166, sgt1939 f144, sgt1939 f145.
+- Read cell by cell on the page images (32 printings): sgt1922 f428, sgt1922 f429, sgt1923 f918, sgt1923 f919, sgt1924 f1422, sgt1924 f1423, sgt1925 f490, sgt1925 f491, sgt1926 f1000, sgt1926 f1001, sgt1927 f462, sgt1927 f463, sgt1928 f990, sgt1928 f991, sgt1929 f468, sgt1929 f469, sgt1930 f1004, sgt1930 f1005, sgt1931 f356, sgt1931 f356, sgt1932 f235, sgt1932 f235, sgt1935 f284, sgt1935 f285, sgt1936 f165, sgt1936 f166, sgt1937 f72, sgt1937 f72, sgt1938 f73, sgt1938 f73, sgt1939 f144, sgt1939 f145.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

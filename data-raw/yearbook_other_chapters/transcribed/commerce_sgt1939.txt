@@ -79,8 +79,9 @@ china.export | 0 0 0
 @by_country view=128 page=122 years=1937-1939
 img: all
 cols: 1937 1938 1939
-british_colonies.import | 36392000 33439000 31835000
-british_colonies.export | 197000 3717000 8464000
+# Note: printed 'Colonies Anglaises' on f128 (continuing 'Inde Anglaise' in sgt1936-1938 with identical 1937-1938 values); coded 'india' for series continuity.
+india.import | 36392000 33439000 31835000
+india.export | 197000 3717000 8464000
 netherlands.import | 2879000 20539000 22800000
 netherlands.export | 25408000 26247000 23050000
 bulgaria.import | 2494000 2317000 1636000

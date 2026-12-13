@@ -28,12 +28,14 @@ from yb_tables import (COMMON, fmt_val, check_col_totals, check_row, EDITIONS, O
 CHAPTER = "Commerce et navigation"
 SCRIPT = "extract_commerce.py"
 PREFIX = "commerce"
-EDITIONS_DONE = ["sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1931", "sgt1935", "sgt1936", "sgt1939"]
+EDITIONS_DONE = ["sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1929", "sgt1930",
+                 "sgt1931", "sgt1932", "sgt1935", "sgt1936", "sgt1937", "sgt1938", "sgt1939"]
 
 # chapter title view .. last view before the next chapter (Colonisation), confirmed on the images
 CHAPTER_VIEWS = {"sgt1922": (281, 436), "sgt1923": (771, 926), "sgt1924": (1275, 1430), "sgt1925": (343, 498),
-                 "sgt1926": (853, 1008), "sgt1927": (315, 470), "sgt1928": (843, 998), "sgt1931": (258, 360),
-                 "sgt1935": (185, 290), "sgt1936": (146, 171), "sgt1939": (123, 150)}
+                 "sgt1926": (853, 1008), "sgt1927": (315, 470), "sgt1928": (843, 998), "sgt1929": (321, 476),
+                 "sgt1930": (857, 1012), "sgt1931": (258, 360), "sgt1932": (162, 237), "sgt1935": (185, 290),
+                 "sgt1936": (146, 171), "sgt1937": (61, 74), "sgt1938": (62, 75), "sgt1939": (123, 150)}
 
 FLOW = {"import": "Importation", "export": "Exportation"}
 PRODUCT_CLASS = {"animal": "Matières animales", "vegetal": "Matières végétales", "mineral": "Matières minérales",
@@ -52,7 +54,14 @@ MISPRINTS = {
        ]},
     ("sgt1928", "by_class", "animal.import", "1928"): "printed 89.922.000 (-31.000); both c) categories and d) origin groups give 89.953.000",
     ("sgt1928", "by_class", "vegetal.import", "1928"): "printed 351.821.000 (+31.000); both c) categories and d) origin groups give 351.790.000",
-    ("sgt1931", "by_class", "mineral.export", "1930"): "printed 221.015.000 (-7.000.000); d) origin groups give 228.015.000",
+    ("sgt1929", "by_class", "animal.import", "1928"): "printed 89.922.000 (-31.000); c) and d) give 89.953.000",
+    ("sgt1929", "by_class", "vegetal.import", "1928"): "printed 351.821.000 (+31.000); c) and d) give 351.790.000",
+    ("sgt1930", "by_class", "animal.import", "1928"): "printed 89.922.000 (-31.000); c) and d) give 89.953.000",
+    ("sgt1930", "by_class", "vegetal.import", "1928"): "printed 351.821.000 (+31.000); c) and d) give 351.790.000",
+    **{(ed, "by_class", "mineral.export", "1930"): "printed 221.015.000 (-7.000.000); c) and d) give 228.015.000"
+       for ed in ("sgt1930", "sgt1931", "sgt1932", "sgt1935")},
+    **{(ed, "by_class", "mineral.export", "1932"): "printed 107.125.000 (-2.000); c) and d) give 107.127.000"
+       for ed in ("sgt1932", "sgt1935")},
 }
 
 
@@ -186,6 +195,7 @@ CAT_MISPRINTS = {
     ("vegetal_misc.export", "1919"): ("sgt1922", "sgt1923", "sgt1924", "sgt1926", "sgt1927", "sgt1928"),
     ("pottery_glass.export", "1916"): ("sgt1922", "sgt1923", "sgt1924", "sgt1925"),
     ("yarns.export", "1918"): ("sgt1922", "sgt1923", "sgt1925", "sgt1926", "sgt1927"),
+    ("metals.import", "1929"): ("sgt1929", "sgt1930", "sgt1935"),
 }
 
 
@@ -274,18 +284,28 @@ PASS_OVER = {
         "printed 84.804.002 (re-read on the crop), 48.804.002 in sgt1922-1926; the classes then exceed the "
         "Récapitulation (75.609.140) by 35.000.000 and the b) class line by 35.729.998",
     **{(ed, "commerce_trade_by_origin_group", (1920, "manufactures", "france_algeria", "import")):
-       "printed 241.507.431 by sgt1923-1928; sgt1922 prints 241.075.431, which closes the Récapitulation and the "
-       "b) class line" for ed in ("sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928")},
-    ("sgt1928", "commerce_trade_by_origin_group", (1920, "manufactures", "foreign_colonies", "export")):
-        "printed 4.794.383 (missing leading 1); sgt1922-1927 print 14.794.383, which closes the Récapitulation and b) class line",
+       "printed 241.507.431 by sgt1923-1929; sgt1922 prints 241.075.431, which closes the Récapitulation and the "
+       "b) class line" for ed in ("sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1929")},
+    **{(ed, "commerce_trade_by_origin_group", (1920, "manufactures", "foreign_colonies", "export")):
+       "printed 4.794.383 (missing leading 1); sgt1922-1927 print 14.794.383, which closes the Récapitulation and b) class line"
+       for ed in ("sgt1928", "sgt1929")},
+    **{(ed, "commerce_trade_by_origin_group", (1925, "animal", "foreign_colonies", "export")):
+       "printed 46.240.384 (+4.000); sgt1925-1929 and sgt1931 print 46.236.384, which closes Récapitulation and b) class line"
+       for ed in ("sgt1930", "sgt1932")},
     ("sgt1931", "commerce_trade_by_origin_group", (1928, "vegetal", "france_algeria", "import")):
-        "printed 219.574 00 (missing trailing 0); sgt1928 prints 219.574.000, which closes Récapitulation",
-    ("sgt1931", "commerce_trade_by_origin_group", (1928, "mineral", "foreign_colonies", "import")):
-        "printed 102.359.00 (missing trailing 0); sgt1928 prints 102.359.000, which closes Récapitulation and b) class line",
-    ("sgt1931", "commerce_trade_by_origin_group", (1928, "mineral", "foreign_colonies", "export")):
-        "printed 151.186.00 (missing trailing 0); sgt1928 prints 151.186.000, which closes Récapitulation and b) class line",
-    ("sgt1931", "commerce_trade_by_country", (1928, "other", "export")):
-        "printed 28.725 00 (missing trailing 0); sgt1928 prints 28.725.000, which closes 1928 export TOTAUX exactly",
+        "printed 219.574 00 (missing trailing 0); sgt1928/1930/1932 print 219.574.000, which closes Récapitulation",
+    **{(ed, "commerce_trade_by_origin_group", (1928, "mineral", "foreign_colonies", "import")):
+       "printed 102.359.00 (missing trailing 0); sgt1928 prints 102.359.000, which closes Récapitulation and b) class line"
+       for ed in ("sgt1929", "sgt1930", "sgt1931", "sgt1932")},
+    **{(ed, "commerce_trade_by_origin_group", (1928, "mineral", "foreign_colonies", "export")):
+       "printed 151.186.00 (missing trailing 0); sgt1928 prints 151.186.000, which closes Récapitulation and b) class line"
+       for ed in ("sgt1929", "sgt1930", "sgt1931", "sgt1932")},
+    **{(ed, "commerce_trade_by_origin_group", (1929, "manufactures", "foreign_colonies", "import")):
+       "printed 239.213.600 (+600); sgt1931 prints 239.213.000, which closes Récapitulation and b) class line"
+       for ed in ("sgt1929", "sgt1930", "sgt1932")},
+    **{(ed, "commerce_trade_by_country", (1928, "other", "export")):
+       "printed 28.725 00 (missing trailing 0); sgt1928 prints 28.725.000, which closes 1928 export TOTAUX exactly"
+       for ed in ("sgt1929", "sgt1930", "sgt1931", "sgt1932")},
     ("sgt1927", "commerce_customs_duties", (1926, "compositions")):
         "printed 874.101,69 (last sort broken, 0 or 9), sgt1926 874.101,60; the sgt1926 1926 column adds exactly "
         "to the TOTAL 22.440.308,64, the sgt1927 one exceeds it by 0,09",
@@ -437,15 +457,20 @@ ORG_MISPRINTS = {
     ("animal.import", "1918.F"): ("sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927"),
     ("manufactures.import", "1918.E"): ("sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927"),
     ("manufactures.import", "1918.F"): ("sgt1927",),
-    ("manufactures.import", "1920.F"): ("sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928"),
-    ("manufactures.export", "1920.E"): ("sgt1928",),
-    ("manufactures.import", "1923.F"): ("sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1931"),
-    ("manufactures.import", "1923.E"): ("sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1931"),
+    ("manufactures.import", "1920.F"): ("sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1929"),
+    ("manufactures.export", "1920.E"): ("sgt1928", "sgt1929"),
+    ("manufactures.import", "1923.F"): ("sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1929", "sgt1930", "sgt1931", "sgt1932"),
+    ("manufactures.import", "1923.E"): ("sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1929", "sgt1930", "sgt1931", "sgt1932"),
+    ("animal.export", "1925.E"): ("sgt1930", "sgt1932"),
     ("vegetal.import", "1928.F"): ("sgt1931",),
-    ("mineral.import", "1928.E"): ("sgt1931",),
-    ("mineral.export", "1928.E"): ("sgt1931",),
-    ("manufactures.export", "1930.F"): ("sgt1931",),
-    ("vegetal.import", "1931.E"): ("sgt1931",),
+    ("mineral.import", "1928.E"): ("sgt1929", "sgt1930", "sgt1931", "sgt1932"),
+    ("mineral.export", "1928.E"): ("sgt1929", "sgt1930", "sgt1931", "sgt1932"),
+    ("manufactures.import", "1929.E"): ("sgt1929", "sgt1930", "sgt1932"),
+    ("manufactures.export", "1930.F"): ("sgt1930", "sgt1931", "sgt1932"),
+    ("vegetal.import", "1931.E"): ("sgt1931", "sgt1932"),
+    ("vegetal.import", "1932.E"): ("sgt1932",),
+    ("manufactures.import", "1932.E"): ("sgt1932",),
+    ("manufactures.export", "1932.E"): ("sgt1932",),
 }
 
 
@@ -681,10 +706,14 @@ CTY_DOC = dict(DOC, table_id="`general_e` (Renseignements généraux, e) Résum�
                country_code="short code of the country line (`other` = Autres pays)",
                flag="empty or `total_mismatch` (see notes)")
 # Misprints located by two independent printed averages and the TOTAUX gap; printed value kept, flagged.
-CTY_MISPRINTS = ({(ed, k, "1924") for ed in ("sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1931")
+CTY_MISPRINTS = ({(ed, k, "1924") for ed in ("sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1929", "sgt1930", "sgt1931", "sgt1932")
                   for k in ("tripoli.export", "egypt.import")} |
-                 {("sgt1928", "belgium.import", "1928"), ("sgt1931", "other.export", "1928"),
-                  ("sgt1931", "other.import", "1929")})
+                 {(ed, "belgium.import", "1928") for ed in ("sgt1928", "sgt1929", "sgt1930")} |
+                 {(ed, "other.export", "1928") for ed in ("sgt1929", "sgt1930", "sgt1931", "sgt1932")} |
+                 {("sgt1931", "other.import", "1929")} |
+                 {(ed, "algeria.export", "1936") for ed in ("sgt1936", "sgt1937", "sgt1938")} |
+                 {(ed, "netherlands.import", "1937") for ed in ("sgt1937", "sgt1938", "sgt1939")} |
+                 {(ed, "french_colonies.import", "1937") for ed in ("sgt1937", "sgt1938")})
 CTY_PARAS = [
     "The table prints, for 28 named countries and *Autres pays*, the value of imports from and exports to each "
     "country for the last ten years, then (odd view) three printed averages (*Moyenne des années*: two five-year "
@@ -1052,6 +1081,8 @@ NAV_MISPRINTS = {
     ("sgt1928", "Tabarka", "S.tonnage"): "printed 33.852; entries + exits = combined and column TOTAUX both give 33.872",
     ("sgt1935", "Aghir", "E.tonnage"): "printed 1.268; entries + exits = combined (2.409 - 1.146) and column TOTAUX both give 1.263",
     ("sgt1935", "Adjim", "E.livestock"): "printed 968; entries + exits = combined (969) and column TOTAUX (2.588) both give 969",
+    ("sgt1937", "Nabeul", "S.goods"): "printed 58 (repeated from R.goods); row (58 - 33) and S.goods TOTAUX both give 25",
+    ("sgt1938", "Sousse", "S.tonnage"): "printed 65.507 (missing trailing 0); row (1.307.719 - 652.649) and S.tonnage TOTAUX both give 655.070",
     ("sgt1927", "Houmt-Souk", "S.ships"): "printed 667; the combined line (1.339 - 678) gives 661 (column TOTAUX: "
     "see the previous cell)",
     ("sgt1927", "Houmt-Souk", "E.tonnage"): "printed 89.064; the combined line (168.004 - 83.940) and the column "
@@ -1403,8 +1434,12 @@ FISH_DOC = dict(NAV_DOC, table_id="`fisheries` (Pêches maritimes par nationalit
                 value="as printed (» stored as 0; empty when the francs were not yet received)",
                 flag="empty, `not_applicable` (value not yet received, footnote) or `total_mismatch` (see notes)")
 # misprinted cells located by the row (récapitulation) and column (TOTAUX) checks: printed value kept, flagged
-FISH_MISPRINTS = {("sgt1926", "Pêche en mer", "FR.tonnage"): "printed 34; the récapitulation (5.244) and the FR "
-                  "TOTAUX (121) both imply 94"}
+FISH_MISPRINTS = {
+    ("sgt1926", "Pêche en mer", "FR.tonnage"): "printed 34; the récapitulation (5.244) and the FR TOTAUX (121) both imply 94",
+    ("sgt1930", "Thonaires", "AM.ships"): "printed 39 (duplicates Récapitulation 9 TN + 30 IT)",
+    ("sgt1930", "Thonaires", "AM.tonnage"): "printed 560 (duplicates Récapitulation 120 TN + 440 IT)",
+    ("sgt1930", "Thonaires", "AM.crew"): "printed 245 (duplicates Récapitulation 60 TN + 185 IT)",
+}
 FISH_KEY = {"ships": "boats", "tonnage": "tonnage", "crew": "crew", "foot": "foot_fishers", "kg": "catch_weight",
             "francs": "catch_value"}
 
@@ -1543,7 +1578,7 @@ def build_slaughter(secs, write):
                     else SLA_SPECIES[c]
                 recs.append({"census": ed, "table_id": "slaughter", "gallica_ark": s["ark"],
                              "source_page": s["page"] + (0 if c in SLA_LEFT else 1),
-                             "gallica_view": s["view"] + (0 if c in SLA_LEFT else 1), "year": int(s["year"]),
+                             "gallica_view": s["view"] + (0 if c in SLA_LEFT or s["ark"].startswith("bc6p") else 1), "year": int(s["year"]),
                              "commune": r["label"], "species": c, "species_fr": fr,
                              "measure": "animals_slaughtered", "measure_fr": "animaux abattus", "unit": "head",
                              "value": vals[c], "flag": flag})
@@ -2144,6 +2179,7 @@ PRI_MISPRINTS = {
     ("sgt1924", "durum_wheat", 12, "min"): "printed '1 38'; the maximum 146,25 and average 142,10 imply 138",
     ("sgt1924", "soft_wheat", 12, "max"): "printed '1 31'; the minimum 125,50 and average 128,25 imply 131",
     ("sgt1926", "pork", 12, "max"): "printed '17 35'; the minimum 5,37 and average 6,36 imply 7,35",
+    ("sgt1938", "daris", 3, "max"): "printed '11 ,60' (dropped units digit; minimum is 113,80)",
 }
 PRI_DOC = {
     "census": "edition (each prints one year, its reference year; no overlap)",
@@ -2508,6 +2544,7 @@ WH_PARAS = [
 
 T_WM = "commerce_weights_measures"
 WM_PLACE = {"tunis_1_2": "1re et 2e Tunis", "tunis_1_2_3": "1re, 2e et 3e Tunis",
+            "tunis_city_1_3": "Tunis (Ville), 1re, 2e et 3e Tunis",
             "tunis_city_1_4": "Tunis (Ville), 1re, 2e, 3e et 4e Tunis", "tunis": "Circonscriptions de Tunis",
             "tunis_city": "Tunis (ville)", "tunis_1": "1re Tunis", "tunis_2": "2e Tunis", "tunis_3": "3e Tunis",
             "tunis_4": "4e Tunis", "bizerte": "Bizerte", "sousse": "Sousse", "sfax": "Sfax",
@@ -2548,6 +2585,7 @@ WM_MISPRINTS = {
     "(10.466 + 3.018 + 103 - 411) give 13.176",
     ("sgt1923", "weights_a", "tunis_1_2", "renovated"): "printed 1.423; the column total 9.667 and the line "
     "(16.001 + 308 - 12.454 - 1.432) give 2.423",
+    ("sgt1935", "weights_a", "sousse", "admitted"): "printed 9.449; the column total 28.913 and row (473 + 9.652 - 631) both give 9.494",
 }
 WM_DOC = dict(DOC, census="edition the value is taken from (a), b): the edition's reference year; c): rule 4)",
               table_id="`weights_a` (a) Vérification première des instruments), `weights_b` (b) Vérification "

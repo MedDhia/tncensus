@@ -2,13 +2,13 @@
 
 *Weights and measures: first and periodic verification of instruments.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Commerce et navigation*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 401, f425, p. 402, f426; sgt1923 (`bpt6k9105649x`): p. 413, f915, p. 414, f916; sgt1924 (`bpt6k9105649x`): p. 429, f1419, p. 430, f1420; sgt1925 (`bpt6k9105650k`): p. 463, f487, p. 464, f488; sgt1926 (`bpt6k9105650k`): p. 433, f997, p. 434, f998; sgt1927 (`bpt6k91056510`): p. 431, f459, p. 432, f460; sgt1936 (`bpt6k91056547`): p. 151, f162, p. 152, f163; sgt1939 (`bpt6k9105739w`): p. 134, f140, p. 135, f141.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 401, f425, p. 402, f426; sgt1923 (`bpt6k9105649x`): p. 413, f915, p. 414, f916; sgt1924 (`bpt6k9105649x`): p. 429, f1419, p. 430, f1420; sgt1925 (`bpt6k9105650k`): p. 463, f487, p. 464, f488; sgt1926 (`bpt6k9105650k`): p. 433, f997, p. 434, f998; sgt1927 (`bpt6k91056510`): p. 431, f459, p. 432, f460; sgt1935 (`bpt6k9105653t`): p. 262, f282, p. 263, f283; sgt1936 (`bpt6k91056547`): p. 151, f162; sgt1937 (`bc6p06xjj40`): p. 134, f70, p. 135, f70; sgt1938 (`bc6p06xkf8q`): p. 136, f71, p. 137, f71; sgt1939 (`bpt6k9105739w`): p. 134, f140, p. 135, f141.
 
 Transcriptions: `../transcribed/commerce_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_commerce.py build`.
 
-Rows: 889. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1934, 1935, 1936, 1937, 1938, 1939.
+Rows: 1168. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Units: counts as printed (see `unit`); fees and stamp duty in francs with centimes; never converted. value_type: mixed.
 
@@ -38,7 +38,7 @@ Survey of the whole chapter: `commerce_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 257; passed: 246; failed: 11.
+- Checks against printed totals and identities: 349; passed: 332; failed: 17.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -49,20 +49,27 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1924 p.429 (f1419) weights_b adjusted: lines vs Totaux: cells give 22005, printed 22004 (difference -1)
   - sgt1925 p.463 (f487) weights_b taxes: lines vs Totaux: cells give 263613.75, printed 263615.75 (difference 2.00)
   - sgt1926 p.433 (f997) weights_b taxes: lines vs Totaux: cells give 279624.19, printed 279624.30 (difference 0.11)
+  - sgt1935 p.262 (f282) weights_a admitted: lines vs Totaux: cells give 28868, printed 28913 (difference 45)
+  - sgt1935 p.262 (f282) weights_a sousse: admitted = made_tunisia + renovated + imported + -refused: cells give 9494, printed 9449 (difference -45)
+  - sgt1935 p.262 (f282) weights_b taxes: lines vs Totaux: cells give 373871.20, printed 373871.45 (difference 0.25)
+  - sgt1935 p.262 (f282) weights_b adjusted: lines vs Totaux: cells give 32976, printed 33976 (difference 1000)
+  - sgt1935 p.262 (f282) weights_b withdrawn: lines vs Totaux: cells give 7817, printed 7187 (difference -630)
+  - sgt1935 p.262 (f282) weights_b reports: lines vs Totaux: cells give 502, printed 503 (difference 1)
   - sgt1936 p.151 (f162) weights_b subjects: lines vs Totaux: cells give 57852, printed 67852 (difference 10000)
   - sgt1936 p.151 (f162) weights_b taxes: lines vs Totaux: cells give 377020.20, printed 377022.20 (difference 2.00)
   - sgt1936 p.151 (f162) weights_b withdrawn: lines vs Totaux: cells give 7883, printed 7892 (difference 9)
   - sgt1936 p.152 (f163) weights_c 1936 subjects: c) = TOTAUX of a)/b) (sgt1936): cells give 67852, printed 57852 (difference -10000)
 
-- Overlapping printings: 507 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 615 cell comparisons with other editions printing the same cell; 0 differences.
 
-- Flagged cells: total_mismatch: 2.
+- Flagged cells: total_mismatch: 3.
 
   - sgt1922 p.401 1922 tunis_1_2 / admitted / instruments = 13073 (total_mismatch)
   - sgt1923 p.413 1923 tunis_1_2 / renovated / instruments = 1423 (total_mismatch)
+  - sgt1935 p.262 1935 sousse / admitted / instruments = 9449 (total_mismatch)
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (24 printings): sgt1922 f425, sgt1922 f425, sgt1922 f426, sgt1923 f915, sgt1923 f915, sgt1923 f916, sgt1924 f1419, sgt1924 f1419, sgt1924 f1420, sgt1925 f487, sgt1925 f487, sgt1925 f488, sgt1926 f997, sgt1926 f997, sgt1926 f998, sgt1927 f459, sgt1927 f459, sgt1927 f460, sgt1936 f162, sgt1936 f162, sgt1936 f163, sgt1939 f140, sgt1939 f140, sgt1939 f141.
+- Read cell by cell on the page images (33 printings): sgt1922 f425, sgt1922 f425, sgt1922 f426, sgt1923 f915, sgt1923 f915, sgt1923 f916, sgt1924 f1419, sgt1924 f1419, sgt1924 f1420, sgt1925 f487, sgt1925 f487, sgt1925 f488, sgt1926 f997, sgt1926 f997, sgt1926 f998, sgt1927 f459, sgt1927 f459, sgt1927 f460, sgt1935 f282, sgt1935 f282, sgt1935 f283, sgt1936 f162, sgt1936 f162, sgt1936 f163, sgt1937 f70, sgt1937 f70, sgt1937 f70, sgt1938 f71, sgt1938 f71, sgt1938 f71, sgt1939 f140, sgt1939 f140, sgt1939 f141.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

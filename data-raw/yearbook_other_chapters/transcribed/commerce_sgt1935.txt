@@ -337,3 +337,411 @@ Pêche dans les lacs | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 695679 2671758
 Eponges | 415 543 1417 180 1600 678 0 0 0 8 65 146 0 0 0 603 2209 2241 0 107102 5389960
 Thonaires | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 40 379 179 0 335630 1678195
 Totaux | - - - - - - - - - - - - - - - - - - - 7790359 24058449
+
+# Commerce chapter (chapter XIII, Commerce et navigation), sgt1935 (ark bpt6k9105653t) — extra non-product tables:
+#   f188-f191 (pp. 168-171)  c) Résumé des importations et des exportations par catégorie de produits (1926-1935) -> by_category
+#   f274-f281 (pp. 254-261)  Mercuriales (1935; f277 headed 1934): live animals, animal products, cereals,
+#                            olive/pomace oils (Tunis, Sousse, Sfax), wine (Tunis) -> prices_*
+#   f282-f283 (pp. 262-263)  Poids et mesures: a) Vérification première (1935), b) Vérification périodique (1935),
+#                            c) Résultats généraux (1932-1934) -> weights_a, weights_b, weights_c
+# Format: see yb_tables.py. Every transcribed section read cell by cell on native-resolution scans of this
+# edition's own page images (img: all), no value copied from another edition's transcription.
+# ======================================================================= TRANSCRIPTION
+
+# ---- c) Résumé des importations et des exportations par catégorie de produits (valeur en francs), 1926-1935.
+# Spreads f188|f189 (pp. 168-169) and f190|f191 (pp. 170-171). 1928-1935 values rounded to thousands of francs.
+# Printed averages (1924-1928, 1929-1933, 1924-1933) not transcribed (1929-1933 averages used as cross-checks).
+# Checks (every failing column re-read on 2x-3x native-resolution crops of f188-f191; all values printed as transcribed):
+#   - 1926-1928: 0 differences vs sgt1928; same known printed misprints (1926 animal export +50; 1928 b) misallocation
+#     of hard_materials.import 31.000 between animal and vegetal).
+#   - 1929: mineral import categories (148.407.000 + 48.917.000 = 197.324.000) exceed b) (197.124.000) and TOTAUX by
+#     200.000 (both cells agree with their printed 1929-1933 averages, unlocated).
+#   - 1930: import categories exceed TOTAUX by 20.000 (vegetal import 370.171.000 vs b) 370.151.000); export categories
+#     give 1.126.486.000 vs TOTAUX 1.127.233.000 (diff +747.000): vegetal export 743.769.000 vs b) 744.616.000 (-847.000),
+#     manufactures export 88.747.000 vs b) 88.647.000 (+100.000), and mineral export 228.015.000 vs b) 221.015.000
+#     (+7.000.000, confirming b)'s known -7M misprint in 1930 mineral.export).
+#   - 1931: manufactures export (68.279.000) exceeds b) (68.277.000) and TOTAUX (835.872.000) by 2.000.
+#   - 1932: sum of all categories equals TOTAUX import and export exactly; mineral export (107.127.000) exceeds b)
+#     (107.125.000) by 2.000, locating b)'s 2.000 shortfall vs a) Mouvement global.
+#   - 1933: vegetal export (472.381.000) is 5.000.000 below b) (477.381.000) and TOTAUX (685.886.000).
+#   - 1934: sum of all categories equals TOTAUX import and export exactly; animal import (52.690.000, matching d)
+#     by_origin_group) exceeds b) (52.090.000) by 600.000, offset by manufactures import (815.142.000 vs b) 815.742.000).
+#   - 1935: manufactures import (872.858.000) exceeds b) (872.808.000) by 50.000; combined with b)'s +270.000 excess over
+#     a) Mouvement global, total import categories (1.230.944.000) exceed TOTAUX (1.230.624.000) by 320.000. Export exact.
+@by_category view=188 page=168 years=1926-1929
+img: all
+cols: 1926 1927 1928 1929
+live_animals.import | 33035720 35711223 29578000 69577000
+live_animals.export | 48040620 21947718 29959000 21874000
+animal_products.import | 42144729 56796700 50901000 56878000
+animal_products.export | 35073815 35492391 60018000 44620000
+fisheries.import | 5126979 7538550 6549000 9804000
+fisheries.export | 8291883 6544077 6681000 5506000
+animal_medicinal.import | 1707839 2937718 2894000 3106000
+animal_medicinal.export | 11447417 14900470 7349000 5470000
+hard_materials.import | 33596 32938 31000 29000
+hard_materials.export | 383658 518876 386000 199000
+farinaceous_foods.import | 30525567 200381352 69705000 53179000
+farinaceous_foods.export | 335614260 67972686 417968000 451976000
+fruits_seeds.import | 16908747 25833523 29778000 28269000
+fruits_seeds.export | 43801631 34365235 43270000 27869000
+colonial_goods.import | 107871085 162416786 151288000 177934000
+colonial_goods.export | 1904787 1663090 4616000 10964000
+oils_saps.import | 22303394 45078013 39929000 23587000
+oils_saps.export | 234410986 276751060 130951000 292266000
+medicinal_plants.import | 629925 1015422 1419000 1311000
+medicinal_plants.export | 1442220 886794 443000 1081000
+wood.import | 21784059 32176664 26329000 37179000
+wood.export | 18838038 14374075 16186000 18957000
+fibres.import | 1801558 1592269 1748000 3846000
+fibres.export | 27198981 23913355 22392000 39266000
+dyes_tannins.import | 2453189 1860521 1519000 1617000
+dyes_tannins.export | 2725313 2589522 1466000 2394000
+vegetal_misc.import | 4561789 7553959 7603000 8009000
+vegetal_misc.export | 21603167 15605989 17034000 26171000
+beverages.import | 23888511 21860757 22472000 26392000
+beverages.export | 69435030 69425610 106763000 73988000
+stones_fuels.import | 79531470 116731904 122134000 148407000
+stones_fuels.export | 178169765 225546617 161990000 191078000
+metals.import | 39537245 41955395 43616000 48917000
+metals.export | 154606095 127789096 107230000 110130000
+
+@by_category view=189 page=169 years=1930-1935
+img: all
+cols: 1930 1931 1932 1933 1934 1935
+live_animals.import | 74495000 72287000 41104000 10357000 5500000 8443000
+live_animals.export | 19069000 19167000 18324000 14128000 18889000 8882000
+animal_products.import | 48223000 39232000 40698000 38724000 38287000 37475000
+animal_products.export | 32933000 18527000 14976000 13909000 15534000 31791000
+fisheries.import | 11109000 13805000 10510000 7567000 8331000 8522000
+fisheries.export | 8143000 10142000 7502000 6341000 6407000 4677000
+animal_medicinal.import | 1849000 855000 1771000 2651000 541000 808000
+animal_medicinal.export | 5526000 2536000 1444000 1646000 1927000 1330000
+hard_materials.import | 18000 16000 34000 26000 31000 38000
+hard_materials.export | 284000 64000 0 0 9000 2000
+farinaceous_foods.import | 54662000 120541000 55370000 62355000 95932000 24973000
+farinaceous_foods.export | 236085000 356384000 395458000 133429000 128706000 198780000
+fruits_seeds.import | 25738000 32122000 42522000 24791000 30303000 32555000
+fruits_seeds.export | 38906000 20541000 37402000 28311000 23208000 30301000
+colonial_goods.import | 196776000 164931000 135947000 107049000 66557000 70882000
+colonial_goods.export | 12251000 15319000 17344000 19885000 29204000 15360000
+oils_saps.import | 13311000 22700000 17155000 7397000 15260000 12616000
+oils_saps.export | 257087000 62036000 87335000 179729000 164440000 148145000
+medicinal_plants.import | 794000 966000 1359000 1120000 712000 844000
+medicinal_plants.export | 2151000 1160000 1304000 1418000 1490000 1552000
+wood.import | 34680000 29105000 28903000 20454000 17363000 18735000
+wood.export | 10382000 4596000 611000 3330000 1726000 3073000
+fibres.import | 2376000 4883000 2548000 2513000 2125000 1441000
+fibres.export | 27868000 30052000 18488000 14704000 21048000 27354000
+dyes_tannins.import | 1420000 1484000 1165000 685000 695000 747000
+dyes_tannins.export | 866000 630000 315000 309000 447000 142000
+vegetal_misc.import | 11711000 15187000 14579000 13102000 11362000 14116000
+vegetal_misc.export | 17790000 8193000 7188000 11034000 30647000 37516000
+beverages.import | 28703000 24134000 27023000 20116000 18447000 13096000
+beverages.export | 140383000 54343000 87793000 80232000 52710000 81033000
+stones_fuels.import | 148393000 147933000 156332000 103636000 85247000 74392000
+stones_fuels.export | 160946000 108328000 85034000 98329000 99976000 102951000
+metals.import | 53099000 66912000 53093000 51695000 38437000 38403000
+metals.export | 67069000 55577000 22093000 25599000 32334000 44745000
+
+@by_category view=190 page=170 years=1926-1929
+img: all
+cols: 1926 1927 1928 1929
+chemicals.import | 57900920 18976521 22251000 28859000
+chemicals.export | 8822131 6293548 8475000 5503000
+prepared_dyes.import | 3303058 3097259 1641000 2366000
+prepared_dyes.export | 43230 11000 4000 0
+colours.import | 5460358 7499621 7199000 9811000
+colours.export | 7526 15171 197000 2000
+compositions.import | 41681768 61144322 46881000 50620000
+compositions.export | 7182446 7816639 7571000 7136000
+pottery_glass.import | 25927521 28824066 35381000 49457000
+pottery_glass.export | 1305958 2312224 2097000 1849000
+yarns.import | 49252756 67100231 60865000 73036000
+yarns.export | 1514750 2179770 2405000 2780000
+fabrics.import | 242068348 251511705 285593000 315008000
+fabrics.export | 20997358 28680757 25656000 21327000
+paper.import | 45182470 44218373 45528000 53656000
+paper.export | 97140 118515 195000 178000
+leather_goods.import | 36184331 41799968 55770000 68853000
+leather_goods.export | 3373640 3772790 3105000 5168000
+metal_goods.import | 197154878 216575072 212409000 281633000
+metal_goods.export | 3413679 5479005 6118000 4867000
+arms.import | 4946221 8323354 5072000 5778000
+arms.export | 3315 480 40000 1000
+furniture.import | 11844210 14943102 16216000 25486000
+furniture.export | 604514 695272 936000 531000
+musical_instruments.import | 3665098 7041741 4831000 7015000
+musical_instruments.export | 119200 41964 45000 15000
+basketry.import | 3067317 4575236 5376000 7128000
+basketry.export | 3824441 2162376 1811000 2308000
+misc_goods.import | 198846888 234525174 267669000 307908000
+misc_goods.export | 25427951 26807310 39995000 32969000
+Total.import | 1360331544 1771629439 1680175000 1984455000
+Total.export | 1269724895 1026673482 1233352000 1408443000
+
+@by_category view=191 page=171 years=1930-1935
+img: all
+cols: 1930 1931 1932 1933 1934 1935
+chemicals.import | 28663000 26705000 23928000 18308000 17968000 22215000
+chemicals.export | 8042000 4814000 3238000 2925000 3000000 3560000
+prepared_dyes.import | 2285000 2302000 2051000 2998000 2842000 2593000
+prepared_dyes.export | 0 0 2000 2000 0 2000
+colours.import | 14750000 10289000 10204000 9238000 7747000 8448000
+colours.export | 20000 162000 10000 7000 12000 6000
+compositions.import | 43935000 44876000 39269000 34754000 30507000 31631000
+compositions.export | 6029000 5615000 4716000 3298000 2599000 1612000
+pottery_glass.import | 58180000 49954000 39092000 31522000 39455000 35369000
+pottery_glass.export | 1583000 1025000 599000 732000 820000 1130000
+yarns.import | 37846000 36920000 37060000 25187000 22930000 27042000
+yarns.export | 2853000 575000 1129000 300000 49000 27000
+fabrics.import | 364139000 258769000 279304000 201158000 185713000 228584000
+fabrics.export | 20483000 20187000 16340000 9601000 7192000 6284000
+paper.import | 73049000 36368000 43422000 28833000 28473000 38656000
+paper.export | 226000 86000 104000 206000 108000 149000
+leather_goods.import | 68909000 48314000 51323000 30247000 26691000 30594000
+leather_goods.export | 1870000 649000 488000 567000 739000 708000
+metal_goods.import | 303902000 218377000 198911000 129711000 123977000 143638000
+metal_goods.export | 6112000 4567000 5541000 3927000 8921000 8768000
+arms.import | 7120000 5072000 2879000 3888000 3451000 2733000
+arms.export | 49000 74000 1000 0 3000 126000
+furniture.import | 33111000 24889000 108547000 66990000 53073000 63022000
+furniture.export | 674000 453000 903000 811000 801000 822000
+musical_instruments.import | 7865000 5734000 3052000 1692000 1449000 1281000
+musical_instruments.export | 51000 12000 11000 23000 15000 9000
+basketry.import | 6342000 5246000 3223000 3927000 3270000 3886000
+basketry.export | 2148000 2328000 953000 802000 653000 661000
+misc_goods.import | 350022000 341616000 299139000 306226000 267596000 233166000
+misc_goods.export | 38607000 27732000 24387000 25352000 20683000 10757000
+Total.import | 2107455000 1872524000 1771517000 1368917000 1250272000 1230624000
+Total.export | 1127233000 835872000 861033000 685886000 674297000 772255000
+
+# ---- Mercuriales (prices), f274-f281 (pp. 254-261), year 1935 (f277 heading prints '(1934)').
+# All sub-tables print Minimum and Maximum only (no average column, no retail meat table).
+# Live animals quoted per quintal ('PRIX (le quintal) SUR PIED', coded beef_q, mutton_q, pork_q).
+# Printed '»' in price cells (footnotes '(») Aucune transaction.' on f279, '(») Sans affaires.' on f280-f281)
+# = no transactions ('-'), except in the centimes sub-column (f280 oils, f281 wines) where '»' = .00 francs.
+
+@prices_live view=274 page=254 market=tunis
+img: all
+cols: beef_q.min beef_q.max
+01 | 150 210
+02 | 147 206
+03 | 140 193
+04 | 135 198
+05 | 121 184
+06 | 120 198
+07 | 125 186
+08 | 130 192
+09 | 130 203
+10 | 157 223
+11 | 165 227
+12 | 172 225
+
+@prices_live view=275 page=255 market=tunis
+img: all
+cols: mutton_q.min mutton_q.max pork_q.min pork_q.max
+01 | 177 283 255 315
+02 | 167 259 258 310
+03 | 170 253 224 280
+04 | 155 212 190 221
+05 | 145 200 128 210
+06 | 140 193 160 240
+07 | 138 183 180 245
+08 | 140 210 186 236
+09 | 153 223 203 292
+10 | 171 237 232 291
+11 | 170 239 252 297
+12 | 180 233 253 287
+
+# Dépouilles et produits animaux (peaux, laine en suint), f276|f277 (pp. 256-257), Place de Tunis.
+# Note: spread heading on f277 explicitly prints 'Place de Tunis (1934)' (unlike f275 and f279, which print '(1935)').
+# Footnote at bottom of f276: 'a) La douzaine.' — applies to sheep_skins_q months 02 ('70 (a)') and 03 ('65 (a)'),
+# whose maximum cells print 70 and 65 (per dozen rather than per quintal; values transcribed as printed).
+@prices_animal_products view=276 page=256 market=tunis
+img: all
+cols: cattle_hides.min cattle_hides.max
+01 | 167 257
+02 | 151 250
+03 | 126 200
+04 | 164 225
+05 | 177 242
+06 | 183 260
+07 | 210 300
+08 | 225 310
+09 | 225 311
+10 | 226 315
+11 | 225 325
+12 | 220 317
+
+@prices_animal_products view=277 page=257 market=tunis
+img: all
+cols: sheep_skins_q.min sheep_skins_q.max goat_skins_doz.min goat_skins_doz.max greasy_wool.min greasy_wool.max
+01 | - - - - 326 350
+02 | 70 70 80 80 324 344
+03 | 65 65 70 70 325 325
+04 | - - 41 50 320 332
+05 | 225 250 38 45 284 344
+06 | 228 250 35 40 304 347
+07 | 300 350 - - 317 353
+08 | 275 275 - - 294 317
+09 | 268 279 - - 317 360
+10 | 260 280 - - 304 356
+11 | 271 317 55 60 337 390
+12 | 308 325 47 60 360 374
+
+# Céréales (blé, orge, avoine, maïs, daris (sorgho blanc), fèves, graine de lin), f278|f279 (pp. 258-259),
+# Place de Tunis (1935). All headings in normal 'minimum | maximum' order. Footnote on f279: '(») Aucune transaction.'
+@prices_cereals view=278 page=258 market=tunis
+img: all
+cols: soft_wheat.min soft_wheat.max durum_wheat.min durum_wheat.max barley.min barley.max
+01 | 107 107 107 107 43 44.50
+02 | 67.25 76.50 73.50 86 41 43
+03 | 59.50 68.50 71 76 40.50 41.50
+04 | 60.50 67 71 76 36.50 38
+05 | 62 69 70 77 35 36
+06 | 63 64 66 71 32 32.50
+07 | 56 58.50 62.50 70 29 30.50
+08 | 60.50 71 55 66.50 29 31
+09 | 76.50 81.50 65 79.50 33 34.50
+10 | 73 83 67.50 78.50 34 35.50
+11 | 76 80 64 71 34 35
+12 | 73 78 64 75 35 36
+
+@prices_cereals view=279 page=259 market=tunis
+img: all
+cols: oats.min oats.max maize.min maize.max daris.min daris.max broad_beans.min broad_beans.max linseed.min linseed.max
+01 | 40 41 - - - - 60 66 90 95
+02 | 40 41 - - 35 37 65 76 90 92
+03 | 37 38 30.50 32 - - 62 71 88 91
+04 | 35 36 - - 24 27 60 63 83 86
+05 | 38 40 - - 24 25 58.50 62 80 85
+06 | 38 39.50 - - - - 55 63 - -
+07 | 31 32 - - - - 53 70 - -
+08 | 34 36 - - - - 56 75 70 80
+09 | 39.50 42.50 - - - - 61 81 70 82.50
+10 | 43 45 44 44.50 - - 63 83 - -
+11 | 46 49 - - - - 69 84 - -
+12 | 45.50 48.50 - - - - 65 83 - -
+
+# Huiles végétales (huile d'olive; huile de grignons), f280-f281 (pp. 260-261):
+# a) Place de Tunis (f280), b) Place de Sousse (f280, includes Huile de grignons), c) Place de Sfax (f281).
+# Footnote '(») Sans affaires.' on both f280 and f281.
+# Re-read on 3x-4x native-resolution crops (printed values kept):
+#   - f280 Tunis month 01 oil_masri_lampante.max prints '395 »' (outlier vs 281-325 in other months, likely 295).
+#   - f280 Sousse month 02 oil_second_press prints min '309 »' > max '308 »' (confirmed printed misprint).
+#   - f281 Sfax month 10 oil_masri_lampante prints min '300', max '»' (one-sided NA: 300 -).
+@prices_oils view=280 page=260 market=tunis
+img: all
+cols: oil_first_press.min oil_first_press.max oil_second_press.min oil_second_press.max oil_masri_lampante.min oil_masri_lampante.max
+01 | 310 324 286 306 286 395
+02 | 321.50 330 305 310 285 300
+03 | 305 315 290 300 271 281
+04 | 310 321 295 305 277 287
+05 | 325 337.50 310 317.50 290 302.50
+06 | 328 333 300 313 285 295
+07 | 320 330 300 305 285 290
+08 | 315 325 300 310 285 290
+09 | 325 325 310 320 285 290
+10 | 340 350 325 330 320 325
+11 | 315 322.50 293 300 280 285
+12 | 298 302.50 288.50 294 275 282.50
+
+@prices_oils view=280 page=260 market=sousse
+img: all
+cols: oil_first_press.min oil_first_press.max oil_second_press.min oil_second_press.max oil_masri_lampante.min oil_masri_lampante.max pomace_oil.min pomace_oil.max
+01 | 329 335 310 328 272 274 - -
+02 | 311 316 309 308 279 280 197 210
+03 | 318 318 310 310 277 277 - -
+04 | 315 315 311 311 279 279 - -
+05 | 318 320 310 316 284 291 - -
+06 | - - 291.50 291.50 280 290 - -
+07 | 310 310 - - 285 285 215 215
+08 | 310 310 - - 285 285 215 215
+09 | 320 320 315 315 295 295 220 220
+10 | 350 350 - - 325 325 220 220
+11 | 325 325 280 280 302 302 220 220
+12 | 297.50 297.50 295 295 267 267 230 230
+
+@prices_oils view=281 page=261 market=sfax
+img: all
+cols: oil_first_press.min oil_first_press.max oil_second_press.min oil_second_press.max oil_masri_lampante.min oil_masri_lampante.max
+01 | 318 318 303 303 274 274
+02 | 315 315 307 307 268 268
+03 | 319 325 310 312 281 285
+04 | 316 317 315 315 285 285
+05 | 327.50 330 313 320 283 290
+06 | 330 330 316 329 288 290
+07 | 312.50 312.50 306 306 285 285
+08 | 312.50 312.50 305 305 285 285
+09 | 320 320 316 316 305 305
+10 | 365 365 350 350 300 -
+11 | 311 311 300.50 300.50 275 275
+12 | 290 290 286.50 286.50 270 270
+
+# Vins, Place de Tunis (f281, p. 261): Vin rouge and Vin blanc, prix du degré.
+@prices_wine view=281 page=261 market=tunis
+img: all
+cols: red_wine_deg.min red_wine_deg.max white_wine_deg.min white_wine_deg.max
+01 | 4.75 5 5 5.50
+02 | 4.75 5 5 5.25
+03 | 4.25 4.50 4.75 4.75
+04 | 4.25 4.50 4.25 5
+05 | 4.10 4.75 4.50 4.75
+06 | 3.15 4.25 3.75 4.65
+07 | 3.25 3.65 4.25 4.75
+08 | 3.50 3.85 4.25 4.75
+09 | 3.50 4.50 4 5
+10 | 4.25 4.75 4.75 5
+11 | 4.50 5.25 5 5.75
+12 | 5.25 6.25 6 6.50
+
+# ---- Poids et mesures (f282-f283, pp. 262-263)
+# a) Vérification première des instruments (f282, p. 262).
+# Tunis (Ville), 1re Tunis, 2e —, 3e — are bracketed into one line (new code needed in WM_PLACE: tunis_city_1_3).
+# Column heading prints 'exercé leur profession en 1933' (active_year=1933).
+# Footnote (1) to Importés: 'Les poids et mesures qui ont subi la vérification première en France en sont dispensés en Tunisie'.
+# Checks (re-read on 2x native-resolution crop of f282; printed values kept):
+#   - sousse admitted prints 9.449 (candidate for WM_MISPRINTS): both the admitted column Totaux (28.913 vs sum 28.868)
+#     and the sousse row identity (473 + 9.652 + 0 - 631 = 9.494) imply 9.494 (transposed last two digits, diff 45).
+#   - All other column totals and row identities pass with 0 difference. Note Totaux made_tunisia = 5.738 (exact sum;
+#     sgt1936 weights_c prints 5.736 for 1935).
+@weights_a view=282 page=262 active_year=1933
+img: all
+cols: makers_mark makers_active made_tunisia renovated imported admitted refused
+tunis_city_1_3 | 30 13 5265 5400 257 10559 363
+bizerte | 3 1 0 3555 2 3175 382
+sousse | 4 3 473 9652 0 9449 631
+sfax | 3 3 0 5993 0 5685 308
+Totaux | 40 20 5738 24600 259 28913 1684
+
+# b) Vérification périodique (f282, p. 262). Circonscriptions: Tunis (ville), 1re-3e Tunis, Bizerte, Sousse, Sfax.
+# Heading prints 'PRODUIT DU DÉCIME (1)' (no footnote text printed below table b).
+# Checks (every cell re-read on 2x native-resolution crop of f282; printed values kept):
+#   - taxes: lines sum to 373.871,20, printed Totaux 373.871,45 (+0,25 gap, unlocated; sgt1936 weights_c repeats 373.871,45).
+#   - adjusted: lines sum to 32.976, printed Totaux 33.976 (+1.000 gap, unlocated; sgt1936 weights_c repeats 33.976).
+#   - withdrawn: lines sum to 7.817, printed Totaux 7.187 (-630, transposed digits on Totaux; sgt1936 weights_c prints 7.817).
+#   - reports: lines sum to 502, printed Totaux 503 (+1 gap, unlocated; sgt1936 weights_c repeats 503).
+#   - All other 5 columns (subjects 58.090, decime 36.379,83, stamp 4.253,80, civil 589, military 304) sum to Totaux with
+#     0 difference (note sgt1936 weights_c prints 59.090 for 1935 subjects).
+@weights_b view=282 page=262
+img: all
+cols: subjects taxes decime stamp civil military adjusted withdrawn reports
+tunis_city | 14577 94561.65 9349.65 1069.30 62 22 5035 476 6
+tunis_1 | 2872 21506.90 2045.21 232.90 53 11 1512 494 7
+tunis_2 | 3284 19670.85 1900.87 225.25 42 6 1169 457 34
+tunis_3 | 1774 13258.75 1204.75 131.85 25 0 848 289 62
+bizerte | 8320 60495.00 5771.72 643.00 143 198 5536 2546 114
+sousse | 15598 81396.30 8042.13 990.15 105 24 12486 2271 214
+sfax | 11665 82981.75 8065.50 961.35 159 43 6390 1284 65
+Totaux | 58090 373871.45 36379.83 4253.80 589 304 33976 7187 503
+
+# c) Résultats généraux (f283, p. 263), heading prints '(1932-1934)' (3 years only; 1935 not printed in c).
+# 1934 row matches sgt1936 weights_c (f163) on all 12 columns. 1932 and 1933 decime centimes (.71 and .41) verified on
+# 6x pixel-for-pixel glyph crop against '1' and '4' on f283.
+@weights_c view=283 page=263
+img: all
+cols: made_tunisia renovated imported subjects taxes stamp civil military adjusted withdrawn reports decime
+1932 | 6694 24274 793 58861 364976.60 4068.10 578 291 39509 8784 765 22737.71
+1933 | 5598 21733 1429 59766 369928.90 4211.85 587 296 36378 8837 675 37070.41
+1934 | 6434 24171 1225 59732 377125 4283.25 591 301 34993 8309 493 37797.02
