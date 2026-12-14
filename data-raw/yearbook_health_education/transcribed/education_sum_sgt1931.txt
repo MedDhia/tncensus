@@ -1,0 +1,174 @@
+# sgt1931, volume ark bc6p06z32h3, chapter VII "Instruction publique et beaux-arts", views 122-125, 141.
+# Transcribed from rendered page images pages/p122.png..p125.png and he_crops/p141_L.png..p141_R.png.
+# "0" = printed "»".
+
+[total view=122 page=120]
+year: 1931
+total | Total général des élèves de l'enseignement public et privé au 31 décembre 1931 | 83459
+
+[exams view=123 page=121]
+cepe | Certificat d'études primaires élémentaires | examined | 509 1851 390 190 30 10 2980 | 416 35 284 137 32 12 916 | 3896
+cepe | Certificat d'études primaires élémentaires | passed | 342 782 177 117 18 5 1441 | 314 30 189 86 20 8 647 | 2088
+brevet_elementaire | Brevet élémentaire | examined | 162 92 45 21 9 2 331 | 233 4 65 22 9 6 339 | 670
+brevet_elementaire | Brevet élémentaire | passed | 24 11 10 2 1 1 49 | 49 0 8 4 2 2 65 | 114
+beps_general | Brevet d'enseignement primaire supérieur : Section Générale | examined | 23 16 8 2 4 3 56 | 59 1 33 4 2 3 102 | 158
+beps_general | Brevet d'enseignement primaire supérieur : Section Générale | passed | 7 6 2 1 0 1 17 | 23 0 6 1 0 1 31 | 48
+beps_commercial | Brevet d'enseignement primaire supérieur : Section Commerciale | examined | 5 8 12 11 1 0 37 | 0 0 4 1 0 1 6 | 43
+beps_commercial | Brevet d'enseignement primaire supérieur : Section Commerciale | passed | 1 3 6 3 1 0 14 | 0 0 0 0 0 1 1 | 15
+beps_agricultural | Brevet d'enseignement primaire supérieur : Section Agricole | examined | 0 0 0 0 0 0 0 | 0 0 0 0 0 0 0 | 0
+beps_agricultural | Brevet d'enseignement primaire supérieur : Section Agricole | passed | 0 0 0 0 0 0 0 | 0 0 0 0 0 0 0 | 0
+beps_domestic | Brevet d'enseignement primaire supérieur : Section Ménagère | examined | 0 0 0 0 0 0 0 | 1 0 0 0 0 0 1 | 1
+beps_domestic | Brevet d'enseignement primaire supérieur : Section Ménagère | passed | 0 0 0 0 0 0 0 | 1 0 0 0 0 0 1 | 1
+beps_industrial | Brevet d'enseignement primaire supérieur : Section industrielle | examined | 5 0 0 0 0 0 5 | 0 0 0 0 0 0 0 | 5
+beps_industrial | Brevet d'enseignement primaire supérieur : Section industrielle | passed | 2 0 0 0 0 0 2 | 0 0 0 0 0 0 0 | 2
+brevet_superieur | Brevet supérieur | examined | 23 2 0 0 0 0 25 | 46 0 1 1 0 4 52 | 77
+brevet_superieur | Brevet supérieur | passed | 18 2 0 0 0 0 20 | 32 0 1 1 0 2 36 | 56
+baccalaureat | Baccalauréats | examined | 370 105 171 26 10 5 687 | 95 4 37 4 0 2 142 | 829
+baccalaureat | Baccalauréats | passed | 133 31 58 8 2 4 236 | 31 1 18 1 0 2 53 | 289
+arabic_spoken_cert | Examens d'arabe : Certificat d'arabe parlé | examined | 32 0 24 4 0 1 61 | 32 1 10 3 1 5 52 | 113
+arabic_spoken_cert | Examens d'arabe : Certificat d'arabe parlé | passed | 15 0 10 3 0 0 28 | 22 1 8 2 1 3 37 | 65
+
+[exams view=124 page=122]
+arabic_brevet_elementaire | Examens d'arabe : Brevet élémentaire | examined | 19 128 1 0 0 0 148 | 2 0 0 0 0 0 2 | 150
+arabic_brevet_elementaire | Examens d'arabe : Brevet élémentaire | passed | 3 25 0 0 0 0 28 | 0 0 0 0 0 0 0 | 28
+arabic_diplome_superieur | Examens d'arabe : Diplôme supérieur | examined | 3 25 0 0 0 0 28 | 0 0 0 0 0 0 0 | 28
+arabic_diplome_superieur | Examens d'arabe : Diplôme supérieur | passed | 1 8 0 0 0 0 9 | 0 0 0 0 0 0 0 | 9
+gymnastics_teaching_cert | Certificat d'aptitude à l'enseignement de la gymnastique (degré élémentaire) | examined | 22 2 0 0 0 0 24 | 22 0 0 0 0 0 22 | 46
+gymnastics_teaching_cert | Certificat d'aptitude à l'enseignement de la gymnastique (degré élémentaire) | passed | 22 2 0 0 0 0 24 | 19 0 0 0 0 0 19 | 43
+sewing_teaching_cert | Certificat d'aptitude à l'enseignement élémentaire des travaux de couture | examined | 0 0 0 0 0 0 0 | 12 0 0 2 1 0 15 | 15
+sewing_teaching_cert | Certificat d'aptitude à l'enseignement élémentaire des travaux de couture | passed | 0 0 0 0 0 0 0 | 10 0 0 2 0 0 12 | 12
+sadiki_secondary_diploma | Diplôme de fin d'études secondaires du Collège Sadiki | examined | 0 10 0 0 0 0 10 | 0 0 0 0 0 0 0 | 10
+sadiki_secondary_diploma | Diplôme de fin d'études secondaires du Collège Sadiki | passed | 0 8 0 0 0 0 8 | 0 0 0 0 0 0 0 | 8
+emile_loubet_diploma | Diplôme de fin d'études de l'École Émile Loubet | examined | 20 2 0 5 0 0 27 | 0 0 0 0 0 0 0 | 27
+emile_loubet_diploma | Diplôme de fin d'études de l'École Émile Loubet | passed | 13 1 0 3 0 0 17 | 0 0 0 0 0 0 0 | 17
+emile_loubet_3rd_year_cert | Certificat de 3e année de l'École Émile Loubet | examined | 33 5 0 5 2 1 46 | 0 0 0 0 0 0 0 | 46
+emile_loubet_3rd_year_cert | Certificat de 3e année de l'École Émile Loubet | passed | 25 3 0 3 2 0 33 | 0 0 0 0 0 0 0 | 33
+paul_cambon_commercial_4th_year | Examens de l'École Paul-Cambon : Examen de fin d'études de la 4e année commerciale | examined | 0 0 0 0 0 0 0 | 3 0 4 1 0 0 8 | 8
+paul_cambon_commercial_4th_year | Examens de l'École Paul-Cambon : Examen de fin d'études de la 4e année commerciale | passed | 0 0 0 0 0 0 0 | 2 0 4 1 0 0 7 | 7
+paul_cambon_manual_work_cert | Examens de l'École Paul-Cambon : Certificat de travaux manuels | examined | 0 0 0 0 0 0 0 | 17 0 8 2 1 2 30 | 30
+paul_cambon_manual_work_cert | Examens de l'École Paul-Cambon : Certificat de travaux manuels | passed | 0 0 0 0 0 0 0 | 17 0 8 2 1 2 30 | 30
+girls_secondary_cert | Certificat d'Études secondaires | examined | 0 0 0 0 0 0 0 | 68 0 6 4 0 1 79 | 79
+girls_secondary_cert | Certificat d'Études secondaires | passed | 0 0 0 0 0 0 0 | 37 0 1 2 0 1 41 | 41
+girls_secondary_diploma | Diplôme d'Études secondaires | examined | 0 0 0 0 0 0 0 | 5 1 3 1 0 0 10 | 10
+girls_secondary_diploma | Diplôme d'Études secondaires | passed | 0 0 0 0 0 0 0 | 4 0 1 1 0 0 6 | 6
+girls_secondary_diploma_comp | Diplôme Complémentaire d'études secondaires (option philosophie) | examined | 0 0 0 0 0 0 0 | 4 0 1 0 0 1 6 | 6
+girls_secondary_diploma_comp | Diplôme Complémentaire d'études secondaires (option philosophie) | passed | 0 0 0 0 0 0 0 | 1 0 0 0 0 1 2 | 2
+
+[establishments view=125 page=123]
+Tunis | Lycée Carnot | 58 | 1042 244 472 114 4 53 1929 | 0 0 0 0 0 0 0 | 1929 | 1915
+Tunis | Collège Sadiki | 21 | 0 785 0 0 0 0 785 | 0 0 0 0 0 0 0 | 785 | 721
+Tunis | Collège Alaoui | 18 | 248 267 13 39 3 1 571 | 0 0 0 0 0 0 0 | 571 | 554
+Tunis | École Normale d'Instituteurs | 12 | 145 191 2 10 0 4 352 | 0 0 0 0 0 0 0 | 352 | 346
+Tunis | École professionn. E.-Loubet | 17 | 258 72 15 46 3 9 403 | 0 0 0 0 0 0 0 | 403 | 371
+Tunis | Lycée Armand-Fallières (1) | 29 | 0 0 0 0 0 0 0 | 558 15 136 35 10 12 766 | 766 | 699
+Tunis | École Normale d'Institutrices | 13 | 2 0 0 0 0 0 2 | 242 324 0 22 3 2 593 | 595 | 479
+Tunis | Petit Lycée Jules-Ferry (1) | 18 | 0 0 0 0 0 0 0 | 348 22 129 56 7 18 580 | 580 | 577
+TOTAUX | Totaux | 186 | 1695 1559 502 209 10 67 4042 | 1148 361 265 113 20 32 1939 | 5981 | 5662
+note: (1) Ces établissements, créés au 1er janvier 1915, comprennent : le premier, les classes secondaires ; le deuxième, les classes élémentaires de l'ancienne École Jules Ferry.
+
+[libraries view=125 page=123]
+years: 1930 1931
+public_tunis | 1° Bibliothèque publique de Tunis | 35523 37211 | 200286 179653
+circulating | 2° Bibliothèque circulante | 750 655 | 1536 1322
+popular_tunis | 3° Bibliothèque populaire de Tunis | 6096 5685 | 21336 20466
+popular_interior | 3° Bibliothèques populaires de l'intérieur | 24032 28688 | 61090 75883
+
+[arabic_courses view=125 page=123]
+years: 1930 1931
+elementary_spoken_y1 | Cours élémentaire d'arabe parlé, 1re année | 45 40
+elementary_spoken_y2 | Cours élémentaire d'arabe parlé, 2e année | 31 32
+elementary_written | Cours élémentaire d'arabe écrit (1re et 2e année) | 250 182
+higher_written | Cours supérieur d'arabe écrit | 24 14
+
+[music_school view=125 page=123]
+enrolled | Nombre d'élèves inscrits | 139 0 112 29 8 6 294
+solfege | Classe de solfège | 50 0 39 9 3 4 105
+singing | Classe de chant | 5 0 4 0 0 0 9
+piano | Classe de piano | 40 0 48 11 3 2 104
+violin | Classe de violon | 23 0 16 6 1 0 46
+cello | Classe de violoncelle | 9 0 1 2 1 0 13
+woodwind | Classe d'instrum. à vent (bois) | 9 0 2 1 0 0 12
+brass | Classe d'instrum. à vent (cuivre) | 0 0 0 0 0 0 0
+diction | Classe de diction | 3 0 2 0 0 0 5
+viola | Classe d'alto | 0 0 0 0 0 0 0
+
+[primary_total views=141 pages=154,155]
+public_primary | 1° Écoles primaires publiques | 7375 31158 3623 4441 567 147 47315 | 6816 3416 4590 4293 516 143 19774 | 67089 | 63756
+private | 2° Écoles privées | 1037 120 1800 612 34 25 3628 | 1428 594 1166 613 49 21 3871 | 7499 | 7334
+estab_primary_classes | 3° Classes primaires des établissements à personnalité civile (1) | 594 734 199 67 0 28 1622 | 528 346 129 78 10 20 1111 | 2733 | 2578
+TOTAUX | Totaux généraux | 9006 32012 5622 5120 601 200 52565 | 8772 4356 5885 4984 575 184 24756 | 77321 | 73668
+
+[vocational view=141 page=154]
+Bizerte, Collège Stephen-Pichon | Bizerte, Collège Stephen-Pichon (section artisanale) | 95
+Bizerte, école franco-arabe | Bizerte, école franco-arabe | 25
+Béja, franco-arabe | Béja, franco-arabe (section professionnelle) | 38
+Beni-Khiar | Beni-Khiar (tissage) | 14
+Chenini de Gabès | Chenini de Gabès | 54
+Djédeïda | Djédeïda, internat orphelinat | 27
+Ferryville, internat | Ferryville, internat d'apprentissage | 29
+Ferryville, garçons | Ferryville, école de garçons | 24
+Gafsa | Gafsa, franco-arabe | 39
+REPORT | A reporter | 345
+Houmt-Souk | Houmt-Souk (tissage) | 24
+Kairouan | Kairouan, franco-arabe (section professionnelle) | 53
+Ksar-Hellal | Ksar-Hellal (tissage) | 22
+Sfax | Sfax, école industrielle | 64
+Sousse | Sousse, école industrielle et commerciale | 98
+Tozeur | Tozeur (section agricole) | 15
+Tunis | Tunis, cours complémentaire d'enseignement professionnel | 173
+TOTAL | Total | 794
+
+[canteens view=141 page=155]
+years: 1930 1931
+free | Gratuites | 116323 139059
+paying | Payantes | 76106 69784
+TOTAUX | Totaux | 192429 208843
+
+[population views=142 pages=156,157]
+public_primary | Écoles primaires publiques | 7375 31158 3627 4441 567 147 47315 | 6816 3416 4590 4293 516 143 19774 | 14191 34574 8217 8734 1083 290 | 67089 | 63756
+civil_personality | Établissements à personnalité civile | 1695 1559 502 209 10 67 4042 | 1148 361 265 113 20 32 1939 | 2843 1920 767 322 30 99 | 5981 | 5662
+TOTAL_PUBLIC | Total de l'enseignement public | 9070 32717 4129 4650 577 214 51357 | 7964 3777 4855 4406 536 175 21713 | 17034 36494 8984 9056 1113 389 | 73070 | 69418
+private | Écoles privées | 1037 120 1800 612 34 25 3628 | 1428 594 1166 613 49 21 3871 | 2465 714 2966 1225 83 46 | 7499 | 7334
+TOTAL_GENERAL | Total général des établissements scolaires français publics et privés | 10107 32837 5929 5262 611 239 54985 | 9392 4371 6021 5019 585 196 25584 | 19499 37208 11950 10281 1196 435 | 80569 | 76752
+compare 1928 | 8018 27180 6035 4810 622 216 46881 | 7554 3814 5611 4590 601 186 22356 | 15572 30994 11646 9400 1223 402 | 69237
+compare 1929 | 8714 27930 5930 4839 622 225 48260 | 8028 3777 5774 4601 628 201 23009 | 16742 31707 11704 9440 1250 426 | 71269
+compare 1930 | 9367 31565 5882 4921 585 225 52545 | 8828 4061 5829 4690 595 204 24207 | 18195 35626 11711 9611 1180 429 | 76752
+
+[quinquennial view=143 page=158]
+1885 | 1803 1168 2971 | 1334 349 1683 | 4654
+1890 | 5567 1679 7246 | 2484 1261 3745 | 10991
+1895 | 7625 1582 9207 | 3256 1478 4734 | 13941
+1900 | 8907 1819 10726 | 4700 1790 6490 | 17216
+1905 | 10999 2159 12958 | 6682 2119 8801 | 21759
+1910 | 17371 3101 20472 | 9516 2746 12262 | 32734
+1915 | 21176 3057 24233 | 12882 3288 16170 | 40403
+1920 | 23636 3042 26678 | 14082 3251 17333 | 42497
+1925 | 36183 3239 39422 | 16756 3419 20175 | 59597
+1930 | 49048 3497 52545 | 20370 3837 24207 | 76752
+1931 | 51357 3628 54985 | 21713 3871 25584 | 80569
+
+[comparative view=143 page=158]
+years: 1930 1931
+n_public_establishments | Nombre total d'établissements scolaires publics (1) | 474 478
+n_public_primary_schools | Nombre total d'écoles primaires publiques | 464 468
+n_public_primary_classes | Nombre de classes dans les écoles primaires publiques | 1565 1620
+n_private_schools | Nombre total d'écoles privées | 31 32
+pupils french male | Français, garçons | 8297 9070
+pupils french female | Français, filles | 7501 7964
+pupils muslim male | Musulmans, garçons | 31480 32717
+pupils muslim female | Musulmans, filles | 3466 3777
+pupils jewish male | Israélites, garçons | 4164 4129
+pupils jewish female | Israélites, filles | 4663 4855
+pupils italian male | Italiens, garçons | 4369 4650
+pupils italian female | Italiens, filles | 4070 4406
+pupils maltese male | Maltais, garçons | 546 577
+pupils maltese female | Maltais, filles | 514 536
+pupils other male | Divers, garçons | 192 214
+pupils other female | Divers, filles | 156 175
+adult_auditors | Auditeurs des cours d'adultes | 2956 2890
+TOTAL_PUBLIC | Nombre total des élèves de l'enseignement public | 72374 75960
+TOTAL_MALE | Comparaison par sexes (2) : garçons | 49048 51357
+TOTAL_FEMALE | Comparaison par sexes (2) : filles | 20370 21713
+private_pupils | Nombre total des élèves de l'enseignement privé | 7334 7499
+TOTAL_GENERAL | Total général des élèves de l'enseignement public et de l'enseignement privé | 79708 83459
+note: (1) Y compris l'école de musique et l'école supérieure de langue et de littérature arabes. (2) Non compris les auditeurs des cours d'adultes.

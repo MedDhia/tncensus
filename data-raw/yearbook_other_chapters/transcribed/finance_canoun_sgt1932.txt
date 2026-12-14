@@ -1,0 +1,126 @@
+# Canoun des dattiers and canoun des oliviers, sgt1932 (BnSP ark bc6p06xpg03).
+# Format: see yb_tables.py. Every cell read on 2.5x crops of the PDF page images (img: all).
+#
+# CANOUN DES DATTIERS. Relevé par caïdat du nombre d'arbres d'après leur âge au 1er novembre 1932.
+# Landscape spread view=129 (pp. 232-233).
+@dattiers_age view=129 page=232 year=1932 kind=degla
+img: all
+cols: m a0 a1 a2 a3 a4 a5 a6 a7 a8 a9
+5e Région ;  ; Gabès | 0 0 0 0 0 0 0 0 0 0 0
+5e Région ;  ; Gafsa | 0 0 0 2 0 0 0 0 134 0 0
+5e Région ;  ; Tozeur | 0 0 0 464 0 0 0 0 62400 0 0
+Territoires militaires ;  ; Nefzaoua | 0 0 0 148 0 0 0 0 6158 0 0
+Territoires militaires ;  ; Ouerghemma | 0 0 0 0 0 0 0 0 0 0 0
+Totaux | 0 0 0 614 0 0 0 0 68692 0 0
+
+@dattiers_age view=129 page=233 year=1932 kind=degla
+img: all
+cols: a10 a11 a12 a13 a14 a15 a16 a17 a18 a19 tj imp tot
+5e Région ;  ; Gabès | 0 0 0 0 0 0 0 0 0 0 0 0 0
+5e Région ;  ; Gafsa | 0 0 391 0 0 0 0 241 0 0 768 1495 2263
+5e Région ;  ; Tozeur | 0 0 20469 0 0 0 0 10116 0 0 93449 73852 167301
+Territoires militaires ;  ; Nefzaoua | 0 0 4579 0 0 0 0 2333 0 0 13218 3871 17089
+Territoires militaires ;  ; Ouerghemma | 0 0 0 0 0 0 0 0 0 0 0 0 0
+Totaux | 0 0 25439 0 0 0 0 12690 0 0 107435 79218 186653
+
+@dattiers_age view=129 page=232 year=1932 kind=communs
+img: all
+cols: m a0 a1 a2 a3 a4 a5 a6 a7 a8 a9
+5e Région ;  ; Gabès | 54752 0 0 0 0 0 0 0 294485 0 0
+5e Région ;  ; Gafsa | 7340 0 0 936 0 0 0 0 3072 0 0
+5e Région ;  ; Tozeur | 91037 0 0 320 0 0 0 0 98307 0 0
+Territoires militaires ;  ; Nefzaoua | 92482 0 0 35 0 0 0 0 70962 0 0
+Territoires militaires ;  ; Ouerghemma | 7831 0 0 41 0 0 0 0 64670 0 0
+Totaux | 253442 0 0 1332 0 0 0 0 531496 0 0
+
+@dattiers_age view=129 page=233 year=1932 kind=communs
+img: all
+cols: a10 a11 a12 a13 a14 a15 a16 a17 a18 a19 tj imp tot
+5e Région ;  ; Gabès | 0 0 100985 0 0 0 0 44011 0 0 439481 389799 884032
+5e Région ;  ; Gafsa | 0 0 2986 0 0 0 0 3474 0 0 10468 56385 74193
+5e Région ;  ; Tozeur | 0 0 42349 0 0 0 0 24043 0 0 165019 454396 710452
+Territoires militaires ;  ; Nefzaoua | 0 0 76878 0 0 0 0 49262 0 0 197137 257956 547575
+Territoires militaires ;  ; Ouerghemma | 0 0 30996 0 0 0 0 13805 0 0 109512 83065 200408
+Totaux | 0 0 254194 0 0 0 0 134595 0 0 921617 1241601 2416660
+
+# CANOUN DES OLIVIERS. a) Relevé par Caïdat du nombre d'arbres d'après leur âge au 1er novembre 1932.
+# Landscape spread view=130 (pp. 234-235).
+@oliviers_age view=130 page=234 year=1932
+img: all
+cols: sv a0 a1 a2 a3 a4 a5 a6 a7
+1re Région ; Béja ; Béja | 1356 41 0 0 0 0 89 0 0
+1re Région ; Bizerte ; Bizerte | 14217 0 0 0 0 10045 0 0 0
+1re Région ; Bizerte ; Mateur | 82912 23116 0 0 0 0 7937 0 0
+1re Région ; Souk-el-Arba ; Souk-el-Arba | 43153 29599 0 0 0 0 18789 0 0
+1re Région ; Souk-el-Arba ; Souk-el-Khemis | 1345 7419 0 0 0 0 4520 0 0
+1re Région ; Tabarka ; Aïn-Draham | 1342 0 0 0 0 5415 0 0 0
+2me Région ; Tunis ; Banlieue | 50808 7468 0 0 0 0 8555 0 0
+2me Région ; Zaghouan ; Zaghouan | 7076 0 0 0 0 23727 0 0 0
+2me Région ; Grombalia ; Cap-Bon > Nabeul | 8432 4451 0 0 0 7 10744 0 0
+2me Région ; Grombalia ; Cap-Bon > Soliman | 72186 0 0 0 0 50 0 0 0
+3me Région ; Téboursouk ; Téboursouk | 862 0 0 0 0 10497 0 0 0
+3me Région ; Le Kef ; Oulad Ayar | 24518 0 0 0 0 3536 0 0 0
+3me Région ; Le Kef ; Le Kef | 908 0 0 0 0 2919 0 0 0
+3me Région ; Mactar ; Tadjérouine | 8653 305 0 0 0 0 1257 0 0
+3me Région ; Mactar ; Oulad Aoun | 20722 69 0 0 0 0 3855 0 0
+3me Région ; Medjez-el-Bab ; Medjez-el-Bab | 5295 2653 0 0 0 0 12887 0 0
+4me Région ; Sousse ; Souassi | 861 0 4625 0 0 0 0 38079 0
+4me Région ; Sousse ; Mahdia | 59154 0 5471 0 0 0 0 61489 0
+4me Région ; Sousse ; Monastir | 40738 10706 15028 0 0 0 17086 18458 0
+4me Région ; Sousse ; Sousse | 55873 5198 28514 0 0 0 3414 59823 0
+4me Région ; Kairouan ; Kairouan | 12455 8288 0 0 0 0 11253 0 0
+4me Région ; Kairouan ; Djelass | 115793 22732 0 0 0 0 17199 0 0
+4me Région ; Thala ; Thala | 55 1230 0 0 0 0 1024 0 0
+4me Région ; Thala ; Sbeïtla | 593 3816 0 0 0 0 3726 0 0
+5e Région ; Sfax ; Sfax | 16574 32483 76798 0 0 196 35634 31121 0
+5e Région ; Sfax ; Djebéniana | 27089 81772 0 0 0 0 50994 548 0
+5e Région ; Sfax ; La Skhira | 657 96745 0 0 0 15025 120567 0 0
+5e Région ; Gabès ; L'Arad | 1272 11342 0 0 0 0 6158 0 0
+5e Région ; Gafsa ; Hemmama | 605 0 0 0 0 5284 0 0 0
+5e Région ; Gafsa ; Gafsa | 3098 22591 0 0 0 0 2173 0 0
+5e Région ; Tozeur ; Djerid | 1704 0 0 0 0 13 0 0 0
+Territoires militaires du Sud ;  ; Nefzaoua | 195 0 0 0 0 0 0 0 0
+Territoires militaires du Sud ;  ; Matmata | 3936 0 0 0 0 19360 0 0 0
+Territoires militaires du Sud ;  ; Ouerghema | 7851 0 0 0 232 0 0 0 0
+Territoires militaires du Sud ;  ; Tatahouine | 2617 0 0 0 6 0 0 0 0
+Totaux | 95305 372020 130436 0 238 96074 337861 209588 0
+
+@oliviers_age view=130 page=235 year=1932
+img: all
+cols: a8 a9 a10 a11 a12 a13 a14 a15 a16 a17 a18 a19 tj imp tot
+1re Région ; Béja ; Béja | 0 0 1356 0 0 0 0 475 0 0 0 0 1961 13089 16406
+1re Région ; Bizerte ; Bizerte | 0 7555 0 0 0 0 5709 0 0 0 0 9484 32793 428613 475623
+1re Région ; Bizerte ; Mateur | 0 0 18378 0 0 0 0 2699 0 0 0 0 52130 25996 161038
+1re Région ; Souk-el-Arba ; Souk-el-Arba | 0 0 12730 0 0 0 0 7381 0 0 0 0 68499 27491 139143
+1re Région ; Souk-el-Arba ; Souk-el-Khemis | 0 0 1060 0 0 0 0 556 0 0 0 0 13555 5996 20896
+1re Région ; Tabarka ; Aïn-Draham | 0 2500 0 0 0 0 6654 0 0 0 0 1050 15619 1535 18496
+2me Région ; Tunis ; Banlieue | 0 0 22724 0 0 0 0 15321 0 0 0 0 54068 831191 936067
+2me Région ; Zaghouan ; Zaghouan | 0 5951 0 0 0 0 2764 0 0 0 0 1329 33771 85119 125966
+2me Région ; Grombalia ; Cap-Bon > Nabeul | 0 268 78536 0 0 0 112 31853 0 0 0 142 126113 428392 562937
+2me Région ; Grombalia ; Cap-Bon > Soliman | 0 25226 0 0 0 0 11766 0 0 0 0 8104 45146 1154617 1271949
+3me Région ; Téboursouk ; Téboursouk | 0 4631 0 0 0 0 2683 0 0 0 0 2313 20124 54690 75676
+3me Région ; Le Kef ; Oulad Ayar | 0 4539 0 0 0 0 765 0 0 0 0 686 9526 29823 63867
+3me Région ; Le Kef ; Le Kef | 0 574 0 0 0 0 60 0 0 0 0 116 3669 1522 6099
+3me Région ; Mactar ; Tadjérouine | 0 0 1994 0 0 0 0 2390 0 0 0 0 5946 35028 49627
+3me Région ; Mactar ; Oulad Aoun | 0 0 2472 0 0 0 0 2505 0 0 0 0 8901 25904 55527
+3me Région ; Medjez-el-Bab ; Medjez-el-Bab | 0 0 7344 0 0 0 0 2378 0 0 0 0 25262 45070 75627
+4me Région ; Sousse ; Souassi | 0 0 0 136312 0 0 0 0 60046 0 0 0 239062 124929 364852
+4me Région ; Sousse ; Mahdia | 0 0 0 254256 0 0 0 0 171216 0 0 0 492432 1072881 1624467
+4me Région ; Sousse ; Monastir | 0 0 138358 157594 0 0 0 71065 73678 0 0 0 501969 1764992 2307699
+4me Région ; Sousse ; Sousse | 0 0 36150 296425 0 0 0 13089 124986 0 0 0 567599 1560336 2183808
+4me Région ; Kairouan ; Kairouan | 0 0 27641 0 0 0 0 10538 0 0 0 0 57720 25415 95590
+4me Région ; Kairouan ; Djelass | 0 0 148071 0 0 0 0 34423 0 0 0 0 222425 101541 439759
+4me Région ; Thala ; Thala | 0 0 601 0 0 0 0 677 0 0 0 0 3532 1039 4626
+4me Région ; Thala ; Sbeïtla | 0 0 9744 0 0 0 0 5178 0 0 0 0 22464 8826 31883
+5e Région ; Sfax ; Sfax | 0 1117 192092 36592 0 0 1038 83969 34135 0 0 1813 526988 1672320 2215882
+5e Région ; Sfax ; Djebéniana | 0 0 188437 9267 0 0 0 103433 6417 0 0 0 440868 787318 1255275
+5e Région ; Sfax ; La Skhira | 0 6440 189286 0 0 0 4099 80552 0 0 0 9573 522287 204330 727274
+5e Région ; Gabès ; L'Arad | 0 0 23795 0 0 0 0 15171 0 0 0 0 56466 81064 138802
+5e Région ; Gafsa ; Hemmama | 0 65534 0 0 0 0 10447 0 0 0 0 6735 88600 9417 98022
+5e Région ; Gafsa ; Gafsa | 0 0 19392 0 0 0 0 8061 0 0 0 0 52217 146070 201385
+5e Région ; Tozeur ; Djerid | 0 3936 0 0 0 0 2975 0 0 0 0 3384 10308 24098 36110
+Territoires militaires du Sud ;  ; Nefzaoua | 0 11045 0 0 0 0 4945 0 0 0 0 7625 23615 9672 33482
+Territoires militaires du Sud ;  ; Matmata | 0 8065 0 0 0 0 13549 0 0 0 0 6774 47748 108744 160425
+Territoires militaires du Sud ;  ; Ouerghema | 191654 0 0 0 0 87692 0 0 0 0 82176 0 361754 194435 564040
+Territoires militaires du Sud ;  ; Tatahouine | 8273 0 0 0 0 9844 0 0 0 0 7995 0 26118 46169 74904
+Totaux | 199927 147381 1120161 890446 0 97536 67566 491714 470478 0 90171 59128 4780655 11437169 16613229

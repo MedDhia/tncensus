@@ -1,0 +1,329 @@
+# sgt1932 pp.90-100, views 58-63: "Chapitre IV: Justice".
+# Transcribed from rendered page crops v058_L/R.png..v063_L.png, v060_M.png.
+
+@fr_criminal view=58 page=90 years=1922-1932
+img: all
+cols: criminal@Tunis criminal@Sousse correctional_contradictory@Tunis correctional_contradictory@Sousse correctional_default@Tunis correctional_default@Sousse total@Tunis total@Sousse
+1922 | 22 8 1650 372 364 54 2036 434
+1923 | 29 17 2031 330 373 102 2433 432
+1924 | 34 11 1558 326 234 86 1826 423
+1925 | 29 15 1856 357 194 107 2050 479
+1926 | 37 8 1584 455 203 146 1787 609
+1927 | 29 17 2169 498 411 114 2609 629
+1928 | 40 20 1442 533 408 149 1890 704
+1929 | 33 13 1915 573 321 125 2236 712
+1930 | 33 10 2294 645 318 202 2645 857
+1931 | 40 9 2426 524 402 171 2868 604
+1932 | 34 12 1758 561 879 197 2671 770
+
+@fr_civil view=58 page=90 years=1922-1932
+img: all
+cols: contradictory@Tunis contradictory@Sousse default@Tunis default@Sousse preparatory@Tunis preparatory@Sousse on_petition@Tunis on_petition@Sousse total@Tunis total@Sousse
+1922 | 1005 177 708 352 262 25 851 53 2826 602
+1923 | 908 247 655 295 258 25 1419 261 3240 828
+1924 | 896 363 701 461 152 42 1326 192 3025 1038
+1925 | 937 472 697 470 310 52 659 281 2603 1275
+1926 | 869 531 728 662 320 37 489 297 2406 1527
+1927 | 1292 359 905 489 386 33 198 343 2781 1233
+1928 | 1944 608 677 537 259 86 498 236 3378 1489
+1929 | 1900 604 2914 1088 396 71 615 241 5225 1933
+1930 | 2877 559 2896 865 502 91 774 82 7049 1597
+1931 | 3414 684 3106 478 312 42 815 206 7647 1410
+1932 | 6619 700 4839 509 708 37 780 201 12946 1547
+
+@fr_commercial view=58 page=91 years=1922-1932
+img: all
+cols: contradictory@Tunis contradictory@Sousse default@Tunis default@Sousse preparatory@Tunis preparatory@Sousse on_petition@Tunis on_petition@Sousse bankruptcies@Tunis bankruptcies@Sousse liquidations@Tunis liquidations@Sousse total@Tunis total@Sousse
+1922 | 2780 345 758 813 335 27 299 201 109 32 19 45 2780 1463
+1923 | 1025 410 624 280 320 40 231 173 119 25 15 33 2334 961
+1924 | 978 402 517 275 219 29 216 108 134 40 34 12 2098 866
+1925 | 1221 340 879 295 209 33 357 130 210 44 27 35 2903 877
+1926 | 1428 343 930 367 126 30 468 108 165 87 28 67 3170 1002
+1927 | 1609 402 1200 534 427 27 443 262 228 83 32 55 3939 1363
+1928 | 2068 494 1098 725 477 43 574 330 329 64 24 18 4570 1674
+1929 | 1646 459 890 736 690 18 489 375 405 70 18 20 4128 1678
+1930 | 2089 598 1720 622 1125 31 603 333 483 104 30 24 6050 1712
+1931 | 2279 668 1598 453 2242 48 523 397 533 130 27 34 7202 1730
+1932 | 2410 274 1842 776 1842 34 914 554 905 179 88 50 6159 2567
+
+@tn_ouzara_criminal view=59 page=93 years=1928-1932
+img: all
+cols: 1928 1929 1930 1931 1932
+pending_start | 125 110 87 102 82
+entered | 127 128 166 116 139
+TOTAUX | 252 238 253 218 221
+acquitted | 40 56 35 30 23
+convicted | 102 95 116 106 106
+decisions_total | 142 151 151 136 129
+pending_end | 110 87 102 82 92
+
+@tn_appeals_civil view=59 page=93 year=1932
+img: all
+cols: pending_start entered total_to_judge confirmed partly_reversed fully_reversed struck_off out_total pending_end
+Driba | 804 547 1351 303 21 57 16 397 954
+Sousse | 583 172 755 272 7 41 12 332 423
+Kairouan | 200 120 320 124 2 22 4 152 173
+Le Kef | 299 143 442 191 2 30 3 226 216
+Sfax | 205 86 291 105 1 12 0 118 168
+Gafsa | 185 63 248 55 4 19 2 80 168
+Gabès | 164 71 235 91 4 15 1 111 124
+Béja | 164 88 252 71 4 15 0 90 162
+TOTAUX | 2604 1290 3894 1212 45 211 38 1506 2388
+
+@tn_appeals_correctional2 view=59 page=93 year=1932
+img: all
+cols: pending_start entered total_to_judge conv_confirmed conv_confirmed_reduced conv_confirmed_increased conv_reversed acq_confirmed acq_reversed out_total pending_end
+Driba | 256 1073 1329 353 80 24 550 2 66 1075 254
+Sousse | 160 314 474 185 22 7 123 2 14 353 121
+Kairouan | 103 151 254 120 6 5 44 2 1 178 76
+Le Kef | 222 175 397 113 18 2 93 3 11 240 157
+Sfax | 12 155 167 101 5 9 48 1 1 165 2
+Gafsa | 75 152 227 93 12 0 65 1 0 170 57
+Gabès | 64 177 241 115 15 4 54 2 1 192 49
+Béja | 4 137 141 63 15 4 30 1 7 120 21
+TOTAUX | 896 2330 3230 1143 173 55 1007 14 101 2493 737
+
+@tn_regional view=60 page=94 matter=civil years=1928-1932
+img: all
+cols: 1928:pending_start 1928:entered 1928:pending_end 1929:pending_start 1929:entered 1929:pending_end 1930:pending_start 1930:entered 1930:pending_end 1931:pending_start 1931:entered 1931:pending_end 1932:pending_start 1932:entered 1932:pending_end
+Driba | 2376 4010 2688 2688 4585 2592 2592 4140 2873 2873 3254 2966 2966 3113 2568
+Sousse | 759 2380 650 650 3215 519 519 2298 191 191 2446 584 584 1663 675
+Kairouan | 416 1096 563 563 1046 463 463 784 287 287 598 225 225 669 162
+Le Kef | 518 1321 609 609 1512 713 713 1216 380 380 914 317 317 836 324
+Sfax | 457 1290 548 548 1428 609 609 1261 599 599 926 532 532 817 483
+Gafsa | 89 500 157 157 635 180 180 521 171 171 372 170 170 414 185
+Gabès | 269 831 207 207 911 312 312 927 267 267 576 240 240 556 279
+Béja | 0 0 0 0 0 0 0 935 225 225 667 121 121 662 121
+TOTAUX | 4884 11428 5422 5422 13322 5748 5748 12082 4993 4993 9753 5155 5155 8730 4797
+
+# Note: 1932:pending_end column header misprinted "RESTE au 31 décembre 1931" on p.95 (actually 1932).
+@tn_regional view=60 page=94 view2=60 page2=95 matter=correctional years=1928-1932
+img: all
+cols: 1928:pending_start 1928:entered 1928:convicted 1928:acquitted 1928:pending_end 1929:pending_start 1929:entered 1929:convicted 1929:acquitted 1929:pending_end 1930:pending_start 1930:entered 1930:convicted 1930:acquitted 1930:pending_end 1931:pending_start 1931:entered 1931:convicted 1931:acquitted 1931:pending_end 1932:pending_start 1932:entered 1932:convicted 1932:acquitted 1932:pending_end
+Driba | 766 4174 3138 628 1174 1174 4155 3483 470 1376 1376 5925 4009 1124 2168 2168 4792 5039 536 1385 1385 5018 3939 988 1776
+Sousse | 826 3425 3251 397 603 603 3611 3744 282 188 188 5479 4733 213 721 721 4955 3793 319 1564 1564 3019 2485 965 2129
+Kairouan | 331 1246 862 365 350 350 1051 786 319 296 296 974 697 310 263 263 928 760 224 205 205 885 644 302 143
+Le Kef | 467 2209 1939 305 432 432 2463 1783 314 798 798 2058 2337 243 276 276 1774 1565 159 326 326 1661 1659 105 323
+Sfax | 103 1099 927 174 101 101 1179 931 216 133 133 1400 1119 215 199 199 1517 1363 215 138 138 1241 985 230 164
+Gafsa | 245 899 704 264 176 176 816 731 168 93 93 820 546 178 207 207 826 856 133 44 44 1062 805 166 140
+Gabès | 396 900 810 195 291 291 826 645 160 321 321 928 797 139 304 304 1153 1075 173 209 209 911 750 199 171
+Béja | 0 0 0 0 0 0 0 0 0 0 0 965 874 58 33 33 981 910 25 79 79 963 897 34 111
+TOTAUX | 3134 13952 11631 2328 3127 3127 14116 12103 1929 3196 3196 18540 15111 2480 4171 4171 16924 15361 1784 3950 3950 15560 12164 2989 4357
+
+@tn_parquets view=60 page=95 year=1932
+img: all
+cols: entered dismissed direct_summons to_investigation to_police_court to_french_courts to_other_tunisian_courts pending_end
+Driba | 32701 4386 4940 885 22905 54 94 588
+Sousse | 23544 3019 3752 132 8538 60 289 519
+Kairouan | 4605 1959 775 172 1421 12 224 800
+Le Kef | 7215 2897 1693 267 2086 14 32 20
+Sfax | 8266 1640 1150 177 4001 20 249 22
+Gafsa | 2998 911 983 88 983 5 34 110
+Gabès | 4489 1598 815 95 1981 3 38 110
+Béja | 4057 1001 900 116 1869 1 165 10
+TOTAUX | 87875 17411 15008 1932 43784 169 1125 2179
+
+@tn_instruction view=61 page=96 year=1932
+img: all
+cols: entered_criminal entered_correctional entered_total nl_criminal nl_correctional nl_total to_indictment_chamber criminal_correctionalised to_correctional to_police_court to_other_tunisian_judges to_french_courts out_total pending_end
+Driba | 164 745 879 100 328 428 49 319 21 58 17 12 467 315
+Sousse | 69 63 132 43 16 59 19 34 20 0 0 0 73 45
+Kairouan | 53 119 172 48 65 113 9 51 13 0 0 1 74 30
+Le Kef | 95 161 256 91 72 163 24 107 13 10 4 8 166 104
+Sfax | 30 147 177 7 64 71 8 80 11 0 1 4 104 29
+Gafsa | 40 47 87 20 30 50 5 20 18 0 1 4 48 26
+Gabès | 50 46 96 18 16 34 8 32 17 0 2 0 59 43
+Béja | 68 48 116 29 12 41 14 38 17 0 2 0 71 42
+TOTAUX | 569 1346 1915 356 603 959 136 672 130 68 27 29 1062 628
+
+@tn_accusation view=61 page=96 year=1932 part=final
+img: all
+cols: entered no_case to_criminal_chamber to_correctional_chamber pending_end
+Ouzara | 151 12 128 1 10
+
+@tn_accusation view=61 page=96 year=1932 part=incidents
+img: all
+cols: entered settled pending_end
+Ouzara | 107 99 8
+
+# Note: on p.98, the left sub-column header under AFFAIRES CIVILES is misprinted "1930" (actually 1931, matching Report 5.559 from p.97).
+# Note: Téboursouk penal 1932 prints "1 3" (transcribed 13).
+@tn_caids view=61 page=97 view2=62 page2=98 years=1931-1932
+img: all
+cols: civil:1931 civil:1932 penal:1931 penal:1932
+Président du Tribunal de la Driba | 506 611 12414 17649
+Président du Tribunal de Sousse | 391 380 4178 2313
+Président du Tribunal de Kairouan | 240 247 896 808
+Président du Tribunal de Le Kef | 59 54 590 1136
+Président du Tribunal de Sfax | 509 446 6051 5066
+Président du Tribunal de Gafsa | 144 139 651 594
+Président du Tribunal de Gabès | 149 125 1082 803
+Président du Tribunal de Béja | 90 68 758 518
+Juge cantonal de Djerba | 430 362 831 711
+Caïd de Aïn-Draham | 0 0 151 87
+Caïd de Béja | 0 0 0 0
+Caïd de Bizerte | 230 148 2204 2224
+Caïd de Djebeniana | 187 129 161 248
+Caïd de Djerid | 23 21 196 176
+Caïd de Fraïchiche | 91 21 214 241
+Caïd de Hemama | 40 21 74 241
+Caïd de Jlass | 16 13 53 120
+Caïd de La Skhira | 13 4 102 71
+Caïd de Mahdia | 224 0 1272 0
+Caïd de Majeur | 3 8 243 179
+Caïd de Mateur | 53 48 986 833
+Caïd de Matmata | 40 38 85 59
+Caïd de Medjez-el-Bab | 15 11 179 217
+Caïd de Monastir | 226 254 1482 818
+Caïd de Nabeul | 634 562 959 1363
+Caïd de Nefzaoua | 30 24 94 61
+Caïd de Ouerghemma | 27 2 128 26
+Caïd de Ouled-Aoun | 12 16 312 300
+Caïd de Ouled-Ayar | 71 47 240 251
+Caïd de Soliman | 282 123 1286 1192
+Caïd de Souassi | 48 38 130 124
+Caïd de Souk-el-Arba | 45 43 391 407
+Caïd de Souk-el-Khemis | 10 58 152 215
+Caïd de Tadjerouine | 14 25 71 94
+Caïd de Tatahouine | 105 136 119 57
+Caïd de Téboursouk | 3 382 484 13
+Caïd de Zaghouan | 99 51 890 1154
+A_reporter | 5559 4640 40009 40165
+Kahia de La Regba | 56 40 282 375
+Kahia de L'Enfida | 41 21 269 157
+Kahia de Menzel-Temime | 259 215 334 515
+Kahia de Moknine | 109 118 902 387
+Kahia de Ras-el-Djebel | 21 45 362 445
+Kahia de Tabarka | 1 6 249 259
+Kahia de Tébourba | 0 0 347 489
+Kahia de Testour | 4 1 96 246
+Khalifat de Beni-Zid | 0 0 0 0
+Khalifat de Bou-Arada | 4 1 101 94
+Khalifat de Chorbane | 7 14 781 47
+Khalifat de Djemmal | 166 231 763 581
+Khalifat de El-Djem | 12 53 196 284
+Khalifat de El-Hamma | 11 2 105 87
+Khalifat de Fériana | 3 11 130 240
+Khalifat de Fahs | 42 17 306 293
+Khalifat de Gâfour | 2 1 143 190
+Khalifat de Hadjeb-el-Aïoun | 10 9 89 97
+Khalifat de Hemarna | 24 31 47 59
+Khalifat de Jlass-el-Guebala | 4 0 45 42
+Khalifat de Kerkena | 18 20 0 76
+Khalifat de Ksour | 23 2 57 56
+Khalifat de Maknassi | 5 11 12 9
+Khalifat de Metlaoui | 0 0 96 61
+Khalifat de Mezzouna | 14 8 51 74
+Khalifat de M'Saken | 232 165 2239 878
+Khalifat de Nefta | 6 29 65 91
+Khalifat de Kalaât-es-Senam | 8 0 49 42
+Khalifat de Rohia-Skerna | 18 9 262 309
+Khalifat de Sbiba | 14 7 228 230
+Khalifat de Sbeïtla | 0 0 0 0
+Khalifat de Sbikha | 100 0 47 0
+Khalifat de Sers | 13 4 142 164
+Khalifat de Tamerza | supprimé supprimé supprimé supprimé
+Khalifat de Touazine | 45 31 82 62
+Khalifat de Utique | 2 9 164 159
+Khalifat de Zarzis | 50 109 203 224
+Khalifat de Ksour-Essaf | 117 0 57 0
+Khalifat de Ousseltia | 11 0 243 17
+Khalifat de Kalaa-Kebira | 101 48 23 374
+Khalifat de Ebba-Ksour | 15 5 262 74
+TOTAUX | 7059 5913 50877 47945
+
+@tn_appeal_rate view=62 page=99 year=1932
+img: all
+cols: civil_appealable civil_appeals civil_pct penal_appealable penal_appeals penal_pct
+Driba | 1954 547 27.99 5327 1073 20.14
+Sousse | 806 172 21.33 3542 314 8.86
+Kairouan | 488 120 24.59 947 151 15.94
+Le Kef | 288 143 49.65 1486 175 11.77
+Sfax | 521 86 16.50 956 155 16.21
+Gafsa | 316 63 19.93 662 152 22.96
+Gabès | 347 71 20.46 831 177 21.29
+Béja | 393 88 22.39 564 137 24.29
+TOTAUX | 5113 1290 0 14315 2334 0
+
+@tn_fees view=62 page=99 year=1932
+img: all
+cols: registration_stamp_duties chancery_stamp_duties fines_proportional_duties total
+Ouzara | 201332.85 2620.80 417771.80 621725.13
+Driba | 480324.35 11292.40 541910.84 1033527.59
+Sousse | 174569.35 159942.60 46921.50 381433.45
+Kairouan | 77578.54 0 15287.98 92866.52
+Le Kef | 126284.31 100.00 6611.55 132995.86
+Sfax | 53571.00 20.00 122785.00 176376.00
+Gafsa | 44761.69 35.00 13505.00 58301.69
+Gabès | 62494.27 16295.19 28150.74 106940.20
+Béja | 93086.02 18179.92 14869.27 126198.37
+Présidents des Tribunaux régionaux, Juges cantonaux, Caïds, Kahias et Khalifats | 1092964.26 61300.46 1076933.65 2231198.37
+TOTAUX | 2406966.64 269786.37 2284747.01 4961500.02
+
+@tn_revision view=63 page=100 year=1932 matter=civil
+img: all
+cols: value
+pending_start | 151
+entered | 297
+TOTAUX | 448
+judged | 316
+pending_end | 132
+
+@tn_revision view=63 page=100 year=1932 matter=criminal
+img: all
+cols: value
+pending_start | 15
+entered | 33
+TOTAUX | 48
+judged | 33
+pending_end | 15
+
+@tn_revision view=63 page=100 year=1932 matter=correctional
+img: all
+cols: value
+pending_start | 39
+entered | 140
+TOTAUX | 179
+judged | 144
+pending_end | 35
+
+@fr_judgments_execution view=63 page=100 year=1932
+img: all
+cols: value
+deposited | 112
+executed_in_full | 14
+attempted | 39
+remaining | 59
+
+@hearing_schedule view=58 page=91 court=Tunis section_fr="d) Audiences régulières et foraines des Justices de paix du ressort du Tribunal de Tunis"
+Tunis-Nord || itinerant ;; Tébourba ;; Mensuelle ;; 1er vendredi ;;
+Tunis-Nord || itinerant ;; La Goulette ;; Bi-mensuelle ;; 1er et 3e mardis ;;
+Tunis-Sud || itinerant ;; Zaghouan ;; Mensuelle ;; 1er vendredi ;;
+Grombalia || itinerant ;; Nabeul ;; Tri-mensuelle ;; 1er, 2e et 3e vendredis ;;
+Béja || itinerant ;; Medjez-el-Bab ;; Mensuelle ;; 2e lundi ;;
+Béja || itinerant ;; Téboursouk ;; Mensuelle ;; 1er jeudi ;;
+Béja || itinerant ;; Bou-Arada ;; Mensuelle ;; 3e samedi ;;
+Souk-el-Arba || itinerant ;; Aïn-Draham ;; Bi-mensuelle ;; 1er et 3e jeudis ;;
+Souk-el-Arba || itinerant ;; Tabarka ;; Bi-mensuelle ;; 1er et 3e vendredis ;;
+Bizerte || itinerant ;; Mateur ;; Tri-mensuelle ;; 1er, 3e et dernier samedis ;;
+Bizerte || itinerant ;; Ferryville ;; Bi-mensuelle ;; 2e et 4e mercredis ;;
+Le Kef || itinerant ;; Ebba-Ksour ;; Mensuelle ;; 4e mardi ;;
+Le Kef || itinerant ;; Mactar ;; Mensuelle ;; 1er samedi ;;
+Le Kef || itinerant ;; Tadjerouine ;; Mensuelle ;; 3e lundi ;;
+
+@hearing_schedule view=59 page=92 court=Sousse section_fr="e) Audiences régulières et foraines des Justices de paix du ressort du Tribunal de Sousse"
+Sousse || regular ;; Sousse ;; Tous les mercredis, audiences civile et commerciale — Le 1er mardi de chaque mois, audience de simple police ;; ;;
+Sousse || itinerant ;; Monastir ;; ;; 2e mardi de chaque mois ;;
+Sousse || itinerant ;; Enfidaville ;; ;; 3e vendredi de chaque mois ;;
+Sfax || regular ;; Sfax ;; Tous les mardis, audience civile. Tous les mercredis, audience commerciale. Audiences correctionnelle et simple police les 2e et 4e mercredis de chaque mois ;; ;;
+Gabès || regular ;; Gabès ;; Tous les mercredis, audiences civile et commerciale. Audiences simple police et correctionnelle les 1er et 3e samedis de chaque mois ;; ;;
+Gabès || itinerant ;; Médenine ;; ;; 2e vendredi ;;
+Gafsa || regular ;; Gafsa ;; Tous les mardis, audiences civile et commerciale, simple police correctionnelle ;; ;;
+Gafsa || itinerant ;; Metlaoui ;; ;; 2e vendredi de chaque mois ;;
+Gafsa || itinerant ;; Tozeur ;; ;; 3e et 4e samedi de chaque mois ;;
+Djerba || regular ;; Djerba ;; Tous les jeudis, audiences civile, commerciale, simple police et correctionnelle ;; ;;
+Djerba || itinerant ;; Zarzis ;; ;; 1er vendredi de chaque mois ;;
+Kairouan || regular ;; Kairouan ;; Tous les mardis, audiences civile, commerciale, correctionnelle et simple police ;; ;;
+Thala || regular ;; Thala ;; Tous les vendredis, audiences civile, commerciale. Audiences de simple police et correctionnelle ;; ;;
+Thala || itinerant ;; Kasserine ;; ;; 2e mardi ;;
+Mahdia || regular ;; Mahdia ;; Chaque jeudi. Audiences civile, commerciale, simple police et correctionnelle ;; ;;

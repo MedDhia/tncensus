@@ -1,0 +1,219 @@
+# Finances chapter (chapitre X), sgt1931 (BnSP ark bc6p06z32h3), PDF views 194-216.
+# Format: see yb_tables.py. Every cell read on zoomed crops of this edition's own PDF pages (img: all).
+#
+# BUDGET ANNUEL (1921-1930). a) Recettes réalisées ("nomenclature des budgets de 1920 à 1929").
+# Landscape spread view=195: left p. 214 (1921-1923), right p. 215 (1924-1930, 1930 = 15 mois).
+# Note: 1923 Total is printed 273.494.795,97 (sum of lines is 273.424.795,97, 70.000 difference as in sgt1930).
+@receipts view=195 page=214 kind=actual
+img: all
+cols: 1921 1922 1923
+ch1 | 37682885.38 23391959.89 30940490.39
+ch2 | 72957780.27 79548618.95 89680807.68
+ch3 | 87650080.19 77971468.81 69623382.49
+ch4 | 4566898.42 6164527.53 9197607.07
+ch5 | 8542464.98 16091301.01 10343582.88
+loans | 29912267.50 41073478.50 42022392.50
+misc_exc | 48449644.73 40778435.83 21616532.96
+regions | 0 0 0
+closed | 0 0 0
+Total | 289762021.47 285019790.52 273494795.97
+
+@receipts view=195 page=215 kind=actual
+img: all
+cols: 1924 1925 1926 1927 1928 1929 1930
+ch1 | 30259293.34 35169638.38 47448091.73 51066512.85 69341580.37 83343552.51 80179613.85
+ch2 | 96819010.05 110104621.05 144616759.66 193490276.11 221483993.99 282858467.72 350084967.38
+ch3 | 76803211.93 87265074.06 115772504.70 135568019.93 148259459.80 167284050.59 225385006.65
+ch4 | 9852607.20 12257931.44 15994889.61 17629952.10 17724565.70 20766173.96 11623621.99
+ch5 | 19216048.75 12044951.11 14845254.99 14055235.30 24500108.75 37338680.30 66480752.66
+loans | 30910200 2565793.50 4852830 4328180 39749440 6269550 4333435
+misc_exc | 15794674.57 19555268.03 42122235.66 40223519.44 58936455.75 72709109.87 120178577.91
+regions | 5649041.91 29246956.79 20024610.68 17751332.99 0 0 0
+closed | 0 0 0 0 0 0 0
+Total | 285304087.75 308210234.36 405677177.03 474113028.72 579995604.36 670569584.95 858265975.43
+
+# BUDGET ANNUEL (1921-1930). b) Dépenses : droits constatés définitivement liquidés ("nomenclature de 1929").
+# Landscape spread view=196: left p. 216 (1921-1923), right p. 217 (1924-1930, 1930 = 15 mois).
+@expenditure view=196 page=216 kind=actual
+img: all
+cols: 1921 1922 1923
+o1 | 101733733.55 82925519.83 93247300.95
+o2 | 13804131.15 14374897.17 14269179.74
+o3 | 23519062.15 24026113.08 21101628.91
+o4 | 5845320.38 6579856.62 7746900.36
+o5 | 14261959.08 16874361.73 18690583.16
+o6 | 1504573.26 1603829.03 1421847.25
+o7 | 34451444.67 33567063.18 32541283.45
+o8 | 0 0 2489056.79
+o9 | 0 0 0
+o10 | 0 0 0
+x1 | 14218816.51 42657048.84 5038561.92
+x2 | 2705188.26 3064845.49 3331806.77
+x3 | 6524435.63 1190342.51 1504399.25
+x4 | 7360959.54 14263370.40 7906972.47
+x5 | 1554811.96 1266441.96 2827378.64
+x6 | 9351164.46 10910787.24 2782902.77
+x7 | 29945942.63 25430925.99 22387475.69
+x8 | 0 0 0
+closed | 57112293.86 79973254.36 79652696.10
+Total | 323893637.49 358708699.43 316939974.19
+
+@expenditure view=196 page=217 kind=actual
+img: all
+cols: 1924 1925 1926 1927 1928 1929 1930
+o1 | 106084322.99 108282348.08 135355552.20 160296941.36 163230792.19 171919143.57 233113948.02
+o2 | 15356611.02 16285263.14 22276176.32 29104387.41 33321632.25 36338927.52 54324380.87
+o3 | 23210849.82 24614824.18 31602932.85 41257414.76 45031658.90 52660619.31 76177483.27
+o4 | 9279355.01 10090956.43 13417208.61 23865036.34 30588205.27 38894176.76 53057734.72
+o5 | 20152332.99 21591173.19 29044082.25 39573858.83 47006870.73 53192864.88 77561145.83
+o6 | 1621396.11 1765240.88 2268518.36 2865477.69 3021770.15 3247612.87 4559087.50
+o7 | 35338596.54 37081381.80 44279176.07 64142097.40 73722822.19 84687259.16 116903011.67
+o8 | 2677590.10 3096461.71 4445084.58 6038388.41 8009238.34 9115675.36 12872447.70
+o9 | 0 0 0 0 0 0 0
+o10 | 0 0 0 7114308.14 0 0 0
+x1 | 3906264.43 11235076.55 6586013.21 15366935.14 6260495.24 8824727.19 25835031.26
+x2 | 3730565.67 4562452.37 7432320.05 8394777.47 7718134.17 10340255.94 14827357.38
+x3 | 3747601.65 2841647.71 3164623.23 3873137.54 5708184 3383572.43 11155019.34
+x4 | 10105343.50 10566280.95 7103866.57 17189892.22 39322539.53 55284460.42 62723602.88
+x5 | 2400557.64 1358301.33 382402.74 608827.96 1941750.44 908684.20 3075255.81
+x6 | 2055095.42 2256211.03 3710684.17 4890065.75 6063171.63 2861301.50 6058962.22
+x7 | 26434380.09 35511667.24 58706376.75 39830990.01 79628284.90 15510675.92 46501750.39
+x8 | 24981.15 0 18941.62 9950.50 0 0 0
+closed | 70498545.63 47163431.19 39500204.53 83518295.51 57414818.03 47983592.27 49206204.09
+Total | 336624389.76 338302717.78 409294164.11 547940782.44 607990367.96 595153549.30 844952423.12
+
+# DETTE TUNISIENNE. a) Opérations auxquelles a donné lieu le service de la dette tunisienne de 1884 à 1927.
+# Views 197 (p. 218) and 198 (p. 219). Same standing table as sgt1930.
+@debt view=197 page=218 year=1927 period="1884 à 1927"
+img: all
+cols: ch_cap ch_int pay_cap pay_int
+cert1870 = Certificats de coupons, arriérés antérieurs à 1870 | 10171756.20 0 9884838.70 0
+d5_1880 = Dettes 5 % 1880 | 125000000 437578.20 124965500 325942
+d4_1884 = Dettes perpétuelles 4 % 1884 | 157688000 29793570.72 157685000 29792321.93
+d35_1889 = Dettes amortissables 3 ½ % 1889 | 174407500 20369842.93 174380447.46 20366510.45
+d3_1892 = d° 3 % 1892 | 198193000 199518872.90 20870561.25 193847267.30
+d3_1902 = d° 3 % 1902-1907 | 137252500 77056637.80 9858765 73103582.80
+d35_1903 = d° 3 ½ % 1903 | 17658000 7248307.66 14945973.75 6473789.74
+d4_1912 = d° 4 % 1912 | 90500000 35850003.29 3007545.84 33847586.87
+d_1920 = d° 1920 | 80000000 19770034.18 257020.81 18289335.64
+banque_algerie = Avance de la Banque de l'Algérie | 4000000 0 0 0
+t_bizerte = Annuité de rachat des pêcheries de Bizerte | 448000 0 448000 0
+t_medjerda = Part de la Tunisie dans la garantie des lignes de la Medjerda | 23733170.23 0 23733170.23 0
+t_tgm = Annuité de rachat du chemin de fer Tunis-Goulette-Marsa | 6370863 0 6370863 0
+t_rail_deficit = Déficit de l'exploitation des chemins de fer | 103060412.50 0 80812495.72 0
+t_military = Contribution de la Tunisie aux dépenses militaires de la Métropole | 2120000 0 514293.04 0
+t_postal = Avances à l'Office Postal pour l'établissement de circuits téléphoniques | 19542376.51 442086.79 6678640.65 332316.79
+t_cheminots_1925 = Solde de l'allocation de 250 francs payée aux cheminots pour l'année 1925 | 2500000 0 0 0
+A_reporter | 1152645578.44 390486934.47 634413115.45 376378653.52
+
+@debt view=198 page=219 year=1927 period="1884 à 1927"
+img: all
+cols: ch_cap ch_int pay_cap pay_int
+Report | 1152645578.44 390486934.47 634413115.45 376378653.52
+t_rail_reserve = Reconstitution du fonds de réserve des chemins de fer | 2500000 0 2500000 0
+t_rail_past_deficits = Apurement des déficits de l'exploitation au cours des exercices antérieurs | 6500000 0 1500000 0
+t_cheminots_mobilised = Rappel de solde aux cheminots mobilisés | 514830 0 354670 0
+t_rail_reserve_payment = Versement du fonds de réserve des chemins de fer pour les insuffisances de prévisions des déficits et travaux complémentaires divers sur le réseau ferré | 13750000 0 13750000 0
+t_work_accidents = Accidents du travail : paiements de rentes viagères | 3780 0 3465 0
+t_enzel = Arrérages et rachat de rentes d'enzel | 119133.97 0 28600.95 0
+t_transport_tax = Excédent de recettes réalisé au titre « Impôt sur le prix des transports par chemin de fer » | 5650486.25 0 3000000 0
+Totaux | 1181683808.66 390486934.47 655549851.40 376378653.52
+Totaux2 | 1572170743.13 - 1031928504.92 -
+
+@debt_balance view=198 page=219 year=1927 period="1884 à 1927"
+img: all
+cols: cap int
+charges | 1181683808.66 390486934.47
+payments | 655549851.40 376378653.52
+remaining | 526133957.26 14108280.95
+remaining_both | 540242238.21 -
+due_prescribed | 368742.54 925383.49
+due_not_prescribed | 39157972.88 13182897.46
+not_due | 486607241.84 0
+Total | 526133957.26 14108280.95
+total_both | 540242238.21 -
+
+# TAXE PERSONNELLE. Etat des contribuables soumis à la taxe personnelle. Landscape spread view=199 (pp. 220-221).
+# Note: Oulad Ayar prints it=15, eur=65 (sum=62). Totaux prints it=24028 (sum=24027), eur=54260 (sum=54259).
+@taxe view=199 page=220 year=1931
+img: all
+cols: fr it uk es gr oth eur tun tot
+1re Région ; Béja ; Béja | 425 428 25 2 1 11 892 20471 21363
+1re Région ; Bizerte ; Bizerte | 2785 1452 125 38 6 105 4511 18931 23442
+1re Région ; Bizerte ; Mateur | 333 649 22 4 2 19 1029 15229 16258
+1re Région ; Tabarka ; Aïn-Draham | 227 109 1 2 1 5 345 10639 10984
+1re Région ; Souk-el-Arba ; Souk-el-Arba | 298 207 5 0 2 6 518 17071 17589
+1re Région ; Souk-el-Arba ; Souk-el-Khemis | 185 149 7 1 0 14 356 8986 9342
+2me Région ; Tunis-Ville et banlieue ; Banlieue | 13906 15163 1978 48 86 986 32167 43252 75419
+2me Région ; Zaghouan ; Zaghouan | 603 561 23 0 3 39 1229 12128 13357
+2me Région ; Grombalia ; Cap Bon | 418 1112 21 7 5 20 1583 35780 37363
+3me Région ; Téboursouk ; Téboursouk | 445 136 4 2 5 24 616 10581 11197
+3me Région ; Le Kef ; Le Kef | 332 417 7 11 3 20 790 18616 19406
+3me Région ; Le Kef ; Tadjerouine | 250 619 25 12 4 30 940 16815 17755
+3me Région ; Mactar ; Oulad Ayar | 43 15 2 0 0 2 65 10637 10703
+3me Région ; Mactar ; Oulad Aoun | 37 24 2 1 1 7 72 8315 8387
+3me Région ; Medjez-el-Bab ; Medjez-el-Bab | 667 211 15 2 2 21 918 12205 13123
+4me Région ; Sousse ; Souassi | 3 1 1 0 0 1 6 12114 12120
+4me Région ; Sousse ; Mahdia | 94 69 7 1 2 0 173 19038 19211
+4me Région ; Sousse ; Monastir | 67 65 12 0 0 5 149 22270 22419
+4me Région ; Sousse ; Sousse | 1197 880 237 7 7 22 2350 32572 34922
+4me Région ; Kairouan ; Kairouan | 202 68 19 1 2 9 301 18406 18707
+4me Région ; Kairouan ; Djelass | 127 37 16 2 1 20 203 24106 24309
+4me Région ; Thala ; Fraichiches-Majeurs | 156 109 9 0 0 6 280 32588 32868
+5me Région ; Sfax ; La Skhira | 45 11 6 0 0 0 62 7851 7913
+5me Région ; Sfax ; Sfax | 1084 857 335 15 84 79 2454 26167 28621
+5me Région ; Sfax ; Djebeniana | 26 7 3 0 0 0 36 13003 13039
+5me Région ; Gabès ; L'Arad | 199 87 50 6 0 8 350 19103 19453
+5me Région ; Gafsa ; Hemmama | 72 63 4 0 3 1 143 17402 17545
+5me Région ; Gafsa ; Gafsa | 673 459 23 2 5 55 1217 13630 14847
+5me Région ; Tozeur ; Djerid | 71 6 1 0 0 4 82 11433 11515
+5me Région ; Djerba ; Djerba | 96 19 97 5 14 6 237 13507 13744
+Territoires militaires du Sud ;  ; Nefzaoua | 13 2 2 0 0 0 17 10362 10379
+Territoires militaires du Sud ;  ; Ouerghema | 75 31 30 0 3 7 146 20839 20985
+Territoires militaires du Sud ;  ; Matmata | 2 0 0 0 0 0 2 6265 6267
+Territoires militaires du Sud ;  ; Tatahouine | 15 1 1 0 0 3 20 14139 14159
+Totaux | 25171 24028 3115 169 242 1535 54260 594451 648711
+
+# DROIT DE PATENTE. Etat des assujettis au droit de patente (Bénéfices de l'année 1930 — Imposés en 1931).
+# Folding plate view=215 (p. 241, 1536x580 low-res scan in PDF) and right-end detail view=214 (1501x1024).
+# Classes c1..c49, c64, c73, plus montant (MONTANT DU BÉNÉFICE MOYEN par caïdat, read on view=214).
+# Because view=215 is only 580 px tall in the PDF, small digits in n and c1..c9 are genuinely illegible ('?').
+@patente view=215 page=241 year=1931 profits=1930
+img: all
+cols: n c1 c2 c3 c4 c5 c6 c7 c8 c9 c10 c11 c12 c13 c14 c15 c16 c17 c18 c19 c20 c21 c22 c23 c24 c25 c26 c27 c28 c29 c30 c31 c32 c33 c34 c35 c36 c37 c38 c39 c40 c41 c42 c43 c44 c45 c46 c47 c48 c49 c64 c73 montant
+Bizerte ; Béja ; Béja | ? ? ? ? ? ? ? ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3116500
+Bizerte ; Bizerte ; Bizerte | ? ? ? ? ? ? ? ? ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 11979000
+Bizerte ; Bizerte ; Mateur | ? ? ? ? ? ? ? ? 0 ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2522500
+Bizerte ; Tabarka ; Aïn-Draham | ? ? ? ? ? ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 948000
+Bizerte ; Souk-el-Arba ; Souk-el-Khemis | ? ? ? ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 814500
+Bizerte ; Souk-el-Arba ; Souk-el-Arba | ? ? ? ? ? ? ? ? 0 ? 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2780500
+Tunis ; Tunis ; Tunis-Ville et sa banlieue | ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? 2 ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? 0 0 0 1 1 250718000
+Tunis ; Zaghouan ; Zaghouan | ? ? ? ? ? ? ? 0 0 ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1282500
+Tunis ; Grombalia ; Cap-Bon | ? ? ? ? ? ? ? ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5327000
+Le Kef ; Téboursouk ; Téboursouk | ? ? ? ? ? ? ? 0 ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1146500
+Le Kef ; Le Kef ; Le Kef | ? ? ? ? ? ? ? ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2370000
+Le Kef ; Le Kef ; Tadjerouine | ? ? ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 471000
+Le Kef ; Maktar ; Ouled-Ayar | ? ? ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 408000
+Le Kef ; Maktar ; Ouled-Aoun | ? ? ? ? 0 ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 290000
+Le Kef ; Medjez-el-Bab ; Medjez-el-Bab | ? ? ? ? ? ? ? ? 0 0 ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2025000
+Sousse ; Sousse ; Souassi | ? ? ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 154500
+Sousse ; Sousse ; Madhia | ? ? ? ? ? ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2564500
+Sousse ; Sousse ; Monastir | ? ? ? ? ? ? ? ? 0 0 0 0 0 ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2587500
+Sousse ; Sousse ; Sousse | ? ? ? ? ? ? ? ? ? ? ? ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15832000
+Sousse ; Kairouan ; Kairouan | ? ? ? ? ? ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1679500
+Sousse ; Kairouan ; Zlass | ? ? ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 281500
+Sousse ; Thala ; Fraichiches | ? ? ? ? ? ? ? 0 0 0 ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 942500
+Sousse ; Thala ; Madjeurs | ? ? ? ? ? 0 ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 483000
+Sfax ; Sfax ; Sfax | ? ? ? ? ? ? ? ? ? ? ? ? 0 ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15534000
+Sfax ; Sfax ; La Skira | ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 11000
+Sfax ; Sfax ; Djebeniana | ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 135000
+Sfax ; Gabès ; L'Arad | ? ? ? ? ? ? 0 0 ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1839500
+Sfax ; Gafsa ; Hammama | ? ? ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 575500
+Sfax ; Gafsa ; Gafsa | ? ? ? ? ? ? ? 0 ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1192000
+Sfax ; Tozeur ; Djerid | ? ? ? ? ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 726000
+Sfax ; Djerba ; Djerba | ? ? ? ? ? ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1111500
+Territoires Militaires du Sud ;  ; Nefzaoua | ? ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 279000
+Territoires Militaires du Sud ;  ; Ouerghemma | ? ? ? ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 998500
+Territoires Militaires du Sud ;  ; Tatahouine | ? ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 491000
+Territoires Militaires du Sud ;  ; Matmata | ? ? ? ? 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 307500
+Totaux | ? ? ? ? ? 726 361 254 218 254 78 66 52 35 ? ? ? ? ? ? 2 ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? 0 0 0 1 1 334024500

@@ -1,0 +1,141 @@
+# Finances chapter (chapitre X), sgt1933 (BnSP ark bc6p06xpt1j), PDF views 72-77 (book pp. 118-128).
+# Format: see yb_tables.py. Every cell read on 2.5x crops of this edition's own PDF pages (img: all).
+# Note: sgt1933 omits Taxe personnelle and omits the Droit de patente class breakdown (c1..c78), printing only n and montant.
+
+# BUDGET ANNUEL (1930-1932). a) Recettes réalisées ("1930 = 15 mois, 1931-32 = 12 mois, 1932 = 9 mois").
+@receipts view=72 page=118 kind=actual
+img: all
+cols: 1930 1931_32 1932
+ch1 | 80179613.86 78280866.61 78766805.61
+ch2 | 350084967.36 280830197.05 200160993.95
+ch3 | 225385006.65 178354323.91 138090241.88
+ch4 | 11623621.99 10084242.13 9950894.11
+ch5 | 66480752.66 52916550.61 35080474.24
+loans | 4333435 31140821.60 4436060
+misc_exc | 120178577.91 123594372.85 78833327.43
+regions | 0 0 0
+closed | 0 0 0
+Total | 858265975.43 755201374.76 545318797.22
+
+# BUDGET ANNUEL (1930-1932). b) Dépenses : droits constatés définitivement liquidés ("nomenclature de 1932").
+@expenditure view=72 page=119 kind=actual
+img: all
+cols: 1930 1931_32 1932
+o1 | 233113948.02 196439892.31 164287262.63
+o2 | 51324380.87 43958684.36 33156310.96
+o3 | 76177483.37 66949244.39 52081613.68
+o4 | 53057734.72 47388930.36 37999089.37
+o5 | 77561145.83 66818722.61 51799072.17
+o6 | 4559087.59 3927780.19 2862788.94
+o7 | 116903011.67 99465831.60 77772649.90
+o8 | 12872447.70 11406523.81 8470069.16
+o9 | 0 0 0
+o10 | 0 0 0
+x1 | 25835031.26 18871859.36 14235953.06
+x2 | 14827357.36 14069691.39 8031268.08
+x3 | 11155019.34 8417908.37 2986096.26
+x4 | 62723602.88 37641855.72 32032640.17
+x5 | 3075255.81 6447466.01 917094.57
+x6 | 6058962.22 7998814.18 7741400.44
+x7 | 46501750.39 39620513.28 25889137.91
+x8 | 0 23605.60 17991.14
+closed | 49206204.09 56596722.28 67809975.14
+Total | 844952423.12 726044045.82 588090413.58
+
+# DETTE TUNISIENNE. a) Opérations auxquelles a donné lieu le service de la dette tunisienne de 1884 à 1932.
+@debt view=73 page=120 year=1932 period="1884 à 1932"
+img: all
+cols: ch_cap ch_int pay_cap pay_int
+cert1870 = Certificats de coupons, arriérés antérieurs à 1870 | 10171756.20 0 9884838.70 0
+d5_1880 = Dettes 5 % 1880 | 125000000 437578.20 124965500 325942
+d4_1884 = Dettes perpétuelles 4 % 1884 | 157688000 29793570.72 157685000 29792321.93
+d35_1889 = Dettes amortissables 3 ½ % 1889 | 174407500 20369842.93 174380447.46 20366510.45
+d3_1892 = d° 3 % 1892 | 198193000 225527035.40 26194062.50 219975497.30
+d3_1902 = d° 3 % 1902-1907 | 137252500 95754527.80 13687582.50 91889447.80
+d35_1903 = d° 3 ½ % 1903 | 17658000 7704278.91 15109465 6935640.99
+d4_1912 = d° 4 % 1912 | 90500000 55488701.29 4630549.65 53578794.59
+d_1920 = d° 1920 | 184116540.10 68984210.80 1787704.98 62759704.35
+banque_algerie = Avance de la Banque de l'Algérie | 27100000 0 7100000 0
+t_bizerte = Annuité de rachat des pêcheries de Bizerte | 448000 0 448000 0
+t_medjerda = Part de la Tunisie dans la garantie des lignes de la Medjerda | 35792264.08 0 35792264.08 0
+t_tgm = Annuité de rachat du chemin de fer Tunis-Goulette-Marsa | 7963578.75 0 7963578.75 0
+t_rail_deficit = Déficit de l'exploitation des chemins de fer | 244431568.33 0 206680203.60 0
+t_military = Contribution de la Tunisie aux dépenses militaires de la Métropole | 4495000 0 3878271.89 0
+t_postal = Avances à l'Office Postal pour l'établissement de circuits téléphoniques | 41065716.51 1356589.68 23030211.04 1050878.05
+t_cheminots_1925 = Solde de l'allocation de 250 francs payée aux cheminots pour l'année 1925 et rappel de solde aux cheminots mobilisés | 3014830 0 3014830 0
+t_engrais_phosphates = Versement à la Caisse française de propagande en faveur du développement de l'emploi des engrais phosphatés africains | 2269638 0 2269638 0
+t_kalaa_djerda_tunis_fahs = Construction de la ligne de Kalaa-Djerda au Kouif et renforcement de la ligne de Tunis à Pont-du-Fahs | 10500000 0 10500000 0
+t_tunis_dubosville = Annuité de construction de la gare de Tunis et du dépôt de Dubosville | 7240474 0 6172216 0
+t_emprunt_1920 = Insuffisance des dotations des programmes d'emprunt de 1920, travaux complémentaires normaux et matériel roulant | 9075847.46 0 9075847.46 0
+A_reporter | 1488384213.43 505416335.73 844250211.61 486674737.46
+
+@debt view=73 page=121 year=1932 period="1884 à 1932"
+img: all
+cols: ch_cap ch_int pay_cap pay_int
+Report | 1488384213.43 505416335.73 844250211.61 486674737.46
+t_rail_reserve = Reconstitution du fonds de réserve des chemins de fer | 2500000 0 2500000 0
+t_rail_past_deficits = Apurement des déficits de l'exploitation au cours des exercices antérieurs | 16501108.18 0 15267590.15 0
+t_materiel_roulant = Annuité d'acquisition de matériel roulant au compte des prestations | 5069360 0 5069360 0
+t_travaux_compl = Annuité de l'emprunt contracté pour exécution de travaux complémentaires et acquisition de matériel roulant | 4805204.04 0 4805204.04 0
+t_rail_reserve_payment = Versement du fonds de réserve des chemins de fer pour les insuffisances de prévisions des déficits et travaux complémentaires divers sur le réseau ferré | 13750000 0 13750000 0
+t_work_accidents = Accidents du travail : paiements de rentes viagères | 26127.27 0 25936.27 0
+t_enzel = Arrérages et rachat de rentes d'enzel | 3493290.01 0 3046596.28 0
+t_usure = Subvention pour la lutte contre l'usure | 5000000 0 5000000 0
+t_transport_tax = Excédent de recettes réalisé au titre « Impôt sur le prix des transports par chemin de fer » | 5650486.25 0 5650486.25 0
+Totaux | 1545179789.18 505416335.73 899365384.60 486674737.46
+Totaux2 | 2050596124.91 - 1386040122.06 -
+
+@debt_balance view=73 page=121 year=1932 period="1884 à 1932"
+img: all
+cols: cap int
+charges | 1545179789.18 505416335.73
+payments | 899365384.60 486674737.46
+remaining | 645814404.58 18741598.27
+remaining_both | 664556002.85 -
+due_prescribed | 376751.29 983207.24
+due_not_prescribed | 48567924.66 17758391.03
+not_due | 596869728.63 0
+Total | 645814404.58 18741598.27
+total_both | 664556002.85 -
+
+# DROIT DE PATENTE. Etat des assujettis au droit de patente (Bénéfices de l'année 1932 — Imposés en 1933).
+# Single page view=77 (p. 128). Class breakdown omitted in sgt1933.
+@patente view=77 page=128 year=1933 profits=1932
+img: all
+cols: n montant
+Bizerte ; Béja ; Béja | 619 2381500
+Bizerte ; Bizerte ; Bizerte | 1536 13934500
+Bizerte ; Bizerte ; Mateur | 556 1527000
+Bizerte ; Tabarka ; Aïn-Draham | 190 779500
+Bizerte ; Souk-el-Arba ; Souk-el-Khemis | 256 417000
+Bizerte ; Souk-el-Arba ; Souk-el-Arba | 733 2317000
+Tunis ; Tunis ; Tunis-Ville et sa banlieue | 11557 188522000
+Tunis ; Zaghouan ; Zaghouan | 368 1004000
+Tunis ; Grombalia ; Cap-Bon | 2021 3760500
+Le Kef ; Téboursouk ; Téboursouk | 297 762500
+Le Kef ; Le Kef ; Le Kef | 649 1957500
+Le Kef ; Le Kef ; Tadjerouine | 211 400500
+Le Kef ; Maktar ; Ouled-Ayar | 254 358000
+Le Kef ; Maktar ; Ouled-Aoun | 129 220500
+Le Kef ; Medjez-el-Bab ; Medjez-el-Bab | 531 1335000
+Sousse ; Sousse ; Souassi | 70 98500
+Sousse ; Sousse ; Madhia | 357 534500
+Sousse ; Sousse ; Monastir | 475 1047000
+Sousse ; Sousse ; Sousse | 1185 9614000
+Sousse ; Kairouan ; Kairouan | 631 1879500
+Sousse ; Kairouan ; Zlass | 115 236000
+Sousse ; Thala ; Fraichiches | 247 702000
+Sousse ; Thala ; Madjeurs | 296 506500
+Sfax ; Sfax ; Sfax | 3500 11500000
+Sfax ; Sfax ; La Skira | 22 13000
+Sfax ; Sfax ; Djebeniana | 92 89000
+Sfax ; Gabès ; L'Arad | 596 1646000
+Sfax ; Gafsa ; Hammama | 393 593000
+Sfax ; Gafsa ; Gafsa | 465 1211500
+Sfax ; Tozeur ; Djerid | 341 665500
+Sfax ; Djerba ; Djerba | 672 1011500
+Territoires Militaires du Sud ;  ; Nefzaoua | 144 222000
+Territoires Militaires du Sud ;  ; Ouerghemma | 456 865500
+Territoires Militaires du Sud ;  ; Tatahouine | 250 443000
+Territoires Militaires du Sud ;  ; Matmata | 152 161000
+Totaux | 30366 252716500

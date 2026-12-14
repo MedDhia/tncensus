@@ -1,0 +1,112 @@
+# Justice chapter, sgt1937 (BnSP ark bc6p06xjj40), views 24-26 (pp. 43-46).
+# Format: see yb_tables.py. Every cell read on 2.5x crops (img: all).
+# Note: sgt1937 is condensed: French Justice covers 1935-1937 (hearing schedules omitted);
+# Tunisian Justice prints summary tables I-VII on pp. 44-46 (omitting detailed parquets, instruction, and khalifats/caïds).
+
+@fr_criminal view=24 page=43 years=1935-1937
+img: all
+cols: criminal@Tunis criminal@Sousse correctional_contradictory@Tunis correctional_contradictory@Sousse correctional_default@Tunis correctional_default@Sousse total@Tunis total@Sousse
+1935 | 62 8 3778 399 1113 110 4953 517
+1936 | 68 10 3554 379 553 64 4175 453
+1937 | 65 14 3239 464 417 119 3721 597
+
+@fr_civil view=24 page=43 years=1935-1937
+img: all
+cols: contradictory@Tunis contradictory@Sousse default@Tunis default@Sousse preparatory@Tunis preparatory@Sousse on_petition@Tunis on_petition@Sousse total@Tunis total@Sousse
+1935 | 5016 677 4739 231 173 130 558 50 10486 1088
+1936 | 5624 365 2613 164 1092 145 496 102 11456 776
+1937 | 4702 329 2357 111 539 124 497 98 8095 662
+
+# Note: 1937 total@Tunis printed » (0); total@Sousse printed 522.
+@fr_commercial view=24 page=43 years=1935-1937
+img: all
+cols: contradictory@Tunis contradictory@Sousse default@Tunis default@Sousse preparatory@Tunis preparatory@Sousse on_petition@Tunis on_petition@Sousse bankruptcies@Tunis bankruptcies@Sousse liquidations@Tunis liquidations@Sousse total@Tunis total@Sousse
+1935 | 1472 515 893 271 931 59 773 334 345 69 42 5 4456 1253
+1936 | 1303 281 426 148 1445 39 564 164 485 45 43 8 4266 677
+1937 | 903 489 337 128 0 24 534 127 197 58 5 4 0 522
+
+@tn_requetes view=25 page=44 year=1937
+img: all
+cols: civil criminal correctional total
+ALL | 280 15 76 371
+
+@tn_ouzara_appeals_civil view=25 page=44 year=1937
+img: all
+cols: definitive preparatory summary total
+ALL | 684 480 205 1369
+
+@tn_ouzara_appeals_penal view=25 page=44 year=1937
+img: all
+cols: crim_def crim_prep crim_total corr_def corr_prep corr_total total
+ALL | 166 263 429 1744 144 1888 2317
+
+@tn_accusation view=25 page=44 year=1937 part=incidents
+img: all
+cols: procedures procedure_incidents cassation_remand total
+ALL | 165 99 0 264
+
+@tn_first_instance_civil view=25 page=45 year=1937
+img: all
+cols: definitive preparatory summary total
+Driba | 2677 1280 1487 5444
+Sousse | 1486 417 295 2198
+Kairouan | 575 66 131 772
+Kef | 628 367 185 1180
+Sfax | 727 137 3498 4362
+Gafsa | 363 32 108 503
+Gabès | 511 119 68 698
+Béja | 553 94 202 849
+TOTAUX | 7520 2512 5974 16006
+
+@tn_first_instance_penal view=25 page=45 year=1937
+img: all
+cols: contradictory default total
+Driba | 4442 2108 6550
+Sousse | 2488 2294 4782
+Kairouan | 759 590 1349
+Kef | 780 1183 1963
+Sfax | 1180 337 1517
+Gafsa | 884 1195 2079
+Gabès | 871 357 1228
+Béja | 929 348 1277
+TOTAUX | 12333 8412 20745
+
+@tn_presidents_opj view=25 page=45 years=1936-1937
+img: all
+cols: civil_1936 civil_1937 penal_1936 penal_1937
+Tribunaux régionaux | 6624 4629 34293 22425
+Officiers de Police judiciaire | 1627 1884 14161 10212
+TOTAUX | 8251 6513 48454 32637
+
+@tn_legal_aid view=26 page=46 year=1937
+img: all
+cols: granted refused filed_as_is incompetence total
+ALL | 426 599 646 280 1951
+
+@tn_appeal_rate view=26 page=46 year=1937
+img: all
+cols: civil_appealable civil_appeals civil_pct penal_appealable penal_appeals penal_pct
+Driba | 2677 270 10.08 5416 739 13.64
+Sousse | 1486 97 6.52 4367 359 8.22
+Kairouan | 575 37 15.54 1336 156 11.75
+Kef | 628 40 15.70 1963 158 8.04
+Sfax | 727 76 9.56 1370 181 13.21
+Gafsa | 363 26 7.16 1989 140 7.03
+Gabès | 511 54 10.56 1173 235 20.03
+Béja | 553 60 10.84 1274 148 11.61
+TOTAUX | 7520 660 - 18888 2116 -
+
+@tn_fines view=26 page=46 year=1937
+img: all
+cols: fines reg_fees chancery_fees total
+Ouzara | 399888.81 89702.18 9321 498911.99
+Driba | 1682843.67 494861.62 21661 2199366.29
+Sousse | 376102.35 118606.95 8802 503511.30
+Kairouan | 236303.30 84833.53 190 321326.83
+Kef | 188940.21 114729.87 0 303670.08
+Sfax | 226853.25 55930.40 20 282803.65
+Gafsa | 352864.65 46165.62 100 399130.27
+Gabès | 135875.82 80001.61 35 215911.43
+Béja | 175743.79 64460.70 35750.18 275954.67
+Caïds | 183080.41 38242.57 1124 222446.98
+TOTAUX | 3958496.26 1187534.05 77003.18 5223033.49

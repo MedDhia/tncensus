@@ -1,0 +1,315 @@
+# sgt1933, ark bc6p06xpt1j, Hygiène et assistance (finance, budgets, societies, day costs), views 32-37, 39-41 (pp. 38-49, 52-56).
+# Transcribed from rendered 2.5x page crops. Printed » = 0.
+# Note: sgt1933 omits [hospital_finance] (interior hospital budgets) and uses a condensed 3-col budget expenditure & 7-col societies table.
+
+[budget_receipts] views=32 pages=38 cols=1932 (12 mois) ; 1933 (12 mois) title=a) Recettes
+1° Ressources normales : Produit des encaissements réalisés par le Trésor pour le compte de l'Assistance publique (Chapitre III, Titre I, Art. 13, § 1) | 0 | 0
+1° Ressources normales : Allocation forfaitaire prévue à l'art. 1er du décret du 5 décembre 1930 | 2650000 | 2650000
+2° Ressources exceptionnelles : Prélèvement sur le fonds de réserve | 659889 | 660000
+TOTAUX GÉNÉRAUX | 3309889 | 3310000
+
+[budget_summary] views=32 pages=38 year=1933 cols=Titre I Art. 13 § 1 Ressources normales ; Titre II Art. 1 Ressources exceptionnelles ; Total title=b) Dépenses
+CHAPITRE I. — Œuvres d'assistance et de bienfaisance | 1333024 | 321750 | 1654774
+CHAPITRE II. — Œuvres d'assistance spéciales à l'Enfance | 1162800 | 338250 | 1501050
+CHAPITRE III. — Réserves légales et dépenses imprévues | 154176 | 0 | 154176
+TOTAL | 2650000 | 660000 | 3310000
+
+[budget_expenditure] views=32,33,34,35 pages=39,40,41,42,43,44 year=1933 cols=Titre I Art. 13 § 1 ; Titre II Art. 1 ; Total title=b) Dépenses (suite)
+Section I - ASSISTANCE AUX VIEILLARDS : 1. Société française de bienfaisance de Tunis | 100000 | 0 | 100000
+Section I - ASSISTANCE AUX VIEILLARDS : 2. Société musulmane de bienfaisance de Tunis | 35000 | 0 | 35000
+Section I - ASSISTANCE AUX VIEILLARDS : 3. Asile des vieillards israélite de Tunis | 30000 | 0 | 30000
+Section I - ASSISTANCE AUX VIEILLARDS : 4. Asile des Petites Sœurs des Pauvres de Tunis | 40000 | 0 | 40000
+Section I - ASSISTANCE AUX VIEILLARDS : Total | 205000 | 0 | 205000
+Section II. — ASSISTANCE MÉDICALE : 1. Service antituberculeux de la Communauté israélite de Tunis | 0 | 45000 | 45000
+Section II. — ASSISTANCE MÉDICALE : 2. Œuvre de la Crèche. — Préventorium de Zaghouan | 10000 | 0 | 10000
+Section II. — ASSISTANCE MÉDICALE : 3. Société de secours aux blessés militaires | 15000 | 0 | 15000
+Section II. — ASSISTANCE MÉDICALE : 4. Union des Femmes de France | 7000 | 0 | 7000
+Section II. — ASSISTANCE MÉDICALE : 5. Fourneau des Pauvres | 30000 | 0 | 30000
+Section II. — ASSISTANCE MÉDICALE : 6. Croix-Verte de Tunis | 5000 | 0 | 5000
+Section II. — ASSISTANCE MÉDICALE : 7. Croix-Verte de Bizerte | 2000 | 0 | 2000
+Section II. — ASSISTANCE MÉDICALE : 8. Société française de Bienfaisance de Tunis. — Consultations internationales | 15000 | 0 | 15000
+Section II. — ASSISTANCE MÉDICALE : 9. Société musulmane de Bienfaisance de Tunis | 40000 | 7500 | 47500
+Section II. — ASSISTANCE MÉDICALE : 10. Communauté israélite de Tunis | 40000 | 0 | 40000
+Section II. — ASSISTANCE MÉDICALE : 11. Dispensaire des Sœurs de Notre-Dame de l'Espérance de Tunis | 6000 | 0 | 6000
+Section II. — ASSISTANCE MÉDICALE : 12. Dispensaire des Sœurs de Notre-Dame d'Afrique, à Carthage | 2000 | 0 | 2000
+Section II. — ASSISTANCE MÉDICALE : 13. Société de l'Hôpital israélite de Bizerte | 8000 | 0 | 8000
+Section II. — ASSISTANCE MÉDICALE : Total | 180000 | 52500 | 232500
+Section III - ASSISTANCE AUX INDIGENTS : 1. Société française de bienfaisance de Tunis | 140000 | 11250 | 151250
+Section III - ASSISTANCE AUX INDIGENTS : 2. Société musulmane de bienfaisance de Tunis | 110000 | 21250 | 131250
+Section III - ASSISTANCE AUX INDIGENTS : 3. Fourneau des Pauvres | 80000 | 0 | 80000
+Section III - ASSISTANCE AUX INDIGENTS : 4. Société italienne de bienfaisance de Tunis | 2500 | 0 | 2500
+Section III - ASSISTANCE AUX INDIGENTS : 5. Asile de nuit et maternité israélite | 15000 | 0 | 15000
+Section III - ASSISTANCE AUX INDIGENTS : 6. Cuisines populaires israélites | 21000 | 0 | 21000
+Section III - ASSISTANCE AUX INDIGENTS : 7. Œuvre israélite des Couvertures | 7000 | 0 | 7000
+Section III - ASSISTANCE AUX INDIGENTS : 8. Œuvre de protection de la jeune fille | 15000 | 0 | 15000
+Section III - ASSISTANCE AUX INDIGENTS : Total | 390500 | 32500 | 423000
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Première Région : 1. Société française de bienfaisance de Bizerte | 30000 | 1500 | 31500
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Première Région : 2. Société musulmane de bienfaisance de Bizerte | 12500 | 1312 | 13812
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Première Région : 3. Société italienne de bienfaisance de Bizerte | 1500 | 0 | 1500
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Première Région : 4. Caisse de secours et de bienfaisance israélite de Bizerte | 8000 | 0 | 8000
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Première Région : 5. Société musulmane de bienfaisance de Ferryville | 1500 | 0 | 1500
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Première Région : 6. Société musulmane de bienfaisance de Béja | 750 | 0 | 750
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Première Région : 7. Caisse de secours et de bienfaisance israélite de Mateur | 500 | 0 | 500
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Première Région : 8. Société musulmane de bienfaisance de Mateur | 2000 | 0 | 2000
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Deuxième Région : 9. Société française de bienfaisance de La Goulette | 4000 | 0 | 4000
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Deuxième Région : 10. Société israélite de bienfaisance de La Goulette | 2000 | 0 | 2000
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Deuxième Région : 11. Société musulmane de bienfaisance de Nabeul | 5250 | 7500 | 12750
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Deuxième Région : 12. Société israélite de bienfaisance de Nabeul | 0 | 6000 | 6000
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Troisième Région : 13. Société musulmane de bienfaisance du Kef | 10500 | 0 | 10500
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Quatrième Région : 14. Société française de bienfaisance de Sousse | 25000 | 0 | 25000
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Quatrième Région : 15. Société musulmane de bienfaisance de Sousse | 25000 | 3750 | 28750
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Quatrième Région : 16. Caisse de secours et de bienfaisance israélite de Sousse | 30000 | 0 | 30000
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Quatrième Région : 17. Société française de bienfaisance de Kairouan | 3500 | 0 | 3500
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Quatrième Région : 18. Société musulmane de bienfaisance de Kairouan | 7500 | 0 | 7500
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Quatrième Région : 19. Société musulmane de bienfaisance de Monastir | 3500 | 0 | 3500
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Cinquième Région : 20. Société française de bienfaisance de Sfax | 17000 | 9750 | 26750
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Cinquième Région : 21. Société musulmane de bienfaisance de Sfax | 50000 | 8500 | 58500
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Cinquième Région : 22. Société italienne de bienfaisance de Sfax | 1500 | 0 | 1500
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Cinquième Région : 23. Caisse de bienfaisance israélite de Sfax | 14000 | 0 | 14000
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Cinquième Région : 24. Société musulmane de bienfaisance de Tozeur | 4000 | 1500 | 5500
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Cinquième Région : 25. Caisse de secours et de bienfaisance israélite de Gafsa | 1000 | 0 | 1000
+Section IV - ŒUVRES MIXTES DE L'INTÉRIEUR : Total | 260500 | 39812 | 300312
+Section V : 1. Participation du Comité Supérieur au programme d'Hygiène sociale | 277084 | 92298 | 369382
+Section V : 2. Participation du Comité Supérieur aux dépenses de placement de tuberculeux dans les Sanatoria | 0 | 100000 | 100000
+Section V : 3. Société française de bienfaisance (rage) | 1800 | 0 | 1800
+Section V : 4. Société française de bienfaisance (chaussures aux petits français) | 5000 | 0 | 5000
+Section V : 5. Rétribution du délégué du Gouvernement près la Communauté israélite : a) Solde pour 1931 ; b) Rétribution pour 1933 | 13140 | 4640 | 17780
+Section V : Totaux | 297024 | 196938 | 493962
+CHAPITRE II - Œuvres d'assistance spéciales à l'Enfance : A. — ASSISTANCE AUX ENFANTS : 1. Dispensaire Alapetite | 75000 | 0 | 75000
+CHAPITRE II - Œuvres d'assistance spéciales à l'Enfance : A. — ASSISTANCE AUX ENFANTS : 2. Œuvre de la Crèche | 80000 | 0 | 80000
+CHAPITRE II - Œuvres d'assistance spéciales à l'Enfance : A. — ASSISTANCE AUX ENFANTS : 3. Œuvre de protection du premier âge | 10000 | 0 | 10000
+CHAPITRE II - Œuvres d'assistance spéciales à l'Enfance : A. — ASSISTANCE AUX ENFANTS : 4. Fonds de secours aux filles-mères | 50000 | 0 | 50000
+CHAPITRE II - Œuvres d'assistance spéciales à l'Enfance : B. — ASSISTANCE AUX ORPHELINS : 1. Société française de bienfaisance de Tunis (orphelinat) | 115000 | 11250 | 126250
+CHAPITRE II - Œuvres d'assistance spéciales à l'Enfance : B. — ASSISTANCE AUX ORPHELINS : 2. Société musulmane de bienfaisance de Tunis (orphelinat) | 75000 | 15000 | 90000
+CHAPITRE II - Œuvres d'assistance spéciales à l'Enfance : B. — ASSISTANCE AUX ORPHELINS : 3. Fonds de secours aux orphelins israélites | 30000 | 0 | 30000
+CHAPITRE II - Œuvres d'assistance spéciales à l'Enfance : C. — ASSISTANCE AUX ENFANTS TUBERCULEUX : 1. Institut héliothérapique du Kram (fonctionnement de l'Établissement) | 100000 | 15000 | 115000
+CHAPITRE II - Œuvres d'assistance spéciales à l'Enfance : C. — ASSISTANCE AUX ENFANTS TUBERCULEUX : 2. Entretien des enfants placés par l'Administration | 0 | 162000 | 162000
+CHAPITRE II - Œuvres d'assistance spéciales à l'Enfance : D. — FONDS DE SECOURS AUX ŒUVRES D'HABILLEMENT DE L'ENFANCE : 1. Garderie israélite | 7000 | 0 | 7000
+CHAPITRE II - Œuvres d'assistance spéciales à l'Enfance : D. — FONDS DE SECOURS AUX ŒUVRES D'HABILLEMENT DE L'ENFANCE : 2. Garderie du Fourneau des Pauvres | 20000 | 0 | 20000
+CHAPITRE II - Œuvres d'assistance spéciales à l'Enfance : D. — FONDS DE SECOURS AUX ŒUVRES D'HABILLEMENT DE L'ENFANCE : 3. Vestiaire central | 30000 | 0 | 30000
+E. — GOUTTES DE LAIT : Première Région : 1. Goutte de Lait de Béja | 1800 | 0 | 1800
+E. — GOUTTES DE LAIT : Première Région : 2. Goutte de Lait de Souk-el-Arba | 1800 | 0 | 1800
+E. — GOUTTES DE LAIT : Deuxième Région : 3. Dispensaire de la Croix Rouge de Tunis | 12000 | 0 | 12000
+E. — GOUTTES DE LAIT : Deuxième Région : 4. Goutte de Lait de La Goulette | 1800 | 0 | 1800
+E. — GOUTTES DE LAIT : Deuxième Région : 5. Goutte de Lait de Zaghouan | 1800 | 0 | 1800
+E. — GOUTTES DE LAIT : Troisième Région : 6. Goutte de Lait de Maktar | 1800 | 0 | 1800
+E. — GOUTTES DE LAIT : Troisième Région : 7. Goutte de Lait du Kef | 1800 | 0 | 1800
+E. — GOUTTES DE LAIT : Troisième Région : 8. Goutte de Lait de Téboursouk | 1800 | 0 | 1800
+E. — GOUTTES DE LAIT : Quatrième Région : 9. Goutte de Lait de Thala | 1800 | 0 | 1800
+E. — GOUTTES DE LAIT : Quatrième Région : 10. Goutte de Lait de Sousse | 1800 | 0 | 1800
+E. — GOUTTES DE LAIT : Quatrième Région : 11. Goutte de Lait de Mahdia | 1800 | 0 | 1800
+E. — GOUTTES DE LAIT : Quatrième Région : 12. Goutte de Lait de Kairouan | 1800 | 0 | 1800
+E. — GOUTTES DE LAIT : Cinquième Région : 13. Goutte de Lait Lucien Saint de Sfax | 1800 | 0 | 1800
+E. — GOUTTES DE LAIT : Cinquième Région : 14. Goutte de Lait Lucien Saint de Gafsa | 1800 | 0 | 1800
+E. — GOUTTES DE LAIT : Cinquième Région : 15. Goutte de Lait Lucien Saint de Tozeur | 1800 | 0 | 1800
+E. — GOUTTES DE LAIT : Cinquième Région : 16. Goutte de Lait Lucien Saint de Gabès | 1800 | 0 | 1800
+E. — GOUTTES DE LAIT : Cinquième Région : 17. Goutte de Lait Lucien Saint de Djerba | 1800 | 0 | 1800
+F. — COMITÉ DE PROTECTION ET D'ASSISTANCE DE L'ENFANCE (POUR L'ENSEMBLE DE SES ŒUVRES) | 530000 | 0 | 530000
+G. — SUBVENTIONS EXCEPTIONNELLES : 1. Institut héliothérapique du Kram : Acquisition d'un terrain Bessis (2e tranche) | 0 | 100000 | 100000
+G. — SUBVENTIONS EXCEPTIONNELLES : 2. Société musulmane de bienfaisance de Tunis : Orphelinat | 0 | 25000 | 25000
+G. — SUBVENTIONS EXCEPTIONNELLES : 3. Société musulmane de bienfaisance de Tunis : Cuisines populaires | 0 | 10000 | 10000
+Totaux | 1162800 | 338250 | 1501050
+CHAPITRE III : 1. Versement de 5 % au fonds de réserve de l'assistance publique (crédit : 2.650.000 fr.) | 132500 | 0 | 132500
+CHAPITRE III : 2. Dépenses imprévues | 21676 | 0 | 21676
+CHAPITRE III : Total | 154176 | 0 | 154176
+RÉCAPITULATION : CHAPITRE I : Section I | 205000 | 0 | 205000
+RÉCAPITULATION : CHAPITRE I : Section II | 180000 | 52500 | 232500
+RÉCAPITULATION : CHAPITRE I : Section III | 390500 | 32500 | 423000
+RÉCAPITULATION : CHAPITRE I : Section IV | 260500 | 39812 | 300312
+RÉCAPITULATION : CHAPITRE I : Section V | 297024 | 196938 | 493962
+RÉCAPITULATION : CHAPITRE I : Total | 1333024 | 321750 | 1654774
+RÉCAPITULATION : CHAPITRE II | 1162800 | 338250 | 1501050
+RÉCAPITULATION : CHAPITRE III | 154176 | 0 | 154176
+RÉCAPITULATION : TOTAUX | 2650000 | 660000 | 3310000
+
+[societies] views=35,36 pages=45,46 year=1933 caisse_fin=1934-01-01 cols=recettes ; depenses ; reste_en_caisse ; personnes_reconnues ; secours ; beneficiaires ; rapatriements
+Sœurs Mission. N.D. d'Afrique, Carthage | 2000.00 3050.00 1050.00 18000 300 10985 0
+Sœurs de N.D. Espérance, Tunis | 7800.00 25540.00 0 70420 5645 9120 0
+Hôpital israélite, Bizerte | 15108.30 15123.35 15.05 0 0 0 0
+Société Française de Bienfaisance, Tunis | 769983.81 639552.94 130430.87 5075 15116 6053 3
+Société Française de Bienfaisance, Sousse | 46840.24 46692.78 147.46 1890 1820 37 33
+Société Française de Bienfaisance, Sfax | 62076.70 59204.00 4872.00 5102 1385 133 82
+Société Française de Bienfaisance, Bizerte | 52988.80 39747.50 13241.30 270 114 7574 0
+Société Française de Bienfaisance, Kairouan | 4457.24 3797.40 660.54 35 35 0 0
+Société Française de Bienfaisance, La Goulette | 9412.75 9524.15 0 160 650 53 0
+Société Musulmane de Bienfaisance, Tunis | 625862.15 536765.35 4720.00 0 0 0 0
+Société Musulmane de Bienfaisance du Kef | 28724.50 12630.70 16093.80 0 0 0 0
+Société Musulmane de Bienfaisance de Sousse | 57870.42 57307.90 562.52 2315 1554 727 34
+Société Musulmane de Bienfaisance de Nabeul | 35752.20 26306.09 9446.11 1200 1100 100 -
+Société Musulmane de Bienfaisance de Kairouan | 59784.05 45193.70 14590.35 564 40 - 14
+Société Musulmane de Bienfaisance de Béja | 3982.90 2936.50 523.40 209 1 - 7
+Société Musulmane de Bienfaisance de Tozeur | 14109.00 7868.40 6240.60 4018 4007 - 11
+Société Musulmane de Bienfaisance de Bizerte | 36821.47 25178.25 11643.22 1260 60 14 6
+Société Musulmane de Bienfaisance de Ferryville | 7488.15 5819.15 1658.50 9 391 - 5
+Société Musulmane de Bienfaisance de Sfax | 0 0 0 0 0 0 0
+Société Musulmane de Bienfaisance de Monastir | 21881.71 16124.51 5757.10 93 - - 0
+Société de Secours aux Blessés militaires, Tunis | 155970.40 97627.65 58342.75 0 0 116914 0
+Asile de nuit et Maternité israélites, Tunis | 28336.95 27043.15 1293.80 11303 0 0 0
+Cuisines populaires israélites, Tunis | 132042.65 124128.42 0 320054 0 0 0
+Société Italienne de Bienfaisance, Tunis | 62953.60 60957.15 1996.45 224 2064 42 0
+Société Italienne de Bienfaisance de Bizerte | 9000.00 14100.00 0 290 615 940 0
+Société Italienne de Bienfaisance de Sfax | 0 0 0 0 0 0 0
+Communauté israélite de Tunis | 1991298.11 1991298.11 0 15000 120000 6000 500
+Caisse de Secours et de Bienfaisance israélite de Bizerte | 56844.55 56615.70 228.85 383 2410 0 18
+Caisse de Secours et de Bienfaisance israélite, Sousse | 0 0 0 0 0 0 0
+Croix Verte de Tunis | 59451.50 59919.35 0 2230 0 0 0
+Croix Verte de Bizerte | 5650.25 3077.20 2573.05 0 0 0 35
+Garderie Israélite, Tunis | 298739.52 35480.00 263252.52 0 0 0 0
+Union des Femmes de France | 228742.01 53327.68 175214.33 64276 0 0 0
+Fourneau des Pauvres de Tunis | 137712.50 128655.50 9057.00 458 216000 0 0
+Protection de la Jeune Fille | 83597.00 78115.00 5482.00 215 65992 0 0
+Dispensaire Alapetite, Tunis | 123115.19 76768.62 46346.57 0 0 0 0
+Œuvre de la Crèche de Tunis | 237320.99 452004.00 62998.00 220 0 0 0
+Institut Héliothérapique du Kram | 454790.00 562840.95 32769.24 0 0 0 0
+Vestiaire Central de Tunis | 525619.19 15288.00 13490.10 246 130 0 0
+Goutte de Lait de Béja | 28335.05 23584.00 4751.05 47219 120 0 0
+Goutte de Lait de Souk-el-Arba | 12685.80 9708.80 2977.00 107 250 0 0
+Goutte de Lait de La Goulette | 28778.10 8853.70 7814.11 25 3695 0 34
+Goutte de Lait de Zaghouan | 16667.81 6410.10 6327.63 51 685 0 0
+Goutte de Lait de Maktar | 12729.73 29699.75 4452.49 554 1637 0 0
+Goutte de Lait du Kef | 34152.24 - - - - - -
+Goutte de Lait de Téboursouk | 0 0 0 0 0 0 0
+Goutte de Lait, Thala | 6305.45 3817.95 2487.50 168 0 112 0
+Goutte de Lait, Sousse | 121364.95 55868.60 69996.35 2087 0 0 0
+Goutte de Lait, Mahdia | 8162.22 41144.60 3345.00 268 623 0 0
+Goutte de Lait, Kairouan | 36066.05 5900.88 2261.34 0 0 0 0
+Goutte de Lait, Sfax | 37799.00 24685.75 11380.30 1088 0 0 0
+Goutte de Lait, Gafsa | 19575.00 11850.70 7724.30 1007 6000 0 0
+Goutte de Lait, Tozeur | 12809.65 8750.85 7858.80 245 3000 9800 0
+Goutte de Lait, Gabès | 16865.43 14205.88 589.75 728 19426 0 0
+Goutte de Lait de Djerba | 14604.25 26162.88 5859.31 203 120620 0 0
+Œuvre française de protection du 1er âge, Tunis | 32066.44 7179.30 6424.95 4380 0 0 0
+Préventorium de Zaghouan | 34134.00 83340.15 978.30 124 0 0 0
+Dispensaire du Fourneau des Pauvres, Tunis | 35511.00 32738.00 2773.95 31460 0 0 0
+Fourneau des Pauvres, Tunis (Garderie) | 33200.00 31395.00 1805.00 278 142050 0 0
+Œuvre israélite des couvertures, Tunis | 0 0 0 0 0 0 0
+
+[institute_budget] institute=pasteur view=39 page=52 year=1933
+receipts: Subventions de l'Etat | 1121808.00
+receipts: Subventions particulières | 6200.00
+receipts: Ventes de produits médicaux | 547298.45
+receipts: Vente de produits vétérinaires | 53702.30
+receipts: Recettes exceptionnelles | 0
+receipts: TOTAL DES RECETTES | 1729008.75
+expenditure: Personnel | 916345.55
+expenditure: Personnel subalterne | 166902.00
+expenditure: Fonctionnement des Services | 580887.57
+expenditure: TOTAL DES DÉPENSES | 1664135.12
+
+[pasteur_products] view=39 page=52 page2=53 year=1933
+X: Vaccin antivariolique, doses préparées et distribuées | doses | 616104
+V: Vaccin antigonococcique | doses | 6829
+V: Vaccin antistaphylococcique | doses | 8338
+V: Vaccin anticoquelucheux | doses | 3928
+V: Vaccin antityphoïdique curatif | doses | 65
+V: Vaccin antityphoïdique préventif | doses | 5055
+V: Vaccin antiméditerranéen curatif n° 1 | doses | 200
+V: Vaccin antiméditerranéen curatif n° 2 | doses | 65
+V: Vaccin antipesteux | doses | 46
+V: Vaccin antistreptobacillaire | doses | 1737
+V: Autovaccin | échantillons | 72
+V: Filtrat pour intradermoréaction de la fièvre méditerranéenne | c.c. | 907
+V: Toxine diphtérique pour intradermoréaction (Schick) | - | 530
+V: Emulsion de Ducrey pour cutiréaction | ampoules | 22
+P: Sérum antidiphtérique ordinaire | flacons de 10 c.c. | 2840
+P: Sérum antidiphtérique purifié à 5.000 unités | - | 563
+P: Sérum antidiphtérique purifié à 1.000 unités | - | 37
+P: Sérum antitétanique ordinaire | - | 2070
+P: Sérum antitétanique à 5.000 unités | - | 7
+P: Sérum antistreptococcique | - | 886
+P: Sérum antivenimeux | - | 532
+P: Sérum antidysentérique | - | 388
+P: Sérum antiméningococcique | - | 1343
+P: Sérum antipneumococcique | - | 327
+P: Sérum antigangréneux | - | 904
+P: Tuberculine brute pour usage médical (solution mère) | - | 20
+P: Vaccin antidiphtérique (ampoules) | - | 1171
+P: Vaccin antidiphtérique 10 cc. | - | 645
+F: Levures sélectionnées pour la vinification | litres | 1368
+F: Levures sélectionnées pour usage thérapeutique | litres | 38
+VET: Vaccin anticlaveleux Tunisie | doses | 25045
+VET: Vaccin anticlaveleux Exportation | doses | 4184
+VET: Vaccin anticlaveleux Total | doses | 29229
+VET: Vaccin contre le charbon bactéridien | doses | 8290
+VET: Vaccin contre le charbon symptomatique | doses | 2783
+VET: Vaccin antirabique préventif | doses | 208
+VET: Vaccin antirabique curatif | doses | 20
+VET: Vaccin antirabique d'entretien | doses | 145
+VET: Vaccin contre le choléra aviaire | doses | 180
+VET: Vaccin contre la typhose aviaire | doses | 340
+VET: Sérum anticlaveleux (flacons de 10 c.c.) | flacons | 80
+VET: Sérum contre le charbon bactéridien (flacons de 10 c.c.) | flacons | 67
+VET: Sérum contre le charbon symptomatique | c.c. | 465
+VET: Sérum antigangréneux (flacons de 20 c.c.) | flacons | 18
+VET: Sérum antitétanique (flacons de 10 c.c.) | flacons | 294
+VET: Sérum antistreptococcique (flacons de 10 c.c.) | flacons | 56
+VET: Sérum polyvalent de Leclainche et Vallée | c.c. | 100
+VET: Tuberculine diluée au 1/4 pour intradermoréaction : Tubes de 1 dose | tubes | 215
+VET: Tuberculine diluée au 1/4 pour intradermoréaction : Tubes de 5 doses | tubes | 136
+VET: Tuberculine diluée au 1/10 pour usage hypodermique : Tubes de 1 dose | tubes | 11
+VET: Malléine diluée au 1/4 pour intradermoréaction : Tubes de 1 dose | tubes | 362
+VET: Vaccin contre la diphtérie aviaire | doses | 4250
+VET: Anatoxine tétanique (boîtes de 2 ampoules) | boîtes | 50
+VET: Tuberculine brute (flacons de 5 c.c.) | flacons | 2
+VET: Pullorine | flacons | 400
+VET: Vaccin contre la mammite gangréneuse | flacons | 170
+VET: Vaccin contre la maladie du jeune âge des chiens | flacons | 8
+VET: Vaccin antistreptococcique | flacons | 10
+VET: Virus pour la destruction des rats (flacons de 60 c.c.) | flacons | 82
+
+[institute_budget] institute=arloing view=40 page=54 year=1933
+receipts: Subvention de l'Etat | 325000.00
+receipts: Ventes de produits | 163604.51
+receipts: Recettes diverses | 4352.35
+receipts: TOTAL DES RECETTES | 592956.86
+expenditure: Personnel | 117706.00
+expenditure: Dépenses diverses | 460203.67
+expenditure: TOTAL DES DÉPENSES | 577909.67
+
+[arloing_doses] view=41 page=56 year=1933 kind=serum title=c) Doses de sérums distribuées
+cols: Anticlaveleux ; Antitétanique ; Antistreptococcique ; Anticharbonneux ; Contre le charbon symptomatique ; Contre la maladie du jeune âge
+Janvier | 0 | 260 | 200 | 0 | 0 | 4
+Février | 750 | 620 | 40 | 0 | 30 | 1
+Mars | 0 | 1200 | 60 | 0 | 0 | 0
+Avril | 0 | 360 | 40 | 0 | 0 | 0
+Mai | 0 | 120 | 0 | 0 | 0 | 0
+Juin | 0 | 0 | 0 | 0 | 0 | 0
+Juillet | 0 | 0 | 0 | 0 | 0 | 0
+Août | 0 | 0 | 0 | 0 | 0 | 0
+Septembre | 0 | 0 | 0 | 0 | 0 | 0
+Octobre | 0 | 0 | 0 | 0 | 0 | 0
+Novembre | 0 | 0 | 0 | 0 | 0 | 0
+Décembre | 0 | 0 | 0 | 0 | 0 | 0
+TOTAUX | 750 | 2560 | 340 | 0 | 30 | 5
+
+[arloing_doses] view=41 page=56 year=1933 kind=vaccine title=d) Doses de vaccins distribuées
+cols: Vaccin anticharbonneux ; Vaccin anticlaveleux ; Vaccin antisymptomatique ; Vaccin contre la diphtérie aviaire ; Acétylarsan ; Solution contre la piroplasmose
+Janvier | 100 | 0 | 15 | 220 | 25 | 8
+Février | 300 | 4275 | 360 | 410 | 10 | 10
+Mars | 3450 | 1511 | 1555 | 170 | 3 | 15
+Avril | 2775 | 10912 | 2350 | 110 | 1 | 0
+Mai | 600 | 450 | 435 | 100 | 0 | 0
+Juin | 0 | 0 | 0 | 0 | 0 | 0
+Juillet | 0 | 0 | 0 | 0 | 0 | 0
+Août | 0 | 0 | 0 | 0 | 0 | 0
+Septembre | 0 | 0 | 0 | 0 | 0 | 0
+Octobre | 0 | 0 | 0 | 0 | 0 | 0
+Novembre | 0 | 0 | 0 | 0 | 0 | 0
+Décembre | 0 | 0 | 0 | 0 | 0 | 0
+TOTAUX | 7225 | 17148 | 4715 | 1010 | 39 | 33
+
+[day_cost] hospital=civil view=36 page=47 years=1931 1932 1933 cols=patient_days ; staff_days_fed ; staff_days_not_fed ; total_days ; expenditure ; cost_per_patient_day
+1931 | 141977 | 54000 | 40561 | 236538 | 4478560.26 | 31.34
+1932 | 135075 | 50375 | 42881 | 231427 | 3261440.95 | 29.63
+1933 | 126146 | 46225 | 46980 | 219351 | 4181087.60 | 29.76
+
+# Note: on p. 48 b), year 1933 is misprinted as 1932.
+[day_cost] hospital=sadiki view=37 page=48 years=1931 1932 1933 cols=patient_days ; staff_days_fed ; staff_days_not_fed ; total_days ; expenditure ; cost_per_patient_day
+1931 | 87637 | 35640 | 26300 | 149577 | 2637039.83 | 30.090
+1932 | 83897 | 36495 | 26217 | 146609 | 2579608.80 | 30.736
+1933 | 83923 | 36204 | 30295 | 150422 | 2620599.27 | 31.226
+
+[day_cost] hospital=rabta view=37 page=49 years=1931 1932 1933 cols=patient_days ; staff_days_fed ; staff_days_not_fed ; total_days ; expenditure ; cost_per_patient_day
+1931 | 50079 | 21388.5 | 4366 | 75833.5 | 1092243.78 | 21.81
+1932 | 68593 | 20901 | 7945 | 97439 | 1215569.01 | 17.73
+1933 | 68330 | 20490 | 8426 | 97246 | 1198338.99 | 17.41

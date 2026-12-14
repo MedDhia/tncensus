@@ -1,0 +1,37 @@
+# sgt1933 european ark bc6p06xpt1j marriages view 16 (p. 7), births/deaths view 17 (p. 8) - transcribed from 2.5x crops
+[marriages] years: 1932 1933
+Français | 825 642 845 644
+Italiens | 30 181 17 177
+Maltais | 5 27 8 23
+Grecs | 0 2 0 2
+Espagnols | 1 4 2 1
+Autres Européens | 31 24 23 22
+Nationalité non signalée | 10 22 21 47
+TOTAUX | 902 916
+[mixed]
+Français | 55 6 49 . . . .
+Italiens | 0 0 0 . . . .
+Maltais | 0 0 0 . . . .
+Etrangers autres | 0 0 0 . . . .
+TOTAL_EUROPEAN_GROOMS | 55 6 49 . . . .
+Musulmans | 12 . . 11 1 0 0
+Israélites | 21 . . 12 9 0 0
+TOTAL_INDIGENOUS_GROOMS | 33 . . 23 10 0 0
+[births] years: 1932 1933
+Français | 1576 1612 1707 1543
+Italiens | 1491 1370 1536 1381
+Maltais | 66 53 76 62
+Grecs | 7 2 3 6
+Espagnols | 4 6 3 9
+Autres Européens | 68 62 37 37
+SUBTOTAL | 3212 3105 3362 3008
+TOTAUX | 6317 6370
+[deaths] years: 1932 1933
+Français | 693 555 796 523
+Italiens | 698 664 822 684
+Maltais | 95 74 99 61
+Grecs | 7 5 7 2
+Espagnols | 5 3 5 5
+Autres Européens | 37 22 49 12
+SUBTOTAL | 1535 1323 1778 1287
+TOTAUX | 2858 3065

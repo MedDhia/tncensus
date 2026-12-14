@@ -1,0 +1,191 @@
+# sgt1933, ark bc6p06xpt1j, Hygiène et assistance (population & hospital movements), views 36-38, 41-42 (pp. 47-51, 57-58).
+# Transcribed from rendered 2.5x page crops. Printed » = 0.
+# Note: sgt1933 omits the interior hospital cost summary table (@interior_cost).
+
+@civil_movements view=36 page=47
+cols: adm_m adm_f adm_c adm_t rec_m rec_f rec_c rec_t dth_m dth_f dth_c dth_t
+1931 | 1585 2049 1311 4945 1409 1911 1185 4506 176 138 125 439
+1932 | 1781 2219 1413 5413 1615 2061 1366 5042 166 118 87 371
+1933 | 1651 2129 1402 5182 1484 2043 1281 4808 167 86 121 374
+
+@civil_population view=36 page=47 years=1932 1933
+patient_days ; Journées de malades | 135075 126146 0 8929
+patient_days_paying ; Journées de malades payants | 20861 45949 25058 0
+patient_days_indigent ; Journées de malades indigents | 114214 80187 0 34017
+admissions ; Nombre d'admissions | 5419 5182 0 237
+mean_daily_patients ; Effectif moyen journalier | 370 345 0 25
+mean_stay_days ; Durée moyenne du séjour par malade | 24 24 0 0
+
+@civil_consultations view=36 page=47
+cols: staff_external consultations radiology total operations
+1931 | 25740 78583 6878 111199 3771
+1932 | 25579 71764 10111 107454 5124
+1933 | 32845 105659 6382 144886 5056
+
+@sadiki_movements view=37 page=48
+cols: adm_m adm_f adm_c adm_t rec_m rec_f rec_c rec_t dth_m dth_f dth_c dth_t
+1931 | 2338 1201 467 4006 2142 1144 437 3723 196 57 30 283
+1932 | 2477 1011 466 3954 2250 941 441 3632 227 70 25 322
+1933 | 2125 1482 580 4187 2001 1401 544 3946 124 81 36 241
+
+# Note: on p. 48 c), Journées de malades 1933 prints 93.923 (misprint for 83.923; diff +26 from 83.897).
+@sadiki_population view=37 page=48 years=1932 1933
+patient_days ; Journées de malades | 83897 93923 26 0
+patient_days_paying ; Journées de malades payants | 9374 7109 0 2265
+patient_days_indigent ; Journées de malades indigents | 74523 76814 2291 0
+admissions ; Nombre d'admissions | 3753 3973 220 0
+mean_daily_patients ; Effectif moyen journalier | 233.04 229.92 0 3.12
+mean_stay_days ; Durée moyenne du séjour par malade | 22.35 21.12 0 1.23
+staff_days_fed ; Journées du Personnel nourri | 36495 36204 0 291
+staff_days_not_fed ; Journées du Personnel non nourri | 26217 30295 4078 0
+
+@sadiki_consultations view=37 page=49
+cols: dressings consultations total operations
+1931 | 159167 43163 202330 8906
+1932 | 157570 39471 197041 9873
+1933 | 154533 45332 199865 12020
+
+@rabta_movements view=37 page=49
+cols: adm_m adm_f adm_c adm_t rec_m rec_f rec_c rec_t dth_m dth_f dth_c dth_t
+1931 | 1326 111 62 1499 992 84 25 1101 189 21 12 222
+1932 | 2663 149 212 2624 1859 120 181 2160 256 14 17 287
+1933 | 2161 134 220 2515 1727 96 167 1989 287 24 28 339
+
+@rabta_population view=37 page=49 years=1932 1933
+patient_days ; Journées de malades | 68593 68330 0 263
+patient_days_paying ; Journées de malades payants | 1388 1559 171 0
+patient_days_indigent ; Journées de malades indigents | 67205 66771 0 434
+admissions ; Nombre d'admissions | 2454 2515 61 0
+mean_daily_patients ; Effectif moyen journalier | 187.413 187.342 0 0.71
+mean_stay_days ; Durée moyenne du séjour par malade | 27.952 27.160 0 0.792
+staff_days_fed ; Journées du Personnel nourri | 20901 20490 0 411
+staff_days_not_fed ; Journées du Personnel non nourri | 7945 8426 481 0
+
+@rabta_diseases view=38 page=50 year=1933
+cols: french tunisian_muslim tunisian_jewish italian anglo_maltese other total
+Tuberculose pulmonaire | 0 319 0 1 0 0 320
+Tuberculose osseuse | 0 197 0 0 0 0 197
+Typhus | 0 5 0 0 0 0 5
+Fièvre typhoïde | 0 7 0 0 0 0 7
+Variole | 0 0 0 0 0 0 0
+Peste bubonique | 0 0 0 0 0 0 0
+Peste pulmonaire | 0 0 0 0 0 0 0
+Erysipèle | 0 60 0 2 0 0 62
+Coqueluche | 0 0 0 0 0 0 0
+Rougeole | 0 14 0 3 0 0 17
+Rage | 0 4 0 0 0 0 4
+Oreillons | 0 2 0 1 1 0 4
+Lèpre | 1 1 0 0 1 0 3
+Dysentérie | 0 10 0 0 0 0 10
+Dyphtérie | 0 2 0 2 0 0 4
+Paludisme | 0 132 0 0 0 0 132
+Syphiligr. dermatologie | 0 1341 0 0 0 0 1341
+Médecine générale | 3 230 0 4 1 0 238
+Observations et autres | 0 25 0 1 0 0 26
+TOTAUX | 4 2349 0 14 3 0 2370
+
+@rabta_months view=38 page=50 year=1933
+cols: french tunisian_muslim tunisian_jewish italian anglo_maltese other total
+Janvier | 0 150 0 0 0 0 150
+Février | 1 199 0 1 0 0 201
+Mars | 0 214 0 1 0 0 215
+Avril | 1 179 0 2 0 0 182
+Mai | 0 210 0 3 1 0 214
+Juin | 2 184 0 0 1 0 187
+Juillet | 0 219 0 0 0 0 219
+Août | 0 217 0 0 0 0 217
+Septembre | 0 187 0 0 1 0 188
+Octobre | 0 214 0 0 0 0 214
+Novembre | 0 205 0 2 0 0 207
+Décembre | 0 171 0 5 0 0 176
+TOTAUX | 4 2349 0 14 3 0 2370
+
+# Note: on p. 51, Le Kef ind_t prints 131 (403 + 244 + 84 = 731).
+@interior view=38 page=51 year=1933
+cols: beds eur_m eur_f eur_c eur_t ind_m ind_f ind_c ind_t patient_days deu_m deu_f deu_c deu_t din_m din_f din_c din_t
+Béja | 24 24 44 24 92 127 47 14 188 4196 0 1 0 1 5 4 1 10
+Bizerte | 57 88 87 16 191 260 50 6 316 0 4 2 1 7 15 3 1 19
+Téboursouk | 4 3 0 0 3 50 2 0 52 96 0 0 0 0 1 0 0 1
+Mateur | 36 16 27 17 60 357 86 38 481 7225 1 0 1 2 9 4 1 14
+Souk-el-Arba | 65 32 35 17 84 322 400 252 974 18856 4 5 2 11 19 16 13 48
+Grombalia | 12 2 2 0 4 108 18 7 133 3248 0 0 0 0 3 0 1 4
+Menzel-Temime | 10 1 0 0 1 25 2 2 29 524 0 0 0 0 1 0 0 1
+Nabeul | 30 1 0 0 1 89 31 16 139 2481 0 0 0 0 3 1 0 4
+Zaghouan | 8 0 0 0 0 34 1 1 36 797 0 0 0 0 7 1 0 8
+Le Kef | 100 22 33 4 59 403 244 84 131 16606 3 1 2 6 37 20 6 63
+Maktar | 14 1 0 0 1 70 14 0 84 1435 0 0 0 0 16 1 0 17
+Sousse | 100 54 188 56 298 351 330 101 782 21823 8 6 0 14 34 10 6 50
+Enfidaville | 10 0 0 0 0 66 19 14 99 0 0 0 0 0 2 0 0 2
+Mahdia | 58 1 3 0 4 129 80 27 230 5328 0 0 0 0 5 0 0 5
+Thala | 12 3 1 0 4 72 16 2 90 1685 1 0 0 1 4 2 0 6
+Kairouan | 46 63 39 8 110 316 92 50 464 0 0 8 0 8 24 7 4 36
+Gabès | 20 1 10 0 11 88 19 1 108 2713 0 0 0 0 7 0 0 7
+Djerba | 16 0 2 1 3 60 44 75 117 1909 0 1 0 1 3 1 1 5
+Tozeur | 12 0 0 0 0 85 27 9 121 3985 0 0 0 0 10 1 0 11
+Médenine | 38 0 1 0 1 72 21 17 110 1838 0 1 0 1 4 0 1 5
+Souk-el-Khemis | 53 20 39 11 60 222 155 42 419 6742 2 2 2 6 15 9 4 28
+Smala-des-Souassi | 5 0 1 0 1 7 4 0 11 35 0 0 0 0 0 0 0 0
+Tébourba | 4 2 1 0 3 3 2 1 6 36 0 0 0 0 0 0 0 0
+
+# Note: on p. 57 a), Août TOTAUX prints 279 (actual sum = 379).
+@tunis_month_nationality view=41 page=57 year=1933
+cols: french tunisian_muslim tunisian_jewish italian anglo_maltese other total
+Janvier | 59 265 51 99 10 3 487
+Février | 49 306 60 75 8 4 500
+Mars | 53 256 45 77 12 5 448
+Avril | 34 227 39 69 10 5 384
+Mai | 40 216 39 65 12 3 375
+Juin | 50 224 42 70 6 2 394
+Juillet | 57 211 32 73 6 2 381
+Août | 47 204 29 83 12 4 279
+Septembre | 41 244 32 65 10 3 395
+Octobre | 49 319 42 65 19 6 500
+Novembre | 48 255 49 81 10 4 447
+Décembre | 48 273 29 91 9 3 453
+TOTAUX | 575 3000 489 913 124 42 5143
+
+# Note: on p. 57 b), Novembre TOTAUX prints 477 (actual sum = 446).
+@tunis_month_cause view=41 page=57 year=1933
+cols: Maladies ordinaires;Variole;Diphtérie;Fièvre typhoïde;Typhus;Fièvre récurrente;Rougeole;Scarlatine;Tuberculose;Grippe;Paludisme;Affections cholériformes;Peste;TOTAUX
+Janvier | 427 0 0 2 0 0 0 0 47 10 1 0 0 487
+Février | 435 0 0 1 0 0 0 0 50 11 2 0 0 500
+Mars | 380 0 0 4 1 0 0 0 52 11 1 0 0 448
+Avril | 334 0 1 1 0 0 1 0 46 1 0 0 0 384
+Mai | 308 0 1 6 0 0 1 0 57 0 2 0 0 375
+Juin | 330 0 0 7 0 0 0 0 57 0 0 0 0 394
+Juillet | 334 0 0 1 0 0 0 0 46 0 0 0 0 381
+Août | 314 0 1 3 0 0 0 0 50 0 11 0 0 379
+Septembre | 339 0 2 6 0 0 0 0 39 0 9 0 0 395
+Octobre | 437 0 2 8 0 0 0 1 43 0 9 0 0 500
+Novembre | 382 0 0 7 0 0 1 0 46 1 10 0 0 477
+Décembre | 393 0 2 0 0 0 0 0 51 5 2 0 0 453
+TOTAUX | 4414 0 9 46 1 0 3 1 584 39 47 0 0 5143
+
+# Note: on p. 58 c), Maladies ordinaires TOTAUX prints 5.414 (actual 4.414) and TOTAUX prints 6.143 (actual 5.143).
+@tunis_cause_nationality view=42 page=58 year=1933
+cols: french tunisian_muslim tunisian_jewish italian anglo_maltese other total
+Maladies ordinaires | 487 2486 460 832 116 33 5414
+Variole | 0 0 0 0 0 0 0
+Diphtérie | 5 1 1 2 0 0 9
+Fièvre typhoïde | 10 21 4 9 2 0 46
+Typhus | 0 0 0 0 0 0 0
+Fièvre récurrente | 0 0 0 0 0 0 0
+Rougeole | 1 2 0 0 0 0 3
+Scarlatine | 1 0 0 0 0 0 1
+Tuberculose | 62 424 21 65 4 8 584
+Grippe | 4 30 2 3 0 0 39
+Paludisme | 5 36 1 2 2 1 47
+Affections cholériformes | 0 0 0 0 0 0 0
+Peste | 0 0 0 0 0 0 0
+TOTAUX | 575 3000 489 913 124 42 6143
+
+@tunis_natality_mortality view=42 page=58 year=1933
+cols: french tunisian_muslim tunisian_jewish italian anglo_maltese other total
+deaths ; Nombre de décès | 575 3000 489 913 124 42 5143
+stillbirths ; Morts-nés | 39 257 47 96 13 2 454
+non_residents ; Non résidents | 90 310 11 52 7 2 472
+deaths_corrected ; Mortalité rectifiée | 446 2433 437 765 107 35 4217
+births ; Naissances déclarées | 1187 3588 828 1686 47 53 7389
+births_minus_deaths ; Différence entre naissances et décès | 672 588 339 776 -77 11 2246
+population ; Population approximative | 33649 89801 25399 46457 5529 1570 202405
+mortality_per_1000 ; Mortalité par 1.000 habitants | 17.07 33.39 19.25 19.62 22.41 26.71 25.40

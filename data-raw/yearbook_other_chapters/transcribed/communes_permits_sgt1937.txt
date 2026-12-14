@@ -1,0 +1,64 @@
+# Communes chapter, sgt1937 (ark bc6p06xjj40): "Autorisations de bâtir délivrées en 1936".
+# Transcribed from 2.5x crop v013_L.png (p. 20).
+# Integers; printed » = 0.
+@permits view=13 page=20 year=1936
+img: all
+cols: constructions raising n_auth
+Aïn-Draham | 4 0 4
+Ariana | 19 1 20
+Bardo (Le) | 27 0 27
+Béja | 3 0 3
+Ben-Gardane | 2 0 2
+Bizerte | 71 25 96
+Carthage | 17 0 17
+Djemmal | 0 0 0
+Djerba | 5 1 6
+Ebba-Ksour | 1 0 1
+El-Djem | 0 0 0
+Fériana | 1 0 1
+Ferryville | 38 8 46
+Gabès | 54 1 55
+Gafsa | 23 0 23
+Ghardimaou | 1 0 1
+Goulette (La) | 17 28 45
+Grombalia | 8 0 8
+Hadjeb-el-Aïoun | 0 0 0
+Hammam-Lif | 15 4 19
+Hamma (El) | 0 0 0
+Kairouan | 11 9 20
+Kalaa-Kebira | 15 2 17
+Ksour-Essaf | 5 0 5
+Kef | 5 3 8
+Krib | 0 0 0
+Maharès | 12 0 12
+Mahdia | 8 3 11
+Marsa (La) | 9 1 10
+Mateur | 0 0 0
+Maxula-Radès | 20 0 20
+Médenine | 18 4 22
+Medjez-el-Bab | 1 1 2
+Menzel-bou-Zelfa | 0 0 0
+Menzel-Temime | 3 0 3
+Moknine | 15 0 15
+Monastir | 6 4 10
+M'Saken | 28 3 31
+Nabeul | 12 3 15
+Nefta | 1 9 10
+Philippe-Thomas | 0 0 0
+Saint-Germain | 10 31 41
+Sbeïtla | 17 1 18
+Sfax | 130 6 136
+Sidi-bou-Saïd | 7 0 7
+Soliman | 8 2 10
+Souk-el-Arba | 14 0 14
+Souk-el-Khemis | 1 0 1
+Sousse | 49 19 68
+Tabarka | 1 0 1
+Tatahouine | 8 1 9
+Tébourba | 0 0 0
+Téboursouk | 7 0 7
+Thala | 28 0 28
+Tozeur | 15 0 15
+Tunis | 406 52 458
+Zaghouan | 5 2 7
+Zarzis | 2 0 2

@@ -1,0 +1,287 @@
+# Agriculture chapter (chapitre X), sgt1937 (BnSP ark bc6p06xjj40), PDF views 49-56 (book pp. 93-106).
+# Format: see yb_tables.py. Every cell read on 2.5x crops of the PDF page images (img: all).
+# Row codes are decoded in extract_agriculture.py.
+# Note: sgt1937 is a condensed 95-spread edition: crop series cover 1935-1937 + 1933-1937 and 1928-1937 averages;
+# yield rows are omitted in @crops_b/@crops_c/@crops_d; @split splits wheat into durum and soft (1937 only for soft);
+# @vine omits the Maltese column; @animals prints only the total (owner=total) for 36 caïdats (Ouerghema and Tatahouine separate).
+
+# SUPERFICIE. a) Superficie territoriale; b) Répartition en superficie productive et improductive; c) Répartition de
+# la superficie productive; d) Répartition de la superficie labourable. view=49 (p. 93).
+@land_a view=49 page=93 year=1937
+img: all
+cols: value
+area_km2 | 125180
+inhabitants | 2410692
+density | 16.72
+
+@land_b view=49 page=93 year=1937
+img: all
+cols: ha pct
+productive | 9000000 72.00
+unproductive | 3500000 28.00
+Total | 12500000 100
+
+@land_c view=49 page=93 year=1937
+img: all
+cols: ha pct
+arable | 2934000 32.6
+meadows | 100000 1.1
+tree_crops | 400000 4.4
+forest | 1016000 11.28
+rangeland | 4550000 50.5
+Total | 9000000 100
+
+@land_d view=49 page=93 year=1937
+img: all
+cols: ha pct
+cereals | 1657000 56.5
+fodder | 35000 1.2
+food_plants | 36000 1.2
+industrial_plants | 830 0.02
+other_products | 100000 3.4
+fallow | 1105170 37.68
+Total | 2934000 100
+
+# PRODUCTIONS VÉGÉTALES. CULTURES DIVERSES : SUPERFICIE ET PRODUCTION (1935-1937).
+# Single-page tables: view=50 (p. 94 a, p. 95 b & c), view=51 (p. 96 d).
+@crops_a view=50 page=94 years=1935-1937
+img: all
+cols: 1935 1936 1937 m1933_1937 m1928_1937
+durum_area | 680000 360000 820000 625600 678400
+durum_prod | 3000000 1200000 2800000 2140000 2471000
+soft_area | 140000 134000 153000 131400 105700
+soft_prod | 1600000 1000000 2000000 1390000 1160000
+barley_area | 550000 300000 620000 465400 501370
+barley_prod | 3100000 750000 2000000 1790000 2055000
+oats_area | 25000 25000 37000 26640 33945
+oats_prod | 180000 100000 285000 173000 272000
+maize_area | 17000 18000 27000 21140 19423
+maize_prod | 60000 35000 60000 57000 58000
+
+@crops_b view=50 page=95 years=1935-1937
+img: all
+cols: 1935 1936 1937 m1933_1937 m1928_1937
+beans_area | 22500 22000 24000 23800 31242
+beans_prod | 220000 200000 250000 215000 270500
+chickpeas_area | 5284 5200 12000 6597 5884
+chickpeas_prod | 30000 40000 40000 33200 28500
+potatoes_area | 2200 2000 2000 2040 1940
+potatoes_prod | 65000 60000 100000 69000 65000
+
+@crops_c view=50 page=95 years=1935-1937
+img: all
+cols: 1935 1936 1937 m1933_1937 m1928_1937
+flax_area | 350 300 425 395 1455
+flax_prod | 1800 1200 1200 1840 6545
+tobacco_area | 436 443 394 433 483
+tobacco_prod | 5951 7167 5590 6062 5940
+
+@crops_d view=51 page=96 years=1935-1937
+img: all
+cols: 1935 1936 1937 m1933_1937 m1928_1937
+vine_area | 44593 42578 42578 46108 42998
+vine_wine | 1700000 1420000 1454000 1538000 1312000
+vine_grapes | 65000 55000 150000 77000 68400
+olive_trees | 17144421 17150000 17765859 17187499 16850333
+olive_bearing | 12581001 12307000 13282923 12695823 12151210
+olive_oil | 600000 150000 500000 480000 456500
+olive_pomace | 60000 15000 50000 48000 44650
+carob_trees | 21000 21000 21000 21000 20970
+carob_prod | 16000 15000 16000 15800 15450
+almond_trees | 700000 700000 800000 720000 656000
+almond_prod | 22000 20000 40000 24000 21230
+degla_trees | 79255 79255 91651 81719 77560
+degla_prod | 30000 5000 40000 22000 17300
+otherdates_trees | 1284789 1285304 1413594 1302756 1239233
+otherdates_prod | 360000 70000 280000 206000 232800
+orange_trees | 85000 120000 170000 109000 95254
+orange_prod | 22000 75000 85000 45400 35200
+mandarin_trees | 0 0 100000 0 0
+mandarin_prod | 0 0 30000 0 0
+lemon_trees | 52000 52000 50000 51800 51900
+lemon_prod | 6000 6000 20000 8800 8100
+
+# PRINCIPALES CULTURES : RENDEMENT ET RÉPARTITION (1935-1937).
+# a) Céréales, rendement par zone. view=51 (p. 97).
+@zones view=51 page=97 years=1935-1937
+img: all
+cols: 1935 1936 1937 m1932_1936 m1927_1936
+durum_N_area | 330000 310600 330000 346520 384732
+durum_N_prod | 1800000 1162000 2440000 1680400 1909900
+durum_N_yield | 5.4 3.7 6.8 4.8 4.9
+durum_CS_area | 350000 49400 500000 281080 294520
+durum_CS_prod | 1200000 38000 360000 419600 541100
+durum_CS_yield | 3.4 0.7 0.7 1.5 1.8
+soft_N_area | 130000 124000 138000 120400 96850
+soft_N_prod | 1540000 981500 1940000 1384100 1132050
+soft_N_yield | 11.8 7.9 14 11.5 11.7
+soft_CS_area | 10000 10000 15000 11000 7810
+soft_CS_prod | 60000 18500 60000 45700 37850
+soft_CS_yield | 6 1.8 4 4.1 4.8
+barley_N_area | 150000 220000 155000 162050 172871
+barley_N_prod | 900000 730000 880000 737000 894700
+barley_N_yield | 6 3.3 5.6 4.6 5.2
+barley_CS_area | 390000 80000 465000 301350 327498
+barley_CS_prod | 2200000 20000 1120000 1033000 1110300
+barley_CS_yield | 5.6 0.25 2.4 3.4 3.4
+oats_N_area | 21900 22100 34500 25800 30408
+oats_N_prod | 165500 98600 272000 162820 246950
+oats_N_yield | 7.6 4.5 7.7 6.3 8.1
+oats_CS_area | 3100 2900 2500 2740 3488
+oats_CS_prod | 15000 1400 13000 10280 13100
+oats_CS_yield | 4.8 0.4 5.2 3.7 3.7
+
+# b) Céréales, répartition entre européens et indigènes. Landscape spread view=52 (pp. 98-99), upper half.
+# Note: durum and soft wheat are separated (soft wheat only from 1937).
+@split view=52 page=98 page2=99 years=1935-1937
+img: all
+cols: 1935 1936 1937 m1931_1935 m1926_1935
+durum_eur | 158000 98800 65000 172500 154654
+durum_ind | 662000 395200 755000 645000 612969
+soft_eur | 0 0 115000 0 0
+soft_ind | 0 0 38000 0 0
+barley_eur | 20000 25000 25000 17500 21411
+barley_ind | 520000 275000 595000 483200 478569
+oats_eur | 12700 14000 21600 13040 17870
+oats_ind | 12300 11000 15400 13200 17323
+
+# c) Vigne. Répartition des viticulteurs par régions et par nationalité. Landscape spread view=52 (pp. 98-99), lower half.
+# Note: Maltese column is omitted in sgt1937.
+# Note: Djerba oth_ha is printed 205.00 (apparent misprint for 2.05, since tot_ha = 8.05 = 6.00 + 2.05 and Totaux oth_ha = 270.65).
+# Note: Totaux printed 3128 and 42264.70 (sum of rows fr+it+oth = 3104).
+@vine view=52 page=98 page2=99 year=1937 geo=3
+img: all
+cols: fr_n fr_ha it_n it_ha oth_n oth_ha tot_n tot_ha
+1re Région ; Bizerte ; Béja | 8 46.55 6 26.90 0 0 14 73.45
+1re Région ; Bizerte ; Bizerte | 245 1810.70 189 1159.65 5 6.45 439 2976.80
+1re Région ; Bizerte ; Souk-el-Arba | 13 142.80 1 2.00 0 0 14 144.80
+1re Région ; Bizerte ; Tabarka | 16 82.60 7 9.80 0 0 23 92.40
+2e Région ; Tunis ; Tunis | 534 9842.55 880 9317.70 20 254.60 1434 19414.85
+2e Région ; Tunis ; Zaghouan | 112 382.80 68 356.75 1 0.50 181 740.05
+2e Région ; Tunis ; Grombalia | 131 5336.70 620 12417.75 2 3.75 753 17758.20
+3e Région ; Le Kef ; Le Kef | 1 0.20 7 5.25 0 0 8 5.45
+3e Région ; Le Kef ; Téboursouk | 15 16.65 3 8.70 0 0 18 25.35
+3e Région ; Le Kef ; Maktar | 0 0 0 0 0 0 0 0
+3e Région ; Le Kef ; Medjez-el-Bab | 58 295.00 6 24.30 0 0 64 319.30
+4e Région ; Sousse ; Sousse | 9 35.00 87 542.55 1 0.15 97 577.70
+4e Région ; Sousse ; Kairouan | 13 12.20 0 0 0 0 13 12.20
+4e Région ; Sousse ; Thala | 9 55.25 0 0 0 0 9 55.25
+5e Région ; Sfax ; Sfax | 16 39.25 3 2.35 1 0.15 20 41.75
+5e Région ; Sfax ; Gabès-Zarzis | 4 15.90 0 0 1 3.00 5 18.90
+5e Région ; Sfax ; Djerba | 8 6.00 0 0 4 205.00 12 8.05
+Totaux | 1192 18120.15 1877 23873.70 35 270.65 3128 42264.70
+
+# d) Oliviers. Répartition par régions, landscape spread view=53 (pp. 100-101).
+@olive view=53 page=100 page2=101 geo=4
+img: all
+cols: unprod young taxed total
+1re Région ; Bizerte ; Béja ; Béja | 1345 2648 13629 17622
+1re Région ; Bizerte ; Bizerte ; Bizerte | 14191 24791 437050 476032
+1re Région ; Bizerte ; Bizerte ; Mateur | 100245 37302 28486 166033
+1re Région ; Bizerte ; Tabarka ; Aïn-Draham | 1360 16093 2894 20347
+1re Région ; Bizerte ; Souk-el-Arba ; Souk-el-Arba | 42633 62858 34462 139953
+1re Région ; Bizerte ; Souk-el-Arba ; Souk-el-Khemis | 1339 24281 6551 32171
+2e Région ; Tunis ; Tunis ; Banlieue de Tunis | 50428 68516 843826 962770
+2e Région ; Tunis ; Zaghouan ; Zaghouan | 7169 62575 86485 156229
+2e Région ; Tunis ; Grombalia ; Cap-Bon : Nabeul | 8465 114843 462470 585778
+2e Région ; Tunis ; Grombalia ; Cap-Bon : Soliman | 72283 43936 1151284 1267503
+3e Région ; Le Kef ; Téboursouk ; Téboursouk | 5010 37176 56139 98325
+3e Région ; Le Kef ; Le Kef ; Le Kef | 24497 10441 30544 65482
+3e Région ; Le Kef ; Le Kef ; Tadjerouine | 861 3897 1663 6421
+3e Région ; Le Kef ; Maktar ; Oulad Ayar | 8598 5376 36988 50962
+3e Région ; Le Kef ; Maktar ; Oulad Aoun | 20648 6959 28394 56001
+3e Région ; Le Kef ; Medjez-el-Bab ; Medjez-el-Bab | 5234 27560 47238 80032
+4e Région ; Sousse ; Sousse ; Souassi | 938 182195 187579 370712
+4e Région ; Sousse ; Sousse ; Mahdia | 59099 344426 1275157 1678682
+4e Région ; Sousse ; Sousse ; Monastir | 40851 611231 1914124 2566206
+4e Région ; Sousse ; Sousse ; Sousse | 56390 458533 1697415 2212338
+4e Région ; Sousse ; Kairouan ; Kairouan | 9313 190982 49354 249649
+4e Région ; Sousse ; Kairouan ; Djelass | 120653 73715 119464 313832
+4e Région ; Sousse ; Thala ; Thala | 196 7967 2035 10198
+4e Région ; Sousse ; Thala ; Sbeïtla | 701 48718 15656 65075
+5e Région ; Sfax ; Sfax ; Sfax | 24561 441889 1790918 2257368
+5e Région ; Sfax ; Sfax ; Djebeniana | 30208 342864 882295 1255367
+5e Région ; Sfax ; Sfax ; La Skhira | 1553 508824 297726 808103
+5e Région ; Sfax ; Gabès ; Arad | 1318 42193 96785 140296
+5e Région ; Sfax ; Gafsa ; Hammama | 684 153415 17172 171271
+5e Région ; Sfax ; Gafsa ; Gafsa | 3100 46993 153373 203466
+5e Région ; Sfax ; Tozeur ; Djerid | 1541 10116 26248 37905
+5e Région ; Sfax ; Djerba ; Djerba | 52549 36126 310827 399502
+Territoires Militaires du Sud ; Territoires Militaires du Sud ; Territoires Militaires du Sud ; Nefzaoua | 322 17364 17817 35503
+Territoires Militaires du Sud ; Territoires Militaires du Sud ; Territoires Militaires du Sud ; Matmata | 3920 40968 115517 160405
+Territoires Militaires du Sud ; Territoires Militaires du Sud ; Territoires Militaires du Sud ; Ouerghemma | 6789 291648 274805 573242
+Territoires Militaires du Sud ; Territoires Militaires du Sud ; Territoires Militaires du Sud ; Tatahouine | 2617 18289 54172 75078
+Totaux | 781609 4417708 12566542 17765859
+
+# ANIMAUX. Nombre total des animaux jeunes et imposables (européens et tunisiens) Rôle de 1937. Landscape spread view=55 (pp. 104-105).
+# Note: European and indigenous breakdowns are omitted in sgt1937; Ouerghema and Tatahouine are listed separately (36 caïdats).
+@animals view=55 page=104 page2=105 geo=4 owner=total
+img: all
+cols: horses camels cattle mules pigs donkeys goats sheep
+1re Région ; Bizerte ; Béja ; Béja | 7046 81 42146 1817 6410 3644 41790 71286
+1re Région ; Bizerte ; Bizerte ; Bizerte | 3756 427 23489 2061 1045 2809 18726 46788
+1re Région ; Bizerte ; Bizerte ; Mateur | 8025 532 47036 2109 2863 3354 74774 84824
+1re Région ; Bizerte ; Tabarka ; Aïn-Draham | 2754 1 22740 842 6405 1512 51395 19647
+1re Région ; Bizerte ; Souk-el-Arba ; Souk-el-Arba | 5466 105 30952 2413 914 5701 63888 39439
+1re Région ; Bizerte ; Souk-el-Arba ; Souk-el-Khemis | 2927 66 14926 1016 1419 3023 16870 32219
+2e Région ; Tunis ; Tunis ; Banlieue de Tunis | 6902 826 35078 6569 2453 4552 27693 74728
+2e Région ; Tunis ; Tunis ; Tunis-Ville | 785 0 11 239 0 75 127 154
+2e Région ; Tunis ; Zaghouan ; Zaghouan | 3875 1686 22166 2482 646 3796 87197 76335
+2e Région ; Tunis ; Grombalia ; Cap-Bon : Nabeul | 3885 3151 42555 1741 587 8010 62269 72187
+2e Région ; Tunis ; Grombalia ; Cap-Bon : Soliman | 1475 477 15787 2171 532 2645 21119 14569
+3e Région ; Le Kef ; Téboursouk ; Téboursouk | 3163 219 20479 2777 1374 4327 49054 51158
+3e Région ; Le Kef ; Le Kef ; Le Kef | 7592 442 29691 3379 258 8682 92566 115602
+3e Région ; Le Kef ; Le Kef ; Tadjerouine | 7280 443 14139 1927 66 7443 64102 172617
+3e Région ; Le Kef ; Maktar ; Oulad Ayar | 2297 1304 12898 683 13 3655 44646 78197
+3e Région ; Le Kef ; Maktar ; Oulad Aoun | 2912 234 15462 1479 179 3610 32242 51504
+3e Région ; Le Kef ; Medjez-el-Bab ; Medjez-el-Bab | 4690 178 23122 3853 2558 5950 63073 47180
+4e Région ; Sousse ; Sousse ; Souassi | 2236 6756 4046 224 0 6501 21193 102161
+4e Région ; Sousse ; Sousse ; Mahdia | 1002 5309 5036 879 0 4091 3399 69423
+4e Région ; Sousse ; Sousse ; Monastir | 897 4359 4563 2080 0 4275 1445 51632
+4e Région ; Sousse ; Sousse ; Sousse | 2803 5899 12398 4061 25 5628 14425 139283
+4e Région ; Sousse ; Kairouan ; Kairouan | 4886 10101 20094 1066 323 5362 55579 288434
+4e Région ; Sousse ; Kairouan ; Djelass | 2598 6429 19339 734 619 4779 121554 241971
+4e Région ; Sousse ; Thala ; Thala | 4649 1417 6843 947 3 4928 55036 118139
+4e Région ; Sousse ; Thala ; Sbeïtla | 4622 9293 10933 842 8 8825 152197 341139
+5e Région ; Sfax ; Sfax ; Sfax | 1377 7967 668 2706 321 3853 14648 81944
+5e Région ; Sfax ; Sfax ; La Skhira | 1472 7800 339 347 0 3260 54835 139930
+5e Région ; Sfax ; Sfax ; Djebeniana | 1159 5191 1974 490 0 3006 3944 46643
+5e Région ; Sfax ; Gabès ; L'Aradh | 1281 5384 243 1538 146 4209 24390 32715
+5e Région ; Sfax ; Gafsa ; Hammama | 2546 11261 5011 292 44 7004 120561 426361
+5e Région ; Sfax ; Gafsa ; Gafsa | 986 11123 1212 664 36 3581 77035 150895
+5e Région ; Sfax ; Tozeur ; Djerid | 173 799 532 184 0 2061 7862 5283
+5e Région ; Sfax ; Djerba ; Djerba | 82 2549 291 556 0 2052 1889 9569
+Territoires militaires du Sud ; Territoires militaires du Sud ; Territoires militaires du Sud ; Nefzaoua | 213 6863 96 42 0 1438 36412 24675
+Territoires militaires du Sud ; Territoires militaires du Sud ; Territoires militaires du Sud ; Ouerghema | 1185 12196 248 134 0 4234 31303 32568
+Territoires militaires du Sud ; Territoires militaires du Sud ; Territoires militaires du Sud ; Tatahouine | 718 11025 178 160 0 3503 48347 20454
+Territoires militaires du Sud ; Territoires militaires du Sud ; Territoires militaires du Sud ; Matmata | 72 2869 581 1111 0 1176 14767 11241
+Totaux | 109787 144762 507302 56615 29247 156554 1672352 3382894
+
+# FORÊTS. a) Consistance du domaine soumis au régime forestier. view=56 (p. 106).
+@forest_a view=56 page=106 years=1881-1937
+img: all
+cols: n_delim n_declass n_total hp_delim hp_declass hp_total total n_bornage hp_bornage bornage_total
+Antérieures à 1932 | 49019 7139 439637 0 8178 1509008 2011645 0 0 375161
+1932 | 0 1057 217993 0 1036 780954 998947 1110 9000 208525
+1933 | 0 33 217960 0 2254 778700 996660 1290 4375 214190
+1934 | 0 0 217960 0 398 778302 996262 1290 0 215480
+1935 | 0 0 217960 0 248 778054 996014 0 0 215480
+1936 | 0 0 217960 0 314 777740 995700 0 0 215480
+1937 | 0 0 217960 0 0 777740 995700 0 0 215480
+
+# FORÊTS. b) Produits forestiers (bois, lièges). view=56 (p. 106).
+@forest_b view=56 page=106 year=1937 units=m.c.,quint.,quint.,m.l.,unités,quint.,quint.
+img: all
+cols: ind fuel bark props poles cork_rep cork_male
+Adjudications diverses au cours de l'année, cessions de gré à gré (Coupes de bois) | 9413 12038 0 230193 0 0 0
+Adjudication du 7 octobre 1937 (Vente de lièges) | 0 0 0 0 0 72646 2792
+
+# FORÊTS. c) Rendement en argent des produits forestiers (francs). view=56 (p. 106).
+@forest_c view=56 page=106 year=1937
+img: all
+cols: qty price total
+Adjudications diverses / Cessions par marchés de gré à gré (Coupes de bois) @@  @@  | - - 610133.90
+Adjudication du 7 octobre 1937 (Vente de lièges) @@  @@  | - - 7705068.78
+Chasse et menus-produits @@  @@  | - - 323000.65
+Transactions @@  @@  | - - 83821.55
+Total | - - 8722024.88

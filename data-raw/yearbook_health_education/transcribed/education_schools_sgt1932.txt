@@ -1,0 +1,536 @@
+# Statistique générale de la Tunisie, édition 1932 (situation au 31 décembre 1932), volume bc6p06xpg03
+# Chapitre VII, Instruction publique et beaux-arts. Lists a) Écoles primaires publiques (views 75-87) and b) Écoles privées (views 88-89).
+# Transcribed from rendered page crops v075_L/M/R.png..v089_L/M/R.png.
+# "0" = printed "»"; "na" = word instead of number (e.g. "Création", "réouverture", or braced classes/staff).
+# Column boys_muslim is clipped in the tight binding fold on non-zero rows and marked '?' where not clearly legible.
+
+@ primary_public sector=public level=primary cols=cstaff,boys,girls,genprev table=a)_Ecoles_primaires_publiques
+## views 75 pages 124 125
+Tunis | Garçons : Quartier Bab-Aléoua | 7 8 0 0 8 | 70 ? 0 61 9 1 340 | 0 0 0 0 0 0 0 | 340 310
+Tunis | Garçons : Rue Bab-el-Khadra | 11 13 0 0 13 | 150 ? 170 130 89 2 569 | 0 0 0 0 0 0 0 | 569 586
+Tunis | Garçons : Rue Claude-Bernard (Belvédère) | 4 4 0 0 4 | 63 ? 6 58 9 1 165 | 0 0 0 0 0 0 0 | 165 164
+Tunis | Garçons : Avenue Bab-Djedid | 6 7 0 0 7 | 126 ? 0 87 4 0 305 | 0 0 0 0 0 0 0 | 305 245
+Tunis | Garçons : Rue de Colmar | 11 12 0 0 12 | 177 ? 129 117 10 3 485 | 0 0 0 0 0 0 0 | 485 479
+Tunis | Garçons : Rue Dar-el Djeld | 10 7 3 0 10 | 0 ? 0 0 0 0 404 | 0 0 0 0 0 0 0 | 404 399
+Tunis | Garçons : Rue de l'Eglise | 6 6 0 0 6 | 91 ? 11 91 39 0 262 | 0 0 0 0 0 0 0 | 262 275
+Tunis | Garçons : Quartier de Franceville | 3 3 0 0 3 | 108 ? 0 18 3 0 179 | 0 0 0 0 0 0 0 | 179 158
+Tunis | Garçons : Rue des Glacières | 10 11 0 0 11 | 162 ? 213 82 13 4 493 | 0 0 0 0 0 0 0 | 493 462
+Tunis | Garçons : Place Halfaouine | 11 8 4 0 12 | 0 ? 0 0 0 0 498 | 0 0 0 0 0 0 0 | 498 493
+Tunis | Garçons : Rue Hoche | 8 9 0 0 9 | 168 ? 102 208 50 10 547 | 0 0 0 0 0 0 0 | 547 487
+Tunis | Garçons : Rue d'Italie | 10 11 0 0 11 | 328 ? 2 150 9 2 493 | 0 0 0 0 0 0 0 | 493 479
+Tunis | Garçons : Rue de la Loire | 3 3 0 0 3 | 30 ? 8 34 10 5 111 | 0 0 0 0 0 0 0 | 111 88
+Tunis | Garçons : (enfantine) av. de Londres | 6 6 0 0 6 | 53 ? 126 73 40 0 297 | 0 0 0 0 0 0 0 | 297 292
+Tunis | Garçons : Place aux Moutons | 6 4 2 0 6 | 0 ? 0 0 0 0 264 | 0 0 0 0 0 0 0 | 264 264
+Tunis | Garçons : Rue de Normandie | 6 6 0 0 6 | 108 ? 0 168 14 4 294 | 0 0 0 0 0 0 0 | 294 287
+Tunis | Garçons : Rue du Pacha (cours complém. d'enseignement professionnel) | 8 5 1 8 14 | 22 ? 1 0 0 0 242 | 0 0 0 0 0 0 0 | 242 225
+Tunis | Garçons : Rue Sidi-Ali-Azouz | 7 5 3 0 8 | 0 ? 0 0 0 0 321 | 0 0 0 0 0 0 0 | 321 318
+Tunis | Garçons : Rue Sidi-Essourdou | 6 5 3 0 8 | 0 ? 0 0 0 0 248 | 0 0 0 0 0 0 0 | 248 230
+Tunis | Garçons : Rue de Suède | 3 3 0 0 3 | 40 ? 10 13 1 1 108 | 0 0 0 0 0 0 0 | 108 108
+Tunis | Garçons : Rue du Trésor | 7 5 3 0 8 | 0 ? 0 0 0 0 318 | 0 0 0 0 0 0 0 | 318 351
+Tunis | Garçons : Rue du Tribunal | 14 9 6 0 15 | 1 ? 0 0 0 0 711 | 0 0 0 0 0 0 0 | 711 716
+Tunis | Maternelle : Rue de Tripoli | 5 5 0 1 6 | 82 ? 3 24 5 0 119 | 54 1 0 20 4 2 81 | 200 120
+Tunis | Filles : Ecole Paul-Cambon | 19 22 0 14 36 | 0 0 0 0 0 0 0 | 342 5 224 59 14 9 653 | 653 576
+Tunis | Filles : Rue Arago (enfantine) | 4 4 0 0 4 | 0 0 0 0 0 0 0 | 37 4 122 39 13 0 215 | 215 218
+Tunis | Filles : Rue Arago | 12 13 0 1 14 | 0 0 0 0 0 0 0 | 221 2 273 75 51 3 625 | 625 557
+Tunis | Filles : Quartier Bab-Aléoua | 6 6 0 0 6 | 0 0 0 0 0 0 0 | 128 4 1 94 8 0 235 | 235 205
+Tunis | Mixte : (enfantine) Quart. Bab-Aléoua | 4 3 0 1 4 | 47 ? 2 55 5 0 138 | 35 3 1 49 2 0 90 | 228 214
+Tunis | Filles : Avenue Bab-Djedid | 11 11 0 1 12 | 19 ? 0 19 0 0 40 | 252 72 3 225 7 3 562 | 602 539
+Tunis | Filles : Rue Bab-el-Khadra | 10 11 0 2 13 | 0 0 0 0 0 0 0 | 120 9 237 108 49 2 525 | 525 552
+Tunis | Filles : Rue Bab-Souïka | 12 12 0 7 19 | 7 ? 5 4 2 0 18 | 127 43 286 152 38 4 650 | 668 648
+## views 76 pages 126 127
+Tunis (suite) | Filles : Rue Cl.-Bernard (Belvédère) | 3 3 0 0 3 | 0 0 0 0 0 0 0 | 33 17 5 67 7 5 134 | 134 139
+Tunis (suite) | Filles : Rue Hoche | 9 10 0 0 10 | 0 0 0 0 0 0 0 | 91 2 146 251 30 6 526 | 526 451
+Tunis (suite) | Filles : Rue de Marseille | 10 11 0 1 12 | 0 0 0 0 0 0 0 | 214 5 160 122 10 1 512 | 512 474
+Tunis (suite) | Filles : Impasse Mousmar-el-Kassah | 9 9 0 0 9 | 0 0 0 0 0 0 0 | 134 10 113 151 24 0 432 | 432 438
+Tunis (suite) | Filles : Rue de Normandie | 6 7 0 0 7 | 8 ? 0 14 1 0 23 | 64 1 0 190 17 3 275 | 298 310
+Tunis (suite) | Mixte : Rue de Patras (enfantine) | 5 6 0 0 6 | 56 ? 50 39 7 1 154 | 51 0 77 31 3 1 163 | 317 302
+Tunis (suite) | Filles : Rue du Riche (fil. musulm.) | 2 1 0 1 2 | 0 0 0 0 0 0 0 | 0 61 0 0 0 0 61 | 61 na
+Tunis (suite) | Filles : Rue de la Ruche (fil. musulm.) | 6 3 1 3 7 | 0 0 0 0 0 0 0 | 0 274 0 0 0 0 274 | 274 216
+Tunis (suite) | Filles : Rue Sidi-Saber | 6 7 0 0 7 | 1 ? 3 4 0 1 10 | 59 5 178 69 2 3 316 | 326 310
+Tunis (suite) | Filles : Rue Zarouane (fil. musulm.) | 3 1 0 3 4 | 0 0 0 0 0 0 0 | 0 88 0 0 0 0 88 | 88 91
+Tunis (suite) | Quartier de Franceville | 2 2 0 0 2 | 0 ? 0 0 0 0 0 | 71 8 0 12 3 0 94 | 94 103
+Tunis (suite) | Quartier de Mutuelleville | 2 2 0 0 2 | 33 ? 10 6 0 1 50 | 24 0 20 6 0 0 50 | 100 104
+Tunis (suite) | Maternelle : Boulevard Bab-Menara | 2 2 0 0 2 | 49 ? 0 17 2 0 79 | 33 8 0 13 8 0 62 | 141 156
+Agareb (El) | Garçons | 2 1 1 0 2 | 0 ? 0 0 0 0 42 | 0 0 0 0 0 0 0 | 42 47
+Aïn-Draham | Mixte (Internat) | 2 3 0 0 3 | 44 ? 2 6 0 0 52 | 30 1 2 6 0 0 39 | 91 80
+Aïn-Draham | Garçons : franco-arabe (Internat) | 4 4 1 0 5 | 0 ? 0 0 0 0 155 | 0 0 0 0 0 0 0 | 155 157
+Aïn-el-Asker | Mixte | 1 0 1 0 1 | 0 ? 0 0 0 0 7 | 0 0 0 0 0 0 0 | 7 8
+Aïn-Rhellal | Mixte | 1 1 0 0 1 | 2 ? 0 3 0 0 6 | 1 0 0 9 0 0 10 | 16 29
+Aïn-Sebaa | Garçons (franco-arabe) | 1 1 0 0 1 | 1 ? 0 0 0 0 61 | 1 0 0 0 0 0 1 | 62 45
+Akouda | Garçons | 7 5 2 0 7 | 1 ? 0 0 0 0 284 | 0 0 0 0 0 0 0 | 284 273
+Alia (El) | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 53 | 0 0 0 0 0 0 0 | 53 50
+Aouareb (El) | Garçons | 1 1 0 0 1 | 1 ? 0 1 0 0 17 | 2 0 0 2 0 0 4 | 21 26
+Aouïna (El) | Mixte | 2 2 0 0 2 | 13 ? 0 27 0 0 42 | 20 0 0 18 0 0 38 | 80 69
+Aousdja (El) | Garçons (franco-arabe) | 1 0 1 0 1 | 0 ? 0 0 0 0 40 | 0 0 0 0 0 0 0 | 40 46
+Ariana (L') | Enfants victimes de la guerre | 4 5 0 4 9 | 37 0 0 0 0 0 37 | 30 0 0 0 0 0 30 | 67 59
+Ariana (L') | Ecole de plein air | na na na na na | 24 ? 4 1 0 0 29 | 20 1 13 1 0 0 35 | 64 67
+Ariana (L') | Garçons | 4 4 0 0 4 | 14 ? 112 9 1 0 190 | 0 0 0 0 0 0 0 | 190 219
+Ariana (L') | Filles | 5 5 0 0 5 | 0 0 0 0 0 0 0 | 23 23 189 11 3 5 254 | 254 245
+Ariana (L') | Mixte enfantine | 2 2 0 0 2 | 0 ? 36 1 0 0 55 | 0 7 69 4 1 0 81 | 136 116
+Armand-Colin | Mixte (avec internat) | 3 4 0 0 4 | 29 ? 0 34 0 0 70 | 11 0 0 19 0 0 30 | 100 96
+Aroussa (El) | Mixte | 2 2 0 0 2 | 9 ? 0 8 0 0 37 | 11 3 0 3 0 0 17 | 54 57
+Attar | Mixte | 1 1 0 0 1 | 4 ? 0 3 0 0 8 | 2 0 0 5 0 0 7 | 15 20
+Azib (El) | Mixte | 1 1 0 0 1 | 5 ? 0 2 0 0 9 | 1 0 0 3 0 0 4 | 13 22
+Baie-Ponty | Mixte | 1 1 0 0 1 | 12 ? 0 0 0 0 14 | 18 0 0 0 0 0 18 | 32 34
+## views 77 pages 128 129
+Bardo (Le) | Garçons | 5 4 1 0 5 | 98 ? 1 54 2 0 233 | 0 0 0 0 0 0 0 | 233 257
+Bardo (Le) | Filles | 4 4 0 0 4 | 16 ? 0 41 1 0 58 | 86 4 0 91 5 0 186 | 244 174
+Bazina | Mixte | 1 1 0 0 1 | 1 ? 0 8 1 0 10 | 1 0 0 5 0 0 6 | 16 19
+Béja | Garçons (Internat de) avec cours complre | 10 11 0 0 11 | 159 ? 94 104 0 0 378 | 27 0 7 5 0 0 39 | 417 412
+Béja | Garçons (franco-arabe) | 13 12 3 2 17 | 4 ? 7 2 0 0 574 | 0 0 0 0 0 0 0 | 574 533
+Béja | Filles (Internat de) | 8 9 0 0 9 | 0 0 0 0 0 0 0 | 109 21 84 100 0 3 317 | 317 323
+Béja | Filles musulmanes | 3 2 0 1 3 | 0 0 0 0 0 0 0 | 0 131 0 0 0 0 131 | 131 87
+Béja | Enfantine | 2 2 0 0 2 | 4 ? 28 18 1 0 58 | 1 5 30 29 0 0 65 | 123 94
+Bekalta | Garçons | 4 2 2 0 4 | 2 ? 0 0 0 0 206 | 0 0 0 0 0 0 0 | 206 188
+Bellevue | Garçons | 3 3 0 0 3 | 85 ? 0 2 0 2 89 | 84 0 0 3 0 0 87 | 176 70
+Bellevue | Filles | na na na na na | 0 0 0 0 0 0 0 | 0 0 0 0 0 0 0 | 0 66
+Belli | Mixte | 1 1 0 0 1 | 0 ? 0 9 0 0 11 | 0 0 0 8 0 0 8 | 19 15
+Bembla | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 105 | 0 1 0 0 0 0 1 | 106 124
+Ben-Arous (Fochville) | Garçons | 3 3 0 0 3 | 107 ? 0 24 7 1 140 | 0 0 0 0 0 0 0 | 140 131
+Ben-Arous (Fochville) | Filles | 3 3 0 0 3 | 0 0 0 0 0 0 0 | 90 0 0 37 3 0 130 | 130 134
+Ben-Bachir | Garçons | 2 1 1 0 2 | 0 ? 0 0 0 0 69 | 0 1 0 0 0 0 1 | 70 na
+Ben-Gardane | Garçons | 2 1 1 0 2 | 0 ? 6 6 2 0 75 | 3 0 0 4 2 0 9 | 84 74
+Beni-Hassen | Garçons | 3 2 1 0 3 | 0 ? 0 0 0 0 94 | 0 0 0 0 0 0 0 | 94 96
+Beni-Khalled | Franco-arabe | 3 2 1 0 3 | 0 ? 0 0 0 0 171 | 0 0 0 0 0 0 0 | 171 166
+Beni-Khiar | Garçons | 3 2 1 1 4 | 0 ? 0 2 0 0 123 | 1 1 0 0 0 0 2 | 125 141
+Besbessia | Mixte | 1 1 0 0 1 | 0 ? 0 26 0 0 30 | 0 0 0 17 0 0 17 | 47 47
+Bir-Chaaba | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 40 | 0 0 0 0 0 0 0 | 40 61
+Bir-bou-Rekba | Mixte | 1 1 0 0 1 | 9 ? 2 0 0 0 18 | 4 0 0 0 0 0 4 | 22 16
+Bir-Halima | Garçons | 1 1 0 0 1 | 0 ? 0 27 0 0 30 | 0 0 0 0 0 0 0 | 30 27
+Bir-Halima | Filles | 1 1 0 0 1 | 0 0 0 0 0 0 0 | 2 0 0 25 1 0 28 | 28 28
+Birine | Garçons | 1 1 0 0 1 | 2 ? 0 18 0 0 21 | 0 0 0 0 0 0 0 | 21 25
+Birine | Filles | 1 1 0 0 1 | 0 0 0 0 0 0 0 | 1 0 0 24 0 0 25 | 25 28
+Bir-M'cherga | Mixte | 1 1 0 1 2 | 6 ? 0 3 0 0 16 | 5 1 0 8 0 0 14 | 30 33
+Bir-M'roua | Mixte | 1 1 0 0 1 | 2 ? 0 1 0 0 12 | 1 2 0 3 0 0 6 | 18 16
+Bir-Touil | Mixte | 1 1 0 0 1 | 0 ? 0 7 0 0 14 | 1 0 0 7 0 0 8 | 22 22
+Bizerte | Garçons (Collège Stephen-Pichon) | 28 39 0 4 43 | 409 ? 15 69 0 4 790 | 61 0 2 4 0 1 68 | 858 790
+Bizerte | Garçons (école primaire élémentaire, rue d'Algérie) | 10 11 0 0 11 | 265 ? 108 65 1 0 442 | 0 0 0 0 0 0 0 | 442 407
+Bizerte | Garçons (école franco-arabe), rue de Constantinople | 10 8 3 1 12 | 0 ? 0 0 0 0 461 | 0 0 0 0 0 0 0 | 461 399
+Bizerte | Filles (école primaire supérieure) | 13 20 1 1 22 | 31 ? 2 7 3 0 44 | 414 1 20 48 4 3 490 | 534 318
+Bizerte | Filles (école primaire élémentaire), rue de Grèce | 7 7 0 0 7 | 0 0 0 0 0 0 0 | 154 1 92 43 0 2 292 | 292 252
+Bizerte | Filles (école primaire élémentaire), place de la gare | 2 2 0 0 2 | 0 0 0 0 0 0 0 | 32 3 0 9 1 0 45 | 45 138
+Bizerte | Filles musulmanes | 1 1 0 1 2 | 0 0 0 0 0 0 0 | 0 64 0 0 0 0 64 | 64 66
+Bizerte | Maternelle, rue de Belgique | 1 1 0 1 2 | 30 ? 0 1 0 0 31 | 30 1 1 2 0 0 34 | 65 86
+Bizerte | Maternelle, Amiral Senès | 4 4 0 0 4 | 70 ? 30 14 1 1 116 | 69 1 32 18 0 1 121 | 237 150
+Bordj-Frendj | Mixte | 1 1 0 0 1 | 5 ? 1 6 0 0 13 | 1 0 0 4 0 0 5 | 18 16
+## views 78 pages 130 131
+Bou-Arada | Garçons (internat) | 3 4 0 0 4 | 58 ? 0 15 0 0 88 | 22 0 0 2 0 0 24 | 112 109
+Bou-Arada | Filles | 1 1 0 0 1 | 0 0 0 0 0 0 0 | 25 1 0 12 0 0 38 | 38 38
+Bou-Arkoub | Mixte | 3 2 1 0 3 | 5 ? 0 31 0 0 89 | 3 0 0 30 0 0 33 | 122 85
+Bou-Ficha | Mixte | 2 2 0 1 3 | 6 ? 0 24 0 0 45 | 6 0 0 12 0 0 18 | 63 63
+Bou-Merdès | Mixte | 2 1 1 0 2 | 0 ? 0 0 0 0 49 | 0 0 0 0 0 0 0 | 49 58
+Bou-Thadi | Garçons | 1 1 0 0 1 | 2 ? 0 0 0 0 12 | 0 0 0 0 0 0 0 | 12 15
+Camp-Servière | Mixte | 1 1 0 0 1 | 6 ? 0 15 0 0 24 | 6 0 0 3 0 0 9 | 33 28
+De Carnières | Mixte | 1 1 0 0 1 | 6 ? 0 0 0 0 14 | 1 0 0 0 0 0 1 | 15 11
+Carthage | Mixte | 2 1 1 0 2 | 3 ? 0 4 1 3 63 | 1 0 0 0 1 0 2 | 65 65
+Chahal | Mixte | 1 1 0 0 1 | 4 ? 0 5 2 0 15 | 6 0 0 1 3 0 10 | 25 20
+Chaouat | Mixte | 1 1 0 0 1 | 5 ? 0 3 0 0 10 | 11 0 0 0 0 0 11 | 21 33
+Chebaou | Garçons | 1 1 0 0 1 | 4 ? 0 28 0 0 41 | 0 0 0 0 0 0 0 | 41 47
+Chebaou | Filles | 1 1 0 0 1 | 0 0 0 0 0 0 0 | 1 0 0 18 0 0 19 | 19 18
+Chebba (La) | Garçons | 4 3 1 0 4 | 3 ? 0 0 0 0 175 | 2 5 0 0 0 0 7 | 182 176
+Chenini de Gabès | Garçons | 6 4 2 0 6 | 1 ? 0 0 0 0 270 | 0 0 0 0 0 0 0 | 270 272
+Chuiggui | Mixte | 1 1 0 0 1 | 21 ? 0 3 0 0 25 | 13 0 0 2 0 0 15 | 40 62
+Crétéville | Mixte | 1 1 0 0 1 | 2 ? 0 16 1 0 22 | 1 0 0 13 0 0 14 | 36 34
+Dar-Chabane | Garçons | 6 4 2 0 6 | 0 ? 0 0 0 0 278 | 0 0 0 0 0 0 0 | 278 231
+Dar-Chabane | Filles musulmanes | 4 2 1 4 7 | 0 0 0 0 0 0 0 | 0 234 0 0 0 0 234 | 234 172
+Depienne | Mixte | 2 1 1 0 2 | 13 ? 0 7 0 1 36 | 9 3 0 3 0 0 15 | 51 45
+Deggache | Garçons | 3 2 1 0 3 | 3 ? 6 0 0 0 121 | 2 0 1 0 0 0 3 | 124 117
+Djebel-Abiod | Mixte | 1 1 0 0 1 | 2 ? 0 1 0 0 20 | 3 1 0 1 0 0 5 | 25 29
+Djebel-Hallouf | Garçons | 1 1 0 0 1 | 0 ? 0 29 0 0 29 | 0 0 0 0 0 0 0 | 29 27
+Djebel-Hallouf | Filles | 1 1 0 0 1 | 0 0 0 0 0 0 0 | 3 0 0 21 0 0 24 | 24 16
+Djebel-Mdilla | Garçons | 1 1 0 0 1 | 7 ? 0 24 0 0 31 | 0 0 0 0 0 0 0 | 31 32
+Djebel-Touireuf (v. Touireuf) | Filles | 1 1 0 0 1 | 0 0 0 0 0 0 0 | 8 0 0 29 2 2 41 | 41 36
+Djebel-Trozza | Mixte | 1 1 0 0 1 | 1 ? 0 6 0 0 7 | 0 0 0 1 0 0 1 | 8 15
+Djebeniana | Garçons | 2 1 1 0 2 | 1 ? 0 0 0 0 102 | 0 0 0 0 0 0 0 | 102 85
+Djedeïda | Orphelinat | 4 7 1 1 9 | 73 ? 1 6 0 3 101 | 0 0 0 0 0 0 0 | 101 83
+Djedeïda | Garçons | 1 1 0 0 1 | 9 ? 0 10 0 0 21 | 12 0 0 6 0 0 18 | 39 42
+Djedeïda | Filles | 1 1 0 0 1 | 5 ? 0 17 0 0 24 | 6 2 0 20 0 0 28 | 52 58
+Djemmal | Garçons | 7 4 3 0 7 | 3 ? 3 0 0 0 378 | 6 0 0 0 0 0 6 | 384 351
+Djerba | Adjim : Garçons | 6 4 2 0 6 | 1 ? 0 0 0 0 240 | 0 0 0 0 0 0 0 | 240 205
+Djerba | Arkou : Garçons | 2 1 1 0 2 | 0 ? 0 0 0 0 82 | 0 0 0 0 0 0 0 | 82 74
+Djerba | Cédouikech : Garçons | 2 1 1 0 2 | 0 ? 0 0 0 0 62 | 0 0 0 0 0 0 0 | 62 71
+Djerba | Cédriane : Garçons | 3 2 1 0 3 | 0 ? 0 0 0 0 102 | 0 0 0 0 0 0 0 | 102 100
+Djerba | El-May : Garçons | 3 2 1 0 3 | 0 ? 0 0 0 0 125 | 0 0 0 0 0 0 0 | 125 90
+Djerba | Guellala : Garçons | 2 1 1 0 2 | 0 ? 0 0 0 0 104 | 0 0 0 0 0 0 0 | 104 71
+Djerba | Oued-Zebib : Garçons | 3 2 1 0 3 | 1 ? 0 0 0 0 88 | 0 0 0 0 0 0 0 | 88 95
+## views 79 pages 132 133
+Djerba (suite) | Hara-Srira : Garçons | 1 1 0 0 1 | 0 ? 14 0 0 0 56 | 0 0 0 0 0 0 0 | 56 49
+Djerba (suite) | Houmt-Souk : Garçons avec cours complémentaire mixte | 11 9 3 1 13 | 23 ? 6 5 42 3 483 | 4 0 0 0 0 1 5 | 488 517
+Djerba (suite) | Houmt-Souk : Filles | 2 2 0 0 2 | 3 ? 0 0 1 0 4 | 22 3 11 8 34 1 79 | 83 98
+Djerba (suite) | Houmt-Souk : Filles musulmanes | 4 2 0 2 4 | 0 0 0 0 0 0 0 | 0 103 0 0 0 0 103 | 103 103
+Djerba (suite) | Mahboubine : Garçons | 5 3 2 0 5 | 0 ? 0 0 0 0 234 | 0 0 0 0 0 0 0 | 234 228
+Djerba (suite) | Mélita : Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 97 | 0 0 0 0 0 0 0 | 97 100
+Djerba (suite) | Midoun : Garçons | 6 4 2 0 6 | 0 ? 0 0 0 0 232 | 2 0 0 0 0 0 2 | 234 227
+Djerissa | Garçons | 2 2 0 0 2 | 18 ? 0 28 0 0 57 | 0 0 0 0 0 0 0 | 57 66
+Djerissa | Filles | 1 1 0 0 1 | 0 0 0 0 0 0 0 | 12 4 0 21 0 0 37 | 37 46
+Djouggar | Mixte | 1 1 0 0 1 | 8 ? 0 0 0 0 9 | 8 0 0 0 0 0 8 | 17 15
+Djouggar | Pénitencier | 1 1 0 0 1 | 0 ? 0 0 0 0 54 | 0 0 0 0 0 0 0 | 54 50
+Douaria | Mixte | 1 1 0 0 1 | 1 ? 0 4 4 0 9 | 0 0 0 0 1 0 1 | 10 15
+Douz | Franco-arabe | 2 1 1 0 2 | 0 ? 7 0 0 0 50 | 0 0 0 0 0 0 0 | 50 36
+Dra ben Djouder | Mixte | 1 1 0 0 1 | 1 ? 0 9 0 0 10 | 3 0 0 13 0 0 16 | 26 29
+Dubosville | Garçons | 2 2 0 0 2 | 80 ? 0 62 6 3 154 | 0 0 0 0 0 0 0 | 154 131
+Dubosville | Filles | 3 3 0 0 3 | 0 0 0 0 0 0 0 | 81 0 0 60 10 0 151 | 151 152
+Ebba-Ksour | Garçons | 5 4 2 0 6 | 22 ? 25 29 2 1 271 | 0 0 0 0 0 0 0 | 271 255
+Ebba-Ksour | Filles | 2 2 0 0 2 | 0 0 0 0 0 0 0 | 13 0 15 51 0 0 79 | 79 74
+Eddekhila | Mixte | 1 1 0 0 1 | 5 ? 0 1 0 0 14 | 2 0 0 2 0 0 4 | 18 26
+El-Alem | Mixte | 1 1 0 0 1 | 5 ? 0 0 0 0 8 | 5 0 0 0 0 0 5 | 13 20
+El-Djem | Mixte | 5 3 2 0 5 | 2 ? 1 0 0 0 225 | 1 0 0 0 0 0 1 | 226 196
+Ellès | Garçons | 1 0 1 0 1 | 0 ? 0 0 0 0 28 | 0 0 0 0 0 0 0 | 28 40
+Enfidaville | Garçons | 3 2 1 0 3 | 21 ? 6 18 0 0 107 | 0 0 0 0 0 0 0 | 107 105
+Enfidaville | Filles | 1 1 0 0 1 | 0 0 0 0 0 0 0 | 11 8 3 13 0 0 35 | 35 37
+Fedjet-Khemakhem | Mixte | 1 1 0 0 1 | 0 ? 0 1 0 0 10 | 0 0 0 1 0 0 1 | 11 13
+Fériana | Mixte | 3 2 1 0 3 | 12 ? 1 2 0 0 99 | 6 1 5 1 0 0 13 | 112 135
+Ferryville | Garçons. avec cours complémentaire mixte | 12 13 0 3 16 | 315 ? 6 115 2 0 439 | 44 0 0 0 0 0 44 | 483 431
+Ferryville | Garçons (franco-arabe) | 3 2 1 0 3 | 0 ? 0 0 0 0 167 | 0 0 0 0 0 0 0 | 167 141
+Ferryville | Garçons (internat d'apprentissage ind.) | 1 1 0 1 2 | 11 ? 0 0 0 0 28 | 0 0 0 0 0 0 0 | 28 28
+Ferryville | Filles | 6 7 0 0 7 | 0 0 0 0 0 0 0 | 188 1 11 77 3 0 280 | 280 248
+Ferryville | Enfantine : mixte | 3 3 0 0 3 | 91 ? 3 39 0 0 136 | 62 1 1 27 0 0 91 | 227 166
+Fondouk-Choucha | Mixte | 1 1 0 0 1 | 1 ? 0 17 4 0 23 | 2 0 0 14 4 0 20 | 43 40
+Fondouk-Djedid | Garçons | 1 1 0 0 1 | 8 ? 0 15 0 0 26 | 5 0 0 10 0 0 15 | 41 38
+Fondouk-Djedid | Filles | 1 1 0 0 1 | 3 ? 0 23 0 0 28 | 7 0 0 19 0 0 26 | 54 52
+Fouchana | Mixte | 1 1 0 0 1 | 3 ? 0 16 0 0 22 | 2 0 0 26 0 0 28 | 50 47
+Bordj-el-Harfaïed | Mixte | 1 1 0 0 1 | 0 ? 0 20 0 0 22 | 0 0 0 13 0 0 13 | 35 31
+## views 80 pages 134 135
+Foum-Tatahouine | Mixte | 3 2 1 0 3 | 7 ? 16 1 0 0 126 | 3 1 1 0 0 0 5 | 131 130
+Furna | Garçons | 1 1 0 0 1 | 1 ? 0 24 0 0 35 | 0 0 0 0 0 0 0 | 35 39
+Furna | Filles | 1 1 0 0 1 | 0 0 0 0 0 0 0 | 5 1 0 25 0 0 31 | 31 31
+Gabès | Garçons | 4 4 0 0 4 | 56 ? 81 17 2 0 162 | 0 0 0 0 0 0 0 | 162 139
+Gabès | Filles, avec cours complémentaire mixte | 8 9 0 0 9 | 32 ? 25 8 5 0 102 | 99 8 61 18 13 0 199 | 301 296
+Gabès | Filles musulmanes | 9 7 0 4 11 | 0 0 0 0 0 0 0 | 0 183 112 0 0 0 295 | 295 277
+Gabès | Garçons (quartier de Djara) | 10 7 3 1 11 | 0 ? 72 0 0 0 464 | 0 0 0 0 0 0 0 | 464 444
+Gabès | Garçons (quartier de Menzel) | 10 7 3 0 10 | 0 ? 33 0 0 0 374 | 0 2 14 0 0 0 16 | 390 386
+Gafour | Garçons | 5 4 1 0 5 | 55 ? 0 15 0 0 194 | 0 0 0 0 0 0 0 | 194 202
+Gafour | Filles | 3 3 0 0 3 | 30 ? 0 5 0 0 35 | 67 0 0 26 0 0 93 | 128 127
+Gafour | Filles musulmanes | 2 1 0 1 2 | 0 0 0 0 0 0 0 | 0 38 0 0 0 0 38 | 38 30
+Gafsa (ville) | Garçons | 10 7 3 1 11 | 13 ? 44 0 0 0 469 | 0 0 0 0 0 0 0 | 469 479
+Gafsa (ville) | Filles | 2 2 0 0 2 | 0 0 0 0 0 0 0 | 22 5 44 5 0 0 76 | 76 84
+Gafsa (ville) | Filles musulmanes | 2 1 0 1 2 | 0 0 0 0 0 0 0 | 0 72 0 0 0 0 72 | 72 78
+Gafsa (gare) | Garçons (coéducation) | 3 3 0 0 3 | 58 ? 3 4 0 0 65 | 0 0 0 0 0 0 0 | 65 46
+Gafsa (gare) | Filles (coéducation) | na na na na na | 0 0 0 0 0 0 0 | 47 0 2 4 0 1 54 | 54 51
+Galite (La) | Mixte | 1 0 0 1 1 | 18 ? 0 1 0 0 19 | 12 0 0 1 0 0 13 | 32 33
+Gamart | Garçons (franco-arabe) | 1 1 0 0 1 | 0 ? 0 0 0 0 28 | 0 0 0 0 0 0 0 | 28 26
+Garn-Alfaya | Mixte | 1 1 0 0 1 | 6 ? 0 7 0 0 13 | 1 0 0 2 0 0 3 | 16 25
+Ghardimaou | Garçons | 1 1 0 0 1 | 14 ? 2 21 0 0 37 | 0 0 0 0 0 0 0 | 37 39
+Ghardimaou | Garçons (franco-arabe) | 3 2 1 0 3 | 0 ? 0 0 0 0 111 | 0 0 0 0 0 0 0 | 111 114
+Ghardimaou | Filles | 1 1 0 0 1 | 0 0 0 0 0 0 0 | 19 3 0 18 0 0 40 | 40 40
+Ghenouche | Garçons (franco-arabe) | 3 3 1 0 4 | 0 ? 0 0 0 0 76 | 0 0 0 0 0 0 0 | 76 97
+Ghomrassen | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 59 | 0 0 0 0 0 0 0 | 59 62
+Goubellat (Le) | Mixte (avec internat) | 2 3 0 0 3 | 20 ? 0 0 1 1 33 | 17 0 0 0 0 0 17 | 50 56
+Goulette (La) | Garçons | 12 12 1 0 13 | 171 ? 206 45 2 1 540 | 0 0 0 0 0 0 0 | 540 533
+Goulette (La) | Filles | 9 10 0 1 11 | 0 0 0 0 0 0 0 | 131 18 222 25 8 2 406 | 406 357
+Goulette (La) | Enfantine : mixte | 4 4 0 0 4 | 54 ? 84 8 3 0 162 | 41 6 98 10 2 0 157 | 319 293
+Grombalia | Garçons (franco-arabe) | 6 4 1 1 6 | 22 ? 1 106 0 0 312 | 0 0 0 0 0 0 0 | 312 292
+Grombalia | Filles | 3 3 0 0 3 | 0 0 0 0 0 0 0 | 16 7 1 91 0 0 115 | 115 124
+Guétar (El) | Garçons | 3 2 1 0 3 | 0 ? 5 0 0 0 102 | 0 6 1 0 0 0 7 | 109 123
+Hadjeb-el-Aïoun | Mixte | 4 3 1 0 4 | 4 ? 22 4 0 0 147 | 2 3 12 1 0 0 18 | 165 146
+Hamma (El) du Djerid | Garçons | 2 1 1 0 2 | 0 ? 0 0 0 0 39 | 0 3 0 0 0 0 3 | 42 48
+Hamma (El) de Gabès | Garçons | 4 3 1 0 4 | 0 ? 11 0 0 0 149 | 0 0 0 0 0 0 0 | 149 204
+Hamma (El) de Gabès | Filles musulmanes | 1 1 0 1 2 | 0 0 0 0 0 0 0 | 0 26 12 0 0 0 38 | 38 39
+Hammaïm | Mixte | 1 1 0 0 1 | 0 ? 0 19 0 0 20 | 0 0 0 15 0 0 15 | 35 31
+Hammamet | Garçons | 4 3 2 0 5 | 7 ? 2 3 0 0 240 | 3 0 1 0 0 0 4 | 244 240
+Hammamet | Filles | 1 1 0 1 2 | 0 0 0 0 0 0 0 | 7 32 3 2 0 0 44 | 44 45
+## views 81 pages 136 137
+Hammam-Lif | Garçons | 7 7 1 0 8 | 95 ? 41 82 3 2 358 | 0 0 0 0 0 0 0 | 358 336
+Hammam-Lif | Filles | 6 6 0 0 6 | 0 0 0 0 0 0 0 | 89 61 48 101 0 1 300 | 300 317
+Hammam-Lif | Enfantine : mixte | 2 2 0 0 2 | 26 ? 9 21 0 0 70 | 21 9 10 16 0 1 57 | 127 119
+Hammam-Sousse | Garçons | 4 2 2 0 4 | 2 ? 0 0 0 0 220 | 0 0 0 0 0 0 0 | 220 206
+Haouaria | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 52 | 0 0 0 0 0 0 0 | 52 na
+Hencha (La) | Garçons | 2 1 1 0 2 | 0 ? 0 0 0 0 41 | 0 0 0 0 0 0 0 | 41 63
+Hergla | Garçons | 2 1 1 0 2 | 0 ? 0 0 0 0 77 | 0 0 0 0 0 0 0 | 77 80
+Hiboun | Garçons | 2 1 1 0 2 | 0 ? 0 0 0 0 110 | 0 0 0 0 0 0 0 | 110 109
+Jalta | Mixte | 0 0 0 0 0 | 0 0 0 0 0 0 0 | 0 0 0 0 0 0 0 | na 12
+Jama | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 58 | 0 0 0 0 0 0 0 | 58 64
+Kairouan | Garçons (primaire élémentaire) | 3 3 0 0 3 | 47 ? 45 9 0 3 146 | 0 0 0 0 0 0 0 | 146 136
+Kairouan | Garçons (franco-arabe), rue des Remparts (avec cours complémentaire) | 12 9 4 2 15 | 1 ? 0 0 0 0 510 | 0 0 0 0 0 0 0 | 510 475
+Kairouan | Garçons (franco-arabe), rue Zarrouk | 4 2 1 1 4 | 0 ? 0 0 0 0 195 | 0 0 0 0 0 0 0 | 195 205
+Kairouan | Filles et enfantine : mixte | 3 3 0 0 3 | 9 ? 1 1 0 4 15 | 60 5 30 14 2 10 121 | 136 151
+Kairouan | Filles musulmanes | 3 2 1 2 5 | 0 0 0 0 0 0 0 | 0 127 0 0 0 0 127 | 127 115
+Kalaâ-Djerda | Garçons | 3 2 1 0 3 | 16 ? 0 51 0 0 145 | 0 0 0 0 0 0 0 | 145 102
+Kalaâ-Djerda | Filles | 2 2 0 0 2 | 0 0 0 0 0 0 0 | 8 2 0 54 3 0 67 | 67 67
+Kalaât-el-Andleuss | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 61 | 0 0 0 0 0 0 0 | 61 62
+Kalaât-es-Senam (gare) | Mixte | 2 1 1 0 2 | 6 ? 0 4 0 0 60 | 11 2 0 6 0 0 19 | 79 77
+Kalaat-Senam (Mine) | Garçons | 1 1 0 0 1 | 0 ? 0 9 0 0 25 | 0 0 0 0 0 0 0 | 25 24
+Kalaat-Senam (Mine) | Filles | 1 1 0 0 1 | 0 0 0 0 0 0 0 | 0 0 0 10 0 0 10 | 10 12
+Kalaâ-Kebira | Garçons (franco-arabe) | 3 2 1 0 3 | 0 ? 0 0 0 0 133 | 0 0 0 0 0 0 0 | 133 136
+Kalaâ-Srira | Garçons (franco-arabe) | 4 2 2 0 4 | 3 ? 0 0 0 0 182 | 2 0 0 0 0 0 2 | 184 184
+Kasserine | Garçons (coéducation) | 2 2 0 0 2 | 20 ? 7 0 0 0 60 | 0 0 0 0 0 0 0 | 60 55
+Kasserine | Filles (coéducation) | na na na na na | 0 0 0 0 0 0 0 | 8 1 5 1 0 0 15 | 15 23
+Kebili | Garçons | 2 1 1 0 2 | 0 ? 12 0 0 0 79 | 0 3 0 0 0 0 3 | 82 91
+Kef (Le) | Garçons (internat) avec cours complémentaire | 8 8 0 0 8 | 83 ? 98 24 1 1 234 | 0 0 0 0 0 0 0 | 234 233
+Kef (Le) | Garçons (franco-arabe) | 10 7 4 0 11 | 0 ? 0 0 0 0 431 | 0 0 0 0 0 0 0 | 431 420
+Kef (Le) | Filles, avec cours complémentaire | 7 9 0 0 9 | 9 ? 33 7 0 0 51 | 83 29 134 32 1 1 280 | 331 305
+Kelibia | Garçons | 2 1 1 0 2 | 5 ? 0 11 0 0 97 | 1 0 0 7 0 0 8 | 105 102
+Kelibia | Filles | 1 1 0 0 1 | 1 ? 0 19 0 0 20 | 4 1 0 17 0 0 22 | 42 35
+Kerkenna | Chergui : Garçons | 3 2 1 0 3 | 0 ? 0 0 0 0 110 | 0 0 0 0 0 0 0 | 110 113
+Kerkenna | El-Attaïa : Garçons | 2 1 1 0 2 | 0 ? 0 0 0 0 60 | 0 0 0 0 0 0 0 | 60 61
+Kerkenna | Kellabine : Garçons | 3 3 1 0 4 | 0 ? 0 3 0 0 107 | 0 0 0 0 0 0 0 | 107 120
+Kerkenna | Mélita : Garçons | 2 1 1 0 2 | 0 ? 0 0 0 0 72 | 0 0 0 0 0 0 0 | 72 82
+Kerkenna | Ouled-bou Ali : Garçons | 2 1 1 0 2 | 0 ? 0 0 0 0 72 | 0 0 0 0 0 0 0 | 72 81
+Kerkenna | Ouled-Kacem : Garçons | 3 2 1 0 3 | 0 ? 0 0 0 0 114 | 0 0 0 0 0 0 0 | 114 108
+## views 82 pages 138 139
+Kerkenna (suite) | Ouled-Yanèg : Garçons | 2 1 1 0 2 | 0 ? 0 0 0 0 52 | 0 0 0 0 0 0 0 | 52 70
+Kerkenna (suite) | Remla : Garçons | 3 2 1 0 3 | 2 ? 0 0 0 0 108 | 0 0 0 0 0 0 0 | 108 99
+Kesra (La) | Garçons | 1 0 1 0 1 | 0 ? 0 0 0 0 50 | 0 0 0 0 0 0 0 | 50 73
+Khanguet-el-Hadjaj | Mixte | 1 1 0 0 1 | 4 ? 0 2 0 1 15 | 8 1 0 0 0 0 9 | 24 21
+Khanguet-gare | Garçons | 1 1 0 0 1 | 4 ? 0 26 0 0 39 | 0 0 0 0 0 0 0 | 39 36
+Khanguet-gare | Filles | 1 1 0 0 1 | 0 0 0 0 0 0 0 | 0 0 0 24 0 0 24 | 24 23
+Khlédia | Mixte | 1 1 0 0 1 | 9 ? 0 1 0 0 14 | 4 0 0 2 0 0 6 | 20 21
+Korba | Garçons | 6 4 2 0 6 | 4 ? 0 4 0 0 258 | 0 0 0 3 0 0 3 | 261 257
+Korba | Filles musulmanes | 2 1 0 1 2 | 0 0 0 0 0 0 0 | 0 60 0 0 0 0 60 | 60 25
+Korbous | Mixte | 1 1 0 0 1 | 1 ? 0 0 0 0 12 | 0 0 0 0 0 0 0 | 12 17
+Kouba-Kebira | Mixte | 1 1 0 0 1 | 7 ? 0 3 0 0 11 | 1 0 0 7 0 0 8 | 19 24
+Kram | Garçons | 1 1 0 0 1 | 9 ? 5 6 1 1 26 | 0 0 0 0 0 0 0 | 26 28
+Kram | Institut héliothérapique | 3 3 0 0 3 | 27 ? 3 13 4 0 50 | 22 4 2 17 9 7 61 | 111 100
+Kram | Filles | 2 2 0 0 2 | 7 ? 2 9 2 0 21 | 33 10 4 31 5 0 83 | 104 114
+Krib (Le) | Garçons | 1 0 1 0 1 | 0 ? 0 1 0 0 41 | 0 0 0 0 0 0 0 | 41 29
+Kriz | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 92 | 0 0 0 0 0 0 0 | 92 117
+Ksar (El) | Garçons (franco-arabe) | 4 3 1 0 4 | 1 ? 0 0 0 0 158 | 0 0 0 0 0 0 0 | 158 149
+Ksar-Hellal | Mixte | 4 3 1 1 5 | 0 ? 0 0 0 0 170 | 0 0 0 0 0 0 0 | 170 151
+Ksar-Lahmar | Mixte (franco-arabe) | 2 1 1 0 2 | 2 ? 0 2 0 0 32 | 0 8 0 0 0 0 8 | 40 62
+Ksiba-Sousse | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 75 | 0 0 0 0 0 0 0 | 75 58
+Ksour | Franco-arabe | 2 1 1 0 2 | 0 ? 0 0 0 0 69 | 0 0 0 0 0 0 0 | 69 88
+Ksour-Essaf | Garçons | 5 3 2 0 5 | 0 ? 0 0 0 0 220 | 0 0 0 0 0 0 0 | 220 253
+La Laverie (Djebel-Reças | Mixte | 1 1 0 0 1 | 2 ? 0 7 0 0 13 | 3 0 0 4 0 0 7 | 20 20
+Lamta | Garçons (franco-arabe) | 3 2 1 0 3 | 0 ? 0 0 0 0 145 | 0 0 0 0 0 0 0 | 145 153
+Maâmoura | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 44 | 0 0 0 0 0 0 0 | 44 na
+Maharès | Garçons | 4 3 1 0 4 | 2 ? 0 0 0 0 196 | 1 0 0 0 0 0 1 | 197 202
+Maharès | Filles musulmanes | 2 1 0 1 2 | 0 0 0 0 0 0 0 | 0 50 1 0 0 0 51 | 51 64
+Maharine | Mixte | 1 1 0 0 1 | 7 ? 0 0 0 0 7 | 12 0 0 0 0 0 12 | 19 26
+Mareth | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 2 0 0 0 62 | 0 0 0 0 0 0 0 | 62 63
+Mahdia | Garçons | 2 2 0 0 2 | 17 ? 29 7 0 0 60 | 0 0 0 0 0 0 0 | 60 56
+Mahdia | Garçons (franco-arabe) avec cours complre | 10 7 4 0 11 | 0 ? 0 0 0 0 465 | 0 0 0 0 0 0 0 | 465 464
+Mahdia | Filles | 3 3 0 0 3 | 4 ? 21 2 0 0 27 | 14 11 63 5 0 0 93 | 120 123
+Mahdia | Filles musulmanes | 2 1 1 1 3 | 0 0 0 0 0 0 0 | 0 80 0 0 0 0 80 | 80 83
+Maktar | Garçons | 2 1 1 0 2 | 5 ? 0 0 0 0 83 | 5 8 0 0 0 0 13 | 96 103
+Maknassy | Mixte | 1 1 0 0 1 | 7 ? 3 0 0 0 39 | 8 2 5 0 0 0 15 | 54 34
+Manouba (La) | Garçons | 4 3 1 0 4 | 15 ? 1 57 0 0 169 | 1 1 0 3 0 0 5 | 174 173
+Manouba (La) | Filles | 1 1 0 0 1 | 0 0 0 0 0 0 0 | 7 6 0 22 1 0 36 | 36 37
+Marquez-Kamoun | Garçons | 3 2 1 0 3 | 1 ? 0 0 0 0 160 | 0 0 0 0 0 0 0 | 160 168
+Marsa (La) | Garçons | 7 5 2 0 7 | 18 ? 23 18 2 1 337 | 0 0 0 0 0 0 0 | 337 332
+Marsa (La) | Filles | 3 3 0 1 4 | 0 0 0 0 0 0 0 | 15 92 22 8 0 1 138 | 138 153
+Massicault (Bordj-el-Amri) | Mixte | 1 1 0 1 2 | 15 ? 0 14 0 0 36 | 8 0 0 4 0 0 12 | 48 36
+Mateur | Garçons | 8 8 0 0 8 | 68 ? 52 168 4 4 310 | 0 0 0 0 0 0 0 | 310 290
+Mateur | Garçons (franco-arabe) | 6 4 2 0 6 | 0 ? 0 0 0 0 276 | 0 0 0 0 0 0 0 | 276 280
+Mateur | Filles (internat) | 6 7 0 0 7 | 0 0 0 0 0 0 0 | 58 9 112 130 9 2 320 | 320 288
+Masdour | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 40 | 0 4 0 0 0 0 4 | 44 55
+## views 83 pages 140 141
+Matmata | Garçons | 2 1 1 0 2 | 0 ? 2 0 0 0 52 | 0 0 0 0 0 0 0 | 52 57
+Maxula-Radès | Garçons (Internat de) | 7 9 0 1 10 | 196 ? 2 55 9 3 271 | 0 0 0 0 0 0 0 | 271 239
+Maxula-Radès | Garçons (franco-arabe) | 4 3 1 0 4 | 1 ? 0 0 0 0 180 | 0 0 0 0 0 0 0 | 180 159
+Maxula-Radès | Filles (Ecole Primaire Supérieure) | 12 20 0 4 24 | 24 ? 0 12 0 1 38 | 282 18 9 57 1 9 376 | 414 395
+Médenine | Garçons | 4 2 2 0 4 | 4 ? 15 1 0 0 201 | 0 0 0 0 0 0 0 | 201 165
+Médenine | Filles | 1 1 0 0 1 | 5 ? 1 0 0 0 6 | 9 0 8 0 1 0 18 | 24 18
+Médenine | Filles musulmanes | 1 1 0 1 2 | 0 0 0 0 0 0 0 | 0 23 0 0 0 0 23 | 23 na
+Medjez-el-Bab | Garçons | 5 4 1 0 5 | 24 ? 3 45 0 0 227 | 0 0 0 0 0 0 0 | 227 244
+Medjez-el-Bab | Filles | 2 2 0 0 2 | 0 0 0 0 0 0 0 | 19 11 6 33 0 0 69 | 69 69
+Mégrine (Cité-Lescure) | Garçons | 2 2 0 0 2 | 33 ? 0 2 0 0 37 | 48 0 0 7 0 0 55 | 92 91
+Mégrine (Cité-Lescure) | Filles | 2 2 0 0 2 | 41 ? 0 12 4 1 61 | 40 0 0 8 3 0 51 | 112 113
+Mégrine-Côteau | Garçons | 1 1 0 0 1 | 60 ? 0 4 0 2 68 | 0 0 0 0 0 0 0 | 68 45
+Mégrine-Côteau | Filles | 2 2 0 0 2 | 0 0 0 0 0 0 0 | 73 0 0 2 0 0 75 | 75 48
+Meheri-Zebbeus | Mixte | 1 1 0 0 1 | 1 ? 0 1 0 0 2 | 3 0 0 5 0 0 8 | 10 18
+Mellounèche | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 53 | 0 0 0 0 0 0 0 | 53 52
+Menzel-Abdarrahmane | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 106 | 0 0 0 0 0 0 0 | 106 110
+Menzel-bou-Zelfa | Garçons | 3 2 1 0 3 | 2 ? 14 2 0 0 163 | 0 0 0 0 0 0 0 | 163 153
+Menzel-Djemil | Garçons (franco-arabe) | 3 2 1 0 3 | 0 ? 0 0 0 0 144 | 0 0 0 0 0 0 0 | 144 168
+Menzel-Kamel | Garçons (franco-arabe) | 2 1 1 0 2 | 2 ? 0 0 0 0 75 | 0 0 0 0 0 0 0 | 75 80
+Menzel-Temime | Garçons | 4 2 1 1 4 | 3 ? 0 0 0 0 197 | 0 0 0 0 0 0 0 | 197 173
+Merira-centre | Mixte | 1 1 0 0 1 | 5 ? 0 7 0 0 15 | 6 0 0 2 0 0 8 | 23 21
+Merira-Enzel | Garçons | 1 1 0 0 1 | 0 ? 0 32 0 0 37 | 0 0 0 0 0 0 0 | 37 35
+Merira-Enzel | Filles | 1 1 0 0 1 | 0 0 0 0 0 0 0 | 1 0 0 17 0 0 18 | 18 18
+Métameur | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 7 0 0 0 58 | 0 0 0 0 0 0 0 | 58 61
+Methouia | Garçons (franco-arabe) | 5 3 2 0 5 | 0 ? 0 0 0 0 250 | 0 0 0 0 0 0 0 | 250 205
+Metlaoui-Mine | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 64 | 0 0 0 0 0 0 0 | 64 93
+Metline | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 81 | 0 1 0 0 0 0 1 | 82 67
+Michaud | Mixte | 1 1 0 0 1 | 2 ? 0 3 0 1 7 | 1 1 0 4 0 1 7 | 14 17
+Moghrane | Mixte | 1 1 0 0 1 | 3 ? 0 7 1 0 14 | 1 0 0 2 1 0 4 | 18 15
+Moknine | Garçons | 9 5 4 0 9 | 1 ? 41 0 0 0 472 | 0 0 0 0 0 0 0 | 472 462
+Moknine | Filles | 1 1 0 0 1 | 0 0 0 0 0 0 0 | 0 4 49 0 0 0 53 | 53 51
+Monastir | Garçons | 10 9 3 0 12 | 9 ? 15 3 5 2 576 | 0 0 0 0 0 0 0 | 576 588
+Monastir | Filles | 2 2 0 0 2 | 3 ? 7 2 2 0 18 | 2 10 25 4 6 0 47 | 65 68
+Monastir | Filles musulmanes | 2 2 1 1 4 | 0 0 0 0 0 0 0 | 0 90 0 0 0 0 90 | 90 86
+Mornaghia | Mixte | 2 2 0 0 2 | 6 ? 0 24 1 0 43 | 2 1 0 23 0 0 26 | 69 65
+## views 84 pages 142 143
+Msaken | Garçons | 10 7 4 0 11 | 7 ? 0 0 0 0 499 | 0 1 0 0 0 0 1 | 500 424
+Munchar | Mixte | 1 1 0 0 1 | 14 ? 0 4 0 0 31 | 4 0 0 3 0 0 7 | 38 34
+Nabeul | Garçons (franco-arabe) | 11 8 4 0 12 | 11 ? 3 2 0 0 506 | 0 0 0 0 0 0 0 | 506 504
+Nabeul | Garçons | 6 6 0 0 6 | 37 ? 201 21 0 0 259 | 0 0 0 0 0 0 0 | 259 235
+Nabeul | Filles | 5 5 0 0 5 | 0 0 0 0 0 0 0 | 13 21 193 16 1 0 244 | 244 251
+Nabeul | Filles musulmanes | 4 3 0 3 6 | 0 0 0 0 0 0 0 | 0 227 0 0 0 0 227 | 227 220
+Nassen | Mixte | 1 1 0 0 1 | 2 ? 0 11 0 0 17 | 1 0 0 8 0 0 9 | 26 24
+Nebeur | Garçons | 1 1 1 0 2 | 0 ? 0 1 0 0 53 | 0 0 0 0 0 0 0 | 53 73
+Nefta | Garçons | 5 2 2 1 5 | 0 ? 9 0 0 0 236 | 0 0 0 0 0 0 0 | 236 254
+Nianou | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 88 | 0 0 0 0 0 0 0 | 88 na
+Ouardenine | Garçons | 2 1 1 0 2 | 2 ? 0 0 0 0 81 | 0 0 0 0 0 0 0 | 81 71
+Oudref (El) | Garçons | 4 3 1 0 4 | 0 ? 1 0 0 0 132 | 0 0 0 0 0 0 0 | 132 155
+Oued-Ellil | Garçons | 1 1 0 0 1 | 1 ? 0 34 0 0 41 | 0 0 0 0 0 0 0 | 41 41
+Oued-Ellil | Filles | 1 1 0 0 1 | 0 0 0 0 0 0 0 | 2 0 0 35 0 0 37 | 37 37
+Oued-Meliz | Garçons | 2 1 1 0 2 | 0 ? 0 2 0 0 54 | 0 0 0 0 0 0 0 | 54 58
+Oued-Zerga | Mixte | 1 1 0 0 1 | 9 ? 0 2 0 0 17 | 2 0 0 1 0 0 3 | 20 21
+Ousseltia | Mixte | 1 1 0 0 1 | 8 ? 0 1 0 0 14 | 1 0 0 0 0 1 2 | 16 27
+Philippe-Thomas | Garçons | 2 1 1 0 2 | 8 ? 10 3 0 0 96 | 0 0 0 0 0 0 0 | 96 106
+Philippe-Thomas | Filles | 1 1 0 0 1 | 0 0 0 0 0 0 0 | 14 6 5 0 0 0 25 | 25 26
+Pichon | Mixte | 1 1 0 0 1 | 6 ? 0 1 0 0 26 | 2 0 0 0 0 0 2 | 28 40
+Pont-du-Fahs | Mixte | 3 2 1 0 3 | 9 ? 1 16 0 0 102 | 11 0 10 0 0 0 21 | 123 112
+Porto-Farina | Garçons | 4 3 1 0 4 | 8 ? 0 0 7 0 127 | 3 0 0 2 1 0 6 | 133 147
+Porto-Farina | Filles | 1 1 0 0 1 | 7 ? 0 1 13 0 21 | 2 0 0 1 6 0 9 | 30 32
+Potinville | Mixte | 2 2 0 0 2 | 5 ? 0 21 2 0 48 | 3 0 0 11 1 0 15 | 63 60
+Protville | Mixte | 1 1 0 0 1 | 3 ? 0 2 0 0 24 | 0 0 0 1 0 0 1 | 25 22
+Raf-Raf | Garçons (franco-arabe) | 1 0 1 0 1 | 0 ? 0 0 0 0 18 | 0 0 0 0 0 0 0 | 18 52
+Ras-el-Djebel | Garçons (franco-arabe) | 4 3 1 0 4 | 0 ? 1 0 0 0 134 | 0 0 0 0 0 0 0 | 134 132
+Ras-el-Djebel | Filles musulmanes | 2 1 0 1 2 | 0 0 0 0 0 0 0 | 0 38 2 1 0 0 41 | 41 31
+Rebiba, gare | Mixte | 1 1 0 0 1 | 4 ? 0 7 0 2 21 | 3 0 0 3 0 3 9 | 30 31
+Rebiba, mine | Mixte | 1 1 0 0 1 | 2 ? 0 6 0 0 9 | 1 0 0 3 0 0 4 | 13 10
+Redjich | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 75 | 0 1 0 0 0 0 1 | 76 78
+Reyville | Garçons (mixte) | 1 1 0 1 2 | 1 ? 0 13 0 0 21 | 0 0 0 0 0 0 0 | 21 24
+Reyville | Filles (mixte) | na na na na na | 0 0 0 0 0 0 0 | 1 0 0 13 0 0 14 | 14 16
+Rohia | Garçons | 1 0 1 0 1 | 0 ? 0 0 0 0 7 | 0 0 0 0 0 0 0 | 7 8
+Saheline | Garçons | 3 2 1 0 3 | 0 ? 0 0 0 0 111 | 0 0 0 0 0 0 0 | 111 160
+Saïda | Garçons | 1 1 0 0 1 | 2 ? 0 53 0 0 55 | 0 0 0 0 0 0 0 | 55 48
+Saïda | Filles | 1 1 0 0 1 | 0 0 0 0 0 0 0 | 0 0 0 49 0 0 49 | 49 47
+Saint-Cyprien | Mixte | 1 1 0 1 2 | 9 ? 0 9 0 0 20 | 8 0 0 3 0 0 11 | 31 23
+Saint-Germain | Garçons | 2 2 0 0 2 | 27 ? 0 9 0 1 46 | 16 2 0 9 0 0 27 | 73 46
+Saint-Germain | Filles | 1 1 0 0 1 | 0 0 0 0 0 0 0 | 31 1 0 3 0 1 36 | 36 46
+Saint-Germain | Enfantine | 1 1 0 0 1 | 10 ? 0 5 0 0 19 | 16 1 0 3 0 1 21 | 40 42
+Saint-Henri | Mixte | 1 1 0 0 1 | 14 ? 0 7 0 0 22 | 20 1 0 11 0 0 32 | 54 50
+Sakiet-Mine | Coéducation (mixte) | 1 1 0 0 1 | 0 ? 0 6 0 0 7 | 0 0 0 4 0 0 4 | 11 15
+Sakiet-Ed-Daïr | Garçons (franco-arabe) | 5 3 2 0 5 | 0 ? 0 0 0 0 243 | 0 0 0 0 0 0 0 | 243 215
+Sakiet-Ez-Zit | Garçons (franco-arabe) | 4 2 2 0 4 | 0 ? 0 0 0 0 217 | 0 0 0 0 0 0 0 | 217 206
+## views 85 pages 144 145
+Sakiet-Sidi-Youssef | Mixte | 3 2 1 0 3 | 11 ? 0 3 1 0 88 | 16 14 0 4 0 0 34 | 122 95
+Salammbô | Mixte | 2 2 0 0 2 | 17 ? 2 7 1 0 34 | 19 2 0 11 0 0 32 | 66 71
+Sbeïtla | Garçons Coéducation | 2 2 0 0 2 | 12 ? 16 5 0 0 49 | 0 0 0 0 0 0 0 | 49 41
+Sbeïtla | Filles Coéducation | na na na na na | 0 0 0 0 0 0 0 | 0 0 0 0 0 0 0 | 0 0
+Sbiba | Garçons | 1 1 0 0 1 | 0 ? 0 0 0 0 0 | 15 4 7 4 0 0 30 | 30 30
+Sebbala-du-Mornag | Coéducation Garçons | 1 1 0 0 1 | 1 ? 0 0 0 0 16 | 1 2 0 0 0 0 3 | 19 27
+Sebbala-du-Mornag | Coéducation Filles | 1 1 0 0 1 | 7 ? 0 13 0 0 40 | 0 0 0 0 0 0 0 | 40 41
+Sedjenane | Mixte | 1 1 0 0 1 | 0 ? 0 0 0 0 0 | 1 1 0 9 0 0 11 | 11 13
+Sedjoumi | Mixte | 1 1 0 0 1 | 4 ? 0 2 0 0 37 | 2 0 0 0 0 0 2 | 39 na
+Sened | Mixte | 1 1 0 0 1 | 1 ? 0 20 0 0 25 | 0 0 0 10 0 0 10 | 35 23
+Sers-gare | Garçons | 3 2 1 0 3 | 1 ? 1 0 0 0 36 | 1 2 1 1 0 0 5 | 41 38
+Sers-village | Garçons | 2 1 1 0 2 | 3 ? 5 10 0 0 93 | 4 2 6 10 0 0 22 | 115 118
+Sfax | Garçons (école primaire supérieure) | 16 25 0 0 25 | 0 ? 0 0 0 0 68 | 0 0 0 0 0 0 0 | 68 101
+Sfax | Garçons (rue Alexandre Dumas) | 8 8 0 0 8 | 232 ? 74 29 8 13 438 | 21 0 3 1 0 0 25 | 463 415
+Sfax | Garçons (industrielle) | 2 6 0 3 9 | 98 ? 141 27 7 11 289 | 0 0 0 0 0 0 0 | 289 305
+Sfax | Garçons (franco-arabe) | 14 11 4 0 15 | 10 ? 3 5 0 2 83 | 0 0 0 0 0 0 0 | 83 64
+Sfax | Filles (école primaire supérieure) | 11 16 0 0 16 | 0 ? 0 0 0 0 613 | 0 0 0 0 0 0 0 | 613 572
+Sfax | Filles (rue Massicault) | 11 11 0 0 11 | 1 ? 5 1 1 1 10 | 216 7 78 19 8 17 345 | 355 384
+Sfax | Filles musulmanes | 3 2 1 2 5 | 4 ? 18 4 2 1 30 | 102 6 330 27 7 2 474 | 504 471
+Sfax | Moulinville — Garçons | 3 3 0 0 3 | 0 0 0 0 0 0 0 | 0 96 0 0 0 0 96 | 96 81
+Sfax | Moulinville — Franco-arabe | 5 3 2 0 5 | 95 ? 20 4 2 0 133 | 0 0 0 0 0 0 0 | 133 129
+Sfax | Moulinville — Filles | 4 4 0 0 4 | 0 ? 0 0 0 0 280 | 0 0 0 0 0 0 0 | 280 258
+Sfax | Picville — Garçons | 4 4 0 0 4 | 19 ? 6 2 2 0 29 | 90 12 23 8 4 0 137 | 166 202
+Sfax | Picville — Filles | 7 8 0 0 8 | 105 ? 15 58 11 11 201 | 0 0 0 0 0 0 0 | 201 193
+Sidi-Abbès | Garçons | 4 2 2 0 4 | 30 ? 6 19 6 5 67 | 128 5 25 102 17 14 291 | 358 325
+Sidi-Alouane | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 182 | 0 0 0 0 0 0 0 | 182 163
+Sidi-Ameur | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 77 | 0 0 0 0 0 0 0 | 77 72
+Sidi-Amor-b-Salem | Mixte | 1 1 0 0 1 | 0 ? 0 0 0 0 79 | 0 0 0 0 0 0 0 | 79 96
+Sidi-Assaker | Garçons (franco-arabe) | 2 1 1 0 2 | 8 ? 0 11 1 0 21 | 4 0 0 10 0 0 14 | 35 57
+Sidi-bou-Ali | Garçons | 2 1 1 0 2 | 0 ? 0 0 0 0 56 | 0 0 0 0 0 0 0 | 56 64
+Sidi-bou-Aouane | Mixte | 0 0 0 0 0 | 0 ? 0 0 0 0 54 | 0 0 0 0 0 0 0 | 54 77
+Sidi-bou-Saïd | Garçons (franco-arabe) | 2 1 1 0 2 | 0 0 0 0 0 0 0 | 0 0 0 0 0 0 0 | na 7
+Sidi-bou-Zid | Mixte | 3 2 1 0 3 | 5 ? 0 0 0 0 76 | 0 0 0 0 0 0 0 | 76 79
+Sidi-Freidj | Mixte | 1 1 0 0 1 | 4 ? 2 0 0 0 144 | 7 5 7 0 0 0 19 | 163 137
+Sidi-Naceur-Allah | Garçons (franco-arabe) | 3 2 1 0 3 | 3 ? 0 1 0 0 6 | 4 1 0 1 0 0 6 | 12 25
+Sidi-Tabet | Mixte | 1 1 0 0 1 | 0 ? 0 0 0 0 79 | 0 0 0 0 0 0 0 | 79 115
+Sidi-Zehili | Garçons (franco-arabe) | 2 1 1 0 2 | 4 ? 0 9 0 0 18 | 2 0 0 2 0 0 4 | 22 22
+Siliana | Mixte | 2 1 1 0 2 | 1 ? 0 0 0 0 49 | 0 0 0 0 0 0 0 | 49 53
+Slata | Mixte | 1 1 0 0 1 | 2 ? 13 2 0 0 63 | 3 1 2 3 0 0 9 | 72 73
+Smala-des-Souassi | Garçons | 3 3 1 0 4 | 0 ? 0 13 0 2 17 | 0 0 0 5 0 0 5 | 22 25
+Soliman | Garçons | 4 4 1 0 5 | 0 ? 0 0 0 0 86 | 0 0 0 0 0 0 0 | 86 98
+Soliman | Filles | 1 1 0 0 1 | 5 ? 19 8 0 0 209 | 0 0 0 0 0 0 0 | 209 211
+Soliman | Filles musulmanes | 2 2 0 1 3 | 0 0 0 0 0 0 0 | 4 0 17 11 0 0 32 | 32 29
+Soliman | Garçons (franco-arabe) | 0 0 0 0 0 | 0 0 0 0 0 0 0 | 0 97 0 0 0 0 97 | 97 100
+Somaâ | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 49 | 0 0 0 0 0 0 0 | 49 52
+## views 86 pages 146 147
+Souk-el-Arba | Garçons | 4 4 0 0 4 | 62 ? 46 25 0 0 152 | 0 0 0 0 0 0 0 | 152 142
+Souk-el-Arba | Garçons (franco-arabe) | 6 4 2 0 6 | 0 ? 0 0 0 0 315 | 0 0 0 0 0 0 0 | 315 261
+Souk-el-Arba | Filles | 3 3 0 0 3 | 0 0 0 0 0 0 0 | 55 8 35 25 0 0 123 | 123 133
+Souk-el-Arba | Filles musulmanes | 2 1 0 1 2 | 0 0 0 0 0 0 0 | 0 47 0 0 0 0 47 | 47 na
+Souk-el-Khemis | Garçons (internat) | 2 3 0 0 3 | 43 ? 11 34 0 0 95 | 0 0 0 0 0 0 0 | 95 83
+Souk-el-Khemis | Garçons (franco-arabe) | 4 3 1 0 4 | 0 ? 0 0 0 0 166 | 0 0 0 0 0 0 0 | 166 167
+Souk-el-Khemis | Filles | 3 3 0 0 3 | 8 ? 3 15 0 0 29 | 29 7 23 27 0 2 88 | 117 139
+Soukra (La) | Mixte | 1 1 0 0 1 | 4 ? 1 14 2 0 32 | 4 0 1 12 1 0 18 | 50 50
+Sousse | Collège de garçons | 26 43 1 1 45 | 320 ? 120 30 15 9 768 | 40 1 6 1 1 1 50 | 818 749
+Sousse | Garçons (école primaire élémentaire), rue Khéreddine | 11 11 0 0 11 | 224 ? 184 19 12 1 477 | 0 0 0 0 0 0 0 | 477 475
+Sousse | Garçons (industrielle et commerciale) | 6 10 0 4 14 | 31 ? 15 5 1 1 157 | 0 0 0 0 0 0 0 | 157 136
+Sousse | Garçons, route de Monastir (Pavillon bleu) | 4 4 0 0 4 | 36 ? 33 27 12 0 172 | 0 0 0 0 0 0 0 | 172 147
+Sousse | Garçons (franco-arabe) | 13 9 4 0 13 | 0 ? 0 0 0 0 581 | 0 0 0 0 0 0 0 | 581 598
+Sousse | Filles (école primaire supérieure), avenue Boucher | 11 19 0 0 19 | 17 ? 20 7 0 0 51 | 208 43 104 29 7 4 395 | 446 432
+Sousse | Filles (école primaire élémentaire), place de la Gare | 10 11 0 0 11 | 0 0 0 0 0 0 0 | 273 34 194 31 3 4 539 | 539 555
+Sousse | Filles musulmanes, rue El-Marr | 2 2 1 1 4 | 0 0 0 0 0 0 0 | 0 87 0 0 0 0 87 | 87 77
+Sousse | Filles musulmanes, rue Laroussi Zarrouk | 4 2 1 2 5 | 0 0 0 0 0 0 0 | 0 201 0 0 0 0 201 | 201 149
+Sousse | Filles musulmanes, rue Souk-el-Caïd | 4 3 1 3 7 | 0 0 0 0 0 0 0 | 0 185 0 0 0 0 185 | 185 176
+Sousse | Enfantine, place de la Gare — Mixte | 4 4 0 0 4 | 37 ? 40 1 1 0 80 | 61 15 53 4 1 0 134 | 214 205
+Tabarka | Garçons (franco-arabe) | 4 3 1 0 4 | 0 ? 0 0 0 0 172 | 0 0 0 0 0 0 0 | 172 204
+Tabarka | Mixte | 5 5 0 0 5 | 44 ? 0 28 0 0 92 | 46 6 0 23 0 0 75 | 167 156
+Tadjerouine | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 2 0 0 83 | 0 0 0 0 0 0 0 | 83 97
+Teboulba | Garçons | 4 2 2 0 4 | 0 ? 0 0 0 0 253 | 0 0 0 0 0 0 0 | 253 192
+Teboulbou | Garçons | 3 2 1 0 3 | 0 ? 0 0 0 0 103 | 0 0 0 0 0 0 0 | 103 103
+Tebourba | Mixte (avec internat) | 3 4 0 0 4 | 59 ? 1 17 5 1 85 | 47 1 2 16 1 0 67 | 152 131
+Tebourba | Garçons (franco-arabe) | 6 4 2 0 6 | 0 ? 0 0 0 0 258 | 0 0 0 0 0 0 0 | 258 233
+Teboursouk | Garçons | 4 3 1 0 4 | 17 ? 6 11 2 0 174 | 0 0 0 0 0 0 0 | 174 213
+Teboursouk | Filles | 1 1 0 0 1 | 0 0 0 0 0 0 0 | 11 7 7 9 2 0 36 | 36 28
+Testour | Mixte | 2 1 1 0 2 | 0 ? 10 0 0 0 78 | 0 0 6 0 0 0 6 | 84 80
+Thala | Garçons (franco-arabe) | 3 2 1 0 3 | 0 ? 0 0 0 0 113 | 2 0 0 0 0 0 2 | 115 122
+Thala | Mixte | 1 1 0 0 1 | 6 ? 5 5 0 0 16 | 4 6 0 5 1 0 16 | 32 38
+## views 87 pages 148 149
+Tindja | Garçons | 4 4 0 0 4 | 102 ? 0 93 0 0 195 | 0 0 0 0 0 0 0 | 195 169
+Tindja | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 65 | 0 0 0 0 0 0 0 | 65 86
+Tindja | Filles | 4 4 0 0 4 | 0 0 0 0 0 0 0 | 105 1 0 70 0 2 178 | 178 161
+Touireuf | Mixte | 1 1 0 0 1 | 1 ? 0 8 0 0 11 | 5 0 0 5 0 0 10 | 21 19
+Toukabeur | Garçons (franco-arabe) | 1 0 1 0 1 | 0 ? 0 0 0 0 42 | 0 0 0 0 0 0 0 | 42 41
+Touza | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 121 | 0 0 0 0 0 0 0 | 121 na
+Tozeur | Garçons | 7 4 3 0 7 | 3 ? 22 0 0 0 314 | 0 0 0 0 0 0 0 | 314 272
+Tozeur | Filles | 1 1 0 0 1 | 0 ? 4 0 0 0 4 | 2 0 16 0 0 0 18 | 22 36
+Tozeur | Filles musulmanes | 3 2 0 1 3 | 0 0 0 0 0 0 0 | 0 56 0 0 0 0 56 | 56 73
+Triaga | Garçons | 1 1 0 0 1 | 0 ? 0 0 0 0 31 | 0 0 0 0 0 0 0 | 31 25
+Turki | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 69 | 0 2 0 0 0 0 2 | 71 66
+Utique | Mixte | 1 1 0 0 1 | 0 ? 3 0 0 0 9 | 0 0 0 3 0 1 4 | 13 15
+Villejacques | Mixte | 1 1 0 0 1 | 2 ? 0 24 0 0 27 | 0 0 0 19 0 0 19 | 46 42
+Zaghouan | Garçons (avec internat et cours complémentaire) | 4 5 0 0 5 | 58 ? 0 23 0 0 83 | 11 0 0 0 0 1 12 | 95 105
+Zaghouan | Garçons (franco-arabe) | 4 2 2 0 4 | 0 ? 0 0 0 0 211 | 0 0 0 0 0 0 0 | 211 230
+Zaghouan | Filles | 2 2 0 0 2 | 3 ? 0 3 0 0 6 | 37 0 0 24 1 0 62 | 68 81
+Zaghouan | Filles musulmanes | 2 2 0 2 5 | 0 0 0 0 0 0 0 | 0 117 0 0 0 0 117 | 117 147
+Zarat | Garçons (franco-arabe) | 2 1 1 0 2 | 0 ? 0 0 0 0 45 | 0 0 0 0 0 0 0 | 45 54
+Zarzis | Garçons | 5 3 2 0 5 | 9 ? 17 0 0 0 195 | 0 0 0 0 0 0 0 | 195 196
+Zarzis | Filles | 1 1 0 1 2 | 0 0 0 0 0 0 0 | 7 15 12 0 0 0 34 | 34 53
+Zéramdine | Garçons | 3 2 1 0 3 | 1 ? 0 0 0 0 115 | 0 1 0 0 0 0 1 | 116 116
+Zriba | Mixte | 1 1 0 0 1 | 4 ? 0 0 0 0 5 | 7 0 0 0 0 0 7 | 12 10
+TOTAUX | TOTAUX des écoles primaires publiques | 1662 1493 286 134 1918 | 7912 32086 3591 4691 580 147 49007 | 7280 3816 4713 4490 496 151 20946 | 69953 67089
+
+@ primary_private sector=private level=primary cols=cstaff,boys,girls,genprev table=b)_Ecoles_privées
+## views 88 pages 150 151
+Tunis | Ecole pratique de commerce | 1 4 0 0 4 | 2 ? 29 3 0 0 42 | 0 0 0 0 0 0 0 | 42 54
+Tunis | Cours privés de commerce pour adultes | 1 2 0 0 2 | 12 ? 32 8 1 0 57 | 0 0 0 0 0 0 0 | 57 86
+Tunis | Ecole secondaire libre, rue d'Algérie | 12 32 0 2 34 | 376 ? 6 68 22 14 494 | 0 0 0 0 0 0 0 | 494 496
+Tunis | Ecole protestante : garçons | 4 4 0 0 4 | 20 ? 71 5 1 0 97 | 0 0 0 0 0 0 0 | 97 80
+Tunis | Ecole protestante : filles | 4 4 0 1 5 | 0 0 0 0 0 0 0 | 0 0 97 0 0 0 97 | 97 100
+Tunis | Ecole Jeanne d'Arc | 4 4 0 2 6 | 42 0 0 2 0 4 48 | 51 0 5 2 0 5 63 | 111 129
+Tunis | Ecole libre de jeunes filles musulmanes | 14 12 2 8 22 | 0 0 0 0 0 0 0 | 0 500 0 0 0 0 500 | 500 565
+Tunis | Pensionnat de Notre-Dame de Sion | 15 15 0 3 18 | 24 0 7 3 0 6 40 | 297 6 31 23 5 21 383 | 423 361
+Tunis | Ecole gratuite de Notre-Dame de Sion | 5 5 0 0 5 | 0 0 0 0 0 0 0 | 96 2 11 72 37 0 218 | 218 205
+Tunis | Pensionnat des sœurs de Saint-Joseph | 10 10 0 6 16 | 19 ? 0 11 6 0 40 | 132 20 11 53 12 1 229 | 269 270
+Ariana | Orfanotrofio « Principe di Piemonte » | 5 1 0 7 8 | 0 0 0 106 0 0 106 | 0 0 0 0 0 0 0 | 106 97
+Bizerte | Ecole Umberto Ier | 8 0 0 10 10 | 9 ? 3 184 0 0 196 | 8 0 2 170 0 0 180 | 376 346
+Bizerte | Ecole de Mme Médevielle | 1 1 0 0 1 | 11 0 0 1 0 0 12 | 2 0 0 0 0 0 2 | 14 18
+Bizerte | Ecole de filles de Notre-Dame de Sion | 9 12 0 3 15 | 9 ? 0 0 0 0 11 | 118 0 0 33 3 4 158 | 169 179
+Carthage | Orphelinat des sœurs de Sainte-Monique (sœurs franciscaines de Marie) | 3 4 0 0 4 | 0 0 0 0 0 0 0 | 42 5 3 15 0 1 66 | 66 67
+Ferryville | Ecole de la Société Nord-Africaine (sœurs du Sacré-Cœur de Marie) | 8 10 0 0 10 | 14 ? 0 5 0 0 22 | 255 1 1 10 0 0 267 | 289 290
+Le Kef | Ecole Dante Alighieri | 6 0 0 8 8 | 0 0 0 91 0 0 91 | 0 0 0 78 0 0 78 | 169 158
+Khaznadar | Ecole secondaire privée de jeunes filles | 3 3 0 0 3 | 0 0 0 1 0 0 1 | 51 0 1 6 0 2 60 | 61 41
+Aïn-Moularès | Ecole de M. Merlet | 3 2 0 1 3 | 21 0 0 15 0 0 36 | 33 0 0 11 0 0 44 | 80 91
+## views 89 pages 152 153
+La Manouba | Ecole de Notre-Dame Auxiliatrice | 5 5 0 2 7 | 4 0 0 1 0 0 5 | 67 1 0 44 0 7 119 | 124 126
+La Manouba | Collège de « Notre-Dame de Carthage » | 9 7 0 2 9 | 16 0 0 0 0 0 16 | 66 0 0 0 0 0 66 | 82 70
+La Marsa | Orphelinat Perret | 7 4 0 3 7 | 55 ? 0 8 7 4 74 | 0 0 0 0 0 0 0 | 74 73
+Mehdia | Ecole Francesco Valenza | 6 0 0 4 4 | 2 ? 2 30 0 0 34 | 0 1 1 30 0 0 32 | 66 84
+Metlaoui | Ecole mixte de la Cie des Phosphates (sœurs de Saint-Joseph) | 5 5 0 1 6 | 45 ? 1 27 0 2 75 | 48 0 1 28 0 2 79 | 154 200
+Redeyef | Ecole mixte | 5 5 0 0 5 | 40 ? 0 35 0 2 77 | 35 0 0 31 0 1 67 | 144 172
+St-Joseph-de-Thibar | Ecole Mixte | 1 1 0 0 1 | 6 21 0 1 0 0 28 | 10 0 0 1 0 0 11 | 39 43
+Sillonville | Ecole mixte de Mlle Lemplaire | 1 1 0 0 1 | 55 0 0 0 0 0 55 | 0 0 0 0 0 0 0 | 55 50
+Tunis (Alliance Israélite) | Garçons : Rue Malta-Srira | 17 19 0 1 20 | 141 ? 580 15 0 2 746 | 9 0 10 0 0 0 19 | 765 718
+Tunis (Alliance Israélite) | Garçons : Rue du Tribunal | 19 19 0 2 21 | 140 ? 811 0 0 0 1000 | 0 0 54 0 0 0 54 | 1054 973
+Tunis (Alliance Israélite) | Filles | 22 21 0 3 24 | 0 0 0 0 0 0 0 | 84 0 876 38 15 5 1018 | 1018 1002
+Sfax (Alliance Israélite) | Garçons | 5 4 0 2 6 | 8 ? 167 1 0 0 206 | 0 0 0 0 0 0 0 | 206 203
+Sousse (Alliance Israélite) | Garçons | 5 4 0 1 5 | 0 0 122 0 0 0 122 | 0 0 52 0 0 0 52 | 174 182
+TOTAUX | TOTAUX des écoles privées | 223 220 2 72 294 | 1071 135 1831 621 37 36 3731 | 1404 536 1156 645 72 49 3862 | 7593 7499

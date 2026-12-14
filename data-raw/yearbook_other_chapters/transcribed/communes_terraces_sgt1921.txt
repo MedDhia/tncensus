@@ -1,0 +1,61 @@
+# Communes chapter, sgt1921 (ark bc6p06x1hnq): "Concessions sur la voie publique, b) Terrasses et étalages".
+@terraces view=29 page=37 year=1921
+img: all
+cols: terr_n terr_surf terr_prod stall_n stall_surf stall_prod
+Aïn-Draham | 0 0 0 0 0 0
+Ariana | 6 147 294 2 8 16
+Bardo (Le) | 0 0 0 0 0 0
+Béja | 20 3840 320 175 81200 12180
+Ben-Gardane | 0 0 0 0 0 0
+Bizerte | 47400 47400 4740 140 525 4018.15
+Carthage | 0 0 0 0 0 0
+Djemmal (1) | 0 0 0 0 0 0
+Djerba | 21 36 448.50 0 0 0
+Ebba-Ksour (2) | 0 0 0 15 8403.50 840.35
+Fériana | 25 1000 2000 15 300 300
+Ferryville | 0 0 0 0 0 0
+Foum-Tatahouine | 1010 0 1515 96 7582 758.20
+Gabès | 0 0 0 0 0 0
+Gafsa | 21 106 1068.90 0 0 0
+Ghardimaou | 3 61 183 17 0 200.70
+Goulette (La) | 0 0 0 0 0 0
+Grombalia (3) | 0 0 0 0 0 0
+Hamma (El) | 0 0 0 0 0 0
+Hammam-Lif | 0 0 0 0 0 0
+Kalaa-Kebira (4) | 0 0 0 0 0 0
+Kairouan | 9 383 574.60 262 7861 1179.15
+Kef (Le) | 0 0 0 0 0 0
+Kram (Le) | 59 570 12428.45 0 0 17545.50
+Krib (Le) | 0 0 0 0 0 7800
+Maharès (5) | 52 12.50 124 0 0 264.40
+Mahdia | 0 0 0 0 0 0
+Marsa (La) | 0 0 0 0 0 0
+Mateur | 104 232.50 1325.40 129 210.50 1208.50
+Maxula-Radès | 240 40 1040 20 45 1691.20
+Médenine | 36 720 1640 17 123 150
+Medjez-el-Bab | 0 0 0 0 0 898.50
+Menzel-bou-Zelfa (6) | 5 511 255.50 0 1009 1293
+Menzel-Temime (7) | 0 0 0 0 0 0
+Moknine (8) | 0 0 0 0 0 0
+Monastir | 0 0 0 0 0 0
+M'saken (9) | 0 0 0 0 0 0
+Nabeul | 48 620 124 266 1401 280.20
+Nefta | 0 0 0 0 0 0
+Pêcherie (La) | 25 200 2400 0 0 15700
+Philippe-Thomas | 0 0 0 0 0 0
+Saint-Germain | 0 0 0 0 0 0
+Sfax | 0 0 0 0 0 3966
+Sidi-bou-Saïd | 0 0 0 0 0 0
+Soliman (10) | 30 10 125 5 15 222.50
+Souk-el-Arba | 0 0 0 0 0 0
+Souk-el-Khemis | 0 160 5760 30 60 2304
+Sousse | 0 215 967.50 0 393 1768.30
+Tabarka | 0 1387.50 5550 0 2289.70 17559.35
+Thala | 300 13125 262.50 1 150 30
+Tébourba | 4 1800 360 0 5754 1150.80
+Téboursouk | 11 144 347.80 149 1687 750.50
+Tozeur | 0 0 0 0 0 0
+Tunis | 264 1491.20 40990.35 485 863.80 11144.55
+Zaghouan | 7 387 451 5 70 188
+Zarzis | 300 432 216 200 300 360
+Totaux | 50000 75030.70 85511.50 2029 120250.50 105767.85

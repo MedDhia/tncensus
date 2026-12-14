@@ -1,0 +1,166 @@
+# Travail et prévoyance sociale, sgt1931 (ark bc6p06z32h3, pp.493-500, views 385-390). Format: yb_tables.py.
+# Transcribed from rendered page images (pages/p385.png..p390.png and jpp_crops/p388_L..p389_R).
+
+@hbm_built view=385 page=493
+img: all
+cols: indiv coll workers military maritime
+1912 à 1919 | 68 0 0 0 0
+1920 | 163 0 0 0 0
+1921 | 87 12 0 0 0
+1922 | 103 70 0 0 0
+1923 | 131 0 0 0 0
+1924 | 57 0 0 0 0
+1925-1926 | 104 0 0 0 0
+1927-1928 | 204 0 0 0 0
+1929-1930 | 291 32 305 206 75
+1931 | - 6 0 0 0
+1932 | - 44 0 94 0
+1931-1932 | 332 - - - -
+Totaux | 1540 164 305 300 75
+Total général | 2384 - - - -
+
+@hbm_finance view=385 page=493
+img: all
+cols: subv cap cap_workers cap_military cap_maritime
+1912 à 1919 | 36000 538000 0 0 0
+1920 | 400000 5287472.54 0 0 0
+1921 | 700000 3000000 0 0 0
+1922 | 700000 5176726 0 0 0
+1923 | 700000 3547399 0 0 0
+1924 | 700000 1440900 0 0 0
+1925 | 900000 3359900 0 0 0
+1926 | 900000 0 0 0 0
+1927 | 1100000 - - - -
+1928 | 1100000 - - - -
+1927-1928 | - 7830808 0 0 0
+1929 | 1100000 - - - -
+1930 | 1000000 - - - -
+1929-1930 | - 16814168 9768737 20000000 6500000
+1931 | 2450000 - - - -
+1932 | 2450000 - - - -
+1931-1932 | - 17250000 0 0 0
+Totaux | 14236000 64245373.54 9768737 20000000 6500000
+Total général | - 100514110.54 - - -
+
+@acc_nat view=386 page=494
+img: all
+cols: french indigenous italian foreign total
+check: total = french + indigenous + italian + foreign
+Agriculture et forêts | 110 1168 162 15 1455
+Alimentation (moulins, boissons, produits alimentaires, tabacs) | 33 365 179 4 581
+Mines | 7 2900 292 30 3229
+Grande et petite métallurgie | 168 611 626 36 1441
+Pierres et terres (carrières, pierres au feu) | 5 484 60 10 559
+Bâtiment et travaux publics, théâtre | 248 1169 2000 26 3443
+Bois et bimbeloterie | 34 146 220 7 407
+Industries chimiques, services d'eau et gaz et d'électricité | 31 157 104 5 297
+Industrie textile, nettoyage, cuirs et peaux | 1 21 2 1 25
+Papier et industrie polygraphique | 6 25 9 1 41
+Transports : chemins de fer et tramways, autres transports par terre et entrepôts, poste et télégraphe, navigation aérienne et maritime | 1124 2842 393 43 4402
+Commerce de gros et de détail, banques | 66 471 254 16 807
+Armées de terre et de mer | 80 42 0 0 122
+Autres | 18 103 68 2 191
+Totaux | 1931 10504 4369 196 17000
+
+@acc_sev view=387 page=495
+img: all
+cols: dead inc_perm inc_temp unknown total
+check: total = dead + inc_perm + inc_temp + unknown
+Agriculture et forêts | 7 60 1241 147 1455
+Alimentation (moulins, boissons, produits alimentaires, tabacs) | 1 7 555 18 581
+Mines | 26 82 3097 24 3229
+Grande et petite métallurgie | 2 18 1370 51 1441
+Pierres et terres (carrières, pierres au feu) | 1 9 463 86 559
+Bâtiment et travaux publics, théâtre | 17 51 3244 131 3443
+Bois et bimbeloterie | 0 5 391 11 407
+Industries chimiques, services d'eau et gaz et d'électricité | 1 0 277 19 297
+Industrie textile, nettoyage, cuirs et peaux | 0 4 21 0 25
+Papier et industrie polygraphique | 0 0 41 0 41
+Transports : chemins de fer et tramways, autres transports par terre et entrepôts, poste et télégraphe, navigation aérienne et maritime | 11 31 4315 45 4402
+Commerce de gros et de détail, banques | 2 6 778 21 807
+Armées de terre et de mer | 1 1 104 16 122
+Autres | 16 7 163 5 191
+Totaux | 85 281 16060 574 17000
+
+@acc_cause view=388 page=496 page2=497 split=explosives
+img: all
+cols: motors transmission machines lifting boilers explosives hot_matter collapse falls_height loading vehicles railways navigation hand_tools miscellaneous total
+check: total = motors + transmission + machines + lifting + boilers + explosives + hot_matter + collapse + falls_height + loading + vehicles + railways + navigation + hand_tools + miscellaneous
+Agriculture et forêts | 9 64 107 4 0 2 47 146 164 127 412 0 0 202 171 1455
+Alimentation (moulins, boissons, produits alimentaires, tabacs) | 2 25 43 1 0 23 50 84 71 89 25 0 0 72 96 581
+Mines | 0 0 0 0 0 14 0 573 5 0 0 880 0 520 1237 3229
+Grande et petite métallurgie | 4 33 67 2 0 0 258 179 80 190 91 0 0 338 199 1441
+Pierres et terres (carrières, pierres au feu) | 0 3 2 11 0 0 18 42 8 147 55 9 0 6 258 559
+Bâtiment et travaux publics, théâtre | 12 35 50 8 3 8 166 716 523 614 284 1 0 391 632 3443
+Bois et bimbeloterie | 0 3 94 0 0 0 8 46 22 36 3 0 0 96 99 407
+Industries chimiques, services d'eau et gaz et d'électricité | 0 2 2 7 0 1 40 36 38 46 34 0 0 38 53 297
+Industrie textile, nettoyage, cuirs et peaux | 0 0 4 0 0 0 0 4 2 1 1 0 0 8 5 25
+Papier et industrie polygraphique | 2 2 9 0 0 0 4 4 2 4 0 0 0 5 9 41
+Transports : chemins de fer et tramways, autres transports par terre et entrepôts, poste et télégraphe, navigation aérienne et maritime | 5 43 38 106 3 0 305 1240 367 744 216 0 0 272 1063 4402
+Commerce de gros et de détail, banques | 5 23 21 0 0 5 43 136 99 202 66 0 0 86 121 807
+Armées de terre et de mer | 2 3 15 2 0 0 8 14 22 18 13 0 0 14 11 122
+Autres | 1 2 2 0 0 0 13 11 32 12 19 0 15 16 68 191
+Totaux | 42 238 454 141 6 53 960 3231 1435 2230 1219 890 15 2064 4022 17000
+
+@strike_detail view=388 page=496 page2=497 year=1931
+img: all
+1 || Manœuvres mineurs ;; Redeyef ;; 3 ;; 1 ;; 180 ;; Demande : augmentation de salaire ;; Echec
+2 || Manœuvres mineurs ;; M'Dilla ;; 1 ;; 1 ;; 50 ;; Demande : augmentation de salaire ;; Echec
+3 || Ouvriers maçons ;; Sousse ;; 10 ;; 9 ;; 64 ;; Demande : application de la journée de 8 heures ;; Echec
+4 || Ouvriers maçons ;; Tunis ;; 2 ;; 1 ;; 62 ;; Cause : non paiement des salaires ;; Réussite
+5 || Ouvriers menuisiers ;; Tunis ;; 2 ;; 1 ;; 13 ;; Demande : application de la journée de 8 heures ;; Transaction
+6 || Garçons limonadiers ;; Tunis ;; 5 ;; 1 ;; 16 ;; Cause : renvoi d'employés ;; Echec
+7 || Ouvriers maçons ;; Sousse ;; 13 ;; 14 ;; 70 ;; Demande : application de la journée de 8 heures ;; Réussite
+8 || Ouvriers maçons ;; Tunis ;; 2 ;; 48 ;; 400 ;; Demande : application de la journée de 8 heures ;; Transaction
+
+@strikes view=389 page=498 page2=499 split=establishments years=1922-1931
+img: all
+cols: strikes days establishments strikers success transaction failure
+check: strikes = success + transaction + failure
+1922 | 9 113 248 1593 4 0 5
+1923 | 6 16 25 1227 3 0 3
+1924 | 16 224 149 2208 5 5 6
+1925 | 15 114 73 3170 1 8 6
+1926 | 10 64 36 728 5 2 3
+1927 | 8 115 26 1532 1 5 2
+1928 | 11 89 126 1637 2 6 3
+1929 | 9 65 106 4869 3 3 3
+1930 | 6 38 12 2805 1 0 5
+1931 | 8 38 76 855 2 2 4
+
+@placement view=389 page=498 page2=499 split=d1926 years=1922-1931
+img: all
+cols: d1922 o1922 p1922 d1923 o1923 p1923 d1924 o1924 p1924 d1925 o1925 p1925 d1926 o1926 p1926 d1927 o1927 p1927 d1928 o1928 p1928 d1929 o1929 p1929 d1930 o1930 p1930 d1931 o1931 p1931
+Agriculture | 212 74 89 185 74 57 182 80 60 127 43 53 151 72 75 241 121 227 373 312 464 383 333 487 389 239 280 490 274 280
+Commerce et Industrie | 420 120 73 476 83 93 485 94 95 415 77 90 397 135 121 561 205 182 653 294 181 697 459 263 834 477 311 1278 667 808
+Bâtiment | 28 7 11 21 5 7 40 25 36 18 2 3 34 6 11 118 7 16 105 46 40 163 62 199 197 120 373 120 108 150
+Métallurgie | 381 50 70 314 40 84 183 36 35 162 31 32 211 53 51 519 81 136 379 130 99 302 108 115 337 138 197 520 261 280
+Mines et Carrières | 22 30 23 12 23 23 14 18 19 10 23 28 16 18 21 67 83 172 76 74 140 106 59 203 98 191 448 390 39 70
+Services domestiques | 90 142 45 155 338 155 178 270 109 81 219 82 139 192 131 226 393 225 215 582 228 219 791 309 251 949 372 528 1483 866
+Services publics | 252 36 70 71 17 47 82 30 60 54 19 53 41 11 32 91 23 29 147 95 117 197 265 164 175 228 135 241 413 266
+Divers | 186 213 76 113 7 39 181 38 48 190 31 79 188 54 82 391 120 163 598 194 203 335 86 262 309 76 386 3568 49 3164
+Totaux | 1591 672 457 1347 588 455 1345 591 462 1057 445 420 1177 541 524 2214 1033 1150 2546 1727 1472 2402 2163 2002 2590 2418 2502 7135 3294 5884
+
+@col view=390 page=500
+img: all
+cols: french italian indigenous
+1927 s1 | 689 708 674
+1927 s2 | 670 703 637
+1927 s3 | 641 680 606
+1927 s4 | 625 650 594
+1928 s1 | 618 640 586
+1928 s2 | 605 639 579
+1928 s3 | 602 622 573
+1928 s4 | 651 577 562
+1929 s1 | 660 584 576
+1929 s2 | 655 580 565
+1929 s3 | 535 531 547
+1929 s4 | 544 541 556
+1930 s1 | 558 548 568
+1930 s2 | 557 549 556
+1930 s3 | 542 541 565
+1930 s4 | 551 546 563
+1931 s1 | 581 608 551
+1931 s2 | 576 599 541
+1931 s3 | 566 592 531
+1931 s4 | 564 594 533

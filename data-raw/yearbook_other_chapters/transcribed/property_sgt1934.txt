@@ -1,0 +1,182 @@
+# Propriété immobilière chapter, sgt1934 (BnSP ark bc6p06xk6pp), views 52-54 (pp. 78-83).
+# Format: see yb_tables.py. Every cell read on 2.5x crops (img: all).
+
+@tm_cases view=52 page=78 year=1934
+img: all
+cols: tunis sousse
+pending_start | 1938 594
+entered | 382 116
+total | 2320 710
+judged | 482 110
+pending_end | 1838 600
+pending_end_total | 2438
+
+@tm_actions view=52 page=78 year=1934
+img: all
+cols: tunis sousse total
+requisitions_received | 382 116 498
+hearings_held | 114 9 123
+final_registration | 447 92 539
+final_rejection | 33 11 44
+final_withdrawal | 2 7 9
+final_total | 482 110 599
+interlocutory_judgments | 338 80 418
+rectification_judgments | 1 0 1
+site_inquiries | 90 22 112
+expert_reports | 0 0 0
+
+@pending_judges view=52 page=79 year=1934
+img: all
+cols: T.A T.B T.C S.D M.1 M.2 M.3 M.4 M.5 M.6 M.7 M.8 partial
+I_1_publicity_boundary | 0 9 5 0 146 180 20 109 58 14 58 95 694
+I_2_other_jurisdiction | 0 0 0 0 21 1 0 1 0 0 0 0 23
+I_3_various_causes | 0 5 0 0 30 15 26 14 13 6 22 13 144
+II_1_oppositions_formalities | 0 0 3 0 177 73 60 85 97 41 82 29 647
+II_2_preparatory_execution | 1 1 4 4 120 66 93 69 113 32 114 58 675
+III_1_docket_deliberation | 0 0 2 1 106 11 30 16 29 12 39 8 254
+TOTAL_I_III | 1 15 14 5 600 346 229 294 310 105 315 203 2437
+IV_1909_1910 | 1 0 0 0 0 0 0 0 0 0 2 0 3
+IV_1911 | 0 0 0 0 4 0 0 0 0 1 2 0 7
+IV_1912 | 0 0 0 0 0 0 4 0 0 0 0 0 4
+IV_1913 | 0 5 0 0 1 0 2 0 0 0 1 2 11
+IV_1914 | 0 0 0 0 0 2 2 0 0 1 0 0 5
+IV_1915 | 0 0 0 0 0 0 0 1 0 0 0 0 1
+IV_1916 | 0 0 0 0 0 0 1 0 0 0 0 0 1
+IV_1917 | 0 0 0 0 1 0 0 0 0 0 1 0 2
+IV_1918 | 0 0 0 0 1 1 1 0 0 0 1 1 5
+IV_1919 | 0 0 0 0 1 2 3 1 1 1 5 0 14
+IV_1920 | 0 0 0 0 0 4 4 1 1 3 3 0 16
+IV_1921 | 0 0 1 0 0 4 7 1 3 2 0 1 19
+IV_1922 | 0 0 0 0 0 5 1 2 2 3 1 1 15
+IV_1923 | 0 0 0 1 2 0 3 2 2 2 4 1 17
+IV_1924 | 0 0 0 0 0 5 6 7 4 1 3 5 31
+IV_1925 | 0 0 0 0 0 7 2 8 5 6 7 2 44
+IV_1926 | 0 2 1 0 8 8 22 7 13 7 13 6 87
+IV_1927 | 0 2 1 0 24 15 28 9 8 6 14 17 124
+IV_1928 | 0 5 1 0 35 13 26 20 11 6 33 21 171
+IV_1929 | 0 5 0 0 34 16 21 18 21 10 29 8 162
+IV_1930 | 0 0 0 0 77 10 28 37 31 18 39 14 254
+IV_1931 | 0 2 1 0 95 48 22 20 56 9 39 14 306
+IV_1932 | 0 3 1 0 74 19 14 93 53 8 40 13 318
+IV_1933 | 0 3 0 0 117 58 14 27 48 11 43 27 328
+IV_1934 | 0 0 0 0 114 153 11 46 53 10 35 70 492
+TOTAL_IV | 1 15 14 5 600 346 229 294 310 105 315 203 2437
+V_rectifications | 0 0 1 0 0 0 0 0 0 0 0 0 1
+
+@legal_status view=53 page=80 year=1934
+img: all
+cols: imm.tunis imm.sousse rej.tunis rej.sousse rad.tunis rad.sousse total
+melk | 282 86 29 9 2 7 415
+enzel | 147 5 2 0 0 0 154
+habous | 18 1 1 2 0 0 22
+total | 447 92 32 11 2 7 591
+
+@charges view=53 page=80 year=1934
+img: all
+cols: imm.tunis imm.sousse rej.tunis rej.sousse rad.tunis rad.sousse total
+enzel_registered | 172647.58 1488.90 0 0 0 0 174136.48
+enzel_declared | 0 0 243.00 0 0 0 243.00
+mortgages_registered | 12072359.25 1606800.00 0 0 0 0 13679159.25
+mortgages_declared | 0 0 170000.00 0 0 0 170000.00
+
+@charges_summary view=53 page=80 year=1934
+img: all
+cols: value
+properties_total | 591
+enzel_registered_total | 174136.48
+mortgages_registered_total | 13679159.25
+mortgage_titles_tunis | 136
+mortgage_titles_sousse | 14
+
+@location view=53 page=80 year=1934
+img: all
+cols: imm.tunis imm.sousse rej.tunis rej.sousse rad.tunis rad.sousse total
+urban_melk | 123 45 4 7 0 3 182
+urban_enzel | 104 4 2 0 0 0 110
+urban_habous | 1 0 0 1 0 0 2
+urban_total | 228 49 6 8 0 3 294
+rural_melk | 159 41 25 2 2 4 233
+rural_enzel | 43 1 0 0 0 0 44
+rural_habous | 17 1 1 1 0 0 20
+rural_total | 219 43 26 3 2 4 297
+total | 447 92 32 11 2 7 591
+
+@areas view=53 page=81 year=1934
+img: all
+cols: imm.tunis imm.sousse ref.tunis ref.sousse total
+urban_melk | 14.8429 3.8975 1.7019 13.3680 33.8103
+urban_enzel | 8.4306 0.0587 0.0418 0 8.5311
+urban_habous | 0.0011 0 0 0.0226 0.0237
+rural_melk | 6919.2647 8290.7808 2927.9000 8770.8100 26908.7555
+rural_enzel | 525.1044 0.2940 61.4641 0 586.8625
+rural_habous | 1690.7097 0.6725 244.8085 284.4283 2220.6190
+total | 9158.3534 8295.7035 3235.9163 9068.6289 29758.6021
+
+@oppositions view=53 page=81 year=1934
+img: all
+cols: tunis sousse total
+upheld | 438 134 572
+rejected | 167 47 214
+withdrawn | 536 120 656
+not_ruled | 0 67 67
+referred_common_law | 0 0 0
+total | 1141 368 1509
+
+@claimant_status view=53 page=81 year=1934
+img: all
+cols: imm.tunis imm.sousse rej.tunis rej.sousse ren.tunis ren.sousse total
+owners | 740 141 324 26 2 9 1242
+enzel_holders | 259 16 2 0 0 0 277
+civil_rights_holders | 0 0 0 0 0 0 0
+total | 999 157 326 26 2 9 1519
+
+@claimant_nationality view=54 page=82 year=1934
+img: all
+cols: imm.tunis imm.sousse rej.tunis rej.sousse ren.tunis ren.sousse total
+Français | 71 38 6 2 0 2 119
+Tunisiens | 747 109 317 23 0 5 1201
+Italiens | 113 9 3 1 2 2 130
+Anglais | 64 0 0 0 0 0 64
+Grecs | 0 1 0 0 0 0 1
+Belges | 0 0 0 0 0 0 0
+Espagnols | 0 0 0 0 0 0 0
+Divers | 4 0 0 0 0 0 4
+total | 999 157 326 26 2 9 1519
+
+@requisitions view=54 page=83 years=1886-1934
+img: all
+cols: french foreign tunisian number area value
+1886-1931 | 5608 4767 9929 20364 2206375 605930972
+1932 | 100 67 400 567 56743 62113710
+1933 | 126 60 261 447 29754 30607214
+1934 | 150 43 303 496 35189 35801268
+Totaux | 5984 4937 10893 21814 2328061 734453164
+
+@value_brackets view=54 page=83 years=1886-1934
+img: all
+cols: le_3000 3001_12000 12001_60000 ge_60001 total
+1886-1931 | 5579 7211 5703 1753 20304
+1932 | 78 120 235 134 567
+1933 | 30 92 217 108 447
+1934 | 60 182 155 99 496
+Totaux | 5747 7603 6310 2154 21814
+
+@titles view=54 page=83 years=1886-1934
+img: all
+cols: total_titles subdivision judgment area value
+1886-1931 | 40968 25653 15315 1388322.0259 358598648
+1932 | 1943 1520 423 11599.4399 24575022
+1933 | 2001 1348 653 9976.6483 30164052
+1934 | 1867 1206 661 27232.8498 52536101
+Totaux | 46779 29727 17052 1427131.9639 465873823
+
+@recap view=54 page=83 year=1934
+img: all
+cols: demands area_declared value_declared solved area_registered value_registered titles_established titles_mutation titles_total
+1886-1934 | 21814 2328061 734453164 19341 1427131 465873823 17052 29727 46779
+
+@registered view=54 page=83 year=1934
+img: all
+cols: value
+enzel | 4601723
+mortgages | 1670970481

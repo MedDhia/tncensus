@@ -67,7 +67,7 @@ def write(df, path):
     schema = pa.schema([pa.field(f.name, pa.string())
                         if pa.types.is_large_string(f.type) or pa.types.is_null(f.type) else f
                         for f in tbl.schema]).remove_metadata()
-    pq.write_table(tbl.cast(schema), path, compression="zstd")
+    pq.write_table(tbl.cast(schema), path, compression="snappy")
 
 
 def main():

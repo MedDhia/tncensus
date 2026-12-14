@@ -1,0 +1,97 @@
+# sgt1937, ark bc6p06xjj40, Hygiène et assistance (budget & subsidized societies), view 18 (pp. 30-31).
+# Transcribed from rendered 2.5x page crops. Printed » = 0.
+# Note: sgt1937 omits [hospital_finance], [societies], [institute_budget], [pasteur_products], [arloing_doses], and [day_cost].
+# Note: In [budget_expenditure], Société Musulmane de Bienfaisance de Tunis shares a braced 70000 in col 4 (assigned to row a, 0 to b-e).
+
+[budget_receipts] views=18 pages=30 year=1937 cols=Crédits alloués pour 1937 title=I. Recettes
+Titre I | 2300000
+Titre I : Subvention spéciale pour l'Œuvre de l'Enfance | 100000
+Titre I : Pour les œuvres tunisiennes | 300000
+Titre I : Total | 2700000
+Titre II : En numéraire | 134456.73
+Titre II : En valeur | 44823.83
+Titre II : Total | 179280.56
+TOTAL du crédit pour 1937 | 2879280.56
+
+[budget_summary] views=18 pages=30,31 year=1937 cols=Titre I ; Titre II ; Subvention spéciale pour l'œuvre de l'Enfance ; Complément de subvention destiné aux Œuvres Tunisiennes title=II. Dépenses
+TOTAL | 2300000 | 179280.56 | 100000 | 300000
+
+[budget_expenditure] views=18 pages=30,31 year=1937 cols=Titre I ; Titre II ; Subvention spéciale pour l'œuvre de l'Enfance ; Complément de subvention destiné aux Œuvres Tunisiennes title=Dépenses
+Société Française de Bienfaisance de Bizerte | 12000 | 0 | 0 | 0
+Société Musulmane de Bienfaisance de Bizerte | 5000 | 0 | 0 | 15000
+Société Israélite de Secours et de Bienfaisance de Bizerte | 3000 | 0 | 0 | 0
+Croix-Verte de Bizerte | 2000 | 0 | 0 | 0
+Société Française de Bienfaisance de Ferryville | 5000 | 0 | 0 | 0
+Société Musulmane de Bienfaisance de Ferryville | 1500 | 0 | 0 | 0
+Société Musulmane de Béja | 0 | 0 | 0 | 2500
+Société Musulmane de Mateur | 0 | 0 | 0 | 2000
+Société Française de Bienfaisance de Tunis : a) Consultations internationales | 10000 | 0 | 0 | 0
+Société Française de Bienfaisance de Tunis : b) Assistance aux indigents | 145000 | 0 | 0 | 0
+Société Française de Bienfaisance de Tunis : c) Vieillards | 95000 | 0 | 0 | 0
+Société Française de Bienfaisance de Tunis : d) Orphelinat | 116000 | 0 | 0 | 0
+Société Française de Bienfaisance de Tunis : e) Secours aux mères françaises nécessiteuses | 45000 | 0 | 0 | 0
+Société Française de Bienfaisance de Tunis : f) Service de la Rage | 5720 | 0 | 0 | 0
+Société Française de Bienfaisance de Tunis : g) Chaussures aux petits français | 4500 | 0 | 0 | 0
+Société Musulmane de Bienfaisance de Tunis : a) Assistance médicale | 10000 | 0 | 0 | 70000
+Société Musulmane de Bienfaisance de Tunis : b) Assistance aux indigents | 125000 | 0 | 0 | 0
+Société Musulmane de Bienfaisance de Tunis : c) Vieillards | 29000 | 0 | 0 | 0
+Société Musulmane de Bienfaisance de Tunis : d) Orphelinat | 78000 | 0 | 0 | 0
+Société Musulmane de Bienfaisance de Tunis : e) Cuisines populaires | 10000 | 0 | 0 | 0
+Communauté Israélite de Tunis : a) Assistance médicale | 10000 | 0 | 0 | 0
+Communauté Israélite de Tunis : b) Vieillards | 30000 | 0 | 0 | 0
+Communauté Israélite de Tunis : c) Service antituberculeux | 31500 | 0 | 0 | 0
+Communauté Israélite de Tunis : d) Orphelinat | 20000 | 0 | 0 | 0
+Rétribution du Délégué du Gouvernement près la Communauté Israélite de Tunis | 4000 | 0 | 0 | 0
+Fourneau des Pauvres : a) Assistance médicale | 10000 | 0 | 0 | 0
+Fourneau des Pauvres : b) Assistance aux indigents | 75000 | 0 | 0 | 0
+Fourneau des Pauvres : c) Garderie | 20000 | 0 | 0 | 0
+Fourneau des Pauvres : d) Œuvre de Protection de la Jeune Fille | 3500 | 0 | 0 | 0
+Institut Héliothérapique Infantile du Kram : a) Fonctionnement de l'Etablissement | 108500 | 0 | 0 | 0
+Institut Héliothérapique Infantile du Kram : b) Entretien des enfants placés par l'Administration | 148000 | 0 | 0 | 0
+Société de Secours aux blessés militaires | 12600 | 0 | 0 | 0
+Union des Femmes de France | 5850 | 0 | 0 | 0
+Dispensaire de la Croix Rouge de Tunis | 9000 | 0 | 0 | 0
+Croix Verte de Tunis | 5000 | 0 | 0 | 0
+Asile des Vieillards des Petites Sœurs des Pauvres de Tunis | 35000 | 0 | 0 | 0
+Dispensaire des Sœurs de Notre Dame de l'Espérance à Tunis | 4500 | 0 | 0 | 0
+Sœurs de N.D. de l'Assomption à Tunis | 3000 | 0 | 0 | 0
+Dispensaire des Sœurs de Notre Dame d'Afrique, à Carthage | 1500 | 0 | 0 | 0
+Asile de Nuit et Maternité Israélite | 6000 | 0 | 0 | 0
+Cuisines populaires israélites | 20000 | 0 | 0 | 0
+Œuvre Israélite des Couvertures | 5000 | 0 | 0 | 0
+Garderie Israélite | 6300 | 0 | 0 | 0
+Dispensaire scolaire d'Hygiène et de Médecine Préventive des Ecoles de l'Alliance Israélite de Tunis | 6300 | 0 | 0 | 0
+Société Italienne de Bienfaisance de Tunis | 2250 | 0 | 0 | 0
+Dispensaire Alapetite | 75000 | 0 | 0 | 0
+Société de Saint Vincent de Paul | 1350 | 0 | 0 | 0
+Nos Petits | 5000 | 0 | 0 | 0
+Orphelinat de garçons de l'Institut Saint Vincent de Paul à La Marsa | 3000 | 0 | 0 | 0
+Œuvre de la Crèche : a) Assistance aux enfants | 74000 | 0 | 0 | 0
+Œuvre de la Crèche : b) Préventorium de Zaghouan | 8000 | 0 | 0 | 0
+Comité de Protection et d'Assistance de l'Enfance | 530000 | 0 | 100000 | 0
+Œuvre de Protection du premier âge | 10000 | 0 | 0 | 0
+Vestiaire Central | 30000 | 0 | 0 | 0
+Œuvre des cantines scolaires | 17000 | 0 | 0 | 0
+Société Musulmane de Bienfaisance de Nabeul | 6000 | 0 | 0 | 4500
+Caisse de Secours et de Bienfaisance Israélite de Nabeul | 3000 | 0 | 0 | 0
+Société Musulmane de Bienfaisance du Kef | 10500 | 0 | 0 | 20000
+Société Française de Bienfaisance de Sousse | 15000 | 3000 | 0 | 0
+Société Musulmane de Bienfaisance de Sousse | 15000 | 3000 | 0 | 0
+Caisse de Secours et de Bienfaisance Israélite de Sousse | 15000 | 3000 | 0 | 0
+Société Française de Bienfaisance de Kairouan | 1000 | 0 | 0 | 0
+Société Musulmane de Bienfaisance de Kairouan | 3000 | 0 | 0 | 0
+Société Musulmane de Bienfaisance de Monastir | 3000 | 0 | 0 | 0
+Société Française de Bienfaisance de Sfax | 2000 | 0 | 0 | 0
+Société Musulmane de Bienfaisance de Sfax | 27250 | 0 | 0 | 0
+Société Italienne de Bienfaisance de Sfax | 1000 | 0 | 0 | 0
+Caisse de Secours et de Bienfaisance Israélite de Sfax | 6000 | 0 | 0 | 0
+Soutien Kerkénien, à Sfax | 0 | 0 | 0 | 1000
+Société Musulmane de Bienfaisance de Tozeur | 2000 | 0 | 0 | 0
+Versement de 5 % au fonds de réserve de l'Assistance publique | 135000 | 0 | 0 | 0
+Placement des tuberculeux dans les sanatoria | 0 | 40000 | 0 | 0
+Dépenses imprévues | 6742.50 | 0 | 0 | 0
+Legs Joséphine Virieu | 637.50 | 0 | 0 | 0
+Subventions exceptionnelles : Hôpital Israélite de Bizerte | 0 | 10000 | 0 | 0
+Subventions exceptionnelles : Œuvres tunisiennes | 0 | 0 | 0 | 185000
+Fonds de réserve : a) En numéraire | 0 | 75456.73 | 0 | 0
+Fonds de réserve : b) En valeur | 0 | 44823.83 | 0 | 0

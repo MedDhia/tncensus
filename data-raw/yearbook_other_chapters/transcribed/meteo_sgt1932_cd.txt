@@ -1,0 +1,71 @@
+# sgt1932 (BnSP ark bc6p06xpg03), "Météorologie" (end of chapter XI Agriculture), parts c) and d): views 157-158 (pp. 286-288).
+# Every cell read on 2.5x crops of the PDF page images (img: all).
+# Tokens as in meteo_sgt1931_cd.txt: number; - = "—" (pas d'observation); - = "×" (pas de pluie appréciable in d).
+#
+# c) "Données climatologiques essentielles fournies par les principales régions tunisiennes (année 1932)",
+# landscape spread view=157 (pp. 286-287); split=8.
+# Footnotes: (1) Manque août et septembre. (2) Manque maxima décembre.
+# Note: Gabès cmean is printed 19.5 (mean of 14.1 and 6.9 is 10.5).
+@climate view=157 page=286 year=1932 split=8
+img: all
+cols: mm days hmax hmin hmean cmax cmin cmean amax amaxd amin amind ymax ymin ymean wN wNE wE wSE wS wSW wW wNW wcalm wdom
+region: Région du Nord
+Tabarka | 767.8 99 33.5 22.3 27.9 14.7 7.1 10.9 40.0 Août_Sept. 3.0 Janv. 23.9 14.7 19.3 36 55 19 40 183 21 2 10 0 S
+Aïn-Draham | 1083.0 83 32.7 19.8 26.2 10.1 2.7 6.4 38.0 Août -2.0 Fév. 20.4 11.1 15.7 22 16 4 86 13 83 19 121 0 NW
+Souk-el-Arba (1) | - - - - - 13.7 1.3 7.5 - - -4.0 Fév. - - - 66 9 1 0 0 4 11 28 181 N
+Béja | 441.5 64 35.3 18.8 27.0 12.9 3.7 8.4 40.0 Sept. -1.5 Fév. 23.6 11.8 17.7 19 61 2 13 0 21 14 236 0 NW
+Bizerte (Carouba) | 410.8 128 31.6 21.5 26.1 14.1 5.9 10.0 38.2 Sept. 1.6 Janv. 22.7 13.7 18.2 60 31 45 25 19 16 8 74 72 41 W
+region: Région du Nord-Est
+Tunis (Manoubia) | 333.2 108 31.6 20.8 26.0 13.1 5.1 9.1 38.6 Sept. -0.2 Févr 22.8 13.0 17.9 60 17 91 25 31 16 106 16 4 W
+Grombalia | 281.8 68 31.9 20.4 26.0 14.8 5.0 9.9 38.0 Sept. 0.0 Févr. 23.2 13.2 18.2 16 6 52 21 44 46 173 8 0 W
+Kélibia | 401.2 60 31.6 20.5 25.7 13.8 5.6 9.7 38.0 Août 2.0 Janv._Févr. 22.6 13.2 17.9 56 33 2 9 53 62 49 101 1 NW
+Nabeul | 367.4 55 31.0 21.4 25.9 15.4 6.0 10.7 37.0 Août 1.0 Févr. 23.5 14.0 18.7 93 8 5 13 59 17 85 37 49 N
+Zaghouan | 273.0 80 34.3 21.3 27.7 12.6 5.6 9.1 38.0 Juin-Août -1.0 Févr. 23.2 14.0 18.6 0 0 103 36 13 0 213 1 0 W
+region: Région Centrale
+Le Thibar | 417.1 104 34.9 20.7 27.8 12.8 4.1 8.4 40.0 Août 0.0 Janv._Févr. 24.0 12.5 18.2 37 12 45 31 75 41 109 14 0 W
+Le Kef | 388.5 69 33.0 17.6 25.3 11.7 1.9 6.8 37.8 Août -0.4 Févr 22.1 10.3 16.2 107 11 27 8 30 10 54 17 33 N
+Mactar | 378.7 80 33.3 19.2 25.7 8.1 0.3 4.4 39.0 Juil. -5.0 Janv. 20.4 9.4 14.9 190 5 2 5 3 26 29 106 0 N
+Fériana (2) | 257.8 58 32.9 17.1 25.0 12.2 0.3 6.4 38.0 Juil. -5.0 Janv. 23.2 9.4 16.5 40 14 35 23 107 27 88 15 17 S
+region: Sahel
+Kairouan | 274.2 66 35.2 19.5 26.8 15.4 3.8 9.6 42.9 Juil. -1.4 Avril 25.8 11.6 18.7 55 27 82 61 39 21 28 53 0 E
+Sousse | 271.5 44 30.9 22.3 26.1 14.8 6.6 10.7 37.0 Sept._Oct. 3.0 Janv._Févr. 22.5 14.7 18.6 42 44 109 31 21 29 14 55 13 E
+El-Djem | 316.4 59 34.6 20.0 26.6 15.6 4.8 10.6 40.1 Juil. 1.0 Févr. 25.2 12.4 18.8 6 43 20 67 56 16 36 122 0 NW
+Sfax | 186.5 33 29.0 22.1 25.4 15.3 6.2 10.8 33.0 Oct. 2.0 Jv._Fv._Mars 22.5 13.9 18.2 35 49 84 71 42 43 25 17 0 E
+region: Région des Oasis
+Gabès | 137.3 37 29.0 22.7 25.7 14.1 6.9 19.5 38.8 Mai_Juin 2.6 Janv. 22.5 15.3 18.9 27 40 191 10 3 12 72 4 6 E
+Djerba | 254.3 65 31.4 22.3 26.5 16.0 8.4 12.2 39.0 Av._Mai_Oct 5.0 Janv._Févr. 24.8 15.8 20.3 50 54 118 34 19 22 34 34 1 E
+Zarzis | 292.5 59 32.1 23.3 27.7 14.3 6.9 10.6 44.0 Mai_Juin 1.0 Janv. 24.2 15.4 19.8 44 65 30 56 2 44 26 99 0 NW
+Ben-Gardane | 282.2 46 33.4 19.1 26.2 14.1 3.3 9.1 47.0 Juil. -3.0 Janv. 25.7 11.7 18.7 166 16 3 16 23 15 44 79 4 N
+Gafsa | 157.8 22 35.7 20.5 28.1 13.1 2.8 7.9 42.0 Juil. -2.0 Déc. 24.5 12.2 18.3 273 4 14 0 5 0 5 1 0 N
+Metlaoui | 129.2 69 37.7 22.7 30.2 14.1 5.5 9.8 43.8 Juil. -1.0 Janv. 26.1 14.9 20.5 27 24 108 22 11 28 141 4 1 W
+Tozeur | 116.6 32 38.2 23.0 30.6 15.8 5.2 10.5 46.8 Juil. 0.8 Janv. 27.6 14.6 21.1 4 10 125 34 13 12 49 13 106 E
+Kébili | 113.0 26 41.9 22.4 32.0 13.5 3.1 8.3 48.0 Juil. 0.0 Janv. 29.3 14.7 22.0 1 10 16 160 5 0 11 10 153 SE
+region: Extrême Sud
+Matmata | 274.5 44 34.2 23.0 28.6 11.7 6.2 8.9 43.0 Juil._Sept. 0.0 Janv. 24.0 15.1 19.5 5 42 61 72 48 93 25 20 0 SW
+Médenine | 216.0 65 35.9 22.7 29.0 16.8 7.7 12.2 45.0 Juil. 1.0 Janv. 27.5 15.3 21.4 72 19 34 38 70 35 59 32 7 N
+Tatahouine | 137.5 43 35.9 20.3 28.1 15.0 4.9 9.9 48.0 Juil. -1.0 Janv._Fév. 27.4 13.2 20.3 76 54 27 4 68 90 43 4 0 SW
+region: Sahara
+Fort Saint | 33.5 16 43.4 22.9 32.6 14.1 1.7 8.1 48.0 Juil. -5.0 Jv._Fv._Déc. 29.7 11.7 20.7 35 60 53 29 80 35 49 23 2 S
+
+# d) "Comparaison des hauteurs de pluies recueillies pendant l'année agricole 1931-1932 à la hauteur normale (moyenne des 30 ans 1901-1930)",
+# single portrait page view=158 (p. 288). Values are percentages (année_agricole / normale * 100); × = pas de pluie appréciable ('-'); — = pas d'observation ('-').
+@rain_ratio view=158 page=288 year=1932
+img: all
+cols: m09 m10 m11 m12 m01 m02 m03 m04 m05 m06 m07 m08
+Kroumirie | 65 51 67 181 49 80 83 57 25 3 - -
+Béjaoua-Mogods | 58 83 68 249 36 174 57 36 12 25 - 9
+Vallée basse de la Medjerdah | 17 82 80 264 22 156 57 29 27 - - -
+Golfe de Tunis | 36 155 197 346 15 202 91 27 14 21 8 50
+Dakla | 38 98 136 219 50 108 65 42 29 14 - 13
+Hautes-Plaines | 24 97 232 506 54 136 105 64 68 47 72 -
+Oued-Miliane | 34 202 324 641 27 119 69 30 32 18 4 29
+Enfidaville | 82 180 544 521 30 364 93 22 33 25 - -
+Kairouan | 67 177 630 321 55 203 130 20 4 - - -
+Sousse | 71 213 645 743 44 354 126 43 33 10 - -
+Sfax | 70 64 588 222 3 281 317 26 - 25 - -
+Gafsa | 113 107 405 121 38 369 152 121 63 - - -
+Métlaoui et Djerid | 150 - 500 155 41 234 196 158 6 22 - -
+Gabès | 207 50 291 133 23 100 181 8 22 - - -
+Arads | 723 59 157 108 126 129 268 18 10 - - -
+Nefzaoua | 14 - 264 200 14 287 326 - - - - -
+Extrême-Sud | 285 17 217 120 87 234 249 11 14 - - -

@@ -1,0 +1,14 @@
+# Achour, sgt1934 (BnSP ark bc6p06xk6pp), PDF view 72 (book p. 119).
+# Note: sgt1934 prints only the national summary by crop ("Superficies ensemencées par les Européens et les Tunisiens"); caïdat-level rolls are omitted.
+# Note: printed Récapitulation on Fèves is 14.404,21 (6513.74 + 17890.47 = 24404.21) and on Pois chiches is 4.914,41 (727.21 + 5187.20 = 5914.41).
+@achour_summary view=72 page=119 year=1934
+img: all
+cols: eur tun tot new
+Blé | 180591.97 619113.15 799705.12 19540.22
+Orge | 11569.49 465641.02 487210.51 2872.75
+Avoine | 10752.95 14089.89 24842.84 1637.51
+Fèves | 6513.74 17890.47 14404.21 61.16
+Pois chiches | 727.21 5187.20 4914.41 12.84
+Maïs | 325.34 21952.10 22277.44 19.61
+Sorgho | 408.67 2799.50 3208.17 7.00
+Lin | 31.06 366.42 397.48 1.00

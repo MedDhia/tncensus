@@ -1,0 +1,63 @@
+# Communes chapter, sgt1931 (ark bc6p06z32h3): "Concessions sur la voie publique, a) Autorisations de bâtir".
+# Transcribed from rendered page crop communes_crops/p063_L.png.
+# Integers; printed » = 0. No total printed.
+@permits view=63 page=54 year=1931
+cols: constructions raising n_auth
+Aïn-Draham | 0 0 0
+Ariana | 37 2 42
+Bardo (Le) | 15 0 15
+Béja | 7 0 7
+Ben-Gardane | 0 0 0
+Bizerte | 67 35 102
+Carthage | 23 6 24
+Djemmal | 20 0 20
+Djerba | 36 1 37
+Ebba-Ksour (1) | 3 1 4
+El-Djem (2) | 3 0 3
+Fériana | 6 0 6
+Ferryville | 0 0 0
+Foum-Tatahouine | 0 4 16
+Gabès | 55 5 60
+Gafsa | 1 0 11
+Ghardimaou | 2 1 3
+Goulette (La) | 102 18 21
+Grombalia | 52 0 52
+Hadjeb-el-Aïoun | 0 0 0
+Hammam-Lif | 101 24 147
+Hamma (El) | 0 0 0
+Kairouan | 6 4 10
+Kalaa-Kebira | 0 0 23
+Ksour-Essaf | 0 0 0
+Kef (3) | 17 5 22
+Krib (Le) | 0 0 0
+Maharès | 11 0 11
+Mahdia | 5 14 39
+Marsa (La) | 37 2 39
+Mateur | 5 2 7
+Maxula-Radès | 32 2 34
+Médenine | 0 0 7
+Medjez-el-Bab | 0 0 0
+Menzel-bou-Zelfa | 27 10 37
+Menzel-Temime | 3 0 3
+Moknine | 35 15 50
+Monastir (4) | 5 4 9
+M'Saken (5) | 6 0 6
+Nabeul (6) | 39 8 165
+Nefta | 0 0 0
+Philippe-Thomas | 0 1 1
+Saint-Germain | 16 4 40
+Sbeïtla | 0 0 8
+Sfax | 81 25 106
+Sidi-bou-Saïd | 11 2 13
+Soliman | 17 7 24
+Souk-el-Arba | 10 1 11
+Souk-el-Khemis | 3 2 5
+Sousse | 58 40 98
+Tabarka (7) | 1 1 2
+Tebourba | 2 0 2
+Teboursouk | 0 0 0
+Thala | 0 0 0
+Tozeur | 0 0 0
+Tunis | 490 94 1001
+Zaghouan | 2 1 3
+Zarzis (8) | 10 0 23

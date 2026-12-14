@@ -1,0 +1,64 @@
+# Communes chapter, sgt1934 (ark bc6p06xk6pp): "Concessions sur la voie publique, b) Terrasses et étalages".
+# Transcribed from 2.5x crop v026_R.png (p. 27), aligned with the 58 commune labels on v026_L.png (p. 26).
+# Printed » = 0; 'x' = text ("Produits affermés" / "variable" / "Prix de l'adjudication 5.300 francs").
+@terraces view=26 page=27 year=1934
+img: all
+cols: terr_n terr_surf terr_prod stall_n stall_surf stall_prod
+Aïn-Draham | 0 0 0 0 0 0
+Ariana (L') | 0 0 1160.90 0 0 5402.85
+Bardo (Le) | 0 0 0 0 0 0
+Béja | x x x x x 15700.00
+Ben-Gardane | 0 0 0 72050 72053 60075.40
+Bizerte | 58500 58500 8775.00 306 988 12815.70
+Carthage | 0 0 0 0 x 2129.00
+Djemmal | 0 0 0 0 0 0
+Djerba | 2500 1000 2000.00 1650 1331 2662.00
+Ebba-Ksour | x x x x x x
+El-Djem | x x x x x x
+Fériana | 0 0 0 0 0 0
+Ferryville | 2245 0 5905.00 330 690 6210.00
+Foum-Tatahouine | 24 1449 72.00 60 3976 198.80
+Gabès | 10 929 22296.00 x x x
+Gafsa | 125 684.5 2738.00 12 376 188.00
+Ghardimaou | 0 0 0 0 0 0
+Goulette (La) | 32 891 4455.00 77 437 1748.00
+Grombalia | 7 280 1480.00 x x 26500.00
+Hadjeb-el-Aïoun | 0 0 0 0 0 0
+Hammam-Lif | 0 825 12375.00 0 0 0
+Hamma (El) | 0 0 0 0 0 0
+Kairouan | 36 65700 19710.00 138 270764 81229.20
+Kalaa-Kebira | 0 0 0 0 0 0
+Ksour-Essaf | 160 84 1008.00 0 0 0
+Kef (Le) | 0 0 0 4 21.20 69.60
+Maharès | 8 127.6 638.00 0 0 0
+Mahdia | 10600 21200 5300.00 10 1560 780.00
+Krib (Le) | 0 0 0 0 0 0
+Marsa (La) | 8 172 2816.00 24 91 4738.40
+Mateur | 18 1157 694.00 5618 30211 18126.40
+Maxula-Radès | 1 36 360.00 5 90 900.00
+Médenine | 0 0 0 0 1454 727.00
+Medjez-el-Bab | 7 1084 542.00 340 3 680.00
+Menzel-bou-Zelfa | 0 0 0 0 0 0
+Menzel-Temime | 3 5963 0 0 0 0
+Moknine | 0 0 0 0 0 0
+Monastir | x x x x x x
+M'Saken | x x x x x x
+Nabeul | 812 203 5075.00 0 0 26390.30
+Nefta | 0 0 0 0 0 0
+Philippe-Thomas | 0 800 160.00 0 8475 1695.00
+Saint-Germain | 0 48 192.00 0 0 0
+Sbeïtla | 12 3450 345.00 400 1948.5 779.40
+Sfax | 830 675 34320.00 256 364 13520.40
+Sidi-bou-Saïd | 2 20 200.00 5 10 136.00
+Soliman | 0 0 0 0 0 0
+Souk-el-Arba | 7 18800 5640.00 8 9200 2760.00
+Souk-el-Khemis | 8 1135 3405.00 0 0 845.80
+Sousse | 0 972 16662.00 0 1498 9830.60
+Tabarka | x x 5300.00 0 0 0
+Tebourba | 0 120 60.00 960 9060 3624.00
+Téboursouk | 0 0 0 0 0 0
+Thala | 0 0 0 0 900 335.15
+Tozeur | 0 0 0 0 0 0
+Tunis | 74 787 38267.80 109 283 8841.30
+Zaghouan | x x x x x x
+Zarzis | 0 0 0 0 0 0

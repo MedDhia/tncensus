@@ -1,0 +1,115 @@
+# Justice chapter, sgt1938 (BnSP ark bc6p06xkf8q), views 23-25 (pp. 41-44).
+# Format: see yb_tables.py. Every cell read on 2.5x crops (img: all).
+# Note: sgt1938 covers French Justice 1936-1938 and Tunisian Justice summary tables I-VII on pp. 42-44.
+# Note: @fr_commercial 1937-1938 total@Tunis printed » (0).
+# Note: @tn_presidents_opj row 3 printed "Juges Contonaux" (misprint for Cantonaux).
+# Note: @tn_appeal_rate TOTAUX penal_appealable prints 25375 (sum is 25373).
+# Note: @tn_fines Kef chancery_fees prints stray comma (= 0, matching 309980 + 163642.05 = 473622.05).
+
+@fr_criminal view=23 page=41 years=1936-1938
+img: all
+cols: criminal@Tunis criminal@Sousse correctional_contradictory@Tunis correctional_contradictory@Sousse correctional_default@Tunis correctional_default@Sousse total@Tunis total@Sousse
+1936 | 68 10 3554 379 553 64 4175 453
+1937 | 65 14 3239 464 417 119 3721 597
+1938 | 42 21 3621 1136 519 215 4182 1372
+
+@fr_civil view=23 page=41 years=1936-1938
+img: all
+cols: contradictory@Tunis contradictory@Sousse default@Tunis default@Sousse preparatory@Tunis preparatory@Sousse on_petition@Tunis on_petition@Sousse total@Tunis total@Sousse
+1936 | 5624 365 2613 164 1092 145 496 102 11456 776
+1937 | 4702 329 2357 111 539 124 497 98 8095 662
+1938 | 6182 379 616 144 491 140 440 125 7729 788
+
+@fr_commercial view=23 page=41 years=1936-1938
+img: all
+cols: contradictory@Tunis contradictory@Sousse default@Tunis default@Sousse preparatory@Tunis preparatory@Sousse on_petition@Tunis on_petition@Sousse bankruptcies@Tunis bankruptcies@Sousse liquidations@Tunis liquidations@Sousse total@Tunis total@Sousse
+1936 | 1303 281 426 148 1445 39 564 164 485 45 43 8 4266 677
+1937 | 903 189 337 128 0 24 534 127 197 58 5 4 0 522
+1938 | 704 162 295 144 150 27 289 62 178 76 3 2 0 473
+
+@tn_requetes view=24 page=42 year=1938
+img: all
+cols: civil criminal correctional total
+ALL | 273 39 94 406
+
+@tn_ouzara_appeals_civil view=24 page=42 year=1938
+img: all
+cols: definitive preparatory summary total
+ALL | 885 377 215 1477
+
+@tn_ouzara_appeals_penal view=24 page=42 year=1938
+img: all
+cols: crim_def crim_prep crim_total corr_def corr_prep corr_total total
+ALL | 155 180 335 2292 153 2445 2780
+
+@tn_accusation view=24 page=42 year=1938 part=incidents
+img: all
+cols: procedures procedure_incidents cassation_remand total
+ALL | 123 111 0 234
+
+@tn_first_instance_civil view=24 page=43 year=1938
+img: all
+cols: definitive preparatory summary total
+Driba | 3209 757 1428 5394
+Sousse | 1814 327 436 2577
+Kairouan | 746 46 63 855
+Kef | 756 345 153 1254
+Sfax | 728 206 1041 1975
+Gafsa | 356 127 120 603
+Gabès | 571 95 58 724
+Béja | 646 127 226 999
+TOTAUX | 8826 2030 3525 14381
+
+@tn_first_instance_penal view=24 page=43 year=1938
+img: all
+cols: contradictory default total
+Driba | 5586 2585 8171
+Sousse | 2615 2515 5130
+Kairouan | 712 856 1568
+Kef | 1270 1292 2562
+Sfax | 1385 492 1877
+Gafsa | 889 2009 2898
+Gabès | 975 507 1482
+Béja | 1029 431 1460
+TOTAUX | 14461 10687 25148
+
+@tn_presidents_opj view=24 page=43 years=1937-1938
+img: all
+cols: civil_1937 civil_1938 penal_1937 penal_1938
+Tribunaux régionaux | 4629 6457 22425 29857
+Officiers de Police judiciaire | 1884 1741 10212 14075
+Juges Cantonaux | 0 502 0 1008
+TOTAUX | 6513 8700 32637 44940
+
+@tn_legal_aid view=25 page=44 year=1938
+img: all
+cols: granted refused filed_as_is incompetence total
+ALL | 391 484 554 685 2114
+
+@tn_appeal_rate view=25 page=44 year=1938
+img: all
+cols: civil_appealable civil_appeals civil_pct penal_appealable penal_appeals penal_pct
+Driba | 3209 792 24.68 9079 919 10.12
+Sousse | 1814 164 9.04 4922 393 7.98
+Kairouan | 746 97 13 1561 201 12.87
+Kef | 756 108 14.28 2562 279 10.88
+Sfax | 728 107 14.69 1670 190 11.37
+Gafsa | 356 72 20.22 2752 181 6.57
+Gabès | 571 101 17.68 1421 263 18.50
+Béja | 646 154 23.83 1406 157 11.16
+TOTAUX | 8826 1595 - 25375 2583 -
+
+@tn_fines view=25 page=44 year=1938
+img: all
+cols: fines reg_fees chancery_fees total
+Ouzara | 1267894.77 115253.60 10115 1393263.37
+Driba | 2018208.94 516589.95 20612 2555410.89
+Sousse | 511971.58 88354.50 11880 612206.08
+Kairouan | 338442.13 62277.24 170 400889.37
+Kef | 309980 163642.05 0 473622.05
+Sfax | 396584.50 58385.80 0 454970.30
+Gafsa | 154044.97 8286.78 15 162346.75
+Gabès | 150323.63 96013.34 60 246396.97
+Béja | 211083.41 68005.74 49521.10 328610.25
+Officiers de police judiciaire | 201759.62 34819.04 839.40 237418.06
+TOTAUX | 5560293.55 1211628.04 93212.50 6865134.09

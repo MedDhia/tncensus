@@ -1,0 +1,72 @@
+# Électricité. Production et Distribution d'énergie électrique pendant l'année 1934.
+# sgt1934 (BnSP ark bc6p06xk6pp), views 29-30 (pp. 32-34).
+# Note: sgt1934 uses a new 3-table layout (Production d'électricité, Distribution Tableau I, Distribution Tableau II)
+# instead of the single wide table in sgt1933.
+
+# Production d'électricité (p. 32).
+@elec_prod view=29 page=32 year=1934
+img: all
+cols: pw_steam_kw kwh_steam pw_ic_kw kwh_ic pw_tot_kw pw_max_kw kwh_tot
+Centrale de la Goulette | 34800 41251120 0 0 34800 12750 41251120
+Centrale de Ferryville | 0 0 189 143310 189 55 143310
+Centrale de Bizerte | 0 0 2340 1179905 2340 545 1179905
+Centrale de Béja | 0 0 325 195836 325 90 195836
+Centrale de Souk-el-Arba | 0 0 460 332436 460 130 332436
+Centrale de Sousse | 0 0 1650 2191162 1650 960 2191162
+Centrale de Sfax | 0 0 2178 2998354 2178 1080 2998354
+Centrale de Gabès | 0 0 216 229148 216 124 229148
+Centrale de Gafsa | 0 0 200 25351 200 40 25351
+Totaux | 34800 41251120 7558 7295502 42358 15774 48546622
+
+# Distribution d'électricité - Tableau I (p. 33).
+# Note: Bizerte, La Pêcherie, Zarzouna, La Corniche share a braced subscriber count of 3897 (assigned to Bizerte, 0 to the others).
+@elec_dist1 view=29 page=33 year=1934
+img: all
+cols: subscribers kwh_traction kwh_industry kwh_public kwh_domestic kwh_total
+Compagnie des Tramways de Tunis (Banlieue de Tunis et dans un rayon de 60 km. autour de Tunis) | 9167 7083261 10609127 133220 1329312 19154920
+Compagnie du gaz de Tunis (à Tunis) | 31657 0 5402872 853478 7364434 13620784
+Compagnie du gaz de Tunis (à La Goulette) | 1521 0 76982 43693 249604 370279
+Ferryville (fourniture C. T. T.) | 503 0 9050 14134 88632 111816
+Ferryville (Centrale de Ferryville) | 369 0 4703 13986 91646 110335
+Bizerte | 3897 0 147530 60739 655295 863564
+La Pêcherie | 0 0 4419 2607 11822 14429
+Zarzouna | 0 0 0 0 16415 20834
+La Corniche | 0 0 0 0 5024 5024
+Béja | 761 0 46403 11611 99302 157316
+Souk-el-Arba | 302 0 13742 14588 42771 71101
+Souk-el-Khemis | 127 0 26394 8927 18131 53452
+Le Kef | 247 0 2310 13396 46006 61712
+Téboursouk | 65 0 0 13441 7731 21172
+# Note: Concession d'Etat Total printed 43594 (sum 41924+528+142=42594).
+Concession d'Etat, région S. E. A., S. E. K., le Kef et Téboursouk | 29 0 41924 528 142 43594
+Sahel | 756 0 109725 54154 48953 212832
+Sousse | 3601 0 304770 178328 638370 1121468
+Kairouan | 862 0 1278 28058 104575 133911
+Sfax | 5365 0 1690445 183808 853444 2727697
+Gabès | 867 0 42382 16953 142470 201805
+Gafsa | 150 0 8655 9566 3562 21783
+Totaux | 60246 7083261 18542711 1655215 11817641 39098828
+
+# Distribution d'électricité - Tableau II (p. 34).
+@elec_dist2 view=30 page=34 year=1934
+img: all
+cols: len_ht len_lt
+La Goulette ; Concession Compagnie des Tramways de Tunis | 558547 237123
+La Goulette ; Tunis | 61759 181143
+La Goulette ; La Goulette | 292 27112
+Ferryville ; Ferryville (et région de Ferryville) | 7760 10250
+Bizerte ; Bizerte-Pêcherie | 11810 43530
+Bizerte ; Région de Bizerte | 4130 8860
+Béja ; Béja | 1170 8800
+Souk-el-Arba ; Souk-el-Arba | 0 4880
+Souk-el-Arba ; Souk-el-Khemis | 0 2980
+Souk-el-Arba ; Le Kef | 0 6750
+Souk-el-Arba ; Téboursouk | 0 3720
+Souk-el-Arba ; Région Souk-el-Arba, Souk-el-Khemis, Le Kef, Téboursouk | 147950 538
+Sousse ; Sousse | 7000 17500
+Sousse ; Sahel de Sousse | 238900 172947
+Sousse ; Kairouan (fourniture Union Electrique tunisienne) | 1620 8750
+Sfax ; Sfax | 33277 39995
+Gabès ; Gabès | 0 13300
+Gafsa ; Gafsa | 6226 7306
+Totaux | 1080441 795484

@@ -1,0 +1,65 @@
+# Service des eaux (régies d'Etat) : Développement des canalisations, vente d'eau (1936-1937).
+# sgt1937 (BnSP ark bc6p06xjj40), view 13 (p. 21).
+# Every cell read on 2.5x crop (img: all). Printed » / néant = 0.
+# Footnotes: (1) Y compris le produit de la surtaxe de 0,20 par m3 pour remboursement d'emprunt, ce produit a été de frs. 139.965,40.
+# (2) Existant lors de la passation de l'installation par l'Agriculture (en fer étiré de 0,02) remplacé par fonte de 0,05 en 1934.
+@water view=13 page=21 years=1936-1937
+img: all
+cols: 1936 1937 sales_1937
+Tunis | 899.104 905.81150 11530336.50
+Bizerte | 79.223 81.270 929965.48
+Sousse, Kairouan et villages du Sahel | 297.772 298.812 1726270.95
+Mahdia | 12.291 12.312 32659.45
+Thala | 2.507 2.507 12025.14
+Sfax | 225.741 1.92810 1035694.13
+Tébourba | 1.826 2.094 17454.50
+Enfidaville | 13.74740 13.74740 23419.44
+Pichon | 1.648 1.648 1948.03
+Fériana | 3.994 3.994 1388.00
+Hammamet | 10.396 10.396 27912.82
+Kélibia | 2.850 2.850 1707.00
+Sbeïtla | 2.200 2.200 16419.40
+Gafsa | 5.400 5.400 83516.16
+Dar Chabane El Fehri | 4.992 4.992 2229.50
+Aguareb | 9.015 9.165 743.80
+Djebeniana | 1.800 1.800 823.25
+Maktar | 2.071 2.071 10371.68
+Le Sers | 2.100 2.100 0
+Sedjenane | 4.257 4.257 4659.79
+Bou-Thadi | 0.990 1.005 2123.25
+Aïn-el-Asker | 0.920 0.920 1229.00
+Armand Colin | 3.022 3.022 301.50
+Eddekhila | 2.274 2.274 4871.50
+Zriba Segermès | 43.655 43.665 16012.70
+Bir-Méroua | 736 736 0
+Bou-Arada | 4.112 4.112 8460.00
+Le Goubellat | 0.400 0.400 1550.00
+Bou-Ficha | 14.219 14.219 6600.54
+Gafour | 4.405 5.967 3372.06
+Siliana | 1.300 1.309 4818.00
+Tadjérouine | 1.300 0.766 0
+Kalaat-es-Senam | 0.766 3.170 0
+Chebaou | 3.100 1.375 261.00
+Djedeïda | 1.375 0.910 7843.75
+Chaouat | 0.895 1.134 2675.16
+Nefta | 1.13450 2.846 22734.45
+Revoil | 2.431 1.060 1784.00
+La Mornaghia | 0 0.067 907.00
+Tozeur | 0.067 600 13500.25
+Siliana-Jama | 4.700 0 1032.60
+Sidi-Bou-Zid | 0 1.867 2262.05
+Sbikha | 0 200 610.56
+El-Aroussa | 0 7.700 1960.00
+Sened | 7.521 0 0
+Porto-Farina | 0 7.420 0
+Les Massouges | 7.420 0 0
+Ousseltia | 0 1.572 1071.69
+Kasserine | 1.428 975 0
+Aïn-Bou-Slem | 4.500 4.500 0
+Bir-M'Cherga | 0 0 0
+Aïn-Bou-Kebbous | 2.400 2.400 0
+Briouik | 2.500 2.500 0
+Aïn-Kerma | 9.000 9.000 0
+Bathan-Zraïb | 18.900 18.900 4200
+Le Kef | 13.800 13.800 21357.00
+Tériaka | 1.500 1.500 0

@@ -1,0 +1,64 @@
+# Electricité. Production et Distribution d'énergie électrique pendant l'année 1937.
+# sgt1937 (BnSP ark bc6p06xjj40), views 15-16 (pp. 24-27).
+
+# Production d'électricité (p. 24).
+@elec_prod view=15 page=24 year=1937
+img: all
+cols: pw_steam_kw kwh_steam pw_ic_kw kwh_ic pw_tot_kw pw_max_kw kwh_tot
+Centrale de La Goulette | 34800 49644669 0 0 34800 14900 49644669
+Centrale de Ferryville | 0 0 366 254327 366 154 254327
+Centrale de Bizerte | 0 0 1770 2097211 1770 1218 2097211
+Centrale de Béja | 0 0 280 229462 280 100 229462
+Centrale de Souk-el-Arba | 0 0 368 615463 368 190 615463
+Centrale de Sousse | 0 0 1760 3021510 1760 1240 3021510
+Centrale de Sfax | 0 0 3070 3080310 3070 1275 3080310
+Centrale de Gabès | 0 0 216 309933 216 138 309933
+Centrale de Gafsa | 0 0 160 218839 160 65 218839
+Totaux | 34800 49644669 7990 9827055 42790 19280 59471424
+
+# Distribution d'électricité - Longueurs des lignes (p. 25).
+@elec_dist2 view=15 page=25 year=1937
+img: all
+cols: len_ht len_lt
+La Goulette ; Concession Compagnie des Tramways de Tunis | 717550 350947
+La Goulette ; Tunis | 67405 207988
+La Goulette ; Région de Ferryville (fourniture C.T.T.) | 5780 4188
+Ferryville ; Ferryville | 1130 10093
+Bizerte ; Bizerte Pêcherie / Région Bizerte | 44086 62672
+Béja ; Béja | 1170 11220
+Souk-el-Arba ; Souk-el-Arba | 0 5135
+Souk-el-Arba ; Souk-el-Khemis | 0 2980
+Souk-el-Arba ; Le Kef | 0 8295
+Souk-el-Arba ; Téboursouk | 0 3900
+Souk-el-Arba ; Région de Souk-el-Arba, Souk-el-Khemis, Le Kef, Téboursouk | 152065 538
+Sousse ; Sousse | 7000 18500
+Sousse ; Sahel de Sousse | 238900 172947
+Sousse ; Kairouan (fourniture Union électrique tunisienne) | 2100 8000
+Sfax ; Sfax | 50718 34784
+Gabès ; Gabès | 0 17000
+Gafsa ; Gafsa | 6226 11539
+Totaux | 1294130 930726
+
+# Distribution d'électricité - Energie livrée à la consommation (pp. 26-27).
+@elec_dist1 view=16 page=26 page2=27 year=1937
+img: all
+cols: sub_light sub_other sub_ht sub_tot ht_traction ht_other ht_public ht_tot lt_light lt_power lt_street lt_public lt_tot tot_kwh
+Compagnie des Tramways de Tunis (Banlieue de Tunis et dans un rayon de 60 km. autour de Tunis) | 12141 922 150 13213 8523710 7661982.3 4508155.7 20693848 1719943 1473767 333294 0 3526904 24220752
+Compagnie du Gaz de Tunis | 36211 1318 61 37590 0 5049994 439530 5489524 7761130 1893494 1119923 0 10774547 16264071
+Ferryville (fourniture C.T.T.) | 703 11 0 714 0 0 0 0 117288.9 8718.8 17684.2 6774.5 150466.4 150466.4
+Ferryville (centrale de Ferryville) | 418 9 0 427 0 0 0 0 64141 4334.9 18944.4 48002.2 135422.5 135422.5
+Région de Ferryville | 167 0 0 167 0 0 0 0 17826.5 0 1822.6 0 19649.1 19649.1
+Bizerte - La Pêcherie / Région de Bizerte | 4539 147 6 4692 0 167809 452183 619992 815821 100363 66710 177508 1160402 1780394
+Béja | 824 53 0 877 0 0 0 0 97683.8 63972.2 23565.5 819.5 186041 186041
+Souk-el-Arba | 311 20 0 331 0 0 0 0 39897.5 29400.3 18782.8 3 88083.6 88083.6
+Souk-el-Khemis | 132 10 0 142 0 0 0 0 12524.1 27818.1 13609.5 1035 54986.7 54986.7
+Le Kef | 296 15 0 311 0 0 0 0 42296.4 17875.6 30818.9 3268.7 94259.6 94259.6
+Téboursouk | 95 7 0 102 0 0 0 0 8292.7 20083.5 15720.2 0 44096.4 44096.4
+Concession d'Etat région Souk-el-Arba, Souk-el-Khemis, Le Kef, Téboursouk | 10 3 24 37 0 0 0 0 922 1053 483.4 0 2458.4 2458.4
+Sahel | 1353 181 2 1536 0 57976 0 57976 105135 374735 53958 23644 557472 615448
+Sousse | 3756 118 4 3878 0 53207 46157 99364 791431 198890 153604 0 1143925 1243289
+Kairouan | 872 22 3 897 0 76949 0 76949 149874 22689 31768 0 204331 281280
+Sfax | 4617 174 70 4861 0 1107072 85628 1192700 880957 220039 279859 49953 1430808 2623508
+Gabès | 950 66 0 1016 0 0 0 0 129962.4 66549.2 74233.4 8788.2 279533.2 279533.2
+Gafsa | 417 15 0 432 0 0 0 0 57766 50014 24828 18028 150636 150636
+Totaux | 67812 3091 320 71223 8533710 14174989.3 531653.7 28230353 12812792.3 4573796.6 2279608.9 337824.1 20004021.9 48234374.9

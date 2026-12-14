@@ -1,0 +1,158 @@
+# sgt1921, volume ark bc6p06x1hnq, chapter VII "Instruction publique et beaux-arts", views 56-75.
+# Transcribed from the page images; "0" = printed "»". "." = not printed.
+
+[total view=56 page=90]
+img: all
+year: 1921
+total | Total général des élèves de l'enseignement public et privé au 31 décembre 1921 | 49065
+
+[exams view=56 page=92]
+img: all
+cepe | Certificat d'études primaires élémentaires | examined | 449 500 284 123 49 8 1413 | 399 10 174 108 27 20 738 | 2151
+cepe | Certificat d'études primaires élémentaires | passed | 337 257 156 85 31 7 873 | 300 9 127 77 23 15 551 | 1424
+beps | Brevet d'enseignement primaire supérieur | examined | 46 6 7 3 0 1 63 | 0 0 0 0 0 0 0 | 63
+beps | Brevet d'enseignement primaire supérieur | passed | 23 2 4 2 0 1 32 | 0 0 0 0 0 0 0 | 32
+brevet_elementaire | Brevet élémentaire | examined | 95 53 25 5 1 4 183 | 195 4 50 14 4 3 270 | 453
+brevet_elementaire | Brevet élémentaire | passed | 25 3 8 1 0 0 37 | 50 1 9 3 2 0 65 | 102
+brevet_superieur | Brevet supérieur | examined | 34 2 2 0 0 0 38 | 44 0 0 0 0 0 44 | 82
+brevet_superieur | Brevet supérieur | passed | 15 1 0 0 0 0 16 | 26 0 0 0 0 0 26 | 42
+sadiki_secondary_diploma | Diplôme de fin d'études secondaires du Collège Sadiki | examined | 0 6 0 0 0 0 6 | 0 0 0 0 0 0 0 | 6
+sadiki_secondary_diploma | Diplôme de fin d'études secondaires du Collège Sadiki | passed | 0 4 0 0 0 0 4 | 0 0 0 0 0 0 0 | 4
+baccalaureat | Baccalauréats | examined | 162 15 76 0 1 5 259 | 35 0 7 0 0 0 42 | 301
+baccalaureat | Baccalauréats | passed | 73 6 35 0 0 1 115 | 24 0 4 0 0 0 28 | 143
+arabic_spoken_cert | Examens d'arabe : Certificat d'arabe parlé | examined | 49 0 4 3 0 1 57 | 17 0 0 5 0 1 23 | 80
+arabic_spoken_cert | Examens d'arabe : Certificat d'arabe parlé | passed | 43 0 4 3 0 1 51 | 16 0 0 4 0 0 20 | 71
+arabic_brevet_elementaire | Examens d'arabe : Brevet élémentaire | examined | 17 51 0 1 0 0 69 | 2 0 0 0 0 1 3 | 72
+arabic_brevet_elementaire | Examens d'arabe : Brevet élémentaire | passed | 6 27 0 1 0 0 34 | 1 0 0 0 0 0 1 | 35
+arabic_diplome_superieur | Examens d'arabe : Diplôme supérieur | examined | 2 10 0 1 0 0 13 | 0 0 0 0 0 0 0 | 13
+arabic_diplome_superieur | Examens d'arabe : Diplôme supérieur | passed | 0 3 0 0 0 0 3 | 0 0 0 0 0 0 0 | 3
+
+[establishments view=57 page=93]
+img: all
+Tunis | Lycée Carnot | 45 | 727 136 446 82 38 21 1450 | 0 0 0 0 0 0 0 | 1450 | 1414
+Tunis | Collège Sadiki | 13 | 0 406 0 0 0 0 406 | 0 0 0 0 0 0 0 | 406 | 378
+Tunis | Collège Alaoui | 12 | 158 127 6 15 2 0 308 | 0 0 0 0 0 0 0 | 308 | 282
+Tunis | École Normale d'Instituteurs | 10 | 123 101 0 5 3 0 232 | 0 0 0 0 0 0 0 | 232 | 238
+Tunis | École professionn. E.-Loubet | 17 | 290 37 2 32 9 2 372 | 0 0 0 0 0 0 0 | 372 | 334
+Tunis | Lycée Armand-Fallières (1) | 23 | 0 0 0 0 0 0 0 | 466 5 60 28 3 8 570 | 570 | 538
+Tunis | École Normale d'Institutrices | 11 | 18 0 0 1 3 1 23 | 189 95 2 12 5 0 303 | 326 | 322
+Tunis | Petit Lycée Jules-Ferry (1) | 15 | 0 0 0 0 0 0 0 | 300 10 116 35 11 19 491 | 491 | 472
+# TOTAUX boys printed 455 137 53 23 (items sum to 454 135 55 24); printed values kept:
+TOTAUX | Totaux | 146 | 1316 807 455 137 53 23 2791 | 955 110 178 75 19 27 1364 | 4155 | 3978
+note: (1) Ces établissements, créés au 1er janvier 1915, comprennent : le premier, les classes secondaires ; le deuxième, les classes élémentaires de l'ancienne École Jules Ferry.
+
+[libraries view=57 page=93]
+img: all
+years: 1920 1921
+public_tunis | 1° Bibliothèque publique de Tunis | 13549 19447 | 56104 72148
+circulating | 2° Bibliothèque circulante | 150 306 | 327 676
+popular_tunis | 3° Bibliothèque populaire de Tunis | 10407 11514 | 31221 34542
+popular_interior | 3° Bibliothèques populaires de l'intérieur | 11662 12956 | 28652 32664
+
+[arabic_courses view=57 page=93]
+img: all
+years: 1920 1921
+elementary_spoken | Cours élémentaire d'arabe parlé (1re et 2e année) | 57 95
+elementary_written | Cours élémentaire d'arabe écrit (1re et 2e année) | 149 148
+higher_written | Cours supérieur d'arabe écrit | 36 30
+
+[music_school view=57 page=93]
+img: all
+enrolled | Nombre d'élèves inscrits | 75 0 48 13 2 3 141
+solfege | Classe de solfège | 16 0 5 1 0 0 22
+singing | Classe de chant | 6 0 4 1 0 0 11
+piano | Classe de piano | 25 0 33 6 2 1 67
+violin | Classe de violon | 22 0 5 5 0 1 33
+cello | Classe de violoncelle | 1 0 0 0 0 1 2
+woodwind | Classe d'instruments à vent (bois) | 5 0 1 0 0 0 6
+
+[primary_total views=73,73 pages=124,125]
+img: all
+public_primary | 1° Écoles primaires publiques | 3954 11644 2416 4381 716 118 23229 | 3585 1382 3383 4267 663 130 13410 | 36639 | 33740
+private | 2° Écoles privées | 538 26 2089 532 22 12 3219 | 845 474 1129 534 61 36 3079 | 6298 | 6293
+estab_primary_classes | 3° Classes primaires des établissements à personnalité civile (1) | 353 433 195 40 17 10 1048 | 489 105 118 47 16 19 794 | 1842 | 1213
+TOTAUX | Totaux généraux | 4845 12103 4700 4953 755 140 27496 | 4919 1961 4630 4848 740 185 17283 | 44779 | 41246
+note: (1) Ces nombres figurent déjà dans la statistique du Collège Sadiki (petit Collège), des Écoles normales d'instituteurs et d'institutrices (Écoles d'application) et du Petit Lycée Jules-Ferry. Ils ne sont reportés ici que pour déterminer le total général des élèves qui reçoivent l'enseignement primaire. Dans le tableau de la population scolaire, ils sont comptés seulement dans le total des établissements à personnalité civile.
+
+[vocational view=73 page=124]
+img: all
+TUNIS | École place Halfaouine | 26
+TUNIS | École rue du Tribunal | 29
+TUNIS | École rue du Trésor | 28
+TUNIS | École place aux Moutons | 19
+TUNIS | École rue El-Monastiri (internat d'apprentissage) | 46
+TUNIS | École rue Sidi-Essourdou | 23
+SUBTOTAL | TUNIS | 171
+El-Adjim | El-Adjim | 20
+Ferryville | Ferryville | 17
+Gabès | Gabès | 19
+Gafsa | Gafsa | 20
+Grombalia | Grombalia | 4
+REPORT | A reporter | 251
+Kairouan | Kairouan | 48
+Ksar-Hellal | Ksar-Hellal | 22
+Mahdia | Mahdia | 10
+La Chebba | La Chebba | 3
+Metlaoui | Metlaoui | 15
+Ras-el-Djebel | Ras-el-Djebel | 2
+Sfax | Sfax | 59
+Sousse | Sousse | 86
+Teboulba | Teboulba | 6
+TOTAL | Total | 502
+
+[canteens view=73 page=125]
+img: all
+years: 1920 1921
+free | Gratuites | 77835 95929
+paying | Payantes | 38850 36543
+TOTAUX | Totaux | 116685 132472
+
+[population views=74,74 pages=126,127]
+img: all
+public_primary | Écoles primaires publiques | 3954 11644 2416 4381 716 118 23229 | 3585 1382 3383 4267 663 130 13410 | 7539 13026 5799 8648 1379 248 | 36639 | 33740
+civil_personality | Établissements à personnalité civile | 1316 807 455 137 53 23 2791 | 955 110 178 75 19 27 1364 | 2271 917 633 212 72 50 | 4155 | 3978
+TOTAL_PUBLIC | Total de l'enseignement public | 5270 12451 2871 4518 769 141 26020 | 4540 1492 3561 4342 682 157 14774 | 9810 13943 6432 8860 1451 298 | 40794 | 37718
+private | Écoles privées | 538 26 2089 532 22 12 3219 | 845 474 1129 534 61 36 3079 | 1383 500 3218 1066 83 48 | 6298 | 6293
+TOTAL_GENERAL | Total général des établissements scolaires français publics et privés | 5808 12477 4960 5050 791 153 29239 | 5385 1966 4690 4876 743 193 17853 | 11193 14443 9650 9926 1534 346 | 47092 | 44011
+compare 1918 | 5401 8674 4502 4305 1026 135 23743 | 4912 1634 4530 4447 859 224 16606 | 10013 10308 9032 8752 1885 359 | 40349
+compare 1919 | 5330 9793 4599 4555 1031 135 25443 | 4972 1759 4650 4578 933 162 17054 | 10302 11552 9249 9133 1964 297 | 42497
+compare 1920 | 5402 10655 4756 4746 970 149 26678 | 4975 1858 4786 4584 950 180 17333 | 10377 12513 9542 9330 1920 329 | 44011
+
+[quinquennial view=75 page=128]
+img: all
+1885 | 1803 1168 2971 | 1334 349 1683 | 4654
+1890 | 5567 1679 7246 | 2484 1261 3745 | 10991
+1895 | 7625 1582 9207 | 3256 1478 4734 | 13941
+1900 | 8907 1819 10726 | 4700 1790 6490 | 17216
+1905 | 10799 2159 12958 | 6682 2119 8801 | 21759
+1910 | 17371 3101 20472 | 9516 2746 12262 | 32734
+1915 | 21176 3057 24233 | 12882 3288 16170 | 40403
+1920 | 23636 3042 26678 | 14082 3251 17333 | 42497
+1921 | 26020 3219 29239 | 14774 3079 17853 | 47092
+
+[comparative view=75 page=128]
+img: all
+years: 1920 1921
+n_public_establishments | Nombre total d'établissements scolaires publics (1) | 327 342
+n_public_primary_schools | Nombre total d'écoles primaires publiques | 319 334
+n_public_primary_classes | Nombre de classes dans les écoles primaires publiques | 969 1028
+n_private_schools | Nombre total d'écoles privées | 28 29
+pupils french male | Français, garçons | 4919 5270
+pupils french female | Français, filles | 4175 4540
+pupils muslim male | Musulmans, garçons | 10638 12451
+pupils muslim female | Musulmans, filles | 1439 1492
+pupils jewish male | Israélites, garçons | 2786 2871
+pupils jewish female | Israélites, filles | 3459 3561
+pupils italian male | Italiens, garçons | 4225 4518
+pupils italian female | Italiens, filles | 4059 4342
+pupils maltese male | Maltais, garçons | 928 769
+pupils maltese female | Maltais, filles | 810 682
+pupils other male | Divers, garçons | 140 141
+pupils other female | Divers, filles | 140 157
+adult_auditors | Auditeurs des cours d'adultes | 1356 1973
+TOTAL_PUBLIC | Nombre total des élèves de l'enseignement public | 39074 42767
+TOTAL_MALE | Comparaison par sexes (2) : garçons | 26636 27951
+TOTAL_FEMALE | Comparaison par sexes (2) : filles | 14082 14816
+private_pupils | Nombre total des élèves de l'enseignement privé | 6293 6298
+TOTAL_GENERAL | Total général des élèves de l'enseignement public et de l'enseignement privé | 45367 49065
+note: (1) Y compris l'école de musique et l'école supérieure de langue et de littérature arabes. (2) Non compris les auditeurs des cours d'adultes.

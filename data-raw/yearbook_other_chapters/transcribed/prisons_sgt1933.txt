@@ -1,0 +1,166 @@
+# Prisons chapter (Établissements pénitentiaires), sgt1933 (BnSP ark bc6p06xpt1j), views 49-52 (pp. 73-79).
+# Format: see yb_tables.py. Every cell read on 2.5x crops (img: all).
+
+@recap view=52 page=79 years=1931-1933
+img: all
+cols: start entries exits end detention_days average
+1931 | 2871 14609 14856 2624 1070638 2933
+1932 | 2624 13544 13510 2658 957617 2616
+1933 | 2658 13832 13635 2855 979567 2683
+
+@condemned_age view=49 page=73 year=1933
+img: all
+cols: age_0_10 age_11_15 age_16_20 age_21_30 age_31_40 age_41_50 age_51_plus male female first_offender recidivist total
+Français | 0 0 11 34 12 6 5 67 1 38 30 68
+Algériens | 0 0 11 19 27 4 6 65 2 39 28 67
+Italiens | 0 1 13 53 31 16 9 114 9 71 52 123
+Maltais | 0 0 1 4 7 1 1 14 0 7 7 14
+Grecs | 0 0 0 0 0 0 0 0 0 0 0 0
+Espagnols | 0 0 0 0 0 0 0 0 0 0 0 0
+Autres européens | 0 0 0 11 4 1 0 13 3 10 6 16
+Tunisiens Musulmans | 3 121 1042 2960 1394 462 347 6200 129 3309 3020 6329
+Tunisiens Israélites | 0 0 13 20 13 5 5 56 0 24 32 56
+Marocains | 0 0 0 7 3 2 1 13 0 9 4 13
+Tripolitains | 0 0 6 56 59 12 3 136 0 59 77 136
+Divers | 0 0 0 2 2 0 0 4 0 3 1 4
+TOTAUX | 3 122 1097 3166 1552 509 377 6862 144 3569 3257 6826
+
+@condemned_offence view=49 page=73 year=1933
+img: all
+cols: dp.Européens dp.Tunisiens hl.Français hl.Algériens hl.Européens hl.Musulmans hl.Israélites hl.Divers hl.Total rc.Français rc.Algériens rc.Européens rc.Musulmans rc.Israélites rc.Total pl.Français pl.Algériens pl.Européens pl.Musulmans pl.Israélites pl.Divers pl.Total ps.Français ps.Algériens ps.Européens ps.Musulmans ps.Israélites ps.Divers ps.Total
+Meurtre | 0 0 0 0 5 23 0 1 29 1 0 0 0 0 1 0 0 0 10 0 0 10 3 0 3 30 1 0 37
+Coups, blessures, agressions | 0 0 0 0 0 11 0 1 12 0 0 0 0 0 0 0 0 2 45 2 0 49 10 16 27 728 4 0 785
+Attentat à la pudeur | 0 0 0 0 0 2 1 0 3 0 0 0 0 0 0 0 0 0 26 0 1 27 0 0 2 192 3 0 197
+Vol | 0 0 0 0 0 7 0 0 7 1 0 0 1 0 2 0 0 6 269 0 0 275 30 17 28 2472 8 32 2587
+Ivresse | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5 1 1400 11 32 1458
+Défaut de pacage | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 57 0 0 58
+Faillites et dettiers | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 3 33 185 21 9 258
+Divers | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 1 1 9 0 21 34 16 25 44 885 8 19 997
+TOTAUX | 0 0 0 0 5 43 1 3 51 2 0 0 1 0 3 2 1 9 359 2 22 395 66 67 138 5958 56 92 6377
+
+@work_days view=50 page=74 page2=75 split=adm_education_directorate
+img: all
+cols: emp_municipalities emp_beylical_works emp_education emp_agriculture_directorate emp_hospitals emp_salines emp_mines adm_controles_detached_gaols adm_controles_in_prisons adm_municipalities adm_education_directorate adm_agriculture_directorate adm_public_works adm_interior_directorate adm_hospitals adm_courts int_contractors_espadrilles int_contractors_coffee_sorting int_contractors_scourtins int_penit_agricultural int_penit_workshops total
+Béja | 0 0 0 0 700 0 0 0 2042 4885 0 0 0 0 0 728 0 0 0 0 1669 10024
+Bizerte | 0 0 0 0 0 0 0 0 730 0 0 0 0 0 0 0 0 0 0 0 730 1460
+Gabès | 0 0 0 0 0 0 0 1236 3248 1460 0 0 0 0 0 640 0 0 0 0 1958 8542
+Gafsa | 0 0 0 0 0 0 0 0 5385 0 0 0 0 0 0 460 0 0 0 365 1571 7781
+Kairouan | 0 0 0 0 0 0 0 0 1114 0 0 0 1095 0 0 0 0 0 0 0 2903 5112
+Le Kef | 0 0 0 0 0 0 0 3114 1327 3450 0 0 0 0 1919 854 0 0 0 730 730 12124
+Sfax | 0 0 0 0 0 0 0 0 1462 0 0 0 0 0 0 0 0 0 0 0 9469 10931
+Sousse | 0 0 0 0 1482 0 0 0 788 132 0 0 0 0 11 1453 0 0 0 0 2657 6523
+Tunis | 0 6610 1571 8577 17939 15739 22017 1697 1161 0 0 4113 0 814 6584 0 37 4639 0 4139 48866 144503
+Bardo | 0 2304 0 0 0 0 0 0 0 0 0 0 1924 0 7113 0 0 0 0 0 3674 15015
+Porto-Farina | 0 0 0 0 0 0 0 0 0 1183 0 0 0 0 0 0 0 0 66140 6318 13858 87499
+Djebel Djougar | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 70106 20529 90635
+TOTAUX | 0 8914 1571 8577 20121 15739 22017 6047 17257 11110 0 4113 3019 814 15627 4135 37 4639 66140 81658 108614 400149
+
+@expenditure view=50 page=74 page2=75 split=personnel
+img: all
+cols: days personnel food upkeep total price_per_day products
+Béja | 32382 89721.86 35638.09 27095.54 152455.49 4.708 11061.30
+Bizerte | 10900 40298.41 17358.81 14932.30 72589.52 6.659 0
+Gabès | 20133 78268.56 24837.94 17485.21 120591.71 5.989 3306.83
+Gafsa | 28995 72847.57 29423.14 31822.55 134093.26 4.624 21.60
+Kairouan | 37699 77127.61 42352.99 25021.11 144501.71 3.833 3614.60
+Le Kef | 41008 69166.94 32920.56 24925.85 127013.35 3.097 7782.50
+Sfax | 27417 94399.18 27968.67 24586.04 146953.89 5.360 45.00
+Sousse | 64263 117957.54 64581.68 37503.25 220042.47 3.424 805.60
+Tunis | 353475 946503.28 290197.85 438640.98 1675342.11 4.739 36168.43
+Bardo | 40444 85219.97 32020.39 33067.26 150307.62 3.710 4695.24
+Porto-Farina | 112439 284151.78 78416.10 117182.74 479750.62 4.266 20605.64
+Djebel Djougar | 114251 305150.52 24574.09 50978.48 380703.09 3.332 0
+Détachements extérieurs | 96161 50302.54 0 29118.93 79421.47 0.825 73029.43
+TOTAUX | 979567 2311115.76 700290.31 872360.24 3883766.31 3.964 161136.17
+Détachés dans les établissements pénitentiaires d'Algérie | 47354 0 279133.56 32993.79 312127.35 6.590 0
+
+@movement_men view=51 page=76 page2=77 split=out_provisional
+img: all
+cols: start in_free in_other_prisons in_hospitals re_escape re_conditional re_provisional in_total out_sentence out_pardon out_conditional out_provisional out_acquittal out_administrative tr_alg_appellants tr_alg_central tr_alg_el_harrach tr_correction tr_tun_bagnes tr_other_prisons tr_work_sites tr_various out_escaped out_died out_executed out_total end detention_days
+Béja | 59 596 7 0 0 0 0 603 313 0 0 39 60 2 0 0 0 0 0 127 0 4 0 1 0 546 116 31903
+Bizerte | 36 484 4 0 1 0 1 490 126 0 0 58 2 14 0 0 0 0 0 261 0 17 1 0 0 479 47 10719
+Gabès | 58 515 0 3 0 0 8 526 315 0 0 57 35 9 0 0 0 0 0 59 11 17 2 0 0 505 79 19971
+Gafsa | 73 492 4 1 0 0 1 498 294 0 0 81 15 22 0 0 0 0 0 63 0 13 1 0 0 489 82 28708
+Kairouan | 85 702 3 8 0 0 2 715 433 0 0 50 93 12 0 0 0 0 0 123 0 18 0 0 0 729 71 36880
+Le Kef | 106 710 75 19 1 0 0 805 321 0 0 131 84 76 0 0 0 0 0 105 25 24 0 3 0 769 142 40175
+Sfax | 57 907 103 0 0 0 20 1030 630 0 0 143 54 10 0 0 0 0 0 192 0 0 0 2 0 1031 56 26930
+Sousse | 169 1016 502 16 2 0 7 1543 633 1 0 246 186 8 0 0 0 0 0 423 27 25 1 0 0 1550 162 63177
+Tunis | 982 4192 1518 37 6 0 33 5786 2346 6 13 626 534 20 170 7 62 945 50 93 476 351 2 29 0 5730 1038 338694
+Le Bardo | 91 0 272 0 0 0 0 272 156 3 5 0 0 0 0 0 0 0 0 72 0 0 2 0 0 238 125 40444
+Porto-Farina | 306 0 188 0 0 0 0 188 77 5 7 1 0 0 0 0 0 0 0 82 0 0 2 0 0 174 320 112439
+Pénitencier Agricole du Djebel Djougar | 322 0 539 0 0 0 0 539 363 1 2 0 0 0 0 0 0 0 0 137 0 0 5 2 0 510 351 114251
+Détachements extérieurs | 259 0 539 0 0 0 0 539 124 1 7 0 0 0 0 0 0 0 0 440 0 0 7 0 0 579 219 96161
+TOTAUX | 2603 9614 3754 84 11 0 71 13534 6131 17 34 1432 1063 173 170 7 62 945 50 2177 539 469 23 37 0 13329 2808 960452
+
+@movement_women view=51 page=76 page2=77 split=out_provisional
+img: all
+cols: start in_free in_other_prisons in_hospitals re_escape re_conditional re_provisional in_total out_sentence out_pardon out_conditional out_provisional out_acquittal out_administrative tr_central tr_correction tr_other_prisons tr_various out_escaped out_died out_executed out_total end detention_days
+Béja | 3 13 0 0 0 0 0 13 12 0 0 0 2 0 0 0 1 0 0 0 0 15 1 479
+Bizerte | 0 7 0 0 0 0 0 7 2 0 0 0 0 0 0 0 4 0 0 0 0 6 1 181
+Gabès | 1 5 0 2 0 0 0 7 3 0 0 1 1 0 0 0 0 2 0 0 0 7 1 162
+Gafsa | 2 7 0 0 0 0 0 7 6 0 0 0 0 0 0 0 0 0 0 0 0 6 3 287
+Kairouan | 0 15 1 1 0 0 0 17 9 0 0 1 1 0 0 0 3 2 0 0 0 16 1 819
+Le Kef | 0 16 0 0 0 0 1 17 5 0 0 6 2 0 0 0 0 0 0 0 0 13 4 833
+Sfax | 0 41 1 0 0 0 0 42 26 0 0 0 13 1 0 0 2 0 0 0 0 42 0 487
+Sousse | 6 31 7 5 0 0 0 43 8 0 0 15 9 0 0 0 8 6 0 0 0 46 3 1086
+Tunis | 43 133 8 3 0 0 1 145 78 3 4 35 15 6 0 0 1 12 0 1 0 155 33 14781
+TOTAUX | 55 268 17 11 0 0 2 298 149 3 4 58 43 7 0 0 19 22 0 1 0 306 47 19115
+
+@transfers view=52 page=78 year=1933
+img: all
+cols: transfers prisoners
+Prisons tunisiennes | 356 2202
+Prisons algériennes | 44 170
+Maisons centrales et correction (Algérie) | 4 7
+Maisons de correction (Tunisie) | 58 945
+Dépôts de forçats Algérie | 12 62
+Dépôts de forçats Tunisie | 1 50
+Chantiers extérieurs | 142 539
+Destinations diverses | 215 485
+TOTAUX | 832 4460
+
+@deaths view=52 page=78 year=1933 heads="Tuberculose pulmon.;Grippe;Pneumonie;Bronchite;Affection cardiaque;Cachexie;Syphilis;Fièvre typhoïde;Paludisme;Typhus;Dysenterie;Néphrite;Pleurésie;Dyspepsie;Paraplégie;Arthrite;Acrisplégie;Septicémie;Causes diverses"
+img: all
+cols: tuberculose grippe pneumonie bronchite affection_cardiaque cachexie syphilis fievre_typhoide paludisme typhus dysenterie nephrite pleuresie dyspepsie paraplegie arthrite acrisplegie septicemie causes_diverses total
+Béja | 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+Bizerte | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Gabès | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Gafsa | 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+Kairouan | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Le Kef | 1 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 3
+Sfax | 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 2
+Sousse | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Tunis Infirmerie pénitentiaire | 18 0 0 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 19
+Tunis Détention et hôpitaux | 5 0 1 1 2 0 0 0 0 0 0 1 1 1 0 2 1 1 0 17
+Le Bardo | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Porto-Farina | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Pénitencier du Djouggar | 1 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2
+TOTAUX | 27 0 1 1 4 1 0 1 0 0 1 1 1 2 1 2 1 1 0 45
+
+@guard view=52 page=79 year=1933
+img: all
+cols: max_daily agents_french agents_indigenous wardresses
+Béja Hommes | 122 2 2 0
+Béja Femmes | 4 0 0 1
+Bizerte Hommes | 62 1 1 0
+Bizerte Femmes | 3 0 0 1
+Gabès Hommes | 99 2 2 0
+Gabès Femmes | 2 0 0 1
+Gafsa Hommes | 105 2 2 0
+Gafsa Femmes | 4 0 0 1
+Kairouan Hommes | 139 2 2 0
+Kairouan Femmes | 6 0 0 1
+Le Kef Hommes | 176 2 2 0
+Le Kef Femmes | 4 0 0 1
+Sfax Hommes | 107 3 2 0
+Sfax Femmes | 5 0 0 1
+Sousse Hommes | 229 3 4 0
+Sousse Femmes | 12 0 0 1
+Tunis Hommes | 1141 32 19 0
+Tunis Femmes | 53 0 0 2
+Le Bardo Hommes | 134 2 3 0
+Porto-Farina Hommes | 346 8 9 0
+Pénitencier agricole du Djougar Hommes | 293 13 0 0
+Pénitencier agricole du Djougar Pupilles | 79 3 0 0
+Chantiers miniers et salines Hommes | 263 1 1 0
+TOTAUX | 0 76 49 10

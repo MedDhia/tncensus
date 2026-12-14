@@ -1,0 +1,130 @@
+# Canoun des dattiers and canoun des oliviers, sgt1934 (BnSP ark bc6p06xk6pp).
+# Format: see yb_tables.py. Every cell read on 2.5x crops of the PDF page images (img: all).
+#
+# CANOUN DES DATTIERS. Relevé par caïdat du nombre d'arbres d'après leur âge au 1er novembre 1934.
+# Landscape spread view=73 (pp. 120-121).
+@dattiers_age view=73 page=120 year=1934 kind=degla
+img: all
+cols: m a0 a1 a2 a3 a4 a5 a6 a7 a8 a9
+5e Région ;  ; Gabès | 0 0 0 0 0 0 0 0 0 0 0
+5e Région ;  ; Gafsa | 0 0 0 0 5 0 0 0 0 125 0
+5e Région ;  ; Tozeur | 0 162 20 0 0 15065 0 11 0 51995 0
+Territoires Militaires ;  ; Nefzaoua | 0 42 0 0 0 163 0 0 0 6158 0
+Territoires Militaires ;  ; Ouerghemma | 0 0 0 0 0 0 0 0 0 0 0
+Territoires Militaires ;  ; Matmata | 0 0 0 0 0 0 0 0 0 0 0
+Totaux | 0 204 20 0 0 15233 0 11 0 58278 0
+
+@dattiers_age view=73 page=121 year=1934 kind=degla
+img: all
+cols: a10 a11 a12 a13 a14 a15 a16 a17 a18 a19 tj imp tot
+5e Région ;  ; Gabès | 0 0 0 0 0 0 0 0 0 0 0 0 0
+5e Région ;  ; Gafsa | 0 0 0 0 397 0 0 0 0 242 769 1497 2266
+5e Région ;  ; Tozeur | 0 1 0 0 20401 0 1 0 0 10111 97767 73829 171596
+Territoires Militaires ;  ; Nefzaoua | 0 0 0 0 4579 0 0 0 0 2333 13275 3853 17128
+Territoires Militaires ;  ; Ouerghemma | 0 0 0 0 0 0 0 0 0 0 0 0 0
+Territoires Militaires ;  ; Matmata | 0 0 0 0 0 0 0 0 0 0 0 0 0
+Totaux | 0 1 0 0 25377 0 1 0 0 12686 111811 79179 190990
+
+@dattiers_age view=73 page=120 year=1934 kind=communs
+img: all
+cols: m a0 a1 a2 a3 a4 a5 a6 a7 a8 a9
+5e Région ;  ; Gabès | 54716 59 0 0 0 0 18 293 0 0 294379
+5e Région ;  ; Gafsa | 7285 0 0 0 980 0 0 0 0 3067 0
+5e Région ;  ; Tozeur | 91388 0 93 0 0 1752 8 168 0 97639 0
+Territoires Militaires ;  ; Nefzaoua | 92474 56 0 0 0 35 0 0 0 70990 0
+Territoires Militaires ;  ; Ouerghemma | 7831 0 0 0 0 72 0 0 0 64677 0
+Territoires Militaires ;  ; Matmata | 2854 0 0 0 0 0 0 11888 0 0 0
+Totaux | 256548 115 93 0 0 2839 26 12349 0 530752 0
+
+@dattiers_age view=73 page=121 year=1934 kind=communs
+img: all
+cols: a10 a11 a12 a13 a14 a15 a16 a17 a18 a19 tj imp tot
+5e Région ;  ; Gabès | 9 0 0 0 100954 0 0 0 0 43970 439682 389559 883957
+5e Région ;  ; Gafsa | 0 0 0 0 3034 0 0 0 0 3455 10536 56136 73957
+5e Région ;  ; Tozeur | 0 186 0 0 42210 0 137 0 0 23947 166140 458233 715761
+Territoires Militaires ;  ; Nefzaoua | 0 0 0 0 76835 0 0 0 0 49256 197172 257974 547620
+Territoires Militaires ;  ; Ouerghemma | 0 0 0 0 30996 0 0 0 0 13805 109550 83065 200446
+Territoires Militaires ;  ; Matmata | 0 5867 0 0 0 0 4721 0 0 0 22476 39822 65152
+Totaux | 9 6053 0 0 254029 0 4858 0 0 134433 945556 1284789 2486893
+
+# CANOUN DES OLIVIERS. Relevé par caïdat du nombre d'arbres d'après leur âge au 1er novembre 1934.
+# Landscape spread view=74 (pp. 122-123).
+@oliviers_age view=74 page=122 year=1934
+img: all
+cols: wild a0 a1 a2 a3 a4 a5 a6 a7
+1re Région ; Bizerte ; Béja ; Béja | 1356 0 0 41 0 0 0 0 89
+1re Région ; Bizerte ; Bizerte ; Bizerte | 14203 0 1379 0 0 0 0 10589 0
+1re Région ; Bizerte ; Bizerte ; Mateur | 82912 0 0 23563 0 0 0 0 8120
+1re Région ; Bizerte ; Souk-el-Arba ; Souk-el-Arba | 43153 0 0 29599 0 0 0 0 21269
+1re Région ; Bizerte ; Souk-el-Arba ; Souk-el-Khemis | 1345 0 0 8167 0 0 0 0 5708
+1re Région ; Bizerte ; Tabarka ; Aïn-Draham | 1358 0 26 0 0 0 0 5509 0
+2e Région ; Tunis ; Tunis ; Banlieue | 50761 622 3581 5812 0 0 0 0 11724
+2e Région ; Tunis ; Zaghouan ; Zaghouan | 7167 0 1151 0 5211 0 0 19702 0
+2e Région ; Tunis ; Grombalia ; Cap-Bon : Nabeul | 8419 0 6181 0 0 0 0 0 12370
+2e Région ; Tunis ; Grombalia ; Cap-Bon : Soliman | 72104 0 0 415 0 0 0 339 0
+3e Région ; Le Kef ; Téboursouk ; Téboursouk | 4797 0 5156 0 0 0 0 15764 0
+3e Région ; Le Kef ; Maktar ; Oulad Ayar | 8653 0 0 305 0 0 0 0 1257
+3e Région ; Le Kef ; Le Kef ; Le Kef | 24497 0 281 0 0 0 0 3881 0
+3e Région ; Le Kef ; Le Kef ; Tadjérouine | 861 0 356 0 0 0 0 2943 0
+3e Région ; Le Kef ; Maktar ; Oulad Aoun | 20722 0 0 69 0 0 0 0 3855
+3e Région ; Le Kef ; Medjez-el-Bab ; Medjez-el-Bab | 5295 0 0 2653 0 0 0 0 12887
+4e Région ; Sousse ; Sousse ; Souassi | 861 0 0 0 4625 0 0 0 0
+4e Région ; Sousse ; Sousse ; Mahdia | 59145 0 0 0 7097 0 0 0 0
+4e Région ; Sousse ; Sousse ; Monastir | 40739 0 0 11857 16661 0 0 0 17622
+4e Région ; Sousse ; Sousse ; Sousse | 55844 0 0 5198 30370 0 0 0 3414
+4e Région ; Sousse ; Kairouan ; Kairouan | 12455 0 0 9154 0 0 0 11253 0
+4e Région ; Sousse ; Kairouan ; Djelass | 115794 0 0 22732 0 0 0 0 17199
+4e Région ; Sousse ; Thala ; Thala | 55 0 0 1230 0 0 0 0 1024
+4e Région ; Sousse ; Thala ; Sbeïtla | 693 0 0 4506 0 0 0 0 3726
+5e Région ; Sfax ; Sfax ; Sfax | 24427 0 303 36281 77388 0 0 684 37358
+5e Région ; Sfax ; Sfax ; Djebéniana | 27120 135 0 85631 0 0 0 0 52362
+5e Région ; Sfax ; Sfax ; La Skhira | 1411 0 73351 96738 0 0 0 16056 120610
+5e Région ; Sfax ; Gabès ; L'Arad | 1272 0 0 11435 0 0 0 0 6175
+5e Région ; Sfax ; Gafsa ; Hammama | 630 0 20649 0 0 0 0 8186 0
+5e Région ; Sfax ; Gafsa ; Gafsa | 3098 0 0 22642 0 0 0 0 2189
+5e Région ; Sfax ; Tozeur ; Djerid | 1541 0 1974 0 0 0 0 1371 0
+Territoires Militaires du Sud ;  ;  ; Nefzaoua | 322 0 0 4753 0 0 0 2278 0
+Territoires Militaires du Sud ;  ;  ; Matmata | 3920 0 36 0 0 0 0 19309 0
+Territoires Militaires du Sud ;  ;  ; Ouerghema | 6820 110 0 0 0 0 2293 0 0
+Territoires Militaires du Sud ;  ;  ; Tataouine | 2617 0 0 0 0 0 32 0 0
+Totaux | 706367 907 112998 384209 141352 0 2325 106644 350244
+
+@oliviers_age view=74 page=123 year=1934
+img: all
+cols: a8 a9 a10 a11 a12 a13 a14 a15 a16 a17 a18 a19 tj imp tot
+1re Région ; Bizerte ; Béja ; Béja | 0 0 0 0 1356 0 0 0 0 475 0 0 1961 13070 16387
+1re Région ; Bizerte ; Bizerte ; Bizerte | 0 0 0 7262 0 0 0 0 5557 0 0 0 24787 437618 476608
+1re Région ; Bizerte ; Bizerte ; Mateur | 0 0 0 0 18388 0 0 0 0 2697 0 0 52768 25975 161655
+1re Région ; Bizerte ; Souk-el-Arba ; Souk-el-Arba | 0 0 0 0 12650 0 0 0 0 7172 0 0 70690 26941 140784
+1re Région ; Bizerte ; Souk-el-Arba ; Souk-el-Khemis | 0 0 0 0 1180 0 0 0 0 547 0 0 15602 5984 22931
+1re Région ; Bizerte ; Tabarka ; Aïn-Draham | 0 0 0 2602 0 0 0 0 6344 0 0 0 14481 2894 18733
+2e Région ; Tunis ; Tunis ; Banlieue | 0 0 0 0 23676 0 0 0 0 15330 0 0 60785 829806 941352
+2e Région ; Tunis ; Zaghouan ; Zaghouan | 1254 0 0 4932 0 905 0 0 1705 0 267 0 35127 86260 128544
+2e Région ; Tunis ; Grombalia ; Cap-Bon : Nabeul | 0 0 0 0 78800 0 0 0 0 31934 0 0 129285 428317 566021
+2e Région ; Tunis ; Grombalia ; Cap-Bon : Soliman | 0 0 0 24647 0 0 0 0 10168 0 0 0 35569 1154183 1261856
+3e Région ; Le Kef ; Téboursouk ; Téboursouk | 0 0 0 6411 0 0 0 0 3572 0 0 0 30905 56218 91920
+3e Région ; Le Kef ; Maktar ; Oulad Ayar | 0 0 0 0 1994 0 0 0 0 2390 0 0 5946 35028 49627
+3e Région ; Le Kef ; Le Kef ; Le Kef | 0 0 0 4932 0 0 0 0 781 0 0 0 9875 30544 64916
+3e Région ; Le Kef ; Le Kef ; Tadjérouine | 0 0 0 520 0 0 0 0 78 0 0 0 3897 1663 6421
+3e Région ; Le Kef ; Maktar ; Oulad Aoun | 0 0 0 0 2472 0 0 0 0 2505 0 0 8901 25904 55527
+3e Région ; Le Kef ; Medjez-el-Bab ; Medjez-el-Bab | 0 0 0 0 7344 0 0 0 0 2378 0 0 25262 45070 75627
+4e Région ; Sousse ; Sousse ; Souassi | 38079 0 0 0 0 136310 0 0 0 0 59949 0 238963 124936 364760
+4e Région ; Sousse ; Sousse ; Mahdia | 62305 0 0 0 0 254473 0 0 0 0 171455 0 495030 1072275 1626450
+4e Région ; Sousse ; Sousse ; Monastir | 20285 0 0 0 138403 157859 0 0 0 70272 74435 0 507394 1764829 2312962
+4e Région ; Sousse ; Sousse ; Sousse | 59798 0 0 0 36150 296348 0 0 0 13089 125269 0 569636 1559317 2184797
+4e Région ; Sousse ; Kairouan ; Kairouan | 0 0 0 0 27641 0 0 0 0 10538 0 0 58586 25415 96456
+4e Région ; Sousse ; Kairouan ; Djelass | 0 0 0 0 149071 0 0 0 0 34423 0 0 222425 101538 439757
+4e Région ; Sousse ; Thala ; Thala | 0 0 0 0 601 0 0 0 0 677 0 0 3532 1039 4626
+4e Région ; Sousse ; Thala ; Sbeïtla | 0 0 0 0 9744 0 0 0 0 5178 0 0 23154 8826 32673
+5e Région ; Sfax ; Sfax ; Sfax | 31172 0 0 1007 198922 32407 0 0 1353 83455 34135 0 534465 1672602 2231494
+5e Région ; Sfax ; Sfax ; Djebéniana | 614 0 0 0 188237 9160 0 0 0 105300 6403 0 445842 786219 1259181
+5e Région ; Sfax ; Sfax ; La Skhira | 0 0 0 13237 181030 0 0 0 8213 76155 0 0 585390 219710 806511
+5e Région ; Sfax ; Gabès ; L'Arad | 0 0 0 0 23807 0 0 0 0 14897 0 0 56314 81068 138654
+5e Région ; Sfax ; Gafsa ; Hammama | 0 0 0 61370 0 0 0 0 7535 0 0 0 97740 17090 115460
+5e Région ; Sfax ; Gafsa ; Gafsa | 0 0 0 0 19392 0 0 0 0 8061 0 0 52284 146029 201411
+5e Région ; Sfax ; Tozeur ; Djerid | 0 0 0 0 3605 0 0 0 0 3100 0 0 10050 26329 37920
+Territoires Militaires du Sud ;  ;  ; Nefzaoua | 0 0 0 0 6746 0 0 0 0 3579 0 0 17356 17817 35495
+Territoires Militaires du Sud ;  ;  ; Matmata | 0 0 0 0 8084 0 0 0 0 13573 0 0 41002 115514 160436
+Territoires Militaires du Sud ;  ;  ; Ouerghema | 0 0 193909 0 0 0 0 87850 0 0 0 0 284062 276316 567198
+Territoires Militaires du Sud ;  ;  ; Tataouine | 0 0 8315 0 0 0 0 9820 0 0 0 0 48167 54170 74954
+Totaux | 213507 0 202424 145355 1119858 887462 0 97670 65558 485473 471643 0 4787233 11276454 16770114

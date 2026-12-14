@@ -1,0 +1,37 @@
+# sgt1931 european ark bc6p06z32h3 marriages view 40 (p. 20), births/deaths view 41 (p. 21) - transcribed from the 2x page images
+[marriages] years: 1930 1931
+Français | 828 619 830 611
+Italiens | 29 192 32 205
+Maltais | 2 21 5 21
+Grecs | 1 0 0 2
+Espagnols | 0 2 0 5
+Autres Européens | 22 49 32 33
+Nationalité non signalée | 5 4 16 40
+TOTAUX | 887 915
+[mixed]
+Français | 49 10 39 . . . .
+Italiens | 0 0 0 . . . .
+Maltais | 0 0 0 . . . .
+Etrangers autres | 6 0 6 . . . .
+TOTAL_EUROPEAN_GROOMS | 55 10 45 . . . .
+Musulmans | 8 . . 4 4 0 0
+Israélites | 11 . . 11 0 0 0
+TOTAL_INDIGENOUS_GROOMS | 19 . . 15 4 0 0
+[births] years: 1930 1931
+Français | 1531 1532 1499 1462
+Italiens | 1469 1495 1544 1399
+Maltais | 59 63 83 78
+Grecs | 2 5 8 3
+Espagnols | 7 6 7 2
+Autres Européens | 55 43 67 70
+SUBTOTAL | 3123 3144 3208 3014
+TOTAUX | 6267 6222
+[deaths] years: 1930 1931
+Français | 700 535 803 660
+Italiens | 741 680 770 763
+Maltais | 78 75 104 97
+Grecs | 7 5 9 8
+Espagnols | 5 7 2 1
+Autres Européens | 51 7 54 19
+SUBTOTAL | 1582 1309 1742 1548
+TOTAUX | 2891 3290

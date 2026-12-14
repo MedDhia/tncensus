@@ -1,0 +1,64 @@
+# Communes chapter, sgt1934 (ark bc6p06xk6pp): "Concessions sur la voie publique, a) Autorisation de bâtir".
+# Transcribed from 2.5x crop v026_L.png (p. 26).
+# Integers; printed » = 0. Note: Tabarka prints text "Concession adjugée en...", Tozeur prints "Réfection de constructions | 443,60".
+@permits view=26 page=26 year=1934
+img: all
+cols: constructions raising n_auth
+Aïn-Draham | 2 0 2
+Ariana (L') | 23 2 70
+Bardo (Le) | 5 5 10
+Béja | 13 1 83
+Ben-Gardane | 0 0 0
+Bizerte | 105 28 395
+Carthage | 30 4 43
+Djemmal | 3 0 3
+Djerba | 49 3 52
+Ebba-Ksour | 1 0 1
+El-Djem | 0 0 0
+Fériana | 4 0 4
+Ferryville | 70 0 70
+Foum-Tatahouine | 3 0 3
+Gabès | 36 1 67
+Gafsa | 9 0 9
+Ghardimaou | 0 0 0
+Goulette (La) | 65 9 74
+Grombalia | 6 1 13
+Hadjeb-el-Aïoun | 0 0 0
+Hammam-Lif | 30 5 35
+Hamma (El) | 0 0 0
+Kairouan | 2 5 11
+Kalaa-Kebira | 72 7 79
+Ksour-Essaf | 0 0 6
+Kef (Le) | 0 0 0
+Maharès | 15 2 17
+Mahdia | 0 0 40
+Krib (Le) | 0 0 0
+Marsa (La) | 21 1 22
+Mateur | 1 3 4
+Maxula-Radès | 25 4 59
+Médenine | 27 0 27
+Medjez-el-Bab | 0 0 0
+Menzel-bou-Zelfa | 0 0 0
+Menzel-Temime | 2 0 2
+Moknine | 25 0 25
+Monastir | 3 2 5
+M'Saken | 7 1 8
+Nabeul | 21 7 142
+Nefta | 0 0 0
+Philippe-Thomas | 0 0 0
+Saint-Germain | 58 3 61
+Sbeïtla | 4 0 4
+Sfax | 74 6 263
+Sidi-bou-Saïd | 7 1 6
+Soliman | 4 1 5
+Souk-el-Arba | 3 0 3
+Souk-el-Khemis | 1 0 1
+Sousse | 89 28 117
+Tabarka | 0 0 x
+Tebourba | 1 0 1
+Téboursouk | 0 0 0
+Thala | 3 0 4
+Tozeur | x x 443.60
+Tunis | 476 121 1080
+Zaghouan | 1 0 25
+Zarzis | 0 0 11

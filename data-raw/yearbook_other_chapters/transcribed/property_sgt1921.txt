@@ -1,0 +1,219 @@
+# Property chapter (chapter VI, Propriété immobilière: Tribunal mixte, Conservation foncière), sgt1921 (ark bc6p06x1hnq), views 51-54 (pp. 81-87).
+# Areas in hectares.ares_centiares (4 decimal places). Money in francs.centimes.
+
+@cases view=51 page=81 year=1921
+img: all
+cols: tunis sousse
+pending_start | 955 348
+entered | 220 51
+Total@in | 1175 399
+judged | 205 78
+pending_end | 970 321
+Total@all | 1574 -
+Total@judged | 283 -
+Total@pending | 1291 -
+
+@activity view=51 page=81 year=1921
+img: all
+cols: tunis sousse total
+requisitions | 220 51 271
+hearings | 79 15 94
+judg_registration | 176 62 -
+judg_rejection | 20 16 -
+judg_radiation | 9 0 -
+Total@judgments | - - 283
+interlocutory | 242 65 307
+rectification | 0 0 0
+inspections | 64 22 86
+expertises | 0 0 0
+
+@pending view=52 page=82 year=1921 heads="A B C 1 2 3 1 2 3"
+img: all
+cols: T.A T.B S.C1 S.C2 S.C3 D.1 D.2 D.3 C.1 C.2 C.3 partial
+I.1 | 276 272 73 0 0 0 0 0 0 0 0 621
+I.2 | 0 2 0 0 0 0 0 0 1 0 0 3
+I.3 | 0 8 7 0 0 49 6 3 6 13 1 93
+II.1 | 6 64 53 19 3 2 0 0 36 15 16 214
+II.2 | 0 71 109 24 2 22 0 4 25 37 2 296
+III.1 | 0 8 26 5 0 6 0 0 4 10 2 61
+III.2 | 0 0 0 0 0 2 0 0 1 0 0 3
+Total | 282 425 268 48 5 81 6 7 73 75 21 1291
+
+@pending_groups view=52 page=82 year=1921
+img: all
+cols: general
+I | 717
+II | 510
+III | 64
+
+@pending_age view=52 page=82 year=1921
+img: all
+cols: T.A T.B S.C1 S.C2 S.C3 D.1 D.2 D.3 C.1 C.2 C.3 partial
+1904-1911 | 0 41 56 7 5 4 3 6 4 1 0 127
+1912 | 0 14 28 3 0 0 1 0 7 2 0 54
+1913 | 1 29 30 7 0 0 1 0 13 13 0 94
+1914 | 14 40 28 14 0 13 2 0 20 23 3 154
+1915 | 6 4 8 4 0 12 0 0 2 7 2 42
+1916 | 11 12 3 1 0 7 0 0 4 7 6 51
+1917 | 7 9 1 2 0 7 0 1 4 5 0 36
+1918 | 11 14 5 5 0 2 0 0 4 1 4 46
+1919 | 45 60 19 4 0 25 0 0 7 9 3 172
+1920 | 90 93 39 7 0 10 0 0 8 2 1 250
+1921 | 100 109 51 0 0 1 0 0 0 2 2 265
+Total | 282 425 268 48 5 81 6 7 73 75 21 1291
+V | 0 0 0 0 0 0 0 0 0 0 0 0
+
+@legal_status view=52 page=83 year=1921
+img: all
+cols: imm.tunis imm.sousse rej.tunis rej.sousse rad.tunis rad.sousse total
+melk | 109 56 18 16 8 0 207
+enzel | 60 5 2 0 1 0 68
+habous | 7 1 0 0 0 0 8
+Total | 176 62 20 16 9 0 283
+Total@pair | 238 - 36 - 9 - -
+
+@charges view=52 page=83 year=1921
+img: all
+cols: imm.tunis imm.sousse rej.tunis rej.sousse rad.tunis rad.sousse total
+enzel_registered | 30297.22 1023.75 0 0 0 0 31320.97
+enzel_declared | 0 0 300.45 0 3.00 0 303.45
+mortgage_registered | 1398554.60 18561.90 0 0 0 0 1417116.50
+mortgage_declared | 0 0 128262.60 3500.00 0 0 131762.60
+
+@charges_summary view=52 page=83 year=1921
+img: all
+cols: value
+n_properties | 283
+Total enzel | 31320.97
+Total mortgage | 1417116.50
+mortgage_titles_tunis | 36
+mortgage_titles_sousse | 3
+
+@location view=52 page=83 year=1921
+img: all
+cols: imm.tunis imm.sousse rej.tunis rej.sousse rad.tunis rad.sousse total
+urban.melk | 53 31 4 4 2 0 94
+urban.enzel | 22 5 1 0 0 0 28
+urban.habous | 1 0 0 0 0 0 1
+Total urban | 76 36 5 4 2 0 123
+Total@pair urban | 112 - 9 - 2 - -
+rural.melk | 56 25 14 12 6 0 113
+rural.enzel | 38 0 1 0 1 0 40
+rural.habous | 6 1 0 0 0 0 7
+Total rural | 100 26 15 12 7 0 160
+Total@pair rural | 126 - 27 - 7 - -
+Total général | - - - - - - 283
+
+@areas view=53 page=84 year=1921
+img: all
+cols: imm.tunis imm.sousse ref.tunis ref.sousse total
+urban.melk | 5.6805 6.0569 0.1921 0.1409 12.0704
+urban.enzel | 0.6767 0.0900 0.0207 0 0.7874
+urban.habous | 0.0081 0 0 0 0.0081
+rural.melk | 6287.5304 522.7530 3440.0924 17234.5362 27484.9120
+rural.enzel | 1341.9248 0 138.2140 0 1480.1388
+rural.habous | 1592.5200 3.8200 100.7460 0 1697.0860
+Total | 9228.3405 532.7199 3679.2652 17234.6771 30675.0027
+Total@pair | 9761.0604 - 20913.9423 - -
+Total général | - - - - 30675.0027
+
+@oppositions view=53 page=84 year=1921
+img: all
+cols: tunis sousse total
+accepted | 298 254 552
+rejected | 71 56 127
+withdrawn | 199 86 285
+not_ruled | 47 0 47
+Total | 615 396 -
+Total@all | 1011 - 1011
+
+@claimant_status view=53 page=84 year=1921
+img: all
+cols: imm.tunis imm.sousse rej.tunis rej.sousse ren.tunis ren.sousse total
+owners | 226 141 82 32 9 0 490
+enzel_holders | 101 5 2 0 2 0 110
+real_right_holders | 0 0 0 0 0 0 0
+Total | 327 146 84 32 11 0 600
+Total@pair | 473 - 116 - 11 - -
+Total général | - - - - - - 600
+
+@claimant_nationality view=53 page=85 year=1921
+img: all
+cols: imm.tunis imm.sousse rej.tunis rej.sousse ren.tunis ren.sousse total
+Français | 65 23 11 1 8 0 108
+Italiens | 37 7 2 0 1 0 47
+Anglais | 13 2 0 1 1 0 17
+Grecs | 2 0 0 0 0 0 2
+Tunisiens | 209 114 71 30 1 0 425
+Allemands | 0 0 0 0 0 0 0
+Espagnols | 0 0 0 0 0 0 0
+Divers | 1 0 0 0 0 0 1
+Total | 327 146 84 32 11 0 600
+Total@pair | 473 - 116 - 11 - -
+Total général | - - - - - - 600
+
+@requisitions view=54 page=86 years=1886-1921
+img: all
+cols: french foreign tunisian number area value
+1886-1909 | 3578 3182 4333 11093 1488950 181902700
+1910 | 107 83 200 390 22955 5174200
+1911 | 118 82 217 417 20793 6328200
+1912 | 110 116 224 450 28388 7301103
+1913 | 133 79 237 449 38455 7502369
+1914 | 105 69 169 343 40600 9217926
+1915 | 24 21 35 80 3228 1643370
+1916 | 19 21 46 86 2043 1501274
+1917 | 20 13 23 56 5041 1004425
+1918 | 14 10 36 60 2127 1226816
+1919 | 59 60 133 252 16937 7288994
+1920 | 48 58 142 248 33655 14999193
+1921 | 78 60 128 266 36380 17340801
+# Totaux area printed "1.739.5 3" (dropped digit)
+Totaux | 4413 3854 5923 14190 ? 262431371
+
+@value_brackets view=54 page=86 years=1886-1921
+img: all
+cols: le_3000 3001_12000 12001_60000 ge_60001 total
+1886-1909 | 3800 4297 2481 515 11093
+1910 | 90 185 106 9 390
+1911 | 105 187 109 16 417
+1912 | 135 174 123 18 450
+1913 | 119 192 115 23 449
+1914 | 84 142 97 20 343
+1915 | 22 42 13 3 80
+1916 | 17 36 27 6 86
+1917 | 18 16 19 3 56
+1918 | 15 22 20 3 60
+1919 | 43 91 73 45 252
+1920 | 40 81 100 27 248
+1921 | 43 94 89 40 266
+Totaux | 4531 5559 3372 728 14190
+
+@titles view=54 page=87 years=1886-1921
+img: all
+cols: total_titles subdivision judgment area value
+1886-1909 | 15171 6514 8654 1017241.9027 152733997
+1910 | 922 571 363 32178.7842 5213063
+1911 | 993 675 318 23711.6126 5990907
+1912 | 1126 715 402 17837.0446 7585953
+1913 | 1108 717 391 8294.6845 4870828
+1914 | 883 588 295 10976.9349 5208013
+1915 | 394 290 104 2242.1016 1860017
+1916 | 408 299 109 6919.4179 1547880
+1917 | 372 286 86 33049.9386 2024534
+1918 | 392 337 55 3712.7685 878810
+1919 | 683 624 59 4126.9694 1630480
+1920 | 1226 1058 168 7141.8952 2589061
+1921 | 1147 939 208 10311.2541 5909533
+Totaux | 24825 13613 11212 1177745.3088 198043076
+
+@recap view=54 page=87 year=1921
+img: all
+cols: demands area_declared value_declared solved area_registered value_registered titles_established titles_mutation titles_total
+cumulative | 14190 1739553 262431371 12300 1177745 198043076 11212 13613 24825
+
+@registered view=54 page=87 year=1921
+img: all
+cols: value
+enzel_rents | 3039015
+mortgage_claims | 263865577

@@ -1,0 +1,37 @@
+# sgt1938 european ark bc6p06xkf8q marriages view 6 (p. 7), births/deaths view 7 (p. 8) - transcribed from 2.5x crops
+[marriages] years: 1937 1938
+Français | 943 755 649 452
+Italiens | 22 203 40 216
+Maltais | 3 10 10 17
+Grecs | 2 5 0 1
+Espagnols | 0 0 0 3
+Autres Européens | 28 25 24 34
+Nationalité non signalée | 0 0 0 0
+TOTAUX | 998 723
+[mixed]
+Français | 76 5 71 . . . .
+Italiens | 3 0 3 . . . .
+Maltais | 2 0 2 . . . .
+Etrangers autres | 0 0 0 . . . .
+TOTAL_EUROPEAN_GROOMS | 81 5 76 . . . .
+Musulmans | 4 . . 2 2 0 0
+Israélites | 43 . . 39 4 0 0
+TOTAL_INDIGENOUS_GROOMS | 47 . . 41 6 0 0
+[births] years: 1937 1938
+Français | 1559 1469 1336 1249
+Italiens | 1281 1242 1315 1260
+Maltais | 90 86 91 89
+Grecs | 6 7 8 5
+Espagnols | 6 8 3 5
+Autres Européens | 65 51 62 76
+SUBTOTAL | 3007 2863 2815 2684
+TOTAUX | 5870 5499
+[deaths] years: 1937 1938
+Français | 804 678 790 618
+Italiens | 713 659 622 594
+Maltais | 72 64 89 65
+Grecs | 8 4 1 2
+Espagnols | 7 6 6 3
+Autres Européens | 120 44 68 40
+SUBTOTAL | 1724 1455 1576 1322
+TOTAUX | 3179 2898

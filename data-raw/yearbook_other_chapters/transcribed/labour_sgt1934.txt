@@ -1,0 +1,164 @@
+# Travail et Prévoyance sociale chapter (chapitre XV), sgt1934 (BnSP ark bc6p06xk6pp), views 163-167 (pp. 301-308).
+# Format: see yb_tables.py. Every cell read on 2.5x crops (img: all).
+
+# HABITATIONS A BON MARCHE. a) Logements construits (1912-1934). View 163 (p. 301).
+# Note: military Totaux printed 495 (sum of rows = 209).
+@hbm_built view=163 page=301
+img: all
+cols: indiv coll workers military maritime
+1912-1920 | 231 0 0 0 0
+1921 | 87 12 0 0 0
+1922 | 103 70 0 0 0
+1923 | 131 0 0 0 0
+1924 | 57 0 0 0 0
+1925-1926 | 104 0 0 0 0
+1927-1928 | 204 0 0 0 0
+1929 | 291 32 301 0 0
+1930 | 0 0 0 90 0
+1931 | 332 6 0 95 41
+1932 | 0 44 0 24 89
+1933 | 38 114 193 0 30
+1934 | 5 0 1 0 10
+Totaux | 1578 278 494 495 170
+
+# b) Subventions allouées et capitaux investis dans les constructions. View 163 (p. 301).
+@hbm_finance view=163 page=301
+img: all
+cols: subv cap cap_workers cap_military cap_maritime
+1912-1920 | 436000 5825472 0 0 0
+1921 | 700000 3000000 0 0 0
+1922 | 700000 5176726 0 0 0
+1923 | 700000 3547399 0 0 0
+1924 | 700000 1440900 0 0 0
+1925 | 900000 3359900 0 0 0
+1926 | 900000 0 0 0 0
+1927 | 1100000 0 0 0 0
+1928 | 1100000 0 0 0 0
+1927-1928 | 0 7830808 0 0 0
+1929 | 1100000 16814168 9768737 0 0
+1930 | 1000000 0 0 7173500 0
+1931 | 2450000 17250000 0 7530700 3634584
+1932 | 2450000 0 0 2246400 7424503
+1933 | 0 900001 731263 0 2006968
+1934 | 0 0 0 0 1135000
+Totaux | 14336000 65145374 10500000 16950600 14201055
+
+# ACCIDENTS DU TRAVAIL. a) Répartition des accidents d'après la nationalité des victimes. View 164 (p. 302).
+@acc_nat view=164 page=302
+img: all
+cols: french indigenous italian foreign total
+Agriculture et forêts | 81 1169 133 7 1390
+Alimentation (moulins, boissons, produits alimentaires, tabacs) | 46 434 158 3 641
+Mines | 2 1044 78 597 1721
+Grande et petite métallurgie | 148 342 401 17 908
+Pierres et terres (carrières, pierres au feu) | 8 237 77 7 329
+Bâtiment et travaux publics, théâtre | 480 2459 1676 25 4640
+Bois et bimbeloterie | 19 87 134 2 242
+Industries chimiques, services d'eau et gaz et d'électricité | 80 240 136 16 472
+Industrie textile, nettoyage, cuirs et peaux | 0 3 2 1 6
+Papier et industrie polygraphique | 9 25 9 1 44
+Transports : chemins de fer et tramways, autres transports par terre et entrepôts, poste et télégraphe, navigation aérienne et maritime | 1204 1881 329 47 3461
+Commerce de gros et de détail, banques | 63 390 181 8 642
+Armées de terre et de mer | 69 26 0 0 95
+Autres | 16 68 33 0 117
+Totaux | 2225 8405 3347 731 14708
+
+# b) Suites connues ou probables des accidents dans les diverses catégories professionnelles. View 164 (p. 303).
+@acc_sev view=164 page=303
+img: all
+cols: dead inc_perm inc_temp unknown total
+Agriculture et forêts | 8 4 1271 107 1390
+Alimentation (moulins, boissons, produits alimentaires, tabacs) | 1 2 610 28 641
+Mines | 11 51 1622 37 1721
+Grande et petite métallurgie | 1 1 851 55 908
+Pierres et terres (carrières, pierres au feu) | 1 3 315 10 329
+Bâtiment et travaux publics, théâtre | 11 13 4450 166 4640
+Bois et bimbeloterie | 0 0 236 6 242
+Industries chimiques, services d'eau et gaz et d'électricité | 4 3 431 34 472
+Industrie textile, nettoyage, cuirs et peaux | 0 0 6 0 6
+Papier et industrie polygraphique | 0 0 41 3 44
+Transports : chemins de fer et tramways, autres transports par terre et entrepôts, poste et télégraphe, navigation aérienne et maritime | 11 56 3336 58 3461
+Commerce de gros et de détail, banques | 0 0 620 22 642
+Armées de terre et de mer | 1 2 77 15 95
+Autres | 1 0 105 11 117
+Totaux | 50 135 13971 552 14708
+
+# c) Causes matérielles des accidents dans les diverses catégories professionnelles. View 165 (pp. 304-305).
+@acc_cause view=165 page=304 page2=305 split=explosives
+img: all
+cols: motors transmission machines lifting boilers explosives hot_matter collapse falls_height loading vehicles railways navigation hand_tools miscellaneous total
+Agriculture et forêts | 21 14 132 2 0 0 44 124 200 164 340 0 0 260 89 1390
+Alimentation (moulins, boissons, produits alimentaires, tabacs) | 0 23 53 1 0 1 60 60 97 105 24 0 0 140 77 641
+Mines | 0 0 0 0 0 1 0 326 49 121 0 280 0 452 492 1721
+Grande et petite métallurgie | 16 28 53 3 0 1 130 89 48 127 56 0 0 321 36 908
+Pierres et terres (carrières, pierres au feu) | 0 8 18 3 0 1 27 63 32 80 23 0 0 57 17 329
+Bâtiment et travaux publics, théâtre | 13 8 30 112 0 2 128 924 909 1340 449 2 0 496 227 4640
+Bois et bimbeloterie | 0 3 60 0 0 0 2 33 13 39 3 0 0 74 15 242
+Industries chimiques, services d'eau et gaz et d'électricité | 3 4 9 0 0 0 37 22 64 65 23 0 1 88 156 472
+Industrie textile, nettoyage, cuirs et peaux | 0 0 1 0 0 0 0 0 0 0 0 0 0 4 1 6
+Papier et industrie polygraphique | 0 0 9 0 0 0 2 4 7 7 1 0 0 9 5 44
+Transports : chemins de fer et tramways, autres transports par terre et entrepôts, poste et télégraphe, navigation aérienne et maritime | 16 8 79 81 0 4 201 471 351 841 162 0 0 380 867 3461
+Commerce de gros et de détail, banques | 0 0 0 0 0 0 54 177 0 283 48 0 0 46 34 642
+Armées de terre et de mer | 1 0 5 0 0 0 7 9 16 19 4 0 0 26 8 95
+Autres | 0 0 0 0 0 0 9 6 30 3 14 0 0 37 18 117
+Totaux | 70 96 449 202 0 10 701 2308 1816 3194 1147 282 1 2390 2042 14708
+
+# GREVES. a) Etat détaillé des grèves survenues en 1934. View 165 (pp. 304-305).
+@strike_detail view=165 page=304 page2=305 year=1934
+img: all
+Ouvriers typographes ;; Tunis ;; 3 jours ;; 1 ;; 35 ;; Cause : non paiement des salaires. ;; Reprise après règlement des salaires
+Maçons et manœuvres ;; Tunis ;; 13 jours ;; 1 ;; 42 ;; Cause : demande augmentation des salaires. ;; Reprise après augmentation des salaires
+
+# b) Grèves survenues de 1925 à 1934. View 166 (pp. 306-307).
+@strikes view=166 page=306 page2=307 split=establishments years=1925-1934
+img: all
+cols: strikes days establishments strikers success transaction failure
+1925 | 15 114 73 3170 1 8 6
+1926 | 10 64 36 728 5 2 3
+1927 | 8 115 26 1532 1 5 2
+1928 | 11 89 126 1637 2 6 3
+1929 | 9 65 106 4869 3 3 3
+1930 | 6 38 12 2805 1 0 5
+1931 | 8 38 76 855 2 2 4
+1932 | 3 24 9 189 0 1 2
+1933 | 3 26 31 2076 0 3 0
+1934 | 2 16 2 77 2 0 0
+
+# PLACEMENT. Opérations de l'Office du Placement Français en Tunisie (1925-1934). View 166 (pp. 306-307).
+@placement view=166 page=306 page2=307 split=d1929 years=1925-1934
+img: all
+cols: d1925 o1925 p1925 d1926 o1926 p1926 d1927 o1927 p1927 d1928 o1928 p1928 d1929 o1929 p1929 d1930 o1930 p1930 d1931 o1931 p1931 d1932 o1932 p1932 d1933 o1933 p1933 d1934 o1934 p1934
+Agriculture | 127 43 53 151 72 75 241 121 227 373 312 464 383 333 487 389 239 280 490 274 250 614 202 194 342 107 100 329 116 71
+Commerce et Industrie | 415 77 90 397 135 121 561 205 182 653 294 181 697 459 263 834 477 311 1278 667 808 2089 720 723 1259 403 225 1122 309 214
+Bâtiment | 18 2 3 34 6 11 118 7 10 105 46 40 163 62 199 197 120 373 120 108 150 304 168 285 548 505 575 422 157 188
+Métallurgie | 162 31 32 211 53 51 519 81 136 379 130 99 302 108 115 337 138 197 520 261 280 621 180 316 469 146 143 437 132 90
+Mines et Carrières | 10 23 28 16 18 21 67 83 172 76 74 140 106 59 203 98 191 448 390 39 70 270 40 297 148 36 49 98 45 46
+Services domestiques | 81 219 82 139 192 131 226 393 225 215 582 228 219 791 309 254 949 372 528 1483 866 1176 1670 952 902 2005 774 1027 1958 810
+Services publics | 54 19 53 41 11 32 91 23 29 147 95 117 197 265 164 175 228 135 241 413 296 6200 3128 3128 330 321 239 231 235 180
+Divers | 190 31 79 188 54 82 391 120 160 598 194 203 335 86 262 309 76 386 3568 49 3164 697 300 195 8200 301 2611 8068 386 1981
+Totaux | 1057 445 420 1177 541 524 2214 1033 1141 2546 1727 1472 2402 2163 2002 2590 2418 2502 7135 3294 5884 11971 6408 6090 12198 3824 4716 11735 3338 3580
+
+# COUT DE LA VIE. Nombres-indices du coût de la vie de 1930 à 1934. View 167 (p. 308).
+@col view=167 page=308
+img: all
+cols: french italian indigenous
+1930 Q1 | 558 548 568
+1930 Q2 | 557 549 556
+1930 Q3 | 542 541 565
+1930 Q4 | 551 546 563
+1931 Q1 | 581 608 551
+1931 Q2 | 576 599 541
+1931 Q3 | 566 592 531
+1931 Q4 | 564 594 533
+1932 Q1 | 530 547 518
+1932 Q2 | 509 522 474
+1932 Q3 | 481 483 433
+1932 Q4 | 483 483 434
+1933 Q1 | 476 476 432
+1933 Q2 | 456 457 413
+1933 Q3 | 453 461 439
+1933 Q4 | 445 461 434
+1934 Q1 | 444 458 433
+1934 Q2 | 411 423 395
+1934 Q3 | 493 488 416
+1934 Q4 | 489 480 407

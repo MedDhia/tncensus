@@ -1,0 +1,61 @@
+# Communes chapter, sgt1921 (ark bc6p06x1hnq): "Concessions sur la voie publique, a) Autorisations de bâtir".
+@permits view=29 page=36 year=1921
+img: all
+cols: constructions raising n_auth
+Aïn-Draham | 0 0 0
+Ariana | 8 0 8
+Bardo (Le) | 0 0 0
+Béja | 0 0 0
+Ben-Gardane | 0 0 0
+Bizerte | 16 1 17
+Carthage | 8 0 8
+Djemmal (1) | 0 0 0
+Djerba | 0 0 0
+Ebba-Ksour (2) | 0 0 0
+Fériana | 0 0 0
+Ferryville | 0 0 0
+Foum-Tatahouine | 0 0 0
+Gabès | 0 0 0
+Gafsa | 3 0 3
+Ghardimaou | 0 0 0
+Goulette (La) | 8 4 12
+Grombalia (3) | 0 0 0
+Hamma (El) | 0 0 0
+Hammam-Lif | 16 1 17
+Kalaa-Kebira (4) | 0 0 0
+Kairouan | 0 0 0
+Kef (Le) | 0 0 0
+Kram (Le) | 9 0 9
+Krib (Le) | 0 0 0
+Maharès (5) | 0 0 0
+Mahdia | 20 3 23
+Marsa (La) | 15 0 15
+Mateur | 8 0 8
+Maxula-Radès | 11 2 13
+Médenine | 6 0 6
+Medjez-el-Bab | 0 0 0
+Menzel-bou-Zelfa (6) | 0 0 0
+Menzel-Temime (7) | 0 0 0
+Moknine (8) | 0 0 0
+Monastir | 6 3 9
+M'saken (9) | 0 0 0
+Nabeul | 6 7 13
+Nefta | 0 0 0
+Pêcherie (La) | 0 0 0
+Philippe-Thomas | 0 0 0
+Saint-Germain | 0 0 0
+Sfax | 14 6 20
+Sidi-bou-Saïd | 0 0 0
+Soliman (10) | 0 0 0
+Souk-el-Arba | 7 0 7
+Souk-el-Khemis | 1 0 1
+Sousse | 26 4 30
+Tabarka | 0 0 0
+Thala | 0 0 0
+Tébourba | 0 0 0
+Téboursouk | 0 0 0
+Tozeur | 0 0 0
+Tunis | 247 50 297
+Zaghouan | 0 0 0
+Zarzis | 12 0 12
+Total | 447 81 528

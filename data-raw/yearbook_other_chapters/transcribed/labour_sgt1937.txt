@@ -1,0 +1,152 @@
+# Travail et Prévoyance sociale chapter (chapitre XV), sgt1937 (BnSP ark bc6p06xjj40), views 83-88 (pp. 160-171).
+# Format: see yb_tables.py. Every cell read on 2.5x crops (img: all).
+# Note: sgt1937 omits @strike_detail.
+
+# HABITATIONS A BON MARCHE. a) Logements construits (1912-1936). View 83 (p. 160).
+@hbm_built view=83 page=160
+img: all
+cols: indiv coll workers military maritime
+1912-1920 | 231 0 0 0 0
+1921 | 87 12 0 0 0
+1922 | 103 70 0 0 0
+1923 | 131 0 0 0 0
+1924 | 57 0 0 0 0
+1925-1926 | 104 0 0 0 0
+1927-1928 | 204 0 0 0 0
+1929 | 291 32 301 0 0
+1930 | 0 0 0 90 0
+1931 | 332 6 0 95 41
+1932 | 0 44 0 36 89
+1933 | 38 114 193 0 30
+1934 | 5 0 1 0 10
+Totaux | 1583 278 495 221 170
+
+# b) Subventions allouées et capitaux investis dans les constructions. View 83 (p. 160).
+# Note: Totaux cap_workers printed 65145374 (misprint repeating cap).
+@hbm_finance view=83 page=160
+img: all
+cols: subv cap cap_workers cap_military cap_maritime
+1912-1920 | 436000 5825472 0 0 0
+1921 | 700000 3000000 0 0 0
+1922 | 700000 5176726 0 0 0
+1923 | 700000 3547399 0 0 0
+1924 | 700000 1440900 0 0 0
+1925 | 900000 3359900 0 0 0
+1926 | 900000 0 0 0 0
+1927 | 1100000 7830808 0 0 0
+1928 | 1100000 0 0 0 0
+1929 | 1100000 16814168 9768737 0 0
+1930 | 1000000 0 0 7173500 0
+1931 | 2450000 17250000 0 7530700 3634584
+1932 | 2450000 0 0 3960000 7424503
+1933 | 0 900001 731263 0 2006968
+1934 | 0 0 0 0 1135000
+Totaux | 14336000 65145374 65145374 18664200 14201055
+
+# ACCIDENTS DU TRAVAIL. a) Répartition des accidents d'après la nationalité des victimes (1935). View 83 (p. 161).
+# Footnote (1): "Le dépouillement par nationalité n'a pu être effectué en 1936."
+@acc_nat view=83 page=161
+img: all
+cols: french indigenous italian foreign total
+Agriculture | 47 1535 136 9 1727
+Mines et carrières | 145 3639 464 618 4866
+Métallurgie | 109 519 571 13 1212
+Bâtiments et travaux publics | 262 3808 1506 20 5595
+Transports | 578 2943 442 22 3985
+Commerce | 55 389 241 8 693
+Autres professions | 158 1552 894 41 2751
+Totaux | 1354 14385 4254 731 20829
+
+# b) Suites connues ou probables des accidents dans les diverses catégories professionnelles. View 83 (p. 162).
+@acc_sev view=83 page=162
+img: all
+cols: dead inc_perm inc_temp unknown total
+Agriculture et forêts | 15 15 1539 108 1727
+Alimentation (moulins, boissons, produits alimentaires, tabacs) | 1 4 804 16 825
+Mines | 16 130 4077 10 4233
+Grande et petite métallurgie | 1 0 1182 29 1212
+Pierres et terres (carrières pierres au feu) | 2 3 582 46 633
+Bâtiment et travaux publics théâtre | 14 27 5309 245 5595
+Bois et bimbeloterie | 0 0 212 0 212
+Industries chimiques services d'eau et gaz et d'électricité | 3 9 776 88 876
+Industrie textile, nettoyage, cuirs et peaux | 0 0 10 0 10
+Papier et industrie polygraphique | 0 0 56 1 57
+Transports : chemins de fer et tramways, autres transports par terre et entrepôts, poste et télégraphe, navigation aérienne et maritime | 7 9 3856 113 3985
+Commerce de gros et de détail, banques | 2 2 670 19 693
+Armées de terre et de mer | 0 0 93 6 99
+Autres | 1 3 615 53 672
+Totaux | 62 202 19831 734 20829
+
+# c) Causes matérielles des accidents (1935). View 85 (pp. 164-165).
+@acc_cause view=85 page=164 page2=165 split=explosives
+img: all
+cols: motors transmission machines lifting boilers explosives hot_matter collapse falls_height loading vehicles railways navigation hand_tools miscellaneous total
+Agriculture et forêts | 61 30 32 2 2 1 67 134 242 228 379 3 0 329 217 1727
+Alimentation (moulins, boissons, produits alimentaires, tabacs) | 13 23 17 3 3 3 72 96 113 150 38 0 0 124 170 825
+Mines | 2 12 93 2 1 20 5 604 20 844 67 1005 0 626 932 4233
+Grande et petite métallurgie | 37 11 16 4 1 0 144 212 99 165 42 3 0 263 215 1212
+Pierres et terres (carrières, pierres à feu) | 5 2 7 1 0 0 32 137 73 133 52 13 0 94 84 633
+Bâtiment et travaux publics | 42 16 13 30 9 6 192 929 833 1002 214 54 1 1220 1034 5595
+Bois et bimbeloterie | 1 3 19 1 0 0 9 37 17 31 1 0 0 53 40 212
+Industries chimiques, service d'eau et gaz et d'électricité | 17 3 14 5 2 8 93 87 102 131 46 3 0 131 234 876
+Industrie textile, nettoyage, cuirs et peaux | 0 0 1 0 0 0 0 1 2 1 0 0 0 4 1 10
+Papier et industrie polygraphique | 1 1 2 0 1 0 1 6 8 10 2 0 0 9 16 57
+Transports : chemins de fer et tramways, autres transports par terre et entrepôts, poste et télégraphe, navigation aérienne et maritime | 42 3 20 28 20 1 121 1400 388 683 250 29 2 345 653 3985
+Commerce de gros et de détail, banques | 5 4 7 0 0 1 41 120 97 157 32 0 0 132 97 693
+Armées de terre et de mer | 0 0 1 0 0 1 1 19 18 21 0 1 0 15 22 99
+Autres | 11 3 1 0 1 1 40 97 90 97 59 1 0 81 190 672
+Totaux | 237 111 243 76 40 42 818 3879 2102 3653 1189 1112 3 3426 3905 20809
+
+# GREVES. Grèves survenues de 1927 à 1936. View 86 (pp. 166-167).
+@strikes view=86 page=166 page2=167 split=establishments years=1927-1936
+img: all
+cols: strikes days establishments strikers success transaction failure
+1927 | 8 115 26 1532 1 5 2
+1928 | 11 89 126 1637 2 6 3
+1929 | 9 65 106 4869 3 3 3
+1930 | 6 38 12 2805 1 0 5
+1931 | 8 38 76 855 2 2 4
+1932 | 3 24 9 189 0 1 2
+1933 | 3 26 31 2076 0 3 0
+1934 | 2 16 2 77 2 0 0
+1935 | 7 105 12 772 0 2 5
+1936 | 50 273 784 21004 0 0 0
+
+# PLACEMENT. Opérations de l'Office du Placement Français en Tunisie (1928-1937). View 86 (pp. 166-167).
+@placement view=86 page=166 page2=167 split=d1932 years=1928-1937
+img: all
+cols: d1928 o1928 p1928 d1929 o1929 p1929 d1930 o1930 p1930 d1931 o1931 p1931 d1932 o1932 p1932 d1933 o1933 p1933 d1934 o1934 p1934 d1935 o1935 p1935 d1936 o1936 p1936 d1937 o1937 p1937
+Agriculture | 373 312 464 383 333 487 389 239 280 490 274 250 614 202 194 342 107 100 329 116 71 113 44 14 100 27 37 185 48 31
+Commerce et industrie | 653 294 181 697 459 263 834 477 311 1278 667 808 2089 720 723 1259 403 225 1122 309 214 768 259 146 944 190 93 2200 200 347
+Bâtiment | 105 46 40 163 62 199 197 120 373 120 108 150 304 168 285 548 505 575 422 157 188 514 206 456 372 53 156 751 122 476
+Métallurgie | 379 130 99 302 108 115 337 138 197 520 261 280 621 180 316 469 146 143 437 132 90 286 73 45 370 37 16 695 92 97
+Mines et carrières | 76 74 140 106 59 203 98 191 448 390 39 70 270 40 297 148 36 49 98 45 43 31 160 15 38 3 0 21 4 8
+Services domestiques | 215 582 228 219 791 309 254 949 372 528 1483 866 1176 1670 952 902 2005 774 1027 1958 810 741 1675 668 513 1418 485 163 1588 474
+Industrie hôtelière | 147 95 117 197 265 164 175 228 135 241 413 296 296 6200 3128 330 321 239 231 235 180 145 133 74 196 103 66 594 97 41
+Divers | 598 194 203 335 86 262 309 76 386 3568 49 3164 697 300 195 8200 301 2611 8068 386 1981 2464 292 1765 4817 94 2747 3493 205 2008
+Totaux | 2546 1727 1472 2402 2163 2002 2590 2418 2502 7135 3294 5884 11971 6408 6090 12198 3824 4716 11735 3338 3580 5062 2842 3183 6711 1925 3601 8240 2756 3482
+
+# COUT DE LA VIE. Nombres-indices du coût de la vie de 1933 à 1937. View 88 (p. 171).
+@col view=88 page=171
+img: all
+cols: french italian indigenous
+1933 Q1 | 476 476 432
+1933 Q2 | 456 457 413
+1933 Q3 | 453 461 439
+1933 Q4 | 445 461 434
+1934 Q1 | 444 458 433
+1934 Q2 | 411 423 395
+1934 Q3 | 493 488 416
+1934 Q4 | 489 480 407
+1935 Q1 | 486 475 394
+1935 Q2 | 476 464 374
+1935 Q3 | 468 453 391
+1935 Q4 | 472 456 395
+1936 Q1 | 472 461 398
+1936 Q2 | 479 486 413
+1936 Q3 | 512 527 465
+1936 Q4 | 517 572 498
+1937 Q1 | 544 575 490
+1937 Q2 | 566 589 514
+1937 Q3 | 604 628 561
+1937 Q4 | 650 660 580

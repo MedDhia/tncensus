@@ -1,0 +1,50 @@
+# Canoun des dattiers, sgt1937 (BnSP ark bc6p06xjj40), Chapitre X Agriculture, view=54 (pp. 102-103).
+# Format: see yb_tables.py. Every cell read on 2.5x crops of the PDF page images (img: all).
+# Note: sgt1937 omits Canoun des oliviers and omits Achour (finance_achour_sgt1937.txt not applicable).
+# Note on degla: Nefzaoua printed tj=11137, imp=6132, tot=17259 (sum 11137+6132=17269); Totaux printed tj=102403 (sum=102413), tot=194054.
+# Note on communs: Totaux printed tot=2481110 (sum of rows = 2481410).
+
+# CANOUN DES DATTIERS. Relevé par caïdat du nombre d'arbres d'après leur âge au 1er novembre 1937.
+@dattiers_age view=54 page=102 year=1937 kind=degla
+img: all
+cols: m a0 a1 a2 a3 a4 a5 a6 a7 a8 a9
+5e Région ;  ; Gabès | 0 0 0 0 0 0 0 0 0 0 0
+5e Région ;  ; Gafsa | 0 0 0 26 0 0 0 0 9 0 0
+5e Région ;  ; Tozeur | 0 0 0 1838 0 20 0 0 18527 0 11
+Territoires Militaires ;  ; Nefzaoua | 0 0 1 7 45 0 18 10 388 0 0
+Territoires Militaires ;  ; Ouerghemma | 0 0 0 0 0 0 0 0 0 0 0
+Territoires Militaires ;  ; Matmata | 0 0 0 0 0 0 0 0 0 0 0
+Totaux | 0 0 1 1871 45 20 18 10 18924 0 11
+
+@dattiers_age view=54 page=103 year=1937 kind=degla
+img: all
+cols: a10 a11 a12 a13 a14 a15 a16 a17 a18 a19 tj imp tot
+5e Région ;  ; Gabès | 0 0 0 0 0 0 0 0 0 0 0 0 0
+5e Région ;  ; Gafsa | 0 0 139 0 0 0 0 387 0 0 561 1729 2290
+5e Région ;  ; Tozeur | 0 0 50658 0 1 0 0 19659 0 1 90715 83790 174505
+Territoires Militaires ;  ; Nefzaoua | 0 0 6212 0 0 0 3 4443 0 0 11137 6132 17259
+Territoires Militaires ;  ; Ouerghemma | 0 0 0 0 0 0 0 0 0 0 0 0 0
+Territoires Militaires ;  ; Matmata | 0 0 0 0 0 0 0 0 0 0 0 0 0
+Totaux | 0 0 57009 0 1 0 3 24489 0 1 102403 91651 194054
+
+@dattiers_age view=54 page=102 year=1937 kind=communs
+img: all
+cols: m a0 a1 a2 a3 a4 a5 a6 a7 a8 a9
+5e Région ;  ; Gabès | 54736 0 0 368 618 0 0 0 440 166 88
+5e Région ;  ; Gafsa | 7266 0 0 155 0 0 0 0 1391 0 0
+5e Région ;  ; Tozeur | 90964 0 0 346 0 93 0 0 5102 0 168
+Territoires Militaires ;  ; Nefzaoua | 92469 104 0 0 82 0 198 0 88 0 0
+Territoires Militaires ;  ; Ouerghemma | 7837 0 0 18 0 0 0 0 7132 0 0
+Territoires Militaires ;  ; Matmata | 2854 0 0 5 0 0 0 0 0 0 11889
+Totaux | 256126 104 0 892 700 93 198 0 14153 166 12145
+
+@dattiers_age view=54 page=103 year=1937 kind=communs
+img: all
+cols: a10 a11 a12 a13 a14 a15 a16 a17 a18 a19 tj imp tot
+5e Région ;  ; Gabès | 0 0 292328 0 0 0 0 100564 0 0 394572 432775 882083
+5e Région ;  ; Gafsa | 0 0 3225 0 0 0 0 2591 0 0 7362 59034 73662
+5e Région ;  ; Tozeur | 0 0 95550 0 186 0 0 41350 0 137 142932 477989 711885
+Territoires Militaires ;  ; Nefzaoua | 0 0 71084 0 0 0 0 76860 0 0 148416 307143 548028
+Territoires Militaires ;  ; Ouerghemma | 0 0 61296 0 0 0 0 27480 0 0 95926 96837 200600
+Territoires Militaires ;  ; Matmata | 0 0 0 0 5867 0 0 0 0 4721 22482 39816 65152
+Totaux | 0 0 523483 0 6053 0 0 248845 0 4858 811690 1413594 2481110

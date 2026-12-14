@@ -1,0 +1,13 @@
+# Achour, sgt1933 (BnSP ark bc6p06xpt1j), PDF view 74 (book p. 122).
+# Note: sgt1933 prints only the national summary by crop ("Superficies ensemencées par les Européens et les Tunisiens"); caïdat-level rolls are omitted.
+@achour_summary view=74 page=122 year=1933
+img: all
+cols: eur tun tot new
+Blé | 180591.97 528706.60 709298.57 26418.95
+Orge | 11569.49 362399.77 373969.26 2125.01
+Avoine | 10752.95 9968.81 20721.76 824.48
+Fèves | 6513.74 22106.45 28620.19 354.89
+Pois chiches | 727.21 3409.64 4138.85 88.50
+Maïs | 325.34 12589.91 12915.25 36.30
+Sorgho | 408.67 1620.93 2029.60 5.00
+Lin | 31.06 438.87 469.93 16.29

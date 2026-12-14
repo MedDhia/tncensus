@@ -1,0 +1,105 @@
+# Communes chapter, sgt1931 (ark bc6p06z32h3): "d) Droits d'abatage" (year = 1931).
+# Three two-page spreads, views 60, 61, 62 (printed pages 48-53).
+# Transcribed from rendered page crops communes_crops/p060_L.png..p062_R.png.
+# 'P:' = row total that includes dues not itemised (e.g. foreign meat). Printed » = 0.
+@slaughter view=60 page=48 page2=49 year=1931
+cols: beef_t beef_s veal_t veal_s sheep_t sheep_s goat_t goat_s pig_t pig_s horse_t horse_s donkey_t donkey_s camel_t camel_s total
+animals_fr:beef=Bœufs et vaches;veal=Veaux;sheep=Moutons et agneaux;goat=Chèvres et chevreaux;pig=Porcs;horse=Chevaux et mulets;donkey=Ânes;camel=Chameaux
+# obs: 0,06 par kilo de viande abattue.
+Aïn-Draham | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1225.56
+Ariana | 6 2898 2 72 0.70 1444.50 0.70 0.70 2 8 0 0 0 0 0 0 4424.20
+Bardo | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+# obs: 0,20 par kilo de viande abattue.
+Béja | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72229
+# Ben-Gardane: goat_s printed "0,5 et 0,75" (rates in Sommes column); pig_t printed "3.623.50" in Tarif column (actually Sommes? 84+32+909.75+3623.50+147.50 = 4796.75).
+Ben-Gardane | T:4,00_et_4,50 84 4 32 T:0,50_et_0,75 909.75 0 T:0,5_et_0,75 3623.50 0 0 0 0 0 2.50 147.50 P:4796.75
+# obs: 21 francs, le reste 0,15 par kilo.
+Bizerte | 0 0 0 0 0 0 0 0 21 0 0 0 0 0 0 0 441020.45
+Carthage | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Djemmal | 8 144 6 696 2 12380 1 2931 0 0 0 0 0 0 8 400 16551
+# obs: 0,12 par kilo de viande abattue.
+Djerba | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 13315.65
+# obs: 0,25 par kilo de viande abattue.
+Ebba-Ksour | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 42562.25
+El-Djem | 5 65 2.50 37.50 1 3165 0.60 1109.40 0 0 0 0 0 0 6 108 4484.90
+Fériana | 10 340 0 0 2.50 925 1.50 762 0 0 0 0 0 0 20 40 2067
+# obs: 0,20 par kilo de viande abattue (0,30 pour les porcs et 0,40 pour les viandes foraines).
+Ferryville | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 78340.20
+# obs: Y compris 193 fr. 50 droits sur les viandes foraines.
+Foum Tatahouine | 4 204 0 0 0.75 2543.25 0.75 5045.25 4 16 0 0 0 0 4 48 P:7979
+# obs: 0,15 par kilo de viande abattue (0,30 pour les viandes foraines).
+Gabès | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 69830.50
+# obs: 0,25 par kilo de viande abattue.
+Gafsa | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 41141
+# obs: Y compris les sangliers.
+Gardimaou | 2.50 325 2.50 167.50 0.60 988.20 0.40 1534.80 2 100 2 88 0 0 0 0 3203.50
+# obs: 0,30 par kilo de viande abattue (0,40 pour les viandes foraines).
+Goulette (La) | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127628.65
+# obs: Y compris 72 fr. 95 droits sur les viandes foraines.
+Grombalia | 7 4431 0 0 1.20 2179.20 1.20 2298 10 460 0 0 0 0 3 6 P:9447.15
+Hadjeb-el-Aioun | 0.45 42.90 0.25 5.50 0.25 476.90 0.25 715.25 0 0 0 0 0 0 0 0 1240.45
+
+@slaughter view=61 page=50 page2=51 year=1931
+cols: beef_t beef_s veal_t veal_s sheep_t sheep_s goat_t goat_s pig_t pig_s horse_t horse_s donkey_t donkey_s camel_t camel_s total
+animals_fr:beef=Bœufs et vaches;veal=Veaux;sheep=Moutons et agneaux;goat=Chèvres et chevreaux;pig=Porcs;horse=Chevaux et mulets;donkey=Ânes;camel=Chameaux
+# obs: 0,20 par kilo de viande abattue.
+Hammam-Lif | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 14949.40
+El-Hamma | 8 136 8 88 1.20 3415.50 1.20 4604.40 0 0 0 0 0 0 7 84 8327.90
+Kairouan | 17 49521 10.50 42 2.22 48797 2.75 30038 19.05 78 0 0 0 0 40 1164 129640
+# obs: 0,20 par kilo de viande abattue.
+Kalâa-Kebira | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9619
+Ksour Essaf | 5 50 0 0 T:1_et_0,60 3031.20 0.60 499.20 0 0 0 0 0 0 5 545 4125.40
+# obs: 0,40 par kilo de viande abattue (0,80 pour les viandes foraines).
+Kef | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 115670.45
+Krib | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+# obs: 0,04 par kilo de viande abattue.
+Maharès | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 178.20
+# obs: 0,20 par kilo de viande abattue.
+Mahdia | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 21120.60
+# obs: 0,30 par kilo de viande abattue.
+La Marsa | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 18468.15
+# obs: 0,20 par kilo de viande abattue (0,10 pour les viandes foraines).
+Mateur | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 54591.10
+Maxula-Radès | 12 3564 8 610 T:3_fr._et_2_fr. 8789 2 2 15 150 0 0 0 0 20 40 13185
+Médenine | 4 180 4 0 0.75 4118 0.75 5468.05 4 0 0 0 0 0 4 164 9930.50
+Medjez-el-Bab | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 21036
+Menzel-bou-Zelfa | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+# obs: 0,15 par kilo de viande abattue (0,30 pour les viandes foraines).
+Menzel-Temime | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16214.05
+Moknine | 6 1650 6 630 2 8066 1 132 0 0 0 0 0 0 5 285 10763
+# obs: 0,20 par kilo de viande abattue.
+Monastir | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 23900
+# obs: 0,30 par kilo de viande abattue.
+M'Saken | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 14467
+# obs: 0,25 par kilo de viande abattue.
+Nabeul | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 34335.80
+Nefta | 10 240 0 0 2.50 400 2 4084 0 0 0 0 0 0 12 1164 5887
+
+@slaughter view=62 page=52 page2=53 year=1931
+cols: beef_t beef_s veal_t veal_s sheep_t sheep_s goat_t goat_s pig_t pig_s horse_t horse_s donkey_t donkey_s camel_t camel_s total
+animals_fr:beef=Bœufs et vaches;veal=Veaux;sheep=Moutons et agneaux;goat=Chèvres et chevreaux;pig=Porcs;horse=Chevaux et mulets;donkey=Ânes;camel=Chameaux
+# obs: Pour 8 mois.
+Philippe Thomas | 0 0 0 0 1 738 0.90 681.30 0 0 0 0 0 0 5 5 1424.30
+Saint-Germain | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Sbeïtla | 9 738 9 126 2 4580 2 1930 9 90 0 0 0 0 20 100 7564
+# obs: 0,20 par kilo de viande abattue.
+Sfax | 0.20 0 0 0 0 0 0.20 0 T:0,35_par_kil. 0 0 0 0 0 T:0,20_par_kil. 0 184892
+Sidi-bou-Saïd | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Soliman | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 14219.40
+# obs: 0,10 par kilo de viande abattue.
+Souk-el-Arba | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 12900.60
+# obs: 0,25 par kilo de viande abattue.
+Souk-el-Khemis | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 29111.50
+# obs: 710.402 kilos de viande abattue. Tarif modifié à plusieurs reprises au cours de l'année.
+Sousse | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 289071.47
+# obs: Droits mis en adjudication.
+Tabarka | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 8560
+# obs: 0,30 par kilo de viande abattue.
+Tébourba | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16081.40
+Téboursouk | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Thala | 4 396 0 0 0.75 1982.25 0.60 2901.60 0 0 0 0 0 0 0.45 4 5283.85
+Tozeur | 10 1420 0 0 2 11358 2 6386 0 0 0 0 0 0 14 803 19967
+# obs: 0,10 par kilo de viande abattue.
+Tunis | 0 0 0 0 0 0 0 0 5 0 0 0 0 0 0 0 679878.45
+Zaghouan | 6 54 4 668 T:1,50_et_1 1552 1 7225 6 0 0 0 0 0 5 0 9499
+Zarzis | 5 165 0 0 1 1795 1 1320 0 0 0 0 0 0 5 45 3325

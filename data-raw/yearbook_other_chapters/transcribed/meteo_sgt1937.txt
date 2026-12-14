@@ -1,0 +1,96 @@
+# sgt1937 (BnSP ark bc6p06xjj40), "Service Météorologique de Tunisie" (end of chapter XI, views 60, pp. 114-115).
+# Note: sgt1937 omits the monthly rainfall table (@rain) and climatology/rain_ratio (meteo_cd),
+# printing instead a 2-page annual station summary (temperature, rainfall, relative humidity, siroco days).
+# Every cell read on 2.5x crops of the PDF page images (img: all).
+# Tokens: number; - = "—"; g = "»" (not observed / same); siroco_oi = 1 if followed by "O.I." (observations incomplètes), else 0.
+
+@meteo_summary view=60 page=114 page2=115 year=1937
+img: all
+cols: tmax_mean tmin_mean abs_max abs_max_date abs_min abs_min_date rain_days rain_mm rel_humidity siroco_days siroco_oi
+region: Région d'Oued-Miliane
+Smindja-Depienne | 25.8 10.1 44.0 26-7 4.0 31-12 55 270.2 73 24 0
+Zaghouan (Contrôle) | 23.6 14.1 42.0 26-7 3.0 11-1 70 219.6 - 51 0
+Domaine La Fauvette | 23.0 11.7 42.0 26-7 0.0 11-12 33 302.0 - - 0
+Ksar-bou-Kriss (Ouled Zaïr) | 22.0 12.5 41.0 27-7 1.0 10-1 66 305.0 - 65 0
+Sidi-bou-Béker | 24.3 12.1 45.0 26-7 0.5 30-12 102 287.9 75 60 0
+Djebel-Djougar | 25.4 12.8 45.0 27-7 0.0 30-12 - - - 61 0
+region: Région de l'Enfida
+Sainte-Marie du Zit | 25.1 10.8 45.0 26-7 3.0 31-12 52 310.2 - 39 0
+Saouaf (Village) | 24.8 13.5 41.0 26-7 - - - - - 11 1
+region: Région de Kairouan
+El-Alem (Henriville) | 25.5 12.3 44.0 26-7 2.0 31-12 54 109.1 - 57 0
+Kairouan | 28.0 12.3 45.0 26-7 3.0 31-12 40 113.0 68 55 0
+La Provence Limaya | 26.3 - 44.0 10-6 - - 47 100.3 - 77 0
+La Fauconnerie | 28.1 14.1 45.0 31-7 - 17-2 27 133.8 - 47 1
+region: Région de Sousse
+Sousse | 23.9 15.2 39.8 13-8 1.9 31-12 55 146.9 62 67 0
+Mahdia | 24.3 14.2 34.0 28-7 2.0 31-12 26 128.1 - 29 1
+El-Djem | 26.6 12.8 43.0 26-7 - 31-12 54 194.4 73 25 0
+region: Région de Sfax
+Sfax (Port) | 22.3 - - - - - 39 140.0 66 29 1
+Kelhabine | 22.7 16.3 34.8 27-7 4.0 31-12 46 174.2 72 51 0
+Gafsa | 25.7 13.2 45.5 1-8 2.0 12-1 40 63.8 57 5 1
+region: Région de Metlaoui et du Djerid
+Redeyef | 24.8 13.2 44.7 1-8 1.0 31-12 45 49.2 - 86 0
+Metlaoui | 26.5 15.4 46.4 1-8 1.4 18-12 34 55.3 36 28 0
+Degâche | 26.9 15.2 49.6 1-8 - 31-12 23 40.5 - - 0
+Tozeur | 28.7 14.9 50.0 31-7 - 31-12 13 34.4 47 42 0
+region: Région de Gabès
+Gabès | 24.1 16.0 43.3 22-8 2.5 31-12 25 89.7 59 52 0
+region: Région de l'Aradh
+Djerba | 24.8 16.4 46.5 10-6 3.0 31-12 41 48.1 62 63 0
+Zarzis | 25.7 15.6 45.0 22-8 1.0 30-12 28 70.5 - 61 0
+Ben-Gardane | 27.9 12.8 50.0 1-8 2.0 13-12 22 64.5 - 70 0
+Médenine | 27.9 15.4 49.0 1-8 3.0 31-12 26 40.7 - 82 0
+region: Nefzaoua
+Kébili | 31.6 14.0 55.0 31-7 2.0 12-1 25 45.0 - 45 0
+region: Extrême Sud
+Matmata | 23.8 15.0 44.0 1-8 - 30-12 22 49.1 - 87 0
+Tatahouine | 28.9 14.3 50.0 31-7 1.0 29-12 14 26.0 82 72 0
+Bordj-Lebœuf | 27.1 14.6 44.8 31-7 1.4 29-12 13 20.6 - 17 1
+Dehibat | 28.0 14.2 47.0 31-7 1.0 14-1 7 27.5 - 82 0
+region: Kroumirie
+La Galite | 22.0 16.5 38.6 31-7 5.0 29-12 87 539.6 73 - 0
+Tabarka | 22.8 13.0 38.0 31-7 2.0 31-12 102 854.3 90 68 0
+Aïn-Draham | 20.6 10.2 37.0 26-7 - 11-1 74 1069.3 0 20 1
+El-Feïdja | 20.9 10.7 38.0 26-31-7 - 12-1 61 729.9 0 14 1
+Souk-el-Arba | 25.5 11.9 46.0 26-7 2.0 12-1 43 329.4 0 5 1
+region: Béjaoua-Mogods
+Tamera (Aïn-Kerma) | 22.2 15.2 36.0 26-30-7 3.0 31-12 - 849.3 0 14 1
+Béja | 25.0 12.7 44.0 26-7 - 12-1 118 620.5 73 45 0
+Tindja | 23.6 13.0 39.5 31-7 1.0 31-12 88 472.7 0 43 0
+Bizerte (Karouba) | 22.7 14.5 39.2 31-7 3.2 31-12 107 519.3 66 40 0
+Bizerte (Port) | 23.8 17.0 38.0 18-9 6.0 25-3 76 619.0 0 40 0
+region: Vallée Basse de la Medjerdah
+Utique | 25.6 13.5 41.5 9-6 - - 66 401.4 81 32 1
+Sebnza | 24.5 11.5 45.0 31-7 1.0 31-12 66 374.7 0 44 0
+Sidi-Tabet | 24.3 12.3 43.2 31-7 0.3 22-12 60 259.9 0 - 0
+Mateur | 24.5 13.0 42.5 31-7 1.0 31-12 77 402.0 72 27 1
+Bordj-Touta (Saint-Georges) | 21.6 9.0 - - 3.2 31-12 53 417.8 0 6 1
+region: Golfe de Tunis
+Dridjat | 25.2 13.1 44.0 31-7 1.0 31-12 73 314.5 0 72 0
+Saint-Cyprien | 22.8 10.4 42.5 31-7 1.5 31-12 83 328.6 0 29 1
+M'Rira | 26.0 12.1 43.0 31-7 - 31-12 72 299.4 0 63 0
+Service Botanique | 24.7 12.4 43.0 26-7 0.4 31-12 104 506.7 65 59 0
+El-Aouina | 23.1 14.0 39.0 26-7 2.0 12-12 72 489.2 72 54 0
+Tunis-Manoubia | 23.7 13.7 41.6 31-7 1.4 31-12 113 378.2 65 68 0
+Kélibia | 25.6 15.7 37.0 30-7 4.0 31-12 80 465.5 0 44 0
+M'Raïssa | 24.2 13.0 43.0 26-7 1.0 31-12 65 377.5 67 60 0
+Grombalia | 23.3 13.0 40.0 26-7 - 31-12 46 273.4 0 38 0
+Hammamet | 23.7 11.5 38.0 27-7 2.0 31-12 62 147.8 78 10 1
+Nabeul | 24.2 14.0 37.0 3-8 1.0 31-12 68 297.1 72 12 1
+region: Dakla
+Medjez-el-Bab | 26.4 12.1 47.0 31-7 1.0 15-1 46 274.0 64 41 0
+Téboursouk | 21.5 12.3 39.0 26-7 1.0 12-1 59 585.1 0 55 0
+Testour-Briouik | 23.3 12.8 43.0 31-7 1.0 12-1 101 329.5 65 58 0
+Thibar | 24.7 13.0 45.0 31-7 - 31-12 89 383.2 75 58 0
+Zaouen | 25.5 10.9 45.5 31-7 - 11-1 - - 0 - 0
+El-Aroussa-Djelida | 25.5 8.8 47.0 26-31-7 5.0 12-1 54 259.5 0 59 0
+region: Hautes Plaines tunisiennes
+Henchir Saint-Rock (Zafrane) | 21.5 10.3 45.0 13-8 0.3 12-1 61 399.9 0 40 0
+Le Kef | 22.1 11.2 40.0 31-7 0.8 28-12 93 374.8 57 45 0
+Kalaa-Djerda | 24.2 10.0 44.0 31-7 3.0 29-12 45 141.1 0 68 0
+Maktar | 20.3 9.1 - - 2.0 31-12 - - 0 6 1
+Thala | 21.1 9.8 38.0 26-31-7 2.0 11-1 - - 0 55 0
+Sbeïtla (Henchir Touille) | 24.1 11.5 41.0 27-7 4.0 12-1 74 147.0 0 57 0
+Fériana | 24.6 11.3 40.0 1-8 3.0 12-1 - - 55 84 0

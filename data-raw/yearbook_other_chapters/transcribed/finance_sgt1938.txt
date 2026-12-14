@@ -1,0 +1,140 @@
+# Finances chapter (chapitre IX), sgt1938 (BnSP ark bc6p06xkf8q), PDF views 45-47 (book pp. 85-89).
+# Format: see yb_tables.py. Every cell read on 2.5x crops of this edition's own PDF pages (img: all).
+# Note: sgt1938 omits Achour, Taxe personnelle, Taxe sur le bétail, and the Droit de patente class breakdown (c1..c78).
+# Canoun des dattiers appears in Chapitre X Agriculture (pp. 102-103) and is in finance_canoun_sgt1938.txt.
+
+# BUDGET ANNUEL (1935-1937). a) Recettes réalisées (nomenclature de 1935-1937).
+@receipts view=45 page=85 kind=actual
+img: all
+cols: 1935 1936 1937
+taxe_personnelle | 9736148.21 7585428.02 13784030.53
+foncier_non_bati | 34677014.94 13053245.56 24997541.48
+foncier_bati | 1782849.23 933169.61 1312162.18
+bic_patentes | 15001332.33 13069572.16 16324253.20
+traitements_salaires | 0 0 1087598.18
+valeurs_mobilieres | 6529650.77 8748342.10 11524780.96
+taxes_assimilees | 4980216.94 4725945.89 6778714.08
+timbre | 12682594.89 12763893.86 14658307.98
+enregistrement | 37038312.42 40309851.81 44148711.83
+douanes | 64280426.28 69030234.01 128350888.55
+consommation | 128890372.62 124250637.56 147615415.61
+autres_indirectes | 23409857.02 24000671.75 41613106.56
+monopoles | 130321568.80 125010822.19 133986663.95
+postes | 29479001.79 28864952.66 33315453.75
+exploitations_ind | 5722208.70 6506769.84 8880858.59
+domaine | 11068809.76 11892253.45 16600472.98
+produits_divers | 46503759.28 35438736.87 39802965.34
+Total_titre1 | 562104123.98 526184527.34 684781925.75
+loans | 1678000 3090000 22509220
+misc_exc | 83536074.27 73274723.25 95623837.61
+Total_titre2 | 85214074.27 76364723.25 118133057.61
+Total | 647318198.25 602549250.59 802914983.36
+
+# BUDGET ANNUEL (1935-1937). b) Dépenses : droits constatés définitivement liquidés (nomenclature de 1937).
+# Note: 1937 "mémoire" rows recorded as 0.
+@expenditure view=46 page=86 kind=actual
+img: all
+cols: 1935 1936 1937
+o1 | 264928771.13 261089583.47 309317640.28
+o2 | 56216308.05 23482333.22 128140888.16
+o3 | 38640518.97 37239644.32 41684530.47
+o4 | 27304205.59 26852832.13 28270432.06
+o5 | 61764218.16 59927851.94 66815496.29
+o6 | 3298622.34 3638098.52 4145543.73
+o7 | 60986415.66 66173175.42 72914112.39
+o8 | 10225766.18 9664653.83 10846271.76
+o9 | 28108066.71 28265213.90 0
+o10 | 0 29015790.71 0
+x1 | 15062717.45 19760984.28 13623693.98
+x2 | 261924 12130225.56 17465929.20
+x3 | 8316855.08 6812825.49 13121109.61
+x4 | 32267324.44 23503432.33 22027432.08
+x5 | 425027.48 1281832.33 1209307.50
+x6 | 8557123.88 1600080.75 2141169.68
+x7 | 35681624.54 27531039.19 36510929.43
+x8 | 0 7134 85424.20
+x9 | 1992631.82 2401946.27 0
+x10 | 0 43806.27 0
+closed | 68210570.36 89345590.75 89474817.24
+Total | 722248691.84 728768074.68 857794728.06
+
+# DETTE TUNISIENNE. Opérations relatives au service de la dette tunisienne de 1884 à 1937.
+@debt view=46 page=87 year=1937 period="1884 à 1937"
+img: all
+cols: ch_cap ch_int pay_cap pay_int
+cert1870 = Certificats de coupons, arriérés antérieurs à 1870 | 10171756.20 0 9884838.70 0
+d5_1880 = Dettes 5 % 1880 | 125000000 437578.20 124965500 325942
+d4_1884 = Dettes perpétuelles 4 % 1884 | 157688000 29793570.72 157685000 29792321.93
+d35_1889 = Dettes amortissables 3 ½ % 1889 | 174407500 20369842.93 174380447.46 20366510.45
+d3_1892 = d° 3 % 1892 | 198193000 249529003.19 32202877.39 243553528.30
+d3_1902 = d° 3 % 1902-1907 | 137252500 112914374.05 17780158.50 107931461.80
+d35_1903 = d° 3 ½ % 1903 | 17658000 8107471.03 15277808.37 7315711.24
+d4_1912 = d° 4 % 1912 | 90500000 73513630.79 6681333.62 71881166.53
+d_1920 = d° 1920 | 182626267.25 113252407.52 6562007.26 106514825.01
+d_1932 = d° 1932 | 183921470.35 37935587.25 13826301.75 23872106.25
+d_1934 = d° 1934 | 63464000 9082700 6350752.50 4257070
+banque_algerie = Avance de la Banque de l'Algérie | 27100000 0 7100000 0
+t_rail_charges = Charges d'emprunts et charges diverses afférentes aux chemins de fer | 659960966.79 20617844.26 528837127.96 20505344.26
+t_reseau_routier = Charges d'emprunt pour extension et modernisation du réseau routier | 116723661 23786100.67 38187500.09 23786100.67
+t_credit_hypothecaire = Développement du crédit hypothécaire agricole | 45024696.03 0 38649792.01 0
+t_consolidation = Participation de l'Etat aux dépenses de consolidation | 34250000 0 34250000 0
+t_reg_comm = Participation de l'Etat aux dépenses régionales et communales | 65873640.23 0 65039026.79 0
+t_archeveche = Subvention à l'Archevêché de Carthage | 7200000 0 7200000 0
+t_autres_temp = Autres charges temporaires diverses incombant au budget beylical | 80295618.34 3064727.40 68967044.24 3006542.88
+Totaux | 2377311076.19 702404838.01 1353827516.64 663108631.32
+Totaux2 | 3079715914.20 - 2016936147.96 -
+
+@debt_balance view=47 page=88 year=1937 period="1884 à 1937"
+img: all
+cols: cap int
+charges | 2377311076.19 702404838.01
+payments | 1353827516.64 663108631.32
+remaining | 1023483559.55 39296206.69
+remaining_both | 1062779766.24 -
+due_prescribed | 1119111.85 1054010.99
+due_cancelled | 77062.60 0
+due_not_prescribed | 98866510.28 38242195.70
+not_due | 923420874.82 0
+Total | 1023483559.55 39296206.69
+total_both | 1062779766.24 -
+
+# DROIT DE PATENTE. Etat des assujettis au droit de patente (Bénéfices de l'année 1937, imposés en 1938).
+# Single page view=47 (p. 89). Class breakdown omitted in sgt1938; Souk-el-Khemis and Souk-el-Arba are braced together.
+@patente view=47 page=89 year=1938 profits=1937
+img: all
+cols: n montant
+Bizerte ; Béja ; Béja | 482 2988500
+Bizerte ; Bizerte ; Bizerte | 1609 24804500
+Bizerte ; Bizerte ; Mateur | 452 2123000
+Bizerte ; Tabarka ; Aïn-Draham | 178 907000
+Bizerte ; Souk-el-Arba ; Souk-el-Khemis et Souk-el-Arba | 686 2643000
+Tunis ; Tunis ; Tunis-Ville et sa banlieue | 11989 266624000
+Tunis ; Zaghouan ; Zaghouan | 296 858500
+Tunis ; Grombalia ; Cap-Bon | 1621 2844000
+Le Kef ; Téboursouk ; Téboursouk | 232 500500
+Le Kef ; Le Kef ; Le Kef | 707 2216000
+Le Kef ; Le Kef ; Tadjerouine | 243 573000
+Le Kef ; Maktar ; Ouled-Ayar | 166 216000
+Le Kef ; Maktar ; Ouled-Aoun | 241 664500
+Le Kef ; Medjez-el-Bab ; Medjez-el-Bab | 224 625500
+Sousse ; Sousse ; Souassi | 27 6500
+Sousse ; Sousse ; Mahdia | 377 857500
+Sousse ; Sousse ; Monastir | 226 932500
+Sousse ; Sousse ; Sousse | 1125 12849000
+Sousse ; Kairouan ; Kairouan | 313 1092500
+Sousse ; Kairouan ; Zlass | 78 117000
+Sousse ; Thala ; Fraichiches | 261 924000
+Sousse ; Thala ; Madjeurs | 76 206500
+Sfax ; Sfax ; Sfax | 3553 17345000
+Sfax ; Sfax ; La Skhira | 14 9000
+Sfax ; Sfax ; Djebeniana | 53 46500
+Sfax ; Gabès ; L'Arad | 577 1900500
+Sfax ; Gafsa ; Hammama | 328 478500
+Sfax ; Gafsa ; Gafsa | 797 1663500
+Sfax ; Tozeur ; Djerid | 492 599000
+Sfax ; Djerba ; Djerba | 444 1128500
+Territoires Militaires du Sud ;  ; Nefzaoua | 193 263500
+Territoires Militaires du Sud ;  ; Ouerghemma | 351 781000
+Territoires Militaires du Sud ;  ; Tatahouine | 180 204000
+Territoires Militaires du Sud ;  ; Matmata | 93 95500
+Totaux | 28684 350088000

@@ -1,0 +1,36 @@
+# Communes chapter, sgt1938 (ark bc6p06xkf8q): "Constructions immobilières en 1938 (Villes de plus de 5.000 habitants)".
+# Transcribed from 2.5x crop v013_L.png (p. 20).
+# Integers; printed » / néant = 0.
+@permits view=13 page=20 year=1938
+img: all
+cols: n_auth val_housing val_commercial val_other
+Tunis | 797 31500000 6530000 9740000
+Sfax | 86 2800000 1400000 40000
+Sousse | 87 3280000 144000 78000
+Bizerte | 61 7200000 400000 700000
+Kairouan | 17 927000 100000 0
+M'Saken | 15 59100 0 0
+Gabès | 42 1680000 0 180000
+Nefta | 0 0 0 0
+Moknine | 15 6800 10000 1200
+Kalaa-Kebira | 113 63000 25000 3000
+Tozeur | 1 0 375000 0
+Béja | 12 303600 174500 1000
+Gafsa | 8 140000 0 26000
+Monastir | 21 200000 0 10000
+Goulette (La) | 43 802000 75500 20000
+Téboursouk | 6 120000 0 0
+Ksour-Essaf | 37 66000 1900 5100
+Mahdia | 17 120000 50000 12000
+Nabeul | 13 266000 99000 733000
+Le Kef | 6 225000 0 0
+Djemmal | 3 5000 7000 0
+Mateur | 3 22000 45000 0
+Zarzis | 50 25060 12900 3525
+Menzel-Temime | 12 39000 25000 5000
+Ferryville | 107 300000 150000 122000
+El-Djem | 0 0 0 0
+El-Hamma | 0 0 0 0
+Ariana | 25 1600000 68000 57000
+Marsa (La) | 31 700000 0 67000
+Menzel-Bou-Zelfa | 4 90000 0 60000

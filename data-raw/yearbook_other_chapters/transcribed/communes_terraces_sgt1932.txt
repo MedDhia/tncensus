@@ -1,0 +1,63 @@
+# sgt1932 p.55, view=40: "Concessions sur la voie publique : b) Terrasses et étalages".
+# Transcribed from rendered page crops v040_L.png, v040_M.png, v040_R.png.
+# Printed » = 0. Blank cells = 0.
+@terraces view=40 page=55 year=1932
+cols: terr_n terr_surf terr_prod stall_n stall_surf stall_prod
+Aïn-Draham | 0 0 0 0 0 0
+Ariana | 4 113.75 1254.37 0 0 6910.33
+Bardo (Le) | 0 0 0 0 0 0
+Béja (1) | 0 0 0 0 0 26600.00
+Ben-Gardane | 0 0 0 0 48.758 16291.20
+Bizerte | 81000 81000 13450.00 175 1520 7000.00
+Carthage | 0 0 0 8 44 1320.00
+Djemmal | 0 20.440 672.00 13431 43.724 8744.80
+Djerba | 2300 930 1860.00 1600 1186 2372.00
+Ebba-Ksour (2) | 0 0 0 0 0 0
+El-Djem (3) | 0 0 0 0 0 0
+Fériana | 0 0 0 0 0 38715.35
+Ferryville | 10080 2520 7560.00 23628 23.628 23628.00
+Foum-Tatahouine | 20 180 9.00 75 3.296 164.80
+Gabès | 209 90.50 2172.00 0 0 0
+Gafsa | 1040 260 2078.00 700 850 9500.00
+Ghardimaou | 0 0 0 0 0 0
+Goulette (La) | 53 0 15400.00 114 0 23500.00
+Grombalia (4) | 250 100 1200.00 0 0 0
+Hadjeb-el-Aïoun | 0 0 0 0 0 0
+Hammam-Lif | 3 65 2275.00 65 0 1222.40
+Hamma (El) | 0 0 0 0 0 0
+Kairouan | 37 83.700 16425.00 138 344.044 103213.40
+Kalaa-Kebira | 0 0 0 0 0 0
+Ksour-Essaf | 60 1.134 1134.00 0 0 0
+Kef (5) | 0 0 0 0 0 0
+Krib (Le) | 0 0 0 0 0 0
+Maharès | 7 110.60 553.00 0 0 0
+Mahdia | 0 24.773 6193.25 0 4.225 2112.50
+Marsa (La) | 28 234 4128.40 7590 759 3036.00
+Mateur | 150 7.700 4620.00 7118 33.063 19838.10
+Maxula-Radès | 3 1.095 360.00 0 2.798 5596.00
+Médenine | 0 705 777.00 0 0 0
+Medjez-el-Bab | 0 7.740 1548.00 0 69.189 18300.00
+Menzel-bou-Zelfa | 0 0 0 0 0 0
+Menzel-Temime | 6 20.854 1042.70 0 0 0
+Moknine | 0 0 0 0 0 0
+Monastir (6) | 0 0 0 0 0 0
+M'Saken (7) | 0 0 0 0 0 0
+Nabeul (8) | 0 0 0 0 0 18351.90
+Nefta | 0 0 0 0 0 29100.00
+Philippe-Thomas | 0 0 0 0 0 0
+Saint-Germain | 0 0 0 0 0 0
+Sbeïtla | 1 38 182.00 6 14 127.60
+Sfax | 0 378 1512.00 0 434.40 1737.60
+Sidi-bou-Saïd | 920 502 22590.00 200 406 16357.90
+Soliman | 3 23 230.00 11 22 256.00
+Souk-el-Arba | 0 0 0 0 0 0
+Souk-el-Khemis | 15 120 4600.00 5 35 1340.00
+Sousse | 7 1.890 567.00 0 0 4295.70
+Tabarka (10) | 0 3.143 17911.00 0 1.449 67632.50
+Tebourba | 0 0 0 0 0 0
+Téboursouk | 60 120 960.00 0 9.060 3624.00
+Thala | 0 0 0 0 0 0
+Tozeur | 0 0 0 0 900 335.15
+Tunis | 93 528 49790.00 125 283 8156.50
+Zaghouan (11) | 0 0 0 0 0 0
+Zarzis (8) | 740 432 862.00 24000 80.000 24160.00

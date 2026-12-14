@@ -1,0 +1,76 @@
+# Prisons chapter (Etablissements pénitentiaires), sgt1937 (BnSP ark bc6p06xjj40), views 26-28 (pp. 47-50).
+# Format: see yb_tables.py. Every cell read on 2.5x crops (img: all).
+# Note: sgt1937 omits @work_days and @expenditure.
+# Note: On view=27 (p. 49), the column header for end-1937 male population prints "Population au 31 décembre 1936" by misprint for 1937.
+
+@recap view=28 page=50 years=1933-1937
+img: all
+cols: start entries exits end detention_days average
+1933 | 2658 13832 13635 2855 979567 2683
+1934 | 2855 17057 17274 2638 1087387 2979
+1935 | 2638 20037 19673 3002 1102260 3020
+1936 | 3002 21409 21168 3243 1167380 3198
+1937 | 3243 21814 21985 3072 1186434 3251
+
+@condemned_age view=26 page=47 year=1937
+img: all
+cols: age_0_10 age_11_15 age_16_20 age_21_30 age_31_40 age_41_50 age_51_plus male female first_offender recidivist total
+Français | 0 1 12 90 46 17 13 173 6 55 124 179
+Algériens | 0 1 12 37 24 12 9 94 1 46 49 95
+Italiens | 0 1 19 96 51 17 17 196 5 123 78 201
+Maltais | 0 0 1 7 3 2 8 21 0 12 9 21
+Grecs | 0 0 0 0 0 0 0 0 0 0 0 0
+Espagnols | 0 0 0 0 0 0 0 0 0 0 0 0
+Autres européens | 0 0 1 6 2 0 0 9 0 3 6 9
+Tunisiens Musulmans | 3 145 1276 3848 1843 784 438 8206 131 3982 4355 8337
+Tunisiens Israélites | 0 1 14 75 19 13 9 129 2 43 88 131
+Marocains | 0 0 2 5 7 1 1 16 0 9 7 16
+Tripolitains | 0 0 8 82 26 14 11 139 2 54 87 141
+Divers | 0 0 0 1 1 1 0 3 0 3 0 3
+TOTAUX | 3 149 1345 4247 2022 861 506 8986 147 4330 4803 9133
+
+@condemned_offence view=26 page=47 year=1937
+img: all
+cols: dp.Européens dp.Tunisiens hl.Français hl.Algériens hl.Européens hl.Musulmans hl.Israélites hl.Divers hl.Total rc.Français rc.Algériens rc.Européens rc.Musulmans rc.Divers rc.Total pl.Français pl.Algériens pl.Européens pl.Musulmans pl.Israélites pl.Divers pl.Total ps.Français ps.Algériens ps.Européens ps.Musulmans ps.Israélites ps.Divers ps.Total
+Meurtre | 0 0 0 0 0 21 0 0 21 1 0 0 3 0 4 1 0 0 28 0 2 31 1 1 0 29 0 1 32
+Coups, blessures et agressions | 0 0 0 0 0 3 0 0 3 0 0 0 0 0 0 0 0 1 31 0 1 33 9 13 16 509 3 6 556
+Attentat à la pudeur | 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 16 2 0 18 2 0 0 127 4 5 135
+Vol | 0 0 0 0 0 4 0 0 4 0 0 0 0 0 0 5 3 2 209 1 0 220 51 49 26 4408 20 18 4572
+Ivresse | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 4 3 1444 7 5 1464
+Délit de pacage | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 8 0 0 8
+Faillis | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 2 3 108 3 0 120
+Politiques | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1
+Divers | 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 77 14 0 91 104 23 179 1423 75 14 1818
+TOTAUX | 0 0 0 0 0 30 0 0 30 1 0 0 3 0 4 6 3 3 361 17 3 393 172 92 227 8057 109 49 8706
+
+@movement_men view=27 page=48 page2=49 split=out_provisional
+img: all
+cols: start in_free in_other_prisons in_hospitals re_escape re_conditional re_provisional in_total out_sentence out_pardon out_conditional out_provisional out_acquittal out_administrative tr_alg_appellants tr_alg_central tr_alg_bagne tr_other_prisons tr_correction tr_tun_bagnes tr_work_sites tr_various out_escaped out_died out_executed out_total end detention_days
+Béja | 79 424 172 8 1 0 0 605 321 0 0 53 50 28 0 0 0 134 0 0 5 13 1 0 0 605 79 34013
+Bizerte | 41 947 23 2 0 0 1 973 68 0 0 76 20 102 0 0 0 665 0 0 0 34 0 0 0 965 49 18375
+Gabès | 75 744 376 6 1 0 5 1129 407 0 0 79 446 0 0 0 0 124 0 0 34 32 0 2 0 1125 79 24789
+Gafsa | 50 661 2 8 0 0 7 678 357 0 0 109 67 10 0 0 0 100 0 0 0 22 1 0 0 666 62 20104
+Kairouan | 87 689 58 10 1 0 0 758 418 0 0 28 121 27 0 0 0 101 0 0 28 37 1 0 0 762 83 32517
+Le Kef | 161 761 308 32 0 0 0 1101 354 0 0 102 110 40 0 0 0 133 0 0 36 376 0 0 0 1151 111 42884
+Sfax | 127 1256 521 2 0 0 13 1792 829 0 0 125 107 0 0 0 0 763 0 0 0 0 0 1 0 1825 94 42922
+Sousse | 211 2045 516 14 1 0 67 2643 1051 0 1 342 232 24 0 0 0 362 0 0 36 620 0 1 0 2670 184 84580
+Tunis | 1329 7327 2403 94 3 1 21 9849 3495 0 39 609 1216 145 151 18 19 157 976 41 536 2522 8 47 0 9982 1196 467716
+Le Bardo | 85 0 265 0 0 0 0 265 62 0 4 0 0 0 0 0 0 107 0 35 48 0 2 0 0 258 92 35285
+Porto-Farina | 338 0 248 0 0 0 0 248 101 0 23 0 0 0 0 0 0 110 0 0 0 0 0 3 0 237 349 128229
+Pénitencier agricole du Djebel-Djougar | 321 0 547 0 0 0 0 547 339 0 11 0 0 0 0 0 0 175 0 0 0 0 9 0 0 534 334 112566
+Détachements extérieurs | 279 0 723 0 0 0 0 723 217 0 3 0 0 0 0 0 0 479 0 0 0 0 8 0 0 707 295 118104
+TOTAUX | 3183 14851 6462 176 7 1 114 24311 8049 0 81 1523 2369 376 151 18 19 3410 976 76 723 3656 30 54 0 21487 3007 1162084
+
+@movement_women view=27 page=48 page2=49 split=out_provisional
+img: all
+cols: start in_free in_other_prisons in_hospitals re_conditional re_provisional in_total out_sentence out_amnesty out_conditional out_provisional out_acquittal out_administrative tr_alg_appellants tr_alg_central tr_other_prisons tr_correction tr_various out_escaped out_died out_executed out_total end detention_days
+Béja | 0 11 0 0 0 0 11 3 0 0 4 2 0 0 0 1 0 0 0 0 0 10 1 433
+Bizerte | 0 26 0 0 0 0 26 1 0 0 0 0 2 0 0 17 0 4 0 0 0 24 2 254
+Gabès | 1 4 2 2 0 0 8 1 0 0 0 2 0 0 0 1 0 4 0 0 0 8 1 313
+Gafsa | 1 9 0 0 0 0 9 4 0 0 2 3 0 0 0 0 0 1 0 0 0 10 0 166
+Kairouan | 1 5 0 1 0 0 6 2 0 0 0 1 0 0 0 3 0 1 0 0 0 7 0 307
+Le Kef | 9 8 3 1 0 0 12 5 0 0 6 0 0 0 0 2 0 7 0 0 0 20 1 966
+Sfax | 0 62 3 1 0 0 66 29 0 0 22 8 0 0 0 7 0 0 0 0 0 66 0 1031
+Sousse | 7 64 13 3 0 0 80 24 0 0 12 2 3 0 0 7 0 27 0 0 0 75 12 2846
+Tunis | 41 250 23 8 0 4 285 80 0 4 34 37 17 3 0 6 0 95 0 1 0 278 48 17310
+TOTAUX | 60 439 44 16 0 4 503 149 0 4 80 55 22 3 0 44 0 139 0 1 0 498 65 23626

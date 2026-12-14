@@ -1,0 +1,168 @@
+# Propriété immobilière chapter, sgt1938 (BnSP ark bc6p06xkf8q), views 28-30 (pp. 50-54).
+# Format: see yb_tables.py. Every cell read on 2.5x crops (img: all).
+# Note: sgt1938 omits @oppositions and @claimant_status.
+# Note: On view=28 (p. 50) @tm_actions, final_registration/rejection/withdrawal bracket to 492 in TOTAL; sub-totals 422, 61, 9 match @legal_status on p. 52.
+# Note: On view=28 (p. 51) @pending_judges, Tunis has 12 judges (A-L) and Sousse has 2 (M-N). I_1_publicity_boundary T.A prints 49 (sum=147 vs 117) and partial prints 655 (sum=685); IV_1932 partial prints 103 (sum=133).
+# Note: On view=29 (p. 53) @areas, rural_enzel total prints 1970.62.16 (sum=1970.9216).
+
+@tm_cases view=28 page=50 year=1938
+img: all
+cols: tunis sousse
+pending_start | 1325 540
+entered | 341 115
+total | 1666 655
+judged | 360 132
+pending_end | 1306 523
+pending_end_total | 1829
+
+@tm_actions view=28 page=50 year=1938
+img: all
+cols: tunis sousse total
+requisitions_received | 341 115 456
+hearings_held | 106 8 114
+final_registration | 308 114 422
+final_rejection | 47 14 61
+final_withdrawal | 5 4 9
+final_total | 360 132 492
+interlocutory_judgments | 237 60 297
+rectification_judgments | 0 0 0
+site_inquiries | 165 25 190
+
+@pending_judges view=28 page=51 year=1938
+img: all
+cols: T.A T.B T.C T.D T.E T.F T.G T.H T.I T.J T.K T.L S.M S.N partial
+I_1_publicity_boundary | 49 0 1 192 193 5 3 11 14 3 8 18 0 188 655
+I_2_other_jurisdiction | 1 0 0 0 2 0 0 0 1 1 0 0 0 12 17
+I_3_various_causes | 7 20 6 31 10 7 9 7 4 16 8 5 0 21 151
+II_1_oppositions_formalities | 15 4 0 11 35 7 15 15 21 9 10 7 14 156 319
+II_2_preparatory_execution | 74 27 7 90 39 59 43 38 31 47 21 32 4 74 586
+III_1_docket_deliberation | 1 1 0 6 0 1 1 4 1 11 2 1 0 72 101
+TOTAL_I_III | 117 52 14 330 279 79 71 75 72 87 49 63 18 523 1829
+IV_1911 | 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1
+IV_1912 | 0 0 0 1 0 0 0 1 0 0 0 0 0 2 4
+IV_1913 | 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1
+IV_1917 | 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1
+IV_1919 | 1 0 0 4 0 0 0 1 0 0 0 0 0 0 6
+IV_1920 | 0 0 1 2 0 1 0 1 0 0 0 0 0 0 5
+IV_1921 | 3 0 0 0 0 3 3 1 1 1 0 0 0 0 12
+IV_1922 | 1 0 0 3 0 0 1 0 0 0 0 0 0 0 5
+IV_1923 | 0 1 0 2 0 0 0 0 0 0 1 0 0 1 5
+IV_1924 | 2 3 0 3 2 3 0 0 0 0 1 0 0 2 16
+IV_1925 | 1 1 0 4 0 4 0 3 0 1 0 3 0 6 23
+IV_1926 | 5 2 0 13 4 7 0 2 0 4 1 2 0 3 43
+IV_1927 | 6 4 0 9 5 6 2 7 0 5 2 5 0 12 63
+IV_1928 | 13 4 0 18 9 9 1 6 2 4 1 4 0 12 83
+IV_1929 | 6 2 0 16 4 4 1 5 5 2 2 2 0 21 70
+IV_1930 | 8 4 1 17 4 13 6 10 1 8 0 5 0 32 109
+IV_1931 | 23 12 0 13 7 8 7 6 4 4 1 5 0 31 121
+IV_1932 | 14 6 2 15 30 3 6 3 0 4 3 3 0 44 103
+IV_1933 | 3 4 5 7 6 4 2 2 10 5 0 3 0 48 99
+IV_1934 | 6 1 0 1 6 3 5 1 11 12 6 1 0 36 89
+IV_1935 | 5 4 0 4 2 5 8 6 5 18 2 2 2 37 100
+IV_1936 | 13 4 3 3 2 3 13 6 2 11 13 2 0 54 139
+IV_1937 | 7 0 2 31 34 3 15 13 15 8 15 25 13 97 278
+IV_1938 | 0 0 0 164 63 0 1 1 16 0 1 0 3 114 453
+TOTAL_IV | 117 52 14 330 279 79 71 75 72 87 49 63 18 523 1829
+
+@legal_status view=29 page=52 year=1938
+img: all
+cols: imm.tunis imm.sousse rej.tunis rej.sousse rad.tunis rad.sousse total
+melk | 213 92 39 11 5 3 363
+enzel | 90 2 6 0 0 0 98
+habous | 19 6 2 3 0 1 31
+total | 322 100 47 14 5 4 492
+
+@charges view=29 page=52 year=1938
+img: all
+cols: imm.tunis imm.sousse rej.tunis rej.sousse rad.tunis rad.sousse total
+enzel_registered | 51632.09 541.90 0 0 0 0 52173.99
+enzel_declared | 0 0 102.73 0 0 0 102.73
+mortgages_registered | 6192447.60 254000.00 0 0 0 0 6446447.60
+mortgages_declared | 0 0 72500.00 0 10800.00 0 83300.00
+
+@charges_summary view=29 page=52 year=1938
+img: all
+cols: value
+properties_total | 492
+enzel_registered_total | 52173.99
+mortgages_registered_total | 6446447.60
+mortgage_titles_tunis | 74
+mortgage_titles_sousse | 8
+
+@location view=29 page=52 year=1938
+img: all
+cols: imm.tunis imm.sousse rej.tunis rej.sousse rad.tunis rad.sousse total
+urban_melk | 46 50 7 1 0 1 105
+urban_enzel | 36 2 4 0 0 0 42
+urban_habous | 3 2 0 1 0 0 6
+urban_total | 85 54 11 2 0 1 153
+rural_melk | 167 42 32 10 5 2 258
+rural_enzel | 54 0 2 0 0 0 56
+rural_habous | 16 4 2 2 0 1 25
+rural_total | 237 46 36 12 5 3 339
+total | 322 100 47 14 5 4 492
+
+@areas view=29 page=53 year=1938
+img: all
+cols: imm.tunis imm.sousse ref.tunis ref.sousse total
+urban_melk | 1.4010 3.8400 0.3197 0.4513 6.0120
+urban_enzel | 0.7324 0.1244 1.6445 0 2.5013
+urban_habous | 0.0646 0.0375 0 0.0187 0.1208
+rural_melk | 20560.2347 2392.7348 6651.6221 1814.9603 31419.5519
+rural_enzel | 916.4543 0 1054.4673 0 1970.6216
+rural_habous | 2672.2445 259.5987 578.0309 1057.0978 4566.9719
+total | 24150.8315 2656.3354 8286.0845 2872.5281 37965.7795
+
+@claimant_nationality view=29 page=53 year=1938
+img: all
+cols: imm.tunis imm.sousse rej.tunis rej.sousse ren.tunis ren.sousse total
+Français | 133 44 7 1 2 1 188
+Tunisiens | 908 157 172 38 5 3 1283
+Italiens | 50 10 0 0 0 1 61
+Anglais | 16 3 0 1 0 0 20
+Grecs | 0 0 0 0 0 0 0
+Belges | 0 0 0 0 0 0 0
+Espagnols | 0 0 0 0 0 0 0
+Divers | 3 0 0 0 0 0 3
+total | 1110 214 179 40 7 5 1555
+
+@requisitions view=30 page=54 years=1886-1938
+img: all
+cols: french foreign tunisian number area value
+1886-1934 | 5984 4937 10893 21814 2328061 734453164
+1935 | 148 37 169 354 31522 22544897
+1936 | 131 35 168 334 81800 25533160
+1937 | 116 42 236 394 15503 15321018
+1938 | 108 43 309 460 53203 35030601
+Totaux | 6487 5094 11775 23356 2510089 832882840
+
+@value_brackets view=30 page=54 years=1886-1938
+img: all
+cols: le_3000 3001_12000 12001_60000 ge_60001 total
+1886-1934 | 5747 7603 6310 2154 21814
+1935 | 53 84 137 80 354
+1936 | 45 103 120 66 334
+1937 | 41 148 158 47 394
+1938 | 48 130 199 83 460
+Totaux | 5934 8068 6924 2430 23356
+
+@titles view=30 page=54 years=1886-1938
+img: all
+cols: total_titles subdivision judgment area value
+1886-1934 | 46779 29727 17052 1427131.9639 465873823
+1935 | 1604 990 614 21876.4576 47206817
+1936 | 1269 816 453 25936.8042 24772447
+1937 | 1502 997 505 31487.8226 39645120
+1938 | 1354 1000 354 38132.2692 27683939
+Totaux | 52508 33530 18978 1544565.3175 605182146
+
+@recap view=30 page=54 year=1938
+img: all
+cols: demands area_declared value_declared solved area_registered value_registered titles_established titles_mutation titles_total
+1886-1938 | 23356 2510089 832882840 21476 1544565 605182146 18978 33530 52508
+
+@registered view=30 page=54 year=1938
+img: all
+cols: value
+enzel | 4879709
+mortgages | 1831939755

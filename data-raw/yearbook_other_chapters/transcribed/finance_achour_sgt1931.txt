@@ -1,0 +1,332 @@
+# Achour, sgt1931 (BnSP ark bc6p06z32h3). Format: see yb_tables.py (parsed by extract_finance_achour.py).
+# Every cell read on 4x zoomed crops of the PDF page images (img: all).
+# ACHOUR. Superficies ensemencées par les européens et les indigènes. a) Blé ... h) Lin, views 200-207 (pp. 222-229).
+# Note: wheat Totaux prints ind=640697.23 and rec=808586.76 (column sums are 640997.23 and 808886.76, +300.00).
+
+@achour_roll view=200 page=222 crop=wheat
+img: all
+cols: eur ind rec new
+1re Région (Bizerte) ; Béja ; Béja | 10080.24 23060.45 33140.69 149.77
+1re Région (Bizerte) ; Bizerte ; Bizerte | 5200.64 15646.22 20846.86 270.59
+1re Région (Bizerte) ; Bizerte ; Mateur | 11612.14 16983.86 28596 244.51
+1re Région (Bizerte) ; Tabarka ; Aïn-Draham | 165.50 5299.09 5464.59 43
+1re Région (Bizerte) ; Souk-el-Arba ; Souk-el-Arba | 2885.65 24304.65 27190.30 694.88
+1re Région (Bizerte) ; Souk-el-Arba ; Souk-el-Khemis | 7587.18 13954.26 21541.44 0
+2e Région (Tunis) ; Tunis ; Caïdat de la banlieue | 28561.99 24926.12 53488.11 3089.99
+2e Région (Tunis) ; Zaghouan ; Zaghouan | 31882.97 26808.27 58691.24 8991.12
+2e Région (Tunis) ; Grombalia ; Nabeul | 3468.60 18395.23 21863.83 1303.87
+2e Région (Tunis) ; Grombalia ; Soliman | 1166.29 5673.49 6839.78 200.77
+3e Région (Le Kef) ; Téboursouk ; Téboursouk | 13227.75 21690.13 34917.88 3342.48
+3e Région (Le Kef) ; Le Kef ; Le Kef | 6524.81 39631.14 46155.95 2168.26
+3e Région (Le Kef) ; Le Kef ; Tadjérouine | 1379.50 39017.11 40396.61 150
+3e Région (Le Kef) ; Mactar ; Oulad Ayar | 439.95 12060.82 12500.77 54.34
+3e Région (Le Kef) ; Mactar ; Oulad Aoun | 121 26070.79 26191.79 54.68
+3e Région (Le Kef) ; Medjez-el-Bab ; Medjez-el-Bab | 34660.99 33806.38 68467.37 4659.14
+4e Région (Sousse) ; Sousse ; Souassi | 0 27832.75 27832.75 0
+4e Région (Sousse) ; Sousse ; Mahdia | 3.20 12424.35 12427.55 0
+4e Région (Sousse) ; Sousse ; Monastir | 28.52 7850.34 7878.86 0
+4e Région (Sousse) ; Sousse ; Sousse | 822.69 39562.08 40384.77 225.76
+4e Région (Sousse) ; Kairouan ; Kairouan | 577.42 37793.99 38371.41 195.19
+4e Région (Sousse) ; Kairouan ; Djelass | 4605.19 38889.39 43494.58 3201.48
+4e Région (Sousse) ; Thala ; Fraichiches | 681.50 20017.26 20698.76 65
+4e Région (Sousse) ; Thala ; Madjeurs | 964.50 21307.53 22272.03 270
+4e Région (Sousse) ; Sfax ; Sfax | 790.98 22566.19 23357.17 121
+4e Région (Sousse) ; Sfax ; La Skhira | 224.58 16201.68 16426.26 468
+4e Région (Sousse) ; Sfax ; Djebéniana | 0 15823.38 15823.38 0
+5e Région (Sfax) ; Gabès ; L'Arad | 46.50 2414.33 2460.83 0
+5e Région (Sfax) ; Gafsa ; Hemmama | 84.60 13276.27 13360.87 36
+5e Région (Sfax) ; Gafsa ; Gafsa | 31.90 5046.13 5078.03 5.90
+5e Région (Sfax) ; Tozeur ; Djerid | 0 140.61 140.61 0
+5e Région (Sfax) ; Djerba ; Djerba | 0 0 0 0
+Territoires Militaires du Sud ;  ; Nefzaoua | 0 260.44 260.44 0
+Territoires Militaires du Sud ;  ; Ouerghemma | 62.75 11632.77 11695.52 0
+Territoires Militaires du Sud ;  ; Tataouine | 0 0 0 0
+Territoires Militaires du Sud ;  ; Matmata | 0 629.73 629.73 0
+Totaux | 167889.53 640697.23 808586.76 30005.73
+
+@achour_roll view=201 page=223 crop=barley
+img: all
+cols: eur ind rec new
+1re Région (Bizerte) ; Béja ; Béja | 428.50 7288.62 7717.12 10
+1re Région (Bizerte) ; Bizerte ; Bizerte | 425.60 4747.64 5173.24 30.48
+1re Région (Bizerte) ; Bizerte ; Mateur | 571.89 4988.68 5560.57 39.42
+1re Région (Bizerte) ; Tabarka ; Aïn-Draham | 49.35 2180.63 2229.98 3
+1re Région (Bizerte) ; Souk-el-Arba ; Souk-el-Arba | 254.75 10506.39 10761.14 71.75
+1re Région (Bizerte) ; Souk-el-Arba ; Souk-el-Khemis | 210.75 5589.63 5800.38 0
+2e Région (Tunis) ; Tunis ; Caïdat de la banlieue | 2441.45 10360.80 12802.25 144.76
+2e Région (Tunis) ; Zaghouan ; Zaghouan | 1938.75 7979.30 9918.05 552.77
+2e Région (Tunis) ; Grombalia ; Nabeul | 307.68 12178.87 12486.55 159.85
+2e Région (Tunis) ; Grombalia ; Soliman | 541.42 3633.58 4175 41.20
+3e Région (Le Kef) ; Téboursouk ; Téboursouk | 369 6639.06 7008.06 113.41
+3e Région (Le Kef) ; Le Kef ; Le Kef | 821.11 20462.81 21283.92 237.14
+3e Région (Le Kef) ; Le Kef ; Tadjérouine | 446.80 36079.50 36526.30 54
+3e Région (Le Kef) ; Mactar ; Oulad Ayar | 48.30 9663.65 9711.95 0
+3e Région (Le Kef) ; Mactar ; Oulad Aoun | 1.50 9971.04 9972.54 1.17
+3e Région (Le Kef) ; Medjez-el-Bab ; Medjez-el-Bab | 1291.03 10432.53 11723.56 106.43
+4e Région (Sousse) ; Sousse ; Souassi | 0 31695.05 31695.05 0
+4e Région (Sousse) ; Sousse ; Mahdia | 65.57 18426.75 18492.32 0
+4e Région (Sousse) ; Sousse ; Monastir | 76.42 9897.19 9973.61 0
+4e Région (Sousse) ; Sousse ; Sousse | 639.05 28318.12 28957.17 38.10
+4e Région (Sousse) ; Kairouan ; Kairouan | 599.39 35802.77 36402.16 434.81
+4e Région (Sousse) ; Kairouan ; Djelass | 286.81 31780.88 32067.69 271.35
+4e Région (Sousse) ; Thala ; Fraichiches | 180.50 24096.26 24276.76 19.57
+4e Région (Sousse) ; Thala ; Madjeurs | 408.40 18154.03 18562.43 74.20
+4e Région (Sousse) ; Sfax ; Sfax | 3919.28 36825.26 40744.54 71.50
+4e Région (Sousse) ; Sfax ; La Skhira | 390.10 17564.19 17954.29 444
+4e Région (Sousse) ; Sfax ; Djebéniana | 130 28160.20 28290.20 0
+5e Région (Sfax) ; Gabès ; L'Arad | 37 3876.70 3913.70 5
+5e Région (Sfax) ; Gafsa ; Hemmama | 27.20 8640.94 8668.14 0
+5e Région (Sfax) ; Gafsa ; Gafsa | 5 2006.26 2011.26 0
+5e Région (Sfax) ; Tozeur ; Djerid | 0 122.92 122.92 0
+5e Région (Sfax) ; Djerba ; Djerba | 0 0 0 0
+Territoires Militaires du Sud ;  ; Nefzaoua | 0 228.12 228.12 0
+Territoires Militaires du Sud ;  ; Ouerghemma | 229 20735.25 20964.25 0
+Territoires Militaires du Sud ;  ; Tataouine | 0 0 0 0
+Territoires Militaires du Sud ;  ; Matmata | 0 3636.35 3636.35 0
+Totaux | 17141.60 482669.97 499811.57 2923.91
+
+@achour_roll view=202 page=224 crop=oats
+img: all
+cols: eur ind rec new
+1re Région (Bizerte) ; Béja ; Béja | 475.50 458.12 933.62 0
+1re Région (Bizerte) ; Bizerte ; Bizerte | 532.79 1357.61 1890.40 10
+1re Région (Bizerte) ; Bizerte ; Mateur | 540.36 879.42 1419.78 14.40
+1re Région (Bizerte) ; Tabarka ; Aïn-Draham | 8.10 157.22 165.32 0
+1re Région (Bizerte) ; Souk-el-Arba ; Souk-el-Arba | 120.50 347.68 468.18 23.50
+1re Région (Bizerte) ; Souk-el-Arba ; Souk-el-Khemis | 200.50 179.62 380.12 0
+2e Région (Tunis) ; Tunis ; Caïdat de la banlieue | 2910.85 3175.70 6086.55 239.50
+2e Région (Tunis) ; Zaghouan ; Zaghouan | 2320.80 2369.75 4690.55 626.71
+2e Région (Tunis) ; Grombalia ; Nabeul | 257.67 423.91 681.58 120.39
+2e Région (Tunis) ; Grombalia ; Soliman | 593.75 401.07 994.82 21.83
+3e Région (Le Kef) ; Téboursouk ; Téboursouk | 476 810.50 1286.50 149.06
+3e Région (Le Kef) ; Le Kef ; Le Kef | 439.76 1618.23 2057.99 107.20
+3e Région (Le Kef) ; Le Kef ; Tadjérouine | 187 447.16 634.16 22
+3e Région (Le Kef) ; Mactar ; Oulad Ayar | 23 21.46 44.46 0
+3e Région (Le Kef) ; Mactar ; Oulad Aoun | 3.75 273.58 277.33 0
+3e Région (Le Kef) ; Medjez-el-Bab ; Medjez-el-Bab | 1201.65 2252.31 3453.96 122.75
+4e Région (Sousse) ; Sousse ; Souassi | 0 75.80 75.80 0
+4e Région (Sousse) ; Sousse ; Mahdia | 0 19.24 19.24 0
+4e Région (Sousse) ; Sousse ; Monastir | 12 112.37 124.37 0
+4e Région (Sousse) ; Sousse ; Sousse | 399.15 1959.55 2358.70 105.45
+4e Région (Sousse) ; Kairouan ; Kairouan | 89.82 451.43 541.25 0
+4e Région (Sousse) ; Kairouan ; Djelass | 78 69.98 147.98 49.64
+4e Région (Sousse) ; Thala ; Fraichiches | 136.80 35.96 172.76 0
+4e Région (Sousse) ; Thala ; Madjeurs | 128 11.11 139.11 27
+4e Région (Sousse) ; Sfax ; Sfax | 180 16.25 196.25 8
+4e Région (Sousse) ; Sfax ; La Skhira | 184.75 33.92 218.67 32
+4e Région (Sousse) ; Sfax ; Djebéniana | 4 9.63 13.63 0
+5e Région (Sfax) ; Gabès ; L'Arad | 0 2.24 2.24 0
+5e Région (Sfax) ; Gafsa ; Hemmama | 121 8.88 129.88 85
+5e Région (Sfax) ; Gafsa ; Gafsa | 30 0 30 0
+5e Région (Sfax) ; Tozeur ; Djerid | 0 0 0 0
+5e Région (Sfax) ; Djerba ; Djerba | 0 0 0 0
+Territoires Militaires du Sud ;  ; Nefzaoua | 0 1 1 0
+Territoires Militaires du Sud ;  ; Ouerghemma | 1.50 19.21 20.71 0
+Territoires Militaires du Sud ;  ; Tataouine | 0 0 0 0
+Territoires Militaires du Sud ;  ; Matmata | 0 2 2 0
+Totaux | 11657 18001.91 29658.91 1764.43
+
+@achour_roll view=203 page=225 crop=broad_beans
+img: all
+cols: eur ind rec new
+1re Région (Bizerte) ; Béja ; Béja | 2448.31 5393.44 7841.75 0
+1re Région (Bizerte) ; Bizerte ; Bizerte | 790.05 3487.78 4277.83 16.92
+1re Région (Bizerte) ; Bizerte ; Mateur | 1316 2439.39 3755.39 16.54
+1re Région (Bizerte) ; Tabarka ; Aïn-Draham | 52.12 286.99 339.11 0
+1re Région (Bizerte) ; Souk-el-Arba ; Souk-el-Arba | 154.50 797.32 951.82 38.05
+1re Région (Bizerte) ; Souk-el-Arba ; Souk-el-Khemis | 244.51 1298.29 1542.80 0
+2e Région (Tunis) ; Tunis ; Caïdat de la banlieue | 2351 3589.81 5940.81 48.94
+2e Région (Tunis) ; Zaghouan ; Zaghouan | 726.40 822.06 1548.46 97.75
+2e Région (Tunis) ; Grombalia ; Nabeul | 332.49 5273.48 5605.97 97.32
+2e Région (Tunis) ; Grombalia ; Soliman | 46.60 884.18 930.78 1.07
+3e Région (Le Kef) ; Téboursouk ; Téboursouk | 184.55 593.72 778.27 4.23
+3e Région (Le Kef) ; Le Kef ; Le Kef | 71.51 359.95 431.46 8.48
+3e Région (Le Kef) ; Le Kef ; Tadjérouine | 14.50 121.73 136.23 0
+3e Région (Le Kef) ; Mactar ; Oulad Ayar | 0 33.16 33.16 0
+3e Région (Le Kef) ; Mactar ; Oulad Aoun | 0 281.25 281.25 0.30
+3e Région (Le Kef) ; Medjez-el-Bab ; Medjez-el-Bab | 1556.95 2029.74 3586.69 150.47
+4e Région (Sousse) ; Sousse ; Souassi | 0 203.45 203.45 0
+4e Région (Sousse) ; Sousse ; Mahdia | 4.19 551.10 555.29 0
+4e Région (Sousse) ; Sousse ; Monastir | 0.53 1091.93 1092.46 0
+4e Région (Sousse) ; Sousse ; Sousse | 24.40 684.89 709.29 0
+4e Région (Sousse) ; Kairouan ; Kairouan | 0 110.82 110.82 2.50
+4e Région (Sousse) ; Kairouan ; Djelass | 85.25 16.53 101.78 25.51
+4e Région (Sousse) ; Thala ; Fraichiches | 0 0.79 0.79 0
+4e Région (Sousse) ; Thala ; Madjeurs | 3 16.02 19.02 0
+4e Région (Sousse) ; Sfax ; Sfax | 6.33 19.20 25.53 0
+4e Région (Sousse) ; Sfax ; La Skhira | 1 5.75 6.75 1
+4e Région (Sousse) ; Sfax ; Djebéniana | 0 211.87 211.87 0
+5e Région (Sfax) ; Gabès ; L'Arad | 0.50 0 0.50 0
+5e Région (Sfax) ; Gafsa ; Hemmama | 0 5.67 5.67 0
+5e Région (Sfax) ; Gafsa ; Gafsa | 0.65 75.67 76.32 0.65
+5e Région (Sfax) ; Tozeur ; Djerid | 0 15.21 15.21 0
+5e Région (Sfax) ; Djerba ; Djerba | 0 0 0 0
+Territoires Militaires du Sud ;  ; Nefzaoua | 0 0 0 0
+Territoires Militaires du Sud ;  ; Ouerghemma | 0 0 0 0
+Territoires Militaires du Sud ;  ; Tataouine | 0 0 0 0
+Territoires Militaires du Sud ;  ; Matmata | 0 0 0 0
+Totaux | 10415.34 30701.19 41116.53 509.73
+
+@achour_roll view=204 page=226 crop=chickpeas
+img: all
+cols: eur ind rec new
+1re Région (Bizerte) ; Béja ; Béja | 438.25 640.10 1078.35 0
+1re Région (Bizerte) ; Bizerte ; Bizerte | 16.90 374.73 391.63 0.30
+1re Région (Bizerte) ; Bizerte ; Mateur | 180.75 563.12 743.87 2
+1re Région (Bizerte) ; Tabarka ; Aïn-Draham | 13.76 208.84 222.60 0
+1re Région (Bizerte) ; Souk-el-Arba ; Souk-el-Arba | 7 156.57 163.57 0
+1re Région (Bizerte) ; Souk-el-Arba ; Souk-el-Khemis | 7 453.78 460.78 0
+2e Région (Tunis) ; Tunis ; Caïdat de la banlieue | 79.45 122.23 201.68 5
+2e Région (Tunis) ; Zaghouan ; Zaghouan | 56.85 95.06 151.91 5.92
+2e Région (Tunis) ; Grombalia ; Nabeul | 186.90 715.65 902.55 6
+2e Région (Tunis) ; Grombalia ; Soliman | 11.40 292.18 303.58 0.23
+3e Région (Le Kef) ; Téboursouk ; Téboursouk | 67.50 667 734.50 0
+3e Région (Le Kef) ; Le Kef ; Le Kef | 10.40 12.42 22.82 0.30
+3e Région (Le Kef) ; Le Kef ; Tadjérouine | 0.50 3.54 4.04 0
+3e Région (Le Kef) ; Mactar ; Oulad Ayar | 0.10 2.12 2.22 0
+3e Région (Le Kef) ; Mactar ; Oulad Aoun | 0 125.36 125.36 0
+3e Région (Le Kef) ; Medjez-el-Bab ; Medjez-el-Bab | 40.25 147.43 187.68 0.25
+4e Région (Sousse) ; Sousse ; Souassi | 0 0.81 0.81 0
+4e Région (Sousse) ; Sousse ; Mahdia | 0 5.08 5.08 0
+4e Région (Sousse) ; Sousse ; Monastir | 0 37.30 37.30 0
+4e Région (Sousse) ; Sousse ; Sousse | 1.60 84.35 85.95 0
+4e Région (Sousse) ; Kairouan ; Kairouan | 0 76.54 76.54 0
+4e Région (Sousse) ; Kairouan ; Djelass | 0 0.24 0.24 0
+4e Région (Sousse) ; Thala ; Fraichiches | 0 0.20 0.20 0
+4e Région (Sousse) ; Thala ; Madjeurs | 2 0.20 2.20 0
+4e Région (Sousse) ; Sfax ; Sfax | 0.25 6.83 7.08 0
+4e Région (Sousse) ; Sfax ; La Skhira | 0 2.40 2.40 0
+4e Région (Sousse) ; Sfax ; Djebéniana | 0 1.29 1.29 0
+5e Région (Sfax) ; Gabès ; L'Arad | 0.45 0 0.45 0
+5e Région (Sfax) ; Gafsa ; Hemmama | 0 11.70 11.70 0
+5e Région (Sfax) ; Gafsa ; Gafsa | 0 3.28 3.28 0
+5e Région (Sfax) ; Tozeur ; Djerid | 0 0.13 0.13 0
+5e Région (Sfax) ; Djerba ; Djerba | 0 0 0 0
+Territoires Militaires du Sud ;  ; Nefzaoua | 0 0 0 0
+Territoires Militaires du Sud ;  ; Ouerghemma | 0 0 0 0
+Territoires Militaires du Sud ;  ; Tataouine | 0 0 0 0
+Territoires Militaires du Sud ;  ; Matmata | 0 0 0 0
+Totaux | 1121.31 4810.48 5931.79 20
+
+@achour_roll view=205 page=227 crop=maize
+img: all
+cols: eur ind rec new
+1re Région (Bizerte) ; Béja ; Béja | 5 4050.88 4055.88 0
+1re Région (Bizerte) ; Bizerte ; Bizerte | 12.15 1802.12 1814.27 0
+1re Région (Bizerte) ; Bizerte ; Mateur | 0.75 3027.24 3027.99 0.25
+1re Région (Bizerte) ; Tabarka ; Aïn-Draham | 5 143.02 148.02 0
+1re Région (Bizerte) ; Souk-el-Arba ; Souk-el-Arba | 0 26.77 26.77 0
+1re Région (Bizerte) ; Souk-el-Arba ; Souk-el-Khemis | 0 494.76 494.76 0
+2e Région (Tunis) ; Tunis ; Caïdat de la banlieue | 3 148.67 151.67 1.50
+2e Région (Tunis) ; Zaghouan ; Zaghouan | 7.60 87.07 94.67 2.17
+2e Région (Tunis) ; Grombalia ; Nabeul | 82.65 3055.27 3137.92 0.30
+2e Région (Tunis) ; Grombalia ; Soliman | 63.10 1032.11 1095.21 1.25
+3e Région (Le Kef) ; Téboursouk ; Téboursouk | 7.50 130.71 138.21 0
+3e Région (Le Kef) ; Le Kef ; Le Kef | 1 28.20 29.20 0
+3e Région (Le Kef) ; Le Kef ; Tadjérouine | 3 66.74 69.74 0
+3e Région (Le Kef) ; Mactar ; Oulad Ayar | 0 11.75 11.75 0
+3e Région (Le Kef) ; Mactar ; Oulad Aoun | 0 114.01 114.01 0
+3e Région (Le Kef) ; Medjez-el-Bab ; Medjez-el-Bab | 0 245.53 245.53 0
+4e Région (Sousse) ; Sousse ; Souassi | 0 0 0 0
+4e Région (Sousse) ; Sousse ; Mahdia | 0 126.85 126.85 0
+4e Région (Sousse) ; Sousse ; Monastir | 0 5.99 5.99 0
+4e Région (Sousse) ; Sousse ; Sousse | 0 7.74 7.74 0
+4e Région (Sousse) ; Kairouan ; Kairouan | 0 2 2 0
+4e Région (Sousse) ; Kairouan ; Djelass | 0 0.50 0.50 0
+4e Région (Sousse) ; Thala ; Fraichiches | 0 1.19 1.19 0
+4e Région (Sousse) ; Thala ; Madjeurs | 0 76.96 76.96 0
+4e Région (Sousse) ; Sfax ; Sfax | 0 0 0 0
+4e Région (Sousse) ; Sfax ; La Skhira | 0 0 0 0
+4e Région (Sousse) ; Sfax ; Djebéniana | 0 38.01 38.01 0
+5e Région (Sfax) ; Gabès ; L'Arad | 0.05 0 0.05 0
+5e Région (Sfax) ; Gafsa ; Hemmama | 0 0 0 0
+5e Région (Sfax) ; Gafsa ; Gafsa | 0 0 0 0
+5e Région (Sfax) ; Tozeur ; Djerid | 0 0 0 0
+5e Région (Sfax) ; Djerba ; Djerba | 0 0 0 0
+Territoires Militaires du Sud ;  ; Nefzaoua | 0 0 0 0
+Territoires Militaires du Sud ;  ; Ouerghemma | 0 0.44 0.44 0
+Territoires Militaires du Sud ;  ; Tataouine | 0 0 0 0
+Territoires Militaires du Sud ;  ; Matmata | 0 0 0 0
+Totaux | 190.80 14724.53 14915.33 5.47
+
+@achour_roll view=206 page=228 crop=sorghum
+img: all
+cols: eur ind rec new
+1re Région (Bizerte) ; Béja ; Béja | 171.50 136.15 307.65 0
+1re Région (Bizerte) ; Bizerte ; Bizerte | 1 63.43 64.43 0
+1re Région (Bizerte) ; Bizerte ; Mateur | 50 15.54 65.54 0
+1re Région (Bizerte) ; Tabarka ; Aïn-Draham | 14.50 1722.56 1737.06 0
+1re Région (Bizerte) ; Souk-el-Arba ; Souk-el-Arba | 0 185.66 185.66 0
+1re Région (Bizerte) ; Souk-el-Arba ; Souk-el-Khemis | 3.20 343.22 346.42 0
+2e Région (Tunis) ; Tunis ; Caïdat de la banlieue | 12.47 0.50 12.97 0
+2e Région (Tunis) ; Zaghouan ; Zaghouan | 1 0 1 0
+2e Région (Tunis) ; Grombalia ; Nabeul | 0.55 330.58 331.13 0.35
+2e Région (Tunis) ; Grombalia ; Soliman | 0 1.83 1.83 0
+3e Région (Le Kef) ; Téboursouk ; Téboursouk | 2 13.32 15.32 0
+3e Région (Le Kef) ; Le Kef ; Le Kef | 0 5.05 5.05 0
+3e Région (Le Kef) ; Le Kef ; Tadjérouine | 0 2.80 2.80 0
+3e Région (Le Kef) ; Mactar ; Oulad Ayar | 0 0 0 0
+3e Région (Le Kef) ; Mactar ; Oulad Aoun | 0 1.11 1.11 0
+3e Région (Le Kef) ; Medjez-el-Bab ; Medjez-el-Bab | 2 0.46 2.46 0
+4e Région (Sousse) ; Sousse ; Souassi | 0 0 0 0
+4e Région (Sousse) ; Sousse ; Mahdia | 0 31.31 31.31 0
+4e Région (Sousse) ; Sousse ; Monastir | 0 0 0 0
+4e Région (Sousse) ; Sousse ; Sousse | 0 2.81 2.81 0
+4e Région (Sousse) ; Kairouan ; Kairouan | 0 0.67 0.67 0
+4e Région (Sousse) ; Kairouan ; Djelass | 0 8 8 0
+4e Région (Sousse) ; Thala ; Fraichiches | 0 0 0 0
+4e Région (Sousse) ; Thala ; Madjeurs | 0 1 1 0
+4e Région (Sousse) ; Sfax ; Sfax | 0 0 0 0
+4e Région (Sousse) ; Sfax ; La Skhira | 0 0 0 0
+4e Région (Sousse) ; Sfax ; Djebéniana | 0 110.03 110.03 0
+5e Région (Sfax) ; Gabès ; L'Arad | 0 0 0 0
+5e Région (Sfax) ; Gafsa ; Hemmama | 0 0 0 0
+5e Région (Sfax) ; Gafsa ; Gafsa | 0 0 0 0
+5e Région (Sfax) ; Tozeur ; Djerid | 0 0 0 0
+5e Région (Sfax) ; Djerba ; Djerba | 0 0 0 0
+Territoires Militaires du Sud ;  ; Nefzaoua | 0 0 0 0
+Territoires Militaires du Sud ;  ; Ouerghemma | 0 140.26 140.26 0
+Territoires Militaires du Sud ;  ; Tataouine | 0 0 0 0
+Territoires Militaires du Sud ;  ; Matmata | 0 0 0 0
+Totaux | 258.22 3116.29 3374.51 0.35
+
+@achour_roll view=207 page=229 crop=flax
+img: all
+cols: eur ind rec new
+1re Région (Bizerte) ; Béja ; Béja | 5 33.57 38.57 0
+1re Région (Bizerte) ; Bizerte ; Bizerte | 41 103.76 144.76 0
+1re Région (Bizerte) ; Bizerte ; Mateur | 114.50 64.13 178.63 0
+1re Région (Bizerte) ; Tabarka ; Aïn-Draham | 0 0 0 0
+1re Région (Bizerte) ; Souk-el-Arba ; Souk-el-Arba | 1 0 1 0
+1re Région (Bizerte) ; Souk-el-Arba ; Souk-el-Khemis | 0 5.98 5.98 0
+2e Région (Tunis) ; Tunis ; Caïdat de la banlieue | 143 484.45 627.45 1.46
+2e Région (Tunis) ; Zaghouan ; Zaghouan | 201.50 243.59 445.09 60.86
+2e Région (Tunis) ; Grombalia ; Nabeul | 0.20 141.64 141.84 0
+2e Région (Tunis) ; Grombalia ; Soliman | 0.16 45.22 45.38 0
+3e Région (Le Kef) ; Téboursouk ; Téboursouk | 4 15.73 19.73 0
+3e Région (Le Kef) ; Le Kef ; Le Kef | 29 1.20 30.20 1
+3e Région (Le Kef) ; Le Kef ; Tadjérouine | 0 0 0 0
+3e Région (Le Kef) ; Mactar ; Oulad Ayar | 27 0.63 27.63 0
+3e Région (Le Kef) ; Mactar ; Oulad Aoun | 0 2.77 2.77 0
+3e Région (Le Kef) ; Medjez-el-Bab ; Medjez-el-Bab | 106 136.81 242.81 0
+4e Région (Sousse) ; Sousse ; Souassi | 0 12.94 12.94 0
+4e Région (Sousse) ; Sousse ; Mahdia | 0 1.66 1.66 0
+4e Région (Sousse) ; Sousse ; Monastir | 0 3.73 3.73 0
+4e Région (Sousse) ; Sousse ; Sousse | 185.65 480.89 666.54 0
+4e Région (Sousse) ; Kairouan ; Kairouan | 20 343.76 363.76 0
+4e Région (Sousse) ; Kairouan ; Djelass | 40 2.68 42.68 0
+4e Région (Sousse) ; Thala ; Fraichiches | 0 0.80 0.80 0
+4e Région (Sousse) ; Thala ; Madjeurs | 15 0 15 0
+4e Région (Sousse) ; Sfax ; Sfax | 0 0 0 0
+4e Région (Sousse) ; Sfax ; La Skhira | 0 0 0 0
+4e Région (Sousse) ; Sfax ; Djebéniana | 0 0 0 0
+5e Région (Sfax) ; Gabès ; L'Arad | 10 0 10 0
+5e Région (Sfax) ; Gafsa ; Hemmama | 0 0 0 0
+5e Région (Sfax) ; Gafsa ; Gafsa | 0 0 0 0
+5e Région (Sfax) ; Tozeur ; Djerid | 0 0 0 0
+5e Région (Sfax) ; Djerba ; Djerba | 0 0 0 0
+Territoires Militaires du Sud ;  ; Nefzaoua | 0 0 0 0
+Territoires Militaires du Sud ;  ; Ouerghemma | 0 0 0 0
+Territoires Militaires du Sud ;  ; Tataouine | 0 0 0 0
+Territoires Militaires du Sud ;  ; Matmata | 0 0 0 0
+Totaux | 943.01 2125.94 3068.95 63.32

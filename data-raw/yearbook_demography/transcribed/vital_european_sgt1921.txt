@@ -1,0 +1,40 @@
+# sgt1921 (bc6p06x1hnq) european: marriages/mixed view 18 (p. 15), births/deaths view 19 (p. 16) - transcribed from page images
+[marriages] years: 1917 1918 1919 1920 1921
+# columns per year: grooms brides; TOTAUX: one value per year ("Totaux des mariages")
+Français | 307 236 347 254 397 270 746 603 510 376
+Italiens | 4 70 5 85 19 115 35 146 30 122
+Maltais | 2 6 4 18 7 38 9 37 6 29
+Grecs | 2 2 0 1 0 1 1 1 2 1
+Espagnols | 1 4 2 2 1 4 3 4 2 8
+Autres Européens | 5 3 6 4 5 0 5 8 8 13
+Nationalité non signalée | 0 0 1 1 0 1 1 0 0 0
+TOTAUX | 321 365 429 800 1107
+[mixed]
+# columns: number, brides musulmanes israélites françaises italiennes maltaises étrangères-autres ('.' = cell left blank in print)
+Français | 28 1 27 . . . .
+Italiens | 1 0 1 . . . .
+Maltais | 0 0 0 . . . .
+Etrangers autres | 0 0 0 . . . .
+TOTAL_EUROPEAN_GROOMS | 29 1 28 . . . .
+Musulmans | 11 . . 4 7 . .
+Israélites | 12 . . 10 2 . .
+TOTAL_INDIGENOUS_GROOMS | 23 . . 14 9 . .
+[births] years: 1917 1918 1919 1920 1921
+# columns per year: male female
+Français | 459 470 530 503 467 367 800 780 769 766
+Italiens | 92 111 121 130 193 170 1009 946 1203 1159
+Maltais | 13 10 24 20 22 13 132 121 186 163
+Grecs | 6 0 6 3 2 2 9 3 5 7
+Espagnols | 10 6 6 6 9 9 10 4 8 9
+Autres Européens | 7 11 16 17 10 16 21 11 44 41
+SUBTOTAL | 587 608 703 679 703 577 1981 1865 2215 2145
+TOTAUX | 1195 1382 1280 3846 4360
+[deaths] years: 1917 1918 1919 1920 1921
+Français | 522 316 825 357 733 303 509 353 571 350
+Italiens | 450 429 565 565 528 479 742 671 646 654
+Maltais | 87 77 103 87 94 72 150 124 144 127
+Grecs | 14 4 15 3 7 5 10 7 10 1
+Espagnols | 5 4 8 4 7 9 13 7 6 5
+Autres Européens | 135 5 368 8 130 5 32 16 76 36
+SUBTOTAL | 1213 835 1884 1024 1499 873 1456 1178 1453 1173
+TOTAUX | 2048 2908 2372 2634 2626
