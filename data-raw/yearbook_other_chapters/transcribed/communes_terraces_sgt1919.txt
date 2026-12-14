@@ -1,0 +1,44 @@
+# Communes chapter, sgt1919 (ark bc6p06x1hp2): "Concessions sur la voie publique, b) Terrasses et étalages".
+# Note: row labels read from p. 36 (v029_L) matching p. 37 (v029_R).
+@terraces view=29 page=37 year=1919
+img: all
+cols: terr_n terr_surf terr_prod stall_n stall_surf stall_prod
+Ariana (L') | 75 75 300 0 diverses 350
+Bardo | 0 0 0 0 0 0
+Béja | 6 77 115.50 117 24356 5962.20
+Ben-Gardane | 0 0 0 divers diverses 2357.45
+Bizerte | 45 52500 2625 146 1158 2031.05
+Djerba | 9 8812 440.60 120 5398 269.90
+Féryville | 726 0 1089 134 11767 588.35
+Gabès | 20 16511 825.55 0 0 0
+Gafsa | 0 0 0 0 0 0
+Ghardimaou | 0 0 0 0 0 0
+Goulette (La) | 8 200 470 6 26 95
+Hammam-Lif | 12 34 51 10 29 43.50
+Kairouan | 47 430 13835 divers diverses 16473.45
+Kef (Le) | 12 240 864 27 104 1872
+Kram (Le) | 5 14 68 1 1 5
+Mahdia | 0 735 940 0 246 315.28
+Marsa (La) | 85 85 1020 10 40 499.30
+Mateur | 0 0 935 0 0 2006.35
+Maxula-Radès | 1 0 70 0 1760 176
+Médenine | 0 5384 2893.70 0 1807 1032
+Medjez-el-Bab | 0 0 0 0 0 0
+Monastir | 8 2850 142.50 16 3851 492.55
+Nabeul | 14 142 1704 divers diverses 4157.20
+Philippe-Thomas | 0 0 0 0 0 0
+Saint-Germain | 0 0 0 0 0 0
+Sfax | 97 268 4824 234 312 5616
+Sidi-bou-Saïd | 5 15 30 8 13 45
+Souk-el-Arba | 15 75 2160 12 24 691.20
+Souk-el-Khémis | 2 2 18 0 15142 1514.25
+Sousse | 1710 1710 828 2920 2920 5104.50
+Tabarka | 13 700 70 18 712 71.25
+Tébourba | 13 133 480 4 10.50 85.80
+Téboursouk | 0 0 0 0 0 0
+Thala | 0 0 0 divers diverses 44.30
+Tozeur | 0 0 0 0 0 0
+Tunis | 114 408.70 1685.60 59 86.25 321.70
+Zaghouan | 4 300 180 2 40 20
+Zarzis | 0 0 0 0 0 0
+Totaux | 3046 91700.70 37645.25 3844 69802.75 51940.58

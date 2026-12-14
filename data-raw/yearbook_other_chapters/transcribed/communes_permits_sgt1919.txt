@@ -1,0 +1,43 @@
+# Communes chapter, sgt1919 (ark bc6p06x1hp2): "Concessions sur la voie publique, a) Autorisations de bâtir".
+@permits view=29 page=36 year=1919
+img: all
+cols: constructions raising n_auth
+Ariana (L') | 8 2 5
+Bardo | 0 0 0
+Béja | 1 0 1
+Ben-Gardane | 0 0 0
+Bizerte | 11 6 17
+Djerba | 0 0 0
+Féryville | 5 1 6
+Gabès | 17 0 17
+Gafsa | 18 0 18
+Ghardimaou | 0 0 0
+Goulette (La) | 5 1 6
+Hammam-Lif | 0 0 0
+Kairouan | 4 1 5
+Kef (Le) | 6 2 8
+Kram (Le) | 0 0 0
+Mahdia | 13 2 15
+Marsa (La) | 5 0 5
+Mateur | 0 0 0
+Maxula-Radès | 0 0 0
+Médenine | 50 0 50
+Medjez-el-Bab | 0 0 0
+Monastir | 1 2 3
+Nabeul | 0 14 14
+Philippe-Thomas | 0 0 0
+Saint-Germain | 0 0 0
+Sfax | 0 0 0
+Sidi-bou-Saïd | 0 0 0
+Souk-el-Arba | 6 0 6
+Souk-el-Khémis | 0 0 0
+Sousse | 6 2 8
+Tabarka | 0 0 0
+Tébourba | 0 0 0
+Téboursouk | 0 0 0
+Thala | 0 0 0
+Tozeur | 0 0 0
+Tunis | 113 19 132
+Zaghouan | 0 0 0
+Zarzis | 0 0 0
+Totaux | 264 52 316

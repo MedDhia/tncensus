@@ -1,0 +1,51 @@
+# Communes chapter, sgt1920 (ark bc6p06xn9c2): "Concessions sur la voie publique, b) Terrasses et étalages".
+@terraces view=30 page=37 year=1920
+img: all
+cols: terr_n terr_surf terr_prod stall_n stall_surf stall_prod
+Aïn-Draham | 0 0 0 0 0 0
+Ariana | 0 152 304 0 0 0
+Bardo (Le) | 0 0 0 0 0 0
+Béja | 4 100 250 divers diverses 11383.90
+Ben-Gardane | 0 0 0 0 15050 3362.30
+Bizerte | 0 41704 4170.40 divers diverses 3670.65
+Carthage | 0 0 0 0 0 0
+Djerba | 7 540 540 7 110.50 102.85
+Fériana (1) | 0 0 0 0 0 0
+Ferryville | 715 0 1072.50 145 10263 513.15
+Foum-Tatahouine (2) | 0 0 0 0 0 0
+Gabès | 25 95 1124.95 0 0 0
+Gafsa | 0 0 0 0 0 0
+Ghardimaou | 0 0 0 0 0 0
+Hamma (El) (3) | 0 0 0 0 0 0
+Hammam-Lif | 8 208 312 12 264 397.10
+Kairouan | 43 485 17738.75 divers diverses 25300.60
+Goulette (La) | 0 0 0 0 0 0
+Kef (Le) | 0 0 0 0 0 7900
+Kram (Le) | 0 0 0 0 0 0
+Krib (Le) (4) | 0 0 0 0 0 0
+Marsa (La) | 250 100 2274 10 30 300
+Mahdia | 19 362 1637.60 61 423 809.58
+Mateur | 27 162 810 divers 22828 6848.45
+Maxula-Radès | 0 0 0 divers 1758 350.60
+Médenine | 0 0 0 0 0 0
+Medjez-el-Bab | 0 0 0 0 0 0
+Monastir | 0 0 0 0 0 0
+Nabeul | 10 120 1440 52 104 5694
+Nefta | 0 0 0 0 0 0
+Pêcherie (La) (5) | 0 0 0 0 0 0
+Philippe Thomas | 0 0 0 0 0 0
+Saint Germain | 0 0 0 0 0 0
+Sfax | 210 247 10374 230 288 12096
+Sidi-bou-Saïd | 0 0 0 0 0 0
+Souk-el-Arba | 16 64 2457.60 10 10 384
+Souk-el-Khemis | 8 16 864 7 14 756
+Sousse | 1037 1037 4148 divers 2846 11815.20
+Tabarka | 10 1000 100 8 985 98.50
+Thala | 5 400 60 divers 1370 205.70
+Tébourba | 20 360 72 divers 5723.50 1444.70
+Téboursouk | 10 95 113 15 15 579
+Tozeur | 0 0 0 0 0 0
+Tunis | 254 1623.95 38865.80 432 758.18 10529.25
+Zaghouan | 0 0 0 2 30 60
+Zarzis | 450 4395 439.50 0 2500 250
+Totaux | 3128 53265.95 89168.10 991 65370.18 104852.15

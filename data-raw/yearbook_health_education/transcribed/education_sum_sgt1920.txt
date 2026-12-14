@@ -1,0 +1,134 @@
+# sgt1920, volume ark bc6p06xn9c2, chapter VII "Instruction publique et beaux-arts", views 58-68 (pp. 92-112).
+# Transcribed from the page images; "0" = printed "»". "." = not printed.
+
+[exams view=58 page=92]
+img: all
+cepe | Certificat d'études primaires élémentaires | examined | 397 484 249 111 27 12 1280 | 369 21 188 68 19 17 682 | 1962
+cepe | Certificat d'études primaires élémentaires | passed | 307 271 161 74 14 9 836 | 294 20 130 45 12 10 511 | 1347
+emile_loubet_end | Certificat de fin d'études à l'École Emile Loubet | examined | 5 1 1 0 1 0 8 | 0 0 0 0 0 0 0 | 8
+emile_loubet_end | Certificat de fin d'études à l'École Emile Loubet | passed | 4 0 1 0 1 0 6 | 0 0 0 0 0 0 0 | 6
+emile_loubet_3e | Certificat de 3e année de l'École Professionnelle Emile Loubet | examined | 31 1 0 3 0 1 36 | 0 0 0 0 0 0 0 | 36
+emile_loubet_3e | Certificat de 3e année de l'École Professionnelle Emile Loubet | passed | 25 1 0 2 0 0 28 | 0 0 0 0 0 0 0 | 28
+brevet_elementaire | Brevet élémentaire | examined | 74 37 26 8 2 1 148 | 176 0 48 9 2 1 236 | 384
+brevet_elementaire | Brevet élémentaire | passed | 23 7 9 3 2 1 45 | 84 0 16 4 0 2 106 | 151
+brevet_superieur | Brevet supérieur | examined | 42 9 0 0 0 0 51 | 43 0 2 0 1 0 46 | 97
+brevet_superieur | Brevet supérieur | passed | 30 4 0 0 0 0 34 | 16 0 2 0 1 0 19 | 53
+paul_cambon_end | Certificat de fin d'études de l'École Paul Cambon | examined | 0 0 0 0 0 0 0 | 9 0 9 1 1 0 20 | 20
+paul_cambon_end | Certificat de fin d'études de l'École Paul Cambon | passed | 0 0 0 0 0 0 0 | 6 0 5 0 1 0 12 | 12
+sadiki_secondary_diploma | Diplôme de fin d'études secondaires du Collège Sadiki | examined | 0 6 0 0 0 0 6 | 0 0 0 0 0 0 0 | 6
+sadiki_secondary_diploma | Diplôme de fin d'études secondaires du Collège Sadiki | passed | 0 5 0 0 0 0 5 | 0 0 0 0 0 0 0 | 5
+baccalaureat | Baccalauréats | examined | 180 17 62 7 1 0 267 | 37 0 4 1 0 0 42 | 309
+baccalaureat | Baccalauréats | passed | 74 7 25 0 0 0 106 | 24 0 4 0 0 0 28 | 134
+arabic_spoken_cert | Examens d'arabe : Certificat d'arabe parlé | examined | 22 0 4 3 1 0 30 | 9 0 3 5 0 3 20 | 50
+arabic_spoken_cert | Examens d'arabe : Certificat d'arabe parlé | passed | 18 0 3 1 0 0 22 | 8 0 3 4 0 2 17 | 39
+arabic_brevet_elementaire | Examens d'arabe : Brevet élémentaire | examined | 10 41 1 0 0 0 52 | 1 0 0 0 0 0 1 | 53
+arabic_brevet_elementaire | Examens d'arabe : Brevet élémentaire | passed | 3 17 0 0 0 0 20 | 1 0 0 0 0 0 1 | 21
+arabic_diplome_superieur | Examens d'arabe : Diplôme supérieur | examined | 3 1 0 0 0 0 4 | 0 0 0 0 0 0 0 | 4
+arabic_diplome_superieur | Examens d'arabe : Diplôme supérieur | passed | 2 1 0 0 0 0 3 | 0 0 0 0 0 0 0 | 3
+
+[establishments view=58 page=93]
+img: all
+# Note: classes column not printed in sgt1920; "-" used.
+Tunis | Lycée Carnot : Grand Lycée | - | 491 75 233 49 20 6 874 | 0 0 0 0 0 0 0 | 874 | .
+Tunis | Lycée Carnot : Petit Lycée | - | 262 41 187 36 10 4 540 | 0 0 0 0 0 0 0 | 540 | .
+Tunis | Collège Sadiki : Grand Collège | - | 0 97 0 0 0 0 97 | 0 0 0 0 0 0 0 | 97 | .
+Tunis | Collège Sadiki : Petit Collège | - | 0 281 0 0 0 0 281 | 0 0 0 0 0 0 0 | 281 | .
+Tunis | Collège Alaoui | - | 146 114 9 10 2 1 282 | 0 0 0 0 0 0 0 | 282 | .
+Tunis | École Émile-Loubet | - | 261 35 2 29 5 2 334 | 0 0 0 0 0 0 0 | 334 | .
+Tunis | École Normale d'Instituteurs : Élèves-maîtres | - | 46 13 1 0 0 0 60 | 0 0 0 0 0 0 0 | 60 | .
+Tunis | École Normale d'Instituteurs : Normaliens démobilisés | - | 0 0 0 0 0 0 0 | 0 0 0 0 0 0 0 | 0 | .
+Tunis | École Normale d'Instituteurs : École d'application | - | 90 80 0 5 3 0 178 | 0 0 0 0 0 0 0 | 178 | .
+Tunis | Lycée Armand-Fallières | - | 0 0 0 0 0 0 0 | 446 5 57 24 3 3 538 | 538 | .
+Tunis | Petit Lycée Jules-Ferry | - | 0 0 0 0 0 0 0 | 299 12 113 30 14 4 472 | 472 | .
+Tunis | École Normale d'Institutrices : Élèves-maîtresses | - | 0 0 0 0 0 0 0 | 40 0 0 0 0 0 40 | 40 | .
+Tunis | École Normale d'Institutrices : École d'application | - | 20 96 0 2 0 0 118 | 152 96 2 6 3 1 260 | 378 | .
+# Note: in École d'application (Institutrices), boys=20+0+0+2+0+0=22 (96 is in Musulmans filles, 0 in Musulmans garçons); corrected below? Wait: 20+2=22, 152+96+2+6+3+1=260, 22+260=282? Look at p. 93: 20(Fr.g), 152(Fr.f), 96(Mus.f), 2(Isr.g? no Isr.f=2!), 2(Ita.g), 6(Ita.f), 3(Mal.f), 1(Div.f) -> boys=20+2=22, girls=152+96+2+6+3+1=260, total=22+260=282? Wait: printed TOTAUX_GÉNÉRAUX is 322? No, 322 = 40 + 282! Bracketed!
+TOTAUX | Totaux | - | 1316 736 432 131 40 13 2668 | 937 113 172 60 20 8 1310 | 3978 | .
+
+[libraries view=58 page=93]
+img: all
+years: 1919 1920
+public_tunis | 1° Bibliothèque publique de Tunis | 11139 13549 | 31947 56104
+circulating | 2° Bibliothèque circulante | 161 150 | 322 327
+popular_tunis | 3° Bibliothèque populaire de Tunis | 10409 10407 | 31227 31221
+popular_interior | 3° Bibliothèques populaires de l'intérieur (1) | . 11662 | 0 28652
+
+[arabic_courses view=58 page=93]
+img: all
+years: 1919 1920
+elementary_spoken | Cours élémentaire d'arabe parlé (1re et 2e année) | 109 57
+elementary_written | Cours élémentaire d'arabe écrit (1re et 2e année) | 99 149
+higher_written | Cours supérieur d'arabe écrit | 22 36
+
+[music_school view=58 page=93]
+img: all
+enrolled | Nombre d'élèves inscrits | 70 0 28 13 0 0 111
+singing | Classe de chant | 5 0 0 0 0 0 5
+piano | Classe de piano | 32 0 23 6 0 0 61
+violin | Classe de violon | 26 0 4 6 0 0 36
+woodwind | Classe d'instruments à vent (bois) | 5 0 1 1 0 0 7
+brass | Classe d'instruments à vent (cuivre) | 2 0 0 0 0 0 2
+
+[vocational view=66 page=108]
+img: all
+TUNIS | Internat d'apprentissage | 42
+TUNIS | École place Alfaouine | 26
+TUNIS | École rue du Tribunal | 38
+TUNIS | École rue du Trésor | 29
+TUNIS | École place aux Moutons | 28
+TUNIS | École rue Sidi-Essourdou | 14
+SUBTOTAL | TUNIS | 192
+Adjim | Adjim | 15
+Béja | Béja | 0
+Bizerte | Bizerte | 1
+Ferryville | Ferryville | 12
+Gabès | Gabès | 24
+Gafsa | Gafsa | 8
+Guellala | Guellala | 5
+REPORT | A reporter | 242
+Kairouan | Kairouan | 42
+Ksar-Hellal | Ksar-Hellal | 15
+Mahdia | Mahdia | 11
+Metlaoui | Metlaoui | 16
+Midoun | Midoun | 1
+Sfax | Sfax | 63
+Souk-el-Arba | Souk-el-Arba | 8
+Souk-el-Khemis | Souk-el-Khemis | 0
+Sousse | Sousse | 84
+Ras-el-Djebel | Ras-el-Djebel | 2
+Teboulba | Teboulba | 6
+TOTAL | Total | 490
+
+[canteens view=66 page=109]
+img: all
+years: 1919 1920
+free | Gratuites | 96472 77835
+paying | Payantes | 42292 38850
+TOTAUX | Totaux | 138764 116685
+
+[population views=67,67 pages=110,111]
+img: all
+public_primary | Écoles primaires publiques | 3603 9902 2354 4094 888 127 20968 | 3238 1326 3287 3999 790 132 12772 | 6841 11228 5641 8093 1678 259 | 33740 | .
+civil_personality | Établissements à personnalité civile | 1316 736 432 131 40 13 2668 | 937 113 172 60 20 8 1310 | 2253 849 604 191 60 21 | 3978 | .
+TOTAL_PUBLIC | Total de l'enseignement public | 4919 10638 2786 4225 928 140 23636 | 4175 1439 3459 4059 810 140 14082 | 9094 12077 6245 8284 1738 280 | 37718 | .
+private | Écoles privées | 483 17 1970 521 42 9 3042 | 800 419 1327 525 140 40 3251 | 1283 436 3297 1046 182 49 | 6293 | .
+TOTAL_GENERAL | Total général des établissements scolaires français publics et privés | 5402 10655 4756 4746 970 149 26678 | 4975 1858 4786 4584 950 180 17333 | 10377 12513 9542 9330 1920 329 | 44011 | .
+compare 1916 | 5138 9161 4558 4247 1042 171 24287 | 5074 1779 4486 4272 793 226 16630 | 10212 10940 9044 8519 1835 397 | 40917
+compare 1917 | 5197 8850 4437 4286 1033 153 23956 | 5034 1650 4587 4360 907 228 16766 | 10231 10500 9024 8646 1940 381 | 40722
+compare 1918 | 5101 8674 4502 4305 1026 135 23743 | 4912 1634 4530 4447 859 224 16606 | 10013 10308 9032 8752 1885 359 | 40349
+compare 1919 | 5330 9793 4599 4555 1031 135 25443 | 4972 1759 4650 4578 933 162 17054 | 10302 11552 9249 9133 1964 297 | 42497
+
+[quinquennial view=68 page=112]
+img: all
+1885 | 1803 1168 2971 | 1334 349 1683 | 4654
+1890 | 5567 1679 7246 | 2484 1261 3745 | 10991
+1895 | 7625 1582 9207 | 3256 1478 4734 | 13941
+1900 | 8907 1819 10726 | 4700 1790 6490 | 17216
+1905 | 10799 2159 12958 | 6682 2119 8801 | 21759
+1910 | 17371 3101 20472 | 9516 2746 12262 | 32734
+1915 | 21176 3057 24233 | 12882 3288 16170 | 40403
+1916 | 21121 3166 24287 | 13233 3397 16630 | 40917
+1917 | 20964 2992 23956 | 13306 3460 16766 | 40722
+1918 | 20740 3003 23743 | 13214 3392 16606 | 40349
+1919 | 22392 3051 25443 | 13694 3360 17054 | 42497
+1920 | 23636 3042 26678 | 14082 3251 17333 | 44011

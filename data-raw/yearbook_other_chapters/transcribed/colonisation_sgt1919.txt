@@ -1,0 +1,286 @@
+# Statistique générale de la Tunisie 1919 (BnSP ark bc6p06x1hp2), chapter XIII Colonisation (views 196-204, pp. 370-387).
+# Format: yb_tables.py. Every cell read on 2.5x crops (img: all). Printed » = 0.
+# Note: @fund TOTAL dep prints "22.685.2 8 06" (faint/dropped digit 9; 24484024.04 - 1798725.98 = 22685298.06).
+# Note: @plant_cc Territoires militaires du Sud a_tot_n prints "1.9 6" (4 + 1902 = 1906).
+# Note: @soldcc in sgt1919 includes soc_n soc_ha (Propriétés cédées à des sociétés).
+
+@fund view=202 page=382 view2=202 page2=383
+img: all
+cols: dot rec dep ha
+1900 ;; Dotation initiale (1) | 1500000 296173.51 556390.34 3878
+1901 ;; » | 0 398804.07 1129485.01 9966
+1902 ;; » | 0 551303.19 558390.13 2477
+1903 ;; » | 0 537417.98 601280.41 3570
+1904 ;; Prélèvement sur le fonds des excédents disponibles (2) | 800000 527966.26 1201048.08 8805
+1905 ;; — (3) et avances de la Banque de l'Algérie (4) | 700000 646876.50 1167439.09 4787
+1906 ;; » | 0 733145.43 560500.25 3718
+1907 ;; Dotation; fonds d'emprunt (5) | 400000 873037.16 1998832.70 9986
+1908 ;; — — (6) | 4100000 690585.20 1523077.01 10832
+1909 ;; » | 0 817745.28 1156757.76 5829
+1910 ;; » | 0 1044756.02 3365542.32 16243
+1911 ;; » | 0 1303284.60 384993.32 517
+1912 ;; » | 0 950234.86 541984.98 4711
+1913 ;; » | 0 1090513.85 1177160.06 8248
+1914 ;; » | 0 522290.70 2402914.15 16756
+1915 ;; » | 0 610802.65 501977.44 633
+1916 ;; » | 0 683330.08 175555.48 106
+1917 ;; » | 0 970515.91 1156130.86 2750
+1918 ;; » | 0 1879135.20 939343.06 1492
+1919 ;; » | 0 1851105.59 1586486.61 6390
+TOTAL | 7500000 16984024.04 226852?8.06 121694
+grand | 24484024.04 - 24484024.04 -
+
+@install19 view=196 page=370 view2=196 page2=371
+img: all
+cols: area created reserved sold
+1910 ;; Aggaline (El) Bach-Hamba ;; lotissement de culture ;; à Aïn-Rhelal ;; Tunis ;; | 305 2 0 2
+1910 ;; Aïn-Babouch ;; — ;; à 30 km. S. O. de Mateur ;; Bizerte ;; | 267 2 0 2
+1910 ;; Assous (Charles) ;; — ;; à 3 km. N. O. de Souk-el-Arba ;; Souk-el-Arba ;; | 35 1 0 1
+1910 ;; Bnina ;; — ;; à 2 km. N. E. de Souk-el-Arba ;; Souk-el-Arba ;; | 47 1 0 1
+1910 ;; Cheylus ;; lotissement urbain ;; gare de Cheylus (ligne de Kal.-Djer.) ;; Tunis ;; | 4.51 15 8 7
+1910 ;; Hattremine ;; lotissement de culture ;; à 6 km. S. E. de Tébourba ;; Tunis ;; | 1655 11 0 11
+1910 ;; Maktar (ancien marché de) ;; lotissement urbain ;; à Maktar ;; Maktar ;; | 4.12 68 1 67
+1910 ;; Medjerdine ;; lotissement de culture ;; à 4 km. N. E. de Menzel-Temime ;; Grombalia ;; | 249 2 0 2
+1910 ;; Oued-Liefcha ;; lotissement suburbain ;; à 1 km. S. O. d'Aïn-Draham ;; Souk-el-Arba (Tabarka) ;; | 69 5 0 5
+1910 ;; Sauvagère (La) ;; lotissement de culture ;; à 20 km. O. de Mateur ;; Bizerte ;; | 110 1 0 1
+1910 ;; Sedjoumi (parcelle à) ;; lotissement suburbain ;; à 4 km. S. O. de Tunis ;; Tunis ;; | 5 1 0 1
+1910 ;; Sidi-Ameur ;; lotissement de culture ;; à 15 km. N. E. de Béja ;; Béja ;; | 597 3 0 3
+1910 ;; Sidi-Kheder ;; — ;; à 8 km. S. O. de Medjez-el-Bab ;; Béja (Medjez-el-Bab) ;; | 592 4 0 4
+1910 ;; Sousse (diverses parcelles olivettes) ;; — ;; dans le Contrôle de Sousse ;; Sousse ;; | 5 1 0 1
+1910 ;; Tsaèche ;; — ;; à 6 km. N. O. de Menzel-Temime ;; Grombalia ;; | 186 2 0 2
+1911 ;; Azib (El) ;; lotissement de culture ;; à 10 km. S. E. de Bizerte ;; Bizerte ;; | 195 2 0 2
+1911 ;; Kasserine ;; — ;; à la gare de Kasserine ;; Thala ;; | 99 1 0 1
+1911 ;; Kasserine gare ;; lotissement urbain ;; à la gare de Kasserine ;; Thala ;; | 8.35 94 53 41
+1911 ;; Mehirig ;; lotissement de culture ;; près la gare de Djelida ;; Béja (Medjez-el-Bab) ;; | 354 5 1 4
+1911 ;; Rouiguiba ;; — ;; à 18 km. N. E. de Béja ;; Béja ;; | 928 7 0 7
+1911 ;; Sbir ;; — ;; à 10 km. S. O. de Béja ;; Béja ;; | 322 3 0 3
+1911 ;; Souk-el-Arba (village) ;; lotissement urbain ;; gare de Souk-el-Arba ;; Souk-el-Arba ;; | 12 38 20 18
+1911 ;; Trébizonde ;; lotissement de culture ;; près d'Aïn-el-Asker ;; Tunis (Zaghouan) ;; | 119 1 0 1
+1911 ;; Zeraïb (Ez) ;; — ;; à 10 km. E. de Medjez-el-Bab ;; Béja (Medjez-el-Bab) ;; | 755 5 0 5
+1912 ;; Jules III ;; lotissement de culture ;; à 6 km. S. O. de Souk-el-Arba ;; Souk-el-Arba ;; | 46 1 0 1
+1912 ;; Khalled ;; — ;; à 6 km. S. E. de Teboursouk ;; Le Kef (Téboursouk) ;; | 2294 13 0 13
+1912 ;; Moknine village ;; lotissement urbain ;; à Moknine ;; Sousse ;; | 1.33 13 11 2
+1912 ;; Oued-Mellègue (parcelle à) ;; lotissement de culture ;; à 7 km. S. E. de Souk-el-Arba ;; Souk-el-Arba ;; | 11 1 0 1
+1912 ;; Parcelles Béja ;; lotissement urbain ;; ville de Béja ;; Béja ;; | 0.66 12 8 4
+1912 ;; Theriaka-Etat ;; lotissement de culture ;; à 10 km. S. de Medjez-el-Bab ;; Béja (Medjez-el-Bab) ;; | 460 3 0 3
+
+@install19 view=197 page=372 view2=197 page2=373
+img: all
+cols: area created reserved sold
+1913 ;; Aïn-Lanjas ;; lotissement de culture ;; à 8 km. S. O. d'El-Akhouat ;; Le Kef (Téboursouk) ;; | 567 2 0 2
+1913 ;; Bonne-Terre ;; — ;; à 5 km. S. de la gare d'Oued-Zarga ;; Béja (Medjez-el-Bab) ;; | 456 2 0 2
+1913 ;; Douz ;; lotissement urbain ;; caïdat des Ouerghemma ;; Extrême-Sud ;; | 4 80 43 37
+1913 ;; Massicault ;; lotissement de culture ;; à 30 km. O. de Tunis ;; Tunis ;; | 643 4 0 4
+1913 ;; Mehirig ;; lotissement urbain ;; gare de Djelida ;; Béja (Medjez-el-Bab) ;; | 0.29 2 0 2
+1913 ;; Mutuelleville ;; lotissement suburbain ;; au Belvédère, près Tunis ;; Tunis ;; | 15.65 200 7 193
+1913 ;; Regina Averso et Benedetto Franceville (1) ;; — ;; près l'Hôpital du Belvédère ;; Tunis ;; (1) Propriété livrée à une Société d'habitations à bon marché. | 7.80 1 0 1
+1914 ;; Alem (El) (2) ;; lotissement de culture ;; à 17 km. N. de Kairouan ;; Kairouan ;; (2) Propriété cédée à une Société poursuivant un but de colonisation. | 8091 1 0 1
+1914 ;; Bézazia-Kebira (2) ;; — ;; au pont de la Medjerda (route de Tunis à Bizerte) ;; Bizerte ;; (2) Propriété cédée à une Société poursuivant un but de colonisation. | 521 1 0 1
+1914 ;; Brige (El) Essaïs ;; — ;; à 6 km. NE de la gare de Ksar-Mezouar ;; Bizerte ;; | 244 2 0 2
+1914 ;; Degraak (Ed) ;; — ;; à 15 km. S. de Souk-el-Khemis ;; Souk-el-Arba ;; | 85 1 0 1
+1914 ;; Gliàà II (El) ;; lotissement suburbain ;; à 22 km. N. de Béja ;; Béja ;; | 9 1 0 1
+1914 ;; Guengla (suburbain) ;; — ;; à 1 km. de la gare de Tindja ;; Bizerte ;; | 436 26 0 26
+1914 ;; Kachebet-Chabane ;; lotissement de culture ;; à 2 km. N. d'El-Aroussa ;; Béja (Medjez-el-Bab) ;; | 925 9 0 9
+1914 ;; Mongil-Radès ;; lotissement suburbain ;; à Radès ;; Tunis ;; | 23 135 30 105
+1914 ;; Sria ;; lotissement de culture ;; à 25 km. O. de Mateur ;; Bizerte ;; | 1560 4 0 4
+1914 ;; Theriaka-Etat II ;; — ;; à 10 km. S. de Medjez-el-Bab ;; Béja (Medjez-el-Bab) ;; | 1364 3 0 3
+1914 ;; Tadjerouine ;; lotissement urbain ;; à Tadjerouine ;; Le Kef ;; | 3.50 32 24 8
+1914 ;; Thuburnic ;; lotissement de culture ;; à 12 km. N. de Ghardimaou ;; Souk-el-Arba ;; | 151 1 0 1
+1915 ;; Ameziane-Etat ;; lotissement de culture ;; près de Souk-el-Arba ;; Souk-el-Arba ;; | 71 1 0 1
+1915 ;; Bou-Thadi ;; lotissement suburbain ;; à 65 km. N. O. de Sfax ;; Sfax ;; | 48 78 13 65
+1915 ;; Djilma ;; lotissement urbain ;; station de Djilma ;; Thala ;; | 16 18 7 11
+1915 ;; Kalaa-Matmata ;; — ;; caïdat de Matmata ;; Extrême-Sud ;; | 8 39 0 39
+1915 ;; Sbeïtla ;; lotissement suburbain ;; station de Sbeïtla ;; Thala ;; | 80 12 0 12
+1915 ;; Zouitinat (Ez) ;; — ;; à 10 km. de Béja ;; Béja ;; | 26 1 0 1
+1916 ;; Cheguaguif-Sebaa-Aouinat ;; lotissement de culture ;; à 11 km. E. de Mateur ;; Bizerte ;; | 137 1 0 1
+1916 ;; Guengla ;; lotissement suburbain ;; à 1 km. de Tindja ;; Bizerte ;; | 12 15 0 15
+1916 ;; Maagen-bel-Abbès ;; lotissement urbain ;; station de Maagen-bel-Abbès ;; Thala ;; | 20 20 18 2
+1916 ;; Plateau du Meridj ;; lotissement sub-urb. ;; à 7 km. E. d'Aïn-Draham ;; Tabarka ;; | 1.20 3 1 2
+1916 ;; Sbeïtla ;; lotissement suburbain ;; centre de Sbeïtla ;; Thala ;; | 12.72 33 0 33
+1916 ;; Guengla ;; lotissement urbain ;; à 1 km. de Tindja ;; Bizerte ;; | 15 87 85 2
+
+@install19 view=198 page=374 view2=198 page2=375
+img: all
+cols: area created reserved sold
+1917 ;; Col des Ruines ;; lotissement urbain ;; à proximité d'Aïn-Draham ;; Tabarka ;; | 7 7 1 6
+1918 ;; Kheniguet Ed-Dehan ;; lotissement de culture ;; à 25 km. S. de Medjez-el-Bab ;; Medjez-el-Bab ;; | 1264 9 0 9
+1919 ;; Gafour-Etat ;; lotissement de culture ;; à 15 km. S. E. de Gafour ;; Téboursouk ;; | 354 2 1 1
+1919 ;; Khouiridja ;; — ;; à 14 km. S. de Medjez-el-Bab ;; Medjez-el-Bab ;; | 1124 4 1 3
+1919 ;; Lagrenée ;; — ;; au centre de Chaouat ;; Tunis ;; | 1880 13 6 7
+1919 ;; Revoil ;; — ;; à 2 km. E. de Sidi-Tabet ;; Tunis ;; | 2300 14 1 13
+1919 ;; Zriba ;; — ;; à 6 km. S. E. de Zaghouan ;; Zaghouan ;; | 11719 39 8 31
+1919 ;; Khlédia ;; — ;; à 10 km. S. E. de Tunis ;; Tunis ;; | 628 6 0 6
+1919 ;; Khlédia-Srira ;; lotissement suburbain ;; à 10 km. S. E. de Tunis ;; Tunis ;; | 347 17 3 14
+1919 ;; Piste du génie ;; lotissement urbain ;; Aïn-Draham ;; Tabarka ;; Installations estivales | 4.40 15 13 2
+1919 ;; Chabet-Aïn-Morra ;; — ;; Aïn-Draham ;; Tabarka ;; Installations estivales | 0.71 4 3 1
+1919 ;; Bellevue-la Marsa ;; — ;; La Marsa (près Tunis) ;; Tunis ;; | 1.39 15 12 3
+
+@recap19 view=198 page=374 view2=198 page2=375 years=1893-1919
+img: all
+cols: area created reserved sold
+domanial ;; culture | 40285.79 783 23 760
+domanial ;; suburban | 826.04 297 13 284
+domanial ;; urban | 827.99 2755 958 1797
+TOTAL ;; domanial | 41939.82 3835 994 2841
+fund ;; culture | 92139 723 60 663
+fund ;; suburban | 937.03 640 243 397
+fund ;; urban | 488.97 1077 192 885
+TOTAL ;; fund | 93565 2440 495 1945
+TOTAL ;; general | 135504.82 6275 1489 4786
+
+@soldcc view=199 page=376 view2=199 page2=377 years=1893-1919
+img: all
+cols: cult_n cult_ha sub_n sub_ha urb_n urb_ha soc_n soc_ha tot_n tot_ha
+Béja | 111 7688 9 45.34 52 11.26 1 1035 173 8779.60
+Bizerte | 117 7979 62 37.47 48 2.89 0 0 227 8019.36
+Djerba (annexe) | 0 0 0 0 80 9.35 0 0 80 9.35
+Gabès | 0 0 0 0 195 7.47 0 0 195 7.47
+Gafsa | 0 0 9 12.87 219 37.51 0 0 228 50.38
+Grombalia | 93 6270 4 8.36 21 1.71 0 0 118 6280.07
+Kairouan | 36 7493 0 0 123 13.37 1 8091 160 15597.37
+Kef (le) | 19 2979 7 3.95 96 5.61 0 0 122 2988.56
+Mactar | 11 725 0 0 283 6.25 0 0 294 731.25
+Medjez-el-Bab (annexe) | 209 21568 20 100.68 79 16.04 0 0 308 21684.72
+Sfax | 0 0 125 130.94 110 16.43 0 0 235 147.37
+Souk-el-Arba | 153 8170 8 71.30 153 22.52 0 0 314 8263.82
+Sousse | 50 3935 1 7.80 6 0.23 0 0 57 3943.03
+Tabarka (annexe) | 54 1893 15 89.48 215 41.63 0 0 284 2024.11
+Téboursouk (annexe) | 41 5264 4 2.80 30 2.64 0 0 75 5269.44
+Thala | 8 1353 56 80.14 94 7.63 0 0 158 1440.77
+Tozeur (annexe) | 0 0 2 4.12 186 23.80 0 0 188 27.92
+Tunis | 417 29161 116 519.36 471 79.48 1 548 1005 30307.84
+Zaghouan (annexe) | 101 16207 12 72.49 86 28.51 0 0 199 16308
+Territoires militaires | 0 0 231 9.02 135 4.02 0 0 366 13.04
+TOTAL GENERAL | 1420 120685 681 1196.12 2682 338.35 3 9674 4786 131893.47
+
+@plant_auth view=200 page=378 view2=200 page2=379
+img: all
+cols: fr_n fr_ha eu_n eu_ha ind_n ind_ha tot_n tot_ha
+1910 ;; Terres sialines ;; Sfax | 1 80 0 0 23 566 24 646
+1910 ;; Extrême-Sud ;; Territ. milit. | 0 0 0 0 276 219 276 219
+1911 ;; Terres sialines ;; Sfax | 2 580 0 0 41 406 43 986
+1911 ;; Extrême-Sud ;; Territ. milit. | 0 0 0 0 88 209 88 209
+1912 ;; Terres sialines ;; Sfax | 2 49 0 0 29 525 31 574
+1912 ;; Extrême-Sud ;; Territ. milit. | 0 0 0 0 68 82 68 82
+1912 ;; Maknassy ;; Gafsa | 2 1265 0 0 0 0 2 1265
+1913 ;; Terres sialines ;; Sfax | 3 426 0 0 10 64 13 490
+1913 ;; Extrême-Sud ;; Territ. milit. | 0 0 0 0 22 60 22 60
+1913 ;; Enchir Cherahil ;; Kairouan | 1 250 0 0 0 0 1 250
+1913 ;; Maknassy ;; Gafsa | 3 2673 0 0 0 0 3 2673
+1913 ;; Petite forêt noire ;; Kairouan | 1 491 0 0 0 0 1 491
+1914 ;; Terres sialines ;; Sfax | 0 0 0 0 1 216 1 216
+1914 ;; Extrême-Sud ;; Territ. milit. | 0 0 0 0 289 588 289 588
+1914 ;; Gamouda ;; Gafsa | 0 0 0 0 14 252 14 252
+1914 ;; Petite forêt noire ;; Kairouan | 1 413 0 0 0 0 1 413
+1915 ;; Terres sialines ;; Sfax | 4 13 2 6 41 134 47 153
+1915 ;; Extrême-Sud ;; Territ. milit. | 0 0 0 0 1 19 1 19
+1915 ;; Tamerza ;; Tozeur | 0 0 0 0 7 37 7 37
+1915 ;; Gamouda ;; Gafsa | 0 0 0 0 1 18 1 18
+1915 ;; Sidi-bou-Zid ;; Gafsa | 0 0 0 0 25 50 25 50
+1916 ;; Gamouda ;; Gafsa | 0 0 0 0 3 54 3 54
+1916 ;; Sidi-bou-Zid ;; Gafsa | 0 0 0 0 8 16 8 16
+1916 ;; Tamerza ;; Tozeur | 0 0 0 0 4 31 4 31
+1916 ;; Extrême-Sud ;; Territ. milit. | 0 0 0 0 63 187 63 187
+1917 ;; Enchir Sbeïtla ;; Thala | 1 305 0 0 0 0 1 305
+1917 ;; Nefta et Tozeur ;; Tozeur | 0 0 0 0 4 15 4 15
+1917 ;; Tamerza ;; Tozeur | 0 0 0 0 2 9 2 9
+1918 ;; Gamouda ;; Gafsa | 0 0 0 0 2 36 2 36
+1918 ;; Extrême-Sud ;; Territ. milit. | 0 0 0 0 97 126 97 126
+1919 ;; Extrême Sud : Telmine ;; Territ. Milit. | 0 0 0 0 118 31 118 31
+1919 ;; Extrême Sud : Nefzaouas ;; — | 0 0 0 0 1 1 1 1
+
+@plant_sale view=201 page=380 view2=201 page2=381
+img: all
+cols: fr_n fr_ha eu_n eu_ha ind_n ind_ha tot_n tot_ha
+1910 ;; Terres sialines ;; Sfax | 18 7131 0 0 14 908 32 8039
+1910 ;; Maknassy ;; Gafsa | 1 55 0 0 0 0 1 55
+1911 ;; Terres sialines ;; Sfax | 8 5310 0 0 12 276 20 5586
+1912 ;; Terres sialines ;; Sfax | 5 479 1 614 12 525 18 1618
+1912 ;; Extrême-Sud ;; Territ. milit. | 0 0 0 0 5 2 5 2
+1912 ;; Maknassy ;; Gafsa | 1 485 0 0 0 0 1 485
+1913 ;; Terres sialines ;; Sfax | 7 3145 0 0 5 12 12 3157
+1913 ;; Extrême-Sud ;; Territ. milit. | 0 0 0 0 89 295 89 295
+1914 ;; Terres sialines ;; Sfax | 4 846 0 0 27 472 31 1318
+1914 ;; Extrême-Sud ;; Territ. milit. | 2 2 0 0 10 30 12 32
+1915 ;; Terres sialines ;; Sfax | 6 5385 0 0 10 144 16 5529
+1915 ;; Extrême-Sud ;; Territ. milit. | 0 0 0 0 1 9 1 9
+1915 ;; Kasserine ;; Thala | 1 350 0 0 0 0 1 350
+1916 ;; Terres sialines ;; Sfax | 4 1866 7 58 137 1132 148 3056
+1916 ;; Enchir Cherahil ;; Kairouan | 0 0 0 0 4 602 4 602
+1917 ;; Terres sialines ;; Sfax | 18 6313 0 0 42 324 60 6637
+1917 ;; Maknassy ;; Gafsa | 1 99 0 0 0 0 1 99
+1917 ;; Sbeïtla ;; Thala | 0 0 0 0 1 8 1 8
+1918 ;; Terres sialines ;; Sfax | 3 195 0 0 118 578 121 773
+1918 ;; Enchir Cherahil ;; Kairouan | 1 762 0 0 0 0 1 762
+1919 ;; Terres sialines ;; Sfax | 4 11579 1 119 221 1219 226 12917
+
+@plant_cc view=202 page=382 view2=202 page2=383 years=1893-1919
+img: all
+cols: a_fr_n a_fr_ha a_eu_n a_eu_ha a_ind_n a_ind_ha a_tot_n a_tot_ha s_fr_n s_fr_ha s_eu_n s_eu_ha s_ind_n s_ind_ha s_tot_n s_tot_ha
+Gafsa | 20 13381 0 0 52 490 72 13871 6 1192 0 0 0 0 6 1192
+Kairouan | 20 17640 0 0 8 1141 28 18781 3 2071 0 0 4 602 7 2673
+Sfax | 171 100976 37 2728 1689 29628 1897 133332 164 73970 47 2783 6383 41321 6594 118074
+Thala | 3 655 0 0 0 0 3 655 1 350 0 0 1 8 2 358
+Tozeur (annexe) | 1 59 0 0 21 212 22 271 1 59 0 0 1 84 2 143
+Territoires militaires du Sud | 4 18 0 0 1902 4304 19?6 4322 2 2 0 0 160 558 162 560
+TOTAL | 219 132729 37 2728 3672 35775 3928 171232 175 76335 47 2783 6549 42573 6771 121691
+
+@hab_sub view=203 page=384
+img: all
+cols: s_n s_ha s_land s_build s_tot c_n c_ha c_land c_build c_tot
+1910 | 2 123 14460 15000 29460 2 444 83130 20000 103130
+1911 | 0 0 0 0 0 1 58 7250 0 7250
+1912 | 0 0 0 0 0 0 0 0 0 0
+1913 | 1 114 5550 0 5550 3 290 27180 0 27180
+1914 | 0 0 0 0 0 1 14 5600 0 5600
+1915 | 0 0 0 0 0 0 0 0 0 0
+1916 | 0 0 0 0 0 1 400 30000 0 30000
+1917 | 0 0 0 0 0 0 0 0 0 0
+1918 | 0 0 0 0 0 1 60 21000 0 21000
+1919 | 0 0 0 0 0 2 240 68500 0 68500
+
+@hab_sub_cc view=203 page=384 years=1899-1919
+img: all
+cols: s_n s_ha s_land s_build s_tot c_n c_ha c_land c_build c_tot
+Béja | 21 2808 384609 115000 499609 33 3369 517006 227500 744506
+Bizerte | 22 3819 510170 108000 618170 8 2011 189082 60000 249082
+Grombalia | 3 1208 168690 0 168690 4 820 116930 16000 132930
+Le Kef | 12 3471 87060 14000 101060 7 847 67750 8000 75750
+Medjez-el-Bab (annexe) | 1 1450 36250 0 36250 7 1031 176545 15000 191545
+Souk-el-Arba | 1 65 13970 0 13970 1 61 12010 9000 21010
+Teboursouk (annexe) | 1 357 6952 4000 10952 12 2374 363760 156200 519960
+Tunis | 7 523 97790 0 97790 0 0 0 0 0
+Zaghouan (annexe) | 6 563 45715 0 45715 0 0 0 0 0
+TOTAL | 74 14264 1351206 241000 1692206 72 10513 1443083 491700 1934783
+
+@enzel view=203 page=385
+img: all
+cols: fpub_n fpub_rent fpub_cap fpriv_n fpriv_rent fpriv_cap opub_n opub_rent opub_cap opriv_n opriv_rent opriv_cap tot_n tot_rent tot_cap
+1910 | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+1911 | 0 0 0 1 1350 9900 0 0 0 0 0 0 1 1350 9900
+1912 | 0 0 0 1 880 0 0 0 0 0 0 0 1 880 0
+1913 | 0 0 0 5 16075 8400 0 0 0 1 900 600 6 16975 9000
+1914 | 1 525 3010 0 0 0 0 0 0 0 0 0 1 525 3010
+1915 | 0 0 0 1 1250 0 0 0 0 1 1364 0 2 2614 0
+1916 | 0 0 0 1 1500 1650 0 0 0 0 0 0 1 1500 1650
+1917 | 1 280 0 1 75 0 4 4596 0 1 2890 0 7 7841 0
+1918 | 1 225 1300 1 750 9500 8 1683 3740 4 22760 7330 14 25418 21870
+1919 | 2 425 1300 0 0 0 2 2350 7200 4 2385 6680 8 5160 15180
+
+@enzel_cc view=204 page=386 view2=204 page2=387 years=1886-1919
+img: all
+cols: fpub_n fpub_rent fpub_cap fpriv_n fpriv_rent fpriv_cap opub_n opub_rent opub_cap opriv_n opriv_rent opriv_cap tot_n tot_rent tot_cap
+Béja et Medjez-el-Bab | 12 29240 3010 8 28210 0 5 3414 0 0 0 0 25 60864 3010
+Bizerte | 9 19845 0 3 9100 0 0 0 0 3 22334 6500 15 51279 6500
+Gabès et Djerba | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Gafsa et Tozeur | 1 225 1300 0 0 0 3 828 0 0 0 0 4 1053 1300
+Grombalia | 5 15186 0 3 9720 3700 7 8930 0 1 900 600 16 34736 4300
+Kairouan | 2 3570 0 0 0 0 1 50 0 0 0 0 3 3620 0
+Le Kef et Téboursouk | 1 2900 0 2 2100 19400 0 0 0 0 0 0 3 5000 19400
+Mactar | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Sfax | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Souk-el-Arba et Tabarka | 0 0 0 0 0 0 1 210 0 0 0 0 1 210 0
+Sousse | 1 8900 0 1 6500 0 1 636 0 0 0 0 3 16036 0
+Thala | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Tunis et Zaghouan | 13 20378 1300 13 43720 6350 9 11821 10940 14 25841 7510 49 101760 26100
+TOTAL | 44 100244 5610 30 99350 29450 27 25889 10940 18 49075 14610 119 274558 60610

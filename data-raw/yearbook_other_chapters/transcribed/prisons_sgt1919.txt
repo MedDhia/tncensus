@@ -1,0 +1,192 @@
+# Prisons chapter (chapter V, Établissements pénitentiaires), sgt1919 (ark bc6p06x1hp2), views 47-50 (pp. 73-78).
+
+@recap view=50 page=78 years=1910-1919
+img: all
+cols: start entries exits end detention_days average
+1910 | 2655 18804 18699 2760 1003677 2750
+1911 | 2760 18273 18365 2668 999047 2737
+1912 | 2663 18583 18331 2720 943034 2585
+1913 | 2801 17421 17398 2724 915590 2510
+1914 | 2726 23598 23061 3147 1015483 2773
+1915 | 3147 23044 23109 2874 1092231 2969
+1916 | 2874 18858 18636 3096 1124392 3072
+1917 | 3096 17481 17449 3128 1123440 3077
+1918 | 3012 15182 15464 2730 1017672 2788
+1919 | 2732 17736 17698 2770 1038981 2751
+
+@condemned_age view=47 page=73 year=1919
+img: all
+cols: age_0_10 age_11_15 age_16_20 age_21_30 age_31_40 age_41_50 age_51_plus age_total male female first_offender recidivist total
+Français | 0 1 8 13 15 5 2 44 32 12 27 17 44
+— (Algériens) | 0 4 7 28 20 12 6 77 77 0 55 22 77
+Italiens | 0 7 16 34 21 20 17 115 95 20 79 36 115
+Anglais (Maltais) | 0 0 2 9 4 4 4 23 22 1 16 7 23
+Grecs | 0 0 1 0 0 0 0 1 1 0 1 0 1
+Espagnols | 0 0 0 1 0 0 0 1 1 0 0 1 1
+Serbes | 0 0 1 2 0 0 0 3 3 0 0 3 3
+Russes | 0 0 0 3 1 0 0 4 4 0 2 2 4
+Musulmans (sujets musulmans) | 127 521 1873 2886 1926 841 597 8771 8309 462 4946 3825 8771
+Israélites (sujets musulmans) | 0 8 25 26 10 13 4 86 76 10 53 33 86
+Tripolitains | 0 9 46 121 69 24 7 276 276 0 178 98 276
+Marocains | 0 0 0 2 8 1 3 14 14 0 12 2 14
+Totaux | 127 550 1979 3125 2074 920 640 9415 8910 505 5369 4046 9415
+
+@condemned_offence view=47 page=73 year=1919
+img: all
+cols: hl.Français hl.Européens hl.Algériens hl.Tunisiens hl.Israélites hl.Total rc.Français rc.Européens rc.Algériens rc.Tunisiens rc.Israélites rc.Total pl.Français pl.Européens pl.Algériens pl.Tunisiens pl.Israélites pl.Total ps.Français ps.Européens ps.Algériens ps.Tunisiens ps.Israélites ps.Total
+Meurtre | 1 0 0 55 0 56 0 0 0 0 0 0 0 3 0 8 0 11 0 4 2 32 0 38
+Coups, blessures, agressions | 0 0 0 11 0 11 0 0 0 0 0 0 0 1 1 27 0 29 2 36 12 1059 6 1115
+Attentat à la pudeur | 0 0 0 17 0 17 0 1 0 1 0 2 0 0 0 15 1 16 0 0 1 241 0 242
+Vol | 0 0 3 41 1 45 0 0 0 0 0 0 0 8 26 318 4 356 23 39 30 3904 31 4027
+Ivresse | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5 0 5 0 0 8 2086 19 2113
+Délit de pacage | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 0 280 0 282
+Evasions | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 257 1 258
+Dettiers | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 15 2 14 7 39
+Divers | 0 0 0 25 0 25 0 0 0 0 0 0 0 0 0 49 0 49 5 41 4 615 14 679
+Totaux | 1 0 3 149 1 154 0 1 0 1 0 2 0 12 27 422 5 466 31 137 59 8488 78 8793
+
+@work_days view=48 page=74 year=1919
+img: all
+cols: penitencier_colonie voirie_mun_tp gard_hospitals gard_edu_other agriculture monopoles_saline alfa_scourtins mines usines_minerais_phosphates espadrilles other
+Tunis | 0 950 16648 25425 65651 9629 0 4498 3013 6300 1124
+La Goulette | 0 1925 0 0 223 12149 602 0 18387 0 1095
+Bardo | 0 0 0 1376 8890 0 0 0 0 24861 0
+Djebel-Djougar | 30777 0 0 0 53720 0 3800 0 0 0 0
+Colonie (jeunes détenus) | 7514 0 0 0 4814 0 0 0 0 0 0
+Porto-Farina | 0 0 0 8144 12012 216 210 0 0 0 0
+Sfax | 0 4991 0 0 0 0 4699 0 351 0 0
+Kairouan | 0 8894 0 0 0 0 0 0 0 0 0
+Gafsa | 0 2848 0 0 3923 0 0 0 0 0 0
+Le Kef | 0 5018 683 0 0 0 0 0 0 0 0
+Gabès | 0 3254 0 2862 0 0 63 0 0 0 0
+Béja | 0 5186 0 0 4422 0 0 0 0 0 0
+Sousse | 0 3985 0 0 2349 0 0 0 0 0 1239
+Divers Contrôles | 0 0 0 16501 0 0 0 0 0 0 0
+Totaux | 38291 37051 17231 54008 156004 21994 9374 4498 21751 31161 3458
+
+@expenditure view=48 page=75 year=1919
+img: all
+cols: days personnel upkeep food total price_per_day products
+Tunis | 453761 72451.63 65346.78 279806.76 417605.17 0.9203 38336.29
+Bardo | 53791 9667.46 5180.29 22299.48 37147.23 0.6905 9703.65
+La Goulette | 61486 8120.34 4305.70 24945.23 37371.27 0.6078 18011.98
+Porto-Farina | 57384 7916.66 5165.99 28804.20 41886.85 0.7299 1831.41
+Bizerte | 19052 3753.42 1012.05 10879.20 15644.67 0.8211 752.51
+Béja | 14122 4290.00 1264.65 4768.63 10323.28 0.7310 2464.53
+Le Kef | 45070 4835.51 3245.75 20045.29 28126.55 0.6240 3511.93
+Sousse | 63848 9261.30 6236.55 29886.30 45384.15 0.7111 4871.91
+Kairouan | 29740 4716.16 3052.90 15218.08 22987.14 0.7729 3198.61
+Sfax | 56211 5210.26 4148.84 24071.86 33450.96 0.5950 5655.51
+Gabès | 23050 4090.00 1830.71 13308.22 19228.93 0.8342 1516.94
+Gafsa | 20503 3991.13 1674.87 10462.07 16128.07 0.7866 1224.04
+Chantiers extérieurs | 114307 138303.87 102465.08 484515.32 725284.27 0.7164 91079.31
+Colonie | 140993 0 13139.60 56983.25 70122.85 0.4902 0
+Totaux | 1115288 138303.87 115604.68 541498.57 795407.12 0.7164 91079.31
+
+@expenditure_note view=48 page=75 year=1919
+img: all
+cols: price_personnel price_upkeep price_food price_per_day
+Prisons de la Régence (note 1) | 0.1366 0.1012 0.4786 0.7164
+
+@movement_men view=48 page=74 year=1919 split=out_provisional:48:75
+img: all
+cols: start in_free in_other_prisons re_escape re_hospital re_provisional in_total out_sentence out_pardon_amnesty out_provisional out_acquittal out_administrative tr_central tr_other_prisons tr_convict_depots tr_hospitals out_escaped out_died out_executed out_total end detention_days
+Le Bardo | 134 0 235 0 0 0 235 96 10 0 0 0 0 85 0 0 6 0 0 197 172 53791
+Béja | 49 94 72 5 0 4 175 79 8 0 25 1 0 61 0 0 13 2 0 189 35 14005
+Bizerte | 52 355 193 1 2 0 551 38 6 2 25 344 0 135 0 2 2 7 0 561 42 18972
+La Goulette | 111 0 279 0 0 0 279 120 8 0 0 0 0 61 0 0 24 0 0 213 177 61486
+Gabès | 43 385 351 4 2 5 747 268 21 3 171 34 0 231 0 4 7 2 0 741 49 22622
+Gafsa | 50 784 13 8 2 0 807 281 9 1 131 96 0 230 0 3 8 0 0 759 98 20190
+Le Kef | 118 1625 55 17 1 0 1698 850 23 6 402 21 0 377 0 0 6 3 0 1688 128 43818
+Kairouan | 89 1099 24 9 0 0 1132 407 7 0 284 165 0 256 0 0 10 0 0 1132 89 29468
+Porto-Farina | 167 0 145 0 0 0 145 14 4 0 0 0 0 84 123 0 0 9 0 234 78 57384
+Sousse | 109 2058 400 17 22 7 2504 988 25 11 666 13 0 743 0 22 4 2 0 2474 139 61965
+Sfax | 163 1562 361 7 1 9 1943 724 13 0 538 22 0 601 0 2 7 5 0 1912 194 55339
+Tunis | 1194 4451 1561 282 110 2 6406 2850 95 13 1422 61 10 1370 429 166 9 96 1 6522 1078 413327
+Pénitencier Agricole du Djebel-Djougar | 315 0 503 23 0 0 526 209 16 5 0 2 0 134 0 0 55 21 0 440 401 140993
+Totaux | 2594 12413 4195 373 140 27 17148 6924 245 41 3664 760 10 4368 552 199 151 147 1 17062 2680 993360
+
+@movement_women view=49 page=76 year=1919 split=out_provisional:49:77
+img: all
+cols: start in_free in_other_prisons re_escape re_hospital re_provisional in_total out_sentence out_pardon_amnesty out_provisional out_acquittal out_administrative tr_central tr_other_prisons tr_convict_depots tr_hospitals out_escaped out_died out_executed out_total end detention_days
+Le Bardo | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Béja | 0 2 1 0 0 0 3 2 0 0 0 0 0 1 0 0 0 0 0 3 0 117
+Bizerte | 0 10 0 0 0 0 10 0 0 0 0 4 0 6 0 0 0 0 0 10 0 80
+La Goulette | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Gabès | 2 15 4 0 0 0 19 6 0 0 6 0 0 4 0 0 0 0 0 16 5 428
+Gafsa | 0 18 0 0 0 0 18 8 0 0 7 0 0 1 0 0 0 0 0 16 2 313
+Le Kef | 1 47 0 0 0 0 47 9 0 0 20 0 0 16 0 0 0 0 0 45 3 1252
+Kairouan | 1 25 0 0 0 0 25 11 0 0 7 4 0 3 0 0 0 0 0 25 1 272
+Porto-Farina | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Sousse | 6 117 2 0 5 0 124 76 1 0 23 0 0 23 0 5 0 0 0 128 2 1853
+Sfax | 6 48 12 0 0 0 60 43 0 0 7 0 0 15 0 0 0 0 0 65 1 872
+Tunis | 122 204 66 0 12 0 282 100 12 0 161 30 0 5 0 15 0 5 0 328 76 40434
+Pénitencier Agricole du Djebel-Djougar | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Totaux | 138 486 85 0 17 0 588 255 13 0 231 38 0 74 0 20 0 5 0 636 90 45621
+
+@transfers view=49 page=76 year=1919
+img: all
+cols: transfers prisoners
+Prisons départementales // Condamnés. | 169 1709
+Maisons centrales // Condamnés à la réclusion et à la relégation. | 2 5
+Maison d'arrêt // Mandats d'arrêt. | 2 7
+Maison d'arrêt // Appelants. | 14 36
+Marseille // Mandats d'arrêt. | 6 9
+Marseille // Condamnés par les Conseils de guerre à la réclusion et à la relégation. | 0 0
+L'Harrach // Travaux forcés. | 1 5
+Frontière algérienne // Sujets algériens ou marocains expulsés du territoire de la Régence. | 9 36
+Maison de correction // | 1 2
+Totaux | 116 1809
+
+@deaths view=49 page=77 year=1919 heads="Affections cardiaques;Grippe;Tuberculose;Cachexie;Bronchite;Syphilis;Entérites-Dysenteries;Accès pernicieux;Péritonite aiguë;Phlegmon;Typhus;Fièvre typhoïde;Accidents-Mort subite;Misère physiologique;Pneumonie;Paludisme;Néphrite-Ascite"
+img: all
+cols: affections_cardiaques grippe tuberculose cachexie bronchite syphilis enterite_dysenterie acces_pernicieux peritonite_aigue phlegmon typhus fievre_typhoide accident_mort_subite misere_physiologique pneumonie paludisme nephrite_ascite total
+Tunis : Infirmerie Pénitentiaire | 1 14 43 4 1 0 0 0 0 0 0 0 1 1 1 0 0 66
+Tunis : Infirmerie de la Prison | 1 1 5 1 1 1 4 1 1 0 0 0 0 0 1 0 0 17
+Tunis : Infirmerie des femmes | 0 0 1 0 1 0 2 0 0 0 0 0 0 0 0 0 0 4
+Hôpital Sadiki | 0 0 2 0 0 0 1 0 0 2 1 1 0 0 1 0 1 9
+Djebel-Djougar | 0 11 0 4 2 0 4 0 0 0 0 0 0 0 0 0 0 21
+Porto-Farina | 0 3 4 1 0 0 1 0 0 0 0 0 0 0 1 0 0 10
+Le Kef | 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 3
+Sousse | 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2
+Gafsa | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Bizerte | 0 0 1 0 1 0 2 0 0 0 0 1 1 0 0 0 1 7
+Le Bardo | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+La Goulette | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Kairouan | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Sfax | 0 2 0 0 0 0 0 0 0 0 0 0 0 2 0 0 0 4
+Gabès | 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 0 0 2
+Béja | 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 2
+Totaux | 4 31 58 11 6 1 14 1 1 3 2 2 3 3 4 1 2 147
+
+@guard view=50 page=78 year=1919
+img: all
+cols: max_daily agents_french agents_indigenous wardresses
+Tunis : Hommes | 1371 16 22 0
+Tunis : Femmes | 141 0 0 2
+Bardo | 484 3 4 0
+La Goulette | 240 2 4 0
+Porto-Farina | 202 2 4 0
+Bizerte : Hommes | 79 1 2 0
+Bizerte : Femmes | 3 0 0 0
+Béja : Hommes | 46 1 1 0
+Béja : Femmes | 3 0 0 1
+Le Kef : Hommes | 168 1 3 0
+Le Kef : Femmes | 8 0 0 1
+Sousse : Hommes | 261 3 3 0
+Sousse : Femmes | 16 0 0 1
+Kairouan : Hommes | 117 1 2 0
+Kairouan : Femmes | 5 0 0 1
+Sfax : Hommes | 204 1 3 0
+Sfax : Femmes | 11 0 0 1
+Gabès : Hommes | 89 1 2 0
+Gabès : Femmes | 5 0 0 1
+Gafsa : Hommes | 100 1 2 0
+Gafsa : Femmes | 3 0 0 1
+Djebel-Djougar | 492 13 0 0
+Totaux | - 46 52 9
+
+@guard_note view=50 page=78 year=1919
+img: all
+cols: agents_indigenous_temporary
+Djebel-Djougar (note 1) | 21

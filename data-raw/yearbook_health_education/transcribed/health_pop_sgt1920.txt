@@ -1,0 +1,244 @@
+# sgt1920, ark bc6p06xn9c2. Values without thousands separators; printed » = 0;
+# '.' = cell not printed. Decimal commas written as '.'.
+
+@civil_movements view=36 page=48
+img: all
+cols: adm_m adm_f adm_c adm_t rec_m rec_f rec_c rec_t dth_m dth_f dth_c dth_t
+1919 | 691 1017 490 2198 616 943 449 2008 75 74 41 190
+1920 | 836 1220 630 2686 772 1155 586 2513 64 65 44 173
+
+@civil_ward_days view=36 page=48 years=1920 1919
+img: all
+A | 8263 8162 101 0
+B | 11343 8987 2356 0
+C | 7095 9243 0 2148
+D | 0 0 0 0
+G Hommes | 3346 803 2545 0
+G Femmes | 3006 327 2679 0
+G TOTAL | 6352 1130 . .
+H | 8694 10044 0 1310
+Maternité | 15365 10663 4702 0
+Nerveux | 4943 6855 0 1912
+Enfants | 17060 12115 4945 0
+Contagieux | 4761 3394 1367 0
+Nord | 0 0 0 0
+Dispensaire | 3643 3299 344 0
+Pavillons militaires | 0 0 0 0
+TOTAUX | 87519 73852 19039 5370
+
+@civil_population view=36 page=49 years=1920 1919
+img: all
+patient_days ; Journées de malades | 87519 73852 13667 0
+patient_days_paying ; Journées de malades payants | 49525 30404 19131 0
+patient_days_indigent ; Journées de malades indigents | 37994 43448 0 5454
+admissions ; Nombre d'admissions | 2686 2198 488 0
+mean_daily_patients ; Effectif moyen journalier | 215 204 11 0
+mean_stay_days ; Durée moyenne de séjour par malade | 46 35 11 0
+staff_days_fed ; Journées du personnel nourri | 38895 31076 7819 0
+staff_days_not_fed ; Journées du personnel non nourri | 9037 9425 0 388
+
+@civil_births view=36 page=49 year=1920
+img: all
+cols: boys girls total
+Légitimes | 116 117 233
+Illégitimes | 14 19 33
+TOTAUX | 130 136 266
+
+@sadiki_movements view=37 page=50
+img: all
+cols: adm_m adm_f adm_c adm_t rec_m rec_f rec_c rec_t dth_m dth_f dth_c dth_t stillborn
+1916 | 2219 572 255 3046 1994 553 249 2796 225 19 6 250 5
+1917 | 2550 641 283 3474 2349 622 271 3242 201 19 12 232 4
+1918 | 2931 656 274 3861 2727 632 264 3623 204 24 10 238 0
+1919 | 2846 791 254 3891 2617 757 239 3613 229 34 15 278 0
+1920 | 2772 734 249 3755 2546 716 233 3495 226 18 16 260 0
+
+# Note: 1919 mean_daily_patients printed "20 907" and mean_stay_days printed "2 076"; indigent 1920 printed "68.846" (78262-17416=60846).
+@sadiki_population view=37 page=50 years=1920 1919
+img: all
+patient_days ; Journées de malades | 78262 76331 1931 0
+patient_days_paying ; Journées de malades payants | 17416 22619 0 5203
+patient_days_administrations ; Journées de malades administrations | 0 0 0 0
+patient_days_work_accidents ; Journées de malades accidents de travail | 0 0 0 0
+patient_days_wounded_soldiers ; Journées de malades blessés militaires | 0 0 0 0
+patient_days_indigent ; Journées de malades indigents | 68846 53712 7134 0
+admissions ; Nombre d'admissions | 3540 3676 11 136
+mean_daily_patients ; Effectif moyen journalier | 214.41 20.907 6.76 0
+mean_stay_days ; Durée moyenne du séjour par malade | 22.10 2.076 0.62 0
+staff_days_fed ; Journées du personnel nourri | 39785 39256 4.94 0
+staff_days_not_fed ; Journées du personnel non nourri | 3640 2590 35 0
+
+@sadiki_consultations view=37 page=51
+img: all
+cols: consultations_and_dressings operations
+1916 | 54681 2420
+1917 | 62259 2624
+1918 | 73135 2789
+1919 | 83640 3647
+1920 | 75816 4493
+
+@rabta_movements view=37 page=51
+img: all
+cols: adm_m adm_f adm_c adm_t rec_m rec_f rec_c rec_t dth_m dth_f dth_c dth_t
+1916 | 109 37 63 209 80 32 51 163 29 5 12 46
+1917 | 35 56 123 214 29 46 114 190 6 10 8 24
+1918 | 275 17 5 297 221 14 4 239 47 3 1 51
+1919 | 170 25 8 203 111 18 6 135 35 6 2 43
+1920 | 269 52 32 353 223 43 21 287 37 6 6 49
+
+@rabta_population view=38 page=52 years=1920 1919
+img: all
+patient_days ; Journées de malades | 8548 4130 4418 0
+patient_days_paying ; Journées de malades payants | 4547 1955 2592 0
+patient_days_indigent ; Journées de malades indigents | 4001 2175 1826 0
+admissions ; Nombre d'admissions | 353 203 150 0
+mean_daily_patients ; Effectif moyen journalier | 23.527 11.315 12.012 0
+mean_stay_days ; Durée moyenne du séjour par malade | 24.215 20.344 3.871 0
+staff_days_fed ; Journées du personnel nourri | 3136 2326 810 0
+staff_days_not_fed ; Journées du personnel non nourri | 1800 1710 90 0
+
+@rabta_diseases view=38 page=52 year=1920
+img: all
+cols: french tunisian_muslim tunisian_jewish italian anglo_maltese other total
+Rage | 0 5 0 1 0 0 6
+Grippe | 0 9 0 0 0 0 9
+Peste | 0 0 0 0 0 1 1
+Erysipèle | 0 0 0 0 0 0 0
+Variole | 3 6 7 11 13 0 40
+Typhus exanthématique | 5 125 1 6 0 0 137
+Charbon | 0 0 0 0 0 0 0
+Fièvre typhoïde | 0 1 0 0 0 0 1
+Oreillons | 0 21 0 0 2 0 21
+Méningite cérébro-spinale | 0 2 0 0 0 0 2
+Rougeole | 0 1 0 0 1 0 2
+Autres maladies | 5 112 5 3 8 1 134
+TOTAUX | 13 282 13 21 22 2 353
+
+@rabta_months view=38 page=52 year=1920
+img: all
+cols: french tunisian_muslim tunisian_jewish italian anglo_maltese other total
+Janvier | 2 38 0 0 0 1 41
+Février | 0 14 0 1 1 0 16
+Mars | 3 19 0 2 1 0 25
+Avril | 3 35 0 1 0 0 39
+Mai | 2 53 1 1 1 0 58
+Juin | 1 32 0 1 0 0 34
+Juillet | 0 25 0 6 0 0 31
+Août | 1 37 0 1 9 0 48
+Septembre | 0 11 0 0 4 0 15
+Octobre | 1 7 6 0 0 1 15
+Novembre | 0 4 0 6 2 0 12
+Décembre | 0 7 6 2 4 0 19
+TOTAUX | 13 282 13 21 22 2 353
+
+@interior view=39 page=54 year=1920
+img: all
+cols: beds eur_m eur_f eur_c eur_t ind_m ind_f ind_c ind_t patient_days deu_m deu_f deu_c deu_t din_m din_f din_c din_t consultations
+Medjez-el-Bab | 20 8 6 2 16 89 22 0 111 2577 0 1 0 1 4 0 0 4 4524
+Béja | 16 15 7 0 22 233 36 12 281 3702 3 1 0 4 10 3 2 15 4549
+Kef (Le) | 21 8 3 0 11 200 58 15 273 4484 0 0 0 0 15 1 3 19 3544
+Sousse | 77 63 128 42 233 323 166 56 545 14519 6 1 2 9 10 4 2 16 1768
+Mahdia | 10 0 2 0 2 73 54 17 144 2443 0 0 0 0 4 0 0 4 3906
+Souk-el-Arba | 40 31 21 25 77 202 130 97 429 8869 1 0 0 1 15 7 4 26 6000
+Monastir | 20 1 0 1 2 57 53 3 113 2153 0 0 0 0 3 0 0 3 3218
+Nabeul | 30 2 1 0 3 81 25 25 131 2073 1 0 0 1 3 1 1 5 3530
+Mateur | 15 8 4 0 12 119 28 10 157 2705 0 0 0 0 17 4 1 22 656
+Kairouan | 30 7 4 0 11 202 75 11 288 4294 1 0 0 1 29 4 3 36 6998
+Grombalia | 8 4 0 0 4 28 0 0 28 469 0 0 0 0 2 0 0 2 1463
+Thala | 5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 15000
+Enfidaville | 7 1 1 1 3 30 8 5 43 540 0 0 0 0 0 1 0 1 1582
+Ferryville | 11 0 0 0 0 26 0 0 26 681 0 0 0 0 1 0 0 1 129
+Zaghouan | 4 0 0 0 0 4 0 0 4 72 0 0 0 0 1 0 0 1 1665
+Djerba | 16 2 4 0 6 47 10 1 58 903 0 0 0 0 4 0 0 4 3000
+Mactar | 0 0 0 0 0 93 30 9 132 1900 0 0 0 0 8 0 0 8 5350
+Médenine et annexes | 28 0 0 0 0 47 15 1 63 887 0 0 0 0 6 1 1 8 21028
+Téboursouk | 10 1 0 2 3 51 1 3 55 479 0 0 0 0 0 1 0 1 652
+TOTAL | 368 151 181 73 405 1905 721 265 2888 53750 12 3 2 17 132 27 17 176 88561
+
+@interior_cost view=39 page=54 year=1920
+img: all
+Medjez-el-Bab | x
+Béja | 7.28
+Kef (Le) | 4.70
+Sousse | 5.95
+Mahdia | 5.60
+Souk-el-Arba | 4.88
+Monastir | 4.00
+Nabeul | 7.77
+Mateur | 11.49
+Kairouan | x
+Grombalia | 3.75
+Thala | x
+Enfidaville | 7.00
+Ferryville | 13.97
+Zaghouan | 3.50
+Djerba | 6.00
+Mactar | x
+Médenine et annexes | 1.97
+Téboursouk | x
+TOTAL | x
+
+@tunis_month_nationality view=41 page=58 year=1920
+img: all
+cols: french tunisian_muslim tunisian_jewish italian anglo_maltese other total
+Janvier | 42 354 59 88 12 4 559
+Février | 50 296 40 67 15 5 473
+Mars | 30 256 45 73 12 3 419
+Avril | 23 241 36 62 4 1 367
+Mai | 32 250 48 54 17 0 401
+Juin | 36 236 45 68 12 1 398
+Juillet | 35 297 56 100 20 1 509
+Août | 20 300 53 92 22 3 490
+Septembre | 35 275 53 81 16 2 462
+Octobre | 20 341 62 72 17 2 514
+Novembre | 31 317 69 78 20 3 518
+Décembre | 47 365 120 116 21 5 674
+TOTAUX | 401 3528 686 951 188 30 5784
+
+@tunis_month_cause view=41 page=58 year=1920
+img: all
+cols: Maladies ordinaires;Variole;Diphtérie;Fièvre typhoïde;Typhus;Fièvre récurrente;Rougeole;Scarlatine;Tuberculose;Affections cholériformes;Paludisme;Grippe;TOTAUX
+Janvier | 447 2 0 0 1 0 1 0 77 0 4 27 559
+Février | 373 4 0 3 0 0 0 0 64 0 4 25 473
+Mars | 320 1 0 3 2 0 1 0 63 0 4 16 419
+Avril | 287 3 0 5 5 0 0 0 62 0 0 5 367
+Mai | 304 5 0 3 10 0 1 0 68 0 3 7 401
+Juin | 320 4 0 6 3 0 17 0 44 0 3 1 398
+Juillet | 360 10 0 5 1 0 61 1 70 0 1 0 509
+Août | 338 7 0 10 1 0 77 0 57 0 0 0 490
+Septembre | 334 7 0 8 0 0 66 0 40 0 7 0 462
+Octobre | 366 3 0 4 0 0 86 1 50 0 4 0 514
+Novembre | 356 11 1 11 1 0 80 0 55 0 3 0 518
+Décembre | 425 17 0 3 0 0 160 0 65 0 4 0 674
+TOTAUX | 4239 74 1 61 24 0 550 2 715 0 37 81 5784
+
+@tunis_cause_nationality view=41 page=59 year=1920
+img: all
+cols: french tunisian_muslim tunisian_jewish italian anglo_maltese other total
+Maladies ordinaires | 324 2469 541 733 151 21 4239
+Variole | 0 35 21 8 10 0 74
+Diphtérie | 1 0 0 0 0 0 1
+Fièvre typhoïde | 3 31 6 21 0 0 61
+Typhus | 3 19 2 0 0 0 24
+Fièvre récurrente | 0 0 0 0 0 0 0
+Rougeole | 14 355 86 78 15 2 550
+Scarlatine | 0 1 0 1 0 0 2
+Tuberculose | 44 531 26 98 10 6 715
+Grippe | 6 60 5 7 2 1 81
+Affections cholériformes | 0 0 0 0 0 0 0
+Peste | 0 0 0 0 0 0 0
+Paludisme | 6 27 1 3 0 0 37
+TOTAUX | 401 3528 686 951 188 30 5784
+
+# Note: births_minus_deaths printed "+ 326", "- 0.235", "+ 428", "+ 404", "- 0.19", "0", "+ 904".
+@tunis_natality_mortality view=41 page=59 year=1920
+img: all
+cols: french tunisian_muslim tunisian_jewish italian anglo_maltese other total
+deaths ; Nombre de décès | 401 3528 686 951 188 30 5784
+stillbirths ; Morts-nés | 28 228 58 93 17 0 424
+non_residents ; Non résidents | 43 157 7 40 3 3 253
+deaths_corrected ; Mortalité rectifiée | 330 3143 621 818 168 27 5107
+births ; Naissances déclarées | 656 2908 1049 1322 149 27 6011
+births_minus_deaths ; Différence entre naissances et décès | 326 -0.235 428 404 -0.19 0 904
+population ; Population approximative | 21238 75000 26500 45237 5986 1381 175342
+mortality_per_1000 ; Mortalité par 1.000 habitants | 15.53 41.90 23.43 18.08 28.06 19.55 29.30

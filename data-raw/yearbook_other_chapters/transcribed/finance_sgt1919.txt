@@ -1,0 +1,100 @@
+# Finances chapter (chapitre X), sgt1919 (BnSP ark bc6p06x1hp2). Format: see yb_tables.py.
+# Every cell read on 2.5x crops (img: all). Printed » = 0.
+# Note: livestock (Animaux de ferme) in sgt1919 is in Chapitre XI Agriculture (pp. 180-185) by contrôle civil; see agriculture_sgt1919.txt.
+
+@patente view=98 page=174 year=1919
+img: all
+cols: n c1 c2 c3 c4 c5 c6
+Aïn-Draham | 143 95 38 7 1 1 1
+L'Arad | 2193 1899 227 45 14 6 2
+Béja | 869 710 107 34 12 5 0
+Bizerte | 1389 1011 221 108 27 13 5
+Cap-Bon | 2796 2452 286 46 12 0 0
+Djérid | 572 464 91 16 1 0 0
+Fraichiches-Majeurs | 232 141 73 15 3 0 0
+Gafsa | 404 310 74 15 1 3 1
+Hammama | 102 80 8 13 1 0 0
+Kairouan-Djelass | 1414 1213 159 31 6 4 1
+Kef (le)-Tadjerouine | 709 540 120 33 10 6 0
+Mateur | 469 308 113 34 8 4 0
+Medjez-el-Bab | 166 117 29 18 1 1 0
+Mahdia et Souassis | 1930 1549 368 8 3 1 1
+Monastir | 1343 1267 63 11 0 1 0
+Nefzaoua | 298 247 46 5 0 0 0
+Ouled-Aoun-Ouled-Ayar | 468 424 29 12 2 1 0
+Ouerghemma | 735 539 163 27 6 0 0
+Sfax | 2754 1949 576 149 44 19 0
+La Skira | 33 32 1 0 0 0 0
+Souk-el-Arba | 1286 926 283 59 15 3 0
+Téboursouk | 585 484 82 14 3 1 1
+Zaghouan | 241 195 38 7 0 1 0
+Sousse | 2492 1890 404 121 37 20 9
+Tunis-banlieue | 973 743 177 45 5 2 1
+Tunis-ville | 5755 2866 1181 868 377 211 84
+Totaux | 30051 22451 4957 1741 586 303 112
+
+@patente view=98 page=175 year=1919
+img: all
+cols: c7 c8 c9 c10 c11 c12 c13 c14 c15 montant
+Aïn-Draham | 0 0 0 0 0 0 0 0 0 176500
+L'Arad | 0 0 0 0 0 0 0 0 0 1692500
+Béja | 0 0 1 0 0 0 0 0 0 887000
+Bizerte | 0 0 1 1 0 2 0 0 0 3475000
+Cap-Bon | 0 0 0 0 0 0 0 0 0 1906000
+Djérid | 0 0 0 0 0 0 0 0 0 432000
+Fraichiches-Majeurs | 0 0 0 0 0 0 0 0 0 255000
+Gafsa | 0 0 0 0 0 0 0 0 0 396000
+Hammama | 0 0 0 0 0 0 0 0 0 105000
+Kairouan-Djelass | 0 0 0 0 0 0 0 0 0 1083500
+Kef (le)-Tadjerouine | 0 0 0 0 0 0 0 0 0 730500
+Mateur | 2 0 0 0 0 0 0 0 0 642500
+Medjez-el-Bab | 0 0 0 0 0 0 0 0 0 187500
+Mahdia et Souassis | 0 0 0 0 0 0 0 0 0 1417000
+Monastir | 0 1 0 0 0 0 0 0 0 844000
+Nefzaoua | 0 0 0 0 0 0 0 0 0 210000
+Ouled-Aoun-Ouled-Ayar | 0 0 0 0 0 0 0 0 0 477000
+Ouerghemma | 0 0 0 0 0 0 0 0 0 653000
+Sfax | 9 1 1 2 0 0 0 0 1 7412500
+La Skira | 0 0 0 0 0 0 0 0 0 17500
+Souk-el-Arba | 0 0 0 0 0 0 0 0 0 1251500
+Téboursouk | 0 0 0 0 0 0 0 0 0 476500
+Zaghouan | 0 0 0 0 0 0 0 0 0 194000
+Sousse | 9 0 1 0 1 0 0 0 0 3574500
+Tunis-banlieue | 0 0 0 0 0 0 0 0 0 887000
+Tunis-ville | 68 42 11 25 15 5 0 2 0 38392500
+Totaux | 88 44 15 28 16 7 0 2 1 67477000
+
+@taxe view=80 page=139 year=1919
+img: all
+cols: fr it uk es gr oth eur tun tot
+Aïn-Draham | 117 94 5 6 0 3 225 9323 9548
+L'Arad | 103 55 133 4 7 7 312 30108 30420
+Béja | 139 217 16 7 5 9 393 17583 17976
+Bizerte | 1352 688 129 11 5 35 2220 15829 18049
+Cap-Bon | 204 382 23 19 3 12 643 30756 31399
+Djérid | 25 4 1 0 0 3 33 12049 12082
+Fraichiches-Majeurs | 61 56 4 0 0 8 129 25768 25897
+Gafsa | 167 253 14 1 5 27 467 12779 13246
+Hammama | 41 104 5 1 2 1 154 14819 14973
+Kairouan | 58 36 12 1 2 3 112 16478 16590
+Djelass | 20 51 9 1 1 0 82 20782 20864
+Kef | 134 223 16 1 1 9 384 17837 18221
+Tadjerouine | 115 818 12 5 2 12 964 13626 14590
+Matmata | 0 0 0 0 0 0 0 6193 6193
+Mateur | 127 337 22 3 0 9 498 14347 14845
+Medjez-el-Bab | 142 120 9 3 2 5 281 10617 10898
+Mahdia | 30 39 28 0 0 2 99 18198 18297
+Souassi | 2 0 1 0 0 0 3 9877 9880
+Monastir | 63 43 40 6 1 4 157 20623 20780
+Nefzaoua | 3 0 0 0 0 0 3 8694 8697
+Ouled-Aoun | 8 4 2 1 0 0 15 8436 8451
+Ouled-Ayar | 28 6 0 0 0 5 39 9032 9071
+Ouerghemma | 35 15 39 0 4 6 99 30439 30538
+Sfax | 327 341 323 8 71 39 1109 33849 34958
+La Skhira | 3 1 1 0 0 0 5 5268 5273
+Souk-el-Arba | 193 504 22 2 3 40 764 22902 23666
+Téboursouk | 100 59 6 0 2 16 183 9790 9973
+Zaghouan | 119 177 8 0 7 11 322 9430 9752
+Sousse | 331 564 324 13 4 22 1288 29982 31270
+Tunis et Banlieue | 3588 7609 1927 106 99 429 13758 60176 73934
+Totaux | 7668 12800 3131 199 226 717 24741 545590 570331

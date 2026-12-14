@@ -1,0 +1,278 @@
+# Justice chapter (chapter IV), sgt1919 (ark bc6p06x1hp2), views 42-46 (pp. 63-70).
+
+@fr_criminal view=42 page=63 court=Tunis years=1910-1919
+img: all
+cols: criminal correctional_contradictory correctional_default total
+1910 | 46 1670 296 2012
+1911 | 43 1378 415 1836
+1912 | 71 1367 436 1874
+1913 | 48 1385 326 1759
+1914 | 46 1531 289 1866
+1915 | 37 1318 253 1608
+1916 | 27 1248 129 1404
+1917 | 28 1182 95 1287
+1918 | 24 1440 262 1726
+1919 | 22 1336 137 1473
+
+@fr_civil view=42 page=63 court=Tunis years=1910-1919
+img: all
+cols: contradictory default preparatory on_petition total
+1910 | 728 1097 347 964 3136
+1911 | 767 897 307 1078 3049
+1912 | 752 807 339 1036 2934
+1913 | 998 582 280 1026 2886
+1914 | 956 509 256 890 2619
+1915 | 275 186 94 503 1058
+1916 | 422 467 109 105 1103
+1917 | 507 411 137 105 1150
+1918 | 521 293 177 232 1223
+1919 | 588 360 201 761 1910
+
+@fr_commercial view=43 page=64 court=Tunis years=1910-1919
+img: all
+cols: contradictory default preparatory on_petition bankruptcies liquidations total
+1910 | 968 440 301 400 117 38 2264
+1911 | 839 326 261 291 90 35 1842
+1912 | 820 314 150 372 92 39 1787
+1913 | 871 313 123 400 72 64 1843
+1914 | 666 202 135 223 118 67 1411
+1915 | 261 65 91 100 5 8 530
+1916 | 452 252 85 195 12 19 1015
+1917 | 355 166 107 112 17 12 769
+1918 | 256 166 92 97 9 4 624
+1919 | 419 149 70 71 6 3 718
+
+@fr_criminal view=43 page=65 court=Sousse years=1910-1919
+img: all
+cols: criminal correctional_contradictory correctional_default total
+1910 | 18 454 89 561
+1911 | 24 461 100 585
+1912 | 44 506 96 646
+1913 | 22 536 124 682
+1914 | 10 487 74 571
+1915 | 14 374 77 465
+1916 | 8 332 81 421
+1917 | 7 319 85 411
+1918 | 11 298 57 366
+1919 | 16 311 65 392
+
+@fr_civil view=43 page=65 court=Sousse years=1910-1919
+img: all
+cols: contradictory default preparatory on_petition total
+1910 | 254 192 84 591 1121
+1911 | 232 177 82 577 1068
+1912 | 217 218 65 662 1162
+1913 | 209 199 32 690 1130
+1914 | 287 170 33 377 867
+1915 | 151 68 11 29 259
+1916 | 160 136 20 34 400
+1917 | 181 205 11 39 436
+1918 | 112 210 15 55 392
+1919 | 228 163 60 263 714
+
+@fr_commercial view=44 page=66 court=Sousse years=1910-1919
+img: all
+cols: contradictory default preparatory on_petition bankruptcies liquidations total
+1910 | 184 99 38 170 41 7 539
+1911 | 140 68 28 161 27 4 428
+1912 | 192 58 20 114 47 9 440
+1913 | 151 84 5 115 8 7 370
+1914 | 198 55 10 270 27 14 574
+1915 | 97 16 16 8 1 1 149
+1916 | 138 111 10 14 0 4 377
+1917 | 101 149 5 13 4 1 273
+1918 | 87 127 5 9 0 1 229
+1919 | 185 102 23 25 0 0 235
+
+@tn_ouzara_criminal view=44 page=67 years=1915-1919
+img: all
+cols: 1915 1916 1917 1918 1919
+pending_start | 800 800 547 123 229
+entered | 688 483 455 660 991
+TOTAUX | 1488 1283 1002 783 1220
+out_no_case | 288 208 253 299 342
+out_judgment | 400 528 626 255 384
+out_total | 688 736 879 554 726
+pending_end | 800 547 123 229 494
+
+@tn_appeals_civil view=44 page=67 year=1919
+img: all
+cols: pending_start entered total_to_judge confirmed partly_reversed fully_reversed struck_off out_total pending_end
+Driba | 149 438 587 207 77 41 3 328 259
+Sousse | 49 287 336 162 13 21 10 206 130
+Sfax | 7 121 128 55 14 9 2 80 48
+Le Kef | 22 197 219 90 19 20 5 134 85
+Kairouan | 21 153 174 62 7 12 5 86 88
+Gafsa | 54 88 142 41 9 11 1 62 80
+Gabès | 20 158 178 101 11 11 1 124 54
+TOTAUX | 322 1442 1764 718 150 125 27 1020 744
+
+@tn_appeals_correctional view=44 page=67 year=1919
+img: all
+cols: pending_start entered total_to_judge confirmed partly_reversed fully_reversed struck_off out_total pending_end
+Driba | 102 304 406 216 17 39 17 289 117
+Sousse | 53 271 324 142 14 26 15 197 127
+Sfax | 41 85 126 52 5 9 8 74 52
+Le Kef | 34 127 161 64 6 12 17 99 62
+Kairouan | 48 145 193 69 10 9 11 99 94
+Gafsa | 16 66 82 24 1 3 5 33 49
+Gabès | 16 112 128 40 4 10 7 61 67
+TOTAUX | 310 1110 1420 607 57 108 80 852 568
+
+@tn_regional view=45 page=68 matter=civil years=1915-1919
+img: all
+cols: 1915:pending_start 1915:entered 1915:pending_end 1916:pending_start 1916:entered 1916:pending_end 1917:pending_start 1917:entered 1917:pending_end 1918:pending_start 1918:entered 1918:pending_end 1919:pending_start 1919:entered 1919:pending_end
+Driba | 956 3594 475 475 3511 935 935 3037 702 702 3240 1051 1051 3266 1398
+Sousse | 319 1633 277 277 4005 478 478 3785 450 450 3606 963 963 3184 1416
+Sfax | 119 1285 192 192 2069 211 211 1509 100 100 1495 163 163 1534 401
+Le Kef | 364 1316 564 564 1450 661 661 1374 241 241 1625 381 381 1571 342
+Kairouan | 134 854 197 197 1148 184 184 1062 129 129 1278 129 129 1408 174
+Gafsa | 96 757 183 183 826 69 69 793 27 27 884 126 126 818 201
+Gabès | 342 793 283 283 1090 385 385 986 356 356 1297 79 79 1560 52
+TOTAUX | 2330 10232 2171 2171 14099 2923 2923 12546 2005 2005 13425 2892 2892 13341 3984
+
+@tn_regional view=45 page=68 matter=correctional years=1915-1919
+img: all
+cols: 1915:pending_start 1915:entered 1915:pending_end 1916:pending_start 1916:entered 1916:pending_end 1917:pending_start 1917:entered 1917:pending_end 1918:pending_start 1918:entered 1918:pending_end 1919:pending_start 1919:entered 1919:pending_end
+Driba | 414 5423 664 664 5354 1234 1234 4921 1175 1175 4975 1494 1494 5402 1660
+Sousse | 334 2400 121 121 2262 159 159 2802 277 277 3292 274 274 4048 488
+Sfax | 84 1170 76 76 1319 43 43 1321 52 52 1210 62 62 1545 259
+Le Kef | 340 2741 351 351 2394 444 444 1772 178 178 1338 144 144 1937 135
+Kairouan | 76 1602 158 158 1550 118 118 1258 64 64 1188 130 130 1694 99
+Gafsa | 107 1687 120 120 1666 28 28 1592 10 10 1384 10 10 2023 101
+Gabès | 190 1140 220 220 1312 230 230 1080 257 257 1094 12 12 1340 13
+TOTAUX | 1545 15863 1710 1710 15854 2256 2256 14746 2013 2013 14481 2126 2126 17989 2755
+
+@tn_caids view=45 page=69 years=1918-1919
+img: all
+cols: civil:1918 civil:1919 penal:1918 penal:1919
+Caïd de Aïn-Draham | 43 0 152 243
+Caïd de Béja | 128 72 595 401
+Caïd de Bizerte | 345 149 496 580
+Caïd du Cap-Bon | 2413 1024 599 1406
+Caïd des Djlass | 212 12 118 76
+Caïd du Djerid | 130 56 94 73
+Caïd des Fraichiche | 134 114 132 254
+Caïd des Hemmama | 18 44 27 159
+Caïd de Mahdia | 934 1150 1032 912
+Caïd des Majeur | 42 38 13 190
+Caïd de Mateur | 59 103 64 697
+Caïd de Matmata | 102 30 37 143
+Caïd de Medjez-el-Bab | 27 30 43 91
+Caïd de Monastir | 453 411 879 508
+Caïd des Nefzaoua | 78 56 10 3
+Caïd de Ouerghemma | 134 307 128 206
+Caïd des Ouled-Aoun | 32 21 46 312
+Caïd des Ouled-Ayar | 45 96 112 377
+Caïd de La Skhira | 10 0 96 78
+Caïd des Souassi | 245 382 68 556
+Caïd de Souk-el-Arba | 267 104 375 468
+Caïd de Tajerouine | 264 62 294 420
+Caïd de Téboursouk | 78 86 217 234
+Caïd de Zaghouan | 53 39 265 419
+Kahia de Djerba | 111 289 423 612
+Kahia de L'Enfida | 67 113 108 68
+Kahia de Soliman | 224 508 562 692
+Kahia de Souk-el-Khemis | 54 17 96 157
+Kahia de La Regba | 78 53 84 414
+Kahia de Tataouine | 102 59 133 422
+Khalifa des Beni-Zid | 69 82 85 265
+Khalifa de Djemal | 204 319 107 286
+Khalifa de Djlass-el-Guebala | 79 52 35 108
+Khalifa d'El-Djem | 232 530 26 138
+Khalifa de Hadjeb-el-Aïoun | 12 14 101 72
+Khalifa de Maknassi | 14 132 20 51
+Khalifa de Metlaoui | 92 23 12 24
+Khalifa de Tébourba | 96 24 234 151
+Khalifa des Touazine | 34 206 62 234
+Khalifa de Zarzis | 17 197 151 371
+Président de la Driba | 1678 2017 6112 6572
+Président de Sousse | 2762 1260 2134 1317
+Président de Sfax | 1434 750 1518 1486
+Président de Kef | 327 104 274 554
+Président de Kairouan | 1832 1015 801 474
+Président de Gafsa | 549 154 416 219
+Président de Gabès | 1031 542 674 405
+TOTAUX | 17353 12806 19984 23898
+
+@tn_appeal_rate view=46 page=70 year=1919
+img: all
+cols: civil_appealable civil_appeals civil_pct penal_appealable penal_appeals penal_pct
+Driba | 1978 438 23.15 2405 304 12.64
+Sousse | 1685 287 17.03 1940 271 13.96
+Sfax | 892 121 13.56 1015 85 8.37
+Kef | 1325 197 14.85 1343 127 9.45
+Kairouan | 961 153 15.92 1075 145 13.48
+Gafsa | 453 88 19.42 848 66 7.78
+Gabès | 904 158 17.47 1078 112 10.38
+TOTAUX | 8198 1442 17.58 9704 1110 11.33
+
+@tn_fees view=46 page=70 year=1919
+img: all
+cols: registration_stamp_duties chancery_stamp_duties fines_proportional_duties total
+Ouzara | 33767.35 7847.65 34927.80 79542.80
+Driba | 47241.45 37485.00 114624.27 199350.72
+Sousse | 46340.45 35754.43 25215.30 107310.18
+Sfax | 14654.84 2094.50 8143.20 24892.54
+Kef | 29014.10 2912.10 56029.05 87955.25
+Kairouan | 14689.75 9312.21 9757.25 33759.21
+Gafsa | 10879.70 5879.59 24760.10 44219.39
+Gabès | 19014.35 5738.13 9183.20 33935.68
+Caïds, Kahias, Khalifas et Présidents des Tribunaux régionaux | 0 24587.28 88495.52 113082.80
+TOTAUX | 215601.99 131610.89 371135.69 724048.57
+
+@fr_judgments_execution view=46 page=70 year=1919
+img: all
+cols: value
+deposited | 49
+executed_in_full | 24
+remaining | 25
+
+@hearing_schedule view=43 page=64 court=Tunis section_fr="d) Audiences régulières et foraines des Justices de paix du ressort"
+Tunis-Nord || itinerant ;; Tébourba ;; Mensuelle ;; 1er vendredi ;;
+Tunis-Nord || itinerant ;; La Goulette ;; Bi-mensuelle ;; 1er et 3e mardis ;;
+Tunis-Sud || itinerant ;; Zaghouan ;; Mensuelle ;; Vendredi ;;
+Grombalia || itinerant ;; Nabeul ;; Tri-mensuelle ;; 1er, 2e et 3e vendredis ;;
+Béja || itinerant ;; Medjez-el-Bab ;; Mensuelle ;; 2e lundi ;;
+Béja || itinerant ;; Téboursouk ;; Mensuelle ;; 1er jeudi ;;
+Béja || itinerant ;; Bou-Arada ;; Mensuelle ;; 3e samedi ;;
+Souk-el-Arba || itinerant ;; Aïn-Draham ;; Bi-mensuelle ;; 1er et 3e jeudis ;;
+Souk-el-Arba || itinerant ;; Tabarka ;; Bi-mensuelle ;; 1er et 3e vendredis ;;
+Bizerte || itinerant ;; Mateur ;; Tri-mensuelle ;; 1er, 3e et dernier samedis ;;
+Bizerte || itinerant ;; Ferryville ;; Bi-mensuelle ;; 2e et 4e mercredis ;;
+Le Kef || itinerant ;; Djerissa ;; Bi-mensuelle ;; 2e et 4e lundis ;;
+Le Kef || itinerant ;; Mactar ;; Mensuelle ;; 1er samedi ;;
+img: all
+
+@hearing_schedule view=44 page=66 court=Sousse section_fr="d) Audiences régulières et foraines des Justices de paix du ressort"
+Sousse || regular ;; ;; ;; Tous les lundis ;; audiences Civiles et Commerciales
+Sousse || regular ;; ;; ;; Le 1er mardi de chaque mois ;; audience de simple police
+Sousse || itinerant ;; Monastir ;; ;; 1er jeudi de chaque mois ;;
+Sousse || itinerant ;; Enfidaville ;; ;; 3e vendredi de chaque mois ;;
+Sfax || regular ;; ;; ;; Tous les mardis ;; audience Civile
+Sfax || regular ;; ;; ;; Tous les mercredis ;; audience Commerciale
+Sfax || regular ;; ;; ;; les 2e et 4e mercredis de chaque mois ;; audience Correctionnelle et simple police
+Sfax || itinerant ;; ;; ;; Pas d'audience foraine ;;
+Gabès || regular ;; ;; ;; Tous les mercredis ;; audience Civile et Commerciale
+Gabès || regular ;; ;; ;; les 1er et 3e samedis de chaque mois ;; audience simple Police et Correctionnelle
+Gabès || itinerant ;; ;; ;; Pas d'audience foraine ;;
+Gafsa || regular ;; ;; ;; Tous les mardis ;; audience Civile et Commerciale
+Gafsa || regular ;; ;; ;; 1er et 3e mardis ;; audience Correctionnelle et simple Police
+Gafsa || itinerant ;; Metlaoui ;; ;; 2e vendredi de chaque mois ;;
+Gafsa || itinerant ;; ;; ;; Pas d'audience foraine ;;
+Djerba || regular ;; ;; ;; Tous les mardis ;; audiences Civile, Commerciale, simple Police et Correctionnelle
+Djerba || itinerant ;; ;; ;; Pas d'audience foraine ;;
+Kairouan || regular ;; ;; ;; Tous les mercredis ;; audiences Civiles et Commerciales
+Kairouan || regular ;; ;; ;; Les 2e et 4e mercredis ;; audiences Correctionnelle et simple Police
+Kairouan || itinerant ;; ;; ;; Pas d'audience foraine ;;
+Thala || regular ;; ;; ;; Tous les lundis ;; audiences Civile et Commerciale
+Thala || regular ;; ;; ;; Les 1er et 3e lundis de chaque mois ;; audience de simple Police et Correctionnelle
+Thala || itinerant ;; ;; ;; Pas d'audience foraine ;;
+Tozeur || regular ;; ;; ;; tous les vendredis ;; Civiles et Commerciales
+Tozeur || regular ;; ;; ;; 3e vendredi de chaque mois ;; audience de simple Police et Correctionnelle
+Tozeur || itinerant ;; ;; ;; Pas d'audience foraine ;;
+Mahdia || regular ;; ;; ;; le 2e vendredi de chaque mois ;; Civile, Commerciale et de simple Police et Correctionnelle
+Mahdia || itinerant ;; ;; ;; Pas d'audience foraine ;;
+Zarzis || regular ;; ;; ;; le 15 de chaque mois ;; Civile, Commerciale et de simple Police et Correctionnelle
+Zarzis || itinerant ;; ;; ;; Pas d'audience foraine ;;
+img: all

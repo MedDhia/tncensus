@@ -1,0 +1,51 @@
+# Communes chapter, sgt1920 (ark bc6p06xn9c2): "Concessions sur la voie publique, a) Autorisations de bâtir".
+@permits view=30 page=36 year=1920
+img: all
+cols: constructions raising n_auth
+Aïn-Draham | 0 0 0
+Ariana | 10 3 13
+Bardo (Le) | 0 0 0
+Béja | 7 2 9
+Ben-Gardane | 0 0 0
+Bizerte | 22 2 24
+Carthage | 0 0 0
+Djerba | 1 0 1
+Feriana (1) | 0 0 0
+Ferryville | 11 1 12
+Foum-Tatahouine (2) | 0 0 0
+Gabès | 8 1 9
+Gafsa | 1 0 1
+Ghardimaou | 4 0 4
+Hamma (El) (3) | 0 0 0
+Hammam-Lif | 24 1 25
+Kairouan | 0 0 0
+Goulette (La) | 0 0 0
+Kef (Le) | 3 2 5
+Kram (Le) | 0 0 0
+Krib (Le) (4) | 0 0 0
+Marsa (La) | 28 3 31
+Mahdia | 1 0 1
+Mateur | 0 0 0
+Maxula-Radès | 8 2 10
+Médenine | 6 0 6
+Medjez-el-Bab | 0 0 0
+Monastir | 0 1 1
+Nabeul | 8 2 10
+Nefta | 0 0 0
+Pêcherie (La) (5) | 0 0 0
+Philippe Thomas | 0 0 0
+Saint Germain | 0 0 0
+Sfax | 18 1 19
+Sidi-bou-Saïd | 0 0 0
+Souk-el-Arba | 14 1 15
+Souk-el-Khemis | 0 0 0
+Sousse | 8 9 17
+Tabarka | 0 0 0
+Thala | 0 0 0
+Tébourba | 0 0 0
+Téboursouk | 0 0 0
+Tozeur | 0 0 0
+Tunis | 258 20 278
+Zaghouan | 1 0 1
+Zarzis | 15 0 15
+Totaux | 456 51 507

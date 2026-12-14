@@ -1,0 +1,130 @@
+# sgt1919, volume ark bc6p06x1hp2, chapter VII "Instruction publique et beaux-arts", views 57-67 (pp. 92-112).
+# Transcribed from the page images; "0" = printed "»". "." = not printed.
+
+[exams view=57 page=92]
+img: all
+cepe | Certificat d'études primaires élémentaires | examined | 416 481 232 123 39 11 1302 | 359 6 164 87 18 9 643 | 1945
+cepe | Certificat d'études primaires élémentaires | passed | 307 241 144 66 28 8 794 | 276 3 95 54 13 5 446 | 1240
+ceps | Certificat d'études primaires supérieures | examined | 25 1 1 0 0 0 27 | 0 0 0 0 0 0 0 | 27
+ceps | Certificat d'études primaires supérieures | passed | 6 0 1 0 0 0 7 | 0 0 0 0 0 0 0 | 7
+emile_loubet_4e | Certificat de 4e année de l'École Professionnelle Emile-Loubet | examined | 4 2 0 0 0 0 6 | 0 0 0 0 0 0 0 | 6
+emile_loubet_4e | Certificat de 4e année de l'École Professionnelle Emile-Loubet | passed | 3 0 0 0 0 0 3 | 0 0 0 0 0 0 0 | 3
+brevet_elementaire | Brevet élémentaire | examined | 60 30 26 15 1 1 133 | 202 0 50 11 5 0 268 | 401
+brevet_elementaire | Brevet élémentaire | passed | 21 5 4 6 0 1 37 | 88 0 13 3 2 0 106 | 143
+brevet_superieur | Brevet supérieur | examined | 26 2 0 0 0 0 28 | 41 0 9 0 0 0 50 | 78
+brevet_superieur | Brevet supérieur | passed | 12 1 0 0 0 0 13 | 19 0 4 0 0 0 23 | 36
+paul_cambon_end | Certificat de fin d'études de l'École Paul-Cambon | examined | 0 0 0 0 0 0 0 | 7 0 4 1 0 0 12 | 12
+paul_cambon_end | Certificat de fin d'études de l'École Paul-Cambon | passed | 0 0 0 0 0 0 0 | 7 0 2 1 0 0 10 | 10
+sadiki_secondary_diploma | Diplôme de fin d'études secondaires du Collège Sadiki | examined | 0 8 0 0 0 0 8 | 0 0 0 0 0 0 0 | 8
+sadiki_secondary_diploma | Diplôme de fin d'études secondaires du Collège Sadiki | passed | 0 2 0 0 0 0 2 | 0 0 0 0 0 0 0 | 2
+baccalaureat | Baccalauréats | examined | 117 12 39 23 0 1 192 | 23 0 2 1 0 0 26 | 218
+baccalaureat | Baccalauréats | passed | 66 6 21 16 0 0 109 | 20 0 2 0 0 0 22 | 131
+arabic_spoken_cert | Examens d'arabe : Certificat d'arabe parlé | examined | 19 0 4 1 0 0 24 | 9 0 2 3 0 0 14 | 38
+arabic_spoken_cert | Examens d'arabe : Certificat d'arabe parlé | passed | 18 0 4 0 0 0 22 | 7 0 2 3 0 0 12 | 34
+arabic_brevet_elementaire | Examens d'arabe : Brevet élémentaire | examined | 8 77 1 0 0 0 86 | 0 0 0 0 0 0 0 | 86
+arabic_brevet_elementaire | Examens d'arabe : Brevet élémentaire | passed | 2 28 0 0 0 0 30 | 0 0 0 0 0 0 0 | 30
+arabic_diplome_superieur | Examens d'arabe : Diplôme supérieur | examined | 2 4 0 0 0 0 6 | 0 0 0 0 0 0 0 | 6
+arabic_diplome_superieur | Examens d'arabe : Diplôme supérieur | passed | 1 2 0 0 0 0 3 | 0 0 0 0 0 0 0 | 3
+
+[establishments view=57 page=93]
+img: all
+# Note: classes column not printed in sgt1919; "-" used.
+Tunis | Lycée Carnot : Grand Lycée | - | 466 58 223 49 17 4 817 | 0 0 0 0 0 0 0 | 817 | .
+Tunis | Lycée Carnot : Petit Lycée | - | 257 26 196 36 10 5 530 | 0 0 0 0 0 0 0 | 530 | .
+Tunis | Collège Sadiki : Grand Collège | - | 0 106 0 0 0 0 106 | 0 0 0 0 0 0 0 | 106 | .
+Tunis | Collège Sadiki : Petit Collège | - | 0 281 0 0 0 0 281 | 0 0 0 0 0 0 0 | 281 | .
+Tunis | Collège Alaoui | - | 152 91 6 9 5 0 263 | 0 0 0 0 0 0 0 | 263 | .
+Tunis | École Émile-Loubet | - | 224 27 7 28 9 1 296 | 0 0 0 0 0 0 0 | 296 | .
+Tunis | École Normale d'Instituteurs : Élèves-maîtres | - | 36 7 0 0 0 0 43 | 0 0 0 0 0 0 0 | 43 | .
+Tunis | École Normale d'Instituteurs : Normaliens démobilisés | - | 22 2 0 0 0 0 24 | 0 0 0 0 0 0 0 | 24 | .
+Tunis | École Normale d'Instituteurs : École d'application | - | 64 61 0 6 2 2 135 | 0 0 0 0 0 0 0 | 135 | .
+Tunis | Lycée Armand-Fallières | - | 0 0 0 0 0 0 0 | 457 3 59 31 7 6 563 | 563 | .
+Tunis | Petit Lycée Jules-Ferry | - | 0 0 0 0 0 0 0 | 283 9 120 33 13 3 461 | 461 | .
+Tunis | École Normale d'Institutrices : Élèves-maîtresses | - | 0 0 0 0 0 0 0 | 40 0 0 0 0 0 40 | 40 | .
+Tunis | École Normale d'Institutrices : École d'application | - | 25 0 1 2 0 0 28 | 137 104 3 6 1 1 252 | 280 | .
+TOTAUX | Totaux | - | 1246 659 433 130 43 12 2523 | 917 116 182 70 21 10 1316 | 3839 | .
+
+[libraries view=57 page=93]
+img: all
+years: 1918 1919
+public_tunis | 1° Bibliothèque publique de Tunis | 12846 11139 | 31612 31947
+circulating | 2° Bibliothèque circulante | 182 161 | 364 322
+popular_tunis | 3° Bibliothèque populaire de Tunis | 9680 10409 | 29040 43227
+popular_interior | 3° Bibliothèques populaires de l'intérieur (1) | 0 0 | 0 0
+
+[arabic_courses view=57 page=93]
+img: all
+years: 1918 1919
+elementary_spoken | Cours élémentaire d'arabe parlé (1re et 2e année) | 80 109
+elementary_written | Cours élémentaire d'arabe écrit (1re et 2e année) | 74 99
+higher_written | Cours supérieur d'arabe écrit | 17 22
+
+[music_school view=57 page=93]
+img: all
+enrolled | Nombre d'élèves inscrits | 57 0 28 9 0 0 94
+singing | Classe de chant | 0 0 0 0 0 0 0
+piano | Classe de piano | 33 0 25 8 0 0 66
+violin | Classe de violon | 21 0 1 1 0 0 23
+woodwind | Classe d'instruments à vent (bois) | 2 0 1 0 0 0 3
+brass | Classe d'instruments à vent (cuivre) | 1 0 1 0 0 0 2
+
+[vocational view=65 page=108]
+img: all
+TUNIS | Internat d'apprentissage | 40
+TUNIS | École place Alfaouine | 27
+TUNIS | École rue du Tribunal | 46
+TUNIS | École rue du Trésor | 34
+TUNIS | École place aux Moutons | 35
+TUNIS | École rue Sidi-Essourdou | 13
+SUBTOTAL | TUNIS | 195
+Adjim | Adjim | 18
+Béja | Béja | 0
+Bizerte | Bizerte | 4
+Gabès | Gabès | 30
+Gafsa | Gafsa | 1
+Guellala | Guellala | 13
+REPORT | A reporter | 261
+Kairouan | Kairouan | 34
+Ksar-Hellal | Ksar-Hellal | 23
+Mahdia | Mahdia | 11
+Metlaoui | Metlaoui | 17
+Midoun | Midoun | 1
+Sfax | Sfax | 74
+Souk-el-Arba | Souk-el-Arba | 0
+Souk-el-Khemis | Souk-el-Khemis | 5
+Sousse | Sousse | 89
+Ras-el-Djebel | Ras-el-Djebel | 2
+Teboulba | Teboulba | 7
+TOTAL | Total | 524
+
+[canteens view=65 page=109]
+img: all
+years: 1918 1919
+free | Gratuites | 132287 96472
+paying | Payantes | 46612 42292
+TOTAUX | Totaux | 178899 138764
+
+[population views=66,66 pages=110,111]
+img: all
+public_primary | Écoles primaires publiques | 3574 9108 2235 3899 947 106 19869 | 3247 1165 3183 3862 787 134 12378 | 6821 10273 5418 7761 1734 240 | 32247 | .
+civil_personality | Établissements à personnalité civile | 1246 659 433 130 43 12 2523 | 917 116 182 70 21 10 1316 | 2163 775 615 200 64 22 | 3839 | .
+TOTAL_PUBLIC | Total de l'enseignement public | 4820 9767 2668 4029 990 118 22392 | 4164 1281 3365 3932 808 144 13694 | 8984 11048 6033 7961 1798 262 | 36086 | .
+private | Écoles privées | 510 26 1931 526 41 17 3051 | 808 478 1285 646 125 18 3360 | 1318 504 3216 1172 166 35 | 6411 | .
+TOTAL_GENERAL | Total général des établissements scolaires français publics et privés | 5330 9793 4599 4555 1031 135 25443 | 4972 1759 4650 4578 933 162 17054 | 10302 11552 9249 9133 1964 297 | 42497 | .
+compare 1916 | 5138 9161 4558 4247 1042 171 24287 | 5074 1779 4486 4272 793 226 16630 | 10212 10940 9044 8519 1835 397 | 40917
+compare 1917 | 5197 8850 4437 4286 1033 153 23956 | 5034 1650 4587 4360 907 228 16766 | 10231 10500 9024 8646 1940 381 | 40722
+compare 1918 | 5101 8674 4502 4305 1026 135 23743 | 4912 1634 4530 4447 859 224 16606 | 10013 10308 9032 8752 1885 359 | 40349
+
+[quinquennial view=67 page=112]
+img: all
+1885 | 1803 1168 2971 | 1334 349 1683 | 4654
+1890 | 5567 1679 7246 | 2484 1261 3745 | 10991
+1895 | 7625 1582 9207 | 3256 1478 4734 | 13941
+1900 | 8907 1819 10726 | 4700 1790 6490 | 17216
+1905 | 10799 2159 12958 | 6682 2119 8801 | 21759
+1910 | 17371 3101 20472 | 9516 2746 12262 | 32734
+1915 | 21176 3057 24233 | 12882 3288 16170 | 40403
+1916 | 21121 3166 24287 | 13233 3397 16630 | 40917
+1917 | 20964 2992 23956 | 13306 3460 16766 | 40722
+1918 | 20740 3003 23743 | 13214 3392 16606 | 40349
+1919 | 22392 3051 25443 | 13694 3360 17054 | 42497
