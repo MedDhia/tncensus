@@ -2,9 +2,9 @@
 
 *Strikes per year: number, duration, establishments, strikers and results.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Travail et prévoyance sociale*, editions sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Travail et prévoyance sociale*, editions sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1925 (`bpt6k9105650k`): p. 492, f516, p. 493, f517; sgt1926 (`bpt6k9105650k`): p. 478, f1042, p. 479, f1043; sgt1927 (`bpt6k91056510`): p. 480, f508, p. 481, f509; sgt1928 (`bpt6k91056510`): p. 486, f1038, p. 487, f1039; sgt1929 (`bpt6k9105652d`): p. 488, f516, p. 489, f517; sgt1930 (`bpt6k9105652d`): p. 494, f1052, p. 495, f1053; sgt1935 (`bpt6k9105653t`): p. 306, f326, p. 307, f327; sgt1936 (`bpt6k91056547`): p. 182, f193, p. 183, f194; sgt1939 (`bpt6k9105739w`): p. 164, f170, p. 165, f171.
+Pages and views of the stored values: sgt1925 (`bpt6k9105650k`): p. 492, f516, p. 493, f517; sgt1926 (`bpt6k9105650k`): p. 478, f1042, p. 479, f1043; sgt1927 (`bpt6k91056510`): p. 480, f508, p. 481, f509; sgt1928 (`bpt6k91056510`): p. 486, f1038, p. 487, f1039; sgt1929 (`bpt6k9105652d`): p. 488, f516, p. 489, f517; sgt1930 (`bpt6k9105652d`): p. 494, f1052, p. 495, f1053; sgt1931 (`bc6p06z32h3`): p. 498, f389, p. 499, f389; sgt1932 (`bc6p06xpg03`): p. 486, f257, p. 487, f257; sgt1933 (`bc6p06xpt1j`): p. 310, f168, p. 311, f168; sgt1934 (`bc6p06xk6pp`): p. 306, f166, p. 307, f166; sgt1935 (`bpt6k9105653t`): p. 306, f326, p. 307, f327; sgt1937 (`bc6p06xjj40`): p. 166, f86, p. 167, f86; sgt1938 (`bc6p06xkf8q`): p. 166, f86, p. 167, f86; sgt1939 (`bpt6k9105739w`): p. 164, f170, p. 165, f171.
 
 Transcriptions: `../transcribed/labour_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_labour.py build`.
 
@@ -36,19 +36,19 @@ Survey of the whole chapter in every edition: `labour_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 90; passed: 88; failed: 2.
+- Checks against printed totals and identities: 110; passed: 108; failed: 2.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
   - sgt1936 p.182 (f193) strikes 1936: strikes = success + transaction + failure: cells give 0, printed 50 (difference 50)
   - sgt1939 p.164 (f170) strikes 1936: strikes = success + transaction + failure: cells give 0, printed 50 (difference 50)
 
-- Overlapping printings: 462 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 882 cell comparisons with other editions printing the same cell; 0 differences.
 
 - Flagged cells: none.
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (9 printings): sgt1925 f516, sgt1926 f1042, sgt1927 f508, sgt1928 f1038, sgt1929 f516, sgt1930 f1052, sgt1935 f326, sgt1936 f193, sgt1939 f170.
+- Read cell by cell on the page images (15 printings): sgt1925 f516, sgt1926 f1042, sgt1927 f508, sgt1928 f1038, sgt1929 f516, sgt1930 f1052, sgt1931 f389, sgt1932 f257, sgt1933 f168, sgt1934 f166, sgt1935 f326, sgt1936 f193, sgt1937 f86, sgt1938 f86, sgt1939 f170.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

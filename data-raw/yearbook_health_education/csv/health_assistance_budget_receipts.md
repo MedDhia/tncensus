@@ -2,17 +2,17 @@
 
 *Public assistance budget: receipts by article, budget year and previous year (sgt1924–sgt1930).*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930. Source gallica.bnf.fr / BnF.
+Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931. Source gallica.bnf.fr / BnF.
 
-Pages and views of the stored values: sgt1924 (`bpt6k9105649x`): p. 48, f1038; sgt1925 (`bpt6k9105650k`): p. 48, f72; sgt1926 (`bpt6k9105650k`): p. 56, f620; sgt1927 (`bpt6k91056510`): p. 55, f83; sgt1928 (`bpt6k91056510`): p. 55, f607; sgt1929 (`bpt6k9105652d`): p. 57, f85; sgt1930 (`bpt6k9105652d`): p. 59, f617.
+Pages and views of the stored values: sgt1924 (`bpt6k9105649x`): p. 48, f1038; sgt1925 (`bpt6k9105650k`): p. 48, f72; sgt1926 (`bpt6k9105650k`): p. 56, f620; sgt1927 (`bpt6k91056510`): p. 55, f83; sgt1928 (`bpt6k91056510`): p. 55, f607; sgt1929 (`bpt6k9105652d`): p. 57, f85; sgt1930 (`bpt6k9105652d`): p. 59, f617; sgt1931 (`bc6p06z32h3`): p. 66, f71.
 
 Transcriptions: `../transcribed/health_finance_<edition>.txt`, sections `[budget_receipts]`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_finance.py build`. Per-check output: `health_finance_validation.json`.
 
-Rows: 16. Years: 1923–1930. Unit of `value`: francs; amounts are as printed, centimes kept as decimals (printed » = 0).
+Rows: 18. Years: 1923–1931. Unit of `value`: francs; amounts are as printed, centimes kept as decimals (printed » = 0).
 
 Printed for overlapping year windows: each year is taken from the **latest** edition that prints it (SPEC_ADDENDUM rule 4; `census` = that edition) and every other printing of the same cell is compared below. Duplicate printings are not stored.
 
-Years printed by each edition: sgt1924 1923–1924; sgt1925 1924–1925; sgt1926 1925–1926; sgt1927 1926–1927; sgt1928 1927–1928; sgt1929 1928–1929; sgt1930 1929–1930.
+Years printed by each edition: sgt1924 1923–1924; sgt1925 1924–1925; sgt1926 1925–1926; sgt1927 1926–1927; sgt1928 1927–1928; sgt1929 1928–1929; sgt1930 1929–1930; sgt1931 1930–1931.
 
 ## Columns
 
@@ -44,9 +44,9 @@ Article 1 is the allocation on the receipts collected by the Treasury for public
 
 ## Validation
 
-- Checks against printed totals: 34; passed: 34; failed: 0.
+- Checks against printed totals: 40; passed: 40; failed: 0.
 
-- Overlapping printings: 19 cell comparisons between editions; 1 differences.
+- Overlapping printings: 22 cell comparisons between editions; 1 differences.
 
 | year | cell | edition | printed | latest edition | printed | stored (edition, flag) |
 |---|---|---|---|---|---|---|
@@ -58,10 +58,11 @@ Article 1 is the allocation on the receipts collected by the Treasury for public
 
 ## Cross-check of budget totals
 
-The total of each budget year printed in the receipt series, the expenditure series, the receipts table and the credits table of every edition that prints it, and the printed difference with the previous budget (totals line) against the two totals: 81 comparisons, 76 equal.
-  - 1919: receipts series TOTAUX (sgt1922) 252937.5 vs expenditure series TOTAUX (sgt1923) 238937.5
-  - 1920: receipts series TOTAUX (sgt1922) 349700 vs expenditure series TOTAUX (sgt1923) 350700
+The total of each budget year printed in the receipt series, the expenditure series, the receipts table and the credits table of every edition that prints it, and the printed difference with the previous budget (totals line) against the two totals: 106 comparisons, 100 equal.
+  - 1919: receipts series TOTAUX (sgt1921) 252937.5 vs expenditure series TOTAUX (sgt1923) 238937.5
+  - 1920: receipts series TOTAUX (sgt1921) 349700 vs expenditure series TOTAUX (sgt1923) 350700
   - 1926: receipts series TOTAUX (sgt1926) 924100 vs budget receipts TOTAUX (sgt1926) 1019100
   - 1926: receipts series TOTAUX (sgt1926) 924100 vs budget receipts TOTAUX (sgt1927) 1019100
   - 1926: receipts series TOTAUX (sgt1926) 924100 vs budget credits TOTAUX (sgt1926) 1019100
+  - 1932: budget receipts TOTAUX (sgt1932) 2647389.5 vs budget receipts TOTAUX (sgt1933) 3309889
 

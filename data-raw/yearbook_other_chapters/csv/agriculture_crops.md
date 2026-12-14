@@ -2,13 +2,13 @@
 
 *Crop production: area, production and yield of cereals, other food plants, industrial plants and tree crops.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 210, f234, p. 212, f236, p. 214, f238; sgt1923 (`bpt6k9105649x`): p. 222, f724, p. 224, f726, p. 226, f728; sgt1924 (`bpt6k9105649x`): p. 230, f1220, p. 231, f1221, p. 232, f1222, p. 234, f1224; sgt1925 (`bpt6k9105650k`): p. 266, f290, p. 267, f291, p. 268, f292, p. 269, f293, p. 270, f294, p. 272, f296; sgt1926 (`bpt6k9105650k`): p. 242, f806, p. 244, f808, p. 246, f810; sgt1927 (`bpt6k91056510`): p. 234, f262, p. 236, f264, p. 238, f266; sgt1928 (`bpt6k91056510`): p. 234, f786, p. 236, f788, p. 238, f790; sgt1929 (`bpt6k9105652d`): p. 236, f264, p. 238, f266, p. 240, f268; sgt1930 (`bpt6k9105652d`): p. 240, f798, p. 241, f799, p. 242, f800, p. 243, f801, p. 244, f802, p. 245, f803; sgt1935 (`bpt6k9105653t`): p. 122, f142, p. 123, f143, p. 124, f144; sgt1936 (`bpt6k91056547`): p. 92, f103, p. 93, f104, p. 94, f105; sgt1939 (`bpt6k9105739w`): p. 95, f101, p. 96, f102, p. 97, f103, p. 98, f104.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 210, f116, p. 212, f117, p. 214, f118; sgt1922 (`bpt6k9105649x`): p. 210, f234, p. 212, f236, p. 214, f238; sgt1923 (`bpt6k9105649x`): p. 222, f724, p. 224, f726, p. 226, f728; sgt1924 (`bpt6k9105649x`): p. 230, f1220, p. 231, f1221, p. 232, f1222, p. 234, f1224; sgt1925 (`bpt6k9105650k`): p. 266, f290, p. 267, f291, p. 268, f292, p. 269, f293, p. 270, f294, p. 272, f296; sgt1926 (`bpt6k9105650k`): p. 242, f806, p. 244, f808, p. 246, f810; sgt1927 (`bpt6k91056510`): p. 234, f262, p. 236, f264, p. 238, f266; sgt1928 (`bpt6k91056510`): p. 234, f786, p. 236, f788, p. 238, f790; sgt1929 (`bpt6k9105652d`): p. 236, f264, p. 238, f266, p. 240, f268; sgt1930 (`bpt6k9105652d`): p. 240, f798, p. 242, f800, p. 244, f802; sgt1931 (`bc6p06z32h3`): p. 246, f220, p. 248, f221, p. 250, f222; sgt1932 (`bc6p06xpg03`): p. 240, f134, p. 241, f134, p. 242, f135, p. 243, f135, p. 244, f136, p. 245, f136; sgt1933 (`bc6p06xpt1j`): p. 132, f79, p. 133, f79, p. 134, f80; sgt1934 (`bc6p06xk6pp`): p. 128, f77, p. 129, f77, p. 130, f78; sgt1935 (`bpt6k9105653t`): p. 122, f142, p. 123, f143, p. 124, f144; sgt1936 (`bpt6k91056547`): p. 92, f103, p. 93, f104, p. 94, f105; sgt1937 (`bc6p06xjj40`): p. 94, f50, p. 95, f50, p. 96, f51; sgt1938 (`bc6p06xkf8q`): p. 93, f49, p. 94, f50, p. 95, f50; sgt1939 (`bpt6k9105739w`): p. 95, f101, p. 96, f102, p. 97, f103, p. 98, f104.
 
 Transcriptions: `../transcribed/agriculture_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_agriculture.py build`.
 
-Rows: 1492. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
+Rows: 1708. Years: 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Units: hectares, quintals, hectolitres (wine), quintals or hectolitres per hectare, trees (`unit`); value_type: mixed.
 
@@ -48,10 +48,15 @@ Survey of the whole chapter in every edition: `agriculture_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 1658; passed: 1537; failed: 121.
+- Checks against printed totals and identities: 2219; passed: 2040; failed: 179.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1921 p.210 (f116) crops_a oats_yield 1915: yield = production / area: cells give 10.67, printed 8.0 (difference -2.67)
+  - sgt1921 p.210 (f116) crops_a oats_yield 1916: yield = production / area: cells give 5.43, printed 4.6 (difference -0.83)
+  - sgt1921 p.210 (f116) crops_a maize_yield 1913: yield = production / area: cells give 3.00, printed 2 (difference -1.00)
+  - sgt1921 p.211 (f116) crops_a soft_yield 1921: yield = production / area: cells give 9.19, printed 9.9 (difference 0.71)
+  - sgt1921 p.213 (f117) crops_b potatoes_yield 1920: yield = production / area: cells give 33.90, printed 36 (difference 2.10)
   - sgt1922 p.210 (f234) crops_a oats_yield 1915: yield = production / area: cells give 10.67, printed 8.0 (difference -2.67)
   - sgt1922 p.210 (f234) crops_a oats_yield 1916: yield = production / area: cells give 5.43, printed 4.6 (difference -0.83)
   - sgt1922 p.210 (f234) crops_a maize_yield 1913: yield = production / area: cells give 3.00, printed 2 (difference -1.00)
@@ -82,6 +87,43 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1927 p.236 (f264) crops_b potatoes_yield 1920: yield = production / area: cells give 33.90, printed 36 (difference 2.10)
   - sgt1928 p.236 (f788) crops_b potatoes_yield 1920: yield = production / area: cells give 33.90, printed 36 (difference 2.10)
   - sgt1929 p.238 (f266) crops_b potatoes_yield 1920: yield = production / area: cells give 33.90, printed 36 (difference 2.10)
+  - sgt1921 p.211 (f116) crops_a durum_area: average 1912-1916: cells give 542725.60, printed 547825 (difference 5099.40)
+  - sgt1921 p.211 (f116) crops_a durum_area: average 1912-1921: cells give 542558.10, printed 545108 (difference 2549.90)
+  - sgt1921 p.213 (f117) crops_b beans_prod: average 1912-1916: cells give 60600.00, printed 74600 (difference 14000.00)
+  - sgt1921 p.213 (f117) crops_b beans_prod: average 1912-1921: cells give 93400.00, printed 100400 (difference 7000.00)
+  - sgt1921 p.213 (f117) crops_b chickpeas_area: average 1912-1916: cells give 800.00, printed 0 (difference -800.00)
+  - sgt1921 p.213 (f117) crops_b chickpeas_area: average 1917-1921: cells give 6168.20, printed 6136 (difference -32.20)
+  - sgt1921 p.213 (f117) crops_b chickpeas_area: average 1912-1921: cells give 3484.10, printed 0 (difference -3484.10)
+  - sgt1921 p.213 (f117) crops_b chickpeas_prod: average 1912-1916: cells give 3600.00, printed 0 (difference -3600.00)
+  - sgt1921 p.213 (f117) crops_b chickpeas_prod: average 1912-1921: cells give 14800.00, printed 0 (difference -14800.00)
+  - sgt1921 p.213 (f117) crops_b potatoes_area: average 1912-1916: cells give 90.00, printed 0 (difference -90.00)
+  - sgt1921 p.213 (f117) crops_b potatoes_area: average 1912-1921: cells give 488.00, printed 0 (difference -488.00)
+  - sgt1921 p.213 (f117) crops_b potatoes_prod: average 1912-1916: cells give 4400.00, printed 0 (difference -4400.00)
+  - sgt1921 p.213 (f117) crops_b potatoes_prod: average 1912-1921: cells give 22450.00, printed 0 (difference -22450.00)
+  - sgt1921 p.213 (f117) crops_c flax_area: average 1912-1916: cells give 400.00, printed 0 (difference -400.00)
+  - sgt1921 p.213 (f117) crops_c flax_area: average 1912-1921: cells give 1674.30, printed 0 (difference -1674.30)
+  - sgt1921 p.213 (f117) crops_c flax_prod: average 1912-1916: cells give 10160.00, printed 9980 (difference -180.00)
+  - sgt1921 p.213 (f117) crops_c flax_prod: average 1912-1921: cells give 11430.00, printed 11340 (difference -90.00)
+  - sgt1921 p.215 (f118) crops_d vine_area: average 1917-1921: cells give 22839.60, printed 22779 (difference -60.60)
+  - sgt1921 p.215 (f118) crops_d vine_grapes: average 1912-1921: cells give 22900.00, printed 0 (difference -22900.00)
+  - sgt1921 p.215 (f118) crops_d carob_trees: average 1912-1916: cells give 4000.00, printed 0 (difference -4000.00)
+  - sgt1921 p.215 (f118) crops_d carob_trees: average 1912-1921: cells give 12030.00, printed 0 (difference -12030.00)
+  - sgt1921 p.215 (f118) crops_d carob_prod: average 1912-1916: cells give 2260.00, printed 0 (difference -2260.00)
+  - sgt1921 p.215 (f118) crops_d carob_prod: average 1912-1921: cells give 6930.00, printed 0 (difference -6930.00)
+  - sgt1921 p.215 (f118) crops_d almond_trees: average 1912-1916: cells give 40000.00, printed 0 (difference -40000.00)
+  - sgt1921 p.215 (f118) crops_d almond_trees: average 1912-1921: cells give 125650.00, printed 0 (difference -125650.00)
+  - sgt1921 p.215 (f118) crops_d degla_prod: average 1912-1916: cells give 7873.80, printed 0 (difference -7873.80)
+  - sgt1921 p.215 (f118) crops_d degla_prod: average 1912-1921: cells give 11136.90, printed 0 (difference -11136.90)
+  - sgt1921 p.215 (f118) crops_d otherdates_prod: average 1912-1916: cells give 169727.60, printed 0 (difference -169727.60)
+  - sgt1921 p.215 (f118) crops_d otherdates_prod: average 1912-1921: cells give 274363.80, printed 0 (difference -274363.80)
+  - sgt1921 p.215 (f118) crops_d orange_trees: average 1912-1916: cells give 12200.00, printed 0 (difference -12200.00)
+  - sgt1921 p.215 (f118) crops_d orange_trees: average 1912-1921: cells give 37650.00, printed 0 (difference -37650.00)
+  - sgt1921 p.215 (f118) crops_d orange_prod: average 1912-1916: cells give 2400.00, printed 0 (difference -2400.00)
+  - sgt1921 p.215 (f118) crops_d orange_prod: average 1912-1921: cells give 8320.00, printed 0 (difference -8320.00)
+  - sgt1921 p.215 (f118) crops_d lemon_trees: average 1912-1916: cells give 10000.00, printed 0 (difference -10000.00)
+  - sgt1921 p.215 (f118) crops_d lemon_trees: average 1912-1921: cells give 30450.00, printed 0 (difference -30450.00)
+  - sgt1921 p.215 (f118) crops_d lemon_prod: average 1912-1916: cells give 2400.00, printed 0 (difference -2400.00)
+  - sgt1921 p.215 (f118) crops_d lemon_prod: average 1912-1921: cells give 7150.00, printed 0 (difference -7150.00)
   - sgt1922 p.211 (f235) crops_a durum_area: average 1913-1922: cells give 524861.40, printed 514858 (difference -10003.40)
   - sgt1922 p.211 (f235) crops_a durum_prod: average 1918-1922: cells give 1623420.00, printed 1663420 (difference 40000.00)
   - sgt1922 p.211 (f235) crops_a durum_prod: average 1913-1922: cells give 1614710.00, printed 1634710 (difference 20000.00)
@@ -173,76 +215,117 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1930 p.241 (f799) crops_a durum_area: average 1926-1930: cells give 649848.20, printed 651448 (difference 1599.80)
   - sgt1930 p.245 (f803) crops_d orange_trees: average 1926-1930: cells give 61509.80, printed 75709 (difference 14199.20)
   - sgt1930 p.245 (f803) crops_d orange_trees: average 1921-1930: cells give 64324.90, printed 71424 (difference 7099.10)
+  - sgt1931 p.251 (f222) crops_d otherdates_trees: average 1927-1931: cells give 1180721.80, printed 1176723 (difference -3998.80)
+  - sgt1932 p.241 (f134) crops_a soft_area: average 1923-1927: cells give 60285.80, printed 58285 (difference -2000.80)
+  - sgt1932 p.241 (f134) crops_a soft_area: average 1923-1932: cells give 70142.90, printed 69142 (difference -1000.90)
+  - sgt1932 p.241 (f134) crops_a oats_prod: average 1923-1927: cells give 311000.00, printed 315000 (difference 4000.00)
+  - sgt1932 p.243 (f135) crops_c tobacco_prod: average 1928-1932: cells give 5817.60, printed 6817 (difference 999.40)
+  - sgt1932 p.245 (f136) crops_d vine_area: average 1928-1932: cells give 39889.40, printed 35889 (difference -4000.40)
+  - sgt1932 p.245 (f136) crops_d vine_area: average 1923-1932: cells give 33797.80, printed 31798 (difference -1999.80)
+  - sgt1932 p.245 (f136) crops_d olive_pomace: average 1923-1927: cells give 31600.00, printed 21600 (difference -10000.00)
+  - sgt1932 p.245 (f136) crops_d olive_pomace: average 1923-1932: cells give 36450.00, printed 31450 (difference -5000.00)
+  - sgt1932 p.245 (f136) crops_d carob_prod: average 1928-1932: cells give 15100.00, printed 15900 (difference 800.00)
+  - sgt1932 p.245 (f136) crops_d carob_prod: average 1923-1932: cells give 17360.00, printed 17760 (difference 400.00)
+  - sgt1932 p.245 (f136) crops_d almond_prod: average 1928-1932: cells give 18460.00, printed 18400 (difference -60.00)
+  - sgt1932 p.245 (f136) crops_d orange_trees: average 1928-1932: cells give 81509.80, printed 79509 (difference -2000.80)
+  - sgt1932 p.245 (f136) crops_d orange_trees: average 1923-1932: cells give 74634.90, printed 73634 (difference -1000.90)
+  - sgt1932 p.245 (f136) crops_d orange_prod: average 1923-1927: cells give 13020.00, printed 15020 (difference 2000.00)
+  - sgt1932 p.245 (f136) crops_d orange_prod: average 1923-1932: cells give 19010.00, printed 20010 (difference 1000.00)
 
-- Overlapping printings: 3288 cell comparisons with other editions printing the same cell; 55 differences.
+- Overlapping printings: 5041 cell comparisons with other editions printing the same cell; 83 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
+| 1919 / tunisia / durum_wheat / area | sgt1921 | 514861 | sgt1928 | 513110 |
 | 1919 / tunisia / durum_wheat / area | sgt1922 | 514861 | sgt1928 | 513110 |
 | 1919 / tunisia / durum_wheat / area | sgt1923 | 514861 | sgt1928 | 513110 |
 | 1919 / tunisia / durum_wheat / area | sgt1924 | 514861 | sgt1928 | 513110 |
+| 1920 / tunisia / durum_wheat / area | sgt1921 | 481766 | sgt1929 | 481786 |
 | 1920 / tunisia / durum_wheat / area | sgt1922 | 481766 | sgt1929 | 481786 |
 | 1920 / tunisia / durum_wheat / area | sgt1923 | 481766 | sgt1929 | 481786 |
 | 1920 / tunisia / durum_wheat / area | sgt1924 | 481766 | sgt1929 | 481786 |
+| 1921 / tunisia / durum_wheat / area | sgt1921 | 566609 | sgt1930 | 570031 |
 | 1921 / tunisia / durum_wheat / area | sgt1922 | 566609 | sgt1930 | 570031 |
 | 1921 / tunisia / durum_wheat / area | sgt1923 | 566609 | sgt1930 | 570031 |
 | 1921 / tunisia / durum_wheat / area | sgt1924 | 566609 | sgt1930 | 570031 |
+| 1918 / tunisia / durum_wheat / production | sgt1921 | 2693600 | sgt1927 | 2693000 |
 | 1918 / tunisia / durum_wheat / production | sgt1922 | 2693600 | sgt1927 | 2693000 |
 | 1918 / tunisia / durum_wheat / production | sgt1923 | 2693600 | sgt1927 | 2693000 |
 | 1918 / tunisia / durum_wheat / production | sgt1924 | 2693600 | sgt1927 | 2693000 |
+| 1921 / tunisia / durum_wheat / production | sgt1921 | 2550000 | sgt1930 | 2098500 |
+| 1921 / tunisia / durum_wheat / yield_per_hectare | sgt1921 | 4.5 | sgt1924 | 3.7 |
+| 1921 / tunisia / barley / area | sgt1921 | 497046 | sgt1930 | 497828 |
 | 1921 / tunisia / barley / area | sgt1922 | 497046 | sgt1930 | 497828 |
 | 1921 / tunisia / barley / area | sgt1923 | 497046 | sgt1930 | 497828 |
 | 1921 / tunisia / barley / area | sgt1924 | 497046 | sgt1930 | 497828 |
+| 1921 / tunisia / oats / area | sgt1921 | 64146 | sgt1930 | 66646 |
 | 1921 / tunisia / oats / area | sgt1922 | 64146 | sgt1930 | 66646 |
 | 1921 / tunisia / oats / area | sgt1923 | 64146 | sgt1930 | 66646 |
 | 1921 / tunisia / oats / area | sgt1924 | 64146 | sgt1930 | 66646 |
+| 1921 / tunisia / maize_sorghum / area | sgt1921 | 22161 | sgt1930 | 22177 |
 | 1921 / tunisia / maize_sorghum / area | sgt1922 | 22161 | sgt1930 | 22177 |
 | 1921 / tunisia / maize_sorghum / area | sgt1923 | 22161 | sgt1930 | 22177 |
 | 1921 / tunisia / maize_sorghum / area | sgt1924 | 22161 | sgt1930 | 22177 |
+| 1921 / tunisia / broad_beans / area | sgt1921 | 23477 | sgt1930 | 23513 |
 | 1921 / tunisia / broad_beans / area | sgt1922 | 23477 | sgt1930 | 23513 |
 | 1921 / tunisia / broad_beans / area | sgt1923 | 23477 | sgt1930 | 23513 |
 | 1921 / tunisia / broad_beans / area | sgt1924 | 23477 | sgt1930 | 23513 |
 | 1921 / tunisia / broad_beans / area | sgt1925 | 23477 | sgt1930 | 23513 |
+| 1921 / tunisia / chickpeas / area | sgt1921 | 6954 | sgt1930 | 6980 |
 | 1921 / tunisia / chickpeas / area | sgt1922 | 6954 | sgt1930 | 6980 |
 | 1921 / tunisia / chickpeas / area | sgt1923 | 6954 | sgt1930 | 6980 |
 | 1921 / tunisia / chickpeas / area | sgt1924 | 6954 | sgt1930 | 6980 |
 | 1921 / tunisia / chickpeas / area | sgt1925 | 6954 | sgt1930 | 6980 |
+| 1921 / tunisia / flax / area | sgt1921 | 3715 | sgt1930 | 3730 |
 | 1921 / tunisia / flax / area | sgt1922 | 3715 | sgt1930 | 3730 |
 | 1921 / tunisia / flax / area | sgt1923 | 3715 | sgt1930 | 3730 |
 | 1921 / tunisia / flax / area | sgt1924 | 3715 | sgt1930 | 3730 |
 | 1921 / tunisia / flax / area | sgt1925 | 3715 | sgt1930 | 3730 |
-| 1922 / tunisia / flax / area | sgt1922 | 1939 | sgt1930 | 1962 |
-| 1922 / tunisia / flax / area | sgt1923 | 1939 | sgt1930 | 1962 |
-| 1922 / tunisia / flax / area | sgt1924 | 1939 | sgt1930 | 1962 |
-| 1922 / tunisia / flax / area | sgt1925 | 1939 | sgt1930 | 1962 |
-| 1923 / tunisia / durum_wheat / area | sgt1923 | 598977 | sgt1930 | 598997 |
-| 1923 / tunisia / durum_wheat / area | sgt1924 | 598977 | sgt1930 | 598997 |
-| 1924 / tunisia / durum_wheat / area | sgt1924 | 417607 | sgt1930 | 433139 |
-| 1924 / tunisia / durum_wheat / production | sgt1924 | 2350000 | sgt1930 | 1040000 |
-| 1924 / tunisia / soft_wheat / production | sgt1924 | 360000 | sgt1930 | 360140 |
-| 1924 / tunisia / maize_sorghum / area | sgt1924 | 16465 | sgt1930 | 16645 |
-| 1925 / tunisia / vine / area | sgt1925 | 30213 | sgt1930 | 27986 |
-| 1925 / tunisia / dates_other / trees | sgt1925 | 1030473 | sgt1930 | 1138283 |
-| 1927 / tunisia / durum_wheat / production | sgt1927 | 1800000 | sgt1930 | 1760000 |
-| 1927 / tunisia / soft_wheat / production | sgt1927 | 450000 | sgt1930 | 440000 |
-| 1927 / tunisia / barley / production | sgt1927 | 900800 | sgt1930 | 895000 |
-| 1928 / tunisia / durum_wheat / production | sgt1928 | 2850000 | sgt1930 | 3230000 |
-| 1928 / tunisia / soft_wheat / production | sgt1928 | 450000 | sgt1930 | 500000 |
-| 1928 / tunisia / barley / production | sgt1928 | 2750000 | sgt1930 | 2700000 |
-| 1928 / tunisia / oats / production | sgt1928 | 325000 | sgt1930 | 445000 |
-| 1928 / tunisia / maize_sorghum / production | sgt1928 | 68000 | sgt1930 | 65000 |
-| 1935 / tunisia / olive / trees_bearing | sgt1935 | 11581001 | sgt1936 | 12581001 |
-| 1935 / tunisia / dates_other / trees | sgt1935 | 1285304 | sgt1936 | 1284789 |
+| 1919 / tunisia / flax / yield_per_hectare | sgt1921 | 4.33 | sgt1928 | 4.3 |
+| 1921 / tunisia / vine / wine_production | sgt1921 | 260603 | sgt1930 | 283509 |
+| 1921 / tunisia / vine / yield_per_hectare | sgt1921 | 11.5 | sgt1930 | 12.0 |
+| 1922 / tunisia / flax / area | sgt1922 | 1939 | sgt1931 | 1962 |
+| 1922 / tunisia / flax / area | sgt1923 | 1939 | sgt1931 | 1962 |
+| 1922 / tunisia / flax / area | sgt1924 | 1939 | sgt1931 | 1962 |
+| 1922 / tunisia / flax / area | sgt1925 | 1939 | sgt1931 | 1962 |
+| 1923 / tunisia / durum_wheat / area | sgt1923 | 598977 | sgt1932 | 598997 |
+| 1923 / tunisia / durum_wheat / area | sgt1924 | 598977 | sgt1932 | 598997 |
+| 1924 / tunisia / durum_wheat / area | sgt1924 | 417607 | sgt1932 | 433139 |
+| 1924 / tunisia / durum_wheat / production | sgt1924 | 2350000 | sgt1932 | 1040000 |
+| 1924 / tunisia / soft_wheat / production | sgt1924 | 360000 | sgt1932 | 360140 |
+| 1924 / tunisia / maize_sorghum / area | sgt1924 | 16465 | sgt1932 | 16645 |
+| 1925 / tunisia / vine / area | sgt1925 | 30213 | sgt1932 | 27986 |
+| 1925 / tunisia / dates_other / trees | sgt1925 | 1030473 | sgt1932 | 1138283 |
+| 1927 / tunisia / durum_wheat / production | sgt1927 | 1800000 | sgt1932 | 1760000 |
+| 1927 / tunisia / soft_wheat / production | sgt1927 | 450000 | sgt1932 | 440000 |
+| 1927 / tunisia / barley / production | sgt1927 | 900800 | sgt1932 | 895000 |
+| 1928 / tunisia / durum_wheat / production | sgt1928 | 2850000 | sgt1932 | 3230000 |
+| 1928 / tunisia / soft_wheat / production | sgt1928 | 450000 | sgt1932 | 500000 |
+| 1928 / tunisia / barley / production | sgt1928 | 2750000 | sgt1932 | 2700000 |
+| 1928 / tunisia / oats / production | sgt1928 | 325000 | sgt1932 | 445000 |
+| 1928 / tunisia / maize_sorghum / production | sgt1928 | 68000 | sgt1932 | 65000 |
+| 1929 / tunisia / olive / trees_bearing | sgt1929 | 11480147 | sgt1932 | 11489147 |
+| 1929 / tunisia / olive / trees_bearing | sgt1930 | 11480147 | sgt1932 | 11489147 |
+| 1930 / tunisia / orange / trees | sgt1930 | 19000 | sgt1932 | 85000 |
+| 1930 / tunisia / lemon / trees | sgt1930 | 52500 | sgt1932 | 52000 |
+| 1931 / tunisia / dates_degla / production | sgt1931 | 6000 | sgt1933 | 16000 |
+| 1931 / tunisia / dates_degla / production | sgt1932 | 6000 | sgt1933 | 16000 |
+| 1931 / tunisia / dates_other / trees | sgt1931 | 1242190 | sgt1933 | 1242196 |
+| 1935 / tunisia / olive / trees_bearing | sgt1935 | 11581001 | sgt1937 | 12581001 |
+| 1935 / tunisia / dates_other / trees | sgt1935 | 1285304 | sgt1937 | 1284789 |
+| 1936 / tunisia / dates_other / trees | sgt1938 | 2482116 | sgt1938 | 1285304 |
+| 1936 / tunisia / orange / trees | sgt1936 | 85000 | sgt1938 | 120000 |
+| 1936 / tunisia / orange / production | sgt1936 | 25000 | sgt1937 | 75000 |
+| 1937 / tunisia / dates_other / trees | sgt1937 | 1413594 | sgt1939 | 2481410 |
+| 1937 / tunisia / dates_other / trees | sgt1938 | 1413594 | sgt1939 | 2481410 |
+| 1938 / tunisia / dates_other / trees | sgt1938 | 1416065 | sgt1939 | 2479904 |
 
-- Flagged cells: derived_from_totals: 1, illegible: 1, total_mismatch: 2.
+- Flagged cells: total_mismatch: 1.
 
   - sgt1925 p.267 1925 north / a / durum_wheat / area / hectares = 129774 (total_mismatch)
-  - sgt1930 p.244 1925 tunisia / d / dates_other / production / quintals = 352000 (derived_from_totals)
-  - sgt1930 p.245 1930 tunisia / d / orange / trees / trees = 19000 (total_mismatch)
-  - sgt1939 p.98 1938 tunisia / d / pear / trees / trees = NA (illegible)
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (87 printings): sgt1922 f234, sgt1922 f235, sgt1922 f236, sgt1922 f237, sgt1922 f236, sgt1922 f237, sgt1922 f238, sgt1922 f239, sgt1923 f724, sgt1923 f725, sgt1923 f726, sgt1923 f727, sgt1923 f726, sgt1923 f727, sgt1923 f728, sgt1923 f729, sgt1924 f1220, sgt1924 f1221, sgt1924 f1222, sgt1924 f1223, sgt1924 f1222, sgt1924 f1223, sgt1924 f1224, sgt1924 f1225, sgt1925 f290, sgt1925 f291, sgt1925 f292, sgt1925 f293, sgt1925 f294, sgt1925 f295, sgt1925 f294, sgt1925 f295, sgt1925 f296, sgt1925 f297, sgt1926 f806, sgt1926 f807, sgt1926 f808, sgt1926 f809, sgt1926 f808, sgt1926 f809, sgt1926 f810, sgt1926 f811, sgt1927 f262, sgt1927 f263, sgt1927 f264, sgt1927 f265, sgt1927 f264, sgt1927 f265, sgt1927 f266, sgt1927 f267, sgt1928 f786, sgt1928 f787, sgt1928 f788, sgt1928 f789, sgt1928 f788, sgt1928 f789, sgt1928 f790, sgt1928 f791, sgt1929 f264, sgt1929 f265, sgt1929 f266, sgt1929 f267, sgt1929 f266, sgt1929 f267, sgt1929 f268, sgt1929 f269, sgt1930 f798, sgt1930 f799, sgt1930 f800, sgt1930 f801, sgt1930 f800, sgt1930 f801, sgt1930 f802, sgt1930 f803, sgt1935 f142, sgt1935 f143, sgt1935 f143, sgt1935 f144, sgt1936 f103, sgt1936 f104, sgt1936 f104, sgt1936 f105, sgt1939 f101, sgt1939 f102, sgt1939 f102, sgt1939 f103, sgt1939 f104.
+- Read cell by cell on the page images (127 printings): sgt1921 f116, sgt1921 f116, sgt1921 f117, sgt1921 f117, sgt1921 f117, sgt1921 f117, sgt1921 f118, sgt1921 f118, sgt1922 f234, sgt1922 f235, sgt1922 f236, sgt1922 f237, sgt1922 f236, sgt1922 f237, sgt1922 f238, sgt1922 f239, sgt1923 f724, sgt1923 f725, sgt1923 f726, sgt1923 f727, sgt1923 f726, sgt1923 f727, sgt1923 f728, sgt1923 f729, sgt1924 f1220, sgt1924 f1221, sgt1924 f1222, sgt1924 f1223, sgt1924 f1222, sgt1924 f1223, sgt1924 f1224, sgt1924 f1225, sgt1925 f290, sgt1925 f291, sgt1925 f292, sgt1925 f293, sgt1925 f294, sgt1925 f295, sgt1925 f294, sgt1925 f295, sgt1925 f296, sgt1925 f297, sgt1926 f806, sgt1926 f807, sgt1926 f808, sgt1926 f809, sgt1926 f808, sgt1926 f809, sgt1926 f810, sgt1926 f811, sgt1927 f262, sgt1927 f263, sgt1927 f264, sgt1927 f265, sgt1927 f264, sgt1927 f265, sgt1927 f266, sgt1927 f267, sgt1928 f786, sgt1928 f787, sgt1928 f788, sgt1928 f789, sgt1928 f788, sgt1928 f789, sgt1928 f790, sgt1928 f791, sgt1929 f264, sgt1929 f265, sgt1929 f266, sgt1929 f267, sgt1929 f266, sgt1929 f267, sgt1929 f268, sgt1929 f269, sgt1930 f798, sgt1930 f799, sgt1930 f800, sgt1930 f801, sgt1930 f800, sgt1930 f801, sgt1930 f802, sgt1930 f803, sgt1931 f220, sgt1931 f220, sgt1931 f221, sgt1931 f221, sgt1931 f221, sgt1931 f221, sgt1931 f222, sgt1931 f222, sgt1932 f134, sgt1932 f134, sgt1932 f135, sgt1932 f135, sgt1932 f135, sgt1932 f135, sgt1932 f136, sgt1932 f136, sgt1933 f79, sgt1933 f79, sgt1933 f79, sgt1933 f80, sgt1934 f77, sgt1934 f77, sgt1934 f77, sgt1934 f78, sgt1935 f142, sgt1935 f143, sgt1935 f143, sgt1935 f144, sgt1936 f103, sgt1936 f104, sgt1936 f104, sgt1936 f105, sgt1937 f50, sgt1937 f50, sgt1937 f50, sgt1937 f51, sgt1938 f49, sgt1938 f50, sgt1938 f50, sgt1938 f50, sgt1939 f101, sgt1939 f102, sgt1939 f102, sgt1939 f103, sgt1939 f104.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

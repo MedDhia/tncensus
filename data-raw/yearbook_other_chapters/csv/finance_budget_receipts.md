@@ -2,13 +2,13 @@
 
 *Annual budget of the Regency: realised receipts by budget chapter (exercices 1915-1938).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1925 (`bpt6k9105650k`): p. 188, f212; sgt1926 (`bpt6k9105650k`): p. 204, f768; sgt1927 (`bpt6k91056510`): p. 202, f230; sgt1928 (`bpt6k91056510`): p. 202, f754; sgt1929 (`bpt6k9105652d`): p. 204, f232; sgt1930 (`bpt6k9105652d`): p. 208, f766, p. 209, f767; sgt1935 (`bpt6k9105653t`): p. 109, f129; sgt1936 (`bpt6k91056547`): p. 84, f95; sgt1939 (`bpt6k9105739w`): p. 88, f94.
+Pages and views of the stored values: sgt1925 (`bpt6k9105650k`): p. 188, f212; sgt1926 (`bpt6k9105650k`): p. 204, f768; sgt1927 (`bpt6k91056510`): p. 202, f230; sgt1928 (`bpt6k91056510`): p. 202, f754; sgt1929 (`bpt6k9105652d`): p. 204, f232; sgt1930 (`bpt6k9105652d`): p. 208, f766; sgt1931 (`bc6p06z32h3`): p. 214, f195; sgt1932 (`bc6p06xpg03`): p. 216, f121, p. 217, f121; sgt1933 (`bc6p06xpt1j`): p. 118, f72; sgt1934 (`bc6p06xk6pp`): p. 115, f70; sgt1935 (`bpt6k9105653t`): p. 109, f129; sgt1936 (`bpt6k91056547`): p. 84, f95; sgt1937 (`bc6p06xjj40`): p. 85, f45; sgt1938 (`bc6p06xkf8q`): p. 85, f45; sgt1939 (`bpt6k9105739w`): p. 88, f94.
 
 Transcriptions: `../transcribed/finance_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_finance.py build`.
 
-Rows: 224. Years: 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1932, 1933, 1934, 1935, 1936, 1937, 1938.
+Rows: 263. Years: 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938.
 
 Unit: francs (centimes kept); value_type: francs.
 
@@ -44,7 +44,7 @@ Survey of the whole chapter in every edition: `finance_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 75; passed: 53; failed: 22.
+- Checks against printed totals and identities: 113; passed: 88; failed: 25.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -70,19 +70,22 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1929 p.205 (f233) receipts 1927: Total général = sum of the lines: cells give 474113088.72, printed 474113028.72 (difference -60.00)
   - sgt1930 p.208 (f766) receipts 1920: Total général = sum of the lines: cells give 230414265.05, printed 230414262.05 (difference -3.00)
   - sgt1930 p.209 (f767) receipts 1923: Total général = sum of the lines: cells give 273424795.97, printed 273494795.97 (difference 70000.00)
+  - sgt1931 p.214 (f195) receipts 1923: Total général = sum of the lines: cells give 273424795.97, printed 273494795.97 (difference 70000.00)
+  - sgt1931 p.215 (f195) receipts 1930: Total général = sum of the lines: cells give 858265975.44, printed 858265975.43 (difference -0.01)
+  - sgt1932 p.216 (f121) receipts 1923: Total général = sum of the lines: cells give 273424795.97, printed 273494795.97 (difference 70000.00)
 
-- Overlapping printings: 421 cell comparisons with other editions printing the same cell; 1 differences.
+- Overlapping printings: 697 cell comparisons with other editions printing the same cell; 3 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
-| 1927 / miscellaneous | sgt1929 | 14055295.30 | sgt1930 | 14055235.30 |
+| 1927 / miscellaneous | sgt1929 | 14055295.30 | sgt1932 | 14055235.30 |
+| 1930 / direct_taxes | sgt1931 | 80179613.85 | sgt1933 | 80179613.86 |
+| 1930 / indirect_taxes | sgt1931 | 350084967.38 | sgt1933 | 350084967.36 |
 
-- Flagged cells: ocr_corrected: 1.
-
-  - sgt1936 p.84 1935 12 / actual / ordinary / indirect_taxes / francs = 266301563.23 (ocr_corrected)
+- Flagged cells: none.
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (15 printings): sgt1925 f212, sgt1925 f213, sgt1926 f768, sgt1926 f769, sgt1927 f230, sgt1927 f231, sgt1928 f754, sgt1928 f755, sgt1929 f232, sgt1929 f233, sgt1930 f766, sgt1930 f767, sgt1935 f129, sgt1936 f95, sgt1939 f94.
+- Read cell by cell on the page images (23 printings): sgt1925 f212, sgt1925 f213, sgt1926 f768, sgt1926 f769, sgt1927 f230, sgt1927 f231, sgt1928 f754, sgt1928 f755, sgt1929 f232, sgt1929 f233, sgt1930 f766, sgt1930 f767, sgt1931 f195, sgt1931 f195, sgt1932 f121, sgt1932 f121, sgt1933 f72, sgt1934 f70, sgt1935 f129, sgt1936 f95, sgt1937 f45, sgt1938 f45, sgt1939 f94.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 1.

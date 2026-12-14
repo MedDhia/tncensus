@@ -1,7 +1,7 @@
 {
  "colonisation_installation_lots": {
-  "rows": 4591,
-  "checks": 1240,
+  "rows": 6983,
+  "checks": 1892,
   "failed": [
    "sgt1922 p.418 (f442) install22 Khang-Mourou: créés = réservés ou disponibles + vendus: cells give 0, printed 14 (difference 14)",
    "sgt1922 p.418 (f442) install22 Saouaf-Djebibina: créés = réservés ou disponibles + vendus: cells give 0, printed 89 (difference 89)",
@@ -15,9 +15,26 @@
    "sgt1926 p.448 (f1012) install area: Reports = previous page's A reporter: cells give 64861.32, printed 64861.22 (difference -0.10)",
    "sgt1927 p.446 (f474) install area: Reports = previous page's A reporter: cells give 64861.32, printed 64861.22 (difference -0.10)",
    "sgt1928 p.454 (f1006) install total: Totaux = report + lines: cells give 1083, printed 1191 (difference 108)",
+   "sgt1931 p.460 (f362) install area: reporter = report + lines: cells give 30676.47, printed 48039.47 (difference 17363.00)",
+   "sgt1931 p.460 (f362) install rural: reporter = report + lines: cells give 197, printed 270 (difference 73)",
+   "sgt1931 p.460 (f362) install total: reporter = report + lines: cells give 204, printed 270 (difference 66)",
+   "sgt1931 p.462 (f363) install total: reporter = report + lines: cells give 661, printed 668 (difference 7)",
+   "sgt1931 p.464 (f364) install area: reporter = report + lines: cells give 102248.27, printed 102008.27 (difference -240.00)",
+   "sgt1931 p.464 (f364) install rural: reporter = report + lines: cells give 645, printed 644 (difference -1)",
+   "sgt1931 p.464 (f364) install total: reporter = report + lines: cells give 915, printed 914 (difference -1)",
+   "sgt1931 p.466 (f365) install area: Totaux = report + lines: cells give 116821.39, printed 179.14 (difference -116642.25)",
+   "sgt1931 p.466 (f365) install rural: Totaux = report + lines: cells give 869, printed 874 (difference 5)",
+   "sgt1931 p.466 (f365) install total: Totaux = report + lines: cells give 1153, printed 1158 (difference 5)",
+   "sgt1932 p.450 (f239) install area: reporter = report + lines: cells give 29831.15, printed 29813.13 (difference -18.02)",
+   "sgt1932 p.452 (f240) install Transvaal: TOTAUX = sum of the lot types: cells give 7, printed 27 (difference 20)",
+   "sgt1932 p.452 (f240) install suburban: reporter = report + lines: cells give 222, printed 242 (difference 20)",
+   "sgt1932 p.454 (f241) install area: Total = report + lines: cells give 89459.05, printed 89458.95 (difference -0.10)",
+   "sgt1933 p.276 (f151) install area: reporter = report + lines: cells give 25402.50, printed 25469.36 (difference 66.86)",
    "sgt1936 p.166 (f177) install35 Djedeïda: TOTAUX = sum of the lot types: cells give 0, printed 4 (difference 4)",
    "sgt1936 p.166 (f177) install35 area: Totaux = report + lines: cells give 50611.84, printed 49611.84 (difference -1000.00)",
    "sgt1936 p.166 (f177) install35 total: Totaux = report + lines: cells give 521, printed 517 (difference -4)",
+   "sgt1937 p.148 (f77) install area: Totaux = report + lines: cells give 35761.92, printed 34761.92 (difference -1000.00)",
+   "sgt1938 p.148 (f77) install area: Totaux = report + lines: cells give 21538.40, printed 20538.40 (difference -1000.00)",
    "sgt1939 p.146 (f152) install35 area: Totaux = report + lines: cells give 21674.91, printed 20674.91 (difference -1000.00)"
   ],
   "overlap_compared": 0,
@@ -35,6 +52,9 @@
    "sgt1922 1922 Le Goubellat / lots_sold = None (not_applicable)",
    "sgt1922 1922 Kachebet-Chabane / lots_reserved_or_available = None (not_applicable)",
    "sgt1922 1922 Kachebet-Chabane / lots_sold = None (not_applicable)",
+   "sgt1933 1926 Perle d'Orient / area = None (illegible)",
+   "sgt1933 1926 Sidi-Yaya / area = None (illegible)",
+   "sgt1933 1926 Transvaal / area = None (illegible)",
    "sgt1935 1928 Bordj El-Amri / area = 3163.80 (reprint_corrected)",
    "sgt1935 1928 El-Mahrine / area = 1718.65 (reprint_corrected)",
    "sgt1935 1928 Djebel El-Aïrech / area = 2149 (reprint_corrected)",
@@ -82,14 +102,20 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ]
  },
  "colonisation_planting_lots": {
-  "rows": 124,
-  "checks": 16,
+  "rows": 190,
+  "checks": 22,
   "failed": [],
   "overlap_compared": 0,
   "overlap_diffs": [],
@@ -102,13 +128,19 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935"
   ]
  },
  "colonisation_urban_lots": {
-  "rows": 368,
-  "checks": 16,
+  "rows": 542,
+  "checks": 24,
   "failed": [
+   "sgt1931 p.472 (f369) urban lots: Totaux = report + lines: cells give 1653, printed 1622 (difference -31)",
+   "sgt1933 p.286 (f156) urban area: Totaux = report + lines: cells give 174.77, printed 174.72 (difference -0.05)",
    "sgt1935 p.282 (f302) urban area: Totaux = report + lines: cells give 130.90, printed 160.18 (difference 29.28)",
    "sgt1935 p.282 (f302) urban lots: Totaux = report + lines: cells give 1143, printed 1344 (difference 201)"
   ],
@@ -123,12 +155,16 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935"
   ]
  },
  "colonisation_lotissements_summary": {
-  "rows": 185,
-  "checks": 212,
+  "rows": 293,
+  "checks": 338,
   "failed": [
    "sgt1928 p.460 (f1012) recap_rural Antérieure à 1919: TOTAUX (area) = sum of origins: cells give 107571.20, printed 107531.20 (difference -40.00)",
    "sgt1928 p.460 (f1012) recap_rural Antérieure à 1919: TOTAUX (lots) = ruraux + petite culture: cells give 1081, printed 1072 (difference -9)",
@@ -145,7 +181,11 @@
    "sgt1930 p.468 (f1026) recap_rural Totaux: TOTAUX (area) = sum of origins: cells give 261095.59, printed 24065.59 (difference -237030.00)",
    "sgt1930 p.468 (f1026) recap_rural hab: Totaux = the two periods: cells give 20818.60, printed 20848.60 (difference 30.00)",
    "sgt1930 p.468 (f1026) recap_rural ach: Totaux = the two periods: cells give 150392.06, printed 150392.05 (difference -0.01)",
-   "sgt1930 p.468 (f1026) recap_rural tot: Totaux = the two periods: cells give 260065.59, printed 24065.59 (difference -236000.00)"
+   "sgt1930 p.468 (f1026) recap_rural tot: Totaux = the two periods: cells give 260065.59, printed 24065.59 (difference -236000.00)",
+   "sgt1931 p.474 (f370) recap_rural Totaux: TOTAUX (area) = sum of origins: cells give 261065.59, printed 24065.59 (difference -237000.00)",
+   "sgt1931 p.474 (f370) recap_rural tot: Totaux = the two periods: cells give 261065.59, printed 24065.59 (difference -237000.00)",
+   "sgt1937 p.150 (f78) recap_rural since1928: TOTAUX (area) = sum of origins: cells give 35861.92, printed 35681.92 (difference -180.00)",
+   "sgt1937 p.150 (f78) recap_rural tot: Totaux = the two periods: cells give 267710.87, printed 267890.87 (difference 180.00)"
   ],
   "overlap_compared": 0,
   "overlap_diffs": [],
@@ -158,15 +198,24 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ]
  },
  "colonisation_indigenous_settlement": {
-  "rows": 87,
-  "checks": 6,
-  "failed": [],
+  "rows": 168,
+  "checks": 12,
+  "failed": [
+   "sgt1937 p.151 (f78) fixation lots: Totaux = sum of the lines: cells give 13787, printed 13788 (difference 1)",
+   "sgt1937 p.151 (f78) fixation area: Totaux = sum of the lines: cells give 171785, printed 171775 (difference -10)"
+  ],
   "overlap_compared": 0,
   "overlap_diffs": [],
   "flagged": [],
@@ -177,55 +226,92 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ]
  },
  "colonisation_indigenous_sales": {
-  "rows": 57,
-  "checks": 12,
+  "rows": 66,
+  "checks": 27,
   "failed": [
+   "sgt1933 p.290 (f158) sales proposed: Totaux = sum of the lines: cells give 1892, printed 1894 (difference 2)",
+   "sgt1934 p.286 (f156) sales proposed: Totaux = sum of the lines: cells give 2151, printed 2155 (difference 4)",
    "sgt1935 p.286 (f306) sales proposed: Totaux = sum of the lines: cells give 2279, printed 2283 (difference 4)",
    "sgt1936 p.169 (f180) sales proposed: Totaux = sum of the lines: cells give 2448, printed 2452 (difference 4)",
+   "sgt1937 p.151 (f78) sales proposed: Totaux = sum of the lines: cells give 2587, printed 2591 (difference 4)",
+   "sgt1938 p.151 (f78) sales proposed: Totaux = sum of the lines: cells give 2719, printed 2723 (difference 4)",
    "sgt1939 p.149 (f155) sales area: Totaux = sum of the lines: cells give 35175.41, printed 35175.31 (difference -0.10)"
   ],
-  "overlap_compared": 75,
-  "overlap_diffs": [],
+  "overlap_compared": 264,
+  "overlap_diffs": [
+   [
+    [
+     "1933",
+     "sales_realised"
+    ],
+    "sgt1933",
+    "197",
+    "sgt1939",
+    "106"
+   ]
+  ],
   "flagged": [],
   "editions": [
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ]
  },
  "colonisation_regrouping_1935": {
-  "rows": 204,
-  "checks": 56,
+  "rows": 836,
+  "checks": 258,
   "failed": [
+   "sgt1931 p.469 (f367) reinstall colons: Totaux = sum: cells give 19, printed 30 (difference 11)",
+   "sgt1932 p.457 (f242) reinstall diff: Total = sum: cells give 0, printed 98 (difference 98)",
+   "sgt1933 p.283 (f154) reinstall diff: Totaux = sum: cells give 0, printed 151 (difference 151)",
+   "sgt1934 p.279 (f152) reinstall diff: Totaux = sum: cells give 0, printed 151 (difference 151)",
    "sgt1935 p.279 (f299) reinstall area: Totaux = sum: cells give 6725.28, printed 6825.28 (difference 100.00)"
   ],
   "overlap_compared": 0,
   "overlap_diffs": [],
   "flagged": [],
   "editions": [
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935"
   ]
  },
  "colonisation_fund": {
   "rows": 116,
-  "checks": 35,
+  "checks": 40,
   "failed": [
+   "sgt1921 p.426 (f224) fund rec: TOTAL = sum of the years: cells give 23481546.53, printed 23486546.53 (difference 5000.00)",
    "sgt1922 p.426 (f450) fund rec: TOTAL = sum of the years: cells give 24860246.53, printed 24865246.53 (difference 5000.00)",
    "sgt1922 p.426 (f450) fund dep: TOTAL = sum of the years: cells give 38867043.51, printed 38867034.51 (difference -9.00)",
    "sgt1927 p.458 (f486) fund dep: TOTAL = sum of the years: cells give 65881548.53, printed 65881547.53 (difference -1.00)",
    "sgt1928 p.462 (f1014) fund dep: TOTAL = sum of the years: cells give 93069401.15, printed 93069400.25 (difference -0.90)"
   ],
-  "overlap_compared": 612,
+  "overlap_compared": 700,
   "overlap_diffs": [],
   "flagged": [],
   "editions": [
+   "sgt1921",
    "sgt1922",
    "sgt1923",
    "sgt1924",
@@ -248,8 +334,8 @@
   ]
  },
  "colonisation_lots_sold_by_controle": {
-  "rows": 240,
-  "checks": 100,
+  "rows": 366,
+  "checks": 150,
   "failed": [
    "sgt1923 p.432 (f934) soldcc Thala: tot_ha = cult_ha + sub_ha + urb_ha: cells give 1445.89, printed 1446.89 (difference 1.00)",
    "sgt1923 p.432 (f934) soldcc tot_ha: TOTAL = sum of the lines: cells give 177732.87, printed 177731.87 (difference -1.00)"
@@ -258,30 +344,32 @@
   "overlap_diffs": [],
   "flagged": [],
   "editions": [
+   "sgt1921",
    "sgt1922",
    "sgt1923"
   ]
  },
  "colonisation_planting_concessions": {
-  "rows": 360,
-  "checks": 226,
+  "rows": 408,
+  "checks": 340,
   "failed": [
    "sgt1922 p.424 (f448) plant_sale 1917 / Terres sialines / Sfax: tot_ha = fr_ha + eu_ha + ind_ha: cells give 6637, printed 6037 (difference -600)",
    "sgt1923 p.436 (f938) plant_sale 1917 / Terres sialines / Sfax: tot_ha = fr_ha + eu_ha + ind_ha: cells give 6637, printed 6037 (difference -600)"
   ],
-  "overlap_compared": 318,
+  "overlap_compared": 612,
   "overlap_diffs": [],
   "flagged": [
    "sgt1923 1917 1917 / Maknassy / Gafsa / french / area = 99 (row_realigned)"
   ],
   "editions": [
+   "sgt1921",
    "sgt1922",
    "sgt1923"
   ]
  },
  "colonisation_planting_by_controle": {
-  "rows": 144,
-  "checks": 88,
+  "rows": 216,
+  "checks": 132,
   "failed": [
    "sgt1922 p.426 (f450) plant_cc TOTAL: s_tot_ha = s_fr_ha + s_eu_ha + s_ind_ha: cells give 142654, printed 142694 (difference 40)",
    "sgt1922 p.426 (f450) plant_cc s_ind_ha: TOTAL = sum of the lines: cells give 47103, printed 47063 (difference -40)",
@@ -292,29 +380,34 @@
   "overlap_diffs": [],
   "flagged": [],
   "editions": [
+   "sgt1921",
    "sgt1922",
    "sgt1923"
   ]
  },
  "colonisation_habous_substitutions": {
-  "rows": 88,
-  "checks": 40,
+  "rows": 96,
+  "checks": 60,
   "failed": [
+   "sgt1921 p.428 (f225) hab_sub 1920: s_tot = s_land + s_build: cells give 48388, printed 0 (difference -48388)",
    "sgt1922 p.428 (f452) hab_sub 1920: s_tot = s_land + s_build: cells give 48388, printed 0 (difference -48388)",
    "sgt1923 p.440 (f942) hab_sub 1920: s_tot = s_land + s_build: cells give 48388, printed 0 (difference -48388)"
   ],
-  "overlap_compared": 72,
+  "overlap_compared": 144,
   "overlap_diffs": [],
   "flagged": [],
   "editions": [
+   "sgt1921",
    "sgt1922",
    "sgt1923"
   ]
  },
  "colonisation_habous_substitutions_by_controle": {
-  "rows": 144,
-  "checks": 60,
+  "rows": 216,
+  "checks": 90,
   "failed": [
+   "sgt1921 p.428 (f225) hab_sub_cc Grombalia: c_tot = c_land + c_build: cells give 158610, printed 168610 (difference 10000)",
+   "sgt1921 p.428 (f225) hab_sub_cc c_tot: TOTAL = sum of the lines: cells give 1970463, printed 1960463 (difference -10000)",
    "sgt1922 p.428 (f452) hab_sub_cc Grombalia: c_tot = c_land + c_build: cells give 158610, printed 168610 (difference 10000)",
    "sgt1922 p.428 (f452) hab_sub_cc c_tot: TOTAL = sum of the lines: cells give 1970463, printed 1960463 (difference -10000)",
    "sgt1923 p.440 (f942) hab_sub_cc Grombalia: c_tot = c_land + c_build: cells give 158610, printed 168610 (difference 10000)",
@@ -324,33 +417,37 @@
   "overlap_diffs": [],
   "flagged": [],
   "editions": [
+   "sgt1921",
    "sgt1922",
    "sgt1923"
   ]
  },
  "colonisation_habous_enzel": {
-  "rows": 132,
-  "checks": 60,
+  "rows": 144,
+  "checks": 90,
   "failed": [
+   "sgt1921 p.429 (f225) enzel 1918: tot_n = fpub_n + fpriv_n + opub_n + opriv_n: cells give 17, printed 14 (difference -3)",
    "sgt1922 p.429 (f453) enzel 1918: tot_n = fpub_n + fpriv_n + opub_n + opriv_n: cells give 17, printed 14 (difference -3)",
    "sgt1923 p.441 (f943) enzel 1918: tot_n = fpub_n + fpriv_n + opub_n + opriv_n: cells give 17, printed 14 (difference -3)"
   ],
-  "overlap_compared": 108,
+  "overlap_compared": 216,
   "overlap_diffs": [],
   "flagged": [],
   "editions": [
+   "sgt1921",
    "sgt1922",
    "sgt1923"
   ]
  },
  "colonisation_habous_enzel_by_controle": {
-  "rows": 456,
-  "checks": 150,
+  "rows": 684,
+  "checks": 225,
   "failed": [],
   "overlap_compared": 0,
   "overlap_diffs": [],
   "flagged": [],
   "editions": [
+   "sgt1921",
    "sgt1922",
    "sgt1923"
   ]

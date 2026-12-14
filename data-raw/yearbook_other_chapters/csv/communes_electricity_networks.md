@@ -2,13 +2,13 @@
 
 *Electricity by locality (sgt1929, sgt1930): length of the network, installed power at 31 December, subscribers, kilowatt-hours consumed and gross receipts.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1929, sgt1930 (stored values). Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
+Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1929, sgt1930, sgt1931, sgt1932, sgt1933 (stored values). Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
 
-Pages and views of the stored values: sgt1929 (`bpt6k9105652d`): p. 52, f80, p. 53, f81; sgt1930 (`bpt6k9105652d`): p. 54, f612, p. 55, f613.
+Pages and views of the stored values: sgt1929 (`bpt6k9105652d`): p. 52, f80, p. 53, f81; sgt1930 (`bpt6k9105652d`): p. 54, f612, p. 55, f613; sgt1931 (`bc6p06z32h3`): p. 60, f67; sgt1932 (`bc6p06xpg03`): p. 60, f43; sgt1933 (`bc6p06xpt1j`): p. 32, f29, p. 34, f30.
 
 Rebuild: `python3 data-raw/yearbook_other_chapters/extract_communes.py build` (transcriptions `../transcribed/communes_elec_<edition>.txt`). Per-check output: `communes_validation_services.json`.
 
-Rows: 1190. Years: 1929, 1930.
+Rows: 3620. Years: 1929, 1930, 1931, 1932, 1933.
 
 Printed once per edition (SPEC_ADDENDUM rule 5); no year is printed twice, so there is no overlap comparison.
 
@@ -40,7 +40,7 @@ Printed once per edition (SPEC_ADDENDUM rule 5); no year is printed twice, so th
 
 ## Validation
 
-- Checks (row totals, column-total line, solved cells against legible digits): 302; passed 272; failed 30. Every failure was re-read on a native-resolution crop; printed values are kept.
+- Checks (row totals, column-total line, solved cells against legible digits): 851; passed 791; failed 60. Every failure was re-read on a native-resolution crop; printed values are kept.
   - sgt1929 p.52 Tunis: kwh_pl + kwh_pf + kwh_vl + kwh_vf vs kwh_t: cells give 9145969.8, printed 8845739.0 (difference -300230.8)
   - sgt1929 p.52 Carthage: kwh_pl + kwh_pf + kwh_vl + kwh_vf vs kwh_t: cells give 29006.3, printed 29606.3 (difference 600.0)
   - sgt1929 p.52 Carthage: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 59815.61, printed 59575.01 (difference -240.60)
@@ -71,6 +71,36 @@ Printed once per edition (SPEC_ADDENDUM rule 5); no year is printed twice, so th
   - sgt1930 p.54 Ferryville: sub_l + sub_o vs sub_t: cells give 337, printed 327 (difference -10)
   - sgt1930 p.54 Ferryville: kwh_pl + kwh_pf + kwh_vl + kwh_vf vs kwh_t: cells give 108211.8, printed 108210.0 (difference -1.8)
   - sgt1930 p.54 Sousse: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 1593608.21, printed 1593598.21 (difference -10.00)
+  - sgt1931 p.60 Le Kram: kwh_pl + kwh_pf + kwh_vl + kwh_vf vs kwh_t: cells give 72750.7, printed 72750.8 (difference 0.1)
+  - sgt1931 p.60 Sainte-Monique, Sidi-bou-Saïd, Archevêché: pw_l + pw_o vs pw_t: cells give 227.157, printed 228.157 (difference 1.000)
+  - sgt1931 p.60 Ferryville: sub_l + sub_o vs sub_t: cells give 337, printed 327 (difference -10)
+  - sgt1931 p.60 Ferryville: kwh_pl + kwh_pf + kwh_vl + kwh_vf vs kwh_t: cells give 108211.8, printed 108210 (difference -1.8)
+  - sgt1931 p.60 Béja: kwh_pl + kwh_pf + kwh_vl + kwh_vf vs kwh_t: cells give 211757.0, printed 211257 (difference -500.0)
+  - sgt1931 p.60 Sousse (1): rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 1436994.95, printed 1683971.57 (difference 246976.62)
+  - sgt1931 p.60 Sfax: kwh_pl + kwh_pf + kwh_vl + kwh_vf vs kwh_t: cells give 1908943.7, printed 1908943.8 (difference 0.1)
+  - sgt1932 p.60 Bizerte: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 1617342.70, printed 1617702.70 (difference 360.00)
+  - sgt1932 p.60 La Goulette: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 547146.00, printed 547146.09 (difference 0.09)
+  - sgt1932 p.60 Ariana: pw_l + pw_o vs pw_t: cells give 403.867, printed 403.876 (difference 0.009)
+  - sgt1932 p.60 Mutuelleville: pw_l + pw_o vs pw_t: cells give 118.705, printed 118.505 (difference -0.200)
+  - sgt1933 p.32 La Corniche: sub_l + sub_o vs sub_t: cells give 29, printed 24 (difference -5)
+  - sgt1933 p.32 La Corniche: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 8618.00, printed 8617.00 (difference -1.00)
+  - sgt1933 p.32 Ferryville: pw_l + pw_o vs pw_t: cells give 285.8, printed 286.8 (difference 1.0)
+  - sgt1933 p.32 Tunis: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 14858657.69, printed 14858747.69 (difference 90.00)
+  - sgt1933 p.32 La Goulette: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 567924.68, printed 567924.67 (difference -0.01)
+  - sgt1933 p.32 Salammbô: pw_l + pw_o vs pw_t: cells give 242.986, printed 242.086 (difference -0.900)
+  - sgt1933 p.32 Salammbô: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 122851.56, printed 122851.99 (difference 0.43)
+  - sgt1933 p.32 La Marsa: pw_l + pw_o vs pw_t: cells give 938.558, printed 938.538 (difference -0.020)
+  - sgt1933 p.32 La Soukra et Cherguia: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 124427.15, printed 134427.15 (difference 10000.00)
+  - sgt1933 p.32 Fochville et Ben-Arous: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 70877.58, printed 10877.58 (difference -60000.00)
+  - sgt1933 p.32 Hammam-Lif: pw_l + pw_o vs pw_t: cells give 1030.331, printed 1030.7331 (difference 0.4021)
+  - sgt1933 p.32 Hammam-Lif: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 634776.47, printed 634676.47 (difference -100.00)
+  - sgt1933 p.34 Soliman: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 51141.32, printed 51151.32 (difference 10.00)
+  - sgt1933 p.34 Cebala du Mornag: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 4308.06, printed 4258.06 (difference -50.00)
+  - sgt1933 p.34 Cité-Lescure: sub_l + sub_o vs sub_t: cells give 277, printed 227 (difference -50)
+  - sgt1933 p.34 Sousse: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 1971031.46, printed 1981031.46 (difference 10000.00)
+  - sgt1933 p.34 Kairouan: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 294122.32, printed 294022.32 (difference -100.00)
+  - sgt1933 p.34 Le Kef: pw_l + pw_o vs pw_t: cells give 155.720, printed 155.270 (difference -0.450)
+  - sgt1933 p.34 Mahdia: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 18513.14, printed 18513.09 (difference -0.05)
   The failures are in the print: e.g. sgt1929 Mateur receipts TOTAL 22.562,52 (= its town-lighting cell) for 292.562,52, Sousse kWh TOTAL 323.925 for 723.925, Sfax 527.120,9 for 1.437.120,9; sgt1930 the power-column line fault described above (Beni-Khalled to Bizerte). Except for the two sgt1930 lighting cells, no stored cell can be singled out (only row totals are printed), so none is flagged.
 - Flagged cells: not_applicable 72 (text cells, see above); total_mismatch 2.
   - sgt1930 Oued-Sahil installed_power_lighting_kw = 550 (total_mismatch)

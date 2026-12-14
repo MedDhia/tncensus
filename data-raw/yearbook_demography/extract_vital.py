@@ -40,6 +40,7 @@ OUT = HERE / "csv"
 
 # edition code -> (volume ark, {table: view})
 EDITIONS = {
+    "sgt1921": ("bc6p06x1hnq", {"eur_marriages": 18, "eur_births_deaths": 19, "muslim": 19, "jewish": 20}),
     "sgt1922": ("bpt6k9105649x", {"eur_marriages": 39, "eur_births_deaths": 40, "muslim": 41, "jewish": 42}),
     "sgt1923": ("bpt6k9105649x", {"eur_marriages": 517, "eur_births_deaths": 518, "muslim": 519, "jewish": 520}),
     "sgt1924": ("bpt6k9105649x", {"eur_marriages": 1005, "eur_births_deaths": 1006, "muslim": 1007, "jewish": 1008}),
@@ -49,8 +50,14 @@ EDITIONS = {
     "sgt1928": ("bpt6k91056510", {"eur_marriages": 570, "eur_births_deaths": 571, "muslim": 572, "jewish": 573}),
     "sgt1929": ("bpt6k9105652d", {"eur_marriages": 46, "eur_births_deaths": 47, "muslim": 48, "jewish": 49}),
     "sgt1930": ("bpt6k9105652d", {"eur_marriages": 576, "eur_births_deaths": 577, "muslim": 578, "jewish": 579}),
+    "sgt1931": ("bc6p06z32h3", {"eur_marriages": 40, "eur_births_deaths": 41, "muslim": 42, "jewish": 43}),
+    "sgt1932": ("bc6p06xpg03", {"eur_marriages": 23, "eur_births_deaths": 23, "muslim": 24, "jewish": 24}),
+    "sgt1933": ("bc6p06xpt1j", {"eur_marriages": 16, "eur_births_deaths": 17, "muslim": 17, "jewish": 18}),
+    "sgt1934": ("bc6p06xk6pp", {"eur_marriages": 16, "eur_births_deaths": 17, "muslim": 17, "jewish": 18}),
     "sgt1935": ("bpt6k9105653t", {"eur_marriages": 27, "eur_births_deaths": 28, "muslim": 29, "jewish": 30}),
     "sgt1936": ("bpt6k91056547", {"eur_marriages": 18, "eur_births_deaths": 19, "muslim": 20, "jewish": 21}),
+    "sgt1937": ("bc6p06xjj40", {"eur_marriages": 6, "eur_births_deaths": 7, "muslim": 7, "jewish": 8}),
+    "sgt1938": ("bc6p06xkf8q", {"eur_marriages": 6, "eur_births_deaths": 7, "muslim": 7, "jewish": 8}),
     "sgt1939": ("bpt6k9105739w", {"eur_marriages": 13, "eur_births_deaths": 14, "muslim": 15, "jewish": 16}),
 }
 EDITION_ORDER = list(EDITIONS)
@@ -195,12 +202,15 @@ CONTROLES = ["Béja", "Bizerte", "Djerba", "Gabès", "Gafsa", "Grombalia", "Kair
              "Mactar", "Medjez-el-Bab", "Sfax", "Souk-el-Arba", "Sousse", "Tabarka",
              "Téboursouk", "Thala", "Tozeur", "Tunis", "Zaghouan", "Territoires du Sud"]
 # Years printed in each edition's indigenous tables (header OCR is unreliable)
-INDIG_YEARS = {"sgt1922": range(1918, 1923), "sgt1923": range(1918, 1924),
+INDIG_YEARS = {"sgt1921": range(1917, 1922), "sgt1922": range(1918, 1923), "sgt1923": range(1918, 1924),
                "sgt1924": range(1920, 1925), "sgt1925": range(1921, 1926),
                "sgt1926": range(1922, 1927), "sgt1927": range(1923, 1928),
                "sgt1928": range(1924, 1929), "sgt1929": range(1925, 1930),
-               "sgt1930": range(1926, 1931), "sgt1935": range(1930, 1935),
-               "sgt1936": range(1932, 1937), "sgt1939": range(1935, 1940)}
+               "sgt1930": range(1926, 1931), "sgt1931": range(1927, 1932),
+               "sgt1932": range(1928, 1933), "sgt1933": range(1929, 1934),
+               "sgt1934": range(1930, 1935), "sgt1935": range(1930, 1935),
+               "sgt1936": range(1932, 1937), "sgt1937": range(1933, 1938),
+               "sgt1938": range(1934, 1939), "sgt1939": range(1935, 1940)}
 
 
 def draft_indigenous(ed, table):
@@ -245,9 +255,14 @@ BRIDE_COLS = [("muslim", "Musulmanes"), ("jewish", "Israélites"), ("french", "F
 
 # Printed page numbers (from the page headers; these volumes' manifests carry no
 # page labels): first page of the four tables, in EDITIONS[...] order.
-FIRST_PAGE = {"sgt1922": 15, "sgt1923": 15, "sgt1924": 15, "sgt1925": 13, "sgt1926": 18,
-              "sgt1927": 18, "sgt1928": 18, "sgt1929": 18, "sgt1930": 18, "sgt1935": 7,
-              "sgt1936": 7, "sgt1939": 7}
+FIRST_PAGE = {"sgt1921": 15, "sgt1922": 15, "sgt1923": 15, "sgt1924": 15, "sgt1925": 13, "sgt1926": 18,
+              "sgt1927": 18, "sgt1928": 18, "sgt1929": 18, "sgt1930": 18, "sgt1931": 20, "sgt1932": 20,
+              "sgt1933": 7, "sgt1934": 7, "sgt1935": 7, "sgt1936": 7, "sgt1937": 7, "sgt1938": 7, "sgt1939": 7}
+EXACT_PAGES = {
+    (ed, kind): FIRST_PAGE[ed] + i
+    for ed in ("sgt1921", "sgt1931", "sgt1932", "sgt1933", "sgt1934", "sgt1937", "sgt1938")
+    for i, kind in enumerate(("eur_marriages", "eur_births_deaths", "muslim", "jewish"))
+}
 PRINTED_PAGE = {}
 for _ed, (_ark, _views) in EDITIONS.items():
     for _k, _v in _views.items():
@@ -277,10 +292,10 @@ class Checks:
 
 def read_indigenous(ed, table):
     p = TR / f"vital_{table}_{ed}.txt"
-    L = p.read_text().splitlines()
-    years = [int(y) for y in L[1].split(":")[1].split()]
+    L = [l for l in p.read_text().splitlines() if l.strip() and not l.lstrip().startswith("#")]
+    years = [int(y) for y in L[0].split(":")[1].split()]
     rows = {}
-    for l in L[2:]:
+    for l in L[1:]:
         if "|" in l:
             n, v = l.split("|")
             rows[n.strip()] = [int(x) for x in v.split()]
@@ -422,7 +437,7 @@ def write_csv(name, header, rows):
 def meta(ed, kind):
     ark, views = EDITIONS[ed]
     v = views[kind]
-    return ed, ark, page_label(ark, v), v
+    return ed, ark, EXACT_PAGES.get((ed, kind)) or page_label(ark, v), v
 
 
 def cmd_build():

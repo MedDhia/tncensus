@@ -2,13 +2,13 @@
 
 *Industrial accidents by occupational category and nationality of the victim.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Travail et prévoyance sociale*, editions sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Travail et prévoyance sociale*, editions sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1925 (`bpt6k9105650k`): p. 491, f515; sgt1926 (`bpt6k9105650k`): p. 475, f1039; sgt1927 (`bpt6k91056510`): p. 476, f504; sgt1928 (`bpt6k91056510`): p. 482, f1034; sgt1929 (`bpt6k9105652d`): p. 484, f512; sgt1930 (`bpt6k9105652d`): p. 490, f1048; sgt1935 (`bpt6k9105653t`): p. 302, f322; sgt1936 (`bpt6k91056547`): p. 179, f190; sgt1939 (`bpt6k9105739w`): p. 160, f166.
+Pages and views of the stored values: sgt1925 (`bpt6k9105650k`): p. 491, f515; sgt1926 (`bpt6k9105650k`): p. 475, f1039; sgt1927 (`bpt6k91056510`): p. 476, f504; sgt1928 (`bpt6k91056510`): p. 482, f1034; sgt1929 (`bpt6k9105652d`): p. 484, f512; sgt1930 (`bpt6k9105652d`): p. 490, f1048; sgt1931 (`bc6p06z32h3`): p. 494, f386; sgt1932 (`bc6p06xpg03`): p. 482, f255; sgt1933 (`bc6p06xpt1j`): p. 306, f166; sgt1934 (`bc6p06xk6pp`): p. 302, f164; sgt1935 (`bpt6k9105653t`): p. 302, f322; sgt1936 (`bpt6k91056547`): p. 179, f190; sgt1937 (`bc6p06xjj40`): p. 161, f83; sgt1938 (`bc6p06xkf8q`): p. 162, f84; sgt1939 (`bpt6k9105739w`): p. 160, f166.
 
 Transcriptions: `../transcribed/labour_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_labour.py build`.
 
-Rows: 447. Years: 1925, 1926, 1927, 1928, 1929, 1930, 1935, 1936, 1939.
+Rows: 755. Years: 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Unit: accidents; value_type: count.
 
@@ -41,7 +41,7 @@ Survey of the whole chapter in every edition: `labour_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 159; passed: 152; failed: 7.
+- Checks against printed totals and identities: 204; passed: 197; failed: 7.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -63,6 +63,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (9 printings): sgt1925 f515, sgt1926 f1039, sgt1927 f504, sgt1928 f1034, sgt1929 f512, sgt1930 f1048, sgt1935 f322, sgt1936 f190, sgt1939 f166.
+- Read cell by cell on the page images (15 printings): sgt1925 f515, sgt1926 f1039, sgt1927 f504, sgt1928 f1034, sgt1929 f512, sgt1930 f1048, sgt1931 f386, sgt1932 f255, sgt1933 f166, sgt1934 f164, sgt1935 f322, sgt1936 f190, sgt1937 f83, sgt1938 f84, sgt1939 f166.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

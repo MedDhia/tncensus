@@ -1,4 +1,8 @@
 census,table_id,gallica_ark,source_page,gallica_view,year,category,category_fr,sex,sex_fr,value,flag
+sgt1921,civil_births,bc6p06x1hnq,49,36,1921,legitimate,Légitimes,male,Garçons,108,
+sgt1921,civil_births,bc6p06x1hnq,49,36,1921,legitimate,Légitimes,female,Filles,122,
+sgt1921,civil_births,bc6p06x1hnq,49,36,1921,illegitimate,Illégitimes,male,Garçons,19,
+sgt1921,civil_births,bc6p06x1hnq,49,36,1921,illegitimate,Illégitimes,female,Filles,14,
 sgt1922,civil_births,bpt6k9105649x,49,73,1922,legitimate,Légitimes,male,Garçons,130,
 sgt1922,civil_births,bpt6k9105649x,49,73,1922,legitimate,Légitimes,female,Filles,139,
 sgt1922,civil_births,bpt6k9105649x,49,73,1922,illegitimate,Illégitimes,male,Garçons,16,

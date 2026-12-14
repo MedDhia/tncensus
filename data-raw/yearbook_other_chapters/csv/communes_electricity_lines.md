@@ -2,13 +2,13 @@
 
 *Length of the high- and low-voltage lines by power station and town or region electrified (sgt1935, sgt1936, sgt1939).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1935, sgt1936, sgt1939 (stored values). Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
+Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939 (stored values). Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
 
-Pages and views of the stored values: sgt1935 (`bpt6k9105653t`): p. 36, f56; sgt1936 (`bpt6k91056547`): p. 25, f36; sgt1939 (`bpt6k9105739w`): p. 25, f31.
+Pages and views of the stored values: sgt1934 (`bc6p06xk6pp`): p. 34, f30; sgt1935 (`bpt6k9105653t`): p. 36, f56; sgt1936 (`bpt6k91056547`): p. 25, f36; sgt1937 (`bc6p06xjj40`): p. 25, f15; sgt1938 (`bc6p06xkf8q`): p. 23, f14; sgt1939 (`bpt6k9105739w`): p. 25, f31.
 
 Rebuild: `python3 data-raw/yearbook_other_chapters/extract_communes.py build` (transcriptions `../transcribed/communes_elec_<edition>.txt`). Per-check output: `communes_validation_services.json`.
 
-Rows: 108. Years: 1935, 1936, 1939.
+Rows: 214. Years: 1934, 1935, 1936, 1937, 1938, 1939.
 
 Printed once per edition (SPEC_ADDENDUM rule 5); no year is printed twice, so there is no overlap comparison.
 
@@ -35,5 +35,6 @@ Printed once per edition (SPEC_ADDENDUM rule 5); no year is printed twice, so th
 
 ## Validation
 
-- Checks (row totals, column-total line, solved cells against legible digits): 7; passed 7; failed 0. Every failure was re-read on a native-resolution crop; printed values are kept.
+- Checks (row totals, column-total line, solved cells against legible digits): 13; passed 12; failed 1. Every failure was re-read on a native-resolution crop; printed values are kept.
+  - sgt1938 p.23 column len_bt vs Totaux: cells give 1024340, printed 1024338 (difference -2)
 - Flagged cells: not_applicable 0 (text cells, see above).

@@ -2,13 +2,13 @@
 
 *Accounts of the societies and charities subsidised by public assistance: receipts, expenditure, cash balance and people assisted (sgt1922–sgt1930).*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930. Source gallica.bnf.fr / BnF.
+Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / BnF.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 46, f70, p. 47, f71; sgt1923 (`bpt6k9105649x`): p. 52, f554, p. 53, f555; sgt1924 (`bpt6k9105649x`): p. 54, f1044, p. 55, f1045; sgt1925 (`bpt6k9105650k`): p. 54, f78, p. 55, f79; sgt1926 (`bpt6k9105650k`): p. 62, f626, p. 63, f627, p. 64, f628, p. 65, f629; sgt1927 (`bpt6k91056510`): p. 62, f90, p. 63, f91; sgt1928 (`bpt6k91056510`): p. 62, f614, p. 63, f615; sgt1929 (`bpt6k9105652d`): p. 64, f92, p. 65, f93; sgt1930 (`bpt6k9105652d`): p. 68, f626, p. 69, f627.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 46, f34, p. 47, f34; sgt1922 (`bpt6k9105649x`): p. 46, f70, p. 47, f71; sgt1923 (`bpt6k9105649x`): p. 52, f554, p. 53, f555; sgt1924 (`bpt6k9105649x`): p. 54, f1044, p. 55, f1045; sgt1925 (`bpt6k9105650k`): p. 54, f78, p. 55, f79; sgt1926 (`bpt6k9105650k`): p. 62, f626, p. 63, f627, p. 64, f628, p. 65, f629; sgt1927 (`bpt6k91056510`): p. 62, f90, p. 63, f91; sgt1928 (`bpt6k91056510`): p. 62, f614, p. 63, f615; sgt1929 (`bpt6k9105652d`): p. 64, f92, p. 65, f93; sgt1930 (`bpt6k9105652d`): p. 68, f626, p. 69, f627; sgt1931 (`bc6p06z32h3`): p. 74, f79, p. 75, f79; sgt1932 (`bc6p06xpg03`): p. 74, f50, p. 75, f50.
 
 Transcriptions: `../transcribed/health_finance_<edition>.txt`, sections `[societies]`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_finance.py build`. Per-check output: `health_finance_validation.json`.
 
-Rows: 5208. Years: 1922–1930. Unit of `value`: francs (statistics: counts); amounts are as printed, centimes kept as decimals (printed » = 0).
+Rows: 6908. Years: 1921–1932. Unit of `value`: francs (statistics: counts); amounts are as printed, centimes kept as decimals (printed » = 0).
 
 Printed once per edition; all editions are kept (SPEC_ADDENDUM rule 5).
 
@@ -43,13 +43,31 @@ Flagged (`total_mismatch`): balances misprinted where receipts and expenditure b
 - sgt1928: The right-hand page heads its cash column "Reste en caisse au 1er janvier 1928" (sic; it is the end-of-year balance). Monastir "Nombre de secours en espèces" printed "p. 88"; stored 88.
 - sgt1929: Ferryville total expenditure printed "1.275 6", stored 1275.60.
 - sgt1930: Amounts are printed in whole francs in this edition. No TOTAUX line is printed. Rows printed without any figure are stored with "-" (not printed) in every cell; the build skips them and lists them in the notes.
+- sgt1934: Note: reste_en_caisse printed as "déficit" (without numeric amount) is recorded as 0.
 
 ## Validation
 
-- Checks against printed totals: 1290; passed: 1086; failed: 204.
+- Checks against printed totals: 1576; passed: 1283; failed: 293.
 
 Failed checks (printed values kept, unless a flag below says otherwise; `L<n>` = line of the transcription file). See the commentary above for which ones were re-read on the page images and which are repeated identically in several printings:
 
+  - sgt1921 L99 Société de Bienfaisance Française de Kairouan: receipts - expenditure vs balance: cells give 772.9, printed 672.9
+  - sgt1921 L102 Société Musulmane de Bienfaisance de Bizerte: receipts parts vs total: cells give 8025.22, printed 8022.22
+  - sgt1921 L112 Fourneau des Pauvres: expenditure parts vs total: cells give 84712.0, printed 0
+  - sgt1921 L112 Fourneau des Pauvres: receipts - expenditure vs balance: cells give 47632.69, printed 5276.69
+  - sgt1921 L113 Cuisines Populaires israélites: receipts parts vs total: cells give 29811.05, printed 29881.05
+  - sgt1921 L116 TOTAUX: receipts - expenditure vs balance: cells give 125588.36, printed 125588.56
+  - sgt1921 societies TOTAUX (line 116) group 0 col 0: rows above vs printed: cells give 166900.07, printed 166897.07
+  - sgt1921 societies TOTAUX (line 116) group 0 col 1: rows above vs printed: cells give 96826.56, printed 96946.56
+  - sgt1921 societies TOTAUX (line 116) group 0 col 3: rows above vs printed: cells give 173683.61, printed 173633.61
+  - sgt1921 societies TOTAUX (line 116) group 1 col 1: rows above vs printed: cells give 163031.78, printed 188256.23
+  - sgt1921 societies TOTAUX (line 116) group 1 col 2: rows above vs printed: cells give 120332.57, printed 108921.42
+  - sgt1921 societies TOTAUX (line 116) group 1 col 3: rows above vs printed: cells give 17634.05, printed 3920.75
+  - sgt1921 societies TOTAUX (line 116) group 1 col 4: rows above vs printed: cells give 29779.2, printed 32017
+  - sgt1921 societies TOTAUX (line 116) group 1 col 5: rows above vs printed: cells give 29659.51, printed 0
+  - sgt1921 societies TOTAUX (line 116) group 1 col 6: rows above vs printed: cells give 463455.33, printed 29193.96
+  - sgt1921 societies TOTAUX (line 116) group 1 col 7: rows above vs printed: cells give 50855.8, printed 512638.88
+  - sgt1921 societies TOTAUX (line 116) group 2 col 0: rows above vs printed: cells give 125852.56, printed 125588.56
   - sgt1922 L99 Société de Bienfaisance Française de Tunis: receipts - expenditure vs balance: cells give 7402.14, printed 7402
   - sgt1922 L117 Cantines scolaires: receipts parts vs total: cells give 88274.25, printed 88273.75
   - sgt1922 L125 Goutte de Lait Lucien Saint de Gabès: receipts parts vs total: cells give 5460, printed 3460
@@ -254,6 +272,78 @@ Failed checks (printed values kept, unless a flag below says otherwise; `L<n>` =
   - sgt1930 L207 Goutte de Lait du Kef: expenditure parts vs total: cells give 27717, printed 27647
   - sgt1930 L210 Goutte de Lait, Sousse: expenditure parts vs total: cells give 97014, printed 98014
   - sgt1930 L213 Goutte de Lait, Tozeur: receipts - expenditure vs balance: cells give 2, printed 0
+  - sgt1931 L155 Hôpital israélite, Bizerte: expenditure parts vs total: cells give 0, printed 17898.75
+  - sgt1931 L156 Société Française de Bienfaisance, Tunis: expenditure parts vs total: cells give 410424.16, printed 410603.15
+  - sgt1931 L156 Société Française de Bienfaisance, Tunis: receipts - expenditure vs balance: cells give 173872.17, printed 173861.17
+  - sgt1931 L157 Société Française de Bienfaisance, Sousse: receipts parts vs total: cells give 39674.25, printed 39674.0
+  - sgt1931 L157 Société Française de Bienfaisance, Sousse: expenditure parts vs total: cells give 33807.4, printed 33808.95
+  - sgt1931 L157 Société Française de Bienfaisance, Sousse: receipts - expenditure vs balance: cells give 5865.05, printed 5865.0
+  - sgt1931 L158 Société Française de Bienfaisance, Sfax: receipts parts vs total: cells give 45076.1, printed 45076.0
+  - sgt1931 L158 Société Française de Bienfaisance, Sfax: expenditure parts vs total: cells give 34983.0, printed 35328.9
+  - sgt1931 L158 Société Française de Bienfaisance, Sfax: receipts - expenditure vs balance: cells give 9747.1, printed 9747.0
+  - sgt1931 L159 Société Française de Bienfaisance, Bizerte: receipts parts vs total: cells give 44509.35, printed 44509.95
+  - sgt1931 L159 Société Française de Bienfaisance, Bizerte: expenditure parts vs total: cells give 38087.65, printed 38088.55
+  - sgt1931 L160 Société Française de Bienfaisance, Kairouan: receipts parts vs total: cells give 1875.0, printed 2582.0
+  - sgt1931 L161 Société Française de Bienfaisance, La Goulett: receipts parts vs total: cells give 9583.0, printed 9583.41
+  - sgt1931 L161 Société Française de Bienfaisance, La Goulett: expenditure parts vs total: cells give 6986.0, printed 7989.0
+  - sgt1931 L161 Société Française de Bienfaisance, La Goulett: receipts - expenditure vs balance: cells give 1594.41, printed 1594.0
+  - sgt1931 L162 Société Musulmane de Bienfaisance, Tunis: expenditure parts vs total: cells give 506837.04, printed 506637.04
+  - sgt1931 L164 Société Musulmane de Bienfaisance de Sousse: expenditure parts vs total: cells give 41211.05, printed 41212.65
+  - sgt1931 L164 Société Musulmane de Bienfaisance de Sousse: receipts - expenditure vs balance: cells give 7365.45, printed 7365.0
+  - sgt1931 L166 Société Musulmane de Bienfaisance de Kairouan: receipts parts vs total: cells give 70350.0, printed 0
+  - sgt1931 L166 Société Musulmane de Bienfaisance de Kairouan: expenditure parts vs total: cells give 48880.0, printed 48832.0
+  - sgt1931 L168 Société Musulmane de Bienfaisance de Tozeur: receipts parts vs total: cells give 6961.0, printed 6962.0
+  - sgt1931 L168 Société Musulmane de Bienfaisance de Tozeur: receipts - expenditure vs balance: cells give 587.0, printed 586.0
+  - sgt1931 L170 Société Musulmane de bienfaisance de Ferryvil: receipts parts vs total: cells give 11630.5, printed 11650.0
+  - sgt1931 L170 Société Musulmane de bienfaisance de Ferryvil: receipts - expenditure vs balance: cells give 2847.0, printed 2846.0
+  - sgt1931 L171 Société Musulmane de Bienfaisance de Sfax: receipts parts vs total: cells give 148960.0, printed 148961.0
+  - sgt1931 L171 Société Musulmane de Bienfaisance de Sfax: expenditure parts vs total: cells give 127478.0, printed 127448.0
+  - sgt1931 L171 Société Musulmane de Bienfaisance de Sfax: receipts - expenditure vs balance: cells give 21513.0, printed 21512.0
+  - sgt1931 L172 Société Musulmane de Bienfaisance de Monastir: receipts parts vs total: cells give 22075.0, printed 21476.0
+  - sgt1931 L172 Société Musulmane de Bienfaisance de Monastir: expenditure parts vs total: cells give 18841.0, printed 18842.0
+  - sgt1931 L173 Société de Secours aux Blessés militaires, Tu: receipts - expenditure vs balance: cells give 83028.7, printed 83032.7
+  - sgt1931 L174 Asile de nuit et Maternité israélites, Tunis: receipts parts vs total: cells give 43242.3, printed 32724.5
+  - sgt1931 L174 Asile de nuit et Maternité israélites, Tunis: expenditure parts vs total: cells give 25080.5, printed 25092.15
+  - sgt1931 L175 Cuisines populaires israélites, Tunis: expenditure parts vs total: cells give 170176.94, printed 160176.24
+  - sgt1931 L179 Communauté Israélite de Tunis: receipts parts vs total: cells give 106250.0, printed 1544969.68
+  - sgt1931 L181 Caisse de secours et de Bienfaisance Israélit: expenditure parts vs total: cells give 268473.34, printed 268473.0
+  - sgt1931 L181 Caisse de secours et de Bienfaisance Israélit: receipts - expenditure vs balance: cells give 26442.93, printed 26442.0
+  - sgt1931 L187 Protection de la Jeune Fille: expenditure parts vs total: cells give 61900.0, printed 70125.0
+  - sgt1931 L188 Dispensaire Alapetite, Tunis: receipts parts vs total: cells give 81085.82, printed 76585.82
+  - sgt1931 L189 Œuvre de la Crèche de Tunis: receipts parts vs total: cells give 96028.1, printed 96025.1
+  - sgt1931 L189 Œuvre de la Crèche de Tunis: expenditure parts vs total: cells give 89330.55, printed 92330.55
+  - sgt1931 L191 Vestiaire Central de Tunis: receipts parts vs total: cells give 485258.23, printed 450258.28
+  - sgt1931 L191 Vestiaire Central de Tunis: expenditure parts vs total: cells give 362084.45, printed 0
+  - sgt1931 L191 Vestiaire Central de Tunis: receipts - expenditure vs balance: cells give 450258.28, printed 88173.82
+  - sgt1931 L192 Goutte de Lait de La Goulette: expenditure parts vs total: cells give 9717.0, printed 7719.0
+  - sgt1931 L192 Goutte de Lait de La Goulette: receipts - expenditure vs balance: cells give 19668.0, printed 0
+  - sgt1931 L204 Préventorium de Zaghouan: expenditure parts vs total: cells give 27495.3, printed 0
+  - sgt1931 L204 Préventorium de Zaghouan: receipts - expenditure vs balance: cells give 27947.0, printed 0
+  - sgt1931 L205 Dispensaire et Fourneau des Pauvres, Tunis: receipts parts vs total: cells give 42550.0, printed 42500.0
+  - sgt1931 L205 Dispensaire et Fourneau des Pauvres, Tunis: receipts - expenditure vs balance: cells give 11873.0, printed 11923.0
+  - sgt1931 L206 Fourneau des Pauvres, Tunis: receipts parts vs total: cells give 135394.65, printed 135394.75
+  - sgt1931 L206 Fourneau des Pauvres, Tunis: receipts - expenditure vs balance: cells give 9210.95, printed 9210.75
+  - sgt1931 L207 Œuvre israélite des couvertures, Tunis: receipts parts vs total: cells give 43686.9, printed 52902.3
+  - sgt1932 L136 Hôpital israélite, Bizerte: expenditure parts vs total: cells give 0, printed 17898.75
+  - sgt1932 L137 Société Française de Bienfaisance, Tunis: expenditure parts vs total: cells give 410614.13, printed 410603.15
+  - sgt1932 L138 Société Française de Bienfaisance, Sousse: expenditure parts vs total: cells give 33807.4, printed 33808.95
+  - sgt1932 L139 Société Française de Bienfaisance, Sfax: expenditure parts vs total: cells give 34983.0, printed 35328.9
+  - sgt1932 L142 Société Française de Bienfaisance, La Goulett: expenditure parts vs total: cells give 7016.0, printed 7989.0
+  - sgt1932 L143 Société Musulmane de Bienfaisance, Tunis: expenditure parts vs total: cells give 406637.04, printed 506637.04
+  - sgt1932 L145 Société Musulmane de Bienfaisance de Sousse: expenditure parts vs total: cells give 66411.05, printed 41212.65
+  - sgt1932 L147 Société Musulmane de Bienfaisance de Kairouan: receipts parts vs total: cells give 70350.0, printed 0
+  - sgt1932 L147 Société Musulmane de Bienfaisance de Kairouan: expenditure parts vs total: cells give 48880.0, printed 48832.0
+  - sgt1932 L153 Société Musulmane de Bienfaisance de Monastir: expenditure parts vs total: cells give 18841.0, printed 18442.0
+  - sgt1932 L154 Société de Secours aux Blessés militaires, Tu: expenditure parts vs total: cells give 96622.35, printed 96322.35
+  - sgt1932 L155 Asile de nuit et Maternité israélites, Tunis: expenditure parts vs total: cells give 25080.5, printed 25092.15
+  - sgt1932 L156 Cuisines populaires israélites, Tunis: expenditure parts vs total: cells give 170176.34, printed 160176.24
+  - sgt1932 L160 Communauté Israélite de Tunis: expenditure parts vs total: cells give 1611688.92, printed 1644688.92
+  - sgt1932 L162 Caisse de secours et de Bienfaisance Israélit: expenditure parts vs total: cells give 268473.34, printed 268473.0
+  - sgt1932 L168 Protection de la Jeune Fille: expenditure parts vs total: cells give 61900.0, printed 70125.0
+  - sgt1932 L170 Œuvre de la Crèche de Tunis: expenditure parts vs total: cells give 89330.55, printed 92330.55
+  - sgt1932 L172 Vestiaire Central de Tunis: expenditure parts vs total: cells give 362084.45, printed 0
+  - sgt1932 L173 Goutte de Lait de La Goulette: expenditure parts vs total: cells give 9717.0, printed 7719.0
+  - sgt1932 L185 Préventorium de Zaghouan: expenditure parts vs total: cells give 27495.3, printed 0
 
 - Flagged cells: derived_from_totals: 8, total_mismatch: 3.
 
@@ -278,43 +368,68 @@ Failed checks (printed values kept, unless a flag below says otherwise; `L<n>` =
 - sgt1928: Hôpital israélite, Tunis; Société Française de Bienfaisance, Kairouan; Société Française de Bienfaisance, La Goulette; Société Musulmane de Bienfaisance de Nabeul; Société Musulmane de Bienfaisance de Béja; Société Italienne de Bienfaisance de Bizerte; Société Italienne de Bienfaisance de Sfax; Croix Verte de Bizerte; Clinique Châtelier oculiste; Garderie Israélite, Tunis; Union des Femmes de France; Goutte de Lait, Tunis; Goutte de Lait, Gabès; Goutte de Lait, Gafsa; Caisse de secours et de Bienfaisance Israélite, Sousse; Caisse de Secours et de Bienfaisance Israélite de Sfax
 - sgt1929: Société Française de Bienfaisance, Kairouan; Société Musulmane de Bienfaisance de Nabeul; Société Musulmane de Bienfaisance de Béja
 - sgt1930: Hôpital israélite, Bizerte; Société Française de Bienfaisance, Bizerte; Société Française de Bienfaisance, Kairouan; Société Musulmane de Bienfaisance, Tunis; Société Musulmane de Bienfaisance du Kef; Société Musulmane de Bienfaisance de Nabeul; Société Musulmane de Bienfaisance de Béja; Société Musulmane de Bienfaisance de Sfax; Société Musulmane de Bienfaisance de Monastir; Société de Secours aux Blessés militaires, Tunis; Cuisines populaires israélites, Tunis; Société Italienne de Bienfaisance de Bizerte; Société Italienne de Bienfaisance de Sfax; Communauté israélite de Tunis; Caisse de Secours et de Bienfaisance israélite de Bizerte; Caisse de secours et de Bienfaisance Israélite, Sousse; Croix Verte de Tunis; Croix Verte de Bizerte; Garderie Israélite, Tunis; Union des Femmes de France; Dispensaire Alapetite, Tunis; Œuvre de la Crèche de Tunis; Institut Héliothérapique du Kram; Vestiaire Central de Tunis; Goutte de Lait de La Goulette; Goutte de Lait de Téboursouk; Goutte de Lait, Sfax; Goutte de Lait, Gafsa; Goutte de Lait, Gabès
+- sgt1931: Sœurs Mission. N.D. d'Afrique, Carthage; Dispensaire Ste Marguerite de La Laverie; Sœurs de N.D. Espérance, Tunis; Société Musulmane de Bienfaisance de Nabeul; Société Musulmane de Bienfaisance de Béja; Société Italienne de Bienfaisance, Tunis; Société Italienne de Bienfaisance de Bizerte; Société Italienne de Bienfaisance de Sfax; Caisse de Secours et de Bienfaisance israélite de Bizerte; Croix Verte de Tunis; Union des Femmes de France; Goutte de Lait de Zaghouan; Goutte de Lait de Maktar; Goutte de Lait du Kef; Goutte de Lait de Téboursouk; Goutte de Lait, Thala; Goutte de Lait, Sousse; Goutte de Lait, Sfax; Goutte de Lait, Gafsa; Goutte de Lait, Tozeur; Goutte de Lait, Gabès
 
 
 ## Cross-check between editions
 
-Cash at 1 January of year N against the cash remaining at the end of year N−1 printed in the previous edition, for societies whose name code is the same in both editions: 229 comparisons, 121 equal.
+Cash at 1 January of year N against the cash remaining at the end of year N−1 printed in the previous edition, for societies whose name code is the same in both editions: 297 comparisons, 137 equal.
   - central_clothing_store_tunis 1927: cash at 1 January 72866.66 vs cash remaining end 1926 6254.47
   - central_clothing_store_tunis 1929: cash at 1 January 119656.98 vs cash remaining end 1928 84772.3
+  - central_clothing_store_tunis 1932: cash at 1 January 165752.44 vs cash remaining end 1931 88173.82
+  - charity_french_infant_protection_tunis 1932: cash at 1 January 5701.05 vs cash remaining end 1931 16568.12
+  - charity_jewish_couvertures_tunis 1932: cash at 1 January 13166.9 vs cash remaining end 1931 17273.9
   - charity_villemin 1924: cash at 1 January 26707.45 vs cash remaining end 1923 6092.25
+  - clinic_dr_cuenod 1922: cash at 1 January 0 vs cash remaining end 1921 0.35
   - clinic_dr_cuenod 1923: cash at 1 January 0 vs cash remaining end 1922 0.35
   - creche_charity_tunis 1927: cash at 1 January 2776.31 vs cash remaining end 1926 2274.05
   - creche_charity_tunis 1929: cash at 1 January 0 vs cash remaining end 1928 25162.41
+  - creche_charity_tunis 1932: cash at 1 January 3949.2 vs cash remaining end 1931 3694.55
+  - dames_francaises_beja 1922: cash at 1 January 1315.55 vs cash remaining end 1921 1660.35
   - dames_francaises_beja 1923: cash at 1 January 1315.55 vs cash remaining end 1922 1660.35
+  - day_nursery_jewish 1922: cash at 1 January 4095.95 vs cash remaining end 1921 5989.45
   - day_nursery_jewish 1923: cash at 1 January 11298.95 vs cash remaining end 1922 5989.45
   - day_nursery_jewish_tunis 1927: cash at 1 January 115554.05 vs cash remaining end 1926 115554.5
+  - day_nursery_jewish_tunis 1932: cash at 1 January 270491.48 vs cash remaining end 1931 265550.98
+  - dispensary_alapetite_tunis 1932: cash at 1 January 1085.82 vs cash remaining end 1931 345.84
+  - dispensary_poor_kitchen_tunis 1932: cash at 1 January 0 vs cash remaining end 1931 11923
   - dispensary_ste_marguerite_laverie 1930: cash at 1 January 0 vs cash remaining end 1929 235
   - french_benevolent_society_bizerte 1927: cash at 1 January 14.9 vs cash remaining end 1926 414.9
   - french_benevolent_society_bizerte 1928: cash at 1 January 3112.35 vs cash remaining end 1927 3112.45
+  - french_benevolent_society_bizerte 1932: cash at 1 January 6466.25 vs cash remaining end 1931 6421.4
   - french_benevolent_society_goulette 1930: cash at 1 January 4815 vs cash remaining end 1929 4815.11
+  - french_benevolent_society_goulette 1932: cash at 1 January 3858 vs cash remaining end 1931 1594
+  - french_benevolent_society_kairouan 1932: cash at 1 January 1791 vs cash remaining end 1931 108
   - french_benevolent_society_sfax 1927: cash at 1 January 553.4 vs cash remaining end 1926 534.4
   - french_benevolent_society_sfax 1929: cash at 1 January 1548.2 vs cash remaining end 1928 1540.2
   - french_benevolent_society_sfax 1930: cash at 1 January 16284 vs cash remaining end 1929 16284.9
+  - french_benevolent_society_sfax 1931: cash at 1 January 15442.1 vs cash remaining end 1930 15442
+  - french_benevolent_society_sfax 1932: cash at 1 January 15442.1 vs cash remaining end 1931 9747
   - french_benevolent_society_sousse 1930: cash at 1 January 6185 vs cash remaining end 1929 6185.85
+  - french_benevolent_society_sousse 1931: cash at 1 January 5558.25 vs cash remaining end 1930 5559
+  - french_benevolent_society_sousse 1932: cash at 1 January 5558.25 vs cash remaining end 1931 5865
+  - french_benevolent_society_tunis 1922: cash at 1 January 3399.17 vs cash remaining end 1921 3028.42
   - french_benevolent_society_tunis 1923: cash at 1 January 7402.14 vs cash remaining end 1922 7402
   - french_benevolent_society_tunis 1924: cash at 1 January 22096.05 vs cash remaining end 1923 22048.15
   - french_benevolent_society_tunis 1925: cash at 1 January 7792.13 vs cash remaining end 1924 7793.19
   - french_benevolent_society_tunis 1930: cash at 1 January 34271 vs cash remaining end 1929 34271.46
+  - french_benevolent_society_tunis 1931: cash at 1 January 95799.23 vs cash remaining end 1930 95799
+  - french_benevolent_society_tunis 1932: cash at 1 January 95799.23 vs cash remaining end 1931 173861.17
   - green_cross_bizerte 1927: cash at 1 January 350 vs cash remaining end 1926 300
+  - green_cross_bizerte 1932: cash at 1 January 1280 vs cash remaining end 1931 1120
   - green_cross_tunis 1923: cash at 1 January 0 vs cash remaining end 1922 106.3
   - green_cross_tunis 1929: cash at 1 January 5916.25 vs cash remaining end 1928 0
   - heliotherapy_institute_kram 1928: cash at 1 January 6861.9 vs cash remaining end 1927 6864.9
   - heliotherapy_institute_kram 1929: cash at 1 January 13172.85 vs cash remaining end 1928 12172.45
+  - heliotherapy_institute_kram 1932: cash at 1 January 67274.4 vs cash remaining end 1931 60781.25
   - hospital_jewish_bizerte 1929: cash at 1 January 0 vs cash remaining end 1928 927.05
   - italian_benevolent_society_tunis 1930: cash at 1 January 13243 vs cash remaining end 1929 13243.5
   - jewish_relief_and_benevolent_fund_sousse 1927: cash at 1 January 139.53 vs cash remaining end 1926 159.53
+  - jewish_relief_and_benevolent_fund_sousse 1932: cash at 1 January 56456.54 vs cash remaining end 1931 26442
   - milk_dispensary_gabes 1925: cash at 1 January 1641.39 vs cash remaining end 1924 1641.79
   - milk_dispensary_gafsa 1925: cash at 1 January 1571.85 vs cash remaining end 1924 1571.1
   - milk_dispensary_gafsa 1926: cash at 1 January 9311.2 vs cash remaining end 1925 9811.2
+  - milk_dispensary_goulette 1932: cash at 1 January 13949 vs cash remaining end 1931 0
   - milk_dispensary_kef 1929: cash at 1 January 240.3 vs cash remaining end 1928 171.15
   - milk_dispensary_kef 1930: cash at 1 January 9982 vs cash remaining end 1929 8989.2
   - milk_dispensary_mactar 1928: cash at 1 January 1618.65 vs cash remaining end 1927 1678.65
@@ -335,60 +450,88 @@ Cash at 1 January of year N against the cash remaining at the end of year N−1 
   - milk_dispensary_tozeur 1930: cash at 1 January 1360 vs cash remaining end 1929 1301.75
   - milk_dispensary_zaghouan 1930: cash at 1 January 22854 vs cash remaining end 1929 22854.27
   - muslim_benevolent_society_beja 1926: cash at 1 January 11417 vs cash remaining end 1925 10748.95
+  - muslim_benevolent_society_bizerte 1922: cash at 1 January 2611.52 vs cash remaining end 1921 2650.52
   - muslim_benevolent_society_bizerte 1923: cash at 1 January 2611.52 vs cash remaining end 1922 1343.02
   - muslim_benevolent_society_bizerte 1924: cash at 1 January 1356.62 vs cash remaining end 1923 1343.02
   - muslim_benevolent_society_bizerte 1925: cash at 1 January 2374.77 vs cash remaining end 1924 2622.77
   - muslim_benevolent_society_bizerte 1926: cash at 1 January 3457.97 vs cash remaining end 1925 2457.97
   - muslim_benevolent_society_bizerte 1930: cash at 1 January 5696 vs cash remaining end 1929 5696.47
+  - muslim_benevolent_society_bizerte 1931: cash at 1 January 7132.87 vs cash remaining end 1930 7133
+  - muslim_benevolent_society_bizerte 1932: cash at 1 January 7132.87 vs cash remaining end 1931 6679.92
   - muslim_benevolent_society_ferryville 1927: cash at 1 January 328.5 vs cash remaining end 1926 330
   - muslim_benevolent_society_ferryville 1928: cash at 1 January 1299 vs cash remaining end 1927 816.05
   - muslim_benevolent_society_ferryville 1929: cash at 1 January 0 vs cash remaining end 1928 953.7
   - muslim_benevolent_society_ferryville 1930: cash at 1 January 1645 vs cash remaining end 1929 1645.55
+  - muslim_benevolent_society_ferryville 1931: cash at 1 January 585.9 vs cash remaining end 1930 1275
+  - muslim_benevolent_society_ferryville 1932: cash at 1 January 585.9 vs cash remaining end 1931 2846
+  - muslim_benevolent_society_kairouan 1922: cash at 1 January 64.1 vs cash remaining end 1921 1227.75
   - muslim_benevolent_society_kairouan 1923: cash at 1 January 4368.2 vs cash remaining end 1922 1227.75
   - muslim_benevolent_society_kairouan 1925: cash at 1 January 1574.75 vs cash remaining end 1924 2034.55
   - muslim_benevolent_society_kairouan 1926: cash at 1 January 7864.05 vs cash remaining end 1925 3195.5
   - muslim_benevolent_society_kairouan 1927: cash at 1 January 7864.05 vs cash remaining end 1926 16717.6
   - muslim_benevolent_society_kairouan 1928: cash at 1 January 13578.3 vs cash remaining end 1927 637
   - muslim_benevolent_society_kairouan 1930: cash at 1 January 27319 vs cash remaining end 1929 27319.45
+  - muslim_benevolent_society_kairouan 1932: cash at 1 January 30794 vs cash remaining end 1931 21518
   - muslim_benevolent_society_kef 1926: cash at 1 January 12772.31 vs cash remaining end 1925 18772.31
   - muslim_benevolent_society_kef 1927: cash at 1 January 24089.16 vs cash remaining end 1926 24088.66
   - muslim_benevolent_society_kef 1928: cash at 1 January 21369.15 vs cash remaining end 1927 20869.07
   - muslim_benevolent_society_kef 1929: cash at 1 January 12495.8 vs cash remaining end 1928 10822.7
+  - muslim_benevolent_society_kef 1932: cash at 1 January 16702 vs cash remaining end 1931 18010
   - muslim_benevolent_society_monastir 1923: cash at 1 January 2558.65 vs cash remaining end 1922 3744.4
   - muslim_benevolent_society_monastir 1924: cash at 1 January 0 vs cash remaining end 1923 3744.4
   - muslim_benevolent_society_monastir 1928: cash at 1 January 4109.12 vs cash remaining end 1927 2907.85
+  - muslim_benevolent_society_monastir 1932: cash at 1 January 2055 vs cash remaining end 1931 2634
+  - muslim_benevolent_society_nabeul 1922: cash at 1 January 1979.5 vs cash remaining end 1921 4274
   - muslim_benevolent_society_nabeul 1923: cash at 1 January 1675.75 vs cash remaining end 1922 4274
   - muslim_benevolent_society_nabeul 1924: cash at 1 January 1027.7 vs cash remaining end 1923 1028.15
   - muslim_benevolent_society_nabeul 1926: cash at 1 January 3822.95 vs cash remaining end 1925 3832.9
+  - muslim_benevolent_society_sfax 1932: cash at 1 January 40621 vs cash remaining end 1931 21512
+  - muslim_benevolent_society_sousse 1922: cash at 1 January 4025.06 vs cash remaining end 1921 6346.51
   - muslim_benevolent_society_sousse 1923: cash at 1 January 4025.06 vs cash remaining end 1922 6346.51
   - muslim_benevolent_society_sousse 1924: cash at 1 January 4025.06 vs cash remaining end 1923 6346.51
   - muslim_benevolent_society_sousse 1930: cash at 1 January 21205 vs cash remaining end 1929 21204.98
+  - muslim_benevolent_society_sousse 1931: cash at 1 January 9743.87 vs cash remaining end 1930 9744
+  - muslim_benevolent_society_sousse 1932: cash at 1 January 9743.87 vs cash remaining end 1931 7365
   - muslim_benevolent_society_tozeur 1925: cash at 1 January 6878.52 vs cash remaining end 1924 6038.86
   - muslim_benevolent_society_tozeur 1926: cash at 1 January 3112.5 vs cash remaining end 1925 6456.02
   - muslim_benevolent_society_tozeur 1928: cash at 1 January 0 vs cash remaining end 1927 568.7
   - muslim_benevolent_society_tozeur 1929: cash at 1 January 6382.55 vs cash remaining end 1928 2385.7
   - muslim_benevolent_society_tozeur 1930: cash at 1 January 55 vs cash remaining end 1929 8.1
+  - muslim_benevolent_society_tozeur 1932: cash at 1 January 794 vs cash remaining end 1931 586
+  - muslim_benevolent_society_tunis 1922: cash at 1 January 11566.3 vs cash remaining end 1921 11477.2
   - muslim_benevolent_society_tunis 1926: cash at 1 January 0 vs cash remaining end 1925 157109.05
   - muslim_benevolent_society_tunis 1928: cash at 1 January 15128.6 vs cash remaining end 1927 15128.63
+  - muslim_benevolent_society_tunis 1932: cash at 1 January 1880 vs cash remaining end 1931 30175.85
   - night_shelter_maternity_jewish_tunis 1927: cash at 1 January 0 vs cash remaining end 1926 4156
   - night_shelter_maternity_jewish_tunis 1929: cash at 1 January 0 vs cash remaining end 1928 2073.65
   - night_shelter_maternity_jewish_tunis 1930: cash at 1 January 6569 vs cash remaining end 1929 6569.4
+  - night_shelter_maternity_jewish_tunis 1931: cash at 1 January 10527.8 vs cash remaining end 1930 10526
+  - night_shelter_maternity_jewish_tunis 1932: cash at 1 January 10527.2 vs cash remaining end 1931 7632.35
+  - poor_kitchen 1922: cash at 1 January 4949.54 vs cash remaining end 1921 5276.69
   - poor_kitchen 1923: cash at 1 January 20581.96 vs cash remaining end 1922 4949.54
   - poor_kitchen 1924: cash at 1 January 0 vs cash remaining end 1923 8472.36
   - poor_kitchen 1925: cash at 1 January 3963 vs cash remaining end 1924 0
   - poor_kitchen_tunis 1927: cash at 1 January 5805.13 vs cash remaining end 1926 5951.97
   - poor_kitchen_tunis 1928: cash at 1 January 178.92 vs cash remaining end 1927 178.16
   - poor_kitchen_tunis 1930: cash at 1 January 8867 vs cash remaining end 1929 7495.17
+  - poor_kitchen_tunis 1931: cash at 1 January 10479.9 vs cash remaining end 1930 10479
+  - poor_kitchen_tunis 1932: cash at 1 January 10479.9 vs cash remaining end 1931 9210.75
   - protection_of_young_girls 1925: cash at 1 January 215 vs cash remaining end 1924 315.95
   - protection_of_young_girls 1928: cash at 1 January 2292.75 vs cash remaining end 1927 2291.25
   - protection_of_young_girls 1929: cash at 1 January 2327.75 vs cash remaining end 1928 2323.75
   - protection_of_young_girls 1930: cash at 1 January 1727 vs cash remaining end 1929 1727.75
+  - protection_of_young_girls 1932: cash at 1 January 3127 vs cash remaining end 1931 4277
+  - school_canteens 1922: cash at 1 January 6927.7 vs cash remaining end 1921 11985.4
   - school_canteens 1924: cash at 1 January 30873.86 vs cash remaining end 1923 33977.95
   - societes_relief_blesses_militaires 1925: cash at 1 January 188953.2 vs cash remaining end 1924 197973.2
+  - society_for_aid_to_wounded_soldiers_tunis 1932: cash at 1 January 55448.2 vs cash remaining end 1931 83032.7
+  - society_internationale_green_cross_bizerte 1922: cash at 1 January 3288.65 vs cash remaining end 1921 2159.6
   - society_internationale_green_cross_bizerte 1923: cash at 1 January 0 vs cash remaining end 1922 2159.6
   - society_internationale_green_cross_bizerte 1924: cash at 1 January 17 vs cash remaining end 1923 0
   - society_internationale_green_cross_bizerte 1925: cash at 1 January 1350 vs cash remaining end 1924 317
+  - soup_kitchens_jewish 1922: cash at 1 January 1824 vs cash remaining end 1921 1943.1
   - soup_kitchens_jewish 1923: cash at 1 January 968.4 vs cash remaining end 1922 1943.1
+  - soup_kitchens_musulmanes 1922: cash at 1 January 7238.22 vs cash remaining end 1921 704.4
   - soup_kitchens_musulmanes 1923: cash at 1 January 8062.25 vs cash remaining end 1922 704.4
   - union_of_french_women_red_cross_french_tunis 1923: cash at 1 January 35470.45 vs cash remaining end 1922 33970.45
 

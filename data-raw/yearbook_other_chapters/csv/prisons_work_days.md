@@ -2,13 +2,13 @@
 
 *Days of work of the prisoners, by prison and work site.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Établissements pénitentiaires*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Établissements pénitentiaires*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 74, f98; sgt1923 (`bpt6k9105649x`): p. 80, f582; sgt1924 (`bpt6k9105649x`): p. 82, f1072; sgt1925 (`bpt6k9105650k`): p. 84, f108; sgt1926 (`bpt6k9105650k`): p. 94, f658, p. 95, f659; sgt1927 (`bpt6k91056510`): p. 92, f120, p. 93, f121; sgt1928 (`bpt6k91056510`): p. 92, f644, p. 93, f645; sgt1929 (`bpt6k9105652d`): p. 94, f122, p. 95, f123; sgt1930 (`bpt6k9105652d`): p. 98, f656, p. 99, f657; sgt1935 (`bpt6k9105653t`): p. 64, f84, p. 65, f85.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 74, f48; sgt1922 (`bpt6k9105649x`): p. 74, f98; sgt1923 (`bpt6k9105649x`): p. 80, f582; sgt1924 (`bpt6k9105649x`): p. 82, f1072; sgt1925 (`bpt6k9105650k`): p. 84, f108; sgt1926 (`bpt6k9105650k`): p. 94, f658, p. 95, f659; sgt1927 (`bpt6k91056510`): p. 92, f120, p. 93, f121; sgt1928 (`bpt6k91056510`): p. 92, f644, p. 93, f645; sgt1929 (`bpt6k9105652d`): p. 94, f122, p. 95, f123; sgt1930 (`bpt6k9105652d`): p. 98, f656, p. 99, f657; sgt1931 (`bc6p06z32h3`): p. 104, f108, p. 105, f108; sgt1932 (`bc6p06xpg03`): p. 104, f65, p. 105, f65; sgt1933 (`bc6p06xpt1j`): p. 74, f50, p. 75, f50; sgt1934 (`bc6p06xk6pp`): p. 70, f48, p. 71, f48; sgt1935 (`bpt6k9105653t`): p. 64, f84, p. 65, f85.
 
 Transcriptions: `../transcribed/prisons_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_prisons.py build`.
 
-Rows: 2235. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1935.
+Rows: 3468. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935.
 
 Unit: days of work (prisoner-days).
 
@@ -52,10 +52,12 @@ Cells flagged `row_realigned` (stored on the line their content belongs to): sgt
 
 ## Validation
 
-- Checks against printed totals and identities: 322; passed: 310; failed: 12.
+- Checks against printed totals and identities: 481; passed: 457; failed: 24.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1921 p.74 (f48) work_days Totaux: total = ext_agriculture + ext_industry + ext_mines + ext_hopital_sadiki + public_works + roads_municipality + agri_education + agri_hospitals + agri_controles + agri_prisons + agri_other + saline + mines_phosphates + espadrilles_alfa + other: cells give 486316.0, printed 483310.5 (difference -3005.5)
+  - sgt1921 p.74 (f48) work_days total: lines vs Totaux: cells give 486316.0, printed 483310.5 (difference -3005.5)
   - sgt1922 p.74 (f98) work_days Sfax: total = ext_agriculture + ext_saline + ext_hopital_sadiki + public_works + roads_municipality + agri_education + agri_hospitals + agri_controles + agri_prisons + agri_other + saline + mines_phosphates + espadrilles_alfa + other: cells give 6512, printed 6482 (difference -30)
   - sgt1922 p.74 (f98) work_days espadrilles_alfa: lines vs Totaux: cells give 34842, printed 34812 (difference -30)
   - sgt1923 p.80 (f582) work_days Tunis: total = ext_agriculture_livestock + ext_saline + ext_hospitals + public_works + roads_sweeping + agri_agricultural_education + agri_hospitals + agri_public_gardens + agri_prisons + agri_companies + colleges_schools + saline + espadrilles_alfa + controles_civils + other: cells give 94634, printed 92783 (difference -1851)
@@ -66,12 +68,22 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1925 p.84 (f108) work_days adm_controles_fed_prisons: lines vs Totaux: cells give 10077, printed 10070 (difference -7)
   - sgt1928 p.92 (f644) work_days Sfax: total = emp_municipalities + emp_agricultural + emp_education + emp_hospitals + emp_agriculture_directorate + emp_salines + emp_mines + adm_controles_detached_gaols + adm_controles_in_prisons + adm_municipalities + adm_agricultural + adm_hospitals_lazarets + adm_public_works + adm_courts + adm_education + int_contractors_espadrilles + int_contractors_coffee_sorting + int_contractors_scourtins + int_admin_buildings_misc: cells give 8195, printed 8495 (difference 300)
   - sgt1928 p.92 (f644) work_days total: lines vs Totaux: cells give 573980, printed 573680 (difference -300)
+  - sgt1931 p.104 (f108) work_days Le Kef: total = emp_municipalities + emp_beylical_works + emp_education + emp_agriculture_directorate + emp_hospitals + emp_salines + emp_mines + adm_controles_detached_gaols + adm_controles_in_prisons + adm_municipalities + adm_education_directorate + adm_agriculture_directorate + adm_public_works + adm_interior_directorate + adm_hospitals + adm_courts + int_contractors_espadrilles + int_contractors_coffee_sorting + int_contractors_scourtins + int_penit_agricultural + int_penit_workshops: cells give 14610, printed 15450 (difference 840)
+  - sgt1931 p.104 (f108) work_days Totaux: total = emp_municipalities + emp_beylical_works + emp_education + emp_agriculture_directorate + emp_hospitals + emp_salines + emp_mines + adm_controles_detached_gaols + adm_controles_in_prisons + adm_municipalities + adm_education_directorate + adm_agriculture_directorate + adm_public_works + adm_interior_directorate + adm_hospitals + adm_courts + int_contractors_espadrilles + int_contractors_coffee_sorting + int_contractors_scourtins + int_penit_agricultural + int_penit_workshops: cells give 460733, printed 460523 (difference -210)
+  - sgt1931 p.104 (f108) work_days adm_hospitals: lines vs Totaux: cells give 9116, printed 9656 (difference 540)
+  - sgt1931 p.104 (f108) work_days int_penit_agricultural: lines vs Totaux: cells give 67406, printed 67419 (difference 13)
+  - sgt1931 p.104 (f108) work_days int_penit_workshops: lines vs Totaux: cells give 111770, printed 111777 (difference 7)
+  - sgt1931 p.104 (f108) work_days total: lines vs Totaux: cells give 461013, printed 460523 (difference -490)
+  - sgt1934 p.70 (f48) work_days Kairouan: total = emp_municipalities + emp_beylical_works + emp_education + emp_agriculture_directorate + emp_hospitals + emp_salines + emp_mines + adm_controles_detached_gaols + adm_controles_in_prisons + adm_municipalities + adm_education_directorate + adm_agriculture_directorate + adm_public_works + adm_interior_directorate + adm_hospitals + adm_courts + int_contractors_earthworks + int_contractors_coffee_sorting + int_contractors_scourtins + int_penit_agricultural + int_penit_workshops: cells give 5270, printed 5312 (difference 42)
+  - sgt1934 p.70 (f48) work_days Tunis: total = emp_municipalities + emp_beylical_works + emp_education + emp_agriculture_directorate + emp_hospitals + emp_salines + emp_mines + adm_controles_detached_gaols + adm_controles_in_prisons + adm_municipalities + adm_education_directorate + adm_agriculture_directorate + adm_public_works + adm_interior_directorate + adm_hospitals + adm_courts + int_contractors_earthworks + int_contractors_coffee_sorting + int_contractors_scourtins + int_penit_agricultural + int_penit_workshops: cells give 139687, printed 139387 (difference -300)
+  - sgt1934 p.70 (f48) work_days int_penit_agricultural: lines vs TOTAUX: cells give 81283, printed 81287 (difference 4)
+  - sgt1934 p.70 (f48) work_days total: lines vs TOTAUX: cells give 409534, printed 409514 (difference -20)
   - sgt1935 p.64 (f84) work_days Djebel Djougar: total = emp_municipalities + emp_beylical_works + emp_education_directorate + emp_agriculture_directorate + emp_hospital_establishments + emp_salines + emp_mines + adm_controles_detached + adm_controles_prison_seat + adm_municipalities + adm_secretariat_general + adm_agriculture_directorate + adm_public_works_directorate + adm_direction_interior + adm_hospital_establishments + adm_courts + int_contractors_earthworks + int_contractors_coffee_sorting + int_contractors_scourtins_making + int_penit_agricultural + int_penit_workshops: cells give 89379, printed 99379 (difference 10000)
   - sgt1935 p.64 (f84) work_days total: lines vs Totaux: cells give 430156, printed 420156 (difference -10000)
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
-- Flagged cells: derived_from_totals: 12, row_realigned: 4, total_mismatch: 2.
+- Flagged cells: derived_from_totals: 12, illegible: 9, row_realigned: 4, total_mismatch: 2.
 
   - sgt1922 p.74 1922 Sfax / espadrilles_alfa = 1845 (total_mismatch)
   - sgt1923 p.80 1923 Tunis / espadrilles_alfa = 1851 (total_mismatch)
@@ -79,6 +91,15 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1925 p.84 1925 La Goulette / int_scourtins_mats_brooms = 1208 (row_realigned)
   - sgt1925 p.84 1925 Sfax / int_scourtins_mats_brooms = 2922 (row_realigned)
   - sgt1925 p.84 1925 Dj.-Djougar / int_scourtins_mats_brooms = 4300 (row_realigned)
+  - sgt1932 p.104 1932 Béja / adm_municipalities = NA (illegible)
+  - sgt1932 p.104 1932 Gabès / adm_municipalities = NA (illegible)
+  - sgt1932 p.104 1932 Kairouan / adm_municipalities = NA (illegible)
+  - sgt1932 p.104 1932 Le Kef / adm_municipalities = NA (illegible)
+  - sgt1932 p.104 1932 Sousse / adm_municipalities = NA (illegible)
+  - sgt1932 p.104 1932 Porto-Farina / adm_municipalities = NA (illegible)
+  - sgt1934 p.70 1934 Béja / adm_municipalities = NA (illegible)
+  - sgt1934 p.70 1934 Le Kef / adm_municipalities = NA (illegible)
+  - sgt1934 p.70 1934 Porto-Farina / adm_municipalities = NA (illegible)
   - sgt1935 p.64 1935 Béja / adm_municipalities = 4100 (derived_from_totals)
   - sgt1935 p.64 1935 Bizerte / adm_municipalities = 0 (derived_from_totals)
   - sgt1935 p.64 1935 Gabès / adm_municipalities = 636 (derived_from_totals)
@@ -94,6 +115,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (10 printings): sgt1922 f98, sgt1923 f582, sgt1924 f1072, sgt1925 f108, sgt1926 f658, sgt1927 f120, sgt1928 f644, sgt1929 f122, sgt1930 f656, sgt1935 f84.
+- Read cell by cell on the page images (15 printings): sgt1921 f48, sgt1922 f98, sgt1923 f582, sgt1924 f1072, sgt1925 f108, sgt1926 f658, sgt1927 f120, sgt1928 f644, sgt1929 f122, sgt1930 f656, sgt1931 f108, sgt1932 f65, sgt1933 f50, sgt1934 f48, sgt1935 f84.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

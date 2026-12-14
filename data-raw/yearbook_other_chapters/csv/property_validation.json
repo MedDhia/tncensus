@@ -1,7 +1,7 @@
 {
  "property_tribunal_cases": {
-  "rows": 306,
-  "checks": 171,
+  "rows": 358,
+  "checks": 201,
   "failed": [
    "sgt1923 p.87 (f589) activity interlocutory: total = tunis + sousse: cells give 330, printed 334 (difference 4)",
    "sgt1923 p.87 (f589) activity rectification: total = tunis + sousse: cells give 7, printed 0 (difference -7)",
@@ -14,7 +14,7 @@
   "overlap_compared": 0,
   "overlap_diffs": [],
   "flagged": [],
-  "continuity_compared": 18,
+  "continuity_compared": 22,
   "continuity_diffs": [
    "tunis: sgt1925 pending at 31 Dec 1925 = 1149, sgt1926 pending at the start = 1151",
    "tunis: sgt1927 pending at 31 Dec 1927 = 1672, sgt1928 pending at the start = 1670",
@@ -22,9 +22,16 @@
   ]
  },
  "property_pending_requisitions": {
-  "rows": 3606,
-  "checks": 769,
+  "rows": 4175,
+  "checks": 903,
   "failed": [
+   "sgt1921 p.82 (f52) pending_age 1912: partial = T.A + T.B + S.C1 + S.C2 + S.C3 + D.1 + D.2 + D.3 + C.1 + C.2 + C.3: cells give 55, printed 54 (difference -1)",
+   "sgt1921 p.82 (f52) pending_age 1914: partial = T.A + T.B + S.C1 + S.C2 + S.C3 + D.1 + D.2 + D.3 + C.1 + C.2 + C.3: cells give 157, printed 154 (difference -3)",
+   "sgt1921 p.82 (f52) pending_age 1915: partial = T.A + T.B + S.C1 + S.C2 + S.C3 + D.1 + D.2 + D.3 + C.1 + C.2 + C.3: cells give 45, printed 42 (difference -3)",
+   "sgt1921 p.82 (f52) pending_age T.A: lines vs Total: cells give 285, printed 282 (difference -3)",
+   "sgt1921 p.82 (f52) pending_age S.C2: lines vs Total: cells give 54, printed 48 (difference -6)",
+   "sgt1921 p.82 (f52) pending_age D.2: lines vs Total: cells give 7, printed 6 (difference -1)",
+   "sgt1921 p.82 (f52) pending_age C.2: lines vs Total: cells give 72, printed 75 (difference 3)",
    "sgt1922 p.82 (f106) pending II.2: partial = T.A + T.B + S.C1 + S.C2 + S.C3 + D.1 + D.2 + D.3 + C.1 + C.2 + C.3: cells give 265, printed 284 (difference 19)",
    "sgt1922 p.82 (f106) pending S.C3: lines vs Total: cells give 0, printed 19 (difference 19)",
    "sgt1922 p.82 (f106) pending_age 1911: partial = T.A + T.B + S.C1 + S.C2 + S.C3 + D.1 + D.2 + D.3 + C.1 + C.2 + C.3: cells give 20, printed 25 (difference 5)",
@@ -47,11 +54,15 @@
    "sgt1928 p.101 (f653) pending C.1: lines vs Total: cells give 21, printed 22 (difference 1)",
    "sgt1928 p.101 (f653) pending_age V: partial = T.A + T.B + S.C1 + S.C2 + D.1 + D.2 + D.3 + C.1 + C.2 + C.3: cells give 0, printed 1 (difference 1)",
    "sgt1930 p.107 (f665) pending_age T.A: lines vs Total: cells give 113, printed 114 (difference 1)",
-   "sgt1930 p.107 (f665) pending_age partial: lines vs Total: cells give 2640, printed 2641 (difference 1)"
+   "sgt1930 p.107 (f665) pending_age partial: lines vs Total: cells give 2640, printed 2641 (difference 1)",
+   "sgt1931 p.113 (f115) pending_groups group II = sum of its lines: cells give 960, printed 1238 (difference 278)"
   ],
   "overlap_compared": 0,
   "overlap_diffs": [],
   "flagged": [
+   "sgt1921 pending_age 1912 / D.2: printed 1; its line and its column are both -1 off their printed totals (printed value kept)",
+   "sgt1921 pending_age 1914 / T.A: printed 14; its line and its column are both -3 off their printed totals (printed value kept)",
+   "sgt1921 pending_age 1915 / T.A: printed 6; its line and its column are both -3 off their printed totals (printed value kept)",
    "sgt1922 pending II.2 / S.C3: printed 0; its line and its column are both 19 off their printed totals (printed value kept)",
    "sgt1922 pending_age 1911 / S.C1: printed 3; its line and its column are both 5 off their printed totals (printed value kept)",
    "sgt1925 pending_age 1923 / T.A: printed 53; its line and its column are both -18 off their printed totals (printed value kept)",
@@ -60,8 +71,8 @@
   ]
  },
  "property_results_legal_status": {
-  "rows": 216,
-  "checks": 168,
+  "rows": 342,
+  "checks": 251,
   "failed": [
    "sgt1923 p.89 (f591) legal_status Total@pair imm.tunis+imm.sousse: cells give 296, printed 796 (difference 500)",
    "sgt1924 p.91 (f1081) legal_status Total: total = imm.tunis + imm.sousse + rej.tunis + rej.sousse + rad.tunis + rad.sousse: cells give 387, printed 389 (difference 2)",
@@ -72,21 +83,22 @@
   "flagged": []
  },
  "property_results_charges": {
-  "rows": 312,
-  "checks": 84,
+  "rows": 492,
+  "checks": 118,
   "failed": [
    "sgt1922 p.83 (f107) charges enzel_registered: total = imm.tunis + imm.sousse + rej.tunis + rej.sousse + rad.tunis + rad.sousse: cells give 23226.35, printed 33226.35 (difference 10000.00)",
    "sgt1922 p.83 (f107) charges enzel_declared: total = imm.tunis + imm.sousse + rej.tunis + rej.sousse + rad.tunis + rad.sousse: cells give 3, printed 0 (difference -3)",
    "sgt1924 p.91 (f1081) charges_summary nombre total des immeubles = a) Totaux: cells give 389, printed 387 (difference -2)",
-   "sgt1925 p.93 (f117) charges_summary Total enzel = enzel_registered total: cells give 28580.10, printed 25580.10 (difference -3000.00)"
+   "sgt1925 p.93 (f117) charges_summary Total enzel = enzel_registered total: cells give 28580.10, printed 25580.10 (difference -3000.00)",
+   "sgt1931 p.114 (f116) charges_summary Total mortgage = mortgage_registered total: cells give 8998575.50, printed 8998575.00 (difference -0.50)"
   ],
   "overlap_compared": 0,
   "overlap_diffs": [],
   "flagged": []
  },
  "property_results_location": {
-  "rows": 432,
-  "checks": 600,
+  "rows": 744,
+  "checks": 885,
   "failed": [
    "sgt1924 p.91 (f1081) location Total@pair rural imm.tunis+imm.sousse: cells give 183, printed 173 (difference -10)",
    "sgt1924 p.91 (f1081) location melk rad.tunis: urban + rural = a): cells give 0, printed 2 (difference 2)",
@@ -100,10 +112,45 @@
    "sgt1930 p.108 (f666) location melk total: urban + rural = a): cells give 355, printed 354 (difference -1)",
    "sgt1930 p.108 (f666) location habous rej.sousse: urban + rural = a): cells give 1, printed 2 (difference 1)",
    "sgt1930 p.108 (f666) location habous total: urban + rural = a): cells give 63, printed 64 (difference 1)",
+   "sgt1932 p.114 (f70) location imm.tunis: lines vs TOTAUX: cells give 1208, printed 604 (difference -604)",
+   "sgt1932 p.114 (f70) location imm.sousse: lines vs TOTAUX: cells give 194, printed 97 (difference -97)",
+   "sgt1932 p.114 (f70) location rej.tunis: lines vs TOTAUX: cells give 62, printed 31 (difference -31)",
+   "sgt1932 p.114 (f70) location rej.sousse: lines vs TOTAUX: cells give 24, printed 12 (difference -12)",
+   "sgt1932 p.114 (f70) location rad.tunis: lines vs TOTAUX: cells give 6, printed 3 (difference -3)",
+   "sgt1932 p.114 (f70) location rad.sousse: lines vs TOTAUX: cells give 2, printed 1 (difference -1)",
+   "sgt1932 p.114 (f70) location total: lines vs TOTAUX: cells give 1496, printed 748 (difference -748)",
+   "sgt1933 p.84 (f55) location imm.tunis: lines vs total: cells give 906, printed 453 (difference -453)",
+   "sgt1933 p.84 (f55) location imm.sousse: lines vs total: cells give 318, printed 159 (difference -159)",
+   "sgt1933 p.84 (f55) location rej.tunis: lines vs total: cells give 64, printed 32 (difference -32)",
+   "sgt1933 p.84 (f55) location rej.sousse: lines vs total: cells give 14, printed 7 (difference -7)",
+   "sgt1933 p.84 (f55) location rad.tunis: lines vs total: cells give 6, printed 3 (difference -3)",
+   "sgt1933 p.84 (f55) location rad.sousse: lines vs total: cells give 4, printed 2 (difference -2)",
+   "sgt1933 p.84 (f55) location total: lines vs total: cells give 1312, printed 656 (difference -656)",
+   "sgt1934 p.80 (f53) location imm.tunis: lines vs total: cells give 894, printed 447 (difference -447)",
+   "sgt1934 p.80 (f53) location imm.sousse: lines vs total: cells give 184, printed 92 (difference -92)",
+   "sgt1934 p.80 (f53) location rej.tunis: lines vs total: cells give 64, printed 32 (difference -32)",
+   "sgt1934 p.80 (f53) location rej.sousse: lines vs total: cells give 22, printed 11 (difference -11)",
+   "sgt1934 p.80 (f53) location rad.tunis: lines vs total: cells give 4, printed 2 (difference -2)",
+   "sgt1934 p.80 (f53) location rad.sousse: lines vs total: cells give 14, printed 7 (difference -7)",
+   "sgt1934 p.80 (f53) location total: lines vs total: cells give 1182, printed 591 (difference -591)",
    "sgt1936 p.54 (f65) location melk imm.tunis: urban + rural = a): cells give 280, printed 279 (difference -1)",
    "sgt1936 p.54 (f65) location melk total: urban + rural = a): cells give 395, printed 394 (difference -1)",
    "sgt1936 p.54 (f65) location enzel imm.tunis: urban + rural = a): cells give 66, printed 67 (difference 1)",
-   "sgt1936 p.54 (f65) location enzel total: urban + rural = a): cells give 76, printed 77 (difference 1)"
+   "sgt1936 p.54 (f65) location enzel total: urban + rural = a): cells give 76, printed 77 (difference 1)",
+   "sgt1937 p.54 (f30) location imm.tunis: lines vs total: cells give 592, printed 296 (difference -296)",
+   "sgt1937 p.54 (f30) location imm.sousse: lines vs total: cells give 244, printed 122 (difference -122)",
+   "sgt1937 p.54 (f30) location rej.tunis: lines vs total: cells give 54, printed 27 (difference -27)",
+   "sgt1937 p.54 (f30) location rej.sousse: lines vs total: cells give 32, printed 16 (difference -16)",
+   "sgt1937 p.54 (f30) location rad.tunis: lines vs total: cells give 12, printed 6 (difference -6)",
+   "sgt1937 p.54 (f30) location rad.sousse: lines vs total: cells give 2, printed 1 (difference -1)",
+   "sgt1937 p.54 (f30) location total: lines vs total: cells give 936, printed 468 (difference -468)",
+   "sgt1938 p.52 (f29) location imm.tunis: lines vs total: cells give 644, printed 322 (difference -322)",
+   "sgt1938 p.52 (f29) location imm.sousse: lines vs total: cells give 200, printed 100 (difference -100)",
+   "sgt1938 p.52 (f29) location rej.tunis: lines vs total: cells give 94, printed 47 (difference -47)",
+   "sgt1938 p.52 (f29) location rej.sousse: lines vs total: cells give 28, printed 14 (difference -14)",
+   "sgt1938 p.52 (f29) location rad.tunis: lines vs total: cells give 10, printed 5 (difference -5)",
+   "sgt1938 p.52 (f29) location rad.sousse: lines vs total: cells give 8, printed 4 (difference -4)",
+   "sgt1938 p.52 (f29) location total: lines vs total: cells give 984, printed 492 (difference -492)"
   ],
   "overlap_compared": 0,
   "overlap_diffs": [],
@@ -112,8 +159,8 @@
   ]
  },
  "property_results_areas": {
-  "rows": 288,
-  "checks": 177,
+  "rows": 456,
+  "checks": 267,
   "failed": [
    "sgt1922 p.84 (f108) areas rural.melk: total = imm.tunis + imm.sousse + ref.tunis + ref.sousse: cells give 23873.7985, printed 23873.8285 (difference 0.0300)",
    "sgt1922 p.84 (f108) areas Total: total = imm.tunis + imm.sousse + ref.tunis + ref.sousse: cells give 28542.0503, printed 28542.0803 (difference 0.0300)",
@@ -135,31 +182,46 @@
    "sgt1930 p.109 (f667) areas imm.sousse: lines vs Total: cells give 4723.2532, printed 4723.2032 (difference -0.0500)",
    "sgt1930 p.109 (f667) areas ref.sousse: lines vs Total: cells give 1475.7952, printed 11205.7952 (difference 9730.0000)",
    "sgt1930 p.109 (f667) areas Total@pair imm.tunis+imm.sousse: cells give 13403.6173, printed 13403.6673 (difference 0.0500)",
+   "sgt1933 p.85 (f55) areas rural.habous: total = imm.tunis + imm.sousse + ref.tunis + ref.sousse: cells give 5131.5904, printed 5055.4297 (difference -76.1607)",
+   "sgt1933 p.85 (f55) areas imm.sousse: lines vs total: cells give 6038.2500, printed 5962.0893 (difference -76.1607)",
    "sgt1935 p.75 (f95) areas rural.enzel: total = imm.tunis + imm.sousse + ref.tunis + ref.sousse: cells give 804.2203, printed 824.2203 (difference 20.0000)",
    "sgt1935 p.75 (f95) areas total: lines vs Total: cells give 36481.1338, printed 36461.1338 (difference -20.0000)",
    "sgt1936 p.55 (f66) areas Total: total = imm.tunis + imm.sousse + ref.tunis + ref.sousse: cells give 32555.9391, printed 32585.9391 (difference 30.0000)",
    "sgt1936 p.55 (f66) areas ref.sousse: lines vs Total: cells give 2548.3584, printed 2518.3584 (difference -30.0000)",
-   "sgt1936 p.55 (f66) areas Total@pair ref.tunis+ref.sousse: cells give 9591.6902, printed 9621.6902 (difference 30.0000)"
+   "sgt1936 p.55 (f66) areas Total@pair ref.tunis+ref.sousse: cells give 9591.6902, printed 9621.6902 (difference 30.0000)",
+   "sgt1937 p.55 (f30) areas urban.enzel: total = imm.tunis + imm.sousse + ref.tunis + ref.sousse: cells give 3.5101, printed 2.9101 (difference -0.6000)",
+   "sgt1937 p.55 (f30) areas imm.tunis: lines vs total: cells give 14348.1544, printed 14347.5544 (difference -0.6000)",
+   "sgt1938 p.53 (f29) areas rural.enzel: total = imm.tunis + imm.sousse + ref.tunis + ref.sousse: cells give 1970.9216, printed 1970.6216 (difference -0.3000)",
+   "sgt1938 p.53 (f29) areas imm.tunis: lines vs total: cells give 24151.1315, printed 24150.8315 (difference -0.3000)"
   ],
   "overlap_compared": 0,
   "overlap_diffs": [],
   "flagged": [
    "sgt1928 areas urban.enzel / imm.sousse: printed 0.5253; its line and its column are both -0.0001 off their printed totals (printed value kept)",
    "sgt1930 areas rural.melk / ref.sousse: printed 1412.6765; its line and its column are both 9730.0000 off their printed totals (printed value kept)",
-   "sgt1936 areas urban.enzel / imm.tunis: printed \"2.84.·1\" with a broken digit; 2 ha 84 a 51 c from the line total 3.03.46"
+   "sgt1933 areas rural.habous / imm.sousse: printed 76.9300; its line and its column are both -76.1607 off their printed totals (printed value kept)",
+   "sgt1936 areas urban.enzel / imm.tunis: printed \"2.84.·1\" with a broken digit; 2 ha 84 a 51 c from the line total 3.03.46",
+   "sgt1937 areas urban.enzel / imm.tunis: printed 2.6373; its line and its column are both -0.6000 off their printed totals (printed value kept)",
+   "sgt1938 areas rural.enzel / imm.tunis: printed 916.4543; its line and its column are both -0.3000 off their printed totals (printed value kept)"
   ]
  },
  "property_oppositions": {
-  "rows": 94,
-  "checks": 75,
-  "failed": [],
+  "rows": 142,
+  "checks": 117,
+  "failed": [
+   "sgt1931 p.115 (f117) oppositions withdrawn: total = tunis + sousse: cells give 460, printed 442 (difference -18)",
+   "sgt1931 p.115 (f117) oppositions sousse: lines vs Total: cells give 438, printed 420 (difference -18)",
+   "sgt1931 p.115 (f117) oppositions Total@all = all lines, both seats: cells give 1332, printed 1314 (difference -18)"
+  ],
   "overlap_compared": 0,
   "overlap_diffs": [],
-  "flagged": []
+  "flagged": [
+   "sgt1931 oppositions withdrawn / sousse: printed 131; its line and its column are both -18 off their printed totals (printed value kept)"
+  ]
  },
  "property_claimants": {
-  "rows": 666,
-  "checks": 443,
+  "rows": 1092,
+  "checks": 640,
   "failed": [
    "sgt1923 p.90 (f592) claimant_status Total: total = imm.tunis + imm.sousse + rej.tunis + rej.sousse + ren.tunis + ren.sousse: cells give 622, printed 604 (difference -18)",
    "sgt1923 p.90 (f592) claimant_status rej.tunis: lines vs Total: cells give 30, printed 48 (difference 18)",
@@ -176,8 +238,8 @@
   ]
  },
  "property_requisitions": {
-  "rows": 160,
-  "checks": 260,
+  "rows": 185,
+  "checks": 379,
   "failed": [
    "sgt1922 p.86 (f110) requisitions area: lines vs Totaux: cells give 1756361, printed 1756362 (difference 1)",
    "sgt1924 p.94 (f1084) requisitions 1924: number = french + foreign + tunisian: cells give 636, printed 645 (difference 9)",
@@ -195,11 +257,147 @@
    "sgt1929 p.107 (f135) requisitions tunisian: lines vs Totaux: cells give 8954, printed 8963 (difference 9)",
    "sgt1930 p.111 (f669) requisitions 1924: number = french + foreign + tunisian: cells give 636, printed 645 (difference 9)",
    "sgt1930 p.111 (f669) requisitions tunisian: lines vs Totaux: cells give 9490, printed 9499 (difference 9)",
+   "sgt1932 p.117 (f71) requisitions 1924: number = french + foreign + tunisian: cells give 636, printed 645 (difference 9)",
+   "sgt1934 p.83 (f54) requisitions 1886-1931: number = french + foreign + tunisian: cells give 20304, printed 20364 (difference 60)",
+   "sgt1934 p.83 (f54) requisitions number: lines vs Totaux: cells give 21874, printed 21814 (difference -60)",
    "sgt1935 p.77 (f97) requisitions 1886-1932: number = french + foreign + tunisian: cells give 21171, printed 20871 (difference -300)",
-   "sgt1935 p.77 (f97) requisitions foreign: lines vs Totaux: cells give 5274, printed 4974 (difference -300)"
+   "sgt1935 p.77 (f97) requisitions foreign: lines vs Totaux: cells give 5274, printed 4974 (difference -300)",
+   "sgt1937 p.56 (f31) requisitions 1886-1934: number = french + foreign + tunisian: cells give 22014, printed 21814 (difference -200)",
+   "sgt1937 p.56 (f31) requisitions tunisian: lines vs Totaux: cells give 11666, printed 11466 (difference -200)"
   ],
-  "overlap_compared": 720,
-  "overlap_diffs": [],
+  "overlap_compared": 1080,
+  "overlap_diffs": [
+   [
+    [
+     "1924",
+     "tunisian"
+    ],
+    "sgt1931",
+    "459",
+    "sgt1932",
+    "450"
+   ],
+   [
+    [
+     "1924",
+     "value"
+    ],
+    "sgt1924",
+    "17872150",
+    "sgt1932",
+    "17872.50"
+   ],
+   [
+    [
+     "1924",
+     "value"
+    ],
+    "sgt1925",
+    "17872150",
+    "sgt1932",
+    "17872.50"
+   ],
+   [
+    [
+     "1924",
+     "value"
+    ],
+    "sgt1926",
+    "17872150",
+    "sgt1932",
+    "17872.50"
+   ],
+   [
+    [
+     "1924",
+     "value"
+    ],
+    "sgt1927",
+    "17872150",
+    "sgt1932",
+    "17872.50"
+   ],
+   [
+    [
+     "1924",
+     "value"
+    ],
+    "sgt1928",
+    "17872150",
+    "sgt1932",
+    "17872.50"
+   ],
+   [
+    [
+     "1924",
+     "value"
+    ],
+    "sgt1929",
+    "17872150",
+    "sgt1932",
+    "17872.50"
+   ],
+   [
+    [
+     "1924",
+     "value"
+    ],
+    "sgt1930",
+    "17872150",
+    "sgt1932",
+    "17872.50"
+   ],
+   [
+    [
+     "1924",
+     "value"
+    ],
+    "sgt1931",
+    "17872150",
+    "sgt1932",
+    "17872.50"
+   ],
+   [
+    [
+     "1929",
+     "value"
+    ],
+    "sgt1929",
+    "52889019",
+    "sgt1932",
+    "52889581"
+   ],
+   [
+    [
+     "1929",
+     "value"
+    ],
+    "sgt1930",
+    "52889019",
+    "sgt1932",
+    "52889581"
+   ],
+   [
+    [
+     "1929",
+     "value"
+    ],
+    "sgt1931",
+    "52889019",
+    "sgt1932",
+    "52889581"
+   ],
+   [
+    [
+     "1886-1934",
+     "tunisian"
+    ],
+    "sgt1937",
+    "11093",
+    "sgt1939",
+    "10893"
+   ]
+  ],
   "flagged": [
    "sgt1924 requisitions 1924 / tunisian: printed 450; its line and its column are both 9 off their printed totals (printed value kept)",
    "sgt1924 requisitions 1924 / value: every printing of 1924 (sgt1924-sgt1930) prints \"17.872 50\", the plate missing a digit; 17.872.150 from the Totaux of sgt1924 (304.039.499)",
@@ -217,25 +415,33 @@
    "sgt1930 requisitions 1924 / value: every printing of 1924 (sgt1924-sgt1930) prints \"17.872 50\", the plate missing a digit; 17.872.150 from the Totaux of sgt1924 (304.039.499)",
    "sgt1935 requisitions 1886-1932 / french: Français: 126 is printed on the 1886-1932 line and 5.708 on the 1933 line; with the printed values neither line gives its Nombre (5.708 + 60 + 261 = 447 needs 126; 126 + 5.134 + 10.329 = 20.871 needs 5.708), and sgt1936 prints 5.834 = 5.708 + 126 for 1886-1933",
    "sgt1935 requisitions 1886-1932 / foreign: printed 5134; its line and its column are both -300 off their printed totals (printed value kept)",
-   "sgt1935 requisitions 1933 / french: see 1886-1932"
+   "sgt1935 requisitions 1933 / french: see 1886-1932",
+   "sgt1937 requisitions 1886-1934 / tunisian: printed 11093; its line and its column are both -200 off their printed totals (printed value kept)"
   ]
  },
  "property_requisitions_value": {
-  "rows": 128,
-  "checks": 424,
+  "rows": 148,
+  "checks": 615,
   "failed": [
    "sgt1926 p.107 (f671) value_brackets Totaux: total = le_3000 + 3001_12000 + 12001_60000 + ge_60001: cells give 16482, printed 15600 (difference -882)",
    "sgt1926 p.107 (f671) value_brackets 3001_12000: lines vs Totaux: cells give 6253, printed 6235 (difference -18)",
-   "sgt1926 p.107 (f671) value_brackets total: lines vs Totaux: cells give 16500, printed 15600 (difference -900)"
+   "sgt1926 p.107 (f671) value_brackets total: lines vs Totaux: cells give 16500, printed 15600 (difference -900)",
+   "sgt1934 p.83 (f54) value_brackets 1886-1931: total = le_3000 + 3001_12000 + 12001_60000 + ge_60001: cells give 20246, printed 20304 (difference 58)",
+   "sgt1934 p.83 (f54) value_brackets 3001_12000: lines vs Totaux: cells give 7605, printed 7603 (difference -2)",
+   "sgt1934 p.83 (f54) value_brackets ge_60001: lines vs Totaux: cells give 2094, printed 2154 (difference 60)",
+   "sgt1934 p.83 (f54) value_brackets 1886-1931: total = a) number: cells give 20364, printed 20304 (difference -60)"
   ],
-  "overlap_compared": 576,
+  "overlap_compared": 864,
   "overlap_diffs": [],
   "flagged": []
  },
  "property_titles": {
-  "rows": 160,
-  "checks": 248,
+  "rows": 185,
+  "checks": 362,
   "failed": [
+   "sgt1921 p.87 (f54) titles 1886-1909: total_titles = subdivision + judgment: cells give 15168, printed 15171 (difference 3)",
+   "sgt1921 p.87 (f54) titles 1910: total_titles = subdivision + judgment: cells give 934, printed 922 (difference -12)",
+   "sgt1921 p.87 (f54) titles 1912: total_titles = subdivision + judgment: cells give 1117, printed 1126 (difference 9)",
    "sgt1922 p.87 (f111) titles 1886-1909: total_titles = subdivision + judgment: cells give 15168, printed 15171 (difference 3)",
    "sgt1922 p.87 (f111) titles 1910: total_titles = subdivision + judgment: cells give 934, printed 922 (difference -12)",
    "sgt1922 p.87 (f111) titles 1912: total_titles = subdivision + judgment: cells give 1117, printed 1126 (difference 9)",
@@ -264,14 +470,64 @@
    "sgt1930 p.112 (f670) titles 1886-1909: total_titles = subdivision + judgment: cells give 15168, printed 15171 (difference 3)",
    "sgt1930 p.112 (f670) titles 1910: total_titles = subdivision + judgment: cells give 934, printed 922 (difference -12)",
    "sgt1930 p.112 (f670) titles 1912: total_titles = subdivision + judgment: cells give 1117, printed 1126 (difference 9)",
+   "sgt1931 p.118 (f120) titles 1886-1909: total_titles = subdivision + judgment: cells give 15168, printed 15171 (difference 3)",
+   "sgt1931 p.118 (f120) titles 1910: total_titles = subdivision + judgment: cells give 934, printed 922 (difference -12)",
+   "sgt1931 p.118 (f120) titles 1912: total_titles = subdivision + judgment: cells give 1117, printed 1126 (difference 9)",
+   "sgt1932 p.118 (f72) titles 1886_1909: total_titles = subdivision + judgment: cells give 15168, printed 15171 (difference 3)",
+   "sgt1932 p.118 (f72) titles 1910: total_titles = subdivision + judgment: cells give 934, printed 922 (difference -12)",
+   "sgt1932 p.118 (f72) titles 1912: total_titles = subdivision + judgment: cells give 1117, printed 1126 (difference 9)",
+   "sgt1934 p.83 (f54) titles area: lines vs Totaux: cells give 1437130.9639, printed 1427131.9639 (difference -9999.0000)",
    "sgt1935 p.77 (f97) titles area: lines vs Totaux: cells give 1457908.9816, printed 1449008.4215 (difference -8900.5601)",
    "sgt1935 p.77 (f97) titles value: lines vs Totaux: cells give 489080640, printed 513080640 (difference 24000000)",
+   "sgt1937 p.56 (f31) titles area: lines vs Totaux: cells give 1506433.0453, printed 1506433.0483 (difference 0.0030)",
+   "sgt1937 p.56 (f31) titles value: lines vs Totaux: cells give 577498213, printed 577498207 (difference -6)",
    "sgt1939 p.56 (f62) titles Totaux: total_titles = subdivision + judgment: cells give 53758, printed 53778 (difference 20)",
    "sgt1939 p.56 (f62) titles judgment: lines vs Totaux: cells give 19369, printed 19349 (difference -20)",
    "sgt1939 p.56 (f62) titles value: lines vs Totaux: cells give 621234214, printed 621233714 (difference -500)"
   ],
-  "overlap_compared": 720,
-  "overlap_diffs": [],
+  "overlap_compared": 1080,
+  "overlap_diffs": [
+   [
+    [
+     "1886-1934",
+     "area"
+    ],
+    "sgt1937",
+    "1427131.9609",
+    "sgt1939",
+    "1427131.9639"
+   ],
+   [
+    [
+     "1886-1934",
+     "value"
+    ],
+    "sgt1937",
+    "465873829",
+    "sgt1939",
+    "465873823"
+   ],
+   [
+    [
+     "1937",
+     "value"
+    ],
+    "sgt1937",
+    "39645120",
+    "sgt1939",
+    "39645420"
+   ],
+   [
+    [
+     "1937",
+     "value"
+    ],
+    "sgt1938",
+    "39645120",
+    "sgt1939",
+    "39645420"
+   ]
+  ],
   "flagged": [
    "sgt1935 titles 1886-1932 / area: printed 1.398.823 02 59 ha; the Totaux (1.449.008 42 15) need 1.389.922 46 58, which is also sgt1936's 1886-1933 (1.399.899 11 41) less 1933 (9.976 64 83); printed value kept",
    "sgt1935 titles 1886-1932 / value: printed 359.173.670 fr.; the Totaux (513.080.640) need 383.173.670, which is also sgt1936's 1886-1933 (413.337.722) less 1933 (30.164.052); printed value kept",
@@ -279,8 +535,8 @@
   ]
  },
  "property_conservation_recap": {
-  "rows": 132,
-  "checks": 96,
+  "rows": 209,
+  "checks": 143,
   "failed": [
    "sgt1924 p.95 (f1085) recap value_registered = titles Totaux value: cells give 232114176, printed 222114176 (difference -10000000)",
    "sgt1927 p.106 (f134) recap area_declared = requisitions Totaux area: cells give 1996340, printed 1996430 (difference 90)",

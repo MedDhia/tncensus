@@ -2,17 +2,17 @@
 
 *Sadiki Hospital: admissions and discharges.*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1923, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1923, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views used: sgt1923 (`bpt6k9105649x`): p. 56, f558; sgt1925 (`bpt6k9105650k`): p. 58, f82; sgt1926 (`bpt6k9105650k`): p. 67, f631; sgt1927 (`bpt6k91056510`): p. 65, f93; sgt1928 (`bpt6k91056510`): p. 65, f617; sgt1929 (`bpt6k9105652d`): p. 67, f95; sgt1930 (`bpt6k9105652d`): p. 71, f629; sgt1935 (`bpt6k9105653t`): p. 44, f64; sgt1936 (`bpt6k91056547`): p. 34, f45; sgt1939 (`bpt6k9105739w`): p. 35, f41.
+Pages and views used: sgt1923 (`bpt6k9105649x`): p. 56, f558; sgt1925 (`bpt6k9105650k`): p. 58, f82; sgt1926 (`bpt6k9105650k`): p. 67, f631; sgt1927 (`bpt6k91056510`): p. 65, f93; sgt1928 (`bpt6k91056510`): p. 65, f617; sgt1929 (`bpt6k9105652d`): p. 67, f95; sgt1931 (`bc6p06z32h3`): p. 77, f81; sgt1932 (`bc6p06xpg03`): p. 77, f51; sgt1933 (`bc6p06xpt1j`): p. 48, f37; sgt1934 (`bc6p06xk6pp`): p. 44, f35; sgt1935 (`bpt6k9105653t`): p. 44, f64; sgt1936 (`bpt6k91056547`): p. 34, f45; sgt1937 (`bc6p06xjj40`): p. 34, f20; sgt1938 (`bc6p06xkf8q`): p. 33, f19; sgt1939 (`bpt6k9105739w`): p. 35, f41.
 
 Transcriptions: `../transcribed/health_pop_<edition>.txt`, section `@sadiki_movements`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_population.py build`. Per-check output: `health_validation.json`.
 
-Rows: 247. Years: 1912–1939 (26 years: 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1933, 1934, 1935, 1936, 1937, 1938, 1939).
+Rows: 265. Years: 1912–1939.
 
 Printed for overlapping year windows: each year is taken from the **latest** edition that prints it (SPEC_ADDENDUM rule 4; `census` = that edition) and every other printing of the same cell is compared below. Duplicate printings are not stored.
 
-Years printed by each edition: sgt1922 1918–1922; sgt1923 1914–1923; sgt1924 1915–1924; sgt1925 1912–1925; sgt1926 1917–1926; sgt1927 1918–1927; sgt1928 1919–1928; sgt1929 1920–1929; sgt1930 1921–1930; sgt1935 1933–1935; sgt1936 1934–1936; sgt1939 1937–1939.
+Years printed by each edition: sgt1921 1917–1921; sgt1922 1918–1922; sgt1923 1914–1923; sgt1924 1915–1924; sgt1925 1912–1925; sgt1926 1917–1926; sgt1927 1918–1927; sgt1928 1919–1928; sgt1929 1920–1929; sgt1930 1921–1930; sgt1931 1921–1931; sgt1932 1922–1932; sgt1933 1931–1933; sgt1934 1932–1934; sgt1935 1933–1935; sgt1936 1934–1936; sgt1937 1935–1937; sgt1938 1936–1938; sgt1939 1937–1939.
 
 ## Columns
 
@@ -37,24 +37,33 @@ Table a) "Mouvement des entrées et sorties" of the Hôpital Sadiki, printed for
 
 ## Validation
 
-- Checks against printed totals: 295; passed: 287; failed: 8.
+- Checks against printed totals: 412; passed: 396; failed: 16.
 
 Failed checks (printed values kept; every one was re-read on the page image and the printed figures are as transcribed; see the commentary above for the cells involved):
 
   - sgt1925 sadiki_movements 1912 dth: m+f+c vs total: cells give 243, printed 245
   - sgt1925 sadiki_movements 1913 adm: m+f+c vs total: cells give 2950, printed 2951
+  - sgt1934 sadiki_movements 1934 rec: m+f+c vs total: cells give 3830, printed 3930
   - sgt1935 sadiki_movements 1934 rec: m+f+c vs total: cells give 3830, printed 3930
   - sgt1936 sadiki_movements 1934 rec: m+f+c vs total: cells give 3830, printed 3930
   - sgt1936 sadiki_movements 1935 adm: m+f+c vs total: cells give 4269, printed 4309
   - sgt1936 sadiki_movements 1936 adm: m+f+c vs total: cells give 4882, printed 4874
   - sgt1936 sadiki_movements 1936 rec: m+f+c vs total: cells give 4531, printed 4331
   - sgt1936 sadiki_movements 1936 dth: m+f+c vs total: cells give 323, printed 343
+  - sgt1937 sadiki_movements 1935 adm: m+f+c vs total: cells give 4269, printed 4309
+  - sgt1937 sadiki_movements 1936 adm: m+f+c vs total: cells give 4882, printed 4874
+  - sgt1937 sadiki_movements 1936 rec: m+f+c vs total: cells give 4531, printed 4331
+  - sgt1937 sadiki_movements 1936 dth: m+f+c vs total: cells give 323, printed 343
+  - sgt1938 sadiki_movements 1936 adm: m+f+c vs total: cells give 4882, printed 4874
+  - sgt1938 sadiki_movements 1936 rec: m+f+c vs total: cells give 4531, printed 4331
+  - sgt1938 sadiki_movements 1936 dth: m+f+c vs total: cells give 323, printed 343
 
-- Overlapping printings: 869 cell comparisons between editions; 1 differences.
+- Overlapping printings: 1318 cell comparisons between editions; 2 differences.
 
 | year | cell | edition | printed | latest edition | printed | stored (edition, flag) |
 |---|---|---|---|---|---|---|
-| 1935 | adm/f | sgt1935 | 1488 | sgt1936 | 1448 | 1488 (sgt1935, reprint_corrected) |
+| 1917 | stillborn/t | sgt1921 | 4 | sgt1923 | 0 | 0 (sgt1923) |
+| 1935 | adm/f | sgt1935 | 1488 | sgt1937 | 1448 | 1488 (sgt1935, reprint_corrected) |
 
 - Flagged cells: reprint_corrected: 1.
 

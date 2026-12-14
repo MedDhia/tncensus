@@ -2,13 +2,13 @@
 
 *Sales with an obligation to plant: planting authorisations and definitive sales by year, region and nationality of the beneficiaries (1913-1923).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1922, sgt1923. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1921, sgt1922, sgt1923. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 425, f449; sgt1923 (`bpt6k9105649x`): p. 435, f937, p. 437, f939.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 423, f222, p. 425, f223; sgt1922 (`bpt6k9105649x`): p. 425, f449; sgt1923 (`bpt6k9105649x`): p. 435, f937, p. 437, f939.
 
 Transcriptions: `../transcribed/colonisation_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_colonisation.py build`.
 
-Rows: 360. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923.
+Rows: 408. Years: 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923.
 
 Units: number of concessions / sales and hectares (`unit`); suggested value_type: mixed.
 
@@ -49,14 +49,14 @@ Survey of the whole chapter in every edition: `colonisation_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 226; passed: 224; failed: 2.
+- Checks against printed totals and identities: 340; passed: 338; failed: 2.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
   - sgt1922 p.424 (f448) plant_sale 1917 / Terres sialines / Sfax: tot_ha = fr_ha + eu_ha + ind_ha: cells give 6637, printed 6037 (difference -600)
   - sgt1923 p.436 (f938) plant_sale 1917 / Terres sialines / Sfax: tot_ha = fr_ha + eu_ha + ind_ha: cells give 6637, printed 6037 (difference -600)
 
-- Overlapping printings: 318 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 612 cell comparisons with other editions printing the same cell; 0 differences.
 
 - Flagged cells: row_realigned: 1.
 
@@ -64,6 +64,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (4 printings): sgt1922 f446, sgt1922 f448, sgt1923 f936, sgt1923 f938.
+- Read cell by cell on the page images (6 printings): sgt1921 f222, sgt1921 f223, sgt1922 f446, sgt1922 f448, sgt1923 f936, sgt1923 f938.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

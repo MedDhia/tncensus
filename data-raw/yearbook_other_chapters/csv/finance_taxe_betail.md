@@ -2,13 +2,13 @@
 
 *Livestock tax (taxe sur le bétail): animals on the rolls by caïdat and species, young exempt and taxable, European and indigenous rolls.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 200, f224, p. 201, f225, p. 202, f226, p. 203, f227; sgt1923 (`bpt6k9105649x`): p. 212, f714, p. 213, f715, p. 214, f716, p. 215, f717; sgt1924 (`bpt6k9105649x`): p. 220, f1210, p. 221, f1211, p. 222, f1212, p. 223, f1213; sgt1925 (`bpt6k9105650k`): p. 256, f280, p. 257, f281, p. 258, f282, p. 259, f283; sgt1926 (`bpt6k9105650k`): p. 232, f796, p. 233, f797, p. 234, f798, p. 235, f799.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 200, f111, p. 201, f111, p. 202, f112, p. 203, f112; sgt1922 (`bpt6k9105649x`): p. 200, f224, p. 201, f225, p. 202, f226, p. 203, f227; sgt1923 (`bpt6k9105649x`): p. 212, f714, p. 213, f715, p. 214, f716, p. 215, f717; sgt1924 (`bpt6k9105649x`): p. 220, f1210, p. 221, f1211, p. 222, f1212, p. 223, f1213; sgt1925 (`bpt6k9105650k`): p. 256, f280, p. 257, f281, p. 258, f282, p. 259, f283; sgt1926 (`bpt6k9105650k`): p. 232, f796, p. 233, f797, p. 234, f798, p. 235, f799.
 
 Transcriptions: `../transcribed/finance_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_finance.py build`.
 
-Rows: 5360. Years: 1922, 1923, 1924, 1925, 1926.
+Rows: 6368. Years: 1921, 1922, 1923, 1924, 1925, 1926.
 
 Unit: number of animals (head); value_type: count.
 
@@ -50,10 +50,46 @@ Survey of the whole chapter in every edition: `finance_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 8297; passed: 8142; failed: 155.
+- Checks against printed totals and identities: 9913; passed: 9722; failed: 191.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1921 european Totaux muj: sum of the lines: cells give 276, printed 271 (difference -5)
+  - sgt1921 european Totaux mut: sum of the lines: cells give 9201, printed 9196 (difference -5)
+  - sgt1921 european Totaux asi: sum of the lines: cells give 1809, printed 1779 (difference -30)
+  - sgt1921 european Totaux ast: sum of the lines: cells give 2037, printed 2007 (difference -30)
+  - sgt1921 indigenous Béja Asine: Jeunes + Imposables = Total: cells give 3735, printed 3733 (difference -2)
+  - sgt1921 indigenous Totaux Bovine: Jeunes + Imposables = Total: cells give 427270, printed 427300 (difference 30)
+  - sgt1921 indigenous Totaux caj: sum of the lines: cells give 10969, printed 10939 (difference -30)
+  - sgt1921 indigenous Totaux cat: sum of the lines: cells give 131892, printed 131862 (difference -30)
+  - sgt1921 indigenous Totaux boj: sum of the lines: cells give 55361, printed 55331 (difference -30)
+  - sgt1921 indigenous Totaux muj: sum of the lines: cells give 480, printed 477 (difference -3)
+  - sgt1921 indigenous Totaux mut: sum of the lines: cells give 20623, printed 20620 (difference -3)
+  - sgt1921 indigenous Totaux asj: sum of the lines: cells give 6979, printed 6977 (difference -2)
+  - sgt1921 indigenous Totaux cpj: sum of the lines: cells give 263100, printed 263097 (difference -3)
+  - sgt1921 indigenous Totaux cpi: sum of the lines: cells give 831578, printed 831564 (difference -14)
+  - sgt1921 indigenous Totaux cpt: sum of the lines: cells give 1094678, printed 1094661 (difference -17)
+  - sgt1921 indigenous Totaux ovi: sum of the lines: cells give 1511212, printed 1514212 (difference 3000)
+  - sgt1921 indigenous Totaux ovt: sum of the lines: cells give 1951945, printed 1954945 (difference 3000)
+  - sgt1921 recap Bizerte Mulassière: Jeunes + Imposables = Total: cells give 1180, printed 1177 (difference -3)
+  - sgt1921 recap Oulad-Ayar Mulassière: Jeunes + Imposables = Total: cells give 355, printed 363 (difference 8)
+  - sgt1921 recap Totaux Bovine: Jeunes + Imposables = Total: cells give 488318, printed 488348 (difference 30)
+  - sgt1921 recap Totaux caj: sum of the lines: cells give 10983, printed 10953 (difference -30)
+  - sgt1921 recap Totaux cat: sum of the lines: cells give 132226, printed 132196 (difference -30)
+  - sgt1921 recap Totaux boj: sum of the lines: cells give 66396, printed 66366 (difference -30)
+  - sgt1921 recap Totaux mut: sum of the lines: cells give 29821, printed 29816 (difference -5)
+  - sgt1921 recap Totaux asi: sum of the lines: cells give 137360, printed 137330 (difference -30)
+  - sgt1921 recap Totaux ast: sum of the lines: cells give 144565, printed 144535 (difference -30)
+  - sgt1921 recap Totaux cpj: sum of the lines: cells give 268015, printed 268012 (difference -3)
+  - sgt1921 recap Totaux cpi: sum of the lines: cells give 845847, printed 845833 (difference -14)
+  - sgt1921 recap Totaux cpt: sum of the lines: cells give 1113862, printed 1113845 (difference -17)
+  - sgt1921 recap Totaux ovi: sum of the lines: cells give 1571009, printed 1574009 (difference 3000)
+  - sgt1921 recap Totaux ovt: sum of the lines: cells give 2037551, printed 2040551 (difference 3000)
+  - sgt1921 recap Béja muj: Récapitulation = a) + b): cells give 51, printed 48 (difference -3)
+  - sgt1921 recap Béja mut: Récapitulation = a) + b): cells give 1197, printed 1194 (difference -3)
+  - sgt1921 recap Béja asj: Récapitulation = a) + b): cells give 189, printed 187 (difference -2)
+  - sgt1921 recap Bizerte muj: Récapitulation = a) + b): cells give 38, printed 41 (difference 3)
+  - sgt1921 recap Oulad-Ayar muj: Récapitulation = a) + b): cells give 18, printed 10 (difference -8)
   - sgt1922 european Banlieue (Tunis) Caprine: Jeunes + Imposables = Total: cells give 3523, printed 3528 (difference 5)
   - sgt1922 european Bizerte Caprine: Jeunes + Imposables = Total: cells give 441, printed 141 (difference -300)
   - sgt1922 european Bizerte Ovine: Jeunes + Imposables = Total: cells give 6132, printed 6162 (difference 30)
@@ -249,6 +285,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (30 printings): sgt1922 f224, sgt1922 f225, sgt1922 f226, sgt1922 f227, sgt1922 f228, sgt1922 f229, sgt1923 f714, sgt1923 f715, sgt1923 f716, sgt1923 f717, sgt1923 f718, sgt1923 f719, sgt1924 f1210, sgt1924 f1211, sgt1924 f1212, sgt1924 f1213, sgt1924 f1214, sgt1924 f1215, sgt1925 f280, sgt1925 f281, sgt1925 f282, sgt1925 f283, sgt1925 f284, sgt1925 f285, sgt1926 f796, sgt1926 f797, sgt1926 f798, sgt1926 f799, sgt1926 f800, sgt1926 f801.
+- Read cell by cell on the page images (36 printings): sgt1921 f111, sgt1921 f111, sgt1921 f112, sgt1921 f112, sgt1921 f113, sgt1921 f113, sgt1922 f224, sgt1922 f225, sgt1922 f226, sgt1922 f227, sgt1922 f228, sgt1922 f229, sgt1923 f714, sgt1923 f715, sgt1923 f716, sgt1923 f717, sgt1923 f718, sgt1923 f719, sgt1924 f1210, sgt1924 f1211, sgt1924 f1212, sgt1924 f1213, sgt1924 f1214, sgt1924 f1215, sgt1925 f280, sgt1925 f281, sgt1925 f282, sgt1925 f283, sgt1925 f284, sgt1925 f285, sgt1926 f796, sgt1926 f797, sgt1926 f798, sgt1926 f799, sgt1926 f800, sgt1926 f801.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

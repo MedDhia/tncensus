@@ -2,13 +2,13 @@
 
 *Colonisation lots sold since 1893, by contrôle civil and type of lot: number and area.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1922, sgt1923. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1921, sgt1922, sgt1923. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 420, f444, p. 421, f445; sgt1923 (`bpt6k9105649x`): p. 432, f934, p. 433, f935.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 420, f221, p. 421, f221; sgt1922 (`bpt6k9105649x`): p. 420, f444, p. 421, f445; sgt1923 (`bpt6k9105649x`): p. 432, f934, p. 433, f935.
 
 Transcriptions: `../transcribed/colonisation_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_colonisation.py build`.
 
-Rows: 240. Years: 1922, 1923.
+Rows: 366. Years: 1921, 1922, 1923.
 
 Units: number of lots and hectares (`unit`); suggested value_type: mixed.
 
@@ -42,7 +42,7 @@ Survey of the whole chapter in every edition: `colonisation_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 100; passed: 98; failed: 2.
+- Checks against printed totals and identities: 150; passed: 148; failed: 2.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -55,6 +55,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (2 printings): sgt1922 f444, sgt1923 f934.
+- Read cell by cell on the page images (3 printings): sgt1921 f221, sgt1922 f444, sgt1923 f934.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

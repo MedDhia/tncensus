@@ -83,6 +83,24 @@ REC = {
     "r_industrial": ("industrial_enterprises", "ordinary", "Produit d'exploitations industrielles"),
     "r_domain": ("state_domain", "ordinary", "Produit du Domaine"),
     "r_misc": ("miscellaneous", "ordinary", "Produits divers"),
+    # sgt1938 French aliases for the 1935-1937 receipts nomenclature
+    "taxe_personnelle": ("general_income_tax", "ordinary", "Impôt général sur les divers revenus : taxe personnelle et contribution personnelle d'Etat"),
+    "foncier_non_bati": ("land_tax_unbuilt", "ordinary", "Impôts fonciers et sur les revenus d'immeubles : 1° Propriété non bâtie (canouns, mradjas, khodors, achours, vigne et bétail)"),
+    "foncier_bati": ("land_tax_built", "ordinary", "Impôts fonciers et sur les revenus d'immeubles : 2° Propriété bâtie : taxe locative des immeubles"),
+    "bic_patentes": ("business_profits_patents", "ordinary", "Impôts sur les bénéfices commerciaux et industriels : 1° Patentes, bénéfices de guerre, redevance des mines"),
+    "traitements_salaires": ("wages_salaries", "ordinary", "Impôts sur les bénéfices commerciaux et industriels : 2° Impôt sur les traitements et salaires"),
+    "valeurs_mobilieres": ("securities_income", "ordinary", "Impôt sur les revenus des valeurs mobilières, rentes d'enzel, etc."),
+    "taxes_assimilees": ("assimilated_taxes", "ordinary", "Taxes assimilées aux Contributions directes : poids et mesures, visite des pharmacies, véhicules, etc."),
+    "timbre": ("stamp_duties", "ordinary", "Droits de timbre"),
+    "enregistrement": ("registration_duties", "ordinary", "Droits d'enregistrement et de chancellerie"),
+    "douanes": ("customs_duties", "ordinary", "Droits de douane et droits maritimes"),
+    "consommation": ("consumption_duties", "ordinary", "Droits de consommation"),
+    "autres_indirectes": ("other_indirect_taxes", "ordinary", "Autres contributions indirectes"),
+    "monopoles": ("monopolies", "ordinary", "Produit des Monopoles"),
+    "postes": ("posts", "ordinary", "Produit des Postes"),
+    "exploitations_ind": ("industrial_enterprises", "ordinary", "Produit d'exploitations industrielles"),
+    "domaine": ("state_domain", "ordinary", "Produit du Domaine"),
+    "produits_divers": ("miscellaneous", "ordinary", "Produits divers"),
 }
 
 SERVICE = {"fin": "finance", "sec": "general_secretariat", "int": "interior", "agr": "agriculture_economy",
@@ -121,8 +139,14 @@ NOMENCLATURE = {  # printed in the heading of the designation column
     ("sgt1928", "receipts"): "nomenclature des budgets de 1918 à 1927", ("sgt1928", "expenditure"): "nomenclature de 1927",
     ("sgt1929", "receipts"): "nomenclature des budgets de 1919 à 1928", ("sgt1929", "expenditure"): "nomenclature de 1928",
     ("sgt1930", "receipts"): "nomenclature des budgets de 1920 à 1929", ("sgt1930", "expenditure"): "nomenclature de 1929",
+    ("sgt1931", "receipts"): "nomenclature des budgets de 1921 à 1930", ("sgt1931", "expenditure"): "nomenclature de 1930",
+    ("sgt1932", "receipts"): "nomenclature des budgets de 1922 à 1931-32", ("sgt1932", "expenditure"): "nomenclature de 1931-32",
+    ("sgt1933", "receipts"): "nomenclature des budgets de 1930 à 1932", ("sgt1933", "expenditure"): "nomenclature de 1932",
+    ("sgt1934", "receipts"): "nomenclature des budgets de 1931-32 à 1933", ("sgt1934", "expenditure"): "nomenclature de 1933",
     ("sgt1935", "receipts"): "nomenclature des budgets de 1932 à 1934", ("sgt1935", "expenditure"): "nomenclature de 1932",
     ("sgt1936", "receipts"): "nomenclature des budgets de 1933 à 1935", ("sgt1936", "expenditure"): "nomenclature de 1935",
+    ("sgt1937", "receipts"): "nomenclature des budgets de 1934 à 1936", ("sgt1937", "expenditure"): "nomenclature de 1936",
+    ("sgt1938", "receipts"): "nomenclature des budgets de 1935 à 1937", ("sgt1938", "expenditure"): "nomenclature de 1937",
     ("sgt1939", "receipts39"): "nomenclature des budgets de 1936 à 1938", ("sgt1939", "expenditure"): "nomenclature de 1938",
 }
 EXP_NOM = {"sgt1935": "1932", "sgt1936": "1935", "sgt1939": "1938"}
@@ -136,6 +160,12 @@ def exp_item(sec, code):
     ed = sec["ed"]
     if code == "closed":
         return "closed_exercises", "closed", "Dépenses des exercices clos et périmés"
+    if ed in ("sgt1937", "sgt1938") and (code.startswith("o") or code.startswith("x")) and code[1:].isdigit():
+        part = "ordinary" if code.startswith("o") else "exceptional"
+        n = int(code[1:])
+        order = NEW_ORDER["1935"] if ed == "sgt1937" else (NEW_ORDER["1938"] + ["int", "unf"])
+        svc = order[n - 1]
+        return f"{part}_{SERVICE[svc]}", part, f"Chapitre {ROMAN[n - 1]}. — {LBL_1935[svc]}"
     if code in OLD_ORD or code in OLD_EXC:
         part = "ordinary" if code.startswith("o") else "exceptional"
         svc = (OLD_ORD if part == "ordinary" else OLD_EXC)[code]
@@ -188,7 +218,7 @@ def cells_budget(sec):
         else:
             item, part, lbl = exp_item(sec, r["label"])
         for c in sec["cols"]:
-            y = int(c)
+            y = 1931 if c == "1931_32" else int(c)
             out.append(mk(sec, r["cells"][c], y, exercice_months=months(y), basis=basis, basis_fr=basis_fr,
                           part=part, part_fr=PART[part], item=item, item_fr=lbl, nomenclature_fr=nom,
                           unit="francs"))
@@ -198,10 +228,11 @@ def cells_budget(sec):
 def chk_budget(sec):
     out = "finance_budget_receipts" if sec["table"].startswith("receipts") else "finance_budget_expenditure"
     for c in sec["cols"]:
-        if sec["table"] == "receipts39":
+        if sec["table"] == "receipts39" or row(sec, "Total_titre1") is not None:
             ordin = [r for r in dl(sec) if REC[r["label"]][1] == "ordinary"]
             exc = [r for r in dl(sec) if REC[r["label"]][1] != "ordinary"]
-            t1, t2, t = row(sec, "TotalI")[c].value, row(sec, "TotalII")[c].value, row(sec, "Total")[c].value
+            k1, k2 = ("TotalI", "TotalII") if row(sec, "TotalI") is not None else ("Total_titre1", "Total_titre2")
+            t1, t2, t = row(sec, k1)[c].value, row(sec, k2)[c].value, row(sec, "Total")[c].value
             CHK.eq(out, f"{where(sec)} {c}: Total du Titre Ier = ordinary lines",
                    ssum(r["cells"][c].value for r in ordin), t1)
             CHK.eq(out, f"{where(sec)} {c}: Total du Titre II = exceptional lines",
@@ -237,6 +268,26 @@ DEBT_ITEM = {
     "t_rail_reserve_payment": "railway_reserve_fund_payment", "t_work_accidents": "work_accident_annuities",
     "t_enzel": "enzel_annuities", "t_transport_tax": "rail_transport_tax_surplus",
     "t_other": "other_temporary_charges",
+    "t_engrais_phosphates": "phosphate_fertilizer_advances",
+    "t_kalaa_djerda": "kalaa_djerda_line_charges",
+    "t_tunis_fahs": "tunis_fahs_line_charges",
+    "t_kalaa_djerda_tunis_fahs": "kalaa_djerda_tunis_fahs_line_charges",
+    "t_tunis_dubosville": "tunis_dubosville_station_charges",
+    "t_emprunt_1920": "loan_1920_charges",
+    "t_materiel_roulant": "rolling_stock_charges",
+    "t_travaux_compl": "complementary_works_charges",
+    "t_usure": "usury_repression_charges",
+    "t_credit_hypothecaire": "agricultural_mortgage_credit",
+    "t_credit_long_moyen": "long_medium_term_agricultural_credit",
+    "t_prets_semences": "seed_loans_charges",
+    "t_paludisme": "malaria_relief_charges",
+    "t_hydraulique": "hydraulics_rural_works_charges",
+    "t_reseau_routier": "road_network_loan_charges",
+    "t_rail_charges": "railway_loan_charges",
+    "t_consolidation": "consolidation_expenditure",
+    "t_reg_comm": "regional_communal_expenditure",
+    "t_archeveche": "carthage_archbishopric_subsidy",
+    "t_autres_temp": "other_temporary_charges",
 }
 DEBT_GROUP_FR = "Charges temporaires diverses incombant au budget beylical"
 BAL_ROWS = {"due_prescribed": ("due_prescribed", "Décomposition des restes à payer : échus, prescrits"),
@@ -365,8 +416,8 @@ PAT_A = {1: (0, 1000, 500), 2: (1001, 2000, 1500), 3: (2001, 5000, 3500), 4: (50
          11: (200001, 500000, 350000), 12: (500001, 1000000, 750000), 13: (1000001, 2000000, 1500000),
          14: (2000001, 3000000, 2500000), 15: (3000001, 4000000, 3500000), 16: (4000001, 5000000, 4500000)}
 PAT_B = {k: PAT_A[k] if k <= 10 else ((k - 9) * 100000 + 1, (k - 8) * 100000, (k - 9) * 100000 + 50000)
-         for k in range(1, 54)}
-SCALE_B = {"sgt1929", "sgt1930", "sgt1935", "sgt1936", "sgt1939"}
+         for k in range(1, 100)}
+SCALE_B = {"sgt1929", "sgt1930", "sgt1931", "sgt1932", "sgt1933", "sgt1934", "sgt1935", "sgt1936", "sgt1937", "sgt1938", "sgt1939"}
 
 
 def pat_scale(ed):
@@ -458,7 +509,7 @@ def chk_patente(secs):
             if "n" in d and not any(id(x) in DERIVED for x, _ in d.values()):
                 CHK.eq(o, f"{w}: Nombre de patentables = sum of the classes",
                        ssum(d[f"c{k}"][0].value for k in cls), d["n"][0].value)
-            if "montant" in d:
+            if "montant" in d and all(d[f"c{k}"][0].value is not None for k in cls):
                 CHK.eq(o, f"{w}: Montant du bénéfice moyen = sum of count x bénéfice moyen",
                        ssum(d[f"c{k}"][0].value * pat_scale(ed)[k][2] for k in cls), d["montant"][0].value)
         tot = [l for l in rows if is_total(l)]
@@ -503,9 +554,14 @@ def cells_taxe(sec):
         if "cells" not in r or is_total(r["label"]):
             continue
         for c, cell in r["cells"].items():
-            if c not in TAXE_NAT or cell.flag == "not_applicable":
+            if cell.flag == "not_applicable":
                 continue          # '-': nothing printed in that cell for that line (bracketed caïdats)
-            nat, nat_fr = TAXE_NAT[c]
+            if c in TAXE_NAT:
+                nat, nat_fr = TAXE_NAT[c]
+            elif c == "eur" and "fr" not in sec["cols"]:
+                nat, nat_fr = "european", "Européens"
+            else:
+                continue
             out.append(with_flag(mk(sec, cell, int(sec["year"]), **geo(r["label"]), nationality=nat,
                                     nationality_fr=nat_fr), sec, r["label"], c))
     return out
@@ -519,7 +575,7 @@ def chk_taxe(secs):
         rows = [r for r in sec["rows"] if "cells" in r]
         for r in rows:
             c = r["cells"]
-            if c["eur"].value is not None and all(c[k].value is not None for k in TAXE_EUR):
+            if c["eur"].value is not None and all(k in c and c[k].value is not None for k in TAXE_EUR):
                 CHK.eq(o, f"{where(sec)} {r['label']}: Total des Européens = six nationalities",
                        ssum(c[k].value for k in TAXE_EUR), c["eur"].value)
             if c["tot"].value is not None:
@@ -900,6 +956,7 @@ BET_RECAP_MAP = {
     "sgt1925": {"3me Région ; Téboursouk ; Téboursouk": {"european": ["3me Région ; Teboursouk ; Téboursouk"],
                                                          "indigenous": ["3me Région ; Téboursouk ; Téboursouk"]}},
 }
+BET_RECAP_MAP["sgt1921"] = {"L'Arad et Djerba": {"european": ["L'Arad et Djerba"], "indigenous": ["Gabès", "Djerba"]}}
 BET_RECAP_MAP["sgt1924"] = BET_RECAP_MAP["sgt1923"]
 BET_RECAP_MAP["sgt1926"] = BET_RECAP_MAP["sgt1925"]
 # sgt1925 a), f281: the porcine-to-ovine cells of Banlieue and Zaghouan repeat those of Cap-Bon - Nabeul and
@@ -1201,6 +1258,8 @@ def write_survey():
 def build(write=True):
     secs = []
     for ed in ORDER:
+        if ed < "sgt1921":
+            continue
         p = TR / f"{PREFIX}_{ed}.txt"
         if p.exists():
             secs += parse(p, ed)

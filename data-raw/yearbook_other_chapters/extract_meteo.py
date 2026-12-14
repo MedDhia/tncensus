@@ -80,7 +80,7 @@ class Cell:
         return self.raw
 
 
-TEXT_COLS = {"amaxd", "amind", "wdom"}
+TEXT_COLS = {"amaxd", "amind", "wdom", "abs_max_date", "abs_min_date"}
 
 
 class Text:
@@ -117,8 +117,8 @@ def parse(path, ed):
         if line.startswith("cols:"):
             cur["cols"] = line[5:].split()
             continue
-        if line.startswith("region:"):
-            region, controle = line[7:].strip(), ""
+        if line.startswith("region:") or line.startswith("zone:"):
+            region, controle = line.split(":", 1)[1].strip(), ""
             continue
         if line.startswith("station:"):
             station = line[8:].strip()
@@ -378,6 +378,8 @@ def season_cells(sec):
             cell = c[k]
             out.append(dict(base, year=y, period=per, season=en, season_fr=fr, value=cell.value, obs=cell.obs,
                             flag=FLAGS.get((sec["ed"], r["label"], k), cell.flag)))
+        if "nor" not in c:
+            continue
         cell = c["nor"]
         if cell.obs == "no_observation":   # no normal printed for this station: no row
             continue
@@ -417,6 +419,11 @@ FOOTNOTES = {
     ("sgt1930", "5"): "Manque les maxima de juillet, août, octobre; les minima d'octobre.",
     ("sgt1929", "1"): "Manque les minima du mois de juillet.",
     ("sgt1929", "2"): "Manque les maxima de décembre.",
+    ("sgt1931", "1"): "Manque maxima et minima de novembre.",
+    ("sgt1931", "2"): "Manque maxima et minima d'avril.",
+    ("sgt1931", "3"): "Manque maxima et minima de novembre.",
+    ("sgt1932", "1"): "Manque août et septembre.",
+    ("sgt1932", "2"): "Manque maxima décembre.",
 }
 
 
@@ -430,7 +437,7 @@ def climate_cells(sec):
     for r in sec["rows"]:
         c = r["cells"]
         m = re.match(r"^(.*?)\s*\((\d)\)$", r["label"])
-        station, note = (m.group(1), FOOTNOTES[(sec["ed"], m.group(2))]) if m else (r["label"], "")
+        station, note = (m.group(1), FOOTNOTES.get((sec["ed"], m.group(2)), "")) if m else (r["label"], "")
         for mx, mn, me, what in (("hmax", "hmin", "hmean", "hottest month"), ("cmax", "cmin", "cmean",
                                  "coldest month"), ("ymax", "ymin", "ymean", "annual mean")):
             if c[me].flag != "derived_from_totals" and c[mx].value is not None and c[mn].value is not None:
@@ -460,6 +467,35 @@ def climate_cells(sec):
         out.append(dict(base, source_page=sec["page"] + 1, gallica_view=sec["view"] + 1, measure="dominant_wind",
                         measure_fr="Vent dominant", unit="direction", value=None, date_fr="", text_fr=w.value or "",
                         obs="" if w.value else "no_observation", flag="not_applicable"))
+    return out
+
+
+SUMMARY_MEASURES = [
+    ("tmax_mean", "temp_annual_mean_max", "Température moyenne annuelle : maxima", "degC", None),
+    ("tmin_mean", "temp_annual_mean_min", "Température moyenne annuelle : minima", "degC", None),
+    ("abs_max", "temp_abs_max", "Température extrême annuelle : maxima", "degC", "abs_max_date"),
+    ("abs_min", "temp_abs_min", "Température extrême annuelle : minima", "degC", "abs_min_date"),
+    ("rain_days", "rain_days", "Pluies : nombre de jours", "days", None),
+    ("rain_mm", "rainfall", "Pluies : millimètres", "mm", None),
+    ("rel_humidity", "relative_humidity", "Humidité relative", "percent", None),
+    ("siroco_days", "siroco_days", "Nombre de jours de siroco", "days", None),
+]
+
+
+def summary_cells(sec):
+    out = []
+    for r in sec["rows"]:
+        c = r["cells"]
+        oi = c["siroco_oi"].value == 1 if "siroco_oi" in c and c["siroco_oi"].value is not None else False
+        note = "Observations incomplètes (siroco)" if oi else ""
+        base = {"census": sec["ed"], "table_id": "meteo_summary", "gallica_ark": sec["ark"],
+                "source_page": sec["page"], "gallica_view": sec["view"], "year": sec["year"],
+                "region": r["region"], "station": r["label"], "note_fr": note}
+        for col, meas, mfr, unit, dcol in SUMMARY_MEASURES:
+            cell = c[col]
+            date = c[dcol].value if dcol else None
+            out.append(dict(base, measure=meas, measure_fr=mfr, unit=unit, value=cell.value, date_fr=date or "",
+                            text_fr="", obs=cell.obs, flag=cell.flag))
     return out
 
 
@@ -1125,7 +1161,7 @@ PLANNED = [
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed in IN_PROGRESS:
+        if ed < "sgt1921" or ed in IN_PROGRESS:
             continue   # transcription still being written: not built yet
         ag, td = [], []
         for p in sorted(TR.glob(f"{PREFIX}_{ed}.txt")) + sorted(TR.glob(f"{PREFIX}_{ed}_*.txt")):
@@ -1152,6 +1188,8 @@ def build(write=True):
             recs["meteo_rain_days"] += d
         if s["table"] == "climate":
             recs["meteo_climate"] += climate_cells(s)
+        if s["table"] == "meteo_summary":
+            recs["meteo_climate"] += summary_cells(s)
         if s["table"] == "means":
             recs["meteo_means"] += means_cells(s)
         if s["table"] in MEANS2:

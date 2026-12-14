@@ -2,15 +2,15 @@
 
 *Slaughter dues collected by each commune: tariff per head and sums collected for each kind of animal, and the total collected.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Communes*, table d) *Droits d'abatage [perçus en <année>]*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930. Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
+Source: *Statistique générale de la Tunisie*, chapter *Communes*, table d) *Droits d'abatage [perçus en <année>]*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 34, f58, p. 35, f59; sgt1923 (`bpt6k9105649x`): p. 34, f536, p. 35, f537, p. 36, f538, p. 37, f539, p. 38, f540, p. 39, f541; sgt1924 (`bpt6k9105649x`): p. 34, f1024, p. 35, f1025, p. 36, f1026, p. 37, f1027, p. 38, f1028, p. 39, f1029; sgt1925 (`bpt6k9105650k`): p. 34, f58, p. 35, f59, p. 36, f60, p. 37, f61, p. 38, f62, p. 39, f63; sgt1926 (`bpt6k9105650k`): p. 34, f606, p. 35, f607, p. 36, f608, p. 37, f609, p. 38, f610, p. 39, f611; sgt1927 (`bpt6k91056510`): p. 42, f70, p. 43, f71, p. 44, f72, p. 45, f73, p. 46, f74, p. 47, f75; sgt1928 (`bpt6k91056510`): p. 42, f594, p. 43, f595, p. 44, f596, p. 45, f597, p. 46, f598, p. 47, f599; sgt1929 (`bpt6k9105652d`): p. 42, f70, p. 43, f71, p. 44, f72, p. 45, f73, p. 46, f74, p. 47, f75; sgt1930 (`bpt6k9105652d`): p. 44, f602, p. 45, f603, p. 46, f604, p. 47, f605, p. 48, f606, p. 49, f607.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 34, f28, p. 35, f28; sgt1922 (`bpt6k9105649x`): p. 34, f58, p. 35, f59; sgt1923 (`bpt6k9105649x`): p. 34, f536, p. 35, f537, p. 36, f538, p. 37, f539, p. 38, f540, p. 39, f541; sgt1924 (`bpt6k9105649x`): p. 34, f1024, p. 35, f1025, p. 36, f1026, p. 37, f1027, p. 38, f1028, p. 39, f1029; sgt1925 (`bpt6k9105650k`): p. 34, f58, p. 35, f59, p. 36, f60, p. 37, f61, p. 38, f62, p. 39, f63; sgt1926 (`bpt6k9105650k`): p. 34, f606, p. 35, f607, p. 36, f608, p. 37, f609, p. 38, f610, p. 39, f611; sgt1927 (`bpt6k91056510`): p. 42, f70, p. 43, f71, p. 44, f72, p. 45, f73, p. 46, f74, p. 47, f75; sgt1928 (`bpt6k91056510`): p. 42, f594, p. 43, f595, p. 44, f596, p. 45, f597, p. 46, f598, p. 47, f599; sgt1929 (`bpt6k9105652d`): p. 42, f70, p. 43, f71, p. 44, f72, p. 45, f73, p. 46, f74, p. 47, f75; sgt1930 (`bpt6k9105652d`): p. 44, f602, p. 45, f603, p. 46, f604, p. 47, f605, p. 48, f606, p. 49, f607; sgt1931 (`bc6p06z32h3`): p. 48, f60, p. 49, f60, p. 50, f61, p. 51, f61, p. 52, f62, p. 53, f62; sgt1932 (`bc6p06xpg03`): p. 48, f37, p. 49, f37.
 
 Rebuild: `python3 data-raw/yearbook_other_chapters/extract_communes.py build` (transcriptions `../transcribed/communes_slaughter_<edition>.txt`).
 
-Rows: 8650 (sgt1922 968, sgt1923 963, sgt1924 959, sgt1925 962, sgt1926 952, sgt1927 977, sgt1928 949, sgt1929 957, sgt1930 963). Printed once per edition (SPEC_ADDENDUM rule 5); `year` = the year in the heading.
+Rows: 11494 (sgt1921 922, sgt1922 968, sgt1923 963, sgt1924 959, sgt1925 962, sgt1926 952, sgt1927 977, sgt1928 949, sgt1929 957, sgt1930 963, sgt1931 967, sgt1932 955). Printed once per edition (SPEC_ADDENDUM rule 5); `year` = the year in the heading.
 
-**Coverage:** sgt1922 (views 58–59), sgt1923 (views 536–541), sgt1924 (views 1024–1029), sgt1925 (views 58–63), sgt1926 (views 606–611), sgt1927 (views 70–75), sgt1928 (views 594–599), sgt1929 (views 70–75), sgt1930 (views 602–607) transcribed. The table is not printed in sgt1935–sgt1939.
+**Coverage:** sgt1921 (views ?), sgt1922 (views 58–59), sgt1923 (views 536–541), sgt1924 (views 1024–1029), sgt1925 (views 58–63), sgt1926 (views 606–611), sgt1927 (views 70–75), sgt1928 (views 594–599), sgt1929 (views 70–75), sgt1930 (views 602–607), sgt1931 (views ?), sgt1932 (views ?) transcribed. The table is not printed in sgt1935–sgt1939.
 
 ## Columns
 
@@ -25,11 +25,37 @@ Rows: 8650 (sgt1922 968, sgt1923 963, sgt1924 959, sgt1925 962, sgt1926 952, sgt
 
 The row *Totaux* is stored only for communes whose dues are not itemised by animal (all sums » or a text across the row, and the total printed: dues levied per kilogram, farmed out, or counted with another commune): `animal` = `all`, `measure` = `total_collected`. For the other communes it equals the sum of the animals and is used for the check only. The page totals (*A reporter*, *Report*, *Totaux*) are not stored.
 
-Observations column (printed text, translated below): Bizerte (sgt1923): *La perception a lieu à raison de 0 fr. 05 par kil. poids vif, sauf pour les porcs qui paient 10 fr. par tête.*; Ferryville (sgt1923): *Pour 233.483 kil. 500 de viande.*; Gabès (sgt1923): *0 fr. 15 par kilo de viande abattue.*; Goulette (La) (sgt1923): *Droits perçus au kilo.*; Maharès (sgt1923): *Taxes instituées en 1924.*; Mateur (sgt1923): *6 fr. par 100 kil. pour toutes catégories d'animaux.*; Medjez-el-Bab (sgt1923): *Affermés.*; Sidi-bou-Saïd (sgt1923): *0 fr. 15 par kilo.*; Souk-el-Arba (sgt1923): *0 fr. 10 par kilo.*; Souk-el-Khemis (sgt1923): *0 fr. 09 par kilo.*; Sousse (sgt1923): *0 fr. 15 par kilo.*; Bizerte (sgt1924): *La perception a eu lieu à raison de 0,05 par kilo (poids vif) du 1er janvier au 30 juin 1924 et à raison de 0 fr. 10 du 1er juillet au 31 décembre 1924 par suite du relèvement général des tarifs de l'abattoir (décret du 6 juin 1924).*; Ferryville (sgt1924): *Y compris viandes foraines; il est perçu pour les animaux abattus à l'abattoir une taxe de 0.15 par kilo pour les porcs et de 0.10 pour les autres animaux.*; Gabès (sgt1924): *0 fr. 15 par kilo de viande abattue.*; Goulette (La) (sgt1924): *La perception se fait à raison de 0 fr. 20 par kilo de viande abattue à l'abattoir et de 0.30 pour la viande foraine.*; Hammam-Lif (sgt1924): *6 fr. par 100 kilogs de viande abattue.*; Maharès (sgt1924): *Taxe perçue à partir du 1er juillet.*; Mahdia (sgt1924): *0 fr. 08 par kilo de viande abattue.*; Mateur (sgt1924): *6 fr. les 100 kil. pour toutes les viandes.*; Medjez-el-Bab (sgt1924): *Droits d'abatage affermés.*; Tozeur (sgt1924): *Droits affermés (produits 11.950 fr.). Nouveaux tarifs appliqués à partir du 6 septembre.*; Bizerte (sgt1925): *0 fr. 10 par kilo poids vif (sauf pour les porcs qui paient 14 francs par tête) : 148.232 = 179.697 70.*; Ebba-Ksour (sgt1925): *0 fr. 15 par kilo de viande abattue.*; Ferryville (sgt1925): *166 265 kilos à 0 fr. 05, 0 fr. 10, 0 fr. 15 ou 0 fr. 20 par kilo de viande abattue = 18.330 fr. 50.*; Gabès (sgt1925): *0 fr. 15 par kilo de viande abattue. 373.971 kilos à 0 fr. 15 = 56.095 65.*; Goulette (La) (sgt1925): *0 fr. 20 par kilo de viande abattue à l'abattoir municipal et 0 fr. 30 pour les viandes foraines = 57.551 fr. 90.*; Grombalia (sgt1925): *+ 307 fr. 35 viande foraine.*; Hammam-Lif (sgt1925): *6 fr. par 100 kilos de viande abattue pour toutes catégories.*; Mahdia (sgt1925): *0 fr. 10 par kilo de viande abattue.*; Mateur (sgt1925): *6 fr. par 100 kilos de viande abattue de toutes catégories soit 206.193 k. à 6 %. = 12.371 fr. 60.*; Monastir (sgt1925): *Droits affermés moyennant 16.000 francs.*; Sfax (sgt1925): *0 fr. 20 par kilo de viande abattue pour les bœufs, vaches, veaux, moutons et porcs. 0 fr. 10 par kilo pour les chèvres et chevreaux.*; Souk-el-Khemis (sgt1925): *14 francs par 100 kilos = 14 028 fr. 60.*; Sousse (sgt1925): *0 fr. 15 par kilo de viande abattue = 77.787 fr. 35.*; Foum-Tatahouine (sgt1926): *Y compris 129 fr. 55 viandes foraines: 1.295 k 500 à 10 fr. les 100 k.*; Grombalia (sgt1926): *Y compris 650 fr. 80 viandes foraines.*; Krib (Le) (sgt1926): *Adjugés avec les droits de marchés.*; Nabeul (sgt1926): *Y compris 35 fr. 40 droits sur les viandes foraines.*; Sfax (sgt1926): *Droits variables suivant les animaux perçus au poids.*; Tabarka (sgt1926): *Adjudication.*; Aïn-Draham (sgt1927): *0 fr. 06 par kg. de viande abattue.*; Bizerte (sgt1927): *0 fr. 15 par kg. de viande abattue.*; Béja (sgt1927): *0 fr. 15 par kg. de viande abattue.*; Djerba (sgt1927): *0 fr. 12 ar kg. de viande abattue.*; Ebba-Ksour (sgt1927): *0 fr. 15 par kg. de viande abattue.*; Ferryville (sgt1927): *0 fr. 20 et 0 fr. 30 (viande de porc) par kg. de viande abattue.*; Foum-Tatahouine (sgt1927): *Dont 332 fr. 80 viandes foraines.*; Gabès (sgt1927): *0 fr. 15 par kg. de viande abattue.*; Gafsa (sgt1927): *0 fr. 15 par kg. de viande abattue.*; Goulette (La) (sgt1927): *0 fr. 20 par kg. de viande abattue à l'abattoir municipal et 0 fr. 30 c. pour les viandes foraines.*; Grombalia (sgt1927): *Dont 197 fr. 40 de viandes foraines.*; Hadjeb-el-Aïoun (sgt1927): *0 fr. 06 par kg. de viande abattue.*; Hammam-Lif (sgt1927): *0 fr. 06 par kg. de viande abattue à l'abattoir et 0 fr. 10 pour les viandes foraines.*; Kairouan (sgt1927): *0 fr. 20 par kg. de viande abattue.*; Kalaa-Kebira (sgt1927): *0 fr. 20 par kg. de viande abattue.*; Kef (Le) (sgt1927): *0 fr. 25 par kg. de viande abattue.*; M'saken (sgt1927): *0 fr. 20 par kg. de viande abattue.*; Maharès (sgt1927): *0 fr. 04 par kg. de viande abattue.*; Mahdia (sgt1927): *0 fr. 15 par kg. de viande abattue.*; Marsa (La) (sgt1927): *0 fr. 30 par kg. de viande abattue.*; Mateur (sgt1927): *0 fr. 20 par kg. de viande abattue.*; Monastir (sgt1927): *Droits affermés.*; Nabeul (sgt1927): *Dont 40 fr. 20 viande foraine.*; Sfax (sgt1927): *0 fr. 20 par kg. (bœufs, veaux, porcs). — 0 fr. 10 (chèvres et chevreaux). 0 fr. 30 (autres viandes).*; Sidi-bou-Saïd (sgt1927): *0 fr. 30 par kg. de viande abattue.*; Souk-el-Arba (sgt1927): *0 fr. 10 par kg. de viande abattue.*; Souk-el-Khemis (sgt1927): *0 fr. 20 par kg. de viande abattue.*; Sousse (sgt1927): *0 fr. 25 par kg. de viande abattue.*; Tabarka (sgt1927): *Marché en adjudication.*; Tebourba (sgt1927): *0 fr. 30 par kg. de viande abattue.*; Tunis (sgt1927): *Y compris 12.420 fr. fêtes de l'Aïd El Kebir et Israélite.*; Aïn-Draham (sgt1928): *0,10 par kilogramme de viande abattue.*; Bizerte (sgt1928): *0,15 par kilogramme de viande abattue sauf pour les porcs qui paient 21 fr. par tête.*; Béja (sgt1928): *0,20 par kilogramme de viande abattue.*; Djerba (sgt1928): *0,12 par kilogramme de viande abattue.*; Ebba-Ksour (sgt1928): *0,20 par kilogramme de viande abattue: 176.367*; Ferryville (sgt1928): *0,30 et 0,40 par kilogramme de viande abattue.*; Gabès (sgt1928): *0,15 par kilogramme de viande abattue. dont 592 fr.55 de droits sur viandes forains à 0,10 le kilogramme.*; Goulette (sgt1928): *0,20 par kilogramme de viande abattue à l'abattoir. 0,30 sur les viandes foraines.*; Hadjeb-el-Aïoun (sgt1928): *0,06 par kilogramme de viande abattue.*; Hammam-Lif (sgt1928): *6 par 100 kilogrammes de viande abattue.*; Kairouan (sgt1928): *0,20 par kilogramm de viande abattue.*; Kef (sgt1928): *0,25 par kilogramme de viande abattue.*; La Marsa (sgt1928): *0,30 par kilogramme de viande abattue.*; M'Saken (sgt1928): *0,20 par kilogramme de viande abattue.*; Mahdia (sgt1928): *0,20 par kilogramme de viande abattue.*; Mateur (sgt1928): *0,20 par kilogramme de viande abattue — 0,20 sur les issues 19.471 kil. de viande et 9.180 kil. d'issues au total.*; Sfax (sgt1928): *Bœufs, veaux, vaches, moutons 0,20 par kilogramme de viande abattue — chèvres et chameaux 0,10 viande foraine 0,30 au total.*; Sidi-bou-Saïd (sgt1928): *0,30 par kilogramme de viande abattue.*; Souk-el-Arba (sgt1928): *0,10 par kilogramme de viande abattue.*; Souk-el-Khemis (sgt1928): *0,24 par kilogramme de viande abattue.*; Sousse (sgt1928): *0,30 par kilogramme de viande abattue.*; Tébourba (sgt1928): *0,30 par kilogramme de viande abattue.*; Aïn-Draham (sgt1929): *0,06 par kilo de viande abattue: 33.513 kilos à 0,06 par kilo.*; Bizerte (sgt1929): *0,15 par kilo de viande abattue et 21 fr. par tête pour les porcs au total.*; Béja (sgt1929): *0,20 par kilo de viande abattue.*; Djerba (sgt1929): *0,12 par kilo de viande abattue: 11.644 kilos à 0,12.*; Ebba-Ksour (sgt1929): *0,20 par kilo de viande abattue: 174.932 kilos à 0,20.*; Ferryville (sgt1929): *0,30 et 0,40 par kilo de viande abattue selon la catégorie, au total 266.367 kilos.*; Foum Tatahouine (sgt1929): *Y compris 782 fr. 90 viande foraine.*; Gabès (sgt1929): *0,15 par kilo de viande abattue, au total.*; Goulette (sgt1929): *347.658 kilos à 0,20 par kilo de viande abattue: 25.662 kilos de viande foraine à 0,30 par kilo et 135 agneaux abattus en ville, 135 fr. au total.*; Hammam-Lif (sgt1929): *0.06 par kilo.*; Kairouan (sgt1929): *0,20 par kilo de viande abattue.*; Kalâa-Kebira (sgt1929): *0,20 par kilo de viande abattue.*; Kef (sgt1929): *0,25 par kilo de viande abattue, 0,50 pour la viande foraine, au total.*; La Marsa (sgt1929): *0,20 par kilo de viande abattue.*; M'Saken (sgt1929): *0,20 par kilo.*; Mahdia (sgt1929): *0,20 par kilo de viande abattue: 61.872 kilos à 0,20.*; Mateur (sgt1929): *0,20 par kilo de viande abattue et 0,10 par kilo pour les issues, au total.*; Menzel-Bou-Zelfa (sgt1929): *0,20 par kilo de viande abattue. Droits affermés.*; Menzel-Temime (sgt1929): *5.297,50 et 6 kilos viande foraine à 0,30, au total.*; Nabeul (sgt1929): *0,20 par kilo de viande abattue.*; Sfax (sgt1929): *0,20 par kilo, 0,10 par kilo viandes foraines, 0,30 par kilo, 0,10 par kilo.*; Sidi-bou-Saïd (sgt1929): *0,20 par kilo.*; Soliman (sgt1929): *0,20 par kilo de viande abattue: 99.270 kilos à 0,20.*; Souk-el-Arba (sgt1929): *0,10 par kilo de viande abattue.*; Souk-el-Khemis (sgt1929): *0,25 par kilo de viande abattue.*; Sousse (sgt1929): *731.466 kilos à 0,30 le kilo.*; Tunis (sgt1929): *Y compris 2.065 fr. viande de sanglier introduite en ville.*; Tébourba (sgt1929): *48.674 kilos à 0,30: 14.594 fr. 10, viandes foraines 367 fr. 80, issues 3.042 fr. 60, au total.*; Aïn-Draham (sgt1930): *0,06 par kilo de viande abattue.*; Bizerte (sgt1930): *21 francs pour les porcs, par tête; le reste 0,15 et 0,10 par kilo de viande abattue.*; Béja (sgt1930): *0,20 par kilo de viande abattue.*; Djerba (sgt1930): *0,12 par kilo de viande abattue.*; Ebba-Ksour (sgt1930): *165.141 kilos de viande abattue, à 0,25 le kilo.*; Ferryville (sgt1930): *0,20 par kilo de viande abattue (0,30 pour les porcs et 0,40 pour les viandes foraines).*; Fériana (sgt1930): *Perçus avec les droits de marché.*; Gabès (sgt1930): *0,15 par kilo de viande abattue.*; Gafsa (sgt1930): *0,25 par kilo de viande abattue.*; Gardimaou (sgt1930): *Dans la taxe sur la viande de porc sont compris 64 sangliers à 2 fr.*; Goulette (La) (sgt1930): *0,30 par kilo de viande abattue.*; Hadjeb-el-Aïoun (sgt1930): *0 fr. 06 par kilo de viande abattue.*; Hammam-Lif (sgt1930): *0 fr. 20 par kilo de viande abattue.*; Kairouan (sgt1930): *Par kilo 0 fr. 30.*; Kalâa-Kebira (sgt1930): *0,20 par kilo de viande abattue.*; Kef (sgt1930): *0,25 par kilo de viande abattue.*; Krib (sgt1930): *acquises avec les droits de marché.*; La Marsa (sgt1930): *0,30 par kilo de viande abattue.*; M'Saken (sgt1930): *0 fr. 30 par kilo de viande abattue.*; Maharès (sgt1930): *0 fr. 04 par kilo.*; Mahdia (sgt1930): *52.081 kilos à 0,20 par kilo de viande abattue.*; Mateur (sgt1930): *0,20 par kilo de viande abattue.*; Maxula-Radès (sgt1930): *Y compris viandes foraines.*; Menzel-Bou-Zelfa (sgt1930): *Droits mis en adjudication.*; Menzel-Temime (sgt1930): *Y compris 38 fr. 40 droits sur viandes foraines.*; Nabeul (sgt1930): *0,20 par kilo de viande abattue.*; Sidi-bou-Saïd (sgt1930): *0,30 par kilo de viande abattue.*; Soliman (sgt1930): *0,20 par kilo de viande abattue.*; Souk-el-Arba (sgt1930): *149.082 kilos à raison de 0,10 par kilo de viande abattue.*; Souk-el-Khemis (sgt1930): *0,25 par kilo de viande abattue: 117.639 kilos à 0,25.*; Sousse (sgt1930): *731.862 kilos de viande abattue à 0,30 par kilo.*; Tunis (sgt1930): *Les taxes pour abatage des agneaux et chevaux sont comprises dans la somme de 139.045 fr. 10.*; Tébourba (sgt1930): *0,30 par kilo de viande abattue.*. (*par kil. poids vif* = per kg live weight; *par kilo [de viande abattue]* = per kilogram of meat; *Affermés* = farmed out; *Taxes instituées en 1924* = dues introduced in 1924.)
+Observations column (printed text, translated below): Bizerte (sgt1923): *La perception a lieu à raison de 0 fr. 05 par kil. poids vif, sauf pour les porcs qui paient 10 fr. par tête.*; Ferryville (sgt1923): *Pour 233.483 kil. 500 de viande.*; Gabès (sgt1923): *0 fr. 15 par kilo de viande abattue.*; Goulette (La) (sgt1923): *Droits perçus au kilo.*; Maharès (sgt1923): *Taxes instituées en 1924.*; Mateur (sgt1923): *6 fr. par 100 kil. pour toutes catégories d'animaux.*; Medjez-el-Bab (sgt1923): *Affermés.*; Sidi-bou-Saïd (sgt1923): *0 fr. 15 par kilo.*; Souk-el-Arba (sgt1923): *0 fr. 10 par kilo.*; Souk-el-Khemis (sgt1923): *0 fr. 09 par kilo.*; Sousse (sgt1923): *0 fr. 15 par kilo.*; Bizerte (sgt1924): *La perception a eu lieu à raison de 0,05 par kilo (poids vif) du 1er janvier au 30 juin 1924 et à raison de 0 fr. 10 du 1er juillet au 31 décembre 1924 par suite du relèvement général des tarifs de l'abattoir (décret du 6 juin 1924).*; Ferryville (sgt1924): *Y compris viandes foraines; il est perçu pour les animaux abattus à l'abattoir une taxe de 0.15 par kilo pour les porcs et de 0.10 pour les autres animaux.*; Gabès (sgt1924): *0 fr. 15 par kilo de viande abattue.*; Goulette (La) (sgt1924): *La perception se fait à raison de 0 fr. 20 par kilo de viande abattue à l'abattoir et de 0.30 pour la viande foraine.*; Hammam-Lif (sgt1924): *6 fr. par 100 kilogs de viande abattue.*; Maharès (sgt1924): *Taxe perçue à partir du 1er juillet.*; Mahdia (sgt1924): *0 fr. 08 par kilo de viande abattue.*; Mateur (sgt1924): *6 fr. les 100 kil. pour toutes les viandes.*; Medjez-el-Bab (sgt1924): *Droits d'abatage affermés.*; Tozeur (sgt1924): *Droits affermés (produits 11.950 fr.). Nouveaux tarifs appliqués à partir du 6 septembre.*; Bizerte (sgt1925): *0 fr. 10 par kilo poids vif (sauf pour les porcs qui paient 14 francs par tête) : 148.232 = 179.697 70.*; Ebba-Ksour (sgt1925): *0 fr. 15 par kilo de viande abattue.*; Ferryville (sgt1925): *166 265 kilos à 0 fr. 05, 0 fr. 10, 0 fr. 15 ou 0 fr. 20 par kilo de viande abattue = 18.330 fr. 50.*; Gabès (sgt1925): *0 fr. 15 par kilo de viande abattue. 373.971 kilos à 0 fr. 15 = 56.095 65.*; Goulette (La) (sgt1925): *0 fr. 20 par kilo de viande abattue à l'abattoir municipal et 0 fr. 30 pour les viandes foraines = 57.551 fr. 90.*; Grombalia (sgt1925): *+ 307 fr. 35 viande foraine.*; Hammam-Lif (sgt1925): *6 fr. par 100 kilos de viande abattue pour toutes catégories.*; Mahdia (sgt1925): *0 fr. 10 par kilo de viande abattue.*; Mateur (sgt1925): *6 fr. par 100 kilos de viande abattue de toutes catégories soit 206.193 k. à 6 %. = 12.371 fr. 60.*; Monastir (sgt1925): *Droits affermés moyennant 16.000 francs.*; Sfax (sgt1925): *0 fr. 20 par kilo de viande abattue pour les bœufs, vaches, veaux, moutons et porcs. 0 fr. 10 par kilo pour les chèvres et chevreaux.*; Souk-el-Khemis (sgt1925): *14 francs par 100 kilos = 14 028 fr. 60.*; Sousse (sgt1925): *0 fr. 15 par kilo de viande abattue = 77.787 fr. 35.*; Foum-Tatahouine (sgt1926): *Y compris 129 fr. 55 viandes foraines: 1.295 k 500 à 10 fr. les 100 k.*; Grombalia (sgt1926): *Y compris 650 fr. 80 viandes foraines.*; Krib (Le) (sgt1926): *Adjugés avec les droits de marchés.*; Nabeul (sgt1926): *Y compris 35 fr. 40 droits sur les viandes foraines.*; Sfax (sgt1926): *Droits variables suivant les animaux perçus au poids.*; Tabarka (sgt1926): *Adjudication.*; Aïn-Draham (sgt1927): *0 fr. 06 par kg. de viande abattue.*; Bizerte (sgt1927): *0 fr. 15 par kg. de viande abattue.*; Béja (sgt1927): *0 fr. 15 par kg. de viande abattue.*; Djerba (sgt1927): *0 fr. 12 ar kg. de viande abattue.*; Ebba-Ksour (sgt1927): *0 fr. 15 par kg. de viande abattue.*; Ferryville (sgt1927): *0 fr. 20 et 0 fr. 30 (viande de porc) par kg. de viande abattue.*; Foum-Tatahouine (sgt1927): *Dont 332 fr. 80 viandes foraines.*; Gabès (sgt1927): *0 fr. 15 par kg. de viande abattue.*; Gafsa (sgt1927): *0 fr. 15 par kg. de viande abattue.*; Goulette (La) (sgt1927): *0 fr. 20 par kg. de viande abattue à l'abattoir municipal et 0 fr. 30 c. pour les viandes foraines.*; Grombalia (sgt1927): *Dont 197 fr. 40 de viandes foraines.*; Hadjeb-el-Aïoun (sgt1927): *0 fr. 06 par kg. de viande abattue.*; Hammam-Lif (sgt1927): *0 fr. 06 par kg. de viande abattue à l'abattoir et 0 fr. 10 pour les viandes foraines.*; Kairouan (sgt1927): *0 fr. 20 par kg. de viande abattue.*; Kalaa-Kebira (sgt1927): *0 fr. 20 par kg. de viande abattue.*; Kef (Le) (sgt1927): *0 fr. 25 par kg. de viande abattue.*; M'saken (sgt1927): *0 fr. 20 par kg. de viande abattue.*; Maharès (sgt1927): *0 fr. 04 par kg. de viande abattue.*; Mahdia (sgt1927): *0 fr. 15 par kg. de viande abattue.*; Marsa (La) (sgt1927): *0 fr. 30 par kg. de viande abattue.*; Mateur (sgt1927): *0 fr. 20 par kg. de viande abattue.*; Monastir (sgt1927): *Droits affermés.*; Nabeul (sgt1927): *Dont 40 fr. 20 viande foraine.*; Sfax (sgt1927): *0 fr. 20 par kg. (bœufs, veaux, porcs). — 0 fr. 10 (chèvres et chevreaux). 0 fr. 30 (autres viandes).*; Sidi-bou-Saïd (sgt1927): *0 fr. 30 par kg. de viande abattue.*; Souk-el-Arba (sgt1927): *0 fr. 10 par kg. de viande abattue.*; Souk-el-Khemis (sgt1927): *0 fr. 20 par kg. de viande abattue.*; Sousse (sgt1927): *0 fr. 25 par kg. de viande abattue.*; Tabarka (sgt1927): *Marché en adjudication.*; Tebourba (sgt1927): *0 fr. 30 par kg. de viande abattue.*; Tunis (sgt1927): *Y compris 12.420 fr. fêtes de l'Aïd El Kebir et Israélite.*; Aïn-Draham (sgt1928): *0,10 par kilogramme de viande abattue.*; Bizerte (sgt1928): *0,15 par kilogramme de viande abattue sauf pour les porcs qui paient 21 fr. par tête.*; Béja (sgt1928): *0,20 par kilogramme de viande abattue.*; Djerba (sgt1928): *0,12 par kilogramme de viande abattue.*; Ebba-Ksour (sgt1928): *0,20 par kilogramme de viande abattue: 176.367*; Ferryville (sgt1928): *0,30 et 0,40 par kilogramme de viande abattue.*; Gabès (sgt1928): *0,15 par kilogramme de viande abattue. dont 592 fr.55 de droits sur viandes forains à 0,10 le kilogramme.*; Goulette (sgt1928): *0,20 par kilogramme de viande abattue à l'abattoir. 0,30 sur les viandes foraines.*; Hadjeb-el-Aïoun (sgt1928): *0,06 par kilogramme de viande abattue.*; Hammam-Lif (sgt1928): *6 par 100 kilogrammes de viande abattue.*; Kairouan (sgt1928): *0,20 par kilogramm de viande abattue.*; Kef (sgt1928): *0,25 par kilogramme de viande abattue.*; La Marsa (sgt1928): *0,30 par kilogramme de viande abattue.*; M'Saken (sgt1928): *0,20 par kilogramme de viande abattue.*; Mahdia (sgt1928): *0,20 par kilogramme de viande abattue.*; Mateur (sgt1928): *0,20 par kilogramme de viande abattue — 0,20 sur les issues 19.471 kil. de viande et 9.180 kil. d'issues au total.*; Sfax (sgt1928): *Bœufs, veaux, vaches, moutons 0,20 par kilogramme de viande abattue — chèvres et chameaux 0,10 viande foraine 0,30 au total.*; Sidi-bou-Saïd (sgt1928): *0,30 par kilogramme de viande abattue.*; Souk-el-Arba (sgt1928): *0,10 par kilogramme de viande abattue.*; Souk-el-Khemis (sgt1928): *0,24 par kilogramme de viande abattue.*; Sousse (sgt1928): *0,30 par kilogramme de viande abattue.*; Tébourba (sgt1928): *0,30 par kilogramme de viande abattue.*; Aïn-Draham (sgt1929): *0,06 par kilo de viande abattue: 33.513 kilos à 0,06 par kilo.*; Bizerte (sgt1929): *0,15 par kilo de viande abattue et 21 fr. par tête pour les porcs au total.*; Béja (sgt1929): *0,20 par kilo de viande abattue.*; Djerba (sgt1929): *0,12 par kilo de viande abattue: 11.644 kilos à 0,12.*; Ebba-Ksour (sgt1929): *0,20 par kilo de viande abattue: 174.932 kilos à 0,20.*; Ferryville (sgt1929): *0,30 et 0,40 par kilo de viande abattue selon la catégorie, au total 266.367 kilos.*; Foum Tatahouine (sgt1929): *Y compris 782 fr. 90 viande foraine.*; Gabès (sgt1929): *0,15 par kilo de viande abattue, au total.*; Goulette (sgt1929): *347.658 kilos à 0,20 par kilo de viande abattue: 25.662 kilos de viande foraine à 0,30 par kilo et 135 agneaux abattus en ville, 135 fr. au total.*; Hammam-Lif (sgt1929): *0.06 par kilo.*; Kairouan (sgt1929): *0,20 par kilo de viande abattue.*; Kalâa-Kebira (sgt1929): *0,20 par kilo de viande abattue.*; Kef (sgt1929): *0,25 par kilo de viande abattue, 0,50 pour la viande foraine, au total.*; La Marsa (sgt1929): *0,20 par kilo de viande abattue.*; M'Saken (sgt1929): *0,20 par kilo.*; Mahdia (sgt1929): *0,20 par kilo de viande abattue: 61.872 kilos à 0,20.*; Mateur (sgt1929): *0,20 par kilo de viande abattue et 0,10 par kilo pour les issues, au total.*; Menzel-Bou-Zelfa (sgt1929): *0,20 par kilo de viande abattue. Droits affermés.*; Menzel-Temime (sgt1929): *5.297,50 et 6 kilos viande foraine à 0,30, au total.*; Nabeul (sgt1929): *0,20 par kilo de viande abattue.*; Sfax (sgt1929): *0,20 par kilo, 0,10 par kilo viandes foraines, 0,30 par kilo, 0,10 par kilo.*; Sidi-bou-Saïd (sgt1929): *0,20 par kilo.*; Soliman (sgt1929): *0,20 par kilo de viande abattue: 99.270 kilos à 0,20.*; Souk-el-Arba (sgt1929): *0,10 par kilo de viande abattue.*; Souk-el-Khemis (sgt1929): *0,25 par kilo de viande abattue.*; Sousse (sgt1929): *731.466 kilos à 0,30 le kilo.*; Tunis (sgt1929): *Y compris 2.065 fr. viande de sanglier introduite en ville.*; Tébourba (sgt1929): *48.674 kilos à 0,30: 14.594 fr. 10, viandes foraines 367 fr. 80, issues 3.042 fr. 60, au total.*; Aïn-Draham (sgt1930): *0,06 par kilo de viande abattue.*; Bizerte (sgt1930): *21 francs pour les porcs, par tête; le reste 0,15 et 0,10 par kilo de viande abattue.*; Béja (sgt1930): *0,20 par kilo de viande abattue.*; Djerba (sgt1930): *0,12 par kilo de viande abattue.*; Ebba-Ksour (sgt1930): *165.141 kilos de viande abattue, à 0,25 le kilo.*; Ferryville (sgt1930): *0,20 par kilo de viande abattue (0,30 pour les porcs et 0,40 pour les viandes foraines).*; Fériana (sgt1930): *Perçus avec les droits de marché.*; Gabès (sgt1930): *0,15 par kilo de viande abattue.*; Gafsa (sgt1930): *0,25 par kilo de viande abattue.*; Gardimaou (sgt1930): *Dans la taxe sur la viande de porc sont compris 64 sangliers à 2 fr.*; Goulette (La) (sgt1930): *0,30 par kilo de viande abattue.*; Hadjeb-el-Aïoun (sgt1930): *0 fr. 06 par kilo de viande abattue.*; Hammam-Lif (sgt1930): *0 fr. 20 par kilo de viande abattue.*; Kairouan (sgt1930): *Par kilo 0 fr. 30.*; Kalâa-Kebira (sgt1930): *0,20 par kilo de viande abattue.*; Kef (sgt1930): *0,25 par kilo de viande abattue.*; Krib (sgt1930): *acquises avec les droits de marché.*; La Marsa (sgt1930): *0,30 par kilo de viande abattue.*; M'Saken (sgt1930): *0 fr. 30 par kilo de viande abattue.*; Maharès (sgt1930): *0 fr. 04 par kilo.*; Mahdia (sgt1930): *52.081 kilos à 0,20 par kilo de viande abattue.*; Mateur (sgt1930): *0,20 par kilo de viande abattue.*; Maxula-Radès (sgt1930): *Y compris viandes foraines.*; Menzel-Bou-Zelfa (sgt1930): *Droits mis en adjudication.*; Menzel-Temime (sgt1930): *Y compris 38 fr. 40 droits sur viandes foraines.*; Nabeul (sgt1930): *0,20 par kilo de viande abattue.*; Sidi-bou-Saïd (sgt1930): *0,30 par kilo de viande abattue.*; Soliman (sgt1930): *0,20 par kilo de viande abattue.*; Souk-el-Arba (sgt1930): *149.082 kilos à raison de 0,10 par kilo de viande abattue.*; Souk-el-Khemis (sgt1930): *0,25 par kilo de viande abattue: 117.639 kilos à 0,25.*; Sousse (sgt1930): *731.862 kilos de viande abattue à 0,30 par kilo.*; Tunis (sgt1930): *Les taxes pour abatage des agneaux et chevaux sont comprises dans la somme de 139.045 fr. 10.*; Tébourba (sgt1930): *0,30 par kilo de viande abattue.*; Aïn-Draham (sgt1931): *0,06 par kilo de viande abattue.*; Bizerte (sgt1931): *21 francs, le reste 0,15 par kilo.*; Béja (sgt1931): *0,20 par kilo de viande abattue.*; Djerba (sgt1931): *0,12 par kilo de viande abattue.*; Ebba-Ksour (sgt1931): *0,25 par kilo de viande abattue.*; Ferryville (sgt1931): *0,20 par kilo de viande abattue (0,30 pour les porcs et 0,40 pour les viandes foraines).*; Foum Tatahouine (sgt1931): *Y compris 193 fr. 50 droits sur les viandes foraines.*; Gabès (sgt1931): *0,15 par kilo de viande abattue (0,30 pour les viandes foraines).*; Gafsa (sgt1931): *0,25 par kilo de viande abattue.*; Gardimaou (sgt1931): *Y compris les sangliers.*; Goulette (La) (sgt1931): *0,30 par kilo de viande abattue (0,40 pour les viandes foraines).*; Grombalia (sgt1931): *Y compris 72 fr. 95 droits sur les viandes foraines.*; Hammam-Lif (sgt1931): *0,20 par kilo de viande abattue.*; Kalâa-Kebira (sgt1931): *0,20 par kilo de viande abattue.*; Kef (sgt1931): *0,40 par kilo de viande abattue (0,80 pour les viandes foraines).*; La Marsa (sgt1931): *0,30 par kilo de viande abattue.*; M'Saken (sgt1931): *0,30 par kilo de viande abattue.*; Maharès (sgt1931): *0,04 par kilo de viande abattue.*; Mahdia (sgt1931): *0,20 par kilo de viande abattue.*; Mateur (sgt1931): *0,20 par kilo de viande abattue (0,10 pour les viandes foraines).*; Menzel-Temime (sgt1931): *0,15 par kilo de viande abattue (0,30 pour les viandes foraines).*; Monastir (sgt1931): *0,20 par kilo de viande abattue.*; Nabeul (sgt1931): *0,25 par kilo de viande abattue.*; Philippe Thomas (sgt1931): *Pour 8 mois.*; Sfax (sgt1931): *0,20 par kilo de viande abattue.*; Souk-el-Arba (sgt1931): *0,10 par kilo de viande abattue.*; Souk-el-Khemis (sgt1931): *0,25 par kilo de viande abattue.*; Sousse (sgt1931): *710.402 kilos de viande abattue. Tarif modifié à plusieurs reprises au cours de l'année.*; Tabarka (sgt1931): *Droits mis en adjudication.*; Tunis (sgt1931): *0,10 par kilo de viande abattue.*; Tébourba (sgt1931): *0,30 par kilo de viande abattue.*; Bizerte (sgt1932): *Le reste à raison de 0,15 par kilo poids vif.*; Béja (sgt1932): *Droits perçus à raison de 0,20 par kilo de viande abattue.*; Ebba-Ksour (sgt1932): *Droits perçus à raison de 25 fr. les 100 kilos.*; Ferryville (sgt1932): *Droits perçus à raison de 0,20 par kilo de viande abattue.*; Foum Tatahouine (sgt1932): *Y compris 497 fr. concernant les viandes foraines.*; Fériana (sgt1932): *Droits perçus à raison de 0,25 par kilo de viande abattue et 0,50 par kilo pour les viandes foraines.*; Gafsa (sgt1932): *Droits perçus à raison de 0,25 par kilo de viande abattue.*; Gardimaou (sgt1932): *Y compris 54 fr. concernant les sangliers.*; Goulette (La) (sgt1932): *Droits perçus à raison de 0,30 par kilo de viande abattue et de 0,40 par kilo pour les viandes foraines.*; Grombalia (sgt1932): *Y compris 14 fr. 20 concernant les viandes foraines.*; Kairouan (sgt1932): *Droits perçus à raison de 0,30 par kilo de viande abattue.*; Kalâa-Kebira (sgt1932): *Droits perçus à raison de 0,20 par kilo de viande abattue.*; Kef (sgt1932): *Y compris 209 fr. 45 concernant les viandes foraines.*; La Marsa (sgt1932): *L'abattage est effectué par la commune de Sidi-bou-Saïd.*; M'Saken (sgt1932): *Droits perçus à raison de 0,30 par kilo de viande abattue.*; Mateur (sgt1932): *Droits perçus à raison de 0,20 par kilo de viande abattue.*; Maxula-Radès (sgt1932): *Y compris 219 fr. concernant les viandes foraines.*; Menzel-Temime (sgt1932): *Droits perçus à raison de 0,15 par kilo de viande abattue. Y compris 1.219 fr. 50 concernant les animaux abattus à domicile.*; Monastir (sgt1932): *Droits perçus à raison de 0,30 par kilo de viande abattue.*; Médenine (sgt1932): *Y compris 273 fr. concernant les animaux abattus à domicile.*; Nabeul (sgt1932): *Droits perçus à raison de 25 fr. les 100 kilos.*; Sfax (sgt1932): *Droits perçus à raison de 0,40 par kilo de viande abattue, pour les chameaux 0,30 par kilo.*; Sidi-bou-Saïd (sgt1932): *Droits perçus à raison de 0,30 par kilo de viande abattue. Y compris les droits concernant la commune de La Marsa.*; Souk-el-Arba (sgt1932): *Droits perçus à raison de 0,25 par kilo de viande abattue.*; Sousse (sgt1932): *Y compris les droits sur les sangliers.*; Tunis (sgt1932): *Droits perçus à raison de 0,10 par kilo de viande abattue sauf pour les veaux, porcs et sangliers. Y compris les droits sur les sangliers.*; Tébourba (sgt1932): *Droits perçus à raison de 0,30 par kilo de viande abattue. Y compris 3.308 fr. 40 concernant les issues.*. (*par kil. poids vif* = per kg live weight; *par kilo [de viande abattue]* = per kilogram of meat; *Affermés* = farmed out; *Taxes instituées en 1924* = dues introduced in 1924.)
 
 ## Validation
 
-Checks, all editions: 462 (each itemised row against its *Totaux*; every column of each page against the *A reporter* / *Totaux* line, with the carried *Report*; each sum solved from the row total against its printed francs); passed 347; failed 115. Every failure was re-read on a native-resolution crop.
+Checks, all editions: 551 (each itemised row against its *Totaux*; every column of each page against the *A reporter* / *Totaux* line, with the carried *Report*; each sum solved from the row total against its printed francs); passed 381; failed 170. Every failure was re-read on a native-resolution crop.
+
+### sgt1921 (`bc6p06x1hnq`, views ?)
+
+- Rows: 922. 
+- Image versus OCR: 
+- Checks: 39; passed 19; failed 20. 
+  - sgt1921 p.34 Djemmal (1): sums vs Totaux: cells give 1062.70, printed 1057.70 (difference -5.00)
+  - sgt1921 p.34 Fériana: sums vs Totaux: cells give 202.50, printed 172.50 (difference -30.00)
+  - sgt1921 p.34 Gafsa: sums vs Totaux: cells give 13780.20, printed 13840.20 (difference 60.00)
+  - sgt1921 p.34 Grombalia (3): sums vs Totaux: cells give 1314.70, printed 1305.70 (difference -9.00)
+  - sgt1921 p.34 Hammam-Lif: sums vs Totaux: cells give 6619.35, printed 6589.35 (difference -30.00)
+  - sgt1921 p.34 Kairouan: sums vs Totaux: cells give 36679.80, printed 36709.80 (difference 30.00)
+  - sgt1921 p.34 Monastir: sums vs Totaux: cells give 12874, printed 12574 (difference -300)
+  - sgt1921 p.34 M'Saken (9): sums vs Totaux: cells give 5270.50, printed 5240.50 (difference -30.00)
+  - sgt1921 p.34 Nabeul: sums vs Totaux: cells give 15466.80, printed 15166.80 (difference -300.00)
+  - sgt1921 p.34 Sfax: sums vs Totaux: cells give 129378, printed 128778 (difference -600)
+  - sgt1921 p.34 Souk-el-Khemis: sums vs Totaux: cells give 2709.25, printed 5269.25 (difference 2560.00)
+  - sgt1921 p.34 Tébourba: sums vs Totaux: cells give 5014.70, printed 4714.70 (difference -300.00)
+  - sgt1921 p.34 Zaghouan: sums vs Totaux: cells give 7363.50, printed 7364.50 (difference 1.00)
+  - sgt1921 p.34 Totaux beef_s: cells give 301689.70, printed 301384.70 (difference -305.00)
+  - sgt1921 p.34 Totaux veal_s: cells give 8628.81, printed 7999.81 (difference -629.00)
+  - sgt1921 p.34 Totaux sheep_s: cells give 313643.30, printed 314293.30 (difference 650.00)
+  - sgt1921 p.34 Totaux goat_s: cells give 55752.12, printed 54783.12 (difference -969.00)
+  - sgt1921 p.34 Totaux pig_s: cells give 33673.05, printed 33373.05 (difference -300.00)
+  - sgt1921 p.34 Totaux other_s: cells give 18504.15, printed 18804.15 (difference 300.00)
+  - sgt1921 p.34 Totaux total: cells give 1139567.10, printed 1139267.10 (difference -300.00)
 
 ### sgt1922 (`bpt6k9105649x`, views 58–59)
 
@@ -200,9 +226,56 @@ Checks, all editions: 462 (each itemised row against its *Totaux*; every column 
   - sgt1930 p.46 Nefta: sums vs Totaux: cells give 6109.60, printed 6209.60 (difference 100.00)
   - sgt1930 p.48 Sbeïtla: sums vs Totaux: cells give 9144, printed 9148 (difference 4)
 
+### sgt1931 (`bc6p06z32h3`, views ?)
+
+- Rows: 967. 
+- Image versus OCR: 
+- Checks: 19; passed 14; failed 5. 
+  - sgt1931 p.48 Ariana: sums vs Totaux: cells give 4423.20, printed 4424.20 (difference 1.00)
+  - sgt1931 p.48 Hadjeb-el-Aioun: sums vs Totaux: cells give 1240.55, printed 1240.45 (difference -0.10)
+  - sgt1931 p.50 Maxula-Radès: sums vs Totaux: cells give 13155, printed 13185 (difference 30)
+  - sgt1931 p.50 Médenine: sums vs Totaux: cells give 9930.05, printed 9930.50 (difference 0.45)
+  - sgt1931 p.50 Nefta: sums vs Totaux: cells give 5888, printed 5887 (difference -1)
+
+### sgt1932 (`bc6p06xpg03`, views ?)
+
+- Rows: 955. 
+- Image versus OCR: 
+- Checks: 31; passed 1; failed 30. 
+  - sgt1932 p.48 Aïn-Draham: sums vs Totaux: cells give 1593.06, printed 2352.36 (difference 759.30)
+  - sgt1932 p.48 Ben-Gardane: sums vs Totaux: cells give 4146.50, printed 11135 (difference 6988.50)
+  - sgt1932 p.48 Bizerte: sums vs Totaux: cells give 19614, printed 502880.50 (difference 483266.50)
+  - sgt1932 p.48 Djemmal: sums vs Totaux: cells give 13774, printed 15509 (difference 1735)
+  - sgt1932 p.48 Djerba: sums vs Totaux: cells give 11923.00, printed 15434.70 (difference 3511.70)
+  - sgt1932 p.48 El-Djem: sums vs Totaux: cells give 3300, printed 4114.20 (difference 814.20)
+  - sgt1932 p.48 Foum Tatahouine: sums vs Totaux: cells give 7555, printed 8052 (difference 497)
+  - sgt1932 p.48 Gabès: sums vs Totaux: cells give 51478.05, printed 78352.70 (difference 26874.65)
+  - sgt1932 p.48 Gardimaou: sums vs Totaux: cells give 1561, printed 2537.40 (difference 976.40)
+  - sgt1932 p.48 Grombalia: sums vs Totaux: cells give 8472.80, printed 9318 (difference 845.20)
+  - sgt1932 p.48 Hammam-Lif: sums vs Totaux: cells give 23563.40, printed 23759.60 (difference 196.20)
+  - sgt1932 p.48 El-Hamma: sums vs Totaux: cells give 4997.50, printed 10009.90 (difference 5012.40)
+  - sgt1932 p.48 Ksour Essaf: sums vs Totaux: cells give 6632.95, printed 7213.45 (difference 580.50)
+  - sgt1932 p.48 Kef: sums vs Totaux: cells give 115209.20, printed 136151.85 (difference 20942.65)
+  - sgt1932 p.48 Maharès: sums vs Totaux: cells give 377.28, printed 470.76 (difference 93.48)
+  - sgt1932 p.48 Mahdia: sums vs Totaux: cells give 18524.55, printed 18973.55 (difference 449.00)
+  - sgt1932 p.48 Maxula-Radès: sums vs Totaux: cells give 17119, printed 19536 (difference 2417)
+  - sgt1932 p.48 Médenine: sums vs Totaux: cells give 4758.50, printed 9971.50 (difference 5213.00)
+  - sgt1932 p.48 Medjez-el-Bab: sums vs Totaux: cells give 15567, printed 23511 (difference 7944)
+  - sgt1932 p.48 Moknine: sums vs Totaux: cells give 10878, printed 11030 (difference 152)
+  - sgt1932 p.48 Nefta: sums vs Totaux: cells give 9714, printed 13550 (difference 3836)
+  - sgt1932 p.48 Philippe Thomas: sums vs Totaux: cells give 1898, printed 2303 (difference 405)
+  - sgt1932 p.48 Sbeïtla: sums vs Totaux: cells give 7726, printed 8216 (difference 490)
+  - sgt1932 p.48 Souk-el-Khemis: sums vs Totaux: cells give 30726.80, printed 33622.55 (difference 2895.75)
+  - sgt1932 p.48 Sousse: sums vs Totaux: cells give 358150.34, printed 372380.80 (difference 14230.46)
+  - sgt1932 p.48 Tabarka: sums vs Totaux: cells give 9448.75, printed 10959.95 (difference 1511.20)
+  - sgt1932 p.48 Thala: sums vs Totaux: cells give 4134.75, printed 6090.75 (difference 1956.00)
+  - sgt1932 p.48 Tozeur: sums vs Totaux: cells give 16382, printed 19300 (difference 2918)
+  - sgt1932 p.48 Zaghouan: sums vs Totaux: cells give 4564, printed 14741 (difference 10177)
+  - sgt1932 p.48 Zarzis: sums vs Totaux: cells give 5887, printed 7562 (difference 1675)
+
 ## Flagged cells
 
-- derived_from_totals: 31, illegible: 1, not_applicable: 580, total_mismatch: 5.
+- derived_from_totals: 31, illegible: 29, not_applicable: 850, total_mismatch: 5.
   - sgt1922 Ben-Gardane goat sums_collected: derived_from_totals = 2559.10
   - sgt1922 Béja goat sums_collected: derived_from_totals = 4157.83
   - sgt1922 Ebba-Ksour goat sums_collected: derived_from_totals = 3064.20
@@ -235,6 +308,235 @@ Checks, all editions: 462 (each itemised row against its *Totaux*; every column 
   - sgt1922 Zarzis goat sums_collected: derived_from_totals = 742.50
   - sgt1925 M'saken goat sums_collected: derived_from_totals = 1267.80
   - sgt1929 Kairouan all total_collected: illegible
+  - sgt1932 Aïn-Draham goat sums_collected: illegible
+  - sgt1932 Ben-Gardane goat sums_collected: illegible
+  - sgt1932 Djemmal goat sums_collected: illegible
+  - sgt1932 Djerba goat sums_collected: illegible
+  - sgt1932 El-Djem goat sums_collected: illegible
+  - sgt1932 Gabès goat sums_collected: illegible
+  - sgt1932 Gardimaou goat sums_collected: illegible
+  - sgt1932 Grombalia goat sums_collected: illegible
+  - sgt1932 Hammam-Lif goat sums_collected: illegible
+  - sgt1932 El-Hamma goat sums_collected: illegible
+  - sgt1932 Ksour Essaf goat sums_collected: illegible
+  - sgt1932 Kef goat sums_collected: illegible
+  - sgt1932 Maharès goat sums_collected: illegible
+  - sgt1932 Mahdia goat sums_collected: illegible
+  - sgt1932 Maxula-Radès goat sums_collected: illegible
+  - sgt1932 Médenine goat sums_collected: illegible
+  - sgt1932 Medjez-el-Bab goat sums_collected: illegible
+  - sgt1932 Moknine goat sums_collected: illegible
+  - sgt1932 Nefta goat sums_collected: illegible
+  - sgt1932 Philippe Thomas goat sums_collected: illegible
+  - sgt1932 Sbeïtla goat sums_collected: illegible
+  - sgt1932 Souk-el-Khemis goat sums_collected: illegible
+  - sgt1932 Sousse goat sums_collected: illegible
+  - sgt1932 Tabarka goat sums_collected: illegible
+  - sgt1932 Thala goat sums_collected: illegible
+  - sgt1932 Tozeur goat sums_collected: illegible
+  - sgt1932 Zaghouan goat sums_collected: illegible
+  - sgt1932 Zarzis goat sums_collected: illegible
+  - sgt1921 Aïn-Draham beef tariff_per_head: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Aïn-Draham beef sums_collected: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Aïn-Draham veal tariff_per_head: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Aïn-Draham veal sums_collected: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Aïn-Draham sheep tariff_per_head: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Aïn-Draham sheep sums_collected: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Aïn-Draham goat tariff_per_head: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Aïn-Draham goat sums_collected: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Aïn-Draham pig tariff_per_head: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Aïn-Draham pig sums_collected: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Aïn-Draham horse tariff_per_head: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Aïn-Draham horse sums_collected: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Aïn-Draham camel tariff_per_head: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Aïn-Draham camel sums_collected: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Aïn-Draham other tariff_per_head: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Aïn-Draham other sums_collected: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Bizerte beef tariff_per_head: not_applicable (printed "0 fr. 05 par kilogr. poids vif")
+  - sgt1921 Bizerte beef sums_collected: not_applicable (printed "0 fr. 05 par kilogr. poids vif")
+  - sgt1921 Bizerte veal tariff_per_head: not_applicable (printed "0 fr. 05 par kilogr. poids vif")
+  - sgt1921 Bizerte veal sums_collected: not_applicable (printed "0 fr. 05 par kilogr. poids vif")
+  - sgt1921 Bizerte sheep tariff_per_head: not_applicable (printed "0 fr. 05 par kilogr. poids vif")
+  - sgt1921 Bizerte sheep sums_collected: not_applicable (printed "0 fr. 05 par kilogr. poids vif")
+  - sgt1921 Bizerte goat tariff_per_head: not_applicable (printed "0 fr. 05 par kilogr. poids vif")
+  - sgt1921 Bizerte goat sums_collected: not_applicable (printed "0 fr. 05 par kilogr. poids vif")
+  - sgt1921 Bizerte pig tariff_per_head: not_applicable (printed "0 fr. 05 par kilogr. poids vif")
+  - sgt1921 Bizerte pig sums_collected: not_applicable (printed "0 fr. 05 par kilogr. poids vif")
+  - sgt1921 Bizerte horse tariff_per_head: not_applicable (printed "0 fr. 05 par kilogr. poids vif")
+  - sgt1921 Bizerte horse sums_collected: not_applicable (printed "0 fr. 05 par kilogr. poids vif")
+  - sgt1921 Bizerte camel tariff_per_head: not_applicable (printed "0 fr. 05 par kilogr. poids vif")
+  - sgt1921 Bizerte camel sums_collected: not_applicable (printed "0 fr. 05 par kilogr. poids vif")
+  - sgt1921 Bizerte other tariff_per_head: not_applicable (printed "0 fr. 05 par kilogr. poids vif")
+  - sgt1921 Bizerte other sums_collected: not_applicable (printed "0 fr. 05 par kilogr. poids vif")
+  - sgt1921 Ferryville beef tariff_per_head: not_applicable (printed "0 fr. 05-0 fr. 10-0 fr. 15-0 fr. 20 par kilogr. de viande abattue")
+  - sgt1921 Ferryville beef sums_collected: not_applicable (printed "0 fr. 05-0 fr. 10-0 fr. 15-0 fr. 20 par kilogr. de viande abattue")
+  - sgt1921 Ferryville veal tariff_per_head: not_applicable (printed "0 fr. 05-0 fr. 10-0 fr. 15-0 fr. 20 par kilogr. de viande abattue")
+  - sgt1921 Ferryville veal sums_collected: not_applicable (printed "0 fr. 05-0 fr. 10-0 fr. 15-0 fr. 20 par kilogr. de viande abattue")
+  - sgt1921 Ferryville sheep tariff_per_head: not_applicable (printed "0 fr. 05-0 fr. 10-0 fr. 15-0 fr. 20 par kilogr. de viande abattue")
+  - sgt1921 Ferryville sheep sums_collected: not_applicable (printed "0 fr. 05-0 fr. 10-0 fr. 15-0 fr. 20 par kilogr. de viande abattue")
+  - sgt1921 Ferryville goat tariff_per_head: not_applicable (printed "0 fr. 05-0 fr. 10-0 fr. 15-0 fr. 20 par kilogr. de viande abattue")
+  - sgt1921 Ferryville goat sums_collected: not_applicable (printed "0 fr. 05-0 fr. 10-0 fr. 15-0 fr. 20 par kilogr. de viande abattue")
+  - sgt1921 Ferryville pig tariff_per_head: not_applicable (printed "0 fr. 05-0 fr. 10-0 fr. 15-0 fr. 20 par kilogr. de viande abattue")
+  - sgt1921 Ferryville pig sums_collected: not_applicable (printed "0 fr. 05-0 fr. 10-0 fr. 15-0 fr. 20 par kilogr. de viande abattue")
+  - sgt1921 Ferryville horse tariff_per_head: not_applicable (printed "0 fr. 05-0 fr. 10-0 fr. 15-0 fr. 20 par kilogr. de viande abattue")
+  - sgt1921 Ferryville horse sums_collected: not_applicable (printed "0 fr. 05-0 fr. 10-0 fr. 15-0 fr. 20 par kilogr. de viande abattue")
+  - sgt1921 Ferryville camel tariff_per_head: not_applicable (printed "0 fr. 05-0 fr. 10-0 fr. 15-0 fr. 20 par kilogr. de viande abattue")
+  - sgt1921 Ferryville camel sums_collected: not_applicable (printed "0 fr. 05-0 fr. 10-0 fr. 15-0 fr. 20 par kilogr. de viande abattue")
+  - sgt1921 Ferryville other tariff_per_head: not_applicable (printed "0 fr. 05-0 fr. 10-0 fr. 15-0 fr. 20 par kilogr. de viande abattue")
+  - sgt1921 Ferryville other sums_collected: not_applicable (printed "0 fr. 05-0 fr. 10-0 fr. 15-0 fr. 20 par kilogr. de viande abattue")
+  - sgt1921 Foum-Tatahouine sheep tariff_per_head: not_applicable (printed "0 25-0 30")
+  - sgt1921 Foum-Tatahouine goat tariff_per_head: not_applicable (printed "0 25-0 30")
+  - sgt1921 Foum-Tatahouine other tariff_per_head: not_applicable (printed "0 25-0 30")
+  - sgt1921 Gabès beef tariff_per_head: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Gabès beef sums_collected: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Gabès veal tariff_per_head: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Gabès veal sums_collected: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Gabès sheep tariff_per_head: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Gabès sheep sums_collected: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Gabès goat tariff_per_head: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Gabès goat sums_collected: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Gabès pig tariff_per_head: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Gabès pig sums_collected: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Gabès horse tariff_per_head: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Gabès horse sums_collected: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Gabès camel tariff_per_head: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Gabès camel sums_collected: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Gabès other tariff_per_head: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Gabès other sums_collected: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Goulette (La) beef tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Goulette (La) beef sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Goulette (La) veal tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Goulette (La) veal sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Goulette (La) sheep tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Goulette (La) sheep sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Goulette (La) goat tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Goulette (La) goat sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Goulette (La) pig tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Goulette (La) pig sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Goulette (La) horse tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Goulette (La) horse sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Goulette (La) camel tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Goulette (La) camel sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Goulette (La) other tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Goulette (La) other sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Grombalia (3) other tariff_per_head: not_applicable (printed "1 »-0 50")
+  - sgt1921 Hamma (El) sheep tariff_per_head: not_applicable (printed "0 90-0 70")
+  - sgt1921 Hamma (El) goat tariff_per_head: not_applicable (printed "0 60-0 80")
+  - sgt1921 Hammam-Lif beef tariff_per_head: not_applicable (printed "6 %")
+  - sgt1921 Hammam-Lif veal tariff_per_head: not_applicable (printed "6 %")
+  - sgt1921 Hammam-Lif sheep tariff_per_head: not_applicable (printed "6 %")
+  - sgt1921 Hammam-Lif goat tariff_per_head: not_applicable (printed "6 %")
+  - sgt1921 Hammam-Lif other tariff_per_head: not_applicable (printed "6 %")
+  - sgt1921 Kef (Le) sheep tariff_per_head: not_applicable (printed "1 15-0 70")
+  - sgt1921 Kef (Le) goat tariff_per_head: not_applicable (printed "0 70-0 40")
+  - sgt1921 Kram (Le) beef tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Kram (Le) beef sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Kram (Le) veal tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Kram (Le) veal sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Kram (Le) sheep tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Kram (Le) sheep sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Kram (Le) goat tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Kram (Le) goat sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Kram (Le) pig tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Kram (Le) pig sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Kram (Le) horse tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Kram (Le) horse sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Kram (Le) camel tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Kram (Le) camel sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Kram (Le) other tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Kram (Le) other sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Mahdia beef tariff_per_head: not_applicable (printed "8 %")
+  - sgt1921 Mahdia veal tariff_per_head: not_applicable (printed "8 %")
+  - sgt1921 Mahdia sheep tariff_per_head: not_applicable (printed "8 %")
+  - sgt1921 Mahdia goat tariff_per_head: not_applicable (printed "8 %")
+  - sgt1921 Mahdia camel tariff_per_head: not_applicable (printed "8 %")
+  - sgt1921 Marsa (La) beef tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Marsa (La) beef sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Marsa (La) veal tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Marsa (La) veal sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Marsa (La) sheep tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Marsa (La) sheep sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Marsa (La) goat tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Marsa (La) goat sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Marsa (La) pig tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Marsa (La) pig sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Marsa (La) horse tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Marsa (La) horse sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Marsa (La) camel tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Marsa (La) camel sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Marsa (La) other tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Marsa (La) other sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Mateur beef tariff_per_head: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Mateur beef sums_collected: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Mateur veal tariff_per_head: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Mateur veal sums_collected: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Mateur sheep tariff_per_head: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Mateur sheep sums_collected: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Mateur goat tariff_per_head: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Mateur goat sums_collected: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Mateur pig tariff_per_head: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Mateur pig sums_collected: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Mateur horse tariff_per_head: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Mateur horse sums_collected: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Mateur camel tariff_per_head: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Mateur camel sums_collected: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Mateur other tariff_per_head: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Mateur other sums_collected: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
+  - sgt1921 Maxula-Radès other tariff_per_head: not_applicable (printed "0 80-1 50")
+  - sgt1921 Monastir other tariff_per_head: not_applicable (printed "1 50-6 »")
+  - sgt1921 M'Saken (9) other tariff_per_head: not_applicable (printed "0 30-0 60")
+  - sgt1921 Sidi-bou-Saïd beef tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sidi-bou-Saïd beef sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sidi-bou-Saïd veal tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sidi-bou-Saïd veal sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sidi-bou-Saïd sheep tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sidi-bou-Saïd sheep sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sidi-bou-Saïd goat tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sidi-bou-Saïd goat sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sidi-bou-Saïd pig tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sidi-bou-Saïd pig sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sidi-bou-Saïd horse tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sidi-bou-Saïd horse sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sidi-bou-Saïd camel tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sidi-bou-Saïd camel sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sidi-bou-Saïd other tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sidi-bou-Saïd other sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Souk-el-Arba beef tariff_per_head: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Souk-el-Arba beef sums_collected: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Souk-el-Arba veal tariff_per_head: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Souk-el-Arba veal sums_collected: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Souk-el-Arba sheep tariff_per_head: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Souk-el-Arba sheep sums_collected: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Souk-el-Arba goat tariff_per_head: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Souk-el-Arba goat sums_collected: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Souk-el-Arba pig tariff_per_head: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Souk-el-Arba pig sums_collected: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Souk-el-Arba horse tariff_per_head: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Souk-el-Arba horse sums_collected: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Souk-el-Arba camel tariff_per_head: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Souk-el-Arba camel sums_collected: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Souk-el-Arba other tariff_per_head: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Souk-el-Arba other sums_collected: not_applicable (printed "0 fr. 10 par kilogr. de viande abattue")
+  - sgt1921 Sousse beef tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sousse beef sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sousse veal tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sousse veal sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sousse sheep tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sousse sheep sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sousse goat tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sousse goat sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sousse pig tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sousse pig sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sousse horse tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sousse horse sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sousse camel tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sousse camel sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sousse other tariff_per_head: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Sousse other sums_collected: not_applicable (printed "0 fr. 15 par kilogr. de viande abattue")
+  - sgt1921 Tunis beef tariff_per_head: not_applicable (printed "7 70,6 20,5 70")
+  - sgt1921 Tunis sheep tariff_per_head: not_applicable (printed "1 55,1 05,0 85")
+  - sgt1921 Tunis goat tariff_per_head: not_applicable (printed "0 75-0 35")
+  - sgt1921 Tunis other tariff_per_head: not_applicable (printed "1 »-5 »")
   - sgt1922 Aïn-Draham beef tariff_per_head: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
   - sgt1922 Aïn-Draham beef sums_collected: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
   - sgt1922 Aïn-Draham veal tariff_per_head: not_applicable (printed "0 fr. 06 par kilogr. de viande abattue")
@@ -815,6 +1117,75 @@ Checks, all editions: 462 (each itemised row against its *Totaux*; every column 
   - sgt1930 Tunis beef tariff_per_head: not_applicable (printed "8,50 et 7")
   - sgt1930 Tunis sheep tariff_per_head: not_applicable (printed "2,1,50 et/1,00")
   - sgt1930 Tunis sheep sums_collected: not_applicable (printed "38.158/139.045,50")
+  - sgt1931 Ben-Gardane beef tariff_per_head: not_applicable (printed "4,00 et 4,50")
+  - sgt1931 Ben-Gardane sheep tariff_per_head: not_applicable (printed "0,50 et 0,75")
+  - sgt1931 Ben-Gardane goat sums_collected: not_applicable (printed "0,5 et 0,75")
+  - sgt1931 Ksour Essaf sheep tariff_per_head: not_applicable (printed "1 et 0,60")
+  - sgt1931 Maxula-Radès sheep tariff_per_head: not_applicable (printed "3 fr. et 2 fr.")
+  - sgt1931 Sfax pig tariff_per_head: not_applicable (printed "0,35 par kil.")
+  - sgt1931 Sfax camel tariff_per_head: not_applicable (printed "0,20 par kil.")
+  - sgt1931 Zaghouan sheep tariff_per_head: not_applicable (printed "1,50 et 1")
+  - sgt1932 Aïn-Draham beef tariff_per_head: not_applicable (printed "6 par 100k")
+  - sgt1932 Aïn-Draham veal tariff_per_head: not_applicable (printed "6 par 100k")
+  - sgt1932 Aïn-Draham sheep tariff_per_head: not_applicable (printed "6 par 100k")
+  - sgt1932 Aïn-Draham goat tariff_per_head: not_applicable (printed "6 par 100k")
+  - sgt1932 Aïn-Draham pig tariff_per_head: not_applicable (printed "6 par 100k")
+  - sgt1932 Ben-Gardane beef tariff_per_head: not_applicable (printed "4,5 puis 5")
+  - sgt1932 Ben-Gardane veal tariff_per_head: not_applicable (printed "4,5 puis 5")
+  - sgt1932 Ben-Gardane sheep tariff_per_head: not_applicable (printed "0,75 puis 1,25")
+  - sgt1932 Ben-Gardane goat tariff_per_head: not_applicable (printed "0,75 puis 1,25")
+  - sgt1932 Ben-Gardane camel tariff_per_head: not_applicable (printed "3 puis 5")
+  - sgt1932 Djerba beef tariff_per_head: not_applicable (printed "0,12 par kil")
+  - sgt1932 Djerba veal tariff_per_head: not_applicable (printed "0,12 par kil")
+  - sgt1932 Djerba sheep tariff_per_head: not_applicable (printed "0,12 par kil")
+  - sgt1932 Djerba goat tariff_per_head: not_applicable (printed "0,12 par kil")
+  - sgt1932 Djerba pig tariff_per_head: not_applicable (printed "0,12 par kil")
+  - sgt1932 Djerba camel tariff_per_head: not_applicable (printed "0,12 par kil")
+  - sgt1932 El-Djem camel tariff_per_head: not_applicable (printed "6 par tête")
+  - sgt1932 Gabès beef tariff_per_head: not_applicable (printed "0,15 par kil")
+  - sgt1932 Gabès veal tariff_per_head: not_applicable (printed "0,15 par kil")
+  - sgt1932 Gabès sheep tariff_per_head: not_applicable (printed "0,15 par kil")
+  - sgt1932 Gabès goat tariff_per_head: not_applicable (printed "0,15 par kil")
+  - sgt1932 Gabès pig tariff_per_head: not_applicable (printed "0,15 par kil")
+  - sgt1932 Gabès horse tariff_per_head: not_applicable (printed "0,15 par kil")
+  - sgt1932 Gabès donkey tariff_per_head: not_applicable (printed "0,15 par kil")
+  - sgt1932 Gabès camel tariff_per_head: not_applicable (printed "0,15 par kil")
+  - sgt1932 Hammam-Lif beef tariff_per_head: not_applicable (printed "0,20 par kil")
+  - sgt1932 Hammam-Lif veal tariff_per_head: not_applicable (printed "0,20 par kil")
+  - sgt1932 Hammam-Lif sheep tariff_per_head: not_applicable (printed "0,20 par kil")
+  - sgt1932 Hammam-Lif goat tariff_per_head: not_applicable (printed "0,20 par kil")
+  - sgt1932 Hammam-Lif pig tariff_per_head: not_applicable (printed "0,20 par kil")
+  - sgt1932 Ksour Essaf beef tariff_per_head: not_applicable (printed "0,10 par kil")
+  - sgt1932 Ksour Essaf veal tariff_per_head: not_applicable (printed "0,10 par kil")
+  - sgt1932 Ksour Essaf goat tariff_per_head: not_applicable (printed "0,15 par kil")
+  - sgt1932 Ksour Essaf camel tariff_per_head: not_applicable (printed "0,10 par kil")
+  - sgt1932 Kef beef tariff_per_head: not_applicable (printed "0,40 par kil")
+  - sgt1932 Kef veal tariff_per_head: not_applicable (printed "0,40 par kil")
+  - sgt1932 Kef sheep tariff_per_head: not_applicable (printed "0,40 par kil")
+  - sgt1932 Kef goat tariff_per_head: not_applicable (printed "0,40 par kil")
+  - sgt1932 Kef pig tariff_per_head: not_applicable (printed "0,40 par kil")
+  - sgt1932 Kef camel tariff_per_head: not_applicable (printed "0,40 par kil")
+  - sgt1932 Maharès beef tariff_per_head: not_applicable (printed "0,04 par kil")
+  - sgt1932 Maharès sheep tariff_per_head: not_applicable (printed "0,04 par kil")
+  - sgt1932 Maharès goat tariff_per_head: not_applicable (printed "0,04 par kil")
+  - sgt1932 Maharès camel tariff_per_head: not_applicable (printed "0,04 par kil")
+  - sgt1932 Mahdia beef tariff_per_head: not_applicable (printed "0,20 par kil")
+  - sgt1932 Mahdia veal tariff_per_head: not_applicable (printed "0,20 par kil")
+  - sgt1932 Mahdia sheep tariff_per_head: not_applicable (printed "0,20 par kil")
+  - sgt1932 Mahdia goat tariff_per_head: not_applicable (printed "0,20 par kil")
+  - sgt1932 Mahdia camel tariff_per_head: not_applicable (printed "0,20 par kil")
+  - sgt1932 Sfax camel tariff_per_head: not_applicable (printed "0,30 par kil")
+  - sgt1932 Souk-el-Khemis beef tariff_per_head: not_applicable (printed "0,25 par kil")
+  - sgt1932 Souk-el-Khemis veal tariff_per_head: not_applicable (printed "0,25 par kil")
+  - sgt1932 Souk-el-Khemis sheep tariff_per_head: not_applicable (printed "0,25 par kil")
+  - sgt1932 Souk-el-Khemis goat tariff_per_head: not_applicable (printed "0,25 par kil")
+  - sgt1932 Souk-el-Khemis pig tariff_per_head: not_applicable (printed "0,25 par kil")
+  - sgt1932 Sousse beef tariff_per_head: not_applicable (printed "0,44 par kil")
+  - sgt1932 Sousse veal tariff_per_head: not_applicable (printed "0,44 par kil")
+  - sgt1932 Sousse sheep tariff_per_head: not_applicable (printed "0,44 par kil")
+  - sgt1932 Sousse goat tariff_per_head: not_applicable (printed "0,44 par kil")
+  - sgt1932 Sousse pig tariff_per_head: not_applicable (printed "0,44 par kil")
+  - sgt1932 Sousse camel tariff_per_head: not_applicable (printed "0,44 par kil")
   - sgt1922 Djemmal goat sums_collected: total_mismatch = 680
   - sgt1922 Saint-Germain sheep sums_collected: total_mismatch = 6.00
   - sgt1922 Zaghouan goat sums_collected: total_mismatch = 4003

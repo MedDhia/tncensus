@@ -2,17 +2,17 @@
 
 *Public assistance budget: receipts by budget line, ten-year series (sgt1922–sgt1926).*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926. Source gallica.bnf.fr / BnF.
+Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926. Source gallica.bnf.fr / BnF.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 42, f66; sgt1923 (`bpt6k9105649x`): p. 46, f548; sgt1925 (`bpt6k9105650k`): p. 46, f70; sgt1926 (`bpt6k9105650k`): p. 54, f618.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 42, f32; sgt1922 (`bpt6k9105649x`): p. 42, f66; sgt1923 (`bpt6k9105649x`): p. 46, f548; sgt1925 (`bpt6k9105650k`): p. 46, f70; sgt1926 (`bpt6k9105650k`): p. 54, f618.
 
 Transcriptions: `../transcribed/health_finance_<edition>.txt`, sections `[receipts_series]`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_finance.py build`. Per-check output: `health_finance_validation.json`.
 
-Rows: 86. Years: 1913–1926. Unit of `value`: francs; amounts are as printed, centimes kept as decimals (printed » = 0).
+Rows: 96. Years: 1912–1926. Unit of `value`: francs; amounts are as printed, centimes kept as decimals (printed » = 0).
 
 Printed for overlapping year windows: each year is taken from the **latest** edition that prints it (SPEC_ADDENDUM rule 4; `census` = that edition) and every other printing of the same cell is compared below. Duplicate printings are not stored.
 
-Years printed by each edition: sgt1922 1913–1922; sgt1923 1914–1923; sgt1924 1915–1924; sgt1925 1915–1925; sgt1926 1917–1926.
+Years printed by each edition: sgt1921 1912–1921; sgt1922 1913–1922; sgt1923 1914–1923; sgt1924 1915–1924; sgt1925 1915–1925; sgt1926 1917–1926.
 
 ## Columns
 
@@ -40,9 +40,9 @@ From the 1923 budget the receipts are one lump-sum allocation: sgt1923 prints 55
 
 ## Validation
 
-- Checks against printed totals: 51; passed: 51; failed: 0.
+- Checks against printed totals: 61; passed: 61; failed: 0.
 
-- Overlapping printings: 464 cell comparisons between editions; 2 differences.
+- Overlapping printings: 563 cell comparisons between editions; 2 differences.
 
 | year | cell | edition | printed | latest edition | printed | stored (edition, flag) |
 |---|---|---|---|---|---|---|
@@ -53,10 +53,11 @@ From the 1923 budget the receipts are one lump-sum allocation: sgt1923 prints 55
 
 ## Cross-check of budget totals
 
-The total of each budget year printed in the receipt series, the expenditure series, the receipts table and the credits table of every edition that prints it, and the printed difference with the previous budget (totals line) against the two totals: 81 comparisons, 76 equal.
-  - 1919: receipts series TOTAUX (sgt1922) 252937.5 vs expenditure series TOTAUX (sgt1923) 238937.5
-  - 1920: receipts series TOTAUX (sgt1922) 349700 vs expenditure series TOTAUX (sgt1923) 350700
+The total of each budget year printed in the receipt series, the expenditure series, the receipts table and the credits table of every edition that prints it, and the printed difference with the previous budget (totals line) against the two totals: 106 comparisons, 100 equal.
+  - 1919: receipts series TOTAUX (sgt1921) 252937.5 vs expenditure series TOTAUX (sgt1923) 238937.5
+  - 1920: receipts series TOTAUX (sgt1921) 349700 vs expenditure series TOTAUX (sgt1923) 350700
   - 1926: receipts series TOTAUX (sgt1926) 924100 vs budget receipts TOTAUX (sgt1926) 1019100
   - 1926: receipts series TOTAUX (sgt1926) 924100 vs budget receipts TOTAUX (sgt1927) 1019100
   - 1926: receipts series TOTAUX (sgt1926) 924100 vs budget credits TOTAUX (sgt1926) 1019100
+  - 1932: budget receipts TOTAUX (sgt1932) 2647389.5 vs budget receipts TOTAUX (sgt1933) 3309889
 

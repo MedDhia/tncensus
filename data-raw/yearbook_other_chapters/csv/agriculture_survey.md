@@ -36,20 +36,20 @@ Survey of the *Agriculture* chapter (chapter XI up to sgt1935, chapter X in sgt1
 
 | CSV | sections | editions | read on the image |
 |---|---|---|---|
-| `agriculture_land` | land_a, land_b, land_c, land_d | sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939 | every printing, cell by cell |
-| `agriculture_crops` | crops_a, crops_b, crops_c, crops_d | sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939 | every printing, cell by cell |
-| `agriculture_cereal_zones` | zones | sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939 | every printing, cell by cell |
-| `agriculture_yield_classes` | surfaces, classes, zclasses | sgt1922, sgt1923, sgt1924, sgt1925 | every printing, cell by cell |
-| `agriculture_cereal_farmers` | split | sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939 | every printing, cell by cell |
-| `agriculture_vine` | vine | sgt1922, sgt1923, sgt1924, sgt1925 | every printing, cell by cell |
-| `agriculture_olive` | olive | sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939 | every printing, cell by cell |
+| `agriculture_land` | land_a, land_b, land_c, land_d | sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939 | every printing, cell by cell |
+| `agriculture_crops` | crops_a, crops_b, crops_c, crops_d | sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939 | every printing, cell by cell |
+| `agriculture_cereal_zones` | zones | sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939 | every printing, cell by cell |
+| `agriculture_yield_classes` | surfaces, classes, zclasses | sgt1921, sgt1922, sgt1923, sgt1924, sgt1925 | every printing, cell by cell |
+| `agriculture_cereal_farmers` | split | sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939 | every printing, cell by cell |
+| `agriculture_vine` | vine | sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1932, sgt1933, sgt1934, sgt1937, sgt1938 | every printing, cell by cell |
+| `agriculture_olive` | olive | sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939 | every printing, cell by cell |
 | `agriculture_dates` | dates | sgt1936, sgt1939 | every printing, cell by cell |
-| `agriculture_animals` | animals | sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939 | every printing, cell by cell |
-| `agriculture_forest_area` | forest_a | sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930 | every printing, cell by cell |
+| `agriculture_animals` | animals | sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939 | every printing, cell by cell |
+| `agriculture_forest_area` | forest_a | sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1937, sgt1938 | every printing, cell by cell |
 | `agriculture_forest_domain` | forest_domain | sgt1935, sgt1936, sgt1939 | every printing, cell by cell |
-| `agriculture_forest_products` | forest_b | sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939 | every printing, cell by cell |
-| `agriculture_forest_revenue` | forest_c | sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939 | every printing, cell by cell |
-| `agriculture_forest_offences_fires` | forest_de | sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927 | every printing, cell by cell |
+| `agriculture_forest_products` | forest_b | sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939 | every printing, cell by cell |
+| `agriculture_forest_revenue` | forest_c | sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939 | every printing, cell by cell |
+| `agriculture_forest_offences_fires` | forest_de | sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927 | every printing, cell by cell |
 
 ## Coverage
 

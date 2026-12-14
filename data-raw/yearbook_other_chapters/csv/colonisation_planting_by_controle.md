@@ -2,13 +2,13 @@
 
 *Sales with an obligation to plant: planting authorisations and definitive sales since 1893, by contrôle civil and nationality.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1922, sgt1923. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1921, sgt1922, sgt1923. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 426, f450, p. 427, f451; sgt1923 (`bpt6k9105649x`): p. 438, f940, p. 439, f941.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 426, f224, p. 427, f224; sgt1922 (`bpt6k9105649x`): p. 426, f450, p. 427, f451; sgt1923 (`bpt6k9105649x`): p. 438, f940, p. 439, f941.
 
 Transcriptions: `../transcribed/colonisation_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_colonisation.py build`.
 
-Rows: 144. Years: 1922, 1923.
+Rows: 216. Years: 1921, 1922, 1923.
 
 Units: number and hectares (`unit`); suggested value_type: mixed.
 
@@ -44,7 +44,7 @@ Survey of the whole chapter in every edition: `colonisation_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 88; passed: 84; failed: 4.
+- Checks against printed totals and identities: 132; passed: 128; failed: 4.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -59,6 +59,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (2 printings): sgt1922 f450, sgt1923 f940.
+- Read cell by cell on the page images (3 printings): sgt1921 f224, sgt1922 f450, sgt1923 f940.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

@@ -30,16 +30,16 @@ Survey of the *Travail et prévoyance sociale* chapter (XIV in sgt1925, XV in sg
 
 | CSV | sections | editions | read on the image |
 |---|---|---|---|
-| `labour_hbm_dwellings` | hbm_built | sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939 | every printing, cell by cell |
-| `labour_hbm_finance` | hbm_finance | sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936 | every printing, cell by cell |
+| `labour_hbm_dwellings` | hbm_built | sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939 | every printing, cell by cell |
+| `labour_hbm_finance` | hbm_finance | sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937 | every printing, cell by cell |
 | `labour_hbm_pending` | hbm_award | sgt1930 | every printing, cell by cell |
-| `labour_accidents_nationality` | acc_nat | sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939 | every printing, cell by cell |
-| `labour_accidents_outcome` | acc_sev | sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1939 | every printing, cell by cell |
-| `labour_accidents_causes` | acc_cause | sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939 | every printing, cell by cell |
-| `labour_strikes` | strikes | sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939 | every printing, cell by cell |
-| `labour_strike_details` | strike_detail | sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935 | every printing, cell by cell |
-| `labour_placement` | placement | sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939 | every printing, cell by cell |
-| `labour_cost_of_living` | col | sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939 | every printing, cell by cell |
+| `labour_accidents_nationality` | acc_nat | sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939 | every printing, cell by cell |
+| `labour_accidents_outcome` | acc_sev | sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1937, sgt1938, sgt1939 | every printing, cell by cell |
+| `labour_accidents_causes` | acc_cause | sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939 | every printing, cell by cell |
+| `labour_strikes` | strikes | sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939 | every printing, cell by cell |
+| `labour_strike_details` | strike_detail | sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935 | every printing, cell by cell |
+| `labour_placement` | placement | sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939 | every printing, cell by cell |
+| `labour_cost_of_living` | col | sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939 | every printing, cell by cell |
 | `labour_immigration_visas` | visas, visa_trade | sgt1939 | every printing, cell by cell |
 | `labour_collective_agreements` | conventions, arbitration | sgt1939 | every printing, cell by cell |
 

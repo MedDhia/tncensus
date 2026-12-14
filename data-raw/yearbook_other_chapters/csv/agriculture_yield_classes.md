@@ -50,7 +50,7 @@ Survey of the whole chapter in every edition: `agriculture_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 3986; passed: 3677; failed: 309.
+- Checks against printed totals and identities: 4978; passed: 4600; failed: 378.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -80,6 +80,71 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1925 p.278 (f302) zclasses oats [north] 1925_ind: p6 = h6 / surfaces ensemencées: cells give 85.56, printed 84.40 (difference -1.16)
   - sgt1925 p.279 (f303) zclasses oats [centre_south] 1924_eur: p05 = h05 / surfaces ensemencées: cells give 68.05, printed 68.01 (difference -0.04)
   - sgt1925 p.279 (f303) zclasses oats [centre_south] 1924_eur: p6 = h6 / surfaces ensemencées: cells give 31.95, printed 31.99 (difference 0.04)
+  - sgt1921 p.217 (f119) classes wheat 1915_ind: classes vs TOTAUX: cells give 448180.91, printed 448380.91 (difference 200.00)
+  - sgt1921 p.216 (f119) classes wheat 1915 c3: Européens + Indigènes vs TOTAUX: cells give 56218.98, printed 56418.98 (difference 200.00)
+  - sgt1921 p.217 (f119) classes wheat 1916_eur: classes vs TOTAUX: cells give 63551.92, printed 63511.92 (difference -40.00)
+  - sgt1921 p.217 (f119) classes wheat 1916_tot r5: c5 / TOTAUX = 0.08444, printed 0.0958
+  - sgt1921 p.217 (f119) classes wheat 1916 tot: Européens + Indigènes vs TOTAUX: cells give 553072.51, printed 553112.51 (difference 40.00)
+  - sgt1921 p.217 (f119) classes wheat 1918_eur: classes vs TOTAUX: cells give 81872.97, printed 81866.97 (difference -6.00)
+  - sgt1921 p.217 (f119) classes wheat 1918_tot: classes vs TOTAUX: cells give 638276.59, printed 638270.59 (difference -6.00)
+  - sgt1921 p.217 (f119) classes wheat 1919_ind r4: c4 / TOTAUX = 0.12618, printed 0.1211
+  - sgt1921 p.217 (f119) classes wheat 1921_tot r5: c5 / TOTAUX = 0.05493, printed 0.0565
+  - sgt1921 p.219 (f120) classes barley 1917_ind: classes vs TOTAUX: cells give 445708.79, printed 455708.79 (difference 10000.00)
+  - sgt1921 p.218 (f120) classes barley 1917_tot r1: c1 / TOTAUX = 0.05408, printed 0.0548
+  - sgt1921 p.219 (f120) classes barley 1917 tot: Européens + Indigènes vs TOTAUX: cells give 475932.56, printed 465932.56 (difference -10000.00)
+  - sgt1921 p.219 (f120) classes barley 1918_ind: classes vs TOTAUX: cells give 534695.24, printed 543695.24 (difference 9000.00)
+  - sgt1921 p.219 (f120) classes barley 1918_ind r4: c4 / TOTAUX = 0.11069, printed 0.1272
+  - sgt1921 p.219 (f120) classes barley 1918_tot: classes vs TOTAUX: cells give 566011.71, printed 565011.77 (difference -999.94)
+  - sgt1921 p.219 (f120) classes barley 1918_tot r6: c6 / TOTAUX = 0.62815, printed 0.6821
+  - sgt1921 p.218 (f120) classes barley 1918 c1: Européens + Indigènes vs TOTAUX: cells give 12828.85, printed 12828.79 (difference -0.06)
+  - sgt1921 p.219 (f120) classes barley 1918 c4: Européens + Indigènes vs TOTAUX: cells give 60662.80, printed 69662.80 (difference 9000.00)
+  - sgt1921 p.219 (f120) classes barley 1918 c6: Européens + Indigènes vs TOTAUX: cells give 353912.02, printed 354912.02 (difference 1000.00)
+  - sgt1921 p.218 (f120) classes barley 1919_eur r2: c2 / TOTAUX = 0.06609, printed 0.0647
+  - sgt1921 p.219 (f120) classes barley 1919_ind r6: c6 / TOTAUX = 0.26261, printed 0.2655
+  - sgt1921 p.219 (f120) classes barley 1919_tot: classes vs TOTAUX: cells give 351081.45, printed 351281.45 (difference 200.00)
+  - sgt1921 p.218 (f120) classes barley 1919 c2: Européens + Indigènes vs TOTAUX: cells give 77358.81, printed 77158.81 (difference -200.00)
+  - sgt1921 p.221 (f121) classes oats 1918_eur: classes vs TOTAUX: cells give 36544.55, printed 36544.75 (difference 0.20)
+  - sgt1921 p.221 (f121) classes oats 1918_tot: classes vs TOTAUX: cells give 65055.36, printed 65055.56 (difference 0.20)
+  - sgt1921 p.220 (f121) classes oats 1918_tot r2: c2 / TOTAUX = 0.00869, printed 0.0040
+  - sgt1921 p.221 (f121) classes oats 1918_tot r5: c5 / TOTAUX = 0.01555, printed 0.0170
+  - sgt1921 p.221 (f121) classes oats 1919_ind: classes vs TOTAUX: cells give 16965.37, printed 18535.37 (difference 1570.00)
+  - sgt1921 p.220 (f121) classes oats 1919_ind r3: c3 / TOTAUX = 0.00780, printed 0.0925
+  - sgt1921 p.220 (f121) classes oats 1919 c3: Européens + Indigènes vs TOTAUX: cells give 833.01, printed 2403.01 (difference 1570.00)
+  - sgt1921 p.221 (f121) classes oats 1920_ind: classes vs TOTAUX: cells give 18873.03, printed 18873.13 (difference 0.10)
+  - sgt1921 p.221 (f121) classes oats 1920 tot: Européens + Indigènes vs TOTAUX: cells give 56770.45, printed 56770.35 (difference -0.10)
+  - sgt1921 p.221 (f121) classes oats 1921_tot: classes vs TOTAUX: cells give 63426.30, printed 63426.20 (difference -0.10)
+  - sgt1921 p.221 (f121) classes oats 1921 c5: Européens + Indigènes vs TOTAUX: cells give 636.57, printed 636.67 (difference 0.10)
+  - sgt1921 p.221 (f121) classes maize 1921_eur: classes vs TOTAUX: cells give 495.30, printed 494.80 (difference -0.50)
+  - sgt1921 p.221 (f121) classes maize 1921_tot: classes vs TOTAUX: cells give 20498.10, printed 20497.60 (difference -0.50)
+  - sgt1921 p.223 (f122) classes sorghum 1919_eur r4: c4 / TOTAUX = 0.00194, printed 0
+  - sgt1921 p.222 (f122) classes sorghum 1919_ind r2: c2 / TOTAUX = 0.15748, printed 0.1666
+  - sgt1921 p.222 (f122) classes sorghum 1919_tot r3: c3 / TOTAUX = 0.00414, printed 0.0049
+  - sgt1921 p.223 (f122) classes sorghum 1921_ind: classes vs TOTAUX: cells give 985.43, printed 985.47 (difference 0.04)
+  - sgt1921 p.223 (f122) classes sorghum 1921_tot: classes vs TOTAUX: cells give 1451.74, printed 1451.78 (difference 0.04)
+  - sgt1921 p.222 (f122) classes sorghum 1921_tot r1: c1 / TOTAUX = 0.00197, printed 0.0012
+  - sgt1921 p.223 (f122) classes sorghum 1921_tot r6: c6 / TOTAUX = 0.94540, printed 0.0946
+  - sgt1921 p.223 (f122) classes sorghum 1921: TOTAUX vs surfaces imposées: cells give 1451.78, printed 1451.74 (difference -0.04)
+  - sgt1921 p.223 (f122) classes beans 1919_ind: classes vs TOTAUX: cells give 11303.36, printed 21213.36 (difference 9910.00)
+  - sgt1921 p.223 (f122) classes beans 1919_tot: classes vs TOTAUX: cells give 16246.41, printed 26156.41 (difference 9910.00)
+  - sgt1921 p.223 (f122) classes beans 1920_eur: classes vs TOTAUX: cells give 4795.75, printed 4495.65 (difference -300.10)
+  - sgt1921 p.223 (f122) classes beans 1920_eur r6: c6 / TOTAUX = 0.53492, printed 0.4681
+  - sgt1921 p.223 (f122) classes beans 1920_ind r6: c6 / TOTAUX = 0.26585, printed 0.2688
+  - sgt1921 p.223 (f122) classes beans 1920 c6: Européens + Indigènes vs TOTAUX: cells give 6731.36, printed 6431.36 (difference -300.00)
+  - sgt1921 p.223 (f122) classes beans 1920 tot: Européens + Indigènes vs TOTAUX: cells give 20770.08, printed 20770.18 (difference 0.10)
+  - sgt1921 p.223 (f122) classes beans 1921_ind: classes vs TOTAUX: cells give 17892.15, printed 17592.15 (difference -300.00)
+  - sgt1921 p.223 (f122) classes beans 1921 c6: Européens + Indigènes vs TOTAUX: cells give 19609.37, printed 19309.37 (difference -300.00)
+  - sgt1921 p.223 (f122) classes beans 1921: TOTAUX vs surfaces imposées: cells give 23183.28, printed 23183.20 (difference -0.08)
+  - sgt1921 p.224 (f123) classes chickpeas 1919_eur r3: c3 / TOTAUX = 0.03771, printed 0.0371
+  - sgt1921 p.225 (f123) classes chickpeas 1920_eur: classes vs TOTAUX: cells give 1328.34, printed 928.34 (difference -400.00)
+  - sgt1921 p.224 (f123) classes chickpeas 1920_eur r1: c1 / TOTAUX = 0.50716, printed 0.0762
+  - sgt1921 p.224 (f123) classes chickpeas 1920 c1: Européens + Indigènes vs TOTAUX: cells give 914.00, printed 514 (difference -400.00)
+  - sgt1921 p.224 (f123) classes chickpeas 1921_eur r3: c3 / TOTAUX = 0.01131, printed 0.0171
+  - sgt1921 p.225 (f123) classes chickpeas 1921_ind r6: c6 / TOTAUX = 0.79811, printed 0.0798
+  - sgt1921 p.225 (f123) classes flax 1919_eur: classes vs TOTAUX: cells give 754.21, printed 751.21 (difference -3.00)
+  - sgt1921 p.224 (f123) classes flax 1919_tot r1: c1 / TOTAUX = 0.02643, printed 0.0206
+  - sgt1921 p.225 (f123) classes flax 1919 tot: Européens + Indigènes vs TOTAUX: cells give 3059.24, printed 3062.24 (difference 3.00)
+  - sgt1921 p.225 (f123) classes flax 1921: TOTAUX vs surfaces imposées: cells give 2989.20, printed 3663.44 (difference 674.24)
+  - sgt1921 p.225 (f123) classes flax 1920: TOTAUX vs surfaces imposées: cells give 3663.44, printed 2989.20 (difference -674.24)
   - sgt1922 p.217 (f241) classes wheat 1915_ind: classes vs TOTAUX: cells give 448180.91, printed 448380.91 (difference 200.00)
   - sgt1922 p.216 (f240) classes wheat 1915 c3: Européens + Indigènes vs TOTAUX: cells give 56218.98, printed 56418.98 (difference 200.00)
   - sgt1922 p.217 (f241) classes wheat 1916_eur: classes vs TOTAUX: cells give 63551.92, printed 63511.92 (difference -40.00)
@@ -340,6 +405,10 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1924 p.251 (f1241) classes flax 1922: TOTAUX vs surfaces imposées: cells give 1594.31, printed 1494.31 (difference -100.00)
   - sgt1924 p.250 (f1240) classes flax 1923_eur r1: c1 / TOTAUX = 0.08835, printed 0.0083
   - sgt1924 p.250 (f1240) classes flax 1923_ind r1: c1 / TOTAUX = 0.00293, printed 0.0236
+  - sgt1921 p.216 (f119) surfaces wheat 1914: imposées + non imposées (with or without the terres nouvellement défrichées) vs ensemencées: cells give 405965.06, printed 405965.66 (difference 0.60)
+  - sgt1921 p.219 (f120) surfaces barley 1917: imposées + non imposées (with or without the terres nouvellement défrichées) vs ensemencées: cells give 478849.58, printed 478849.68 (difference 0.10)
+  - sgt1921 p.219 (f120) surfaces barley 1918: imposées + non imposées (with or without the terres nouvellement défrichées) vs ensemencées: cells give 573737.97, printed 573738.06 (difference 0.09)
+  - sgt1921 p.223 (f122) surfaces beans 1921: imposées + non imposées (with or without the terres nouvellement défrichées) vs ensemencées: cells give 23513.46, printed 23477.37 (difference -36.09)
   - sgt1922 p.216 (f240) surfaces wheat 1914: imposées + non imposées (with or without the terres nouvellement défrichées) vs ensemencées: cells give 405965.06, printed 405965.66 (difference 0.60)
   - sgt1922 p.217 (f241) surfaces wheat 1919: imposées + non imposées (with or without the terres nouvellement défrichées) vs ensemencées: cells give 568110.78, printed 508110.78 (difference -60000.00)
   - sgt1922 p.219 (f243) surfaces barley 1917: imposées + non imposées (with or without the terres nouvellement défrichées) vs ensemencées: cells give 478849.58, printed 478849.68 (difference 0.10)
@@ -364,16 +433,76 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1924 p.247 (f1237) surfaces beans 1921: imposées + non imposées (with or without the terres nouvellement défrichées) vs ensemencées: cells give 23513.46, printed 23477.37 (difference -36.09)
   - sgt1924 p.251 (f1241) surfaces flax 1923: imposées + non imposées (with or without the terres nouvellement défrichées) vs ensemencées: cells give 1745.63, printed 1747.63 (difference 2.00)
 
-- Overlapping printings: 2088 cell comparisons with other editions printing the same cell; 6 differences.
+- Overlapping printings: 3011 cell comparisons with other editions printing the same cell; 66 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
+| 1916 / tunisia / wheat / surfaces / all / sown / area | sgt1921 | 600029.48 | sgt1924 | 553112.51 |
 | 1916 / tunisia / wheat / surfaces / all / sown / area | sgt1922 | 600029.48 | sgt1924 | 553112.51 |
+| 1919 / tunisia / wheat / surfaces / all / sown / area | sgt1921 | 568110.78 | sgt1924 | 508110.78 |
+| 1916 / tunisia / wheat / surfaces / all / taxed / area | sgt1921 | 553112.51 | sgt1924 | 600029.48 |
 | 1916 / tunisia / wheat / surfaces / all / taxed / area | sgt1922 | 553112.51 | sgt1924 | 600029.48 |
+| 1916 / tunisia / barley / yield_classes / european / yield_6_hl_plus / ratio_to_line_total | sgt1921 | 0.6945 | sgt1923 | 0.0945 |
+| 1921 / tunisia / barley / yield_classes / indigenous / yield_6_hl_plus / ratio_to_line_total | sgt1921 | 0.7762 | sgt1924 | 0.0762 |
+| 1919 / tunisia / oats / yield_classes / european / yield_3_hl / ratio_to_line_total | sgt1921 | 0.0213 | sgt1924 | 0.213 |
+| 1919 / tunisia / maize / yield_classes / european / yield_1_hl / ratio_to_line_total | sgt1921 | 0.016 | sgt1922 | 0.0016 |
+| 1920 / tunisia / broad_beans / yield_classes / european / yield_1_hl / ratio_to_line_total | sgt1921 | 0.0335 | sgt1924 | 0.5335 |
+| 1920 / tunisia / broad_beans / yield_classes / european / yield_5_hl / area | sgt1921 | 662.23 | sgt1924 | 663.23 |
 | 1920 / tunisia / broad_beans / yield_classes / european / yield_5_hl / area | sgt1922 | 662.23 | sgt1924 | 663.23 |
 | 1920 / tunisia / broad_beans / yield_classes / european / yield_5_hl / area | sgt1923 | 662.23 | sgt1924 | 663.23 |
+| 1920 / tunisia / broad_beans / yield_classes / european / yield_6_hl_plus / area | sgt1921 | 2404.82 | sgt1924 | 2104.82 |
+| 1921 / tunisia / broad_beans / yield_classes / indigenous / yield_6_hl_plus / area | sgt1921 | 14479.80 | sgt1924 | 14179.80 |
+| 1921 / tunisia / flax / yield_classes / european / yield_1_hl / area | sgt1921 | 45.30 | sgt1924 | 0 |
+| 1921 / tunisia / flax / yield_classes / european / yield_1_hl / ratio_to_line_total | sgt1921 | 0.0456 | sgt1924 | 0 |
+| 1921 / tunisia / flax / yield_classes / european / yield_2_hl / area | sgt1921 | 24 | sgt1924 | 1 |
+| 1921 / tunisia / flax / yield_classes / european / yield_2_hl / ratio_to_line_total | sgt1921 | 0.0241 | sgt1924 | 0.0010 |
+| 1921 / tunisia / flax / yield_classes / european / yield_3_hl / area | sgt1921 | 32.60 | sgt1924 | 15.30 |
+| 1921 / tunisia / flax / yield_classes / european / yield_3_hl / ratio_to_line_total | sgt1921 | 0.0328 | sgt1924 | 0.0166 |
+| 1921 / tunisia / flax / yield_classes / indigenous / yield_1_hl / area | sgt1921 | 213.30 | sgt1924 | 26.49 |
+| 1921 / tunisia / flax / yield_classes / indigenous / yield_1_hl / ratio_to_line_total | sgt1921 | 0.1068 | sgt1924 | 0.0960 |
+| 1921 / tunisia / flax / yield_classes / indigenous / yield_2_hl / area | sgt1921 | 469.94 | sgt1924 | 83.42 |
+| 1921 / tunisia / flax / yield_classes / indigenous / yield_2_hl / ratio_to_line_total | sgt1921 | 0.2353 | sgt1924 | 0.0303 |
+| 1921 / tunisia / flax / yield_classes / indigenous / yield_3_hl / area | sgt1921 | 384.95 | sgt1924 | 130.94 |
+| 1921 / tunisia / flax / yield_classes / indigenous / yield_3_hl / ratio_to_line_total | sgt1921 | 0.1927 | sgt1924 | 0.0476 |
+| 1920 / tunisia / flax / yield_classes / european / yield_1_hl / area | sgt1921 | 0 | sgt1924 | 45.30 |
+| 1920 / tunisia / flax / yield_classes / european / yield_1_hl / ratio_to_line_total | sgt1921 | 0 | sgt1924 | 0.0456 |
+| 1920 / tunisia / flax / yield_classes / european / yield_2_hl / area | sgt1921 | 1 | sgt1924 | 24.11 |
 | 1920 / tunisia / flax / yield_classes / european / yield_2_hl / area | sgt1922 | 24 | sgt1924 | 24.11 |
 | 1920 / tunisia / flax / yield_classes / european / yield_2_hl / area | sgt1923 | 24 | sgt1924 | 24.11 |
+| 1920 / tunisia / flax / yield_classes / european / yield_2_hl / ratio_to_line_total | sgt1921 | 0.0010 | sgt1924 | 0.0241 |
+| 1920 / tunisia / flax / yield_classes / european / yield_3_hl / area | sgt1921 | 15.30 | sgt1924 | 32.60 |
+| 1920 / tunisia / flax / yield_classes / european / yield_3_hl / ratio_to_line_total | sgt1921 | 0.0166 | sgt1924 | 0.0328 |
+| 1920 / tunisia / flax / yield_classes / indigenous / yield_1_hl / area | sgt1921 | 26.49 | sgt1924 | 213.30 |
+| 1920 / tunisia / flax / yield_classes / indigenous / yield_1_hl / ratio_to_line_total | sgt1921 | 0.0096 | sgt1924 | 0.1068 |
+| 1920 / tunisia / flax / yield_classes / indigenous / yield_2_hl / area | sgt1921 | 83.42 | sgt1924 | 469.94 |
+| 1920 / tunisia / flax / yield_classes / indigenous / yield_2_hl / ratio_to_line_total | sgt1921 | 0.0303 | sgt1924 | 0.2353 |
+| 1920 / tunisia / flax / yield_classes / indigenous / yield_3_hl / area | sgt1921 | 130.94 | sgt1924 | 384.95 |
+| 1920 / tunisia / flax / yield_classes / indigenous / yield_3_hl / ratio_to_line_total | sgt1921 | 0.0476 | sgt1924 | 0.1927 |
+| 1919 / tunisia / flax / yield_classes / indigenous / yield_6_hl_plus / area | sgt1921 | 1349.99 | sgt1922 | 1340.99 |
+| 1921 / tunisia / flax / yield_classes / european / yield_4_hl / area | sgt1921 | 131.23 | sgt1924 | 30.20 |
+| 1921 / tunisia / flax / yield_classes / european / yield_4_hl / ratio_to_line_total | sgt1921 | 0.1322 | sgt1924 | 0.0329 |
+| 1921 / tunisia / flax / yield_classes / european / yield_5_hl / area | sgt1921 | 117.50 | sgt1924 | 0 |
+| 1921 / tunisia / flax / yield_classes / european / yield_5_hl / ratio_to_line_total | sgt1921 | 0.1184 | sgt1924 | 0 |
+| 1921 / tunisia / flax / yield_classes / european / yield_6_hl_plus / area | sgt1921 | 641.53 | sgt1924 | 869.74 |
+| 1921 / tunisia / flax / yield_classes / european / yield_6_hl_plus / ratio_to_line_total | sgt1921 | 0.6465 | sgt1924 | 0.9492 |
+| 1921 / tunisia / flax / yield_classes / indigenous / yield_4_hl / area | sgt1921 | 336.30 | sgt1924 | 188.93 |
+| 1921 / tunisia / flax / yield_classes / indigenous / yield_4_hl / ratio_to_line_total | sgt1921 | 0.1683 | sgt1924 | 0.0686 |
+| 1921 / tunisia / flax / yield_classes / indigenous / yield_5_hl / area | sgt1921 | 67.47 | sgt1924 | 64.58 |
+| 1921 / tunisia / flax / yield_classes / indigenous / yield_5_hl / ratio_to_line_total | sgt1921 | 0.0337 | sgt1924 | 0.0235 |
+| 1921 / tunisia / flax / yield_classes / indigenous / yield_6_hl_plus / area | sgt1921 | 525.08 | sgt1924 | 2252.84 |
+| 1921 / tunisia / flax / yield_classes / indigenous / yield_6_hl_plus / ratio_to_line_total | sgt1921 | 0.2629 | sgt1924 | 0.8200 |
+| 1920 / tunisia / flax / yield_classes / european / yield_4_hl / area | sgt1921 | 30.20 | sgt1924 | 131.23 |
+| 1920 / tunisia / flax / yield_classes / european / yield_4_hl / ratio_to_line_total | sgt1921 | 0.0329 | sgt1924 | 0.1322 |
+| 1920 / tunisia / flax / yield_classes / european / yield_5_hl / area | sgt1921 | 0 | sgt1924 | 117.50 |
+| 1920 / tunisia / flax / yield_classes / european / yield_5_hl / ratio_to_line_total | sgt1921 | 0 | sgt1924 | 0.1184 |
+| 1920 / tunisia / flax / yield_classes / european / yield_6_hl_plus / area | sgt1921 | 869.74 | sgt1924 | 641.53 |
+| 1920 / tunisia / flax / yield_classes / european / yield_6_hl_plus / ratio_to_line_total | sgt1921 | 0.9492 | sgt1924 | 0.6465 |
+| 1920 / tunisia / flax / yield_classes / indigenous / yield_4_hl / area | sgt1921 | 188.93 | sgt1924 | 336.30 |
+| 1920 / tunisia / flax / yield_classes / indigenous / yield_4_hl / ratio_to_line_total | sgt1921 | 0.0686 | sgt1924 | 0.1683 |
+| 1920 / tunisia / flax / yield_classes / indigenous / yield_5_hl / area | sgt1921 | 64.58 | sgt1924 | 67.47 |
+| 1920 / tunisia / flax / yield_classes / indigenous / yield_5_hl / ratio_to_line_total | sgt1921 | 0.0235 | sgt1924 | 0.0337 |
+| 1920 / tunisia / flax / yield_classes / indigenous / yield_6_hl_plus / area | sgt1921 | 2252.84 | sgt1924 | 525.08 |
+| 1920 / tunisia / flax / yield_classes / indigenous / yield_6_hl_plus / ratio_to_line_total | sgt1921 | 0.8200 | sgt1924 | 0.2629 |
 
 - Flagged cells: ocr_corrected: 2, reprint_corrected: 4, total_mismatch: 25.
 
@@ -411,6 +540,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (84 printings): sgt1922 f240, sgt1922 f241, sgt1922 f240, sgt1922 f241, sgt1922 f242, sgt1922 f243, sgt1922 f242, sgt1922 f243, sgt1922 f245, sgt1922 f244, sgt1922 f245, sgt1922 f245, sgt1922 f244, sgt1922 f245, sgt1922 f247, sgt1922 f246, sgt1922 f247, sgt1922 f247, sgt1922 f246, sgt1922 f247, sgt1922 f249, sgt1922 f248, sgt1922 f249, sgt1922 f249, sgt1922 f248, sgt1922 f249, sgt1923 f730, sgt1923 f731, sgt1923 f730, sgt1923 f731, sgt1923 f732, sgt1923 f733, sgt1923 f732, sgt1923 f733, sgt1923 f735, sgt1923 f734, sgt1923 f735, sgt1923 f735, sgt1923 f734, sgt1923 f735, sgt1923 f737, sgt1923 f736, sgt1923 f737, sgt1923 f737, sgt1923 f736, sgt1923 f737, sgt1923 f739, sgt1923 f738, sgt1923 f739, sgt1923 f739, sgt1923 f738, sgt1923 f739, sgt1924 f1226, sgt1924 f1227, sgt1924 f1226, sgt1924 f1227, sgt1924 f1228, sgt1924 f1229, sgt1924 f1228, sgt1924 f1229, sgt1924 f1231, sgt1924 f1230, sgt1924 f1231, sgt1924 f1233, sgt1924 f1232, sgt1924 f1233, sgt1924 f1235, sgt1924 f1234, sgt1924 f1235, sgt1924 f1237, sgt1924 f1236, sgt1924 f1237, sgt1924 f1239, sgt1924 f1238, sgt1924 f1239, sgt1924 f1241, sgt1924 f1240, sgt1924 f1241, sgt1925 f298, sgt1925 f299, sgt1925 f300, sgt1925 f301, sgt1925 f302, sgt1925 f303.
+- Read cell by cell on the page images (110 printings): sgt1921 f119, sgt1921 f119, sgt1921 f119, sgt1921 f119, sgt1921 f120, sgt1921 f120, sgt1921 f120, sgt1921 f120, sgt1921 f121, sgt1921 f121, sgt1921 f121, sgt1921 f121, sgt1921 f121, sgt1921 f121, sgt1921 f122, sgt1921 f122, sgt1921 f122, sgt1921 f122, sgt1921 f122, sgt1921 f122, sgt1921 f123, sgt1921 f123, sgt1921 f123, sgt1921 f123, sgt1921 f123, sgt1921 f123, sgt1922 f240, sgt1922 f241, sgt1922 f240, sgt1922 f241, sgt1922 f242, sgt1922 f243, sgt1922 f242, sgt1922 f243, sgt1922 f245, sgt1922 f244, sgt1922 f245, sgt1922 f245, sgt1922 f244, sgt1922 f245, sgt1922 f247, sgt1922 f246, sgt1922 f247, sgt1922 f247, sgt1922 f246, sgt1922 f247, sgt1922 f249, sgt1922 f248, sgt1922 f249, sgt1922 f249, sgt1922 f248, sgt1922 f249, sgt1923 f730, sgt1923 f731, sgt1923 f730, sgt1923 f731, sgt1923 f732, sgt1923 f733, sgt1923 f732, sgt1923 f733, sgt1923 f735, sgt1923 f734, sgt1923 f735, sgt1923 f735, sgt1923 f734, sgt1923 f735, sgt1923 f737, sgt1923 f736, sgt1923 f737, sgt1923 f737, sgt1923 f736, sgt1923 f737, sgt1923 f739, sgt1923 f738, sgt1923 f739, sgt1923 f739, sgt1923 f738, sgt1923 f739, sgt1924 f1226, sgt1924 f1227, sgt1924 f1226, sgt1924 f1227, sgt1924 f1228, sgt1924 f1229, sgt1924 f1228, sgt1924 f1229, sgt1924 f1231, sgt1924 f1230, sgt1924 f1231, sgt1924 f1233, sgt1924 f1232, sgt1924 f1233, sgt1924 f1235, sgt1924 f1234, sgt1924 f1235, sgt1924 f1237, sgt1924 f1236, sgt1924 f1237, sgt1924 f1239, sgt1924 f1238, sgt1924 f1239, sgt1924 f1241, sgt1924 f1240, sgt1924 f1241, sgt1925 f298, sgt1925 f299, sgt1925 f300, sgt1925 f301, sgt1925 f302, sgt1925 f303.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 45.

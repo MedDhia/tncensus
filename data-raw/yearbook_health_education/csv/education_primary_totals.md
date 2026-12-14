@@ -2,13 +2,13 @@
 
 *Total of primary education, by type, nationality and sex (sgt1922–sgt1936).*
 
-Source: *Statistique générale de la Tunisie*, chapter "Instruction publique et beaux-arts" (VII; VI in sgt1936 and sgt1939), editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter "Instruction publique et beaux-arts" (VII; VI in sgt1936 and sgt1939), editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views used: sgt1922 (`bpt6k9105649x`): p. 124, f148, p. 125, f149; sgt1923 (`bpt6k9105649x`): p. 130, f632, p. 131, f633; sgt1924 (`bpt6k9105649x`): p. 132, f1122, p. 133, f1123; sgt1925 (`bpt6k9105650k`): p. 134, f158, p. 135, f159; sgt1926 (`bpt6k9105650k`): p. 144, f708, p. 145, f709; sgt1927 (`bpt6k91056510`): p. 142, f170, p. 143, f171; sgt1928 (`bpt6k91056510`): p. 142, f694, p. 143, f695; sgt1929 (`bpt6k9105652d`): p. 144, f172, p. 145, f173; sgt1930 (`bpt6k9105652d`): p. 148, f706, p. 149, f707; sgt1935 (`bpt6k9105653t`): p. 84, f104, p. 85, f105; sgt1936 (`bpt6k91056547`): p. 62, f73, p. 63, f74.
+Pages and views used: sgt1921 (`bc6p06x1hnq`): p. 124, f73, p. 125, f73; sgt1922 (`bpt6k9105649x`): p. 124, f148, p. 125, f149; sgt1923 (`bpt6k9105649x`): p. 130, f632, p. 131, f633; sgt1924 (`bpt6k9105649x`): p. 132, f1122, p. 133, f1123; sgt1925 (`bpt6k9105650k`): p. 134, f158, p. 135, f159; sgt1926 (`bpt6k9105650k`): p. 144, f708, p. 145, f709; sgt1927 (`bpt6k91056510`): p. 142, f170, p. 143, f171; sgt1928 (`bpt6k91056510`): p. 142, f694, p. 143, f695; sgt1929 (`bpt6k9105652d`): p. 144, f172, p. 145, f173; sgt1930 (`bpt6k9105652d`): p. 148, f706, p. 149, f707; sgt1931 (`bc6p06z32h3`): p. 154, f141; sgt1932 (`bc6p06xpg03`): p. 154, f90; sgt1933 (`bc6p06xpt1j`): p. 94, f60; sgt1934 (`bc6p06xk6pp`): p. 90, f58; sgt1935 (`bpt6k9105653t`): p. 84, f104, p. 85, f105; sgt1936 (`bpt6k91056547`): p. 62, f73, p. 63, f74; sgt1937 (`bc6p06xjj40`): p. 62, f34; sgt1938 (`bc6p06xkf8q`): p. 62, f34.
 
 Transcriptions: `../transcribed/education_sum_<edition>.txt`; rebuild with `python3 data-raw/yearbook_health_education/extract_education_summary.py build`. Per-check output: `education_summary_validation.json`.
 
-Rows: 429. Years: 1921–1936 (13 years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1934, 1935, 1936).
+Rows: 689. Years: 1920–1938.
 
 Printed once per edition, for the edition's own year; all editions are kept (SPEC_ADDENDUM rule 5).
 
@@ -40,16 +40,21 @@ Cells hidden in the binding and solved from the printed totals (`derived_from_to
 
 ## Footnotes printed under the table
 
-- (1) Ces nombres figurent déjà dans la statistique du Collège Sadiki (petit Collège), des Écoles normales d'instituteurs et d'institutrices (Écoles d'application) et du Petit Lycée Jules-Ferry. Ils ne sont reportés ici que pour déterminer le total général des élèves qui reçoivent l'enseignement primaire. Dans le tableau de la population scolaire, ils sont comptés seulement dans le total des établissements à personnalité civile. (sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1935, sgt1936)
+- (1) Ces nombres figurent déjà dans la statistique du Collège Sadiki (petit Collège), des Écoles normales d'instituteurs et d'institutrices (Écoles d'application) et du Petit Lycée Jules-Ferry. Ils ne sont reportés ici que pour déterminer le total général des élèves qui reçoivent l'enseignement primaire. Dans le tableau de la population scolaire, ils sont comptés seulement dans le total des établissements à personnalité civile. (sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1935, sgt1936)
 
 ## Validation
 
-- Checks against printed totals: 308; passed: 306; failed: 2.
+- Checks against printed totals: 501; passed: 494; failed: 7.
 
 Failed checks (every cell involved was re-read on a native-resolution crop; the printed figures are as transcribed; see the commentary above):
 
   - sgt1930 public_primary boys: nationalities vs TOTAUX: cells give 45129, printed 45138
   - sgt1930 TOTAUX block 0 column 0: rows vs total line: cells give 8280, printed 8289
+  - sgt1931 public_primary boys: nationalities vs TOTAUX: cells give 47311, printed 47315
+  - sgt1931 TOTAUX boys: nationalities vs TOTAUX: cells give 52561, printed 52565
+  - sgt1937 TOTAUX girls: nationalities vs TOTAUX: cells give 28861, printed 28862
+  - sgt1937 TOTAUX: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 88880, printed 88879
+  - sgt1937 TOTAUX block 1 column 6: rows vs total line: cells give 28861, printed 28862
 
 - Flagged cells: derived_from_totals: 4, total_mismatch: 1.
 
@@ -61,8 +66,53 @@ Failed checks (every cell involved was re-read on a native-resolution crop; the 
 
 ## Cross-checks with other tables of the chapter
 
-- 344 comparisons; equal: 315; different: 29.
+- 558 comparisons; equal: 467; different: 91.
   - sgt1930 'public_primary' boys column 0: primary/first-degree total vs population table: cells give 6667, printed 6676
+  - sgt1931 'public_primary' boys column 2: primary/first-degree total vs population table: cells give 3623, printed 3627
+  - sgt1932 'private' boys column 0: primary/first-degree total vs population table: cells give 841, printed 1071
+  - sgt1932 'private' boys column 1: primary/first-degree total vs population table: cells give 127, printed 135
+  - sgt1932 'private' boys column 2: primary/first-degree total vs population table: cells give 1739, printed 1831
+  - sgt1932 'private' boys column 3: primary/first-degree total vs population table: cells give 599, printed 621
+  - sgt1932 'private' boys column 4: primary/first-degree total vs population table: cells give 30, printed 37
+  - sgt1932 'private' boys column 5: primary/first-degree total vs population table: cells give 32, printed 36
+  - sgt1932 'private' boys column 6: primary/first-degree total vs population table: cells give 3368, printed 3731
+  - sgt1932 'private' girls column 0: primary/first-degree total vs population table: cells give 1183, printed 1404
+  - sgt1932 'private' girls column 1: primary/first-degree total vs population table: cells give 530, printed 536
+  - sgt1932 'private' girls column 2: primary/first-degree total vs population table: cells give 1136, printed 1156
+  - sgt1932 'private' girls column 3: primary/first-degree total vs population table: cells give 629, printed 645
+  - sgt1932 'private' girls column 4: primary/first-degree total vs population table: cells give 69, printed 72
+  - sgt1932 'private' girls column 5: primary/first-degree total vs population table: cells give 44, printed 49
+  - sgt1932 'private' girls column 6: primary/first-degree total vs population table: cells give 3591, printed 3862
+  - sgt1932 'private' previous-year total vs sgt1931 total: cells give 6878, printed 7499
+  - sgt1932 'TOTAUX' previous-year total vs sgt1931 total: cells give 76700, printed 77321
+  - sgt1933 'private' boys column 0: primary/first-degree total vs population table: cells give 896, printed 1179
+  - sgt1933 'private' boys column 1: primary/first-degree total vs population table: cells give 119, printed 141
+  - sgt1933 'private' boys column 2: primary/first-degree total vs population table: cells give 1738, printed 1844
+  - sgt1933 'private' boys column 3: primary/first-degree total vs population table: cells give 593, printed 623
+  - sgt1933 'private' boys column 4: primary/first-degree total vs population table: cells give 24, printed 33
+  - sgt1933 'private' boys column 5: primary/first-degree total vs population table: cells give 20, printed 26
+  - sgt1933 'private' boys column 6: primary/first-degree total vs population table: cells give 3390, printed 3846
+  - sgt1933 'private' girls column 0: primary/first-degree total vs population table: cells give 1208, printed 1481
+  - sgt1933 'private' girls column 1: primary/first-degree total vs population table: cells give 550, printed 552
+  - sgt1933 'private' girls column 2: primary/first-degree total vs population table: cells give 1144, printed 1168
+  - sgt1933 'private' girls column 3: primary/first-degree total vs population table: cells give 615, printed 635
+  - sgt1933 'private' girls column 4: primary/first-degree total vs population table: cells give 47, printed 49
+  - sgt1933 'private' girls column 5: primary/first-degree total vs population table: cells give 37, printed 45
+  - sgt1933 'private' girls column 6: primary/first-degree total vs population table: cells give 3601, printed 3930
+  - sgt1934 'private' boys column 0: primary/first-degree total vs population table: cells give 863, printed 1170
+  - sgt1934 'private' boys column 1: primary/first-degree total vs population table: cells give 80, printed 94
+  - sgt1934 'private' boys column 2: primary/first-degree total vs population table: cells give 1750, printed 1859
+  - sgt1934 'private' boys column 3: primary/first-degree total vs population table: cells give 677, printed 699
+  - sgt1934 'private' boys column 4: primary/first-degree total vs population table: cells give 29, printed 39
+  - sgt1934 'private' boys column 5: primary/first-degree total vs population table: cells give 28, printed 44
+  - sgt1934 'private' boys column 6: primary/first-degree total vs population table: cells give 3427, printed 3905
+  - sgt1934 'private' girls column 0: primary/first-degree total vs population table: cells give 1135, printed 1418
+  - sgt1934 'private' girls column 1: primary/first-degree total vs population table: cells give 570, printed 573
+  - sgt1934 'private' girls column 2: primary/first-degree total vs population table: cells give 1127, printed 1140
+  - sgt1934 'private' girls column 3: primary/first-degree total vs population table: cells give 625, printed 645
+  - sgt1934 'private' girls column 4: primary/first-degree total vs population table: cells give 50, printed 55
+  - sgt1934 'private' girls column 5: primary/first-degree total vs population table: cells give 21, printed 25
+  - sgt1934 'private' girls column 6: primary/first-degree total vs population table: cells give 3528, printed 3856
   - sgt1935 'private' boys column 0: primary/first-degree total vs population table: cells give 770, printed 1050
   - sgt1935 'private' boys column 1: primary/first-degree total vs population table: cells give 91, printed 128
   - sgt1935 'private' boys column 2: primary/first-degree total vs population table: cells give 1977, printed 2142
@@ -91,3 +141,20 @@ Failed checks (every cell involved was re-read on a native-resolution crop; the 
   - sgt1936 'private' girls column 4: primary/first-degree total vs population table: cells give 51, printed 55
   - sgt1936 'private' girls column 5: primary/first-degree total vs population table: cells give 18, printed 20
   - sgt1936 'private' girls column 6: primary/first-degree total vs population table: cells give 3955, printed 4343
+  - sgt1937 'private' boys column 0: primary/first-degree total vs population table: cells give 940, printed 1263
+  - sgt1937 'private' boys column 1: primary/first-degree total vs population table: cells give 98, printed 131
+  - sgt1937 'private' boys column 2: primary/first-degree total vs population table: cells give 1870, printed 2049
+  - sgt1937 'private' boys column 3: primary/first-degree total vs population table: cells give 732, printed 768
+  - sgt1937 'private' boys column 4: primary/first-degree total vs population table: cells give 24, printed 29
+  - sgt1937 'private' boys column 5: primary/first-degree total vs population table: cells give 14, printed 21
+  - sgt1937 'private' boys column 6: primary/first-degree total vs population table: cells give 3678, printed 4261
+  - sgt1937 'private' girls column 0: primary/first-degree total vs population table: cells give 1759, printed 2113
+  - sgt1937 'private' girls column 1: primary/first-degree total vs population table: cells give 569, printed 573
+  - sgt1937 'private' girls column 2: primary/first-degree total vs population table: cells give 1152, printed 1169
+  - sgt1937 'private' girls column 3: primary/first-degree total vs population table: cells give 705, printed 724
+  - sgt1937 'private' girls column 4: primary/first-degree total vs population table: cells give 60, printed 64
+  - sgt1937 'private' girls column 5: primary/first-degree total vs population table: cells give 15, printed 20
+  - sgt1937 'private' girls column 6: primary/first-degree total vs population table: cells give 4260, printed 4663
+  - sgt1938 'estab_primary_classes' previous-year total vs sgt1937 total: cells give 4210, printed 2827
+  - sgt1938 'public_primary' previous-year total vs sgt1937 total: cells give 73409, printed 78114
+  - sgt1938 'TOTAUX' previous-year total vs sgt1937 total: cells give 77619, printed 88879

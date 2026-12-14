@@ -1,8 +1,12 @@
 {
  "justice_french_criminal": {
-  "rows": 150,
-  "checks": 198,
+  "rows": 168,
+  "checks": 286,
   "failed": [
+   "sgt1921 p.63 (f42) fr_criminal [Tunis] 1917: total = criminal + correctional_contradictory + correctional_default: cells give 1305, printed 1287 (difference -18)",
+   "sgt1921 p.63 (f42) fr_criminal [Tunis] 1919: total = criminal + correctional_contradictory + correctional_default: cells give 1495, printed 1473 (difference -22)",
+   "sgt1921 p.63 (f42) fr_criminal [Tunis] 1921: total = criminal + correctional_contradictory + correctional_default: cells give 2242, printed 2198 (difference -44)",
+   "sgt1921 p.65 (f43) fr_criminal [Sousse] 1920: total = criminal + correctional_contradictory + correctional_default: cells give 538, printed 520 (difference -18)",
    "sgt1922 p.63 (f87) fr_criminal [Tunis] 1917: total = criminal + correctional_contradictory + correctional_default: cells give 1305, printed 1287 (difference -18)",
    "sgt1922 p.63 (f87) fr_criminal [Tunis] 1919: total = criminal + correctional_contradictory + correctional_default: cells give 1495, printed 1473 (difference -22)",
    "sgt1922 p.63 (f87) fr_criminal [Tunis] 1921: total = criminal + correctional_contradictory + correctional_default: cells give 2242, printed 2198 (difference -44)",
@@ -58,10 +62,41 @@
    "sgt1930 p.84 (f642) fr_criminal 1925: total@Tunis = criminal@Tunis + correctional_contradictory@Tunis + correctional_default@Tunis: cells give 2079, printed 2050 (difference -29)",
    "sgt1930 p.84 (f642) fr_criminal 1926: total@Tunis = criminal@Tunis + correctional_contradictory@Tunis + correctional_default@Tunis: cells give 1824, printed 1787 (difference -37)",
    "sgt1930 p.84 (f642) fr_criminal 1929: total@Tunis = criminal@Tunis + correctional_contradictory@Tunis + correctional_default@Tunis: cells give 2269, printed 2236 (difference -33)",
+   "sgt1931 p.90 (f94) fr_criminal 1923: total@Sousse = criminal@Sousse + correctional_contradictory@Sousse + correctional_default@Sousse: cells give 449, printed 432 (difference -17)",
+   "sgt1931 p.90 (f94) fr_criminal 1929: total@Sousse = criminal@Sousse + correctional_contradictory@Sousse + correctional_default@Sousse: cells give 711, printed 712 (difference 1)",
+   "sgt1931 p.90 (f94) fr_criminal 1921: total@Tunis = criminal@Tunis + correctional_contradictory@Tunis + correctional_default@Tunis: cells give 2242, printed 2498 (difference 256)",
+   "sgt1931 p.90 (f94) fr_criminal 1925: total@Tunis = criminal@Tunis + correctional_contradictory@Tunis + correctional_default@Tunis: cells give 2079, printed 2050 (difference -29)",
+   "sgt1931 p.90 (f94) fr_criminal 1926: total@Tunis = criminal@Tunis + correctional_contradictory@Tunis + correctional_default@Tunis: cells give 1824, printed 1787 (difference -37)",
+   "sgt1931 p.90 (f94) fr_criminal 1929: total@Tunis = criminal@Tunis + correctional_contradictory@Tunis + correctional_default@Tunis: cells give 2269, printed 2236 (difference -33)",
+   "sgt1932 p.90 (f58) fr_criminal 1923: total@Sousse = criminal@Sousse + correctional_contradictory@Sousse + correctional_default@Sousse: cells give 449, printed 432 (difference -17)",
+   "sgt1932 p.90 (f58) fr_criminal 1928: total@Sousse = criminal@Sousse + correctional_contradictory@Sousse + correctional_default@Sousse: cells give 702, printed 704 (difference 2)",
+   "sgt1932 p.90 (f58) fr_criminal 1929: total@Sousse = criminal@Sousse + correctional_contradictory@Sousse + correctional_default@Sousse: cells give 711, printed 712 (difference 1)",
+   "sgt1932 p.90 (f58) fr_criminal 1931: total@Sousse = criminal@Sousse + correctional_contradictory@Sousse + correctional_default@Sousse: cells give 704, printed 604 (difference -100)",
+   "sgt1932 p.90 (f58) fr_criminal 1925: total@Tunis = criminal@Tunis + correctional_contradictory@Tunis + correctional_default@Tunis: cells give 2079, printed 2050 (difference -29)",
+   "sgt1932 p.90 (f58) fr_criminal 1926: total@Tunis = criminal@Tunis + correctional_contradictory@Tunis + correctional_default@Tunis: cells give 1824, printed 1787 (difference -37)",
+   "sgt1932 p.90 (f58) fr_criminal 1929: total@Tunis = criminal@Tunis + correctional_contradictory@Tunis + correctional_default@Tunis: cells give 2269, printed 2236 (difference -33)",
+   "sgt1933 p.60 (f43) fr_criminal 1931: total@Sousse = criminal@Sousse + correctional_contradictory@Sousse + correctional_default@Sousse: cells give 704, printed 604 (difference -100)",
+   "sgt1933 p.60 (f43) fr_criminal 1933: total@Tunis = criminal@Tunis + correctional_contradictory@Tunis + correctional_default@Tunis: cells give 3390, printed 3384 (difference -6)",
+   "sgt1934 p.56 (f41) fr_criminal 1933: total@Tunis = criminal@Tunis + correctional_contradictory@Tunis + correctional_default@Tunis: cells give 3390, printed 3384 (difference -6)",
    "sgt1935 p.52 (f72) fr_criminal 1933: total@Tunis = criminal@Tunis + correctional_contradictory@Tunis + correctional_default@Tunis: cells give 3390, printed 3384 (difference -6)"
   ],
-  "overlap_compared": 444,
+  "overlap_compared": 690,
   "overlap_diffs": [
+   [
+    [
+     1920,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "correctional_contradictory"
+    ],
+    "sgt1921",
+    "416",
+    "sgt1929",
+    "516"
+   ],
    [
     [
      1920,
@@ -106,14 +141,122 @@
     "416",
     "sgt1929",
     "516"
+   ],
+   [
+    [
+     1928,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "correctional_contradictory"
+    ],
+    "sgt1931",
+    "535",
+    "sgt1932",
+    "533"
+   ],
+   [
+    [
+     1931,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "criminal"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1933",
+    "9"
+   ],
+   [
+    [
+     1931,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "correctional_contradictory"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1933",
+    "524"
+   ],
+   [
+    [
+     1931,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "correctional_default"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1933",
+    "171"
+   ],
+   [
+    [
+     1934,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "criminal"
+    ],
+    "sgt1934",
+    "0",
+    "sgt1936",
+    "13"
+   ],
+   [
+    [
+     1934,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "correctional_contradictory"
+    ],
+    "sgt1934",
+    "0",
+    "sgt1936",
+    "454"
+   ],
+   [
+    [
+     1934,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "correctional_default"
+    ],
+    "sgt1934",
+    "0",
+    "sgt1936",
+    "161"
    ]
   ],
   "reprint_corrected": []
  },
  "justice_french_civil": {
-  "rows": 200,
-  "checks": 195,
+  "rows": 224,
+  "checks": 283,
   "failed": [
+   "sgt1921 p.63 (f42) fr_civil [Tunis] 1914: total = contradictory + default + preparatory + on_petition: cells give 2611, printed 2619 (difference 8)",
+   "sgt1921 p.63 (f42) fr_civil [Tunis] 1917: total = contradictory + default + preparatory + on_petition: cells give 1160, printed 1150 (difference -10)",
+   "sgt1921 p.65 (f43) fr_civil [Sousse] 1916: total = contradictory + default + preparatory + on_petition: cells give 350, printed 400 (difference 50)",
    "sgt1922 p.63 (f87) fr_civil [Tunis] 1914: total = contradictory + default + preparatory + on_petition: cells give 2611, printed 2619 (difference 8)",
    "sgt1922 p.63 (f87) fr_civil [Tunis] 1917: total = contradictory + default + preparatory + on_petition: cells give 1160, printed 1150 (difference -10)",
    "sgt1922 p.65 (f89) fr_civil [Sousse] 1916: total = contradictory + default + preparatory + on_petition: cells give 350, printed 400 (difference 50)",
@@ -167,11 +310,33 @@
    "sgt1930 p.84 (f642) fr_civil 1921: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 1885, printed 2485 (difference 600)",
    "sgt1930 p.84 (f642) fr_civil 1924: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 3075, printed 3025 (difference -50)",
    "sgt1930 p.84 (f642) fr_civil 1929: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 5825, printed 5225 (difference -600)",
+   "sgt1931 p.90 (f94) fr_civil 1922: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 607, printed 602 (difference -5)",
+   "sgt1931 p.90 (f94) fr_civil 1924: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 1058, printed 1038 (difference -20)",
+   "sgt1931 p.90 (f94) fr_civil 1927: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 1224, printed 1233 (difference 9)",
+   "sgt1931 p.90 (f94) fr_civil 1928: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 1467, printed 1489 (difference 22)",
+   "sgt1931 p.90 (f94) fr_civil 1929: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 2004, printed 1933 (difference -71)",
+   "sgt1931 p.90 (f94) fr_civil 1921: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 1885, printed 2485 (difference 600)",
+   "sgt1931 p.90 (f94) fr_civil 1924: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 3075, printed 3025 (difference -50)",
+   "sgt1931 p.90 (f94) fr_civil 1929: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 5825, printed 5225 (difference -600)",
+   "sgt1932 p.90 (f58) fr_civil 1922: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 607, printed 602 (difference -5)",
+   "sgt1932 p.90 (f58) fr_civil 1924: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 1058, printed 1038 (difference -20)",
+   "sgt1932 p.90 (f58) fr_civil 1927: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 1224, printed 1233 (difference 9)",
+   "sgt1932 p.90 (f58) fr_civil 1928: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 1467, printed 1489 (difference 22)",
+   "sgt1932 p.90 (f58) fr_civil 1929: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 2004, printed 1933 (difference -71)",
+   "sgt1932 p.90 (f58) fr_civil 1932: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 1447, printed 1547 (difference 100)",
+   "sgt1932 p.90 (f58) fr_civil 1924: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 3075, printed 3025 (difference -50)",
+   "sgt1932 p.90 (f58) fr_civil 1929: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 5825, printed 5225 (difference -600)",
+   "sgt1933 p.60 (f43) fr_civil 1932: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 1447, printed 1547 (difference 100)",
+   "sgt1933 p.60 (f43) fr_civil 1933: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 13629, printed 12953 (difference -676)",
+   "sgt1934 p.56 (f41) fr_civil 1932: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 1447, printed 1547 (difference 100)",
+   "sgt1934 p.56 (f41) fr_civil 1933: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 13629, printed 12953 (difference -676)",
    "sgt1935 p.52 (f72) fr_civil 1933: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 13629, printed 12953 (difference -676)",
    "sgt1936 p.43 (f54) fr_civil 1934: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 15136, printed 15133 (difference -3)",
-   "sgt1936 p.43 (f54) fr_civil 1936: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 9825, printed 11456 (difference 1631)"
+   "sgt1936 p.43 (f54) fr_civil 1936: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 9825, printed 11456 (difference 1631)",
+   "sgt1937 p.43 (f24) fr_civil 1936: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 9825, printed 11456 (difference 1631)",
+   "sgt1938 p.41 (f23) fr_civil 1936: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 9825, printed 11456 (difference 1631)"
   ],
-  "overlap_compared": 592,
+  "overlap_compared": 920,
   "overlap_diffs": [
    [
     [
@@ -183,6 +348,21 @@
      null,
      "preparatory"
     ],
+    "sgt1921",
+    "177",
+    "sgt1927",
+    "122"
+   ],
+   [
+    [
+     1918,
+     "Tunis",
+     null,
+     null,
+     null,
+     null,
+     "preparatory"
+    ],
     "sgt1922",
     "177",
     "sgt1927",
@@ -228,9 +408,24 @@
      null,
      "contradictory"
     ],
+    "sgt1921",
+    "857",
+    "sgt1931",
+    "257"
+   ],
+   [
+    [
+     1921,
+     "Tunis",
+     null,
+     null,
+     null,
+     null,
+     "contradictory"
+    ],
     "sgt1922",
     "857",
-    "sgt1930",
+    "sgt1931",
     "257"
    ],
    [
@@ -245,7 +440,7 @@
     ],
     "sgt1923",
     "857",
-    "sgt1930",
+    "sgt1931",
     "257"
    ],
    [
@@ -260,8 +455,23 @@
     ],
     "sgt1924",
     "857",
-    "sgt1930",
+    "sgt1931",
     "257"
+   ],
+   [
+    [
+     1920,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "default"
+    ],
+    "sgt1921",
+    "197",
+    "sgt1929",
+    "192"
    ],
    [
     [
@@ -320,8 +530,83 @@
     ],
     "sgt1924",
     "343",
-    "sgt1930",
+    "sgt1932",
     "363"
+   ],
+   [
+    [
+     1931,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "contradictory"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1933",
+    "684"
+   ],
+   [
+    [
+     1931,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "default"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1933",
+    "478"
+   ],
+   [
+    [
+     1931,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "preparatory"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1933",
+    "42"
+   ],
+   [
+    [
+     1931,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "on_petition"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1933",
+    "206"
+   ],
+   [
+    [
+     1934,
+     "Tunis",
+     null,
+     null,
+     null,
+     null,
+     "contradictory"
+    ],
+    "sgt1934",
+    "7711",
+    "sgt1936",
+    "7714"
    ],
    [
     [
@@ -337,6 +622,66 @@
     "7711",
     "sgt1936",
     "7714"
+   ],
+   [
+    [
+     1934,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "contradictory"
+    ],
+    "sgt1934",
+    "0",
+    "sgt1936",
+    "708"
+   ],
+   [
+    [
+     1934,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "default"
+    ],
+    "sgt1934",
+    "0",
+    "sgt1936",
+    "283"
+   ],
+   [
+    [
+     1934,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "preparatory"
+    ],
+    "sgt1934",
+    "0",
+    "sgt1936",
+    "78"
+   ],
+   [
+    [
+     1934,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "on_petition"
+    ],
+    "sgt1934",
+    "0",
+    "sgt1936",
+    "114"
    ]
   ],
   "reprint_corrected": [
@@ -364,7 +709,7 @@
      null,
      "contradictory"
     ],
-    "sgt1930",
+    "sgt1931",
     "257",
     "sgt1924",
     "857",
@@ -394,7 +739,7 @@
      null,
      "contradictory"
     ],
-    "sgt1930",
+    "sgt1932",
     "363",
     "sgt1924",
     "343",
@@ -418,9 +763,13 @@
   ]
  },
  "justice_french_commercial": {
-  "rows": 300,
-  "checks": 196,
+  "rows": 336,
+  "checks": 284,
   "failed": [
+   "sgt1921 p.66 (f44) fr_commercial [Sousse] 1915: total = contradictory + default + preparatory + on_petition + bankruptcies + liquidations: cells give 139, printed 149 (difference 10)",
+   "sgt1921 p.66 (f44) fr_commercial [Sousse] 1916: total = contradictory + default + preparatory + on_petition + bankruptcies + liquidations: cells give 277, printed 377 (difference 100)",
+   "sgt1921 p.66 (f44) fr_commercial [Sousse] 1919: total = contradictory + default + preparatory + on_petition + bankruptcies + liquidations: cells give 335, printed 235 (difference -100)",
+   "sgt1921 p.66 (f44) fr_commercial [Sousse] 1920: total = contradictory + default + preparatory + on_petition + bankruptcies + liquidations: cells give 310, printed 242 (difference -68)",
    "sgt1922 p.64 (f88) fr_commercial [Tunis] 1922: total = contradictory + default + preparatory + on_petition + bankruptcies + liquidations: cells give 4300, printed 2780 (difference -1520)",
    "sgt1922 p.66 (f90) fr_commercial [Sousse] 1915: total = contradictory + default + preparatory + on_petition + bankruptcies + liquidations: cells give 139, printed 149 (difference 10)",
    "sgt1922 p.66 (f90) fr_commercial [Sousse] 1916: total = contradictory + default + preparatory + on_petition + bankruptcies + liquidations: cells give 277, printed 377 (difference 100)",
@@ -459,25 +808,273 @@
    "sgt1930 p.85 (f643) fr_commercial 1922: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis + bankruptcies@Tunis + liquidations@Tunis: cells give 4300, printed 2780 (difference -1520)",
    "sgt1930 p.85 (f643) fr_commercial 1926: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis + bankruptcies@Tunis + liquidations@Tunis: cells give 3145, printed 3170 (difference 25)",
    "sgt1930 p.85 (f643) fr_commercial 1929: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis + bankruptcies@Tunis + liquidations@Tunis: cells give 4138, printed 4128 (difference -10)",
+   "sgt1931 p.91 (f95) fr_commercial 1922: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis + bankruptcies@Tunis + liquidations@Tunis: cells give 4300, printed 2780 (difference -1520)",
+   "sgt1931 p.91 (f95) fr_commercial 1926: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis + bankruptcies@Tunis + liquidations@Tunis: cells give 3145, printed 3170 (difference 25)",
+   "sgt1931 p.91 (f95) fr_commercial 1929: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis + bankruptcies@Tunis + liquidations@Tunis: cells give 4138, printed 4128 (difference -10)",
+   "sgt1932 p.91 (f58) fr_commercial 1932: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse + bankruptcies@Sousse + liquidations@Sousse: cells give 1867, printed 2567 (difference 700)",
+   "sgt1932 p.91 (f58) fr_commercial 1922: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis + bankruptcies@Tunis + liquidations@Tunis: cells give 4300, printed 2780 (difference -1520)",
+   "sgt1932 p.91 (f58) fr_commercial 1926: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis + bankruptcies@Tunis + liquidations@Tunis: cells give 3145, printed 3170 (difference 25)",
+   "sgt1932 p.91 (f58) fr_commercial 1929: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis + bankruptcies@Tunis + liquidations@Tunis: cells give 4138, printed 4128 (difference -10)",
+   "sgt1932 p.91 (f58) fr_commercial 1932: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis + bankruptcies@Tunis + liquidations@Tunis: cells give 8001, printed 6159 (difference -1842)",
+   "sgt1933 p.60 (f43) fr_commercial 1932: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse + bankruptcies@Sousse + liquidations@Sousse: cells give 1867, printed 2567 (difference 700)",
+   "sgt1933 p.60 (f43) fr_commercial 1933: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse + bankruptcies@Sousse + liquidations@Sousse: cells give 2388, printed 2378 (difference -10)",
+   "sgt1933 p.60 (f43) fr_commercial 1932: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis + bankruptcies@Tunis + liquidations@Tunis: cells give 8001, printed 6159 (difference -1842)",
+   "sgt1934 p.56 (f41) fr_commercial 1932: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse + bankruptcies@Sousse + liquidations@Sousse: cells give 1867, printed 2567 (difference 700)",
+   "sgt1934 p.56 (f41) fr_commercial 1933: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse + bankruptcies@Sousse + liquidations@Sousse: cells give 2388, printed 2378 (difference -10)",
+   "sgt1934 p.56 (f41) fr_commercial 1932: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis + bankruptcies@Tunis + liquidations@Tunis: cells give 8001, printed 6159 (difference -1842)",
+   "sgt1934 p.56 (f41) fr_commercial 1934: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis + bankruptcies@Tunis + liquidations@Tunis: cells give 8046, printed 7746 (difference -300)",
    "sgt1935 p.52 (f72) fr_commercial 1933: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse + bankruptcies@Sousse + liquidations@Sousse: cells give 2388, printed 2378 (difference -10)",
    "sgt1935 p.52 (f72) fr_commercial 1934: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse + bankruptcies@Sousse + liquidations@Sousse: cells give 1442, printed 1542 (difference 100)",
    "sgt1936 p.43 (f54) fr_commercial 1934: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse + bankruptcies@Sousse + liquidations@Sousse: cells give 1442, printed 1542 (difference 100)",
    "sgt1936 p.43 (f54) fr_commercial 1936: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse + bankruptcies@Sousse + liquidations@Sousse: cells give 685, printed 677 (difference -8)",
+   "sgt1937 p.43 (f24) fr_commercial 1936: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse + bankruptcies@Sousse + liquidations@Sousse: cells give 685, printed 677 (difference -8)",
+   "sgt1937 p.43 (f24) fr_commercial 1937: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse + bankruptcies@Sousse + liquidations@Sousse: cells give 830, printed 522 (difference -308)",
+   "sgt1937 p.43 (f24) fr_commercial 1937: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis + bankruptcies@Tunis + liquidations@Tunis: cells give 1976, printed 0 (difference -1976)",
+   "sgt1938 p.41 (f23) fr_commercial 1936: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse + bankruptcies@Sousse + liquidations@Sousse: cells give 685, printed 677 (difference -8)",
+   "sgt1938 p.41 (f23) fr_commercial 1937: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse + bankruptcies@Sousse + liquidations@Sousse: cells give 530, printed 522 (difference -8)",
+   "sgt1938 p.41 (f23) fr_commercial 1937: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis + bankruptcies@Tunis + liquidations@Tunis: cells give 1976, printed 0 (difference -1976)",
+   "sgt1938 p.41 (f23) fr_commercial 1938: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis + bankruptcies@Tunis + liquidations@Tunis: cells give 1619, printed 0 (difference -1619)",
    "sgt1939 p.43 (f49) fr_commercial 1937: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse + bankruptcies@Sousse + liquidations@Sousse: cells give 530, printed 522 (difference -8)"
   ],
-  "overlap_compared": 888,
-  "overlap_diffs": [],
+  "overlap_compared": 1380,
+  "overlap_diffs": [
+   [
+    [
+     1931,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "contradictory"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1933",
+    "668"
+   ],
+   [
+    [
+     1931,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "default"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1933",
+    "453"
+   ],
+   [
+    [
+     1931,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "preparatory"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1933",
+    "48"
+   ],
+   [
+    [
+     1931,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "on_petition"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1933",
+    "397"
+   ],
+   [
+    [
+     1931,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "bankruptcies"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1933",
+    "130"
+   ],
+   [
+    [
+     1931,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "liquidations"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1933",
+    "34"
+   ],
+   [
+    [
+     1934,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "contradictory"
+    ],
+    "sgt1934",
+    "0",
+    "sgt1936",
+    "545"
+   ],
+   [
+    [
+     1934,
+     "Tunis",
+     null,
+     null,
+     null,
+     null,
+     "default"
+    ],
+    "sgt1934",
+    "1498",
+    "sgt1936",
+    "1198"
+   ],
+   [
+    [
+     1934,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "default"
+    ],
+    "sgt1934",
+    "0",
+    "sgt1936",
+    "445"
+   ],
+   [
+    [
+     1934,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "preparatory"
+    ],
+    "sgt1934",
+    "0",
+    "sgt1936",
+    "48"
+   ],
+   [
+    [
+     1934,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "on_petition"
+    ],
+    "sgt1934",
+    "0",
+    "sgt1936",
+    "312"
+   ],
+   [
+    [
+     1934,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "bankruptcies"
+    ],
+    "sgt1934",
+    "0",
+    "sgt1936",
+    "79"
+   ],
+   [
+    [
+     1934,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "liquidations"
+    ],
+    "sgt1934",
+    "0",
+    "sgt1936",
+    "13"
+   ],
+   [
+    [
+     1937,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "contradictory"
+    ],
+    "sgt1937",
+    "489",
+    "sgt1939",
+    "189"
+   ]
+  ],
   "reprint_corrected": []
  },
  "justice_ouzara_criminal": {
-  "rows": 73,
-  "checks": 171,
+  "rows": 113,
+  "checks": 232,
   "failed": [
    "sgt1924 p.74 (f1064) tn_ouzara_criminal 1920: TOTAUX = pending_start + entered: cells give 1375, printed 1385 (difference 10)",
    "sgt1926 p.83 (f647) tn_ouzara_criminal 1923: out_total = out_acquittal + out_conviction: cells give 197, printed 237 (difference 40)"
   ],
-  "overlap_compared": 152,
+  "overlap_compared": 240,
   "overlap_diffs": [
+   [
+    [
+     1920,
+     null,
+     null,
+     null,
+     null,
+     null,
+     "pending_start"
+    ],
+    "sgt1921",
+    "494",
+    "sgt1924",
+    "484"
+   ],
    [
     [
      1920,
@@ -702,6 +1299,36 @@
     "265",
     "sgt1928",
     "214"
+   ],
+   [
+    [
+     1930,
+     null,
+     null,
+     null,
+     null,
+     null,
+     "out_acquittal"
+    ],
+    "sgt1930",
+    "116",
+    "sgt1931",
+    "35"
+   ],
+   [
+    [
+     1930,
+     null,
+     null,
+     null,
+     null,
+     null,
+     "out_conviction"
+    ],
+    "sgt1930",
+    "35",
+    "sgt1931",
+    "116"
    ]
   ],
   "reprint_corrected": [
@@ -723,8 +1350,8 @@
   ]
  },
  "justice_ouzara_appeals": {
-  "rows": 686,
-  "checks": 450,
+  "rows": 1008,
+  "checks": 660,
   "failed": [
    "sgt1924 p.74 (f1064) tn_appeals_civil Gafsa: out_total = confirmed + partly_reversed + fully_reversed + struck_off: cells give 97, printed 103 (difference 6)",
    "sgt1924 p.74 (f1064) tn_appeals_civil partly_reversed: lines vs TOTAUX: cells give 195, printed 201 (difference 6)",
@@ -733,6 +1360,14 @@
    "sgt1926 p.83 (f647) tn_appeals_civil total_to_judge: lines vs TOTAUX: cells give 3702, printed 3602 (difference -100)",
    "sgt1928 p.81 (f633) tn_appeals_civil Le Kef: out_total = confirmed + partly_reversed + fully_reversed + struck_off: cells give 162, printed 172 (difference 10)",
    "sgt1928 p.81 (f633) tn_appeals_civil TOTAUX: out_total = confirmed + partly_reversed + fully_reversed + struck_off: cells give 1123, printed 1133 (difference 10)",
+   "sgt1931 p.93 (f97) tn_appeals_civil Le Kef: out_total = confirmed + partly_reversed + fully_reversed + struck_off: cells give 195, printed 191 (difference -4)",
+   "sgt1931 p.93 (f97) tn_appeals_civil Sfax: out_total = confirmed + partly_reversed + fully_reversed + struck_off: cells give 205, printed 209 (difference 4)",
+   "sgt1932 p.93 (f59) tn_appeals_civil Kairouan: pending_end = total_to_judge + -out_total: cells give 168, printed 173 (difference 5)",
+   "sgt1932 p.93 (f59) tn_appeals_civil Sfax: pending_end = total_to_judge + -out_total: cells give 173, printed 168 (difference -5)",
+   "sgt1933 p.63 (f44) tn_appeals_civil Le Kef: total_to_judge = pending_start + entered: cells give 333, printed 323 (difference -10)",
+   "sgt1933 p.63 (f44) tn_appeals_civil TOTAUX: total_to_judge = pending_start + entered: cells give 3488, printed 3478 (difference -10)",
+   "sgt1933 p.63 (f44) tn_appeals_civil Sousse: pending_end = total_to_judge + -out_total: cells give 390, printed 310 (difference -80)",
+   "sgt1933 p.63 (f44) tn_appeals_civil pending_end: lines vs TOTAUX: cells give 2091, printed 2171 (difference 80)",
    "sgt1922 p.67 (f91) tn_appeals_correctional TOTAUX: pending_end = total_to_judge + -out_total: cells give 175, printed 185 (difference 10)",
    "sgt1922 p.67 (f91) tn_appeals_correctional pending_end: lines vs TOTAUX: cells give 175, printed 185 (difference 10)"
   ],
@@ -741,9 +1376,10 @@
   "reprint_corrected": []
  },
  "justice_regional_courts": {
-  "rows": 766,
-  "checks": 1114,
+  "rows": 1064,
+  "checks": 1836,
   "failed": [
+   "sgt1921 p.68 (f45) tn_regional [civil] 1921:entered: lines vs TOTAUX: cells give 17105, printed 17125 (difference 20)",
    "sgt1922 p.68 (f92) tn_regional [civil] 1921:entered: lines vs TOTAUX: cells give 17105, printed 17125 (difference 20)",
    "sgt1922 p.68 (f92) tn_regional [correctional] 1919:entered: lines vs TOTAUX: cells give 17989, printed 17980 (difference -9)",
    "sgt1923 p.77 (f575) tn_regional [civil] 1921:entered: lines vs TOTAUX: cells give 17105, printed 17125 (difference 20)",
@@ -764,9 +1400,105 @@
    "sgt1930 p.88 (f646) tn_regional [civil] 1930:pending_start: lines vs TOTAUX: cells give 5388, printed 5748 (difference 360)",
    "sgt1930 p.88 (f646) tn_regional [civil] Driba: pending_end 1929 = pending_start 1930: cells give 2952, printed 2592 (difference -360)",
    "sgt1930 p.88 (f646) tn_regional [correctional] Gafsa 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 190, printed 207 (difference 17)",
-   "sgt1930 p.88 (f646) tn_regional [correctional] TOTAUX 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 4154, printed 4171 (difference 17)"
+   "sgt1930 p.88 (f646) tn_regional [correctional] TOTAUX 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 4154, printed 4171 (difference 17)",
+   "sgt1931 p.94 (f98) tn_regional [correctional] 1927:pending_start: lines vs TOTAUX: cells give 3285, printed 3495 (difference 210)",
+   "sgt1931 p.94 (f98) tn_regional [correctional] 1928:convicted: lines vs TOTAUX: cells give 11634, printed 11631 (difference -3)",
+   "sgt1931 p.94 (f98) tn_regional [correctional] Driba 1927: pending_end = pending_start + entered - convicted - acquitted: cells give 856, printed 766 (difference -90)",
+   "sgt1931 p.94 (f98) tn_regional [correctional] Sousse 1928: pending_end = pending_start + entered - convicted - acquitted: cells give 600, printed 603 (difference 3)",
+   "sgt1931 p.94 (f98) tn_regional [correctional] Gafsa 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 190, printed 207 (difference 17)",
+   "sgt1931 p.94 (f98) tn_regional [correctional] TOTAUX 1927: pending_end = pending_start + entered - convicted - acquitted: cells give 3434, printed 3134 (difference -300)",
+   "sgt1931 p.94 (f98) tn_regional [correctional] TOTAUX 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 4154, printed 4171 (difference 17)",
+   "sgt1932 p.94 (f60) tn_regional [civil] 1929:entered: lines vs TOTAUX: cells give 13332, printed 13322 (difference -10)",
+   "sgt1932 p.94 (f60) tn_regional [civil] 1929:pending_end: lines vs TOTAUX: cells give 5388, printed 5748 (difference 360)",
+   "sgt1932 p.94 (f60) tn_regional [civil] 1930:pending_start: lines vs TOTAUX: cells give 5388, printed 5748 (difference 360)",
+   "sgt1932 p.94 (f60) tn_regional [correctional] 1929:entered: lines vs TOTAUX: cells give 14101, printed 14116 (difference 15)",
+   "sgt1932 p.94 (f60) tn_regional [correctional] 1929:pending_end: lines vs TOTAUX: cells give 3205, printed 3196 (difference -9)",
+   "sgt1932 p.94 (f60) tn_regional [correctional] 1930:pending_start: lines vs TOTAUX: cells give 3205, printed 3196 (difference -9)",
+   "sgt1932 p.94 (f60) tn_regional [correctional] 1930:entered: lines vs TOTAUX: cells give 18549, printed 18540 (difference -9)",
+   "sgt1932 p.94 (f60) tn_regional [correctional] 1930:convicted: lines vs TOTAUX: cells give 15112, printed 15111 (difference -1)",
+   "sgt1932 p.94 (f60) tn_regional [correctional] 1931:entered: lines vs TOTAUX: cells give 16926, printed 16924 (difference -2)",
+   "sgt1932 p.94 (f60) tn_regional [correctional] 1932:entered: lines vs TOTAUX: cells give 14760, printed 15560 (difference 800)",
+   "sgt1932 p.94 (f60) tn_regional [correctional] 1932:pending_end: lines vs TOTAUX: cells give 4957, printed 4357 (difference -600)",
+   "sgt1932 p.94 (f60) tn_regional [correctional] Driba 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 1476, printed 1776 (difference 300)",
+   "sgt1932 p.94 (f60) tn_regional [correctional] Sousse 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 1133, printed 2129 (difference 996)",
+   "sgt1932 p.94 (f60) tn_regional [correctional] Kairouan 1931: pending_end = pending_start + entered - convicted - acquitted: cells give 207, printed 205 (difference -2)",
+   "sgt1932 p.94 (f60) tn_regional [correctional] Kairouan 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 144, printed 143 (difference -1)",
+   "sgt1932 p.94 (f60) tn_regional [correctional] Le Kef 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 223, printed 323 (difference 100)",
+   "sgt1932 p.94 (f60) tn_regional [correctional] Gafsa 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 189, printed 207 (difference 18)",
+   "sgt1932 p.94 (f60) tn_regional [correctional] Gafsa 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 135, printed 140 (difference 5)",
+   "sgt1932 p.94 (f60) tn_regional [correctional] Gabès 1929: pending_end = pending_start + entered - convicted - acquitted: cells give 312, printed 321 (difference 9)",
+   "sgt1932 p.94 (f60) tn_regional [correctional] Gabès 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 313, printed 304 (difference -9)",
+   "sgt1932 p.94 (f60) tn_regional [correctional] TOTAUX 1929: pending_end = pending_start + entered - convicted - acquitted: cells give 3211, printed 3196 (difference -15)",
+   "sgt1932 p.94 (f60) tn_regional [correctional] TOTAUX 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 4145, printed 4171 (difference 26)",
+   "sgt1933 p.64 (f45) tn_regional [civil] 1929:entered: lines vs TOTAUX: cells give 13332, printed 13322 (difference -10)",
+   "sgt1933 p.64 (f45) tn_regional [civil] 1929:pending_end: lines vs TOTAUX: cells give 5388, printed 5748 (difference 360)",
+   "sgt1933 p.64 (f45) tn_regional [civil] 1930:pending_start: lines vs TOTAUX: cells give 5388, printed 5748 (difference 360)",
+   "sgt1933 p.64 (f45) tn_regional [civil] 1933:pending_end: lines vs TOTAUX: cells give 4080, printed 4180 (difference 100)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] 1930:convicted: lines vs TOTAUX: cells give 15112, printed 15111 (difference -1)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] 1931:entered: lines vs TOTAUX: cells give 16926, printed 16924 (difference -2)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] 1932:entered: lines vs TOTAUX: cells give 14760, printed 15560 (difference 800)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] 1932:pending_end: lines vs TOTAUX: cells give 4957, printed 4357 (difference -600)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] 1933:pending_start: lines vs TOTAUX: cells give 4957, printed 4357 (difference -600)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] 1933:entered: lines vs TOTAUX: cells give 15752, printed 15757 (difference 5)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] Driba 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 1476, printed 1776 (difference 300)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] Driba 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 2113, printed 1723 (difference -390)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] Sousse 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 1133, printed 2129 (difference 996)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] Sousse 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 2473, printed 2111 (difference -362)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] Kairouan 1931: pending_end = pending_start + entered - convicted - acquitted: cells give 207, printed 205 (difference -2)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] Kairouan 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 144, printed 143 (difference -1)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] Kairouan 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 60, printed 108 (difference 48)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] Le Kef 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 223, printed 323 (difference 100)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] Le Kef 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 914, printed 959 (difference 45)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] Sfax 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 245, printed 257 (difference 12)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] Gafsa 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 189, printed 207 (difference 18)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] Gafsa 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 135, printed 140 (difference 5)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] Gafsa 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 55, printed 84 (difference 29)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] Gabès 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 221, printed 232 (difference 11)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] Béja 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 192, printed 204 (difference 12)",
+   "sgt1933 p.64 (f45) tn_regional [correctional] TOTAUX 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 4154, printed 4171 (difference 17)",
+   "sgt1934 p.60 (f43) tn_regional [civil] 1930:pending_start: lines vs TOTAUX: cells give 5378, printed 5338 (difference -40)",
+   "sgt1934 p.60 (f43) tn_regional [civil] 1931:pending_start: lines vs TOTAUX: cells give 5003, printed 4993 (difference -10)",
+   "sgt1934 p.60 (f43) tn_regional [civil] 1932:pending_start: lines vs TOTAUX: cells give 4855, printed 5155 (difference 300)",
+   "sgt1934 p.60 (f43) tn_regional [civil] 1933:pending_end: lines vs TOTAUX: cells give 4402, printed 4280 (difference -122)",
+   "sgt1934 p.60 (f43) tn_regional [civil] 1934:pending_start: lines vs TOTAUX: cells give 4402, printed 4280 (difference -122)",
+   "sgt1934 p.60 (f43) tn_regional [civil] 1934:pending_end: lines vs TOTAUX: cells give 4018, printed 4027 (difference 9)",
+   "sgt1934 p.60 (f43) tn_regional [civil] Sousse: pending_end 1931 = pending_start 1932: cells give 584, printed 284 (difference -300)",
+   "sgt1934 p.60 (f43) tn_regional [civil] Béja: pending_end 1930 = pending_start 1931: cells give 225, printed 235 (difference 10)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] 1930:pending_start: lines vs TOTAUX: cells give 3205, printed 3196 (difference -9)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] 1930:convicted: lines vs TOTAUX: cells give 15112, printed 15111 (difference -1)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] 1931:entered: lines vs TOTAUX: cells give 16926, printed 16924 (difference -2)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] 1932:entered: lines vs TOTAUX: cells give 14760, printed 15560 (difference 800)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] 1932:pending_end: lines vs TOTAUX: cells give 4957, printed 4357 (difference -600)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] 1933:pending_start: lines vs TOTAUX: cells give 4957, printed 4357 (difference -600)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] 1933:entered: lines vs TOTAUX: cells give 15752, printed 15757 (difference 5)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] 1934:pending_start: lines vs TOTAUX: cells give 5725, printed 5698 (difference -27)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] 1934:pending_end: lines vs TOTAUX: cells give 7740, printed 6940 (difference -800)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Driba 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 1476, printed 1776 (difference 300)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Driba 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 2113, printed 1723 (difference -390)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Sousse 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 1133, printed 2129 (difference 996)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Sousse 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 2473, printed 2111 (difference -362)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Sousse 1934: pending_end = pending_start + entered - convicted - acquitted: cells give 1850, printed 1824 (difference -26)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Sousse: pending_end 1933 = pending_start 1934: cells give 2111, printed 2157 (difference 46)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Kairouan 1931: pending_end = pending_start + entered - convicted - acquitted: cells give 207, printed 205 (difference -2)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Kairouan 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 144, printed 143 (difference -1)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Kairouan 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 60, printed 108 (difference 48)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Le Kef 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 223, printed 323 (difference 100)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Le Kef 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 914, printed 959 (difference 45)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Le Kef 1934: pending_end = pending_start + entered - convicted - acquitted: cells give 1084, printed 1888 (difference 804)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Le Kef: pending_end 1933 = pending_start 1934: cells give 959, printed 955 (difference -4)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Sfax 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 245, printed 257 (difference 12)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Gafsa 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 189, printed 207 (difference 18)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Gafsa 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 135, printed 140 (difference 5)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Gafsa 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 55, printed 84 (difference 29)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Gabès 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 313, printed 304 (difference -9)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Gabès 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 221, printed 232 (difference 11)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Béja 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 192, printed 204 (difference 12)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Béja 1934: pending_end = pending_start + entered - convicted - acquitted: cells give 233, printed 228 (difference -5)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] Béja: pending_end 1933 = pending_start 1934: cells give 204, printed 209 (difference 5)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] TOTAUX 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 4154, printed 4171 (difference 17)",
+   "sgt1934 p.60 (f43) tn_regional [correctional] TOTAUX: pending_end 1933 = pending_start 1934: cells give 5678, printed 5698 (difference 20)"
   ],
-  "overlap_compared": 1784,
+  "overlap_compared": 2976,
   "overlap_diffs": [
    [
     [
@@ -800,6 +1532,126 @@
    ],
    [
     [
+     1927,
+     null,
+     "civil",
+     null,
+     null,
+     "Sousse",
+     "pending_start"
+    ],
+    "sgt1927",
+    "512",
+    "sgt1931",
+    "542"
+   ],
+   [
+    [
+     1927,
+     null,
+     "civil",
+     null,
+     null,
+     "Sousse",
+     "pending_start"
+    ],
+    "sgt1928",
+    "512",
+    "sgt1931",
+    "542"
+   ],
+   [
+    [
+     1927,
+     null,
+     "civil",
+     null,
+     null,
+     "Sousse",
+     "pending_start"
+    ],
+    "sgt1929",
+    "512",
+    "sgt1931",
+    "542"
+   ],
+   [
+    [
+     1927,
+     null,
+     "civil",
+     null,
+     null,
+     "Sousse",
+     "pending_start"
+    ],
+    "sgt1930",
+    "512",
+    "sgt1931",
+    "542"
+   ],
+   [
+    [
+     1927,
+     null,
+     "correctional",
+     null,
+     null,
+     "Driba",
+     "pending_start"
+    ],
+    "sgt1927",
+    "804",
+    "sgt1931",
+    "894"
+   ],
+   [
+    [
+     1927,
+     null,
+     "correctional",
+     null,
+     null,
+     "Driba",
+     "pending_start"
+    ],
+    "sgt1928",
+    "804",
+    "sgt1931",
+    "894"
+   ],
+   [
+    [
+     1927,
+     null,
+     "correctional",
+     null,
+     null,
+     "Driba",
+     "pending_start"
+    ],
+    "sgt1929",
+    "804",
+    "sgt1931",
+    "894"
+   ],
+   [
+    [
+     1927,
+     null,
+     "correctional",
+     null,
+     null,
+     "Driba",
+     "pending_start"
+    ],
+    "sgt1930",
+    "804",
+    "sgt1931",
+    "894"
+   ],
+   [
+    [
      1928,
      null,
      "correctional",
@@ -810,16 +1662,453 @@
     ],
     "sgt1929",
     "3168",
-    "sgt1930",
+    "sgt1932",
     "3138"
+   ],
+   [
+    [
+     1928,
+     null,
+     "correctional",
+     null,
+     null,
+     "Sousse",
+     "convicted"
+    ],
+    "sgt1931",
+    "3254",
+    "sgt1932",
+    "3251"
+   ],
+   [
+    [
+     1929,
+     null,
+     "civil",
+     null,
+     null,
+     "Driba",
+     "pending_end"
+    ],
+    "sgt1929",
+    "2952",
+    "sgt1933",
+    "2592"
+   ],
+   [
+    [
+     1929,
+     null,
+     "civil",
+     null,
+     null,
+     "Driba",
+     "pending_end"
+    ],
+    "sgt1930",
+    "2952",
+    "sgt1933",
+    "2592"
+   ],
+   [
+    [
+     1929,
+     null,
+     "civil",
+     null,
+     null,
+     "Driba",
+     "pending_end"
+    ],
+    "sgt1931",
+    "2952",
+    "sgt1933",
+    "2592"
+   ],
+   [
+    [
+     1929,
+     null,
+     "correctional",
+     null,
+     null,
+     "Gabès",
+     "pending_end"
+    ],
+    "sgt1932",
+    "321",
+    "sgt1933",
+    "312"
+   ],
+   [
+    [
+     1930,
+     null,
+     "civil",
+     null,
+     null,
+     "Driba",
+     "pending_start"
+    ],
+    "sgt1931",
+    "2952",
+    "sgt1934",
+    "2592"
+   ],
+   [
+    [
+     1930,
+     null,
+     "civil",
+     null,
+     null,
+     "Kairouan",
+     "pending_start"
+    ],
+    "sgt1930",
+    "463",
+    "sgt1934",
+    "453"
+   ],
+   [
+    [
+     1930,
+     null,
+     "civil",
+     null,
+     null,
+     "Kairouan",
+     "pending_start"
+    ],
+    "sgt1931",
+    "463",
+    "sgt1934",
+    "453"
+   ],
+   [
+    [
+     1930,
+     null,
+     "civil",
+     null,
+     null,
+     "Kairouan",
+     "pending_start"
+    ],
+    "sgt1932",
+    "463",
+    "sgt1934",
+    "453"
+   ],
+   [
+    [
+     1930,
+     null,
+     "civil",
+     null,
+     null,
+     "Kairouan",
+     "pending_start"
+    ],
+    "sgt1933",
+    "463",
+    "sgt1934",
+    "453"
+   ],
+   [
+    [
+     1930,
+     null,
+     "correctional",
+     null,
+     null,
+     "Gafsa",
+     "convicted"
+    ],
+    "sgt1930",
+    "545",
+    "sgt1934",
+    "546"
+   ],
+   [
+    [
+     1930,
+     null,
+     "correctional",
+     null,
+     null,
+     "Gafsa",
+     "convicted"
+    ],
+    "sgt1931",
+    "545",
+    "sgt1934",
+    "546"
+   ],
+   [
+    [
+     1930,
+     null,
+     "correctional",
+     null,
+     null,
+     "Gabès",
+     "pending_start"
+    ],
+    "sgt1930",
+    "312",
+    "sgt1934",
+    "321"
+   ],
+   [
+    [
+     1930,
+     null,
+     "correctional",
+     null,
+     null,
+     "Gabès",
+     "pending_start"
+    ],
+    "sgt1931",
+    "312",
+    "sgt1934",
+    "321"
+   ],
+   [
+    [
+     1930,
+     null,
+     "correctional",
+     null,
+     null,
+     "Gabès",
+     "pending_start"
+    ],
+    "sgt1933",
+    "312",
+    "sgt1934",
+    "321"
+   ],
+   [
+    [
+     1931,
+     null,
+     "civil",
+     null,
+     null,
+     "Béja",
+     "pending_start"
+    ],
+    "sgt1931",
+    "225",
+    "sgt1934",
+    "235"
+   ],
+   [
+    [
+     1931,
+     null,
+     "civil",
+     null,
+     null,
+     "Béja",
+     "pending_start"
+    ],
+    "sgt1932",
+    "225",
+    "sgt1934",
+    "235"
+   ],
+   [
+    [
+     1931,
+     null,
+     "civil",
+     null,
+     null,
+     "Béja",
+     "pending_start"
+    ],
+    "sgt1933",
+    "225",
+    "sgt1934",
+    "235"
+   ],
+   [
+    [
+     1931,
+     null,
+     "correctional",
+     null,
+     null,
+     "Kairouan",
+     "entered"
+    ],
+    "sgt1931",
+    "926",
+    "sgt1934",
+    "928"
+   ],
+   [
+    [
+     1932,
+     null,
+     "civil",
+     null,
+     null,
+     "Sousse",
+     "pending_start"
+    ],
+    "sgt1932",
+    "584",
+    "sgt1934",
+    "284"
+   ],
+   [
+    [
+     1932,
+     null,
+     "civil",
+     null,
+     null,
+     "Sousse",
+     "pending_start"
+    ],
+    "sgt1933",
+    "584",
+    "sgt1934",
+    "284"
+   ],
+   [
+    [
+     1932,
+     null,
+     "civil",
+     null,
+     null,
+     "Sousse",
+     "pending_end"
+    ],
+    "sgt1932",
+    "675",
+    "sgt1934",
+    "673"
+   ],
+   [
+    [
+     1932,
+     null,
+     "civil",
+     null,
+     null,
+     "Le Kef",
+     "pending_end"
+    ],
+    "sgt1932",
+    "324",
+    "sgt1934",
+    "321"
+   ],
+   [
+    [
+     1932,
+     null,
+     "civil",
+     null,
+     null,
+     "Sfax",
+     "pending_end"
+    ],
+    "sgt1932",
+    "483",
+    "sgt1934",
+    "485"
+   ],
+   [
+    [
+     1932,
+     null,
+     "civil",
+     null,
+     null,
+     "Béja",
+     "pending_end"
+    ],
+    "sgt1932",
+    "121",
+    "sgt1934",
+    "124"
+   ],
+   [
+    [
+     1933,
+     null,
+     "civil",
+     null,
+     null,
+     "Sousse",
+     "pending_end"
+    ],
+    "sgt1933",
+    "250",
+    "sgt1934",
+    "350"
+   ],
+   [
+    [
+     1933,
+     null,
+     "civil",
+     null,
+     null,
+     "Le Kef",
+     "pending_end"
+    ],
+    "sgt1933",
+    "273",
+    "sgt1934",
+    "373"
+   ],
+   [
+    [
+     1933,
+     null,
+     "civil",
+     null,
+     null,
+     "Gabès",
+     "pending_end"
+    ],
+    "sgt1933",
+    "256",
+    "sgt1934",
+    "288"
+   ],
+   [
+    [
+     1933,
+     null,
+     "civil",
+     null,
+     null,
+     "Béja",
+     "pending_end"
+    ],
+    "sgt1933",
+    "114",
+    "sgt1934",
+    "204"
    ]
   ],
   "reprint_corrected": []
  },
  "justice_caids_presidents": {
-  "rows": 1474,
-  "checks": 54,
+  "rows": 2218,
+  "checks": 66,
   "failed": [
+   "sgt1921 p.69 (f45) tn_caids civil:1921: lines vs TOTAUX: cells give 14944, printed 14844 (difference -100)",
+   "sgt1921 p.69 (f45) tn_caids penal:1920: lines vs TOTAUX: cells give 32308, printed 32808 (difference 500)",
    "sgt1922 p.69 (f93) tn_caids civil:1921: lines vs TOTAUX: cells give 14939, printed 14844 (difference -95)",
    "sgt1922 p.69 (f93) tn_caids civil:1922: lines vs TOTAUX: cells give 13512, printed 13572 (difference 60)",
    "sgt1924 p.76 (f1066) tn_caids civil:1924: lines vs TOTAUX: cells give 13210, printed 13220 (difference 10)",
@@ -830,10 +2119,33 @@
    "sgt1927 p.89 (f113) tn_caids penal:1926: lines vs A reporter: cells give 43841, printed 43842 (difference 1)",
    "sgt1927 p.89 (f113) tn_caids civil:1926: lines vs TOTAUX: cells give 9328, printed 9334 (difference 6)",
    "sgt1927 p.89 (f113) tn_caids penal:1927: lines vs TOTAUX: cells give 53263, printed 53163 (difference -100)",
-   "sgt1928 p.85 (f637) tn_caids penal:1927: lines vs TOTAUX: cells give 53263, printed 53163 (difference -100)"
+   "sgt1928 p.85 (f637) tn_caids penal:1927: lines vs TOTAUX: cells give 53263, printed 53163 (difference -100)",
+   "sgt1933 p.67 (f46) tn_caids civil:1932: lines vs TOTAUX: cells give 15193, printed 5913 (difference -9280)",
+   "sgt1933 p.67 (f46) tn_caids civil:1933: lines vs TOTAUX: cells give 13039, printed 5193 (difference -7846)",
+   "sgt1933 p.67 (f46) tn_caids penal:1932: lines vs TOTAUX: cells give 130525, printed 50877 (difference -79648)",
+   "sgt1933 p.67 (f46) tn_caids penal:1933: lines vs TOTAUX: cells give 114637, printed 42863 (difference -71774)",
+   "sgt1934 p.63 (f45) tn_caids civil:1933: lines vs TOTAUX: cells give 13039, printed 5193 (difference -7846)",
+   "sgt1934 p.63 (f45) tn_caids civil:1934: lines vs TOTAUX: cells give 10890, printed 4106 (difference -6784)",
+   "sgt1934 p.63 (f45) tn_caids penal:1933: lines vs TOTAUX: cells give 114637, printed 42863 (difference -71774)",
+   "sgt1934 p.63 (f45) tn_caids penal:1934: lines vs TOTAUX: cells give 114942, printed 41312 (difference -73630)"
   ],
-  "overlap_compared": 1090,
+  "overlap_compared": 1798,
   "overlap_diffs": [
+   [
+    [
+     1921,
+     null,
+     "civil",
+     null,
+     null,
+     "monastir",
+     "cases"
+    ],
+    "sgt1921",
+    "608",
+    "sgt1922",
+    "603"
+   ],
    [
     [
      1922,
@@ -1208,14 +2520,677 @@
     "0",
     "sgt1927",
     "4"
+   ],
+   [
+    [
+     1931,
+     null,
+     "penal",
+     null,
+     null,
+     "matmata",
+     "cases"
+    ],
+    "sgt1931",
+    "83",
+    "sgt1932",
+    "85"
+   ],
+   [
+    [
+     1931,
+     null,
+     "penal",
+     null,
+     null,
+     "elhamma",
+     "cases"
+    ],
+    "sgt1931",
+    "165",
+    "sgt1932",
+    "105"
+   ],
+   [
+    [
+     1931,
+     null,
+     "penal",
+     null,
+     null,
+     "ksouressaf",
+     "cases"
+    ],
+    "sgt1931",
+    "243",
+    "sgt1932",
+    "57"
+   ],
+   [
+    [
+     1931,
+     null,
+     "civil",
+     null,
+     null,
+     "ousseltia",
+     "cases"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1932",
+    "11"
+   ],
+   [
+    [
+     1931,
+     null,
+     "penal",
+     null,
+     null,
+     "ousseltia",
+     "cases"
+    ],
+    "sgt1931",
+    "23",
+    "sgt1932",
+    "243"
+   ],
+   [
+    [
+     1931,
+     null,
+     "civil",
+     null,
+     null,
+     "ebbaksour",
+     "cases"
+    ],
+    "sgt1931",
+    "9",
+    "sgt1932",
+    "15"
+   ],
+   [
+    [
+     1931,
+     null,
+     "civil",
+     null,
+     null,
+     "kalaakebira",
+     "cases"
+    ],
+    "sgt1931",
+    "50",
+    "sgt1932",
+    "101"
+   ],
+   [
+    [
+     1931,
+     null,
+     "penal",
+     null,
+     null,
+     "kalaakebira",
+     "cases"
+    ],
+    "sgt1931",
+    "338",
+    "sgt1932",
+    "23"
+   ],
+   [
+    [
+     1932,
+     null,
+     "civil",
+     null,
+     null,
+     "hemama",
+     "cases"
+    ],
+    "sgt1932",
+    "21",
+    "sgt1933",
+    "6"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "regba",
+     "cases"
+    ],
+    "sgt1932",
+    "375",
+    "sgt1933",
+    "282"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "enfida",
+     "cases"
+    ],
+    "sgt1932",
+    "157",
+    "sgt1933",
+    "269"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "menzeltemime",
+     "cases"
+    ],
+    "sgt1932",
+    "515",
+    "sgt1933",
+    "834"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "moknine",
+     "cases"
+    ],
+    "sgt1932",
+    "387",
+    "sgt1933",
+    "902"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "raseldjebel",
+     "cases"
+    ],
+    "sgt1932",
+    "445",
+    "sgt1933",
+    "362"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "tabarka",
+     "cases"
+    ],
+    "sgt1932",
+    "259",
+    "sgt1933",
+    "249"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "tebourba",
+     "cases"
+    ],
+    "sgt1932",
+    "489",
+    "sgt1933",
+    "347"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "testour",
+     "cases"
+    ],
+    "sgt1932",
+    "246",
+    "sgt1933",
+    "96"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "bouarada",
+     "cases"
+    ],
+    "sgt1932",
+    "94",
+    "sgt1933",
+    "101"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "chorbane",
+     "cases"
+    ],
+    "sgt1932",
+    "47",
+    "sgt1933",
+    "781"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "djemmal",
+     "cases"
+    ],
+    "sgt1932",
+    "581",
+    "sgt1933",
+    "763"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "eldjem",
+     "cases"
+    ],
+    "sgt1932",
+    "284",
+    "sgt1933",
+    "196"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "elhamma",
+     "cases"
+    ],
+    "sgt1932",
+    "87",
+    "sgt1933",
+    "105"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "feriana",
+     "cases"
+    ],
+    "sgt1932",
+    "240",
+    "sgt1933",
+    "130"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "fahs",
+     "cases"
+    ],
+    "sgt1932",
+    "293",
+    "sgt1933",
+    "306"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "gafour",
+     "cases"
+    ],
+    "sgt1932",
+    "190",
+    "sgt1933",
+    "143"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "hadjebelaioun",
+     "cases"
+    ],
+    "sgt1932",
+    "97",
+    "sgt1933",
+    "89"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "hemarna",
+     "cases"
+    ],
+    "sgt1932",
+    "59",
+    "sgt1933",
+    "47"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "jlasselguebala",
+     "cases"
+    ],
+    "sgt1932",
+    "42",
+    "sgt1933",
+    "45"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "kerkena",
+     "cases"
+    ],
+    "sgt1932",
+    "76",
+    "sgt1933",
+    "0"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "ksour",
+     "cases"
+    ],
+    "sgt1932",
+    "56",
+    "sgt1933",
+    "57"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "maknassi",
+     "cases"
+    ],
+    "sgt1932",
+    "9",
+    "sgt1933",
+    "12"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "metlaoui",
+     "cases"
+    ],
+    "sgt1932",
+    "61",
+    "sgt1933",
+    "96"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "mezzouna",
+     "cases"
+    ],
+    "sgt1932",
+    "74",
+    "sgt1933",
+    "51"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "msaken",
+     "cases"
+    ],
+    "sgt1932",
+    "878",
+    "sgt1933",
+    "2239"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "nefta",
+     "cases"
+    ],
+    "sgt1932",
+    "91",
+    "sgt1933",
+    "65"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "kalaatessenam",
+     "cases"
+    ],
+    "sgt1932",
+    "42",
+    "sgt1933",
+    "49"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "sbiba",
+     "cases"
+    ],
+    "sgt1932",
+    "230",
+    "sgt1933",
+    "228"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "sers",
+     "cases"
+    ],
+    "sgt1932",
+    "164",
+    "sgt1933",
+    "142"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "touazine",
+     "cases"
+    ],
+    "sgt1932",
+    "62",
+    "sgt1933",
+    "164"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "utique",
+     "cases"
+    ],
+    "sgt1932",
+    "159",
+    "sgt1933",
+    "262"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "zarzis",
+     "cases"
+    ],
+    "sgt1932",
+    "224",
+    "sgt1933",
+    "203"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "ousseltia",
+     "cases"
+    ],
+    "sgt1932",
+    "17",
+    "sgt1933",
+    "0"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "kalaakebira",
+     "cases"
+    ],
+    "sgt1932",
+    "374",
+    "sgt1933",
+    "23"
+   ],
+   [
+    [
+     1932,
+     null,
+     "penal",
+     null,
+     null,
+     "ebbaksour",
+     "cases"
+    ],
+    "sgt1932",
+    "74",
+    "sgt1933",
+    "82"
    ]
   ],
   "reprint_corrected": []
  },
  "justice_appeal_rate": {
-  "rows": 558,
-  "checks": 224,
+  "rows": 888,
+  "checks": 366,
   "failed": [
+   "sgt1921 p.70 (f46) tn_appeal_rate Kairouan: civil_pct = 100 x appeals / appealable (to 0.01): cells give 23.97, printed 23.52 (difference -0.45)",
+   "sgt1921 p.70 (f46) tn_appeal_rate Kairouan: penal_pct = 100 x appeals / appealable (to 0.01): cells give 21.30, printed 21.45 (difference 0.15)",
+   "sgt1921 p.70 (f46) tn_appeal_rate TOTAUX: penal_pct = 100 x appeals / appealable (to 0.01): cells give 15.20, printed 15.39 (difference 0.19)",
    "sgt1922 p.70 (f94) tn_appeal_rate Sfax: penal_pct = 100 x appeals / appealable (to 0.01): cells give 20.23, printed 2.22 (difference -18.01)",
    "sgt1922 p.70 (f94) tn_appeal_rate Gabès: penal_pct = 100 x appeals / appealable (to 0.01): cells give 12.79, printed 12.50 (difference -0.29)",
    "sgt1922 p.70 (f94) tn_appeal_rate TOTAUX: civil_pct = 100 x appeals / appealable (to 0.01): cells give 17.68, printed 17.66 (difference -0.02)",
@@ -1232,9 +3207,35 @@
    "sgt1929 p.89 (f117) tn_appeal_rate Driba: penal_pct = 100 x appeals / appealable (to 0.01): cells give 20.06, printed 20.08 (difference 0.02)",
    "sgt1930 p.93 (f651) tn_appeal_rate Le Kef: civil_pct = 100 x appeals / appealable (to 0.01): cells give 83.52, printed 83.44 (difference -0.08)",
    "sgt1930 p.93 (f651) tn_appeal_rate Gafsa: penal_pct = 100 x appeals / appealable (to 0.01): cells give 24.46, printed 24.70 (difference 0.24)",
+   "sgt1931 p.99 (f103) tn_appeal_rate Sousse: penal_pct = 100 x appeals / appealable (to 0.01): cells give 29.73, printed 29.70 (difference -0.03)",
+   "sgt1932 p.99 (f62) tn_appeal_rate TOTAUX: civil_pct = 100 x appeals / appealable (to 0.01): cells give 25.23, printed 0 (difference -25.23)",
+   "sgt1932 p.99 (f62) tn_appeal_rate TOTAUX: penal_pct = 100 x appeals / appealable (to 0.01): cells give 16.30, printed 0 (difference -16.30)",
+   "sgt1933 p.69 (f47) tn_appeal_rate civil_appeals: lines vs TOTAUX: cells give 1100, printed 1110 (difference 10)",
+   "sgt1933 p.69 (f47) tn_appeal_rate Driba: civil_pct = 100 x appeals / appealable (to 0.01): cells give 19.12, printed 5.23 (difference -13.89)",
+   "sgt1933 p.69 (f47) tn_appeal_rate Driba: penal_pct = 100 x appeals / appealable (to 0.01): cells give 25.26, printed 3.95 (difference -21.31)",
+   "sgt1933 p.69 (f47) tn_appeal_rate Sousse: civil_pct = 100 x appeals / appealable (to 0.01): cells give 24.77, printed 4.03 (difference -20.74)",
+   "sgt1933 p.69 (f47) tn_appeal_rate Sousse: penal_pct = 100 x appeals / appealable (to 0.01): cells give 11.20, printed 8.59 (difference -2.61)",
+   "sgt1933 p.69 (f47) tn_appeal_rate Kairouan: civil_pct = 100 x appeals / appealable (to 0.01): cells give 13.33, printed 7.50 (difference -5.83)",
+   "sgt1933 p.69 (f47) tn_appeal_rate Kairouan: penal_pct = 100 x appeals / appealable (to 0.01): cells give 17.15, printed 5.83 (difference -11.32)",
+   "sgt1933 p.69 (f47) tn_appeal_rate Le Kef: civil_pct = 100 x appeals / appealable (to 0.01): cells give 63.24, printed 1.58 (difference -61.66)",
+   "sgt1933 p.69 (f47) tn_appeal_rate Le Kef: penal_pct = 100 x appeals / appealable (to 0.01): cells give 24.65, printed 4.05 (difference -20.60)",
+   "sgt1933 p.69 (f47) tn_appeal_rate Sfax: civil_pct = 100 x appeals / appealable (to 0.01): cells give 16.40, printed 6.09 (difference -10.31)",
+   "sgt1933 p.69 (f47) tn_appeal_rate Sfax: penal_pct = 100 x appeals / appealable (to 0.01): cells give 11.02, printed 9.08 (difference -1.94)",
+   "sgt1933 p.69 (f47) tn_appeal_rate Gafsa: civil_pct = 100 x appeals / appealable (to 0.01): cells give 15.97, printed 6.26 (difference -9.71)",
+   "sgt1933 p.69 (f47) tn_appeal_rate Gafsa: penal_pct = 100 x appeals / appealable (to 0.01): cells give 11.82, printed 8.46 (difference -3.36)",
+   "sgt1933 p.69 (f47) tn_appeal_rate Gabès: civil_pct = 100 x appeals / appealable (to 0.01): cells give 27.70, printed 3.60 (difference -24.10)",
+   "sgt1933 p.69 (f47) tn_appeal_rate Gabès: penal_pct = 100 x appeals / appealable (to 0.01): cells give 8.95, printed 11.16 (difference 2.21)",
+   "sgt1933 p.69 (f47) tn_appeal_rate Béja: civil_pct = 100 x appeals / appealable (to 0.01): cells give 15.04, printed 6.64 (difference -8.40)",
+   "sgt1933 p.69 (f47) tn_appeal_rate Béja: penal_pct = 100 x appeals / appealable (to 0.01): cells give 16.55, printed 5.10 (difference -11.45)",
+   "sgt1934 p.65 (f45) tn_appeal_rate Le Kef: civil_pct = 100 x appeals / appealable (to 0.01): cells give 35.31, printed 38.00 (difference 2.69)",
    "sgt1935 p.59 (f79) tn_appeal_rate Béja: penal_pct = 100 x appeals / appealable (to 0.01): cells give 10.59, printed 10.51 (difference -0.08)",
    "sgt1936 p.46 (f57) tn_appeal_rate penal_appealable: lines vs TOTAUX: cells give 18578, printed 18278 (difference -300)",
    "sgt1936 p.46 (f57) tn_appeal_rate Gabès: penal_pct = 100 x appeals / appealable (to 0.01): cells give 19.11, printed 23.92 (difference 4.81)",
+   "sgt1937 p.46 (f26) tn_appeal_rate Kairouan: civil_pct = 100 x appeals / appealable (to 0.01): cells give 6.43, printed 15.54 (difference 9.11)",
+   "sgt1937 p.46 (f26) tn_appeal_rate Kairouan: penal_pct = 100 x appeals / appealable (to 0.01): cells give 11.68, printed 11.75 (difference 0.07)",
+   "sgt1937 p.46 (f26) tn_appeal_rate Kef: civil_pct = 100 x appeals / appealable (to 0.01): cells give 6.37, printed 15.70 (difference 9.33)",
+   "sgt1937 p.46 (f26) tn_appeal_rate Sfax: civil_pct = 100 x appeals / appealable (to 0.01): cells give 10.45, printed 9.56 (difference -0.89)",
+   "sgt1938 p.44 (f25) tn_appeal_rate penal_appealable: lines vs TOTAUX: cells give 25373, printed 25375 (difference 2)",
    "sgt1939 p.46 (f52) tn_appeal_rate Sfax: penal_pct = 100 x appeals / appealable (to 0.01): cells give 19.78, printed 19.72 (difference -0.06)",
    "sgt1939 p.46 (f52) tn_appeal_rate Béja: penal_pct = 100 x appeals / appealable (to 0.01): cells give 15.01, printed 14.99 (difference -0.02)"
   ],
@@ -1243,9 +3244,11 @@
   "reprint_corrected": []
  },
  "justice_fees_fines": {
-  "rows": 363,
-  "checks": 181,
+  "rows": 573,
+  "checks": 256,
   "failed": [
+   "sgt1921 p.70 (f46) tn_fees Driba: total = registration_stamp_duties + chancery_stamp_duties + fines_proportional_duties: cells give 484888.58, printed 474888.58 (difference -10000.00)",
+   "sgt1921 p.70 (f46) tn_fees total: lines vs TOTAUX: cells give 2006975.32, printed 2016975.32 (difference 10000.00)",
    "sgt1924 p.77 (f1067) tn_fees Sfax: total = registration_stamp_duties + chancery_stamp_duties + fines_proportional_duties: cells give 106964.46, printed 105964.46 (difference -1000.00)",
    "sgt1924 p.77 (f1067) tn_fees Gabès: total = registration_stamp_duties + chancery_stamp_duties + fines_proportional_duties: cells give 105625.60, printed 111844.60 (difference 6219.00)",
    "sgt1924 p.77 (f1067) tn_fees chancery_stamp_duties: lines vs TOTAUX: cells give 119116.59, printed 125335.59 (difference 6219.00)",
@@ -1264,6 +3267,12 @@
    "sgt1929 p.89 (f117) tn_fees total: lines vs TOTAUX: cells give 6094842.18, printed 6148842.18 (difference 54000.00)",
    "sgt1930 p.93 (f651) tn_fees Driba: total = registration_stamp_duties + chancery_stamp_duties + fines_proportional_duties: cells give 1441194.25, printed 1442194.25 (difference 1000.00)",
    "sgt1930 p.93 (f651) tn_fees total: lines vs TOTAUX: cells give 7014982.11, printed 7013982.11 (difference -1000.00)",
+   "sgt1932 p.99 (f62) tn_fees Ouzara: total = registration_stamp_duties + chancery_stamp_duties + fines_proportional_duties: cells give 621725.45, printed 621725.13 (difference -0.32)",
+   "sgt1932 p.99 (f62) tn_fees Béja: total = registration_stamp_duties + chancery_stamp_duties + fines_proportional_duties: cells give 126135.21, printed 126198.37 (difference 63.16)",
+   "sgt1932 p.99 (f62) tn_fees fines_proportional_duties: lines vs TOTAUX: cells give 2284747.33, printed 2284747.01 (difference -0.32)",
+   "sgt1932 p.99 (f62) tn_fees total: lines vs TOTAUX: cells give 4961563.18, printed 4961500.02 (difference -63.16)",
+   "sgt1933 p.69 (f47) tn_fees Béja: total = registration_stamp_duties + chancery_stamp_duties + fines_proportional_duties: cells give 120002.65, printed 120002.63 (difference -0.02)",
+   "sgt1933 p.69 (f47) tn_fees total: lines vs TOTAUX: cells give 2723673.22, printed 2723673.24 (difference 0.02)",
    "sgt1936 p.46 (f57) tn_fees Caïds: total = fines_proportional_duties + registration_stamp_duties + chancery_stamp_duties: cells give 278833.48, printed 278833.49 (difference 0.01)",
    "sgt1936 p.46 (f57) tn_fees TOTAUX: total = fines_proportional_duties + registration_stamp_duties + chancery_stamp_duties: cells give 5948607.06, printed 5948539.06 (difference -68.00)",
    "sgt1936 p.46 (f57) tn_fees fines_proportional_duties: lines vs TOTAUX: cells give 4898054.74, printed 4898054.75 (difference 0.01)",
@@ -1274,81 +3283,158 @@
   "reprint_corrected": []
  },
  "justice_french_judgments_execution": {
-  "rows": 24,
-  "checks": 14,
-  "failed": [],
+  "rows": 39,
+  "checks": 21,
+  "failed": [
+   "sgt1932 p.100 (f63) fr_judgments_execution: remaining = deposited - executed_in_full: cells give 98, printed 59 (difference -39)"
+  ],
   "overlap_compared": 0,
   "overlap_diffs": [],
   "reprint_corrected": []
  },
  "justice_regional_prosecutors": {
-  "rows": 384,
-  "checks": 102,
+  "rows": 640,
+  "checks": 170,
   "failed": [
    "sgt1928 p.83 (f635) tn_parquets Kairouan: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 3864, printed 3869 (difference 5)",
    "sgt1928 p.83 (f635) tn_parquets dismissed: lines vs TOTAUX: cells give 17259, printed 17264 (difference 5)",
    "sgt1930 p.89 (f647) tn_parquets Le Kef: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 8206, printed 8204 (difference -2)",
-   "sgt1930 p.89 (f647) tn_parquets Gafsa: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 2872, printed 2874 (difference 2)"
+   "sgt1930 p.89 (f647) tn_parquets Gafsa: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 2872, printed 2874 (difference 2)",
+   "sgt1932 p.95 (f60) tn_parquets Driba: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 33852, printed 32701 (difference -1151)",
+   "sgt1932 p.95 (f60) tn_parquets Sousse: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 16309, printed 23544 (difference 7235)",
+   "sgt1932 p.95 (f60) tn_parquets Kairouan: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 5363, printed 4605 (difference -758)",
+   "sgt1932 p.95 (f60) tn_parquets Le Kef: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 7009, printed 7215 (difference 206)",
+   "sgt1932 p.95 (f60) tn_parquets Sfax: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 7259, printed 8266 (difference 1007)",
+   "sgt1932 p.95 (f60) tn_parquets Gafsa: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 3114, printed 2998 (difference -116)",
+   "sgt1932 p.95 (f60) tn_parquets Gabès: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 4640, printed 4489 (difference -151)",
+   "sgt1932 p.95 (f60) tn_parquets Béja: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 4062, printed 4057 (difference -5)",
+   "sgt1932 p.95 (f60) tn_parquets TOTAUX: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 81608, printed 87875 (difference 6267)",
+   "sgt1933 p.65 (f45) tn_parquets dismissed: lines vs TOTAUX: cells give 17392, printed 17393 (difference 1)",
+   "sgt1933 p.65 (f45) tn_parquets pending_end: lines vs TOTAUX: cells give 3103, printed 3102 (difference -1)",
+   "sgt1934 p.61 (f43) tn_parquets Driba: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 36435, printed 35442 (difference -993)",
+   "sgt1934 p.61 (f43) tn_parquets Sousse: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 14040, printed 13459 (difference -581)",
+   "sgt1934 p.61 (f43) tn_parquets Kairouan: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 5616, printed 4489 (difference -1127)",
+   "sgt1934 p.61 (f43) tn_parquets Le Kef: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 7508, printed 7445 (difference -63)",
+   "sgt1934 p.61 (f43) tn_parquets Sfax: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 5430, printed 5412 (difference -18)",
+   "sgt1934 p.61 (f43) tn_parquets Gafsa: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 3387, printed 3288 (difference -99)",
+   "sgt1934 p.61 (f43) tn_parquets Gabès: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 4168, printed 3950 (difference -218)",
+   "sgt1934 p.61 (f43) tn_parquets Béja: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 3715, printed 3711 (difference -4)",
+   "sgt1934 p.61 (f43) tn_parquets TOTAUX: entered = dismissed + direct_summons + to_investigation + to_police_court + to_french_courts + to_other_tunisian_courts + pending_end: cells give 80299, printed 77196 (difference -3103)"
   ],
   "overlap_compared": 0,
   "overlap_diffs": [],
   "reprint_corrected": []
  },
  "justice_regional_investigation": {
-  "rows": 517,
-  "checks": 296,
-  "failed": [],
+  "rows": 869,
+  "checks": 496,
+  "failed": [
+   "sgt1932 p.96 (f61) tn_instruction Driba: entered_total = entered_criminal + entered_correctional: cells give 909, printed 879 (difference -30)",
+   "sgt1932 p.96 (f61) tn_instruction Driba: out_total = nl_total + to_indictment_chamber + criminal_correctionalised + to_correctional + to_police_court + to_other_tunisian_judges + to_french_courts: cells give 904, printed 467 (difference -437)",
+   "sgt1932 p.96 (f61) tn_instruction Sousse: out_total = nl_total + to_indictment_chamber + criminal_correctionalised + to_correctional + to_police_court + to_other_tunisian_judges + to_french_courts: cells give 132, printed 73 (difference -59)",
+   "sgt1932 p.96 (f61) tn_instruction Kairouan: out_total = nl_total + to_indictment_chamber + criminal_correctionalised + to_correctional + to_police_court + to_other_tunisian_judges + to_french_courts: cells give 187, printed 74 (difference -113)",
+   "sgt1932 p.96 (f61) tn_instruction Le Kef: out_total = nl_total + to_indictment_chamber + criminal_correctionalised + to_correctional + to_police_court + to_other_tunisian_judges + to_french_courts: cells give 329, printed 166 (difference -163)",
+   "sgt1932 p.96 (f61) tn_instruction Sfax: out_total = nl_total + to_indictment_chamber + criminal_correctionalised + to_correctional + to_police_court + to_other_tunisian_judges + to_french_courts: cells give 175, printed 104 (difference -71)",
+   "sgt1932 p.96 (f61) tn_instruction Gafsa: out_total = nl_total + to_indictment_chamber + criminal_correctionalised + to_correctional + to_police_court + to_other_tunisian_judges + to_french_courts: cells give 98, printed 48 (difference -50)",
+   "sgt1932 p.96 (f61) tn_instruction Gabès: out_total = nl_total + to_indictment_chamber + criminal_correctionalised + to_correctional + to_police_court + to_other_tunisian_judges + to_french_courts: cells give 93, printed 59 (difference -34)",
+   "sgt1932 p.96 (f61) tn_instruction Béja: out_total = nl_total + to_indictment_chamber + criminal_correctionalised + to_correctional + to_police_court + to_other_tunisian_judges + to_french_courts: cells give 112, printed 71 (difference -41)",
+   "sgt1932 p.96 (f61) tn_instruction TOTAUX: out_total = nl_total + to_indictment_chamber + criminal_correctionalised + to_correctional + to_police_court + to_other_tunisian_judges + to_french_courts: cells give 2021, printed 1062 (difference -959)",
+   "sgt1932 p.96 (f61) tn_instruction Driba: pending_end = entered_total + -out_total: cells give 412, printed 315 (difference -97)",
+   "sgt1932 p.96 (f61) tn_instruction Sousse: pending_end = entered_total + -out_total: cells give 59, printed 45 (difference -14)",
+   "sgt1932 p.96 (f61) tn_instruction Kairouan: pending_end = entered_total + -out_total: cells give 98, printed 30 (difference -68)",
+   "sgt1932 p.96 (f61) tn_instruction Le Kef: pending_end = entered_total + -out_total: cells give 90, printed 104 (difference 14)",
+   "sgt1932 p.96 (f61) tn_instruction Sfax: pending_end = entered_total + -out_total: cells give 73, printed 29 (difference -44)",
+   "sgt1932 p.96 (f61) tn_instruction Gafsa: pending_end = entered_total + -out_total: cells give 39, printed 26 (difference -13)",
+   "sgt1932 p.96 (f61) tn_instruction Gabès: pending_end = entered_total + -out_total: cells give 37, printed 43 (difference 6)",
+   "sgt1932 p.96 (f61) tn_instruction Béja: pending_end = entered_total + -out_total: cells give 45, printed 42 (difference -3)",
+   "sgt1932 p.96 (f61) tn_instruction TOTAUX: pending_end = entered_total + -out_total: cells give 853, printed 628 (difference -225)",
+   "sgt1932 p.96 (f61) tn_instruction entered_correctional: lines vs TOTAUX: cells give 1376, printed 1346 (difference -30)",
+   "sgt1932 p.96 (f61) tn_instruction criminal_correctionalised: lines vs TOTAUX: cells give 681, printed 672 (difference -9)",
+   "sgt1932 p.96 (f61) tn_instruction pending_end: lines vs TOTAUX: cells give 634, printed 628 (difference -6)",
+   "sgt1933 p.66 (f46) tn_instruction Gabès: entered_total = entered_criminal + entered_correctional: cells give 64, printed 124 (difference 60)",
+   "sgt1933 p.66 (f46) tn_instruction Driba: out_total = nl_total + to_indictment_chamber + criminal_correctionalised + to_correctional + to_police_court + to_other_tunisian_judges + to_french_courts: cells give 836, printed 516 (difference -320)",
+   "sgt1933 p.66 (f46) tn_instruction Sousse: out_total = nl_total + to_indictment_chamber + criminal_correctionalised + to_correctional + to_police_court + to_other_tunisian_judges + to_french_courts: cells give 109, printed 70 (difference -39)",
+   "sgt1933 p.66 (f46) tn_instruction Kairouan: out_total = nl_total + to_indictment_chamber + criminal_correctionalised + to_correctional + to_police_court + to_other_tunisian_judges + to_french_courts: cells give 225, printed 125 (difference -100)",
+   "sgt1933 p.66 (f46) tn_instruction Le Kef: out_total = nl_total + to_indictment_chamber + criminal_correctionalised + to_correctional + to_police_court + to_other_tunisian_judges + to_french_courts: cells give 275, printed 142 (difference -133)",
+   "sgt1933 p.66 (f46) tn_instruction Sfax: out_total = nl_total + to_indictment_chamber + criminal_correctionalised + to_correctional + to_police_court + to_other_tunisian_judges + to_french_courts: cells give 115, printed 72 (difference -43)",
+   "sgt1933 p.66 (f46) tn_instruction Gafsa: out_total = nl_total + to_indictment_chamber + criminal_correctionalised + to_correctional + to_police_court + to_other_tunisian_judges + to_french_courts: cells give 75, printed 46 (difference -29)",
+   "sgt1933 p.66 (f46) tn_instruction Gabès: out_total = nl_total + to_indictment_chamber + criminal_correctionalised + to_correctional + to_police_court + to_other_tunisian_judges + to_french_courts: cells give 106, printed 52 (difference -54)",
+   "sgt1933 p.66 (f46) tn_instruction Béja: out_total = nl_total + to_indictment_chamber + criminal_correctionalised + to_correctional + to_police_court + to_other_tunisian_judges + to_french_courts: cells give 138, printed 70 (difference -68)",
+   "sgt1933 p.66 (f46) tn_instruction TOTAUX: out_total = nl_total + to_indictment_chamber + criminal_correctionalised + to_correctional + to_police_court + to_other_tunisian_judges + to_french_courts: cells give 1878, printed 1093 (difference -785)",
+   "sgt1933 p.66 (f46) tn_instruction entered_correctional: lines vs TOTAUX: cells give 1482, printed 1542 (difference 60)",
+   "sgt1933 p.66 (f46) tn_instruction to_french_courts: lines vs TOTAUX: cells give 42, printed 41 (difference -1)",
+   "sgt1934 p.62 (f44) tn_instruction Driba: pending_end = entered_total + -out_total: cells give -96, printed 238 (difference 334)",
+   "sgt1934 p.62 (f44) tn_instruction Sousse: pending_end = entered_total + -out_total: cells give 2, printed 59 (difference 57)",
+   "sgt1934 p.62 (f44) tn_instruction Kairouan: pending_end = entered_total + -out_total: cells give -5, printed 23 (difference 28)",
+   "sgt1934 p.62 (f44) tn_instruction Le Kef: pending_end = entered_total + -out_total: cells give -15, printed 63 (difference 78)",
+   "sgt1934 p.62 (f44) tn_instruction Sfax: pending_end = entered_total + -out_total: cells give 6, printed 47 (difference 41)",
+   "sgt1934 p.62 (f44) tn_instruction Gafsa: pending_end = entered_total + -out_total: cells give -5, printed 24 (difference 29)",
+   "sgt1934 p.62 (f44) tn_instruction Gabès: pending_end = entered_total + -out_total: cells give -1, printed 17 (difference 18)",
+   "sgt1934 p.62 (f44) tn_instruction Béja: pending_end = entered_total + -out_total: cells give -2, printed 37 (difference 39)",
+   "sgt1934 p.62 (f44) tn_instruction TOTAUX: pending_end = entered_total + -out_total: cells give -116, printed 508 (difference 624)"
+  ],
   "overlap_compared": 0,
   "overlap_diffs": [],
   "reprint_corrected": []
  },
  "justice_indictment_chamber": {
-  "rows": 48,
-  "checks": 12,
+  "rows": 80,
+  "checks": 22,
   "failed": [],
   "overlap_compared": 0,
   "overlap_diffs": [],
   "reprint_corrected": []
  },
  "justice_revision_chamber": {
-  "rows": 72,
-  "checks": 36,
+  "rows": 120,
+  "checks": 60,
   "failed": [],
   "overlap_compared": 0,
   "overlap_diffs": [],
   "reprint_corrected": []
  },
  "justice_ouzara_correctional_appeals_detail": {
-  "rows": 360,
-  "checks": 190,
-  "failed": [],
+  "rows": 648,
+  "checks": 342,
+  "failed": [
+   "sgt1931 p.93 (f97) tn_appeals_correctional2 TOTAUX: out_total = conv_confirmed + conv_confirmed_reduced + conv_confirmed_increased + conv_reversed + acq_confirmed + acq_reversed: cells give 2622, printed 2662 (difference 40)",
+   "sgt1931 p.93 (f97) tn_appeals_correctional2 TOTAUX: pending_end = total_to_judge + -out_total: cells give 856, printed 896 (difference 40)",
+   "sgt1931 p.93 (f97) tn_appeals_correctional2 out_total: lines vs TOTAUX: cells give 2622, printed 2662 (difference 40)",
+   "sgt1932 p.93 (f59) tn_appeals_correctional2 TOTAUX: total_to_judge = pending_start + entered: cells give 3226, printed 3230 (difference 4)",
+   "sgt1932 p.93 (f59) tn_appeals_correctional2 Gafsa: out_total = conv_confirmed + conv_confirmed_reduced + conv_confirmed_increased + conv_reversed + acq_confirmed + acq_reversed: cells give 171, printed 170 (difference -1)",
+   "sgt1932 p.93 (f59) tn_appeals_correctional2 Gabès: out_total = conv_confirmed + conv_confirmed_reduced + conv_confirmed_increased + conv_reversed + acq_confirmed + acq_reversed: cells give 191, printed 192 (difference 1)",
+   "sgt1932 p.93 (f59) tn_appeals_correctional2 entered: lines vs TOTAUX: cells give 2334, printed 2330 (difference -4)"
+  ],
   "overlap_compared": 0,
   "overlap_diffs": [],
   "reprint_corrected": []
  },
  "justice_tunisian_courts_1935_1939": {
-  "rows": 360,
+  "rows": 484,
   "checks": 146,
   "failed": [
    "sgt1936 p.45 (f56) tn_stats default: lines vs TOTAUX: cells give 6205, printed 6211 (difference 6)",
    "sgt1936 p.45 (f56) tn_stats total: lines vs TOTAUX: cells give 19528, printed 19534 (difference 6)"
   ],
-  "overlap_compared": 4,
+  "overlap_compared": 8,
   "overlap_diffs": [],
   "reprint_corrected": []
  },
  "justice_hearing_schedule": {
-  "rows": 382,
-  "checks": 136,
+  "rows": 544,
+  "checks": 205,
   "failed": [],
   "flagged": {
-   "not_applicable": 2
+   "not_applicable": 12
   },
   "changes_between_editions": [
    "sgt1923 → sgt1924: Djerba regular audiences civile, commerciale, simple police et correctionnelle: Tous les mardis → Tous les jeudis; Kairouan regular audiences correctionnelle et simple police: Les 2e et 4e mercredis → Les 2e et 4e mardis; Mahdia regular audiences civile, commerciale, simple police et correctionnelle: le 2e vendredi de chaque mois → le 2e jeudi de chaque mois; Thala regular audiences de simple police et correctionnelle: Les 1er et 3e lundis de chaque mois → Les 1er et 3e samedis chaque mois",
    "sgt1925 → sgt1926: Le Kef itinerant Djerissa: 2e et 4e lundis → absent; Le Kef itinerant Ebba-Ksour: absent → 4e mardi; Le Kef itinerant Tadjerouine: absent → 3e lundi",
    "sgt1929 → sgt1930: Gabès itinerant: Pas d'audience foraine → absent; Gabès itinerant Médenine: absent → 2e vendredi; Gafsa itinerant Tozeur: 2e samedi de chaque mois → 2e et 4e samedi de chaque mois; Gafsa regular audiences civile et commerciale: Tous les mardis → absent; Gafsa regular audiences civile et commerciale, simple police correctionnelle: absent → Tous les mardis; Gafsa regular audiences correctionnelle et simple police: 1er et 3e mardis → absent; Kairouan regular audiences civile et commerciale: Tous les mercredis → absent; Kairouan regular audiences civile, commerciale, correctionnelle et simple police: absent → Tous les mardis; Kairouan regular audiences correctionnelle et simple police: Les 2e et 4e mardis → absent; Sousse itinerant Monastir: 1er jeudi de chaque mois → 2e mardi de chaque mois; Sousse regular audiences civile et commerciale: Tous les lundis → Tous les mercredis; Thala itinerant: Pas d'audience foraine → absent; Thala itinerant Kasserine: absent → 2e mardi; Thala regular audiences civile et commerciale: Tous les lundis → absent; Thala regular audiences civile, commerciale: absent → Tous les vendredis; Thala regular audiences de simple police et correctionnelle: Les 1er et 3e samedis chaque mois → (no day printed)",
-   "sgt1930 → sgt1935: Gafsa itinerant Tozeur: 2e et 4e samedi de chaque mois → 3e et 4e samedi de chaque mois; Mahdia regular audiences civile, commerciale, simple police et correctionnelle: le 2e jeudi de chaque mois → Chaque jeudi; Le Kef itinerant Ebba-Ksour: 4e mardi → 2e et 4e mardis; Le Kef itinerant Mactar: 1er samedi → 1er lundi"
+   "sgt1930 → sgt1931: Gabès regular audiences simple police et correctionnelle: les 1er et 3e samedis de chaque mois → Les 1er et 3e samedis de chaque mois; Gafsa itinerant Tozeur: 2e et 4e samedi de chaque mois → 3e et 4e samedi de chaque mois; Gafsa regular audiences civile et commerciale, simple police correctionnelle: Tous les mardis → absent; Gafsa regular audiences civile, commerciale, simple police, correctionnelle: absent → Tous les mardis; Mahdia regular audiences civile, commerciale, simple police et correctionnelle: le 2e jeudi de chaque mois → Chaque jeudi; Sfax regular audiences correctionnelle et simple police: les 2e et 4e mercredis de chaque mois → Les 2e et 4e mercredis de chaque mois",
+   "sgt1931 → sgt1932: Djerba regular Djerba: absent → Tous les jeudis, audiences civile, commerciale, simple police et correctionnelle; Djerba regular audiences civile, commerciale, simple police et correctionnelle: Tous les jeudis → absent; Gabès regular Gabès: absent → Tous les mercredis, audiences civile et commerciale. Audiences simple police et correctionnelle les 1er et 3e samedis de chaque mois; Gabès regular audiences civile et commerciale: Tous les mercredis → absent; Gabès regular audiences simple police et correctionnelle: Les 1er et 3e samedis de chaque mois → absent; Gafsa regular Gafsa: absent → Tous les mardis, audiences civile et commerciale, simple police correctionnelle; Gafsa regular audiences civile, commerciale, simple police, correctionnelle: Tous les mardis → absent; Kairouan itinerant: Pas d'audience foraine → absent; Kairouan regular Kairouan: absent → Tous les mardis, audiences civile, commerciale, correctionnelle et simple police; Kairouan regular audiences civile, commerciale, correctionnelle et simple police: Tous les mardis → absent; Mahdia itinerant: Pas d'audience foraine → absent; Mahdia regular Mahdia: absent → Chaque jeudi. Audiences civile, commerciale, simple police et correctionnelle; Mahdia regular audiences civile, commerciale, simple police et correctionnelle: Chaque jeudi → absent; Sfax itinerant: Pas d'audience foraine → absent; Sfax regular Sfax: absent → Tous les mardis, audience civile. Tous les mercredis, audience commerciale. Audiences correctionnelle et simple police les 2e et 4e mercredis de chaque mois; Sfax regular audience civile: Tous les mardis → absent; Sfax regular audience commerciale: Tous les mercredis → absent; Sfax regular audiences correctionnelle et simple police: Les 2e et 4e mercredis de chaque mois → absent; Sousse regular Sousse: absent → Tous les mercredis, audiences civile et commerciale — Le 1er mardi de chaque mois, audience de simple police; Sousse regular audience de simple police: Le 1er mardi de chaque mois → absent; Sousse regular audiences civile et commerciale: Tous les mercredis → absent; Thala regular Thala: absent → Tous les vendredis, audiences civile, commerciale. Audiences de simple police et correctionnelle; Thala regular audiences civile, commerciale: Tous les vendredis → absent; Thala regular audiences de simple police et correctionnelle: (no day printed) → absent",
+   "sgt1933 → sgt1934: Le Kef itinerant Ebba-Ksour: 4e mardi → 2e et 4e mardis; Le Kef itinerant Mactar: 1er samedi → 1er lundi",
+   "sgt1934 → sgt1935: Djerba regular Djerba: Tous les jeudis, audiences civile, commerciale, simple police et correctionnelle → absent; Djerba regular audiences civile, commerciale, simple police et correctionnelle: absent → Tous les jeudis; Gabès regular Gabès: Tous les mercredis, audiences civile et commerciale. Audiences simple police et correctionnelle les 1er et 3e samedis de chaque mois → absent; Gabès regular audiences civile et commerciale: absent → Tous les mercredis; Gabès regular audiences simple police et correctionnelle: absent → les 1er et 3e samedis de chaque mois; Gafsa regular Gafsa: Tous les mardis, audiences civile et commerciale, simple police correctionnelle → absent; Gafsa regular audiences civile et commerciale, simple police correctionnelle: absent → Tous les mardis; Kairouan itinerant: absent → Pas d'audience foraine; Kairouan regular Kairouan: Tous les mardis, audiences civile, commerciale, correctionnelle et simple police → absent; Kairouan regular audiences civile, commerciale, correctionnelle et simple police: absent → Tous les mardis; Mahdia itinerant: absent → Pas d'audience foraine; Mahdia regular Mahdia: Chaque jeudi. Audiences civile, commerciale, simple police et correctionnelle → absent; Mahdia regular audiences civile, commerciale, simple police et correctionnelle: absent → Chaque jeudi; Sfax itinerant: absent → Pas d'audience foraine; Sfax regular Sfax: Tous les mardis, audience civile. Tous les mercredis, audience commerciale. Audiences correctionnelle et simple police les 2e et 4e mercredis de chaque mois → absent; Sfax regular audience civile: absent → Tous les mardis; Sfax regular audience commerciale: absent → Tous les mercredis; Sfax regular audiences correctionnelle et simple police: absent → les 2e et 4e mercredis de chaque mois; Sousse regular Sousse: Tous les mercredis, audiences civile et commerciale — Le 1er mardi de chaque mois, audience de simple police → absent; Sousse regular audience de simple police: absent → Le 1er mardi de chaque mois; Sousse regular audiences civile et commerciale: absent → Tous les mercredis; Thala regular Thala: Tous les vendredis, audiences civile, commerciale. Audiences de simple police et correctionnelle → absent; Thala regular audiences civile, commerciale: absent → Tous les vendredis; Thala regular audiences de simple police et correctionnelle: absent → (no day printed)"
   ]
  },
  "_chapter_views": {

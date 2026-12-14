@@ -2,9 +2,9 @@
 
 *French Placement Office in Tunisia: job applications, offers and placements by occupation.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Travail et prévoyance sociale*, editions sgt1927, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Travail et prévoyance sociale*, editions sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1927 (`bpt6k91056510`): p. 480, f508; sgt1929 (`bpt6k9105652d`): p. 488, f516; sgt1930 (`bpt6k9105652d`): p. 494, f1052, p. 495, f1053; sgt1935 (`bpt6k9105653t`): p. 306, f326, p. 307, f327; sgt1936 (`bpt6k91056547`): p. 182, f193; sgt1939 (`bpt6k9105739w`): p. 164, f170, p. 165, f171.
+Pages and views of the stored values: sgt1929 (`bpt6k9105652d`): p. 488, f516; sgt1930 (`bpt6k9105652d`): p. 494, f1052; sgt1931 (`bc6p06z32h3`): p. 498, f389; sgt1932 (`bc6p06xpg03`): p. 486, f257; sgt1933 (`bc6p06xpt1j`): p. 310, f168; sgt1934 (`bc6p06xk6pp`): p. 306, f166; sgt1935 (`bpt6k9105653t`): p. 306, f326, p. 307, f327; sgt1936 (`bpt6k91056547`): p. 182, f193; sgt1937 (`bc6p06xjj40`): p. 166, f86; sgt1938 (`bc6p06xkf8q`): p. 166, f86; sgt1939 (`bpt6k9105739w`): p. 164, f170, p. 165, f171.
 
 Transcriptions: `../transcribed/labour_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_labour.py build`.
 
@@ -39,7 +39,7 @@ Survey of the whole chapter in every edition: `labour_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 213; passed: 196; failed: 17.
+- Checks against printed totals and identities: 393; passed: 353; failed: 40.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -49,40 +49,82 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1929 p.488 (f516) placement p1923: lines vs Totaux: cells give 505, printed 455 (difference -50)
   - sgt1930 p.494 (f1052) placement o1923: lines vs Totaux: cells give 587, printed 588 (difference 1)
   - sgt1930 p.494 (f1052) placement p1923: lines vs Totaux: cells give 505, printed 455 (difference -50)
+  - sgt1931 p.498 (f389) placement o1923: lines vs Totaux: cells give 587, printed 588 (difference 1)
+  - sgt1931 p.498 (f389) placement p1923: lines vs Totaux: cells give 505, printed 455 (difference -50)
+  - sgt1932 p.486 (f257) placement o1923: lines vs Totaux: cells give 587, printed 588 (difference 1)
+  - sgt1932 p.486 (f257) placement p1923: lines vs Totaux: cells give 505, printed 455 (difference -50)
+  - sgt1933 p.310 (f168) placement d1930: lines vs Totaux: cells give 2593, printed 2590 (difference -3)
+  - sgt1934 p.306 (f166) placement d1930: lines vs Totaux: cells give 2593, printed 2590 (difference -3)
+  - sgt1934 p.306 (f166) placement d1934: lines vs Totaux: cells give 11734, printed 11735 (difference 1)
   - sgt1935 p.306 (f326) placement d1934: lines vs Totaux: cells give 11734, printed 11735 (difference 1)
   - sgt1936 p.182 (f193) placement p1928: lines vs Totaux: cells give 1412, printed 1472 (difference 60)
   - sgt1936 p.182 (f193) placement d1932: lines vs Totaux: cells give 6067, printed 11971 (difference 5904)
   - sgt1936 p.182 (f193) placement d1934: lines vs Totaux: cells give 11734, printed 11735 (difference 1)
   - sgt1936 p.182 (f193) placement d1936: lines vs Totaux: cells give 7350, printed 6711 (difference -639)
   - sgt1936 p.182 (f193) placement p1936: lines vs Totaux: cells give 3600, printed 3601 (difference 1)
+  - sgt1937 p.166 (f86) placement d1930: lines vs Totaux: cells give 2593, printed 2590 (difference -3)
+  - sgt1937 p.166 (f86) placement d1932: lines vs Totaux: cells give 6067, printed 11971 (difference 5904)
+  - sgt1937 p.166 (f86) placement o1932: lines vs Totaux: cells give 9480, printed 6408 (difference -3072)
+  - sgt1937 p.166 (f86) placement d1934: lines vs Totaux: cells give 11734, printed 11735 (difference 1)
+  - sgt1937 p.166 (f86) placement p1934: lines vs Totaux: cells give 3577, printed 3580 (difference 3)
+  - sgt1937 p.166 (f86) placement d1936: lines vs Totaux: cells give 7350, printed 6711 (difference -639)
+  - sgt1937 p.166 (f86) placement p1936: lines vs Totaux: cells give 3600, printed 3601 (difference 1)
+  - sgt1937 p.166 (f86) placement d1937: lines vs Totaux: cells give 8102, printed 8240 (difference 138)
+  - sgt1937 p.166 (f86) placement o1937: lines vs Totaux: cells give 2356, printed 2756 (difference 400)
+  - sgt1938 p.166 (f86) placement d1932: lines vs Totaux: cells give 6067, printed 11971 (difference 5904)
+  - sgt1938 p.166 (f86) placement o1932: lines vs Totaux: cells give 9480, printed 6408 (difference -3072)
+  - sgt1938 p.166 (f86) placement p1933: lines vs Totaux: cells give 2716, printed 716 (difference -2000)
+  - sgt1938 p.166 (f86) placement d1934: lines vs Totaux: cells give 11734, printed 11735 (difference 1)
+  - sgt1938 p.166 (f86) placement p1934: lines vs Totaux: cells give 3577, printed 3580 (difference 3)
+  - sgt1938 p.166 (f86) placement p1936: lines vs Totaux: cells give 3600, printed 3601 (difference 1)
+  - sgt1938 p.166 (f86) placement d1937: lines vs Totaux: cells give 8237, printed 8240 (difference 3)
   - sgt1939 p.164 (f170) placement d1932: lines vs Totaux: cells give 6067, printed 11971 (difference 5904)
   - sgt1939 p.164 (f170) placement p1933: lines vs Totaux: cells give 2716, printed 716 (difference -2000)
   - sgt1939 p.164 (f170) placement d1934: lines vs Totaux: cells give 11734, printed 11735 (difference 1)
   - sgt1939 p.164 (f170) placement p1936: lines vs Totaux: cells give 3600, printed 3601 (difference 1)
   - sgt1939 p.164 (f170) placement o1939: lines vs Totaux: cells give 2698, printed 2688 (difference -10)
 
-- Overlapping printings: 1253 cell comparisons with other editions printing the same cell; 8 differences.
+- Overlapping printings: 2693 cell comparisons with other editions printing the same cell; 29 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
-| 1923 / metallurgy / placements | sgt1926 | 34 | sgt1930 | 84 |
-| 1923 / metallurgy / placements | sgt1927 | 34 | sgt1930 | 84 |
-| 1928 / metallurgy / placements | sgt1928 | 99 | sgt1936 | 39 |
-| 1928 / metallurgy / placements | sgt1929 | 99 | sgt1936 | 39 |
-| 1928 / metallurgy / placements | sgt1930 | 99 | sgt1936 | 39 |
-| 1928 / metallurgy / placements | sgt1935 | 99 | sgt1936 | 39 |
+| 1923 / metallurgy / placements | sgt1926 | 34 | sgt1932 | 84 |
+| 1923 / metallurgy / placements | sgt1927 | 34 | sgt1932 | 84 |
+| 1927 / building / placements | sgt1933 | 10 | sgt1936 | 16 |
+| 1927 / building / placements | sgt1934 | 10 | sgt1936 | 16 |
+| 1927 / miscellaneous / placements | sgt1933 | 160 | sgt1936 | 163 |
+| 1927 / miscellaneous / placements | sgt1934 | 160 | sgt1936 | 163 |
+| 1928 / metallurgy / placements | sgt1936 | 39 | sgt1937 | 99 |
+| 1930 / domestic_services / applications | sgt1933 | 254 | sgt1939 | 251 |
+| 1930 / domestic_services / applications | sgt1934 | 254 | sgt1939 | 251 |
+| 1930 / domestic_services / applications | sgt1937 | 254 | sgt1939 | 251 |
+| 1931 / agriculture / placements | sgt1931 | 280 | sgt1939 | 250 |
+| 1931 / public_services / placements | sgt1931 | 266 | sgt1939 | 296 |
+| 1932 / public_services / applications | sgt1932 | 6200 | sgt1939 | 296 |
+| 1932 / public_services / applications | sgt1933 | 6200 | sgt1939 | 296 |
+| 1932 / public_services / applications | sgt1934 | 6200 | sgt1939 | 296 |
 | 1932 / public_services / applications | sgt1935 | 6200 | sgt1939 | 296 |
+| 1932 / public_services / offers | sgt1937 | 6200 | sgt1939 | 3128 |
+| 1932 / public_services / offers | sgt1938 | 6200 | sgt1939 | 3128 |
+| 1933 / miscellaneous / placements | sgt1933 | 2611 | sgt1939 | 611 |
+| 1933 / miscellaneous / placements | sgt1934 | 2611 | sgt1939 | 611 |
 | 1933 / miscellaneous / placements | sgt1935 | 2611 | sgt1939 | 611 |
+| 1933 / miscellaneous / placements | sgt1937 | 2611 | sgt1939 | 611 |
+| 1934 / mines_quarries / placements | sgt1937 | 43 | sgt1939 | 46 |
+| 1934 / mines_quarries / placements | sgt1938 | 43 | sgt1939 | 46 |
+| 1937 / mines_quarries / applications | sgt1937 | 21 | sgt1939 | 24 |
+| 1937 / mines_quarries / applications | sgt1938 | 21 | sgt1939 | 24 |
+| 1937 / domestic_services / applications | sgt1937 | 163 | sgt1939 | 594 |
+| 1937 / public_services / applications | sgt1937 | 594 | sgt1939 | 299 |
+| 1937 / miscellaneous / applications | sgt1937 | 3493 | sgt1939 | 3492 |
 
-- Flagged cells: reprint_corrected: 4.
+- Flagged cells: reprint_corrected: 2.
 
-  - sgt1927 p.480 1923 metallurgy / placements = 34 (reprint_corrected)
-  - sgt1935 p.306 1928 metallurgy / placements = 99 (reprint_corrected)
   - sgt1935 p.307 1932 public_services / applications = 6200 (reprint_corrected)
   - sgt1935 p.307 1933 miscellaneous / placements = 2611 (reprint_corrected)
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (8 printings): sgt1926 f1042, sgt1927 f508, sgt1928 f1038, sgt1929 f516, sgt1930 f1052, sgt1935 f326, sgt1936 f193, sgt1939 f170.
+- Read cell by cell on the page images (14 printings): sgt1926 f1042, sgt1927 f508, sgt1928 f1038, sgt1929 f516, sgt1930 f1052, sgt1931 f389, sgt1932 f257, sgt1933 f168, sgt1934 f166, sgt1935 f326, sgt1936 f193, sgt1937 f86, sgt1938 f86, sgt1939 f170.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

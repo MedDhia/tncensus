@@ -35,10 +35,13 @@ TR = HERE / "transcribed"
 OUT = HERE / "csv"
 
 EDITIONS = {
+    "sgt1921": "bc6p06x1hnq",
     "sgt1922": "bpt6k9105649x", "sgt1923": "bpt6k9105649x", "sgt1924": "bpt6k9105649x",
     "sgt1925": "bpt6k9105650k", "sgt1926": "bpt6k9105650k", "sgt1927": "bpt6k91056510",
     "sgt1928": "bpt6k91056510", "sgt1929": "bpt6k9105652d", "sgt1930": "bpt6k9105652d",
-    "sgt1935": "bpt6k9105653t", "sgt1936": "bpt6k91056547", "sgt1939": "bpt6k9105739w",
+    "sgt1931": "bc6p06z32h3", "sgt1932": "bc6p06xpg03", "sgt1933": "bc6p06xpt1j",
+    "sgt1934": "bc6p06xk6pp", "sgt1935": "bpt6k9105653t", "sgt1936": "bpt6k91056547",
+    "sgt1937": "bc6p06xjj40", "sgt1938": "bc6p06xkf8q", "sgt1939": "bpt6k9105739w",
 }
 ORDER = list(EDITIONS)
 
@@ -57,7 +60,7 @@ def parse(ed):
     cur = None
     for line in (TR / f"health_pop_{ed}.txt").read_text().splitlines():
         line = line.rstrip()
-        if not line.strip() or line.startswith("#"):
+        if not line.strip() or line.startswith("#") or line.startswith("img:"):
             continue
         if line.startswith("@"):
             parts = line[1:].split()
@@ -691,6 +694,13 @@ def ex_interior(all_secs):
             if tot_label(r["label"]):
                 continue
             for c, v, raw in zip(sec["cols"], r["v"], r["raw"]):
+                if c == "cost_per_day":
+                    if raw not in (".", "x"):
+                        out.append(dict(**base(sec), year=sec["year"], hospital=r["label"],
+                                        measure="cost_per_patient_day", population="all", sex_age="",
+                                        column_fr="Prix de la journée", value=v,
+                                        flag=flag_for("interior_cost", sec["ed"], r["label"], "cost", raw)))
+                    continue
                 m, p, sx, fr = INTERIOR_COLS[c]
                 if sx == "t" or raw == ".":
                     continue

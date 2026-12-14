@@ -40,10 +40,13 @@ TR = HERE / "transcribed"
 OUT = HERE / "csv"
 
 EDITIONS = {
+    "sgt1921": "bc6p06x1hnq",
     "sgt1922": "bpt6k9105649x", "sgt1923": "bpt6k9105649x", "sgt1924": "bpt6k9105649x",
     "sgt1925": "bpt6k9105650k", "sgt1926": "bpt6k9105650k", "sgt1927": "bpt6k91056510",
     "sgt1928": "bpt6k91056510", "sgt1929": "bpt6k9105652d", "sgt1930": "bpt6k9105652d",
-    "sgt1935": "bpt6k9105653t", "sgt1936": "bpt6k91056547", "sgt1939": "bpt6k9105739w",
+    "sgt1931": "bc6p06z32h3", "sgt1932": "bc6p06xpg03", "sgt1933": "bc6p06xpt1j",
+    "sgt1934": "bc6p06xk6pp", "sgt1935": "bpt6k9105653t", "sgt1936": "bpt6k91056547",
+    "sgt1937": "bc6p06xjj40", "sgt1938": "bc6p06xkf8q", "sgt1939": "bpt6k9105739w",
 }
 ORDER = list(EDITIONS)
 TOKFLAG = {"d": "derived_from_totals", "tm": "total_mismatch", "oc": "ocr_corrected", "rc": "reprint_corrected"}
@@ -60,7 +63,7 @@ def tok(t):
         return 0, t, flag
     if t == "x":
         return None, t, "not_applicable"
-    if t in ("-", "—", ".", "mémoire", "déficit", "?"):
+    if t.lower() in ("-", "—", ".", "mémoire", "déficit", "?"):
         return None, t, flag or ("illegible" if t == "?" else "")
     return (int(t) if re.fullmatch(r"-?\d+", t) else float(t)), t, flag
 
@@ -72,7 +75,7 @@ def parse(ed):
     secs, cur = [], None
     for ln, line in enumerate(p.read_text().splitlines(), 1):
         line = line.rstrip()
-        if not line.strip() or line.startswith("#"):
+        if not line.strip() or line.startswith("#") or line.startswith("img:"):
             continue
         if line.startswith("["):
             m = re.match(r"\[(\w+)\]\s*(.*)", line)
@@ -87,10 +90,14 @@ def parse(ed):
                 cur["year"] = int(cur["year"])
             if isinstance(cur.get("cols"), str):
                 cur["cols"] = [x.strip() for x in cur["cols"].split(";")]
+                if cur["table"] == "societies" and cur["cols"][:3] == ["recettes", "depenses", "reste_en_caisse"]:
+                    cur["table"] = "societies_summary"
             secs.append(cur)
             continue
         if line.startswith("cols:"):
             cur["cols"] = [x.strip() for x in line[5:].split(";")]
+            if cur["table"] == "societies" and cur["cols"][:3] == ["recettes", "depenses", "reste_en_caisse"]:
+                cur["table"] = "societies_summary"
             continue
         if line.startswith("units:"):
             cur["units"] = [x.strip() for x in line[6:].split(";")]
@@ -112,8 +119,13 @@ def parse(ed):
         if cur["table"] == "pasteur_products":
             r["unit"] = parts[1]
             parts = [parts[0], parts[2]]
+        elif cur["table"] not in ("societies", "societies_summary") and len(parts) > 2:
+            parts = [parts[0], " ".join(parts[1:])]
         try:
             r["groups"] = [[tok(t) for t in g.split()] for g in parts[1:]]
+            if cur["table"] == "societies_summary" and len(r["groups"]) == 1 and len(r["groups"][0]) == 7:
+                g = r["groups"][0]
+                r["groups"] = [g[:3], g[3:]]
         except ValueError as e:
             raise ValueError(f"{ed} line {ln}: {line[:80]}: {e}")
         cur["rows"].append(r)
@@ -269,9 +281,11 @@ def check_hospfin(sec):
     for r in sec["rows"]:
         v = V(r)
         CHK.eq(t, f"{ed} L{r['line']} {r['label']}: receipts vs total receipts", s(v[:ti]), v[ti])
-    T = [r for r in sec["rows"] if is_total(r["label"])][-1]
-    for j, c in enumerate(cols):
-        CHK.eq(t, f"{ed} column {c}: hospitals vs {T['label']}", s(V(r)[j] for r in data), V(T)[j])
+    tots = [r for r in sec["rows"] if is_total(r["label"])]
+    if tots:
+        T = tots[-1]
+        for j, c in enumerate(cols):
+            CHK.eq(t, f"{ed} column {c}: hospitals vs {T['label']}", s(V(r)[j] for r in data), V(T)[j])
 
 
 def check_day_cost(sec):
@@ -488,13 +502,13 @@ def ex_expenditure_series(all_secs):
 def ex_budget_receipts(all_secs):
     S = Series("budget_receipts")
     for sec in secs_of(all_secs, "budget_receipts"):
-        years = [int(c) for c in sec["cols"]]
+        years = [int(re.search(r"\d{4}", c).group()) for c in sec["cols"]]
         for r in sec["rows"]:
             if r["kind"] not in ("A", "T"):
                 continue
             key = r["code"] if r["kind"] == "A" else "TOTAUX"
             for y, (v, raw, f) in zip(years, r["groups"][0]):
-                if raw == "mémoire":
+                if raw.lower() == "mémoire":
                     f = "not_applicable"
                 S.add(sec, y, key, v, raw, f, dict(article=r["code"], line_fr=r["label"], line_en=en_code(r["label"])),
                       store=r["kind"] == "A")
@@ -545,7 +559,7 @@ def ex_budget_lines(all_secs, tables, keep_kinds=("A", "D")):
                     m = "credit_detail"
                 if m in ("diff_plus", "diff_minus", "total") or raw in ("-", "—"):
                     continue
-                if raw == "mémoire":
+                if raw.lower() == "mémoire":
                     f = "not_applicable"
                 out.append(dict(**base(sec, view=vp[0], page=vp[1]), year=sec.get("year") or int(sec["ed"][3:]),
                                 section_fr=" / ".join(heads), article=r["code"] if k == "A" else last_art,
@@ -588,6 +602,10 @@ def ex_societies(all_secs):
                 continue
             for gi, (g, spec, grp) in enumerate(zip(r["groups"], (SOC_REC, SOC_EXP, SOC_BAL, SOC_STAT),
                                                     ("receipts", "expenditure", "balance", "statistics"))):
+                if grp == "expenditure" and len(g) == 8:
+                    spec = SOC_EXP[:5] + [("other_expenses_2", "Dépenses diverses (col. 6)"), SOC_EXP[5], SOC_EXP[6]]
+                elif grp == "balance" and len(g) == 2:
+                    g = g[:1]
                 for j, (v, raw, f) in enumerate(g):
                     m, mfr = spec[j]
                     if m.startswith("total") or raw in ("-", "—"):
@@ -640,6 +658,11 @@ INST_EN = {"subvention de l'etat": "state_subsidy", "subventions de l'etat": "st
            "(3e partie) reste a payer": "part3_outstanding_payments", "(3e partie) restes a payer": "part3_outstanding_payments",
            "personnel": "staff", "personnel subalterne": "junior_staff", "fonctionnement des services": "running_of_services",
            "depenses diverses": "miscellaneous_expenditure", "2e partie, emploi des recettes nouvelles": "part2_use_of_new_receipts",
+           "2e partie, depenses exceptionnelles": "part2_exceptional_expenditure",
+           "prelevement sur les excedents de recettes disponibles": "draw_on_available_receipt_surplus",
+           "ventes de produits medicaux": "sales_of_medical_products",
+           "vente de produits veterinaires": "sales_of_veterinary_products",
+           "recettes exceptionnelles": "exceptional_receipts",
            "3e partie, depenses des exercices clos": "part3_expenditure_closed_years"}
 
 
@@ -659,7 +682,9 @@ def ex_institutes(all_secs):
 
 PREFIX = {"X": "Centre vaccinogène", "V": "Service des vaccins microbiens, nombre de doses distribuées",
           "C": "Service des sérums de convalescents", "S": "Sérums thérapeutiques préparés à l'Institut",
-          "P": "Produits divers non préparés à l'Institut"}
+          "P": "Produits divers non préparés à l'Institut",
+          "F": "Service des fermentations",
+          "VET": "Service vétérinaire (Institut Arloing)"}
 
 
 def ex_pasteur(all_secs):
@@ -667,7 +692,7 @@ def ex_pasteur(all_secs):
     for sec in secs_of(all_secs, "pasteur_products"):
         for r in sec["rows"]:
             lab = r["label"]
-            m = re.match(r"^([XVCSP]): (.*)$", lab)
+            m = re.match(r"^([XVCSPF]|VET): (.*)$", lab)
             if m:
                 grp, prod = PREFIX[m.group(1)], m.group(2)
             else:
@@ -1228,8 +1253,11 @@ def xc_budget(all_secs, S_rec, S_exp):
             for e, c in by.items():
                 tot[y][f"expenditure series TOTAUX ({e})"] = c["value"]
     for sec in secs_of(all_secs, "budget_receipts"):
-        T = [r for r in sec["rows"] if r["kind"] == "T"][-1]
-        for y, (v, raw, f) in zip([int(c) for c in sec["cols"]], T["groups"][0]):
+        tots = [r for r in sec["rows"] if r["kind"] == "T" or is_total(r["label"])]
+        if not tots:
+            continue
+        T = tots[-1]
+        for y, (v, raw, f) in zip([int(re.search(r"\d{4}", c).group()) for c in sec["cols"]], T["groups"][0]):
             tot[y][f"budget receipts TOTAUX ({sec['ed']})"] = v
     credT = {}
     for sec in secs_of(all_secs, "budget_expenditure"):
@@ -1283,7 +1311,10 @@ def xc_child(all_secs):
     n = eq = 0
     lines = []
     for sec in secs_of(all_secs, "child_protection"):
-        T = [r for r in sec["rows"] if r["kind"] in ("T", "R")][-1]
+        tots = [r for r in sec["rows"] if r["kind"] in ("T", "R") or is_total(r["label"])]
+        if not tots:
+            continue
+        T = tots[-1]
         meas = [colmeasure(c) for c in sec["cols"]]
         cp = V(T)[meas.index("total")] if "total" in meas else V(T)[0]
         main = [x for x in all_secs if x["table"] in ("budget_expenditure", "budget_summary") and x["ed"] == sec["ed"]]

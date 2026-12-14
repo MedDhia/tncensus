@@ -2,13 +2,13 @@
 
 *Livestock by species, contrôle civil and caïdat (European-owned, indigenous-owned, total).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1927 (`bpt6k91056510`): p. 246, f274, p. 248, f276, p. 250, f278; sgt1928 (`bpt6k91056510`): p. 246, f798, p. 248, f800, p. 250, f802; sgt1929 (`bpt6k9105652d`): p. 248, f276, p. 250, f278, p. 252, f280; sgt1930 (`bpt6k9105652d`): p. 252, f810, p. 254, f812, p. 256, f814; sgt1935 (`bpt6k9105653t`): p. 130, f150; sgt1936 (`bpt6k91056547`): p. 102, f113; sgt1939 (`bpt6k9105739w`): p. 106, f112.
+Pages and views of the stored values: sgt1927 (`bpt6k91056510`): p. 246, f274, p. 248, f276, p. 250, f278; sgt1928 (`bpt6k91056510`): p. 246, f798, p. 248, f800, p. 250, f802; sgt1929 (`bpt6k9105652d`): p. 248, f276, p. 250, f278, p. 252, f280; sgt1930 (`bpt6k9105652d`): p. 252, f810, p. 254, f812, p. 256, f814; sgt1931 (`bc6p06z32h3`): p. 258, f226, p. 260, f227, p. 262, f228; sgt1932 (`bc6p06xpg03`): p. 252, f140, p. 254, f141, p. 256, f142; sgt1933 (`bc6p06xpt1j`): p. 140, f83; sgt1934 (`bc6p06xk6pp`): p. 136, f81; sgt1935 (`bpt6k9105653t`): p. 130, f150; sgt1936 (`bpt6k91056547`): p. 102, f113; sgt1937 (`bc6p06xjj40`): p. 104, f55; sgt1938 (`bc6p06xkf8q`): p. 104, f55; sgt1939 (`bpt6k9105739w`): p. 106, f112.
 
 Transcriptions: `../transcribed/agriculture_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_agriculture.py build`.
 
-Rows: 4336. Years: 1927, 1928, 1929, 1930, 1935, 1936, 1939.
+Rows: 7240. Years: 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Units: head of livestock (`unit`); value_type: count.
 
@@ -46,7 +46,7 @@ Survey of the whole chapter in every edition: `agriculture_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 1302; passed: 1265; failed: 37.
+- Checks against printed totals and identities: 1974; passed: 1922; failed: 52.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -63,6 +63,18 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1930 p.256 (f814) animals total camels: lines vs TOTAUX: cells give 165038, printed 164038 (difference -1000)
   - sgt1930 p.256 (f814) animals total mules: lines vs TOTAUX: cells give 43673, printed 43683 (difference 10)
   - sgt1930 p.256 (f814) animals total donkeys: lines vs TOTAUX: cells give 180133, printed 180153 (difference 20)
+  - sgt1931 p.258 (f226) animals european sheep: lines vs TOTAUX: cells give 138781, printed 138684 (difference -97)
+  - sgt1931 p.260 (f227) animals indigenous goats: lines vs TOTAUX: cells give 1145959, printed 1138959 (difference -7000)
+  - sgt1931 p.260 (f227) animals indigenous sheep: lines vs TOTAUX: cells give 1802619, printed 1802679 (difference 60)
+  - sgt1931 p.262 (f228) animals total goats: lines vs TOTAUX: cells give 1176613, printed 1169613 (difference -7000)
+  - sgt1931 p.262 (f228) animals total sheep: lines vs TOTAUX: cells give 1941400, printed 1941363 (difference -37)
+  - sgt1932 p.252 (f140) animals european camels: lines vs TOTAUX: cells give 348, printed 349 (difference 1)
+  - sgt1932 p.252 (f140) animals european sheep: lines vs TOTAUX: cells give 162099, printed 162095 (difference -4)
+  - sgt1932 p.254 (f141) animals indigenous goats: lines vs TOTAUX: cells give 1636129, printed 1635564 (difference -565)
+  - sgt1933 p.140 (f83) animals total pigs: lines vs TOTAUX: cells give 21187, printed 21188 (difference 1)
+  - sgt1933 p.140 (f83) animals total donkeys: lines vs TOTAUX: cells give 189911, printed 191911 (difference 2000)
+  - sgt1933 p.140 (f83) animals total goats: lines vs TOTAUX: cells give 1814132, printed 1835556 (difference 21424)
+  - sgt1934 p.136 (f81) animals total cattle: lines vs TOTAUX: cells give 438973, printed 439073 (difference 100)
   - sgt1935 p.130 (f150) animals total horses: lines vs TOTAUX: cells give 101948, printed 101945 (difference -3)
   - sgt1936 p.102 (f113) animals total sheep: lines vs TOTAUX: cells give 3611388, printed 3532388 (difference -79000)
   - sgt1939 p.106 (f112) animals total camels: lines vs TOTAUX: cells give 152216, printed 152226 (difference 10)
@@ -87,6 +99,9 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1930 p.256 (f814) animals 5me Région / Sfax / Sfax / Djebéniana camels: européens + indigènes vs total: cells give 8084, printed 9084 (difference 1000)
   - sgt1930 p.256 (f814) animals Territoires militaires du Sud /  /  / Tatahouine mules: européens + indigènes vs total: cells give 60, printed 50 (difference -10)
   - sgt1930 p.256 (f814) animals TOTAUX donkeys: européens + indigènes vs total: cells give 180133, printed 180153 (difference 20)
+  - sgt1932 p.256 (f142) animals 1re Région ; Bizerte ; Souk-el-Arba ; Souk-el-Khemis sheep: européens + indigènes vs total: cells give 27812, printed 27808 (difference -4)
+  - sgt1932 p.256 (f142) animals 4e Région ; Sousse ; Thala ; Madjeurs camels: européens + indigènes vs total: cells give 8593, printed 8594 (difference 1)
+  - sgt1932 p.256 (f142) animals 5e Région ; Sfax ; Gafsa ; Hammama goats: européens + indigènes vs total: cells give 132479, printed 131914 (difference -565)
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
@@ -113,6 +128,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (15 printings): sgt1927 f274, sgt1927 f276, sgt1927 f278, sgt1928 f798, sgt1928 f800, sgt1928 f802, sgt1929 f276, sgt1929 f278, sgt1929 f280, sgt1930 f810, sgt1930 f812, sgt1930 f814, sgt1935 f150, sgt1936 f113, sgt1939 f112.
+- Read cell by cell on the page images (25 printings): sgt1927 f274, sgt1927 f276, sgt1927 f278, sgt1928 f798, sgt1928 f800, sgt1928 f802, sgt1929 f276, sgt1929 f278, sgt1929 f280, sgt1930 f810, sgt1930 f812, sgt1930 f814, sgt1931 f226, sgt1931 f227, sgt1931 f228, sgt1932 f140, sgt1932 f141, sgt1932 f142, sgt1933 f83, sgt1934 f81, sgt1935 f150, sgt1936 f113, sgt1937 f55, sgt1938 f55, sgt1939 f112.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

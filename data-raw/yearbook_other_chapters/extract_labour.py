@@ -37,7 +37,9 @@ from yb_tables import (COMMON, EDITIONS, ORDER, OUT, TR, Checks, coverage_lines,
 CHAPTER = "Travail et prévoyance sociale"
 SCRIPT = "extract_labour.py"
 PREFIX = "labour"
-EDS = ["sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1929", "sgt1930", "sgt1935", "sgt1936", "sgt1939"]
+EDS = ["sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1929", "sgt1930",
+       "sgt1931", "sgt1932", "sgt1933", "sgt1934", "sgt1935", "sgt1936",
+       "sgt1937", "sgt1938", "sgt1939"]
 
 # chapter title view .. last view of the chapter (the alphabetical / analytical index that follows is not part of
 # it), confirmed on the images
@@ -64,7 +66,7 @@ def keyval(sec, name):
 
 def page_of(sec, col):
     if sec.get("split") and sec["cols"].index(col) >= sec["cols"].index(sec["split"]):
-        return int(sec["page2"]), int(sec["view2"])
+        return int(sec.get("page2") or sec["page"]), int(sec.get("view2") or sec["view"])
     return sec["page"], sec["view"]
 
 
@@ -194,7 +196,7 @@ HBM_FIN = {
 
 
 def span(label):
-    m = re.fullmatch(r"(\d{4})(?:\s*(?:à|-)\s*(\d{4}))?", label)
+    m = re.match(r"(\d{4})(?:\s*(?:à|-)\s*(\d{4}))?", label)
     a = int(m.group(1))
     return a, int(m.group(2) or a)
 
@@ -291,9 +293,13 @@ CATEGORY = {
     "Alimentation (moulins, boissons, produits alimentaires, tabacs)": "food_drink_tobacco",
     "Mines": "mines", "Grande et petite métallurgie": "metallurgy",
     "Pierres et terres (carrières, pierres au feu)": "stone_earth",
+    "Pierres et terres (carrières pierres au feu)": "stone_earth",
     "Pierres et terres (carrières, pierres à feu)": "stone_earth",
     "Bâtiment et travaux publics, théâtre": "building_public_works", "Bois et bimbeloterie": "wood_toys",
+    "Bâtiment et travaux publics": "building_public_works",
+    "Bâtiment et travaux publics théâtre": "building_public_works",
     "Industries chimiques, services d'eau et gaz et d'électricité": "chemicals_utilities",
+    "Industries chimiques services d'eau et gaz et d'électricité": "chemicals_utilities",
     "Industries chimiques, service d'eau et gaz et d'électricité": "chemicals_utilities",
     "Industrie textile, nettoyage, cuirs et peaux": "textiles_cleaning_leather",
     "Papier et industrie polygraphique": "paper_printing",
@@ -306,7 +312,7 @@ CATEGORY = {
     "Mines et carrières": "mines_quarries", "Bâtiments et travaux publics": "building_public_works",
     "Transports": "transport", "Commerce": "commerce", "Autres professions": "other",
 }
-NAT = {"french": "Français", "italian": "Italiens", "indigenous": "Indigènes", "foreign": "Etrangers"}
+NAT = {"french": "Français", "italian": "Italiens", "indigenous": "Indigènes", "tunisian": "Tunisiens", "foreign": "Etrangers"}
 
 
 def nat_fr(ed, c):
@@ -436,7 +442,9 @@ def chk_strikes(sec):
 RESULT = {"Réussite": "success", "Echec": "failure", "Transaction": "compromise",
           "Reprise du travail aux anciennes conditions.": "failure",
           "Reprise du travail aux anciennes conditions": "failure",
-          "Reprise du travail avec augmentation de salaires.": "compromise"}
+          "Reprise du travail avec augmentation de salaires.": "compromise",
+          "Reprise après règlement des salaires": "success",
+          "Reprise après augmentation des salaires": "success"}
 DETAIL_M = [("duration_days", "Durée en jours des grèves", "days"),
             ("establishments", "Nombre d'établissements atteints", "count"),
             ("strikers", "Nombre de grévistes", "count")]
@@ -444,21 +452,21 @@ DETAIL_M = [("duration_days", "Durée en jours des grèves", "days"),
 
 class _C:
     def __init__(self, v):
-        self.value, self.flag = Decimal(v), ""
+        self.value, self.flag = Decimal(re.sub(r"\s*jours?$", "", v.strip())), ""
 
 
 def cells_strike_detail(sec):
     out = []
     y = acc_year(sec)
-    for r in sec["rows"]:
+    for idx, r in enumerate(sec["rows"], 1):
         occ, loc, d, e, s, goal, res = r["text"]
         for (m, mfr, unit), v in zip(DETAIL_M, (d, e, s)):
-            x = rec(sec, "x", y, _C(v), strike_no=int(r["label"]), occupation_fr=occ, locality=loc, goal_fr=goal,
+            x = rec(sec, "x", y, _C(v), strike_no=int(r["label"] or idx), occupation_fr=occ, locality=loc, goal_fr=goal,
                     result=RESULT[res], result_fr=res, measure=m, measure_fr=mfr, unit=unit)
             if m == "duration_days":
                 x["source_page"], x["gallica_view"] = sec["page"], sec["view"]
             else:
-                x["source_page"], x["gallica_view"] = int(sec["page2"]), int(sec["view2"])
+                x["source_page"], x["gallica_view"] = int(sec.get("page2") or sec["page"]), int(sec.get("view2") or sec["view"])
             out.append(x)
     return out
 
@@ -494,10 +502,15 @@ PERIOD_FR = {"year": "année", "s1": "1er semestre", "s2": "2e semestre", "t1": 
 
 def cells_col(sec):
     out = []
+    q_as_s = any(r["label"].endswith(" s3") for r in sec["rows"])
     for r in data_rows(sec):
         parts = r["label"].split()
         y = int(parts[0])
         per = parts[1] if len(parts) > 1 else "year"
+        if q_as_s and per in ("s1", "s2", "s3", "s4"):
+            per = "t" + per[1]
+        elif per in ("Q1", "Q2", "Q3", "Q4"):
+            per = "t" + per[1]
         basis = "all_expenditure" if (y, per) >= (1928, "t4") else "food_only"
         for c in sec["cols"]:
             g, gfr = GROUP[c]
@@ -838,7 +851,7 @@ def chk_strike_details(secs):
         rows = [r["text"] for r in s["rows"]]
         CHK.eq(out, f"{where(s)} number of strikes vs the yearly line", Decimal(len(rows)), line["strikes"].value)
         for i, c in ((2, "days"), (3, "establishments"), (4, "strikers")):
-            CHK.eq(out, f"{where(s)} sum of {c} vs the yearly line", sum(Decimal(t[i]) for t in rows),
+            CHK.eq(out, f"{where(s)} sum of {c} vs the yearly line", sum(Decimal(re.sub(r"\s*jours?$", "", t[i].strip())) for t in rows),
                    line[c].value)
         for code, c in (("success", "success"), ("compromise", "transaction"), ("failure", "failure")):
             CHK.eq(out, f"{where(s)} results '{code}' vs the yearly line",

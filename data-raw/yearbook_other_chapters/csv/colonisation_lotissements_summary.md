@@ -2,13 +2,13 @@
 
 *Lotissements delivered to colonisation: area by origin of the land and number of lots, before and after a cut-off year.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1924 (`bpt6k9105649x`): p. 450, f1440, p. 451, f1441; sgt1925 (`bpt6k9105650k`): p. 484, f508, p. 485, f509; sgt1926 (`bpt6k9105650k`): p. 456, f1020, p. 457, f1021; sgt1927 (`bpt6k91056510`): p. 456, f484, p. 457, f485; sgt1928 (`bpt6k91056510`): p. 460, f1012, p. 461, f1013; sgt1929 (`bpt6k9105652d`): p. 462, f490, p. 463, f491; sgt1930 (`bpt6k9105652d`): p. 468, f1026, p. 469, f1027; sgt1935 (`bpt6k9105653t`): p. 284, f304, p. 285, f305; sgt1936 (`bpt6k91056547`): p. 168, f179; sgt1939 (`bpt6k9105739w`): p. 148, f154.
+Pages and views of the stored values: sgt1924 (`bpt6k9105649x`): p. 450, f1440, p. 451, f1441; sgt1925 (`bpt6k9105650k`): p. 484, f508, p. 485, f509; sgt1926 (`bpt6k9105650k`): p. 456, f1020, p. 457, f1021; sgt1927 (`bpt6k91056510`): p. 456, f484, p. 457, f485; sgt1928 (`bpt6k91056510`): p. 460, f1012, p. 461, f1013; sgt1929 (`bpt6k9105652d`): p. 462, f490, p. 463, f491; sgt1930 (`bpt6k9105652d`): p. 468, f1026, p. 469, f1027; sgt1931 (`bc6p06z32h3`): p. 474, f370, p. 475, f371; sgt1932 (`bc6p06xpg03`): p. 462, f245, p. 463, f245; sgt1933 (`bc6p06xpt1j`): p. 288, f157, p. 289, f157; sgt1934 (`bc6p06xk6pp`): p. 284, f155, p. 285, f155; sgt1935 (`bpt6k9105653t`): p. 284, f304, p. 285, f305; sgt1936 (`bpt6k91056547`): p. 168, f179; sgt1937 (`bc6p06xjj40`): p. 150, f78; sgt1938 (`bc6p06xkf8q`): p. 150, f78; sgt1939 (`bpt6k9105739w`): p. 148, f154.
 
 Transcriptions: `../transcribed/colonisation_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_colonisation.py build`.
 
-Rows: 185. Years: 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1935, 1936, 1939.
+Rows: 293. Years: 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Units: hectares (area, by origin of the land) and number of lots; suggested value_type: mixed.
 
@@ -42,7 +42,7 @@ Survey of the whole chapter in every edition: `colonisation_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 212; passed: 196; failed: 16.
+- Checks against printed totals and identities: 338; passed: 318; failed: 20.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -62,6 +62,10 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1930 p.468 (f1026) recap_rural hab: Totaux = the two periods: cells give 20818.60, printed 20848.60 (difference 30.00)
   - sgt1930 p.468 (f1026) recap_rural ach: Totaux = the two periods: cells give 150392.06, printed 150392.05 (difference -0.01)
   - sgt1930 p.468 (f1026) recap_rural tot: Totaux = the two periods: cells give 260065.59, printed 24065.59 (difference -236000.00)
+  - sgt1931 p.474 (f370) recap_rural Totaux: TOTAUX (area) = sum of origins: cells give 261065.59, printed 24065.59 (difference -237000.00)
+  - sgt1931 p.474 (f370) recap_rural tot: Totaux = the two periods: cells give 261065.59, printed 24065.59 (difference -237000.00)
+  - sgt1937 p.150 (f78) recap_rural since1928: TOTAUX (area) = sum of origins: cells give 35861.92, printed 35681.92 (difference -180.00)
+  - sgt1937 p.150 (f78) recap_rural tot: Totaux = the two periods: cells give 267710.87, printed 267890.87 (difference 180.00)
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
@@ -69,6 +73,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (20 printings): sgt1924 f1440, sgt1924 f1441, sgt1925 f508, sgt1925 f509, sgt1926 f1020, sgt1926 f1021, sgt1927 f484, sgt1927 f485, sgt1928 f1012, sgt1928 f1013, sgt1929 f490, sgt1929 f491, sgt1930 f1026, sgt1930 f1027, sgt1935 f304, sgt1935 f305, sgt1936 f179, sgt1936 f179, sgt1939 f154, sgt1939 f154.
+- Read cell by cell on the page images (32 printings): sgt1924 f1440, sgt1924 f1441, sgt1925 f508, sgt1925 f509, sgt1926 f1020, sgt1926 f1021, sgt1927 f484, sgt1927 f485, sgt1928 f1012, sgt1928 f1013, sgt1929 f490, sgt1929 f491, sgt1930 f1026, sgt1930 f1027, sgt1931 f370, sgt1931 f371, sgt1932 f245, sgt1932 f245, sgt1933 f157, sgt1933 f157, sgt1934 f155, sgt1934 f155, sgt1935 f304, sgt1935 f305, sgt1936 f179, sgt1936 f179, sgt1937 f78, sgt1937 f78, sgt1938 f78, sgt1938 f78, sgt1939 f154, sgt1939 f154.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

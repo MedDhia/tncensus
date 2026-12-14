@@ -2,9 +2,9 @@
 
 *Building permits issued by each commune: constructions or reconstructions, raisings (surélévations) and number of permits.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936. Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
+Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938. Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 36, f60; sgt1923 (`bpt6k9105649x`): p. 40, f542; sgt1924 (`bpt6k9105649x`): p. 40, f1030; sgt1925 (`bpt6k9105650k`): p. 40, f64; sgt1926 (`bpt6k9105650k`): p. 48, f612; sgt1927 (`bpt6k91056510`): p. 48, f76; sgt1928 (`bpt6k91056510`): p. 48, f600; sgt1929 (`bpt6k9105652d`): p. 48, f76; sgt1930 (`bpt6k9105652d`): p. 50, f608; sgt1935 (`bpt6k9105653t`): p. 26, f46; sgt1936 (`bpt6k91056547`): p. 20, f31.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 36, f29; sgt1922 (`bpt6k9105649x`): p. 36, f60; sgt1923 (`bpt6k9105649x`): p. 40, f542; sgt1924 (`bpt6k9105649x`): p. 40, f1030; sgt1925 (`bpt6k9105650k`): p. 40, f64; sgt1926 (`bpt6k9105650k`): p. 48, f612; sgt1927 (`bpt6k91056510`): p. 48, f76; sgt1928 (`bpt6k91056510`): p. 48, f600; sgt1929 (`bpt6k9105652d`): p. 48, f76; sgt1930 (`bpt6k9105652d`): p. 50, f608; sgt1931 (`bc6p06z32h3`): p. 54, f63; sgt1932 (`bc6p06xpg03`): p. 54, f40; sgt1933 (`bc6p06xpt1j`): p. 26, f26; sgt1934 (`bc6p06xk6pp`): p. 26, f26; sgt1935 (`bpt6k9105653t`): p. 26, f46; sgt1936 (`bpt6k91056547`): p. 20, f31; sgt1937 (`bc6p06xjj40`): p. 20, f13; sgt1938 (`bc6p06xkf8q`): p. 20, f13.
 
 Rebuild: `python3 data-raw/yearbook_other_chapters/extract_communes.py build` (transcriptions `../transcribed/communes_permits_<edition>.txt`).
 
@@ -36,15 +36,18 @@ Footnotes (calls kept in the commune names): sgt1922 (1) El-Djem, (2) Hadjeb-el-
 
 ## Validation
 
-Rows: 1932.
-Checks (permits): 14; failed: 4.
+Rows: 3090.
+Checks (permits): 17; failed: 4.
   - sgt1923 p.40 communes n_auth: cells give 1115, printed total 1120 (difference 5)
   - sgt1924 p.40 communes constructions: cells give 1141, printed total 1129 (difference -12)
   - sgt1926 p.48 communes n_auth: cells give 1482, printed total 1433 (difference -49)
   - sgt1927 p.48 communes n_auth: cells give 1267, printed total 1258 (difference -9)
-Flagged cells: illegible: 1, not_applicable: 4.
+Flagged cells: illegible: 1, not_applicable: 7.
   - sgt1929 Tunis permits_issued: illegible
   - sgt1924 El-Djem constructions: not_applicable — printed text: El-Djem: "Il n'existe pas de droits de voirie à El-Djem" printed across the row
   - sgt1924 El-Djem raising: not_applicable — printed text: El-Djem: "Il n'existe pas de droits de voirie à El-Djem" printed across the row
   - sgt1924 El-Djem permits_issued: not_applicable — printed text: El-Djem: "Il n'existe pas de droits de voirie à El-Djem" printed across the row
   - sgt1930 Foum-Tatahouine raising: not_applicable
+  - sgt1934 Tabarka permits_issued: not_applicable
+  - sgt1934 Tozeur constructions: not_applicable
+  - sgt1934 Tozeur raising: not_applicable

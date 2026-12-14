@@ -32,8 +32,8 @@ from yb_tables import (COMMON, EDITIONS, ORDER, OUT, TR, Checks, coverage_lines,
 CHAPTER = "Finances"
 SCRIPT = "extract_finance_achour.py"
 NAME = "finance_achour"
-EDS = ["sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1929", "sgt1930",
-       "sgt1935"]
+EDS = ["sgt1921", "sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1929", "sgt1930",
+       "sgt1931", "sgt1932", "sgt1933", "sgt1934", "sgt1935"]
 
 CROPS = {  # code: (printed name in the sgt1922-sgt1925 titles, letter and name in sgt1926-sgt1930, sgt1935 row)
     "wheat": ("Blé", "a) Blé", "Blé"), "barley": ("Orge", "b) Orge", "Orge"),
@@ -41,6 +41,8 @@ CROPS = {  # code: (printed name in the sgt1922-sgt1925 titles, letter and name 
     "chickpeas": ("Pois chiches", "e) Pois chiches", "Pois chiches"), "maize": ("Maïs", "f) Maïs", "Maïs"),
     "sorghum": ("Sorgho", "g) Sorgho", "Sorgho"), "flax": ("Lin", "h) Lin", "Lin"),
 }
+CROP_ALIAS = {"beans": "broad_beans"}
+CROP_FR = {v[0]: k for k, v in CROPS.items()}
 YIELD = {"y6": ("6_plus", "6 hectol. et au-dessus"), "y5": ("5", "5 hectol."), "y4": ("4", "4 hectol."),
          "y3": ("3", "3 hectol."), "y2": ("2", "2 hectol."), "y1": ("1", "1 hectol."),
          "y0": ("under_1", "moins d'un hectolitre")}
@@ -143,7 +145,7 @@ def cells(sec):
         roll, roll_fr = ROLL[sec["letter"]]
         if roll == "recap":
             return out
-        crop = sec["crop"]
+        crop = CROP_ALIAS.get(sec["crop"], sec["crop"])
         for r in data_rows(sec):
             g = geo(r["label"])
             for c, cell in r["cells"].items():
@@ -156,18 +158,22 @@ def cells(sec):
                     out.append(rec(sec, r["label"], c, cell, **g, crop=crop, crop_fr=CROPS[crop][0], roll=roll,
                                    roll_fr=roll_fr, yield_class="", yield_class_fr="", measure=M_NEW[0],
                                    measure_fr=M_NEW[1]))
-    elif t in ("achour_roll", "achour_nat"):
+    elif t in ("achour_roll", "achour_nat", "achour_summary"):
         for r in data_rows(sec):
             if t == "achour_roll":
-                g, crop = geo(r["label"]), sec["crop"]
+                g, crop = geo(r["label"]), CROP_ALIAS.get(sec["crop"], sec["crop"])
                 crop_fr = CROPS[crop][1]
                 rfr = dict(ROLLCOL)
             else:
-                g, crop = {"region": "", "controle_civil": "", "caidat": "TOTAL (printed)"}, r["label"]
+                g = {"region": "", "controle_civil": "", "caidat": "TOTAL (printed)"}
+                crop = CROP_FR.get(r["label"], CROP_ALIAS.get(r["label"], r["label"]))
                 crop_fr = CROPS[crop][2]
                 rfr = dict(ROLLCOL, ind=("indigenous", "par les tunisiens"))
             for c in ("eur", "ind"):
-                out.append(rec(sec, r["label"], c, r["cells"][c], **g, crop=crop, crop_fr=crop_fr, roll=rfr[c][0],
+                cell = r["cells"].get(c) or (r["cells"].get("tun") if c == "ind" else None)
+                if cell is None:
+                    continue
+                out.append(rec(sec, r["label"], c, cell, **g, crop=crop, crop_fr=crop_fr, roll=rfr[c][0],
                                roll_fr=rfr[c][1], yield_class="", yield_class_fr="", measure=M_SOWN2[0],
                                measure_fr=M_SOWN2[1]))
             out.append(rec(sec, r["label"], "new", r["cells"]["new"], **g, crop=crop, crop_fr=crop_fr, roll="all",
@@ -184,7 +190,7 @@ def merged(secs):
     groups = defaultdict(list)
     for s in secs:
         if s["table"] == "achour":
-            groups[(s["ed"], s["crop"], s["letter"])].append(s)
+            groups[(s["ed"], CROP_ALIAS.get(s["crop"], s["crop"]), s["letter"])].append(s)
     out = {}
     for k, ss in groups.items():
         rows = {}
@@ -221,14 +227,16 @@ def derive(secs):
                 cell.value = d["tot"].value - ssum(d[c].value for c in YCOLS if c != miss[0])
                 cell.flag = "derived_from_totals"
                 DERIVED.add(id(cell))
-    for s in secs:  # achour_roll / achour_nat: européens or indigènes = Récapitulation - the other roll
-        if s["table"] in ("achour_roll", "achour_nat"):
+    for s in secs:  # achour_roll / achour_nat / achour_summary: européens or indigènes = Récapitulation - the other roll
+        if s["table"] in ("achour_roll", "achour_nat", "achour_summary"):
             for r in s["rows"]:
                 c = r.get("cells", {})
-                miss = [k for k in ("eur", "ind") if k in c and c[k].flag == "illegible"]
-                if len(miss) == 1 and c["rec"].value is not None:
-                    other = "ind" if miss[0] == "eur" else "eur"
-                    c[miss[0]].value = c["rec"].value - c[other].value
+                ind_k = "ind" if "ind" in c else "tun"
+                rec_k = "rec" if "rec" in c else "tot"
+                miss = [k for k in ("eur", ind_k) if k in c and c[k].flag == "illegible"]
+                if len(miss) == 1 and rec_k in c and c[rec_k].value is not None:
+                    other = ind_k if miss[0] == "eur" else "eur"
+                    c[miss[0]].value = c[rec_k].value - c[other].value
                     c[miss[0]].flag = "derived_from_totals"
                     DERIVED.add(id(c[miss[0]]))
 
@@ -270,17 +278,19 @@ def checks(secs):
                         continue
                     CHK.eq(O, f"{w} {lab} {c}: Récapitulation = européens + indigènes", ssum([va, vb]), d[c].value)
     for s in secs:
-        if s["table"] not in ("achour_roll", "achour_nat"):
+        if s["table"] not in ("achour_roll", "achour_nat", "achour_summary"):
             continue
         w = f"{s['ed']} f{s['view']} {s.get('crop', '')}"
         rows = [r for r in s["rows"] if "cells" in r]
         for r in rows:
             c = r["cells"]
-            if id(c["eur"]) in DERIVED or id(c["ind"]) in DERIVED:
+            ind_k = "ind" if "ind" in c else "tun"
+            rec_k = "rec" if "rec" in c else "tot"
+            if id(c["eur"]) in DERIVED or id(c[ind_k]) in DERIVED:
                 continue
             CHK.eq(O, f"{w} {r['label']}: Récapitulation = européens + indigènes", ssum([c["eur"].value,
-                                                                                          c["ind"].value]),
-                   c["rec"].value)
+                                                                                          c[ind_k].value]),
+                   c[rec_k].value)
         data = [r for r in rows if not is_total(r["label"])]
         for t in [r for r in rows if is_total(r["label"])]:
             for k in s["cols"]:

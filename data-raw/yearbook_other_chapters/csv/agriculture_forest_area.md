@@ -2,13 +2,13 @@
 
 *Forests: area of the wooded state lands, delimitation and boundary-marking (bornage), by region, 1903-1930.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1930. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1930, sgt1931, sgt1932, sgt1934, sgt1937, sgt1938. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1930 (`bpt6k9105652d`): p. 258, f816.
+Pages and views of the stored values: sgt1930 (`bpt6k9105652d`): p. 258, f816; sgt1931 (`bc6p06z32h3`): p. 264, f229; sgt1932 (`bc6p06xpg03`): p. 258, f143; sgt1934 (`bc6p06xk6pp`): p. 138, f82; sgt1937 (`bc6p06xjj40`): p. 106, f56; sgt1938 (`bc6p06xkf8q`): p. 106, f56.
 
 Transcriptions: `../transcribed/agriculture_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_agriculture.py build`.
 
-Rows: 168. Years: 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930.
+Rows: 328. Years: 1891, 1902, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938.
 
 Units: hectares (`unit`); value_type: area.
 
@@ -46,40 +46,248 @@ Survey of the whole chapter in every edition: `agriculture_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 540; passed: 538; failed: 2.
+- Checks against printed totals and identities: 747; passed: 671; failed: 76.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
   - sgt1924 p.255 (f1245) forest_a 1915: bornage_total = previous line + n_bornage + hp_bornage: cells give 16123, printed 15823 (difference -300)
   - sgt1924 p.255 (f1245) forest_a 1924: bornage_total = previous line + n_bornage + hp_bornage: cells give 87843, printed 88843 (difference 1000)
+  - sgt1931 p.264 (f229) forest_a 1921: n_total = previous line + n_delim: cells give 246976, printed 0 (difference -246976)
+  - sgt1931 p.264 (f229) forest_a 1921: hp_total = previous line + hp_delim: cells give 849236, printed 0 (difference -849236)
+  - sgt1931 p.264 (f229) forest_a 1927: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 11200, printed 154361 (difference 143161)
+  - sgt1931 p.264 (f229) forest_a 1928: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 11682, printed 166043 (difference 154361)
+  - sgt1931 p.264 (f229) forest_a 1929: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 10703, printed 176746 (difference 166043)
+  - sgt1931 p.264 (f229) forest_a 1930: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 13349, printed 191095 (difference 177746)
+  - sgt1931 p.264 (f229) forest_a 1931: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 7320, printed 198415 (difference 191095)
+  - sgt1932 p.258 (f143) forest_a 1881-1891: total = Nord + Hauts plateaux: cells give 0, printed 615230 (difference 615230)
+  - sgt1932 p.258 (f143) forest_a 1892-1902: total = Nord + Hauts plateaux: cells give 676505, printed 676205 (difference -300)
+  - sgt1932 p.258 (f143) forest_a 1892-1902: n_total = previous line + n_delim: cells give 0, printed 197957 (difference 197957)
+  - sgt1932 p.258 (f143) forest_a 1892-1902: hp_total = previous line + hp_delim: cells give 0, printed 478548 (difference 478548)
+  - sgt1932 p.258 (f143) forest_a 1920-1929: n_total = previous line + n_delim: cells give 246976, printed 226189 (difference -20787)
+  - sgt1932 p.258 (f143) forest_a 1920-1929: hp_total = previous line + hp_delim: cells give 849236, printed 790168 (difference -59068)
+  - sgt1932 p.258 (f143) forest_a 1920-1929: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 111953, printed 176746 (difference 64793)
+  - sgt1932 p.258 (f143) forest_a 1930: n_total = previous line + n_delim: cells give 226189, printed 220587 (difference -5602)
+  - sgt1932 p.258 (f143) forest_a 1930: hp_total = previous line + hp_delim: cells give 790168, printed 790018 (difference -150)
+  - sgt1932 p.258 (f143) forest_a 1930: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 0, printed 176746 (difference 176746)
+  - sgt1932 p.258 (f143) forest_a 1931: n_total = previous line + n_delim: cells give 220587, printed 219050 (difference -1537)
+  - sgt1932 p.258 (f143) forest_a 1931: hp_total = previous line + hp_delim: cells give 790018, printed 781990 (difference -8028)
+  - sgt1932 p.258 (f143) forest_a 1931: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 7320, printed 198415 (difference 191095)
+  - sgt1932 p.258 (f143) forest_a 1932: n_total = previous line + n_delim: cells give 219050, printed 217993 (difference -1057)
+  - sgt1932 p.258 (f143) forest_a 1932: hp_total = previous line + hp_delim: cells give 781990, printed 780954 (difference -1036)
+  - sgt1932 p.258 (f143) forest_a 1932: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 10110, printed 208515 (difference 198405)
+  - sgt1933 p.142 (f84) forest_a Antérieures à 1931: total = Nord + Hauts plateaux: cells give 4608049, printed 5212979 (difference 604930)
+  - sgt1933 p.142 (f84) forest_a Antérieures à 1931: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 176746, printed 418265 (difference 241519)
+  - sgt1933 p.142 (f84) forest_a 1931: n_total = previous line + n_delim: cells give 1138685, printed 219050 (difference -919635)
+  - sgt1933 p.142 (f84) forest_a 1931: hp_total = previous line + hp_delim: cells give 3469364, printed 781990 (difference -2687374)
+  - sgt1933 p.142 (f84) forest_a 1931: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 7320, printed 198415 (difference 191095)
+  - sgt1933 p.142 (f84) forest_a 1932: n_total = previous line + n_delim: cells give 219050, printed 217993 (difference -1057)
+  - sgt1933 p.142 (f84) forest_a 1932: hp_total = previous line + hp_delim: cells give 781990, printed 780954 (difference -1036)
+  - sgt1933 p.142 (f84) forest_a 1932: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 10110, printed 208225 (difference 198115)
+  - sgt1933 p.142 (f84) forest_a 1933: n_total = previous line + n_delim: cells give 217993, printed 217960 (difference -33)
+  - sgt1933 p.142 (f84) forest_a 1933: hp_total = previous line + hp_delim: cells give 780954, printed 778700 (difference -2254)
+  - sgt1933 p.142 (f84) forest_a 1933: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 5665, printed 214190 (difference 208525)
+  - sgt1934 p.138 (f82) forest_a Antérieures à 1931: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 0, printed 176746 (difference 176746)
+  - sgt1934 p.138 (f82) forest_a 1931: n_total = previous line + n_delim: cells give 220587, printed 219050 (difference -1537)
+  - sgt1934 p.138 (f82) forest_a 1931: hp_total = previous line + hp_delim: cells give 790018, printed 781990 (difference -8028)
+  - sgt1934 p.138 (f82) forest_a 1931: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 7320, printed 198415 (difference 191095)
+  - sgt1934 p.138 (f82) forest_a 1932: n_total = previous line + n_delim: cells give 219050, printed 217993 (difference -1057)
+  - sgt1934 p.138 (f82) forest_a 1932: hp_total = previous line + hp_delim: cells give 781990, printed 780954 (difference -1036)
+  - sgt1934 p.138 (f82) forest_a 1932: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 10110, printed 208525 (difference 198415)
+  - sgt1934 p.138 (f82) forest_a 1933: n_total = previous line + n_delim: cells give 217993, printed 217960 (difference -33)
+  - sgt1934 p.138 (f82) forest_a 1933: hp_total = previous line + hp_delim: cells give 780954, printed 778700 (difference -2254)
+  - sgt1934 p.138 (f82) forest_a 1933: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 5665, printed 214190 (difference 208525)
+  - sgt1934 p.138 (f82) forest_a 1934: hp_total = previous line + hp_delim: cells give 778700, printed 778302 (difference -398)
+  - sgt1934 p.138 (f82) forest_a 1934: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 1290, printed 215480 (difference 214190)
+  - sgt1937 p.106 (f56) forest_a Antérieures à 1932: total = Nord + Hauts plateaux: cells give 1948645, printed 2011645 (difference 63000)
+  - sgt1937 p.106 (f56) forest_a Antérieures à 1932: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 0, printed 375161 (difference 375161)
+  - sgt1937 p.106 (f56) forest_a 1932: n_total = previous line + n_delim: cells give 439637, printed 217993 (difference -221644)
+  - sgt1937 p.106 (f56) forest_a 1932: hp_total = previous line + hp_delim: cells give 1509008, printed 780954 (difference -728054)
+  - sgt1937 p.106 (f56) forest_a 1932: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 10110, printed 208525 (difference 198415)
+  - sgt1937 p.106 (f56) forest_a 1933: n_total = previous line + n_delim: cells give 217993, printed 217960 (difference -33)
+  - sgt1937 p.106 (f56) forest_a 1933: hp_total = previous line + hp_delim: cells give 780954, printed 778700 (difference -2254)
+  - sgt1937 p.106 (f56) forest_a 1933: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 5665, printed 214190 (difference 208525)
+  - sgt1937 p.106 (f56) forest_a 1934: hp_total = previous line + hp_delim: cells give 778700, printed 778302 (difference -398)
+  - sgt1937 p.106 (f56) forest_a 1934: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 1290, printed 215480 (difference 214190)
+  - sgt1937 p.106 (f56) forest_a 1935: hp_total = previous line + hp_delim: cells give 778302, printed 778054 (difference -248)
+  - sgt1937 p.106 (f56) forest_a 1935: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 0, printed 215480 (difference 215480)
+  - sgt1937 p.106 (f56) forest_a 1936: hp_total = previous line + hp_delim: cells give 778054, printed 777740 (difference -314)
+  - sgt1937 p.106 (f56) forest_a 1936: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 0, printed 215480 (difference 215480)
+  - sgt1937 p.106 (f56) forest_a 1937: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 0, printed 215480 (difference 215480)
+  - sgt1938 p.106 (f56) forest_a 1932: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 10110, printed 208525 (difference 198415)
+  - sgt1938 p.106 (f56) forest_a 1933: n_total = previous line + n_delim: cells give 217993, printed 217960 (difference -33)
+  - sgt1938 p.106 (f56) forest_a 1933: hp_total = previous line + hp_delim: cells give 780954, printed 778700 (difference -2254)
+  - sgt1938 p.106 (f56) forest_a 1933: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 5665, printed 214190 (difference 208525)
+  - sgt1938 p.106 (f56) forest_a 1934: hp_total = previous line + hp_delim: cells give 778700, printed 778302 (difference -398)
+  - sgt1938 p.106 (f56) forest_a 1934: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 1290, printed 215480 (difference 214190)
+  - sgt1938 p.106 (f56) forest_a 1935: hp_total = previous line + hp_delim: cells give 778302, printed 778054 (difference -248)
+  - sgt1938 p.106 (f56) forest_a 1935: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 0, printed 215480 (difference 215480)
+  - sgt1938 p.106 (f56) forest_a 1936: hp_total = previous line + hp_delim: cells give 778054, printed 777740 (difference -314)
+  - sgt1938 p.106 (f56) forest_a 1936: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 0, printed 215480 (difference 215480)
+  - sgt1938 p.106 (f56) forest_a 1937: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 0, printed 215480 (difference 215480)
+  - sgt1938 p.106 (f56) forest_a 1938: hp_total = previous line + hp_delim: cells give 777740, printed 774526 (difference -3214)
+  - sgt1938 p.106 (f56) forest_a 1938: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 3892, printed 219372 (difference 215480)
 
-- Overlapping printings: 1026 cell comparisons with other editions printing the same cell; 2 differences.
+- Overlapping printings: 1361 cell comparisons with other editions printing the same cell; 152 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
 | 1915 / 1915 / north / bounded_in_year | sgt1924 | 2460 | sgt1930 | 2160 |
-| 1924 / 1924 / both / bounded_total | sgt1924 | 88843 | sgt1930 | 87843 |
+| 1921 / 1921 / north / total_area | sgt1921 | 246976 | sgt1931 | 0 |
+| 1921 / 1921 / north / total_area | sgt1922 | 246976 | sgt1931 | 0 |
+| 1921 / 1921 / north / total_area | sgt1923 | 246976 | sgt1931 | 0 |
+| 1921 / 1921 / north / total_area | sgt1924 | 246976 | sgt1931 | 0 |
+| 1921 / 1921 / north / total_area | sgt1925 | 246976 | sgt1931 | 0 |
+| 1921 / 1921 / north / total_area | sgt1926 | 246976 | sgt1931 | 0 |
+| 1921 / 1921 / north / total_area | sgt1927 | 246976 | sgt1931 | 0 |
+| 1921 / 1921 / north / total_area | sgt1928 | 246976 | sgt1931 | 0 |
+| 1921 / 1921 / north / total_area | sgt1929 | 246976 | sgt1931 | 0 |
+| 1921 / 1921 / north / total_area | sgt1930 | 246976 | sgt1931 | 0 |
+| 1921 / 1921 / high_plateaux / total_area | sgt1921 | 849236 | sgt1931 | 0 |
+| 1921 / 1921 / high_plateaux / total_area | sgt1922 | 849236 | sgt1931 | 0 |
+| 1921 / 1921 / high_plateaux / total_area | sgt1923 | 849236 | sgt1931 | 0 |
+| 1921 / 1921 / high_plateaux / total_area | sgt1924 | 849236 | sgt1931 | 0 |
+| 1921 / 1921 / high_plateaux / total_area | sgt1925 | 849236 | sgt1931 | 0 |
+| 1921 / 1921 / high_plateaux / total_area | sgt1926 | 849236 | sgt1931 | 0 |
+| 1921 / 1921 / high_plateaux / total_area | sgt1927 | 849236 | sgt1931 | 0 |
+| 1921 / 1921 / high_plateaux / total_area | sgt1928 | 849236 | sgt1931 | 0 |
+| 1921 / 1921 / high_plateaux / total_area | sgt1929 | 849236 | sgt1931 | 0 |
+| 1921 / 1921 / high_plateaux / total_area | sgt1930 | 849236 | sgt1931 | 0 |
+| 1921 / 1921 / both / total_delimited | sgt1921 | 1096212 | sgt1931 | 0 |
+| 1921 / 1921 / both / total_delimited | sgt1922 | 1096212 | sgt1931 | 0 |
+| 1921 / 1921 / both / total_delimited | sgt1923 | 1096212 | sgt1931 | 0 |
+| 1921 / 1921 / both / total_delimited | sgt1924 | 1096212 | sgt1931 | 0 |
+| 1921 / 1921 / both / total_delimited | sgt1925 | 1096212 | sgt1931 | 0 |
+| 1921 / 1921 / both / total_delimited | sgt1926 | 1096212 | sgt1931 | 0 |
+| 1921 / 1921 / both / total_delimited | sgt1927 | 1096212 | sgt1931 | 0 |
+| 1921 / 1921 / both / total_delimited | sgt1928 | 1096212 | sgt1931 | 0 |
+| 1921 / 1921 / both / total_delimited | sgt1929 | 1096212 | sgt1931 | 0 |
+| 1921 / 1921 / both / total_delimited | sgt1930 | 1096212 | sgt1931 | 0 |
+| 1922 / 1922 / north / total_area | sgt1922 | 246976 | sgt1931 | 0 |
+| 1922 / 1922 / north / total_area | sgt1923 | 246976 | sgt1931 | 0 |
+| 1922 / 1922 / north / total_area | sgt1924 | 246976 | sgt1931 | 0 |
+| 1922 / 1922 / north / total_area | sgt1925 | 246976 | sgt1931 | 0 |
+| 1922 / 1922 / north / total_area | sgt1926 | 246976 | sgt1931 | 0 |
+| 1922 / 1922 / north / total_area | sgt1927 | 246976 | sgt1931 | 0 |
+| 1922 / 1922 / north / total_area | sgt1928 | 246976 | sgt1931 | 0 |
+| 1922 / 1922 / north / total_area | sgt1929 | 246976 | sgt1931 | 0 |
+| 1922 / 1922 / north / total_area | sgt1930 | 246976 | sgt1931 | 0 |
+| 1922 / 1922 / high_plateaux / total_area | sgt1922 | 849236 | sgt1931 | 0 |
+| 1922 / 1922 / high_plateaux / total_area | sgt1923 | 849236 | sgt1931 | 0 |
+| 1922 / 1922 / high_plateaux / total_area | sgt1924 | 849236 | sgt1931 | 0 |
+| 1922 / 1922 / high_plateaux / total_area | sgt1925 | 849236 | sgt1931 | 0 |
+| 1922 / 1922 / high_plateaux / total_area | sgt1926 | 849236 | sgt1931 | 0 |
+| 1922 / 1922 / high_plateaux / total_area | sgt1927 | 849236 | sgt1931 | 0 |
+| 1922 / 1922 / high_plateaux / total_area | sgt1928 | 849236 | sgt1931 | 0 |
+| 1922 / 1922 / high_plateaux / total_area | sgt1929 | 849236 | sgt1931 | 0 |
+| 1922 / 1922 / high_plateaux / total_area | sgt1930 | 849236 | sgt1931 | 0 |
+| 1922 / 1922 / both / total_delimited | sgt1922 | 1096212 | sgt1931 | 0 |
+| 1922 / 1922 / both / total_delimited | sgt1923 | 1096212 | sgt1931 | 0 |
+| 1922 / 1922 / both / total_delimited | sgt1924 | 1096212 | sgt1931 | 0 |
+| 1922 / 1922 / both / total_delimited | sgt1925 | 1096212 | sgt1931 | 0 |
+| 1922 / 1922 / both / total_delimited | sgt1926 | 1096212 | sgt1931 | 0 |
+| 1922 / 1922 / both / total_delimited | sgt1927 | 1096212 | sgt1931 | 0 |
+| 1922 / 1922 / both / total_delimited | sgt1928 | 1096212 | sgt1931 | 0 |
+| 1922 / 1922 / both / total_delimited | sgt1929 | 1096212 | sgt1931 | 0 |
+| 1922 / 1922 / both / total_delimited | sgt1930 | 1096212 | sgt1931 | 0 |
+| 1923 / 1923 / north / total_area | sgt1923 | 246976 | sgt1931 | 0 |
+| 1923 / 1923 / north / total_area | sgt1924 | 246976 | sgt1931 | 0 |
+| 1923 / 1923 / north / total_area | sgt1925 | 246976 | sgt1931 | 0 |
+| 1923 / 1923 / north / total_area | sgt1926 | 246976 | sgt1931 | 0 |
+| 1923 / 1923 / north / total_area | sgt1927 | 246976 | sgt1931 | 0 |
+| 1923 / 1923 / north / total_area | sgt1928 | 246976 | sgt1931 | 0 |
+| 1923 / 1923 / north / total_area | sgt1929 | 246976 | sgt1931 | 0 |
+| 1923 / 1923 / north / total_area | sgt1930 | 246976 | sgt1931 | 0 |
+| 1923 / 1923 / high_plateaux / total_area | sgt1923 | 849236 | sgt1931 | 0 |
+| 1923 / 1923 / high_plateaux / total_area | sgt1924 | 849236 | sgt1931 | 0 |
+| 1923 / 1923 / high_plateaux / total_area | sgt1925 | 849236 | sgt1931 | 0 |
+| 1923 / 1923 / high_plateaux / total_area | sgt1926 | 849236 | sgt1931 | 0 |
+| 1923 / 1923 / high_plateaux / total_area | sgt1927 | 849236 | sgt1931 | 0 |
+| 1923 / 1923 / high_plateaux / total_area | sgt1928 | 849236 | sgt1931 | 0 |
+| 1923 / 1923 / high_plateaux / total_area | sgt1929 | 849236 | sgt1931 | 0 |
+| 1923 / 1923 / high_plateaux / total_area | sgt1930 | 849236 | sgt1931 | 0 |
+| 1923 / 1923 / both / total_delimited | sgt1923 | 1096212 | sgt1931 | 0 |
+| 1923 / 1923 / both / total_delimited | sgt1924 | 1096212 | sgt1931 | 0 |
+| 1923 / 1923 / both / total_delimited | sgt1925 | 1096212 | sgt1931 | 0 |
+| 1923 / 1923 / both / total_delimited | sgt1926 | 1096212 | sgt1931 | 0 |
+| 1923 / 1923 / both / total_delimited | sgt1927 | 1096212 | sgt1931 | 0 |
+| 1923 / 1923 / both / total_delimited | sgt1928 | 1096212 | sgt1931 | 0 |
+| 1923 / 1923 / both / total_delimited | sgt1929 | 1096212 | sgt1931 | 0 |
+| 1923 / 1923 / both / total_delimited | sgt1930 | 1096212 | sgt1931 | 0 |
+| 1924 / 1924 / north / total_area | sgt1924 | 246976 | sgt1931 | 0 |
+| 1924 / 1924 / north / total_area | sgt1925 | 246976 | sgt1931 | 0 |
+| 1924 / 1924 / north / total_area | sgt1926 | 246976 | sgt1931 | 0 |
+| 1924 / 1924 / north / total_area | sgt1927 | 246976 | sgt1931 | 0 |
+| 1924 / 1924 / north / total_area | sgt1928 | 246976 | sgt1931 | 0 |
+| 1924 / 1924 / north / total_area | sgt1929 | 246976 | sgt1931 | 0 |
+| 1924 / 1924 / north / total_area | sgt1930 | 246976 | sgt1931 | 0 |
+| 1924 / 1924 / high_plateaux / total_area | sgt1924 | 849236 | sgt1931 | 0 |
+| 1924 / 1924 / high_plateaux / total_area | sgt1925 | 849236 | sgt1931 | 0 |
+| 1924 / 1924 / high_plateaux / total_area | sgt1926 | 849236 | sgt1931 | 0 |
+| 1924 / 1924 / high_plateaux / total_area | sgt1927 | 849236 | sgt1931 | 0 |
+| 1924 / 1924 / high_plateaux / total_area | sgt1928 | 849236 | sgt1931 | 0 |
+| 1924 / 1924 / high_plateaux / total_area | sgt1929 | 849236 | sgt1931 | 0 |
+| 1924 / 1924 / high_plateaux / total_area | sgt1930 | 849236 | sgt1931 | 0 |
+| 1924 / 1924 / both / total_delimited | sgt1924 | 1096212 | sgt1931 | 0 |
+| 1924 / 1924 / both / total_delimited | sgt1925 | 1096212 | sgt1931 | 0 |
+| 1924 / 1924 / both / total_delimited | sgt1926 | 1096212 | sgt1931 | 0 |
+| 1924 / 1924 / both / total_delimited | sgt1927 | 1096212 | sgt1931 | 0 |
+| 1924 / 1924 / both / total_delimited | sgt1928 | 1096212 | sgt1931 | 0 |
+| 1924 / 1924 / both / total_delimited | sgt1929 | 1096212 | sgt1931 | 0 |
+| 1924 / 1924 / both / total_delimited | sgt1930 | 1096212 | sgt1931 | 0 |
+| 1924 / 1924 / both / bounded_total | sgt1924 | 88843 | sgt1931 | 87843 |
+| 1925 / 1925 / north / total_area | sgt1925 | 246976 | sgt1931 | 0 |
+| 1925 / 1925 / north / total_area | sgt1926 | 246976 | sgt1931 | 0 |
+| 1925 / 1925 / north / total_area | sgt1927 | 246976 | sgt1931 | 0 |
+| 1925 / 1925 / north / total_area | sgt1928 | 246976 | sgt1931 | 0 |
+| 1925 / 1925 / north / total_area | sgt1929 | 246976 | sgt1931 | 0 |
+| 1925 / 1925 / north / total_area | sgt1930 | 246976 | sgt1931 | 0 |
+| 1925 / 1925 / high_plateaux / total_area | sgt1925 | 849236 | sgt1931 | 0 |
+| 1925 / 1925 / high_plateaux / total_area | sgt1926 | 849236 | sgt1931 | 0 |
+| 1925 / 1925 / high_plateaux / total_area | sgt1927 | 849236 | sgt1931 | 0 |
+| 1925 / 1925 / high_plateaux / total_area | sgt1928 | 849236 | sgt1931 | 0 |
+| 1925 / 1925 / high_plateaux / total_area | sgt1929 | 849236 | sgt1931 | 0 |
+| 1925 / 1925 / high_plateaux / total_area | sgt1930 | 849236 | sgt1931 | 0 |
+| 1925 / 1925 / both / total_delimited | sgt1925 | 1096212 | sgt1931 | 0 |
+| 1925 / 1925 / both / total_delimited | sgt1926 | 1096212 | sgt1931 | 0 |
+| 1925 / 1925 / both / total_delimited | sgt1927 | 1096212 | sgt1931 | 0 |
+| 1925 / 1925 / both / total_delimited | sgt1928 | 1096212 | sgt1931 | 0 |
+| 1925 / 1925 / both / total_delimited | sgt1929 | 1096212 | sgt1931 | 0 |
+| 1925 / 1925 / both / total_delimited | sgt1930 | 1096212 | sgt1931 | 0 |
+| 1927 / 1927 / both / bounded_total | sgt1927 | 11200 | sgt1931 | 154361 |
+| 1927 / 1927 / both / bounded_total | sgt1928 | 11200 | sgt1931 | 154361 |
+| 1927 / 1927 / both / bounded_total | sgt1929 | 11200 | sgt1931 | 154361 |
+| 1927 / 1927 / both / bounded_total | sgt1930 | 11200 | sgt1931 | 154361 |
+| 1928 / 1928 / both / bounded_total | sgt1928 | 11682 | sgt1931 | 166043 |
+| 1928 / 1928 / both / bounded_total | sgt1929 | 11682 | sgt1931 | 166043 |
+| 1928 / 1928 / both / bounded_total | sgt1930 | 11682 | sgt1931 | 166043 |
+| 1929 / 1929 / both / bounded_total | sgt1929 | 10703 | sgt1931 | 176746 |
+| 1929 / 1929 / both / bounded_total | sgt1930 | 10703 | sgt1931 | 176746 |
+| 1930 / 1930 / north / total_area | sgt1931 | 0 | sgt1932 | 220587 |
+| 1930 / 1930 / high_plateaux / total_area | sgt1931 | 0 | sgt1932 | 790018 |
+| 1930 / 1930 / both / total_delimited | sgt1931 | 0 | sgt1932 | 1010605 |
+| 1930 / 1930 / north / bounded_in_year | sgt1930 | 14349 | sgt1932 | 0 |
+| 1930 / 1930 / north / bounded_in_year | sgt1931 | 13349 | sgt1932 | 0 |
+| 1930 / 1930 / both / bounded_total | sgt1930 | 14349 | sgt1932 | 176746 |
+| 1930 / 1930 / both / bounded_total | sgt1931 | 191095 | sgt1932 | 176746 |
+| 1931 / 1931 / north / total_area | sgt1931 | 0 | sgt1934 | 219050 |
+| 1931 / 1931 / high_plateaux / total_area | sgt1931 | 0 | sgt1934 | 781990 |
+| 1931 / 1931 / both / total_delimited | sgt1931 | 0 | sgt1934 | 1001040 |
+| 1932 / 1932 / both / bounded_total | sgt1932 | 208515 | sgt1938 | 208525 |
+| 1932 / 1932 / both / bounded_total | sgt1933 | 208225 | sgt1938 | 208525 |
+| 1930 / before_1931 / north / declassified | sgt1933 | 26389 | sgt1934 | 5602 |
+| 1930 / before_1931 / north / total_area | sgt1933 | 1138685 | sgt1934 | 220587 |
+| 1930 / before_1931 / high_plateaux / delimited | sgt1933 | 370688 | sgt1934 | 0 |
+| 1930 / before_1931 / high_plateaux / declassified | sgt1933 | 59218 | sgt1934 | 150 |
+| 1930 / before_1931 / high_plateaux / total_area | sgt1933 | 3469364 | sgt1934 | 790018 |
+| 1930 / before_1931 / both / total_delimited | sgt1933 | 5212979 | sgt1934 | 1010605 |
+| 1930 / before_1931 / north / bounded_in_year | sgt1933 | 73152 | sgt1934 | 0 |
+| 1930 / before_1931 / high_plateaux / bounded_in_year | sgt1933 | 103594 | sgt1934 | 0 |
+| 1930 / before_1931 / both / bounded_total | sgt1933 | 418265 | sgt1934 | 176746 |
 
-- Flagged cells: not_applicable: 15.
-
-  - sgt1930 p.258 1926 1926 / north / total_area / hectares = NA (not_applicable)
-  - sgt1930 p.258 1926 1926 / high_plateaux / total_area / hectares = NA (not_applicable)
-  - sgt1930 p.258 1926 1926 / both / total_delimited / hectares = NA (not_applicable)
-  - sgt1930 p.258 1927 1927 / north / total_area / hectares = NA (not_applicable)
-  - sgt1930 p.258 1927 1927 / high_plateaux / total_area / hectares = NA (not_applicable)
-  - sgt1930 p.258 1927 1927 / both / total_delimited / hectares = NA (not_applicable)
-  - sgt1930 p.258 1928 1928 / north / total_area / hectares = NA (not_applicable)
-  - sgt1930 p.258 1928 1928 / high_plateaux / total_area / hectares = NA (not_applicable)
-  - sgt1930 p.258 1928 1928 / both / total_delimited / hectares = NA (not_applicable)
-  - sgt1930 p.258 1929 1929 / north / total_area / hectares = NA (not_applicable)
-  - sgt1930 p.258 1929 1929 / high_plateaux / total_area / hectares = NA (not_applicable)
-  - sgt1930 p.258 1929 1929 / both / total_delimited / hectares = NA (not_applicable)
-  - sgt1930 p.258 1930 1930 / north / total_area / hectares = NA (not_applicable)
-  - sgt1930 p.258 1930 1930 / high_plateaux / total_area / hectares = NA (not_applicable)
-  - sgt1930 p.258 1930 1930 / both / total_delimited / hectares = NA (not_applicable)
+- Flagged cells: none.
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (9 printings): sgt1922 f253, sgt1923 f743, sgt1924 f1245, sgt1925 f307, sgt1926 f817, sgt1927 f280, sgt1928 f804, sgt1929 f282, sgt1930 f816.
+- Read cell by cell on the page images (16 printings): sgt1921 f125, sgt1922 f253, sgt1923 f743, sgt1924 f1245, sgt1925 f307, sgt1926 f817, sgt1927 f280, sgt1928 f804, sgt1929 f282, sgt1930 f816, sgt1931 f229, sgt1932 f143, sgt1933 f84, sgt1934 f82, sgt1937 f56, sgt1938 f56.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

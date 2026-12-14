@@ -2,17 +2,17 @@
 
 *French Civil Hospital of Tunis: patient-days by ward (pavilion).*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1922, sgt1924, sgt1925. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1921, sgt1922, sgt1924, sgt1925. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views used: sgt1922 (`bpt6k9105649x`): p. 48, f72; sgt1924 (`bpt6k9105649x`): p. 56, f1046; sgt1925 (`bpt6k9105650k`): p. 56, f80.
+Pages and views used: sgt1921 (`bc6p06x1hnq`): p. 48, f35; sgt1922 (`bpt6k9105649x`): p. 48, f72; sgt1924 (`bpt6k9105649x`): p. 56, f1046; sgt1925 (`bpt6k9105650k`): p. 56, f80.
 
 Transcriptions: `../transcribed/health_pop_<edition>.txt`, section `@civil_ward_days`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_population.py build`. Per-check output: `health_validation.json`.
 
-Rows: 97. Years: 1921–1925.
+Rows: 111. Years: 1920–1925.
 
 Printed for overlapping year windows: each year is taken from the **latest** edition that prints it (SPEC_ADDENDUM rule 4; `census` = that edition) and every other printing of the same cell is compared below. Duplicate printings are not stored.
 
-Years printed by each edition: sgt1922 1921–1922; sgt1923 1922–1923; sgt1924 1923–1924; sgt1925 1924–1925.
+Years printed by each edition: sgt1921 1920–1921; sgt1922 1921–1922; sgt1923 1922–1923; sgt1924 1923–1924; sgt1925 1924–1925.
 
 ## Columns
 
@@ -38,7 +38,7 @@ sgt1925: Tribeaudeau 9.116 → 10.996 is printed with a difference of 1.180 (1.8
 
 ## Validation
 
-- Checks against printed totals: 100; passed: 91; failed: 9.
+- Checks against printed totals: 121; passed: 112; failed: 9.
 
 Failed checks (printed values kept; every one was re-read on the page image and the printed figures are as transcribed; see the commentary above for the cells involved):
 
@@ -52,7 +52,11 @@ Failed checks (printed values kept; every one was re-read on the page image and 
   - sgt1925 civil_ward_days Tribeaudeau: difference: cells give 1880, printed 1180
   - sgt1925 ward days col 2: wards vs TOTAUX: cells give 4528, printed 5228
 
-- Overlapping printings: 47 cell comparisons between editions; 0 differences.
+- Overlapping printings: 59 cell comparisons between editions; 1 differences.
+
+| year | cell | edition | printed | latest edition | printed | stored (edition, flag) |
+|---|---|---|---|---|---|---|
+| 1921 | Enfants | sgt1921 | 16556 | sgt1922 | 10556 | 10556 (sgt1922, total_mismatch) |
 
 - Flagged cells: total_mismatch: 2.
 

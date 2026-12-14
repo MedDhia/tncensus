@@ -1,4 +1,12 @@
 census,table_id,gallica_ark,source_page,gallica_view,year,clause,clause_fr,measure,measure_fr,unit,value,flag
+sgt1921,hab_sub,bc6p06x1hnq,428,225,1912,without_colonisation_clause,Substitutions consenties sans clause de colonisation,properties_ceded,Nombre d'immeubles cédés,count,0,
+sgt1921,hab_sub,bc6p06x1hnq,428,225,1912,without_colonisation_clause,Substitutions consenties sans clause de colonisation,area,Superficie globale (en hectares),hectares,0,
+sgt1921,hab_sub,bc6p06x1hnq,428,225,1912,without_colonisation_clause,Substitutions consenties sans clause de colonisation,land_value,Valeur foncière des immeubles,francs,0,
+sgt1921,hab_sub,bc6p06x1hnq,428,225,1912,without_colonisation_clause,Substitutions consenties sans clause de colonisation,buildings_value,Valeur des constructions édifiées,francs,0,
+sgt1921,hab_sub,bc6p06x1hnq,428,225,1912,with_colonisation_clause,Substitutions consenties avec clause de colonisation,properties_ceded,Nombre d'immeubles cédés,count,0,
+sgt1921,hab_sub,bc6p06x1hnq,428,225,1912,with_colonisation_clause,Substitutions consenties avec clause de colonisation,area,Superficie globale (en hectares),hectares,0,
+sgt1921,hab_sub,bc6p06x1hnq,428,225,1912,with_colonisation_clause,Substitutions consenties avec clause de colonisation,land_value,Valeur foncière des immeubles,francs,0,
+sgt1921,hab_sub,bc6p06x1hnq,428,225,1912,with_colonisation_clause,Substitutions consenties avec clause de colonisation,buildings_value,Valeur des constructions édifiées,francs,0,
 sgt1922,hab_sub,bpt6k9105649x,428,452,1913,without_colonisation_clause,Substitutions consenties sans clause de colonisation,properties_ceded,Nombre d'immeubles cédés,count,1,
 sgt1922,hab_sub,bpt6k9105649x,428,452,1913,without_colonisation_clause,Substitutions consenties sans clause de colonisation,area,Superficie globale (en hectares),hectares,114,
 sgt1922,hab_sub,bpt6k9105649x,428,452,1913,without_colonisation_clause,Substitutions consenties sans clause de colonisation,land_value,Valeur foncière des immeubles,francs,5550,

@@ -2,13 +2,13 @@
 
 *Tunisian public debt: balance of operations since 1884, breakdown of the amounts remaining to be paid.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1925, sgt1926, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1925, sgt1926, sgt1928, sgt1929, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1925 (`bpt6k9105650k`): p. 192, f216; sgt1926 (`bpt6k9105650k`): p. 208, f772; sgt1928 (`bpt6k91056510`): p. 206, f758; sgt1929 (`bpt6k9105652d`): p. 208, f236; sgt1930 (`bpt6k9105652d`): p. 213, f771; sgt1935 (`bpt6k9105653t`): p. 112, f132; sgt1936 (`bpt6k91056547`): p. 87, f98; sgt1939 (`bpt6k9105739w`): p. 91, f97.
+Pages and views of the stored values: sgt1925 (`bpt6k9105650k`): p. 192, f216; sgt1926 (`bpt6k9105650k`): p. 208, f772; sgt1928 (`bpt6k91056510`): p. 206, f758; sgt1929 (`bpt6k9105652d`): p. 208, f236; sgt1931 (`bc6p06z32h3`): p. 219, f198; sgt1932 (`bc6p06xpg03`): p. 221, f123; sgt1933 (`bc6p06xpt1j`): p. 121, f73; sgt1934 (`bc6p06xk6pp`): p. 118, f72; sgt1935 (`bpt6k9105653t`): p. 112, f132; sgt1936 (`bpt6k91056547`): p. 87, f98; sgt1937 (`bc6p06xjj40`): p. 88, f47; sgt1938 (`bc6p06xkf8q`): p. 88, f47; sgt1939 (`bpt6k9105739w`): p. 91, f97.
 
 Transcriptions: `../transcribed/finance_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_finance.py build`.
 
-Rows: 50. Years: 1921, 1923, 1924, 1925, 1927, 1934, 1935, 1938.
+Rows: 84. Years: 1921, 1923, 1924, 1925, 1927, 1929, 1932, 1933, 1934, 1935, 1936, 1937, 1938.
 
 Unit: francs (centimes kept); value_type: francs.
 
@@ -39,7 +39,7 @@ Survey of the whole chapter in every edition: `finance_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 108; passed: 99; failed: 9.
+- Checks against printed totals and identities: 180; passed: 170; failed: 10.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -52,21 +52,20 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1935 p.112 (f132) debt_balance cap: Conversions et payements = Totaux of a): cells give 1056109389.14, printed 1036109389.14 (difference -20000000.00)
   - sgt1935 p.112 (f132) debt_balance cap: Reste à payer = Charges - Conversions et payements: cells give 987634759.00, printed 967634759 (difference -20000000.00)
   - sgt1936 p.87 (f98) debt_balance cap: Total égal à celui ci-dessus = décomposition: cells give 969423244.85, printed 969432244.85 (difference 9000.00)
+  - sgt1937 p.88 (f47) debt_balance int: Total égal à celui ci-dessus = décomposition: cells give 44185356.45, printed 44180356.45 (difference -5000.00)
 
-- Overlapping printings: 6 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 12 cell comparisons with other editions printing the same cell; 0 differences.
 
-- Flagged cells: ocr_corrected: 5, total_mismatch: 2.
+- Flagged cells: ocr_corrected: 3, total_mismatch: 2.
 
   - sgt1926 p.208 1923 due_not_prescribed / capital / francs = 59293786.81 (ocr_corrected)
   - sgt1928 p.206 1924 due_not_prescribed / capital / francs = 6548197.02 (total_mismatch)
   - sgt1928 p.206 1924 due_not_prescribed / interest / francs = 54687225.55 (total_mismatch)
   - sgt1928 p.206 1924 not_due / capital / francs = 482483752.27 (ocr_corrected)
-  - sgt1930 p.213 1927 due_prescribed / interest / francs = 925383.49 (ocr_corrected)
-  - sgt1930 p.213 1927 due_not_prescribed / interest / francs = 13182897.46 (ocr_corrected)
   - sgt1936 p.87 1935 not_due / capital / francs = 896345835.35 (ocr_corrected)
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (9 printings): sgt1925 f216, sgt1926 f772, sgt1927 f234, sgt1928 f758, sgt1929 f236, sgt1930 f771, sgt1935 f132, sgt1936 f98, sgt1939 f97.
+- Read cell by cell on the page images (15 printings): sgt1925 f216, sgt1926 f772, sgt1927 f234, sgt1928 f758, sgt1929 f236, sgt1930 f771, sgt1931 f198, sgt1932 f123, sgt1933 f73, sgt1934 f72, sgt1935 f132, sgt1936 f98, sgt1937 f47, sgt1938 f47, sgt1939 f97.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 6.

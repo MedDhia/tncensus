@@ -2,13 +2,13 @@
 
 *Gas consumption and receipts, city of Tunis, public and private lighting.*
 
-Source: *Statistique générale de la Tunisie*, chapter II *Communes*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter II *Communes*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1937, sgt1938. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 39, f63; sgt1923 (`bpt6k9105649x`): p. 43, f545; sgt1924 (`bpt6k9105649x`): p. 43, f1033; sgt1925 (`bpt6k9105650k`): p. 43, f67; sgt1926 (`bpt6k9105650k`): p. 51, f615; sgt1927 (`bpt6k91056510`): p. 51, f79; sgt1928 (`bpt6k91056510`): p. 51, f603; sgt1929 (`bpt6k9105652d`): p. 51, f79; sgt1930 (`bpt6k9105652d`): p. 53, f611; sgt1935 (`bpt6k9105653t`): p. 30, f50; sgt1936 (`bpt6k91056547`): p. 22, f33.
+Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 39, f63; sgt1923 (`bpt6k9105649x`): p. 43, f545; sgt1924 (`bpt6k9105649x`): p. 43, f1033; sgt1925 (`bpt6k9105650k`): p. 43, f67; sgt1926 (`bpt6k9105650k`): p. 51, f615; sgt1927 (`bpt6k91056510`): p. 51, f79; sgt1928 (`bpt6k91056510`): p. 51, f603; sgt1929 (`bpt6k9105652d`): p. 51, f79; sgt1931 (`bc6p06z32h3`): p. 58, f65; sgt1932 (`bc6p06xpg03`): p. 58, f42; sgt1933 (`bc6p06xpt1j`): p. 30, f28; sgt1934 (`bc6p06xk6pp`): p. 30, f28; sgt1935 (`bpt6k9105653t`): p. 30, f50; sgt1937 (`bc6p06xjj40`): p. 22, f14; sgt1938 (`bc6p06xkf8q`): p. 21, f13.
 
 Transcriptions: `../transcribed/communes_<edition>.txt`, section `@gas`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_communes.py build`. Per-check output: `communes_validation.json`.
 
-Rows: 96. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936.
+Rows: 104. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938.
 
 Unit: francs (French/Tunisian franc), as printed, centimes kept.
 
@@ -40,10 +40,13 @@ Row-check failures repeat identically in every printing (they are in the print):
 
 ## Validation
 
-- Checks against printed totals: 208; passed: 168; failed: 40.
+- Checks against printed totals: 330; passed: 269; failed: 61.
 
 Failed checks (printed values kept):
 
+  - sgt1921 p.39 1916 rec: public + private vs total: cells give 512652.99, printed 512752.99 (difference 100.00)
+  - sgt1921 p.39 1919 rec: public + private vs total: cells give 449549.13, printed 469549.13 (difference 20000.00)
+  - sgt1921 p.39 1920 rec: public + private vs total: cells give 541041.88, printed 496041.88 (difference -45000.00)
   - sgt1922 p.39 1916 rec: public + private vs total: cells give 512652.99, printed 512752.99 (difference 100.00)
   - sgt1922 p.39 1919 rec: public + private vs total: cells give 449549.13, printed 469549.13 (difference 20000.00)
   - sgt1922 p.39 1920 rec: public + private vs total: cells give 541041.88, printed 496041.88 (difference -45000.00)
@@ -81,17 +84,63 @@ Failed checks (printed values kept):
   - sgt1930 p.53 1925 rec: public + private vs total: cells give 2504694.28, printed 2484694.28 (difference -20000.00)
   - sgt1930 p.53 1928 rec: public + private vs total: cells give 3527778.40, printed 3527778.35 (difference -0.05)
   - sgt1930 p.53 1930 rec: public + private vs total: cells give 4257608.03, printed 4277608.03 (difference 20000.00)
+  - sgt1931 p.58 1924 rec: public + private vs total: cells give 1880594.00, printed 1880595.00 (difference 1.00)
+  - sgt1931 p.58 1925 rec: public + private vs total: cells give 2504694.28, printed 2484694.28 (difference -20000.00)
+  - sgt1931 p.58 1928 rec: public + private vs total: cells give 3527778.40, printed 3527778.35 (difference -0.05)
+  - sgt1931 p.58 1930 rec: public + private vs total: cells give 4257608.03, printed 4277608.03 (difference 20000.00)
+  - sgt1932 p.58 1925 rec: public + private vs total: cells give 2504694.28, printed 2484694.28 (difference -20000.00)
+  - sgt1932 p.58 1928 rec: public + private vs total: cells give 3527778.40, printed 3527778.35 (difference -0.05)
+  - sgt1932 p.58 1930 rec: public + private vs total: cells give 4257608.03, printed 4277608.03 (difference 20000.00)
+  - sgt1933 p.30 1924 rec: public + private vs total: cells give 1880594.00, printed 1880595 (difference 1.00)
+  - sgt1933 p.30 1925 rec: public + private vs total: cells give 2504694.28, printed 2484694.28 (difference -20000.00)
+  - sgt1933 p.30 1928 rec: public + private vs total: cells give 3527778.40, printed 3527778.35 (difference -0.05)
+  - sgt1933 p.30 1930 rec: public + private vs total: cells give 4257608.03, printed 4277608.03 (difference 20000.00)
+  - sgt1933 p.30 1933 rec: public + private vs total: cells give 4567593.14, printed 8767593.14 (difference 4200000.00)
+  - sgt1934 p.30 1925 rec: public + private vs total: cells give 2504694.28, printed 2484694.28 (difference -20000.00)
+  - sgt1934 p.30 1928 rec: public + private vs total: cells give 3527778.40, printed 3527778.35 (difference -0.05)
+  - sgt1934 p.30 1930 rec: public + private vs total: cells give 4257608.03, printed 4277608.03 (difference 20000.00)
+  - sgt1934 p.30 1933 rec: public + private vs total: cells give 4567593.14, printed 8767593.14 (difference 4200000.00)
   - sgt1935 p.30 1928 rec: public + private vs total: cells give 3527778.40, printed 3527778.35 (difference -0.05)
   - sgt1935 p.30 1930 rec: public + private vs total: cells give 4257608.03, printed 4277608.03 (difference 20000.00)
   - sgt1936 p.22 1936 rec: public + private vs total: cells give 7835770.64, printed 4835770.64 (difference -3000000.00)
+  - sgt1937 p.22 1936 rec: public + private vs total: cells give 7835770.64, printed 4835770.64 (difference -3000000.00)
+  - sgt1938 p.21 1936 rec: public + private vs total: cells give 7835770.64, printed 4835770.64 (difference -3000000.00)
 
-- Overlapping printings: 486 cell comparisons between editions; 1 differences.
+- Overlapping printings: 840 cell comparisons between editions; 32 differences.
 
 | year | commune | column | edition | printed | latest edition | printed |
 |---|---|---|---|---|---|---|
-| 1925 | Tunis | cons_public | sgt1928 | 812614 | sgt1930 | 312614 |
+| 1924 | Tunis | rec_total | sgt1924 | 1880595.00 | sgt1933 | 1880595 |
+| 1924 | Tunis | rec_total | sgt1925 | 1880595.00 | sgt1933 | 1880595 |
+| 1924 | Tunis | rec_total | sgt1926 | 1880595.00 | sgt1933 | 1880595 |
+| 1924 | Tunis | rec_total | sgt1927 | 1880595.00 | sgt1933 | 1880595 |
+| 1924 | Tunis | rec_total | sgt1928 | 1880595.00 | sgt1933 | 1880595 |
+| 1924 | Tunis | rec_total | sgt1929 | 1880595.00 | sgt1933 | 1880595 |
+| 1924 | Tunis | rec_total | sgt1930 | 1880595.00 | sgt1933 | 1880595 |
+| 1924 | Tunis | rec_total | sgt1931 | 1880595.00 | sgt1933 | 1880595 |
+| 1924 | Tunis | rec_total | sgt1932 | 1880594.00 | sgt1933 | 1880595 |
+| 1925 | Tunis | cons_public | sgt1928 | 812614 | sgt1934 | 312614 |
+| 1932 | Tunis | rec_private | sgt1932 | 4640204.00 | sgt1937 | 4640204 |
+| 1932 | Tunis | rec_private | sgt1933 | 4640204.00 | sgt1937 | 4640204 |
+| 1932 | Tunis | rec_private | sgt1934 | 4640204.00 | sgt1937 | 4640204 |
+| 1932 | Tunis | rec_private | sgt1935 | 4640204.00 | sgt1937 | 4640204 |
+| 1932 | Tunis | rec_private | sgt1936 | 4640204.00 | sgt1937 | 4640204 |
+| 1932 | Tunis | rec_public | sgt1932 | 121899.00 | sgt1937 | 121899 |
+| 1932 | Tunis | rec_public | sgt1933 | 121899.00 | sgt1937 | 121899 |
+| 1932 | Tunis | rec_public | sgt1934 | 121899.00 | sgt1937 | 121899 |
+| 1932 | Tunis | rec_public | sgt1935 | 121899.00 | sgt1937 | 121899 |
+| 1932 | Tunis | rec_public | sgt1936 | 121899.00 | sgt1937 | 121899 |
+| 1932 | Tunis | rec_total | sgt1932 | 4762103.00 | sgt1937 | 4762103 |
+| 1932 | Tunis | rec_total | sgt1934 | 4762103.00 | sgt1937 | 4762103 |
+| 1932 | Tunis | rec_total | sgt1935 | 4762103.00 | sgt1937 | 4762103 |
+| 1932 | Tunis | rec_total | sgt1936 | 4762103.00 | sgt1937 | 4762103 |
+| 1933 | Tunis | rec_total | sgt1933 | 8767593.14 | sgt1937 | 4567593.14 |
+| 1933 | Tunis | rec_total | sgt1934 | 8767593.14 | sgt1937 | 4567593.14 |
+| 1934 | Tunis | rec_private | sgt1935 | x | sgt1938 | 0 |
+| 1934 | Tunis | rec_private | sgt1936 | x | sgt1938 | 0 |
+| 1934 | Tunis | rec_public | sgt1935 | x | sgt1938 | 0 |
+| 1934 | Tunis | rec_public | sgt1936 | x | sgt1938 | 0 |
+| 1934 | Tunis | rec_total | sgt1935 | x | sgt1938 | 0 |
+| 1934 | Tunis | rec_total | sgt1936 | x | sgt1938 | 0 |
 
-- Flagged cells: not_applicable: 2.
-
-  - sgt1936 1934 Tunis receipts = NA (not_applicable)
-  - sgt1936 1934 Tunis receipts = NA (not_applicable)
+- Flagged cells: none.

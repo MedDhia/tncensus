@@ -2,13 +2,13 @@
 
 *Electricity distribution by distributor or region (sgt1935, sgt1936, sgt1939): subscribers and energy delivered at high and low voltage by use.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1935, sgt1936, sgt1939 (stored values). Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
+Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939 (stored values). Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
 
-Pages and views of the stored values: sgt1935 (`bpt6k9105653t`): p. 34, f54, p. 35, f55; sgt1936 (`bpt6k91056547`): p. 26, f37, p. 27, f38; sgt1939 (`bpt6k9105739w`): p. 26, f32, p. 27, f33.
+Pages and views of the stored values: sgt1934 (`bc6p06xk6pp`): p. 33, f29; sgt1935 (`bpt6k9105653t`): p. 34, f54, p. 35, f55; sgt1936 (`bpt6k91056547`): p. 26, f37, p. 27, f38; sgt1937 (`bc6p06xjj40`): p. 26, f16; sgt1938 (`bc6p06xkf8q`): p. 24, f15; sgt1939 (`bpt6k9105739w`): p. 26, f32, p. 27, f33.
 
 Rebuild: `python3 data-raw/yearbook_other_chapters/extract_communes.py build` (transcriptions `../transcribed/communes_elec_<edition>.txt`). Per-check output: `communes_validation_services.json`.
 
-Rows: 520. Years: 1935, 1936, 1939.
+Rows: 995. Years: 1934, 1935, 1936, 1937, 1938, 1939.
 
 Printed once per edition (SPEC_ADDENDUM rule 5); no year is printed twice, so there is no overlap comparison.
 
@@ -40,11 +40,23 @@ Printed once per edition (SPEC_ADDENDUM rule 5); no year is printed twice, so th
 
 ## Validation
 
-- Checks (row totals, column-total line, solved cells against legible digits): 271; passed 252; failed 19. Every failure was re-read on a native-resolution crop; printed values are kept.
+- Checks (row totals, column-total line, solved cells against legible digits): 461; passed 430; failed 31. Every failure was re-read on a native-resolution crop; printed values are kept.
+  - sgt1934 p.33 column total vs Totaux: cells give 39099828, printed 39098828 (difference -1000)
   - sgt1935 p.34 Compagnie des Tramways de Tunis (Banlieue de Tunis et dans un rayon de 60 km. autour de Tunis): sub_l + sub_o + sub_ht vs sub_t: cells give 9843, printed 9573 (difference -270)
   - sgt1935 p.34 column sub_o vs Totaux: cells give 2637, printed 2367 (difference -270)
   - sgt1936 p.26 Compagnie des Tramways de Tunis (Banlieue de Tunis et dans un rayon de 60 km. autour de Tunis): bt_dom + bt_force + bt_publight + bt_public vs bt_t: cells give 9977968.3, printed 2440894.9 (difference -7537073.4)
   - sgt1936 p.26 column bt_force vs Totaux: cells give 11059282.5, printed 3522209.1 (difference -7537073.4)
+  - sgt1937 p.26 Compagnie des Tramways de Tunis (Banlieue de Tunis et dans un rayon de 60 km. autour de Tunis): bt_dom + bt_force + bt_publight + bt_public vs bt_t: cells give 3527004, printed 3526904 (difference -100)
+  - sgt1937 p.26 Totaux: ht_traction + ht_other + ht_public vs ht_t: cells give 23240353.0, printed 28230353 (difference 4990000.0)
+  - sgt1937 p.26 column ht_traction vs Totaux: cells give 8523710, printed 8533710 (difference 10000)
+  - sgt1937 p.26 column ht_public vs Totaux: cells give 5531653.7, printed 531653.7 (difference -5000000.0)
+  - sgt1937 p.26 column bt_dom vs Totaux: cells give 12812892.3, printed 12812792.3 (difference -100.0)
+  - sgt1938 p.24 Compagnie des Tramways de Tunis (Banlieue de Tunis et dans un rayon de 60 km. autour de Tunis): ht_traction + ht_other + ht_public vs ht_t: cells give 25662615.3, printed 16878827.6 (difference -8783787.7)
+  - sgt1938 p.24 Compagnie des Tramways de Tunis (Banlieue de Tunis et dans un rayon de 60 km. autour de Tunis): ht_t + bt_t vs total: cells give 20998895.0, printed 29782682.7 (difference 8783787.7)
+  - sgt1938 p.24 Souk-el-Arba: sub_l + sub_o + sub_ht vs sub_t: cells give 350, printed 347 (difference -3)
+  - sgt1938 p.24 Totaux: ht_traction + ht_other + ht_public vs ht_t: cells give 33947252.3, printed 25163464.6 (difference -8783787.7)
+  - sgt1938 p.24 Totaux: ht_t + bt_t vs total: cells give 46732496.6, printed 55516284.3 (difference 8783787.7)
+  - sgt1938 p.24 column sub_o vs Totaux: cells give 3808, printed 3805 (difference -3)
   - sgt1939 p.26 Compagnie des Tramways de Tunis (Banlieue de Tunis et dans un rayon de 60 km. autour de Tunis): bt_dom + bt_force + bt_publight + bt_public vs bt_t: cells give 2466598.1, printed 3963064.1 (difference 1496466.0)
   - sgt1939 p.26 Ferryville (Centrale de Ferryville) Alternatif: bt_dom + bt_force + bt_publight + bt_public vs bt_t: cells give 206599.7, printed 206509.7 (difference -90.0)
   - sgt1939 p.26 Bizerte — La Pêcherie + Région de Bizerte: bt_dom + bt_force + bt_publight + bt_public vs bt_t: cells give 1098749, printed 1132769 (difference 34020)

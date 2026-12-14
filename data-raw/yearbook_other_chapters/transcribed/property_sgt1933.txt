@@ -9,7 +9,7 @@ entered | 302 147
 total | 2426 762
 judged | 488 168
 pending_end | 1938 594
-pending_end_total | 2532
+pending_end_total | 2532 -
 
 @tm_actions view=54 page=82 year=1933
 img: all

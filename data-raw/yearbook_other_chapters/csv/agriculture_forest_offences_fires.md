@@ -2,13 +2,13 @@
 
 *Forests: offences reported to the courts; forest fires (reports, area burnt, damage).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 230, f254; sgt1923 (`bpt6k9105649x`): p. 242, f744; sgt1924 (`bpt6k9105649x`): p. 256, f1246; sgt1925 (`bpt6k9105650k`): p. 284, f308; sgt1926 (`bpt6k9105650k`): p. 254, f818; sgt1927 (`bpt6k91056510`): p. 253, f281.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 230, f125; sgt1922 (`bpt6k9105649x`): p. 230, f254; sgt1923 (`bpt6k9105649x`): p. 242, f744; sgt1924 (`bpt6k9105649x`): p. 256, f1246; sgt1925 (`bpt6k9105650k`): p. 284, f308; sgt1926 (`bpt6k9105650k`): p. 254, f818; sgt1927 (`bpt6k91056510`): p. 253, f281.
 
 Transcriptions: `../transcribed/agriculture_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_agriculture.py build`.
 
-Rows: 29. Years: 1922, 1923, 1924, 1925, 1926, 1927.
+Rows: 33. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927.
 
 Units: count, hectares / ares / centiares, francs (`unit`); value_type: mixed.
 
@@ -44,6 +44,6 @@ Survey of the whole chapter in every edition: `agriculture_survey.md`.
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (6 printings): sgt1922 f254, sgt1923 f744, sgt1924 f1246, sgt1925 f308, sgt1926 f818, sgt1927 f281.
+- Read cell by cell on the page images (7 printings): sgt1921 f125, sgt1922 f254, sgt1923 f744, sgt1924 f1246, sgt1925 f308, sgt1926 f818, sgt1927 f281.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

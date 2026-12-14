@@ -2,13 +2,13 @@
 
 *Water service: length of the water-supply pipe network of each locality, ten years per edition (two years from sgt1936).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939 (stored values). Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
+Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1931, sgt1932, sgt1934, sgt1935, sgt1936, sgt1937, sgt1939 (stored values). Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 38, f62; sgt1923 (`bpt6k9105649x`): p. 42, f544; sgt1924 (`bpt6k9105649x`): p. 42, f1032; sgt1925 (`bpt6k9105650k`): p. 42, f66; sgt1926 (`bpt6k9105650k`): p. 50, f614; sgt1927 (`bpt6k91056510`): p. 50, f78; sgt1928 (`bpt6k91056510`): p. 50, f602; sgt1929 (`bpt6k9105652d`): p. 50, f78; sgt1930 (`bpt6k9105652d`): p. 52, f610; sgt1935 (`bpt6k9105653t`): p. 28, f48, p. 29, f49; sgt1936 (`bpt6k91056547`): p. 21, f32; sgt1939 (`bpt6k9105739w`): p. 22, f28.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 38, f30; sgt1922 (`bpt6k9105649x`): p. 38, f62; sgt1923 (`bpt6k9105649x`): p. 42, f544; sgt1924 (`bpt6k9105649x`): p. 42, f1032; sgt1925 (`bpt6k9105650k`): p. 42, f66; sgt1926 (`bpt6k9105650k`): p. 50, f614; sgt1927 (`bpt6k91056510`): p. 50, f78; sgt1928 (`bpt6k91056510`): p. 50, f602; sgt1929 (`bpt6k9105652d`): p. 50, f78; sgt1931 (`bc6p06z32h3`): p. 56, f64; sgt1932 (`bc6p06xpg03`): p. 56, f41; sgt1934 (`bc6p06xk6pp`): p. 28, f27; sgt1935 (`bpt6k9105653t`): p. 28, f48, p. 29, f49; sgt1936 (`bpt6k91056547`): p. 21, f32; sgt1937 (`bc6p06xjj40`): p. 21, f13; sgt1939 (`bpt6k9105739w`): p. 22, f28.
 
 Rebuild: `python3 data-raw/yearbook_other_chapters/extract_communes.py build` (transcriptions `../transcribed/communes_water_<edition>.txt`). Per-check output: `communes_validation_services.json`.
 
-Rows: 1084. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1938, 1939.
+Rows: 1202. Years: 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Printed for overlapping year windows (sgt1922: 1913–1922 … sgt1930: 1921–1930; sgt1935: 1926–1935; sgt1936: 1935–1936; sgt1939: 1938–1939): each year is taken from the **latest** edition that prints it (SPEC_ADDENDUM rule 4; `census` = that edition) and every other printing of the same cell is compared below. 1937 is not printed. The water sales of the same tables, one year per edition, are in `communes_water_sales.csv`.
 
@@ -36,75 +36,135 @@ Printed for overlapping year windows (sgt1922: 1913–1922 … sgt1930: 1921–1
 ## Validation
 
 - No total is printed in any of these tables (no column or row totals), so no sum check is possible; the validation is the comparison of the overlapping printings.
-- Overlapping printings (rule 4): 1487 cell comparisons with the stored (latest) printing; 105 differences (a partly legible sgt1935 1929 cell counts as equal when its legible digits match):
+- Overlapping printings (rule 4): 3390 cell comparisons with the stored (latest) printing; 181 differences (a partly legible sgt1935 1929 cell counts as equal when its legible digits match):
 
 | year | locality (latest) | other edition | printed there | latest edition | printed there |
 |---|---|---|---|---|---|
+| 1920 | Bizerte | sgt1921 | 15.251 | sgt1929 | 11.251 |
 | 1920 | Bizerte | sgt1922 | 15.251 | sgt1929 | 11.251 |
-| 1921 | Bizerte | sgt1922 | 15.347 | sgt1930 | 11.347 |
-| 1922 | Bizerte | sgt1922 | 15.514 | sgt1930 | 11.514 |
-| 1925 | Tunis | sgt1925 | 571.107 | sgt1930 | 287.107 |
+| 1921 | Bizerte | sgt1921 | 15.347 | sgt1931 | 11.347 |
+| 1921 | Bizerte | sgt1922 | 15.347 | sgt1931 | 11.347 |
+| 1922 | Bizerte | sgt1922 | 15.514 | sgt1931 | 11.514 |
+| 1924 | Sousse, Kairouan et villages du Sahel | sgt1932 | 4.0 | sgt1934 | 223.430 |
+| 1925 | Tunis | sgt1925 | 571.107 | sgt1934 | 287.107 |
 | 1925 | Ferryville | sgt1925 | 9.104,50 | sgt1928 | 9.104 |
-| 1925 | Sbeitla | sgt1925 | 3.037 | sgt1930 | » |
-| 1925 | Sbeitla | sgt1926 | 3.037 | sgt1930 | » |
-| 1925 | Sbeitla | sgt1927 | 3.037 | sgt1930 | » |
-| 1925 | Sbeitla | sgt1928 | 3.037 | sgt1930 | » |
-| 1925 | Sbeitla | sgt1929 | 3.037 | sgt1930 | » |
+| 1925 | Sbeïtla | sgt1925 | 3.037 | sgt1934 | 0 |
+| 1925 | Sbeïtla | sgt1926 | 3.037 | sgt1934 | 0 |
+| 1925 | Sbeïtla | sgt1927 | 3.037 | sgt1934 | 0 |
+| 1925 | Sbeïtla | sgt1928 | 3.037 | sgt1934 | 0 |
+| 1925 | Sbeïtla | sgt1929 | 3.037 | sgt1934 | 0 |
+| 1925 | Béja | sgt1925 | 3.000 | sgt1934 | 0 |
+| 1925 | Béja | sgt1926 | 3.000 | sgt1934 | 0 |
+| 1925 | Béja | sgt1927 | 3.000 | sgt1934 | 0 |
+| 1925 | Béja | sgt1928 | 3.000 | sgt1934 | 0 |
+| 1925 | Tabarka | sgt1925 | 7.000 | sgt1934 | 0 |
+| 1925 | Tabarka | sgt1926 | 7.000 | sgt1934 | 0 |
+| 1925 | Tabarka | sgt1927 | 7.000 | sgt1934 | 0 |
+| 1925 | Tabarka | sgt1928 | 7.000 | sgt1934 | 0 |
+| 1926 | Tunis | sgt1932 | ? | sgt1935 | 302.721 |
+| 1926 | Bizerte | sgt1932 | ? | sgt1935 | 12.380 |
+| 1926 | Sousse, Kairouan et villages du Sahel | sgt1932 | ? | sgt1935 | 224.360 |
+| 1926 | Sfax | sgt1932 | ? | sgt1935 | 211.610 |
+| 1926 | Tebourba | sgt1932 | ? | sgt1935 | 5.258 |
+| 1926 | Mahdia | sgt1932 | ? | sgt1935 | 11.220 |
+| 1926 | Thala | sgt1932 | ? | sgt1935 | 2.674 |
+| 1926 | Enfidaville | sgt1932 | ? | sgt1935 | 13.610 |
+| 1926 | Pichon | sgt1932 | ? | sgt1935 | 1.116 |
+| 1926 | Feriana | sgt1932 | ? | sgt1935 | 3.414 |
+| 1926 | M'Rira Fouchana (Mohamédia) | sgt1932 | ? | sgt1935 | 10.060 |
+| 1926 | Hammamet | sgt1932 | ? | sgt1935 | 7.700 |
+| 1926 | Kelibia | sgt1932 | ? | sgt1935 | 2.800 |
 | 1926 | Sbeitla | sgt1926 | 4.230 | sgt1935 | » |
 | 1926 | Sbeitla | sgt1927 | 4.230 | sgt1935 | » |
 | 1926 | Sbeitla | sgt1928 | 4.230 | sgt1935 | » |
 | 1926 | Sbeitla | sgt1929 | 4.230 | sgt1935 | » |
+| 1926 | Gafsa | sgt1932 | ? | sgt1935 | 3.642 |
 | 1926 | Béja | sgt1926 | 3.000 | sgt1935 | » |
 | 1926 | Béja | sgt1927 | 3.000 | sgt1935 | » |
 | 1926 | Béja | sgt1928 | 3.000 | sgt1935 | » |
 | 1926 | Tabarka | sgt1926 | 7.000 | sgt1935 | » |
 | 1926 | Tabarka | sgt1927 | 7.000 | sgt1935 | » |
 | 1926 | Tabarka | sgt1928 | 7.000 | sgt1935 | » |
+| 1927 | Tunis | sgt1933 | ? | sgt1935 | 309.016 |
+| 1927 | Tunis | sgt1934 | ? | sgt1935 | 309.016 |
 | 1927 | Bizerte | sgt1927 | 0.345 | sgt1935 | 12.725 |
 | 1927 | Bizerte | sgt1928 | 0.345 | sgt1935 | 12.725 |
 | 1927 | Bizerte | sgt1929 | 0.345 | sgt1935 | 12.725 |
+| 1927 | Bizerte | sgt1933 | ? | sgt1935 | 12.725 |
+| 1927 | Bizerte | sgt1934 | ? | sgt1935 | 12.725 |
 | 1927 | Sousse, Kairouan et villages du Sahel | sgt1927 | 0.213 | sgt1935 | 183.837 |
 | 1927 | Sousse, Kairouan et villages du Sahel | sgt1928 | 0.213 | sgt1935 | 183.837 |
 | 1927 | Sousse, Kairouan et villages du Sahel | sgt1929 | 0.213 | sgt1935 | 183.837 |
-| 1927 | Mahdia | sgt1927 | » | sgt1935 | 11.220 |
-| 1927 | Mahdia | sgt1928 | » | sgt1935 | 11.220 |
-| 1927 | Mahdia | sgt1929 | » | sgt1935 | 11.220 |
-| 1927 | Thala | sgt1927 | » | sgt1935 | 2.674 |
-| 1927 | Thala | sgt1928 | » | sgt1935 | 2.674 |
-| 1927 | Thala | sgt1929 | » | sgt1935 | 2.674 |
+| 1927 | Sousse, Kairouan et villages du Sahel | sgt1933 | ? | sgt1935 | 183.837 |
+| 1927 | Sousse, Kairouan et villages du Sahel | sgt1934 | ? | sgt1935 | 183.837 |
 | 1927 | Sfax | sgt1927 | 0.300 | sgt1935 | 211.910 |
 | 1927 | Sfax | sgt1928 | 0.300 | sgt1935 | 211.910 |
 | 1927 | Sfax | sgt1929 | 0.300 | sgt1935 | 211.910 |
+| 1927 | Sfax | sgt1933 | ? | sgt1935 | 211.910 |
+| 1927 | Sfax | sgt1934 | ? | sgt1935 | 211.910 |
 | 1927 | Tebourba | sgt1927 | » | sgt1935 | 1.826 |
 | 1927 | Tebourba | sgt1928 | » | sgt1935 | 1.826 |
 | 1927 | Tebourba | sgt1929 | » | sgt1935 | 1.826 |
+| 1927 | Tebourba | sgt1933 | ? | sgt1935 | 1.826 |
+| 1927 | Tebourba | sgt1934 | ? | sgt1935 | 1.826 |
+| 1927 | Mahdia | sgt1927 | » | sgt1935 | 11.220 |
+| 1927 | Mahdia | sgt1928 | » | sgt1935 | 11.220 |
+| 1927 | Mahdia | sgt1929 | » | sgt1935 | 11.220 |
+| 1927 | Mahdia | sgt1933 | ? | sgt1935 | 11.220 |
+| 1927 | Mahdia | sgt1934 | ? | sgt1935 | 11.220 |
+| 1927 | Thala | sgt1927 | » | sgt1935 | 2.674 |
+| 1927 | Thala | sgt1928 | » | sgt1935 | 2.674 |
+| 1927 | Thala | sgt1929 | » | sgt1935 | 2.674 |
+| 1927 | Thala | sgt1933 | ? | sgt1935 | 2.674 |
+| 1927 | Thala | sgt1934 | ? | sgt1935 | 2.674 |
 | 1927 | Enfidaville | sgt1927 | » | sgt1935 | 13.610 |
 | 1927 | Enfidaville | sgt1928 | » | sgt1935 | 13.610 |
 | 1927 | Enfidaville | sgt1929 | » | sgt1935 | 13.610 |
+| 1927 | Enfidaville | sgt1933 | ? | sgt1935 | 13.610 |
+| 1927 | Enfidaville | sgt1934 | ? | sgt1935 | 13.610 |
 | 1927 | Pichon | sgt1927 | » | sgt1935 | 1.116 |
 | 1927 | Pichon | sgt1928 | » | sgt1935 | 1.116 |
 | 1927 | Pichon | sgt1929 | » | sgt1935 | 1.116 |
+| 1927 | Pichon | sgt1933 | ? | sgt1935 | 1.116 |
+| 1927 | Pichon | sgt1934 | ? | sgt1935 | 1.116 |
 | 1927 | Feriana | sgt1927 | » | sgt1935 | 3.414 |
 | 1927 | Feriana | sgt1928 | » | sgt1935 | 3.414 |
 | 1927 | Feriana | sgt1929 | » | sgt1935 | 3.414 |
+| 1927 | Feriana | sgt1933 | ? | sgt1935 | 3.414 |
+| 1927 | Feriana | sgt1934 | ? | sgt1935 | 3.414 |
 | 1927 | M'Rira Fouchana (Mohamédia) | sgt1927 | » | sgt1935 | 10.060 |
 | 1927 | M'Rira Fouchana (Mohamédia) | sgt1928 | » | sgt1935 | 10.060 |
 | 1927 | M'Rira Fouchana (Mohamédia) | sgt1929 | » | sgt1935 | 10.060 |
+| 1927 | M'Rira Fouchana (Mohamédia) | sgt1932 | 15.600 | sgt1935 | 10.060 |
+| 1927 | M'Rira Fouchana (Mohamédia) | sgt1933 | ? | sgt1935 | 10.060 |
+| 1927 | M'Rira Fouchana (Mohamédia) | sgt1934 | ? | sgt1935 | 10.060 |
+| 1927 | Hammamet | sgt1933 | ? | sgt1935 | 9.017 |
+| 1927 | Hammamet | sgt1934 | ? | sgt1935 | 9.017 |
+| 1927 | Kelibia | sgt1933 | ? | sgt1935 | 2.850 |
+| 1927 | Kelibia | sgt1934 | ? | sgt1935 | 2.850 |
 | 1927 | Gafsa | sgt1927 | » | sgt1935 | 3.642 |
 | 1927 | Gafsa | sgt1928 | » | sgt1935 | 3.642 |
 | 1927 | Gafsa | sgt1929 | » | sgt1935 | 3.642 |
+| 1927 | Gafsa | sgt1933 | ? | sgt1935 | 3.642 |
+| 1927 | Gafsa | sgt1934 | ? | sgt1935 | 3.642 |
 | 1927 | Béja | sgt1927 | 0.611 | sgt1935 | » |
 | 1927 | Béja | sgt1928 | 0.611 | sgt1935 | » |
+| 1927 | Dar Chabane El-Fehri | sgt1933 | ? | sgt1935 | 4.622 |
+| 1927 | Dar Chabane El-Fehri | sgt1934 | ? | sgt1935 | 4.622 |
+| 1927 | Aguareb | sgt1933 | ? | sgt1935 | 9.000 |
+| 1927 | Aguareb | sgt1934 | ? | sgt1935 | 9.000 |
+| 1927 | Djebeniana | sgt1933 | ? | sgt1935 | » |
+| 1927 | Djebeniana | sgt1934 | ? | sgt1935 | » |
 | 1928 | Bizerte | sgt1928 | 0.337 | sgt1935 | 13.062 |
 | 1928 | Bizerte | sgt1929 | 0.337 | sgt1935 | 13.062 |
 | 1928 | Sousse, Kairouan et villages du Sahel | sgt1928 | 0.225 | sgt1935 | 183.837 |
 | 1928 | Sousse, Kairouan et villages du Sahel | sgt1929 | 0.225 | sgt1935 | 183.837 |
-| 1928 | Thala | sgt1928 | » | sgt1935 | 2.674 |
-| 1928 | Thala | sgt1929 | » | sgt1935 | 2.674 |
 | 1928 | Sfax | sgt1928 | » | sgt1935 | 211.910 |
 | 1928 | Sfax | sgt1929 | » | sgt1935 | 211.910 |
 | 1928 | Tebourba | sgt1928 | 1.738 | sgt1935 | 1.826 |
 | 1928 | Tebourba | sgt1929 | 1.738 | sgt1935 | 1.826 |
+| 1928 | Thala | sgt1928 | » | sgt1935 | 2.674 |
+| 1928 | Thala | sgt1929 | » | sgt1935 | 2.674 |
 | 1928 | Enfidaville | sgt1928 | 1.210 | sgt1935 | 14.820 |
 | 1928 | Enfidaville | sgt1929 | 1.210 | sgt1935 | 14.820 |
 | 1928 | Pichon | sgt1928 | 0.532 | sgt1935 | 1.648 |
@@ -113,6 +173,7 @@ Printed for overlapping year windows (sgt1922: 1913–1922 … sgt1930: 1921–1
 | 1928 | Feriana | sgt1929 | » | sgt1935 | 3.414 |
 | 1928 | M'Rira Fouchana (Mohamédia) | sgt1928 | » | sgt1935 | 10.060 |
 | 1928 | M'Rira Fouchana (Mohamédia) | sgt1929 | » | sgt1935 | 10.060 |
+| 1928 | M'Rira Fouchana (Mohamédia) | sgt1932 | 15.600 | sgt1935 | 10.060 |
 | 1928 | Hammamet | sgt1928 | 8.593 | sgt1935 | 9.017 |
 | 1928 | Hammamet | sgt1929 | 8.593 | sgt1935 | 9.017 |
 | 1928 | Kelibia | sgt1928 | 3.714 | sgt1935 | 2.850 |
@@ -124,9 +185,9 @@ Printed for overlapping year windows (sgt1922: 1913–1922 … sgt1930: 1921–1
 | 1928 | Le Sers | sgt1929 | 0.319 | sgt1935 | » |
 | 1929 | Tunis | sgt1929 | 302.511 | sgt1935 | p:319.8 |
 | 1929 | Sousse, Kairouan et villages du Sahel | sgt1929 | 0.642 | sgt1935 | p:183.8 |
+| 1929 | Sfax | sgt1929 | 1.736 | sgt1935 | p:213.6 |
 | 1929 | Mahdia | sgt1929 | » | sgt1935 | p:11.2 |
 | 1929 | Thala | sgt1929 | 0.070 | sgt1935 | p:2.7 |
-| 1929 | Sfax | sgt1929 | 1.736 | sgt1935 | p:213.6 |
 | 1929 | Enfidaville | sgt1929 | » | sgt1935 | p:14.8 |
 | 1929 | Pichon | sgt1929 | » | sgt1935 | p:1.6 |
 | 1929 | Feriana | sgt1929 | » | sgt1935 | p:3.4 |
@@ -135,6 +196,10 @@ Printed for overlapping year windows (sgt1922: 1913–1922 … sgt1930: 1921–1
 | 1929 | Dar Chabane El-Fehri | sgt1929 | 5.044 | sgt1935 | p:4.8 |
 | 1929 | Aguareb | sgt1929 | » | sgt1935 | p:9.0 |
 | 1929 | Djebeniana | sgt1929 | » | sgt1935 | p:1.7 |
+| 1931 | Sousse, Kairouan et villages du Sahel | sgt1931 | 194.319 | sgt1935 | 194.310 |
+| 1931 | Feriana | sgt1931 | 3.99405 | sgt1935 | 3.994,08 |
+| 1931 | Dar Chabane El-Fehri | sgt1931 | 4.922 | sgt1935 | 4.992 |
+| 1931 | Tadjerouine | sgt1931 | 0.705 | sgt1935 | 0.766 |
 | 1935 | Thala | sgt1935 | 8.979,78 | sgt1936 | 2.507 |
 | 1935 | Fériana | sgt1935 | 3.557,20 | sgt1936 | 3.994 |
 | 1935 | M'Rira-Fouchana (Mohamédia) | sgt1935 | » | sgt1936 | T:constitué_en_Syndicat |
@@ -145,25 +210,36 @@ Printed for overlapping year windows (sgt1922: 1913–1922 … sgt1930: 1921–1
 | 1935 | Sidi-bou-Ali | sgt1935 | 2.052 | sgt1936 | 2.032 |
 | 1935 | Souk-el-Arba | sgt1935 | 23.187 | sgt1936 | 12.862 |
 | 1935 | Souk-el-Khemis | sgt1935 | 12.862 | sgt1936 | 23.187 |
+| 1936 | Tozeur | sgt1936 | 4.700 | sgt1937 | 0.067 |
+| 1936 | Bir-Méroua | sgt1936 | 0.736 | sgt1937 | 736 |
+| 1936 | El-Aroussa | sgt1936 | 7.521 | sgt1937 | 0 |
+| 1936 | Tadjérouine | sgt1936 | 0.766 | sgt1937 | 1.300 |
+| 1936 | Kalaat-es-Senam | sgt1936 | 3.100 | sgt1937 | 0.766 |
+| 1936 | Chebaou | sgt1936 | 1.375 | sgt1937 | 3.100 |
+| 1936 | Chaouat | sgt1936 | 1.134,50 | sgt1937 | 0.895 |
+| 1936 | Djedeïda | sgt1936 | 0.895 | sgt1937 | 1.375 |
+| 1936 | Nefta | sgt1936 | 2.431 | sgt1937 | 1.13450 |
+| 1936 | Revoil | sgt1936 | » | sgt1937 | 2.431 |
+| 1936 | La Mornaghia | sgt1936 | 0.067 | sgt1937 | 0 |
 
 - Flagged cells: 20.
-  - 1929 Tunis: 319826 (reprint_corrected; stored from sgt1930, latest printing sgt1935 prints `p:319.8`)
-  - 1929 Bizerte: 19370 (reprint_corrected; stored from sgt1930, latest printing sgt1935 prints `p:19.3`)
-  - 1929 Sousse-Monastir et villages: 183837 (reprint_corrected; stored from sgt1930, latest printing sgt1935 prints `p:183.8`)
-  - 1929 Mahdia: 11245 (reprint_corrected; stored from sgt1930, latest printing sgt1935 prints `p:11.2`)
-  - 1929 Thala: 2717 (reprint_corrected; stored from sgt1930, latest printing sgt1935 prints `p:2.7`)
-  - 1929 Sfax: 213646 (reprint_corrected; stored from sgt1930, latest printing sgt1935 prints `p:213.6`)
-  - 1929 Tebourba: 1826 (reprint_corrected; stored from sgt1930, latest printing sgt1935 prints `p:1.8`)
-  - 1929 Enfidaville: 14820 (reprint_corrected; stored from sgt1930, latest printing sgt1935 prints `p:14.8`)
-  - 1929 Pichon: 1648 (reprint_corrected; stored from sgt1930, latest printing sgt1935 prints `p:1.6`)
-  - 1929 Feriana: 3414 (reprint_corrected; stored from sgt1930, latest printing sgt1935 prints `p:3.4`)
-  - 1929 M'Rira Fouchai (Mohamédia): 15600 (reprint_corrected; stored from sgt1930, latest printing sgt1935 prints `p:15.6`)
-  - 1929 Hammamet: 9017 (reprint_corrected; stored from sgt1930, latest printing sgt1935 prints `p:9.0`)
-  - 1929 Kelibia: 2850 (reprint_corrected; stored from sgt1930, latest printing sgt1935 prints `p:2.8`)
-  - 1929 Gafsa: 3642 (reprint_corrected; stored from sgt1930, latest printing sgt1935 prints `p:3.6`)
-  - 1929 Dar Chabane: 4873 (reprint_corrected; stored from sgt1930, latest printing sgt1935 prints `p:4.8`)
-  - 1929 Aguareb: 9000 (reprint_corrected; stored from sgt1930, latest printing sgt1935 prints `p:9.0`)
-  - 1929 Djebeniana: 1700 (reprint_corrected; stored from sgt1930, latest printing sgt1935 prints `p:1.7`)
+  - 1929 Tunis: 319826 (reprint_corrected; stored from sgt1934, latest printing sgt1935 prints `p:319.8`)
+  - 1929 Bizerte: 19370 (reprint_corrected; stored from sgt1934, latest printing sgt1935 prints `p:19.3`)
+  - 1929 Sousse, Kairouan et villages du Sahel: 183837 (reprint_corrected; stored from sgt1934, latest printing sgt1935 prints `p:183.8`)
+  - 1929 Sfax: 213646 (reprint_corrected; stored from sgt1934, latest printing sgt1935 prints `p:213.6`)
+  - 1929 Tebourba: 1826 (reprint_corrected; stored from sgt1934, latest printing sgt1935 prints `p:1.8`)
+  - 1929 Mahdia: 11245 (reprint_corrected; stored from sgt1934, latest printing sgt1935 prints `p:11.2`)
+  - 1929 Thala: 2717 (reprint_corrected; stored from sgt1934, latest printing sgt1935 prints `p:2.7`)
+  - 1929 Enfidaville: 14820 (reprint_corrected; stored from sgt1934, latest printing sgt1935 prints `p:14.8`)
+  - 1929 Pichon: 1648 (reprint_corrected; stored from sgt1934, latest printing sgt1935 prints `p:1.6`)
+  - 1929 Feriana: 3414 (reprint_corrected; stored from sgt1934, latest printing sgt1935 prints `p:3.4`)
+  - 1929 M'Rira Fouchana (Mohamédia): 15600 (reprint_corrected; stored from sgt1934, latest printing sgt1935 prints `p:15.6`)
+  - 1929 Hammamet: 9017 (reprint_corrected; stored from sgt1934, latest printing sgt1935 prints `p:9.0`)
+  - 1929 Kelibia: 2850 (reprint_corrected; stored from sgt1934, latest printing sgt1935 prints `p:2.8`)
+  - 1929 Gafsa: 3642 (reprint_corrected; stored from sgt1934, latest printing sgt1935 prints `p:3.6`)
+  - 1929 Dar Chabane El-Fehri: 4873 (reprint_corrected; stored from sgt1934, latest printing sgt1935 prints `p:4.8`)
+  - 1929 Aguareb: 9000 (reprint_corrected; stored from sgt1934, latest printing sgt1935 prints `p:9.0`)
+  - 1929 Djebeniana: 1700 (reprint_corrected; stored from sgt1934, latest printing sgt1935 prints `p:1.7`)
   - 1935 M'Rira-Fouchana (Mohamédia): NA (not_applicable; printed "constitué en Syndicat")
   - 1935 Armand Colin: 1303 (reprint_corrected; stored from sgt1935, latest printing sgt1936 prints `0.920`)
   - 1935 Eddekhila: 2274 (reprint_corrected; stored from sgt1935, latest printing sgt1936 prints `1.303`)

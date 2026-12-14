@@ -1,9 +1,9 @@
 {
  "education_total_pupils": {
-  "rows": 12,
+  "rows": 17,
   "checks": 0,
   "failed": [],
-  "cross_checks": 24,
+  "cross_checks": 34,
   "cross_differences": [
    "sgt1939 total page vs tableau comparatif, total général 1939: cells give 98276, printed 97599",
    "sgt1939 total page vs population table total général + adult auditors: cells give 98276, printed 97599"
@@ -12,8 +12,8 @@
   "overlap_diffs": []
  },
  "education_exams_nationality": {
-  "rows": 5400,
-  "checks": 1798,
+  "rows": 8688,
+  "checks": 2894,
   "failed": [
    "sgt1922 baccalaureat examined boys: nationalities vs TOTAUX: cells give 280, printed 180",
    "sgt1922 baccalaureat examined: boys TOTAUX + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 234, printed 334",
@@ -39,8 +39,22 @@
    "sgt1930 baccalaureat examined: all cells vs TOTAUX GÉNÉRAUX: cells give 659, printed 661",
    "sgt1930 arabic_spoken_cert examined boys: nationalities vs TOTAUX: cells give 56, printed 60",
    "sgt1930 arabic_spoken_cert examined: all cells vs TOTAUX GÉNÉRAUX: cells give 99, printed 103",
+   "sgt1932 arabic_spoken_cert passed boys: nationalities vs TOTAUX: cells give 30, printed 29",
+   "sgt1932 arabic_spoken_cert passed: all cells vs TOTAUX GÉNÉRAUX: cells give 60, printed 59",
+   "sgt1934 gymnastics_teaching_cert examined boys: nationalities vs TOTAUX: cells give 42, printed 46",
+   "sgt1934 gymnastics_teaching_cert examined: all cells vs TOTAUX GÉNÉRAUX: cells give 85, printed 89",
+   "sgt1934 girls_secondary_diploma_comp examined girls: nationalities vs TOTAUX: cells give 10, printed 4",
+   "sgt1934 girls_secondary_diploma_comp examined: all cells vs TOTAUX GÉNÉRAUX: cells give 10, printed 4",
    "sgt1936 brevet_superieur passed girls: nationalities vs TOTAUX: cells give 31, printed 3",
-   "sgt1936 brevet_superieur passed: boys TOTAUX + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 27, printed 55"
+   "sgt1936 brevet_superieur passed: boys TOTAUX + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 27, printed 55",
+   "sgt1937 cepe passed boys: nationalities vs TOTAUX: cells give 1866, printed 1856",
+   "sgt1937 cepe passed: all cells vs TOTAUX GÉNÉRAUX: cells give 2784, printed 2774",
+   "sgt1937 beps_commercial passed girls: nationalities vs TOTAUX: cells give 2, printed 1",
+   "sgt1937 beps_commercial passed: all cells vs TOTAUX GÉNÉRAUX: cells give 5, printed 4",
+   "sgt1937 beps_domestic passed girls: nationalities vs TOTAUX: cells give 28, printed 31",
+   "sgt1937 beps_domestic passed: all cells vs TOTAUX GÉNÉRAUX: cells give 28, printed 31",
+   "sgt1937 arabic_spoken_cert examined girls: nationalities vs TOTAUX: cells give 55, printed 75",
+   "sgt1937 arabic_spoken_cert examined: all cells vs TOTAUX GÉNÉRAUX: cells give 134, printed 154"
   ],
   "cross_checks": 0,
   "cross_differences": [],
@@ -48,16 +62,38 @@
   "overlap_diffs": []
  },
  "education_civil_personality_establishments": {
-  "rows": 1232,
-  "checks": 539,
+  "rows": 2240,
+  "checks": 960,
   "failed": [
+   "sgt1921 male column 2 vs Totaux: cells give 454, printed 455",
+   "sgt1921 male column 3 vs Totaux: cells give 135, printed 137",
+   "sgt1921 male column 4 vs Totaux: cells give 55, printed 53",
+   "sgt1921 male column 5 vs Totaux: cells give 24, printed 23",
    "sgt1922 Petit Lycée Jules-Ferry (1) girls: nationalities vs TOTAUX: cells give 502, printed 592",
    "sgt1922 Petit Lycée Jules-Ferry (1): boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 592, printed 502",
    "sgt1922 female column 6 vs Totaux: cells give 1501, printed 1411",
-   "sgt1935 previous-year column vs Totaux: cells give 6985, printed 6935"
+   "sgt1933 male column 4 vs Totaux: cells give 12, printed 16",
+   "sgt1933 male column 5 vs Totaux: cells give 63, printed 59",
+   "sgt1934 Lycée Carnot girls: nationalities vs TOTAUX: cells give 5, printed 4",
+   "sgt1934 Lycée Carnot: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 2245, printed 2246",
+   "sgt1934 École Normale d'Instituteurs boys: nationalities vs TOTAUX: cells give 336, printed 335",
+   "sgt1934 École Normale d'Instituteurs: all cells vs TOTAUX GÉNÉRAUX: cells give 336, printed 335",
+   "sgt1934 male column 2 vs Totaux: cells give 631, printed 630",
+   "sgt1934 female column 6 vs Totaux: cells give 2191, printed 2192",
+   "sgt1935 previous-year column vs Totaux: cells give 6985, printed 6935",
+   "sgt1938 Collège de Sfax boys: nationalities vs TOTAUX: cells give 392, printed 362",
+   "sgt1938 Collège de Sfax: all cells vs TOTAUX GÉNÉRAUX: cells give 448, printed 418",
+   "sgt1938 Lycée Armand-Fallières, Tunis girls: nationalities vs TOTAUX: cells give 895, printed 892",
+   "sgt1938 Lycée Armand-Fallières, Tunis: all cells vs TOTAUX GÉNÉRAUX: cells give 895, printed 892",
+   "sgt1938 male column 0 vs Totaux: cells give 3853, printed 3823",
+   "sgt1938 female column 2 vs Totaux: cells give 752, printed 749"
   ],
-  "cross_checks": 234,
-  "cross_differences": [],
+  "cross_checks": 375,
+  "cross_differences": [
+   "sgt1934 previous-year Totaux vs population table: cells give 6685, printed 6985",
+   "sgt1935 'École Normale d'Institutrices' previous-year total vs sgt1934 total: cells give 682, printed 632",
+   "sgt1937 Totaux boys column 1 vs population table, établissements à personnalité civile: cells give 1743, printed 1748"
+  ],
   "overlap_compared": 0,
   "overlap_diffs": []
  },
@@ -80,12 +116,12 @@
   "overlap_diffs": []
  },
  "education_libraries": {
-  "rows": 120,
+  "rows": 160,
   "checks": 0,
   "failed": [],
   "cross_checks": 0,
   "cross_differences": [],
-  "overlap_compared": 72,
+  "overlap_compared": 144,
   "overlap_diffs": [
    [
     "1935",
@@ -98,17 +134,17 @@
   ]
  },
  "education_arabic_courses": {
-  "rows": 52,
+  "rows": 71,
   "checks": 0,
   "failed": [],
   "cross_checks": 0,
   "cross_differences": [],
-  "overlap_compared": 27,
+  "overlap_compared": 62,
   "overlap_diffs": []
  },
  "education_music_school": {
-  "rows": 672,
-  "checks": 119,
+  "rows": 1050,
+  "checks": 182,
   "failed": [
    "sgt1929 cello: nationalities vs TOTAUX: cells give 6, printed 16"
   ],
@@ -118,9 +154,12 @@
   "overlap_diffs": []
  },
  "education_commerce_school": {
-  "rows": 84,
-  "checks": 28,
+  "rows": 168,
+  "checks": 56,
   "failed": [
+   "sgt1937 accounting_y2 boys: nationalities vs TOTAUX: cells give 6, printed 5",
+   "sgt1937 accounting_y2 girls: nationalities vs TOTAUX: cells give 3, printed 1",
+   "sgt1937 accounting_y2: all cells vs TOTAUX GÉNÉRAUX: cells give 9, printed 6",
    "sgt1939 secretarial_y2: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 18, printed 13",
    "sgt1939 secretarial_y2: all cells vs TOTAUX GÉNÉRAUX: cells give 18, printed 13",
    "sgt1939 bachelors_section boys: nationalities vs TOTAUX: cells give 2, printed 0",
@@ -132,15 +171,65 @@
   "overlap_diffs": []
  },
  "education_primary_totals": {
-  "rows": 429,
-  "checks": 308,
+  "rows": 689,
+  "checks": 501,
   "failed": [
    "sgt1930 public_primary boys: nationalities vs TOTAUX: cells give 45129, printed 45138",
-   "sgt1930 TOTAUX block 0 column 0: rows vs total line: cells give 8280, printed 8289"
+   "sgt1930 TOTAUX block 0 column 0: rows vs total line: cells give 8280, printed 8289",
+   "sgt1931 public_primary boys: nationalities vs TOTAUX: cells give 47311, printed 47315",
+   "sgt1931 TOTAUX boys: nationalities vs TOTAUX: cells give 52561, printed 52565",
+   "sgt1937 TOTAUX girls: nationalities vs TOTAUX: cells give 28861, printed 28862",
+   "sgt1937 TOTAUX: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 88880, printed 88879",
+   "sgt1937 TOTAUX block 1 column 6: rows vs total line: cells give 28861, printed 28862"
   ],
-  "cross_checks": 344,
+  "cross_checks": 558,
   "cross_differences": [
    "sgt1930 'public_primary' boys column 0: primary/first-degree total vs population table: cells give 6667, printed 6676",
+   "sgt1931 'public_primary' boys column 2: primary/first-degree total vs population table: cells give 3623, printed 3627",
+   "sgt1932 'private' boys column 0: primary/first-degree total vs population table: cells give 841, printed 1071",
+   "sgt1932 'private' boys column 1: primary/first-degree total vs population table: cells give 127, printed 135",
+   "sgt1932 'private' boys column 2: primary/first-degree total vs population table: cells give 1739, printed 1831",
+   "sgt1932 'private' boys column 3: primary/first-degree total vs population table: cells give 599, printed 621",
+   "sgt1932 'private' boys column 4: primary/first-degree total vs population table: cells give 30, printed 37",
+   "sgt1932 'private' boys column 5: primary/first-degree total vs population table: cells give 32, printed 36",
+   "sgt1932 'private' boys column 6: primary/first-degree total vs population table: cells give 3368, printed 3731",
+   "sgt1932 'private' girls column 0: primary/first-degree total vs population table: cells give 1183, printed 1404",
+   "sgt1932 'private' girls column 1: primary/first-degree total vs population table: cells give 530, printed 536",
+   "sgt1932 'private' girls column 2: primary/first-degree total vs population table: cells give 1136, printed 1156",
+   "sgt1932 'private' girls column 3: primary/first-degree total vs population table: cells give 629, printed 645",
+   "sgt1932 'private' girls column 4: primary/first-degree total vs population table: cells give 69, printed 72",
+   "sgt1932 'private' girls column 5: primary/first-degree total vs population table: cells give 44, printed 49",
+   "sgt1932 'private' girls column 6: primary/first-degree total vs population table: cells give 3591, printed 3862",
+   "sgt1932 'private' previous-year total vs sgt1931 total: cells give 6878, printed 7499",
+   "sgt1932 'TOTAUX' previous-year total vs sgt1931 total: cells give 76700, printed 77321",
+   "sgt1933 'private' boys column 0: primary/first-degree total vs population table: cells give 896, printed 1179",
+   "sgt1933 'private' boys column 1: primary/first-degree total vs population table: cells give 119, printed 141",
+   "sgt1933 'private' boys column 2: primary/first-degree total vs population table: cells give 1738, printed 1844",
+   "sgt1933 'private' boys column 3: primary/first-degree total vs population table: cells give 593, printed 623",
+   "sgt1933 'private' boys column 4: primary/first-degree total vs population table: cells give 24, printed 33",
+   "sgt1933 'private' boys column 5: primary/first-degree total vs population table: cells give 20, printed 26",
+   "sgt1933 'private' boys column 6: primary/first-degree total vs population table: cells give 3390, printed 3846",
+   "sgt1933 'private' girls column 0: primary/first-degree total vs population table: cells give 1208, printed 1481",
+   "sgt1933 'private' girls column 1: primary/first-degree total vs population table: cells give 550, printed 552",
+   "sgt1933 'private' girls column 2: primary/first-degree total vs population table: cells give 1144, printed 1168",
+   "sgt1933 'private' girls column 3: primary/first-degree total vs population table: cells give 615, printed 635",
+   "sgt1933 'private' girls column 4: primary/first-degree total vs population table: cells give 47, printed 49",
+   "sgt1933 'private' girls column 5: primary/first-degree total vs population table: cells give 37, printed 45",
+   "sgt1933 'private' girls column 6: primary/first-degree total vs population table: cells give 3601, printed 3930",
+   "sgt1934 'private' boys column 0: primary/first-degree total vs population table: cells give 863, printed 1170",
+   "sgt1934 'private' boys column 1: primary/first-degree total vs population table: cells give 80, printed 94",
+   "sgt1934 'private' boys column 2: primary/first-degree total vs population table: cells give 1750, printed 1859",
+   "sgt1934 'private' boys column 3: primary/first-degree total vs population table: cells give 677, printed 699",
+   "sgt1934 'private' boys column 4: primary/first-degree total vs population table: cells give 29, printed 39",
+   "sgt1934 'private' boys column 5: primary/first-degree total vs population table: cells give 28, printed 44",
+   "sgt1934 'private' boys column 6: primary/first-degree total vs population table: cells give 3427, printed 3905",
+   "sgt1934 'private' girls column 0: primary/first-degree total vs population table: cells give 1135, printed 1418",
+   "sgt1934 'private' girls column 1: primary/first-degree total vs population table: cells give 570, printed 573",
+   "sgt1934 'private' girls column 2: primary/first-degree total vs population table: cells give 1127, printed 1140",
+   "sgt1934 'private' girls column 3: primary/first-degree total vs population table: cells give 625, printed 645",
+   "sgt1934 'private' girls column 4: primary/first-degree total vs population table: cells give 50, printed 55",
+   "sgt1934 'private' girls column 5: primary/first-degree total vs population table: cells give 21, printed 25",
+   "sgt1934 'private' girls column 6: primary/first-degree total vs population table: cells give 3528, printed 3856",
    "sgt1935 'private' boys column 0: primary/first-degree total vs population table: cells give 770, printed 1050",
    "sgt1935 'private' boys column 1: primary/first-degree total vs population table: cells give 91, printed 128",
    "sgt1935 'private' boys column 2: primary/first-degree total vs population table: cells give 1977, printed 2142",
@@ -168,7 +257,24 @@
    "sgt1936 'private' girls column 3: primary/first-degree total vs population table: cells give 677, printed 703",
    "sgt1936 'private' girls column 4: primary/first-degree total vs population table: cells give 51, printed 55",
    "sgt1936 'private' girls column 5: primary/first-degree total vs population table: cells give 18, printed 20",
-   "sgt1936 'private' girls column 6: primary/first-degree total vs population table: cells give 3955, printed 4343"
+   "sgt1936 'private' girls column 6: primary/first-degree total vs population table: cells give 3955, printed 4343",
+   "sgt1937 'private' boys column 0: primary/first-degree total vs population table: cells give 940, printed 1263",
+   "sgt1937 'private' boys column 1: primary/first-degree total vs population table: cells give 98, printed 131",
+   "sgt1937 'private' boys column 2: primary/first-degree total vs population table: cells give 1870, printed 2049",
+   "sgt1937 'private' boys column 3: primary/first-degree total vs population table: cells give 732, printed 768",
+   "sgt1937 'private' boys column 4: primary/first-degree total vs population table: cells give 24, printed 29",
+   "sgt1937 'private' boys column 5: primary/first-degree total vs population table: cells give 14, printed 21",
+   "sgt1937 'private' boys column 6: primary/first-degree total vs population table: cells give 3678, printed 4261",
+   "sgt1937 'private' girls column 0: primary/first-degree total vs population table: cells give 1759, printed 2113",
+   "sgt1937 'private' girls column 1: primary/first-degree total vs population table: cells give 569, printed 573",
+   "sgt1937 'private' girls column 2: primary/first-degree total vs population table: cells give 1152, printed 1169",
+   "sgt1937 'private' girls column 3: primary/first-degree total vs population table: cells give 705, printed 724",
+   "sgt1937 'private' girls column 4: primary/first-degree total vs population table: cells give 60, printed 64",
+   "sgt1937 'private' girls column 5: primary/first-degree total vs population table: cells give 15, printed 20",
+   "sgt1937 'private' girls column 6: primary/first-degree total vs population table: cells give 4260, printed 4663",
+   "sgt1938 'estab_primary_classes' previous-year total vs sgt1937 total: cells give 4210, printed 2827",
+   "sgt1938 'public_primary' previous-year total vs sgt1937 total: cells give 73409, printed 78114",
+   "sgt1938 'TOTAUX' previous-year total vs sgt1937 total: cells give 77619, printed 88879"
   ],
   "overlap_compared": 0,
   "overlap_diffs": []
@@ -188,10 +294,12 @@
   "overlap_diffs": []
  },
  "education_vocational": {
-  "rows": 255,
-  "checks": 32,
+  "rows": 367,
+  "checks": 47,
   "failed": [
-   "sgt1924 Tunis schools vs bracket total: cells give 233, printed 224"
+   "sgt1924 Tunis schools vs bracket total: cells give 233, printed 224",
+   "sgt1937 running sum vs 'A reporter': cells give 690, printed 660",
+   "sgt1937 running sum vs 'Total': cells give 1099, printed 1039"
   ],
   "cross_checks": 0,
   "cross_differences": [],
@@ -199,18 +307,29 @@
   "overlap_diffs": []
  },
  "education_canteens": {
-  "rows": 30,
-  "checks": 24,
+  "rows": 40,
+  "checks": 38,
   "failed": [],
   "cross_checks": 0,
   "cross_differences": [],
-  "overlap_compared": 18,
-  "overlap_diffs": []
+  "overlap_compared": 36,
+  "overlap_diffs": [
+   [
+    "1938",
+    "('free',)",
+    "sgt1938",
+    "344383",
+    "sgt1939",
+    "295327"
+   ]
+  ]
  },
  "education_school_population": {
-  "rows": 481,
-  "checks": 1462,
+  "rows": 767,
+  "checks": 2337,
   "failed": [
+   "sgt1921 comparison 1918 boys: nationalities vs TOTAUX: cells give 24043, printed 23743",
+   "sgt1921 comparison 1918 french: boys + girls vs garçons et filles: cells give 10313, printed 10013",
    "sgt1923 TOTAL_GENERAL boys: nationalities vs TOTAUX: cells give 34737, printed 34657",
    "sgt1923 TOTAL_GENERAL jewish: boys + girls vs garçons et filles: cells give 10926, printed 10846",
    "sgt1923 TOTAL_GENERAL block 0 column 2: rows vs total line: cells give 5500, printed 5580",
@@ -229,24 +348,45 @@
    "sgt1929 TOTAL_GENERAL block 1 column 1: rows vs total line: cells give 3783, printed 3777",
    "sgt1929 TOTAL_GENERAL block 1 column 5: rows vs total line: cells give 201, printed 200",
    "sgt1929 TOTAL_GENERAL block 2 column 0: rows vs total line: cells give 16742, printed 17742",
+   "sgt1934 TOTAL_PUBLIC block 4 column 0: rows vs total line: cells give 79391, printed 79091",
    "sgt1935 comparison 1933 girls: nationalities vs TOTAUX: cells give 27944, printed 27914",
    "sgt1935 comparison 1933 italian: boys + girls vs garçons et filles: cells give 10514, printed 10484",
+   "sgt1937 public_primary other: boys + girls vs garçons et filles: cells give 268, printed 258",
+   "sgt1937 public_primary: garçons et filles columns vs TOTAUX GÉNÉRAUX: cells give 78104, printed 78114",
+   "sgt1937 civil_personality boys: nationalities vs TOTAUX: cells give 5048, printed 5043",
+   "sgt1937 civil_personality muslim: boys + girls vs garçons et filles: cells give 2173, printed 2168",
+   "sgt1937 TOTAL_PUBLIC block 0 column 1: rows vs total line: cells give 38439, printed 38434",
+   "sgt1937 TOTAL_PUBLIC block 2 column 5: rows vs total line: cells give 377, printed 387",
+   "sgt1937 comparison 1935 boys: nationalities vs TOTAUX: cells give 61767, printed 61491",
+   "sgt1937 comparison 1935 girls: nationalities vs TOTAUX: cells give 28464, printed 28463",
+   "sgt1937 comparison 1935: boys + girls vs TOTAUX: cells give 89954, printed 90230",
+   "sgt1937 comparison 1935 jewish: boys + girls vs garçons et filles: cells give 12553, printed 12552",
+   "sgt1937 comparison 1936 boys: nationalities vs TOTAUX: cells give 62967, printed 62404",
+   "sgt1937 comparison 1936: boys + girls vs TOTAUX: cells give 91673, printed 92236",
+   "sgt1938 comparison 1935 girls: nationalities vs TOTAUX: cells give 28464, printed 28463",
+   "sgt1938 comparison 1935: boys + girls vs TOTAUX: cells give 90190, printed 90230",
+   "sgt1938 comparison 1935 jewish: boys + girls vs garçons et filles: cells give 12513, printed 12552",
    "sgt1939 TOTAL_GENERAL boys: nationalities vs TOTAUX: cells give 65574, printed 65619",
    "sgt1939 TOTAL_GENERAL french: boys + girls vs garçons et filles: cells give 28310, printed 28355",
    "sgt1939 TOTAL_GENERAL block 0 column 0: rows vs total line: cells give 14394, printed 14349"
   ],
-  "cross_checks": 45,
-  "cross_differences": [],
+  "cross_checks": 87,
+  "cross_differences": [
+   "sgt1934 'civil_personality' previous-year total vs sgt1933 total: cells give 6985, printed 6685",
+   "sgt1938 'public_primary' previous-year total vs sgt1937 total: cells give 73409, printed 78114",
+   "sgt1938 'TOTAL_PUBLIC' previous-year total vs sgt1937 total: cells give 85381, printed 85525",
+   "sgt1938 'TOTAL_GENERAL' previous-year total vs sgt1937 total: cells give 94305, printed 94449"
+  ],
   "overlap_compared": 0,
   "overlap_diffs": []
  },
  "education_school_population_series": {
-  "rows": 240,
+  "rows": 264,
   "checks": 0,
   "failed": [],
   "cross_checks": 0,
   "cross_differences": [],
-  "overlap_compared": 336,
+  "overlap_compared": 648,
   "overlap_diffs": [
    [
     "1923",
@@ -261,7 +401,7 @@
     "('female', 'other')",
     "sgt1929",
     "200",
-    "sgt1930",
+    "sgt1932",
     "201"
    ],
    [
@@ -271,13 +411,103 @@
     "5149",
     "sgt1936",
     "5119"
+   ],
+   [
+    "1935",
+    "('male', 'jewish')",
+    "sgt1935",
+    "6488",
+    "sgt1938",
+    "6448"
+   ],
+   [
+    "1935",
+    "('male', 'jewish')",
+    "sgt1936",
+    "6488",
+    "sgt1938",
+    "6448"
+   ],
+   [
+    "1935",
+    "('male', 'jewish')",
+    "sgt1937",
+    "6488",
+    "sgt1938",
+    "6448"
+   ],
+   [
+    "1935",
+    "('female', 'jewish')",
+    "sgt1935",
+    "6064",
+    "sgt1938",
+    "6065"
+   ],
+   [
+    "1935",
+    "('female', 'jewish')",
+    "sgt1936",
+    "6064",
+    "sgt1938",
+    "6065"
+   ],
+   [
+    "1937",
+    "('male', 'french')",
+    "sgt1937",
+    "13637",
+    "sgt1939",
+    "13638"
+   ],
+   [
+    "1937",
+    "('male', 'muslim')",
+    "sgt1937",
+    "38565",
+    "sgt1939",
+    "38416"
+   ],
+   [
+    "1937",
+    "('male', 'jewish')",
+    "sgt1937",
+    "6283",
+    "sgt1939",
+    "6314"
+   ],
+   [
+    "1937",
+    "('male', 'italian')",
+    "sgt1937",
+    "4842",
+    "sgt1939",
+    "4823"
+   ],
+   [
+    "1937",
+    "('male', 'maltese')",
+    "sgt1937",
+    "421",
+    "sgt1939",
+    "416"
+   ],
+   [
+    "1937",
+    "('male', 'other')",
+    "sgt1937",
+    "234",
+    "sgt1939",
+    "231"
    ]
   ]
  },
  "education_quinquennial_pupils": {
-  "rows": 84,
-  "checks": 484,
+  "rows": 108,
+  "checks": 788,
   "failed": [
+   "sgt1921 1920: boys total + girls total vs total général: cells give 44011, printed 42497",
+   "sgt1921 1920: four cells vs total général: cells give 44011, printed 42497",
    "sgt1922 1920: boys total + girls total vs total général: cells give 44011, printed 42497",
    "sgt1922 1920: four cells vs total général: cells give 44011, printed 42497",
    "sgt1923 1920: boys total + girls total vs total général: cells give 44011, printed 42497",
@@ -308,6 +538,22 @@
    "sgt1930 1920: four cells vs total général: cells give 44011, printed 42497",
    "sgt1930 1930 boys: public + private vs total: cells give 52545, printed 51545",
    "sgt1930 1930: boys total + girls total vs total général: cells give 75752, printed 76752",
+   "sgt1931 1905 boys: public + private vs total: cells give 13158, printed 12958",
+   "sgt1931 1905: four cells vs total général: cells give 21959, printed 21759",
+   "sgt1931 1920: boys total + girls total vs total général: cells give 44011, printed 42497",
+   "sgt1931 1920: four cells vs total général: cells give 44011, printed 42497",
+   "sgt1932 1905 boys: public + private vs total: cells give 13158, printed 12958",
+   "sgt1932 1905: four cells vs total général: cells give 21959, printed 21759",
+   "sgt1932 1920: boys total + girls total vs total général: cells give 44011, printed 42497",
+   "sgt1932 1920: four cells vs total général: cells give 44011, printed 42497",
+   "sgt1933 1905 boys: public + private vs total: cells give 13158, printed 12958",
+   "sgt1933 1905: four cells vs total général: cells give 21959, printed 21759",
+   "sgt1933 1920: boys total + girls total vs total général: cells give 44011, printed 42497",
+   "sgt1933 1920: four cells vs total général: cells give 44011, printed 42497",
+   "sgt1934 1905 boys: public + private vs total: cells give 13158, printed 12958",
+   "sgt1934 1905: four cells vs total général: cells give 21959, printed 21759",
+   "sgt1934 1920: boys total + girls total vs total général: cells give 44011, printed 42497",
+   "sgt1934 1920: four cells vs total général: cells give 44011, printed 42497",
    "sgt1935 1905 boys: public + private vs total: cells give 13158, printed 12958",
    "sgt1935 1905: four cells vs total général: cells give 21959, printed 21759",
    "sgt1935 1920: boys total + girls total vs total général: cells give 44011, printed 42497",
@@ -316,6 +562,14 @@
    "sgt1936 1905: four cells vs total général: cells give 21959, printed 21759",
    "sgt1936 1920: boys total + girls total vs total général: cells give 44011, printed 42497",
    "sgt1936 1920: four cells vs total général: cells give 44011, printed 42497",
+   "sgt1937 1905 boys: public + private vs total: cells give 13158, printed 12958",
+   "sgt1937 1905: four cells vs total général: cells give 21959, printed 21759",
+   "sgt1937 1920: boys total + girls total vs total général: cells give 44011, printed 42497",
+   "sgt1937 1920: four cells vs total général: cells give 44011, printed 42497",
+   "sgt1938 1905 boys: public + private vs total: cells give 13158, printed 12958",
+   "sgt1938 1905: four cells vs total général: cells give 21959, printed 21759",
+   "sgt1938 1920: boys total + girls total vs total général: cells give 44011, printed 42497",
+   "sgt1938 1920: four cells vs total général: cells give 44011, printed 42497",
    "sgt1939 1905 boys: public + private vs total: cells give 13158, printed 12958",
    "sgt1939 1905: four cells vs total général: cells give 21959, printed 21759",
    "sgt1939 1920: boys total + girls total vs total général: cells give 44011, printed 42497",
@@ -323,12 +577,22 @@
    "sgt1939 1925 girls: public + private vs total: cells give 20172, printed 20175",
    "sgt1939 1925: four cells vs total général: cells give 59594, printed 59597"
   ],
-  "cross_checks": 72,
+  "cross_checks": 114,
   "cross_differences": [
+   "sgt1921 1921 boys public vs tableau comparatif garçons: cells give 26020, printed 27951",
+   "sgt1921 1921 girls public vs tableau comparatif filles: cells give 14774, printed 14816",
    "sgt1926 1926 boys private vs population table écoles privées: cells give 5199, printed 3199"
   ],
-  "overlap_compared": 400,
+  "overlap_compared": 680,
   "overlap_diffs": [
+   [
+    "1905",
+    "('male', 'public')",
+    "sgt1921",
+    "10799",
+    "sgt1939",
+    "10999"
+   ],
    [
     "1905",
     "('male', 'public')",
@@ -420,6 +684,38 @@
    [
     "1925",
     "('female', 'private')",
+    "sgt1931",
+    "3419",
+    "sgt1939",
+    "3416"
+   ],
+   [
+    "1925",
+    "('female', 'private')",
+    "sgt1932",
+    "3419",
+    "sgt1939",
+    "3416"
+   ],
+   [
+    "1925",
+    "('female', 'private')",
+    "sgt1933",
+    "3419",
+    "sgt1939",
+    "3416"
+   ],
+   [
+    "1925",
+    "('female', 'private')",
+    "sgt1934",
+    "3419",
+    "sgt1939",
+    "3416"
+   ],
+   [
+    "1925",
+    "('female', 'private')",
     "sgt1935",
     "3419",
     "sgt1939",
@@ -432,23 +728,47 @@
     "3419",
     "sgt1939",
     "3416"
+   ],
+   [
+    "1925",
+    "('female', 'private')",
+    "sgt1937",
+    "3419",
+    "sgt1939",
+    "3416"
+   ],
+   [
+    "1925",
+    "('female', 'private')",
+    "sgt1938",
+    "3419",
+    "sgt1939",
+    "3416"
    ]
   ]
  },
  "education_comparative": {
-  "rows": 270,
-  "checks": 96,
+  "rows": 360,
+  "checks": 152,
   "failed": [
+   "sgt1921 1920: boys by nationality vs comparaison par sexes, garçons: cells give 23636, printed 26636",
+   "sgt1921 1921: boys by nationality vs comparaison par sexes, garçons: cells give 26020, printed 27951",
+   "sgt1921 1921: girls by nationality vs comparaison par sexes, filles: cells give 14774, printed 14816",
    "sgt1922 1921: boys by nationality vs comparaison par sexes, garçons: cells give 26020, printed 27951",
    "sgt1922 1921: girls by nationality vs comparaison par sexes, filles: cells give 14774, printed 14816",
+   "sgt1934 1933: pupils + adult auditors vs total public: cells give 80790, printed 78961",
+   "sgt1934 1933: total public + private vs total général: cells give 86737, printed 88566",
    "sgt1936 1935: pupils + adult auditors vs total public: cells give 83944, printed 83914",
-   "sgt1936 1935: total public + private vs total général: cells give 91995, printed 92025"
+   "sgt1936 1935: total public + private vs total général: cells give 91995, printed 92025",
+   "sgt1938 1937: pupils + adult auditors vs total public: cells give 87452, printed 85381",
+   "sgt1938 1938: pupils + adult auditors vs total public: cells give 89980, printed 88315",
+   "sgt1938 1938: total public + private vs total général: cells give 98500, printed 100165"
   ],
-  "cross_checks": 156,
+  "cross_checks": 247,
   "cross_differences": [
    "sgt1929 pupils muslim female 1929 vs population table, total public: cells give 3173, printed 3179"
   ],
-  "overlap_compared": 162,
+  "overlap_compared": 319,
   "overlap_diffs": [
    [
     "1929",
@@ -481,6 +801,70 @@
     "480",
     "sgt1936",
     "477"
+   ],
+   [
+    "1937",
+    "('n_public_establishments',)",
+    "sgt1937",
+    "492",
+    "sgt1938",
+    "494"
+   ],
+   [
+    "1937",
+    "('n_public_primary_classes',)",
+    "sgt1937",
+    "1840",
+    "sgt1938",
+    "1807"
+   ],
+   [
+    "1937",
+    "('pupils_public', 'male', 'french')",
+    "sgt1937",
+    "12374",
+    "sgt1938",
+    "12375"
+   ],
+   [
+    "1937",
+    "('pupils_public', 'male', 'muslim')",
+    "sgt1937",
+    "38434",
+    "sgt1938",
+    "38285"
+   ],
+   [
+    "1937",
+    "('pupils_public', 'male', 'jewish')",
+    "sgt1937",
+    "4234",
+    "sgt1938",
+    "4265"
+   ],
+   [
+    "1937",
+    "('pupils_public', 'male', 'italian')",
+    "sgt1937",
+    "4074",
+    "sgt1938",
+    "4055"
+   ],
+   [
+    "1937",
+    "('pupils_public', 'male', 'maltese')",
+    "sgt1937",
+    "392",
+    "sgt1938",
+    "387"
+   ],
+   [
+    "1937",
+    "('pupils_public', 'male', 'other')",
+    "sgt1937",
+    "213",
+    "sgt1938",
+    "210"
    ]
   ]
  },

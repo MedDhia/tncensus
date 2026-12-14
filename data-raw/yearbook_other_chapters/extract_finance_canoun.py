@@ -37,16 +37,16 @@ from yb_tables import (COMMON, EDITIONS, ORDER, OUT, TR, Checks, coverage_lines,
 CHAPTER = "Finances"
 SCRIPT = "extract_finance_canoun.py"
 PREFIX = "finance_canoun"
-EDS = ["sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1929", "sgt1930",
-       "sgt1935"]
+EDS = ["sgt1921", "sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1929", "sgt1930",
+       "sgt1931", "sgt1932", "sgt1933", "sgt1934", "sgt1935", "sgt1937", "sgt1938"]
 
 CHK = Checks()
 
 # ----------------------------------------------------------------- labels
 
 KIND = {"degla": ("degla", "Dattiers degla"), "communs": ("common", "Dattiers communs")}
-AGE = {"m": ("male", "Mâles"), "sv": ("wild", "Arbres sauvages"), "a0": ("under_1", "Moins d'un an"),
-       "a1": ("age_01", "1 an")}
+AGE = {"m": ("male", "Mâles"), "sv": ("wild", "Arbres sauvages"), "wild": ("wild", "Arbres sauvages"),
+       "a0": ("under_1", "Moins d'un an"), "a1": ("age_01", "1 an")}
 for _i in range(2, 20):
     AGE[f"a{_i}"] = (f"age_{_i:02d}", f"{_i} ans")
 AGE["imp"] = ("taxable_20_plus", "20 ans imposables")
@@ -176,6 +176,8 @@ def derive(M):
 
 
 def val(d, lab, col):
+    if d is None or lab not in d:
+        return None
     x = d[lab].get(col)
     return None if x is None else x[0].value
 
@@ -653,7 +655,7 @@ def write_survey(res, done):
          "whole chapter), view by view; every view confirmed on the page images. Extraction: "
          f"`{SCRIPT}`; transcriptions `../transcribed/finance_canoun_<edition>.txt`.", "",
          "| edition | ark | views | transcribed |", "|---|---|---|---|"]
-    L += [f"| {e} | `{EDITIONS[e]}` | {SURVEY[e].replace('|', ' / ')} | {'yes, every cell read on the image' if e in done else 'no'} |"
+    L += [f"| {e} | `{EDITIONS[e]}` | {SURVEY.get(e, '').replace('|', ' / ')} | {'yes, every cell read on the image' if e in done else 'no'} |"
           for e in EDS]
     L += ["", "## CSV", "", "| CSV | rows | editions | checks | failed | flagged |", "|---|---|---|---|---|---|"]
     L += [f"| `{o}` | {d['rows']} | {' '.join(d['editions'])} | {d['checks']} | {len(d['failed'])} | "

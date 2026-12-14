@@ -2,13 +2,13 @@
 
 *Tax on olive trees (canoun des oliviers): trees taxed and not taxed on the European and indigenous rolls, articles and individual accounts.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views: sgt1922 (`bpt6k9105649x`): p. 196, f220, p. 197, f221; sgt1923 (`bpt6k9105649x`): p. 208, f710, p. 209, f711; sgt1924 (`bpt6k9105649x`): p. 216, f1206, p. 217, f1207; sgt1925 (`bpt6k9105650k`): p. 252, f276, p. 253, f277; sgt1926 (`bpt6k9105650k`): p. 228, f792, p. 229, f793; sgt1927 (`bpt6k91056510`): p. 226, f254, p. 227, f255; sgt1928 (`bpt6k91056510`): p. 226, f778, p. 227, f779; sgt1929 (`bpt6k9105652d`): p. 228, f256, p. 229, f257; sgt1930 (`bpt6k9105652d`): p. 228, f790, p. 229, f791.
+Pages and views: sgt1921 (`bc6p06x1hnq`): p. 196, f109, p. 197, f109; sgt1922 (`bpt6k9105649x`): p. 196, f220, p. 197, f221; sgt1923 (`bpt6k9105649x`): p. 208, f710, p. 209, f711; sgt1924 (`bpt6k9105649x`): p. 216, f1206, p. 217, f1207; sgt1925 (`bpt6k9105650k`): p. 252, f276, p. 253, f277; sgt1926 (`bpt6k9105650k`): p. 228, f792, p. 229, f793; sgt1927 (`bpt6k91056510`): p. 226, f254, p. 227, f255; sgt1928 (`bpt6k91056510`): p. 226, f778, p. 227, f779; sgt1929 (`bpt6k9105652d`): p. 228, f256, p. 229, f257; sgt1930 (`bpt6k9105652d`): p. 228, f790, p. 229, f791; sgt1931 (`bc6p06z32h3`): p. 238, f212, p. 239, f212.
 
 Transcriptions: `../transcribed/finance_canoun_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_finance_canoun.py build`.
 
-Rows: 2336. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930.
+Rows: 2856. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931.
 
 Units: trees, articles and accounts, see `unit`; value_type: mixed (counts of three kinds).
 
@@ -41,7 +41,7 @@ Footnotes: none printed under these tables.
 
 ## Validation
 
-- Checks against printed totals and identities: 1912; passed: 1840; failed: 72.
+- Checks against printed totals and identities: 2325; passed: 2247; failed: 78.
 
 Every failure was re-read on zoomed native-resolution crops; printed values are kept. Explanation, by edition:
 
@@ -55,6 +55,8 @@ Every failure was re-read on zoomed native-resolution crops; printed values are 
 
 Failed checks:
 
+  - sgt1921 oliviers_roll Totaux non_i: sum of the lines (f109): cells give 3795861, printed 3795831 (difference -30)
+  - sgt1921 oliviers_roll Totaux non_t: sum of the lines (f109): cells give 4979728, printed 4979698 (difference -30)
   - sgt1922 oliviers_roll Totaux co_t: sum of the lines (f221): cells give 189497, printed 192497 (difference 3000)
   - sgt1925 oliviers_roll Totaux imp_i: sum of the lines (f276): cells give 8375696, printed 8380696 (difference 5000)
   - sgt1925 oliviers_roll Totaux imp_t: sum of the lines (f276): cells give 9103807, printed 9103897 (difference 90)
@@ -108,6 +110,7 @@ Failed checks:
   - sgt1929 oliviers_roll 3me Région (Le Kef) ; Le Kef ; Le Kef: imp TOTAL = Européens + Indigènes: cells give 29994, printed 29993 (difference -1)
   - sgt1929 oliviers_roll Territoires militaires du Sud ;  ; Matmata: imp TOTAL = Européens + Indigènes: cells give 108713, printed 108806 (difference 93)
   - sgt1929 oliviers_roll Territoires militaires du Sud ;  ; Ouerghema: imp TOTAL = Européens + Indigènes: cells give 194697, printed 194604 (difference -93)
+  - sgt1921 oliviers_roll Sousse: non imposés TOTAL = a) sauvages + Total des jeunes: cells give 677315, printed 677345 (difference 30)
   - sgt1922 oliviers_roll Mahdia: non imposés TOTAL = a) sauvages + Total des jeunes: cells give 712748, printed 713758 (difference 1010)
   - sgt1922 oliviers_roll Cap-Bon - Nabeul: imposés TOTAL = a) 20 ans imposables: cells give 376369, printed 376253 (difference -116)
   - sgt1922 oliviers_roll Gafsa: imposés TOTAL = a) 20 ans imposables: cells give 135030, printed 135029 (difference -1)
@@ -127,6 +130,9 @@ Failed checks:
   - sgt1928 oliviers_roll Territoires militaires du Sud ;  ; Nefzaoua: non imposés TOTAL = a) sauvages + Total des jeunes: cells give 23810, printed 23882 (difference 72)
   - sgt1929 oliviers_roll 1re Région (Bizerte) ; Bizerte ; Bizerte: non imposés TOTAL = a) sauvages + Total des jeunes: cells give 36949, printed 36946 (difference -3)
   - sgt1929 oliviers_roll 4me Région (Sousse) ; Sousse ; Mahdia: non imposés TOTAL = a) sauvages + Total des jeunes: cells give 617237, printed 647237 (difference 30000)
+  - sgt1931 oliviers_roll 1re Région ; Bizerte ; Mateur: non imposés TOTAL = a) sauvages + Total des jeunes: cells give 130903, printed 130915 (difference 12)
+  - sgt1931 oliviers_roll 5me Région ; Sfax ; Sfax: non imposés TOTAL = a) sauvages + Total des jeunes: cells give 818024, printed 818034 (difference 10)
+  - sgt1931 oliviers_roll Territoires militaires du Sud ;  ; Ouerghema: non imposés TOTAL = a) sauvages + Total des jeunes: cells give 369465, printed 319465 (difference -50000)
 
 - Flagged cells: row_realigned: 8, total_mismatch: 14.
 
@@ -155,7 +161,7 @@ Failed checks:
 
 ## Image versus OCR
 
-- Read cell by cell on native-resolution crops of the page images (strips of rows, gutter columns on both views of the spread, every failing check re-read zoomed): sgt1922 f220, sgt1922 f221, sgt1923 f710, sgt1923 f711, sgt1924 f1206, sgt1924 f1207, sgt1925 f276, sgt1925 f277, sgt1926 f792, sgt1926 f793, sgt1927 f254, sgt1927 f255, sgt1928 f778, sgt1928 f779, sgt1929 f256, sgt1929 f257, sgt1930 f790, sgt1930 f791.
+- Read cell by cell on native-resolution crops of the page images (strips of rows, gutter columns on both views of the spread, every failing check re-read zoomed): sgt1921 f109, sgt1921 f109, sgt1922 f220, sgt1922 f221, sgt1923 f710, sgt1923 f711, sgt1924 f1206, sgt1924 f1207, sgt1925 f276, sgt1925 f277, sgt1926 f792, sgt1926 f793, sgt1927 f254, sgt1927 f255, sgt1928 f778, sgt1928 f779, sgt1929 f256, sgt1929 f257, sgt1930 f790, sgt1930 f791, sgt1931 f212, sgt1931 f212.
 - The Gallica OCR was not used (no cell is flagged `ocr_corrected`).
 
 Survey of the canoun tables in every edition: `finance_canoun_survey.md`.

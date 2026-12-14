@@ -2,13 +2,13 @@
 
 *Olive trees by caïdat (unproductive and wild, young untaxed, taxed).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 228, f252; sgt1923 (`bpt6k9105649x`): p. 240, f742; sgt1924 (`bpt6k9105649x`): p. 254, f1244; sgt1925 (`bpt6k9105650k`): p. 282, f306; sgt1926 (`bpt6k9105650k`): p. 252, f816; sgt1927 (`bpt6k91056510`): p. 245, f273; sgt1928 (`bpt6k91056510`): p. 245, f797; sgt1929 (`bpt6k9105652d`): p. 247, f275; sgt1930 (`bpt6k9105652d`): p. 251, f809; sgt1935 (`bpt6k9105653t`): p. 129, f149; sgt1936 (`bpt6k91056547`): p. 99, f110; sgt1939 (`bpt6k9105739w`): p. 103, f109.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 228, f124; sgt1922 (`bpt6k9105649x`): p. 228, f252; sgt1923 (`bpt6k9105649x`): p. 240, f742; sgt1924 (`bpt6k9105649x`): p. 254, f1244; sgt1925 (`bpt6k9105650k`): p. 282, f306; sgt1926 (`bpt6k9105650k`): p. 252, f816; sgt1927 (`bpt6k91056510`): p. 245, f273; sgt1928 (`bpt6k91056510`): p. 245, f797; sgt1929 (`bpt6k9105652d`): p. 247, f275; sgt1930 (`bpt6k9105652d`): p. 251, f809; sgt1931 (`bc6p06z32h3`): p. 257, f225; sgt1932 (`bc6p06xpg03`): p. 251, f139; sgt1933 (`bc6p06xpt1j`): p. 138, f82; sgt1934 (`bc6p06xk6pp`): p. 134, f80; sgt1935 (`bpt6k9105653t`): p. 129, f149; sgt1936 (`bpt6k91056547`): p. 99, f110; sgt1937 (`bc6p06xjj40`): p. 100, f53; sgt1938 (`bc6p06xkf8q`): p. 100, f53; sgt1939 (`bpt6k9105739w`): p. 103, f109.
 
 Transcriptions: `../transcribed/agriculture_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_agriculture.py build`.
 
-Rows: 1234. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1935, 1936, 1939.
+Rows: 1975. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Units: trees (`unit`); value_type: count.
 
@@ -46,10 +46,12 @@ Survey of the whole chapter in every edition: `agriculture_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 462; passed: 398; failed: 64.
+- Checks against printed totals and identities: 744; passed: 654; failed: 90.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1921 p.228 (f124) olive Arad (Djerba non compris): classes vs total: cells give 61679, printed 65588 (difference 3909)
+  - sgt1921 p.228 (f124) olive unprod: lines vs TOTAUX: cells give 731811, printed 735720 (difference 3909)
   - sgt1922 p.228 (f252) olive Djelass: classes vs total: cells give 412716, printed 412720 (difference 4)
   - sgt1922 p.228 (f252) olive Hammama: classes vs total: cells give 32457, printed 34457 (difference 2000)
   - sgt1922 p.228 (f252) olive TOTAUX: classes vs total: cells give 15109295, printed 15109296 (difference 1)
@@ -98,6 +100,30 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1930 p.251 (f809) olive Territoires Militaires du Sud /  /  / Ouerghemma: classes vs total: cells give 563950, printed 565950 (difference 2000)
   - sgt1930 p.251 (f809) olive taxed: lines vs TOTAUX: cells give 10391114, printed 10392114 (difference 1000)
   - sgt1930 p.251 (f809) olive total: lines vs TOTAUX: cells give 16371690, printed 16369690 (difference -2000)
+  - sgt1931 p.257 (f225) olive 1re Région / Bizerte / Tabarka / Aïn-Draham: classes vs total: cells give 14630, printed 14632 (difference 2)
+  - sgt1931 p.257 (f225) olive 2me Région / Tunis / Tunis / Banlieue de Tunis: classes vs total: cells give 923537, printed 923534 (difference -3)
+  - sgt1931 p.257 (f225) olive 4me Région / Sousse / Sousse / Sousse: classes vs total: cells give 2168478, printed 2162478 (difference -6000)
+  - sgt1931 p.257 (f225) olive 4me Région / Sousse / Kairouan / Djelass: classes vs total: cells give 436731, printed 437031 (difference 300)
+  - sgt1931 p.257 (f225) olive unprod: lines vs TOTAUX: cells give 762690, printed 712701 (difference -49989)
+  - sgt1931 p.257 (f225) olive young: lines vs TOTAUX: cells give 5028403, printed 5072703 (difference 44300)
+  - sgt1931 p.257 (f225) olive total: lines vs TOTAUX: cells give 16512849, printed 16512861 (difference 12)
+  - sgt1932 p.251 (f139) olive 1re Région ; Bizerte ; Tabarka ; Aïn-Draham: classes vs total: cells give 113187, printed 18496 (difference -94691)
+  - sgt1932 p.251 (f139) olive 1re Région ; Bizerte ; Souk-el-Arba ; Souk-el-Arba: classes vs total: cells give 42335, printed 139143 (difference 96808)
+  - sgt1932 p.251 (f139) olive 1re Région ; Bizerte ; Souk-el-Arba ; Souk-el-Khemis: classes vs total: cells give 22957, printed 18496 (difference -4461)
+  - sgt1932 p.251 (f139) olive 5e Région ; Sfax ; Sfax ; Djebéniana: classes vs total: cells give 1255273, printed 1255275 (difference 2)
+  - sgt1932 p.251 (f139) olive 5e Région ; Sfax ; Djerba ; Djerba: classes vs total: cells give 383800, printed 384000 (difference 200)
+  - sgt1932 p.251 (f139) olive Territoires Militaires du Sud ;  ;  ; Nefzaoua: classes vs total: cells give 37223, printed 33482 (difference -3741)
+  - sgt1932 p.251 (f139) olive Territoires Militaires du Sud ;  ;  ; Matmata: classes vs total: cells give 156687, printed 160425 (difference 3738)
+  - sgt1932 p.251 (f139) olive Territoires Militaires du Sud ;  ;  ; Tatahouine: classes vs total: cells give 74894, printed 74904 (difference 10)
+  - sgt1932 p.251 (f139) olive Totaux: classes vs total: cells give 16695428, printed 16997229 (difference 301801)
+  - sgt1932 p.251 (f139) olive unprod: lines vs TOTAUX: cells give 744131, printed 744141 (difference 10)
+  - sgt1932 p.251 (f139) olive young: lines vs TOTAUX: cells give 4814016, printed 4814018 (difference 2)
+  - sgt1932 p.251 (f139) olive taxed: lines vs TOTAUX: cells give 11438817, printed 11137269 (difference -301548)
+  - sgt1932 p.251 (f139) olive total: lines vs TOTAUX: cells give 16994829, printed 16997229 (difference 2400)
+  - sgt1933 p.138 (f82) olive 5e Région ; Sfax ; Djerba ; Djerba: classes vs total: cells give 383800, printed 384000 (difference 200)
+  - sgt1933 p.138 (f82) olive Totaux: classes vs total: cells give 17122404, printed 17122604 (difference 200)
+  - sgt1934 p.134 (f80) olive 4e Région ; Sousse ; Kairouan ; Djelass: classes vs total: cells give 439258, printed 439757 (difference 499)
+  - sgt1934 p.134 (f80) olive taxed: lines vs TOTAUX: cells give 11577816, printed 11578315 (difference 499)
   - sgt1935 p.129 (f149) olive 2me Région / Tunis / Grombalia / Cap-Bon > Soliman: classes vs total: cells give 1260856, printed 1261856 (difference 1000)
   - sgt1935 p.129 (f149) olive 4me Région / Sousse / Sousse / Mahdia: classes vs total: cells give 1627854, printed 1627863 (difference 9)
   - sgt1935 p.129 (f149) olive 4me Région / Sousse / Sousse / Monastir: classes vs total: cells give 2313883, printed 2313885 (difference 2)
@@ -160,6 +186,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (12 printings): sgt1922 f252, sgt1923 f742, sgt1924 f1244, sgt1925 f306, sgt1926 f816, sgt1927 f273, sgt1928 f797, sgt1929 f275, sgt1930 f809, sgt1935 f149, sgt1936 f110, sgt1939 f109.
+- Read cell by cell on the page images (19 printings): sgt1921 f124, sgt1922 f252, sgt1923 f742, sgt1924 f1244, sgt1925 f306, sgt1926 f816, sgt1927 f273, sgt1928 f797, sgt1929 f275, sgt1930 f809, sgt1931 f225, sgt1932 f139, sgt1933 f82, sgt1934 f80, sgt1935 f149, sgt1936 f110, sgt1937 f53, sgt1938 f53, sgt1939 f109.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

@@ -156,6 +156,8 @@ def write_survey():
 def build(write=True):
     secs = []
     for ed in ORDER:
+        if ed < "sgt1921":
+            continue
         p = TR / f"prisons_{ed}.txt"
         if p.exists():
             secs += parse(p, ed)
@@ -223,7 +225,9 @@ NAT = {  # nationality line label as printed -> code
     "Anglais (Maltais)": "maltese", "Anglo-Maltais": "maltese", "Maltais": "maltese", "Grecs": "greek",
     "Espagnols": "spanish", "Serbes": "serbian", "Danois": "danish", "Autres européens": "other_european",
     "Musulmans (sujet musulmans)": "tunisian_muslim", "Israélites (sujet musulmans)": "tunisian_jewish",
+    "Musulmans (sujets musulmans)": "tunisian_muslim", "Israélites (sujets musulmans)": "tunisian_jewish",
     "Tunisiens musulmans": "tunisian_muslim", "Tunisiens israélites": "tunisian_jewish",
+    "Tunisiens Musulmans": "tunisian_muslim", "Tunisiens Israélites": "tunisian_jewish",
     "Tripolitains": "tripolitanian", "Marocains": "moroccan", "Divers": "other",
 }
 
@@ -381,7 +385,9 @@ OFFENCE = {
     "Meurtre": "murder", "Coups, blessures, agressions": "assault", "Coups, blessures": "assault",
     "Coups, blessures et agressions": "assault", "Attentat à la pudeur": "indecent_assault", "Vol": "theft",
     "Ivresse": "drunkenness", "Délit de pacage": "grazing_offence", "Délit de paccage": "grazing_offence",
+    "Défaut de pacage": "grazing_offence",
     "Evasions": "escape", "Faillis": "bankrupts", "Dettiers": "debtors", "Faillis et dettiers": "bankrupts_debtors",
+    "Faillites et dettiers": "bankrupts_debtors",
     "Politiques": "political", "Divers": "other",
 }
 PENALTY = {"dp": ("death", "Peine capitale"), "hl": ("hard_labour", "Travaux forcés"),
@@ -473,6 +479,9 @@ ADM = "Chantiers extérieurs : entretien des détenus à la charge de l'Administ
 WORK = {  # column code -> printed heading path (the codes are per heading; several editions share a code)
     # sgt1922-sgt1923 (sgt1923 renames some)
     "ext_agriculture": f"{EXT} : Agriculture",
+    "ext_industry": f"{EXT} : Industrie privée",
+    "ext_mines": f"{EXT} : Mines",
+    "adm_hospitals": f"{ADM} : Hôpitaux",
     "ext_agriculture_livestock": f"{EXT} : Agriculture et service de l'Élevage",
     "ext_saline": f"{EXT} : Saline",
     "ext_hopital_sadiki": f"{EXT} : Hôpital Sadiki",
@@ -566,7 +575,11 @@ def base_col(sec, col):
     (section attribute split=<first column on the right page>:<view>:<page>)."""
     b = base(sec)
     if sec.get("split"):
-        first, view, page = sec["split"].split(":")
+        parts = sec["split"].split(":")
+        if len(parts) == 3:
+            first, view, page = parts
+        else:
+            first, view, page = parts[0], sec.get("view2") or sec["view"], sec.get("page2") or sec["page"]
         if sec["cols"].index(col) >= sec["cols"].index(first):
             b.update(gallica_view=int(view), source_page=int(page))
     return b
@@ -707,6 +720,7 @@ MOV = {  # column code -> (flow, printed heading; variants between editions sepa
     "tr_localities": ("exit", f"{SOR} : transférés dans diverses localités"),
     "tr_hospitals": ("exit", f"{SOR} : transférés dans les hôpitaux"),
     "tr_alg_appellants": ("exit", f"{SOR} : transférés en Algérie : appelants / en appel"),
+    "tr_alg_bagne": ("exit", f"{SOR} : transférés en Algérie : au bagne"),
     "tr_alg_central": ("exit", f"{SOR} : transférés en Algérie : centrales"),
     "tr_alg_el_harrach": ("exit", f"{SOR} : transférés en Algérie : El-Harrach"),
     "tr_tun_remand": ("exit", f"{SOR} : transférés en Tunisie : dans les maisons d'arrêt / prisons d'arrêt"),
@@ -767,7 +781,7 @@ def cross_movement_recap(chk, topic, tables):
         rc = [s for s in tables.get("recap", []) if s["ed"] == ed]
         if len(ms) != 2 or not rc:
             continue
-        y = int(ms[0]["year"])
+        y = int(ms[0].get("year") or ed[3:])
         line = [r for r in rc[0]["rows"] if int(r["label"]) == y]
         if not line:
             continue
@@ -812,11 +826,12 @@ def movement_continuity(tables):
     end, n, diffs = {}, 0, []
     for t in SEX:
         for s in tables.get(t, []):
+            y = int(s.get("year") or s["ed"][3:])
             for r in s["rows"]:
-                end[(t, int(s["year"]), _est(r["label"]))] = (s["ed"], r["cells"]["end"].value)
+                end[(t, y, _est(r["label"]))] = (s["ed"], r["cells"]["end"].value)
     for t in SEX:
         for s in tables.get(t, []):
-            y = int(s["year"])
+            y = int(s.get("year") or s["ed"][3:])
             for r in s["rows"]:
                 k = (t, y - 1, _est(r["label"]))
                 if k in end:
@@ -835,6 +850,7 @@ DEST = {  # destination as printed -> code
     "Maison centrale d'Algérie": "central_prison_algeria", "Maisons centrales (Algérie)": "central_prisons_algeria",
     "Maisons centrales et correction (Algérie)": "central_correction_algeria",
     "Maison d'arrêt Alger": "algiers_remand_prison", "Marseille": "marseille", "L'Harrach": "el_harrach",
+    "Dépôts de forçats Algérie": "convict_depots_algeria", "Dépôts de forçats Tunisie": "convict_depots_tunisia",
     "Frontière algérienne": "algerian_border", "Maison de correction": "correction_house",
     "Maisons de correction": "correction_houses", "Maisons de correction (Tunisie)": "correction_houses_tunisia",
     "Contrôles civils et colons": "controles_colons",
@@ -855,7 +871,7 @@ def cells_transfers(sec):
     for r in sec["rows"]:
         if is_total(r["label"]):
             continue
-        dest, obs = (x.strip() for x in r["label"].split("//"))
+        dest, obs = (x.strip() for x in r["label"].split("//")) if "//" in r["label"] else (r["label"], "")
         for col in sec["cols"]:
             c = r["cells"][col]
             out.append(dict(base(sec), destination=DEST[dest], destination_fr=dest, observations_fr=obs,
@@ -954,7 +970,7 @@ def cells_guard(sec):
 
 def base(sec):
     return {"census": sec["ed"], "table_id": sec["table"], "gallica_ark": sec["ark"], "source_page": sec["page"],
-            "gallica_view": sec["view"], "year": int(sec["year"])}
+            "gallica_view": sec["view"], "year": int(sec.get("year") or sec["ed"][3:])}
 
 
 T_COMMON_DOC = {

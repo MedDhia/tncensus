@@ -2,9 +2,9 @@
 
 *Cost-of-living index numbers for French, Italian and indigenous working families (July 1914 = 100).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Travail et prévoyance sociale*, editions sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Travail et prévoyance sociale*, editions sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1927 (`bpt6k91056510`): p. 482, f510; sgt1928 (`bpt6k91056510`): p. 488, f1040; sgt1929 (`bpt6k9105652d`): p. 490, f518; sgt1930 (`bpt6k9105652d`): p. 496, f1054; sgt1935 (`bpt6k9105653t`): p. 308, f328; sgt1936 (`bpt6k91056547`): p. 184, f195; sgt1939 (`bpt6k9105739w`): p. 169, f175.
+Pages and views of the stored values: sgt1927 (`bpt6k91056510`): p. 482, f510; sgt1928 (`bpt6k91056510`): p. 488, f1040; sgt1929 (`bpt6k9105652d`): p. 490, f518; sgt1930 (`bpt6k9105652d`): p. 496, f1054; sgt1931 (`bc6p06z32h3`): p. 500, f390; sgt1932 (`bc6p06xpg03`): p. 488, f258; sgt1933 (`bc6p06xpt1j`): p. 312, f169; sgt1934 (`bc6p06xk6pp`): p. 308, f167; sgt1935 (`bpt6k9105653t`): p. 308, f328; sgt1936 (`bpt6k91056547`): p. 184, f195; sgt1937 (`bc6p06xjj40`): p. 171, f88; sgt1938 (`bc6p06xkf8q`): p. 171, f88; sgt1939 (`bpt6k9105739w`): p. 169, f175.
 
 Transcriptions: `../transcribed/labour_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_labour.py build`.
 
@@ -38,7 +38,12 @@ Survey of the whole chapter in every edition: `labour_survey.md`.
 
 - Checks against printed totals and identities: 0; passed: 0; failed: 0.
 
-- Overlapping printings: 270 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 630 cell comparisons with other editions printing the same cell; 2 differences.
+
+| cell | edition | printed | stored from | printed |
+|---|---|---|---|---|
+| 1936 / t4 / french | sgt1937 | 517 | sgt1939 | 547 |
+| 1936 / t4 / french | sgt1938 | 517 | sgt1939 | 547 |
 
 - Flagged cells: not_applicable: 3.
 
@@ -48,6 +53,6 @@ Survey of the whole chapter in every edition: `labour_survey.md`.
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (8 printings): sgt1926 f1044, sgt1927 f510, sgt1928 f1040, sgt1929 f518, sgt1930 f1054, sgt1935 f328, sgt1936 f195, sgt1939 f175.
+- Read cell by cell on the page images (14 printings): sgt1926 f1044, sgt1927 f510, sgt1928 f1040, sgt1929 f518, sgt1930 f1054, sgt1931 f390, sgt1932 f258, sgt1933 f169, sgt1934 f167, sgt1935 f328, sgt1936 f195, sgt1937 f88, sgt1938 f88, sgt1939 f175.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

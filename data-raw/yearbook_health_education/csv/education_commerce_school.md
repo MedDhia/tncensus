@@ -2,13 +2,13 @@
 
 *School of commerce: pupils by course, nationality and sex (sgt1936, sgt1939).*
 
-Source: *Statistique générale de la Tunisie*, chapter "Instruction publique et beaux-arts" (VII; VI in sgt1936 and sgt1939), editions sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter "Instruction publique et beaux-arts" (VII; VI in sgt1936 and sgt1939), editions sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views used: sgt1936 (`bpt6k91056547`): p. 61, f72; sgt1939 (`bpt6k9105739w`): p. 63, f69.
+Pages and views used: sgt1936 (`bpt6k91056547`): p. 61, f72; sgt1937 (`bc6p06xjj40`): p. 61, f33; sgt1938 (`bc6p06xkf8q`): p. 59, f32; sgt1939 (`bpt6k9105739w`): p. 63, f69.
 
 Transcriptions: `../transcribed/education_sum_<edition>.txt`; rebuild with `python3 data-raw/yearbook_health_education/extract_education_summary.py build`. Per-check output: `education_summary_validation.json`.
 
-Rows: 84. Years: 1936–1939 (2 years: 1936, 1939).
+Rows: 168. Years: 1936–1939.
 
 Printed once per edition, for the edition's own year; all editions are kept (SPEC_ADDENDUM rule 5).
 
@@ -35,10 +35,13 @@ Printed totals (TOTAUX, Totaux généraux, subtotals, A reporter) are not stored
 
 ## Validation
 
-- Checks against printed totals: 28; passed: 24; failed: 4.
+- Checks against printed totals: 56; passed: 49; failed: 7.
 
 Failed checks (every cell involved was re-read on a native-resolution crop; the printed figures are as transcribed; see the commentary above):
 
+  - sgt1937 accounting_y2 boys: nationalities vs TOTAUX: cells give 6, printed 5
+  - sgt1937 accounting_y2 girls: nationalities vs TOTAUX: cells give 3, printed 1
+  - sgt1937 accounting_y2: all cells vs TOTAUX GÉNÉRAUX: cells give 9, printed 6
   - sgt1939 secretarial_y2: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 18, printed 13
   - sgt1939 secretarial_y2: all cells vs TOTAUX GÉNÉRAUX: cells give 18, printed 13
   - sgt1939 bachelors_section boys: nationalities vs TOTAUX: cells give 2, printed 0

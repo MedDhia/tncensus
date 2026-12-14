@@ -2,13 +2,13 @@
 
 *Electricity production by power station (sgt1935, sgt1936, sgt1939): installed power and energy of steam turbines and internal-combustion engines, maximum power produced.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1935, sgt1936, sgt1939 (stored values). Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
+Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939 (stored values). Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
 
-Pages and views of the stored values: sgt1935 (`bpt6k9105653t`): p. 32, f52; sgt1936 (`bpt6k91056547`): p. 24, f35; sgt1939 (`bpt6k9105739w`): p. 24, f30.
+Pages and views of the stored values: sgt1934 (`bc6p06xk6pp`): p. 32, f29; sgt1935 (`bpt6k9105653t`): p. 32, f52; sgt1936 (`bpt6k91056547`): p. 24, f35; sgt1937 (`bc6p06xjj40`): p. 24, f15; sgt1938 (`bc6p06xkf8q`): p. 22, f14; sgt1939 (`bpt6k9105739w`): p. 24, f30.
 
 Rebuild: `python3 data-raw/yearbook_other_chapters/extract_communes.py build` (transcriptions `../transcribed/communes_elec_<edition>.txt`). Per-check output: `communes_validation_services.json`.
 
-Rows: 135. Years: 1935, 1936, 1939.
+Rows: 270. Years: 1934, 1935, 1936, 1937, 1938, 1939.
 
 Printed once per edition (SPEC_ADDENDUM rule 5); no year is printed twice, so there is no overlap comparison.
 
@@ -36,8 +36,10 @@ Printed once per edition (SPEC_ADDENDUM rule 5); no year is printed twice, so th
 
 ## Validation
 
-- Checks (row totals, column-total line, solved cells against legible digits): 81; passed 79; failed 2. Every failure was re-read on a native-resolution crop; printed values are kept.
-  - sgt1939 p.24 Totaux: st_kwh + ic_kwh vs tot_kwh: cells give 70715636, printed 68715636 (difference -2000000)
-  - sgt1939 p.24 column tot_kwh vs Totaux: cells give 70715636, printed 68715636 (difference -2000000)
+- Checks (row totals, column-total line, solved cells against legible digits): 132; passed 128; failed 4. Every failure was re-read on a native-resolution crop; printed values are kept.
+  - sgt1937 p.24 Totaux: st_kwh + ic_kwh vs tot_kwh: cells give 59471724, printed 59471424 (difference -300)
+  - sgt1937 p.24 column tot_kwh vs Totaux: cells give 59471724, printed 59471424 (difference -300)
+  - sgt1938 p.22 column max_kw vs Totaux: cells give 21255, printed 21155 (difference -100)
+  - sgt1939 p.24 column total vs Totaux: cells give 70715636, printed 68715636 (difference -2000000)
   sgt1939: the printed column total of the energy produced, 68.715.636 kWh, is 2.000.000 below the sum of the stations (70.715.636) and below the sum of its own line (57.966.290 + 12.749.346); it is a total line (not stored), so no stored cell is flagged.
 - Flagged cells: not_applicable 0 (text cells, see above).

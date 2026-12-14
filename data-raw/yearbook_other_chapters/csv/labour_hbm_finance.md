@@ -2,13 +2,13 @@
 
 *Low-cost housing: state subsidies and capital invested, by period and type of dwelling.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Travail et prévoyance sociale*, editions sgt1930, sgt1936. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Travail et prévoyance sociale*, editions sgt1937. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1930 (`bpt6k9105652d`): p. 489, f1047; sgt1936 (`bpt6k91056547`): p. 178, f189.
+Pages and views of the stored values: sgt1937 (`bc6p06xjj40`): p. 160, f83.
 
 Transcriptions: `../transcribed/labour_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_labour.py build`.
 
-Rows: 71. Years: 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934.
+Rows: 75. Years: 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934.
 
 Unit: francs (as printed, centimes after the point); value_type: francs.
 
@@ -40,42 +40,52 @@ Survey of the whole chapter in every edition: `labour_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 19; passed: 12; failed: 7.
+- Checks against printed totals and identities: 46; passed: 31; failed: 15.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
   - sgt1928 p.481 (f1033) hbm_finance cap: lines vs Totaux: cells give 27551397.52, printed 27551897.52 (difference 500.00)
   - sgt1930 p.489 (f1047) hbm_finance Total général = sum of the Totaux cap+cap_workers+cap_military: cells give 70764110.54, printed 70764310.54 (difference 200.00)
+  - sgt1932 p.481 (f254) hbm_finance subv: lines vs Totaux: cells give 14236000, printed 14336000 (difference 100000)
+  - sgt1932 p.481 (f254) hbm_finance cap: lines vs Totaux: cells give 65145374.54, printed 65145374 (difference -0.54)
+  - sgt1932 p.481 (f254) hbm_finance Total général = sum of the Totaux cap+cap_workers+cap_military+cap_maritime: cells give 103655061, printed 117991061 (difference 14336000)
+  - sgt1933 p.305 (f165) hbm_finance subv: lines vs Totaux: cells give 14236000, printed 14336000 (difference 100000)
+  - sgt1933 p.305 (f165) hbm_finance cap: lines vs Totaux: cells give 65145374.54, printed 65145374 (difference -0.54)
+  - sgt1934 p.301 (f163) hbm_finance subv: lines vs Totaux: cells give 14236000, printed 14336000 (difference 100000)
   - sgt1935 p.301 (f321) hbm_finance subv: lines vs Totaux: cells give 14236000, printed 14336000 (difference 100000)
   - sgt1935 p.301 (f321) hbm_finance Total général = sum of the Totaux cap+cap_workers+cap_military+cap_maritime: cells give 108510629, printed 122856629 (difference 14346000)
   - sgt1936 p.178 (f189) hbm_finance subv: lines vs Totaux: cells give 14236000, printed 14336000 (difference 100000)
   - sgt1936 p.178 (f189) hbm_finance cap_workers: lines vs Totaux: cells give 10500000, printed 65145374 (difference 54645374)
   - sgt1936 p.178 (f189) hbm_finance Total général = sum of the Totaux cap+cap_workers+cap_military+cap_maritime: cells give 163156003, printed 122856629 (difference -40299374)
+  - sgt1937 p.160 (f83) hbm_finance subv: lines vs Totaux: cells give 14236000, printed 14336000 (difference 100000)
+  - sgt1937 p.160 (f83) hbm_finance cap_workers: lines vs Totaux: cells give 10500000, printed 65145374 (difference 54645374)
 
-- Overlapping printings: 175 cell comparisons with other editions printing the same cell; 10 differences.
+- Overlapping printings: 523 cell comparisons with other editions printing the same cell; 17 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
-| state_subsidy /  / 1912 à 1919 | sgt1928 | 56000 | sgt1930 | 36000 |
-| state_subsidy /  / 1930 | sgt1930 | 1100000 | sgt1936 | 1000000 |
-| state_subsidy /  / 1930 | sgt1930 | 1100000 | sgt1936 | 1000000 |
-| capital_invested / individual_and_collective / 1920 | sgt1927 | 5287472.52 | sgt1930 | 5287472.54 |
-| capital_invested / individual_and_collective / 1920 | sgt1928 | 5287472.52 | sgt1930 | 5287472.54 |
+| state_subsidy /  / 1912 à 1919 | sgt1928 | 56000 | sgt1933 | 36000 |
+| state_subsidy /  / 1930 | sgt1930 | 1100000 | sgt1937 | 1000000 |
+| capital_invested / individual_and_collective / 1920 | sgt1927 | 5287472.52 | sgt1933 | 5287472.54 |
+| capital_invested / individual_and_collective / 1927 | sgt1927 | 5201000 | sgt1937 | 7830808 |
+| capital_invested / individual_and_collective / 1920 | sgt1928 | 5287472.52 | sgt1933 | 5287472.54 |
 | capital_invested / individual_and_collective / 1927-1928 | sgt1928 | 5201000 | sgt1936 | 7830808 |
-| capital_invested / individual_and_collective / 1920 | sgt1929 | 5287472.52 | sgt1930 | 5287472.54 |
-| capital_invested / individual_and_collective / 1929 | sgt1929 | 15980000 | sgt1936 | 16814168 |
-| capital_invested / workers / 1929 | sgt1929 | 8225000 | sgt1936 | 9768737 |
-| capital_invested / military / 1929 | sgt1929 | 14000000 | sgt1936 | 0 |
+| capital_invested / individual_and_collective / 1920 | sgt1929 | 5287472.52 | sgt1933 | 5287472.54 |
+| capital_invested / individual_and_collective / 1929 | sgt1929 | 15980000 | sgt1937 | 16814168 |
+| capital_invested / individual_and_collective / 1927 | sgt1933 | 0 | sgt1937 | 7830808 |
+| capital_invested / individual_and_collective / 1927 | sgt1934 | 0 | sgt1937 | 7830808 |
+| capital_invested / workers / 1929 | sgt1929 | 8225000 | sgt1937 | 9768737 |
+| capital_invested / military / 1929 | sgt1929 | 14000000 | sgt1937 | 0 |
+| capital_invested / military / 1929-1930 | sgt1930 | 14000000 | sgt1931 | 20000000 |
+| capital_invested / military / 1932 | sgt1932 | 2246400 | sgt1937 | 3960000 |
+| capital_invested / military / 1932 | sgt1933 | 2246400 | sgt1937 | 3960000 |
+| capital_invested / military / 1932 | sgt1934 | 2246400 | sgt1937 | 3960000 |
+| capital_invested / maritime / 1933 (1) | sgt1932 | 0 | sgt1937 | 2006968 |
 
-- Flagged cells: reprint_corrected: 1, row_realigned: 3.
-
-  - sgt1936 p.178 1928 1927 / capital_invested / individual_and_collective / francs = 7830808 (row_realigned)
-  - sgt1936 p.178 1929 1929 / capital_invested / individual_and_collective / francs = 16814168 (row_realigned)
-  - sgt1936 p.178 1929 1929 / capital_invested / workers / francs = 9768737 (row_realigned)
-  - sgt1930 p.489 1930 1930 / state_subsidy /  / francs = 1100000 (reprint_corrected)
+- Flagged cells: none.
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (6 printings): sgt1927 f503, sgt1928 f1033, sgt1929 f511, sgt1930 f1047, sgt1935 f321, sgt1936 f189.
+- Read cell by cell on the page images (11 printings): sgt1927 f503, sgt1928 f1033, sgt1929 f511, sgt1930 f1047, sgt1931 f385, sgt1932 f254, sgt1933 f165, sgt1934 f163, sgt1935 f321, sgt1936 f189, sgt1937 f83.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

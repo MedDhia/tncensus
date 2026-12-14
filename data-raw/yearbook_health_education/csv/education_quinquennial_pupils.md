@@ -2,17 +2,17 @@
 
 *Quinquennial series of pupils since 1885: boys and girls, public and private.*
 
-Source: *Statistique générale de la Tunisie*, chapter "Instruction publique et beaux-arts" (VII; VI in sgt1936 and sgt1939), editions sgt1922, sgt1923, sgt1924, sgt1926, sgt1927, sgt1929, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter "Instruction publique et beaux-arts" (VII; VI in sgt1936 and sgt1939), editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1926, sgt1927, sgt1929, sgt1931, sgt1932, sgt1933, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views used: sgt1922 (`bpt6k9105649x`): p. 128, f152; sgt1923 (`bpt6k9105649x`): p. 134, f636; sgt1924 (`bpt6k9105649x`): p. 136, f1126; sgt1926 (`bpt6k9105650k`): p. 148, f712; sgt1927 (`bpt6k91056510`): p. 146, f174; sgt1929 (`bpt6k9105652d`): p. 148, f176; sgt1935 (`bpt6k9105653t`): p. 88, f108; sgt1936 (`bpt6k91056547`): p. 66, f77; sgt1939 (`bpt6k9105739w`): p. 70, f76.
+Pages and views used: sgt1921 (`bc6p06x1hnq`): p. 128, f75; sgt1922 (`bpt6k9105649x`): p. 128, f152; sgt1923 (`bpt6k9105649x`): p. 134, f636; sgt1924 (`bpt6k9105649x`): p. 136, f1126; sgt1926 (`bpt6k9105650k`): p. 148, f712; sgt1927 (`bpt6k91056510`): p. 146, f174; sgt1929 (`bpt6k9105652d`): p. 148, f176; sgt1931 (`bc6p06z32h3`): p. 158, f143; sgt1932 (`bc6p06xpg03`): p. 158, f92; sgt1933 (`bc6p06xpt1j`): p. 98, f62; sgt1935 (`bpt6k9105653t`): p. 88, f108; sgt1936 (`bpt6k91056547`): p. 66, f77; sgt1937 (`bc6p06xjj40`): p. 66, f36; sgt1938 (`bc6p06xkf8q`): p. 66, f36; sgt1939 (`bpt6k9105739w`): p. 70, f76.
 
 Transcriptions: `../transcribed/education_sum_<edition>.txt`; rebuild with `python3 data-raw/yearbook_health_education/extract_education_summary.py build`. Per-check output: `education_summary_validation.json`.
 
-Rows: 84. Years: 1885–1939 (21 years: 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1934, 1935, 1936, 1939).
+Rows: 108. Years: 1885–1939 (27 years: 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939).
 
 Printed for overlapping year windows: every cell of a year is taken from the **latest** edition that prints that year (SPEC_ADDENDUM rule 4; `census` = that edition) and every other printing of the same cell is compared below. Duplicate printings are not stored.
 
-Years printed by each edition: sgt1922 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1922; sgt1923 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1923; sgt1924 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1924; sgt1925 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925; sgt1926 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1926; sgt1927 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1927; sgt1928 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1928; sgt1929 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1928, 1929; sgt1930 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1930; sgt1935 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1930, 1934, 1935; sgt1936 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1930, 1936; sgt1939 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1930, 1935, 1939.
+Years printed by each edition: sgt1921 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1921; sgt1922 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1922; sgt1923 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1923; sgt1924 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1924; sgt1925 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925; sgt1926 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1926; sgt1927 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1927; sgt1928 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1928; sgt1929 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1928, 1929; sgt1930 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1930; sgt1931 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1930, 1931; sgt1932 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1930, 1932; sgt1933 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1930, 1933; sgt1934 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1930, 1934; sgt1935 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1930, 1934, 1935; sgt1936 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1930, 1936; sgt1937 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1930, 1937; sgt1938 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1930, 1935, 1938; sgt1939 1885, 1890, 1895, 1900, 1905, 1910, 1915, 1920, 1925, 1930, 1935, 1939.
 
 ## Columns
 
@@ -41,10 +41,12 @@ Comparative statistics b) "Statistique quinquennale": pupils at 31 December, boy
 
 ## Validation
 
-- Checks against printed totals: 484; passed: 440; failed: 44.
+- Checks against printed totals: 788; passed: 718; failed: 70.
 
 Failed checks (every cell involved was re-read on a native-resolution crop; the printed figures are as transcribed; see the commentary above):
 
+  - sgt1921 1920: boys total + girls total vs total général: cells give 44011, printed 42497
+  - sgt1921 1920: four cells vs total général: cells give 44011, printed 42497
   - sgt1922 1920: boys total + girls total vs total général: cells give 44011, printed 42497
   - sgt1922 1920: four cells vs total général: cells give 44011, printed 42497
   - sgt1923 1920: boys total + girls total vs total général: cells give 44011, printed 42497
@@ -75,6 +77,22 @@ Failed checks (every cell involved was re-read on a native-resolution crop; the 
   - sgt1930 1920: four cells vs total général: cells give 44011, printed 42497
   - sgt1930 1930 boys: public + private vs total: cells give 52545, printed 51545
   - sgt1930 1930: boys total + girls total vs total général: cells give 75752, printed 76752
+  - sgt1931 1905 boys: public + private vs total: cells give 13158, printed 12958
+  - sgt1931 1905: four cells vs total général: cells give 21959, printed 21759
+  - sgt1931 1920: boys total + girls total vs total général: cells give 44011, printed 42497
+  - sgt1931 1920: four cells vs total général: cells give 44011, printed 42497
+  - sgt1932 1905 boys: public + private vs total: cells give 13158, printed 12958
+  - sgt1932 1905: four cells vs total général: cells give 21959, printed 21759
+  - sgt1932 1920: boys total + girls total vs total général: cells give 44011, printed 42497
+  - sgt1932 1920: four cells vs total général: cells give 44011, printed 42497
+  - sgt1933 1905 boys: public + private vs total: cells give 13158, printed 12958
+  - sgt1933 1905: four cells vs total général: cells give 21959, printed 21759
+  - sgt1933 1920: boys total + girls total vs total général: cells give 44011, printed 42497
+  - sgt1933 1920: four cells vs total général: cells give 44011, printed 42497
+  - sgt1934 1905 boys: public + private vs total: cells give 13158, printed 12958
+  - sgt1934 1905: four cells vs total général: cells give 21959, printed 21759
+  - sgt1934 1920: boys total + girls total vs total général: cells give 44011, printed 42497
+  - sgt1934 1920: four cells vs total général: cells give 44011, printed 42497
   - sgt1935 1905 boys: public + private vs total: cells give 13158, printed 12958
   - sgt1935 1905: four cells vs total général: cells give 21959, printed 21759
   - sgt1935 1920: boys total + girls total vs total général: cells give 44011, printed 42497
@@ -83,6 +101,14 @@ Failed checks (every cell involved was re-read on a native-resolution crop; the 
   - sgt1936 1905: four cells vs total général: cells give 21959, printed 21759
   - sgt1936 1920: boys total + girls total vs total général: cells give 44011, printed 42497
   - sgt1936 1920: four cells vs total général: cells give 44011, printed 42497
+  - sgt1937 1905 boys: public + private vs total: cells give 13158, printed 12958
+  - sgt1937 1905: four cells vs total général: cells give 21959, printed 21759
+  - sgt1937 1920: boys total + girls total vs total général: cells give 44011, printed 42497
+  - sgt1937 1920: four cells vs total général: cells give 44011, printed 42497
+  - sgt1938 1905 boys: public + private vs total: cells give 13158, printed 12958
+  - sgt1938 1905: four cells vs total général: cells give 21959, printed 21759
+  - sgt1938 1920: boys total + girls total vs total général: cells give 44011, printed 42497
+  - sgt1938 1920: four cells vs total général: cells give 44011, printed 42497
   - sgt1939 1905 boys: public + private vs total: cells give 13158, printed 12958
   - sgt1939 1905: four cells vs total général: cells give 21959, printed 21759
   - sgt1939 1920: boys total + girls total vs total général: cells give 44011, printed 42497
@@ -90,10 +116,11 @@ Failed checks (every cell involved was re-read on a native-resolution crop; the 
   - sgt1939 1925 girls: public + private vs total: cells give 20172, printed 20175
   - sgt1939 1925: four cells vs total général: cells give 59594, printed 59597
 
-- Overlapping printings: 400 cell comparisons between editions; 13 differences.
+- Overlapping printings: 680 cell comparisons between editions; 20 differences.
 
 | year | cell | edition | printed | latest edition | printed | stored (edition, flag) |
 |---|---|---|---|---|---|---|
+| 1905 | male/public | sgt1921 | 10799 | sgt1939 | 10999 | 10799 (sgt1926, reprint_corrected) |
 | 1905 | male/public | sgt1922 | 10799 | sgt1939 | 10999 | 10799 (sgt1926, reprint_corrected) |
 | 1905 | male/public | sgt1923 | 10799 | sgt1939 | 10999 | 10799 (sgt1926, reprint_corrected) |
 | 1905 | male/public | sgt1924 | 10799 | sgt1939 | 10999 | 10799 (sgt1926, reprint_corrected) |
@@ -105,8 +132,14 @@ Failed checks (every cell involved was re-read on a native-resolution crop; the 
 | 1925 | female/private | sgt1928 | 3419 | sgt1939 | 3416 | 3419 (sgt1936, reprint_corrected) |
 | 1925 | female/private | sgt1929 | 3419 | sgt1939 | 3416 | 3419 (sgt1936, reprint_corrected) |
 | 1925 | female/private | sgt1930 | 3419 | sgt1939 | 3416 | 3419 (sgt1936, reprint_corrected) |
+| 1925 | female/private | sgt1931 | 3419 | sgt1939 | 3416 | 3419 (sgt1936, reprint_corrected) |
+| 1925 | female/private | sgt1932 | 3419 | sgt1939 | 3416 | 3419 (sgt1936, reprint_corrected) |
+| 1925 | female/private | sgt1933 | 3419 | sgt1939 | 3416 | 3419 (sgt1936, reprint_corrected) |
+| 1925 | female/private | sgt1934 | 3419 | sgt1939 | 3416 | 3419 (sgt1936, reprint_corrected) |
 | 1925 | female/private | sgt1935 | 3419 | sgt1939 | 3416 | 3419 (sgt1936, reprint_corrected) |
 | 1925 | female/private | sgt1936 | 3419 | sgt1939 | 3416 | 3419 (sgt1936, reprint_corrected) |
+| 1925 | female/private | sgt1937 | 3419 | sgt1939 | 3416 | 3419 (sgt1936, reprint_corrected) |
+| 1925 | female/private | sgt1938 | 3419 | sgt1939 | 3416 | 3419 (sgt1936, reprint_corrected) |
 
 - Flagged cells: reprint_corrected: 2, total_mismatch: 1.
 
@@ -116,5 +149,7 @@ Failed checks (every cell involved was re-read on a native-resolution crop; the 
 
 ## Cross-checks with other tables of the chapter
 
-- 72 comparisons; equal: 71; different: 1.
+- 114 comparisons; equal: 111; different: 3.
+  - sgt1921 1921 boys public vs tableau comparatif garçons: cells give 26020, printed 27951
+  - sgt1921 1921 girls public vs tableau comparatif filles: cells give 14774, printed 14816
   - sgt1926 1926 boys private vs population table écoles privées: cells give 5199, printed 3199

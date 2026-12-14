@@ -1,8 +1,24 @@
 {
  "prisons_population_recap": {
-  "rows": 156,
-  "checks": 151,
+  "rows": 168,
+  "checks": 237,
   "failed": [
+   "sgt1921 p.78 (f50) recap 1912: average = detention days / 366 (to 1): cells give 2577, printed 2585 (difference 8)",
+   "sgt1921 p.78 (f50) recap start 1913 = end 1912: cells give 2720, printed 2801 (difference 81)",
+   "sgt1921 p.78 (f50) recap 1913: end = start + entries - exits: cells give 2824, printed 2724 (difference -100)",
+   "sgt1921 p.78 (f50) recap 1913: average = detention days / 365 (to 1): cells give 2508, printed 2510 (difference 2)",
+   "sgt1921 p.78 (f50) recap start 1914 = end 1913: cells give 2724, printed 2726 (difference 2)",
+   "sgt1921 p.78 (f50) recap 1914: end = start + entries - exits: cells give 3263, printed 3147 (difference -116)",
+   "sgt1921 p.78 (f50) recap 1914: average = detention days / 365 (to 1): cells give 2782, printed 2773 (difference -9)",
+   "sgt1921 p.78 (f50) recap 1915: end = start + entries - exits: cells give 3082, printed 2874 (difference -208)",
+   "sgt1921 p.78 (f50) recap 1915: average = detention days / 365 (to 1): cells give 2992, printed 2969 (difference -23)",
+   "sgt1921 p.78 (f50) recap 1917: end = start + entries - exits: cells give 4128, printed 3128 (difference -1000)",
+   "sgt1921 p.78 (f50) recap start 1918 = end 1917: cells give 3128, printed 3012 (difference -116)",
+   "sgt1921 p.78 (f50) recap start 1919 = end 1918: cells give 2730, printed 2732 (difference 2)",
+   "sgt1921 p.78 (f50) recap 1919: average = detention days / 365 (to 1): cells give 2847, printed 2751 (difference -96)",
+   "sgt1921 p.78 (f50) recap start 1920 = end 1919: cells give 2770, printed 2735 (difference -35)",
+   "sgt1921 p.78 (f50) recap 1920: average = detention days / 366 (to 1): cells give 3303, printed 3087 (difference -216)",
+   "sgt1921 p.78 (f50) recap start 1921 = end 1920: cells give 3440, printed 3457 (difference 17)",
    "sgt1922 p.78 (f102) recap 1913: end = start + entries - exits: cells give 2824, printed 2724 (difference -100)",
    "sgt1922 p.78 (f102) recap 1913: average = detention days / 365 (to 1): cells give 2508, printed 2510 (difference 2)",
    "sgt1922 p.78 (f102) recap start 1914 = end 1913: cells give 2724, printed 2726 (difference 2)",
@@ -41,13 +57,37 @@
    "sgt1924 p.86 (f1076) recap start 1921 = end 1920: cells give 3440, printed 3457 (difference 17)",
    "sgt1924 p.86 (f1076) recap start 1922 = end 1921: cells give 3335, printed 3322 (difference -13)",
    "sgt1930 p.103 (f661) recap 1930: average = detention days / 365 (to 1): cells give 2487, printed 2479 (difference -8)",
+   "sgt1931 p.109 (f111) recap 1930: average = detention days / 365 (to 1): cells give 3086, printed 3072 (difference -14)",
+   "sgt1931 p.109 (f111) recap 1931: end = start + entries - exits: cells give 2624, printed 2896 (difference 272)",
    "sgt1936 p.50 (f61) recap 1936: average = detention days / 366 (to 1): cells give 3190, printed 3198 (difference 8)",
+   "sgt1937 p.50 (f28) recap 1936: average = detention days / 366 (to 1): cells give 3190, printed 3198 (difference 8)",
+   "sgt1938 p.48 (f27) recap 1936: average = detention days / 366 (to 1): cells give 3190, printed 3198 (difference 8)",
    "sgt1939 p.50 (f56) recap 1936: average = detention days / 366 (to 1): cells give 3190, printed 3198 (difference 8)"
   ],
-  "overlap_compared": 174,
+  "overlap_compared": 348,
   "overlap_diffs": [
    [
     [
+     1914,
+     "exits"
+    ],
+    "sgt1921",
+    "23061",
+    "sgt1923",
+    "23961"
+   ],
+   [
+    [
+     1915,
+     "end"
+    ],
+    "sgt1921",
+    "2874",
+    "sgt1924",
+    "3082"
+   ],
+   [
+    [
      1915,
      "end"
     ],
@@ -71,6 +111,16 @@
      1915,
      "detention_days"
     ],
+    "sgt1921",
+    "1092231",
+    "sgt1924",
+    "1012231"
+   ],
+   [
+    [
+     1915,
+     "detention_days"
+    ],
     "sgt1922",
     "1092231",
     "sgt1924",
@@ -85,16 +135,86 @@
     "1092231",
     "sgt1924",
     "1012231"
+   ],
+   [
+    [
+     1930,
+     "start"
+    ],
+    "sgt1930",
+    "1979",
+    "sgt1931",
+    "2523"
+   ],
+   [
+    [
+     1930,
+     "entries"
+    ],
+    "sgt1930",
+    "14388",
+    "sgt1931",
+    "15250"
+   ],
+   [
+    [
+     1930,
+     "exits"
+    ],
+    "sgt1930",
+    "14015",
+    "sgt1931",
+    "14902"
+   ],
+   [
+    [
+     1930,
+     "end"
+    ],
+    "sgt1930",
+    "2352",
+    "sgt1931",
+    "2871"
+   ],
+   [
+    [
+     1930,
+     "detention_days"
+    ],
+    "sgt1930",
+    "907611",
+    "sgt1931",
+    "1126258"
+   ],
+   [
+    [
+     1930,
+     "average"
+    ],
+    "sgt1930",
+    "2479",
+    "sgt1931",
+    "3072"
+   ],
+   [
+    [
+     1931,
+     "end"
+    ],
+    "sgt1931",
+    "2896",
+    "sgt1934",
+    "2624"
    ],
    [
     [
      1934,
      "end"
     ],
-    "sgt1935",
-    "2638",
     "sgt1936",
-    null
+    null,
+    "sgt1938",
+    "2638"
    ]
   ],
   "reprint_corrected": [
@@ -103,8 +223,8 @@
      1934,
      "end"
     ],
-    "sgt1936",
-    null,
+    "sgt1938",
+    "2638",
     "sgt1935",
     "2638",
     "sgt1936 prints the 31 December 1934 population with its middle digit broken (\"2 6·8\"); sgt1935 prints 2.638, which is also sgt1935's and sgt1936's 1 January 1935 figure"
@@ -177,9 +297,15 @@
  },
  "_not_transcribed": "Every table of the chapter is transcribed, in every edition that prints it: the récapitulation (prisons_population_recap), condemned prisoners by nationality, age, sex and penal category (prisons_condemned_nationality_age), by nationality, offence and sentence (prisons_condemned_offence), c) days of work (prisons_work_days, sgt1922-sgt1935), d) expenditure and days of detention (prisons_expenditure, sgt1922-sgt1935), the two mouvement général tables (prisons_movement, sgt1922-sgt1939), transfers (prisons_transfers, sgt1922-sgt1935), deaths by prison and disease (prisons_deaths, sgt1922-sgt1935) and guard staff against the maximum daily population (prisons_guard_staff, sgt1922-sgt1935). The page-by-page re-survey of every view listed above (contact sheets of every view from the chapter title to the next chapter, each table then read on native-resolution crops) found one table the first survey had missed, sgt1935 c) journées de travail (f84-f85, now in prisons_work_days), and nothing else: the remaining views are titles, blank pages and the next chapter. Footnotes are kept in the notes files (expenditure and guard-staff footnotes (1) are also stored as cells).",
  "prisons_expenditure": {
-  "rows": 1094,
-  "checks": 406,
+  "rows": 1588,
+  "checks": 575,
   "failed": [
+   "sgt1921 p.75 (f48) expenditure La Goulette: total = personnel + food + upkeep: cells give 73425.32, printed 73455.32 (difference 30.00)",
+   "sgt1921 p.75 (f48) expenditure Bizerte: total = personnel + food + upkeep: cells give 30180.39, printed 29880.39 (difference -300.00)",
+   "sgt1921 p.75 (f48) expenditure personnel: lines vs Totaux: cells give 460443.41, printed 460473.41 (difference 30.00)",
+   "sgt1921 p.75 (f48) expenditure upkeep: lines vs Totaux: cells give 234012.44, printed 233712.44 (difference -300.00)",
+   "sgt1921 p.75 (f48) expenditure personnel: lines vs Totaux*: cells give 460443.41, printed 460473.41 (difference 30.00)",
+   "sgt1921 p.75 (f48) expenditure upkeep: lines vs Totaux*: cells give 263697.83, printed 263397.83 (difference -300.00)",
    "sgt1923 p.81 (f583) expenditure Bardo: total = personnel + food + upkeep: cells give 86421.59, printed 86421.99 (difference 0.40)",
    "sgt1923 p.81 (f583) expenditure Béja: total = personnel + food + upkeep: cells give 29456.94, printed 29456.99 (difference 0.05)",
    "sgt1923 p.81 (f583) expenditure Kairouan: price per day = total / days (to the last printed decimal): cells give 1.2319, printed 1.2518 (difference 0.0199)",
@@ -212,20 +338,35 @@
    "sgt1930 p.98 (f656) expenditure food: lines vs Totaux: cells give 878764.02, printed 878763.98 (difference -0.04)",
    "sgt1930 p.98 (f656) expenditure En Algérie: price per day = total / days (to the last printed decimal): cells give 6.9336, printed 6.9303 (difference -0.0033)",
    "sgt1930 p.98 (f656) expenditure food: lines vs Totaux généraux (Dépenses et Recettes)*: cells give 901820.59, printed 901820.55 (difference -0.04)",
+   "sgt1931 p.104 (f108) expenditure products: lines vs Totaux: cells give 349858.74, printed 349861.64 (difference 2.90)",
+   "sgt1933 p.74 (f50) expenditure Bardo: price per day = total / days (to the last printed decimal): cells give 3.716, printed 3.710 (difference -0.006)",
+   "sgt1934 p.70 (f48) expenditure Gabès: total = personnel + food + upkeep: cells give 126675.73, printed 126675.78 (difference 0.05)",
+   "sgt1934 p.70 (f48) expenditure Gabès: price per day = total / days (to the last printed decimal): cells give 4.907, printed 4.913 (difference 0.006)",
+   "sgt1934 p.70 (f48) expenditure Sousse: price per day = total / days (to the last printed decimal): cells give 3.416, printed 3.414 (difference -0.002)",
+   "sgt1934 p.70 (f48) expenditure Tunis: price per day = total / days (to the last printed decimal): cells give 3.860, printed 3.858 (difference -0.002)",
+   "sgt1934 p.70 (f48) expenditure Bardo: price per day = total / days (to the last printed decimal): cells give 3.328, printed 3.318 (difference -0.010)",
+   "sgt1934 p.70 (f48) expenditure Porto-Farina: price per day = total / days (to the last printed decimal): cells give 4.232, printed 4.240 (difference 0.008)",
+   "sgt1934 p.70 (f48) expenditure Djebel Djougar: price per day = total / days (to the last printed decimal): cells give 2.911, printed 2.909 (difference -0.002)",
+   "sgt1934 p.70 (f48) expenditure Détachements extérieurs: price per day = total / days (to the last printed decimal): cells give 0.605, printed 0.603 (difference -0.002)",
+   "sgt1934 p.70 (f48) expenditure total: lines vs TOTAUX: cells give 3828343.68, printed 3828343.63 (difference -0.05)",
    "sgt1935 p.64 (f84) expenditure Bizerte: price per day = total / days (to the last printed decimal): cells give 5.048, printed 4.982 (difference -0.066)",
    "sgt1935 p.64 (f84) expenditure Kairouan: price per day = total / days (to the last printed decimal): cells give 3.970, printed 3.972 (difference 0.002)",
    "sgt1935 p.64 (f84) expenditure Sfax: price per day = total / days (to the last printed decimal): cells give 4.422, printed 3.885 (difference -0.537)",
    "sgt1935 p.64 (f84) expenditure Tunis: price per day = total / days (to the last printed decimal): cells give 3.231, printed 3.222 (difference -0.009)",
    "sgt1935 p.64 (f84) expenditure Djebel Djougar: price per day = total / days (to the last printed decimal): cells give 2.233, printed 2.230 (difference -0.003)",
-   "sgt1935 p.64 (f84) expenditure Détachés dans les établissements pénitentiaires d'Algérie: price per day = total / days (to the last printed decimal): cells give 6.384, printed 6.387 (difference 0.003)"
+   "sgt1935 p.64 (f84) expenditure Détachés dans les établissements pénitentiaires d'Algérie: price per day = total / days (to the last printed decimal): cells give 6.384, printed 6.387 (difference 0.003)",
+   "sgt1921 p.75 (f48) expenditure_note note (1) price_upkeep = upkeep / days, summed over the lines above the first total line (±0.0001): cells give 0.2091, printed 0.2088 (difference -0.0003)"
   ],
   "overlap_compared": 0,
   "overlap_diffs": []
  },
  "prisons_movement": {
-  "rows": 6382,
-  "checks": 1682,
+  "rows": 10081,
+  "checks": 2638,
   "failed": [
+   "sgt1921 p.74 (f48) movement_men Tunis: out_total = out_sentence + out_pardon_amnesty + out_provisional + out_acquittal + out_administrative + tr_central + tr_other_prisons + tr_convict_depots + tr_hospitals + out_escaped + out_died + out_executed: cells give 6514, printed 7604 (difference 1090)",
+   "sgt1921 p.74 (f48) movement_men out_provisional: lines vs Totaux: cells give 529, printed 1529 (difference 1000)",
+   "sgt1921 p.74 (f48) movement_men tr_hospitals: lines vs Totaux: cells give 29, printed 119 (difference 90)",
    "sgt1922 p.74 (f98) movement_men Totaux: out_total = out_sentence + out_pardon_amnesty + out_provisional + out_acquittal + out_conditional + out_administrative + tr_central + tr_other_prisons + tr_convict_depots + tr_hospitals + out_colons_controles + out_escaped + out_died + out_executed: cells give 14980, printed 14890 (difference -90)",
    "sgt1922 p.74 (f98) movement_men tr_central: lines vs Totaux: cells give 605, printed 695 (difference 90)",
    "sgt1923 p.80 (f582) movement_men Béja: in_total = in_free + in_other_prisons + re_escape + re_colons + re_hospital + re_provisional: cells give 251, printed 256 (difference 5)",
@@ -244,6 +385,48 @@
    "sgt1929 p.96 (f124) movement_men out_provisional: lines vs Totaux: cells give 960, printed 1020 (difference 60)",
    "sgt1929 p.96 (f124) movement_men end: lines vs Totaux: cells give 1911, printed 1921 (difference 10)",
    "sgt1929 p.96 (f124) movement_men detention_days: lines vs Totaux: cells give 927134, printed 927135 (difference 1)",
+   "sgt1931 p.106 (f109) movement_men Gafsa: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_central + tr_correction + tr_convict_depots + tr_other_prisons + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 406, printed 407 (difference 1)",
+   "sgt1931 p.106 (f109) movement_men Kairouan: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_central + tr_correction + tr_convict_depots + tr_other_prisons + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 757, printed 767 (difference 10)",
+   "sgt1931 p.106 (f109) movement_men Sfax: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_central + tr_correction + tr_convict_depots + tr_other_prisons + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 1501, printed 1498 (difference -3)",
+   "sgt1931 p.106 (f109) movement_men Sousse: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_central + tr_correction + tr_convict_depots + tr_other_prisons + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 1520, printed 1511 (difference -9)",
+   "sgt1931 p.106 (f109) movement_men Totaux: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_central + tr_correction + tr_convict_depots + tr_other_prisons + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 14430, printed 14530 (difference 100)",
+   "sgt1931 p.106 (f109) movement_men Le Kef: end = start + in_total + -out_total: cells give 96, printed 105 (difference 9)",
+   "sgt1931 p.106 (f109) movement_men in_free: lines vs Totaux: cells give 10324, printed 10323 (difference -1)",
+   "sgt1931 p.106 (f109) movement_men re_escape: lines vs Totaux: cells give 17, printed 18 (difference 1)",
+   "sgt1931 p.106 (f109) movement_men out_sentence: lines vs Totaux: cells give 6590, printed 6578 (difference -12)",
+   "sgt1931 p.106 (f109) movement_men out_provisional: lines vs Totaux: cells give 1291, printed 1282 (difference -9)",
+   "sgt1931 p.106 (f109) movement_men out_acquittal: lines vs Totaux: cells give 1393, printed 1404 (difference 11)",
+   "sgt1931 p.106 (f109) movement_men tr_other_prisons: lines vs Totaux: cells give 2368, printed 2268 (difference -100)",
+   "sgt1931 p.106 (f109) movement_men out_total: lines vs Totaux: cells give 14539, printed 14530 (difference -9)",
+   "sgt1931 p.106 (f109) movement_men detention_days: lines vs Totaux: cells give 1049200, printed 1048590 (difference -610)",
+   "sgt1932 p.106 (f66) movement_men Tunis: in_total = in_free + in_other_prisons + in_hospitals + re_escape + re_conditional + re_provisional: cells give 5605, printed 5625 (difference 20)",
+   "sgt1932 p.106 (f66) movement_men Béja: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_el_harrach + tr_correction + tr_tun_bagnes + tr_other_prisons + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 546, printed 556 (difference 10)",
+   "sgt1932 p.106 (f66) movement_men Gabès: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_el_harrach + tr_correction + tr_tun_bagnes + tr_other_prisons + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 493, printed 496 (difference 3)",
+   "sgt1932 p.106 (f66) movement_men Le Kef: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_el_harrach + tr_correction + tr_tun_bagnes + tr_other_prisons + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 673, printed 684 (difference 11)",
+   "sgt1932 p.106 (f66) movement_men Sfax: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_el_harrach + tr_correction + tr_tun_bagnes + tr_other_prisons + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 1375, printed 1376 (difference 1)",
+   "sgt1932 p.106 (f66) movement_men Sousse: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_el_harrach + tr_correction + tr_tun_bagnes + tr_other_prisons + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 1315, printed 1319 (difference 4)",
+   "sgt1932 p.106 (f66) movement_men Tunis: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_el_harrach + tr_correction + tr_tun_bagnes + tr_other_prisons + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 5497, printed 5523 (difference 26)",
+   "sgt1932 p.106 (f66) movement_men Pénitencier Agricole du Djebel Djougar: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_el_harrach + tr_correction + tr_tun_bagnes + tr_other_prisons + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 533, printed 543 (difference 10)",
+   "sgt1932 p.106 (f66) movement_men Détachements extérieurs: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_el_harrach + tr_correction + tr_tun_bagnes + tr_other_prisons + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 654, printed 666 (difference 12)",
+   "sgt1932 p.106 (f66) movement_men Totaux: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_el_harrach + tr_correction + tr_tun_bagnes + tr_other_prisons + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 13076, printed 13149 (difference 73)",
+   "sgt1932 p.106 (f66) movement_men Le Kef: end = start + in_total + -out_total: cells give 107, printed 106 (difference -1)",
+   "sgt1932 p.106 (f66) movement_men start: lines vs Totaux: cells give 2571, printed 2570 (difference -1)",
+   "sgt1932 p.106 (f66) movement_men in_hospitals: lines vs Totaux: cells give 6, printed 28 (difference 22)",
+   "sgt1932 p.106 (f66) movement_men re_escape: lines vs Totaux: cells give 10, printed 17 (difference 7)",
+   "sgt1932 p.106 (f66) movement_men re_conditional: lines vs Totaux: cells give 9, printed 0 (difference -9)",
+   "sgt1932 p.106 (f66) movement_men out_sentence: lines vs Totaux: cells give 5873, printed 5877 (difference 4)",
+   "sgt1932 p.106 (f66) movement_men tr_various: lines vs Totaux: cells give 480, printed 430 (difference -50)",
+   "sgt1932 p.106 (f66) movement_men out_escaped: lines vs Totaux: cells give 8, printed 59 (difference 51)",
+   "sgt1932 p.106 (f66) movement_men out_died: lines vs Totaux: cells give 31, printed 30 (difference -1)",
+   "sgt1933 p.76 (f51) movement_men re_escape: lines vs TOTAUX: cells give 10, printed 11 (difference 1)",
+   "sgt1933 p.76 (f51) movement_men re_provisional: lines vs TOTAUX: cells give 72, printed 71 (difference -1)",
+   "sgt1934 p.72 (f49) movement_men Gafsa: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_el_harrach + tr_correction + tr_tun_bagnes + tr_other_prisons + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 579, printed 569 (difference -10)",
+   "sgt1934 p.72 (f49) movement_men Tunis: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_el_harrach + tr_correction + tr_tun_bagnes + tr_other_prisons + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 7703, printed 7701 (difference -2)",
+   "sgt1934 p.72 (f49) movement_men Gafsa: end = start + in_total + -out_total: cells give 100, printed 90 (difference -10)",
+   "sgt1934 p.72 (f49) movement_men out_acquittal: lines vs TOTAUX: cells give 1683, printed 1681 (difference -2)",
+   "sgt1934 p.72 (f49) movement_men out_escaped: lines vs TOTAUX: cells give 25, printed 24 (difference -1)",
+   "sgt1934 p.72 (f49) movement_men out_died: lines vs TOTAUX: cells give 56, printed 57 (difference 1)",
+   "sgt1934 p.72 (f49) movement_men out_total: lines vs TOTAUX: cells give 16953, printed 16963 (difference 10)",
    "sgt1935 p.66 (f86) movement_men Sfax: in_total = in_free + in_other_prisons + in_hospitals + re_escape + re_conditional + re_provisional: cells give 1569, printed 1669 (difference 100)",
    "sgt1935 p.66 (f86) movement_men Sousse: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_el_harrach + tr_tun_remand + tr_correction + tr_tun_bagnes + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 2082, printed 2084 (difference 2)",
    "sgt1935 p.66 (f86) movement_men Tunis: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_el_harrach + tr_tun_remand + tr_correction + tr_tun_bagnes + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 9152, printed 9170 (difference 18)",
@@ -258,6 +441,30 @@
    "sgt1935 p.66 (f86) movement_men detention_days: lines vs Totaux: cells give 1057661, printed 1077661 (difference 20000)",
    "sgt1936 p.48 (f59) movement_men Tunis: out_total = out_sentence + out_pardon + out_conditional + out_amnesty + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_convict_depot + tr_tun_remand + tr_correction + tr_tun_bagnes + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 9982, printed 9782 (difference -200)",
    "sgt1936 p.48 (f59) movement_men tr_tun_remand: lines vs Totaux: cells give 3586, printed 3386 (difference -200)",
+   "sgt1937 p.48 (f27) movement_men Gabès: in_total = in_free + in_other_prisons + in_hospitals + re_escape + re_conditional + re_provisional: cells give 1132, printed 1129 (difference -3)",
+   "sgt1937 p.48 (f27) movement_men TOTAUX: in_total = in_free + in_other_prisons + in_hospitals + re_escape + re_conditional + re_provisional: cells give 21611, printed 24311 (difference 2700)",
+   "sgt1937 p.48 (f27) movement_men Gabès: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_bagne + tr_other_prisons + tr_correction + tr_tun_bagnes + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 1124, printed 1125 (difference 1)",
+   "sgt1937 p.48 (f27) movement_men Kairouan: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_bagne + tr_other_prisons + tr_correction + tr_tun_bagnes + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 761, printed 762 (difference 1)",
+   "sgt1937 p.48 (f27) movement_men Sousse: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_bagne + tr_other_prisons + tr_correction + tr_tun_bagnes + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 2669, printed 2670 (difference 1)",
+   "sgt1937 p.48 (f27) movement_men Tunis: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_bagne + tr_other_prisons + tr_correction + tr_tun_bagnes + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 9979, printed 9982 (difference 3)",
+   "sgt1937 p.48 (f27) movement_men TOTAUX: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_bagne + tr_other_prisons + tr_correction + tr_tun_bagnes + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 21511, printed 21487 (difference -24)",
+   "sgt1937 p.48 (f27) movement_men TOTAUX: end = start + in_total + -out_total: cells give 6007, printed 3007 (difference -3000)",
+   "sgt1937 p.48 (f27) movement_men in_free: lines vs TOTAUX: cells give 14854, printed 14851 (difference -3)",
+   "sgt1937 p.48 (f27) movement_men in_other_prisons: lines vs TOTAUX: cells give 6162, printed 6462 (difference 300)",
+   "sgt1937 p.48 (f27) movement_men in_total: lines vs TOTAUX: cells give 21311, printed 24311 (difference 3000)",
+   "sgt1937 p.48 (f27) movement_men out_sentence: lines vs TOTAUX: cells give 8019, printed 8049 (difference 30)",
+   "sgt1938 p.46 (f26) movement_men Gafsa: in_total = in_free + in_other_prisons + in_hospitals + re_escape + re_conditional + re_provisional: cells give 806, printed 773 (difference -33)",
+   "sgt1938 p.46 (f26) movement_men Bizerte: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_bagne + tr_other_prisons + tr_correction + tr_tun_bagnes + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 1012, printed 1013 (difference 1)",
+   "sgt1938 p.46 (f26) movement_men Le Kef: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_bagne + tr_other_prisons + tr_correction + tr_tun_bagnes + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 1256, printed 1226 (difference -30)",
+   "sgt1938 p.46 (f26) movement_men Sousse: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_bagne + tr_other_prisons + tr_correction + tr_tun_bagnes + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 2825, printed 2827 (difference 2)",
+   "sgt1938 p.46 (f26) movement_men Tunis: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_bagne + tr_other_prisons + tr_correction + tr_tun_bagnes + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 10928, printed 10642 (difference -286)",
+   "sgt1938 p.46 (f26) movement_men Porto-Farina: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_bagne + tr_other_prisons + tr_correction + tr_tun_bagnes + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 300, printed 302 (difference 2)",
+   "sgt1938 p.46 (f26) movement_men Pénitencier agricole du Djebel-Djougar: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_bagne + tr_other_prisons + tr_correction + tr_tun_bagnes + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 499, printed 501 (difference 2)",
+   "sgt1938 p.46 (f26) movement_men TOTAUX: out_total = out_sentence + out_pardon + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_alg_bagne + tr_other_prisons + tr_correction + tr_tun_bagnes + tr_work_sites + tr_various + out_escaped + out_died + out_executed: cells give 23362, printed 23383 (difference 21)",
+   "sgt1938 p.46 (f26) movement_men in_other_prisons: lines vs TOTAUX: cells give 7583, printed 7553 (difference -30)",
+   "sgt1938 p.46 (f26) movement_men re_escape: lines vs TOTAUX: cells give 23, printed 20 (difference -3)",
+   "sgt1938 p.46 (f26) movement_men tr_work_sites: lines vs TOTAUX: cells give 843, printed 813 (difference -30)",
+   "sgt1938 p.46 (f26) movement_men tr_various: lines vs TOTAUX: cells give 3547, printed 3247 (difference -300)",
    "sgt1939 p.48 (f54) movement_men detention_days: lines vs Totaux: cells give 1245734, printed 1267582 (difference 21848)",
    "sgt1925 p.86 (f110) movement_women Sousse: out_total = out_sentence + out_pardon + out_provisional + out_conditional + out_acquittal + out_administrative + tr_central + tr_other_prisons + tr_convict_depots + tr_localities + tr_expelled_algeria + out_evacuated_hospitals + out_escaped + out_died + out_executed: cells give 31, printed 38 (difference 7)",
    "sgt1925 p.86 (f110) movement_women out_provisional: lines vs Totaux: cells give 59, printed 66 (difference 7)",
@@ -271,18 +478,43 @@
    "sgt1929 p.96 (f124) movement_women Tunis: end = start + in_total + -out_total: cells give 40, printed 53 (difference 13)",
    "sgt1929 p.96 (f124) movement_women Totaux: end = start + in_total + -out_total: cells give 58, printed 67 (difference 9)",
    "sgt1929 p.96 (f124) movement_women in_free: lines vs Totaux: cells give 329, printed 335 (difference 6)",
+   "sgt1931 p.106 (f109) movement_women Tunis: end = start + in_total + -out_total: cells give 38, printed 28 (difference -10)",
+   "sgt1931 p.106 (f109) movement_women Totaux: end = start + in_total + -out_total: cells give 54, printed 44 (difference -10)",
+   "sgt1934 p.72 (f49) movement_women in_hospitals: lines vs TOTAUX: cells give 10, printed 8 (difference -2)",
+   "sgt1934 p.72 (f49) movement_women in_total: lines vs TOTAUX: cells give 314, printed 312 (difference -2)",
+   "sgt1934 p.72 (f49) movement_women end: lines vs TOTAUX: cells give 50, printed 48 (difference -2)",
+   "sgt1937 p.48 (f27) movement_women Tunis: out_total = out_sentence + out_amnesty + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_other_prisons + tr_correction + tr_various + out_escaped + out_died + out_executed: cells give 277, printed 278 (difference 1)",
+   "sgt1937 p.48 (f27) movement_women TOTAUX: out_total = out_sentence + out_amnesty + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_other_prisons + tr_correction + tr_various + out_escaped + out_died + out_executed: cells give 497, printed 498 (difference 1)",
+   "sgt1938 p.46 (f26) movement_women Bizerte: out_total = out_sentence + out_amnesty + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_other_prisons + tr_correction + tr_various + out_escaped + out_died + out_executed: cells give 41, printed 44 (difference 3)",
+   "sgt1938 p.46 (f26) movement_women Le Kef: out_total = out_sentence + out_amnesty + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_other_prisons + tr_correction + tr_various + out_escaped + out_died + out_executed: cells give 27, printed 28 (difference 1)",
+   "sgt1938 p.46 (f26) movement_women Tunis: out_total = out_sentence + out_amnesty + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_other_prisons + tr_correction + tr_various + out_escaped + out_died + out_executed: cells give 367, printed 366 (difference -1)",
+   "sgt1938 p.46 (f26) movement_women TOTAUX: out_total = out_sentence + out_amnesty + out_conditional + out_provisional + out_acquittal + out_administrative + tr_alg_appellants + tr_alg_central + tr_other_prisons + tr_correction + tr_various + out_escaped + out_died + out_executed: cells give 600, printed 601 (difference 1)",
+   "sgt1938 p.46 (f26) movement_women Bizerte: end = start + in_total + -out_total: cells give 0, printed 3 (difference 3)",
+   "sgt1938 p.46 (f26) movement_women tr_other_prisons: lines vs TOTAUX: cells give 50, printed 49 (difference -1)",
+   "sgt1938 p.46 (f26) movement_women out_total: lines vs TOTAUX: cells give 604, printed 601 (difference -3)",
    "sgt1929 1929 end: men's + women's Totaux vs the récapitulation (sgt1929 p.99 (f127) recap): cells give 1988, printed 1979 (difference -9)",
+   "sgt1931 1931 end: men's + women's Totaux vs the récapitulation (sgt1931 p.109 (f111) recap): cells give 2614, printed 2896 (difference 282)",
+   "sgt1937 1937 in_total: men's + women's Totaux vs the récapitulation (sgt1937 p.50 (f28) recap): cells give 24814, printed 21814 (difference -3000)",
+   "sgt1937 1937 detention_days: men's + women's Totaux vs the récapitulation (sgt1937 p.50 (f28) recap): cells give 1185710, printed 1186434 (difference 724)",
    "sgt1939 1939 detention_days: men's + women's Totaux vs the récapitulation (sgt1939 p.50 (f56) recap): cells give 1289430, printed 1267582 (difference -21848)",
+   "sgt1921 Tunis: men's + women's days of detention vs table d) (sgt1921 p.75 (f48) expenditure): cells give 536157, printed 541065 (difference 4908)",
    "sgt1924 Porto-Farina: men's + women's days of detention vs table d) (sgt1924 p.83 (f1073) expenditure): cells give 133096, printed 133086 (difference -10)",
    "sgt1929 Bizerte: men's + women's days of detention vs table d) (sgt1929 p.94 (f122) expenditure): cells give 7823, printed 7824 (difference 1)",
+   "sgt1931 Sfax: men's + women's days of detention vs table d) (sgt1931 p.104 (f108) expenditure): cells give 36307, printed 35697 (difference -610)",
    "sgt1935 Kairouan: men's + women's days of detention vs table d) (sgt1935 p.64 (f84) expenditure): cells give 15087, printed 35087 (difference 20000)"
   ],
   "overlap_compared": 0,
   "overlap_diffs": [],
-  "continuity_compared": 225,
+  "continuity_compared": 444,
   "continuity_diffs": [
+   "men_boys Totaux: sgt1922 prints 3214 at 31 December 1921, sgt1921 printed 3227",
    "men_boys Sousse: sgt1926 prints 189 at 31 December 1925, sgt1925 printed 183",
    "men_boys Gabès: sgt1930 prints 67 at 31 December 1929, sgt1929 printed 57",
+   "men_boys Totaux: sgt1931 prints 2804 at 31 December 1930, sgt1930 printed 2285",
+   "men_boys Le Kef: sgt1932 prints 106 at 31 December 1931, sgt1931 printed 105",
+   "men_boys Gafsa: sgt1937 prints 50 at 31 December 1936, sgt1936 printed 49",
+   "men_boys Tunis: sgt1937 prints 1329 at 31 December 1936, sgt1936 printed 1328",
+   "men_boys TOTAUX: sgt1937 prints 3183 at 31 December 1936, sgt1936 printed 3181",
    "women_girls Gabès: sgt1930 prints 0 at 31 December 1929, sgt1929 printed 2",
    "women_girls Gafsa: sgt1930 prints 0 at 31 December 1929, sgt1929 printed 3",
    "women_girls Kairouan: sgt1930 prints 4 at 31 December 1929, sgt1929 printed 0",
@@ -290,38 +522,61 @@
    "women_girls Sfax: sgt1930 prints 4 at 31 December 1929, sgt1929 printed 3",
    "women_girls Sousse: sgt1930 prints 5 at 31 December 1929, sgt1929 printed 2",
    "women_girls Tunis: sgt1930 prints 40 at 31 December 1929, sgt1929 printed 53",
-   "women_girls Totaux: sgt1930 prints 58 at 31 December 1929, sgt1929 printed 67"
+   "women_girls Totaux: sgt1930 prints 58 at 31 December 1929, sgt1929 printed 67",
+   "women_girls Tunis: sgt1932 prints 38 at 31 December 1931, sgt1931 printed 28",
+   "women_girls Totaux: sgt1932 prints 54 at 31 December 1931, sgt1931 printed 44",
+   "women_girls Gabès: sgt1935 prints 0 at 31 December 1934, sgt1934 printed 2",
+   "women_girls Gafsa: sgt1937 prints 1 at 31 December 1936, sgt1936 printed 2",
+   "women_girls Le Kef: sgt1937 prints 9 at 31 December 1936, sgt1936 printed 10",
+   "women_girls TOTAUX: sgt1937 prints 60 at 31 December 1936, sgt1936 printed 62"
   ]
  },
  "prisons_transfers": {
-  "rows": 168,
-  "checks": 20,
+  "rows": 250,
+  "checks": 30,
   "failed": [],
   "overlap_compared": 0,
   "overlap_diffs": []
  },
  "prisons_deaths": {
-  "rows": 3054,
-  "checks": 373,
+  "rows": 4320,
+  "checks": 544,
   "failed": [
+   "sgt1921 p.77 (f50) deaths Tunis : Infirmerie de la Prison: total = paludisme + grippe + tuberculose + cachexie + bronchite + syphilis + enterite_dysenterie + uremie + stomatite + phlegmon + typhus + fievre_typhoide + accident_mort_subite + misere_physiologique + pneumonie + rhumatismes_hemiplegie + nephrite_ascite: cells give 36, printed 40 (difference 4)",
+   "sgt1921 p.77 (f50) deaths tuberculose: lines vs Totaux: cells give 102, printed 98 (difference -4)",
+   "sgt1921 p.77 (f50) deaths cachexie: lines vs Totaux: cells give 11, printed 15 (difference 4)",
+   "sgt1921 p.77 (f50) deaths nephrite_ascite: lines vs Totaux: cells give 2, printed 6 (difference 4)",
    "sgt1930 p.102 (f660) deaths Tunis : Infirmerie centrale: total = tuberculose + grippe + pneumonie + bronchite + affection_cardiaque + cachexie + syphilis + fievre_typhoide + paludisme + typhus + dysenterie + nephrite + traumatisme_cranien + pachymeningite + chlorose + enterite_tuberculeuse + pleuresie + congestion_pulmonaire: cells give 48, printed 47 (difference -1)",
    "sgt1930 p.102 (f660) deaths Tunis : Infirmerie de la prison: total = tuberculose + grippe + pneumonie + bronchite + affection_cardiaque + cachexie + syphilis + fievre_typhoide + paludisme + typhus + dysenterie + nephrite + traumatisme_cranien + pachymeningite + chlorose + enterite_tuberculeuse + pleuresie + congestion_pulmonaire: cells give 25, printed 22 (difference -3)",
-   "sgt1930 p.102 (f660) deaths affection_cardiaque: lines vs Totaux: cells give 4, printed 0 (difference -4)"
+   "sgt1930 p.102 (f660) deaths affection_cardiaque: lines vs Totaux: cells give 4, printed 0 (difference -4)",
+   "sgt1931 p.108 (f110) deaths Tunis: total = tuberculose + grippe + pneumonie + bronchite + affection_cardiaque + cachexie + syphilis + fievre_typhoide + paludisme + typhus + dysenterie + fistule + courbature_febrile + pachymeningite + nevralgie + troubles_mentaux + pleuresie + congestion_pulmonaire: cells give 52, printed 51 (difference -1)",
+   "sgt1931 p.108 (f110) deaths Djebel Djougar: total = tuberculose + grippe + pneumonie + bronchite + affection_cardiaque + cachexie + syphilis + fievre_typhoide + paludisme + typhus + dysenterie + fistule + courbature_febrile + pachymeningite + nevralgie + troubles_mentaux + pleuresie + congestion_pulmonaire: cells give 2, printed 1 (difference -1)",
+   "sgt1931 p.108 (f110) deaths tuberculose: lines vs Totaux: cells give 49, printed 48 (difference -1)",
+   "sgt1931 p.108 (f110) deaths grippe: lines vs Totaux: cells give 2, printed 1 (difference -1)",
+   "sgt1933 p.78 (f52) deaths Tunis Infirmerie pénitentiaire: total = tuberculose + grippe + pneumonie + bronchite + affection_cardiaque + cachexie + syphilis + fievre_typhoide + paludisme + typhus + dysenterie + nephrite + pleuresie + dyspepsie + paraplegie + arthrite + acrisplegie + septicemie + causes_diverses: cells give 20, printed 19 (difference -1)",
+   "sgt1933 p.78 (f52) deaths Tunis Détention et hôpitaux: total = tuberculose + grippe + pneumonie + bronchite + affection_cardiaque + cachexie + syphilis + fievre_typhoide + paludisme + typhus + dysenterie + nephrite + pleuresie + dyspepsie + paraplegie + arthrite + acrisplegie + septicemie + causes_diverses: cells give 16, printed 17 (difference 1)"
   ],
   "overlap_compared": 0,
   "overlap_diffs": []
  },
  "prisons_guard_staff": {
-  "rows": 896,
-  "checks": 35,
-  "failed": [],
+  "rows": 1357,
+  "checks": 55,
+  "failed": [
+   "sgt1931 p.109 (f111) guard agents_indigenous: lines vs Totaux: cells give 47, printed 49 (difference 2)",
+   "sgt1932 p.109 (f67) guard max_daily: lines vs Totaux: cells give 3273, printed 0 (difference -3273)",
+   "sgt1933 p.79 (f52) guard max_daily: lines vs TOTAUX: cells give 3388, printed 0 (difference -3388)",
+   "sgt1934 p.75 (f50) guard max_daily: lines vs TOTAUX: cells give 3850, printed 0 (difference -3850)"
+  ],
   "overlap_compared": 0,
   "overlap_diffs": []
  },
  "prisons_work_days": {
-  "rows": 2235,
-  "checks": 322,
+  "rows": 3468,
+  "checks": 481,
   "failed": [
+   "sgt1921 p.74 (f48) work_days Totaux: total = ext_agriculture + ext_industry + ext_mines + ext_hopital_sadiki + public_works + roads_municipality + agri_education + agri_hospitals + agri_controles + agri_prisons + agri_other + saline + mines_phosphates + espadrilles_alfa + other: cells give 486316.0, printed 483310.5 (difference -3005.5)",
+   "sgt1921 p.74 (f48) work_days total: lines vs Totaux: cells give 486316.0, printed 483310.5 (difference -3005.5)",
    "sgt1922 p.74 (f98) work_days Sfax: total = ext_agriculture + ext_saline + ext_hopital_sadiki + public_works + roads_municipality + agri_education + agri_hospitals + agri_controles + agri_prisons + agri_other + saline + mines_phosphates + espadrilles_alfa + other: cells give 6512, printed 6482 (difference -30)",
    "sgt1922 p.74 (f98) work_days espadrilles_alfa: lines vs Totaux: cells give 34842, printed 34812 (difference -30)",
    "sgt1923 p.80 (f582) work_days Tunis: total = ext_agriculture_livestock + ext_saline + ext_hospitals + public_works + roads_sweeping + agri_agricultural_education + agri_hospitals + agri_public_gardens + agri_prisons + agri_companies + colleges_schools + saline + espadrilles_alfa + controles_civils + other: cells give 94634, printed 92783 (difference -1851)",
@@ -332,6 +587,16 @@
    "sgt1925 p.84 (f108) work_days adm_controles_fed_prisons: lines vs Totaux: cells give 10077, printed 10070 (difference -7)",
    "sgt1928 p.92 (f644) work_days Sfax: total = emp_municipalities + emp_agricultural + emp_education + emp_hospitals + emp_agriculture_directorate + emp_salines + emp_mines + adm_controles_detached_gaols + adm_controles_in_prisons + adm_municipalities + adm_agricultural + adm_hospitals_lazarets + adm_public_works + adm_courts + adm_education + int_contractors_espadrilles + int_contractors_coffee_sorting + int_contractors_scourtins + int_admin_buildings_misc: cells give 8195, printed 8495 (difference 300)",
    "sgt1928 p.92 (f644) work_days total: lines vs Totaux: cells give 573980, printed 573680 (difference -300)",
+   "sgt1931 p.104 (f108) work_days Le Kef: total = emp_municipalities + emp_beylical_works + emp_education + emp_agriculture_directorate + emp_hospitals + emp_salines + emp_mines + adm_controles_detached_gaols + adm_controles_in_prisons + adm_municipalities + adm_education_directorate + adm_agriculture_directorate + adm_public_works + adm_interior_directorate + adm_hospitals + adm_courts + int_contractors_espadrilles + int_contractors_coffee_sorting + int_contractors_scourtins + int_penit_agricultural + int_penit_workshops: cells give 14610, printed 15450 (difference 840)",
+   "sgt1931 p.104 (f108) work_days Totaux: total = emp_municipalities + emp_beylical_works + emp_education + emp_agriculture_directorate + emp_hospitals + emp_salines + emp_mines + adm_controles_detached_gaols + adm_controles_in_prisons + adm_municipalities + adm_education_directorate + adm_agriculture_directorate + adm_public_works + adm_interior_directorate + adm_hospitals + adm_courts + int_contractors_espadrilles + int_contractors_coffee_sorting + int_contractors_scourtins + int_penit_agricultural + int_penit_workshops: cells give 460733, printed 460523 (difference -210)",
+   "sgt1931 p.104 (f108) work_days adm_hospitals: lines vs Totaux: cells give 9116, printed 9656 (difference 540)",
+   "sgt1931 p.104 (f108) work_days int_penit_agricultural: lines vs Totaux: cells give 67406, printed 67419 (difference 13)",
+   "sgt1931 p.104 (f108) work_days int_penit_workshops: lines vs Totaux: cells give 111770, printed 111777 (difference 7)",
+   "sgt1931 p.104 (f108) work_days total: lines vs Totaux: cells give 461013, printed 460523 (difference -490)",
+   "sgt1934 p.70 (f48) work_days Kairouan: total = emp_municipalities + emp_beylical_works + emp_education + emp_agriculture_directorate + emp_hospitals + emp_salines + emp_mines + adm_controles_detached_gaols + adm_controles_in_prisons + adm_municipalities + adm_education_directorate + adm_agriculture_directorate + adm_public_works + adm_interior_directorate + adm_hospitals + adm_courts + int_contractors_earthworks + int_contractors_coffee_sorting + int_contractors_scourtins + int_penit_agricultural + int_penit_workshops: cells give 5270, printed 5312 (difference 42)",
+   "sgt1934 p.70 (f48) work_days Tunis: total = emp_municipalities + emp_beylical_works + emp_education + emp_agriculture_directorate + emp_hospitals + emp_salines + emp_mines + adm_controles_detached_gaols + adm_controles_in_prisons + adm_municipalities + adm_education_directorate + adm_agriculture_directorate + adm_public_works + adm_interior_directorate + adm_hospitals + adm_courts + int_contractors_earthworks + int_contractors_coffee_sorting + int_contractors_scourtins + int_penit_agricultural + int_penit_workshops: cells give 139687, printed 139387 (difference -300)",
+   "sgt1934 p.70 (f48) work_days int_penit_agricultural: lines vs TOTAUX: cells give 81283, printed 81287 (difference 4)",
+   "sgt1934 p.70 (f48) work_days total: lines vs TOTAUX: cells give 409534, printed 409514 (difference -20)",
    "sgt1935 p.64 (f84) work_days Djebel Djougar: total = emp_municipalities + emp_beylical_works + emp_education_directorate + emp_agriculture_directorate + emp_hospital_establishments + emp_salines + emp_mines + adm_controles_detached + adm_controles_prison_seat + adm_municipalities + adm_secretariat_general + adm_agriculture_directorate + adm_public_works_directorate + adm_direction_interior + adm_hospital_establishments + adm_courts + int_contractors_earthworks + int_contractors_coffee_sorting + int_contractors_scourtins_making + int_penit_agricultural + int_penit_workshops: cells give 89379, printed 99379 (difference 10000)",
    "sgt1935 p.64 (f84) work_days total: lines vs Totaux: cells give 430156, printed 420156 (difference -10000)"
   ],
@@ -339,27 +604,49 @@
   "overlap_diffs": []
  },
  "prisons_condemned_offence": {
-  "rows": 2496,
-  "checks": 821,
+  "rows": 3935,
+  "checks": 1291,
   "failed": [
+   "sgt1921 p.73 (f47) condemned_offence Attentat à la pudeur: ps.Total = ps.Français + ps.Européens + ps.Algériens + ps.Tunisiens + ps.Tripolitains + ps.Israélites: cells give 167, printed 163 (difference -4)",
+   "sgt1921 p.73 (f47) condemned_offence ps.Européens: lines vs Totaux: cells give 159, printed 155 (difference -4)",
    "sgt1922 p.73 (f97) condemned_offence Vol: ps.Total = ps.Français + ps.Européens + ps.Algériens + ps.Tunisiens + ps.Tripolitains + ps.Israélites: cells give 3032, printed 3035 (difference 3)",
    "sgt1922 p.73 (f97) condemned_offence ps.Français: lines vs Totaux: cells give 28, printed 31 (difference 3)",
    "sgt1929 p.93 (f121) condemned_offence Totaux: ps.Total = ps.Français + ps.Algériens + ps.Européens + ps.Musulmans + ps.Israélites + ps.Divers: cells give 7272, printed 7273 (difference 1)",
    "sgt1929 p.93 (f121) condemned_offence ps.Français: lines vs Totaux: cells give 27, printed 26 (difference -1)",
+   "sgt1931 p.103 (f107) condemned_offence pl.Musulmans: lines vs Totaux: cells give 309, printed 311 (difference 2)",
+   "sgt1931 p.103 (f107) condemned_offence pl.Total: lines vs Totaux: cells give 319, printed 321 (difference 2)",
+   "sgt1933 p.73 (f49) condemned_offence TOTAUX: hl.Total = hl.Français + hl.Algériens + hl.Européens + hl.Musulmans + hl.Israélites + hl.Divers: cells give 52, printed 51 (difference -1)",
+   "sgt1933 p.73 (f49) condemned_offence Ivresse: ps.Total = ps.Français + ps.Algériens + ps.Européens + ps.Musulmans + ps.Israélites + ps.Divers: cells give 1449, printed 1458 (difference 9)",
+   "sgt1933 p.73 (f49) condemned_offence hl.Divers: lines vs TOTAUX: cells give 2, printed 3 (difference 1)",
+   "sgt1933 p.73 (f49) condemned_offence ps.Musulmans: lines vs TOTAUX: cells give 5949, printed 5958 (difference 9)",
+   "sgt1934 p.69 (f47) condemned_offence pl.Français: lines vs TOTAUX: cells give 5, printed 4 (difference -1)",
+   "sgt1934 p.69 (f47) condemned_offence pl.Algériens: lines vs TOTAUX: cells give 3, printed 4 (difference 1)",
    "sgt1935 p.63 (f83) condemned_offence Attentat à la pudeur: ps.Total = ps.Français + ps.Algériens + ps.Européens + ps.Musulmans + ps.Israélites + ps.Divers: cells give 206, printed 205 (difference -1)",
    "sgt1935 p.63 (f83) condemned_offence Attentat à la pudeur: grand_total = dp.Européens + dp.Tunisiens + hl.Total + rc.Total + pl.Total + ps.Total: cells give 234, printed 235 (difference 1)",
    "sgt1935 p.63 (f83) condemned_offence ps.Total: lines vs Totaux: cells give 9479, printed 9480 (difference 1)",
    "sgt1936 p.47 (f58) condemned_offence Totaux: pl.Total = pl.Français + pl.Algériens + pl.Européens + pl.Musulmans + pl.Israélites + pl.Divers: cells give 351, printed 341 (difference -10)",
    "sgt1936 p.47 (f58) condemned_offence pl.Musulmans: lines vs Totaux: cells give 320, printed 330 (difference 10)",
+   "sgt1937 p.47 (f26) condemned_offence Attentat à la pudeur: ps.Total = ps.Français + ps.Algériens + ps.Européens + ps.Musulmans + ps.Israélites + ps.Divers: cells give 138, printed 135 (difference -3)",
+   "sgt1937 p.47 (f26) condemned_offence ps.Israélites: lines vs TOTAUX: cells give 112, printed 109 (difference -3)",
+   "sgt1938 p.45 (f25) condemned_offence TOTAUX: hl.Total = hl.Français + hl.Algériens + hl.Européens + hl.Musulmans + hl.Israélites + hl.Divers: cells give 38, printed 41 (difference 3)",
+   "sgt1938 p.45 (f25) condemned_offence hl.Musulmans: lines vs TOTAUX: cells give 41, printed 38 (difference -3)",
+   "sgt1938 p.45 (f25) condemned_offence rc.Musulmans: lines vs TOTAUX: cells give 10, printed 7 (difference -3)",
+   "sgt1938 p.45 (f25) condemned_offence rc.Total: lines vs TOTAUX: cells give 16, printed 13 (difference -3)",
    "sgt1926 p.93 (f657) condemned_offence Totaux, all sentences vs the nationality / age table's total (sgt1926 p.93 (f657) condemned_age): cells give 9148, printed 9149 (difference 1)"
   ],
   "overlap_compared": 0,
   "overlap_diffs": []
  },
  "prisons_condemned_nationality_age": {
-  "rows": 1551,
-  "checks": 670,
+  "rows": 2475,
+  "checks": 1041,
   "failed": [
+   "sgt1921 p.73 (f47) condemned_age — (Algériens): total = age_0_10 + age_11_15 + age_16_20 + age_21_30 + age_31_40 + age_41_50 + age_51_plus: cells give 174, printed 171 (difference -3)",
+   "sgt1921 p.73 (f47) condemned_age Musulmans (sujets musulmans): total = age_0_10 + age_11_15 + age_16_20 + age_21_30 + age_31_40 + age_41_50 + age_51_plus: cells give 8019, printed 8022 (difference 3)",
+   "sgt1921 p.73 (f47) condemned_age — (Algériens): age_total = age_0_10 + age_11_15 + age_16_20 + age_21_30 + age_31_40 + age_41_50 + age_51_plus: cells give 174, printed 171 (difference -3)",
+   "sgt1921 p.73 (f47) condemned_age Musulmans (sujets musulmans): age_total = age_0_10 + age_11_15 + age_16_20 + age_21_30 + age_31_40 + age_41_50 + age_51_plus: cells give 8019, printed 8022 (difference 3)",
+   "sgt1921 p.73 (f47) condemned_age age_11_15: lines vs Totaux: cells give 250, printed 247 (difference -3)",
+   "sgt1921 p.73 (f47) condemned_age age_21_30: lines vs Totaux: cells give 3808, printed 3811 (difference 3)",
    "sgt1922 p.73 (f97) condemned_age Italiens: total = age_0_10 + age_11_15 + age_16_20 + age_21_30 + age_31_40 + age_41_50 + age_51_plus: cells give 141, printed 144 (difference 3)",
    "sgt1922 p.73 (f97) condemned_age Totaux: total = age_0_10 + age_11_15 + age_16_20 + age_21_30 + age_31_40 + age_41_50 + age_51_plus: cells give 8224, printed 8227 (difference 3)",
    "sgt1922 p.73 (f97) condemned_age Italiens: age_total = age_0_10 + age_11_15 + age_16_20 + age_21_30 + age_31_40 + age_41_50 + age_51_plus: cells give 141, printed 144 (difference 3)",
@@ -382,7 +669,13 @@
    "sgt1929 p.93 (f121) condemned_age first_offender: lines vs Totaux: cells give 4109, printed 4035 (difference -74)",
    "sgt1929 p.93 (f121) condemned_age recidivist: lines vs Totaux: cells give 3692, printed 3795 (difference 103)",
    "sgt1930 p.97 (f655) condemned_age Totaux: total = age_0_10 + age_11_15 + age_16_20 + age_21_30 + age_31_40 + age_41_50 + age_51_plus: cells give 7838, printed 7828 (difference -10)",
-   "sgt1930 p.97 (f655) condemned_age age_51_plus: lines vs Totaux: cells give 387, printed 397 (difference 10)"
+   "sgt1930 p.97 (f655) condemned_age age_51_plus: lines vs Totaux: cells give 387, printed 397 (difference 10)",
+   "sgt1932 p.103 (f64) condemned_age first_offender: lines vs Totaux: cells give 3732, printed 3731 (difference -1)",
+   "sgt1932 p.103 (f64) condemned_age recidivist: lines vs Totaux: cells give 3244, printed 3245 (difference 1)",
+   "sgt1933 p.73 (f49) condemned_age TOTAUX: total = male + female: cells give 7006, printed 6826 (difference -180)",
+   "sgt1933 p.73 (f49) condemned_age male: lines vs TOTAUX: cells give 6682, printed 6862 (difference 180)",
+   "sgt1938 p.45 (f25) condemned_age Tunisiens Musulmans: total = age_0_10 + age_11_15 + age_16_20 + age_21_30 + age_31_40 + age_41_50 + age_51_plus: cells give 9582, printed 9552 (difference -30)",
+   "sgt1938 p.45 (f25) condemned_age age_0_10: lines vs TOTAUX: cells give 50, printed 20 (difference -30)"
   ],
   "overlap_compared": 0,
   "overlap_diffs": []

@@ -2,13 +2,13 @@
 
 *Water service: receipts from the sale of water, per locality, for the edition year.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939 (stored values). Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
+Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1939 (stored values). Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 38, f62; sgt1923 (`bpt6k9105649x`): p. 42, f544; sgt1924 (`bpt6k9105649x`): p. 42, f1032; sgt1925 (`bpt6k9105650k`): p. 42, f66; sgt1926 (`bpt6k9105650k`): p. 50, f614; sgt1927 (`bpt6k91056510`): p. 50, f78; sgt1928 (`bpt6k91056510`): p. 50, f602; sgt1929 (`bpt6k9105652d`): p. 50, f78; sgt1930 (`bpt6k9105652d`): p. 52, f610; sgt1935 (`bpt6k9105653t`): p. 29, f49; sgt1936 (`bpt6k91056547`): p. 21, f32; sgt1939 (`bpt6k9105739w`): p. 22, f28.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 38, f30; sgt1922 (`bpt6k9105649x`): p. 38, f62; sgt1923 (`bpt6k9105649x`): p. 42, f544; sgt1924 (`bpt6k9105649x`): p. 42, f1032; sgt1925 (`bpt6k9105650k`): p. 42, f66; sgt1926 (`bpt6k9105650k`): p. 50, f614; sgt1927 (`bpt6k91056510`): p. 50, f78; sgt1928 (`bpt6k91056510`): p. 50, f602; sgt1929 (`bpt6k9105652d`): p. 50, f78; sgt1930 (`bpt6k9105652d`): p. 52, f610; sgt1931 (`bc6p06z32h3`): p. 57, f64; sgt1932 (`bc6p06xpg03`): p. 57, f41; sgt1933 (`bc6p06xpt1j`): p. 29, f27; sgt1934 (`bc6p06xk6pp`): p. 29, f27; sgt1935 (`bpt6k9105653t`): p. 29, f49; sgt1936 (`bpt6k91056547`): p. 21, f32; sgt1937 (`bc6p06xjj40`): p. 21, f13; sgt1939 (`bpt6k9105739w`): p. 22, f28.
 
 Rebuild: `python3 data-raw/yearbook_other_chapters/extract_communes.py build` (transcriptions `../transcribed/communes_water_<edition>.txt`). Per-check output: `communes_validation_services.json`.
 
-Rows: 338. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1935, 1936, 1939.
+Rows: 619. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1935, 1936, 1937, 1939.
 
 Printed once per edition (SPEC_ADDENDUM rule 5), as the last column of the pipe-length table (`communes_water_pipes.md`); `year` = the year of the receipts. No year is printed twice.
 
@@ -36,7 +36,7 @@ Printed once per edition (SPEC_ADDENDUM rule 5), as the last column of the pipe-
 ## Validation
 
 - No totals are printed, so there is no sum check; each year is printed once, so there is no overlap comparison (the sgt1927 heading was checked against sgt1926 as above).
-- Rows per edition: sgt1922 7, sgt1923 7, sgt1924 7, sgt1925 23, sgt1926 24, sgt1927 29, sgt1928 34, sgt1929 23, sgt1930 34, sgt1935 49, sgt1936 51, sgt1939 50.
+- Rows per edition: sgt1921 5, sgt1922 7, sgt1923 7, sgt1924 7, sgt1925 23, sgt1926 24, sgt1927 29, sgt1928 34, sgt1929 23, sgt1930 34, sgt1931 74, sgt1932 47, sgt1933 49, sgt1934 49, sgt1935 49, sgt1936 51, sgt1937 57, sgt1939 50.
 - Flagged cells: 5.
   - sgt1936 El-Aroussa: not_applicable ("Les régies ne fonctionnent qu'à partir du 1er janvier 1937")
   - sgt1936 Le Goubellat: not_applicable ("Les régies ne fonctionnent qu'à partir du 1er janvier 1937")

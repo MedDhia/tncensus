@@ -2,13 +2,13 @@
 
 *Guard staff compared with the maximum daily number of prisoners, by prison.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Établissements pénitentiaires*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Établissements pénitentiaires*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 78, f102; sgt1923 (`bpt6k9105649x`): p. 84, f586; sgt1924 (`bpt6k9105649x`): p. 86, f1076; sgt1925 (`bpt6k9105650k`): p. 88, f112; sgt1926 (`bpt6k9105650k`): p. 99, f663; sgt1927 (`bpt6k91056510`): p. 97, f125; sgt1928 (`bpt6k91056510`): p. 97, f649; sgt1929 (`bpt6k9105652d`): p. 99, f127; sgt1930 (`bpt6k9105652d`): p. 103, f661; sgt1935 (`bpt6k9105653t`): p. 69, f89.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 78, f50; sgt1922 (`bpt6k9105649x`): p. 78, f102; sgt1923 (`bpt6k9105649x`): p. 84, f586; sgt1924 (`bpt6k9105649x`): p. 86, f1076; sgt1925 (`bpt6k9105650k`): p. 88, f112; sgt1926 (`bpt6k9105650k`): p. 99, f663; sgt1927 (`bpt6k91056510`): p. 97, f125; sgt1928 (`bpt6k91056510`): p. 97, f649; sgt1929 (`bpt6k9105652d`): p. 99, f127; sgt1930 (`bpt6k9105652d`): p. 103, f661; sgt1931 (`bc6p06z32h3`): p. 109, f111; sgt1932 (`bc6p06xpg03`): p. 109, f67; sgt1933 (`bc6p06xpt1j`): p. 79, f52; sgt1934 (`bc6p06xk6pp`): p. 75, f50; sgt1935 (`bpt6k9105653t`): p. 69, f89.
 
 Transcriptions: `../transcribed/prisons_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_prisons.py build`.
 
-Rows: 896. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1935.
+Rows: 1357. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935.
 
 Units: prisoners (maximum daily population); staff members.
 
@@ -42,7 +42,14 @@ Every cell was read on the native-resolution page images (crop of the table).
 
 ## Validation
 
-- Checks against printed totals and identities: 35; passed: 35; failed: 0.
+- Checks against printed totals and identities: 55; passed: 51; failed: 4.
+
+Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
+
+  - sgt1931 p.109 (f111) guard agents_indigenous: lines vs Totaux: cells give 47, printed 49 (difference 2)
+  - sgt1932 p.109 (f67) guard max_daily: lines vs Totaux: cells give 3273, printed 0 (difference -3273)
+  - sgt1933 p.79 (f52) guard max_daily: lines vs TOTAUX: cells give 3388, printed 0 (difference -3388)
+  - sgt1934 p.75 (f50) guard max_daily: lines vs TOTAUX: cells give 3850, printed 0 (difference -3850)
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
@@ -52,6 +59,6 @@ Every cell was read on the native-resolution page images (crop of the table).
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (14 printings): sgt1922 f102, sgt1923 f586, sgt1924 f1076, sgt1925 f112, sgt1926 f663, sgt1927 f125, sgt1928 f649, sgt1929 f127, sgt1930 f661, sgt1935 f89, sgt1922 f102, sgt1923 f586, sgt1924 f1076, sgt1925 f112.
+- Read cell by cell on the page images (20 printings): sgt1921 f50, sgt1922 f102, sgt1923 f586, sgt1924 f1076, sgt1925 f112, sgt1926 f663, sgt1927 f125, sgt1928 f649, sgt1929 f127, sgt1930 f661, sgt1931 f111, sgt1932 f67, sgt1933 f52, sgt1934 f50, sgt1935 f89, sgt1921 f50, sgt1922 f102, sgt1923 f586, sgt1924 f1076, sgt1925 f112.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

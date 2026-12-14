@@ -2,13 +2,13 @@
 
 *Public assistance budget: credits (expenditure) by article (sgt1924–sgt1930).*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930. Source gallica.bnf.fr / BnF.
+Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1937, sgt1938. Source gallica.bnf.fr / BnF.
 
-Pages and views of the stored values: sgt1924 (`bpt6k9105649x`): p. 48, f1038, p. 49, f1039, p. 50, f1040, p. 51, f1041; sgt1925 (`bpt6k9105650k`): p. 48, f72, p. 49, f73, p. 50, f74, p. 51, f75; sgt1926 (`bpt6k9105650k`): p. 57, f621, p. 58, f622, p. 59, f623; sgt1927 (`bpt6k91056510`): p. 56, f84, p. 57, f85, p. 58, f86, p. 59, f87; sgt1928 (`bpt6k91056510`): p. 56, f608, p. 57, f609, p. 58, f610, p. 59, f611, p. 61, f613; sgt1929 (`bpt6k9105652d`): p. 58, f86, p. 59, f87, p. 60, f88, p. 61, f89; sgt1930 (`bpt6k9105652d`): p. 61, f619, p. 62, f620, p. 63, f621.
+Pages and views of the stored values: sgt1924 (`bpt6k9105649x`): p. 48, f1038, p. 49, f1039, p. 50, f1040, p. 51, f1041; sgt1925 (`bpt6k9105650k`): p. 48, f72, p. 49, f73, p. 50, f74, p. 51, f75; sgt1926 (`bpt6k9105650k`): p. 57, f621, p. 58, f622, p. 59, f623; sgt1927 (`bpt6k91056510`): p. 56, f84, p. 57, f85, p. 58, f86, p. 59, f87; sgt1928 (`bpt6k91056510`): p. 56, f608, p. 57, f609, p. 58, f610, p. 59, f611, p. 61, f613; sgt1929 (`bpt6k9105652d`): p. 58, f86, p. 59, f87, p. 60, f88, p. 61, f89; sgt1930 (`bpt6k9105652d`): p. 61, f619, p. 62, f620, p. 63, f621; sgt1931 (`bc6p06z32h3`): p. 68, f73, p. 69, f74; sgt1932 (`bc6p06xpg03`): p. 68, f47; sgt1933 (`bc6p06xpt1j`): p. 39, f32; sgt1934 (`bc6p06xk6pp`): p. 37, f31; sgt1937 (`bc6p06xjj40`): p. 30, f18; sgt1938 (`bc6p06xkf8q`): p. 28, f17.
 
 Transcriptions: `../transcribed/health_finance_<edition>.txt`, sections `[budget_expenditure]`, `[complementary_allocations]`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_finance.py build`. Per-check output: `health_finance_validation.json`.
 
-Rows: 671. Years: 1924–1930. Unit of `value`: francs; amounts are as printed, centimes kept as decimals (printed » = 0).
+Rows: 1909. Years: 1924–1938 (13 years: 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1937, 1938). Unit of `value`: francs; amounts are as printed, centimes kept as decimals (printed » = 0).
 
 Printed once per edition; all editions are kept (SPEC_ADDENDUM rule 5).
 
@@ -46,7 +46,7 @@ Identified misprints (printed value kept, `total_mismatch`): sgt1928 art. 3 (Ali
 
 ## Validation
 
-- Checks against printed totals: 395; passed: 367; failed: 28.
+- Checks against printed totals: 496; passed: 467; failed: 29.
 
 Failed checks (printed values kept, unless a flag below says otherwise; `L<n>` = line of the transcription file). See the commentary above for which ones were re-read on the page images and which are repeated identically in several printings:
 
@@ -78,6 +78,7 @@ Failed checks (printed values kept, unless a flag below says otherwise; `L<n>` =
   - sgt1929 budget_expenditure TOTAUX (line 93) col 0: cells give 1344500.0, printed 1344000
   - sgt1929 budget_expenditure TOTAUX (line 93) col 1: cells give 710000, printed 690000
   - sgt1929 budget_expenditure TOTAUX (line 93) col 2: cells give 2033600.1, printed 2034000
+  - sgt1931 budget_expenditure art 1.V.4c Société française de bienfaisance de Tun: titles vs total: cells give 50000, printed 68000
 
 - Flagged cells: not_applicable: 2, total_mismatch: 4.
 
@@ -90,10 +91,11 @@ Failed checks (printed values kept, unless a flag below says otherwise; `L<n>` =
 
 ## Cross-check of budget totals
 
-The total of each budget year printed in the receipt series, the expenditure series, the receipts table and the credits table of every edition that prints it, and the printed difference with the previous budget (totals line) against the two totals: 81 comparisons, 76 equal.
-  - 1919: receipts series TOTAUX (sgt1922) 252937.5 vs expenditure series TOTAUX (sgt1923) 238937.5
-  - 1920: receipts series TOTAUX (sgt1922) 349700 vs expenditure series TOTAUX (sgt1923) 350700
+The total of each budget year printed in the receipt series, the expenditure series, the receipts table and the credits table of every edition that prints it, and the printed difference with the previous budget (totals line) against the two totals: 106 comparisons, 100 equal.
+  - 1919: receipts series TOTAUX (sgt1921) 252937.5 vs expenditure series TOTAUX (sgt1923) 238937.5
+  - 1920: receipts series TOTAUX (sgt1921) 349700 vs expenditure series TOTAUX (sgt1923) 350700
   - 1926: receipts series TOTAUX (sgt1926) 924100 vs budget receipts TOTAUX (sgt1926) 1019100
   - 1926: receipts series TOTAUX (sgt1926) 924100 vs budget receipts TOTAUX (sgt1927) 1019100
   - 1926: receipts series TOTAUX (sgt1926) 924100 vs budget credits TOTAUX (sgt1926) 1019100
+  - 1932: budget receipts TOTAUX (sgt1932) 2647389.5 vs budget receipts TOTAUX (sgt1933) 3309889
 

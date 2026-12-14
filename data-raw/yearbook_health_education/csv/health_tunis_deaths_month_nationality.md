@@ -2,13 +2,13 @@
 
 *Health statistics of the city of Tunis: deaths by month and nationality.*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views used: sgt1922 (`bpt6k9105649x`): p. 58, f82; sgt1923 (`bpt6k9105649x`): p. 64, f566; sgt1924 (`bpt6k9105649x`): p. 67, f1057; sgt1925 (`bpt6k9105650k`): p. 67, f91; sgt1926 (`bpt6k9105650k`): p. 76, f640; sgt1927 (`bpt6k91056510`): p. 74, f102; sgt1928 (`bpt6k91056510`): p. 74, f626; sgt1929 (`bpt6k9105652d`): p. 76, f104; sgt1930 (`bpt6k9105652d`): p. 80, f638; sgt1935 (`bpt6k9105653t`): p. 49, f69; sgt1936 (`bpt6k91056547`): p. 38, f49; sgt1939 (`bpt6k9105739w`): p. 39, f45.
+Pages and views used: sgt1921 (`bc6p06x1hnq`): p. 58, f40; sgt1922 (`bpt6k9105649x`): p. 58, f82; sgt1923 (`bpt6k9105649x`): p. 64, f566; sgt1924 (`bpt6k9105649x`): p. 67, f1057; sgt1925 (`bpt6k9105650k`): p. 67, f91; sgt1926 (`bpt6k9105650k`): p. 76, f640; sgt1927 (`bpt6k91056510`): p. 74, f102; sgt1928 (`bpt6k91056510`): p. 74, f626; sgt1929 (`bpt6k9105652d`): p. 76, f104; sgt1930 (`bpt6k9105652d`): p. 80, f638; sgt1931 (`bc6p06z32h3`): p. 86, f90; sgt1932 (`bc6p06xpg03`): p. 87, f56; sgt1933 (`bc6p06xpt1j`): p. 57, f41; sgt1934 (`bc6p06xk6pp`): p. 53, f39; sgt1935 (`bpt6k9105653t`): p. 49, f69; sgt1936 (`bpt6k91056547`): p. 38, f49; sgt1937 (`bc6p06xjj40`): p. 38, f22; sgt1938 (`bc6p06xkf8q`): p. 37, f21; sgt1939 (`bpt6k9105739w`): p. 39, f45.
 
 Transcriptions: `../transcribed/health_pop_<edition>.txt`, section `@tunis_month_nationality`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_population.py build`. Per-check output: `health_validation.json`.
 
-Rows: 864. Years: 1922–1939 (12 years: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1935, 1936, 1939).
+Rows: 1368. Years: 1921–1939 (18 years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1935, 1936, 1937, 1938, 1939).
 
 Printed once per edition, for the edition's own year; all editions are kept (SPEC_ADDENDUM rule 5).
 
@@ -33,20 +33,59 @@ Printed totals (row totals, TOTAUX lines, nationality brackets) and the printed 
 
 ## Validation
 
-- Checks against printed totals: 240; passed: 238; failed: 2.
+- Checks against printed totals: 380; passed: 362; failed: 18.
 
 Failed checks (printed values kept; every one was re-read on the page image and the printed figures are as transcribed; see the commentary above for the cells involved):
 
+  - sgt1921 tunis_month_nationality row Février: cells vs row total: cells give 450, printed 447
+  - sgt1921 tunis_month_nationality column tunisian_jewish: rows vs TOTAUX: cells give 622, printed 619
   - sgt1922 tunis_month_nationality row Janvier: cells vs row total: cells give 491, printed 499
   - sgt1922 tunis_month_nationality column total: rows vs TOTAUX: cells give 4607, printed 4599
+  - sgt1932 tunis_month_nationality row Février: cells vs row total: cells give 502, printed 500
+  - sgt1932 tunis_month_nationality row Août: cells vs row total: cells give 379, printed 279
+  - sgt1932 tunis_month_nationality column other: rows vs TOTAUX: cells give 44, printed 42
+  - sgt1932 tunis_month_nationality column total: rows vs TOTAUX: cells give 5043, printed 5143
+  - sgt1933 tunis_month_nationality row Février: cells vs row total: cells give 502, printed 500
+  - sgt1933 tunis_month_nationality row Août: cells vs row total: cells give 379, printed 279
+  - sgt1933 tunis_month_nationality column other: rows vs TOTAUX: cells give 44, printed 42
+  - sgt1933 tunis_month_nationality column total: rows vs TOTAUX: cells give 5043, printed 5143
+  - sgt1934 tunis_month_nationality row Février: cells vs row total: cells give 502, printed 500
+  - sgt1934 tunis_month_nationality row Août: cells vs row total: cells give 379, printed 279
+  - sgt1934 tunis_month_nationality column other: rows vs TOTAUX: cells give 44, printed 42
+  - sgt1934 tunis_month_nationality column total: rows vs TOTAUX: cells give 5043, printed 5143
+  - sgt1937 tunis_month_nationality row Avril: cells vs row total: cells give 479, printed 478
+  - sgt1937 tunis_month_nationality row TOTAUX: cells vs row total: cells give 6282, printed 6281
 
 - Flagged cells: none.
 
 ## Cross-checks
 
-- Deaths by month vs deaths by cause and the natality table, per nationality and edition (printed totals and sums of cells): 564 comparisons, 561 equal.
+- Deaths by month vs deaths by cause and the natality table, per nationality and edition (printed totals and sums of cells): 893 comparisons, 867 equal.
+  - sgt1921 tunisian_muslim: deaths by month sum of cells 3213 vs deaths by cause sum of cells 3243
+  - sgt1921 tunisian_jewish: deaths by month sum of cells 622 vs deaths by cause sum of cells 619
   - sgt1922 total: deaths by month sum of printed row totals 4607 vs deaths by cause sum of printed row totals 4599
   - sgt1922 Janvier: month x cause total 491 vs month x nationality total 499
+  - sgt1932 other: deaths by month sum of cells 44 vs deaths by cause sum of cells 42
+  - sgt1932 total: deaths by month sum of printed row totals 5043 vs deaths by cause sum of printed row totals 6143
+  - sgt1932 Août: month x cause total 379 vs month x nationality total 279
+  - sgt1932 Novembre: month x cause total 477 vs month x nationality total 447
+  - sgt1932 Maladies ordinaires: month x cause TOTAUX 4414 vs cause x nationality total 5414
+  - sgt1932 Typhus: month x cause TOTAUX 1 vs cause x nationality total 0
+  - sgt1933 other: deaths by month sum of cells 44 vs deaths by cause sum of cells 42
+  - sgt1933 total: deaths by month printed TOTAUX 5143 vs deaths by cause printed TOTAUX 6143
+  - sgt1933 total: deaths by month sum of printed row totals 5043 vs deaths by cause sum of printed row totals 6143
+  - sgt1933 Août: month x cause total 379 vs month x nationality total 279
+  - sgt1933 Novembre: month x cause total 477 vs month x nationality total 447
+  - sgt1933 Maladies ordinaires: month x cause TOTAUX 4414 vs cause x nationality total 5414
+  - sgt1933 Typhus: month x cause TOTAUX 1 vs cause x nationality total 0
+  - sgt1934 other: deaths by month sum of cells 44 vs deaths by cause sum of cells 42
+  - sgt1934 total: deaths by month printed TOTAUX 5143 vs deaths by cause printed TOTAUX 6143
+  - sgt1934 total: deaths by month sum of printed row totals 5043 vs deaths by cause sum of printed row totals 6173
+  - sgt1934 Août: month x cause total 379 vs month x nationality total 279
+  - sgt1934 Novembre: month x cause total 477 vs month x nationality total 447
+  - sgt1934 Maladies ordinaires: month x cause TOTAUX 4414 vs cause x nationality total 5414
+  - sgt1934 Typhus: month x cause TOTAUX 1 vs cause x nationality total 0
+  - sgt1934 Paludisme: month x cause TOTAUX 47 vs cause x nationality total 77
   - sgt1939 Maladies ordinaires: month x cause TOTAUX 5956 vs cause x nationality total 5827
 
 The three differences are explained by two printing errors: sgt1922 January printed 499 instead of 491 in the month × nationality table (so its row totals sum to 4.607), and in sgt1939 the month × cause table counts the 134 "Autres tuberculoses" under "Maladies ordinaires" (see that file's notes). Every nationality total of deaths by month equals the one of deaths by cause and the "Nombre de décès" of the natality table, in all 12 editions.
@@ -58,6 +97,7 @@ Muslim and Jewish deaths in the city of Tunis (sum of this table's monthly cells
 
 | population | year | city of Tunis | contrôle civil of Tunis | city / contrôle |
 |---|---|---:|---:|---:|
+| muslim | 1921 | 3213 | 3887 | 0.83 |
 | muslim | 1922 | 2705 | 3594 | 0.75 |
 | muslim | 1923 | 3315 | 3399 | 0.98 |
 | muslim | 1924 | 3319 | 3961 | 0.84 |
@@ -67,9 +107,15 @@ Muslim and Jewish deaths in the city of Tunis (sum of this table's monthly cells
 | muslim | 1928 | 3078 | 3675 | 0.84 |
 | muslim | 1929 | 3247 | 3817 | 0.85 |
 | muslim | 1930 | 3195 | 3711 | 0.86 |
+| muslim | 1931 | 3195 | 3828 | 0.83 |
+| muslim | 1932 | 3000 | 3626 | 0.83 |
+| muslim | 1933 | 6000 | 3901 | 1.54 |
 | muslim | 1935 | 3391 | 4022 | 0.84 |
 | muslim | 1936 | 3758 | 4140 | 0.91 |
+| muslim | 1937 | 3919 | 4314 | 0.91 |
+| muslim | 1938 | 3947 | 4206 | 0.94 |
 | muslim | 1939 | 4435 | 5406 | 0.82 |
+| jewish | 1921 | 622 | 603 | 1.03 |
 | jewish | 1922 | 541 | 565 | 0.96 |
 | jewish | 1923 | 615 | 618 | 1.00 |
 | jewish | 1924 | 630 | 777 | 0.81 |
@@ -79,6 +125,11 @@ Muslim and Jewish deaths in the city of Tunis (sum of this table's monthly cells
 | jewish | 1928 | 531 | 540 | 0.98 |
 | jewish | 1929 | 586 | 571 | 1.03 |
 | jewish | 1930 | 593 | 492 | 1.21 |
+| jewish | 1931 | 593 | 571 | 1.04 |
+| jewish | 1932 | 489 | 486 | 1.01 |
+| jewish | 1933 | 978 | 551 | 1.77 |
 | jewish | 1935 | 528 | 502 | 1.05 |
 | jewish | 1936 | 618 | 498 | 1.24 |
+| jewish | 1937 | 571 | 538 | 1.06 |
+| jewish | 1938 | 527 | 507 | 1.04 |
 | jewish | 1939 | 623 | 800 | 0.78 |

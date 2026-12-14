@@ -2,13 +2,13 @@
 
 *Tunisian justice, Ouzara: civil and correctional appeals, by court of first instance.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Justice*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Justice*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 67, f91; sgt1923 (`bpt6k9105649x`): p. 76, f574; sgt1924 (`bpt6k9105649x`): p. 74, f1064; sgt1925 (`bpt6k9105650k`): p. 73, f97; sgt1926 (`bpt6k9105650k`): p. 83, f647; sgt1927 (`bpt6k91056510`): p. 85, f109; sgt1928 (`bpt6k91056510`): p. 81, f633; sgt1929 (`bpt6k9105652d`): p. 83, f111; sgt1930 (`bpt6k9105652d`): p. 87, f645.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 67, f44; sgt1922 (`bpt6k9105649x`): p. 67, f91; sgt1923 (`bpt6k9105649x`): p. 76, f574; sgt1924 (`bpt6k9105649x`): p. 74, f1064; sgt1925 (`bpt6k9105650k`): p. 73, f97; sgt1926 (`bpt6k9105650k`): p. 83, f647; sgt1927 (`bpt6k91056510`): p. 85, f109; sgt1928 (`bpt6k91056510`): p. 81, f633; sgt1929 (`bpt6k9105652d`): p. 83, f111; sgt1930 (`bpt6k9105652d`): p. 87, f645; sgt1931 (`bc6p06z32h3`): p. 93, f97; sgt1932 (`bc6p06xpg03`): p. 93, f59; sgt1933 (`bc6p06xpt1j`): p. 63, f44; sgt1934 (`bc6p06xk6pp`): p. 59, f42.
 
 Transcriptions: `../transcribed/justice_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_justice.py build`.
 
-Rows: 686. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930.
+Rows: 1008. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934.
 
 Unit: number of cases (integer); `»` printed = 0.
 
@@ -35,7 +35,7 @@ The page-by-page survey of the chapter in every edition (every table found, with
 
 ## Validation
 
-- Checks against printed totals and identities: 450; passed: 441; failed: 9.
+- Checks against printed totals and identities: 660; passed: 643; failed: 17.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -46,6 +46,14 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1926 p.83 (f647) tn_appeals_civil total_to_judge: lines vs TOTAUX: cells give 3702, printed 3602 (difference -100)
   - sgt1928 p.81 (f633) tn_appeals_civil Le Kef: out_total = confirmed + partly_reversed + fully_reversed + struck_off: cells give 162, printed 172 (difference 10)
   - sgt1928 p.81 (f633) tn_appeals_civil TOTAUX: out_total = confirmed + partly_reversed + fully_reversed + struck_off: cells give 1123, printed 1133 (difference 10)
+  - sgt1931 p.93 (f97) tn_appeals_civil Le Kef: out_total = confirmed + partly_reversed + fully_reversed + struck_off: cells give 195, printed 191 (difference -4)
+  - sgt1931 p.93 (f97) tn_appeals_civil Sfax: out_total = confirmed + partly_reversed + fully_reversed + struck_off: cells give 205, printed 209 (difference 4)
+  - sgt1932 p.93 (f59) tn_appeals_civil Kairouan: pending_end = total_to_judge + -out_total: cells give 168, printed 173 (difference 5)
+  - sgt1932 p.93 (f59) tn_appeals_civil Sfax: pending_end = total_to_judge + -out_total: cells give 173, printed 168 (difference -5)
+  - sgt1933 p.63 (f44) tn_appeals_civil Le Kef: total_to_judge = pending_start + entered: cells give 333, printed 323 (difference -10)
+  - sgt1933 p.63 (f44) tn_appeals_civil TOTAUX: total_to_judge = pending_start + entered: cells give 3488, printed 3478 (difference -10)
+  - sgt1933 p.63 (f44) tn_appeals_civil Sousse: pending_end = total_to_judge + -out_total: cells give 390, printed 310 (difference -80)
+  - sgt1933 p.63 (f44) tn_appeals_civil pending_end: lines vs TOTAUX: cells give 2091, printed 2171 (difference 80)
   - sgt1922 p.67 (f91) tn_appeals_correctional TOTAUX: pending_end = total_to_judge + -out_total: cells give 175, printed 185 (difference 10)
   - sgt1922 p.67 (f91) tn_appeals_correctional pending_end: lines vs TOTAUX: cells give 175, printed 185 (difference 10)
 
@@ -62,6 +70,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (5 printings): sgt1923 f574, sgt1926 f647, sgt1927 f109, sgt1928 f633, sgt1930 f645.
+- Read cell by cell on the page images (11 printings): sgt1921 f44, sgt1921 f44, sgt1923 f574, sgt1926 f647, sgt1927 f109, sgt1928 f633, sgt1930 f645, sgt1931 f97, sgt1932 f59, sgt1933 f44, sgt1934 f42.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (8 printings): sgt1922 f91, sgt1922 f91, sgt1923 f574, sgt1924 f1064, sgt1924 f1064, sgt1925 f97, sgt1925 f97, sgt1929 f111.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 10.

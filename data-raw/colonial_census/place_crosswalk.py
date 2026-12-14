@@ -50,7 +50,7 @@ CONTROLE = {
     "Gafsa": "Gafsa", "Contrôle de Gafsa": "Gafsa",
     "Grombalia": "Grombalia", "Contrôle de Grombalia": "Grombalia",
     "Kairouan": "Kairouan", "Contrôle de Kairouan": "Kairouan",
-    "Le Kef": "Le Kef", "Kef (Le)": "Le Kef", "Kef": "Le Kef", "Contrôle du Kef": "Le Kef",
+    "Le Kef": "Le Kef", "Kef (Le)": "Le Kef", "Kef (le)": "Le Kef", "Kef": "Le Kef", "Contrôle du Kef": "Le Kef",
     "Maktar": "Maktar", "Mactar": "Maktar", "Contrôle de Mactar": "Maktar",
     "Medjez-el-Bab": "Medjez-el-Bab", "Medjez-El-Bab": "Medjez-el-Bab",
     "Medjez": "Medjez-el-Bab", "Mdejez-el-Bab": "Medjez-el-Bab",
@@ -78,6 +78,7 @@ CONTROLE = {
     "Extrême-Sud": "Territoires militaires du Sud",
     "Zarzis": "Territoires militaires du Sud",
     "Territ. milit.": "Territoires militaires du Sud", "Territoires militaires du Sud": "Territoires militaires du Sud",
+    "Territoires Militaires du Sud": "Territoires militaires du Sud",
     # 1906 Table G groups two districts in one row.
     "Béja et Medjez-el-Bab": "Béja et Medjez-el-Bab", "Gafsa et Tozeur": "Gafsa et Tozeur",
     "Gabès-Zarzis": "Gabès",

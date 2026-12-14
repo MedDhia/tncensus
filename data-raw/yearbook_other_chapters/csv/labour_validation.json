@@ -1,12 +1,15 @@
 {
  "labour_hbm_dwellings": {
   "rows": 90,
-  "checks": 31,
+  "checks": 63,
   "failed": [
    "sgt1930 p.489 (f1047) hbm_built workers: lines vs Totaux: cells give 305, printed 395 (difference 90)",
-   "sgt1930 p.489 (f1047) hbm_built Total général = sum of the Totaux indiv+coll+workers+military: cells give 1916, printed 1826 (difference -90)"
+   "sgt1930 p.489 (f1047) hbm_built Total général = sum of the Totaux indiv+coll+workers+military: cells give 1916, printed 1826 (difference -90)",
+   "sgt1934 p.301 (f163) hbm_built indiv: lines vs Totaux: cells give 1583, printed 1578 (difference -5)",
+   "sgt1934 p.301 (f163) hbm_built workers: lines vs Totaux: cells give 495, printed 494 (difference -1)",
+   "sgt1934 p.301 (f163) hbm_built military: lines vs Totaux: cells give 209, printed 495 (difference 286)"
   ],
-  "overlap_compared": 218,
+  "overlap_compared": 603,
   "overlap_diffs": [
    [
     [
@@ -30,6 +33,46 @@
    ],
    [
     [
+     "individual",
+     "1929-1930"
+    ],
+    "sgt1930",
+    "284",
+    "sgt1931",
+    "291"
+   ],
+   [
+    [
+     "individual",
+     "1933 (1)"
+    ],
+    "sgt1932",
+    "17",
+    "sgt1939",
+    "38"
+   ],
+   [
+    [
+     "individual",
+     "1933"
+    ],
+    "sgt1933",
+    "33",
+    "sgt1939",
+    "38"
+   ],
+   [
+    [
+     "collective",
+     "1933 (1)"
+    ],
+    "sgt1932",
+    "38",
+    "sgt1939",
+    "114"
+   ],
+   [
+    [
      "workers",
      "1929"
     ],
@@ -40,6 +83,16 @@
    ],
    [
     [
+     "workers",
+     "1933 (1)"
+    ],
+    "sgt1932",
+    "0",
+    "sgt1939",
+    "193"
+   ],
+   [
+    [
      "military",
      "1929"
     ],
@@ -47,6 +100,96 @@
     "206",
     "sgt1939",
     "0"
+   ],
+   [
+    [
+     "military",
+     "1931"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1939",
+    "95"
+   ],
+   [
+    [
+     "military",
+     "1932"
+    ],
+    "sgt1931",
+    "94",
+    "sgt1939",
+    "36"
+   ],
+   [
+    [
+     "military",
+     "1932"
+    ],
+    "sgt1932",
+    "24",
+    "sgt1939",
+    "36"
+   ],
+   [
+    [
+     "military",
+     "1932"
+    ],
+    "sgt1933",
+    "24",
+    "sgt1939",
+    "36"
+   ],
+   [
+    [
+     "military",
+     "1932"
+    ],
+    "sgt1934",
+    "24",
+    "sgt1939",
+    "36"
+   ],
+   [
+    [
+     "maritime",
+     "1931"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1939",
+    "41"
+   ],
+   [
+    [
+     "maritime",
+     "1932"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1939",
+    "89"
+   ],
+   [
+    [
+     "maritime",
+     "1933 (1)"
+    ],
+    "sgt1932",
+    "0",
+    "sgt1939",
+    "30"
+   ],
+   [
+    [
+     "maritime",
+     "1938"
+    ],
+    "sgt1938",
+    "0",
+    "sgt1939",
+    "17"
    ]
   ],
   "flagged": [
@@ -66,24 +209,38 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ]
  },
  "labour_hbm_finance": {
-  "rows": 71,
-  "checks": 19,
+  "rows": 75,
+  "checks": 46,
   "failed": [
    "sgt1928 p.481 (f1033) hbm_finance cap: lines vs Totaux: cells give 27551397.52, printed 27551897.52 (difference 500.00)",
    "sgt1930 p.489 (f1047) hbm_finance Total général = sum of the Totaux cap+cap_workers+cap_military: cells give 70764110.54, printed 70764310.54 (difference 200.00)",
+   "sgt1932 p.481 (f254) hbm_finance subv: lines vs Totaux: cells give 14236000, printed 14336000 (difference 100000)",
+   "sgt1932 p.481 (f254) hbm_finance cap: lines vs Totaux: cells give 65145374.54, printed 65145374 (difference -0.54)",
+   "sgt1932 p.481 (f254) hbm_finance Total général = sum of the Totaux cap+cap_workers+cap_military+cap_maritime: cells give 103655061, printed 117991061 (difference 14336000)",
+   "sgt1933 p.305 (f165) hbm_finance subv: lines vs Totaux: cells give 14236000, printed 14336000 (difference 100000)",
+   "sgt1933 p.305 (f165) hbm_finance cap: lines vs Totaux: cells give 65145374.54, printed 65145374 (difference -0.54)",
+   "sgt1934 p.301 (f163) hbm_finance subv: lines vs Totaux: cells give 14236000, printed 14336000 (difference 100000)",
    "sgt1935 p.301 (f321) hbm_finance subv: lines vs Totaux: cells give 14236000, printed 14336000 (difference 100000)",
    "sgt1935 p.301 (f321) hbm_finance Total général = sum of the Totaux cap+cap_workers+cap_military+cap_maritime: cells give 108510629, printed 122856629 (difference 14346000)",
    "sgt1936 p.178 (f189) hbm_finance subv: lines vs Totaux: cells give 14236000, printed 14336000 (difference 100000)",
    "sgt1936 p.178 (f189) hbm_finance cap_workers: lines vs Totaux: cells give 10500000, printed 65145374 (difference 54645374)",
-   "sgt1936 p.178 (f189) hbm_finance Total général = sum of the Totaux cap+cap_workers+cap_military+cap_maritime: cells give 163156003, printed 122856629 (difference -40299374)"
+   "sgt1936 p.178 (f189) hbm_finance Total général = sum of the Totaux cap+cap_workers+cap_military+cap_maritime: cells give 163156003, printed 122856629 (difference -40299374)",
+   "sgt1937 p.160 (f83) hbm_finance subv: lines vs Totaux: cells give 14236000, printed 14336000 (difference 100000)",
+   "sgt1937 p.160 (f83) hbm_finance cap_workers: lines vs Totaux: cells give 10500000, printed 65145374 (difference 54645374)"
   ],
-  "overlap_compared": 175,
+  "overlap_compared": 523,
   "overlap_diffs": [
    [
     [
@@ -93,7 +250,7 @@
     ],
     "sgt1928",
     "56000",
-    "sgt1930",
+    "sgt1933",
     "36000"
    ],
    [
@@ -104,18 +261,7 @@
     ],
     "sgt1930",
     "1100000",
-    "sgt1936",
-    "1000000"
-   ],
-   [
-    [
-     "state_subsidy",
-     "",
-     "1930"
-    ],
-    "sgt1930",
-    "1100000",
-    "sgt1936",
+    "sgt1937",
     "1000000"
    ],
    [
@@ -126,8 +272,19 @@
     ],
     "sgt1927",
     "5287472.52",
-    "sgt1930",
+    "sgt1933",
     "5287472.54"
+   ],
+   [
+    [
+     "capital_invested",
+     "individual_and_collective",
+     "1927"
+    ],
+    "sgt1927",
+    "5201000",
+    "sgt1937",
+    "7830808"
    ],
    [
     [
@@ -137,7 +294,7 @@
     ],
     "sgt1928",
     "5287472.52",
-    "sgt1930",
+    "sgt1933",
     "5287472.54"
    ],
    [
@@ -159,7 +316,7 @@
     ],
     "sgt1929",
     "5287472.52",
-    "sgt1930",
+    "sgt1933",
     "5287472.54"
    ],
    [
@@ -170,8 +327,30 @@
     ],
     "sgt1929",
     "15980000",
-    "sgt1936",
+    "sgt1937",
     "16814168"
+   ],
+   [
+    [
+     "capital_invested",
+     "individual_and_collective",
+     "1927"
+    ],
+    "sgt1933",
+    "0",
+    "sgt1937",
+    "7830808"
+   ],
+   [
+    [
+     "capital_invested",
+     "individual_and_collective",
+     "1927"
+    ],
+    "sgt1934",
+    "0",
+    "sgt1937",
+    "7830808"
    ],
    [
     [
@@ -181,7 +360,7 @@
     ],
     "sgt1929",
     "8225000",
-    "sgt1936",
+    "sgt1937",
     "9768737"
    ],
    [
@@ -192,23 +371,78 @@
     ],
     "sgt1929",
     "14000000",
-    "sgt1936",
+    "sgt1937",
     "0"
+   ],
+   [
+    [
+     "capital_invested",
+     "military",
+     "1929-1930"
+    ],
+    "sgt1930",
+    "14000000",
+    "sgt1931",
+    "20000000"
+   ],
+   [
+    [
+     "capital_invested",
+     "military",
+     "1932"
+    ],
+    "sgt1932",
+    "2246400",
+    "sgt1937",
+    "3960000"
+   ],
+   [
+    [
+     "capital_invested",
+     "military",
+     "1932"
+    ],
+    "sgt1933",
+    "2246400",
+    "sgt1937",
+    "3960000"
+   ],
+   [
+    [
+     "capital_invested",
+     "military",
+     "1932"
+    ],
+    "sgt1934",
+    "2246400",
+    "sgt1937",
+    "3960000"
+   ],
+   [
+    [
+     "capital_invested",
+     "maritime",
+     "1933 (1)"
+    ],
+    "sgt1932",
+    "0",
+    "sgt1937",
+    "2006968"
    ]
   ],
-  "flagged": [
-   "sgt1936 1928 1927 / 1927-1928 / capital_invested / Capitaux investis = 7830808 (row_realigned)",
-   "sgt1936 1929 1929 / 1929 / capital_invested / Capitaux investis = 16814168 (row_realigned)",
-   "sgt1936 1929 1929 / 1929 / capital_invested / Capitaux investis = 9768737 (row_realigned)",
-   "sgt1930 1930 1930 / 1930 / state_subsidy / Subventions de l'Etat = 1100000 (reprint_corrected)"
-  ],
+  "flagged": [],
   "editions": [
    "sgt1927",
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935",
-   "sgt1936"
+   "sgt1936",
+   "sgt1937"
   ]
  },
  "labour_hbm_pending": {
@@ -223,8 +457,8 @@
   ]
  },
  "labour_accidents_nationality": {
-  "rows": 447,
-  "checks": 159,
+  "rows": 755,
+  "checks": 204,
   "failed": [
    "sgt1925 p.491 (f515) acc_nat Mines et Carrières: total = french + italian + indigenous + foreign: cells give 3715, printed 3735 (difference 20)",
    "sgt1925 p.491 (f515) acc_nat indigenous: lines vs Totaux: cells give 8922, printed 8942 (difference 20)",
@@ -248,17 +482,25 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ]
  },
  "labour_accidents_outcome": {
-  "rows": 414,
-  "checks": 155,
+  "rows": 750,
+  "checks": 200,
   "failed": [
    "sgt1928 p.483 (f1035) acc_sev Mines: total = dead + inc_perm + inc_temp + unknown: cells give 3884, printed 3914 (difference 30)",
    "sgt1928 p.483 (f1035) acc_sev dead: lines vs Totaux: cells give 43, printed 73 (difference 30)",
+   "sgt1932 p.483 (f255) acc_sev inc_temp: lines vs Totaux: cells give 14391, printed 14390 (difference -1)",
+   "sgt1937 p.162 (f83) acc_sev inc_temp: lines vs Totaux: cells give 19781, printed 19831 (difference 50)",
    "sgt1939 p.161 (f167) acc_sev Agriculture et forêts: total = dead + inc_perm + inc_temp + unknown: cells give 1858, printed 1866 (difference 8)",
    "sgt1939 p.161 (f167) acc_sev Transports : chemins de fer et tramways, autres transports par terre et entrepôts, poste et télégraphe, navigation aérienne et maritime: total = dead + inc_perm + inc_temp + unknown: cells give 2533, printed 2539 (difference 6)",
    "sgt1939 p.161 (f167) acc_sev Armées de terre et de mer: total = dead + inc_perm + inc_temp + unknown: cells give 108, printed 119 (difference 11)",
@@ -281,18 +523,25 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ]
  },
  "labour_accidents_causes": {
-  "rows": 1650,
-  "checks": 277,
+  "rows": 2910,
+  "checks": 388,
   "failed": [
    "sgt1926 p.476 (f1040) acc_cause Agriculture: total = motors + transmission + machines + lifting + autoclaves + explosives + hot_matter + falling_objects + worker_fall + handling + traction + hand_tools + miscellaneous + unknown + footwear: cells give 1246, printed 1245 (difference -1)",
    "sgt1926 p.476 (f1040) acc_cause handling: lines vs Totaux: cells give 2113, printed 2112 (difference -1)",
    "sgt1928 p.484 (f1036) acc_cause Agriculture et forêts: total = motors + transmission + machines + lifting + boilers + explosives + hot_matter + collapse + falls_height + loading + vehicles + railways + navigation + hand_tools + miscellaneous: cells give 1456, printed 1515 (difference 59)",
    "sgt1928 p.484 (f1036) acc_cause vehicles: lines vs Totaux: cells give 1411, printed 1470 (difference 59)",
+   "sgt1932 p.484 (f256) acc_cause falls_height: lines vs Totaux: cells give 1678, printed 1676 (difference -2)",
    "sgt1935 p.304 (f324) acc_cause Autres: total = motors + transmission + machines + lifting + boilers + explosives + hot_matter + collapse + falls_height + loading + vehicles + railways + navigation + hand_tools + miscellaneous: cells give 139, printed 189 (difference 50)",
    "sgt1935 p.304 (f324) acc_cause miscellaneous: lines vs Totaux: cells give 2448, printed 2498 (difference 50)",
    "sgt1936 p.180 (f191) acc_cause Mines: total = motors + transmission + machines + lifting + boilers + explosives + hot_matter + collapse + falls_height + loading + vehicles + railways + navigation + hand_tools + miscellaneous: cells give 1792, printed 1764 (difference -28)",
@@ -301,6 +550,8 @@
    "sgt1936 p.180 (f191) acc_cause hot_matter: lines vs Totaux: cells give 706, printed 707 (difference 1)",
    "sgt1936 p.180 (f191) acc_cause vehicles: lines vs Totaux: cells give 887, printed 859 (difference -28)",
    "sgt1936 p.180 (f191) acc_cause miscellaneous: lines vs Totaux: cells give 2448, printed 2498 (difference 50)",
+   "sgt1937 p.164 (f85) acc_cause vehicles: lines vs Totaux: cells give 1182, printed 1189 (difference 7)",
+   "sgt1937 p.164 (f85) acc_cause total: lines vs Totaux: cells give 20829, printed 20809 (difference -20)",
    "sgt1939 p.162 (f168) acc_cause Transports : chemins de fer et tramways, autres transports par terre et entrepôts, poste et télégraphe, navigation aérienne et maritime: total = motors + transmission + machines + lifting + boilers + explosives + hot_matter + collapse + falls_height + loading + vehicles + railways + navigation + hand_tools + miscellaneous: cells give 2549, printed 2539 (difference -10)",
    "sgt1939 p.162 (f168) acc_cause hot_matter: lines vs Totaux: cells give 375, printed 365 (difference -10)"
   ],
@@ -345,19 +596,25 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ]
  },
  "labour_strikes": {
   "rows": 168,
-  "checks": 90,
+  "checks": 110,
   "failed": [
    "sgt1936 p.182 (f193) strikes 1936: strikes = success + transaction + failure: cells give 0, printed 50 (difference 50)",
    "sgt1939 p.164 (f170) strikes 1936: strikes = success + transaction + failure: cells give 0, printed 50 (difference 50)"
   ],
-  "overlap_compared": 462,
+  "overlap_compared": 882,
   "overlap_diffs": [],
   "flagged": [],
   "editions": [
@@ -367,14 +624,20 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ]
  },
  "labour_strike_details": {
-  "rows": 153,
-  "checks": 42,
+  "rows": 201,
+  "checks": 70,
   "failed": [
    "sgt1929 p.486 (f514) strike_detail sum of days vs the yearly line: cells give 62, printed 65 (difference 3)"
   ],
@@ -387,12 +650,16 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935"
   ]
  },
  "labour_placement": {
   "rows": 480,
-  "checks": 213,
+  "checks": 393,
   "failed": [
    "sgt1928 p.486 (f1038) placement o1923: lines vs Totaux: cells give 587, printed 588 (difference 1)",
    "sgt1928 p.486 (f1038) placement p1923: lines vs Totaux: cells give 505, printed 455 (difference -50)",
@@ -400,19 +667,42 @@
    "sgt1929 p.488 (f516) placement p1923: lines vs Totaux: cells give 505, printed 455 (difference -50)",
    "sgt1930 p.494 (f1052) placement o1923: lines vs Totaux: cells give 587, printed 588 (difference 1)",
    "sgt1930 p.494 (f1052) placement p1923: lines vs Totaux: cells give 505, printed 455 (difference -50)",
+   "sgt1931 p.498 (f389) placement o1923: lines vs Totaux: cells give 587, printed 588 (difference 1)",
+   "sgt1931 p.498 (f389) placement p1923: lines vs Totaux: cells give 505, printed 455 (difference -50)",
+   "sgt1932 p.486 (f257) placement o1923: lines vs Totaux: cells give 587, printed 588 (difference 1)",
+   "sgt1932 p.486 (f257) placement p1923: lines vs Totaux: cells give 505, printed 455 (difference -50)",
+   "sgt1933 p.310 (f168) placement d1930: lines vs Totaux: cells give 2593, printed 2590 (difference -3)",
+   "sgt1934 p.306 (f166) placement d1930: lines vs Totaux: cells give 2593, printed 2590 (difference -3)",
+   "sgt1934 p.306 (f166) placement d1934: lines vs Totaux: cells give 11734, printed 11735 (difference 1)",
    "sgt1935 p.306 (f326) placement d1934: lines vs Totaux: cells give 11734, printed 11735 (difference 1)",
    "sgt1936 p.182 (f193) placement p1928: lines vs Totaux: cells give 1412, printed 1472 (difference 60)",
    "sgt1936 p.182 (f193) placement d1932: lines vs Totaux: cells give 6067, printed 11971 (difference 5904)",
    "sgt1936 p.182 (f193) placement d1934: lines vs Totaux: cells give 11734, printed 11735 (difference 1)",
    "sgt1936 p.182 (f193) placement d1936: lines vs Totaux: cells give 7350, printed 6711 (difference -639)",
    "sgt1936 p.182 (f193) placement p1936: lines vs Totaux: cells give 3600, printed 3601 (difference 1)",
+   "sgt1937 p.166 (f86) placement d1930: lines vs Totaux: cells give 2593, printed 2590 (difference -3)",
+   "sgt1937 p.166 (f86) placement d1932: lines vs Totaux: cells give 6067, printed 11971 (difference 5904)",
+   "sgt1937 p.166 (f86) placement o1932: lines vs Totaux: cells give 9480, printed 6408 (difference -3072)",
+   "sgt1937 p.166 (f86) placement d1934: lines vs Totaux: cells give 11734, printed 11735 (difference 1)",
+   "sgt1937 p.166 (f86) placement p1934: lines vs Totaux: cells give 3577, printed 3580 (difference 3)",
+   "sgt1937 p.166 (f86) placement d1936: lines vs Totaux: cells give 7350, printed 6711 (difference -639)",
+   "sgt1937 p.166 (f86) placement p1936: lines vs Totaux: cells give 3600, printed 3601 (difference 1)",
+   "sgt1937 p.166 (f86) placement d1937: lines vs Totaux: cells give 8102, printed 8240 (difference 138)",
+   "sgt1937 p.166 (f86) placement o1937: lines vs Totaux: cells give 2356, printed 2756 (difference 400)",
+   "sgt1938 p.166 (f86) placement d1932: lines vs Totaux: cells give 6067, printed 11971 (difference 5904)",
+   "sgt1938 p.166 (f86) placement o1932: lines vs Totaux: cells give 9480, printed 6408 (difference -3072)",
+   "sgt1938 p.166 (f86) placement p1933: lines vs Totaux: cells give 2716, printed 716 (difference -2000)",
+   "sgt1938 p.166 (f86) placement d1934: lines vs Totaux: cells give 11734, printed 11735 (difference 1)",
+   "sgt1938 p.166 (f86) placement p1934: lines vs Totaux: cells give 3577, printed 3580 (difference 3)",
+   "sgt1938 p.166 (f86) placement p1936: lines vs Totaux: cells give 3600, printed 3601 (difference 1)",
+   "sgt1938 p.166 (f86) placement d1937: lines vs Totaux: cells give 8237, printed 8240 (difference 3)",
    "sgt1939 p.164 (f170) placement d1932: lines vs Totaux: cells give 6067, printed 11971 (difference 5904)",
    "sgt1939 p.164 (f170) placement p1933: lines vs Totaux: cells give 2716, printed 716 (difference -2000)",
    "sgt1939 p.164 (f170) placement d1934: lines vs Totaux: cells give 11734, printed 11735 (difference 1)",
    "sgt1939 p.164 (f170) placement p1936: lines vs Totaux: cells give 3600, printed 3601 (difference 1)",
    "sgt1939 p.164 (f170) placement o1939: lines vs Totaux: cells give 2698, printed 2688 (difference -10)"
   ],
-  "overlap_compared": 1253,
+  "overlap_compared": 2693,
   "overlap_diffs": [
    [
     [
@@ -422,7 +712,7 @@
     ],
     "sgt1926",
     "34",
-    "sgt1930",
+    "sgt1932",
     "84"
    ],
    [
@@ -433,19 +723,52 @@
     ],
     "sgt1927",
     "34",
-    "sgt1930",
+    "sgt1932",
     "84"
    ],
    [
     [
-     1928,
-     "metallurgy",
+     1927,
+     "building",
      "placements"
     ],
-    "sgt1928",
-    "99",
+    "sgt1933",
+    "10",
     "sgt1936",
-    "39"
+    "16"
+   ],
+   [
+    [
+     1927,
+     "building",
+     "placements"
+    ],
+    "sgt1934",
+    "10",
+    "sgt1936",
+    "16"
+   ],
+   [
+    [
+     1927,
+     "miscellaneous",
+     "placements"
+    ],
+    "sgt1933",
+    "160",
+    "sgt1936",
+    "163"
+   ],
+   [
+    [
+     1927,
+     "miscellaneous",
+     "placements"
+    ],
+    "sgt1934",
+    "160",
+    "sgt1936",
+    "163"
    ],
    [
     [
@@ -453,32 +776,98 @@
      "metallurgy",
      "placements"
     ],
-    "sgt1929",
-    "99",
     "sgt1936",
-    "39"
+    "39",
+    "sgt1937",
+    "99"
    ],
    [
     [
-     1928,
-     "metallurgy",
-     "placements"
+     1930,
+     "domestic_services",
+     "applications"
     ],
-    "sgt1930",
-    "99",
-    "sgt1936",
-    "39"
+    "sgt1933",
+    "254",
+    "sgt1939",
+    "251"
    ],
    [
     [
-     1928,
-     "metallurgy",
+     1930,
+     "domestic_services",
+     "applications"
+    ],
+    "sgt1934",
+    "254",
+    "sgt1939",
+    "251"
+   ],
+   [
+    [
+     1930,
+     "domestic_services",
+     "applications"
+    ],
+    "sgt1937",
+    "254",
+    "sgt1939",
+    "251"
+   ],
+   [
+    [
+     1931,
+     "agriculture",
      "placements"
     ],
-    "sgt1935",
-    "99",
-    "sgt1936",
-    "39"
+    "sgt1931",
+    "280",
+    "sgt1939",
+    "250"
+   ],
+   [
+    [
+     1931,
+     "public_services",
+     "placements"
+    ],
+    "sgt1931",
+    "266",
+    "sgt1939",
+    "296"
+   ],
+   [
+    [
+     1932,
+     "public_services",
+     "applications"
+    ],
+    "sgt1932",
+    "6200",
+    "sgt1939",
+    "296"
+   ],
+   [
+    [
+     1932,
+     "public_services",
+     "applications"
+    ],
+    "sgt1933",
+    "6200",
+    "sgt1939",
+    "296"
+   ],
+   [
+    [
+     1932,
+     "public_services",
+     "applications"
+    ],
+    "sgt1934",
+    "6200",
+    "sgt1939",
+    "296"
    ],
    [
     [
@@ -493,6 +882,50 @@
    ],
    [
     [
+     1932,
+     "public_services",
+     "offers"
+    ],
+    "sgt1937",
+    "6200",
+    "sgt1939",
+    "3128"
+   ],
+   [
+    [
+     1932,
+     "public_services",
+     "offers"
+    ],
+    "sgt1938",
+    "6200",
+    "sgt1939",
+    "3128"
+   ],
+   [
+    [
+     1933,
+     "miscellaneous",
+     "placements"
+    ],
+    "sgt1933",
+    "2611",
+    "sgt1939",
+    "611"
+   ],
+   [
+    [
+     1933,
+     "miscellaneous",
+     "placements"
+    ],
+    "sgt1934",
+    "2611",
+    "sgt1939",
+    "611"
+   ],
+   [
+    [
      1933,
      "miscellaneous",
      "placements"
@@ -501,11 +934,97 @@
     "2611",
     "sgt1939",
     "611"
+   ],
+   [
+    [
+     1933,
+     "miscellaneous",
+     "placements"
+    ],
+    "sgt1937",
+    "2611",
+    "sgt1939",
+    "611"
+   ],
+   [
+    [
+     1934,
+     "mines_quarries",
+     "placements"
+    ],
+    "sgt1937",
+    "43",
+    "sgt1939",
+    "46"
+   ],
+   [
+    [
+     1934,
+     "mines_quarries",
+     "placements"
+    ],
+    "sgt1938",
+    "43",
+    "sgt1939",
+    "46"
+   ],
+   [
+    [
+     1937,
+     "mines_quarries",
+     "applications"
+    ],
+    "sgt1937",
+    "21",
+    "sgt1939",
+    "24"
+   ],
+   [
+    [
+     1937,
+     "mines_quarries",
+     "applications"
+    ],
+    "sgt1938",
+    "21",
+    "sgt1939",
+    "24"
+   ],
+   [
+    [
+     1937,
+     "domestic_services",
+     "applications"
+    ],
+    "sgt1937",
+    "163",
+    "sgt1939",
+    "594"
+   ],
+   [
+    [
+     1937,
+     "public_services",
+     "applications"
+    ],
+    "sgt1937",
+    "594",
+    "sgt1939",
+    "299"
+   ],
+   [
+    [
+     1937,
+     "miscellaneous",
+     "applications"
+    ],
+    "sgt1937",
+    "3493",
+    "sgt1939",
+    "3492"
    ]
   ],
   "flagged": [
-   "sgt1927 1923 metallurgy / Métallurgie / placements / Placements effectués = 34 (reprint_corrected)",
-   "sgt1935 1928 metallurgy / Métallurgie / placements / Placements effectués = 99 (reprint_corrected)",
    "sgt1935 1932 public_services / Services publics / applications / Demandes d'emploi = 6200 (reprint_corrected)",
    "sgt1935 1933 miscellaneous / Divers / placements / Placements effectués = 2611 (reprint_corrected)"
   ],
@@ -515,8 +1034,14 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ]
  },
@@ -524,8 +1049,31 @@
   "rows": 201,
   "checks": 0,
   "failed": [],
-  "overlap_compared": 270,
-  "overlap_diffs": [],
+  "overlap_compared": 630,
+  "overlap_diffs": [
+   [
+    [
+     1936,
+     "t4",
+     "french"
+    ],
+    "sgt1937",
+    "517",
+    "sgt1939",
+    "547"
+   ],
+   [
+    [
+     1936,
+     "t4",
+     "french"
+    ],
+    "sgt1938",
+    "517",
+    "sgt1939",
+    "547"
+   ]
+  ],
   "flagged": [
    "sgt1939 1939 t4 / 4e trimestre / french / Français =  (not_applicable)",
    "sgt1939 1939 t4 / 4e trimestre / italian / Italiens =  (not_applicable)",
@@ -537,8 +1085,14 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ]
  },

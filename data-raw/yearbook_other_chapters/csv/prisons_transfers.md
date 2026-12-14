@@ -2,13 +2,13 @@
 
 *Transfers of prisoners by destination.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Établissements pénitentiaires*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Établissements pénitentiaires*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 76, f100; sgt1923 (`bpt6k9105649x`): p. 82, f584; sgt1924 (`bpt6k9105649x`): p. 84, f1074; sgt1925 (`bpt6k9105650k`): p. 86, f110; sgt1926 (`bpt6k9105650k`): p. 98, f662; sgt1927 (`bpt6k91056510`): p. 96, f124; sgt1928 (`bpt6k91056510`): p. 96, f648; sgt1929 (`bpt6k9105652d`): p. 98, f126; sgt1930 (`bpt6k9105652d`): p. 102, f660; sgt1935 (`bpt6k9105653t`): p. 68, f88.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 76, f49; sgt1922 (`bpt6k9105649x`): p. 76, f100; sgt1923 (`bpt6k9105649x`): p. 82, f584; sgt1924 (`bpt6k9105649x`): p. 84, f1074; sgt1925 (`bpt6k9105650k`): p. 86, f110; sgt1926 (`bpt6k9105650k`): p. 98, f662; sgt1927 (`bpt6k91056510`): p. 96, f124; sgt1928 (`bpt6k91056510`): p. 96, f648; sgt1929 (`bpt6k9105652d`): p. 98, f126; sgt1930 (`bpt6k9105652d`): p. 102, f660; sgt1931 (`bc6p06z32h3`): p. 108, f110; sgt1932 (`bc6p06xpg03`): p. 108, f67; sgt1933 (`bc6p06xpt1j`): p. 78, f52; sgt1934 (`bc6p06xk6pp`): p. 74, f50; sgt1935 (`bpt6k9105653t`): p. 68, f88.
 
 Transcriptions: `../transcribed/prisons_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_prisons.py build`.
 
-Rows: 168. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1935.
+Rows: 250. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935.
 
 Units: transfer operations; prisoners.
 
@@ -38,11 +38,11 @@ sgt1922 Prisons départementales: no number of transfers (») for 1.650 prisoner
 
 Every cell was read on the native-resolution page images (crop of the table, and each cell checked on an enlarged crop where a digit was faint).
 
-Comparison (not a check: the two tables classify transfers differently): prisoners transferred (Totaux) against the sum of every transfer cell (`tr_*`, prison lines) of the *mouvement général* tables, men and women, all prisons (prisons_movement), from sgt1926 when this table covers all prisons: sgt1926 6103 / 6103; sgt1927 6134 / 6134; sgt1928 5559 / 5559; sgt1929 5215 / 5221; sgt1930 4661 / 4667; sgt1935 7284 / 7284. Equal in sgt1926-sgt1928 and sgt1935 (where the dépôts de forçats Tunisie line, 51, also equals the bagnes tunisiens column of the men's movement table as printed on its lines, not its printed Totaux 2.557); the movement tables give 6 more in sgt1929 and in sgt1930.
+Comparison (not a check: the two tables classify transfers differently): prisoners transferred (Totaux) against the sum of every transfer cell (`tr_*`, prison lines) of the *mouvement général* tables, men and women, all prisons (prisons_movement), from sgt1926 when this table covers all prisons: sgt1926 6103 / 6103; sgt1927 6134 / 6134; sgt1928 5559 / 5559; sgt1929 5215 / 5221; sgt1930 4661 / 4667; sgt1931 4480 / 4860; sgt1932 4691 / 4741; sgt1933 4460 / 4460; sgt1934 5787 / 6180; sgt1935 7284 / 7284. Equal in sgt1926-sgt1928 and sgt1935 (where the dépôts de forçats Tunisie line, 51, also equals the bagnes tunisiens column of the men's movement table as printed on its lines, not its printed Totaux 2.557); the movement tables give 6 more in sgt1929 and in sgt1930.
 
 ## Validation
 
-- Checks against printed totals and identities: 20; passed: 20; failed: 0.
+- Checks against printed totals and identities: 30; passed: 30; failed: 0.
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
@@ -50,6 +50,6 @@ Comparison (not a check: the two tables classify transfers differently): prisone
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (10 printings): sgt1922 f100, sgt1923 f584, sgt1924 f1074, sgt1925 f110, sgt1926 f662, sgt1927 f124, sgt1928 f648, sgt1929 f126, sgt1930 f660, sgt1935 f88.
+- Read cell by cell on the page images (15 printings): sgt1921 f49, sgt1922 f100, sgt1923 f584, sgt1924 f1074, sgt1925 f110, sgt1926 f662, sgt1927 f124, sgt1928 f648, sgt1929 f126, sgt1930 f660, sgt1931 f110, sgt1932 f67, sgt1933 f52, sgt1934 f50, sgt1935 f88.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

@@ -2,13 +2,13 @@
 
 *Tunisian justice, ordinary courts: yearly statistics (from sgt1935).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Justice*, editions sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Justice*, editions sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1935 (`bpt6k9105653t`): p. 55, f75, p. 56, f76, p. 57, f77, p. 58, f78; sgt1936 (`bpt6k91056547`): p. 44, f55, p. 45, f56, p. 46, f57; sgt1939 (`bpt6k9105739w`): p. 44, f50, p. 45, f51, p. 46, f52.
+Pages and views of the stored values: sgt1935 (`bpt6k9105653t`): p. 55, f75, p. 56, f76, p. 57, f77, p. 58, f78; sgt1936 (`bpt6k91056547`): p. 44, f55, p. 45, f56, p. 46, f57; sgt1937 (`bc6p06xjj40`): p. 44, f25, p. 45, f25, p. 46, f26; sgt1938 (`bc6p06xkf8q`): p. 42, f24, p. 43, f24, p. 44, f25; sgt1939 (`bpt6k9105739w`): p. 44, f50, p. 45, f51, p. 46, f52.
 
 Transcriptions: `../transcribed/justice_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_justice.py build`.
 
-Rows: 360. Years: 1934, 1935, 1936, 1938, 1939.
+Rows: 484. Years: 1934, 1935, 1936, 1937, 1938, 1939.
 
 Unit: number of cases (integer); `»` printed = 0.
 
@@ -43,12 +43,12 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1936 p.45 (f56) tn_stats default: lines vs TOTAUX: cells give 6205, printed 6211 (difference 6)
   - sgt1936 p.45 (f56) tn_stats total: lines vs TOTAUX: cells give 19528, printed 19534 (difference 6)
 
-- Overlapping printings: 4 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 8 cell comparisons with other editions printing the same cell; 0 differences.
 
 - Flagged cells: none.
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (26 printings): sgt1935 f75, sgt1935 f75, sgt1935 f75, sgt1935 f75, sgt1935 f76, sgt1935 f76, sgt1935 f77, sgt1935 f77, sgt1935 f78, sgt1935 f78, sgt1936 f55, sgt1936 f55, sgt1936 f55, sgt1936 f55, sgt1936 f56, sgt1936 f56, sgt1936 f56, sgt1936 f57, sgt1939 f50, sgt1939 f50, sgt1939 f50, sgt1939 f50, sgt1939 f51, sgt1939 f51, sgt1939 f51, sgt1939 f52.
+- Read cell by cell on the page images (40 printings): sgt1935 f75, sgt1935 f75, sgt1935 f75, sgt1935 f75, sgt1935 f76, sgt1935 f76, sgt1935 f77, sgt1935 f77, sgt1935 f78, sgt1935 f78, sgt1936 f55, sgt1936 f55, sgt1936 f55, sgt1936 f55, sgt1936 f56, sgt1936 f56, sgt1936 f56, sgt1936 f57, sgt1937 f25, sgt1937 f25, sgt1937 f25, sgt1937 f25, sgt1937 f25, sgt1937 f25, sgt1937 f26, sgt1938 f24, sgt1938 f24, sgt1938 f24, sgt1938 f24, sgt1938 f24, sgt1938 f24, sgt1938 f25, sgt1939 f50, sgt1939 f50, sgt1939 f50, sgt1939 f50, sgt1939 f51, sgt1939 f51, sgt1939 f51, sgt1939 f52.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

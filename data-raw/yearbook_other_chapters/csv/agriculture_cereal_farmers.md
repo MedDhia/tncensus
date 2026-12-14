@@ -2,13 +2,13 @@
 
 *Cereals (durum and soft wheat, barley, oats): sown area of European and indigenous farmers.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1926 (`bpt6k9105650k`): p. 250, f814; sgt1927 (`bpt6k91056510`): p. 242, f270; sgt1928 (`bpt6k91056510`): p. 258, f794; sgt1929 (`bpt6k9105652d`): p. 244, f272; sgt1930 (`bpt6k9105652d`): p. 262, f806, p. 263, f807; sgt1935 (`bpt6k9105653t`): p. 127, f147; sgt1936 (`bpt6k91056547`): p. 97, f108; sgt1939 (`bpt6k9105739w`): p. 101, f107.
+Pages and views of the stored values: sgt1926 (`bpt6k9105650k`): p. 250, f814; sgt1927 (`bpt6k91056510`): p. 242, f270; sgt1928 (`bpt6k91056510`): p. 258, f794; sgt1929 (`bpt6k9105652d`): p. 244, f272; sgt1930 (`bpt6k9105652d`): p. 262, f806; sgt1931 (`bc6p06z32h3`): p. 254, f224; sgt1932 (`bc6p06xpg03`): p. 248, f138, p. 249, f138; sgt1933 (`bc6p06xpt1j`): p. 136, f81; sgt1934 (`bc6p06xk6pp`): p. 132, f79; sgt1935 (`bpt6k9105653t`): p. 127, f147; sgt1936 (`bpt6k91056547`): p. 97, f108; sgt1937 (`bc6p06xjj40`): p. 98, f52; sgt1938 (`bc6p06xkf8q`): p. 98, f52; sgt1939 (`bpt6k9105739w`): p. 101, f107.
 
 Transcriptions: `../transcribed/agriculture_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_agriculture.py build`.
 
-Rows: 132. Years: 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
+Rows: 152. Years: 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Units: hectares (`unit`); value_type: hectares.
 
@@ -42,7 +42,7 @@ Survey of the whole chapter in every edition: `agriculture_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 87; passed: 66; failed: 21.
+- Checks against printed totals and identities: 123; passed: 88; failed: 35.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -65,15 +65,37 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1928 p.259 (f795) split barley_eur: average 1919-1928: cells give 20359.06, printed 20252 (difference -107.06)
   - sgt1928 p.259 (f795) split barley_ind: average 1919-1928: cells give 421707.12, printed 401707 (difference -20000.12)
   - sgt1930 p.263 (f807) split wheat_eur: average 1926-1930: cells give 137109.05, printed 138709 (difference 1599.95)
+  - sgt1931 p.255 (f224) split wheat_eur: average 1922-1926: cells give 105289.71, printed 105229.70 (difference -60.01)
+  - sgt1931 p.255 (f224) split wheat_eur: average 1927-1931: cells give 146939.79, printed 146879.79 (difference -60.00)
+  - sgt1931 p.255 (f224) split wheat_eur: average 1922-1931: cells give 126114.75, printed 126054.74 (difference -60.01)
+  - sgt1931 p.255 (f224) split barley_eur: average 1927-1931: cells give 23668.97, printed 23670.96 (difference 1.99)
+  - sgt1931 p.255 (f224) split barley_eur: average 1922-1931: cells give 22653.70, printed 22654.71 (difference 1.01)
+  - sgt1931 p.255 (f224) split oats_eur: average 1922-1926: cells give 26613.04, printed 28013.21 (difference 1400.17)
+  - sgt1931 p.255 (f224) split oats_eur: average 1922-1931: cells give 23901.90, printed 24601.98 (difference 700.08)
+  - sgt1931 p.255 (f224) split oats_ind: average 1922-1926: cells give 18716.81, printed 18318.80 (difference -398.01)
+  - sgt1931 p.255 (f224) split oats_ind: average 1927-1931: cells give 21064.52, printed 21066.52 (difference 2.00)
+  - sgt1931 p.255 (f224) split oats_ind: average 1922-1931: cells give 19890.67, printed 19692.66 (difference -198.01)
+  - sgt1932 p.249 (f138) split barley_ind: average 1923-1927: cells give 420644.15, printed 420643 (difference -1.15)
+  - sgt1932 p.249 (f138) split barley_ind: average 1928-1932: cells give 512815.60, printed 512817 (difference 1.40)
+  - sgt1932 p.249 (f138) split oats_ind: average 1928-1932: cells give 19782.60, printed 19752 (difference -30.60)
+  - sgt1932 p.249 (f138) split oats_ind: average 1923-1932: cells give 19282.54, printed 19673 (difference 390.46)
   - sgt1939 p.101 (f107) split soft_eur: average 1937-1939: cells give 121833.33, printed 121666 (difference -167.33)
   - sgt1939 p.101 (f107) split soft_ind: average 1937-1939: cells give 38833.33, printed 37666 (difference -1167.33)
 
-- Overlapping printings: 228 cell comparisons with other editions printing the same cell; 2 differences.
+- Overlapping printings: 412 cell comparisons with other editions printing the same cell; 10 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
 | 1920 / wheat / european / area | sgt1926 | 72914.55 | sgt1929 | 72944.55 |
 | 1920 / wheat / european / area | sgt1927 | 72914.55 | sgt1929 | 72944.55 |
+| 1924 / wheat / european / area | sgt1931 | 104453.31 | sgt1932 | 104153.31 |
+| 1926 / oats / european / area | sgt1931 | 19087.05 | sgt1932 | 19087.95 |
+| 1928 / oats / indigenous / area | sgt1928 | 19099 | sgt1932 | 19089 |
+| 1928 / oats / indigenous / area | sgt1929 | 19099 | sgt1932 | 19089 |
+| 1928 / oats / indigenous / area | sgt1930 | 19099 | sgt1932 | 19089 |
+| 1929 / wheat / european / area | sgt1931 | 139438 | sgt1932 | 139138 |
+| 1936 / durum_wheat / european / area | sgt1937 | 98800 | sgt1938 | 0 |
+| 1936 / durum_wheat / indigenous / area | sgt1937 | 395200 | sgt1938 | 0 |
 
 - Flagged cells: derived_from_totals: 1.
 
@@ -81,6 +103,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (14 printings): sgt1926 f814, sgt1926 f815, sgt1927 f270, sgt1927 f271, sgt1928 f794, sgt1928 f795, sgt1929 f272, sgt1929 f273, sgt1930 f806, sgt1930 f807, sgt1935 f147, sgt1936 f108, sgt1939 f107, sgt1939 f107.
+- Read cell by cell on the page images (22 printings): sgt1926 f814, sgt1926 f815, sgt1927 f270, sgt1927 f271, sgt1928 f794, sgt1928 f795, sgt1929 f272, sgt1929 f273, sgt1930 f806, sgt1930 f807, sgt1931 f224, sgt1931 f224, sgt1932 f138, sgt1932 f138, sgt1933 f81, sgt1934 f79, sgt1935 f147, sgt1936 f108, sgt1937 f52, sgt1938 f52, sgt1939 f107, sgt1939 f107.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

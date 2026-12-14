@@ -2,13 +2,13 @@
 
 *French justice: civil cases, by court.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Justice*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Justice*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 63, f87, p. 65, f89; sgt1923 (`bpt6k9105649x`): p. 72, f570, p. 74, f572; sgt1924 (`bpt6k9105649x`): p. 70, f1060, p. 72, f1062; sgt1925 (`bpt6k9105650k`): p. 70, f94; sgt1926 (`bpt6k9105650k`): p. 80, f644; sgt1927 (`bpt6k91056510`): p. 82, f106; sgt1928 (`bpt6k91056510`): p. 78, f630; sgt1929 (`bpt6k9105652d`): p. 80, f108; sgt1930 (`bpt6k9105652d`): p. 84, f642; sgt1935 (`bpt6k9105653t`): p. 52, f72; sgt1936 (`bpt6k91056547`): p. 43, f54; sgt1939 (`bpt6k9105739w`): p. 43, f49.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 63, f42, p. 65, f43; sgt1922 (`bpt6k9105649x`): p. 63, f87, p. 65, f89; sgt1923 (`bpt6k9105649x`): p. 72, f570, p. 74, f572; sgt1924 (`bpt6k9105649x`): p. 70, f1060, p. 72, f1062; sgt1925 (`bpt6k9105650k`): p. 70, f94; sgt1926 (`bpt6k9105650k`): p. 80, f644; sgt1927 (`bpt6k91056510`): p. 82, f106; sgt1928 (`bpt6k91056510`): p. 78, f630; sgt1929 (`bpt6k9105652d`): p. 80, f108; sgt1931 (`bc6p06z32h3`): p. 90, f94; sgt1932 (`bc6p06xpg03`): p. 90, f58; sgt1933 (`bc6p06xpt1j`): p. 60, f43; sgt1934 (`bc6p06xk6pp`): p. 56, f41; sgt1935 (`bpt6k9105653t`): p. 52, f72; sgt1936 (`bpt6k91056547`): p. 43, f54; sgt1937 (`bc6p06xjj40`): p. 43, f24; sgt1938 (`bc6p06xkf8q`): p. 41, f23; sgt1939 (`bpt6k9105739w`): p. 43, f49.
 
 Transcriptions: `../transcribed/justice_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_justice.py build`.
 
-Rows: 200. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
+Rows: 224. Years: 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Unit: number of judgments.
 
@@ -30,16 +30,19 @@ Printed for overlapping year windows (ten years for the French courts until sgt1
 
 "Affaires civiles": civil judgments by type (contradictory, by default, preparatory, on petition) per year and court; the printed *Totaux* column is used for the row check.
 
-Cells stored from an earlier printing (flag `reprint_corrected`; the latest printing fails the printed row total, the earlier one passes it): 1918 Tunis preparatory: 177 from sgt1924 instead of 122 in sgt1927 (sgt1922-sgt1924 print 177 and the 1918 Tunis total 1.223 = 521 + 293 + 177 + 232; sgt1925-sgt1930 print 122); 1921 Tunis contradictory: 857 from sgt1924 instead of 257 in sgt1930 (sgt1922-sgt1924 print 857 and the 1921 Tunis total 2.485 = 857 + 589 + 217 + 822; sgt1925-sgt1930 print 257); 1920 Sousse default: 197 from sgt1924 instead of 192 in sgt1929 (sgt1922-sgt1924 print 197 and the 1920 Sousse total 540 = 234 + 197 + 51 + 58; sgt1925-sgt1929 print 192); 1924 Sousse contradictory: 343 from sgt1924 instead of 363 in sgt1930 (sgt1924 prints 343 and the 1924 Sousse total 1.038 = 343 + 461 + 42 + 192; sgt1925-sgt1930 print 363); 1934 Tunis contradictory: 7711 from sgt1935 instead of 7714 in sgt1936 (sgt1935 prints 7.711 and the 1934 Tunis total 15.133 = 7.711 + 6.067 + 912 + 443; sgt1936 prints 7.714).
+Cells stored from an earlier printing (flag `reprint_corrected`; the latest printing fails the printed row total, the earlier one passes it): 1918 Tunis preparatory: 177 from sgt1924 instead of 122 in sgt1927 (sgt1922-sgt1924 print 177 and the 1918 Tunis total 1.223 = 521 + 293 + 177 + 232; sgt1925-sgt1930 print 122); 1921 Tunis contradictory: 857 from sgt1924 instead of 257 in sgt1931 (sgt1922-sgt1924 print 857 and the 1921 Tunis total 2.485 = 857 + 589 + 217 + 822; sgt1925-sgt1930 print 257); 1920 Sousse default: 197 from sgt1924 instead of 192 in sgt1929 (sgt1922-sgt1924 print 197 and the 1920 Sousse total 540 = 234 + 197 + 51 + 58; sgt1925-sgt1929 print 192); 1924 Sousse contradictory: 343 from sgt1924 instead of 363 in sgt1932 (sgt1924 prints 343 and the 1924 Sousse total 1.038 = 343 + 461 + 42 + 192; sgt1925-sgt1930 print 363); 1934 Tunis contradictory: 7711 from sgt1935 instead of 7714 in sgt1936 (sgt1935 prints 7.711 and the 1934 Tunis total 15.133 = 7.711 + 6.067 + 912 + 443; sgt1936 prints 7.714).
 
 The page-by-page survey of the chapter in every edition (every table found, with views) is in `justice_survey.md` and in `justice_validation.json` (`_survey`).
 
 ## Validation
 
-- Checks against printed totals and identities: 195; passed: 139; failed: 56.
+- Checks against printed totals and identities: 283; passed: 202; failed: 81.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1921 p.63 (f42) fr_civil [Tunis] 1914: total = contradictory + default + preparatory + on_petition: cells give 2611, printed 2619 (difference 8)
+  - sgt1921 p.63 (f42) fr_civil [Tunis] 1917: total = contradictory + default + preparatory + on_petition: cells give 1160, printed 1150 (difference -10)
+  - sgt1921 p.65 (f43) fr_civil [Sousse] 1916: total = contradictory + default + preparatory + on_petition: cells give 350, printed 400 (difference 50)
   - sgt1922 p.63 (f87) fr_civil [Tunis] 1914: total = contradictory + default + preparatory + on_petition: cells give 2611, printed 2619 (difference 8)
   - sgt1922 p.63 (f87) fr_civil [Tunis] 1917: total = contradictory + default + preparatory + on_petition: cells give 1160, printed 1150 (difference -10)
   - sgt1922 p.65 (f89) fr_civil [Sousse] 1916: total = contradictory + default + preparatory + on_petition: cells give 350, printed 400 (difference 50)
@@ -93,25 +96,59 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1930 p.84 (f642) fr_civil 1921: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 1885, printed 2485 (difference 600)
   - sgt1930 p.84 (f642) fr_civil 1924: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 3075, printed 3025 (difference -50)
   - sgt1930 p.84 (f642) fr_civil 1929: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 5825, printed 5225 (difference -600)
+  - sgt1931 p.90 (f94) fr_civil 1922: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 607, printed 602 (difference -5)
+  - sgt1931 p.90 (f94) fr_civil 1924: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 1058, printed 1038 (difference -20)
+  - sgt1931 p.90 (f94) fr_civil 1927: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 1224, printed 1233 (difference 9)
+  - sgt1931 p.90 (f94) fr_civil 1928: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 1467, printed 1489 (difference 22)
+  - sgt1931 p.90 (f94) fr_civil 1929: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 2004, printed 1933 (difference -71)
+  - sgt1931 p.90 (f94) fr_civil 1921: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 1885, printed 2485 (difference 600)
+  - sgt1931 p.90 (f94) fr_civil 1924: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 3075, printed 3025 (difference -50)
+  - sgt1931 p.90 (f94) fr_civil 1929: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 5825, printed 5225 (difference -600)
+  - sgt1932 p.90 (f58) fr_civil 1922: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 607, printed 602 (difference -5)
+  - sgt1932 p.90 (f58) fr_civil 1924: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 1058, printed 1038 (difference -20)
+  - sgt1932 p.90 (f58) fr_civil 1927: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 1224, printed 1233 (difference 9)
+  - sgt1932 p.90 (f58) fr_civil 1928: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 1467, printed 1489 (difference 22)
+  - sgt1932 p.90 (f58) fr_civil 1929: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 2004, printed 1933 (difference -71)
+  - sgt1932 p.90 (f58) fr_civil 1932: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 1447, printed 1547 (difference 100)
+  - sgt1932 p.90 (f58) fr_civil 1924: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 3075, printed 3025 (difference -50)
+  - sgt1932 p.90 (f58) fr_civil 1929: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 5825, printed 5225 (difference -600)
+  - sgt1933 p.60 (f43) fr_civil 1932: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 1447, printed 1547 (difference 100)
+  - sgt1933 p.60 (f43) fr_civil 1933: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 13629, printed 12953 (difference -676)
+  - sgt1934 p.56 (f41) fr_civil 1932: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse: cells give 1447, printed 1547 (difference 100)
+  - sgt1934 p.56 (f41) fr_civil 1933: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 13629, printed 12953 (difference -676)
   - sgt1935 p.52 (f72) fr_civil 1933: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 13629, printed 12953 (difference -676)
   - sgt1936 p.43 (f54) fr_civil 1934: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 15136, printed 15133 (difference -3)
   - sgt1936 p.43 (f54) fr_civil 1936: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 9825, printed 11456 (difference 1631)
+  - sgt1937 p.43 (f24) fr_civil 1936: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 9825, printed 11456 (difference 1631)
+  - sgt1938 p.41 (f23) fr_civil 1936: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 9825, printed 11456 (difference 1631)
 
-- Overlapping printings: 592 cell comparisons with other editions printing the same cell; 11 differences.
+- Overlapping printings: 920 cell comparisons with other editions printing the same cell; 23 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
+| 1918 / Tunis /  /  /  /  / preparatory | sgt1921 | 177 | sgt1927 | 122 |
 | 1918 / Tunis /  /  /  /  / preparatory | sgt1922 | 177 | sgt1927 | 122 |
 | 1918 / Tunis /  /  /  /  / preparatory | sgt1923 | 177 | sgt1927 | 122 |
 | 1918 / Tunis /  /  /  /  / preparatory | sgt1924 | 177 | sgt1927 | 122 |
-| 1921 / Tunis /  /  /  /  / contradictory | sgt1922 | 857 | sgt1930 | 257 |
-| 1921 / Tunis /  /  /  /  / contradictory | sgt1923 | 857 | sgt1930 | 257 |
-| 1921 / Tunis /  /  /  /  / contradictory | sgt1924 | 857 | sgt1930 | 257 |
+| 1921 / Tunis /  /  /  /  / contradictory | sgt1921 | 857 | sgt1931 | 257 |
+| 1921 / Tunis /  /  /  /  / contradictory | sgt1922 | 857 | sgt1931 | 257 |
+| 1921 / Tunis /  /  /  /  / contradictory | sgt1923 | 857 | sgt1931 | 257 |
+| 1921 / Tunis /  /  /  /  / contradictory | sgt1924 | 857 | sgt1931 | 257 |
+| 1920 / Sousse /  /  /  /  / default | sgt1921 | 197 | sgt1929 | 192 |
 | 1920 / Sousse /  /  /  /  / default | sgt1922 | 197 | sgt1929 | 192 |
 | 1920 / Sousse /  /  /  /  / default | sgt1923 | 197 | sgt1929 | 192 |
 | 1920 / Sousse /  /  /  /  / default | sgt1924 | 197 | sgt1929 | 192 |
-| 1924 / Sousse /  /  /  /  / contradictory | sgt1924 | 343 | sgt1930 | 363 |
+| 1924 / Sousse /  /  /  /  / contradictory | sgt1924 | 343 | sgt1932 | 363 |
+| 1931 / Sousse /  /  /  /  / contradictory | sgt1931 | 0 | sgt1933 | 684 |
+| 1931 / Sousse /  /  /  /  / default | sgt1931 | 0 | sgt1933 | 478 |
+| 1931 / Sousse /  /  /  /  / preparatory | sgt1931 | 0 | sgt1933 | 42 |
+| 1931 / Sousse /  /  /  /  / on_petition | sgt1931 | 0 | sgt1933 | 206 |
+| 1934 / Tunis /  /  /  /  / contradictory | sgt1934 | 7711 | sgt1936 | 7714 |
 | 1934 / Tunis /  /  /  /  / contradictory | sgt1935 | 7711 | sgt1936 | 7714 |
+| 1934 / Sousse /  /  /  /  / contradictory | sgt1934 | 0 | sgt1936 | 708 |
+| 1934 / Sousse /  /  /  /  / default | sgt1934 | 0 | sgt1936 | 283 |
+| 1934 / Sousse /  /  /  /  / preparatory | sgt1934 | 0 | sgt1936 | 78 |
+| 1934 / Sousse /  /  /  /  / on_petition | sgt1934 | 0 | sgt1936 | 114 |
 
 - Flagged cells: reprint_corrected: 5.
 
@@ -123,6 +160,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (5 printings): sgt1925 f94, sgt1926 f644, sgt1935 f72, sgt1936 f54, sgt1939 f49.
+- Read cell by cell on the page images (13 printings): sgt1921 f42 Tunis, sgt1921 f43 Sousse, sgt1925 f94, sgt1926 f644, sgt1931 f94, sgt1932 f58, sgt1933 f43, sgt1934 f41, sgt1935 f72, sgt1936 f54, sgt1937 f24, sgt1938 f23, sgt1939 f49.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (10 printings): sgt1922 f87 Tunis, sgt1922 f89 Sousse, sgt1923 f570 Tunis, sgt1923 f572 Sousse, sgt1924 f1060 Tunis, sgt1924 f1062 Sousse, sgt1927 f106, sgt1928 f630 (1928 line), sgt1929 f108 (1929 line), sgt1930 f642 (1928 and 1930 lines).
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 1.

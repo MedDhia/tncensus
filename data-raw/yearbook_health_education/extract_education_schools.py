@@ -40,6 +40,7 @@ OUT = HERE / "csv"
 NAME = "education_schools"
 
 EDITIONS = OrderedDict([
+    ("sgt1921", dict(ark="bc6p06x1hnq", year=1921, chapter=(56, 75), lists=True)),
     ("sgt1922", dict(ark="bpt6k9105649x", year=1922, chapter=(113, 152), lists=True)),
     ("sgt1923", dict(ark="bpt6k9105649x", year=1923, chapter=(597, 636), lists=True)),
     ("sgt1924", dict(ark="bpt6k9105649x", year=1924, chapter=(1087, 1126), lists=True)),
@@ -49,6 +50,12 @@ EDITIONS = OrderedDict([
     ("sgt1928", dict(ark="bpt6k91056510", year=1928, chapter=(659, 698), lists=True)),
     ("sgt1929", dict(ark="bpt6k9105652d", year=1929, chapter=(137, 176), lists=True)),
     ("sgt1930", dict(ark="bpt6k9105652d", year=1930, chapter=(671, 710), lists=True)),
+    ("sgt1931", dict(ark="bc6p06z32h3", year=1931, chapter=(122, 143), lists=True)),
+    ("sgt1932", dict(ark="bc6p06xpg03", year=1932, chapter=(73, 92), lists=True)),
+    ("sgt1933", dict(ark="bc6p06xpt1j", year=1933, chapter=(58, 62), lists=False)),
+    ("sgt1934", dict(ark="bc6p06xk6pp", year=1934, chapter=(56, 60), lists=False)),
+    ("sgt1937", dict(ark="bc6p06xjj40", year=1937, chapter=(32, 36), lists=False)),
+    ("sgt1938", dict(ark="bc6p06xkf8q", year=1938, chapter=(31, 36), lists=False)),
     ("sgt1939", dict(ark="bpt6k9105739w", year=1939, chapter=(65, 76), lists=False)),
 ])
 
@@ -107,7 +114,7 @@ def parse(ed):
     for ln, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         s = raw.split("  #")[0].rstrip()
         comment = raw.split("  #", 1)[1].strip() if "  #" in raw else ""
-        if not s.strip() or s.startswith("# ") or s == "#":
+        if not s.strip() or s.startswith("# ") or s == "#" or s.startswith("img:"):
             continue
         if s.startswith("@ "):
             parts = s[2:].split()
@@ -118,8 +125,9 @@ def parse(ed):
             group = ""
             continue
         if s.startswith("## "):
-            m = re.fullmatch(r"## views (\d+) (\d+) pages (\d+) (\d+)", s)
-            spread = dict(L=(int(m.group(1)), int(m.group(3))), R=(int(m.group(2)), int(m.group(4))))
+            m = re.fullmatch(r"## views (\d+)(?: (\d+))? pages (\d+) (\d+)", s)
+            v1, v2, p1, p2 = int(m.group(1)), int(m.group(2) or m.group(1)), int(m.group(3)), int(m.group(4))
+            spread = dict(L=(v1, p1), R=(v2, p2))
             blk["spreads"].append(spread)
             continue
         if s.startswith("% "):

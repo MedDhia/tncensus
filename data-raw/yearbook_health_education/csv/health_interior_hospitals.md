@@ -2,13 +2,13 @@
 
 *Hospitals and dispensaries of the interior: beds, patients, patient-days, deaths, consultations.*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views used: sgt1922 (`bpt6k9105649x`): p. 54, f78; sgt1923 (`bpt6k9105649x`): p. 60, f562; sgt1924 (`bpt6k9105649x`): p. 63, f1053; sgt1925 (`bpt6k9105650k`): p. 63, f87; sgt1926 (`bpt6k9105650k`): p. 72, f636; sgt1927 (`bpt6k91056510`): p. 70, f98; sgt1928 (`bpt6k91056510`): p. 70, f622; sgt1929 (`bpt6k9105652d`): p. 72, f100; sgt1930 (`bpt6k9105652d`): p. 76, f634; sgt1935 (`bpt6k9105653t`): p. 48, f68; sgt1936 (`bpt6k91056547`): p. 37, f48; sgt1939 (`bpt6k9105739w`): p. 38, f44.
+Pages and views used: sgt1921 (`bc6p06x1hnq`): p. 54, f38; sgt1922 (`bpt6k9105649x`): p. 54, f78; sgt1923 (`bpt6k9105649x`): p. 60, f562; sgt1924 (`bpt6k9105649x`): p. 63, f1053; sgt1925 (`bpt6k9105650k`): p. 63, f87; sgt1926 (`bpt6k9105650k`): p. 72, f636; sgt1927 (`bpt6k91056510`): p. 70, f98; sgt1928 (`bpt6k91056510`): p. 70, f622; sgt1929 (`bpt6k9105652d`): p. 72, f100; sgt1930 (`bpt6k9105652d`): p. 76, f634; sgt1931 (`bc6p06z32h3`): p. 82, f86; sgt1932 (`bc6p06xpg03`): p. 82, f54; sgt1933 (`bc6p06xpt1j`): p. 51, f38; sgt1934 (`bc6p06xk6pp`): p. 47, f36; sgt1935 (`bpt6k9105653t`): p. 48, f68; sgt1936 (`bpt6k91056547`): p. 37, f48; sgt1937 (`bc6p06xjj40`): p. 37, f21; sgt1938 (`bc6p06xkf8q`): p. 36, f21; sgt1939 (`bpt6k9105739w`): p. 38, f44.
 
 Transcriptions: `../transcribed/health_pop_<edition>.txt`, section `@interior`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_population.py build`. Per-check output: `health_validation.json`.
 
-Rows: 4365. Years: 1922–1939 (12 years: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1935, 1936, 1939).
+Rows: 7137. Years: 1921–1939.
 
 Printed once per edition, for the edition's own year; all editions are kept (SPEC_ADDENDUM rule 5).
 
@@ -40,7 +40,7 @@ The 92 failed checks are listed below (two are the price TOTAL checks explained 
 
 ## Validation
 
-- Checks against printed totals: 1387; passed: 1295; failed: 92.
+- Checks against printed totals: 2194; passed: 2047; failed: 147.
 
 Failed checks (printed values kept; every one was re-read on the page image and the printed figures are as transcribed; see the commentary above for the cells involved):
 
@@ -96,6 +96,29 @@ Failed checks (printed values kept; every one was re-read on the page image and 
   - sgt1930 interior column eur_t: rows vs TOTAL: cells give 868, printed 874
   - sgt1930 interior column ind_t: rows vs TOTAL: cells give 5068, printed 5078
   - sgt1930 interior column deu_t: rows vs TOTAL: cells give 41, printed 40
+  - sgt1931 interior Souk-el-Arba ind: m+f+c vs total: cells give 921, printed 932
+  - sgt1931 interior Souk-el-Khemis eur: m+f+c vs total: cells give 70, printed 60
+  - sgt1932 interior Nabeul ind: m+f+c vs total: cells give 136, printed 139
+  - sgt1932 interior Le Kef ind: m+f+c vs total: cells give 731, printed 431
+  - sgt1932 interior Mahdia ind: m+f+c vs total: cells give 236, printed 230
+  - sgt1932 interior Kairouan ind: m+f+c vs total: cells give 458, printed 464
+  - sgt1932 interior Djerba ind: m+f+c vs total: cells give 179, printed 117
+  - sgt1932 interior Souk-el-Khemis eur: m+f+c vs total: cells give 70, printed 60
+  - sgt1933 interior Nabeul ind: m+f+c vs total: cells give 136, printed 139
+  - sgt1933 interior Le Kef ind: m+f+c vs total: cells give 731, printed 131
+  - sgt1933 interior Mahdia ind: m+f+c vs total: cells give 236, printed 230
+  - sgt1933 interior Kairouan ind: m+f+c vs total: cells give 458, printed 464
+  - sgt1933 interior Kairouan din: m+f+c vs total: cells give 35, printed 36
+  - sgt1933 interior Djerba ind: m+f+c vs total: cells give 179, printed 117
+  - sgt1933 interior Souk-el-Khemis eur: m+f+c vs total: cells give 70, printed 60
+  - sgt1934 interior Téboursouk ind: m+f+c vs total: cells give 61, printed 66
+  - sgt1934 interior Nabeul ind: m+f+c vs total: cells give 129, printed 126
+  - sgt1934 interior Zaghouan eur: m+f+c vs total: cells give 2, printed 0
+  - sgt1934 interior Le Kef ind: m+f+c vs total: cells give 857, printed 852
+  - sgt1934 interior Kairouan ind: m+f+c vs total: cells give 434, printed 425
+  - sgt1934 interior Tozeur ind: m+f+c vs total: cells give 0, printed 188
+  - sgt1934 interior Souk-el-Khemis din: m+f+c vs total: cells give 30, printed 25
+  - sgt1934 interior Monastir ind: m+f+c vs total: cells give 614, printed 564
   - sgt1935 interior Souk-el-Khémis din: m+f+c vs total: cells give 26, printed 20
   - sgt1935 interior Nabeul ind: m+f+c vs total: cells give 252, printed 257
   - sgt1935 interior Maktar ind: m+f+c vs total: cells give 138, printed 139
@@ -135,6 +158,38 @@ Failed checks (printed values kept; every one was re-read on the page image and 
   - sgt1936 interior column din_f: rows vs TOTAL: cells give 151, printed 179
   - sgt1936 interior column din_t: rows vs TOTAL: cells give 585, printed 588
   - sgt1936 interior column consultations: rows vs TOTAL: cells give 495367, printed 627741
+  - sgt1937 interior Souk-el-Arba din: m+f+c vs total: cells give 68, printed 70
+  - sgt1937 interior Souk-el-Khemis ind: m+f+c vs total: cells give 642, printed 612
+  - sgt1937 interior Kairouan din: m+f+c vs total: cells give 70, printed 75
+  - sgt1937 interior Djerba eur: m+f+c vs total: cells give 8, printed 7
+  - sgt1937 interior Hôp. Rég. Sfax din: m+f+c vs total: cells give 144, printed 140
+  - sgt1937 interior Hôp. Civil Français eur: m+f+c vs total: cells give 5027, printed 5035
+  - sgt1937 interior column beds: rows vs TOTAL: cells give 2264, printed 2266
+  - sgt1937 interior column eur_m: rows vs TOTAL: cells give 2059, printed 2062
+  - sgt1937 interior column eur_t: rows vs TOTAL: cells give 6771, printed 6767
+  - sgt1937 interior column ind_f: rows vs TOTAL: cells give 5956, printed 5926
+  - sgt1937 interior column patient_days: rows vs TOTAL: cells give 560170, printed 660168
+  - sgt1937 interior column cost_per_day: rows vs TOTAL: cells give 612.074, printed 0
+  - sgt1937 interior column din_f: rows vs TOTAL: cells give 327, printed 332
+  - sgt1937 interior column din_t: rows vs TOTAL: cells give 1661, printed 1663
+  - sgt1937 interior column consultations: rows vs TOTAL: cells give 1463105, printed 1463102
+  - sgt1938 interior Souk-el-Khemis ind: m+f+c vs total: cells give 773, printed 873
+  - sgt1938 interior Grombalia ind: m+f+c vs total: cells give 164, printed 166
+  - sgt1938 interior Monastir ind: m+f+c vs total: cells give 618, printed 631
+  - sgt1938 interior Hôp. Rég. Sfax eur: m+f+c vs total: cells give 400, printed 700
+  - sgt1938 interior Hôp. Rég. Sfax din: m+f+c vs total: cells give 128, printed 125
+  - sgt1938 interior TOTAUX ind: m+f+c vs total: cells give 20271, printed 27873
+  - sgt1938 interior TOTAUX din: m+f+c vs total: cells give 1629, printed 1628
+  - sgt1938 interior column eur_m: rows vs TOTAL: cells give 2245, printed 2545
+  - sgt1938 interior column ind_m: rows vs TOTAL: cells give 11304, printed 11404
+  - sgt1938 interior column ind_t: rows vs TOTAL: cells give 20286, printed 27873
+  - sgt1938 interior column patient_days: rows vs TOTAL: cells give 606781, printed 606651
+  - sgt1938 interior column cost_per_day: rows vs TOTAL: cells give 718.999, printed 0
+  - sgt1938 interior column deu_m: rows vs TOTAL: cells give 189, printed 187
+  - sgt1938 interior column deu_c: rows vs TOTAL: cells give 103, printed 105
+  - sgt1938 interior column din_m: rows vs TOTAL: cells give 1081, printed 1078
+  - sgt1938 interior column din_t: rows vs TOTAL: cells give 1629, printed 1628
+  - sgt1938 interior column consultations: rows vs TOTAL: cells give 1357708, printed 1357908
   - sgt1939 interior column consultations: rows vs TOTAL: cells give 1183091, printed 1183491
 
 - Flagged cells: none.

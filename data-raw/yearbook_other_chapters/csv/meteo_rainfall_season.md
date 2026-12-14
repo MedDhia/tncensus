@@ -2,13 +2,13 @@
 
 *Rainfall of the agricultural year: total rainfall by season and station.*
 
-Source: *Statistique générale de la Tunisie*, *Météorologie*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, *Météorologie*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views: sgt1922 p. 231, f255; sgt1922 p. 232, f256; sgt1922 p. 233, f257; sgt1922 p. 234, f258; sgt1922 p. 235, f259; sgt1923 p. 243, f745; sgt1923 p. 244, f746; sgt1923 p. 245, f747; sgt1923 p. 246, f748; sgt1923 p. 247, f749; sgt1924 p. 257, f1247; sgt1924 p. 258, f1248; sgt1924 p. 259, f1249; sgt1924 p. 260, f1250; sgt1924 p. 261, f1251; sgt1925 p. 285, f309; sgt1925 p. 286, f310; sgt1925 p. 287, f311; sgt1925 p. 288, f312; sgt1925 p. 289, f313; sgt1925 p. 290, f314; sgt1925 p. 291, f315; sgt1926 p. 255, f819; sgt1926 p. 256, f820; sgt1926 p. 257, f821; sgt1926 p. 258, f822; sgt1926 p. 259, f823; sgt1926 p. 260, f824; sgt1926 p. 261, f825; sgt1927 p. 254, f282; sgt1927 p. 255, f283; sgt1927 p. 256, f284; sgt1927 p. 257, f285; sgt1927 p. 258, f286; sgt1927 p. 259, f287; sgt1928 p. 254, f806; sgt1928 p. 255, f807; sgt1928 p. 256, f808; sgt1928 p. 257, f809; sgt1928 p. 258, f810; sgt1928 p. 259, f811; sgt1928 p. 260, f812; sgt1929 p. 256, f284; sgt1929 p. 257, f285; sgt1929 p. 258, f286; sgt1929 p. 259, f287; sgt1929 p. 260, f288; sgt1929 p. 261, f289; sgt1929 p. 262, f290; sgt1930 p. 260, f818; sgt1930 p. 261, f819; sgt1930 p. 262, f820; sgt1930 p. 263, f821; sgt1930 p. 264, f822; sgt1930 p. 265, f823; sgt1930 p. 266, f824; sgt1930 p. 267, f825.
+Pages and views: sgt1921 p. 231, f126; sgt1921 p. 232, f127; sgt1921 p. 233, f127; sgt1922 p. 231, f255; sgt1922 p. 232, f256; sgt1922 p. 233, f257; sgt1922 p. 234, f258; sgt1922 p. 235, f259; sgt1923 p. 243, f745; sgt1923 p. 244, f746; sgt1923 p. 245, f747; sgt1923 p. 246, f748; sgt1923 p. 247, f749; sgt1924 p. 257, f1247; sgt1924 p. 258, f1248; sgt1924 p. 259, f1249; sgt1924 p. 260, f1250; sgt1924 p. 261, f1251; sgt1925 p. 285, f309; sgt1925 p. 286, f310; sgt1925 p. 287, f311; sgt1925 p. 288, f312; sgt1925 p. 289, f313; sgt1925 p. 290, f314; sgt1925 p. 291, f315; sgt1926 p. 255, f819; sgt1926 p. 256, f820; sgt1926 p. 257, f821; sgt1926 p. 258, f822; sgt1926 p. 259, f823; sgt1926 p. 260, f824; sgt1926 p. 261, f825; sgt1927 p. 254, f282; sgt1927 p. 255, f283; sgt1927 p. 256, f284; sgt1927 p. 257, f285; sgt1927 p. 258, f286; sgt1927 p. 259, f287; sgt1928 p. 254, f806; sgt1928 p. 255, f807; sgt1928 p. 256, f808; sgt1928 p. 257, f809; sgt1928 p. 258, f810; sgt1928 p. 259, f811; sgt1928 p. 260, f812; sgt1929 p. 256, f284; sgt1929 p. 257, f285; sgt1929 p. 258, f286; sgt1929 p. 259, f287; sgt1929 p. 260, f288; sgt1929 p. 261, f289; sgt1929 p. 262, f290; sgt1930 p. 260, f818; sgt1930 p. 261, f819; sgt1930 p. 262, f820; sgt1930 p. 263, f821; sgt1930 p. 264, f822; sgt1930 p. 265, f823; sgt1930 p. 266, f824; sgt1930 p. 267, f825; sgt1931 p. 266, f231; sgt1931 p. 267, f232; sgt1931 p. 268, f233; sgt1931 p. 269, f234; sgt1931 p. 270, f235; sgt1931 p. 271, f236; sgt1931 p. 272, f237; sgt1931 p. 273, f238; sgt1932 p. 260, f144; sgt1932 p. 261, f144; sgt1932 p. 262, f145; sgt1932 p. 263, f145; sgt1932 p. 264, f146; sgt1932 p. 265, f146; sgt1932 p. 266, f147; sgt1932 p. 267, f147.
 
 Transcriptions: `../transcribed/meteo_<edition>.txt`; rebuild with `python3 -I data-raw/yearbook_other_chapters/extract_meteo.py build`.
 
-Rows: 8964 (one per station and season of the agricultural year, plus one row per printed normal annual rainfall). The agricultural year runs September-August (Automne = September-November, Hiver = December-February, Printemps = March-May, Eté = June-August) and is coded in `year` as the year it ends (1929-1930 = 1930). The printed annual total of the year (*Année 1929-30*) is a check, not a row. The printed normal (*Année 1901-1925*) exists only as a mean: it is stored with `season` = `year`, `measure` = `rainfall_mean`, `period` = `1901-1925` and `year` NA, only where a value is printed.
+Rows: 12112 (one per station and season of the agricultural year, plus one row per printed normal annual rainfall). The agricultural year runs September-August (Automne = September-November, Hiver = December-February, Printemps = March-May, Eté = June-August) and is coded in `year` as the year it ends (1929-1930 = 1930). The printed annual total of the year (*Année 1929-30*) is a check, not a row. The printed normal (*Année 1901-1925*) exists only as a mean: it is stored with `season` = `year`, `measure` = `rainfall_mean`, `period` = `1901-1925` and `year` NA, only where a value is printed.
 
 Partial coverage: Transcribed: sgt1936 f123-f144 (complete), sgt1935 f166-f183 (complete), sgt1930 f818-f849 (parts a)-d), complete), sgt1929 f284-f312 (complete), sgt1928 f806-f835 (complete; f832-f835 humidity means in meteo_humidity_means), sgt1927 f282-f307, sgt1926 f819-f845 (f842-f845 temperature means in meteo_temperature_means), sgt1925 f309-f334 (parts a)-d), complete; f332-f334 five-year agricultural means in meteo_means). NOT YET TRANSCRIBED: every Météorologie page of sgt1924 (f1247-f1268), sgt1923 (f745-f764) and sgt1922 f255-f271 (sgt1922 f272|f273, part d temperature means 1911-1920, transcribed in meteo_temperature_means).
 
@@ -35,10 +35,16 @@ Partial coverage: Transcribed: sgt1936 f123-f144 (complete), sgt1935 f166-f183 (
 
 ## Validation
 
-- Année of the agricultural year = sum of the four seasons, for every line whose four seasons are printed and whose Année is printed: 1480 checks; passed 1435; failed 45.
+- Année of the agricultural year = sum of the four seasons, for every line whose four seasons are printed and whose Année is printed: 2072 checks; passed 2008; failed 64.
 
 Failed checks (printed values kept; each re-read on a native-resolution crop):
 
+  - sgt1921 p.231 (f126) Sedjenane (gare): seasons vs Année 1920-1921: cells give 1093.5, printed 1094.0 (difference 0.5)
+  - sgt1921 p.231 (f126) Bizerte (La Pêcherie): seasons vs Année 1920-1921: cells give 595.5, printed 595.0 (difference -0.5)
+  - sgt1921 p.231 (f126) Porto-Farina: seasons vs Année 1920-1921: cells give 594.6, printed 594.5 (difference -0.1)
+  - sgt1921 p.231 (f126) Téboursouk: seasons vs Année 1920-1921: cells give 674.1, printed 673.8 (difference -0.3)
+  - sgt1921 p.232 (f127) Henchir-Kasbat: seasons vs Année 1920-1921: cells give 512.0, printed 250.4 (difference -261.6)
+  - sgt1921 p.233 (f127) Djerba: seasons vs Année 1920-1921: cells give 461.4, printed 416.4 (difference -45.0)
   - sgt1922 p.231 (f255) Sauvage: seasons vs Année 1921-1922: cells give 1044.5, printed 1048.0 (difference 3.5)
   - sgt1922 p.231 (f255) Québar-Labiod: seasons vs Année 1921-1922: cells give 385.8, printed 384.8 (difference -1.0)
   - sgt1922 p.232 (f256) Henchir-Frendj: seasons vs Année 1921-1922: cells give 346.4, printed 364.4 (difference 18.0)
@@ -84,11 +90,24 @@ Failed checks (printed values kept; each re-read on a native-resolution crop):
   - sgt1930 p.265 (f823) Djebel-Mansour (Sainte-Gilberte): seasons vs Année 1929-1930: cells give 540.8, printed 510.8 (difference -30.0)
   - sgt1930 p.265 (f823) Sainte Maurice de Djebibina: seasons vs Année 1929-1930: cells give 475.0, printed 475.1 (difference 0.1)
   - sgt1930 p.265 (f823) Kundar: seasons vs Année 1929-1930: cells give 311.0, printed 311.9 (difference 0.9)
+  - sgt1931 p.267 (f232) Oudna (gare): seasons vs Année 1930-1931: cells give 384.0, printed 384.7 (difference 0.7)
+  - sgt1931 p.268 (f233) Aïn-Garsa: seasons vs Année 1930-1931: cells give 629.2, printed 630.0 (difference 0.8)
+  - sgt1931 p.269 (f234) Les Salines (gare): seasons vs Année 1930-1931: cells give 374.2, printed 374.0 (difference -0.2)
+  - sgt1931 p.269 (f234) Le Kef (Ste-Marie): seasons vs Année 1930-1931: cells give 494.3, printed 494.2 (difference -0.1)
+  - sgt1932 p.262 (f145) Téboursouk: seasons vs Année 1931-1932: cells give 367.4, printed 567.4 (difference 200.0)
+  - sgt1932 p.263 (f145) Sakiet Mine: seasons vs Année 1931-1932: cells give 518.0, printed 460.0 (difference -58.0)
+  - sgt1932 p.263 (f145) Le Ksour: seasons vs Année 1931-1932: cells give 546.5, printed 489.3 (difference -57.2)
+  - sgt1932 p.263 (f145) Aïn-Mesria (gare): seasons vs Année 1931-1932: cells give 430.2, printed 426.0 (difference -4.2)
+  - sgt1932 p.263 (f145) Ben Arar: seasons vs Année 1931-1932: cells give 539.2, printed 416.3 (difference -122.9)
+  - sgt1932 p.266 (f147) Oued-Laya: seasons vs Année 1931-1932: cells give 847.5, printed 847.4 (difference -0.1)
+  - sgt1932 p.266 (f147) La Forestière de Sfax: seasons vs Année 1931-1932: cells give 587.5, printed 587.0 (difference -0.5)
+  - sgt1932 p.267 (f147) Maknassy (Gare): seasons vs Année 1931-1932: cells give 546.5, printed 546.2 (difference -0.3)
+  - sgt1932 p.267 (f147) Gafsa II (Dne de Bonne Entente): seasons vs Année 1931-1932: cells give 230.4, printed 530.4 (difference 300.0)
 
 Every failure was re-read on a zoomed native-resolution crop of the line; printed values kept. sgt1930 p. 262 Menzel-Temime: Printemps (172.6) is printed identical to Hiver, the Année implies 66.9, so the Printemps cell is flagged `total_mismatch`. p. 265 Djebel-Mansour (Sainte-Gilberte) (540.8 vs 510.8, a difference of exactly 30: one digit misprinted, cell not identifiable). Small differences (p. 260 Aïn-Sebaâ -0.6, p. 263 Le Kef I +0.2, p. 265 Sainte Maurice de Djebibina +0.1, Kundar +0.9): printed inconsistencies, every digit clear. sgt1929 (every digit clear on a zoomed crop, printed inconsistencies): p. 261 El-Alem (Henriville) (seasons 508.0, Année 507.5), Mahédia (447.5 vs 447.3); p. 262 Bordj-Lacroix (233.4 vs 233.7), Maknassy (Saint-Félix) (301.7 vs 305.7), Gabès (118.9 vs 119.5). sgt1928 (1927-28): La Forestière 825.5 vs 825.0, Mengoub 542.7 vs 537.7, Bahara 584.7 vs 581.1, Métlaoui 128.1 vs 128.0 (seasons vs printed Année). sgt1927 (1926-27): Tunis (Manoubia) 233.4 vs 233.3, Aïn-Tebornok 305.8 vs 305.0, Dhomda 291.4 vs 391.4 (the 3 is clear: misprint). sgt1926 (1925-26): Aïn-Kettan (0.1), Sainte-Marie-du-Zit (60.0; Printemps 27.0 probably meant 87.0), Coucha (6.0), Sbeïtla (0.2), La Fauconnerie (0.1).
 
-- Flags: derived_from_totals: 4, not_applicable: 1176, total_mismatch: 1.
-- Observation signs: incomplete: 1, no_observation: 1175, rain_not_measured: 1, traces: 113.
+- Flags: derived_from_totals: 4, not_applicable: 1488, total_mismatch: 1.
+- Observation signs: incomplete: 1, no_observation: 1487, rain_not_measured: 1, traces: 166.
 
 ## Image versus OCR
 

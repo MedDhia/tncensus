@@ -2,13 +2,13 @@
 
 *Regional courts: civil and correctional proceedings (movement).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Justice*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Justice*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 68, f92; sgt1923 (`bpt6k9105649x`): p. 77, f575; sgt1924 (`bpt6k9105649x`): p. 75, f1065; sgt1925 (`bpt6k9105650k`): p. 74, f98; sgt1926 (`bpt6k9105650k`): p. 84, f648; sgt1927 (`bpt6k91056510`): p. 86, f110; sgt1928 (`bpt6k91056510`): p. 82, f634; sgt1929 (`bpt6k9105652d`): p. 84, f112; sgt1930 (`bpt6k9105652d`): p. 88, f646.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 68, f45; sgt1922 (`bpt6k9105649x`): p. 68, f92; sgt1923 (`bpt6k9105649x`): p. 77, f575; sgt1924 (`bpt6k9105649x`): p. 75, f1065; sgt1925 (`bpt6k9105650k`): p. 74, f98; sgt1926 (`bpt6k9105650k`): p. 84, f648; sgt1927 (`bpt6k91056510`): p. 86, f110; sgt1928 (`bpt6k91056510`): p. 82, f634; sgt1929 (`bpt6k9105652d`): p. 84, f112; sgt1930 (`bpt6k9105652d`): p. 88, f646; sgt1931 (`bc6p06z32h3`): p. 94, f98; sgt1932 (`bc6p06xpg03`): p. 94, f60; sgt1933 (`bc6p06xpt1j`): p. 64, f45; sgt1934 (`bc6p06xk6pp`): p. 60, f43.
 
 Transcriptions: `../transcribed/justice_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_justice.py build`.
 
-Rows: 766. Years: 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930.
+Rows: 1064. Years: 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934.
 
 Unit: number of cases (integer); `»` printed = 0.
 
@@ -35,10 +35,11 @@ The page-by-page survey of the chapter in every edition (every table found, with
 
 ## Validation
 
-- Checks against printed totals and identities: 1114; passed: 1093; failed: 21.
+- Checks against printed totals and identities: 1836; passed: 1718; failed: 118.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1921 p.68 (f45) tn_regional [civil] 1921:entered: lines vs TOTAUX: cells give 17105, printed 17125 (difference 20)
   - sgt1922 p.68 (f92) tn_regional [civil] 1921:entered: lines vs TOTAUX: cells give 17105, printed 17125 (difference 20)
   - sgt1922 p.68 (f92) tn_regional [correctional] 1919:entered: lines vs TOTAUX: cells give 17989, printed 17980 (difference -9)
   - sgt1923 p.77 (f575) tn_regional [civil] 1921:entered: lines vs TOTAUX: cells give 17105, printed 17125 (difference 20)
@@ -60,14 +61,147 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1930 p.88 (f646) tn_regional [civil] Driba: pending_end 1929 = pending_start 1930: cells give 2952, printed 2592 (difference -360)
   - sgt1930 p.88 (f646) tn_regional [correctional] Gafsa 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 190, printed 207 (difference 17)
   - sgt1930 p.88 (f646) tn_regional [correctional] TOTAUX 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 4154, printed 4171 (difference 17)
+  - sgt1931 p.94 (f98) tn_regional [correctional] 1927:pending_start: lines vs TOTAUX: cells give 3285, printed 3495 (difference 210)
+  - sgt1931 p.94 (f98) tn_regional [correctional] 1928:convicted: lines vs TOTAUX: cells give 11634, printed 11631 (difference -3)
+  - sgt1931 p.94 (f98) tn_regional [correctional] Driba 1927: pending_end = pending_start + entered - convicted - acquitted: cells give 856, printed 766 (difference -90)
+  - sgt1931 p.94 (f98) tn_regional [correctional] Sousse 1928: pending_end = pending_start + entered - convicted - acquitted: cells give 600, printed 603 (difference 3)
+  - sgt1931 p.94 (f98) tn_regional [correctional] Gafsa 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 190, printed 207 (difference 17)
+  - sgt1931 p.94 (f98) tn_regional [correctional] TOTAUX 1927: pending_end = pending_start + entered - convicted - acquitted: cells give 3434, printed 3134 (difference -300)
+  - sgt1931 p.94 (f98) tn_regional [correctional] TOTAUX 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 4154, printed 4171 (difference 17)
+  - sgt1932 p.94 (f60) tn_regional [civil] 1929:entered: lines vs TOTAUX: cells give 13332, printed 13322 (difference -10)
+  - sgt1932 p.94 (f60) tn_regional [civil] 1929:pending_end: lines vs TOTAUX: cells give 5388, printed 5748 (difference 360)
+  - sgt1932 p.94 (f60) tn_regional [civil] 1930:pending_start: lines vs TOTAUX: cells give 5388, printed 5748 (difference 360)
+  - sgt1932 p.94 (f60) tn_regional [correctional] 1929:entered: lines vs TOTAUX: cells give 14101, printed 14116 (difference 15)
+  - sgt1932 p.94 (f60) tn_regional [correctional] 1929:pending_end: lines vs TOTAUX: cells give 3205, printed 3196 (difference -9)
+  - sgt1932 p.94 (f60) tn_regional [correctional] 1930:pending_start: lines vs TOTAUX: cells give 3205, printed 3196 (difference -9)
+  - sgt1932 p.94 (f60) tn_regional [correctional] 1930:entered: lines vs TOTAUX: cells give 18549, printed 18540 (difference -9)
+  - sgt1932 p.94 (f60) tn_regional [correctional] 1930:convicted: lines vs TOTAUX: cells give 15112, printed 15111 (difference -1)
+  - sgt1932 p.94 (f60) tn_regional [correctional] 1931:entered: lines vs TOTAUX: cells give 16926, printed 16924 (difference -2)
+  - sgt1932 p.94 (f60) tn_regional [correctional] 1932:entered: lines vs TOTAUX: cells give 14760, printed 15560 (difference 800)
+  - sgt1932 p.94 (f60) tn_regional [correctional] 1932:pending_end: lines vs TOTAUX: cells give 4957, printed 4357 (difference -600)
+  - sgt1932 p.94 (f60) tn_regional [correctional] Driba 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 1476, printed 1776 (difference 300)
+  - sgt1932 p.94 (f60) tn_regional [correctional] Sousse 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 1133, printed 2129 (difference 996)
+  - sgt1932 p.94 (f60) tn_regional [correctional] Kairouan 1931: pending_end = pending_start + entered - convicted - acquitted: cells give 207, printed 205 (difference -2)
+  - sgt1932 p.94 (f60) tn_regional [correctional] Kairouan 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 144, printed 143 (difference -1)
+  - sgt1932 p.94 (f60) tn_regional [correctional] Le Kef 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 223, printed 323 (difference 100)
+  - sgt1932 p.94 (f60) tn_regional [correctional] Gafsa 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 189, printed 207 (difference 18)
+  - sgt1932 p.94 (f60) tn_regional [correctional] Gafsa 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 135, printed 140 (difference 5)
+  - sgt1932 p.94 (f60) tn_regional [correctional] Gabès 1929: pending_end = pending_start + entered - convicted - acquitted: cells give 312, printed 321 (difference 9)
+  - sgt1932 p.94 (f60) tn_regional [correctional] Gabès 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 313, printed 304 (difference -9)
+  - sgt1932 p.94 (f60) tn_regional [correctional] TOTAUX 1929: pending_end = pending_start + entered - convicted - acquitted: cells give 3211, printed 3196 (difference -15)
+  - sgt1932 p.94 (f60) tn_regional [correctional] TOTAUX 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 4145, printed 4171 (difference 26)
+  - sgt1933 p.64 (f45) tn_regional [civil] 1929:entered: lines vs TOTAUX: cells give 13332, printed 13322 (difference -10)
+  - sgt1933 p.64 (f45) tn_regional [civil] 1929:pending_end: lines vs TOTAUX: cells give 5388, printed 5748 (difference 360)
+  - sgt1933 p.64 (f45) tn_regional [civil] 1930:pending_start: lines vs TOTAUX: cells give 5388, printed 5748 (difference 360)
+  - sgt1933 p.64 (f45) tn_regional [civil] 1933:pending_end: lines vs TOTAUX: cells give 4080, printed 4180 (difference 100)
+  - sgt1933 p.64 (f45) tn_regional [correctional] 1930:convicted: lines vs TOTAUX: cells give 15112, printed 15111 (difference -1)
+  - sgt1933 p.64 (f45) tn_regional [correctional] 1931:entered: lines vs TOTAUX: cells give 16926, printed 16924 (difference -2)
+  - sgt1933 p.64 (f45) tn_regional [correctional] 1932:entered: lines vs TOTAUX: cells give 14760, printed 15560 (difference 800)
+  - sgt1933 p.64 (f45) tn_regional [correctional] 1932:pending_end: lines vs TOTAUX: cells give 4957, printed 4357 (difference -600)
+  - sgt1933 p.64 (f45) tn_regional [correctional] 1933:pending_start: lines vs TOTAUX: cells give 4957, printed 4357 (difference -600)
+  - sgt1933 p.64 (f45) tn_regional [correctional] 1933:entered: lines vs TOTAUX: cells give 15752, printed 15757 (difference 5)
+  - sgt1933 p.64 (f45) tn_regional [correctional] Driba 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 1476, printed 1776 (difference 300)
+  - sgt1933 p.64 (f45) tn_regional [correctional] Driba 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 2113, printed 1723 (difference -390)
+  - sgt1933 p.64 (f45) tn_regional [correctional] Sousse 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 1133, printed 2129 (difference 996)
+  - sgt1933 p.64 (f45) tn_regional [correctional] Sousse 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 2473, printed 2111 (difference -362)
+  - sgt1933 p.64 (f45) tn_regional [correctional] Kairouan 1931: pending_end = pending_start + entered - convicted - acquitted: cells give 207, printed 205 (difference -2)
+  - sgt1933 p.64 (f45) tn_regional [correctional] Kairouan 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 144, printed 143 (difference -1)
+  - sgt1933 p.64 (f45) tn_regional [correctional] Kairouan 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 60, printed 108 (difference 48)
+  - sgt1933 p.64 (f45) tn_regional [correctional] Le Kef 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 223, printed 323 (difference 100)
+  - sgt1933 p.64 (f45) tn_regional [correctional] Le Kef 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 914, printed 959 (difference 45)
+  - sgt1933 p.64 (f45) tn_regional [correctional] Sfax 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 245, printed 257 (difference 12)
+  - sgt1933 p.64 (f45) tn_regional [correctional] Gafsa 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 189, printed 207 (difference 18)
+  - sgt1933 p.64 (f45) tn_regional [correctional] Gafsa 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 135, printed 140 (difference 5)
+  - sgt1933 p.64 (f45) tn_regional [correctional] Gafsa 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 55, printed 84 (difference 29)
+  - sgt1933 p.64 (f45) tn_regional [correctional] Gabès 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 221, printed 232 (difference 11)
+  - sgt1933 p.64 (f45) tn_regional [correctional] Béja 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 192, printed 204 (difference 12)
+  - sgt1933 p.64 (f45) tn_regional [correctional] TOTAUX 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 4154, printed 4171 (difference 17)
+  - sgt1934 p.60 (f43) tn_regional [civil] 1930:pending_start: lines vs TOTAUX: cells give 5378, printed 5338 (difference -40)
+  - sgt1934 p.60 (f43) tn_regional [civil] 1931:pending_start: lines vs TOTAUX: cells give 5003, printed 4993 (difference -10)
+  - sgt1934 p.60 (f43) tn_regional [civil] 1932:pending_start: lines vs TOTAUX: cells give 4855, printed 5155 (difference 300)
+  - sgt1934 p.60 (f43) tn_regional [civil] 1933:pending_end: lines vs TOTAUX: cells give 4402, printed 4280 (difference -122)
+  - sgt1934 p.60 (f43) tn_regional [civil] 1934:pending_start: lines vs TOTAUX: cells give 4402, printed 4280 (difference -122)
+  - sgt1934 p.60 (f43) tn_regional [civil] 1934:pending_end: lines vs TOTAUX: cells give 4018, printed 4027 (difference 9)
+  - sgt1934 p.60 (f43) tn_regional [civil] Sousse: pending_end 1931 = pending_start 1932: cells give 584, printed 284 (difference -300)
+  - sgt1934 p.60 (f43) tn_regional [civil] Béja: pending_end 1930 = pending_start 1931: cells give 225, printed 235 (difference 10)
+  - sgt1934 p.60 (f43) tn_regional [correctional] 1930:pending_start: lines vs TOTAUX: cells give 3205, printed 3196 (difference -9)
+  - sgt1934 p.60 (f43) tn_regional [correctional] 1930:convicted: lines vs TOTAUX: cells give 15112, printed 15111 (difference -1)
+  - sgt1934 p.60 (f43) tn_regional [correctional] 1931:entered: lines vs TOTAUX: cells give 16926, printed 16924 (difference -2)
+  - sgt1934 p.60 (f43) tn_regional [correctional] 1932:entered: lines vs TOTAUX: cells give 14760, printed 15560 (difference 800)
+  - sgt1934 p.60 (f43) tn_regional [correctional] 1932:pending_end: lines vs TOTAUX: cells give 4957, printed 4357 (difference -600)
+  - sgt1934 p.60 (f43) tn_regional [correctional] 1933:pending_start: lines vs TOTAUX: cells give 4957, printed 4357 (difference -600)
+  - sgt1934 p.60 (f43) tn_regional [correctional] 1933:entered: lines vs TOTAUX: cells give 15752, printed 15757 (difference 5)
+  - sgt1934 p.60 (f43) tn_regional [correctional] 1934:pending_start: lines vs TOTAUX: cells give 5725, printed 5698 (difference -27)
+  - sgt1934 p.60 (f43) tn_regional [correctional] 1934:pending_end: lines vs TOTAUX: cells give 7740, printed 6940 (difference -800)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Driba 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 1476, printed 1776 (difference 300)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Driba 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 2113, printed 1723 (difference -390)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Sousse 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 1133, printed 2129 (difference 996)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Sousse 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 2473, printed 2111 (difference -362)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Sousse 1934: pending_end = pending_start + entered - convicted - acquitted: cells give 1850, printed 1824 (difference -26)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Sousse: pending_end 1933 = pending_start 1934: cells give 2111, printed 2157 (difference 46)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Kairouan 1931: pending_end = pending_start + entered - convicted - acquitted: cells give 207, printed 205 (difference -2)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Kairouan 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 144, printed 143 (difference -1)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Kairouan 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 60, printed 108 (difference 48)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Le Kef 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 223, printed 323 (difference 100)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Le Kef 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 914, printed 959 (difference 45)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Le Kef 1934: pending_end = pending_start + entered - convicted - acquitted: cells give 1084, printed 1888 (difference 804)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Le Kef: pending_end 1933 = pending_start 1934: cells give 959, printed 955 (difference -4)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Sfax 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 245, printed 257 (difference 12)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Gafsa 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 189, printed 207 (difference 18)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Gafsa 1932: pending_end = pending_start + entered - convicted - acquitted: cells give 135, printed 140 (difference 5)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Gafsa 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 55, printed 84 (difference 29)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Gabès 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 313, printed 304 (difference -9)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Gabès 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 221, printed 232 (difference 11)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Béja 1933: pending_end = pending_start + entered - convicted - acquitted: cells give 192, printed 204 (difference 12)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Béja 1934: pending_end = pending_start + entered - convicted - acquitted: cells give 233, printed 228 (difference -5)
+  - sgt1934 p.60 (f43) tn_regional [correctional] Béja: pending_end 1933 = pending_start 1934: cells give 204, printed 209 (difference 5)
+  - sgt1934 p.60 (f43) tn_regional [correctional] TOTAUX 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 4154, printed 4171 (difference 17)
+  - sgt1934 p.60 (f43) tn_regional [correctional] TOTAUX: pending_end 1933 = pending_start 1934: cells give 5678, printed 5698 (difference 20)
 
-- Overlapping printings: 1784 cell comparisons with other editions printing the same cell; 3 differences.
+- Overlapping printings: 2976 cell comparisons with other editions printing the same cell; 40 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
 | 1924 /  / civil /  /  / Gafsa / pending_end | sgt1924 | 143 | sgt1928 | 113 |
 | 1926 /  / civil /  /  / Gabès / entered | sgt1926 | 605 | sgt1930 | 805 |
-| 1928 /  / correctional /  /  / Driba / convicted | sgt1929 | 3168 | sgt1930 | 3138 |
+| 1927 /  / civil /  /  / Sousse / pending_start | sgt1927 | 512 | sgt1931 | 542 |
+| 1927 /  / civil /  /  / Sousse / pending_start | sgt1928 | 512 | sgt1931 | 542 |
+| 1927 /  / civil /  /  / Sousse / pending_start | sgt1929 | 512 | sgt1931 | 542 |
+| 1927 /  / civil /  /  / Sousse / pending_start | sgt1930 | 512 | sgt1931 | 542 |
+| 1927 /  / correctional /  /  / Driba / pending_start | sgt1927 | 804 | sgt1931 | 894 |
+| 1927 /  / correctional /  /  / Driba / pending_start | sgt1928 | 804 | sgt1931 | 894 |
+| 1927 /  / correctional /  /  / Driba / pending_start | sgt1929 | 804 | sgt1931 | 894 |
+| 1927 /  / correctional /  /  / Driba / pending_start | sgt1930 | 804 | sgt1931 | 894 |
+| 1928 /  / correctional /  /  / Driba / convicted | sgt1929 | 3168 | sgt1932 | 3138 |
+| 1928 /  / correctional /  /  / Sousse / convicted | sgt1931 | 3254 | sgt1932 | 3251 |
+| 1929 /  / civil /  /  / Driba / pending_end | sgt1929 | 2952 | sgt1933 | 2592 |
+| 1929 /  / civil /  /  / Driba / pending_end | sgt1930 | 2952 | sgt1933 | 2592 |
+| 1929 /  / civil /  /  / Driba / pending_end | sgt1931 | 2952 | sgt1933 | 2592 |
+| 1929 /  / correctional /  /  / Gabès / pending_end | sgt1932 | 321 | sgt1933 | 312 |
+| 1930 /  / civil /  /  / Driba / pending_start | sgt1931 | 2952 | sgt1934 | 2592 |
+| 1930 /  / civil /  /  / Kairouan / pending_start | sgt1930 | 463 | sgt1934 | 453 |
+| 1930 /  / civil /  /  / Kairouan / pending_start | sgt1931 | 463 | sgt1934 | 453 |
+| 1930 /  / civil /  /  / Kairouan / pending_start | sgt1932 | 463 | sgt1934 | 453 |
+| 1930 /  / civil /  /  / Kairouan / pending_start | sgt1933 | 463 | sgt1934 | 453 |
+| 1930 /  / correctional /  /  / Gafsa / convicted | sgt1930 | 545 | sgt1934 | 546 |
+| 1930 /  / correctional /  /  / Gafsa / convicted | sgt1931 | 545 | sgt1934 | 546 |
+| 1930 /  / correctional /  /  / Gabès / pending_start | sgt1930 | 312 | sgt1934 | 321 |
+| 1930 /  / correctional /  /  / Gabès / pending_start | sgt1931 | 312 | sgt1934 | 321 |
+| 1930 /  / correctional /  /  / Gabès / pending_start | sgt1933 | 312 | sgt1934 | 321 |
+| 1931 /  / civil /  /  / Béja / pending_start | sgt1931 | 225 | sgt1934 | 235 |
+| 1931 /  / civil /  /  / Béja / pending_start | sgt1932 | 225 | sgt1934 | 235 |
+| 1931 /  / civil /  /  / Béja / pending_start | sgt1933 | 225 | sgt1934 | 235 |
+| 1931 /  / correctional /  /  / Kairouan / entered | sgt1931 | 926 | sgt1934 | 928 |
+| 1932 /  / civil /  /  / Sousse / pending_start | sgt1932 | 584 | sgt1934 | 284 |
+| 1932 /  / civil /  /  / Sousse / pending_start | sgt1933 | 584 | sgt1934 | 284 |
+| 1932 /  / civil /  /  / Sousse / pending_end | sgt1932 | 675 | sgt1934 | 673 |
+| 1932 /  / civil /  /  / Le Kef / pending_end | sgt1932 | 324 | sgt1934 | 321 |
+| 1932 /  / civil /  /  / Sfax / pending_end | sgt1932 | 483 | sgt1934 | 485 |
+| 1932 /  / civil /  /  / Béja / pending_end | sgt1932 | 121 | sgt1934 | 124 |
+| 1933 /  / civil /  /  / Sousse / pending_end | sgt1933 | 250 | sgt1934 | 350 |
+| 1933 /  / civil /  /  / Le Kef / pending_end | sgt1933 | 273 | sgt1934 | 373 |
+| 1933 /  / civil /  /  / Gabès / pending_end | sgt1933 | 256 | sgt1934 | 288 |
+| 1933 /  / civil /  /  / Béja / pending_end | sgt1933 | 114 | sgt1934 | 204 |
 
 - Flagged cells: not_applicable: 64, ocr_corrected: 3.
 
@@ -141,6 +275,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (13 printings): sgt1922 f92 civil, sgt1922 f92 correctional, sgt1923 f575 civil, sgt1923 f575 correctional, sgt1924 f1065 civil, sgt1924 f1065 correctional, sgt1925 f98 civil, sgt1925 f98 correctional, sgt1926 f648 civil, sgt1927 f110 civil, sgt1928 f634 civil, sgt1928 f634 correctional, sgt1930 f646 civil.
+- Read cell by cell on the page images (23 printings): sgt1921 f45 civil, sgt1921 f45 correctional, sgt1922 f92 civil, sgt1922 f92 correctional, sgt1923 f575 civil, sgt1923 f575 correctional, sgt1924 f1065 civil, sgt1924 f1065 correctional, sgt1925 f98 civil, sgt1925 f98 correctional, sgt1926 f648 civil, sgt1927 f110 civil, sgt1928 f634 civil, sgt1928 f634 correctional, sgt1930 f646 civil, sgt1931 f98 civil, sgt1931 f98 correctional, sgt1932 f60 civil, sgt1932 f60 correctional, sgt1933 f45 civil, sgt1933 f45 correctional, sgt1934 f43 civil, sgt1934 f43 correctional.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (5 printings): sgt1926 f648 correctional, sgt1927 f110 correctional (1923-1924 on f110 (the 1924 'Reste' column partly in the binding), 1925-1927 on f111), sgt1929 f112 civil, sgt1929 f112 correctional (1927-1929 (f113)), sgt1930 f646 correctional (1926-1927 on f646, 1928-1930 rows checked on f647 crops).
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 16.

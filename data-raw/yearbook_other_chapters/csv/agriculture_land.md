@@ -2,13 +2,13 @@
 
 *Land area: territorial area and population density; productive and unproductive area; use of the productive area; use of the arable area.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 209, f233; sgt1923 (`bpt6k9105649x`): p. 221, f723; sgt1924 (`bpt6k9105649x`): p. 229, f1219; sgt1925 (`bpt6k9105650k`): p. 265, f289; sgt1926 (`bpt6k9105650k`): p. 241, f805; sgt1927 (`bpt6k91056510`): p. 233, f261; sgt1928 (`bpt6k91056510`): p. 233, f785; sgt1929 (`bpt6k9105652d`): p. 235, f263; sgt1930 (`bpt6k9105652d`): p. 239, f797; sgt1935 (`bpt6k9105653t`): p. 121, f141; sgt1936 (`bpt6k91056547`): p. 91, f102; sgt1939 (`bpt6k9105739w`): p. 94, f100.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 209, f115; sgt1922 (`bpt6k9105649x`): p. 209, f233; sgt1923 (`bpt6k9105649x`): p. 221, f723; sgt1924 (`bpt6k9105649x`): p. 229, f1219; sgt1925 (`bpt6k9105650k`): p. 265, f289; sgt1926 (`bpt6k9105650k`): p. 241, f805; sgt1927 (`bpt6k91056510`): p. 233, f261; sgt1928 (`bpt6k91056510`): p. 233, f785; sgt1929 (`bpt6k9105652d`): p. 235, f263; sgt1930 (`bpt6k9105652d`): p. 239, f797; sgt1931 (`bc6p06z32h3`): p. 245, f219; sgt1932 (`bc6p06xpg03`): p. 239, f133; sgt1933 (`bc6p06xpt1j`): p. 131, f78; sgt1934 (`bc6p06xk6pp`): p. 127, f76; sgt1935 (`bpt6k9105653t`): p. 121, f141; sgt1936 (`bpt6k91056547`): p. 91, f102; sgt1937 (`bc6p06xjj40`): p. 93, f49; sgt1938 (`bc6p06xkf8q`): p. 92, f49; sgt1939 (`bpt6k9105739w`): p. 94, f100.
 
 Transcriptions: `../transcribed/agriculture_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_agriculture.py build`.
 
-Rows: 348. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1935, 1936, 1939.
+Rows: 551. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Units: km2, persons, persons per km2, hectares and percent (`unit`); value_type: mixed.
 
@@ -42,10 +42,14 @@ Survey of the whole chapter in every edition: `agriculture_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 264; passed: 238; failed: 26.
+- Checks against printed totals and identities: 418; passed: 378; failed: 40.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1921 p.209 (f115) land_c hectares: parts vs total: cells give 9002000, printed 9000000 (difference -2000)
+  - sgt1921 p.209 (f115) land_c forest: % = hectares / total: cells give 12.11, printed 11.1 (difference -1.01)
+  - sgt1921 p.209 (f115) land_c rangeland: % = hectares / total: cells give 51.49, printed 52.6 (difference 1.11)
+  - sgt1921 p.209 (f115) land_d hectares: parts vs total: cells give 2806690, printed 2806000 (difference -690)
   - sgt1922 p.209 (f233) land_c forest: % = hectares / total: cells give 12.11, printed 11.1 (difference -1.01)
   - sgt1922 p.209 (f233) land_c rangeland: % = hectares / total: cells give 51.22, printed 52.4 (difference 1.18)
   - sgt1922 p.209 (f233) land_d hectares: parts vs total: cells give 2920000, printed 2820000 (difference -100000)
@@ -68,10 +72,20 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1929 p.235 (f263) land_b % of the total line: cells give 0, printed 100 (difference 100)
   - sgt1930 p.239 (f797) land_d %: parts vs 100: cells give 99.0, printed 100 (difference 1.0)
   - sgt1930 p.239 (f797) land_d fallow: % = hectares / total: cells give 47.94, printed 47 (difference -0.94)
+  - sgt1931 p.245 (f219) land_d food_plants: % = hectares / total: cells give 1.64, printed 1.9 (difference 0.26)
+  - sgt1931 p.245 (f219) land_d fallow: % = hectares / total: cells give 47.35, printed 47 (difference -0.35)
+  - sgt1934 p.127 (f76) land_d %: parts vs 100: cells give 99.63, printed 100 (difference 0.37)
+  - sgt1934 p.127 (f76) land_d fallow: % = hectares / total: cells give 48.96, printed 48.5 (difference -0.46)
   - sgt1935 p.121 (f141) land_d %: parts vs 100: cells give 99.73, printed 100 (difference 0.27)
   - sgt1935 p.121 (f141) land_d fallow: % = hectares / total: cells give 46.19, printed 45.9 (difference -0.29)
   - sgt1936 p.91 (f102) land_d hectares: parts vs total: cells give 2834000, printed 2934000 (difference 100000)
   - sgt1936 p.91 (f102) land_d fallow: % = hectares / total: cells give 60.36, printed 63.77 (difference 3.41)
+  - sgt1938 p.92 (f49) land_c tree_crops: % = hectares / total: cells give 7.00, printed 4.4 (difference -2.60)
+  - sgt1938 p.92 (f49) land_c rangeland: % = hectares / total: cells give 48.00, printed 50.5 (difference 2.50)
+  - sgt1938 p.92 (f49) land_d hectares: parts vs total: cells give 2933800, printed 2934000 (difference 200)
+  - sgt1938 p.92 (f49) land_d cereals: % = hectares / total: cells give 35.38, printed 56.5 (difference 21.12)
+  - sgt1938 p.92 (f49) land_d food_plants: % = hectares / total: cells give 1.43, printed 1.2 (difference -0.23)
+  - sgt1938 p.92 (f49) land_d fallow: % = hectares / total: cells give 58.60, printed 37.68 (difference -20.92)
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
@@ -85,6 +99,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (48 printings): sgt1922 f233, sgt1922 f233, sgt1922 f233, sgt1922 f233, sgt1923 f723, sgt1923 f723, sgt1923 f723, sgt1923 f723, sgt1924 f1219, sgt1924 f1219, sgt1924 f1219, sgt1924 f1219, sgt1925 f289, sgt1925 f289, sgt1925 f289, sgt1925 f289, sgt1926 f805, sgt1926 f805, sgt1926 f805, sgt1926 f805, sgt1927 f261, sgt1927 f261, sgt1927 f261, sgt1927 f261, sgt1928 f785, sgt1928 f785, sgt1928 f785, sgt1928 f785, sgt1929 f263, sgt1929 f263, sgt1929 f263, sgt1929 f263, sgt1930 f797, sgt1930 f797, sgt1930 f797, sgt1930 f797, sgt1935 f141, sgt1935 f141, sgt1935 f141, sgt1935 f141, sgt1936 f102, sgt1936 f102, sgt1936 f102, sgt1936 f102, sgt1939 f100, sgt1939 f100, sgt1939 f100, sgt1939 f100.
+- Read cell by cell on the page images (76 printings): sgt1921 f115, sgt1921 f115, sgt1921 f115, sgt1921 f115, sgt1922 f233, sgt1922 f233, sgt1922 f233, sgt1922 f233, sgt1923 f723, sgt1923 f723, sgt1923 f723, sgt1923 f723, sgt1924 f1219, sgt1924 f1219, sgt1924 f1219, sgt1924 f1219, sgt1925 f289, sgt1925 f289, sgt1925 f289, sgt1925 f289, sgt1926 f805, sgt1926 f805, sgt1926 f805, sgt1926 f805, sgt1927 f261, sgt1927 f261, sgt1927 f261, sgt1927 f261, sgt1928 f785, sgt1928 f785, sgt1928 f785, sgt1928 f785, sgt1929 f263, sgt1929 f263, sgt1929 f263, sgt1929 f263, sgt1930 f797, sgt1930 f797, sgt1930 f797, sgt1930 f797, sgt1931 f219, sgt1931 f219, sgt1931 f219, sgt1931 f219, sgt1932 f133, sgt1932 f133, sgt1932 f133, sgt1932 f133, sgt1933 f78, sgt1933 f78, sgt1933 f78, sgt1933 f78, sgt1934 f76, sgt1934 f76, sgt1934 f76, sgt1934 f76, sgt1935 f141, sgt1935 f141, sgt1935 f141, sgt1935 f141, sgt1936 f102, sgt1936 f102, sgt1936 f102, sgt1936 f102, sgt1937 f49, sgt1937 f49, sgt1937 f49, sgt1937 f49, sgt1938 f49, sgt1938 f49, sgt1938 f49, sgt1938 f49, sgt1939 f100, sgt1939 f100, sgt1939 f100, sgt1939 f100.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

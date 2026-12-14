@@ -2,13 +2,13 @@
 
 *Achour (tithe on cereals): areas sown by caïdat, crop, roll (Europeans / indigenous) and yield class.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 164, f188, p. 165, f189, p. 167, f191, p. 168, f192, p. 170, f194, p. 171, f195, p. 173, f197, p. 174, f198, p. 176, f200, p. 177, f201, p. 179, f203, p. 180, f204, p. 182, f206, p. 183, f207, p. 185, f209, p. 186, f210; sgt1923 (`bpt6k9105649x`): p. 176, f678, p. 177, f679, p. 179, f681, p. 180, f682, p. 182, f684, p. 183, f685, p. 185, f687, p. 186, f688, p. 188, f690, p. 189, f691, p. 191, f693, p. 192, f694, p. 194, f696, p. 195, f697, p. 197, f699, p. 198, f700; sgt1924 (`bpt6k9105649x`): p. 184, f1174, p. 185, f1175, p. 187, f1177, p. 188, f1178, p. 190, f1180, p. 191, f1181, p. 193, f1183, p. 194, f1184, p. 196, f1186, p. 197, f1187, p. 199, f1189, p. 200, f1190, p. 202, f1192, p. 203, f1193, p. 205, f1195, p. 206, f1196; sgt1925 (`bpt6k9105650k`): p. 196, f220, p. 197, f221, p. 198, f222, p. 199, f223, p. 202, f226, p. 203, f227, p. 204, f228, p. 205, f229, p. 208, f232, p. 209, f233, p. 210, f234, p. 211, f235, p. 214, f238, p. 215, f239, p. 216, f240, p. 217, f241, p. 220, f244, p. 221, f245, p. 222, f246, p. 223, f247, p. 226, f250, p. 227, f251, p. 228, f252, p. 229, f253, p. 232, f256, p. 233, f257, p. 234, f258, p. 235, f259, p. 238, f262, p. 239, f263, p. 240, f264, p. 241, f265; sgt1926 (`bpt6k9105650k`): p. 212, f776, p. 213, f777, p. 214, f778, p. 215, f779, p. 216, f780, p. 217, f781, p. 218, f782, p. 219, f783; sgt1927 (`bpt6k91056510`): p. 210, f238, p. 211, f239, p. 212, f240, p. 213, f241, p. 214, f242, p. 215, f243, p. 216, f244, p. 217, f245; sgt1928 (`bpt6k91056510`): p. 210, f762, p. 211, f763, p. 212, f764, p. 213, f765, p. 214, f766, p. 215, f767, p. 216, f768, p. 217, f769; sgt1929 (`bpt6k9105652d`): p. 212, f240, p. 213, f241, p. 214, f242, p. 215, f243, p. 216, f244, p. 217, f245, p. 218, f246, p. 219, f247; sgt1930 (`bpt6k9105652d`): p. 216, f774, p. 217, f775, p. 218, f776, p. 219, f777, p. 220, f778, p. 221, f779, p. 222, f780, p. 223, f781; sgt1935 (`bpt6k9105653t`): p. 113, f133.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 164, f93, p. 165, f93, p. 167, f94, p. 168, f95, p. 170, f96, p. 171, f96, p. 173, f97, p. 174, f98, p. 176, f99, p. 177, f99, p. 179, f100, p. 180, f101, p. 182, f102, p. 183, f102, p. 185, f103, p. 186, f104; sgt1922 (`bpt6k9105649x`): p. 164, f188, p. 165, f189, p. 167, f191, p. 168, f192, p. 170, f194, p. 171, f195, p. 173, f197, p. 174, f198, p. 176, f200, p. 177, f201, p. 179, f203, p. 180, f204, p. 182, f206, p. 183, f207, p. 185, f209, p. 186, f210; sgt1923 (`bpt6k9105649x`): p. 176, f678, p. 177, f679, p. 179, f681, p. 180, f682, p. 182, f684, p. 183, f685, p. 185, f687, p. 186, f688, p. 188, f690, p. 189, f691, p. 191, f693, p. 192, f694, p. 194, f696, p. 195, f697, p. 197, f699, p. 198, f700; sgt1924 (`bpt6k9105649x`): p. 184, f1174, p. 185, f1175, p. 187, f1177, p. 188, f1178, p. 190, f1180, p. 191, f1181, p. 193, f1183, p. 194, f1184, p. 196, f1186, p. 197, f1187, p. 199, f1189, p. 200, f1190, p. 202, f1192, p. 203, f1193, p. 205, f1195, p. 206, f1196; sgt1925 (`bpt6k9105650k`): p. 196, f220, p. 197, f221, p. 198, f222, p. 199, f223, p. 202, f226, p. 203, f227, p. 204, f228, p. 205, f229, p. 208, f232, p. 209, f233, p. 210, f234, p. 211, f235, p. 214, f238, p. 215, f239, p. 216, f240, p. 217, f241, p. 220, f244, p. 221, f245, p. 222, f246, p. 223, f247, p. 226, f250, p. 227, f251, p. 228, f252, p. 229, f253, p. 232, f256, p. 233, f257, p. 234, f258, p. 235, f259, p. 238, f262, p. 239, f263, p. 240, f264, p. 241, f265; sgt1926 (`bpt6k9105650k`): p. 212, f776, p. 213, f777, p. 214, f778, p. 215, f779, p. 216, f780, p. 217, f781, p. 218, f782, p. 219, f783; sgt1927 (`bpt6k91056510`): p. 210, f238, p. 211, f239, p. 212, f240, p. 213, f241, p. 214, f242, p. 215, f243, p. 216, f244, p. 217, f245; sgt1928 (`bpt6k91056510`): p. 210, f762, p. 211, f763, p. 212, f764, p. 213, f765, p. 214, f766, p. 215, f767, p. 216, f768, p. 217, f769; sgt1929 (`bpt6k9105652d`): p. 212, f240, p. 213, f241, p. 214, f242, p. 215, f243, p. 216, f244, p. 217, f245, p. 218, f246, p. 219, f247; sgt1930 (`bpt6k9105652d`): p. 216, f774, p. 217, f775, p. 218, f776, p. 219, f777, p. 220, f778, p. 221, f779, p. 222, f780, p. 223, f781; sgt1931 (`bc6p06z32h3`): p. 222, f200, p. 223, f201, p. 224, f202, p. 225, f203, p. 226, f204, p. 227, f205, p. 228, f206, p. 229, f207; sgt1932 (`bc6p06xpg03`): p. 223, f124, p. 224, f125, p. 225, f125, p. 226, f126, p. 227, f126, p. 228, f127, p. 229, f127, p. 230, f128; sgt1933 (`bc6p06xpt1j`): p. 122, f74; sgt1934 (`bc6p06xk6pp`): p. 119, f72; sgt1935 (`bpt6k9105653t`): p. 113, f133.
 
 Transcriptions: `../transcribed/finance_achour_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_finance_achour.py build`.
 
-Rows: 20808. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1935.
+Rows: 26520. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935.
 
 Unit: hectares (printed "h. a.", hectares and ares, the ares as two figures after a space; stored as decimal hectares, ares / 100: no other conversion). value_type: hectares.
 
@@ -63,10 +63,65 @@ Survey of the tables in every edition: `finance_achour_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 15213; passed: 14962; failed: 251.
+- Checks against printed totals and identities: 19148; passed: 18819; failed: 329.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1921 f93 wheat a) Ouerghemma: TOTAL = sum of the yield classes: cells give 203.00, printed 200.00 (difference -3.00)
+  - sgt1921 f93 wheat a) Sousse: TOTAL = sum of the yield classes: cells give 1248.74, printed 1245.74 (difference -3.00)
+  - sgt1921 f93 wheat a) y6: Totaux = sum of the lines: cells give 73135.86, printed 73102.86 (difference -33.00)
+  - sgt1921 f93 wheat a) y5: Totaux = sum of the lines: cells give 1569.25, printed 1566.25 (difference -3.00)
+  - sgt1921 f93 wheat a) tot: Totaux = sum of the lines: cells give 76483.37, printed 76453.37 (difference -30.00)
+  - sgt1921 f93 wheat b) Souassi: TOTAL = sum of the yield classes: cells give 21593.10, printed 21592.70 (difference -0.40)
+  - sgt1921 f93 wheat b) Zaghouan: TOTAL = sum of the yield classes: cells give 20984.03, printed 20983.97 (difference -0.06)
+  - sgt1921 f93 wheat b) Béja: TOTAL = sum of the yield classes: cells give 17627.45, printed 17597.45 (difference -30.00)
+  - sgt1921 f93 wheat b) Kairouan: TOTAL = sum of the yield classes: cells give 26756.16, printed 24756.16 (difference -2000.00)
+  - sgt1921 f93 wheat b) y4: Totaux = sum of the lines: cells give 51383.72, printed 51383.69 (difference -0.03)
+  - sgt1921 f93 wheat b) y3: Totaux = sum of the lines: cells give 34584.40, printed 34554.00 (difference -30.40)
+  - sgt1921 f93 wheat b) y1: Totaux = sum of the lines: cells give 5423.78, printed 5423.75 (difference -0.03)
+  - sgt1921 f93 wheat b) tot: Totaux = sum of the lines: cells give 525155.85, printed 527155.85 (difference 2000.00)
+  - sgt1921 f94 wheat c) Cap-Bon: TOTAL = sum of the yield classes: cells give 23397.86, printed 23398.66 (difference 0.80)
+  - sgt1921 f94 wheat c) Zaghouan: TOTAL = sum of the yield classes: cells give 28895.74, printed 28895.68 (difference -0.06)
+  - sgt1921 f94 wheat c) y6: Totaux = sum of the lines: cells give 454551.25, printed 454552.05 (difference 0.80)
+  - sgt1921 f94 wheat c) y4: Totaux = sum of the lines: cells give 52031.97, printed 52031.94 (difference -0.03)
+  - sgt1921 f94 wheat c) y1: Totaux = sum of the lines: cells give 5457.58, printed 5457.55 (difference -0.03)
+  - sgt1921 f94 wheat c) Ouerghemma y5: Récapitulation = européens + indigènes: cells give 1343.98, printed 1340.98 (difference -3.00)
+  - sgt1921 f94 wheat c) Souassi y3: Récapitulation = européens + indigènes: cells give 2129.31, printed 2128.91 (difference -0.40)
+  - sgt1921 f94 wheat c) Sousse y6: Récapitulation = européens + indigènes: cells give 30324.29, printed 30291.29 (difference -33.00)
+  - sgt1921 f94 wheat c) Sousse tot: Récapitulation = européens + indigènes: cells give 44834.57, printed 44804.57 (difference -30.00)
+  - sgt1921 f94 wheat c) Cap-Bon y6: Récapitulation = européens + indigènes: cells give 14807.98, printed 14807.18 (difference -0.80)
+  - sgt1921 f94 wheat c) Banlieue (Tunis): no matching line in a) or b)
+  - sgt1921 f94 wheat c) Béja y3: Récapitulation = européens + indigènes: cells give 1372.73, printed 1342.73 (difference -30.00)
+  - sgt1921 f94 wheat c) Kairouan tot: Récapitulation = européens + indigènes: cells give 25268.31, printed 27268.31 (difference 2000.00)
+  - sgt1921 f95 barley c) Majeur: TOTAL = sum of the yield classes: cells give 15999.39, printed 15999.35 (difference -0.04)
+  - sgt1921 f95 barley c) y6: Totaux = sum of the lines: cells give 381508.74, printed 381508.70 (difference -0.04)
+  - sgt1921 f95 barley c) Majeur y6: Récapitulation = européens + indigènes: cells give 14545.61, printed 14545.65 (difference 0.04)
+  - sgt1921 f96 oats b) Kairouan: TOTAL = sum of the yield classes: cells give 597.17, printed 615.17 (difference 18.00)
+  - sgt1921 f96 oats b) y3: Totaux = sum of the lines: cells give 196.51, printed 214.51 (difference 18.00)
+  - sgt1921 f97 oats c) Béja: TOTAL = sum of the yield classes: cells give 2230.16, printed 2200.16 (difference -30.00)
+  - sgt1921 f97 oats c) y0: Totaux = sum of the lines: cells give 750.27, printed 720.27 (difference -30.00)
+  - sgt1921 f97 oats c) Béja y0: Récapitulation = européens + indigènes: cells give 15.62, printed 45.62 (difference 30.00)
+  - sgt1921 f97 oats c) Kef y6: no matching cell in a) or b)
+  - sgt1921 f97 oats c) Kef tot: no matching cell in a) or b)
+  - sgt1921 f97 oats c) Kairouan y3: Récapitulation = européens + indigènes: cells give 2.22, printed 20.22 (difference 18.00)
+  - sgt1921 f99 chickpeas b) Aïn-Draham: TOTAL = sum of the yield classes: cells give 131.95, printed 131.92 (difference -0.03)
+  - sgt1921 f99 chickpeas b) y5: Totaux = sum of the lines: cells give 57.04, printed 57.01 (difference -0.03)
+  - sgt1921 f100 chickpeas c) Aïn-Draham: TOTAL = sum of the yield classes: cells give 132.92, printed 132.82 (difference -0.10)
+  - sgt1921 f100 chickpeas c) tot: Totaux = sum of the lines: cells give 6954.84, printed 6954.94 (difference 0.10)
+  - sgt1921 f100 chickpeas c) Aïn-Draham y5: Récapitulation = européens + indigènes: cells give 29.04, printed 29.01 (difference -0.03)
+  - sgt1921 f100 chickpeas c) Aïn-Draham tot: Récapitulation = européens + indigènes: cells give 132.92, printed 132.82 (difference -0.10)
+  - sgt1921 f101 maize c) Téboursouk: TOTAL = sum of the yield classes: cells give 132.09, printed 186.09 (difference 54.00)
+  - sgt1921 f101 maize c) y6: Totaux = sum of the lines: cells give 18726.32, printed 18780.32 (difference 54.00)
+  - sgt1921 f101 maize c) Téboursouk y6: Récapitulation = européens + indigènes: cells give 182.59, printed 128.59 (difference -54.00)
+  - sgt1921 f103 sorghum c) Cap-Bon new: Récapitulation = européens + indigènes: cells give 5.00, printed 0 (difference -5.00)
+  - sgt1921 f103 sorghum c) Zaghouan new: Récapitulation = européens + indigènes: cells give 0.85, printed 0 (difference -0.85)
+  - sgt1921 f103 sorghum c) Medjez-el-Bab new: Récapitulation = européens + indigènes: cells give 1.50, printed 0 (difference -1.50)
+  - sgt1921 f103 sorghum c) Totaux new: Récapitulation = européens + indigènes: cells give 7.35, printed 0 (difference -7.35)
+  - sgt1921 f103 flax a) Totaux: TOTAL = sum of the yield classes: cells give 920.74, printed 921.74 (difference 1.00)
+  - sgt1921 f103 flax a) y2: Totaux = sum of the lines: cells give 1.00, printed 0 (difference -1.00)
+  - sgt1921 f104 flax c) new: Totaux = sum of the lines: cells give 12.00, printed 15.00 (difference 3.00)
+  - sgt1921 f104 flax c) Djelass new: Récapitulation = européens + indigènes: cells give 3.00, printed 0 (difference -3.00)
+  - sgt1921 f104 flax c) Totaux y2: Récapitulation = européens + indigènes: cells give 83.42, printed 84.42 (difference 1.00)
   - sgt1922 f188 wheat a) Banlieue: TOTAL = sum of the yield classes: cells give 15805.01, printed 15834.99 (difference 29.98)
   - sgt1922 f188 wheat a) Souk-el-Arba: TOTAL = sum of the yield classes: cells give 6082.15, printed 6081.95 (difference -0.20)
   - sgt1922 f188 wheat a) y6: Totaux = sum of the lines: cells give 42300.78, printed 42330.78 (difference 30.00)
@@ -318,11 +373,36 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1930 f776 oats ind: Totaux = sum of the lines: cells give 25713.52, printed 35713.52 (difference 10000.00)
   - sgt1930 f777 broad_beans 1re Région (Bizerte) ; Tabarka ; Aïn-Draham: Récapitulation = européens + indigènes: cells give 284.45, printed 284.55 (difference 0.10)
   - sgt1930 f777 broad_beans ind: Totaux = sum of the lines: cells give 26561.23, printed 26561.33 (difference 0.10)
+  - sgt1931 f200 wheat ind: Totaux = sum of the lines: cells give 640997.23, printed 640697.23 (difference -300.00)
+  - sgt1931 f200 wheat rec: Totaux = sum of the lines: cells give 808886.76, printed 808586.76 (difference -300.00)
+  - sgt1932 f124 wheat 1re Région (Bizerte) ; Tabarka ; Aïn-Draham: Récapitulation = européens + indigènes: cells give 6367.57, printed 6367.56 (difference -0.01)
+  - sgt1932 f124 wheat 1re Région (Bizerte) ; Souk-el-Arba ; Souk-el-Arba: Récapitulation = européens + indigènes: cells give 28595.89, printed 28894.89 (difference 299.00)
+  - sgt1932 f124 wheat 3e Région (Le Kef) ; Mactar ; Oulad Aoun: Récapitulation = européens + indigènes: cells give 26267.12, printed 26262.12 (difference -5.00)
+  - sgt1932 f124 wheat 3e Région (Le Kef) ; Medjez-el-Bab ; Medjez-el-Bab: Récapitulation = européens + indigènes: cells give 69266.92, printed 69266.94 (difference 0.02)
+  - sgt1932 f124 wheat 4e Région (Sousse) ; Sousse ; Sousse: Récapitulation = européens + indigènes: cells give 46475.83, printed 46473.83 (difference -2.00)
+  - sgt1932 f124 wheat 4e Région (Sousse) ; Thala ; Madjeurs: Récapitulation = européens + indigènes: cells give 33832.64, printed 33832.34 (difference -0.30)
+  - sgt1932 f124 wheat Territoires Militaires du Sud ;  ; Tatahouine: Récapitulation = européens + indigènes: cells give 1933.01, printed 1933.59 (difference 0.58)
+  - sgt1932 f124 wheat Totaux: Récapitulation = européens + indigènes: cells give 929955.44, printed 939810.44 (difference 9855.00)
+  - sgt1932 f124 wheat eur: Totaux = sum of the lines: cells give 175622.90, printed 165761.90 (difference -9861.00)
+  - sgt1932 f124 wheat ind: Totaux = sum of the lines: cells give 763890.95, printed 764193.54 (difference 302.59)
+  - sgt1932 f124 wheat rec: Totaux = sum of the lines: cells give 939806.14, printed 939810.44 (difference 4.30)
+  - sgt1932 f124 wheat new: Totaux = sum of the lines: cells give 29734.94, printed 29634.94 (difference -100.00)
+  - sgt1932 f125 barley new: Totaux = sum of the lines: cells give 4654.78, printed 4644.78 (difference -10.00)
+  - sgt1932 f126 chickpeas ind: Totaux = sum of the lines: cells give 3966.71, printed 3866.71 (difference -100.00)
+  - sgt1932 f126 chickpeas rec: Totaux = sum of the lines: cells give 4754.87, printed 4654.87 (difference -100.00)
+  - sgt1932 f127 sorghum eur: Totaux = sum of the lines: cells give 160.25, printed 155.25 (difference -5.00)
+  - sgt1932 f127 sorghum rec: Totaux = sum of the lines: cells give 1917.53, printed 1912.53 (difference -5.00)
+  - sgt1933 f74  Pois chiches: Récapitulation = européens + indigènes: cells give 4136.85, printed 4138.85 (difference 2.00)
+  - sgt1934 f72  Orge: Récapitulation = européens + indigènes: cells give 477210.51, printed 487210.51 (difference 10000.00)
+  - sgt1934 f72  Fèves: Récapitulation = européens + indigènes: cells give 24404.21, printed 14404.21 (difference -10000.00)
+  - sgt1934 f72  Pois chiches: Récapitulation = européens + indigènes: cells give 5914.41, printed 4914.41 (difference -1000.00)
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
-- Flagged cells: derived_from_totals: 34, not_applicable: 2, row_realigned: 3, total_mismatch: 36.
+- Flagged cells: derived_from_totals: 35, illegible: 1, not_applicable: 2, row_realigned: 3, total_mismatch: 36.
 
+  - sgt1921 p.171 1921  /  / Kef / oats / indigenous / 6_plus / area_sown / hectares = NA (illegible)
+  - sgt1921 p.180 1921  /  / Cap-Bon / maize / indigenous / 6_plus / area_sown / hectares = 4099.76 (derived_from_totals)
   - sgt1922 p.164 1922  /  / Banlieue / wheat / european / 6_plus / area_sown / hectares = 7912.09 (total_mismatch)
   - sgt1922 p.164 1922  /  / Banlieue / wheat / european / 3 / area_sown / hectares = 2041.36 (total_mismatch)
   - sgt1922 p.164 1922  /  / Souk-el-Arba / wheat / european / 2 / area_sown / hectares = 74.75 (total_mismatch)
@@ -401,6 +481,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (161 printings): sgt1922 f188, sgt1922 f189, sgt1922 f190, sgt1922 f191, sgt1922 f192, sgt1922 f193, sgt1922 f194, sgt1922 f195, sgt1922 f196, sgt1922 f197, sgt1922 f198, sgt1922 f199, sgt1922 f200, sgt1922 f201, sgt1922 f202, sgt1922 f203, sgt1922 f204, sgt1922 f205, sgt1922 f206, sgt1922 f207, sgt1922 f208, sgt1922 f209, sgt1922 f210, sgt1922 f211, sgt1923 f678, sgt1923 f679, sgt1923 f680, sgt1923 f681, sgt1923 f682, sgt1923 f683, sgt1923 f684, sgt1923 f685, sgt1923 f686, sgt1923 f687, sgt1923 f688, sgt1923 f689, sgt1923 f690, sgt1923 f691, sgt1923 f692, sgt1923 f693, sgt1923 f694, sgt1923 f695, sgt1923 f696, sgt1923 f697, sgt1923 f698, sgt1923 f699, sgt1923 f700, sgt1923 f701, sgt1924 f1174, sgt1924 f1175, sgt1924 f1176, sgt1924 f1177, sgt1924 f1178, sgt1924 f1179, sgt1924 f1180, sgt1924 f1181, sgt1924 f1182, sgt1924 f1183, sgt1924 f1184, sgt1924 f1185, sgt1924 f1186, sgt1924 f1187, sgt1924 f1188, sgt1924 f1189, sgt1924 f1190, sgt1924 f1191, sgt1924 f1192, sgt1924 f1193, sgt1924 f1194, sgt1924 f1195, sgt1924 f1196, sgt1924 f1197, sgt1925 f220, sgt1925 f221, sgt1925 f222, sgt1925 f223, sgt1925 f224, sgt1925 f225, sgt1925 f226, sgt1925 f227, sgt1925 f228, sgt1925 f229, sgt1925 f230, sgt1925 f231, sgt1925 f232, sgt1925 f233, sgt1925 f234, sgt1925 f235, sgt1925 f236, sgt1925 f237, sgt1925 f238, sgt1925 f239, sgt1925 f240, sgt1925 f241, sgt1925 f242, sgt1925 f243, sgt1925 f244, sgt1925 f245, sgt1925 f246, sgt1925 f247, sgt1925 f248, sgt1925 f249, sgt1925 f250, sgt1925 f251, sgt1925 f252, sgt1925 f253, sgt1925 f254, sgt1925 f255, sgt1925 f256, sgt1925 f257, sgt1925 f258, sgt1925 f259, sgt1925 f260, sgt1925 f261, sgt1925 f262, sgt1925 f263, sgt1925 f264, sgt1925 f265, sgt1925 f266, sgt1925 f267, sgt1926 f776, sgt1926 f777, sgt1926 f778, sgt1926 f779, sgt1926 f780, sgt1926 f781, sgt1926 f782, sgt1926 f783, sgt1927 f238, sgt1927 f239, sgt1927 f240, sgt1927 f241, sgt1927 f242, sgt1927 f243, sgt1927 f244, sgt1927 f245, sgt1928 f762, sgt1928 f763, sgt1928 f764, sgt1928 f765, sgt1928 f766, sgt1928 f767, sgt1928 f768, sgt1928 f769, sgt1929 f240, sgt1929 f241, sgt1929 f242, sgt1929 f243, sgt1929 f244, sgt1929 f245, sgt1929 f246, sgt1929 f247, sgt1930 f774, sgt1930 f775, sgt1930 f776, sgt1930 f777, sgt1930 f778, sgt1930 f779, sgt1930 f780, sgt1930 f781, sgt1935 f133.
+- Read cell by cell on the page images (203 printings): sgt1921 f93, sgt1921 f93, sgt1921 f94, sgt1921 f94, sgt1921 f95, sgt1921 f95, sgt1921 f96, sgt1921 f96, sgt1921 f97, sgt1921 f97, sgt1921 f98, sgt1921 f98, sgt1921 f99, sgt1921 f99, sgt1921 f100, sgt1921 f100, sgt1921 f101, sgt1921 f101, sgt1921 f102, sgt1921 f102, sgt1921 f103, sgt1921 f103, sgt1921 f104, sgt1921 f104, sgt1922 f188, sgt1922 f189, sgt1922 f190, sgt1922 f191, sgt1922 f192, sgt1922 f193, sgt1922 f194, sgt1922 f195, sgt1922 f196, sgt1922 f197, sgt1922 f198, sgt1922 f199, sgt1922 f200, sgt1922 f201, sgt1922 f202, sgt1922 f203, sgt1922 f204, sgt1922 f205, sgt1922 f206, sgt1922 f207, sgt1922 f208, sgt1922 f209, sgt1922 f210, sgt1922 f211, sgt1923 f678, sgt1923 f679, sgt1923 f680, sgt1923 f681, sgt1923 f682, sgt1923 f683, sgt1923 f684, sgt1923 f685, sgt1923 f686, sgt1923 f687, sgt1923 f688, sgt1923 f689, sgt1923 f690, sgt1923 f691, sgt1923 f692, sgt1923 f693, sgt1923 f694, sgt1923 f695, sgt1923 f696, sgt1923 f697, sgt1923 f698, sgt1923 f699, sgt1923 f700, sgt1923 f701, sgt1924 f1174, sgt1924 f1175, sgt1924 f1176, sgt1924 f1177, sgt1924 f1178, sgt1924 f1179, sgt1924 f1180, sgt1924 f1181, sgt1924 f1182, sgt1924 f1183, sgt1924 f1184, sgt1924 f1185, sgt1924 f1186, sgt1924 f1187, sgt1924 f1188, sgt1924 f1189, sgt1924 f1190, sgt1924 f1191, sgt1924 f1192, sgt1924 f1193, sgt1924 f1194, sgt1924 f1195, sgt1924 f1196, sgt1924 f1197, sgt1925 f220, sgt1925 f221, sgt1925 f222, sgt1925 f223, sgt1925 f224, sgt1925 f225, sgt1925 f226, sgt1925 f227, sgt1925 f228, sgt1925 f229, sgt1925 f230, sgt1925 f231, sgt1925 f232, sgt1925 f233, sgt1925 f234, sgt1925 f235, sgt1925 f236, sgt1925 f237, sgt1925 f238, sgt1925 f239, sgt1925 f240, sgt1925 f241, sgt1925 f242, sgt1925 f243, sgt1925 f244, sgt1925 f245, sgt1925 f246, sgt1925 f247, sgt1925 f248, sgt1925 f249, sgt1925 f250, sgt1925 f251, sgt1925 f252, sgt1925 f253, sgt1925 f254, sgt1925 f255, sgt1925 f256, sgt1925 f257, sgt1925 f258, sgt1925 f259, sgt1925 f260, sgt1925 f261, sgt1925 f262, sgt1925 f263, sgt1925 f264, sgt1925 f265, sgt1925 f266, sgt1925 f267, sgt1926 f776, sgt1926 f777, sgt1926 f778, sgt1926 f779, sgt1926 f780, sgt1926 f781, sgt1926 f782, sgt1926 f783, sgt1927 f238, sgt1927 f239, sgt1927 f240, sgt1927 f241, sgt1927 f242, sgt1927 f243, sgt1927 f244, sgt1927 f245, sgt1928 f762, sgt1928 f763, sgt1928 f764, sgt1928 f765, sgt1928 f766, sgt1928 f767, sgt1928 f768, sgt1928 f769, sgt1929 f240, sgt1929 f241, sgt1929 f242, sgt1929 f243, sgt1929 f244, sgt1929 f245, sgt1929 f246, sgt1929 f247, sgt1930 f774, sgt1930 f775, sgt1930 f776, sgt1930 f777, sgt1930 f778, sgt1930 f779, sgt1930 f780, sgt1930 f781, sgt1931 f200, sgt1931 f201, sgt1931 f202, sgt1931 f203, sgt1931 f204, sgt1931 f205, sgt1931 f206, sgt1931 f207, sgt1932 f124, sgt1932 f125, sgt1932 f125, sgt1932 f126, sgt1932 f126, sgt1932 f127, sgt1932 f127, sgt1932 f128, sgt1933 f74, sgt1934 f72, sgt1935 f133.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

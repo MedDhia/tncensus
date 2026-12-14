@@ -2,13 +2,13 @@
 
 *Communal property: real estate and movable assets owned by each commune at 31 December.*
 
-Source: *Statistique générale de la Tunisie*, chapter II *Communes*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter II *Communes*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1935, sgt1936, sgt1937, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 27, f51; sgt1923 (`bpt6k9105649x`): p. 27, f529; sgt1924 (`bpt6k9105649x`): p. 27, f1017; sgt1925 (`bpt6k9105650k`): p. 25, f49; sgt1926 (`bpt6k9105650k`): p. 33, f597; sgt1927 (`bpt6k91056510`): p. 33, f61; sgt1929 (`bpt6k9105652d`): p. 33, f61; sgt1930 (`bpt6k9105652d`): p. 33, f591; sgt1935 (`bpt6k9105653t`): p. 23, f43; sgt1936 (`bpt6k91056547`): p. 18, f29; sgt1939 (`bpt6k9105739w`): p. 19, f25.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 27, f24; sgt1922 (`bpt6k9105649x`): p. 27, f51; sgt1923 (`bpt6k9105649x`): p. 27, f529; sgt1924 (`bpt6k9105649x`): p. 27, f1017; sgt1925 (`bpt6k9105650k`): p. 25, f49; sgt1926 (`bpt6k9105650k`): p. 33, f597; sgt1927 (`bpt6k91056510`): p. 33, f61; sgt1929 (`bpt6k9105652d`): p. 33, f61; sgt1930 (`bpt6k9105652d`): p. 33, f591; sgt1931 (`bc6p06z32h3`): p. 37, f54; sgt1932 (`bc6p06xpg03`): p. 37, f31; sgt1933 (`bc6p06xpt1j`): p. 23, f24; sgt1935 (`bpt6k9105653t`): p. 23, f43; sgt1936 (`bpt6k91056547`): p. 18, f29; sgt1937 (`bc6p06xjj40`): p. 18, f12; sgt1939 (`bpt6k9105739w`): p. 19, f25.
 
 Transcriptions: `../transcribed/communes_<edition>.txt`, section `@property`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_communes.py build`. Per-check output: `communes_validation.json`.
 
-Rows: 1959. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1930, 1934, 1935, 1937.
+Rows: 2835. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937.
 
 Unit: francs (French/Tunisian franc), as printed, centimes kept.
 
@@ -38,7 +38,7 @@ Row-check failures (below) were re-read on native-resolution crops and agree wit
 
 ## Validation
 
-- Checks against printed totals: 713; passed: 683; failed: 30.
+- Checks against printed totals: 1122; passed: 1079; failed: 43.
 
 Failed checks (printed values kept):
 
@@ -69,10 +69,69 @@ Failed checks (printed values kept):
   - sgt1930 p.33 M'saken: public + private + movable vs total: cells give 59248.40, printed 58048.40 (difference -1200.00)
   - sgt1930 p.33 Sfax: public + private + movable vs total: cells give 1101629.95, printed 1116781.95 (difference 15152.00)
   - sgt1930 p.33 Zarzis: public + private + movable vs total: cells give 151287.24, printed 151337.24 (difference 50.00)
+  - sgt1931 p.37 Medjez-el-Bab: public + private + movable vs total: cells give 60000.00, printed 70000.00 (difference 10000.00)
+  - sgt1931 p.37 M'saken: public + private + movable vs total: cells give 59248.40, printed 58048.40 (difference -1200.00)
+  - sgt1931 p.37 Sfax: public + private + movable vs total: cells give 1101629.95, printed 1116781.95 (difference 15152.00)
+  - sgt1932 p.37 M'saken: public + private + movable vs total: cells give 59248.40, printed 58048.40 (difference -1200.00)
+  - sgt1932 p.37 Sfax: public + private + movable vs total: cells give 4576281.95, printed 4576581.95 (difference 300.00)
+  - sgt1932 p.37 Zarzis: public + private + movable vs total: cells give 151283.24, printed 151337.24 (difference 54.00)
+  - sgt1933 p.23 Gabès: public + private + movable vs total: cells give 222012.95, printed 222000 (difference -12.95)
+  - sgt1933 p.23 M'saken: public + private + movable vs total: cells give 59248.40, printed 58048.40 (difference -1200.00)
+  - sgt1934 p.23 Souk-el-Arba: public + private + movable vs total: cells give 1594000, printed 1594811 (difference 811)
+  - sgt1934 p.23 Tozeur: public + private + movable vs total: cells give 86000, printed 80000 (difference -6000)
+  - sgt1934 p.23 Zarzis: public + private + movable vs total: cells give 92803.14, printed 93006.14 (difference 203.00)
   - sgt1935 p.23 Souk-el-Arba: public + private + movable vs total: cells give 1594000.00, printed 1594811.00 (difference 811.00)
   - sgt1935 p.23 Tozeur: public + private + movable vs total: cells give 86000.00, printed 80000.00 (difference -6000.00)
   - sgt1935 p.23 Zarzis: public + private + movable vs total: cells give 92803.14, printed 93006.14 (difference 203.00)
+  - sgt1937 p.18 Mahdia: public + private + movable vs total: cells give 2581365.50, printed 2581295.50 (difference -70.00)
+  - sgt1938 p.18 Zarzis: public + private + movable vs total: cells give 117084.84, printed 117084.85 (difference 0.01)
 
-- Overlapping printings: 240 cell comparisons between editions; 0 differences.
+- Overlapping printings: 708 cell comparisons between editions; 43 differences.
+
+| year | commune | column | edition | printed | latest edition | printed |
+|---|---|---|---|---|---|---|
+| 1937 | Ariana | public | sgt1938 | 73276.53 | sgt1939 | 498400.83 |
+| 1937 | Ariana | private | sgt1938 | 376369.30 | sgt1939 | 0 |
+| 1937 | Ariana | total | sgt1938 | 449645.83 | sgt1939 | 498400.83 |
+| 1937 | Bizerte | public | sgt1938 | 3306800 | sgt1939 | 3391434.00 |
+| 1937 | Bizerte | total | sgt1938 | 3306800 | sgt1939 | 3391434.00 |
+| 1937 | Ebba-Ksour | public | sgt1938 | 253020 | sgt1939 | 278920.00 |
+| 1937 | Ebba-Ksour | total | sgt1938 | 253020 | sgt1939 | 278920.00 |
+| 1937 | Ferryville | public | sgt1938 | 1403537 | sgt1939 | 1403437.00 |
+| 1937 | Ferryville | total | sgt1938 | 1403537 | sgt1939 | 1403437.00 |
+| 1937 | Gabès | public | sgt1938 | 273156 | sgt1939 | 0 |
+| 1937 | Gabès | movable | sgt1938 | 12.95 | sgt1939 | 0 |
+| 1937 | Gabès | total | sgt1938 | 273168.95 | sgt1939 | 0 |
+| 1937 | Gafsa | public | sgt1938 | 634745 | sgt1939 | 689745.00 |
+| 1937 | Gafsa | total | sgt1938 | 634745 | sgt1939 | 689745.00 |
+| 1937 | Hadjeb-el-Aioun | public | sgt1938 | 154400.49 | sgt1939 | 194400.49 |
+| 1937 | Hadjeb-el-Aioun | total | sgt1938 | 154400.49 | sgt1939 | 194400.49 |
+| 1937 | Mahdia | public | sgt1938 | 738000 | sgt1939 | 633000.00 |
+| 1937 | Mahdia | private | sgt1938 | 526000 | sgt1939 | 577000.00 |
+| 1937 | Mahdia | movable | sgt1938 | 1317295.50 | sgt1939 | 1211041.22 |
+| 1937 | Mahdia | total | sgt1938 | 2581295.50 | sgt1939 | 2421041.22 |
+| 1937 | Marsa (La) | public | sgt1938 | 937389.41 | sgt1939 | 1094848.41 |
+| 1937 | Marsa (La) | total | sgt1938 | 937389.41 | sgt1939 | 1094848.41 |
+| 1937 | Maxula-Radès | public | sgt1938 | 175137.97 | sgt1939 | 244947.97 |
+| 1937 | Maxula-Radès | private | sgt1938 | 104810 | sgt1939 | 65000.00 |
+| 1937 | Maxula-Radès | total | sgt1938 | 279947.97 | sgt1939 | 309947.97 |
+| 1937 | Médenine | private | sgt1938 | 59150 | sgt1939 | 63650.00 |
+| 1937 | Médenine | total | sgt1938 | 282850 | sgt1939 | 287350.00 |
+| 1937 | Menzel-Temime | public | sgt1938 | 108451.05 | sgt1939 | 169239.43 |
+| 1937 | Menzel-Temime | total | sgt1938 | 108451.05 | sgt1939 | 169239.43 |
+| 1937 | Nefta | public | sgt1938 | 0 | sgt1939 | 207800.00 |
+| 1937 | Nefta | total | sgt1938 | 0 | sgt1939 | 207800.00 |
+| 1937 | Sidi-bou-Saïd | public | sgt1938 | 90740 | sgt1939 | 99240.00 |
+| 1937 | Sidi-bou-Saïd | total | sgt1938 | 90740 | sgt1939 | 99240.00 |
+| 1937 | Soliman | public | sgt1938 | 25000 | sgt1939 | 70000.00 |
+| 1937 | Soliman | total | sgt1938 | 25000 | sgt1939 | 70000.00 |
+| 1937 | Tebourba | private | sgt1938 | 32800 | sgt1939 | 32799.50 |
+| 1937 | Tebourba | total | sgt1938 | 51711.15 | sgt1939 | 51710.65 |
+| 1937 | Tunis | public | sgt1938 | 228315000 | sgt1939 | 228388000.00 |
+| 1937 | Tunis | private | sgt1938 | 36207700 | sgt1939 | 40987700.00 |
+| 1937 | Tunis | movable | sgt1938 | 258791 | sgt1939 | 178791.00 |
+| 1937 | Tunis | total | sgt1938 | 264781491 | sgt1939 | 269554491.00 |
+| 1937 | Zarzis | public | sgt1938 | 110771.19 | sgt1939 | 92770.99 |
+| 1937 | Zarzis | total | sgt1938 | 117084.85 | sgt1939 | 99084.64 |
 
 - Flagged cells: none.

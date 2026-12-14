@@ -184,6 +184,23 @@ TABLES = {
                            title_fr="Usage du droit d'appel", title_en="Use of the right of appeal"),
     "tn_fees": dict(out="justice_fees_fines", kind="entity", entity="tribunal", totals={"total"},
                     title_fr="Produit des taxes et amendes", title_en="Proceeds of taxes and fines"),
+    "tn_fines": dict(out="justice_fees_fines", kind="entity", entity="tribunal", totals={"total"},
+                     title_fr="Produit des taxes et amendes", title_en="Proceeds of taxes and fines"),
+    "tn_requetes": dict(out="justice_tunisian_courts_1935_1939", kind="entity", entity="tribunal", totals={"total"},
+                        title_fr="Chambre des requêtes", title_en="Chambre des requêtes"),
+    "tn_ouzara_appeals_civil": dict(out="justice_tunisian_courts_1935_1939", kind="entity", entity="tribunal", totals={"total"},
+                                    title_fr="Tribunal d'appel de l'Ouzara (civil)", title_en="Ouzara appeals (civil)"),
+    "tn_ouzara_appeals_penal": dict(out="justice_tunisian_courts_1935_1939", kind="entity", entity="tribunal",
+                                    totals={"total", "crim_total", "corr_total"},
+                                    title_fr="Tribunal d'appel de l'Ouzara (pénal)", title_en="Ouzara appeals (penal)"),
+    "tn_first_instance_civil": dict(out="justice_tunisian_courts_1935_1939", kind="entity", entity="tribunal", totals={"total"},
+                                    title_fr="Tribunaux de première instance (civil)", title_en="First instance (civil)"),
+    "tn_first_instance_penal": dict(out="justice_tunisian_courts_1935_1939", kind="entity", entity="tribunal", totals={"total"},
+                                    title_fr="Tribunaux de première instance (pénal)", title_en="First instance (penal)"),
+    "tn_presidents_opj": dict(out="justice_tunisian_courts_1935_1939", kind="entity", entity="tribunal", totals=set(),
+                              title_fr="Présidents et officiers de police judiciaire", title_en="Presidents and OPJ"),
+    "tn_legal_aid": dict(out="justice_tunisian_courts_1935_1939", kind="entity", entity="tribunal", totals={"total"},
+                         title_fr="Assistance judiciaire", title_en="Legal aid"),
     "fr_judgments_execution": dict(out="justice_french_judgments_execution", kind="year_cols", entity=None,
                                    totals={"remaining", "TOTAUX", "out_total"},
                                    title_fr="Exécution des jugements français",
@@ -259,11 +276,13 @@ def run_checks(sec):
         check_row(CHK, t, sec, "pending_end", ["entered_total", "-out_total"])
         check_col_totals(CHK, t, sec)
     elif t == "tn_accusation":
-        if sec.get("part") == "final":
+        if "no_case" in sec["cols"]:
             check_row(CHK, t, sec, "entered", ["no_case", "to_criminal_chamber", "to_correctional_chamber",
                                                "pending_end"])
-        else:
+        elif "settled" in sec["cols"]:
             check_row(CHK, t, sec, "entered", ["settled", "pending_end"])
+        else:
+            check_row(CHK, t, sec, "total", ["procedures", "procedure_incidents", "cassation_remand"])
     elif t == "tn_revision":
         g = {r["label"]: r["cells"]["value"].value for r in sec["rows"]}
         CHK.eq(t, f"{where(sec)}: TOTAUX = pending_start + entered", ssum([g["pending_start"], g["entered"]]),
@@ -376,7 +395,7 @@ def cells(sec):
                 add(int(c) if c.isdigit() else years_of(sec)[0], lab, cell)
             elif kind == "entity":
                 m = _re.match(r"(\w+)_(\d{4})$", c)
-                if m and sec["table"] == "tn_stats":
+                if m and sec["table"] in ("tn_stats", "tn_presidents_opj"):
                     add(int(m.group(2)), m.group(1), cell, entity=lab,
                         extra={"measure_fr": sec.get("fr_" + c, c)})
                 else:
@@ -579,6 +598,8 @@ def hs_parse_schedule(text):
     if not text:
         return None, None, None, None, None, None, "not_applicable"
     days = sorted({m for m in HS_WD if _re.search(rf"\b{m}s?\b", text)})
+    if len(days) > 1:
+        return ";".join(HS_WD[d] for d in days), ";".join(days), None, "multiple", "week", None, "not_applicable"
     if len(days) != 1:
         raise ValueError(f"hearing schedule: no single weekday in {text!r}")
     wd = days[0]
@@ -598,6 +619,8 @@ def hs_rows(hsecs):
             if "text" not in r or len(r["text"]) != 5:
                 raise ValueError(f"hearing schedule row {r!r} ({s['ed']} f{s['view']})")
             kind, loc, per, sched, matter = r["text"]
+            if not sched and per and per not in HS_PERIODICITY:
+                sched, per = per, ""
             if kind not in ("regular", "itinerant"):
                 raise ValueError(f"hearing kind {kind!r}")
             wd, wdfr, weeks, freq, period, value, flag = hs_parse_schedule(sched)
@@ -708,6 +731,8 @@ HS_RESULT = {}
 def build(write=True):
     secs = []
     for ed in ORDER:
+        if ed < "sgt1921":
+            continue
         p = TR / f"justice_{ed}.txt"
         if p.exists():
             secs += parse(p, ed)

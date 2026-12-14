@@ -2,9 +2,9 @@
 
 *Municipal loans from the Caisse des Prêts Communaux: one block per commune, one line per loan, with terms, annuities due and paid, arrears and capital amortised / outstanding at the end of the year.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1929, sgt1930. Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
+Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 30, f54, p. 31, f55, p. 32, f56, p. 33, f57; sgt1923 (`bpt6k9105649x`): p. 30, f532, p. 31, f533, p. 32, f534, p. 33, f535; sgt1924 (`bpt6k9105649x`): p. 30, f1020, p. 31, f1021, p. 32, f1022, p. 33, f1023; sgt1925 (`bpt6k9105650k`): p. 28, f52, p. 29, f53, p. 30, f54, p. 31, f55, p. 32, f56, p. 33, f57; sgt1926 (`bpt6k9105650k`): p. 36, f600, p. 37, f601, p. 38, f602, p. 39, f603, p. 40, f604, p. 41, f605; sgt1927 (`bpt6k91056510`): p. 36, f64, p. 37, f65, p. 38, f66, p. 39, f67, p. 40, f68, p. 41, f69; sgt1929 (`bpt6k9105652d`): p. 36, f64, p. 37, f65, p. 38, f66, p. 39, f67, p. 40, f68, p. 41, f69; sgt1930 (`bpt6k9105652d`): p. 36, f594, p. 37, f595, p. 38, f596, p. 39, f597, p. 40, f598, p. 41, f599, p. 42, f600, p. 43, f601.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 30, f26, p. 31, f26, p. 32, f27, p. 33, f27; sgt1922 (`bpt6k9105649x`): p. 30, f54, p. 31, f55, p. 32, f56, p. 33, f57; sgt1923 (`bpt6k9105649x`): p. 30, f532, p. 31, f533, p. 32, f534, p. 33, f535; sgt1924 (`bpt6k9105649x`): p. 30, f1020, p. 31, f1021, p. 32, f1022, p. 33, f1023; sgt1925 (`bpt6k9105650k`): p. 28, f52, p. 29, f53, p. 30, f54, p. 31, f55, p. 32, f56, p. 33, f57; sgt1926 (`bpt6k9105650k`): p. 36, f600, p. 37, f601, p. 38, f602, p. 39, f603, p. 40, f604, p. 41, f605; sgt1927 (`bpt6k91056510`): p. 36, f64, p. 37, f65, p. 38, f66, p. 39, f67, p. 40, f68, p. 41, f69; sgt1929 (`bpt6k9105652d`): p. 36, f64, p. 37, f65, p. 38, f66, p. 39, f67, p. 40, f68, p. 41, f69; sgt1930 (`bpt6k9105652d`): p. 36, f594, p. 37, f595, p. 38, f596, p. 39, f597, p. 40, f598, p. 41, f599, p. 42, f600, p. 43, f601; sgt1931 (`bc6p06z32h3`): p. 40, f56; sgt1932 (`bc6p06xpg03`): p. 40, f33, p. 42, f34, p. 44, f35, p. 46, f36.
 
 Rebuild: `python3 data-raw/yearbook_other_chapters/extract_communes.py build` (transcriptions `../transcribed/communes_loans_<edition>.txt, section `@caisse``).
 
@@ -38,9 +38,13 @@ Text cells: Médenine 23 mai 1924, capital remaining printed "(1)" with footnote
 
 ## Validation
 
-Rows: 3697. Years: 1922 (sgt1922), 1923 (sgt1923), 1924 (sgt1924), 1925 (sgt1925), 1926 (sgt1926), 1927 (sgt1927), 1928 (sgt1929), 1929 (sgt1930).
+Rows: 5761. Years: 1921 (sgt1921), 1922 (sgt1922), 1923 (sgt1923), 1924 (sgt1924), 1925 (sgt1925), 1926 (sgt1926), 1927 (sgt1927), 1928 (sgt1929), 1929 (sgt1930), 1930 (sgt1931), 1931 (sgt1932).
 
-- Checks (row identities and commune *Totaux*): 2101; passed: 1955; failed: 146 (printed values kept; each re-read on the image); skipped (a cell of the column NA): 2.
+- Checks (row identities and commune *Totaux*): 3189; passed: 3003; failed: 186 (printed values kept; each re-read on the image); skipped (a cell of the column NA): 2.
+  - sgt1921 p.30 Commune de Tunis / 28 août 1903: remaining printed 723231.43, cap_nom - amortised = 783231.43
+  - sgt1921 p.30 Commune de Tunis / Totaux: remaining printed 4903012.17, cap_nom - amortised = 4963012.17
+  - sgt1921 p.30 Commune de Béja / 3 avril 1907: remaining printed 88542.52, cap_nom - amortised = 88542.42
+  - sgt1921 p.32 Commune de Souk-el-Arba / 1er mars 1921: remaining printed 167145.11, cap_nom - amortised = -854.89
   - sgt1922 p.30 Commune de Tunis / Totaux: remaining printed 9052156.44, cap_nom - amortised = 5052156.44
   - sgt1922 p.30 Commune de Béja / 3 avril 1907: arrears printed 0, due - paid_total = 200.00
   - sgt1922 p.30 Commune de Béja / 3 avril 1907: remaining printed 82902.52, cap_nom - amortised = 82909.52
@@ -187,7 +191,44 @@ Rows: 3697. Years: 1922 (sgt1922), 1923 (sgt1923), 1924 (sgt1924), 1925 (sgt1925
   - sgt1930 p.42 Commune de Gabès / 25 mars 1927: paid_total printed 10882.50, paid_year + paid_before = 10882.60
   - sgt1930 p.42 Commune du Kef due: cells give 124680.28, printed total 124680.78 (difference 0.50)
   - sgt1930 p.42 Commune du Kef paid_total: cells give 124680.28, printed total 124680.78 (difference 0.50)
-- Cross-edition checks (paid before in year N = paid total in year N-1): 237; differences: 28.
+  - sgt1931 p.40 Commune de Tébourba / 25 avril 1907: remaining printed 3137.73, cap_nom - amortised = 4637.73
+  - sgt1931 p.40 Commune de Tébourba / Totaux: remaining printed 86694.06, cap_nom - amortised = 88194.06
+  - sgt1931 p.40 Commune de Tunis annuity: cells give 4618883.76, printed total 5058012.94 (difference 439129.18)
+  - sgt1931 p.40 Commune de Tunis amortised: cells give 3442922.70, printed total 3442923.40 (difference 0.70)
+  - sgt1931 p.40 Commune de Tunis remaining: cells give 59841677.30, printed total 59841676.60 (difference -0.70)
+  - sgt1931 p.40 Commune de Béja amortised: cells give 174869.61, printed total 174809.61 (difference -60.00)
+  - sgt1931 p.40 Commune de Béja remaining: cells give 2736130.39, printed total 2736190.39 (difference 60.00)
+  - sgt1932 p.40 Commune de Tunis / 28 août 1903: arrears printed 0, due - paid_total = -270000.00
+  - sgt1932 p.40 Commune de Béja / Totaux: arrears printed 0, due - paid_total = 30000.00
+  - sgt1932 p.40 Commune de Tunis annuity: cells give 4618878, printed total 5058012.? (difference 439134)
+  - sgt1932 p.40 Commune de Tunis due: cells give 22173338.14, printed total 22443338.14 (difference 270000.00)
+  - sgt1932 p.40 Commune de Béja due: cells give 1211995.11, printed total 1241995.11 (difference 30000.00)
+  - sgt1932 p.42 Commune de Ferryville / 16 mars 1911: arrears printed 0, due - paid_total = -0.60
+  - sgt1932 p.42 Commune d'Hammam-Lif / Totaux: arrears printed 0, due - paid_total = -500.00
+  - sgt1932 p.42 Commune de Sfax / 10 juin 1924: arrears printed 0, due - paid_total = -10000.00
+  - sgt1932 p.42 Commune de Ferryville due: cells give 334276.57, printed total 334277.17 (difference 0.60)
+  - sgt1932 p.42 Commune d'Hammam-Lif due: cells give 63873.94, printed total 63373.94 (difference -500.00)
+  - sgt1932 p.42 Commune de Sfax due: cells give 9211872.81, printed total 9221872.81 (difference 10000.00)
+  - sgt1932 p.44 Commune de Souk-el-Arba / 16 avril 1929: paid_total printed 5837.84, paid_year + paid_before = 5837.04
+  - sgt1932 p.44 Commune de Souk-el-Arba / 16 avril 1929: arrears printed 0, due - paid_total = -0.80
+  - sgt1932 p.44 Commune de Souk-el-Arba / Totaux: paid_total printed 395059.94, paid_year + paid_before = 395060.03
+  - sgt1932 p.44 Commune de Souk-el-Arba / Totaux: arrears printed 0, due - paid_total = 0.09
+  - sgt1932 p.44 Commune de Souk-el-Khemis / 28 février 1921: paid_total printed 90987.18, paid_year + paid_before = 90987.88
+  - sgt1932 p.44 Commune de Sousse / 2 mars 1908 et 1er mars 1911: remaining printed 264086.09, cap_nom - amortised = 264036.09
+  - sgt1932 p.44 Commune de la Goulette / 16 mai 1924: remaining printed 484100.66, cap_nom - amortised = 484100.86
+  - sgt1932 p.44 Commune de Souk-el-Arba paid_total: cells give 395060.83, printed total 395059.94 (difference -0.89)
+  - sgt1932 p.44 Commune de Souk-el-Khemis paid_year: cells give 21864.21, printed total 21863.51 (difference -0.70)
+  - sgt1932 p.44 Commune de Sousse remaining: cells give 1227993.63, printed total 1227943.63 (difference -50.00)
+  - sgt1932 p.44 Commune de la Goulette remaining: cells give 2716669.04, printed total 2716669.24 (difference 0.20)
+  - sgt1932 p.46 Commune de Mateur / 1er juillet 1928: remaining printed 147995.64, cap_nom - amortised = 147995.74
+  - sgt1932 p.46 Commune de Saint-Germain / Totaux: arrears printed 0, due - paid_total = 0.02
+  - sgt1932 p.46 Commune d'Ebba-Ksour / Totaux: remaining printed 819882.50, cap_nom - amortised = 819822.50
+  - sgt1932 p.46 Commune de Maxula-Radès / 10 mai 1929: paid_total printed 19107.92, paid_year + paid_before = 19108.02
+  - sgt1932 p.46 Commune de Mateur amortised: cells give 72374.75, printed total 72374.85 (difference 0.10)
+  - sgt1932 p.46 Commune de Saint-Germain due: cells give 62387.21, printed total 62387.23 (difference 0.02)
+  - sgt1932 p.46 Commune d'Ebba-Ksour remaining: cells give 819822.50, printed total 819882.50 (difference 60.00)
+- Cross-edition checks (paid before in year N = paid total in year N-1): 373; differences: 33.
+  - Kairouan 19 octobre 1912: paid_before 1922 (sgt1922) = 108145.34, paid_total 1921 (sgt1921) = 108145.88
   - Béja 3 avril 1907: paid_before 1923 (sgt1923) = 152669.04, paid_total 1922 (sgt1922) = 152699.04
   - Béja 3 avril 1907: paid_before 1924 (sgt1924) = 162956.98, paid_total 1923 (sgt1923) = 162596.98
   - Sfax 22 juin 1909 (2): paid_before 1924 (sgt1924) = 4221811.26, paid_total 1923 (sgt1923) = 3940324.36
@@ -216,6 +257,10 @@ Rows: 3697. Years: 1922 (sgt1922), 1923 (sgt1923), 1924 (sgt1924), 1925 (sgt1925
   - La Marsa 13 mars 1926: paid_before 1929 (sgt1930) = 16199.89, paid_total 1928 (sgt1929) = 23273.17
   - la Goulette 16 mai 1924: paid_before 1929 (sgt1930) = 44924.06, paid_total 1928 (sgt1929) = 45646.28
   - le Kef 3 juillet 1926: paid_before 1929 (sgt1930) = 22080.92, paid_total 1928 (sgt1929) = 21098.39
+  - le Kef 3 juillet 1926: paid_before 1930 (sgt1931) = 36045.98, paid_total 1929 (sgt1930) = 36045.48
+  - Bizerte 24 juin 1925: paid_before 1931 (sgt1932) = 696927.77, paid_total 1930 (sgt1931) = 572677.77
+  - Kairouan 5 juillet 1924: paid_before 1931 (sgt1932) = 172733.31, paid_total 1930 (sgt1931) = 157733.31
+  - Gabès 25 mars 1927: paid_before 1931 (sgt1932) = 15934.85, paid_total 1930 (sgt1931) = 15934.86
 - 1928 printed twice (sgt1928 and sgt1929; stored from sgt1929, rule 4): 552 cells compared; differences: 0 (sgt1928 franc-only annuities compared on the franc part).
 - sgt1925 view 52 (black image), left-page cells: 34 filled, 11 left out:
   - Commune de Tunis / 28 août 1903 duration_years: 30 (sgt1924 = sgt1926)
@@ -263,7 +308,7 @@ Rows: 3697. Years: 1922 (sgt1922), 1923 (sgt1923), 1924 (sgt1924), 1925 (sgt1925
   - Commune de Ferryville / 16 mars 1911 capital_nominal: 75100 (sgt1924 = sgt1926)
   - Commune de Ferryville / 16 mars 1911 interest_rate_pct: 3.75 (sgt1924 = sgt1926)
   - Commune de Ferryville / 16 mars 1911 annuity: 3333.36 (sgt1924 = sgt1926)
-Flagged cells: illegible: 30, not_applicable: 2, reprint_corrected: 34.
+Flagged cells: illegible: 110, not_applicable: 2, reprint_corrected: 34.
   - sgt1922 Tunis / 28 août 1903 annuity: illegible (franc part 81656)
   - sgt1922 Tunis / 1er octobre 1907 annuity: illegible (franc part 11912)
   - sgt1922 Tunis / 30 juin 1908 annuity: illegible (franc part 184726)
@@ -294,6 +339,86 @@ Flagged cells: illegible: 30, not_applicable: 2, reprint_corrected: 34.
   - sgt1924 Sousse / 2 mars 1908 et 1er mars 1911 annuity: illegible (franc part 13170)
   - sgt1924 Sousse / 1er mars 1911 annuity: illegible (franc part 14286)
   - sgt1929 Sfax / 10 mai 1923 paid_total: illegible
+  - sgt1932 Tunis / 28 août 1903 annuity: illegible (franc part 81656)
+  - sgt1932 Tunis / 1er octobre 1907 annuity: illegible (franc part 11912)
+  - sgt1932 Tunis / 30 juin 1908 annuity: illegible (franc part 184726)
+  - sgt1932 Tunis / 31 décembre 1921 annuity: illegible (franc part 384609)
+  - sgt1932 Tunis / 20 mai 1924 annuity: illegible (franc part 415497)
+  - sgt1932 Tunis / 22 mars 1926 annuity: illegible (franc part 552523)
+  - sgt1932 Tunis / 27 juillet 1926 annuity: illegible (franc part 596724)
+  - sgt1932 Tunis / 24 octobre 1927 annuity: illegible (franc part 88403)
+  - sgt1932 Tunis / 1er février 1928 annuity: illegible (franc part 1591266)
+  - sgt1932 Tunis / 24 octobre 1928 annuity: illegible (franc part 158528)
+  - sgt1932 Tunis / 3 février 1930 annuity: illegible (franc part 553034)
+  - sgt1932 Béja / 3 avril 1907 annuity: illegible (franc part 9897)
+  - sgt1932 Béja / 23 mai 1924 annuity: illegible (franc part 20907)
+  - sgt1932 Béja / 5 juin 1924 annuity: illegible (franc part 117079)
+  - sgt1932 Béja / 29 octobre 1928 annuity: illegible (franc part 91990)
+  - sgt1932 Béja / 31 janvier 1931 annuity: illegible (franc part 24804)
+  - sgt1932 Bizerte / 20 février 1904 annuity: illegible (franc part 44301)
+  - sgt1932 Bizerte / 24 juin 1925 annuity: illegible (franc part 341069)
+  - sgt1932 Ferryville / 16 mars 1911 annuity: illegible (franc part 3333)
+  - sgt1932 Ferryville / 8 août 1924 annuity: illegible (franc part 44201)
+  - sgt1932 Ferryville / 6 décembre 1927 annuity: illegible (franc part 17680)
+  - sgt1932 Hammam-Lif / 18 février 1927 annuity: illegible (franc part 12329)
+  - sgt1932 Hammam-Lif / 1er août 1930 annuity: illegible (franc part 12859)
+  - sgt1932 Kairouan / 19 octobre 1912 annuity: illegible (franc part 11945)
+  - sgt1932 Kairouan / 5 juillet 1924 annuity: illegible (franc part 81600)
+  - sgt1932 Mahdia / 27 mars 1909 annuity: illegible (franc part 6608)
+  - sgt1932 Mahdia / 30 octobre 1928 annuity: illegible (franc part 16167)
+  - sgt1932 Monastir / 3 mars 1908 annuity: illegible (franc part 1648)
+  - sgt1932 Monastir / 31 juillet 1924 annuity: illegible (franc part 2048)
+  - sgt1932 Nabeul / 29 avril 1926 annuity: illegible (franc part 12329)
+  - sgt1932 Nabeul / 20 mars 1929 annuity: illegible (franc part 10104)
+  - sgt1932 Sfax / 1er août 1904 et 22 juin 1909 annuity: illegible (franc part 9019)
+  - sgt1932 Sfax / 22 juin 1909 annuity: illegible (franc part 4551)
+  - sgt1932 Sfax / 22 juin 1909 annuity: illegible (franc part 418708)
+  - sgt1932 Sfax / 10 mai 1923 annuity: illegible (franc part 127901)
+  - sgt1932 Sfax / 10 juin 1924 annuity: illegible (franc part 37240)
+  - sgt1932 Souk-el-Arba / 1er mars 1921 annuity: illegible (franc part 13469)
+  - sgt1932 Souk-el-Arba / 22 août 1922 annuity: illegible (franc part 28308)
+  - sgt1932 Souk-el-Arba / 16 avril 1929 annuity: illegible (franc part 4487)
+  - sgt1932 Souk-el-Khemis / 28 février 1921 annuity: illegible (franc part 9621)
+  - sgt1932 Souk-el-Khemis / 1er mai 1923 annuity: illegible (franc part 4810)
+  - sgt1932 Souk-el-Khemis / 3 février 1930 annuity: illegible (franc part 10431)
+  - sgt1932 Sousse / 21 février 1906 et 1er mars 1911 annuity: illegible (franc part 13462)
+  - sgt1932 Sousse / 2 mars 1908 et 1er mars 1911 annuity: illegible (franc part 13170)
+  - sgt1932 Sousse / 1er mars 1911 annuity: illegible (franc part 14286)
+  - sgt1932 Sousse / 20 juin 1923 annuity: illegible (franc part 44201)
+  - sgt1932 Tébourba / 28 avril 1907 annuity: illegible (franc part 1321)
+  - sgt1932 Tébourba / 15 décembre 1923 annuity: illegible (franc part 8398)
+  - sgt1932 La Marsa / 5 avril 1924 annuity: illegible (franc part 13260)
+  - sgt1932 La Marsa / 16 mai 1924 annuity: illegible (franc part 26521)
+  - sgt1932 La Marsa / 13 mars 1926 annuity: illegible (franc part 7073)
+  - sgt1932 La Marsa / 25 juillet 1927 annuity: illegible (franc part 2793)
+  - sgt1932 la Goulette / 16 mai 1924 annuity: illegible (franc part 11050)
+  - sgt1932 la Goulette / 16 mai 1924 annuity: illegible (franc part 51205)
+  - sgt1932 la Goulette / 20 avril 1927 annuity: illegible (franc part 61882)
+  - sgt1932 la Goulette / 10 juillet 1927 annuity: illegible (franc part 36216)
+  - sgt1932 la Goulette / 1er octobre 1927 annuity: illegible (franc part 37240)
+  - sgt1932 la Goulette / 16 août 1928 annuity: illegible (franc part 65170)
+  - sgt1932 Ghardimaou / 20 mai 1924 annuity: illegible (franc part 40088)
+  - sgt1932 Ghardimaou / 5 novembre 1928 annuity: illegible (franc part 13965)
+  - sgt1932 Carthage / 5 juin 1924 annuity: illegible (franc part 11050)
+  - sgt1932 Carthage / 5 juillet 1927 annuity: illegible (franc part 6703)
+  - sgt1932 Carthage / 25 octobre 1927 annuity: illegible (franc part 12103)
+  - sgt1932 Carthage / 24 janvier 1931 annuity: illegible (franc part 13015)
+  - sgt1932 Mateur / 6 juin 1923 annuity: illegible (franc part 42633)
+  - sgt1932 Mateur / 3 septembre 1927 annuity: illegible (franc part 23275)
+  - sgt1932 Mateur / 1er juillet 1928 annuity: illegible (franc part 13965)
+  - sgt1932 le Kef / 20 août 1924 annuity: illegible (franc part 18620)
+  - sgt1932 le Kef / 3 juillet 1926 annuity: illegible (franc part 13965)
+  - sgt1932 le Krib / 10 mars 1925 annuity: illegible (franc part 2327)
+  - sgt1932 Tabarka / 15 avril 1925 annuity: illegible (franc part 65170)
+  - sgt1932 Saint-Germain / 23 mars 1927 annuity: illegible (franc part 12103)
+  - sgt1932 Saint-Germain / 1er août 1930 annuity: illegible (franc part 10630)
+  - sgt1932 Sidi-bou-Saïd / 28 octobre 1927 annuity: illegible (franc part 40033)
+  - sgt1932 Ebba-Ksour / 21 mars 1925 annuity: illegible (franc part 46550)
+  - sgt1932 Ebba-Ksour / 27 décembre 1930 annuity: illegible (franc part 28044)
+  - sgt1932 Téboursouk / 16 juin 1923 annuity: illegible (franc part 25580)
+  - sgt1932 Gabès / 25 mars 1927 annuity: illegible (franc part 5092)
+  - sgt1932 Gafsa / 22 décembre 1924 annuity: illegible (franc part 29843)
+  - sgt1932 Maxula-Radès / 10 mai 1929 annuity: illegible (franc part 12103)
   - sgt1927 Médenine / 23 mai 1924 capital_remaining: not_applicable — printed text: capital remaining printed "(1)", footnote (1) "Soldé par anticipation" (repaid early)
   - sgt1929 Médenine / 23 mai 1924 capital_remaining: not_applicable — printed text: capital remaining printed "(1)", footnote (1) "Soldé par anticipation" (repaid early)
   - sgt1925 Tunis / 28 août 1903 duration_years: reprint_corrected

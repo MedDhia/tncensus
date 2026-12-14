@@ -8,7 +8,7 @@ Pages and views: sgt1922 public pp. 94–119, f118–f143, private pp. 120–123
 
 Transcriptions: `../transcribed/education_schools_<edition>.txt`; rebuild with `python3 data-raw/yearbook_health_education/extract_education_schools.py build`. Every check is listed in `education_schools_validation.json`.
 
-Rows: 68629 (one per printed cell). Schools: sgt1922/public_schools 350; sgt1922/private_schools 32; sgt1923/public_schools 377; sgt1923/private_schools 32; sgt1924/public_schools 396; sgt1924/private_schools 32; sgt1925/public_schools 412; sgt1925/private_schools 32; sgt1926/public_schools 428; sgt1926/private_schools 31; sgt1927/public_schools 432; sgt1927/private_schools 31; sgt1928/public_schools 441; sgt1928/private_schools 31; sgt1929/public_schools 451; sgt1929/private_schools 31; sgt1930/public_schools 466; sgt1930/private_schools 31.
+Rows: 92140 (one per printed cell). Schools: sgt1921/public_schools 336; sgt1921/private_schools 29; sgt1922/public_schools 350; sgt1922/private_schools 32; sgt1923/public_schools 377; sgt1923/private_schools 32; sgt1924/public_schools 396; sgt1924/private_schools 32; sgt1925/public_schools 412; sgt1925/private_schools 32; sgt1926/public_schools 428; sgt1926/private_schools 31; sgt1927/public_schools 432; sgt1927/private_schools 31; sgt1928/public_schools 441; sgt1928/private_schools 31; sgt1929/public_schools 451; sgt1929/private_schools 31; sgt1930/public_schools 466; sgt1930/private_schools 31; sgt1931/public_schools 474; sgt1931/private_schools 32; sgt1932/public_schools 479; sgt1932/private_schools 33.
 
 ## Coverage
 
@@ -21,9 +21,9 @@ Both editions print the same table: Localités | Désignation des établissement
 
 ## Cell conventions and flags
 
-- `derived_from_totals` (1250 cells): the boys' Musulmans column is printed in the binding on most spreads (sgt1922 throughout; sgt1930 views 676–695 and the private list, partly; only the last digits or nothing are visible). Each such cell is solved as the boys' Totaux minus the other five nationalities. On the spreads where the column is legible (sgt1930 views 696–701, and some private rows) it was read and checked. One sgt1922 cell (Ghardimaou, previous-year total) is printed as two numbers, 81 for boys and 38 for girls, and stored as 119 with this flag. Derived cells were compared with the visible digit fragments where spot-checked, and their page sums agree with the printed Musulmans carry-overs where those are legible (sgt1930).
+- `derived_from_totals` (1655 cells): the boys' Musulmans column is printed in the binding on most spreads (sgt1922 throughout; sgt1930 views 676–695 and the private list, partly; only the last digits or nothing are visible). Each such cell is solved as the boys' Totaux minus the other five nationalities. On the spreads where the column is legible (sgt1930 views 696–701, and some private rows) it was read and checked. One sgt1922 cell (Ghardimaou, previous-year total) is printed as two numbers, 81 for boys and 38 for girls, and stored as 119 with this flag. Derived cells were compared with the visible digit fragments where spot-checked, and their page sums agree with the printed Musulmans carry-overs where those are legible (sgt1930).
 - `total_mismatch` (42 cells): a printed school cell that does not agree with its row total and its column total; the printed value is stored and the value the totals imply is used for the checks. Each was re-read on a native-resolution crop. They are listed below.
-- `not_applicable` (144 cells): previous-year column printed "Création" (new school) or "Réouverture" (reopened), or left blank because a single previous-year total is printed in a bracket for two lines; in that case the bracketed figure is stored on the first line and covers both (sgt1922: Oued-Ellil Garçons + Filles = 58, Saïda Garçons + Filles = 101).
+- `not_applicable` (205 cells): previous-year column printed "Création" (new school) or "Réouverture" (reopened), or left blank because a single previous-year total is printed in a bracket for two lines; in that case the bracketed figure is stored on the first line and covers both (sgt1922: Oued-Ellil Garçons + Filles = 58, Saïda Garçons + Filles = 101).
 - Schools printed with » in every column are stored with 0 (sgt1922: Azib (El), Mixte (fermée); the La Manouba private secondary school for girls opened on 1 March 1923; the Bizerte Ecole Umberto Ier, see below).
 - sgt1922 private schools: the printed "A reporter" of the first private spread exceeds its itemised rows by 7 classes, 8 Maîtres divers, 170 Italian boys and 108 Italian girls (278 pupils), and the final "Totaux des écoles privées" and the primary-education total count them; the only school with no figures is the Bizerte Ecole Umberto Ier (printed » throughout, 288 pupils the previous year), so the figures are apparently that school's, left out of its line. Because the printed total carries information not recoverable from the rows, the private total row of sgt1922 **is stored**, with `locality = "TOTAL (printed)"` and `school = "Totaux des écoles privées"` (SPEC rule): do not add it to the school rows.
 
@@ -52,11 +52,77 @@ Both editions print the same table: Localités | Désignation des établissement
 
 ## Validation
 
-- Checks against printed totals: 21517; passed: 21449; failed: 68. Kinds: row checks (staff, boys, girls, boys + girls = Totaux généraux) 15848; page column checks (printed Report + the page's rows = printed A reporter or final total, every column) 2834; carry-over checks (each Report = the previous page's A reporter) 2457; grand-total checks (all school rows of a table = its printed final total, every column) 378.
-- Cells solved from row totals: 1246 (their groups have no independent row check).
+- Checks against printed totals: 28113; passed: 27795; failed: 318. Kinds: row checks (staff, boys, girls, boys + girls = Totaux généraux) 21184; page column checks (printed Report + the page's rows = printed A reporter or final total, every column) 3464; carry-over checks (each Report = the previous page's A reporter) 3003; grand-total checks (all school rows of a table = its printed final total, every column) 462.
+- Cells solved from row totals: 1651 (their groups have no independent row check).
 
 Failed checks. Every cell involved was re-read on a native-resolution crop (and against the Gallica OCR); the printed figures are kept:
 
+  - sgt1921 primary_public l214 AREPORTER / A reporter: staff by column vs printed TOTAUX: cells give 722, printed 716
+  - sgt1921 primary_public l275 AREPORTER / A reporter: boys by column vs printed TOTAUX: cells give 17624, printed 17626
+  - sgt1921 primary_public l277 REPORT / Report: boys by column vs printed TOTAUX: cells give 17624, printed 17626
+  - sgt1921 primary_public l36 A reporter: girls french, printed Report + rows of the page vs printed: cells give 664, printed 661
+  - sgt1921 primary_public l36 A reporter: girls italian, printed Report + rows of the page vs printed: cells give 909, printed 912
+  - sgt1921 primary_public l66 A reporter: girls jewish, printed Report + rows of the page vs printed: cells give 1542, printed 1539
+  - sgt1921 primary_public l66 A reporter: girls other, printed Report + rows of the page vs printed: cells give 40, printed 43
+  - sgt1921 primary_public l95 A reporter: boys muslim, printed Report + rows of the page vs printed: cells give 2647, printed 2651
+  - sgt1921 primary_public l95 A reporter: boys jewish, printed Report + rows of the page vs printed: cells give 984, printed 981
+  - sgt1921 primary_public l95 A reporter: boys other, printed Report + rows of the page vs printed: cells give 49, printed 48
+  - sgt1921 primary_public l95 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 13303, printed 13360
+  - sgt1921 primary_public l126 A reporter: staff arabic, printed Report + rows of the page vs printed: cells give 38, printed 40
+  - sgt1921 primary_public l126 A reporter: staff TOTAUX, printed Report + rows of the page vs printed: cells give 480, printed 482
+  - sgt1921 primary_public l126 A reporter: boys french, printed Report + rows of the page vs printed: cells give 1804, printed 1812
+  - sgt1921 primary_public l126 A reporter: boys muslim, printed Report + rows of the page vs printed: cells give 3370, printed 3362
+  - sgt1921 primary_public l126 A reporter: boys jewish, printed Report + rows of the page vs printed: cells give 985, printed 987
+  - sgt1921 primary_public l126 A reporter: boys italian, printed Report + rows of the page vs printed: cells give 2290, printed 2289
+  - sgt1921 primary_public l126 A reporter: boys maltese, printed Report + rows of the page vs printed: cells give 378, printed 377
+  - sgt1921 primary_public l184 A reporter: boys jewish, printed Report + rows of the page vs printed: cells give 1355, printed 1439
+  - sgt1921 primary_public l184 A reporter: boys italian, printed Report + rows of the page vs printed: cells give 2918, printed 2850
+  - sgt1921 primary_public l184 A reporter: boys maltese, printed Report + rows of the page vs printed: cells give 459, printed 443
+  - sgt1921 primary_public l184 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 19151, printed 19154
+  - sgt1921 primary_public l214 A reporter: staff fr, printed Report + rows of the page vs printed: cells give 583, printed 589
+  - sgt1921 primary_public l216 Report: Report staff fr vs previous page's A reporter: cells give 583, printed 589
+  - sgt1921 primary_public l245 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 23652, printed 23649
+  - sgt1921 primary_public l275 A reporter: boys muslim, printed Report + rows of the page vs printed: cells give 8782, printed 8789
+  - sgt1921 primary_public l275 A reporter: boys jewish, printed Report + rows of the page vs printed: cells give 1787, printed 1779
+  - sgt1921 primary_public l275 A reporter: boys maltese, printed Report + rows of the page vs printed: cells give 499, printed 498
+  - sgt1921 primary_public l275 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 25502, printed 25494
+  - sgt1921 primary_public l306 A reporter: boys french, printed Report + rows of the page vs printed: cells give 3063, printed 3061
+  - sgt1921 primary_public l306 A reporter: boys muslim, printed Report + rows of the page vs printed: cells give 9533, printed 9537
+  - sgt1921 primary_public l306 A reporter: boys jewish, printed Report + rows of the page vs printed: cells give 1928, printed 1930
+  - sgt1921 primary_public l306 A reporter: boys italian, printed Report + rows of the page vs printed: cells give 3765, printed 3763
+  - sgt1921 primary_public l306 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 26943, printed 26972
+  - sgt1921 primary_public l337 A reporter: boys french, printed Report + rows of the page vs printed: cells give 3419, printed 3422
+  - sgt1921 primary_public l337 A reporter: boys muslim, printed Report + rows of the page vs printed: cells give 10418, printed 10388
+  - sgt1921 primary_public l337 A reporter: boys other, printed Report + rows of the page vs printed: cells give 108, printed 105
+  - sgt1921 primary_public l337 A reporter: boys TOTAUX, printed Report + rows of the page vs printed: cells give 20706, printed 20676
+  - sgt1921 primary_public l337 A reporter: TOTAUX généraux, printed Report + rows of the page vs printed: cells give 32434, printed 32404
+  - sgt1921 primary_public l337 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 29710, printed 29722
+  - sgt1921 primary_public l358 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 32852, printed 32814
+  - sgt1921 primary_public l380 Totaux des écoles primaires publiques: staff arabic, sum of all school rows of the table vs printed total: cells give 139, printed 141
+  - sgt1921 primary_public l380 Totaux des écoles primaires publiques: staff TOTAUX, sum of all school rows of the table vs printed total: cells give 1172, printed 1174
+  - sgt1921 primary_public l380 Totaux des écoles primaires publiques: boys french, sum of all school rows of the table vs printed total: cells give 3945, printed 3954
+  - sgt1921 primary_public l380 Totaux des écoles primaires publiques: boys muslim, sum of all school rows of the table vs printed total: cells give 11667, printed 11644
+  - sgt1921 primary_public l380 Totaux des écoles primaires publiques: boys jewish, sum of all school rows of the table vs printed total: cells give 2339, printed 2416
+  - sgt1921 primary_public l380 Totaux des écoles primaires publiques: boys italian, sum of all school rows of the table vs printed total: cells give 4452, printed 4381
+  - sgt1921 primary_public l380 Totaux des écoles primaires publiques: boys maltese, sum of all school rows of the table vs printed total: cells give 734, printed 716
+  - sgt1921 primary_public l380 Totaux des écoles primaires publiques: boys other, sum of all school rows of the table vs printed total: cells give 122, printed 118
+  - sgt1921 primary_public l380 Totaux des écoles primaires publiques: boys TOTAUX, sum of all school rows of the table vs printed total: cells give 23259, printed 23229
+  - sgt1921 primary_public l380 Totaux des écoles primaires publiques: girls french, sum of all school rows of the table vs printed total: cells give 3588, printed 3585
+  - sgt1921 primary_public l380 Totaux des écoles primaires publiques: girls jewish, sum of all school rows of the table vs printed total: cells give 3386, printed 3383
+  - sgt1921 primary_public l380 Totaux des écoles primaires publiques: girls italian, sum of all school rows of the table vs printed total: cells give 4264, printed 4267
+  - sgt1921 primary_public l380 Totaux des écoles primaires publiques: girls other, sum of all school rows of the table vs printed total: cells give 127, printed 130
+  - sgt1921 primary_public l380 Totaux des écoles primaires publiques: TOTAUX généraux, sum of all school rows of the table vs printed total: cells give 36669, printed 36639
+  - sgt1921 primary_public l380 Totaux des écoles primaires publiques: previous-year total, sum of all school rows of the table vs printed total: cells give 33688, printed 33740
+  - sgt1921 primary_private l401 A reporter: girls maltese, printed Report + rows of the page vs printed: cells give 62, printed 61
+  - sgt1921 primary_private l401 A reporter: girls other, printed Report + rows of the page vs printed: cells give 25, printed 26
+  - sgt1921 primary_private l418 Totaux des écoles privées: girls jewish, printed Report + rows of the page vs printed: cells give 1119, printed 1129
+  - sgt1921 primary_private l418 Totaux des écoles privées: girls TOTAUX, printed Report + rows of the page vs printed: cells give 3069, printed 3079
+  - sgt1921 primary_private l418 Totaux des écoles privées: TOTAUX généraux, printed Report + rows of the page vs printed: cells give 6288, printed 6298
+  - sgt1921 primary_private l418 Totaux des écoles privées: girls jewish, sum of all school rows of the table vs printed total: cells give 1119, printed 1129
+  - sgt1921 primary_private l418 Totaux des écoles privées: girls maltese, sum of all school rows of the table vs printed total: cells give 62, printed 61
+  - sgt1921 primary_private l418 Totaux des écoles privées: girls other, sum of all school rows of the table vs printed total: cells give 35, printed 36
+  - sgt1921 primary_private l418 Totaux des écoles privées: girls TOTAUX, sum of all school rows of the table vs printed total: cells give 3069, printed 3079
+  - sgt1921 primary_private l418 Totaux des écoles privées: TOTAUX généraux, sum of all school rows of the table vs printed total: cells give 6288, printed 6298
   - sgt1922 primary_public l374 AREPORTER / A reporter: girls by column vs printed TOTAUX: cells give 13248, printed 13278. 4.210 printed; cells and the girls total 13.278 imply 4.240
   - sgt1922 primary_public l257 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 25577, printed 25571. previous-year total printed 25.571; the Report of this page plus its rows give 25.577 (rows re-read); the next page's Report repeats 25.571
   - sgt1922 primary_public l374 A reporter: girls italian, printed Report + rows of the page vs printed: cells give 4240, printed 4210. 4.210 printed; cells and the girls total 13.278 imply 4.240
@@ -125,6 +191,190 @@ Failed checks. Every cell involved was re-read on a native-resolution crop (and 
   - sgt1930 primary_public l513 Totaux des écoles primaires publiques: previous-year total, sum of all school rows of the table vs printed total: cells give 58546, printed 58655. Musulmans partly in the binding (29.9.8): the boys' total 45.138 gives 29.968. The rows add to 1.567 classes and 58.546 previous-year pupils: the final total carries the misprinted carry-overs (A reporter) of view 684 (classes 660 for 661), view 694 (classes 1.228 for 1.229), view 693 (previous year 42.697 for 42.674, +23) and view 699 (56.816 for 56.730, +86)
   - sgt1930 primary_private l552 Totaux des écoles privées: previous-year total, printed Report + rows of the page vs printed: cells give 7217, printed 7244. previous-year column: the rows of this page add to 3.708, the printed total 7.244 implies 3.735 (+27); all cells re-read, the OCR agrees
   - sgt1930 primary_private l552 Totaux des écoles privées: previous-year total, sum of all school rows of the table vs printed total: cells give 7217, printed 7244. previous-year column: the rows of this page add to 3.708, the printed total 7.244 implies 3.735 (+27); all cells re-read, the OCR agrees
+  - sgt1931 primary_public l39 AREPORTER / A reporter: boys by column vs printed TOTAUX: cells give 7682, printed 7688
+  - sgt1931 primary_public l41 REPORT / Report: boys by column vs printed TOTAUX: cells give 7682, printed 7688
+  - sgt1931 primary_public l118 AREPORTER / A reporter: girls by column vs printed TOTAUX: cells give 8692, printed 8616
+  - sgt1931 primary_public l120 REPORT / Report: girls by column vs printed TOTAUX: cells give 8692, printed 8616
+  - sgt1931 primary_public l161 AREPORTER / A reporter: boys by column vs printed TOTAUX: cells give 16033, printed 15963
+  - sgt1931 primary_public l161 AREPORTER / A reporter: girls by column vs printed TOTAUX: cells give 9258, printed 9113
+  - sgt1931 primary_public l163 REPORT / Report: boys by column vs printed TOTAUX: cells give 16033, printed 15963
+  - sgt1931 primary_public l163 REPORT / Report: girls by column vs printed TOTAUX: cells give 9258, printed 9113
+  - sgt1931 primary_public l280 AREPORTER / A reporter: boys by column vs printed TOTAUX: cells give 26834, printed 26904
+  - sgt1931 primary_public l282 REPORT / Report: boys by column vs printed TOTAUX: cells give 26834, printed 26904
+  - sgt1931 primary_public l328 AREPORTER / A reporter: boys by column vs printed TOTAUX: cells give 30871, printed 30868
+  - sgt1931 primary_public l330 REPORT / Report: boys by column vs printed TOTAUX: cells give 30871, printed 30868
+  - sgt1931 primary_public l413 AREPORTER / A reporter: girls by column vs printed TOTAUX: cells give 15592, printed 15589
+  - sgt1931 primary_public l415 REPORT / Report: girls by column vs printed TOTAUX: cells give 15592, printed 15589
+  - sgt1931 primary_public l460 AREPORTER / A reporter: girls by column vs printed TOTAUX: cells give 17256, printed 17263
+  - sgt1931 primary_public l462 REPORT / Report: girls by column vs printed TOTAUX: cells give 17256, printed 17263
+  - sgt1931 primary_public l476 Sousse / Filles (école primaire élémentaire), place de la Gare: girls by column vs printed TOTAUX: cells give 557, printed 555
+  - sgt1931 primary_public l494 AREPORTER / A reporter: staff by column vs printed TOTAUX: cells give 1787, printed 1778
+  - sgt1931 primary_public l494 AREPORTER / A reporter: boys by column vs printed TOTAUX: cells give 46139, printed 45889
+  - sgt1931 primary_public l494 AREPORTER / A reporter: girls by column vs printed TOTAUX: cells give 19225, printed 19193
+  - sgt1931 primary_public l497 REPORT / Report: staff by column vs printed TOTAUX: cells give 1787, printed 1778
+  - sgt1931 primary_public l497 REPORT / Report: boys by column vs printed TOTAUX: cells give 46232, printed 45889
+  - sgt1931 primary_public l497 REPORT / Report: girls by column vs printed TOTAUX: cells give 19225, printed 19193
+  - sgt1931 primary_public l519 TOTAL / Totaux des écoles primaires publiques: boys by column vs printed TOTAUX: cells give 47318, printed 47315
+  - sgt1931 primary_public l39 A reporter: boys french, printed Report + rows of the page vs printed: cells give 1738, printed 1749
+  - sgt1931 primary_public l39 A reporter: boys muslim, printed Report + rows of the page vs printed: cells give 3515, printed 3525
+  - sgt1931 primary_public l39 A reporter: boys jewish, printed Report + rows of the page vs printed: cells give 771, printed 770
+  - sgt1931 primary_public l39 A reporter: boys italian, printed Report + rows of the page vs printed: cells give 1321, printed 1319
+  - sgt1931 primary_public l39 A reporter: boys maltese, printed Report + rows of the page vs printed: cells give 306, printed 297
+  - sgt1931 primary_public l39 A reporter: boys other, printed Report + rows of the page vs printed: cells give 37, printed 22
+  - sgt1931 primary_public l75 A reporter: boys other, printed Report + rows of the page vs printed: cells give 23, printed 29
+  - sgt1931 primary_public l75 A reporter: girls italian, printed Report + rows of the page vs printed: cells give 1702, printed 1699
+  - sgt1931 primary_public l75 A reporter: girls TOTAUX, printed Report + rows of the page vs printed: cells give 6689, printed 6686
+  - sgt1931 primary_public l75 A reporter: TOTAUX généraux, printed Report + rows of the page vs printed: cells give 15901, printed 15898
+  - sgt1931 primary_public l118 A reporter: classes, printed Report + rows of the page vs printed: cells give 502, printed 501
+  - sgt1931 primary_public l118 A reporter: staff fr, printed Report + rows of the page vs printed: cells give 481, printed 490
+  - sgt1931 primary_public l118 A reporter: staff TOTAUX, printed Report + rows of the page vs printed: cells give 572, printed 581
+  - sgt1931 primary_public l118 A reporter: boys jewish, printed Report + rows of the page vs printed: cells give 1323, printed 1325
+  - sgt1931 primary_public l118 A reporter: boys italian, printed Report + rows of the page vs printed: cells give 1920, printed 1918
+  - sgt1931 primary_public l118 A reporter: girls french, printed Report + rows of the page vs printed: cells give 3126, printed 3196
+  - sgt1931 primary_public l118 A reporter: girls maltese, printed Report + rows of the page vs printed: cells give 320, printed 326
+  - sgt1931 primary_public l118 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 20569, printed 20558
+  - sgt1931 primary_public l161 A reporter: boys french, printed Report + rows of the page vs printed: cells give 3486, printed 3466
+  - sgt1931 primary_public l161 A reporter: boys TOTAUX, printed Report + rows of the page vs printed: cells give 16053, printed 15963
+  - sgt1931 primary_public l161 A reporter: girls french, printed Report + rows of the page vs printed: cells give 3329, printed 3359
+  - sgt1931 primary_public l161 A reporter: girls muslim, printed Report + rows of the page vs printed: cells give 895, printed 935
+  - sgt1931 primary_public l161 A reporter: girls italian, printed Report + rows of the page vs printed: cells give 2291, printed 2290
+  - sgt1931 primary_public l161 A reporter: TOTAUX généraux, printed Report + rows of the page vs printed: cells give 25166, printed 25076
+  - sgt1931 primary_public l161 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 23481, printed 23697
+  - sgt1931 primary_public l200 A reporter: boys french, printed Report + rows of the page vs printed: cells give 4077, printed 4064
+  - sgt1931 primary_public l200 A reporter: boys muslim, printed Report + rows of the page vs printed: cells give 10570, printed 10480
+  - sgt1931 primary_public l200 A reporter: boys italian, printed Report + rows of the page vs printed: cells give 2528, printed 2529
+  - sgt1931 primary_public l200 A reporter: boys other, printed Report + rows of the page vs printed: cells give 49, printed 48
+  - sgt1931 primary_public l200 A reporter: boys TOTAUX, printed Report + rows of the page vs printed: cells give 18969, printed 18936
+  - sgt1931 primary_public l200 A reporter: girls french, printed Report + rows of the page vs printed: cells give 3824, printed 3724
+  - sgt1931 primary_public l200 A reporter: girls muslim, printed Report + rows of the page vs printed: cells give 1061, printed 1021
+  - sgt1931 primary_public l200 A reporter: girls italian, printed Report + rows of the page vs printed: cells give 2608, printed 2610
+  - sgt1931 primary_public l200 A reporter: girls maltese, printed Report + rows of the page vs printed: cells give 385, printed 380
+  - sgt1931 primary_public l200 A reporter: girls other, printed Report + rows of the page vs printed: cells give 47, printed 45
+  - sgt1931 primary_public l200 A reporter: TOTAUX généraux, printed Report + rows of the page vs printed: cells give 29094, printed 29061
+  - sgt1931 primary_public l200 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 27551, printed 27476
+  - sgt1931 primary_public l241 A reporter: classes, printed Report + rows of the page vs printed: cells give 823, printed 824
+  - sgt1931 primary_public l241 A reporter: staff fr, printed Report + rows of the page vs printed: cells give 760, printed 761
+  - sgt1931 primary_public l241 A reporter: staff other, printed Report + rows of the page vs printed: cells give 69, printed 68
+  - sgt1931 primary_public l241 A reporter: boys muslim, printed Report + rows of the page vs printed: cells give 13171, printed 13132
+  - sgt1931 primary_public l241 A reporter: boys jewish, printed Report + rows of the page vs printed: cells give 2033, printed 2043
+  - sgt1931 primary_public l241 A reporter: boys TOTAUX, printed Report + rows of the page vs printed: cells give 23040, printed 23011
+  - sgt1931 primary_public l241 A reporter: girls french, printed Report + rows of the page vs printed: cells give 4173, printed 4182
+  - sgt1931 primary_public l241 A reporter: girls muslim, printed Report + rows of the page vs printed: cells give 1431, printed 1430
+  - sgt1931 primary_public l241 A reporter: girls jewish, printed Report + rows of the page vs printed: cells give 2919, printed 2902
+  - sgt1931 primary_public l241 A reporter: girls italian, printed Report + rows of the page vs printed: cells give 2850, printed 2859
+  - sgt1931 primary_public l241 A reporter: TOTAUX généraux, printed Report + rows of the page vs printed: cells give 34866, printed 34837
+  - sgt1931 primary_public l241 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 33153, printed 33098
+  - sgt1931 primary_public l280 A reporter: staff arabic, printed Report + rows of the page vs printed: cells give 136, printed 126
+  - sgt1931 primary_public l280 A reporter: staff TOTAUX, printed Report + rows of the page vs printed: cells give 1067, printed 1057
+  - sgt1931 primary_public l280 A reporter: boys muslim, printed Report + rows of the page vs printed: cells give 16264, printed 16234
+  - sgt1931 primary_public l280 A reporter: boys jewish, printed Report + rows of the page vs printed: cells give 2285, printed 2222
+  - sgt1931 primary_public l280 A reporter: boys italian, printed Report + rows of the page vs printed: cells give 3043, printed 3036
+  - sgt1931 primary_public l280 A reporter: boys TOTAUX, printed Report + rows of the page vs printed: cells give 26934, printed 26904
+  - sgt1931 primary_public l280 A reporter: TOTAUX généraux, printed Report + rows of the page vs printed: cells give 39778, printed 39748
+  - sgt1931 primary_public l280 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 37930, printed 37938
+  - sgt1931 primary_public l328 A reporter: classes, printed Report + rows of the page vs printed: cells give 1062, printed 1063
+  - sgt1931 primary_public l328 A reporter: staff fr, printed Report + rows of the page vs printed: cells give 945, printed 947
+  - sgt1931 primary_public l328 A reporter: staff arabic, printed Report + rows of the page vs printed: cells give 157, printed 166
+  - sgt1931 primary_public l328 A reporter: staff TOTAUX, printed Report + rows of the page vs printed: cells give 1182, printed 1193
+  - sgt1931 primary_public l328 A reporter: boys french, printed Report + rows of the page vs printed: cells give 5100, printed 5070
+  - sgt1931 primary_public l328 A reporter: boys muslim, printed Report + rows of the page vs printed: cells give 19507, printed 19529
+  - sgt1931 primary_public l328 A reporter: boys jewish, printed Report + rows of the page vs printed: cells give 2343, printed 2411
+  - sgt1931 primary_public l328 A reporter: boys other, printed Report + rows of the page vs printed: cells give 79, printed 70
+  - sgt1931 primary_public l328 A reporter: boys TOTAUX, printed Report + rows of the page vs printed: cells give 30890, printed 30868
+  - sgt1931 primary_public l328 A reporter: girls french, printed Report + rows of the page vs printed: cells give 4696, printed 4621
+  - sgt1931 primary_public l328 A reporter: girls muslim, printed Report + rows of the page vs printed: cells give 1979, printed 1985
+  - sgt1931 primary_public l328 A reporter: girls italian, printed Report + rows of the page vs printed: cells give 3391, printed 3385
+  - sgt1931 primary_public l328 A reporter: girls other, printed Report + rows of the page vs printed: cells give 69, printed 68
+  - sgt1931 primary_public l328 A reporter: girls TOTAUX, printed Report + rows of the page vs printed: cells give 13914, printed 13838
+  - sgt1931 primary_public l328 A reporter: TOTAUX généraux, printed Report + rows of the page vs printed: cells give 44804, printed 44706
+  - sgt1931 primary_public l328 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 42466, printed 42475
+  - sgt1931 primary_public l365 A reporter: boys muslim, printed Report + rows of the page vs printed: cells give 22200, printed 22191
+  - sgt1931 primary_public l365 A reporter: boys other, printed Report + rows of the page vs printed: cells give 79, printed 85
+  - sgt1931 primary_public l365 A reporter: girls french, printed Report + rows of the page vs printed: cells give 5033, printed 5093
+  - sgt1931 primary_public l365 A reporter: girls TOTAUX, printed Report + rows of the page vs printed: cells give 14662, printed 14722
+  - sgt1931 primary_public l365 A reporter: TOTAUX généraux, printed Report + rows of the page vs printed: cells give 48955, printed 49015
+  - sgt1931 primary_public l365 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 46380, printed 46407
+  - sgt1931 primary_public l413 A reporter: staff fr, printed Report + rows of the page vs printed: cells give 1115, printed 1145
+  - sgt1931 primary_public l413 A reporter: staff TOTAUX, printed Report + rows of the page vs printed: cells give 1424, printed 1454
+  - sgt1931 primary_public l413 A reporter: boys italian, printed Report + rows of the page vs printed: cells give 3810, printed 3804
+  - sgt1931 primary_public l413 A reporter: boys maltese, printed Report + rows of the page vs printed: cells give 465, printed 471
+  - sgt1931 primary_public l413 A reporter: girls french, printed Report + rows of the page vs printed: cells give 5247, printed 5248
+  - sgt1931 primary_public l413 A reporter: girls italian, printed Report + rows of the page vs printed: cells give 3735, printed 3726
+  - sgt1931 primary_public l413 A reporter: girls maltese, printed Report + rows of the page vs printed: cells give 452, printed 459
+  - sgt1931 primary_public l413 A reporter: girls TOTAUX, printed Report + rows of the page vs printed: cells give 15593, printed 15589
+  - sgt1931 primary_public l413 A reporter: TOTAUX généraux, printed Report + rows of the page vs printed: cells give 53272, printed 53268
+  - sgt1931 primary_public l413 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 50564, printed 50541
+  - sgt1931 primary_public l460 A reporter: staff fr, printed Report + rows of the page vs printed: cells give 1279, printed 1249
+  - sgt1931 primary_public l460 A reporter: staff TOTAUX, printed Report + rows of the page vs printed: cells give 1617, printed 1587
+  - sgt1931 primary_public l460 A reporter: boys jewish, printed Report + rows of the page vs printed: cells give 3093, printed 3090
+  - sgt1931 primary_public l460 A reporter: boys TOTAUX, printed Report + rows of the page vs printed: cells give 41561, printed 41558
+  - sgt1931 primary_public l460 A reporter: girls french, printed Report + rows of the page vs printed: cells give 5880, printed 5874
+  - sgt1931 primary_public l460 A reporter: girls muslim, printed Report + rows of the page vs printed: cells give 2650, printed 2654
+  - sgt1931 primary_public l460 A reporter: girls jewish, printed Report + rows of the page vs printed: cells give 4139, printed 4132
+  - sgt1931 primary_public l460 A reporter: girls TOTAUX, printed Report + rows of the page vs printed: cells give 17262, printed 17263
+  - sgt1931 primary_public l460 A reporter: TOTAUX généraux, printed Report + rows of the page vs printed: cells give 58823, printed 58821
+  - sgt1931 primary_public l460 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 55912, printed 55883
+  - sgt1931 primary_public l494 A reporter: classes, printed Report + rows of the page vs printed: cells give 1568, printed 1589
+  - sgt1931 primary_public l494 A reporter: staff fr, printed Report + rows of the page vs printed: cells give 1410, printed 1419
+  - sgt1931 primary_public l494 A reporter: staff arabic, printed Report + rows of the page vs printed: cells give 260, printed 261
+  - sgt1931 primary_public l494 A reporter: staff TOTAUX, printed Report + rows of the page vs printed: cells give 1777, printed 1778
+  - sgt1931 primary_public l494 A reporter: boys french, printed Report + rows of the page vs printed: cells give 7189, printed 7103
+  - sgt1931 primary_public l494 A reporter: boys muslim, printed Report + rows of the page vs printed: cells give 30168, printed 30443
+  - sgt1931 primary_public l494 A reporter: boys italian, printed Report + rows of the page vs printed: cells give 4311, printed 4314
+  - sgt1931 primary_public l494 A reporter: boys maltese, printed Report + rows of the page vs printed: cells give 569, printed 566
+  - sgt1931 primary_public l494 A reporter: boys other, printed Report + rows of the page vs printed: cells give 147, printed 141
+  - sgt1931 primary_public l494 A reporter: boys TOTAUX, printed Report + rows of the page vs printed: cells give 45956, printed 45889
+  - sgt1931 primary_public l494 A reporter: girls french, printed Report + rows of the page vs printed: cells give 6640, printed 6642
+  - sgt1931 primary_public l494 A reporter: girls muslim, printed Report + rows of the page vs printed: cells give 3171, printed 3199
+  - sgt1931 primary_public l494 A reporter: girls jewish, printed Report + rows of the page vs printed: cells give 4539, printed 4545
+  - sgt1931 primary_public l494 A reporter: girls other, printed Report + rows of the page vs printed: cells give 141, printed 144
+  - sgt1931 primary_public l494 A reporter: girls TOTAUX, printed Report + rows of the page vs printed: cells give 19191, printed 19193
+  - sgt1931 primary_public l494 A reporter: TOTAUX généraux, printed Report + rows of the page vs printed: cells give 65147, printed 65082
+  - sgt1931 primary_public l494 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 61843, printed 61916
+  - sgt1931 primary_public l497 Report: Report boys french vs previous page's A reporter: cells give 7193, printed 7103
+  - sgt1931 primary_public l497 Report: Report boys other vs previous page's A reporter: cells give 144, printed 141
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: classes, printed Report + rows of the page vs printed: cells give 1640, printed 1620
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: staff fr, printed Report + rows of the page vs printed: cells give 1460, printed 1451
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: boys muslim, printed Report + rows of the page vs printed: cells give 31488, printed 31158
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: boys TOTAUX, printed Report + rows of the page vs printed: cells give 47305, printed 47315
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: girls muslim, printed Report + rows of the page vs printed: cells give 3446, printed 3416
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: girls jewish, printed Report + rows of the page vs printed: cells give 4592, printed 4590
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: girls other, printed Report + rows of the page vs printed: cells give 146, printed 143
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: girls TOTAUX, printed Report + rows of the page vs printed: cells give 19777, printed 19774
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: TOTAUX généraux, printed Report + rows of the page vs printed: cells give 67082, printed 67089
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: previous-year total, printed Report + rows of the page vs printed: cells give 63765, printed 63756
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: classes, sum of all school rows of the table vs printed total: cells give 1618, printed 1620
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: staff fr, sum of all school rows of the table vs printed total: cells give 1439, printed 1451
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: staff other, sum of all school rows of the table vs printed total: cells give 112, printed 111
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: staff TOTAUX, sum of all school rows of the table vs printed total: cells give 1824, printed 1835
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: boys french, sum of all school rows of the table vs printed total: cells give 7423, printed 7375
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: boys muslim, sum of all school rows of the table vs printed total: cells give 31349, printed 31158
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: boys jewish, sum of all school rows of the table vs printed total: cells give 3614, printed 3627
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: boys italian, sum of all school rows of the table vs printed total: cells give 4457, printed 4444
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: boys maltese, sum of all school rows of the table vs printed total: cells give 573, printed 567
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: boys other, sum of all school rows of the table vs printed total: cells give 163, printed 147
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: boys TOTAUX, sum of all school rows of the table vs printed total: cells give 47579, printed 47315
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: girls french, sum of all school rows of the table vs printed total: cells give 6825, printed 6816
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: girls muslim, sum of all school rows of the table vs printed total: cells give 3409, printed 3416
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: girls jewish, sum of all school rows of the table vs printed total: cells give 4610, printed 4590
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: girls italian, sum of all school rows of the table vs printed total: cells give 4301, printed 4293
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: girls maltese, sum of all school rows of the table vs printed total: cells give 508, printed 516
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: girls other, sum of all school rows of the table vs printed total: cells give 146, printed 143
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: girls TOTAUX, sum of all school rows of the table vs printed total: cells give 19797, printed 19774
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: TOTAUX généraux, sum of all school rows of the table vs printed total: cells give 67376, printed 67089
+  - sgt1931 primary_public l519 Totaux des écoles primaires publiques: previous-year total, sum of all school rows of the table vs printed total: cells give 63625, printed 63756
+  - sgt1931 primary_private l543 A reporter: previous-year total, printed Report + rows of the page vs printed: cells give 3541, printed 3540
+  - sgt1931 primary_private l560 Totaux des écoles privées: girls jewish, printed Report + rows of the page vs printed: cells give 1168, printed 1166
+  - sgt1931 primary_private l560 Totaux des écoles privées: girls italian, printed Report + rows of the page vs printed: cells give 614, printed 613
+  - sgt1931 primary_private l560 Totaux des écoles privées: girls TOTAUX, printed Report + rows of the page vs printed: cells give 3874, printed 3871
+  - sgt1931 primary_private l560 Totaux des écoles privées: TOTAUX généraux, printed Report + rows of the page vs printed: cells give 7502, printed 7499
+  - sgt1931 primary_private l560 Totaux des écoles privées: girls jewish, sum of all school rows of the table vs printed total: cells give 1168, printed 1166
+  - sgt1931 primary_private l560 Totaux des écoles privées: girls italian, sum of all school rows of the table vs printed total: cells give 614, printed 613
+  - sgt1931 primary_private l560 Totaux des écoles privées: girls TOTAUX, sum of all school rows of the table vs printed total: cells give 3874, printed 3871
+  - sgt1931 primary_private l560 Totaux des écoles privées: TOTAUX généraux, sum of all school rows of the table vs printed total: cells give 7502, printed 7499
+  - sgt1931 primary_private l560 Totaux des écoles privées: previous-year total, sum of all school rows of the table vs printed total: cells give 7335, printed 7334
+  - sgt1932 primary_public l493 Zaghouan / Filles musulmanes: staff by column vs printed TOTAUX: cells give 4, printed 5
+  - sgt1932 primary_public l499 TOTAUX / TOTAUX des écoles primaires publiques: staff by column vs printed TOTAUX: cells give 1913, printed 1918
 
 Cells flagged `total_mismatch`:
 
@@ -175,10 +425,38 @@ Cells flagged `total_mismatch`:
 
 The school rows of each list were summed by sex and nationality and compared, cell by cell, with the same edition's "Total général de l'enseignement primaire" (`education_primary_totals.csv`, rows `public_primary`, `private`) and comparative school-population table (`education_school_population.csv`, same rows). The list's own printed final total is compared too.
 
-- 468 comparisons (2 editions x 2 sectors x 13 cells: 12 sex x nationality cells and the previous-year total, against each of the 2 tables). Summed printed school cells equal to the other table: 417; different: 51. Summed with the values the totals imply for the `total_mismatch` cells: equal 447, different 21. The list's own printed final total equals the other table in 467 of 468.
+- 624 comparisons (2 editions x 2 sectors x 13 cells: 12 sex x nationality cells and the previous-year total, against each of the 2 tables). Summed printed school cells equal to the other table: 461; different: 163. Summed with the values the totals imply for the `total_mismatch` cells: equal 491, different 133. The list's own printed final total equals the other table in 568 of 624.
 
 Differences (schools summed as printed / as implied by the totals / the list's printed total / the other table):
 
+  - sgt1921 public boys french vs `education_primary_totals`: 3945 / 3945 / 3954 / 3954
+  - sgt1921 public boys french vs `education_school_population`: 3945 / 3945 / 3954 / 3954
+  - sgt1921 public boys muslim vs `education_primary_totals`: 11667 / 11667 / 11644 / 11644
+  - sgt1921 public boys muslim vs `education_school_population`: 11667 / 11667 / 11644 / 11644
+  - sgt1921 public boys jewish vs `education_primary_totals`: 2339 / 2339 / 2416 / 2416
+  - sgt1921 public boys jewish vs `education_school_population`: 2339 / 2339 / 2416 / 2416
+  - sgt1921 public boys italian vs `education_primary_totals`: 4452 / 4452 / 4381 / 4381
+  - sgt1921 public boys italian vs `education_school_population`: 4452 / 4452 / 4381 / 4381
+  - sgt1921 public boys maltese vs `education_primary_totals`: 734 / 734 / 716 / 716
+  - sgt1921 public boys maltese vs `education_school_population`: 734 / 734 / 716 / 716
+  - sgt1921 public boys other vs `education_primary_totals`: 122 / 122 / 118 / 118
+  - sgt1921 public boys other vs `education_school_population`: 122 / 122 / 118 / 118
+  - sgt1921 public girls french vs `education_primary_totals`: 3588 / 3588 / 3585 / 3585
+  - sgt1921 public girls french vs `education_school_population`: 3588 / 3588 / 3585 / 3585
+  - sgt1921 public girls jewish vs `education_primary_totals`: 3386 / 3386 / 3383 / 3383
+  - sgt1921 public girls jewish vs `education_school_population`: 3386 / 3386 / 3383 / 3383
+  - sgt1921 public girls italian vs `education_primary_totals`: 4264 / 4264 / 4267 / 4267
+  - sgt1921 public girls italian vs `education_school_population`: 4264 / 4264 / 4267 / 4267
+  - sgt1921 public girls other vs `education_primary_totals`: 127 / 127 / 130 / 130
+  - sgt1921 public girls other vs `education_school_population`: 127 / 127 / 130 / 130
+  - sgt1921 public previous-year total vs `education_primary_totals`: 33688 / 33688 / 33740 / 33740
+  - sgt1921 public previous-year total vs `education_school_population`: 33688 / 33688 / 33740 / 33740
+  - sgt1921 private girls jewish vs `education_primary_totals`: 1119 / 1119 / 1129 / 1129
+  - sgt1921 private girls jewish vs `education_school_population`: 1119 / 1119 / 1129 / 1129
+  - sgt1921 private girls maltese vs `education_primary_totals`: 62 / 62 / 61 / 61
+  - sgt1921 private girls maltese vs `education_school_population`: 62 / 62 / 61 / 61
+  - sgt1921 private girls other vs `education_primary_totals`: 35 / 35 / 36 / 36
+  - sgt1921 private girls other vs `education_school_population`: 35 / 35 / 36 / 36
   - sgt1922 public girls muslim vs `education_primary_totals`: 1561 / 1560 / 1560 / 1560
   - sgt1922 public girls muslim vs `education_school_population`: 1561 / 1560 / 1560 / 1560
   - sgt1922 public girls jewish vs `education_primary_totals`: 3746 / 3446 / 3446 / 3446
@@ -230,6 +508,90 @@ Differences (schools summed as printed / as implied by the totals / the list's p
   - sgt1930 private boys maltese vs `education_school_population`: 42 / 39 / 39 / 39
   - sgt1930 private previous-year total vs `education_primary_totals`: 7217 / 7217 / 7244 / 7244
   - sgt1930 private previous-year total vs `education_school_population`: 7217 / 7217 / 7244 / 7244
+  - sgt1931 public boys french vs `education_primary_totals`: 7423 / 7423 / 7375 / 7375
+  - sgt1931 public boys french vs `education_school_population`: 7423 / 7423 / 7375 / 7375
+  - sgt1931 public boys muslim vs `education_primary_totals`: 31349 / 31349 / 31158 / 31158
+  - sgt1931 public boys muslim vs `education_school_population`: 31349 / 31349 / 31158 / 31158
+  - sgt1931 public boys jewish vs `education_primary_totals`: 3614 / 3614 / 3627 / 3623
+  - sgt1931 public boys jewish vs `education_school_population`: 3614 / 3614 / 3627 / 3627
+  - sgt1931 public boys italian vs `education_primary_totals`: 4457 / 4457 / 4444 / 4441
+  - sgt1931 public boys italian vs `education_school_population`: 4457 / 4457 / 4444 / 4441
+  - sgt1931 public boys maltese vs `education_primary_totals`: 573 / 573 / 567 / 567
+  - sgt1931 public boys maltese vs `education_school_population`: 573 / 573 / 567 / 567
+  - sgt1931 public boys other vs `education_primary_totals`: 163 / 163 / 147 / 147
+  - sgt1931 public boys other vs `education_school_population`: 163 / 163 / 147 / 147
+  - sgt1931 public girls french vs `education_primary_totals`: 6825 / 6825 / 6816 / 6816
+  - sgt1931 public girls french vs `education_school_population`: 6825 / 6825 / 6816 / 6816
+  - sgt1931 public girls muslim vs `education_primary_totals`: 3409 / 3409 / 3416 / 3416
+  - sgt1931 public girls muslim vs `education_school_population`: 3409 / 3409 / 3416 / 3416
+  - sgt1931 public girls jewish vs `education_primary_totals`: 4610 / 4610 / 4590 / 4590
+  - sgt1931 public girls jewish vs `education_school_population`: 4610 / 4610 / 4590 / 4590
+  - sgt1931 public girls italian vs `education_primary_totals`: 4301 / 4301 / 4293 / 4293
+  - sgt1931 public girls italian vs `education_school_population`: 4301 / 4301 / 4293 / 4293
+  - sgt1931 public girls maltese vs `education_primary_totals`: 508 / 508 / 516 / 516
+  - sgt1931 public girls maltese vs `education_school_population`: 508 / 508 / 516 / 516
+  - sgt1931 public girls other vs `education_primary_totals`: 146 / 146 / 143 / 143
+  - sgt1931 public girls other vs `education_school_population`: 146 / 146 / 143 / 143
+  - sgt1931 public previous-year total vs `education_primary_totals`: 63625 / 63625 / 63756 / 63756
+  - sgt1931 public previous-year total vs `education_school_population`: 63625 / 63625 / 63756 / 63756
+  - sgt1931 private girls jewish vs `education_primary_totals`: 1168 / 1168 / 1166 / 1166
+  - sgt1931 private girls jewish vs `education_school_population`: 1168 / 1168 / 1166 / 1166
+  - sgt1931 private girls italian vs `education_primary_totals`: 614 / 614 / 613 / 613
+  - sgt1931 private girls italian vs `education_school_population`: 614 / 614 / 613 / 613
+  - sgt1931 private previous-year total vs `education_primary_totals`: 7335 / 7335 / 7334 / 7334
+  - sgt1931 private previous-year total vs `education_school_population`: 7335 / 7335 / 7334 / 7334
+  - sgt1932 public boys french vs `education_primary_totals`: 15824 / 15824 / None / 7912
+  - sgt1932 public boys french vs `education_school_population`: 15824 / 15824 / None / 7912
+  - sgt1932 public boys muslim vs `education_primary_totals`: 64177 / 64177 / None / 32086
+  - sgt1932 public boys muslim vs `education_school_population`: 64177 / 64177 / None / 32086
+  - sgt1932 public boys jewish vs `education_primary_totals`: 7183 / 7183 / None / 3591
+  - sgt1932 public boys jewish vs `education_school_population`: 7183 / 7183 / None / 3591
+  - sgt1932 public boys italian vs `education_primary_totals`: 9382 / 9382 / None / 4691
+  - sgt1932 public boys italian vs `education_school_population`: 9382 / 9382 / None / 4691
+  - sgt1932 public boys maltese vs `education_primary_totals`: 1153 / 1153 / None / 580
+  - sgt1932 public boys maltese vs `education_school_population`: 1153 / 1153 / None / 580
+  - sgt1932 public boys other vs `education_primary_totals`: 295 / 295 / None / 147
+  - sgt1932 public boys other vs `education_school_population`: 295 / 295 / None / 147
+  - sgt1932 public girls french vs `education_primary_totals`: 14558 / 14558 / None / 7280
+  - sgt1932 public girls french vs `education_school_population`: 14558 / 14558 / None / 7280
+  - sgt1932 public girls muslim vs `education_primary_totals`: 7633 / 7633 / None / 3816
+  - sgt1932 public girls muslim vs `education_school_population`: 7633 / 7633 / None / 3816
+  - sgt1932 public girls jewish vs `education_primary_totals`: 9432 / 9432 / None / 4713
+  - sgt1932 public girls jewish vs `education_school_population`: 9432 / 9432 / None / 4713
+  - sgt1932 public girls italian vs `education_primary_totals`: 8974 / 8974 / None / 4490
+  - sgt1932 public girls italian vs `education_school_population`: 8974 / 8974 / None / 4490
+  - sgt1932 public girls maltese vs `education_primary_totals`: 992 / 992 / None / 496
+  - sgt1932 public girls maltese vs `education_school_population`: 992 / 992 / None / 496
+  - sgt1932 public girls other vs `education_primary_totals`: 302 / 302 / None / 151
+  - sgt1932 public girls other vs `education_school_population`: 302 / 302 / None / 151
+  - sgt1932 public previous-year total vs `education_primary_totals`: 134214 / 134214 / None / 67089
+  - sgt1932 public previous-year total vs `education_school_population`: 134214 / 134214 / None / 67089
+  - sgt1932 private boys french vs `education_primary_totals`: 2142 / 2142 / None / 841
+  - sgt1932 private boys french vs `education_school_population`: 2142 / 2142 / None / 1071
+  - sgt1932 private boys muslim vs `education_primary_totals`: 272 / 272 / None / 127
+  - sgt1932 private boys muslim vs `education_school_population`: 272 / 272 / None / 135
+  - sgt1932 private boys jewish vs `education_primary_totals`: 3662 / 3662 / None / 1739
+  - sgt1932 private boys jewish vs `education_school_population`: 3662 / 3662 / None / 1831
+  - sgt1932 private boys italian vs `education_primary_totals`: 1242 / 1242 / None / 599
+  - sgt1932 private boys italian vs `education_school_population`: 1242 / 1242 / None / 621
+  - sgt1932 private boys maltese vs `education_primary_totals`: 74 / 74 / None / 30
+  - sgt1932 private boys maltese vs `education_school_population`: 74 / 74 / None / 37
+  - sgt1932 private boys other vs `education_primary_totals`: 70 / 70 / None / 32
+  - sgt1932 private boys other vs `education_school_population`: 70 / 70 / None / 36
+  - sgt1932 private girls french vs `education_primary_totals`: 2808 / 2808 / None / 1183
+  - sgt1932 private girls french vs `education_school_population`: 2808 / 2808 / None / 1404
+  - sgt1932 private girls muslim vs `education_primary_totals`: 1072 / 1072 / None / 530
+  - sgt1932 private girls muslim vs `education_school_population`: 1072 / 1072 / None / 536
+  - sgt1932 private girls jewish vs `education_primary_totals`: 2312 / 2312 / None / 1136
+  - sgt1932 private girls jewish vs `education_school_population`: 2312 / 2312 / None / 1156
+  - sgt1932 private girls italian vs `education_primary_totals`: 1290 / 1290 / None / 629
+  - sgt1932 private girls italian vs `education_school_population`: 1290 / 1290 / None / 645
+  - sgt1932 private girls maltese vs `education_primary_totals`: 144 / 144 / None / 69
+  - sgt1932 private girls maltese vs `education_school_population`: 144 / 144 / None / 72
+  - sgt1932 private girls other vs `education_primary_totals`: 98 / 98 / None / 44
+  - sgt1932 private girls other vs `education_school_population`: 98 / 98 / None / 49
+  - sgt1932 private previous-year total vs `education_primary_totals`: 15028 / 15028 / None / 6878
+  - sgt1932 private previous-year total vs `education_school_population`: 15028 / 15028 / None / 7499
 
 Explanation: (i) the `total_mismatch` school cells are stored as printed, so the printed sums differ from the totals by exactly those misprints (they agree once the implied values are used); (ii) sgt1922 private: the 278 pupils (170 Italian boys, 108 Italian girls) counted in the printed totals but not itemised (see above); (iii) previous-year totals: the printed carry-overs are misprinted (sgt1922 public −6; sgt1930 public +23 and +86, private +27), the summary tables copy the lists' printed final totals; (iv) sgt1930 public boys' Français: lists and population table 6.676, the primary-education total prints 6.667 (a misprint already flagged in `education_primary_totals.csv`); (v) sgt1929 public: boys' Musulmans and Israélites differ only through the two row misprints kept with `total_mismatch` (Msaken 482 for 422, Nabeul franco-arabe 4 for 1; the implied values agree), and girls' Musulmanes (+1), Israélites (−1) and the previous-year total (−24) through the printed carry-overs of views 161 and 157, which the final total and both summary tables copy. No other difference: every other sex x nationality cell of the summed schools agrees with both summary tables.
 

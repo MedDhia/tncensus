@@ -2,9 +2,9 @@
 
 *Bond loans of the city of Tunis (1891 and 1897): coupons and bonds due, paid in the year and earlier, lapsed, and outstanding at the close of the year.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1929, sgt1930. Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
+Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 30, f54, p. 31, f55; sgt1923 (`bpt6k9105649x`): p. 30, f532, p. 31, f533; sgt1924 (`bpt6k9105649x`): p. 30, f1020, p. 31, f1021; sgt1925 (`bpt6k9105650k`): p. 28, f52, p. 29, f53; sgt1926 (`bpt6k9105650k`): p. 36, f600, p. 37, f601; sgt1927 (`bpt6k91056510`): p. 36, f64, p. 37, f65; sgt1929 (`bpt6k9105652d`): p. 36, f64, p. 37, f65; sgt1930 (`bpt6k9105652d`): p. 36, f594, p. 37, f595.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 30, f26, p. 31, f26; sgt1922 (`bpt6k9105649x`): p. 30, f54, p. 31, f55; sgt1923 (`bpt6k9105649x`): p. 30, f532, p. 31, f533; sgt1924 (`bpt6k9105649x`): p. 30, f1020, p. 31, f1021; sgt1925 (`bpt6k9105650k`): p. 28, f52, p. 29, f53; sgt1926 (`bpt6k9105650k`): p. 36, f600, p. 37, f601; sgt1927 (`bpt6k91056510`): p. 36, f64, p. 37, f65; sgt1929 (`bpt6k9105652d`): p. 36, f64, p. 37, f65; sgt1930 (`bpt6k9105652d`): p. 36, f594, p. 37, f595; sgt1931 (`bc6p06z32h3`): p. 40, f56; sgt1932 (`bc6p06xpg03`): p. 40, f33.
 
 Rebuild: `python3 data-raw/yearbook_other_chapters/extract_communes.py build` (transcriptions `../transcribed/communes_loans_<edition>.txt, section `@tunis_bonds``).
 
@@ -34,9 +34,9 @@ Top of the first loan spread (columns 1–7 on the left page, 8–17 on the righ
 
 ## Validation
 
-Rows: 256. Years: 1922 (sgt1922), 1923 (sgt1923), 1924 (sgt1924), 1925 (sgt1925), 1926 (sgt1926), 1927 (sgt1927), 1928 (sgt1929), 1929 (sgt1930).
+Rows: 352. Years: 1921 (sgt1921), 1922 (sgt1922), 1923 (sgt1923), 1924 (sgt1924), 1925 (sgt1925), 1926 (sgt1926), 1927 (sgt1927), 1928 (sgt1929), 1929 (sgt1930), 1930 (sgt1931), 1931 (sgt1932).
 
-- Checks (row identities and commune *Totaux*): 222; passed: 197; failed: 25 (printed values kept; each re-read on the image).
+- Checks (row identities and commune *Totaux*): 300; passed: 261; failed: 39 (printed values kept; each re-read on the image).
   - sgt1926 p.36 Commune de Tunis / 17 février 1891: int_outstanding printed 49026.25, int_due - int_paid_total - int_lapsed = -14796.25
   - sgt1926 p.36 Commune de Tunis / 17 février 1891: cap_outstanding printed 95777.50, cap_due - cap_paid_total - cap_lapsed = 6777.50
   - sgt1926 p.36 Commune de Tunis / 31 janvier 1897: int_outstanding printed 34755, int_due - int_paid_total - int_lapsed = -13203.75
@@ -62,8 +62,27 @@ Rows: 256. Years: 1922 (sgt1922), 1923 (sgt1923), 1924 (sgt1924), 1925 (sgt1925)
   - sgt1929 p.36 Commune de Tunis int_paid_total: cells give 5506868.75, printed total 5606868.75 (difference 100000.00)
   - sgt1930 p.36 Commune de Tunis / Totaux: cap_outstanding printed 173678.25, cap_due - cap_paid_total - cap_lapsed = 173678.75
   - sgt1930 p.36 Commune de Tunis cap_outstanding: cells give 173678.75, printed total 173678.25 (difference -0.50)
-- Cross-edition checks (paid before in year N = paid total in year N-1): 28; differences: 1.
+  - sgt1931 p.40 Commune de Tunis / 17 février 1891: int_paid_total printed 3782904.00, int_paid_year + int_paid_before = 3782900.00
+  - sgt1931 p.40 Commune de Tunis int_paid_before: cells give 5680005.00, printed total 5680009.00 (difference 4.00)
+  - sgt1932 p.40 Commune de Tunis / 17 février 1891: int_paid_total printed 3782904.00, int_paid_year + int_paid_before = 47101.25
+  - sgt1932 p.40 Commune de Tunis / 17 février 1891: cap_paid_total printed 2159040.00, cap_paid_year + cap_paid_before = 5933045.25
+  - sgt1932 p.40 Commune de Tunis / 17 février 1891: int_outstanding printed 59596.00, int_due - int_paid_total - int_lapsed = 78395.50
+  - sgt1932 p.40 Commune de Tunis / 31 janvier 1897: int_paid_total printed 2039336.25, int_paid_year + int_paid_before = 35020.00
+  - sgt1932 p.40 Commune de Tunis / 31 janvier 1897: cap_paid_total printed 895212.50, cap_paid_year + cap_paid_before = 3932568.75
+  - sgt1932 p.40 Commune de Tunis / 31 janvier 1897: int_outstanding printed 48816.25, int_due - int_paid_total - int_lapsed = 65336.25
+  - sgt1932 p.40 Commune de Tunis / Totaux: int_paid_total printed 5822240.25, int_paid_year + int_paid_before = 82121.25
+  - sgt1932 p.40 Commune de Tunis / Totaux: cap_paid_total printed 3054252.50, cap_paid_year + cap_paid_before = 8865614.00
+  - sgt1932 p.40 Commune de Tunis / Totaux: int_outstanding printed 108412.50, int_due - int_paid_total - int_lapsed = 144033.75
+  - sgt1932 p.40 Commune de Tunis cap_paid_before: cells give 6857861.50, printed total 5857861.50 (difference -1000000.00)
+  - sgt1932 p.40 Commune de Tunis int_lapsed: cells give 3268.25, printed total 2966.25 (difference -302.00)
+  - sgt1932 p.40 Commune de Tunis int_outstanding: cells give 108412.25, printed total 108412.50 (difference 0.25)
+- Cross-edition checks (paid before in year N = paid total in year N-1): 40; differences: 6.
   - Tunis 17 février 1891: interest_paid_before 1929 (sgt1930) = 3663047.50, interest_paid_total 1928 (sgt1929) = 3563047.50
+  - Tunis 17 février 1891: interest_paid_before 1930 (sgt1931) = 3704220.00, interest_paid_total 1929 (sgt1930) = 3704225.00
+  - Tunis 17 février 1891: interest_paid_before 1931 (sgt1932) = 28000.00, interest_paid_total 1930 (sgt1931) = 3782904.00
+  - Tunis 17 février 1891: capital_paid_before 1931 (sgt1932) = 3802005.25, capital_paid_total 1930 (sgt1931) = 2131040.00
+  - Tunis 31 janvier 1897: interest_paid_before 1931 (sgt1932) = 18500.00, interest_paid_total 1930 (sgt1931) = 2039336.25
+  - Tunis 31 janvier 1897: capital_paid_before 1931 (sgt1932) = 3055856.25, capital_paid_total 1930 (sgt1931) = 876712.50
 - 1928 printed twice (sgt1928 and sgt1929; stored from sgt1929, rule 4): 32 cells compared; differences: 0.
 - sgt1925 view 52 (black image), left-page cells: 12 filled, 0 left out:
   - Commune de Tunis / 17 février 1891 duration_years: 50 (sgt1924 = sgt1926)

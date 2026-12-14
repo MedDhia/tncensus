@@ -1,8 +1,12 @@
 {
  "agriculture_land": {
-  "rows": 348,
-  "checks": 264,
+  "rows": 551,
+  "checks": 418,
   "failed": [
+   "sgt1921 p.209 (f115) land_c hectares: parts vs total: cells give 9002000, printed 9000000 (difference -2000)",
+   "sgt1921 p.209 (f115) land_c forest: % = hectares / total: cells give 12.11, printed 11.1 (difference -1.01)",
+   "sgt1921 p.209 (f115) land_c rangeland: % = hectares / total: cells give 51.49, printed 52.6 (difference 1.11)",
+   "sgt1921 p.209 (f115) land_d hectares: parts vs total: cells give 2806690, printed 2806000 (difference -690)",
    "sgt1922 p.209 (f233) land_c forest: % = hectares / total: cells give 12.11, printed 11.1 (difference -1.01)",
    "sgt1922 p.209 (f233) land_c rangeland: % = hectares / total: cells give 51.22, printed 52.4 (difference 1.18)",
    "sgt1922 p.209 (f233) land_d hectares: parts vs total: cells give 2920000, printed 2820000 (difference -100000)",
@@ -25,10 +29,20 @@
    "sgt1929 p.235 (f263) land_b % of the total line: cells give 0, printed 100 (difference 100)",
    "sgt1930 p.239 (f797) land_d %: parts vs 100: cells give 99.0, printed 100 (difference 1.0)",
    "sgt1930 p.239 (f797) land_d fallow: % = hectares / total: cells give 47.94, printed 47 (difference -0.94)",
+   "sgt1931 p.245 (f219) land_d food_plants: % = hectares / total: cells give 1.64, printed 1.9 (difference 0.26)",
+   "sgt1931 p.245 (f219) land_d fallow: % = hectares / total: cells give 47.35, printed 47 (difference -0.35)",
+   "sgt1934 p.127 (f76) land_d %: parts vs 100: cells give 99.63, printed 100 (difference 0.37)",
+   "sgt1934 p.127 (f76) land_d fallow: % = hectares / total: cells give 48.96, printed 48.5 (difference -0.46)",
    "sgt1935 p.121 (f141) land_d %: parts vs 100: cells give 99.73, printed 100 (difference 0.27)",
    "sgt1935 p.121 (f141) land_d fallow: % = hectares / total: cells give 46.19, printed 45.9 (difference -0.29)",
    "sgt1936 p.91 (f102) land_d hectares: parts vs total: cells give 2834000, printed 2934000 (difference 100000)",
-   "sgt1936 p.91 (f102) land_d fallow: % = hectares / total: cells give 60.36, printed 63.77 (difference 3.41)"
+   "sgt1936 p.91 (f102) land_d fallow: % = hectares / total: cells give 60.36, printed 63.77 (difference 3.41)",
+   "sgt1938 p.92 (f49) land_c tree_crops: % = hectares / total: cells give 7.00, printed 4.4 (difference -2.60)",
+   "sgt1938 p.92 (f49) land_c rangeland: % = hectares / total: cells give 48.00, printed 50.5 (difference 2.50)",
+   "sgt1938 p.92 (f49) land_d hectares: parts vs total: cells give 2933800, printed 2934000 (difference 200)",
+   "sgt1938 p.92 (f49) land_d cereals: % = hectares / total: cells give 35.38, printed 56.5 (difference 21.12)",
+   "sgt1938 p.92 (f49) land_d food_plants: % = hectares / total: cells give 1.43, printed 1.2 (difference -0.23)",
+   "sgt1938 p.92 (f49) land_d fallow: % = hectares / total: cells give 58.60, printed 37.68 (difference -20.92)"
   ],
   "overlap_compared": 0,
   "overlap_diffs": [],
@@ -40,6 +54,7 @@
    "sgt1936 1936 d / fallow_grazed / area = 1770898 (total_mismatch)"
   ],
   "editions": [
+   "sgt1921",
    "sgt1922",
    "sgt1923",
    "sgt1924",
@@ -49,15 +64,26 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ]
  },
  "agriculture_crops": {
-  "rows": 1492,
-  "checks": 1658,
+  "rows": 1708,
+  "checks": 2219,
   "failed": [
+   "sgt1921 p.210 (f116) crops_a oats_yield 1915: yield = production / area: cells give 10.67, printed 8.0 (difference -2.67)",
+   "sgt1921 p.210 (f116) crops_a oats_yield 1916: yield = production / area: cells give 5.43, printed 4.6 (difference -0.83)",
+   "sgt1921 p.210 (f116) crops_a maize_yield 1913: yield = production / area: cells give 3.00, printed 2 (difference -1.00)",
+   "sgt1921 p.211 (f116) crops_a soft_yield 1921: yield = production / area: cells give 9.19, printed 9.9 (difference 0.71)",
+   "sgt1921 p.213 (f117) crops_b potatoes_yield 1920: yield = production / area: cells give 33.90, printed 36 (difference 2.10)",
    "sgt1922 p.210 (f234) crops_a oats_yield 1915: yield = production / area: cells give 10.67, printed 8.0 (difference -2.67)",
    "sgt1922 p.210 (f234) crops_a oats_yield 1916: yield = production / area: cells give 5.43, printed 4.6 (difference -0.83)",
    "sgt1922 p.210 (f234) crops_a maize_yield 1913: yield = production / area: cells give 3.00, printed 2 (difference -1.00)",
@@ -88,6 +114,43 @@
    "sgt1927 p.236 (f264) crops_b potatoes_yield 1920: yield = production / area: cells give 33.90, printed 36 (difference 2.10)",
    "sgt1928 p.236 (f788) crops_b potatoes_yield 1920: yield = production / area: cells give 33.90, printed 36 (difference 2.10)",
    "sgt1929 p.238 (f266) crops_b potatoes_yield 1920: yield = production / area: cells give 33.90, printed 36 (difference 2.10)",
+   "sgt1921 p.211 (f116) crops_a durum_area: average 1912-1916: cells give 542725.60, printed 547825 (difference 5099.40)",
+   "sgt1921 p.211 (f116) crops_a durum_area: average 1912-1921: cells give 542558.10, printed 545108 (difference 2549.90)",
+   "sgt1921 p.213 (f117) crops_b beans_prod: average 1912-1916: cells give 60600.00, printed 74600 (difference 14000.00)",
+   "sgt1921 p.213 (f117) crops_b beans_prod: average 1912-1921: cells give 93400.00, printed 100400 (difference 7000.00)",
+   "sgt1921 p.213 (f117) crops_b chickpeas_area: average 1912-1916: cells give 800.00, printed 0 (difference -800.00)",
+   "sgt1921 p.213 (f117) crops_b chickpeas_area: average 1917-1921: cells give 6168.20, printed 6136 (difference -32.20)",
+   "sgt1921 p.213 (f117) crops_b chickpeas_area: average 1912-1921: cells give 3484.10, printed 0 (difference -3484.10)",
+   "sgt1921 p.213 (f117) crops_b chickpeas_prod: average 1912-1916: cells give 3600.00, printed 0 (difference -3600.00)",
+   "sgt1921 p.213 (f117) crops_b chickpeas_prod: average 1912-1921: cells give 14800.00, printed 0 (difference -14800.00)",
+   "sgt1921 p.213 (f117) crops_b potatoes_area: average 1912-1916: cells give 90.00, printed 0 (difference -90.00)",
+   "sgt1921 p.213 (f117) crops_b potatoes_area: average 1912-1921: cells give 488.00, printed 0 (difference -488.00)",
+   "sgt1921 p.213 (f117) crops_b potatoes_prod: average 1912-1916: cells give 4400.00, printed 0 (difference -4400.00)",
+   "sgt1921 p.213 (f117) crops_b potatoes_prod: average 1912-1921: cells give 22450.00, printed 0 (difference -22450.00)",
+   "sgt1921 p.213 (f117) crops_c flax_area: average 1912-1916: cells give 400.00, printed 0 (difference -400.00)",
+   "sgt1921 p.213 (f117) crops_c flax_area: average 1912-1921: cells give 1674.30, printed 0 (difference -1674.30)",
+   "sgt1921 p.213 (f117) crops_c flax_prod: average 1912-1916: cells give 10160.00, printed 9980 (difference -180.00)",
+   "sgt1921 p.213 (f117) crops_c flax_prod: average 1912-1921: cells give 11430.00, printed 11340 (difference -90.00)",
+   "sgt1921 p.215 (f118) crops_d vine_area: average 1917-1921: cells give 22839.60, printed 22779 (difference -60.60)",
+   "sgt1921 p.215 (f118) crops_d vine_grapes: average 1912-1921: cells give 22900.00, printed 0 (difference -22900.00)",
+   "sgt1921 p.215 (f118) crops_d carob_trees: average 1912-1916: cells give 4000.00, printed 0 (difference -4000.00)",
+   "sgt1921 p.215 (f118) crops_d carob_trees: average 1912-1921: cells give 12030.00, printed 0 (difference -12030.00)",
+   "sgt1921 p.215 (f118) crops_d carob_prod: average 1912-1916: cells give 2260.00, printed 0 (difference -2260.00)",
+   "sgt1921 p.215 (f118) crops_d carob_prod: average 1912-1921: cells give 6930.00, printed 0 (difference -6930.00)",
+   "sgt1921 p.215 (f118) crops_d almond_trees: average 1912-1916: cells give 40000.00, printed 0 (difference -40000.00)",
+   "sgt1921 p.215 (f118) crops_d almond_trees: average 1912-1921: cells give 125650.00, printed 0 (difference -125650.00)",
+   "sgt1921 p.215 (f118) crops_d degla_prod: average 1912-1916: cells give 7873.80, printed 0 (difference -7873.80)",
+   "sgt1921 p.215 (f118) crops_d degla_prod: average 1912-1921: cells give 11136.90, printed 0 (difference -11136.90)",
+   "sgt1921 p.215 (f118) crops_d otherdates_prod: average 1912-1916: cells give 169727.60, printed 0 (difference -169727.60)",
+   "sgt1921 p.215 (f118) crops_d otherdates_prod: average 1912-1921: cells give 274363.80, printed 0 (difference -274363.80)",
+   "sgt1921 p.215 (f118) crops_d orange_trees: average 1912-1916: cells give 12200.00, printed 0 (difference -12200.00)",
+   "sgt1921 p.215 (f118) crops_d orange_trees: average 1912-1921: cells give 37650.00, printed 0 (difference -37650.00)",
+   "sgt1921 p.215 (f118) crops_d orange_prod: average 1912-1916: cells give 2400.00, printed 0 (difference -2400.00)",
+   "sgt1921 p.215 (f118) crops_d orange_prod: average 1912-1921: cells give 8320.00, printed 0 (difference -8320.00)",
+   "sgt1921 p.215 (f118) crops_d lemon_trees: average 1912-1916: cells give 10000.00, printed 0 (difference -10000.00)",
+   "sgt1921 p.215 (f118) crops_d lemon_trees: average 1912-1921: cells give 30450.00, printed 0 (difference -30450.00)",
+   "sgt1921 p.215 (f118) crops_d lemon_prod: average 1912-1916: cells give 2400.00, printed 0 (difference -2400.00)",
+   "sgt1921 p.215 (f118) crops_d lemon_prod: average 1912-1921: cells give 7150.00, printed 0 (difference -7150.00)",
    "sgt1922 p.211 (f235) crops_a durum_area: average 1913-1922: cells give 524861.40, printed 514858 (difference -10003.40)",
    "sgt1922 p.211 (f235) crops_a durum_prod: average 1918-1922: cells give 1623420.00, printed 1663420 (difference 40000.00)",
    "sgt1922 p.211 (f235) crops_a durum_prod: average 1913-1922: cells give 1614710.00, printed 1634710 (difference 20000.00)",
@@ -178,9 +241,25 @@
    "sgt1929 p.241 (f269) crops_d lemon_prod: average 1925-1929: cells give 8300.00, printed 8100 (difference -200.00)",
    "sgt1930 p.241 (f799) crops_a durum_area: average 1926-1930: cells give 649848.20, printed 651448 (difference 1599.80)",
    "sgt1930 p.245 (f803) crops_d orange_trees: average 1926-1930: cells give 61509.80, printed 75709 (difference 14199.20)",
-   "sgt1930 p.245 (f803) crops_d orange_trees: average 1921-1930: cells give 64324.90, printed 71424 (difference 7099.10)"
+   "sgt1930 p.245 (f803) crops_d orange_trees: average 1921-1930: cells give 64324.90, printed 71424 (difference 7099.10)",
+   "sgt1931 p.251 (f222) crops_d otherdates_trees: average 1927-1931: cells give 1180721.80, printed 1176723 (difference -3998.80)",
+   "sgt1932 p.241 (f134) crops_a soft_area: average 1923-1927: cells give 60285.80, printed 58285 (difference -2000.80)",
+   "sgt1932 p.241 (f134) crops_a soft_area: average 1923-1932: cells give 70142.90, printed 69142 (difference -1000.90)",
+   "sgt1932 p.241 (f134) crops_a oats_prod: average 1923-1927: cells give 311000.00, printed 315000 (difference 4000.00)",
+   "sgt1932 p.243 (f135) crops_c tobacco_prod: average 1928-1932: cells give 5817.60, printed 6817 (difference 999.40)",
+   "sgt1932 p.245 (f136) crops_d vine_area: average 1928-1932: cells give 39889.40, printed 35889 (difference -4000.40)",
+   "sgt1932 p.245 (f136) crops_d vine_area: average 1923-1932: cells give 33797.80, printed 31798 (difference -1999.80)",
+   "sgt1932 p.245 (f136) crops_d olive_pomace: average 1923-1927: cells give 31600.00, printed 21600 (difference -10000.00)",
+   "sgt1932 p.245 (f136) crops_d olive_pomace: average 1923-1932: cells give 36450.00, printed 31450 (difference -5000.00)",
+   "sgt1932 p.245 (f136) crops_d carob_prod: average 1928-1932: cells give 15100.00, printed 15900 (difference 800.00)",
+   "sgt1932 p.245 (f136) crops_d carob_prod: average 1923-1932: cells give 17360.00, printed 17760 (difference 400.00)",
+   "sgt1932 p.245 (f136) crops_d almond_prod: average 1928-1932: cells give 18460.00, printed 18400 (difference -60.00)",
+   "sgt1932 p.245 (f136) crops_d orange_trees: average 1928-1932: cells give 81509.80, printed 79509 (difference -2000.80)",
+   "sgt1932 p.245 (f136) crops_d orange_trees: average 1923-1932: cells give 74634.90, printed 73634 (difference -1000.90)",
+   "sgt1932 p.245 (f136) crops_d orange_prod: average 1923-1927: cells give 13020.00, printed 15020 (difference 2000.00)",
+   "sgt1932 p.245 (f136) crops_d orange_prod: average 1923-1932: cells give 19010.00, printed 20010 (difference 1000.00)"
   ],
-  "overlap_compared": 3288,
+  "overlap_compared": 5041,
   "overlap_diffs": [
    [
     [
@@ -189,6 +268,18 @@
      "durum_wheat",
      "area"
     ],
+    "sgt1921",
+    "514861",
+    "sgt1928",
+    "513110"
+   ],
+   [
+    [
+     1919,
+     "tunisia",
+     "durum_wheat",
+     "area"
+    ],
     "sgt1922",
     "514861",
     "sgt1928",
@@ -225,6 +316,18 @@
      "durum_wheat",
      "area"
     ],
+    "sgt1921",
+    "481766",
+    "sgt1929",
+    "481786"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "durum_wheat",
+     "area"
+    ],
     "sgt1922",
     "481766",
     "sgt1929",
@@ -261,6 +364,18 @@
      "durum_wheat",
      "area"
     ],
+    "sgt1921",
+    "566609",
+    "sgt1930",
+    "570031"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "durum_wheat",
+     "area"
+    ],
     "sgt1922",
     "566609",
     "sgt1930",
@@ -297,6 +412,18 @@
      "durum_wheat",
      "production"
     ],
+    "sgt1921",
+    "2693600",
+    "sgt1927",
+    "2693000"
+   ],
+   [
+    [
+     1918,
+     "tunisia",
+     "durum_wheat",
+     "production"
+    ],
     "sgt1922",
     "2693600",
     "sgt1927",
@@ -325,6 +452,42 @@
     "2693600",
     "sgt1927",
     "2693000"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "durum_wheat",
+     "production"
+    ],
+    "sgt1921",
+    "2550000",
+    "sgt1930",
+    "2098500"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "durum_wheat",
+     "yield_per_hectare"
+    ],
+    "sgt1921",
+    "4.5",
+    "sgt1924",
+    "3.7"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "barley",
+     "area"
+    ],
+    "sgt1921",
+    "497046",
+    "sgt1930",
+    "497828"
    ],
    [
     [
@@ -369,6 +532,18 @@
      "oats",
      "area"
     ],
+    "sgt1921",
+    "64146",
+    "sgt1930",
+    "66646"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "oats",
+     "area"
+    ],
     "sgt1922",
     "64146",
     "sgt1930",
@@ -405,6 +580,18 @@
      "maize_sorghum",
      "area"
     ],
+    "sgt1921",
+    "22161",
+    "sgt1930",
+    "22177"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "maize_sorghum",
+     "area"
+    ],
     "sgt1922",
     "22161",
     "sgt1930",
@@ -441,6 +628,18 @@
      "broad_beans",
      "area"
     ],
+    "sgt1921",
+    "23477",
+    "sgt1930",
+    "23513"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "broad_beans",
+     "area"
+    ],
     "sgt1922",
     "23477",
     "sgt1930",
@@ -489,6 +688,18 @@
      "chickpeas",
      "area"
     ],
+    "sgt1921",
+    "6954",
+    "sgt1930",
+    "6980"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "chickpeas",
+     "area"
+    ],
     "sgt1922",
     "6954",
     "sgt1930",
@@ -537,6 +748,18 @@
      "flax",
      "area"
     ],
+    "sgt1921",
+    "3715",
+    "sgt1930",
+    "3730"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "area"
+    ],
     "sgt1922",
     "3715",
     "sgt1930",
@@ -580,6 +803,42 @@
    ],
    [
     [
+     1919,
+     "tunisia",
+     "flax",
+     "yield_per_hectare"
+    ],
+    "sgt1921",
+    "4.33",
+    "sgt1928",
+    "4.3"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "vine",
+     "wine_production"
+    ],
+    "sgt1921",
+    "260603",
+    "sgt1930",
+    "283509"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "vine",
+     "yield_per_hectare"
+    ],
+    "sgt1921",
+    "11.5",
+    "sgt1930",
+    "12.0"
+   ],
+   [
+    [
      1922,
      "tunisia",
      "flax",
@@ -587,7 +846,7 @@
     ],
     "sgt1922",
     "1939",
-    "sgt1930",
+    "sgt1931",
     "1962"
    ],
    [
@@ -599,7 +858,7 @@
     ],
     "sgt1923",
     "1939",
-    "sgt1930",
+    "sgt1931",
     "1962"
    ],
    [
@@ -611,7 +870,7 @@
     ],
     "sgt1924",
     "1939",
-    "sgt1930",
+    "sgt1931",
     "1962"
    ],
    [
@@ -623,7 +882,7 @@
     ],
     "sgt1925",
     "1939",
-    "sgt1930",
+    "sgt1931",
     "1962"
    ],
    [
@@ -635,7 +894,7 @@
     ],
     "sgt1923",
     "598977",
-    "sgt1930",
+    "sgt1932",
     "598997"
    ],
    [
@@ -647,7 +906,7 @@
     ],
     "sgt1924",
     "598977",
-    "sgt1930",
+    "sgt1932",
     "598997"
    ],
    [
@@ -659,7 +918,7 @@
     ],
     "sgt1924",
     "417607",
-    "sgt1930",
+    "sgt1932",
     "433139"
    ],
    [
@@ -671,7 +930,7 @@
     ],
     "sgt1924",
     "2350000",
-    "sgt1930",
+    "sgt1932",
     "1040000"
    ],
    [
@@ -683,7 +942,7 @@
     ],
     "sgt1924",
     "360000",
-    "sgt1930",
+    "sgt1932",
     "360140"
    ],
    [
@@ -695,7 +954,7 @@
     ],
     "sgt1924",
     "16465",
-    "sgt1930",
+    "sgt1932",
     "16645"
    ],
    [
@@ -707,7 +966,7 @@
     ],
     "sgt1925",
     "30213",
-    "sgt1930",
+    "sgt1932",
     "27986"
    ],
    [
@@ -719,7 +978,7 @@
     ],
     "sgt1925",
     "1030473",
-    "sgt1930",
+    "sgt1932",
     "1138283"
    ],
    [
@@ -731,7 +990,7 @@
     ],
     "sgt1927",
     "1800000",
-    "sgt1930",
+    "sgt1932",
     "1760000"
    ],
    [
@@ -743,7 +1002,7 @@
     ],
     "sgt1927",
     "450000",
-    "sgt1930",
+    "sgt1932",
     "440000"
    ],
    [
@@ -755,7 +1014,7 @@
     ],
     "sgt1927",
     "900800",
-    "sgt1930",
+    "sgt1932",
     "895000"
    ],
    [
@@ -767,7 +1026,7 @@
     ],
     "sgt1928",
     "2850000",
-    "sgt1930",
+    "sgt1932",
     "3230000"
    ],
    [
@@ -779,7 +1038,7 @@
     ],
     "sgt1928",
     "450000",
-    "sgt1930",
+    "sgt1932",
     "500000"
    ],
    [
@@ -791,7 +1050,7 @@
     ],
     "sgt1928",
     "2750000",
-    "sgt1930",
+    "sgt1932",
     "2700000"
    ],
    [
@@ -803,7 +1062,7 @@
     ],
     "sgt1928",
     "325000",
-    "sgt1930",
+    "sgt1932",
     "445000"
    ],
    [
@@ -815,8 +1074,92 @@
     ],
     "sgt1928",
     "68000",
-    "sgt1930",
+    "sgt1932",
     "65000"
+   ],
+   [
+    [
+     1929,
+     "tunisia",
+     "olive",
+     "trees_bearing"
+    ],
+    "sgt1929",
+    "11480147",
+    "sgt1932",
+    "11489147"
+   ],
+   [
+    [
+     1929,
+     "tunisia",
+     "olive",
+     "trees_bearing"
+    ],
+    "sgt1930",
+    "11480147",
+    "sgt1932",
+    "11489147"
+   ],
+   [
+    [
+     1930,
+     "tunisia",
+     "orange",
+     "trees"
+    ],
+    "sgt1930",
+    "19000",
+    "sgt1932",
+    "85000"
+   ],
+   [
+    [
+     1930,
+     "tunisia",
+     "lemon",
+     "trees"
+    ],
+    "sgt1930",
+    "52500",
+    "sgt1932",
+    "52000"
+   ],
+   [
+    [
+     1931,
+     "tunisia",
+     "dates_degla",
+     "production"
+    ],
+    "sgt1931",
+    "6000",
+    "sgt1933",
+    "16000"
+   ],
+   [
+    [
+     1931,
+     "tunisia",
+     "dates_degla",
+     "production"
+    ],
+    "sgt1932",
+    "6000",
+    "sgt1933",
+    "16000"
+   ],
+   [
+    [
+     1931,
+     "tunisia",
+     "dates_other",
+     "trees"
+    ],
+    "sgt1931",
+    "1242190",
+    "sgt1933",
+    "1242196"
    ],
    [
     [
@@ -827,7 +1170,7 @@
     ],
     "sgt1935",
     "11581001",
-    "sgt1936",
+    "sgt1937",
     "12581001"
    ],
    [
@@ -839,17 +1182,87 @@
     ],
     "sgt1935",
     "1285304",
-    "sgt1936",
+    "sgt1937",
     "1284789"
+   ],
+   [
+    [
+     1936,
+     "tunisia",
+     "dates_other",
+     "trees"
+    ],
+    "sgt1938",
+    "2482116",
+    "sgt1938",
+    "1285304"
+   ],
+   [
+    [
+     1936,
+     "tunisia",
+     "orange",
+     "trees"
+    ],
+    "sgt1936",
+    "85000",
+    "sgt1938",
+    "120000"
+   ],
+   [
+    [
+     1936,
+     "tunisia",
+     "orange",
+     "production"
+    ],
+    "sgt1936",
+    "25000",
+    "sgt1937",
+    "75000"
+   ],
+   [
+    [
+     1937,
+     "tunisia",
+     "dates_other",
+     "trees"
+    ],
+    "sgt1937",
+    "1413594",
+    "sgt1939",
+    "2481410"
+   ],
+   [
+    [
+     1937,
+     "tunisia",
+     "dates_other",
+     "trees"
+    ],
+    "sgt1938",
+    "1413594",
+    "sgt1939",
+    "2481410"
+   ],
+   [
+    [
+     1938,
+     "tunisia",
+     "dates_other",
+     "trees"
+    ],
+    "sgt1938",
+    "1416065",
+    "sgt1939",
+    "2479904"
    ]
   ],
   "flagged": [
-   "sgt1925 1925 north / durum_wheat / area = 129774 (total_mismatch)",
-   "sgt1930 1925 tunisia / dates_other / production = 352000 (derived_from_totals)",
-   "sgt1930 1930 tunisia / orange / trees = 19000 (total_mismatch)",
-   "sgt1939 1938 tunisia / pear / trees = None (illegible)"
+   "sgt1925 1925 north / durum_wheat / area = 129774 (total_mismatch)"
   ],
   "editions": [
+   "sgt1921",
    "sgt1922",
    "sgt1923",
    "sgt1924",
@@ -859,14 +1272,20 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ]
  },
  "agriculture_cereal_zones": {
-  "rows": 504,
-  "checks": 705,
+  "rows": 552,
+  "checks": 1057,
   "failed": [
    "sgt1926 p.248 (f812) zones soft_CS_yield 1920: yield = production / area: cells give 2.79, printed 3 (difference 0.21)",
    "sgt1926 p.248 (f812) zones barley_CS_yield 1919: yield = production / area: cells give 1.61, printed 1.8 (difference 0.19)",
@@ -897,8 +1316,22 @@
    "sgt1930 p.246 (f804) zones barley_N_yield 1924: yield = production / area: cells give 3.19, printed 3.4 (difference 0.21)",
    "sgt1930 p.247 (f805) zones barley_N_yield 1930: yield = production / area: cells give 2.06, printed 5 (difference 2.94)",
    "sgt1930 p.247 (f805) zones oats_CS_yield 1927: yield = production / area: cells give 1.70, printed 1.0 (difference -0.70)",
+   "sgt1931 p.252 (f223) zones barley_N_yield 1924: yield = production / area: cells give 3.19, printed 3.4 (difference 0.21)",
+   "sgt1931 p.252 (f223) zones oats_N_yield 1924: yield = production / area: cells give 5.52, printed 5.1 (difference -0.42)",
+   "sgt1931 p.253 (f223) zones durum_CS_yield 1931: yield = production / area: cells give 1.67, printed 1.5 (difference -0.17)",
+   "sgt1931 p.253 (f223) zones barley_CS_yield 1930: yield = production / area: cells give 1.62, printed 1.1 (difference -0.52)",
+   "sgt1931 p.253 (f223) zones oats_CS_yield 1927: yield = production / area: cells give 1.70, printed 1.0 (difference -0.70)",
+   "sgt1932 p.246 (f137) zones barley_N_yield 1924: yield = production / area: cells give 3.19, printed 3.4 (difference 0.21)",
+   "sgt1932 p.247 (f137) zones durum_CS_yield 1931: yield = production / area: cells give 1.67, printed 1.5 (difference -0.17)",
+   "sgt1932 p.247 (f137) zones barley_N_yield 1930: yield = production / area: cells give 2.06, printed 5 (difference 2.94)",
+   "sgt1932 p.247 (f137) zones oats_CS_yield 1927: yield = production / area: cells give 1.70, printed 1.0 (difference -0.70)",
+   "sgt1933 p.135 (f80) zones durum_N_yield 1933: yield = production / area: cells give 3.75, printed 3.5 (difference -0.25)",
+   "sgt1933 p.135 (f80) zones durum_CS_yield 1931: yield = production / area: cells give 1.67, printed 1.5 (difference -0.17)",
+   "sgt1934 p.131 (f78) zones durum_N_yield 1933: yield = production / area: cells give 3.75, printed 3.5 (difference -0.25)",
    "sgt1935 p.125 (f145) zones durum_N_yield 1933: yield = production / area: cells give 3.75, printed 3.5 (difference -0.25)",
    "sgt1936 p.95 (f106) zones barley_N_yield 1935: yield = production / area: cells give 2.00, printed 6 (difference 4.00)",
+   "sgt1937 p.97 (f51) zones durum_N_yield 1937: yield = production / area: cells give 7.39, printed 6.8 (difference -0.59)",
+   "sgt1938 p.97 (f51) zones durum_N_yield 1937: yield = production / area: cells give 7.39, printed 6.8 (difference -0.59)",
    "sgt1939 p.99 (f105) zones durum_N_yield 1937: yield = production / area: cells give 7.39, printed 6.8 (difference -0.59)",
    "sgt1939 p.99 (f105) zones soft_CS_yield 1939: yield = production / area: cells give 5.56, printed 8.5 (difference 2.94)",
    "sgt1927 p.241 (f269) zones durum_CS_area: average 1923-1927: cells give 213550.40, printed 215550 (difference 1999.60)",
@@ -927,12 +1360,61 @@
    "sgt1930 p.247 (f805) zones barley_N_prod: average 1926-1930: cells give 976460.00, printed 1076460 (difference 100000.00)",
    "sgt1930 p.247 (f805) zones barley_N_prod: average 1921-1930: cells give 904730.00, printed 954730 (difference 50000.00)",
    "sgt1930 p.247 (f805) zones barley_CS_prod: average 1926-1930: cells give 756540.00, printed 766540 (difference 10000.00)",
-   "sgt1930 p.247 (f805) zones barley_CS_prod: average 1921-1930: cells give 706770.00, printed 711770 (difference 5000.00)"
+   "sgt1930 p.247 (f805) zones barley_CS_prod: average 1921-1930: cells give 706770.00, printed 711770 (difference 5000.00)",
+   "sgt1931 p.253 (f223) zones durum_N_area: average 1927-1931: cells give 413060.60, printed 411060 (difference -2000.60)",
+   "sgt1931 p.253 (f223) zones durum_N_area: average 1922-1931: cells give 371466.20, printed 370466 (difference -1000.20)",
+   "sgt1931 p.253 (f223) zones durum_N_prod: average 1922-1926: cells give 1618500.00, printed 1224500 (difference -394000.00)",
+   "sgt1931 p.253 (f223) zones durum_N_prod: average 1927-1931: cells give 2023400.00, printed 2093400 (difference 70000.00)",
+   "sgt1931 p.253 (f223) zones durum_CS_area: average 1927-1931: cells give 245530.00, printed 248130 (difference 2600.00)",
+   "sgt1931 p.253 (f223) zones durum_CS_area: average 1922-1931: cells give 226568.20, printed 227868 (difference 1299.80)",
+   "sgt1931 p.253 (f223) zones durum_CS_prod: average 1922-1926: cells give 299500.00, printed 293500 (difference -6000.00)",
+   "sgt1931 p.253 (f223) zones durum_CS_prod: average 1922-1931: cells give 375050.00, printed 372050 (difference -3000.00)",
+   "sgt1931 p.253 (f223) zones soft_N_area: average 1922-1926: cells give 55925.80, printed 55725 (difference -200.80)",
+   "sgt1931 p.253 (f223) zones barley_N_area: average 1927-1931: cells give 184897.60, printed 190897 (difference 5999.40)",
+   "sgt1931 p.253 (f223) zones barley_N_area: average 1922-1931: cells give 177913.90, printed 180913 (difference 2999.10)",
+   "sgt1931 p.253 (f223) zones barley_N_prod: average 1927-1931: cells give 1076460.00, printed 976460 (difference -100000.00)",
+   "sgt1931 p.253 (f223) zones barley_N_prod: average 1922-1931: cells give 934730.00, printed 884730 (difference -50000.00)",
+   "sgt1931 p.253 (f223) zones barley_CS_area: average 1922-1926: cells give 261746.20, printed 263754 (difference 2007.80)",
+   "sgt1931 p.253 (f223) zones barley_CS_area: average 1927-1931: cells give 279702.20, printed 299702 (difference 19999.80)",
+   "sgt1931 p.253 (f223) zones barley_CS_area: average 1922-1931: cells give 270724.20, printed 281728 (difference 11003.80)",
+   "sgt1931 p.253 (f223) zones oats_N_area: average 1922-1926: cells give 41526.00, printed 42126 (difference 600.00)",
+   "sgt1931 p.253 (f223) zones oats_N_area: average 1922-1931: cells give 39966.10, printed 40266 (difference 299.90)",
+   "sgt1932 p.247 (f137) zones durum_N_prod: average 1923-1927: cells give 1801400.00, printed 1901400 (difference 100000.00)",
+   "sgt1932 p.247 (f137) zones durum_CS_prod: average 1923-1927: cells give 308600.00, printed 314600 (difference 6000.00)",
+   "sgt1932 p.247 (f137) zones durum_CS_prod: average 1923-1932: cells give 485600.00, printed 488600 (difference 3000.00)",
+   "sgt1932 p.247 (f137) zones soft_N_prod: average 1928-1932: cells give 880000.00, printed 882000 (difference 2000.00)",
+   "sgt1932 p.247 (f137) zones barley_N_area: average 1923-1927: cells give 174891.40, printed 174457 (difference -434.40)",
+   "sgt1932 p.247 (f137) zones barley_CS_prod: average 1928-1932: cells give 1187600.00, printed 939200 (difference -248400.00)",
+   "sgt1932 p.247 (f137) zones barley_CS_prod: average 1923-1932: cells give 898070.00, printed 773870 (difference -124200.00)"
   ],
-  "overlap_compared": 909,
+  "overlap_compared": 1629,
   "overlap_diffs": [
    [
     [
+     1924,
+     "north",
+     "durum_wheat",
+     "production"
+    ],
+    "sgt1931",
+    "1000000",
+    "sgt1932",
+    "1030000"
+   ],
+   [
+    [
+     1924,
+     "centre_south",
+     "durum_wheat",
+     "production"
+    ],
+    "sgt1931",
+    "40000",
+    "sgt1932",
+    "10000"
+   ],
+   [
+    [
      1923,
      "centre_south",
      "durum_wheat",
@@ -940,7 +1422,7 @@
     ],
     "sgt1926",
     "1.2",
-    "sgt1930",
+    "sgt1932",
     "2"
    ],
    [
@@ -952,7 +1434,7 @@
     ],
     "sgt1927",
     "1.2",
-    "sgt1930",
+    "sgt1932",
     "2"
    ],
    [
@@ -964,8 +1446,32 @@
     ],
     "sgt1928",
     "1.2",
-    "sgt1930",
+    "sgt1932",
     "2"
+   ],
+   [
+    [
+     1924,
+     "centre_south",
+     "durum_wheat",
+     "yield_per_hectare"
+    ],
+    "sgt1931",
+    "0.4",
+    "sgt1932",
+    "0.1"
+   ],
+   [
+    [
+     1924,
+     "north",
+     "oats",
+     "area"
+    ],
+    "sgt1931",
+    "41516",
+    "sgt1932",
+    "44516"
    ],
    [
     [
@@ -976,7 +1482,7 @@
     ],
     "sgt1926",
     "0.1",
-    "sgt1930",
+    "sgt1931",
     "1"
    ],
    [
@@ -988,7 +1494,7 @@
     ],
     "sgt1927",
     "0.1",
-    "sgt1930",
+    "sgt1931",
     "1"
    ],
    [
@@ -1000,7 +1506,7 @@
     ],
     "sgt1928",
     "0.1",
-    "sgt1930",
+    "sgt1931",
     "1"
    ],
    [
@@ -1012,7 +1518,7 @@
     ],
     "sgt1927",
     "1699000",
-    "sgt1930",
+    "sgt1932",
     "1660000"
    ],
    [
@@ -1024,7 +1530,7 @@
     ],
     "sgt1927",
     "4.5",
-    "sgt1930",
+    "sgt1932",
     "4.4"
    ],
    [
@@ -1036,7 +1542,7 @@
     ],
     "sgt1927",
     "101000",
-    "sgt1930",
+    "sgt1932",
     "100000"
    ],
    [
@@ -1048,7 +1554,7 @@
     ],
     "sgt1927",
     "441000",
-    "sgt1930",
+    "sgt1932",
     "432000"
    ],
    [
@@ -1060,7 +1566,7 @@
     ],
     "sgt1927",
     "7.8",
-    "sgt1930",
+    "sgt1932",
     "7.7"
    ],
    [
@@ -1072,7 +1578,7 @@
     ],
     "sgt1927",
     "9000",
-    "sgt1930",
+    "sgt1932",
     "8000"
    ],
    [
@@ -1084,7 +1590,7 @@
     ],
     "sgt1927",
     "717300",
-    "sgt1930",
+    "sgt1932",
     "712300"
    ],
    [
@@ -1096,7 +1602,7 @@
     ],
     "sgt1928",
     "1886000",
-    "sgt1930",
+    "sgt1932",
     "2230000"
    ],
    [
@@ -1108,7 +1614,7 @@
     ],
     "sgt1928",
     "4.4",
-    "sgt1930",
+    "sgt1932",
     "5.2"
    ],
    [
@@ -1120,7 +1626,7 @@
     ],
     "sgt1928",
     "964000",
-    "sgt1930",
+    "sgt1932",
     "1000000"
    ],
    [
@@ -1132,7 +1638,7 @@
     ],
     "sgt1928",
     "2.9",
-    "sgt1930",
+    "sgt1932",
     "3"
    ],
    [
@@ -1144,7 +1650,7 @@
     ],
     "sgt1928",
     "437000",
-    "sgt1930",
+    "sgt1932",
     "485000"
    ],
    [
@@ -1156,7 +1662,7 @@
     ],
     "sgt1928",
     "6.9",
-    "sgt1930",
+    "sgt1932",
     "7.6"
    ],
    [
@@ -1168,7 +1674,7 @@
     ],
     "sgt1928",
     "13000",
-    "sgt1930",
+    "sgt1932",
     "15000"
    ],
    [
@@ -1180,7 +1686,7 @@
     ],
     "sgt1928",
     "5.0",
-    "sgt1930",
+    "sgt1932",
     "5.7"
    ],
    [
@@ -1192,7 +1698,7 @@
     ],
     "sgt1928",
     "1360000",
-    "sgt1930",
+    "sgt1932",
     "1320000"
    ],
    [
@@ -1204,7 +1710,7 @@
     ],
     "sgt1928",
     "6.8",
-    "sgt1930",
+    "sgt1932",
     "6.5"
    ],
    [
@@ -1216,8 +1722,8 @@
     ],
     "sgt1928",
     "1390000",
-    "sgt1930",
-    "1330000"
+    "sgt1932",
+    "1380000"
    ],
    [
     [
@@ -1226,10 +1732,46 @@
      "barley",
      "production"
     ],
-    "sgt1929",
-    "1380000",
     "sgt1930",
-    "1330000"
+    "1330000",
+    "sgt1932",
+    "1380000"
+   ],
+   [
+    [
+     1930,
+     "centre_south",
+     "durum_wheat",
+     "area"
+    ],
+    "sgt1930",
+    "283000",
+    "sgt1932",
+    "280000"
+   ],
+   [
+    [
+     1930,
+     "north",
+     "barley",
+     "production"
+    ],
+    "sgt1931",
+    "850000",
+    "sgt1932",
+    "350000"
+   ],
+   [
+    [
+     1930,
+     "centre_south",
+     "barley",
+     "area"
+    ],
+    "sgt1931",
+    "216500",
+    "sgt1932",
+    "316500"
    ],
    [
     [
@@ -1238,14 +1780,13 @@
      "barley",
      "area"
     ],
-    "sgt1935",
-    "150000",
     "sgt1936",
-    "450000"
+    "450000",
+    "sgt1937",
+    "150000"
    ]
   ],
   "flagged": [
-   "sgt1930 1930 north / barley / production = 350000 (total_mismatch)",
    "sgt1935 1935 north / barley / area = 150000 (reprint_corrected)"
   ],
   "editions": [
@@ -1254,14 +1795,20 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ]
  },
  "agriculture_yield_classes": {
   "rows": 1904,
-  "checks": 3986,
+  "checks": 4978,
   "failed": [
    "sgt1925 p.274 (f298) zclasses wheat [north] 1922_ind: 0-5 hl + 6 hl et au-dessus vs surfaces ensemencées: cells give 255161, printed 255017 (difference -144)",
    "sgt1925 p.274 (f298) zclasses wheat [north] 1922_ind: p05 = h05 / surfaces ensemencées: cells give 83.92, printed 83.96 (difference 0.04)",
@@ -1289,6 +1836,71 @@
    "sgt1925 p.278 (f302) zclasses oats [north] 1925_ind: p6 = h6 / surfaces ensemencées: cells give 85.56, printed 84.40 (difference -1.16)",
    "sgt1925 p.279 (f303) zclasses oats [centre_south] 1924_eur: p05 = h05 / surfaces ensemencées: cells give 68.05, printed 68.01 (difference -0.04)",
    "sgt1925 p.279 (f303) zclasses oats [centre_south] 1924_eur: p6 = h6 / surfaces ensemencées: cells give 31.95, printed 31.99 (difference 0.04)",
+   "sgt1921 p.217 (f119) classes wheat 1915_ind: classes vs TOTAUX: cells give 448180.91, printed 448380.91 (difference 200.00)",
+   "sgt1921 p.216 (f119) classes wheat 1915 c3: Européens + Indigènes vs TOTAUX: cells give 56218.98, printed 56418.98 (difference 200.00)",
+   "sgt1921 p.217 (f119) classes wheat 1916_eur: classes vs TOTAUX: cells give 63551.92, printed 63511.92 (difference -40.00)",
+   "sgt1921 p.217 (f119) classes wheat 1916_tot r5: c5 / TOTAUX = 0.08444, printed 0.0958",
+   "sgt1921 p.217 (f119) classes wheat 1916 tot: Européens + Indigènes vs TOTAUX: cells give 553072.51, printed 553112.51 (difference 40.00)",
+   "sgt1921 p.217 (f119) classes wheat 1918_eur: classes vs TOTAUX: cells give 81872.97, printed 81866.97 (difference -6.00)",
+   "sgt1921 p.217 (f119) classes wheat 1918_tot: classes vs TOTAUX: cells give 638276.59, printed 638270.59 (difference -6.00)",
+   "sgt1921 p.217 (f119) classes wheat 1919_ind r4: c4 / TOTAUX = 0.12618, printed 0.1211",
+   "sgt1921 p.217 (f119) classes wheat 1921_tot r5: c5 / TOTAUX = 0.05493, printed 0.0565",
+   "sgt1921 p.219 (f120) classes barley 1917_ind: classes vs TOTAUX: cells give 445708.79, printed 455708.79 (difference 10000.00)",
+   "sgt1921 p.218 (f120) classes barley 1917_tot r1: c1 / TOTAUX = 0.05408, printed 0.0548",
+   "sgt1921 p.219 (f120) classes barley 1917 tot: Européens + Indigènes vs TOTAUX: cells give 475932.56, printed 465932.56 (difference -10000.00)",
+   "sgt1921 p.219 (f120) classes barley 1918_ind: classes vs TOTAUX: cells give 534695.24, printed 543695.24 (difference 9000.00)",
+   "sgt1921 p.219 (f120) classes barley 1918_ind r4: c4 / TOTAUX = 0.11069, printed 0.1272",
+   "sgt1921 p.219 (f120) classes barley 1918_tot: classes vs TOTAUX: cells give 566011.71, printed 565011.77 (difference -999.94)",
+   "sgt1921 p.219 (f120) classes barley 1918_tot r6: c6 / TOTAUX = 0.62815, printed 0.6821",
+   "sgt1921 p.218 (f120) classes barley 1918 c1: Européens + Indigènes vs TOTAUX: cells give 12828.85, printed 12828.79 (difference -0.06)",
+   "sgt1921 p.219 (f120) classes barley 1918 c4: Européens + Indigènes vs TOTAUX: cells give 60662.80, printed 69662.80 (difference 9000.00)",
+   "sgt1921 p.219 (f120) classes barley 1918 c6: Européens + Indigènes vs TOTAUX: cells give 353912.02, printed 354912.02 (difference 1000.00)",
+   "sgt1921 p.218 (f120) classes barley 1919_eur r2: c2 / TOTAUX = 0.06609, printed 0.0647",
+   "sgt1921 p.219 (f120) classes barley 1919_ind r6: c6 / TOTAUX = 0.26261, printed 0.2655",
+   "sgt1921 p.219 (f120) classes barley 1919_tot: classes vs TOTAUX: cells give 351081.45, printed 351281.45 (difference 200.00)",
+   "sgt1921 p.218 (f120) classes barley 1919 c2: Européens + Indigènes vs TOTAUX: cells give 77358.81, printed 77158.81 (difference -200.00)",
+   "sgt1921 p.221 (f121) classes oats 1918_eur: classes vs TOTAUX: cells give 36544.55, printed 36544.75 (difference 0.20)",
+   "sgt1921 p.221 (f121) classes oats 1918_tot: classes vs TOTAUX: cells give 65055.36, printed 65055.56 (difference 0.20)",
+   "sgt1921 p.220 (f121) classes oats 1918_tot r2: c2 / TOTAUX = 0.00869, printed 0.0040",
+   "sgt1921 p.221 (f121) classes oats 1918_tot r5: c5 / TOTAUX = 0.01555, printed 0.0170",
+   "sgt1921 p.221 (f121) classes oats 1919_ind: classes vs TOTAUX: cells give 16965.37, printed 18535.37 (difference 1570.00)",
+   "sgt1921 p.220 (f121) classes oats 1919_ind r3: c3 / TOTAUX = 0.00780, printed 0.0925",
+   "sgt1921 p.220 (f121) classes oats 1919 c3: Européens + Indigènes vs TOTAUX: cells give 833.01, printed 2403.01 (difference 1570.00)",
+   "sgt1921 p.221 (f121) classes oats 1920_ind: classes vs TOTAUX: cells give 18873.03, printed 18873.13 (difference 0.10)",
+   "sgt1921 p.221 (f121) classes oats 1920 tot: Européens + Indigènes vs TOTAUX: cells give 56770.45, printed 56770.35 (difference -0.10)",
+   "sgt1921 p.221 (f121) classes oats 1921_tot: classes vs TOTAUX: cells give 63426.30, printed 63426.20 (difference -0.10)",
+   "sgt1921 p.221 (f121) classes oats 1921 c5: Européens + Indigènes vs TOTAUX: cells give 636.57, printed 636.67 (difference 0.10)",
+   "sgt1921 p.221 (f121) classes maize 1921_eur: classes vs TOTAUX: cells give 495.30, printed 494.80 (difference -0.50)",
+   "sgt1921 p.221 (f121) classes maize 1921_tot: classes vs TOTAUX: cells give 20498.10, printed 20497.60 (difference -0.50)",
+   "sgt1921 p.223 (f122) classes sorghum 1919_eur r4: c4 / TOTAUX = 0.00194, printed 0",
+   "sgt1921 p.222 (f122) classes sorghum 1919_ind r2: c2 / TOTAUX = 0.15748, printed 0.1666",
+   "sgt1921 p.222 (f122) classes sorghum 1919_tot r3: c3 / TOTAUX = 0.00414, printed 0.0049",
+   "sgt1921 p.223 (f122) classes sorghum 1921_ind: classes vs TOTAUX: cells give 985.43, printed 985.47 (difference 0.04)",
+   "sgt1921 p.223 (f122) classes sorghum 1921_tot: classes vs TOTAUX: cells give 1451.74, printed 1451.78 (difference 0.04)",
+   "sgt1921 p.222 (f122) classes sorghum 1921_tot r1: c1 / TOTAUX = 0.00197, printed 0.0012",
+   "sgt1921 p.223 (f122) classes sorghum 1921_tot r6: c6 / TOTAUX = 0.94540, printed 0.0946",
+   "sgt1921 p.223 (f122) classes sorghum 1921: TOTAUX vs surfaces imposées: cells give 1451.78, printed 1451.74 (difference -0.04)",
+   "sgt1921 p.223 (f122) classes beans 1919_ind: classes vs TOTAUX: cells give 11303.36, printed 21213.36 (difference 9910.00)",
+   "sgt1921 p.223 (f122) classes beans 1919_tot: classes vs TOTAUX: cells give 16246.41, printed 26156.41 (difference 9910.00)",
+   "sgt1921 p.223 (f122) classes beans 1920_eur: classes vs TOTAUX: cells give 4795.75, printed 4495.65 (difference -300.10)",
+   "sgt1921 p.223 (f122) classes beans 1920_eur r6: c6 / TOTAUX = 0.53492, printed 0.4681",
+   "sgt1921 p.223 (f122) classes beans 1920_ind r6: c6 / TOTAUX = 0.26585, printed 0.2688",
+   "sgt1921 p.223 (f122) classes beans 1920 c6: Européens + Indigènes vs TOTAUX: cells give 6731.36, printed 6431.36 (difference -300.00)",
+   "sgt1921 p.223 (f122) classes beans 1920 tot: Européens + Indigènes vs TOTAUX: cells give 20770.08, printed 20770.18 (difference 0.10)",
+   "sgt1921 p.223 (f122) classes beans 1921_ind: classes vs TOTAUX: cells give 17892.15, printed 17592.15 (difference -300.00)",
+   "sgt1921 p.223 (f122) classes beans 1921 c6: Européens + Indigènes vs TOTAUX: cells give 19609.37, printed 19309.37 (difference -300.00)",
+   "sgt1921 p.223 (f122) classes beans 1921: TOTAUX vs surfaces imposées: cells give 23183.28, printed 23183.20 (difference -0.08)",
+   "sgt1921 p.224 (f123) classes chickpeas 1919_eur r3: c3 / TOTAUX = 0.03771, printed 0.0371",
+   "sgt1921 p.225 (f123) classes chickpeas 1920_eur: classes vs TOTAUX: cells give 1328.34, printed 928.34 (difference -400.00)",
+   "sgt1921 p.224 (f123) classes chickpeas 1920_eur r1: c1 / TOTAUX = 0.50716, printed 0.0762",
+   "sgt1921 p.224 (f123) classes chickpeas 1920 c1: Européens + Indigènes vs TOTAUX: cells give 914.00, printed 514 (difference -400.00)",
+   "sgt1921 p.224 (f123) classes chickpeas 1921_eur r3: c3 / TOTAUX = 0.01131, printed 0.0171",
+   "sgt1921 p.225 (f123) classes chickpeas 1921_ind r6: c6 / TOTAUX = 0.79811, printed 0.0798",
+   "sgt1921 p.225 (f123) classes flax 1919_eur: classes vs TOTAUX: cells give 754.21, printed 751.21 (difference -3.00)",
+   "sgt1921 p.224 (f123) classes flax 1919_tot r1: c1 / TOTAUX = 0.02643, printed 0.0206",
+   "sgt1921 p.225 (f123) classes flax 1919 tot: Européens + Indigènes vs TOTAUX: cells give 3059.24, printed 3062.24 (difference 3.00)",
+   "sgt1921 p.225 (f123) classes flax 1921: TOTAUX vs surfaces imposées: cells give 2989.20, printed 3663.44 (difference 674.24)",
+   "sgt1921 p.225 (f123) classes flax 1920: TOTAUX vs surfaces imposées: cells give 3663.44, printed 2989.20 (difference -674.24)",
    "sgt1922 p.217 (f241) classes wheat 1915_ind: classes vs TOTAUX: cells give 448180.91, printed 448380.91 (difference 200.00)",
    "sgt1922 p.216 (f240) classes wheat 1915 c3: Européens + Indigènes vs TOTAUX: cells give 56218.98, printed 56418.98 (difference 200.00)",
    "sgt1922 p.217 (f241) classes wheat 1916_eur: classes vs TOTAUX: cells give 63551.92, printed 63511.92 (difference -40.00)",
@@ -1549,6 +2161,10 @@
    "sgt1924 p.251 (f1241) classes flax 1922: TOTAUX vs surfaces imposées: cells give 1594.31, printed 1494.31 (difference -100.00)",
    "sgt1924 p.250 (f1240) classes flax 1923_eur r1: c1 / TOTAUX = 0.08835, printed 0.0083",
    "sgt1924 p.250 (f1240) classes flax 1923_ind r1: c1 / TOTAUX = 0.00293, printed 0.0236",
+   "sgt1921 p.216 (f119) surfaces wheat 1914: imposées + non imposées (with or without the terres nouvellement défrichées) vs ensemencées: cells give 405965.06, printed 405965.66 (difference 0.60)",
+   "sgt1921 p.219 (f120) surfaces barley 1917: imposées + non imposées (with or without the terres nouvellement défrichées) vs ensemencées: cells give 478849.58, printed 478849.68 (difference 0.10)",
+   "sgt1921 p.219 (f120) surfaces barley 1918: imposées + non imposées (with or without the terres nouvellement défrichées) vs ensemencées: cells give 573737.97, printed 573738.06 (difference 0.09)",
+   "sgt1921 p.223 (f122) surfaces beans 1921: imposées + non imposées (with or without the terres nouvellement défrichées) vs ensemencées: cells give 23513.46, printed 23477.37 (difference -36.09)",
    "sgt1922 p.216 (f240) surfaces wheat 1914: imposées + non imposées (with or without the terres nouvellement défrichées) vs ensemencées: cells give 405965.06, printed 405965.66 (difference 0.60)",
    "sgt1922 p.217 (f241) surfaces wheat 1919: imposées + non imposées (with or without the terres nouvellement défrichées) vs ensemencées: cells give 568110.78, printed 508110.78 (difference -60000.00)",
    "sgt1922 p.219 (f243) surfaces barley 1917: imposées + non imposées (with or without the terres nouvellement défrichées) vs ensemencées: cells give 478849.58, printed 478849.68 (difference 0.10)",
@@ -1573,8 +2189,23 @@
    "sgt1924 p.247 (f1237) surfaces beans 1921: imposées + non imposées (with or without the terres nouvellement défrichées) vs ensemencées: cells give 23513.46, printed 23477.37 (difference -36.09)",
    "sgt1924 p.251 (f1241) surfaces flax 1923: imposées + non imposées (with or without the terres nouvellement défrichées) vs ensemencées: cells give 1745.63, printed 1747.63 (difference 2.00)"
   ],
-  "overlap_compared": 2088,
+  "overlap_compared": 3011,
   "overlap_diffs": [
+   [
+    [
+     1916,
+     "tunisia",
+     "wheat",
+     "surfaces",
+     "all",
+     "sown",
+     "area"
+    ],
+    "sgt1921",
+    "600029.48",
+    "sgt1924",
+    "553112.51"
+   ],
    [
     [
      1916,
@@ -1589,6 +2220,36 @@
     "600029.48",
     "sgt1924",
     "553112.51"
+   ],
+   [
+    [
+     1919,
+     "tunisia",
+     "wheat",
+     "surfaces",
+     "all",
+     "sown",
+     "area"
+    ],
+    "sgt1921",
+    "568110.78",
+    "sgt1924",
+    "508110.78"
+   ],
+   [
+    [
+     1916,
+     "tunisia",
+     "wheat",
+     "surfaces",
+     "all",
+     "taxed",
+     "area"
+    ],
+    "sgt1921",
+    "553112.51",
+    "sgt1924",
+    "600029.48"
    ],
    [
     [
@@ -1607,6 +2268,96 @@
    ],
    [
     [
+     1916,
+     "tunisia",
+     "barley",
+     "yield_classes",
+     "european",
+     "yield_6_hl_plus",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.6945",
+    "sgt1923",
+    "0.0945"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "barley",
+     "yield_classes",
+     "indigenous",
+     "yield_6_hl_plus",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.7762",
+    "sgt1924",
+    "0.0762"
+   ],
+   [
+    [
+     1919,
+     "tunisia",
+     "oats",
+     "yield_classes",
+     "european",
+     "yield_3_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.0213",
+    "sgt1924",
+    "0.213"
+   ],
+   [
+    [
+     1919,
+     "tunisia",
+     "maize",
+     "yield_classes",
+     "european",
+     "yield_1_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.016",
+    "sgt1922",
+    "0.0016"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "broad_beans",
+     "yield_classes",
+     "european",
+     "yield_1_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.0335",
+    "sgt1924",
+    "0.5335"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "broad_beans",
+     "yield_classes",
+     "european",
+     "yield_5_hl",
+     "area"
+    ],
+    "sgt1921",
+    "662.23",
+    "sgt1924",
+    "663.23"
+   ],
+   [
+    [
      1920,
      "tunisia",
      "broad_beans",
@@ -1639,6 +2390,261 @@
     [
      1920,
      "tunisia",
+     "broad_beans",
+     "yield_classes",
+     "european",
+     "yield_6_hl_plus",
+     "area"
+    ],
+    "sgt1921",
+    "2404.82",
+    "sgt1924",
+    "2104.82"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "broad_beans",
+     "yield_classes",
+     "indigenous",
+     "yield_6_hl_plus",
+     "area"
+    ],
+    "sgt1921",
+    "14479.80",
+    "sgt1924",
+    "14179.80"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_1_hl",
+     "area"
+    ],
+    "sgt1921",
+    "45.30",
+    "sgt1924",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_1_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.0456",
+    "sgt1924",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_2_hl",
+     "area"
+    ],
+    "sgt1921",
+    "24",
+    "sgt1924",
+    "1"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_2_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.0241",
+    "sgt1924",
+    "0.0010"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_3_hl",
+     "area"
+    ],
+    "sgt1921",
+    "32.60",
+    "sgt1924",
+    "15.30"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_3_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.0328",
+    "sgt1924",
+    "0.0166"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_1_hl",
+     "area"
+    ],
+    "sgt1921",
+    "213.30",
+    "sgt1924",
+    "26.49"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_1_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.1068",
+    "sgt1924",
+    "0.0960"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_2_hl",
+     "area"
+    ],
+    "sgt1921",
+    "469.94",
+    "sgt1924",
+    "83.42"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_2_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.2353",
+    "sgt1924",
+    "0.0303"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_3_hl",
+     "area"
+    ],
+    "sgt1921",
+    "384.95",
+    "sgt1924",
+    "130.94"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_3_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.1927",
+    "sgt1924",
+    "0.0476"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_1_hl",
+     "area"
+    ],
+    "sgt1921",
+    "0",
+    "sgt1924",
+    "45.30"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_1_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0",
+    "sgt1924",
+    "0.0456"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_2_hl",
+     "area"
+    ],
+    "sgt1921",
+    "1",
+    "sgt1924",
+    "24.11"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
      "flax",
      "yield_classes",
      "european",
@@ -1664,6 +2670,516 @@
     "24",
     "sgt1924",
     "24.11"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_2_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.0010",
+    "sgt1924",
+    "0.0241"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_3_hl",
+     "area"
+    ],
+    "sgt1921",
+    "15.30",
+    "sgt1924",
+    "32.60"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_3_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.0166",
+    "sgt1924",
+    "0.0328"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_1_hl",
+     "area"
+    ],
+    "sgt1921",
+    "26.49",
+    "sgt1924",
+    "213.30"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_1_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.0096",
+    "sgt1924",
+    "0.1068"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_2_hl",
+     "area"
+    ],
+    "sgt1921",
+    "83.42",
+    "sgt1924",
+    "469.94"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_2_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.0303",
+    "sgt1924",
+    "0.2353"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_3_hl",
+     "area"
+    ],
+    "sgt1921",
+    "130.94",
+    "sgt1924",
+    "384.95"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_3_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.0476",
+    "sgt1924",
+    "0.1927"
+   ],
+   [
+    [
+     1919,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_6_hl_plus",
+     "area"
+    ],
+    "sgt1921",
+    "1349.99",
+    "sgt1922",
+    "1340.99"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_4_hl",
+     "area"
+    ],
+    "sgt1921",
+    "131.23",
+    "sgt1924",
+    "30.20"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_4_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.1322",
+    "sgt1924",
+    "0.0329"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_5_hl",
+     "area"
+    ],
+    "sgt1921",
+    "117.50",
+    "sgt1924",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_5_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.1184",
+    "sgt1924",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_6_hl_plus",
+     "area"
+    ],
+    "sgt1921",
+    "641.53",
+    "sgt1924",
+    "869.74"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_6_hl_plus",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.6465",
+    "sgt1924",
+    "0.9492"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_4_hl",
+     "area"
+    ],
+    "sgt1921",
+    "336.30",
+    "sgt1924",
+    "188.93"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_4_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.1683",
+    "sgt1924",
+    "0.0686"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_5_hl",
+     "area"
+    ],
+    "sgt1921",
+    "67.47",
+    "sgt1924",
+    "64.58"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_5_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.0337",
+    "sgt1924",
+    "0.0235"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_6_hl_plus",
+     "area"
+    ],
+    "sgt1921",
+    "525.08",
+    "sgt1924",
+    "2252.84"
+   ],
+   [
+    [
+     1921,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_6_hl_plus",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.2629",
+    "sgt1924",
+    "0.8200"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_4_hl",
+     "area"
+    ],
+    "sgt1921",
+    "30.20",
+    "sgt1924",
+    "131.23"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_4_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.0329",
+    "sgt1924",
+    "0.1322"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_5_hl",
+     "area"
+    ],
+    "sgt1921",
+    "0",
+    "sgt1924",
+    "117.50"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_5_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0",
+    "sgt1924",
+    "0.1184"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_6_hl_plus",
+     "area"
+    ],
+    "sgt1921",
+    "869.74",
+    "sgt1924",
+    "641.53"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "european",
+     "yield_6_hl_plus",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.9492",
+    "sgt1924",
+    "0.6465"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_4_hl",
+     "area"
+    ],
+    "sgt1921",
+    "188.93",
+    "sgt1924",
+    "336.30"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_4_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.0686",
+    "sgt1924",
+    "0.1683"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_5_hl",
+     "area"
+    ],
+    "sgt1921",
+    "64.58",
+    "sgt1924",
+    "67.47"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_5_hl",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.0235",
+    "sgt1924",
+    "0.0337"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_6_hl_plus",
+     "area"
+    ],
+    "sgt1921",
+    "2252.84",
+    "sgt1924",
+    "525.08"
+   ],
+   [
+    [
+     1920,
+     "tunisia",
+     "flax",
+     "yield_classes",
+     "indigenous",
+     "yield_6_hl_plus",
+     "ratio_to_line_total"
+    ],
+    "sgt1921",
+    "0.8200",
+    "sgt1924",
+    "0.2629"
    ]
   ],
   "flagged": [
@@ -1700,6 +3216,7 @@
    "sgt1925 1925 north / oats / yield_classes / indigenous / yield_6_hl_plus / area = 14603 (total_mismatch)"
   ],
   "editions": [
+   "sgt1921",
    "sgt1922",
    "sgt1923",
    "sgt1924",
@@ -1707,8 +3224,8 @@
   ]
  },
  "agriculture_cereal_farmers": {
-  "rows": 132,
-  "checks": 87,
+  "rows": 152,
+  "checks": 123,
   "failed": [
    "sgt1926 p.251 (f815) split wheat_eur: average 1917-1921: cells give 77167.16, printed 77173.15 (difference 5.99)",
    "sgt1926 p.251 (f815) split wheat_eur: average 1917-1926: cells give 91198.43, printed 91201.42 (difference 2.99)",
@@ -1729,10 +3246,24 @@
    "sgt1928 p.259 (f795) split barley_eur: average 1919-1928: cells give 20359.06, printed 20252 (difference -107.06)",
    "sgt1928 p.259 (f795) split barley_ind: average 1919-1928: cells give 421707.12, printed 401707 (difference -20000.12)",
    "sgt1930 p.263 (f807) split wheat_eur: average 1926-1930: cells give 137109.05, printed 138709 (difference 1599.95)",
+   "sgt1931 p.255 (f224) split wheat_eur: average 1922-1926: cells give 105289.71, printed 105229.70 (difference -60.01)",
+   "sgt1931 p.255 (f224) split wheat_eur: average 1927-1931: cells give 146939.79, printed 146879.79 (difference -60.00)",
+   "sgt1931 p.255 (f224) split wheat_eur: average 1922-1931: cells give 126114.75, printed 126054.74 (difference -60.01)",
+   "sgt1931 p.255 (f224) split barley_eur: average 1927-1931: cells give 23668.97, printed 23670.96 (difference 1.99)",
+   "sgt1931 p.255 (f224) split barley_eur: average 1922-1931: cells give 22653.70, printed 22654.71 (difference 1.01)",
+   "sgt1931 p.255 (f224) split oats_eur: average 1922-1926: cells give 26613.04, printed 28013.21 (difference 1400.17)",
+   "sgt1931 p.255 (f224) split oats_eur: average 1922-1931: cells give 23901.90, printed 24601.98 (difference 700.08)",
+   "sgt1931 p.255 (f224) split oats_ind: average 1922-1926: cells give 18716.81, printed 18318.80 (difference -398.01)",
+   "sgt1931 p.255 (f224) split oats_ind: average 1927-1931: cells give 21064.52, printed 21066.52 (difference 2.00)",
+   "sgt1931 p.255 (f224) split oats_ind: average 1922-1931: cells give 19890.67, printed 19692.66 (difference -198.01)",
+   "sgt1932 p.249 (f138) split barley_ind: average 1923-1927: cells give 420644.15, printed 420643 (difference -1.15)",
+   "sgt1932 p.249 (f138) split barley_ind: average 1928-1932: cells give 512815.60, printed 512817 (difference 1.40)",
+   "sgt1932 p.249 (f138) split oats_ind: average 1928-1932: cells give 19782.60, printed 19752 (difference -30.60)",
+   "sgt1932 p.249 (f138) split oats_ind: average 1923-1932: cells give 19282.54, printed 19673 (difference 390.46)",
    "sgt1939 p.101 (f107) split soft_eur: average 1937-1939: cells give 121833.33, printed 121666 (difference -167.33)",
    "sgt1939 p.101 (f107) split soft_ind: average 1937-1939: cells give 38833.33, printed 37666 (difference -1167.33)"
   ],
-  "overlap_compared": 228,
+  "overlap_compared": 412,
   "overlap_diffs": [
    [
     [
@@ -1757,6 +3288,102 @@
     "72914.55",
     "sgt1929",
     "72944.55"
+   ],
+   [
+    [
+     1924,
+     "wheat",
+     "european",
+     "area"
+    ],
+    "sgt1931",
+    "104453.31",
+    "sgt1932",
+    "104153.31"
+   ],
+   [
+    [
+     1926,
+     "oats",
+     "european",
+     "area"
+    ],
+    "sgt1931",
+    "19087.05",
+    "sgt1932",
+    "19087.95"
+   ],
+   [
+    [
+     1928,
+     "oats",
+     "indigenous",
+     "area"
+    ],
+    "sgt1928",
+    "19099",
+    "sgt1932",
+    "19089"
+   ],
+   [
+    [
+     1928,
+     "oats",
+     "indigenous",
+     "area"
+    ],
+    "sgt1929",
+    "19099",
+    "sgt1932",
+    "19089"
+   ],
+   [
+    [
+     1928,
+     "oats",
+     "indigenous",
+     "area"
+    ],
+    "sgt1930",
+    "19099",
+    "sgt1932",
+    "19089"
+   ],
+   [
+    [
+     1929,
+     "wheat",
+     "european",
+     "area"
+    ],
+    "sgt1931",
+    "139438",
+    "sgt1932",
+    "139138"
+   ],
+   [
+    [
+     1936,
+     "durum_wheat",
+     "european",
+     "area"
+    ],
+    "sgt1937",
+    "98800",
+    "sgt1938",
+    "0"
+   ],
+   [
+    [
+     1936,
+     "durum_wheat",
+     "indigenous",
+     "area"
+    ],
+    "sgt1937",
+    "395200",
+    "sgt1938",
+    "0"
    ]
   ],
   "flagged": [
@@ -1768,15 +3395,26 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ]
  },
  "agriculture_vine": {
-  "rows": 638,
-  "checks": 194,
+  "rows": 1496,
+  "checks": 476,
   "failed": [
+   "sgt1921 p.226 (f124) vine fr_ha: lines vs TOTAUX: cells give 10232.18, printed 10226.18 (difference -6.00)",
+   "sgt1921 p.226 (f124) vine gt20_n: lines vs TOTAUX: cells give 228, printed 237 (difference 9)",
+   "sgt1921 p.226 (f124) vine gt20_ha: lines vs TOTAUX: cells give 14461, printed 14464 (difference 3)",
+   "sgt1921 p.226 (f124) vine Bizerte: nationalities vs TOTAUX (ha): cells give 920.90, printed 923.90 (difference 3.00)",
+   "sgt1921 p.226 (f124) vine Tabarka: nationalities vs TOTAUX (ha): cells give 60.50, printed 51.50 (difference -9.00)",
    "sgt1922 p.226 (f250) vine it_ha: lines vs TOTAUX: cells give 12841.67, printed 12889.37 (difference 47.70)",
    "sgt1922 p.226 (f250) vine tot_n: lines vs TOTAUX: cells give 2439, printed 2499 (difference 60)",
    "sgt1922 p.226 (f250) vine tot_ha: lines vs TOTAUX: cells give 23706.81, printed 23706.80 (difference -0.01)",
@@ -1789,7 +3427,21 @@
    "sgt1923 p.238 (f740) vine Grombalia: nationalities vs TOTAUX (ha): cells give 7465.30, printed 7565.30 (difference 100.00)",
    "sgt1923 p.238 (f740) vine TOTAUX: nationalities vs TOTAUX (ha): cells give 24595.90, printed 24695.90 (difference 100.00)",
    "sgt1925 p.280 (f304) vine tot_n: lines vs TOTAUX: cells give 2941, printed 2811 (difference -130)",
-   "sgt1925 p.280 (f304) vine TOTAUX: nationalities vs TOTAUX (n): cells give 2941, printed 2811 (difference -130)"
+   "sgt1925 p.280 (f304) vine TOTAUX: nationalities vs TOTAUX (n): cells give 2941, printed 2811 (difference -130)",
+   "sgt1933 p.136 (f81) vine fr_n: lines vs TOTAUX: cells give 1356, printed 1347 (difference -9)",
+   "sgt1933 p.136 (f81) vine it_n: lines vs TOTAUX: cells give 2084, printed 2094 (difference 10)",
+   "sgt1933 p.136 (f81) vine tot_ha: lines vs TOTAUX: cells give 50605.90, printed 50606.00 (difference 0.10)",
+   "sgt1933 p.136 (f81) vine 2e Région ; Tunis ; Tunis: nationalities vs TOTAUX (n): cells give 1679, printed 1680 (difference 1)",
+   "sgt1933 p.136 (f81) vine 5e Région ; Sfax ; Sfax: nationalities vs TOTAUX (ha): cells give 262.35, printed 282.25 (difference 19.90)",
+   "sgt1933 p.136 (f81) vine Totaux: nationalities vs TOTAUX (ha): cells give 50586.00, printed 50606.00 (difference 20.00)",
+   "sgt1934 p.132 (f79) vine it_ha: lines vs TOTAUX: cells give 27341.75, printed 27401.75 (difference 60.00)",
+   "sgt1934 p.132 (f79) vine 2e Région ; Tunis ; Grombalia: nationalities vs TOTAUX (ha): cells give 19767.30, printed 19827.30 (difference 60.00)",
+   "sgt1937 p.98 (f52) vine oth_ha: lines vs TOTAUX: cells give 473.60, printed 270.65 (difference -202.95)",
+   "sgt1937 p.98 (f52) vine tot_n: lines vs TOTAUX: cells give 3104, printed 3128 (difference 24)",
+   "sgt1937 p.98 (f52) vine tot_ha: lines vs TOTAUX: cells give 42264.50, printed 42264.70 (difference 0.20)",
+   "sgt1937 p.98 (f52) vine Totaux: nationalities vs TOTAUX (n): cells give 3104, printed 3128 (difference 24)",
+   "sgt1937 p.98 (f52) vine 5e Région ; Sfax ; Djerba: nationalities vs TOTAUX (ha): cells give 211.00, printed 8.05 (difference -202.95)",
+   "sgt1937 p.98 (f52) vine Totaux: nationalities vs TOTAUX (ha): cells give 42264.50, printed 42264.70 (difference 0.20)"
   ],
   "overlap_compared": 0,
   "overlap_diffs": [],
@@ -1798,16 +3450,24 @@
    "sgt1922 1922  / Tabarka / italian / area = 10.25 (total_mismatch)"
   ],
   "editions": [
+   "sgt1921",
    "sgt1922",
    "sgt1923",
    "sgt1924",
-   "sgt1925"
+   "sgt1925",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
+   "sgt1937",
+   "sgt1938"
   ]
  },
  "agriculture_olive": {
-  "rows": 1234,
-  "checks": 462,
+  "rows": 1975,
+  "checks": 744,
   "failed": [
+   "sgt1921 p.228 (f124) olive Arad (Djerba non compris): classes vs total: cells give 61679, printed 65588 (difference 3909)",
+   "sgt1921 p.228 (f124) olive unprod: lines vs TOTAUX: cells give 731811, printed 735720 (difference 3909)",
    "sgt1922 p.228 (f252) olive Djelass: classes vs total: cells give 412716, printed 412720 (difference 4)",
    "sgt1922 p.228 (f252) olive Hammama: classes vs total: cells give 32457, printed 34457 (difference 2000)",
    "sgt1922 p.228 (f252) olive TOTAUX: classes vs total: cells give 15109295, printed 15109296 (difference 1)",
@@ -1856,6 +3516,30 @@
    "sgt1930 p.251 (f809) olive Territoires Militaires du Sud /  /  / Ouerghemma: classes vs total: cells give 563950, printed 565950 (difference 2000)",
    "sgt1930 p.251 (f809) olive taxed: lines vs TOTAUX: cells give 10391114, printed 10392114 (difference 1000)",
    "sgt1930 p.251 (f809) olive total: lines vs TOTAUX: cells give 16371690, printed 16369690 (difference -2000)",
+   "sgt1931 p.257 (f225) olive 1re Région / Bizerte / Tabarka / Aïn-Draham: classes vs total: cells give 14630, printed 14632 (difference 2)",
+   "sgt1931 p.257 (f225) olive 2me Région / Tunis / Tunis / Banlieue de Tunis: classes vs total: cells give 923537, printed 923534 (difference -3)",
+   "sgt1931 p.257 (f225) olive 4me Région / Sousse / Sousse / Sousse: classes vs total: cells give 2168478, printed 2162478 (difference -6000)",
+   "sgt1931 p.257 (f225) olive 4me Région / Sousse / Kairouan / Djelass: classes vs total: cells give 436731, printed 437031 (difference 300)",
+   "sgt1931 p.257 (f225) olive unprod: lines vs TOTAUX: cells give 762690, printed 712701 (difference -49989)",
+   "sgt1931 p.257 (f225) olive young: lines vs TOTAUX: cells give 5028403, printed 5072703 (difference 44300)",
+   "sgt1931 p.257 (f225) olive total: lines vs TOTAUX: cells give 16512849, printed 16512861 (difference 12)",
+   "sgt1932 p.251 (f139) olive 1re Région ; Bizerte ; Tabarka ; Aïn-Draham: classes vs total: cells give 113187, printed 18496 (difference -94691)",
+   "sgt1932 p.251 (f139) olive 1re Région ; Bizerte ; Souk-el-Arba ; Souk-el-Arba: classes vs total: cells give 42335, printed 139143 (difference 96808)",
+   "sgt1932 p.251 (f139) olive 1re Région ; Bizerte ; Souk-el-Arba ; Souk-el-Khemis: classes vs total: cells give 22957, printed 18496 (difference -4461)",
+   "sgt1932 p.251 (f139) olive 5e Région ; Sfax ; Sfax ; Djebéniana: classes vs total: cells give 1255273, printed 1255275 (difference 2)",
+   "sgt1932 p.251 (f139) olive 5e Région ; Sfax ; Djerba ; Djerba: classes vs total: cells give 383800, printed 384000 (difference 200)",
+   "sgt1932 p.251 (f139) olive Territoires Militaires du Sud ;  ;  ; Nefzaoua: classes vs total: cells give 37223, printed 33482 (difference -3741)",
+   "sgt1932 p.251 (f139) olive Territoires Militaires du Sud ;  ;  ; Matmata: classes vs total: cells give 156687, printed 160425 (difference 3738)",
+   "sgt1932 p.251 (f139) olive Territoires Militaires du Sud ;  ;  ; Tatahouine: classes vs total: cells give 74894, printed 74904 (difference 10)",
+   "sgt1932 p.251 (f139) olive Totaux: classes vs total: cells give 16695428, printed 16997229 (difference 301801)",
+   "sgt1932 p.251 (f139) olive unprod: lines vs TOTAUX: cells give 744131, printed 744141 (difference 10)",
+   "sgt1932 p.251 (f139) olive young: lines vs TOTAUX: cells give 4814016, printed 4814018 (difference 2)",
+   "sgt1932 p.251 (f139) olive taxed: lines vs TOTAUX: cells give 11438817, printed 11137269 (difference -301548)",
+   "sgt1932 p.251 (f139) olive total: lines vs TOTAUX: cells give 16994829, printed 16997229 (difference 2400)",
+   "sgt1933 p.138 (f82) olive 5e Région ; Sfax ; Djerba ; Djerba: classes vs total: cells give 383800, printed 384000 (difference 200)",
+   "sgt1933 p.138 (f82) olive Totaux: classes vs total: cells give 17122404, printed 17122604 (difference 200)",
+   "sgt1934 p.134 (f80) olive 4e Région ; Sousse ; Kairouan ; Djelass: classes vs total: cells give 439258, printed 439757 (difference 499)",
+   "sgt1934 p.134 (f80) olive taxed: lines vs TOTAUX: cells give 11577816, printed 11578315 (difference 499)",
    "sgt1935 p.129 (f149) olive 2me Région / Tunis / Grombalia / Cap-Bon > Soliman: classes vs total: cells give 1260856, printed 1261856 (difference 1000)",
    "sgt1935 p.129 (f149) olive 4me Région / Sousse / Sousse / Mahdia: classes vs total: cells give 1627854, printed 1627863 (difference 9)",
    "sgt1935 p.129 (f149) olive 4me Région / Sousse / Sousse / Monastir: classes vs total: cells give 2313883, printed 2313885 (difference 2)",
@@ -1916,6 +3600,7 @@
    "sgt1930 1930 1re Région / Bizerte / Bizerte / taxed = 428234 (total_mismatch)"
   ],
   "editions": [
+   "sgt1921",
    "sgt1922",
    "sgt1923",
    "sgt1924",
@@ -1925,8 +3610,14 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ]
  },
@@ -1960,8 +3651,8 @@
   ]
  },
  "agriculture_animals": {
-  "rows": 4336,
-  "checks": 1302,
+  "rows": 7240,
+  "checks": 1974,
   "failed": [
    "sgt1927 p.246 (f274) animals european horses: lines vs TOTAUX: cells give 9911, printed 9961 (difference 50)",
    "sgt1927 p.250 (f278) animals total horses: lines vs TOTAUX: cells give 91748, printed 92348 (difference 600)",
@@ -1976,6 +3667,18 @@
    "sgt1930 p.256 (f814) animals total camels: lines vs TOTAUX: cells give 165038, printed 164038 (difference -1000)",
    "sgt1930 p.256 (f814) animals total mules: lines vs TOTAUX: cells give 43673, printed 43683 (difference 10)",
    "sgt1930 p.256 (f814) animals total donkeys: lines vs TOTAUX: cells give 180133, printed 180153 (difference 20)",
+   "sgt1931 p.258 (f226) animals european sheep: lines vs TOTAUX: cells give 138781, printed 138684 (difference -97)",
+   "sgt1931 p.260 (f227) animals indigenous goats: lines vs TOTAUX: cells give 1145959, printed 1138959 (difference -7000)",
+   "sgt1931 p.260 (f227) animals indigenous sheep: lines vs TOTAUX: cells give 1802619, printed 1802679 (difference 60)",
+   "sgt1931 p.262 (f228) animals total goats: lines vs TOTAUX: cells give 1176613, printed 1169613 (difference -7000)",
+   "sgt1931 p.262 (f228) animals total sheep: lines vs TOTAUX: cells give 1941400, printed 1941363 (difference -37)",
+   "sgt1932 p.252 (f140) animals european camels: lines vs TOTAUX: cells give 348, printed 349 (difference 1)",
+   "sgt1932 p.252 (f140) animals european sheep: lines vs TOTAUX: cells give 162099, printed 162095 (difference -4)",
+   "sgt1932 p.254 (f141) animals indigenous goats: lines vs TOTAUX: cells give 1636129, printed 1635564 (difference -565)",
+   "sgt1933 p.140 (f83) animals total pigs: lines vs TOTAUX: cells give 21187, printed 21188 (difference 1)",
+   "sgt1933 p.140 (f83) animals total donkeys: lines vs TOTAUX: cells give 189911, printed 191911 (difference 2000)",
+   "sgt1933 p.140 (f83) animals total goats: lines vs TOTAUX: cells give 1814132, printed 1835556 (difference 21424)",
+   "sgt1934 p.136 (f81) animals total cattle: lines vs TOTAUX: cells give 438973, printed 439073 (difference 100)",
    "sgt1935 p.130 (f150) animals total horses: lines vs TOTAUX: cells give 101948, printed 101945 (difference -3)",
    "sgt1936 p.102 (f113) animals total sheep: lines vs TOTAUX: cells give 3611388, printed 3532388 (difference -79000)",
    "sgt1939 p.106 (f112) animals total camels: lines vs TOTAUX: cells give 152216, printed 152226 (difference 10)",
@@ -1999,7 +3702,10 @@
    "sgt1930 p.256 (f814) animals 5me Région / Sfax / Sfax / La Skhira goats: européens + indigènes vs total: cells give 37919, printed 37349 (difference -570)",
    "sgt1930 p.256 (f814) animals 5me Région / Sfax / Sfax / Djebéniana camels: européens + indigènes vs total: cells give 8084, printed 9084 (difference 1000)",
    "sgt1930 p.256 (f814) animals Territoires militaires du Sud /  /  / Tatahouine mules: européens + indigènes vs total: cells give 60, printed 50 (difference -10)",
-   "sgt1930 p.256 (f814) animals TOTAUX donkeys: européens + indigènes vs total: cells give 180133, printed 180153 (difference 20)"
+   "sgt1930 p.256 (f814) animals TOTAUX donkeys: européens + indigènes vs total: cells give 180133, printed 180153 (difference 20)",
+   "sgt1932 p.256 (f142) animals 1re Région ; Bizerte ; Souk-el-Arba ; Souk-el-Khemis sheep: européens + indigènes vs total: cells give 27812, printed 27808 (difference -4)",
+   "sgt1932 p.256 (f142) animals 4e Région ; Sousse ; Thala ; Madjeurs camels: européens + indigènes vs total: cells give 8593, printed 8594 (difference 1)",
+   "sgt1932 p.256 (f142) animals 5e Région ; Sfax ; Gafsa ; Hammama goats: européens + indigènes vs total: cells give 132479, printed 131914 (difference -565)"
   ],
   "overlap_compared": 0,
   "overlap_diffs": [],
@@ -2028,19 +3734,99 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ]
  },
  "agriculture_forest_area": {
-  "rows": 168,
-  "checks": 540,
+  "rows": 328,
+  "checks": 747,
   "failed": [
    "sgt1924 p.255 (f1245) forest_a 1915: bornage_total = previous line + n_bornage + hp_bornage: cells give 16123, printed 15823 (difference -300)",
-   "sgt1924 p.255 (f1245) forest_a 1924: bornage_total = previous line + n_bornage + hp_bornage: cells give 87843, printed 88843 (difference 1000)"
+   "sgt1924 p.255 (f1245) forest_a 1924: bornage_total = previous line + n_bornage + hp_bornage: cells give 87843, printed 88843 (difference 1000)",
+   "sgt1931 p.264 (f229) forest_a 1921: n_total = previous line + n_delim: cells give 246976, printed 0 (difference -246976)",
+   "sgt1931 p.264 (f229) forest_a 1921: hp_total = previous line + hp_delim: cells give 849236, printed 0 (difference -849236)",
+   "sgt1931 p.264 (f229) forest_a 1927: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 11200, printed 154361 (difference 143161)",
+   "sgt1931 p.264 (f229) forest_a 1928: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 11682, printed 166043 (difference 154361)",
+   "sgt1931 p.264 (f229) forest_a 1929: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 10703, printed 176746 (difference 166043)",
+   "sgt1931 p.264 (f229) forest_a 1930: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 13349, printed 191095 (difference 177746)",
+   "sgt1931 p.264 (f229) forest_a 1931: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 7320, printed 198415 (difference 191095)",
+   "sgt1932 p.258 (f143) forest_a 1881-1891: total = Nord + Hauts plateaux: cells give 0, printed 615230 (difference 615230)",
+   "sgt1932 p.258 (f143) forest_a 1892-1902: total = Nord + Hauts plateaux: cells give 676505, printed 676205 (difference -300)",
+   "sgt1932 p.258 (f143) forest_a 1892-1902: n_total = previous line + n_delim: cells give 0, printed 197957 (difference 197957)",
+   "sgt1932 p.258 (f143) forest_a 1892-1902: hp_total = previous line + hp_delim: cells give 0, printed 478548 (difference 478548)",
+   "sgt1932 p.258 (f143) forest_a 1920-1929: n_total = previous line + n_delim: cells give 246976, printed 226189 (difference -20787)",
+   "sgt1932 p.258 (f143) forest_a 1920-1929: hp_total = previous line + hp_delim: cells give 849236, printed 790168 (difference -59068)",
+   "sgt1932 p.258 (f143) forest_a 1920-1929: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 111953, printed 176746 (difference 64793)",
+   "sgt1932 p.258 (f143) forest_a 1930: n_total = previous line + n_delim: cells give 226189, printed 220587 (difference -5602)",
+   "sgt1932 p.258 (f143) forest_a 1930: hp_total = previous line + hp_delim: cells give 790168, printed 790018 (difference -150)",
+   "sgt1932 p.258 (f143) forest_a 1930: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 0, printed 176746 (difference 176746)",
+   "sgt1932 p.258 (f143) forest_a 1931: n_total = previous line + n_delim: cells give 220587, printed 219050 (difference -1537)",
+   "sgt1932 p.258 (f143) forest_a 1931: hp_total = previous line + hp_delim: cells give 790018, printed 781990 (difference -8028)",
+   "sgt1932 p.258 (f143) forest_a 1931: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 7320, printed 198415 (difference 191095)",
+   "sgt1932 p.258 (f143) forest_a 1932: n_total = previous line + n_delim: cells give 219050, printed 217993 (difference -1057)",
+   "sgt1932 p.258 (f143) forest_a 1932: hp_total = previous line + hp_delim: cells give 781990, printed 780954 (difference -1036)",
+   "sgt1932 p.258 (f143) forest_a 1932: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 10110, printed 208515 (difference 198405)",
+   "sgt1933 p.142 (f84) forest_a Antérieures à 1931: total = Nord + Hauts plateaux: cells give 4608049, printed 5212979 (difference 604930)",
+   "sgt1933 p.142 (f84) forest_a Antérieures à 1931: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 176746, printed 418265 (difference 241519)",
+   "sgt1933 p.142 (f84) forest_a 1931: n_total = previous line + n_delim: cells give 1138685, printed 219050 (difference -919635)",
+   "sgt1933 p.142 (f84) forest_a 1931: hp_total = previous line + hp_delim: cells give 3469364, printed 781990 (difference -2687374)",
+   "sgt1933 p.142 (f84) forest_a 1931: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 7320, printed 198415 (difference 191095)",
+   "sgt1933 p.142 (f84) forest_a 1932: n_total = previous line + n_delim: cells give 219050, printed 217993 (difference -1057)",
+   "sgt1933 p.142 (f84) forest_a 1932: hp_total = previous line + hp_delim: cells give 781990, printed 780954 (difference -1036)",
+   "sgt1933 p.142 (f84) forest_a 1932: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 10110, printed 208225 (difference 198115)",
+   "sgt1933 p.142 (f84) forest_a 1933: n_total = previous line + n_delim: cells give 217993, printed 217960 (difference -33)",
+   "sgt1933 p.142 (f84) forest_a 1933: hp_total = previous line + hp_delim: cells give 780954, printed 778700 (difference -2254)",
+   "sgt1933 p.142 (f84) forest_a 1933: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 5665, printed 214190 (difference 208525)",
+   "sgt1934 p.138 (f82) forest_a Antérieures à 1931: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 0, printed 176746 (difference 176746)",
+   "sgt1934 p.138 (f82) forest_a 1931: n_total = previous line + n_delim: cells give 220587, printed 219050 (difference -1537)",
+   "sgt1934 p.138 (f82) forest_a 1931: hp_total = previous line + hp_delim: cells give 790018, printed 781990 (difference -8028)",
+   "sgt1934 p.138 (f82) forest_a 1931: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 7320, printed 198415 (difference 191095)",
+   "sgt1934 p.138 (f82) forest_a 1932: n_total = previous line + n_delim: cells give 219050, printed 217993 (difference -1057)",
+   "sgt1934 p.138 (f82) forest_a 1932: hp_total = previous line + hp_delim: cells give 781990, printed 780954 (difference -1036)",
+   "sgt1934 p.138 (f82) forest_a 1932: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 10110, printed 208525 (difference 198415)",
+   "sgt1934 p.138 (f82) forest_a 1933: n_total = previous line + n_delim: cells give 217993, printed 217960 (difference -33)",
+   "sgt1934 p.138 (f82) forest_a 1933: hp_total = previous line + hp_delim: cells give 780954, printed 778700 (difference -2254)",
+   "sgt1934 p.138 (f82) forest_a 1933: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 5665, printed 214190 (difference 208525)",
+   "sgt1934 p.138 (f82) forest_a 1934: hp_total = previous line + hp_delim: cells give 778700, printed 778302 (difference -398)",
+   "sgt1934 p.138 (f82) forest_a 1934: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 1290, printed 215480 (difference 214190)",
+   "sgt1937 p.106 (f56) forest_a Antérieures à 1932: total = Nord + Hauts plateaux: cells give 1948645, printed 2011645 (difference 63000)",
+   "sgt1937 p.106 (f56) forest_a Antérieures à 1932: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 0, printed 375161 (difference 375161)",
+   "sgt1937 p.106 (f56) forest_a 1932: n_total = previous line + n_delim: cells give 439637, printed 217993 (difference -221644)",
+   "sgt1937 p.106 (f56) forest_a 1932: hp_total = previous line + hp_delim: cells give 1509008, printed 780954 (difference -728054)",
+   "sgt1937 p.106 (f56) forest_a 1932: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 10110, printed 208525 (difference 198415)",
+   "sgt1937 p.106 (f56) forest_a 1933: n_total = previous line + n_delim: cells give 217993, printed 217960 (difference -33)",
+   "sgt1937 p.106 (f56) forest_a 1933: hp_total = previous line + hp_delim: cells give 780954, printed 778700 (difference -2254)",
+   "sgt1937 p.106 (f56) forest_a 1933: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 5665, printed 214190 (difference 208525)",
+   "sgt1937 p.106 (f56) forest_a 1934: hp_total = previous line + hp_delim: cells give 778700, printed 778302 (difference -398)",
+   "sgt1937 p.106 (f56) forest_a 1934: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 1290, printed 215480 (difference 214190)",
+   "sgt1937 p.106 (f56) forest_a 1935: hp_total = previous line + hp_delim: cells give 778302, printed 778054 (difference -248)",
+   "sgt1937 p.106 (f56) forest_a 1935: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 0, printed 215480 (difference 215480)",
+   "sgt1937 p.106 (f56) forest_a 1936: hp_total = previous line + hp_delim: cells give 778054, printed 777740 (difference -314)",
+   "sgt1937 p.106 (f56) forest_a 1936: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 0, printed 215480 (difference 215480)",
+   "sgt1937 p.106 (f56) forest_a 1937: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 0, printed 215480 (difference 215480)",
+   "sgt1938 p.106 (f56) forest_a 1932: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 10110, printed 208525 (difference 198415)",
+   "sgt1938 p.106 (f56) forest_a 1933: n_total = previous line + n_delim: cells give 217993, printed 217960 (difference -33)",
+   "sgt1938 p.106 (f56) forest_a 1933: hp_total = previous line + hp_delim: cells give 780954, printed 778700 (difference -2254)",
+   "sgt1938 p.106 (f56) forest_a 1933: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 5665, printed 214190 (difference 208525)",
+   "sgt1938 p.106 (f56) forest_a 1934: hp_total = previous line + hp_delim: cells give 778700, printed 778302 (difference -398)",
+   "sgt1938 p.106 (f56) forest_a 1934: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 1290, printed 215480 (difference 214190)",
+   "sgt1938 p.106 (f56) forest_a 1935: hp_total = previous line + hp_delim: cells give 778302, printed 778054 (difference -248)",
+   "sgt1938 p.106 (f56) forest_a 1935: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 0, printed 215480 (difference 215480)",
+   "sgt1938 p.106 (f56) forest_a 1936: hp_total = previous line + hp_delim: cells give 778054, printed 777740 (difference -314)",
+   "sgt1938 p.106 (f56) forest_a 1936: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 0, printed 215480 (difference 215480)",
+   "sgt1938 p.106 (f56) forest_a 1937: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 0, printed 215480 (difference 215480)",
+   "sgt1938 p.106 (f56) forest_a 1938: hp_total = previous line + hp_delim: cells give 777740, printed 774526 (difference -3214)",
+   "sgt1938 p.106 (f56) forest_a 1938: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 3892, printed 219372 (difference 215480)"
   ],
-  "overlap_compared": 1026,
+  "overlap_compared": 1361,
   "overlap_diffs": [
    [
     [
@@ -2056,6 +3842,1230 @@
    ],
    [
     [
+     1921,
+     "1921",
+     "north",
+     "total_area"
+    ],
+    "sgt1921",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "north",
+     "total_area"
+    ],
+    "sgt1922",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "north",
+     "total_area"
+    ],
+    "sgt1923",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "north",
+     "total_area"
+    ],
+    "sgt1924",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "north",
+     "total_area"
+    ],
+    "sgt1925",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "north",
+     "total_area"
+    ],
+    "sgt1926",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "north",
+     "total_area"
+    ],
+    "sgt1927",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "north",
+     "total_area"
+    ],
+    "sgt1928",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "north",
+     "total_area"
+    ],
+    "sgt1929",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "north",
+     "total_area"
+    ],
+    "sgt1930",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1921",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1922",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1923",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1924",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1925",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1926",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1927",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1928",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1929",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1930",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1921",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1922",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1923",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1924",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1925",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1926",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1927",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1928",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1929",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1921,
+     "1921",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1930",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "north",
+     "total_area"
+    ],
+    "sgt1922",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "north",
+     "total_area"
+    ],
+    "sgt1923",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "north",
+     "total_area"
+    ],
+    "sgt1924",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "north",
+     "total_area"
+    ],
+    "sgt1925",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "north",
+     "total_area"
+    ],
+    "sgt1926",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "north",
+     "total_area"
+    ],
+    "sgt1927",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "north",
+     "total_area"
+    ],
+    "sgt1928",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "north",
+     "total_area"
+    ],
+    "sgt1929",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "north",
+     "total_area"
+    ],
+    "sgt1930",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1922",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1923",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1924",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1925",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1926",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1927",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1928",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1929",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1930",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1922",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1923",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1924",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1925",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1926",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1927",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1928",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1929",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1922,
+     "1922",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1930",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "north",
+     "total_area"
+    ],
+    "sgt1923",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "north",
+     "total_area"
+    ],
+    "sgt1924",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "north",
+     "total_area"
+    ],
+    "sgt1925",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "north",
+     "total_area"
+    ],
+    "sgt1926",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "north",
+     "total_area"
+    ],
+    "sgt1927",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "north",
+     "total_area"
+    ],
+    "sgt1928",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "north",
+     "total_area"
+    ],
+    "sgt1929",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "north",
+     "total_area"
+    ],
+    "sgt1930",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1923",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1924",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1925",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1926",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1927",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1928",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1929",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1930",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1923",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1924",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1925",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1926",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1927",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1928",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1929",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1923,
+     "1923",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1930",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "north",
+     "total_area"
+    ],
+    "sgt1924",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "north",
+     "total_area"
+    ],
+    "sgt1925",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "north",
+     "total_area"
+    ],
+    "sgt1926",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "north",
+     "total_area"
+    ],
+    "sgt1927",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "north",
+     "total_area"
+    ],
+    "sgt1928",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "north",
+     "total_area"
+    ],
+    "sgt1929",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "north",
+     "total_area"
+    ],
+    "sgt1930",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1924",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1925",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1926",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1927",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1928",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1929",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1930",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1924",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1925",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1926",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1927",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1928",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1929",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1924,
+     "1924",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1930",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
      1924,
      "1924",
      "both",
@@ -2063,28 +5073,589 @@
     ],
     "sgt1924",
     "88843",
-    "sgt1930",
+    "sgt1931",
     "87843"
+   ],
+   [
+    [
+     1925,
+     "1925",
+     "north",
+     "total_area"
+    ],
+    "sgt1925",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1925,
+     "1925",
+     "north",
+     "total_area"
+    ],
+    "sgt1926",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1925,
+     "1925",
+     "north",
+     "total_area"
+    ],
+    "sgt1927",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1925,
+     "1925",
+     "north",
+     "total_area"
+    ],
+    "sgt1928",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1925,
+     "1925",
+     "north",
+     "total_area"
+    ],
+    "sgt1929",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1925,
+     "1925",
+     "north",
+     "total_area"
+    ],
+    "sgt1930",
+    "246976",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1925,
+     "1925",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1925",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1925,
+     "1925",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1926",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1925,
+     "1925",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1927",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1925,
+     "1925",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1928",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1925,
+     "1925",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1929",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1925,
+     "1925",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1930",
+    "849236",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1925,
+     "1925",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1925",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1925,
+     "1925",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1926",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1925,
+     "1925",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1927",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1925,
+     "1925",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1928",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1925,
+     "1925",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1929",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1925,
+     "1925",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1930",
+    "1096212",
+    "sgt1931",
+    "0"
+   ],
+   [
+    [
+     1927,
+     "1927",
+     "both",
+     "bounded_total"
+    ],
+    "sgt1927",
+    "11200",
+    "sgt1931",
+    "154361"
+   ],
+   [
+    [
+     1927,
+     "1927",
+     "both",
+     "bounded_total"
+    ],
+    "sgt1928",
+    "11200",
+    "sgt1931",
+    "154361"
+   ],
+   [
+    [
+     1927,
+     "1927",
+     "both",
+     "bounded_total"
+    ],
+    "sgt1929",
+    "11200",
+    "sgt1931",
+    "154361"
+   ],
+   [
+    [
+     1927,
+     "1927",
+     "both",
+     "bounded_total"
+    ],
+    "sgt1930",
+    "11200",
+    "sgt1931",
+    "154361"
+   ],
+   [
+    [
+     1928,
+     "1928",
+     "both",
+     "bounded_total"
+    ],
+    "sgt1928",
+    "11682",
+    "sgt1931",
+    "166043"
+   ],
+   [
+    [
+     1928,
+     "1928",
+     "both",
+     "bounded_total"
+    ],
+    "sgt1929",
+    "11682",
+    "sgt1931",
+    "166043"
+   ],
+   [
+    [
+     1928,
+     "1928",
+     "both",
+     "bounded_total"
+    ],
+    "sgt1930",
+    "11682",
+    "sgt1931",
+    "166043"
+   ],
+   [
+    [
+     1929,
+     "1929",
+     "both",
+     "bounded_total"
+    ],
+    "sgt1929",
+    "10703",
+    "sgt1931",
+    "176746"
+   ],
+   [
+    [
+     1929,
+     "1929",
+     "both",
+     "bounded_total"
+    ],
+    "sgt1930",
+    "10703",
+    "sgt1931",
+    "176746"
+   ],
+   [
+    [
+     1930,
+     "1930",
+     "north",
+     "total_area"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1932",
+    "220587"
+   ],
+   [
+    [
+     1930,
+     "1930",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1932",
+    "790018"
+   ],
+   [
+    [
+     1930,
+     "1930",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1932",
+    "1010605"
+   ],
+   [
+    [
+     1930,
+     "1930",
+     "north",
+     "bounded_in_year"
+    ],
+    "sgt1930",
+    "14349",
+    "sgt1932",
+    "0"
+   ],
+   [
+    [
+     1930,
+     "1930",
+     "north",
+     "bounded_in_year"
+    ],
+    "sgt1931",
+    "13349",
+    "sgt1932",
+    "0"
+   ],
+   [
+    [
+     1930,
+     "1930",
+     "both",
+     "bounded_total"
+    ],
+    "sgt1930",
+    "14349",
+    "sgt1932",
+    "176746"
+   ],
+   [
+    [
+     1930,
+     "1930",
+     "both",
+     "bounded_total"
+    ],
+    "sgt1931",
+    "191095",
+    "sgt1932",
+    "176746"
+   ],
+   [
+    [
+     1931,
+     "1931",
+     "north",
+     "total_area"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1934",
+    "219050"
+   ],
+   [
+    [
+     1931,
+     "1931",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1934",
+    "781990"
+   ],
+   [
+    [
+     1931,
+     "1931",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1931",
+    "0",
+    "sgt1934",
+    "1001040"
+   ],
+   [
+    [
+     1932,
+     "1932",
+     "both",
+     "bounded_total"
+    ],
+    "sgt1932",
+    "208515",
+    "sgt1938",
+    "208525"
+   ],
+   [
+    [
+     1932,
+     "1932",
+     "both",
+     "bounded_total"
+    ],
+    "sgt1933",
+    "208225",
+    "sgt1938",
+    "208525"
+   ],
+   [
+    [
+     1930,
+     "before_1931",
+     "north",
+     "declassified"
+    ],
+    "sgt1933",
+    "26389",
+    "sgt1934",
+    "5602"
+   ],
+   [
+    [
+     1930,
+     "before_1931",
+     "north",
+     "total_area"
+    ],
+    "sgt1933",
+    "1138685",
+    "sgt1934",
+    "220587"
+   ],
+   [
+    [
+     1930,
+     "before_1931",
+     "high_plateaux",
+     "delimited"
+    ],
+    "sgt1933",
+    "370688",
+    "sgt1934",
+    "0"
+   ],
+   [
+    [
+     1930,
+     "before_1931",
+     "high_plateaux",
+     "declassified"
+    ],
+    "sgt1933",
+    "59218",
+    "sgt1934",
+    "150"
+   ],
+   [
+    [
+     1930,
+     "before_1931",
+     "high_plateaux",
+     "total_area"
+    ],
+    "sgt1933",
+    "3469364",
+    "sgt1934",
+    "790018"
+   ],
+   [
+    [
+     1930,
+     "before_1931",
+     "both",
+     "total_delimited"
+    ],
+    "sgt1933",
+    "5212979",
+    "sgt1934",
+    "1010605"
+   ],
+   [
+    [
+     1930,
+     "before_1931",
+     "north",
+     "bounded_in_year"
+    ],
+    "sgt1933",
+    "73152",
+    "sgt1934",
+    "0"
+   ],
+   [
+    [
+     1930,
+     "before_1931",
+     "high_plateaux",
+     "bounded_in_year"
+    ],
+    "sgt1933",
+    "103594",
+    "sgt1934",
+    "0"
+   ],
+   [
+    [
+     1930,
+     "before_1931",
+     "both",
+     "bounded_total"
+    ],
+    "sgt1933",
+    "418265",
+    "sgt1934",
+    "176746"
    ]
   ],
-  "flagged": [
-   "sgt1930 1926 1926 / north / total_area = None (not_applicable)",
-   "sgt1930 1926 1926 / high_plateaux / total_area = None (not_applicable)",
-   "sgt1930 1926 1926 / both / total_delimited = None (not_applicable)",
-   "sgt1930 1927 1927 / north / total_area = None (not_applicable)",
-   "sgt1930 1927 1927 / high_plateaux / total_area = None (not_applicable)",
-   "sgt1930 1927 1927 / both / total_delimited = None (not_applicable)",
-   "sgt1930 1928 1928 / north / total_area = None (not_applicable)",
-   "sgt1930 1928 1928 / high_plateaux / total_area = None (not_applicable)",
-   "sgt1930 1928 1928 / both / total_delimited = None (not_applicable)",
-   "sgt1930 1929 1929 / north / total_area = None (not_applicable)",
-   "sgt1930 1929 1929 / high_plateaux / total_area = None (not_applicable)",
-   "sgt1930 1929 1929 / both / total_delimited = None (not_applicable)",
-   "sgt1930 1930 1930 / north / total_area = None (not_applicable)",
-   "sgt1930 1930 1930 / high_plateaux / total_area = None (not_applicable)",
-   "sgt1930 1930 1930 / both / total_delimited = None (not_applicable)"
-  ],
+  "flagged": [],
   "editions": [
+   "sgt1921",
    "sgt1922",
    "sgt1923",
    "sgt1924",
@@ -2093,7 +5664,13 @@
    "sgt1927",
    "sgt1928",
    "sgt1929",
-   "sgt1930"
+   "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
+   "sgt1937",
+   "sgt1938"
   ]
  },
  "agriculture_forest_domain": {
@@ -2179,8 +5756,8 @@
   ]
  },
  "agriculture_forest_products": {
-  "rows": 455,
-  "checks": 63,
+  "rows": 623,
+  "checks": 77,
   "failed": [
    "sgt1924 p.256 (f1246) forest_b fuel: lines vs Total: cells give 62641, printed 62637 (difference -4)"
   ],
@@ -2188,6 +5765,7 @@
   "overlap_diffs": [],
   "flagged": [],
   "editions": [
+   "sgt1921",
    "sgt1922",
    "sgt1923",
    "sgt1924",
@@ -2197,14 +5775,20 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ]
  },
  "agriculture_forest_revenue": {
-  "rows": 101,
-  "checks": 26,
+  "rows": 146,
+  "checks": 40,
   "failed": [
    "sgt1923 p.242 (f744) forest_c Bois d'industrie (chêne-zéen, bois de charronnage): quantity x unit price = prix total (to half a centime per unit): cells give 1086681.89, printed 1036806 (difference -49875.89)",
    "sgt1923 p.242 (f744) forest_c Liège de reproduction: quantity x unit price = prix total (to half a centime per unit): cells give 190600280.00, printed 1906471.30 (difference -188693808.70)",
@@ -2216,6 +5800,7 @@
    "sgt1923 1923 6 / unit_price = 2872 (total_mismatch)"
   ],
   "editions": [
+   "sgt1921",
    "sgt1922",
    "sgt1923",
    "sgt1924",
@@ -2225,19 +5810,26 @@
    "sgt1928",
    "sgt1929",
    "sgt1930",
+   "sgt1931",
+   "sgt1932",
+   "sgt1933",
+   "sgt1934",
    "sgt1935",
    "sgt1936",
+   "sgt1937",
+   "sgt1938",
    "sgt1939"
   ]
  },
  "agriculture_forest_offences_fires": {
-  "rows": 29,
+  "rows": 33,
   "checks": 0,
   "failed": [],
   "overlap_compared": 0,
   "overlap_diffs": [],
   "flagged": [],
   "editions": [
+   "sgt1921",
    "sgt1922",
    "sgt1923",
    "sgt1924",

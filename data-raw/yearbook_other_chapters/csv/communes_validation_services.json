@@ -1,9 +1,17 @@
 {
  "communes_water_pipes": {
-  "rows": 1084,
+  "rows": 1202,
   "checks": 0,
-  "overlap_compared": 1487,
+  "overlap_compared": 3390,
   "overlap_diffs": [
+   [
+    "1920",
+    "Bizerte",
+    "sgt1921",
+    "15.251",
+    "sgt1929",
+    "11.251"
+   ],
    [
     "1920",
     "Bizerte",
@@ -15,9 +23,17 @@
    [
     "1921",
     "Bizerte",
+    "sgt1921",
+    "15.347",
+    "sgt1931",
+    "11.347"
+   ],
+   [
+    "1921",
+    "Bizerte",
     "sgt1922",
     "15.347",
-    "sgt1930",
+    "sgt1931",
     "11.347"
    ],
    [
@@ -25,15 +41,23 @@
     "Bizerte",
     "sgt1922",
     "15.514",
-    "sgt1930",
+    "sgt1931",
     "11.514"
+   ],
+   [
+    "1924",
+    "Sousse, Kairouan et villages du Sahel",
+    "sgt1932",
+    "4.0",
+    "sgt1934",
+    "223.430"
    ],
    [
     "1925",
     "Tunis",
     "sgt1925",
     "571.107",
-    "sgt1930",
+    "sgt1934",
     "287.107"
    ],
    [
@@ -46,43 +70,211 @@
    ],
    [
     "1925",
-    "Sbeitla",
+    "Sbeïtla",
     "sgt1925",
     "3.037",
-    "sgt1930",
-    "»"
+    "sgt1934",
+    "0"
    ],
    [
     "1925",
-    "Sbeitla",
+    "Sbeïtla",
     "sgt1926",
     "3.037",
-    "sgt1930",
-    "»"
+    "sgt1934",
+    "0"
    ],
    [
     "1925",
-    "Sbeitla",
+    "Sbeïtla",
     "sgt1927",
     "3.037",
-    "sgt1930",
-    "»"
+    "sgt1934",
+    "0"
    ],
    [
     "1925",
-    "Sbeitla",
+    "Sbeïtla",
     "sgt1928",
     "3.037",
-    "sgt1930",
-    "»"
+    "sgt1934",
+    "0"
    ],
    [
     "1925",
-    "Sbeitla",
+    "Sbeïtla",
     "sgt1929",
     "3.037",
-    "sgt1930",
-    "»"
+    "sgt1934",
+    "0"
+   ],
+   [
+    "1925",
+    "Béja",
+    "sgt1925",
+    "3.000",
+    "sgt1934",
+    "0"
+   ],
+   [
+    "1925",
+    "Béja",
+    "sgt1926",
+    "3.000",
+    "sgt1934",
+    "0"
+   ],
+   [
+    "1925",
+    "Béja",
+    "sgt1927",
+    "3.000",
+    "sgt1934",
+    "0"
+   ],
+   [
+    "1925",
+    "Béja",
+    "sgt1928",
+    "3.000",
+    "sgt1934",
+    "0"
+   ],
+   [
+    "1925",
+    "Tabarka",
+    "sgt1925",
+    "7.000",
+    "sgt1934",
+    "0"
+   ],
+   [
+    "1925",
+    "Tabarka",
+    "sgt1926",
+    "7.000",
+    "sgt1934",
+    "0"
+   ],
+   [
+    "1925",
+    "Tabarka",
+    "sgt1927",
+    "7.000",
+    "sgt1934",
+    "0"
+   ],
+   [
+    "1925",
+    "Tabarka",
+    "sgt1928",
+    "7.000",
+    "sgt1934",
+    "0"
+   ],
+   [
+    "1926",
+    "Tunis",
+    "sgt1932",
+    "?",
+    "sgt1935",
+    "302.721"
+   ],
+   [
+    "1926",
+    "Bizerte",
+    "sgt1932",
+    "?",
+    "sgt1935",
+    "12.380"
+   ],
+   [
+    "1926",
+    "Sousse, Kairouan et villages du Sahel",
+    "sgt1932",
+    "?",
+    "sgt1935",
+    "224.360"
+   ],
+   [
+    "1926",
+    "Sfax",
+    "sgt1932",
+    "?",
+    "sgt1935",
+    "211.610"
+   ],
+   [
+    "1926",
+    "Tebourba",
+    "sgt1932",
+    "?",
+    "sgt1935",
+    "5.258"
+   ],
+   [
+    "1926",
+    "Mahdia",
+    "sgt1932",
+    "?",
+    "sgt1935",
+    "11.220"
+   ],
+   [
+    "1926",
+    "Thala",
+    "sgt1932",
+    "?",
+    "sgt1935",
+    "2.674"
+   ],
+   [
+    "1926",
+    "Enfidaville",
+    "sgt1932",
+    "?",
+    "sgt1935",
+    "13.610"
+   ],
+   [
+    "1926",
+    "Pichon",
+    "sgt1932",
+    "?",
+    "sgt1935",
+    "1.116"
+   ],
+   [
+    "1926",
+    "Feriana",
+    "sgt1932",
+    "?",
+    "sgt1935",
+    "3.414"
+   ],
+   [
+    "1926",
+    "M'Rira Fouchana (Mohamédia)",
+    "sgt1932",
+    "?",
+    "sgt1935",
+    "10.060"
+   ],
+   [
+    "1926",
+    "Hammamet",
+    "sgt1932",
+    "?",
+    "sgt1935",
+    "7.700"
+   ],
+   [
+    "1926",
+    "Kelibia",
+    "sgt1932",
+    "?",
+    "sgt1935",
+    "2.800"
    ],
    [
     "1926",
@@ -115,6 +307,14 @@
     "4.230",
     "sgt1935",
     "»"
+   ],
+   [
+    "1926",
+    "Gafsa",
+    "sgt1932",
+    "?",
+    "sgt1935",
+    "3.642"
    ],
    [
     "1926",
@@ -166,6 +366,22 @@
    ],
    [
     "1927",
+    "Tunis",
+    "sgt1933",
+    "?",
+    "sgt1935",
+    "309.016"
+   ],
+   [
+    "1927",
+    "Tunis",
+    "sgt1934",
+    "?",
+    "sgt1935",
+    "309.016"
+   ],
+   [
+    "1927",
     "Bizerte",
     "sgt1927",
     "0.345",
@@ -185,6 +401,22 @@
     "Bizerte",
     "sgt1929",
     "0.345",
+    "sgt1935",
+    "12.725"
+   ],
+   [
+    "1927",
+    "Bizerte",
+    "sgt1933",
+    "?",
+    "sgt1935",
+    "12.725"
+   ],
+   [
+    "1927",
+    "Bizerte",
+    "sgt1934",
+    "?",
     "sgt1935",
     "12.725"
    ],
@@ -214,51 +446,19 @@
    ],
    [
     "1927",
-    "Mahdia",
-    "sgt1927",
-    "»",
+    "Sousse, Kairouan et villages du Sahel",
+    "sgt1933",
+    "?",
     "sgt1935",
-    "11.220"
+    "183.837"
    ],
    [
     "1927",
-    "Mahdia",
-    "sgt1928",
-    "»",
+    "Sousse, Kairouan et villages du Sahel",
+    "sgt1934",
+    "?",
     "sgt1935",
-    "11.220"
-   ],
-   [
-    "1927",
-    "Mahdia",
-    "sgt1929",
-    "»",
-    "sgt1935",
-    "11.220"
-   ],
-   [
-    "1927",
-    "Thala",
-    "sgt1927",
-    "»",
-    "sgt1935",
-    "2.674"
-   ],
-   [
-    "1927",
-    "Thala",
-    "sgt1928",
-    "»",
-    "sgt1935",
-    "2.674"
-   ],
-   [
-    "1927",
-    "Thala",
-    "sgt1929",
-    "»",
-    "sgt1935",
-    "2.674"
+    "183.837"
    ],
    [
     "1927",
@@ -281,6 +481,22 @@
     "Sfax",
     "sgt1929",
     "0.300",
+    "sgt1935",
+    "211.910"
+   ],
+   [
+    "1927",
+    "Sfax",
+    "sgt1933",
+    "?",
+    "sgt1935",
+    "211.910"
+   ],
+   [
+    "1927",
+    "Sfax",
+    "sgt1934",
+    "?",
     "sgt1935",
     "211.910"
    ],
@@ -310,6 +526,102 @@
    ],
    [
     "1927",
+    "Tebourba",
+    "sgt1933",
+    "?",
+    "sgt1935",
+    "1.826"
+   ],
+   [
+    "1927",
+    "Tebourba",
+    "sgt1934",
+    "?",
+    "sgt1935",
+    "1.826"
+   ],
+   [
+    "1927",
+    "Mahdia",
+    "sgt1927",
+    "»",
+    "sgt1935",
+    "11.220"
+   ],
+   [
+    "1927",
+    "Mahdia",
+    "sgt1928",
+    "»",
+    "sgt1935",
+    "11.220"
+   ],
+   [
+    "1927",
+    "Mahdia",
+    "sgt1929",
+    "»",
+    "sgt1935",
+    "11.220"
+   ],
+   [
+    "1927",
+    "Mahdia",
+    "sgt1933",
+    "?",
+    "sgt1935",
+    "11.220"
+   ],
+   [
+    "1927",
+    "Mahdia",
+    "sgt1934",
+    "?",
+    "sgt1935",
+    "11.220"
+   ],
+   [
+    "1927",
+    "Thala",
+    "sgt1927",
+    "»",
+    "sgt1935",
+    "2.674"
+   ],
+   [
+    "1927",
+    "Thala",
+    "sgt1928",
+    "»",
+    "sgt1935",
+    "2.674"
+   ],
+   [
+    "1927",
+    "Thala",
+    "sgt1929",
+    "»",
+    "sgt1935",
+    "2.674"
+   ],
+   [
+    "1927",
+    "Thala",
+    "sgt1933",
+    "?",
+    "sgt1935",
+    "2.674"
+   ],
+   [
+    "1927",
+    "Thala",
+    "sgt1934",
+    "?",
+    "sgt1935",
+    "2.674"
+   ],
+   [
+    "1927",
     "Enfidaville",
     "sgt1927",
     "»",
@@ -329,6 +641,22 @@
     "Enfidaville",
     "sgt1929",
     "»",
+    "sgt1935",
+    "13.610"
+   ],
+   [
+    "1927",
+    "Enfidaville",
+    "sgt1933",
+    "?",
+    "sgt1935",
+    "13.610"
+   ],
+   [
+    "1927",
+    "Enfidaville",
+    "sgt1934",
+    "?",
     "sgt1935",
     "13.610"
    ],
@@ -358,6 +686,22 @@
    ],
    [
     "1927",
+    "Pichon",
+    "sgt1933",
+    "?",
+    "sgt1935",
+    "1.116"
+   ],
+   [
+    "1927",
+    "Pichon",
+    "sgt1934",
+    "?",
+    "sgt1935",
+    "1.116"
+   ],
+   [
+    "1927",
     "Feriana",
     "sgt1927",
     "»",
@@ -382,6 +726,22 @@
    ],
    [
     "1927",
+    "Feriana",
+    "sgt1933",
+    "?",
+    "sgt1935",
+    "3.414"
+   ],
+   [
+    "1927",
+    "Feriana",
+    "sgt1934",
+    "?",
+    "sgt1935",
+    "3.414"
+   ],
+   [
+    "1927",
     "M'Rira Fouchana (Mohamédia)",
     "sgt1927",
     "»",
@@ -403,6 +763,62 @@
     "»",
     "sgt1935",
     "10.060"
+   ],
+   [
+    "1927",
+    "M'Rira Fouchana (Mohamédia)",
+    "sgt1932",
+    "15.600",
+    "sgt1935",
+    "10.060"
+   ],
+   [
+    "1927",
+    "M'Rira Fouchana (Mohamédia)",
+    "sgt1933",
+    "?",
+    "sgt1935",
+    "10.060"
+   ],
+   [
+    "1927",
+    "M'Rira Fouchana (Mohamédia)",
+    "sgt1934",
+    "?",
+    "sgt1935",
+    "10.060"
+   ],
+   [
+    "1927",
+    "Hammamet",
+    "sgt1933",
+    "?",
+    "sgt1935",
+    "9.017"
+   ],
+   [
+    "1927",
+    "Hammamet",
+    "sgt1934",
+    "?",
+    "sgt1935",
+    "9.017"
+   ],
+   [
+    "1927",
+    "Kelibia",
+    "sgt1933",
+    "?",
+    "sgt1935",
+    "2.850"
+   ],
+   [
+    "1927",
+    "Kelibia",
+    "sgt1934",
+    "?",
+    "sgt1935",
+    "2.850"
    ],
    [
     "1927",
@@ -425,6 +841,22 @@
     "Gafsa",
     "sgt1929",
     "»",
+    "sgt1935",
+    "3.642"
+   ],
+   [
+    "1927",
+    "Gafsa",
+    "sgt1933",
+    "?",
+    "sgt1935",
+    "3.642"
+   ],
+   [
+    "1927",
+    "Gafsa",
+    "sgt1934",
+    "?",
     "sgt1935",
     "3.642"
    ],
@@ -441,6 +873,54 @@
     "Béja",
     "sgt1928",
     "0.611",
+    "sgt1935",
+    "»"
+   ],
+   [
+    "1927",
+    "Dar Chabane El-Fehri",
+    "sgt1933",
+    "?",
+    "sgt1935",
+    "4.622"
+   ],
+   [
+    "1927",
+    "Dar Chabane El-Fehri",
+    "sgt1934",
+    "?",
+    "sgt1935",
+    "4.622"
+   ],
+   [
+    "1927",
+    "Aguareb",
+    "sgt1933",
+    "?",
+    "sgt1935",
+    "9.000"
+   ],
+   [
+    "1927",
+    "Aguareb",
+    "sgt1934",
+    "?",
+    "sgt1935",
+    "9.000"
+   ],
+   [
+    "1927",
+    "Djebeniana",
+    "sgt1933",
+    "?",
+    "sgt1935",
+    "»"
+   ],
+   [
+    "1927",
+    "Djebeniana",
+    "sgt1934",
+    "?",
     "sgt1935",
     "»"
    ],
@@ -478,22 +958,6 @@
    ],
    [
     "1928",
-    "Thala",
-    "sgt1928",
-    "»",
-    "sgt1935",
-    "2.674"
-   ],
-   [
-    "1928",
-    "Thala",
-    "sgt1929",
-    "»",
-    "sgt1935",
-    "2.674"
-   ],
-   [
-    "1928",
     "Sfax",
     "sgt1928",
     "»",
@@ -523,6 +987,22 @@
     "1.738",
     "sgt1935",
     "1.826"
+   ],
+   [
+    "1928",
+    "Thala",
+    "sgt1928",
+    "»",
+    "sgt1935",
+    "2.674"
+   ],
+   [
+    "1928",
+    "Thala",
+    "sgt1929",
+    "»",
+    "sgt1935",
+    "2.674"
    ],
    [
     "1928",
@@ -585,6 +1065,14 @@
     "M'Rira Fouchana (Mohamédia)",
     "sgt1929",
     "»",
+    "sgt1935",
+    "10.060"
+   ],
+   [
+    "1928",
+    "M'Rira Fouchana (Mohamédia)",
+    "sgt1932",
+    "15.600",
     "sgt1935",
     "10.060"
    ],
@@ -678,6 +1166,14 @@
    ],
    [
     "1929",
+    "Sfax",
+    "sgt1929",
+    "1.736",
+    "sgt1935",
+    "p:213.6"
+   ],
+   [
+    "1929",
     "Mahdia",
     "sgt1929",
     "»",
@@ -691,14 +1187,6 @@
     "0.070",
     "sgt1935",
     "p:2.7"
-   ],
-   [
-    "1929",
-    "Sfax",
-    "sgt1929",
-    "1.736",
-    "sgt1935",
-    "p:213.6"
    ],
    [
     "1929",
@@ -763,6 +1251,38 @@
     "»",
     "sgt1935",
     "p:1.7"
+   ],
+   [
+    "1931",
+    "Sousse, Kairouan et villages du Sahel",
+    "sgt1931",
+    "194.319",
+    "sgt1935",
+    "194.310"
+   ],
+   [
+    "1931",
+    "Feriana",
+    "sgt1931",
+    "3.99405",
+    "sgt1935",
+    "3.994,08"
+   ],
+   [
+    "1931",
+    "Dar Chabane El-Fehri",
+    "sgt1931",
+    "4.922",
+    "sgt1935",
+    "4.992"
+   ],
+   [
+    "1931",
+    "Tadjerouine",
+    "sgt1931",
+    "0.705",
+    "sgt1935",
+    "0.766"
    ],
    [
     "1935",
@@ -843,11 +1363,99 @@
     "12.862",
     "sgt1936",
     "23.187"
+   ],
+   [
+    "1936",
+    "Tozeur",
+    "sgt1936",
+    "4.700",
+    "sgt1937",
+    "0.067"
+   ],
+   [
+    "1936",
+    "Bir-Méroua",
+    "sgt1936",
+    "0.736",
+    "sgt1937",
+    "736"
+   ],
+   [
+    "1936",
+    "El-Aroussa",
+    "sgt1936",
+    "7.521",
+    "sgt1937",
+    "0"
+   ],
+   [
+    "1936",
+    "Tadjérouine",
+    "sgt1936",
+    "0.766",
+    "sgt1937",
+    "1.300"
+   ],
+   [
+    "1936",
+    "Kalaat-es-Senam",
+    "sgt1936",
+    "3.100",
+    "sgt1937",
+    "0.766"
+   ],
+   [
+    "1936",
+    "Chebaou",
+    "sgt1936",
+    "1.375",
+    "sgt1937",
+    "3.100"
+   ],
+   [
+    "1936",
+    "Chaouat",
+    "sgt1936",
+    "1.134,50",
+    "sgt1937",
+    "0.895"
+   ],
+   [
+    "1936",
+    "Djedeïda",
+    "sgt1936",
+    "0.895",
+    "sgt1937",
+    "1.375"
+   ],
+   [
+    "1936",
+    "Nefta",
+    "sgt1936",
+    "2.431",
+    "sgt1937",
+    "1.13450"
+   ],
+   [
+    "1936",
+    "Revoil",
+    "sgt1936",
+    "»",
+    "sgt1937",
+    "2.431"
+   ],
+   [
+    "1936",
+    "La Mornaghia",
+    "sgt1936",
+    "0.067",
+    "sgt1937",
+    "0"
    ]
   ]
  },
  "communes_water_sales": {
-  "rows": 338,
+  "rows": 619,
   "checks": 0
  },
  "sales_1927_vs_1926": {
@@ -877,12 +1485,12 @@
   "failed": [
    "sgt1939 p.23 1936 rec: public + subscribers vs total: cells give 7835770.64, printed 4835770.64 (difference -3000000.00)"
   ],
-  "overlap_compared": 18,
-  "overlap_equal": 18
+  "overlap_compared": 42,
+  "overlap_equal": 42
  },
  "communes_electricity_networks": {
-  "rows": 1190,
-  "checks": 302,
+  "rows": 3620,
+  "checks": 851,
   "failed": [
    "sgt1929 p.52 Tunis: kwh_pl + kwh_pf + kwh_vl + kwh_vf vs kwh_t: cells give 9145969.8, printed 8845739.0 (difference -300230.8)",
    "sgt1929 p.52 Carthage: kwh_pl + kwh_pf + kwh_vl + kwh_vf vs kwh_t: cells give 29006.3, printed 29606.3 (difference 600.0)",
@@ -913,27 +1521,71 @@
    "sgt1930 p.54 Bizerte: kwh_pl + kwh_pf + kwh_vl + kwh_vf vs kwh_t: cells give 462910.0, printed 522910.0 (difference 60000.0)",
    "sgt1930 p.54 Ferryville: sub_l + sub_o vs sub_t: cells give 337, printed 327 (difference -10)",
    "sgt1930 p.54 Ferryville: kwh_pl + kwh_pf + kwh_vl + kwh_vf vs kwh_t: cells give 108211.8, printed 108210.0 (difference -1.8)",
-   "sgt1930 p.54 Sousse: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 1593608.21, printed 1593598.21 (difference -10.00)"
+   "sgt1930 p.54 Sousse: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 1593608.21, printed 1593598.21 (difference -10.00)",
+   "sgt1931 p.60 Le Kram: kwh_pl + kwh_pf + kwh_vl + kwh_vf vs kwh_t: cells give 72750.7, printed 72750.8 (difference 0.1)",
+   "sgt1931 p.60 Sainte-Monique, Sidi-bou-Saïd, Archevêché: pw_l + pw_o vs pw_t: cells give 227.157, printed 228.157 (difference 1.000)",
+   "sgt1931 p.60 Ferryville: sub_l + sub_o vs sub_t: cells give 337, printed 327 (difference -10)",
+   "sgt1931 p.60 Ferryville: kwh_pl + kwh_pf + kwh_vl + kwh_vf vs kwh_t: cells give 108211.8, printed 108210 (difference -1.8)",
+   "sgt1931 p.60 Béja: kwh_pl + kwh_pf + kwh_vl + kwh_vf vs kwh_t: cells give 211757.0, printed 211257 (difference -500.0)",
+   "sgt1931 p.60 Sousse (1): rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 1436994.95, printed 1683971.57 (difference 246976.62)",
+   "sgt1931 p.60 Sfax: kwh_pl + kwh_pf + kwh_vl + kwh_vf vs kwh_t: cells give 1908943.7, printed 1908943.8 (difference 0.1)",
+   "sgt1932 p.60 Bizerte: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 1617342.70, printed 1617702.70 (difference 360.00)",
+   "sgt1932 p.60 La Goulette: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 547146.00, printed 547146.09 (difference 0.09)",
+   "sgt1932 p.60 Ariana: pw_l + pw_o vs pw_t: cells give 403.867, printed 403.876 (difference 0.009)",
+   "sgt1932 p.60 Mutuelleville: pw_l + pw_o vs pw_t: cells give 118.705, printed 118.505 (difference -0.200)",
+   "sgt1933 p.32 La Corniche: sub_l + sub_o vs sub_t: cells give 29, printed 24 (difference -5)",
+   "sgt1933 p.32 La Corniche: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 8618.00, printed 8617.00 (difference -1.00)",
+   "sgt1933 p.32 Ferryville: pw_l + pw_o vs pw_t: cells give 285.8, printed 286.8 (difference 1.0)",
+   "sgt1933 p.32 Tunis: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 14858657.69, printed 14858747.69 (difference 90.00)",
+   "sgt1933 p.32 La Goulette: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 567924.68, printed 567924.67 (difference -0.01)",
+   "sgt1933 p.32 Salammbô: pw_l + pw_o vs pw_t: cells give 242.986, printed 242.086 (difference -0.900)",
+   "sgt1933 p.32 Salammbô: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 122851.56, printed 122851.99 (difference 0.43)",
+   "sgt1933 p.32 La Marsa: pw_l + pw_o vs pw_t: cells give 938.558, printed 938.538 (difference -0.020)",
+   "sgt1933 p.32 La Soukra et Cherguia: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 124427.15, printed 134427.15 (difference 10000.00)",
+   "sgt1933 p.32 Fochville et Ben-Arous: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 70877.58, printed 10877.58 (difference -60000.00)",
+   "sgt1933 p.32 Hammam-Lif: pw_l + pw_o vs pw_t: cells give 1030.331, printed 1030.7331 (difference 0.4021)",
+   "sgt1933 p.32 Hammam-Lif: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 634776.47, printed 634676.47 (difference -100.00)",
+   "sgt1933 p.34 Soliman: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 51141.32, printed 51151.32 (difference 10.00)",
+   "sgt1933 p.34 Cebala du Mornag: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 4308.06, printed 4258.06 (difference -50.00)",
+   "sgt1933 p.34 Cité-Lescure: sub_l + sub_o vs sub_t: cells give 277, printed 227 (difference -50)",
+   "sgt1933 p.34 Sousse: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 1971031.46, printed 1981031.46 (difference 10000.00)",
+   "sgt1933 p.34 Kairouan: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 294122.32, printed 294022.32 (difference -100.00)",
+   "sgt1933 p.34 Le Kef: pw_l + pw_o vs pw_t: cells give 155.720, printed 155.270 (difference -0.450)",
+   "sgt1933 p.34 Mahdia: rec_pl + rec_pf + rec_vl + rec_vf vs rec_t: cells give 18513.14, printed 18513.09 (difference -0.05)"
   ],
   "solved_cells": []
  },
  "communes_electricity_production": {
-  "rows": 135,
-  "checks": 81,
+  "rows": 270,
+  "checks": 132,
   "failed": [
-   "sgt1939 p.24 Totaux: st_kwh + ic_kwh vs tot_kwh: cells give 70715636, printed 68715636 (difference -2000000)",
-   "sgt1939 p.24 column tot_kwh vs Totaux: cells give 70715636, printed 68715636 (difference -2000000)"
+   "sgt1937 p.24 Totaux: st_kwh + ic_kwh vs tot_kwh: cells give 59471724, printed 59471424 (difference -300)",
+   "sgt1937 p.24 column tot_kwh vs Totaux: cells give 59471724, printed 59471424 (difference -300)",
+   "sgt1938 p.22 column max_kw vs Totaux: cells give 21255, printed 21155 (difference -100)",
+   "sgt1939 p.24 column total vs Totaux: cells give 70715636, printed 68715636 (difference -2000000)"
   ],
   "solved_cells": []
  },
  "communes_electricity_distribution": {
-  "rows": 520,
-  "checks": 271,
+  "rows": 995,
+  "checks": 461,
   "failed": [
+   "sgt1934 p.33 column total vs Totaux: cells give 39099828, printed 39098828 (difference -1000)",
    "sgt1935 p.34 Compagnie des Tramways de Tunis (Banlieue de Tunis et dans un rayon de 60 km. autour de Tunis): sub_l + sub_o + sub_ht vs sub_t: cells give 9843, printed 9573 (difference -270)",
    "sgt1935 p.34 column sub_o vs Totaux: cells give 2637, printed 2367 (difference -270)",
    "sgt1936 p.26 Compagnie des Tramways de Tunis (Banlieue de Tunis et dans un rayon de 60 km. autour de Tunis): bt_dom + bt_force + bt_publight + bt_public vs bt_t: cells give 9977968.3, printed 2440894.9 (difference -7537073.4)",
    "sgt1936 p.26 column bt_force vs Totaux: cells give 11059282.5, printed 3522209.1 (difference -7537073.4)",
+   "sgt1937 p.26 Compagnie des Tramways de Tunis (Banlieue de Tunis et dans un rayon de 60 km. autour de Tunis): bt_dom + bt_force + bt_publight + bt_public vs bt_t: cells give 3527004, printed 3526904 (difference -100)",
+   "sgt1937 p.26 Totaux: ht_traction + ht_other + ht_public vs ht_t: cells give 23240353.0, printed 28230353 (difference 4990000.0)",
+   "sgt1937 p.26 column ht_traction vs Totaux: cells give 8523710, printed 8533710 (difference 10000)",
+   "sgt1937 p.26 column ht_public vs Totaux: cells give 5531653.7, printed 531653.7 (difference -5000000.0)",
+   "sgt1937 p.26 column bt_dom vs Totaux: cells give 12812892.3, printed 12812792.3 (difference -100.0)",
+   "sgt1938 p.24 Compagnie des Tramways de Tunis (Banlieue de Tunis et dans un rayon de 60 km. autour de Tunis): ht_traction + ht_other + ht_public vs ht_t: cells give 25662615.3, printed 16878827.6 (difference -8783787.7)",
+   "sgt1938 p.24 Compagnie des Tramways de Tunis (Banlieue de Tunis et dans un rayon de 60 km. autour de Tunis): ht_t + bt_t vs total: cells give 20998895.0, printed 29782682.7 (difference 8783787.7)",
+   "sgt1938 p.24 Souk-el-Arba: sub_l + sub_o + sub_ht vs sub_t: cells give 350, printed 347 (difference -3)",
+   "sgt1938 p.24 Totaux: ht_traction + ht_other + ht_public vs ht_t: cells give 33947252.3, printed 25163464.6 (difference -8783787.7)",
+   "sgt1938 p.24 Totaux: ht_t + bt_t vs total: cells give 46732496.6, printed 55516284.3 (difference 8783787.7)",
+   "sgt1938 p.24 column sub_o vs Totaux: cells give 3808, printed 3805 (difference -3)",
    "sgt1939 p.26 Compagnie des Tramways de Tunis (Banlieue de Tunis et dans un rayon de 60 km. autour de Tunis): bt_dom + bt_force + bt_publight + bt_public vs bt_t: cells give 2466598.1, printed 3963064.1 (difference 1496466.0)",
    "sgt1939 p.26 Ferryville (Centrale de Ferryville) Alternatif: bt_dom + bt_force + bt_publight + bt_public vs bt_t: cells give 206599.7, printed 206509.7 (difference -90.0)",
    "sgt1939 p.26 Bizerte — La Pêcherie + Région de Bizerte: bt_dom + bt_force + bt_publight + bt_public vs bt_t: cells give 1098749, printed 1132769 (difference 34020)",
@@ -1026,9 +1678,11 @@
   ]
  },
  "communes_electricity_lines": {
-  "rows": 108,
-  "checks": 7,
-  "failed": [],
+  "rows": 214,
+  "checks": 13,
+  "failed": [
+   "sgt1938 p.23 column len_bt vs Totaux: cells give 1024340, printed 1024338 (difference -2)"
+  ],
   "solved_cells": []
  }
 }

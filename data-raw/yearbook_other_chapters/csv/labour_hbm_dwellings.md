@@ -40,21 +40,38 @@ Survey of the whole chapter in every edition: `labour_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 31; passed: 29; failed: 2.
+- Checks against printed totals and identities: 63; passed: 58; failed: 5.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
   - sgt1930 p.489 (f1047) hbm_built workers: lines vs Totaux: cells give 305, printed 395 (difference 90)
   - sgt1930 p.489 (f1047) hbm_built Total général = sum of the Totaux indiv+coll+workers+military: cells give 1916, printed 1826 (difference -90)
+  - sgt1934 p.301 (f163) hbm_built indiv: lines vs Totaux: cells give 1583, printed 1578 (difference -5)
+  - sgt1934 p.301 (f163) hbm_built workers: lines vs Totaux: cells give 495, printed 494 (difference -1)
+  - sgt1934 p.301 (f163) hbm_built military: lines vs Totaux: cells give 209, printed 495 (difference 286)
 
-- Overlapping printings: 218 cell comparisons with other editions printing the same cell; 4 differences.
+- Overlapping printings: 603 cell comparisons with other editions printing the same cell; 18 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
 | individual / 1927-1928 | sgt1928 | 145 | sgt1939 | 204 |
 | individual / 1929 | sgt1929 | 253 | sgt1939 | 291 |
+| individual / 1929-1930 | sgt1930 | 284 | sgt1931 | 291 |
+| individual / 1933 (1) | sgt1932 | 17 | sgt1939 | 38 |
+| individual / 1933 | sgt1933 | 33 | sgt1939 | 38 |
+| collective / 1933 (1) | sgt1932 | 38 | sgt1939 | 114 |
 | workers / 1929 | sgt1929 | 235 | sgt1939 | 301 |
+| workers / 1933 (1) | sgt1932 | 0 | sgt1939 | 193 |
 | military / 1929 | sgt1929 | 206 | sgt1939 | 0 |
+| military / 1931 | sgt1931 | 0 | sgt1939 | 95 |
+| military / 1932 | sgt1931 | 94 | sgt1939 | 36 |
+| military / 1932 | sgt1932 | 24 | sgt1939 | 36 |
+| military / 1932 | sgt1933 | 24 | sgt1939 | 36 |
+| military / 1932 | sgt1934 | 24 | sgt1939 | 36 |
+| maritime / 1931 | sgt1931 | 0 | sgt1939 | 41 |
+| maritime / 1932 | sgt1931 | 0 | sgt1939 | 89 |
+| maritime / 1933 (1) | sgt1932 | 0 | sgt1939 | 30 |
+| maritime / 1938 | sgt1938 | 0 | sgt1939 | 17 |
 
 - Flagged cells: row_realigned: 10.
 
@@ -71,6 +88,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (7 printings): sgt1927 f503, sgt1928 f1033, sgt1929 f511, sgt1930 f1047, sgt1935 f321, sgt1936 f189, sgt1939 f165.
+- Read cell by cell on the page images (13 printings): sgt1927 f503, sgt1928 f1033, sgt1929 f511, sgt1930 f1047, sgt1931 f385, sgt1932 f254, sgt1933 f165, sgt1934 f163, sgt1935 f321, sgt1936 f189, sgt1937 f83, sgt1938 f83, sgt1939 f165.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

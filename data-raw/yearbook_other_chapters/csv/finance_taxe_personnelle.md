@@ -2,13 +2,13 @@
 
 *Personal tax (taxe personnelle): taxpayers by caïdat and nationality.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 163, f187; sgt1923 (`bpt6k9105649x`): p. 175, f677; sgt1924 (`bpt6k9105649x`): p. 183, f1173; sgt1925 (`bpt6k9105650k`): p. 194, f218; sgt1926 (`bpt6k9105650k`): p. 210, f774; sgt1927 (`bpt6k91056510`): p. 208, f236; sgt1928 (`bpt6k91056510`): p. 208, f760; sgt1929 (`bpt6k9105652d`): p. 210, f238; sgt1930 (`bpt6k9105652d`): p. 214, f772.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 163, f92; sgt1922 (`bpt6k9105649x`): p. 163, f187; sgt1923 (`bpt6k9105649x`): p. 175, f677; sgt1924 (`bpt6k9105649x`): p. 183, f1173; sgt1925 (`bpt6k9105650k`): p. 194, f218; sgt1926 (`bpt6k9105650k`): p. 210, f774; sgt1927 (`bpt6k91056510`): p. 208, f236; sgt1928 (`bpt6k91056510`): p. 208, f760; sgt1929 (`bpt6k9105652d`): p. 210, f238; sgt1930 (`bpt6k9105652d`): p. 214, f772; sgt1931 (`bc6p06z32h3`): p. 220, f199; sgt1932 (`bc6p06xpg03`): p. 222, f124.
 
 Transcriptions: `../transcribed/finance_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_finance.py build`.
 
-Rows: 1977. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930.
+Rows: 2486. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932.
 
 Unit: number of taxpayers (contribuables imposés); value_type: count.
 
@@ -40,16 +40,29 @@ Survey of the whole chapter in every edition: `finance_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 663; passed: 657; failed: 6.
+- Checks against printed totals and identities: 849; passed: 830; failed: 19.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1921 p.163 (f92) taxe Mateur: Total des Européens = six nationalities: cells give 769, printed 739 (difference -30)
+  - sgt1921 p.163 (f92) taxe Nefzaoua: Total = Européens + Sujets tunisiens: cells give 8523, printed 8623 (difference 100)
+  - sgt1921 p.163 (f92) taxe Totaux: Total des Européens = six nationalities: cells give 41107, printed 41407 (difference 300)
+  - sgt1921 p.163 (f92) taxe Totaux uk: Totaux = sum of the lines: cells give 3889, printed 3559 (difference -330)
+  - sgt1921 p.163 (f92) taxe Totaux tun: Totaux = sum of the lines: cells give 479535, printed 479635 (difference 100)
   - sgt1925 p.194 (f218) taxe 2me Région ; Zaghouan ; Zaghouan: Total = Européens + Sujets tunisiens: cells give 11156, printed 11166 (difference 10)
   - sgt1925 p.194 (f218) taxe 5me Région ; Gabès ; L'Arad: Total = Européens + Sujets tunisiens: cells give 18514, printed 18504 (difference -10)
   - sgt1929 p.210 (f238) taxe 5me Région ; Sfax ; Sfax: Total = Européens + Sujets tunisiens: cells give 26530, printed 26350 (difference -180)
   - sgt1929 p.210 (f238) taxe Totaux tot: Totaux = sum of the lines: cells give 623763, printed 623943 (difference 180)
   - sgt1930 p.214 (f772) taxe 5me Région ; Sfax ; La Skhira: Total des Européens = six nationalities: cells give 65, printed 56 (difference -9)
   - sgt1930 p.214 (f772) taxe Totaux fr: Totaux = sum of the lines: cells give 24499, printed 24490 (difference -9)
+  - sgt1931 p.220 (f199) taxe 3me Région ; Mactar ; Oulad Ayar: Total des Européens = six nationalities: cells give 62, printed 65 (difference 3)
+  - sgt1931 p.220 (f199) taxe 3me Région ; Mactar ; Oulad Ayar: Total = Européens + Sujets tunisiens: cells give 10702, printed 10703 (difference 1)
+  - sgt1931 p.220 (f199) taxe Totaux it: Totaux = sum of the lines: cells give 24024, printed 24028 (difference 4)
+  - sgt1931 p.220 (f199) taxe Totaux eur: Totaux = sum of the lines: cells give 54259, printed 54260 (difference 1)
+  - sgt1932 p.222 (f124) taxe 2me Région ; Zaghouan ; Zaghouan: Total = Européens + Sujets tunisiens: cells give 13486, printed 13386 (difference -100)
+  - sgt1932 p.222 (f124) taxe 3me Région ; Medjez-el-Bab ; Medjez-el-Bab: Total = Européens + Sujets tunisiens: cells give 13503, printed 13513 (difference 10)
+  - sgt1932 p.222 (f124) taxe Totaux eur: Totaux = sum of the lines: cells give 55765, printed 55768 (difference 3)
+  - sgt1932 p.222 (f124) taxe Totaux tot: Totaux = sum of the lines: cells give 660294, printed 660387 (difference 93)
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
@@ -138,6 +151,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (9 printings): sgt1922 f187, sgt1923 f677, sgt1924 f1173, sgt1925 f218, sgt1926 f774, sgt1927 f236, sgt1928 f760, sgt1929 f238, sgt1930 f772.
+- Read cell by cell on the page images (12 printings): sgt1921 f92, sgt1922 f187, sgt1923 f677, sgt1924 f1173, sgt1925 f218, sgt1926 f774, sgt1927 f236, sgt1928 f760, sgt1929 f238, sgt1930 f772, sgt1931 f199, sgt1932 f124.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 79.

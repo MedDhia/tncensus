@@ -41,10 +41,13 @@ TR = HERE / "transcribed"
 OUT = HERE / "csv"
 
 EDITIONS = {
+    "sgt1921": "bc6p06x1hnq",
     "sgt1922": "bpt6k9105649x", "sgt1923": "bpt6k9105649x", "sgt1924": "bpt6k9105649x",
     "sgt1925": "bpt6k9105650k", "sgt1926": "bpt6k9105650k", "sgt1927": "bpt6k91056510",
     "sgt1928": "bpt6k91056510", "sgt1929": "bpt6k9105652d", "sgt1930": "bpt6k9105652d",
-    "sgt1935": "bpt6k9105653t", "sgt1936": "bpt6k91056547", "sgt1939": "bpt6k9105739w",
+    "sgt1931": "bc6p06z32h3", "sgt1932": "bc6p06xpg03", "sgt1933": "bc6p06xpt1j",
+    "sgt1934": "bc6p06xk6pp", "sgt1935": "bpt6k9105653t", "sgt1936": "bpt6k91056547",
+    "sgt1937": "bc6p06xjj40", "sgt1938": "bc6p06xkf8q", "sgt1939": "bpt6k9105739w",
 }
 ORDER = list(EDITIONS)
 
@@ -63,11 +66,11 @@ class Cell:
 
     def __init__(self, raw):
         self.raw = raw
-        self.hidden = raw.endswith(".xx")
-        if raw in (".", "?", "x"):
+        self.hidden = raw.endswith((".xx", ".?")) or (raw.endswith("?") and raw != "?")
+        if raw in (".", "?", "x", "-"):
             self.value = None
         elif self.hidden:
-            self.value = Decimal(raw[:-3])          # franc part only
+            self.value = Decimal(raw[:-3] if raw.endswith(".xx") else raw[:-1].rstrip("."))  # franc part only
         else:
             self.value = Decimal(raw)
 
@@ -79,7 +82,7 @@ def parse(ed):
     secs, cur = [], None
     for line in (TR / f"communes_{ed}.txt").read_text().splitlines():
         line = line.rstrip()
-        if not line.strip() or line.startswith("#"):
+        if not line.strip() or line.startswith("#") or line.startswith("img:"):
             continue
         if line.startswith("@"):
             parts = line[1:].split()
@@ -590,6 +593,9 @@ MORE_MEASURES = {
         "constructions": ("constructions", "Constructions ou reconstructions"),
         "raising": ("raising", "Surélévation"),
         "n_auth": ("permits_issued", "Nombre d'autorisations"),
+        "val_housing": ("value_housing", "Valeur : logements à usage d'habitation"),
+        "val_commercial": ("value_commercial_industrial", "Valeur : bâtiments commerciaux et industriels"),
+        "val_other": ("value_other", "Valeur : constructions diverses"),
     },
     "constructions": {
         "n_auth": ("permits_issued", "Nombre total des autorisations de bâtir"),
@@ -646,17 +652,17 @@ class MCell:
     __slots__ = ("raw", "value", "hidden", "flag")
 
     def __init__(self, raw):
-        self.raw, self.hidden, self.flag = raw, raw.endswith(".xx"), ""
-        if raw == "x":
+        self.raw, self.hidden, self.flag = raw, raw.endswith((".xx", ".?")), ""
+        if raw in ("x", "-"):
             self.value, self.flag = None, "not_applicable"
         elif raw == "?":
             self.value, self.flag = None, "illegible"
         elif raw == ".":
             self.value, self.flag = None, "absent"
-        elif raw == "néant":
+        elif raw in ("néant", "»"):
             self.value = Decimal(0)
         elif self.hidden:
-            self.value, self.flag = Decimal(raw[:-3]), "illegible"
+            self.value, self.flag = Decimal(raw.rsplit(".", 1)[0]), "illegible"
         else:
             self.value = Decimal(raw)
 
@@ -677,7 +683,7 @@ def parse_more(path, ed):
     secs, cur, head, comment = [], None, None, []
     for line in path.read_text().splitlines():
         line = line.rstrip()
-        if not line.strip():
+        if not line.strip() or line.startswith("img:"):
             continue
         if line.startswith("#"):
             if cur is not None:
@@ -847,6 +853,8 @@ def build_more(write=True, verbose=False):
         if f.name.startswith(("communes_slaughter_", "communes_water_", "communes_gasop_", "communes_elec_")):
             continue                     # read by build_slaughter / build_services
         ed = re.search(r"(sgt\d{4})", f.name).group(1)
+        if ed not in EDITIONS:
+            continue
         secs += parse_more(f, ed)
     res = {}
     # ---- building permits (one layout sgt1922-sgt1936)
@@ -1238,7 +1246,7 @@ def parse_slaughter(path, ed):
     secs, cur, comment = [], None, []
     for line in path.read_text().splitlines():
         line = line.rstrip()
-        if not line.strip():
+        if not line.strip() or line.startswith("img:"):
             continue
         if line.startswith("#"):
             if cur is not None:
@@ -1295,7 +1303,10 @@ def is_sl_tot(label):
 def build_slaughter(write=True, verbose=False):
     secs = []
     for f in sorted(TR.glob("communes_slaughter_sgt*.txt")):
-        secs += parse_slaughter(f, re.search(r"(sgt\d{4})", f.name).group(1))
+        ed = re.search(r"(sgt\d{4})", f.name).group(1)
+        if ed not in EDITIONS:
+            continue
+        secs += parse_slaughter(f, ed)
     rows = []
     by_ed = defaultdict(list)
     for sec in secs:
@@ -1367,7 +1378,7 @@ def build_slaughter(write=True, verbose=False):
                     afr = sec.get("animals_fr", {}).get(animal, SL_ANIMALS.get(animal, "Tous animaux"))
                     rows.append(dict(census=ed, table_id="slaughter", gallica_ark=sec["ark"],
                                      source_page=sec["page"] + (1 if right else 0),
-                                     gallica_view=sec["view2"] if right else sec["view"], year=sec["year"],
+                                     gallica_view=sec.get("view2", sec["view"]) if right else sec["view"], year=sec["year"],
                                      commune=lab, animal=animal, animal_fr=afr, measure=SL_MEASURE[kind][0],
                                      measure_fr=SL_MEASURE[kind][1],
                                      value=None if v is None else (format(v.normalize(), "f") if kind == "t"
@@ -1580,7 +1591,7 @@ def slaughter_notes(rows):
          "`../transcribed/communes_slaughter_<edition>.txt`).", "",
          f"Rows: {len(rows)} (" + ", ".join(f"{e} {sum(r['census'] == e for r in rows)}" for e in eds) + "). "
          "Printed once per edition (SPEC_ADDENDUM rule 5); `year` = the year in the heading.", "",
-         "**Coverage:** " + ", ".join(f"{e} (views {SL_VIEWS[e]})" for e in eds) + " transcribed"
+         "**Coverage:** " + ", ".join(f"{e} (views {SL_VIEWS.get(e, '?')})" for e in eds) + " transcribed"
          + (("; not done: " + ", ".join(f"{e} (views {SL_VIEWS[e]})" for e in missing)) if missing else "")
          + ". The table is not printed in sgt1935–sgt1939.", "",
          "## Columns", "",
@@ -1618,7 +1629,7 @@ def slaughter_notes(rows):
          f"was re-read on a native-resolution crop.", ""]
     for e in eds:
         info, fails = SL_ED.get(e, {}), SL_CHK.fail[e]
-        L += [f"### {e} (`{EDITIONS[e]}`, views {SL_VIEWS[e]})", "",
+        L += [f"### {e} (`{EDITIONS[e]}`, views {SL_VIEWS.get(e, '?')})", "",
               f"- Rows: {sum(r['census'] == e for r in rows)}. " + info.get("layout", ""),
               "- Image versus OCR: " + info.get("reading", ""),
               f"- Checks: {SL_CHK.n[e]}; passed {SL_CHK.n[e] - len(fails)}; failed {len(fails)}."
@@ -1666,7 +1677,7 @@ def parse_sv(path, ed):
     secs, cur = [], None
     for line in path.read_text().splitlines():
         line = line.rstrip()
-        if not line.strip() or line.startswith("#"):
+        if not line.strip() or line.startswith("#") or line.startswith("img:"):
             continue
         if line.startswith("@"):
             parts = line[1:].split()
@@ -1696,24 +1707,30 @@ class WLen:
     legible (rest in the binding; NA), 'T:text' = text instead of a number (NA), '.' = blank cell (not stored)."""
     __slots__ = ("raw", "value", "flag", "text", "prefix")
 
-    def __init__(self, raw):
+    def __init__(self, raw, km_decimal=False):
         self.raw, self.flag, self.text, self.prefix = raw, "", None, None
-        if raw in ("»", "néant"):
+        if raw in ("»", "néant", "0"):
             self.value = Decimal(0)
         elif raw == ".":
             self.value, self.flag = None, "absent"
+        elif raw in ("-", "x"):
+            self.value, self.flag = None, "not_applicable"
+        elif raw == "?":
+            self.value, self.flag = None, "illegible"
         elif raw.startswith("p:"):
             self.value, self.flag, self.prefix = None, "illegible", raw[2:]
         elif raw.startswith("T:"):
             self.value, self.flag, self.text = None, "not_applicable", raw[2:].replace("_", " ")
         elif raw.endswith(".-"):
             self.value = Decimal(raw[:-2]) * 1000
-        else:
+        elif km_decimal:
+            self.value = Decimal(raw) * 1000
+        elif re.fullmatch(r"(\d+)\.(\d{3})(?:,(\d{2}))?", raw):
             m = re.fullmatch(r"(\d+)\.(\d{3})(?:,(\d{2}))?", raw)
-            if not m:
-                raise ValueError(f"bad length token {raw!r}")
             self.value = Decimal(m.group(1)) * 1000 + Decimal(m.group(2)) + (Decimal(m.group(3)) / 100 if m.group(3)
                                                                              else 0)
+        else:
+            self.value = Decimal(raw)
 
     def out(self):
         if self.value is None:
@@ -1765,8 +1782,33 @@ def build_water():
     for sec in secs:
         years = sec["years"]
         left = [int(y) for y in sec.get("left", "").split()]
+        cols = sec.get("cols")
         for r in sec["rows"]:
             toks = r["toks"]
+            if cols:
+                if len(toks) != len(cols):
+                    raise ValueError(f"{sec['ed']} water {r['label']!r}: {len(toks)} tokens for {len(cols)} cols")
+                k = sv_key(r["label"])
+                order.setdefault(k, len(order))
+                for col, t in zip(cols, toks):
+                    if col.startswith("sales_"):
+                        sy = int(col.split("_")[1])
+                        v, fl, text = money_tok(t)
+                        sales.append(dict(census=sec["ed"], table_id="water", gallica_ark=sec["ark"],
+                                          source_page=sec.get("page2", sec["page"]),
+                                          gallica_view=sec.get("view2", sec["view"]), year=sy,
+                                          locality=r["label"], measure="water_sales_receipts",
+                                          measure_fr=f"Vente d'eau : Recettes en {sy}",
+                                          value=None if v is None else f"{v:.2f}", text_fr=text or "", flag=fl))
+                    else:
+                        y = int(col)
+                        c = WLen(t, km_decimal=True)
+                        if c.flag == "absent":
+                            continue
+                        view = sec["view"] if ("view2" not in sec or y in left) else sec["view2"]
+                        page = sec["page"] + (0 if ("view2" not in sec or y in left) else 1)
+                        printings[(y, k)][sec["ed"]] = dict(cell=c, label=r["label"], sec=sec, view=view, page=page)
+                continue
             if len(toks) != len(years) + 1:
                 raise ValueError(f"{sec['ed']} water {r['label']!r}: {len(toks)} tokens for {len(years)} years + sales")
             k = sv_key(r["label"])
@@ -2286,10 +2328,14 @@ class ECell:
 
     def __init__(self, raw):
         self.raw, self.flag, self.text, self.prefix = raw, "", None, None
-        if raw in ("»", "néant"):
+        if raw in ("»", "néant", "0"):
             self.value = Decimal(0)
         elif raw == ".":
             self.value, self.flag = None, "absent"
+        elif raw == "?":
+            self.value, self.flag = None, "illegible"
+        elif raw in ("-", "x"):
+            self.value, self.flag = None, "not_applicable"
         elif raw.startswith("T:"):
             self.value, self.flag, self.text = None, "not_applicable", raw[2:].replace("_", " ")
         elif raw.startswith("S:"):          # two figures printed in one cell
@@ -2324,8 +2370,27 @@ def el_fmt(v, unit):
     return str(int(v)) if v == int(v) else format(v.normalize(), "f")
 
 
+EL_TABLE_MAP = {"elec_prod": "prod", "elec_dist1": "distr1", "elec_dist2": "distr2"}
+EL_COL_MAP = {
+    "pw_steam_kw": "st_kw", "kwh_steam": "st_kwh", "pw_ic_kw": "ic_kw", "kwh_ic": "ic_kwh",
+    "pw_tot_kw": "tot_kw", "pw_max_kw": "max_kw", "kwh_tot": "tot_kwh",
+    "len_lt": "len_bt",
+    "sub_light": "sub_l", "sub_other": "sub_o", "sub_tot": "sub_t",
+    "ht_tot": "ht_t", "lt_light": "bt_dom", "lt_power": "bt_force", "lt_street": "bt_publight",
+    "lt_public": "bt_public", "lt_tot": "bt_t", "tot_kwh": "total",
+    "subscribers": "sub_t", "kwh_traction": "ht_traction", "kwh_industry": "bt_force",
+    "kwh_public": "bt_public", "kwh_domestic": "bt_dom", "kwh_total": "total",
+}
+
+
 def build_electricity():
-    secs = [s for s in sv_secs("elec") if s["table"] in EL_FILES]
+    secs = []
+    for s in sv_secs("elec"):
+        s["table"] = EL_TABLE_MAP.get(s["table"], s["table"])
+        if s["table"] in EL_FILES:
+            if s.get("cols"):
+                s["cols"] = [EL_COL_MAP.get(c, c) for c in s["cols"]]
+            secs.append(s)
     res = defaultdict(list)
     derived = []
     for sec in secs:
@@ -2333,6 +2398,7 @@ def build_electricity():
         rows = el_rows(sec)
         excl = sec.get("ht_excl_traction") == "1"
         rels = [(a, [x for x in b if not (excl and x == "ht_traction")]) for a, b in EL_ROW[t]]
+        rels = [(a, b) for a, b in rels if a in sec["cols"] and all(x in sec["cols"] for x in b)]
         data = [(lab, c) for lab, c in rows if lab not in ("Totaux", "GRANDTOTAL")]
         tot = dict(rows).get("Totaux")
         # solve partly legible cells from their row identity, then check the legible digits
@@ -2371,7 +2437,7 @@ def build_electricity():
         left = int(sec.get("left", 99))
         for lab, c in data:
             for j, (col, cell) in enumerate(c.items()):
-                if col in EL_TOTALCOLS or cell.flag == "absent":
+                if (col in EL_TOTALCOLS and not (col == "sub_t" and "sub_l" not in sec["cols"])) or cell.flag == "absent":
                     continue
                 code, fr, unit = EL_MEAS[col]
                 right = "view2" in sec and j >= left
@@ -2379,11 +2445,11 @@ def build_electricity():
                 flag = EL_FLAG.get((ed, lab, col), flag)
                 rec = dict(census=ed, table_id=t, gallica_ark=sec["ark"],
                            source_page=sec["page"] + (1 if right else 0),
-                           gallica_view=sec["view2"] if right else sec["view"], year=int(sec["year"]),
+                           gallica_view=sec.get("view2", sec["view"]) if right else sec["view"], year=int(sec["year"]),
                            measure=code, measure_fr=fr, unit=unit, value=el_fmt(cell.value, unit),
                            text_fr=cell.text or "", flag=flag)
                 if t == "distr2":
-                    cen, area = lab.split(" :: ")
+                    cen, area = lab.split(" :: ") if " :: " in lab else ("", lab)
                     rec.update(centrale=cen, area=area)
                 elif t == "prod":
                     rec.update(centrale=lab)
@@ -2758,7 +2824,7 @@ def ee_section(sec, out):
             flag = cell.flag if cell.flag in ("not_applicable", "derived_from_totals", "illegible") else ""
             flag = EE_FLAG.get((ed, lab, col), flag)
             out[name].append(dict(census=ed, table_id=sec["table"], gallica_ark=sec["ark"], source_page=page[col],
-                                  gallica_view=sec["view2"] if right else sec["view"], year=int(sec["year"]),
+                                  gallica_view=sec.get("view2", sec["view"]) if right else sec["view"], year=int(sec["year"]),
                                   locality=lab, measure=code, measure_fr=fr, unit=unit,
                                   value=el_fmt(cell.value, unit), text_fr=cell.text or "", flag=flag))
 

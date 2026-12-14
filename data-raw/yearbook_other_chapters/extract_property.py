@@ -17,6 +17,7 @@ edition printing it, every other printing compared); every other table is printe
 year (rule 5). Printed totals are used for checks only (the recapitulation, a table of cumulative totals, is
 stored).
 """
+import re
 import sys
 from collections import defaultdict
 from decimal import Decimal
@@ -114,18 +115,29 @@ JUDGE_GROUP = {"T": ("rapporteur_tunis", "Juges rapporteurs, siège de Tunis"),
                                                   "décret du 30 avril 1903)"),
                "seat": ("seat", "Siège")}
 
-OPPOSITION = {"accepted": "accueillies", "rejected": "rejetées", "withdrawn": "suivies de désistement",
-              "not_ruled": "sur lesquelles il n'a pas été statué",
-              "referred": "renvoyées devant les juridictions de droit commun"}
+OPPOSITION = {"accepted": "accueillies", "accueillies": "accueillies", "upheld": "accueillies",
+              "rejected": "rejetées", "rejetees": "rejetées",
+              "withdrawn": "suivies de désistement", "desistement": "suivies de désistement",
+              "not_ruled": "sur lesquelles il n'a pas été statué", "non_statue": "sur lesquelles il n'a pas été statué",
+              "referred": "renvoyées devant les juridictions de droit commun",
+              "renvoyees_droit_commun": "renvoyées devant les juridictions de droit commun",
+              "referred_common_law": "renvoyées devant les juridictions de droit commun"}
 CLAIMANT = {"owners": "Propriétaires ou co-propriétaires", "enzel_holders": "Enzélistes ou co-enzélistes",
             "real_right_holders": "Détenteurs de droits réels divers (art. 22 de la loi foncière)"}
+CLAIMANT_ALIAS = {"proprietaires": "owners", "enzelistes": "enzel_holders",
+                  "droits_civils": "real_right_holders", "civil_rights_holders": "real_right_holders"}
 NATIONALITY = {"Français": "french", "Italiens": "italian", "Anglais": "british", "Grecs": "greek",
+               "Suisse": "swiss",
                "Tunisiens": "tunisian", "Allemands": "german", "Espagnols": "spanish", "Divers": "other",
                "Suisses": "swiss", "Belges": "belgian", "Étrangers": "foreign", "Etrangers": "foreign"}
 CHARGE = {"enzel_registered": ("enzel_rent", "registered", "Montant des rentes d'enzel : inscrites"),
           "enzel_declared": ("enzel_rent", "declared", "Montant des rentes d'enzel : déclarées"),
           "mortgage_registered": ("mortgage", "registered", "Montant des hypothèques : inscrites"),
-          "mortgage_declared": ("mortgage", "declared", "Montant des hypothèques : déclarées")}
+          "hypotheques_registered": ("mortgage", "registered", "Montant des hypothèques : inscrites"),
+          "mortgages_registered": ("mortgage", "registered", "Montant des hypothèques : inscrites"),
+          "mortgage_declared": ("mortgage", "declared", "Montant des hypothèques : déclarées"),
+          "hypotheques_declared": ("mortgage", "declared", "Montant des hypothèques : déclarées"),
+          "mortgages_declared": ("mortgage", "declared", "Montant des hypothèques : déclarées")}
 
 REQ_M = {"french": ("Français", "count"), "foreign": ("Étrangers", "count"), "tunisian": ("Tunisiens", "count"),
          "number": ("Nombre", "count"), "area": ("Contenances déclarées (hectares)", "hectares"),
@@ -149,7 +161,9 @@ RECAP_M = {"demands": ("Nombre de demandes déposées", "count"),
            "titles_mutation": ("Titres nouveaux créés par suite de mutation partielle", "count"),
            "titles_total": ("Nombre total des titres au 31 décembre", "count"),
            "enzel_rents": ("Rentes d'enzel inscrites au 31 décembre", "francs"),
-           "mortgage_claims": ("Créances hypothécaires inscrites au 31 décembre", "francs")}
+           "enzel": ("Rentes d'enzel inscrites au 31 décembre", "francs"),
+           "mortgage_claims": ("Créances hypothécaires inscrites au 31 décembre", "francs"),
+           "mortgages": ("Créances hypothécaires inscrites au 31 décembre", "francs")}
 
 
 def period(label):
@@ -520,7 +534,8 @@ def cells_claimants(sec):
             if nat:
                 dims = dict(nationality=NATIONALITY[r["label"]], nationality_fr=r["label"])
             else:
-                dims = dict(legal_quality=r["label"], legal_quality_fr=CLAIMANT[r["label"]])
+                lq = CLAIMANT_ALIAS.get(r["label"], r["label"])
+                dims = dict(legal_quality=lq, legal_quality_fr=CLAIMANT[lq])
             out.append(rec(sec, r, c, **dims, outcome=OUTCOME_CLAIM[o][0], outcome_fr=OUTCOME_CLAIM[o][1], seat=s,
                            seat_fr=s.capitalize()))
     return out
@@ -1050,9 +1065,16 @@ def write_survey():
 def build(write=True):
     secs = []
     for ed in ORDER:
+        if ed < "sgt1921":
+            continue
         p = TR / f"property_{ed}.txt"
         if p.exists():
-            secs += parse(p, ed)
+            parsed = parse(p, ed)
+            for s in parsed:
+                if s["table"] in ("location", "areas"):
+                    for r in s["rows"]:
+                        r["label"] = re.sub(r"^(urbain|urban|rural)_", lambda m: ("urban" if m.group(1) != "rural" else "rural") + ".", r["label"])
+            secs += parsed
     by = {(s["table"], s["ed"]): s for s in secs}
     for s in secs:
         t, ed = s["table"], s["ed"]

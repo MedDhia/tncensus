@@ -39,10 +39,13 @@ TR = HERE / "transcribed"
 OUT = HERE / "csv"
 
 EDITIONS = OrderedDict([
+    ("sgt1921", "bc6p06x1hnq"),
     ("sgt1922", "bpt6k9105649x"), ("sgt1923", "bpt6k9105649x"), ("sgt1924", "bpt6k9105649x"),
     ("sgt1925", "bpt6k9105650k"), ("sgt1926", "bpt6k9105650k"), ("sgt1927", "bpt6k91056510"),
     ("sgt1928", "bpt6k91056510"), ("sgt1929", "bpt6k9105652d"), ("sgt1930", "bpt6k9105652d"),
-    ("sgt1935", "bpt6k9105653t"), ("sgt1936", "bpt6k91056547"), ("sgt1939", "bpt6k9105739w"),
+    ("sgt1931", "bc6p06z32h3"), ("sgt1932", "bc6p06xpg03"), ("sgt1933", "bc6p06xpt1j"),
+    ("sgt1934", "bc6p06xk6pp"), ("sgt1935", "bpt6k9105653t"), ("sgt1936", "bpt6k91056547"),
+    ("sgt1937", "bc6p06xjj40"), ("sgt1938", "bc6p06xkf8q"), ("sgt1939", "bpt6k9105739w"),
 ])
 ORDER = list(EDITIONS)
 YEAR = {e: int(e[3:]) for e in ORDER}
@@ -87,7 +90,7 @@ def read_edition(ed):
     secs, cur = [], None
     for raw in (TR / f"education_sum_{ed}.txt").read_text(encoding="utf-8").splitlines():
         l = raw.strip()
-        if not l or l.startswith("#"):
+        if not l or l.startswith("#") or l.startswith("img:"):
             continue
         m = re.match(r"^\[(\w+)\s*(.*)\]$", l)
         if m:
@@ -207,41 +210,54 @@ def t_establishments(sec):
     out = "education_civil_personality_establishments"
     add_notes(out, sec)
     year = YEAR[sec.ed]
-    data = [l for l in sec.lines if l[0] != "TOTAUX"]
+    has_classes = len(sec.lines[0]) == 7
+    data = [l for l in sec.lines if not l[0].startswith("TOTAUX") and l[0] not in ("PRIMARY_ELEM", "SECONDARY_ONLY")]
     tot = [l for l in sec.lines if l[0] == "TOTAUX"]
     col = defaultdict(int)
     EST_PREV[sec.ed], EST_THIS[sec.ed] = {}, {}
-    for loc, name, classes, boys, girls, gen, prev in data:
-        b, g, gen, prev, cl = nums(boys), nums(girls), nums(gen)[0], nums(prev)[0], nums(classes)[0]
+    for row in data:
+        if has_classes:
+            loc, name, classes, boys, girls, gen, prev = row
+            prev, cl = nums(prev)[0], nums(classes)[0]
+        else:
+            loc, name, boys, girls, gen = row
+            prev, cl = None, None
+        b, g, gen = nums(boys), nums(girls), nums(gen)[0]
         what = f"{sec.ed} {name}"
         check_block(out, what + " boys", b)
         check_block(out, what + " girls", g)
         CHK.eq(out, what + ": boys + girls TOTAUX vs TOTAUX GÉNÉRAUX", b[6] + g[6], gen)
         CHK.eq(out, what + ": all cells vs TOTAUX GÉNÉRAUX", ssum(b[:6]) + ssum(g[:6]), gen)
         d = dict(locality=loc, establishment=name)
-        ROWS[out].append(dict(sec.base(), year=year, **d, measure="classes", measure_fr="Nombre de classes",
-                              sex="total", sex_fr="", nationality="total", nationality_fr="", value=cl, flag=""))
+        if has_classes:
+            ROWS[out].append(dict(sec.base(), year=year, **d, measure="classes", measure_fr="Nombre de classes",
+                                  sex="total", sex_fr="", nationality="total", nationality_fr="", value=cl, flag=""))
         for sx, vals in ((SEX[0], b), (SEX[1], g)):
             nat_rows(out, sec, 0, year, dict(d, measure="pupils", measure_fr="Élèves"), vals, sx, (name,))
             for k in range(7):
                 col[(sx[0], k)] += vals[k] or 0
-        ROWS[out].append(dict(sec.base(), year=year - 1, **d, measure="pupils_total_previous_year",
-                              measure_fr="Totaux généraux de l'année précédente", sex="total", sex_fr="",
-                              nationality="total", nationality_fr="", value=prev, flag=""))
-        col["classes"] += cl or 0
+        if has_classes:
+            ROWS[out].append(dict(sec.base(), year=year - 1, **d, measure="pupils_total_previous_year",
+                                  measure_fr="Totaux généraux de l'année précédente", sex="total", sex_fr="",
+                                  nationality="total", nationality_fr="", value=prev, flag=""))
+            col["classes"] += cl or 0
+            col["prev"] += prev
+            EST_PREV[sec.ed][name] = prev
         col["gen"] += gen
-        col["prev"] += prev
-        EST_PREV[sec.ed][name] = prev
         EST_THIS[sec.ed][name] = gen
-    for _, _, classes, boys, girls, gen, prev in tot:
+    for row in tot:
+        if has_classes:
+            _, _, classes, boys, girls, gen, prev = row
+            CHK.eq(out, f"{sec.ed} classes column vs Totaux", col["classes"], nums(classes)[0])
+            CHK.eq(out, f"{sec.ed} previous-year column vs Totaux", col["prev"], nums(prev)[0])
+        else:
+            _, _, boys, girls, gen = row
         b, g = nums(boys), nums(girls)
-        CHK.eq(out, f"{sec.ed} classes column vs Totaux", col["classes"], nums(classes)[0])
         for sx, vals in (("male", b), ("female", g)):
             for k in range(7):
                 CHK.eq(out, f"{sec.ed} {sx} column {k} vs Totaux", col[(sx, k)], vals[k])
         CHK.eq(out, f"{sec.ed} TOTAUX GÉNÉRAUX column vs Totaux", col["gen"], nums(gen)[0])
-        CHK.eq(out, f"{sec.ed} previous-year column vs Totaux", col["prev"], nums(prev)[0])
-        EST_TOT[sec.ed] = (b, g, nums(gen)[0], nums(prev)[0])
+        EST_TOT[sec.ed] = (b, g, nums(gen)[0], nums(prev)[0] if has_classes else None)
 
 
 def t_by_class(sec, out):
@@ -286,7 +302,9 @@ def t_population(sec, out, store_codes):
     rows, compare = OrderedDict(), OrderedDict()
     for line in sec.lines:
         if line[0].startswith("compare"):
-            compare[int(line[0].split()[1])] = [nums(x) for x in line[1:]]
+            k = line[0].split()[1]
+            key = 1937 if k == "1937_total" else (int(k) if k.isdigit() else k)
+            compare[key] = [nums(x) for x in line[1:]]
         else:
             rows[line[0]] = (line[1], [nums(x) for x in line[2:]])
     both = len(next(iter(rows.values()))[1]) == 5
@@ -335,6 +353,8 @@ def t_population(sec, out, store_codes):
         for k in range(6):
             CHK.eq(out, f"{sec.ed} comparison {y} {NATS[k][0]}: boys + girls vs garçons et filles", b[k] + g[k],
                    bl[2][k])
+        if not isinstance(y, int):
+            continue
         for sx, vals in ((SEX[0], b), (SEX[1], g)):
             for k, (nat, nm, nf) in enumerate(NATS):
                 SERIES["education_school_population_series"].add(
@@ -1104,7 +1124,8 @@ def build(write=True):
             elif n == "population":
                 POP[ed] = t_population(sec, "education_school_population",
                                        ("public_primary", "civil_personality", "private", "secondary_courses",
-                                        "estab_primary_classes", "first_degree_establishments"))
+                                        "estab_primary_classes", "first_degree_establishments",
+                                        "secondary_2e_degre", "secondary_primary_elem"))
             elif n == "vocational":
                 t_vocational(sec)
             elif n == "quinquennial":

@@ -35,6 +35,6 @@ sgt1939 p. 23, view 29, lower table. Read on a native-resolution crop (0.6 scale
 - Row checks (public + subscribers vs total, consumption and receipts, 1935–1939): 10; failed 1:
   - sgt1939 p.23 1936 rec: public + subscribers vs total: cells give 7835770.64, printed 4835770.64 (difference -3000000.00)
   The 1936 receipts failure is the same misprint as in sgt1936 (7.835.770,64 printed 4.835.770,64), see `communes_gas_tunis.md`.
-- Overlap with `communes_gas_tunis` (1935–1936, sgt1939 against every earlier printing): 18 cells compared, 18 equal.
+- Overlap with `communes_gas_tunis` (1935–1936, sgt1939 against every earlier printing): 42 cells compared, 42 equal.
 - Cross-check with *Exploitation du gaz à Tunis* (same page): 1938 and 1939 public, subscriber and total consumption agree (see `communes_gas_operation.md`).
 - Flagged cells: none.

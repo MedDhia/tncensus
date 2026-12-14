@@ -2,13 +2,13 @@
 
 *Habous: other cessions (perpetual leases à enzel) by year, by group of beneficiaries and kind of habous.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1922, sgt1923. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1921, sgt1922, sgt1923. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 429, f453; sgt1923 (`bpt6k9105649x`): p. 441, f943.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 429, f225; sgt1922 (`bpt6k9105649x`): p. 429, f453; sgt1923 (`bpt6k9105649x`): p. 441, f943.
 
 Transcriptions: `../transcribed/colonisation_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_colonisation.py build`.
 
-Rows: 132. Years: 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923.
+Rows: 144. Years: 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923.
 
 Units: count and francs (`unit`); suggested value_type: mixed.
 
@@ -42,19 +42,20 @@ Survey of the whole chapter in every edition: `colonisation_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 60; passed: 58; failed: 2.
+- Checks against printed totals and identities: 90; passed: 87; failed: 3.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1921 p.429 (f225) enzel 1918: tot_n = fpub_n + fpriv_n + opub_n + opriv_n: cells give 17, printed 14 (difference -3)
   - sgt1922 p.429 (f453) enzel 1918: tot_n = fpub_n + fpriv_n + opub_n + opriv_n: cells give 17, printed 14 (difference -3)
   - sgt1923 p.441 (f943) enzel 1918: tot_n = fpub_n + fpriv_n + opub_n + opriv_n: cells give 17, printed 14 (difference -3)
 
-- Overlapping printings: 108 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 216 cell comparisons with other editions printing the same cell; 0 differences.
 
 - Flagged cells: none.
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (2 printings): sgt1922 f453, sgt1923 f943.
+- Read cell by cell on the page images (3 printings): sgt1921 f225, sgt1922 f453, sgt1923 f943.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

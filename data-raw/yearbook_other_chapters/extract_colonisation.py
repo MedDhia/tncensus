@@ -19,7 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # shared helper yb_tables.py
 import yb_tables
-from yb_tables import (COMMON, EDITIONS, ORDER, OUT, TR, Checks, coverage_lines, parse, select_latest, ssum,
+from yb_tables import (COMMON, EDITIONS, ORDER, OUT, TR, Checks, coverage_lines, is_total, parse, select_latest, ssum,
                        where, write_csv, write_notes, write_validation)
 
 CHAPTER = "Colonisation"
@@ -128,7 +128,7 @@ def cells_list(sec):
     out = []
     last_nature = ""
     for r in sec["rows"]:
-        if "cells" not in r or r["label"] in CARRY:
+        if "cells" not in r or r["label"] in CARRY or is_total(r["label"]):
             continue
         f = split(r["label"])
         origin = ""
@@ -190,7 +190,7 @@ def chk_list(sec, out):
                     CHK.eq(out, f"{where(sec)} {k}: Reports = previous page's A reporter", cmpv, c[k].value)
                 acc = dict(prev)
             continue
-        if r["label"] in ("reporter", "Totaux"):
+        if r["label"] == "reporter" or is_total(r["label"]):
             carry = {}
             for k in sec["cols"]:
                 got = ssum([acc[k] if acc else Decimal(0)] + [x["cells"][k].value or Decimal(0) for x in lines])
@@ -207,7 +207,8 @@ def chk_list(sec, out):
                 LAST_CARRY[key] = carry
             continue
         lines.append(r)
-        name = split(r["label"])[1]
+        parts = split(r["label"])
+        name = parts[1] if len(parts) > 1 else parts[0]
         if "total" in sec["cols"]:
             parts = [c[k].value for k in sec["cols"] if k not in ("area", "total")]
             if all(x is not None for x in parts):
@@ -240,7 +241,7 @@ def cells_recap(sec):
     out = []
     kind, kind_fr = RECAP_T[sec["table"]]
     for r in sec["rows"]:
-        if "cells" not in r or r["label"] == "Totaux":
+        if "cells" not in r or is_total(r["label"]):
             continue
         for c in sec["cols"]:
             if c in ("tot", "lotstot"):
@@ -271,12 +272,14 @@ def chk_recap(sec):
         if lots:
             CHK.eq(out, f"{where(sec)} {r['label']}: TOTAUX (lots) = ruraux + petite culture",
                    ssum(c[k].value for k in lots), c["lotstot"].value)
-    t = row(sec, "Totaux")
-    parts = [r for r in sec["rows"] if "cells" in r and r["label"] != "Totaux" and
-             not r["label"].startswith("Achats pour")]
-    for k in sec["cols"]:
-        CHK.eq(out, f"{where(sec)} {k}: Totaux = the two periods", ssum(r["cells"][k].value for r in parts),
-               t[k].value)
+    tots = [r for r in sec["rows"] if "cells" in r and is_total(r["label"])]
+    if tots:
+        t = tots[-1]["cells"]
+        parts = [r for r in sec["rows"] if "cells" in r and not is_total(r["label"]) and
+                 not r["label"].startswith("Achats pour")]
+        for k in sec["cols"]:
+            CHK.eq(out, f"{where(sec)} {k}: Totaux = the two periods", ssum(r["cells"][k].value for r in parts),
+                   t[k].value)
 
 
 FIX_M = {"families": ("families_settled", "Nombre de familles installées", "count"),
@@ -294,7 +297,7 @@ SALES_AREA = ("sales_realised_area", "Ventes réalisées : superficie", "hectare
 def cells_fixation(sec):
     out = []
     for r in sec["rows"]:
-        if "cells" not in r or r["label"] == "Totaux":
+        if "cells" not in r or is_total(r["label"]):
             continue
         f = split(r["label"])
         label, obs = f[0], (f[1] if len(f) > 1 else "")
@@ -336,7 +339,7 @@ def cells_regroup(sec):
         else ("reinstallation_domain_purchases", "Réinstallations effectuées sur des propriétés achetées par le "
                                                  "Domaine")
     for r in sec["rows"]:
-        if "cells" not in r or r["label"] in CARRY:
+        if "cells" not in r or r["label"] in CARRY or is_total(r["label"]):
             continue
         for c in sec["cols"]:
             cell = r["cells"][c]
@@ -368,7 +371,7 @@ def chk_regroup(sec):
             for k in sec["cols"]:
                 CHK.eq(out, f"{where(sec)} {k}: Report = A reporter", acc[k], r["cells"][k].value)
             continue
-        if r["label"] in ("reporter", "Totaux"):
+        if r["label"] == "reporter" or is_total(r["label"]):
             for k in sec["cols"]:
                 if r["cells"][k].value is None:
                     continue
@@ -528,8 +531,11 @@ def row_totals(sec, out, groups):
 
 
 def col_totals(sec, out):
-    t = row(sec, "TOTAL")
-    lines = [r for r in sec["rows"] if "cells" in r and r["label"] != "TOTAL"]
+    tots = [r for r in sec["rows"] if "cells" in r and is_total(r["label"])]
+    if not tots:
+        return
+    t = tots[-1]["cells"]
+    lines = [r for r in sec["rows"] if "cells" in r and not is_total(r["label"])]
     for k in sec["cols"]:
         CHK.eq(out, f"{where(sec)} {k}: TOTAL = sum of the lines", ssum(r["cells"][k].value for r in lines),
                t[k].value)
@@ -1101,6 +1107,8 @@ def write_survey():
 def build(write=True):
     secs = []
     for ed in ORDER:
+        if ed < "sgt1921":
+            continue
         p = TR / f"{PREFIX}_{ed}.txt"
         if p.exists():
             secs += parse(p, ed)

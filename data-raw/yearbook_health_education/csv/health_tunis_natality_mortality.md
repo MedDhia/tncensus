@@ -2,13 +2,13 @@
 
 *Comparative natality and mortality in Tunis, by nationality.*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views used: sgt1922 (`bpt6k9105649x`): p. 59, f83; sgt1923 (`bpt6k9105649x`): p. 65, f567; sgt1924 (`bpt6k9105649x`): p. 68, f1058; sgt1925 (`bpt6k9105650k`): p. 68, f92; sgt1926 (`bpt6k9105650k`): p. 77, f641; sgt1927 (`bpt6k91056510`): p. 75, f103; sgt1928 (`bpt6k91056510`): p. 75, f627; sgt1929 (`bpt6k9105652d`): p. 77, f105; sgt1930 (`bpt6k9105652d`): p. 81, f639; sgt1935 (`bpt6k9105653t`): p. 49, f69; sgt1936 (`bpt6k91056547`): p. 38, f49; sgt1939 (`bpt6k9105739w`): p. 39, f45.
+Pages and views used: sgt1921 (`bc6p06x1hnq`): p. 59, f40; sgt1922 (`bpt6k9105649x`): p. 59, f83; sgt1923 (`bpt6k9105649x`): p. 65, f567; sgt1924 (`bpt6k9105649x`): p. 68, f1058; sgt1925 (`bpt6k9105650k`): p. 68, f92; sgt1926 (`bpt6k9105650k`): p. 77, f641; sgt1927 (`bpt6k91056510`): p. 75, f103; sgt1928 (`bpt6k91056510`): p. 75, f627; sgt1929 (`bpt6k9105652d`): p. 77, f105; sgt1930 (`bpt6k9105652d`): p. 81, f639; sgt1931 (`bc6p06z32h3`): p. 87, f91; sgt1932 (`bc6p06xpg03`): p. 88, f57; sgt1933 (`bc6p06xpt1j`): p. 58, f42; sgt1934 (`bc6p06xk6pp`): p. 54, f40; sgt1935 (`bpt6k9105653t`): p. 49, f69; sgt1936 (`bpt6k91056547`): p. 38, f49; sgt1937 (`bc6p06xjj40`): p. 38, f22; sgt1938 (`bc6p06xkf8q`): p. 37, f21; sgt1939 (`bpt6k9105739w`): p. 39, f45.
 
 Transcriptions: `../transcribed/health_pop_<edition>.txt`, section `@tunis_natality_mortality`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_population.py build`. Per-check output: `health_validation.json`.
 
-Rows: 588. Years: 1922–1939 (12 years: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1935, 1936, 1939).
+Rows: 931. Years: 1921–1939 (18 years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1935, 1936, 1937, 1938, 1939).
 
 Printed once per edition, for the edition's own year; all editions are kept (SPEC_ADDENDUM rule 5).
 
@@ -37,7 +37,7 @@ Flagged misprints (`total_mismatch`, printed value kept): sgt1924 differences fo
 
 ## Validation
 
-- Checks against printed totals: 336; passed: 315; failed: 21.
+- Checks against printed totals: 532; passed: 485; failed: 47.
 
 Failed checks (printed values kept; every one was re-read on the page image and the printed figures are as transcribed; see the commentary above for the cells involved):
 
@@ -53,6 +53,28 @@ Failed checks (printed values kept; every one was re-read on the page image and 
   - sgt1928 natality col 1: rate vs deaths/population: cells give 30.763, printed 30.87
   - sgt1928 natality col 5: births - deaths vs difference: cells give 10, printed -10
   - sgt1930 natality col 2: rate vs deaths/population: cells give 20.552, printed 20.7
+  - sgt1931 natality col 2: rate vs deaths/population: cells give 23.347, printed 23.7
+  - sgt1932 tunis_natality_mortality row Mortalité rectifiée: cells vs row total: cells give 4223, printed 4217
+  - sgt1932 tunis_natality_mortality row Différence entre naissances et décès: cells vs row total: cells give 2309, printed 2246
+  - sgt1932 natality col 0: births - deaths vs difference: cells give 741, printed 672
+  - sgt1932 natality col 2: deaths - non-residents (- stillbirths) vs rectified: cells give 431, printed 437
+  - sgt1932 natality col 3: births - deaths vs difference: cells give 921, printed 776
+  - sgt1932 natality col 4: deaths - non-residents (- stillbirths) vs rectified: cells give 104, printed 107
+  - sgt1932 natality col 5: deaths - non-residents (- stillbirths) vs rectified: cells give 38, printed 35
+  - sgt1933 tunis_natality_mortality row Mortalité rectifiée: cells vs row total: cells give 4223, printed 4217
+  - sgt1933 tunis_natality_mortality row Différence entre naissances et décès: cells vs row total: cells give 2309, printed 2246
+  - sgt1933 natality col 0: births - deaths vs difference: cells give 741, printed 672
+  - sgt1933 natality col 2: deaths - non-residents (- stillbirths) vs rectified: cells give 431, printed 437
+  - sgt1933 natality col 3: births - deaths vs difference: cells give 921, printed 776
+  - sgt1933 natality col 4: deaths - non-residents (- stillbirths) vs rectified: cells give 104, printed 107
+  - sgt1933 natality col 5: deaths - non-residents (- stillbirths) vs rectified: cells give 38, printed 35
+  - sgt1934 tunis_natality_mortality row Mortalité rectifiée: cells vs row total: cells give 4223, printed 4217
+  - sgt1934 tunis_natality_mortality row Différence entre naissances et décès: cells vs row total: cells give 2309, printed 2246
+  - sgt1934 natality col 0: births - deaths vs difference: cells give 741, printed 672
+  - sgt1934 natality col 2: deaths - non-residents (- stillbirths) vs rectified: cells give 431, printed 437
+  - sgt1934 natality col 3: births - deaths vs difference: cells give 921, printed 776
+  - sgt1934 natality col 4: deaths - non-residents (- stillbirths) vs rectified: cells give 104, printed 107
+  - sgt1934 natality col 5: deaths - non-residents (- stillbirths) vs rectified: cells give 38, printed 35
   - sgt1935 tunis_natality_mortality row Mortalité rectifiée: cells vs row total: cells give 4623, printed 4624
   - sgt1935 tunis_natality_mortality row Différence entre naissances et décès: cells vs row total: cells give 2551, printed 2313
   - sgt1935 natality col 4: deaths - non-residents (- stillbirths) vs rectified: cells give 97, printed 96
@@ -60,6 +82,10 @@ Failed checks (printed values kept; every one was re-read on the page image and 
   - sgt1935 natality col 5: births - deaths vs difference: cells give 11, printed 96
   - sgt1936 tunis_natality_mortality row Différence entre naissance et décès: cells vs row total: cells give 2545, printed 2445
   - sgt1936 natality col 4: births - deaths vs difference: cells give -33, printed 55
+  - sgt1937 tunis_natality_mortality row Nombre de décès: cells vs row total: cells give 6282, printed 6281
+  - sgt1937 tunis_natality_mortality row Différence entre naissance et décès: cells vs row total: cells give 1983, printed 1884
+  - sgt1937 natality col 1: deaths - non-residents (- stillbirths) vs rectified: cells give 3203, printed 3202
+  - sgt1937 natality col 5: births - deaths vs difference: cells give -23, printed 64
   - sgt1939 tunis_natality_mortality row Mortalité rectifiée: cells vs row total: cells give 2599, printed 5956
   - sgt1939 natality col 1: deaths - non-residents (- stillbirths) vs rectified: cells give 3730, printed 373
 

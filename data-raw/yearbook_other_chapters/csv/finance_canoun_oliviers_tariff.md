@@ -2,13 +2,13 @@
 
 *Tax on olive trees (canoun des oliviers): taxable trees by caïdat and tariff.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views: sgt1922 (`bpt6k9105649x`): p. 194, f218, p. 195, f219; sgt1923 (`bpt6k9105649x`): p. 206, f708, p. 207, f709; sgt1924 (`bpt6k9105649x`): p. 214, f1204, p. 215, f1205; sgt1925 (`bpt6k9105650k`): p. 250, f274, p. 251, f275; sgt1926 (`bpt6k9105650k`): p. 226, f790, p. 227, f791; sgt1927 (`bpt6k91056510`): p. 224, f252, p. 225, f253; sgt1928 (`bpt6k91056510`): p. 224, f776, p. 225, f777; sgt1929 (`bpt6k9105652d`): p. 226, f254, p. 227, f255; sgt1930 (`bpt6k9105652d`): p. 226, f788, p. 227, f789.
+Pages and views: sgt1921 (`bc6p06x1hnq`): p. 194, f108, p. 195, f108; sgt1922 (`bpt6k9105649x`): p. 194, f218, p. 195, f219; sgt1923 (`bpt6k9105649x`): p. 206, f708, p. 207, f709; sgt1924 (`bpt6k9105649x`): p. 214, f1204, p. 215, f1205; sgt1925 (`bpt6k9105650k`): p. 250, f274, p. 251, f275; sgt1926 (`bpt6k9105650k`): p. 226, f790, p. 227, f791; sgt1927 (`bpt6k91056510`): p. 224, f252, p. 225, f253; sgt1928 (`bpt6k91056510`): p. 224, f776, p. 225, f777; sgt1929 (`bpt6k9105652d`): p. 226, f254, p. 227, f255; sgt1930 (`bpt6k9105652d`): p. 226, f788, p. 227, f789; sgt1931 (`bc6p06z32h3`): p. 236, f211, p. 237, f211.
 
 Transcriptions: `../transcribed/finance_canoun_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_finance_canoun.py build`.
 
-Rows: 3272. Years: 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930.
+Rows: 4047. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931.
 
 Unit: number of trees; value_type: count.
 
@@ -36,7 +36,7 @@ Footnotes: none printed under these tables.
 
 ## Validation
 
-- Checks against printed totals and identities: 706; passed: 657; failed: 49.
+- Checks against printed totals and identities: 865; passed: 791; failed: 74.
 
 Every failure was re-read on zoomed native-resolution crops; printed values are kept. Explanation, by edition:
 
@@ -51,6 +51,9 @@ Every failure was re-read on zoomed native-resolution crops; printed values are 
 
 Failed checks:
 
+  - sgt1921 oliviers_tariff Totaux t3: sum of the lines (f108): cells give 299376, printed 299373 (difference -3)
+  - sgt1921 oliviers_tariff Totaux t5: sum of the lines (f108): cells give 330301, printed 330001 (difference -300)
+  - sgt1921 oliviers_tariff Totaux tot: sum of the lines (f108): cells give 8323403, printed 8432502 (difference 109099)
   - sgt1922 oliviers_tariff Totaux t6: sum of the lines (f219): cells give 1011961, printed 1011951 (difference -10)
   - sgt1923 oliviers_tariff Totaux t6: sum of the lines (f709): cells give 1036430, printed 103643 (difference -932787)
   - sgt1923 oliviers_tariff Totaux t9: sum of the lines (f709): cells give 1987890, printed 1988190 (difference 300)
@@ -69,6 +72,20 @@ Failed checks:
   - sgt1929 oliviers_tariff Totaux tot: sum of the lines (f255): cells give 10103328, printed 10103329 (difference 1)
   - sgt1930 oliviers_tariff Totaux t5: sum of the lines (f789): cells give 1059222, printed 1059221 (difference -1)
   - sgt1930 oliviers_tariff Totaux dime: sum of the lines (f789): cells give 2486323, printed 2486318 (difference -5)
+  - sgt1931 oliviers_tariff Totaux t2: sum of the lines (f211): cells give 163945, printed 164085 (difference 140)
+  - sgt1931 oliviers_tariff Totaux t3: sum of the lines (f211): cells give 933845, printed 933871 (difference 26)
+  - sgt1931 oliviers_tariff Totaux t4: sum of the lines (f211): cells give 1457174, printed 1457128 (difference -46)
+  - sgt1931 oliviers_tariff Totaux t5: sum of the lines (f211): cells give 1126333, printed 1425833 (difference 299500)
+  - sgt1931 oliviers_tariff Totaux t6: sum of the lines (f211): cells give 932934, printed 932942 (difference 8)
+  - sgt1931 oliviers_tariff Totaux t7: sum of the lines (f211): cells give 384148, printed 384144 (difference -4)
+  - sgt1931 oliviers_tariff Totaux t8: sum of the lines (f211): cells give 416826, printed 416693 (difference -133)
+  - sgt1931 oliviers_tariff Totaux t9: sum of the lines (f211): cells give 2110138, printed 2110738 (difference 600)
+  - sgt1921 oliviers_tariff Mahdia: TOTAL = tariff columns: cells give 876296, printed 876293 (difference -3)
+  - sgt1921 oliviers_tariff Sousse: TOTAL = tariff columns: cells give 1375845, printed 1375545 (difference -300)
+  - sgt1921 oliviers_tariff Kairouan: TOTAL = tariff columns: cells give 8404, printed 8379 (difference -25)
+  - sgt1921 oliviers_tariff Djelass: TOTAL = tariff columns: cells give 157598, printed 114592 (difference -43006)
+  - sgt1921 oliviers_tariff Gafsa: TOTAL = tariff columns: cells give 66173, printed 6365 (difference -59808)
+  - sgt1921 oliviers_tariff Hammama: TOTAL = tariff columns: cells give 26003, printed 19743 (difference -6260)
   - sgt1922 oliviers_tariff Monastir: TOTAL = tariff columns: cells give 1520553, printed 1520543 (difference -10)
   - sgt1923 oliviers_tariff Zaghouan: TOTAL = tariff columns: cells give 84219, printed 82972 (difference -1247)
   - sgt1923 oliviers_tariff Majeur: TOTAL = tariff columns: cells give 1638, printed 1938 (difference 300)
@@ -93,6 +110,14 @@ Failed checks:
   - sgt1929 oliviers_tariff 1re Région (Bizerte) ; Souk-el-Arba ; Souk-el-Khemis: TOTAL = tariff columns: cells give 4657, printed 4656 (difference -1)
   - sgt1930 oliviers_tariff 1re Région (Bizerte) ; Bizerte ; Bizerte: TOTAL = tariff columns: cells give 429239, printed 429234 (difference -5)
   - sgt1930 oliviers_tariff 2me Région (Tunis) ; Grombalia ; Cap-Bon - Nabeul: TOTAL = tariff columns: cells give 404739, printed 404738 (difference -1)
+  - sgt1931 oliviers_tariff 4me Région ; Sousse ; Souassi: TOTAL = tariff columns: cells give 124780, printed 124880 (difference 100)
+  - sgt1931 oliviers_tariff Territoires militaires du Sud ;  ; Matmata: TOTAL = tariff columns: cells give 108729, printed 108741 (difference 12)
+  - sgt1931 oliviers_tariff Territoires militaires du Sud ;  ; Ouerghema: TOTAL = tariff columns: cells give 194505, printed 194484 (difference -21)
+  - sgt1931 oliviers_tariff Totaux: TOTAL = tariff columns: cells give 10725656, printed 10425656 (difference -300000)
+  - sgt1921 oliviers_tariff Djelass: TOTAL = a) 20 ans imposables: cells give 109099, printed 114592 (difference 5493)
+  - sgt1921 oliviers_tariff Gafsa: TOTAL = a) 20 ans imposables: cells give 114592, printed 6365 (difference -108227)
+  - sgt1921 oliviers_tariff Hammama: TOTAL = a) 20 ans imposables: cells give 6365, printed 19743 (difference 13378)
+  - sgt1921 oliviers_tariff Djerid: TOTAL = a) 20 ans imposables: cells give 19743, printed 0 (difference -19743)
   - sgt1922 oliviers_tariff Totaux: TOTAL = a) 20 ans imposables: cells give 9094191, printed 9094192 (difference 1)
   - sgt1923 oliviers_tariff Kairouan: TOTAL = a) 20 ans imposables: cells give 15115, printed 15415 (difference 300)
   - sgt1925 oliviers_tariff 2me Région (Tunis) ; Grombalia ; Cap-Bon - Nabeul: TOTAL = a) 20 ans imposables: cells give 337466, printed 377466 (difference 40000)
@@ -144,7 +169,7 @@ Failed checks:
 
 ## Image versus OCR
 
-- Read cell by cell on native-resolution crops of the page images (strips of rows, gutter columns on both views of the spread, every failing check re-read zoomed): sgt1922 f218, sgt1922 f219, sgt1923 f708, sgt1923 f709, sgt1924 f1204, sgt1924 f1205, sgt1925 f274, sgt1925 f275, sgt1926 f790, sgt1926 f791, sgt1927 f252, sgt1927 f253, sgt1928 f776, sgt1928 f777, sgt1929 f254, sgt1929 f255, sgt1930 f788, sgt1930 f789.
+- Read cell by cell on native-resolution crops of the page images (strips of rows, gutter columns on both views of the spread, every failing check re-read zoomed): sgt1921 f108, sgt1921 f108, sgt1922 f218, sgt1922 f219, sgt1923 f708, sgt1923 f709, sgt1924 f1204, sgt1924 f1205, sgt1925 f274, sgt1925 f275, sgt1926 f790, sgt1926 f791, sgt1927 f252, sgt1927 f253, sgt1928 f776, sgt1928 f777, sgt1929 f254, sgt1929 f255, sgt1930 f788, sgt1930 f789, sgt1931 f211, sgt1931 f211.
 - The Gallica OCR was not used (no cell is flagged `ocr_corrected`).
 
 Survey of the canoun tables in every edition: `finance_canoun_survey.md`.

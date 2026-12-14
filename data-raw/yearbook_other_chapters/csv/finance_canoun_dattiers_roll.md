@@ -2,13 +2,13 @@
 
 *Tax on date palms (canoun des dattiers): trees taxed and not taxed on the European and indigenous rolls, articles and individual accounts.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views: sgt1922 (`bpt6k9105649x`): p. 190, f214, p. 191, f215; sgt1923 (`bpt6k9105649x`): p. 202, f704, p. 203, f705; sgt1924 (`bpt6k9105649x`): p. 210, f1200, p. 211, f1201; sgt1925 (`bpt6k9105650k`): p. 246, f270, p. 247, f271; sgt1926 (`bpt6k9105650k`): p. 222, f786, p. 223, f787; sgt1927 (`bpt6k91056510`): p. 220, f248, p. 221, f249; sgt1928 (`bpt6k91056510`): p. 220, f772, p. 221, f773; sgt1929 (`bpt6k9105652d`): p. 222, f250, p. 223, f251; sgt1930 (`bpt6k9105652d`): p. 222, f784, p. 223, f785.
+Pages and views: sgt1921 (`bc6p06x1hnq`): p. 190, f106, p. 191, f106; sgt1922 (`bpt6k9105649x`): p. 190, f214, p. 191, f215; sgt1923 (`bpt6k9105649x`): p. 202, f704, p. 203, f705; sgt1924 (`bpt6k9105649x`): p. 210, f1200, p. 211, f1201; sgt1925 (`bpt6k9105650k`): p. 246, f270, p. 247, f271; sgt1926 (`bpt6k9105650k`): p. 222, f786, p. 223, f787; sgt1927 (`bpt6k91056510`): p. 220, f248, p. 221, f249; sgt1928 (`bpt6k91056510`): p. 220, f772, p. 221, f773; sgt1929 (`bpt6k9105652d`): p. 222, f250, p. 223, f251; sgt1930 (`bpt6k9105652d`): p. 222, f784, p. 223, f785; sgt1931 (`bc6p06z32h3`): p. 232, f209, p. 233, f209.
 
 Transcriptions: `../transcribed/finance_canoun_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_finance_canoun.py build`.
 
-Rows: 540. Years: 1922, 1923, 1924, 1926, 1927, 1928, 1929, 1930.
+Rows: 660. Years: 1921, 1922, 1923, 1924, 1926, 1927, 1928, 1929, 1930, 1931.
 
 Units: trees, articles (entries of the matrice) and accounts (comptes individuels), see `unit`; value_type: mixed (counts of three kinds).
 
@@ -43,7 +43,7 @@ Footnotes: none printed under these tables.
 
 ## Validation
 
-- Checks against printed totals and identities: 450; passed: 443; failed: 7.
+- Checks against printed totals and identities: 550; passed: 539; failed: 11.
 
 Every failure was re-read on zoomed native-resolution crops; printed values are kept. Explanation, by edition:
 
@@ -53,13 +53,17 @@ Every failure was re-read on zoomed native-resolution crops; printed values are 
 
 Failed checks:
 
+  - sgt1921 dattiers_roll Totaux e_cm_i: sum of the lines (f106): cells give 9246, printed 9250 (difference 4)
   - sgt1922 dattiers_roll Totaux i_dg_n: sum of the lines (f214): cells give 60136, printed 60135 (difference -1)
   - sgt1925 dattiers_roll Totaux i_cm_i: sum of the lines (f270): cells give 1130479, printed 1130481 (difference 2)
+  - sgt1921 dattiers_roll L'Arad communs: imposés E + I = a) 20 ans imposables: cells give 272314, printed 272318 (difference 4)
   - sgt1922 dattiers_roll Totaux degla: non imposés E + I = a) mâles + Total des jeunes: cells give 62550, printed 62551 (difference 1)
   - sgt1925 dattiers_roll 5e Région ;  ; Gafsa communs: non imposés E + I = a) mâles + Total des jeunes: cells give 19492, printed 25492 (difference 6000)
   - sgt1925 dattiers_roll Territoires militaires ;  ; Nefzaoua communs: imposés E + I = a) 20 ans imposables: cells give 224428, printed 224430 (difference 2)
   - sgt1927 dattiers_roll Territoires militaires ;  ; Ouerghemma communs: imposés E + I = a) 20 ans imposables: cells give 24562, printed 74562 (difference 50000)
   - sgt1927 dattiers_roll Totaux communs: imposés E + I = a) 20 ans imposables: cells give 1088003, printed 1138003 (difference 50000)
+  - sgt1931 dattiers_roll 5e Région ;  ; Tozeur communs: non imposés E + I = a) mâles + Total des jeunes: cells give 255818, printed 255813 (difference -5)
+  - sgt1931 dattiers_roll Totaux communs: non imposés E + I = a) mâles + Total des jeunes: cells give 1173840, printed 1173835 (difference -5)
 
 - Flagged cells: total_mismatch: 2.
 
@@ -68,7 +72,7 @@ Failed checks:
 
 ## Image versus OCR
 
-- Read cell by cell on native-resolution crops of the page images (strips of rows, gutter columns on both views of the spread, every failing check re-read zoomed): sgt1922 f214, sgt1922 f215, sgt1923 f704, sgt1923 f705, sgt1924 f1200, sgt1924 f1201, sgt1925 f270, sgt1925 f271, sgt1926 f786, sgt1926 f787, sgt1927 f248, sgt1927 f249, sgt1928 f772, sgt1928 f773, sgt1929 f250, sgt1929 f251, sgt1930 f784, sgt1930 f785.
+- Read cell by cell on native-resolution crops of the page images (strips of rows, gutter columns on both views of the spread, every failing check re-read zoomed): sgt1921 f106, sgt1921 f106, sgt1922 f214, sgt1922 f215, sgt1923 f704, sgt1923 f705, sgt1924 f1200, sgt1924 f1201, sgt1925 f270, sgt1925 f271, sgt1926 f786, sgt1926 f787, sgt1927 f248, sgt1927 f249, sgt1928 f772, sgt1928 f773, sgt1929 f250, sgt1929 f251, sgt1930 f784, sgt1930 f785, sgt1931 f209, sgt1931 f209.
 - The Gallica OCR was not used (no cell is flagged `ocr_corrected`).
 
 Survey of the canoun tables in every edition: `finance_canoun_survey.md`.

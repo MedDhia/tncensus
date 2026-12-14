@@ -2,9 +2,9 @@
 
 *Pavement concessions: café terraces (chairs and tables of lemonade sellers) and street stalls (goods of all kinds): number, surface and receipts, per commune.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
+Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1934, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 37, f61; sgt1923 (`bpt6k9105649x`): p. 41, f543; sgt1924 (`bpt6k9105649x`): p. 41, f1031; sgt1925 (`bpt6k9105650k`): p. 41, f65; sgt1926 (`bpt6k9105650k`): p. 49, f613; sgt1927 (`bpt6k91056510`): p. 49, f77; sgt1928 (`bpt6k91056510`): p. 49, f601; sgt1929 (`bpt6k9105652d`): p. 49, f77; sgt1930 (`bpt6k9105652d`): p. 51, f609; sgt1935 (`bpt6k9105653t`): p. 27, f47.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 37, f29; sgt1922 (`bpt6k9105649x`): p. 37, f61; sgt1923 (`bpt6k9105649x`): p. 41, f543; sgt1924 (`bpt6k9105649x`): p. 41, f1031; sgt1925 (`bpt6k9105650k`): p. 41, f65; sgt1926 (`bpt6k9105650k`): p. 49, f613; sgt1927 (`bpt6k91056510`): p. 49, f77; sgt1928 (`bpt6k91056510`): p. 49, f601; sgt1929 (`bpt6k9105652d`): p. 49, f77; sgt1930 (`bpt6k9105652d`): p. 51, f609; sgt1931 (`bc6p06z32h3`): p. 55, f63; sgt1932 (`bc6p06xpg03`): p. 55, f40; sgt1934 (`bc6p06xk6pp`): p. 27, f26; sgt1935 (`bpt6k9105653t`): p. 27, f47.
 
 Rebuild: `python3 data-raw/yearbook_other_chapters/extract_communes.py build` (transcriptions `../transcribed/communes_terraces_<edition>.txt`).
 
@@ -36,8 +36,8 @@ Printed totals: sgt1922–sgt1925 every column (TOTAUX), sgt1926 and sgt1927 the
 
 ## Validation
 
-Rows: 3510.
-Checks (terraces): 26; failed: 13.
+Rows: 4890.
+Checks (terraces): 32; failed: 13.
   - sgt1922 p.37 communes terr_surf: cells give 80350.30, printed total 79750.30 (difference -600.00)
   - sgt1922 p.37 communes stall_surf: cells give 118138.23, printed total 118238.23 (difference 100.00)
   - sgt1924 p.41 communes terr_surf: cells give 239618.50, printed total 239613.50 (difference -5.00)
@@ -51,7 +51,7 @@ Checks (terraces): 26; failed: 13.
   - sgt1925 p.41 communes stall_prod: cells give 291286.46, printed total 291186.46 (difference -100.00)
   - sgt1926 p.49 communes stall_prod: cells give 262687.49, printed total 263016.49 (difference 329.00)
   - sgt1927 p.49 communes stall_prod: cells give 261758.00, printed total 261714 (difference -44.00)
-Flagged cells: not_applicable: 186.
+Flagged cells: not_applicable: 230.
   - sgt1923 Gafsa stalls_number: not_applicable — printed text: Gafsa: stall_n printed "Divers"
   - sgt1923 Kef (Le) terraces_number: not_applicable — printed text: Kef (Le): "Concédés à l'adjudicataire" printed across the row
   - sgt1923 Kef (Le) terraces_surface_m2: not_applicable — printed text: Kef (Le): "Concédés à l'adjudicataire" printed across the row
@@ -199,6 +199,50 @@ Flagged cells: not_applicable: 186.
   - sgt1930 Monastir terraces_receipts: not_applicable — printed text: Monastir: "prod. affermés avec les marchés" across columns 3-5
   - sgt1930 Monastir stalls_number: not_applicable — printed text: Monastir: "prod. affermés avec les marchés" across columns 3-5
   - sgt1930 Monastir stalls_surface_m2: not_applicable — printed text: Monastir: "prod. affermés avec les marchés" across columns 3-5
+  - sgt1931 Béja terraces_receipts: not_applicable — printed text: Béja: terr_prod printed "Droits concédés à un adjudicataire"
+  - sgt1934 Béja terraces_number: not_applicable
+  - sgt1934 Béja terraces_surface_m2: not_applicable
+  - sgt1934 Béja terraces_receipts: not_applicable
+  - sgt1934 Béja stalls_number: not_applicable
+  - sgt1934 Béja stalls_surface_m2: not_applicable
+  - sgt1934 Carthage stalls_surface_m2: not_applicable
+  - sgt1934 Ebba-Ksour terraces_number: not_applicable
+  - sgt1934 Ebba-Ksour terraces_surface_m2: not_applicable
+  - sgt1934 Ebba-Ksour terraces_receipts: not_applicable
+  - sgt1934 Ebba-Ksour stalls_number: not_applicable
+  - sgt1934 Ebba-Ksour stalls_surface_m2: not_applicable
+  - sgt1934 Ebba-Ksour stalls_receipts: not_applicable
+  - sgt1934 El-Djem terraces_number: not_applicable
+  - sgt1934 El-Djem terraces_surface_m2: not_applicable
+  - sgt1934 El-Djem terraces_receipts: not_applicable
+  - sgt1934 El-Djem stalls_number: not_applicable
+  - sgt1934 El-Djem stalls_surface_m2: not_applicable
+  - sgt1934 El-Djem stalls_receipts: not_applicable
+  - sgt1934 Gabès stalls_number: not_applicable
+  - sgt1934 Gabès stalls_surface_m2: not_applicable
+  - sgt1934 Gabès stalls_receipts: not_applicable
+  - sgt1934 Grombalia stalls_number: not_applicable
+  - sgt1934 Grombalia stalls_surface_m2: not_applicable
+  - sgt1934 Monastir terraces_number: not_applicable
+  - sgt1934 Monastir terraces_surface_m2: not_applicable
+  - sgt1934 Monastir terraces_receipts: not_applicable
+  - sgt1934 Monastir stalls_number: not_applicable
+  - sgt1934 Monastir stalls_surface_m2: not_applicable
+  - sgt1934 Monastir stalls_receipts: not_applicable
+  - sgt1934 M'Saken terraces_number: not_applicable
+  - sgt1934 M'Saken terraces_surface_m2: not_applicable
+  - sgt1934 M'Saken terraces_receipts: not_applicable
+  - sgt1934 M'Saken stalls_number: not_applicable
+  - sgt1934 M'Saken stalls_surface_m2: not_applicable
+  - sgt1934 M'Saken stalls_receipts: not_applicable
+  - sgt1934 Tabarka terraces_number: not_applicable
+  - sgt1934 Tabarka terraces_surface_m2: not_applicable
+  - sgt1934 Zaghouan terraces_number: not_applicable
+  - sgt1934 Zaghouan terraces_surface_m2: not_applicable
+  - sgt1934 Zaghouan terraces_receipts: not_applicable
+  - sgt1934 Zaghouan stalls_number: not_applicable
+  - sgt1934 Zaghouan stalls_surface_m2: not_applicable
+  - sgt1934 Zaghouan stalls_receipts: not_applicable
   - sgt1935 Ebba-Ksour terraces_number: not_applicable — printed text: Ebba-Ksour: "Produits affermés" across the row
   - sgt1935 Ebba-Ksour terraces_surface_m2: not_applicable — printed text: Ebba-Ksour: "Produits affermés" across the row
   - sgt1935 Ebba-Ksour terraces_receipts: not_applicable — printed text: Ebba-Ksour: "Produits affermés" across the row

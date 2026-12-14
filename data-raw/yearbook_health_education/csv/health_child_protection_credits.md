@@ -2,13 +2,13 @@
 
 *Credits reserved for child-protection and child-assistance works, by work (sgt1924–sgt1930).*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930. Source gallica.bnf.fr / BnF.
+Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / BnF.
 
-Pages and views of the stored values: sgt1924 (`bpt6k9105649x`): p. 52, f1042, p. 53, f1043; sgt1925 (`bpt6k9105650k`): p. 52, f76, p. 53, f77; sgt1926 (`bpt6k9105650k`): p. 60, f624, p. 61, f625; sgt1927 (`bpt6k91056510`): p. 60, f88, p. 61, f89; sgt1928 (`bpt6k91056510`): p. 60, f612, p. 61, f613; sgt1929 (`bpt6k9105652d`): p. 62, f90; sgt1930 (`bpt6k9105652d`): p. 65, f623, p. 66, f624.
+Pages and views of the stored values: sgt1924 (`bpt6k9105649x`): p. 52, f1042, p. 53, f1043; sgt1925 (`bpt6k9105650k`): p. 52, f76, p. 53, f77; sgt1926 (`bpt6k9105650k`): p. 60, f624, p. 61, f625; sgt1927 (`bpt6k91056510`): p. 60, f88, p. 61, f89; sgt1928 (`bpt6k91056510`): p. 60, f612, p. 61, f613; sgt1929 (`bpt6k9105652d`): p. 62, f90; sgt1930 (`bpt6k9105652d`): p. 65, f623, p. 66, f624; sgt1931 (`bc6p06z32h3`): p. 71, f76, p. 72, f77; sgt1932 (`bc6p06xpg03`): p. 71, f48.
 
 Transcriptions: `../transcribed/health_finance_<edition>.txt`, sections `[child_protection]`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_finance.py build`. Per-check output: `health_finance_validation.json`.
 
-Rows: 266. Years: 1924–1930. Unit of `value`: francs; amounts are as printed, centimes kept as decimals (printed » = 0).
+Rows: 520. Years: 1924–1932. Unit of `value`: francs; amounts are as printed, centimes kept as decimals (printed » = 0).
 
 Printed once per edition; all editions are kept (SPEC_ADDENDUM rule 5).
 
@@ -45,7 +45,7 @@ Failed checks: sgt1925 and sgt1929 articles sum to 50 less than the printed TOTA
 
 ## Validation
 
-- Checks against printed totals: 140; passed: 134; failed: 6.
+- Checks against printed totals: 191; passed: 184; failed: 7.
 
 Failed checks (printed values kept, unless a flag below says otherwise; `L<n>` = line of the transcription file). See the commentary above for which ones were re-read on the page images and which are repeated identically in several printings:
 
@@ -55,11 +55,13 @@ Failed checks (printed values kept, unless a flag below says otherwise; `L<n>` =
   - sgt1929 child_protection TOTAUX (line 135) col 2: cells give 483350, printed 483400
   - sgt1930 child_protection TOTAUX (line 156) col 1: cells give 148800, printed 148000
   - sgt1930 child_protection TOTAUX (line 156): titles vs total: cells give 1161400, printed 1162200
+  - sgt1931 child_protection art 2.F.3 Complément de la dépense d'acquisition d: titles vs total: cells give 53000, printed 116000
 
 - Flagged cells: none.
 
 ## Cross-check with the main budget
 
-Total of the child-protection table against the article of the main budget that reserves the credit (same edition): 7 comparisons, 6 equal.
+Total of the child-protection table against the article of the main budget that reserves the credit (same edition): 8 comparisons, 6 equal.
   - sgt1929: child-protection TOTAUX 483400 vs main-budget article(s) 'Crédits réservés, suivant le tableau de répartition annexe, ' 483000; 'Versement au fonds de réserve du 5 % sur le montant du budge' 43950
+  - sgt1931: child-protection TOTAUX 226062.5 vs main-budget article(s) "Assistance privée, Chapitre II : Œuvres d'assistance spécial" 1341300
 

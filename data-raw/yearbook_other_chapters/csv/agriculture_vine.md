@@ -2,13 +2,13 @@
 
 *Vineyards: number of vine growers and vineyard area by contrôle civil and nationality.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1922, sgt1923, sgt1924, sgt1925. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1932, sgt1933, sgt1934, sgt1937, sgt1938. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1922 (`bpt6k9105649x`): p. 226, f250; sgt1923 (`bpt6k9105649x`): p. 238, f740; sgt1924 (`bpt6k9105649x`): p. 252, f1242; sgt1925 (`bpt6k9105650k`): p. 280, f304.
+Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 226, f124; sgt1922 (`bpt6k9105649x`): p. 226, f250; sgt1923 (`bpt6k9105649x`): p. 238, f740; sgt1924 (`bpt6k9105649x`): p. 252, f1242; sgt1925 (`bpt6k9105650k`): p. 280, f304; sgt1932 (`bc6p06xpg03`): p. 248, f138; sgt1933 (`bc6p06xpt1j`): p. 136, f81; sgt1934 (`bc6p06xk6pp`): p. 132, f79; sgt1937 (`bc6p06xjj40`): p. 98, f52; sgt1938 (`bc6p06xkf8q`): p. 98, f52.
 
 Transcriptions: `../transcribed/agriculture_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_agriculture.py build`.
 
-Rows: 638. Years: 1922, 1923, 1924, 1925.
+Rows: 1496. Years: 1921, 1922, 1923, 1924, 1925, 1932, 1933, 1934, 1937, 1938.
 
 Units: growers and hectares (`unit`); value_type: mixed.
 
@@ -43,10 +43,15 @@ Survey of the whole chapter in every edition: `agriculture_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 194; passed: 181; failed: 13.
+- Checks against printed totals and identities: 476; passed: 444; failed: 32.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1921 p.226 (f124) vine fr_ha: lines vs TOTAUX: cells give 10232.18, printed 10226.18 (difference -6.00)
+  - sgt1921 p.226 (f124) vine gt20_n: lines vs TOTAUX: cells give 228, printed 237 (difference 9)
+  - sgt1921 p.226 (f124) vine gt20_ha: lines vs TOTAUX: cells give 14461, printed 14464 (difference 3)
+  - sgt1921 p.226 (f124) vine Bizerte: nationalities vs TOTAUX (ha): cells give 920.90, printed 923.90 (difference 3.00)
+  - sgt1921 p.226 (f124) vine Tabarka: nationalities vs TOTAUX (ha): cells give 60.50, printed 51.50 (difference -9.00)
   - sgt1922 p.226 (f250) vine it_ha: lines vs TOTAUX: cells give 12841.67, printed 12889.37 (difference 47.70)
   - sgt1922 p.226 (f250) vine tot_n: lines vs TOTAUX: cells give 2439, printed 2499 (difference 60)
   - sgt1922 p.226 (f250) vine tot_ha: lines vs TOTAUX: cells give 23706.81, printed 23706.80 (difference -0.01)
@@ -60,6 +65,20 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1923 p.238 (f740) vine TOTAUX: nationalities vs TOTAUX (ha): cells give 24595.90, printed 24695.90 (difference 100.00)
   - sgt1925 p.280 (f304) vine tot_n: lines vs TOTAUX: cells give 2941, printed 2811 (difference -130)
   - sgt1925 p.280 (f304) vine TOTAUX: nationalities vs TOTAUX (n): cells give 2941, printed 2811 (difference -130)
+  - sgt1933 p.136 (f81) vine fr_n: lines vs TOTAUX: cells give 1356, printed 1347 (difference -9)
+  - sgt1933 p.136 (f81) vine it_n: lines vs TOTAUX: cells give 2084, printed 2094 (difference 10)
+  - sgt1933 p.136 (f81) vine tot_ha: lines vs TOTAUX: cells give 50605.90, printed 50606.00 (difference 0.10)
+  - sgt1933 p.136 (f81) vine 2e Région ; Tunis ; Tunis: nationalities vs TOTAUX (n): cells give 1679, printed 1680 (difference 1)
+  - sgt1933 p.136 (f81) vine 5e Région ; Sfax ; Sfax: nationalities vs TOTAUX (ha): cells give 262.35, printed 282.25 (difference 19.90)
+  - sgt1933 p.136 (f81) vine Totaux: nationalities vs TOTAUX (ha): cells give 50586.00, printed 50606.00 (difference 20.00)
+  - sgt1934 p.132 (f79) vine it_ha: lines vs TOTAUX: cells give 27341.75, printed 27401.75 (difference 60.00)
+  - sgt1934 p.132 (f79) vine 2e Région ; Tunis ; Grombalia: nationalities vs TOTAUX (ha): cells give 19767.30, printed 19827.30 (difference 60.00)
+  - sgt1937 p.98 (f52) vine oth_ha: lines vs TOTAUX: cells give 473.60, printed 270.65 (difference -202.95)
+  - sgt1937 p.98 (f52) vine tot_n: lines vs TOTAUX: cells give 3104, printed 3128 (difference 24)
+  - sgt1937 p.98 (f52) vine tot_ha: lines vs TOTAUX: cells give 42264.50, printed 42264.70 (difference 0.20)
+  - sgt1937 p.98 (f52) vine Totaux: nationalities vs TOTAUX (n): cells give 3104, printed 3128 (difference 24)
+  - sgt1937 p.98 (f52) vine 5e Région ; Sfax ; Djerba: nationalities vs TOTAUX (ha): cells give 211.00, printed 8.05 (difference -202.95)
+  - sgt1937 p.98 (f52) vine Totaux: nationalities vs TOTAUX (ha): cells give 42264.50, printed 42264.70 (difference 0.20)
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
@@ -70,6 +89,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (4 printings): sgt1922 f250, sgt1923 f740, sgt1924 f1242, sgt1925 f304.
+- Read cell by cell on the page images (10 printings): sgt1921 f124, sgt1922 f250, sgt1923 f740, sgt1924 f1242, sgt1925 f304, sgt1932 f138, sgt1933 f81, sgt1934 f79, sgt1937 f52, sgt1938 f52.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

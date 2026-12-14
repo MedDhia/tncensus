@@ -18,7 +18,7 @@ sub('README.md',r'\*\* \d+ tables \([\d,]+ cells\)',f'** {n} tables ({rows:,} ce
 sub('README.md',r'# List the \d+ transcribed tables',f'# List the {n} transcribed tables')
 sub('README.md',r'\| `colonial_place_crosswalk` \| Crosswalk Table \| [\d,]+ \|',f'| `colonial_place_crosswalk` | Crosswalk Table | {len(x):,} |')
 sub('README.md',r'\([\d,]+ links, [\d,]+ with coordinates\)',f'({link:,} links, {coord:,} with coordinates)')
-sub('R/data.R',r"data\.frame\} with [\d,]+ rows and 16 columns",f"data.frame}} with {len(x):,} rows and 16 columns")
+sub('R/data.R',r"(data\.frame\} with )[\d,]+( rows and 16 columns:\n#' \\describe\{\n#'   \\item\{level\})",rf"\g<1>{len(x):,}\g<2>")
 sub('R/data.R',r"no fuzzy matching is done\. Of the [\d,]+",f"no fuzzy matching is done. Of the {len(l):,}")
 sub('R/data.R',r"locality rows, [\d,]+ are linked \([\d,]+ with",f"locality rows, {link:,} are linked ({coord:,} with")
 for p in ('DESCRIPTION','man/tncensus-package.Rd'):

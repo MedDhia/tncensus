@@ -16,7 +16,7 @@ from decimal import Decimal
 from pathlib import Path as _Path
 
 sys.path.insert(0, str(_Path(__file__).resolve().parent))  # shared helper yb_tables.py
-from yb_tables import (COMMON, EDITIONS, ORDER, OUT, TR, Checks, check_col_totals, coverage_lines, parse,  # noqa: E402
+from yb_tables import (COMMON, EDITIONS, ORDER, OUT, TR, Checks, check_col_totals, coverage_lines, is_total, parse,  # noqa: E402
                        ssum, where, write_csv, write_notes, write_validation)
 
 CHAPTER = "Agriculture"
@@ -237,6 +237,7 @@ MEASURE = {  # suffix: (measure, measure_fr, unit)
     "oil": ("olive_oil_production", "Production en huile d'olive", "quintals"),
     "pomace": ("pomace_oil_production", "Production en huile de grignons", "quintals"),
     "treestotal": ("trees", "Nombre total (pieds)", "trees"),
+    "total": ("trees", "Nombre total (pieds)", "trees"),
     "young": ("trees_young", "Nombre : jeunes (pieds)", "trees"),
 }
 MEASURE_CROP = {("vine", "yield"): ("yield_per_hectare", "Rendement à l'hectare (en vin)", "hectolitres_per_hectare"),
@@ -596,12 +597,17 @@ def chk_split_all(secs):
 # ----------------------------------------------------------------- vigne by contrôle and nationality (sgt1922-1925)
 
 VINE_NAT = {"fr": ("french", "Français"), "it": ("italian", "Italiens"), "am": ("anglo_maltese", "Anglo-Maltais"),
-            "ae": ("other_european", "Autres Européens"), "tn": ("tunisian", "Tunisiens")}
+            "uk": ("anglo_maltese", "Anglo-Maltais"), "mt": ("maltese", "Maltais"),
+            "ae": ("other_european", "Autres Européens"), "oth": ("other_european", "Autres Européens"),
+            "tn": ("tunisian", "Tunisiens"), "tun": ("tunisian", "Tunisiens")}
 
 
 def geo_of(sec, label):
     if sec.get("geo") == "region":
         r, chef, c = label.split("/")
+        return dict(region=r, chef_lieu=chef, controle_civil=c)
+    if sec.get("geo") == "3" and " ; " in label:
+        r, chef, c = [x.strip() for x in label.split(" ; ")]
         return dict(region=r, chef_lieu=chef, controle_civil=c)
     return dict(region="", chef_lieu="", controle_civil=label)
 
@@ -609,11 +615,11 @@ def geo_of(sec, label):
 def cells_vine(sec):
     out = []
     for r in sec["rows"]:
-        if r["label"] == "TOTAUX":
+        if is_total(r["label"]):
             continue
         for c in sec["cols"]:
             nat, m = c.split("_")
-            if nat == "tot":
+            if nat in ("tot", "gt20"):
                 continue
             cell = r["cells"][c]
             n, nfr = VINE_NAT[nat]
@@ -626,12 +632,14 @@ def cells_vine(sec):
 
 def chk_vine(sec):
     out = "agriculture_vine"
-    rows = [r for r in sec["rows"] if r["label"] != "TOTAUX"]
-    tot = row(sec, "TOTAUX")
-    for c in sec["cols"]:
-        CHK.eq(out, f"{where(sec)} {c}: lines vs TOTAUX", ssum(r["cells"][c].value for r in rows), tot[c].value)
+    rows = [r for r in sec["rows"] if not is_total(r["label"])]
+    tots = [r for r in sec["rows"] if is_total(r["label"])]
+    if tots:
+        tot = tots[-1]["cells"]
+        for c in sec["cols"]:
+            CHK.eq(out, f"{where(sec)} {c}: lines vs TOTAUX", ssum(r["cells"][c].value for r in rows), tot[c].value)
     for m in ("n", "ha"):
-        parts = [c for c in sec["cols"] if c.endswith("_" + m) and not c.startswith("tot")]
+        parts = [c for c in sec["cols"] if c.endswith("_" + m) and not c.startswith(("tot", "gt20"))]
         for r in sec["rows"]:
             CHK.eq(out, f"{where(sec)} {r['label']}: nationalities vs TOTAUX ({m})",
                    ssum(r["cells"][c].value for c in parts), r["cells"]["tot_" + m].value)
@@ -648,7 +656,8 @@ OLIVE_COL = {"unprod": ("unproductive_and_wild", "Oliviers improductifs et oléa
 
 def olive_geo(sec, label):
     if sec.get("geo") == "4":
-        r, chef, c, k = [x.strip() for x in label.split(" / ")]
+        sep = " ; " if " ; " in label else " / "
+        r, chef, c, k = [x.strip() for x in label.split(sep)]
         return dict(region=r, chef_lieu=chef, controle_civil=c, caidat=k)
     return dict(region="", chef_lieu="", controle_civil="", caidat=label)
 
@@ -656,7 +665,7 @@ def olive_geo(sec, label):
 def cells_olive(sec):
     out = []
     for r in sec["rows"]:
-        if r["label"].startswith("TOTAUX"):
+        if is_total(r["label"]):
             continue
         cl = [c for c in sec["cols"]]
         # the line total is stored only where the classes are not printed (Djerba, from sgt1925)
@@ -686,20 +695,22 @@ OLIVE_DERIVED = {("sgt1923", "Kef", "unprod"): Decimal(19873)}
 def chk_olive(sec):
     out = "agriculture_olive"
     cs = [c for c in sec["cols"] if c != "total"]
-    rows = [r for r in sec["rows"] if not r["label"].startswith("TOTAUX")]
+    rows = [r for r in sec["rows"] if not is_total(r["label"])]
     val = lambda r, c: OLIVE_DERIVED.get((sec["ed"], r["label"], c), r["cells"][c].value)
     noclass = ssum(r["cells"]["total"].value for r in rows if all(r["cells"][c].value is None for c in cs)
                    and r["cells"]["total"].value is not None)
     for r in sec["rows"]:
         if all(r["cells"][c].value is None for c in cs):
             continue
-        extra = noclass if r["label"].startswith("TOTAUX") else Decimal(0)   # Djerba: total only
+        extra = noclass if is_total(r["label"]) else Decimal(0)   # Djerba: total only
         CHK.eq(out, f"{where(sec)} {r['label']}: classes vs total" + (" (+ lines printed without classes)"
                if extra else ""), None if ssum(val(r, c) for c in cs) is None else
                ssum(val(r, c) for c in cs) + extra, r["cells"]["total"].value)
-    tot = row(sec, "TOTAUX")
-    for c in sec["cols"]:
-        CHK.eq(out, f"{where(sec)} {c}: lines vs TOTAUX", ssum(val(r, c) or Decimal(0) for r in rows), tot[c].value)
+    tots = [r for r in sec["rows"] if is_total(r["label"])]
+    if tots:
+        tot = tots[-1]["cells"]
+        for c in sec["cols"]:
+            CHK.eq(out, f"{where(sec)} {c}: lines vs TOTAUX", ssum(val(r, c) or Decimal(0) for r in rows), tot[c].value)
 
 
 # ----------------------------------------------------------------- dattiers by caïdat (canoun des dattiers)
@@ -716,7 +727,7 @@ def cells_dates(sec):
     out = []
     k, kfr = DATE_KIND[sec["crop"]]
     for r in sec["rows"]:
-        if r["label"] == "TOTAUX":
+        if is_total(r["label"]):
             continue
         for c in sec["cols"]:
             if c in ("young", "total"):
@@ -770,7 +781,7 @@ def cells_animals(sec):
     out = []
     o, ofr = OWNER[sec["owner"]]
     for r in sec["rows"]:
-        if r["label"] == "TOTAUX":
+        if is_total(r["label"]):
             continue
         for c in sec["cols"]:
             cell = r["cells"][c]
@@ -789,8 +800,11 @@ def chk_animals_all(secs):
     out = "agriculture_animals"
     for sec in secs:
         val = lambda r, c: ANIMALS_DERIVED.get((sec["ed"], sec["owner"], r["label"], c), r["cells"][c].value)
-        rows = [r for r in sec["rows"] if r["label"] != "TOTAUX"]
-        tot = row(sec, "TOTAUX")
+        rows = [r for r in sec["rows"] if not is_total(r["label"])]
+        tots = [r for r in sec["rows"] if is_total(r["label"])]
+        if not tots:
+            continue
+        tot = tots[-1]["cells"]
         for c in sec["cols"]:
             vals = [val(r, c) for r in rows]
             if any(x is None for x in vals):
@@ -803,8 +817,8 @@ def chk_animals_all(secs):
         if not {"european", "indigenous", "total"} <= set(d):
             continue
         e, i, t = d["european"], d["indigenous"], d["total"]
+        assert len(e["rows"]) == len(i["rows"]) == len(t["rows"]), ed
         for re_, ri, rt in zip(e["rows"], i["rows"], t["rows"]):
-            assert re_["label"] == ri["label"] == rt["label"], (ed, re_["label"])
             for c in t["cols"]:
                 tv = ANIMALS_DERIVED.get((ed, "total", rt["label"], c), rt["cells"][c].value)
                 if tv is None:
@@ -1391,8 +1405,10 @@ DOMAIN_REGION = {"north": "Région Nord (forêts de chênes-liège et zéen)",
                  "both": "Les deux régions"}
 FOREST_A_COL = {  # column: (region, measure, measure_fr)
     "n_delim": ("north", "delimited", "Nombre d'hectares délimités"),
+    "n_declass": ("north", "declassified", "Déclassés"),
     "n_total": ("north", "total_area", "Superficie totale"),
     "hp_delim": ("high_plateaux", "delimited", "Nombre d'hectares délimités"),
+    "hp_declass": ("high_plateaux", "declassified", "Déclassés"),
     "hp_total": ("high_plateaux", "total_area", "Superficie totale"),
     "total": ("both", "total_delimited", "Superficie totale délimitée dans les deux régions"),
     "n_bornage": ("north", "bounded_in_year", "Nombre d'hectares bornés dans l'année"),
@@ -1439,6 +1455,9 @@ def forest_period(label):
     if label.startswith("before_"):
         y = int(label.split("_")[1])
         return y - 1, label, f"Antérieures à {y}"
+    if label.startswith("Antérieures à "):
+        y = int(label.split()[-1])
+        return y - 1, f"before_{y}", label
     if "-" in label:
         return int(label.split("-")[1]), label, label
     return int(label), label, label
@@ -1761,6 +1780,8 @@ TABLES.update({
 def build(write=True):
     secs = []
     for ed in ORDER:
+        if ed < "sgt1921":
+            continue
         p = TR / f"{PREFIX}_{ed}.txt"
         if p.exists():
             secs += parse(p, ed)

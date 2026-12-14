@@ -4,6 +4,7 @@ Tables of the tax on date palms and olive trees in the *Finances* chapter (see `
 
 | edition | ark | views | transcribed |
 |---|---|---|---|
+| sgt1921 | `bc6p06x1hnq` |  | yes, every cell read on the image |
 | sgt1922 | `bpt6k9105649x` | f212 / f213 dattiers a) (1er novembre 1922); f214 / f215 b) (upper half) and c) (lower half); f216 / f217 oliviers a); f218 / f219 b); f220 / f221 c) | yes, every cell read on the image |
 | sgt1923 | `bpt6k9105649x` | f702 / f703 dattiers a) (1923); f704 / f705 b) and c); f706 / f707 oliviers a); f708 / f709 b); f710 / f711 c) | yes, every cell read on the image |
 | sgt1924 | `bpt6k9105649x` | f1198 / f1199 dattiers a) (1924); f1200 / f1201 b) and c); f1202 / f1203 oliviers a); f1204 / f1205 b); f1206 / f1207 c) | yes, every cell read on the image |
@@ -13,18 +14,24 @@ Tables of the tax on date palms and olive trees in the *Finances* chapter (see `
 | sgt1928 | `bpt6k91056510` | f770 / f771 dattiers a) (1928); f772 / f773 b) and c); f774 / f775 oliviers a); f776 / f777 b); f778 / f779 c) | yes, every cell read on the image |
 | sgt1929 | `bpt6k9105652d` | f248 / f249 dattiers a) (1929); f250 / f251 b) and c); f252 / f253 oliviers a); f254 / f255 b); f256 / f257 c) | yes, every cell read on the image |
 | sgt1930 | `bpt6k9105652d` | f782 / f783 dattiers a) (1930); f784 / f785 b) and c); f786 / f787 oliviers a); f788 / f789 b); f790 / f791 c) | yes, every cell read on the image |
+| sgt1931 | `bc6p06z32h3` |  | yes, every cell read on the image |
+| sgt1932 | `bc6p06xpg03` |  | yes, every cell read on the image |
+| sgt1933 | `bc6p06xpt1j` |  | yes, every cell read on the image |
+| sgt1934 | `bc6p06xk6pp` |  | yes, every cell read on the image |
 | sgt1935 | `bpt6k9105653t` | f134 / f135 canoun des dattiers (1935); f136 / f137 canoun des oliviers (1935) | yes, every cell read on the image |
+| sgt1937 | `bc6p06xjj40` |  | yes, every cell read on the image |
+| sgt1938 | `bc6p06xkf8q` |  | yes, every cell read on the image |
 
 ## CSV
 
 | CSV | rows | editions | checks | failed | flagged |
 |---|---|---|---|---|---|
-| `finance_canoun_dattiers_age` | 2244 | sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 sgt1935 | 724 | 10 | 2 |
-| `finance_canoun_dattiers_tariff` | 405 | sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 | 315 | 0 | 0 |
-| `finance_canoun_dattiers_roll` | 540 | sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 | 450 | 7 | 2 |
-| `finance_canoun_oliviers_age` | 7058 | sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 sgt1935 | 906 | 54 | 61 |
-| `finance_canoun_oliviers_tariff` | 3272 | sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 | 706 | 49 | 38 |
-| `finance_canoun_oliviers_roll` | 2336 | sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 | 1912 | 72 | 22 |
+| `finance_canoun_dattiers_age` | 3960 | sgt1921 sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 sgt1931 sgt1932 sgt1933 sgt1934 sgt1935 sgt1937 sgt1938 | 1244 | 26 | 2 |
+| `finance_canoun_dattiers_tariff` | 495 | sgt1921 sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 sgt1931 | 385 | 0 | 0 |
+| `finance_canoun_dattiers_roll` | 660 | sgt1921 sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 sgt1931 | 550 | 11 | 2 |
+| `finance_canoun_oliviers_age` | 10798 | sgt1921 sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 sgt1931 sgt1932 sgt1933 sgt1934 sgt1935 | 1304 | 120 | 61 |
+| `finance_canoun_oliviers_tariff` | 4047 | sgt1921 sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 sgt1931 | 865 | 74 | 38 |
+| `finance_canoun_oliviers_roll` | 2856 | sgt1921 sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 sgt1931 | 2325 | 78 | 22 |
 
 ## Image reading
 

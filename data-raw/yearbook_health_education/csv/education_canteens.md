@@ -2,17 +2,17 @@
 
 *School canteens: portions served.*
 
-Source: *Statistique générale de la Tunisie*, chapter "Instruction publique et beaux-arts" (VII; VI in sgt1936 and sgt1939), editions sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter "Instruction publique et beaux-arts" (VII; VI in sgt1936 and sgt1939), editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views used: sgt1922 (`bpt6k9105649x`): p. 125, f149; sgt1923 (`bpt6k9105649x`): p. 131, f633; sgt1924 (`bpt6k9105649x`): p. 133, f1123; sgt1925 (`bpt6k9105650k`): p. 135, f159; sgt1926 (`bpt6k9105650k`): p. 145, f709; sgt1927 (`bpt6k91056510`): p. 143, f171; sgt1928 (`bpt6k91056510`): p. 143, f695; sgt1929 (`bpt6k9105652d`): p. 145, f173; sgt1930 (`bpt6k9105652d`): p. 149, f707; sgt1935 (`bpt6k9105653t`): p. 85, f105; sgt1936 (`bpt6k91056547`): p. 63, f74; sgt1939 (`bpt6k9105739w`): p. 67, f73.
+Pages and views used: sgt1921 (`bc6p06x1hnq`): p. 125, f73; sgt1922 (`bpt6k9105649x`): p. 125, f149; sgt1923 (`bpt6k9105649x`): p. 131, f633; sgt1924 (`bpt6k9105649x`): p. 133, f1123; sgt1925 (`bpt6k9105650k`): p. 135, f159; sgt1926 (`bpt6k9105650k`): p. 145, f709; sgt1927 (`bpt6k91056510`): p. 143, f171; sgt1928 (`bpt6k91056510`): p. 143, f695; sgt1929 (`bpt6k9105652d`): p. 145, f173; sgt1930 (`bpt6k9105652d`): p. 149, f707; sgt1931 (`bc6p06z32h3`): p. 155, f141; sgt1932 (`bc6p06xpg03`): p. 155, f90; sgt1933 (`bc6p06xpt1j`): p. 95, f60; sgt1934 (`bc6p06xk6pp`): p. 91, f58; sgt1935 (`bpt6k9105653t`): p. 85, f105; sgt1936 (`bpt6k91056547`): p. 63, f74; sgt1937 (`bc6p06xjj40`): p. 63, f34; sgt1938 (`bc6p06xkf8q`): p. 63, f34; sgt1939 (`bpt6k9105739w`): p. 67, f73.
 
 Transcriptions: `../transcribed/education_sum_<edition>.txt`; rebuild with `python3 data-raw/yearbook_health_education/extract_education_summary.py build`. Per-check output: `education_summary_validation.json`.
 
-Rows: 30. Years: 1921–1939 (15 years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1934, 1935, 1936, 1938, 1939).
+Rows: 40. Years: 1920–1939.
 
 Printed for overlapping year windows: every cell of a year is taken from the **latest** edition that prints that year (SPEC_ADDENDUM rule 4; `census` = that edition) and every other printing of the same cell is compared below. Duplicate printings are not stored.
 
-Years printed by each edition: sgt1922 1921, 1922; sgt1923 1922, 1923; sgt1924 1923, 1924; sgt1925 1924, 1925; sgt1926 1925, 1926; sgt1927 1926, 1927; sgt1928 1927, 1928; sgt1929 1928, 1929; sgt1930 1929, 1930; sgt1935 1934, 1935; sgt1936 1935, 1936; sgt1939 1938, 1939.
+Years printed by each edition: sgt1921 1920, 1921; sgt1922 1921, 1922; sgt1923 1922, 1923; sgt1924 1923, 1924; sgt1925 1924, 1925; sgt1926 1925, 1926; sgt1927 1926, 1927; sgt1928 1927, 1928; sgt1929 1928, 1929; sgt1930 1929, 1930; sgt1931 1930, 1931; sgt1932 1931, 1932; sgt1933 1932, 1933; sgt1934 1933, 1934; sgt1935 1934, 1935; sgt1936 1935, 1936; sgt1937 1936, 1937; sgt1938 1937, 1938; sgt1939 1938, 1939.
 
 ## Columns
 
@@ -38,8 +38,12 @@ Printed totals (TOTAUX, Totaux généraux, subtotals, A reporter) are not stored
 
 ## Validation
 
-- Checks against printed totals: 24; passed: 24; failed: 0.
+- Checks against printed totals: 38; passed: 38; failed: 0.
 
-- Overlapping printings: 18 cell comparisons between editions; 0 differences.
+- Overlapping printings: 36 cell comparisons between editions; 1 differences.
+
+| year | cell | edition | printed | latest edition | printed | stored (edition, flag) |
+|---|---|---|---|---|---|---|
+| 1938 | free | sgt1938 | 344383 | sgt1939 | 295327 | 295327 (sgt1939) |
 
 - Flagged cells: none.
