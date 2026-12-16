@@ -1,0 +1,239 @@
+# SGT 1916 — Propriété Immobilière
+# Source: sgt_1916_bc6p06xk9vb.pdf (pp. 73-80; views 48-52)
+# img: all
+# Note: @cases (Restant/Entrées/Jugées) is omitted in SGT 1916 (p. 73 has only @activity).
+# Note: in @pending_age, 1906 partial prints 7 (sum 5+1=6).
+# Note: in @requisitions, 1901 french+foreign+tunisian=219+267+412=898 vs number=907; 1902 number prints 727 in table a) and 725 in table c).
+# Note: in @titles, 1910 subdivision+judgment=571+363=934 vs total=922; 1912=715+402=1117 vs 1126.
+
+@activity view=48 page=73 year=1916
+cols: tunis sousse total
+Réquisitions d'immatriculation dont le Tribunal Mixte a été saisi depuis le 1er janvier 1916 | 76 12 88
+Audiences tenues depuis le 1er janvier 1916 | 41 12 53
+Jugements définitifs prononçant l'immatriculation | 59 43 102
+Jugements définitifs prononçant le rejet de la réquisition | 7 6 13
+Jugements définitifs prononçant la radiation à la demande des parties | 6 4 10
+Jugements avant faire droit | 67 51 118
+Jugements sur requête tendant à la rectification d'erreurs matérielles | 0 0 0
+Enquêtes sur les lieux effectuées par les magistrats | 36 28 64
+Expertises effectuées par des hommes de l'art | 0 0 0
+
+@pending view=49 page=74 year=1916 heads="A B C 1 2 3 1 2 3"
+cols: T.A T.B S.C D.1 D.2 D.3 C.1 C.2 C.3 partial
+I.1° Procédure préliminaire de publicité et de bornage | 237 232 180 0 0 0 0 0 0 649
+I.2° Instances pendantes devant une autre juridiction | 0 0 0 0 0 0 0 0 0 0
+I.3° Causes diverses | 10 13 2 0 0 0 0 7 8 40
+II.1° Procédure d'oppositions en cours | 23 27 97 0 5 1 0 0 0 153
+II.2° Exécution de mesures préparatoires | 54 64 111 0 0 0 0 26 28 283
+III.1° Fixées au rôle | 15 0 37 0 0 0 0 4 4 60
+III.2° En délibéré | 0 0 0 0 0 0 0 0 0 0
+TOTAL des réquisitions | 339 336 427 0 5 1 0 37 40 1185
+V. Requêtes pour rectifications d'erreurs matérielles | 0 0 0 0 0 0 0 0 0 0
+
+@pending_groups view=49 page=74 year=1916
+cols: general
+I. Réquisitions en suspens pour causes indépendantes | 689
+II. Réquisitions à l'instruction | 436
+III. Réquisitions à l'audience | 60
+TOTAL | 1185
+
+@pending_age view=49 page=74 year=1916
+cols: T.A T.B S.C D.1 D.2 D.3 C.1 C.2 C.3 partial
+1904 | 0 0 1 0 0 0 0 0 0 1
+1905 | 0 0 3 0 0 0 0 0 1 4
+1906 | 0 0 5 0 0 0 0 0 1 7
+1907 | 3 4 14 0 0 0 0 0 0 21
+1908 | 5 13 23 0 0 0 0 0 3 44
+1909 | 4 14 16 0 0 0 0 1 2 37
+1910 | 10 17 29 0 0 0 0 6 4 66
+1911 | 18 26 50 0 0 0 0 3 5 102
+1912 | 21 22 77 0 0 0 0 8 13 141
+1913 | 67 43 106 0 4 1 0 19 11 251
+1914 | 133 132 78 0 1 0 0 0 0 344
+1915 | 35 31 13 0 0 0 0 0 0 79
+1916 | 43 33 12 0 0 0 0 0 0 88
+TOTAL | 339 336 427 0 5 1 0 37 40 1185
+
+@legal_status view=49 page=75 year=1916
+cols: imm.tunis imm.sousse rej.tunis rej.sousse rad.tunis rad.sousse total
+melk | 38 37 5 2 5 4 91
+enzel | 18 2 0 4 1 0 25
+habous | 3 4 2 0 0 0 9
+TOTAUX | 59 43 7 6 6 4 125
+
+@charges view=49 page=75 year=1916
+cols: imm.tunis imm.sousse rej.tunis rej.sousse rad.tunis rad.sousse total
+Montant des rentes d'enzel inscrites | 3390.85 1085 0 0 120 0 4595.85
+Montant des rentes d'enzel déclarées | 0 0 0 0 0 0 0
+Montant des hypothèques inscrites | 396116.65 150870 0 0 23000 0 569986.65
+Montant des hypothèques déclarées | 0 0 0 3500 0 0 3500
+TOTAUX | 399507.50 151955 0 3500 23120 0 578082.50
+
+@charges_summary view=49 page=75 year=1916
+cols: value
+Nombre total des immeubles | 125
+TOTAL des rentes d'enzels inscrites | 4475.85
+TOTAL des hypothèques inscrites | 546986.65
+
+@location view=49 page=75 year=1916
+cols: imm.tunis imm.sousse rej.tunis rej.sousse rad.tunis rad.sousse total
+Immeubles urbains - melk | 13 17 5 2 2 1 40
+Immeubles urbains - enzel | 13 2 0 0 1 0 16
+Immeubles urbains - habous | 3 1 0 0 0 0 4
+TOTAL des immeubles urbains | 29 20 5 2 3 1 60
+Immeubles ruraux - melk | 25 20 1 0 3 3 52
+Immeubles ruraux - enzel | 5 0 0 4 0 0 9
+Immeubles ruraux - habous | 0 3 1 0 0 0 4
+TOTAL des immeubles ruraux | 30 23 2 4 3 3 65
+TOTAL GÉNÉRAL | 59 43 7 6 6 4 125
+
+@areas view=50 page=76 year=1916
+cols: imm.tunis imm.sousse ref.tunis ref.sousse total
+Immeubles urbains - melk | 114.7331 285.0700 347.7785 837.6400 1585.2216
+Immeubles urbains - enzel | 5.7536 527.0000 0.0160 0 532.7696
+Immeubles urbains - habous | 1350.7811 406.0000 0 0 1756.7811
+Immeubles ruraux - melk | 3175.0459 11671.7100 274.1132 10129.6282 25250.4973
+Immeubles ruraux - enzel | 51.6341 0 0 0 51.6341
+Immeubles ruraux - habous | 0 31005.6761 467.5610 417.0000 31890.2371
+TOTAUX | 4697.9478 43895.4561 1089.4687 11384.2682 61067.1408
+
+@oppositions view=50 page=76 year=1916
+cols: tunis sousse total
+accueillies | 97 64 161
+rejetées | 28 39 67
+suivies de désistements | 97 74 171
+NOMBRE TOTAL des oppositions | 222 177 399
+
+@claimant_status view=50 page=76 year=1916
+cols: imm.tunis imm.sousse rej.tunis rej.sousse ren.tunis ren.sousse total
+Propriétaires ou co-propriétaires | 102 59 86 12 11 15 285
+Enzélistes ou co-enzélistes | 0 3 0 0 0 0 3
+Détenteurs de droits réels divers | 0 0 0 0 0 0 0
+TOTAUX | 102 62 86 12 11 15 288
+
+@claimant_nationality view=50 page=77 year=1916
+cols: imm.tunis imm.sousse rej.tunis rej.sousse ren.tunis ren.sousse total
+Français | 21 7 2 1 2 0 33
+Italiens | 13 8 2 0 1 0 24
+Anglais | 5 2 0 0 0 0 7
+Grecs | 0 0 0 0 2 0 2
+Tunisiens | 63 45 82 11 6 15 222
+Allemands | 0 0 0 0 0 0 0
+Espagnols | 0 0 0 0 0 0 0
+Divers | 0 0 0 0 0 0 0
+Droits réels divers | 0 0 0 0 0 0 0
+TOTAUX | 102 62 86 12 11 15 288
+
+@requisitions view=51 page=78 years=1886-1916
+cols: french foreign tunisian number area value
+1886 | 18 3 2 23 13432 1373280
+1887 | 8 2 5 15 4862 414257
+1888 | 19 7 7 33 24735 1090417
+1889 | 33 8 3 44 10515 915339
+1890 | 33 8 4 45 38107 1710997
+1891 | 24 7 3 34 6955 1022727
+1892 | 156 51 86 293 88515 7676605
+1893 | 275 84 108 467 252056 13198059
+1894 | 208 159 134 501 38799 10333640
+1895 | 254 164 153 571 157868 13209934
+1896 | 230 180 211 621 43674 10089497
+1897 | 199 187 182 568 21332 12438849
+1898 | 224 206 236 666 28810 9674701
+1899 | 197 171 346 714 62231 8566761
+1900 | 150 217 346 713 31284 7870503
+1901 | 219 267 412 907 59210 11493363
+1902 | 246 208 273 727 62133 9633881
+1903 | 202 168 291 661 134657 7919390
+1904 | 186 154 360 700 78851 9223800
+1905 | 176 149 399 724 86404 9827500
+1906 | 137 327 144 608 62341 7986500
+1907 | 147 97 271 515 97109 11133000
+1908 | 140 85 296 521 63962 8313000
+1909 | 107 238 77 422 20809 6786700
+1910 | 107 83 200 390 22955 5174200
+1911 | 118 82 217 417 20793 6328200
+1912 | 110 116 224 450 28388 7301103
+1913 | 133 79 237 449 38455 7502369
+1914 | 105 69 169 343 40600 9217926
+1915 | 24 21 35 80 3228 1643370
+1916 | 19 21 46 86 2043 1501274
+TOTAUX | 4204 3618 5486 13308 1645413 220571142
+
+@value_brackets view=51 page=78 years=1886-1916
+cols: le_3000 3001_12000 12001_60000 ge_60001 total
+1886 | 5 6 5 7 23
+1887 | 2 6 5 2 15
+1888 | 6 14 6 7 33
+1889 | 8 16 13 7 44
+1890 | 9 14 17 5 45
+1891 | 4 11 13 6 34
+1892 | 74 106 83 30 293
+1893 | 148 156 115 48 467
+1894 | 137 199 134 31 501
+1895 | 175 248 119 29 571
+1896 | 189 261 142 29 621
+1897 | 188 222 130 28 568
+1898 | 202 271 164 29 666
+1899 | 285 266 144 19 714
+1900 | 292 267 134 20 713
+1901 | 296 385 199 27 907
+1902 | 270 262 171 24 727
+1903 | 293 216 130 22 661
+1904 | 285 262 127 26 700
+1905 | 314 238 151 21 724
+1906 | 188 256 145 19 608
+1907 | 155 204 127 29 515
+1908 | 166 224 106 25 521
+1909 | 109 187 107 19 422
+1910 | 90 185 106 9 390
+1911 | 105 187 109 16 417
+1912 | 135 174 123 18 450
+1913 | 119 192 115 23 449
+1914 | 84 142 97 20 343
+1915 | 22 42 13 3 80
+1916 | 17 36 27 6 86
+TOTAUX | 4372 5255 3077 604 13308
+
+@titles view=51 page=79 years=1886-1916
+cols: total_titles subdivision judgment area value
+1886 | 0 0 0 0 0
+1887 | 7 0 7 1856.9291 226140
+1888 | 37 17 20 7277.5539 1246845
+1889 | 48 19 29 14334.7160 954234
+1890 | 66 15 51 18071.0283 966915
+1891 | 57 13 44 10032.5294 924487
+1892 | 49 15 34 6811.0090 1440576
+1893 | 234 34 200 35957.6600 3516803
+1894 | 347 81 266 13785.7743 5592561
+1895 | 512 152 360 38085.2200 6061374
+1896 | 587 234 353 28397.3800 12198359
+1897 | 871 237 634 33752.2300 12187878
+1898 | 923 255 668 113517.8715 15166773
+1899 | 714 336 378 25003.9995 8734006
+1900 | 1076 441 635 30739.1523 8779134
+1901 | 1301 354 947 197553.4255 13847453
+1902 | 1217 487 730 52011.4780 12170351
+1903 | 966 413 553 21255.1907 8144689
+1904 | 1428 565 863 86570.1567 12003643
+1905 | 1215 733 482 64054.4561 7193570
+1906 | 944 571 373 26000.0000 4937418
+1907 | 850 470 380 20000.0000 5078608
+1908 | 859 496 363 97629.3364 5729176
+1909 | 860 576 284 17044.8060 5631504
+1910 | 922 571 363 32178.7842 5213063
+1911 | 993 675 318 23711.6126 5990907
+1912 | 1126 715 402 17837.0446 7585953
+1913 | 1108 717 391 8294.6845 4870828
+1914 | 883 588 295 10976.9349 5208913
+1915 | 394 290 104 2242.1016 1860017
+1916 | 408 299 109 6919.4179 1547880
+TOTAUX | 21005 10369 10636 1119402.4130 185010058
+
+@recap view=52 page=80 year=1916
+cols: demands area_declared value_declared solved area_registered value_registered titles_established titles_mutation titles_total
+Récapitulation | 13308 1645413 220571142 12069 1119402 185010058 10636 10369 21005
+
+@registered view=52 page=80 year=1916
+cols: value
+Rentes d'enzel inscrites au 31 décembre 1916 | 2274641
+Créances hypothécaires inscrites au 31 décembre 1916 | 148960033

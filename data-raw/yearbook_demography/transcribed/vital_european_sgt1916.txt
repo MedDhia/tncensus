@@ -1,0 +1,40 @@
+# sgt1916 (bc6p06xk9vb) european: marriages/mixed view 19 (p. 15), births/deaths view 20 (p. 16) - transcribed from page images
+[marriages] years: 1912 1913 1914 1915 1916
+# columns per year: grooms brides; TOTAUX: one value per year ("Totaux des mariages")
+Français | 432 324 382 320 295 278 374 315 317 248
+Italiens | 31 112 22 92 25 107 12 51 18 77
+Maltais | 5 28 4 25 5 36 5 14 9 12
+Grecs | 2 9 0 3 1 3 0 1 1 0
+Espagnols | 0 3 0 1 1 3 1 3 1 5
+Autres européens | 7 9 9 12 3 8 7 15 2 5
+Nationalité non signalée | 8 0 36 0 106 0 0 0 0 1
+TOTAUX | 485 453 435 399 348
+[mixed]
+# columns: number, brides musulmanes israélites françaises italiennes maltaises étrangères-autres
+Français | 6 0 6 0 0 0 0
+Italiens | 0 0 0 0 0 0 0
+Maltais | 0 0 0 0 0 0 0
+Etrangers autres | 0 0 0 0 0 0 0
+Musulmans | 7 0 0 6 1 0 0
+Israélites | 5 0 0 4 1 0 0
+[births] years: 1912 1913 1914 1915 1916
+# columns per year: male female
+# Note: 1915 male subtotal printed 791 (sum of rows is 789).
+Français | 777 673 683 640 690 648 585 563 488 510
+Italiens | 289 257 296 249 278 240 141 162 212 219
+Maltais | 26 13 19 17 23 25 17 12 22 22
+Grecs | 4 3 5 4 8 1 0 2 3 3
+Espagnols | 8 12 13 14 2 12 12 4 12 5
+Autres européens | 14 9 14 22 9 9 34 24 14 18
+SUBTOTAL_SEXES | 1118 967 1030 946 1010 935 791 767 751 777
+TOTAUX | 2085 1976 1945 1558 1528
+[deaths] years: 1912 1913 1914 1915 1916
+# columns per year: male female
+Français | 425 294 485 314 482 354 731 316 566 297
+Italiens | 498 467 554 589 578 541 512 538 558 510
+Maltais | 82 56 80 63 89 77 106 72 72 77
+Grecs | 3 0 6 3 3 0 4 2 6 0
+Espagnols | 6 3 4 1 5 2 6 6 6 6
+Autres européens | 20 15 20 24 29 15 90 10 1885 9
+SUBTOTAL_SEXES | 1034 835 1149 994 1186 989 1449 944 3093 899
+TOTAUX | 1869 2143 2175 2393 3992

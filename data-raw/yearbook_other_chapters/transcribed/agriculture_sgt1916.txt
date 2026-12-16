@@ -1,0 +1,463 @@
+# SGT 1916 — Agriculture & Forests
+# Source: sgt_1916_bc6p06xk9vb.pdf (pp. 147-164; views 85-94)
+# img: all
+
+@land_a view=85 page=147 year=1916
+cols: val
+Superficie territoriale (km2) | 125130
+Habitants | 1939087
+Densité | 15.49
+
+@land_b view=85 page=147 year=1916
+cols: ha pct
+Superficie productive | 9000000 72.00
+Superficie improductive | 3500000 28.0
+Superficie territoriale | 12500000 100
+
+@land_c view=85 page=147 year=1916
+cols: ha pct
+Terres labourables | 2800000 31.1
+Prairies naturelles et pâturage | 100000 1.1
+Cultures arborescentes et arbustives | 370000 4.1
+Bois et forêts | 1096000 11.1
+Terres de parcours et terres non cultivées productives | 4634000 52.6
+Total superficie productive | 9000000 100
+
+@land_d view=85 page=147 year=1916
+cols: ha pct
+Céréales | 1181000 42.2
+Prairies artificielles et autres cultures fourragères | 30000 1.1
+Plantes alimentaires | 25000 0.9
+Plantes industrielles | 4000 0
+Productions diverses | 119900 4.3
+Jachères champs paturés | 1440100 51.4
+Total superficie labourable | 2800000 100
+
+@animals_cc view=86 page=148 view2=86 page2=149 year=1916
+cols: eq_young eq_male eq_female eq_tot mul ass cam bov_bull bov_cow bov_ox bov_y1 bov_y2 bov_tot
+Béja | 594 373 1147 2114 304 1314 34 1073 4759 5277 1443 1394 13946
+Medjez-el-Bab | 230 370 845 1445 1429 1222 305 463 3284 5103 982 683 10515
+Bizerte | 388 559 1309 2256 672 2642 108 3012 6056 4029 3163 2344 18604
+Gabès | 200 230 470 900 400 600 50000 25 400 50 50 40 615
+Djerba | 1 15 0 16 209 2520 2480 98 1108 0 210 207 1623
+Gafsa | 60 128 418 606 80 10500 11000 265 1363 321 333 270 2552
+Tozeur | 28 26 19 73 170 2251 1735 15 211 56 68 65 415
+Grombalia | 373 514 556 1443 1297 5688 1572 4483 9544 10120 4185 4264 32596
+Kairouan | 587 389 936 1912 313 6451 6830 1639 6734 1073 2382 2231 14059
+Kef (Le) | 658 266 1045 1969 886 4049 620 3714 6723 6789 2818 3953 24000
+Téboursouk | 167 147 354 668 445 0 0 882 1576 954 701 528 4651
+Maktar | 565 173 1217 1955 555 2997 950 1503 3011 2227 1574 1516 9831
+Sfax | 775 470 905 2150 1285 3813 14475 80 1534 723 1205 2182 5724
+Souk-el-Arba | 728 673 1758 3159 1507 2174 262 2737 12312 5323 4046 3463 26881
+Tabarka | 443 159 864 1466 400 815 3 479 6853 2904 7679 1962 19877
+Sousse | 247 603 1175 2025 2759 13130 16093 1609 9302 1512 2311 1646 16380
+Thala | 1028 397 1399 2824 460 7406 5446 312 5179 1703 2154 2638 11986
+Tunis | 285 512 810 1607 1125 2004 242 1071 3710 4020 717 1000 10518
+Zaghouan | 198 320 522 1040 665 1779 615 890 3515 6265 1427 1020 13117
+Territoires du Sud | 290 420 625 1335 185 13008 33695 168 1125 296 264 246 2099
+TOTAUX | 7845 6744 16374 30963 15146 84063 146470 24568 87299 58755 31655 37712 239989
+
+@animals_cc view=87 page=150 view2=87 page2=151 year=1916
+cols: ov_ram ov_ewe ov_wether ov_lamb ov_tot cap por_breed por_fat por_tot
+Béja | 636 9766 1154 3638 15094 6030 747 201 948
+Medjez-el-Bab (annexe) | 730 11152 2350 4154 18386 16997 710 165 875
+Bizerte | 1392 13162 2930 3728 21212 11365 1565 105 1670
+Gabès | 2275 120123 2082 25520 150000 15000 0 45 45
+Djerba (annexe) | 259 9130 625 2790 12804 1960 0 0 0
+Gafsa | 5706 66956 16296 26142 115100 20000 0 0 0
+Tozeur (annexe) | 485 16405 3300 4690 24880 11800 0 0 0
+Grombalia | 1476 17052 4200 4326 27054 41125 253 97 350
+Kairouan | 9188 62647 8507 36092 116434 52600 0 325 325
+Kef (Le) | 8555 39775 8935 26449 83714 49440 230 85 315
+Téboursouk (annexe) | 727 5973 1257 2180 10137 12800 393 93 486
+Maktar | 1864 21633 1869 10107 35473 19134 32 0 32
+Sfax | 8462 42118 12816 25314 88710 45883 0 0 0
+Souk-el-Arba | 4960 19164 4142 8872 37138 17980 579 66 645
+Tabarka (annexe) | 602 8245 2193 5100 16140 22750 3313 141 3454
+Sousse | 3587 71859 6680 32536 114662 21110 0 7 7
+Thala | 10020 69211 10005 31251 120487 31200 0 0 0
+Tunis | 1505 19445 3222 8126 32308 8171 200 200 400
+Zaghouan (annexe) | 503 13916 1232 7106 22757 22483 700 0 700
+Territoires du Sud | 4165 60748 6779 13728 85420 94084 0 0 0
+TOTAUX | 66997 698490 100574 281849 1147910 521912 8722 1530 10252
+
+@animals_tot view=88 page=152 years=1907-1909
+cols: 1907 1908 1909
+Espèce chevaline | 31870 28772 32083
+Espèce mulassière et asine | 94594 85190 98501
+Espèce cameline | 115748 106475 100515
+Espèce bovine | 193000 154272 173470
+Espèce ovine | 901000 585027 724424
+Espèce caprine | 390000 342249 399350
+Espèce porcine | 18500 10771 10038
+
+@animals_tot view=88 page=153 years=1910-1916
+cols: 1910 1911 1912 1913 1914 1915 1916
+Espèce chevaline | 36965 39441 37002 37416 35000 31929 30963
+Espèce mulassière et asine | 99663 100190 113430 117987 110000 98822 99209
+Espèce cameline | 107556 110707 109884 111851 110000 112500 146470
+Espèce bovine | 170831 191450 224514 217304 188701 269162 239989
+Espèce ovine | 615584 686730 766848 728540 641944 1097410 1147910
+Espèce caprine | 332560 468828 492370 505417 394465 499164 521912
+Espèce porcine | 8003 17898 19050 17390 - 12255 10252
+
+@crops_a view=88 page=152 years=1907-1911
+# Note: Ble dur and Ble tendre are combined for 1907-1915 (placed on Ble dur; 0 on Ble tendre).
+cols: 1907 1908 1909 1910 1911
+Blé dur | Surface (ha) | 456061 439108 404822 492000 568267
+Blé dur | Production (qx) | 1780000 1000000 1750000 1100000 2350000
+Blé dur | Rendement (qx/ha) | 3.9 2.3 4.3 2.2 4.1
+Blé dur | Valeur en douane | 23.50 26 25 28 23
+Blé tendre | Surface (ha) | 0 0 0 0 0
+Blé tendre | Production (qx) | 0 0 0 0 0
+Blé tendre | Rendement (qx/ha) | 0 0 0 0 0
+Blé tendre | Valeur en douane | 0 0 0 0 0
+Orge | Surface (ha) | 456061 439108 450926 512376 483873
+Orge | Production (qx) | 2010000 1101000 2000000 900000 2900000
+Orge | Rendement (qx/ha) | 4.1 2.5 4.3 1.8 5.6
+Orge | Valeur en douane | 15.75 18 17 17 15.75
+Avoine | Surface (ha) | 37000 38000 60000 50000 60000
+Avoine | Production (qx) | 555000 469000 790000 489000 702000
+Avoine | Rendement (qx/ha) | 15.0 12.3 13.2 9.8 11.7
+Avoine | Valeur en douane | 15.50 16 16 16 17
+Maïs et sorgho | Surface (ha) | 20000 18000 20000 20000 20000
+Maïs et sorgho | Production (qx) | 62651 37960 63200 62000 69000
+Maïs et sorgho | Rendement (qx/ha) | 3.1 2.1 3.2 3.1 3.4
+Maïs et sorgho | Valeur en douane | 16 18 18 18 17
+
+@crops_a view=88 page=153 years=1912-1916
+cols: 1912 1913 1914 1915 1916 m1907_1911 m1912_1916 m1907_1916
+Blé dur | Surface (ha) | 570877 614616 405965 547641 574421 472051 547804 509927
+Blé dur | Production (qx) | 1050000 2220000 600000 2250000 1310000 1596000 1674000 1635000
+Blé dur | Rendement (qx/ha) | 1.8 3.6 1.4 4.1 2.3 3.3 2.6 3.0
+Blé dur | Valeur en douane | 25 30 30 30 30 25.1 29 27.05
+Blé tendre | Surface (ha) | 0 0 0 0 25500 0 0 0
+Blé tendre | Production (qx) | 0 0 0 0 190000 0 0 0
+Blé tendre | Rendement (qx/ha) | 0 0 0 0 7.4 0 0 0
+Blé tendre | Valeur en douane | 0 0 0 0 30 0 0 0
+Orge | Surface (ha) | 481042 556434 318679 447195 498910 468468 460452 464460
+Orge | Production (qx) | 670000 2050000 700000 2300000 1070000 1782200 1358000 1570100
+Orge | Rendement (qx/ha) | 1.4 3.7 2.1 5.1 2.1 3.6 2.8 3.2
+Orge | Valeur en douane | 18 17.50 21 21 21 16.7 19.7 18.2
+Avoine | Surface (ha) | 50000 55000 40000 60000 66248 49000 54249 51624
+Avoine | Production (qx) | 360000 524000 149000 640000 210000 601000 376600 488800
+Avoine | Rendement (qx/ha) | 7.2 9.5 3.7 8.0 3.1 11.1 6.2 8.6
+Avoine | Valeur en douane | 17 16.50 20 20 20 16.1 18.7 17.4
+Maïs et sorgho | Surface (ha) | 18000 10000 18000 23000 16100 19600 17020 18310
+Maïs et sorgho | Production (qx) | 65000 30000 20000 70000 33000 58962 43000 51281
+Maïs et sorgho | Rendement (qx/ha) | 3.6 2 1.1 3.0 2.1 2.9 2.3 2.6
+Maïs et sorgho | Valeur en douane | 18 19 19 19 19 17.4 18.8 18.1
+
+@crops_b view=89 page=154 years=1907-1911
+cols: 1907 1908 1909 1910 1911
+Fèves | Surface (ha) | 13000 12000 14300 11200 14200
+Fèves | Production (qx) | 82000 35000 100000 46000 110000
+Fèves | Rendement (qx/ha) | 6.3 2.9 7.5 3.8 7.7
+Fèves | Valeur en douane | 18 20 20 20 20
+Pois chiches | Surface (ha) | - - - - -
+Pois chiches | Production (qx) | - - - - -
+Pois chiches | Rendement (qx/ha) | - - - - -
+Pois chiches | Valeur en douane | - - - - -
+
+@crops_b view=89 page=155 years=1912-1916
+cols: 1912 1913 1914 1915 1916 m1907_1911 m1912_1916 m1907_1916
+Fèves | Surface (ha) | 13800 14500 11500 12500 16000 12940 13660 13300
+Fèves | Production (qx) | 57000 92000 29000 67000 58000 74600 60600 67600
+Fèves | Rendement (qx/ha) | 4.1 6.3 2.5 5.3 3.6 5.6 4.3 5
+Fèves | Valeur en douane | 20 23 25 25 25 19.6 23.3 21.6
+Pois chiches | Surface (ha) | - - - - 7800 - - -
+Pois chiches | Production (qx) | - - - - 25000 - - -
+Pois chiches | Rendement (qx/ha) | - - - - 3.2 - - -
+Pois chiches | Valeur en douane | - - - - 33 - - -
+
+@crops_c view=89 page=154 years=1907-1911
+cols: 1907 1908 1909 1910 1911
+Lin | Surface (ha) | - - - - -
+Lin | Production (qx) | 7100 6800 5600 7000 7600
+Lin | Rendement (qx/ha) | - - - - -
+Lin | Valeur en douane | 24 30 30 30 30
+Tabac | Surface (ha) | 20 26 57 94 92
+Tabac | Production (qx) | 242 251 928 1312 1238
+Tabac | Rendement (qx/ha) | 12.1 9.6 16.3 14.0 13.5
+Tabac | Valeur en douane | - - - - -
+Pommes de terre | Surface (ha) | - - - - -
+Pommes de terre | Production (qx) | - - - - -
+Pommes de terre | Rendement (qx/ha) | - - - - -
+Pommes de terre | Valeur en douane | - - - - -
+
+@crops_c view=89 page=155 years=1912-1916
+cols: 1912 1913 1914 1915 1916 m1907_1911 m1912_1916 m1907_1916
+Lin | Surface (ha) | - - - - 2000 - - -
+Lin | Production (qx) | 7000 19900 5700 14100 4100 6820 10160 8490
+Lin | Rendement (qx/ha) | - - - - 2.05 - - -
+Lin | Valeur en douane | 30 40 42 42 42 28.8 39.2 34
+Tabac | Surface (ha) | 102 101 120 127 112 57 112 85
+Tabac | Production (qx) | 1354 1190 1707 1714 1487 794 1490 1142
+Tabac | Rendement (qx/ha) | 13.3 11.8 14.2 13.4 13.2 13.4 13.1 13.1
+Tabac | Valeur en douane | - - - - - - - -
+Pommes de terre | Surface (ha) | - - - - 500 - - -
+Pommes de terre | Production (qx) | - - - - 30000 - - -
+Pommes de terre | Rendement (qx/ha) | - - - - 60 - - -
+Pommes de terre | Valeur en douane | - - - - 20 - - -
+
+@crops_d view=90 page=156 years=1907-1911
+cols: 1907 1908 1909 1910 1911
+Vigne | Surface (ha) | 16425 16451 16131 15761 16257
+Vigne | Production (hl) | 357320 345000 350000 250000 440000
+Vigne | Rendement (hl/ha) | 21.7 20.9 21.7 15.8 27
+Vigne | Valeur en douane | - - - - -
+Oliviers | Nombre total | 11428661 11428724 11426522 11574895 11640736
+Oliviers | En production | 7421267 7440942 7442996 7623674 7574315
+Oliviers | Production (qx) | 359072 62288 503800 45800 384720
+Oliviers | Valeur en douane | 0.60 1.00 1.00 1.50 1.50
+Caroubiers | Nombre | - - - - -
+Caroubiers | Production (qx) | - - - - -
+Caroubiers | Valeur en douane | - - - - -
+Amandiers | Nombre | - - - - -
+Amandiers | Production (qx) | 7800 6800 4600 10400 12800
+Amandiers | Valeur en douane | 44 70 70 125 127.04
+Dattiers Dégla | Pieds imposables | 48507 48507 48322 48780 49598
+Dattiers Dégla | Production (qx) | - - - - -
+Dattiers Dégla | Valeur en douane | - - - - -
+Dattiers Autres | Pieds | 941128 941114 941299 942290 960657
+Dattiers Autres | Production (qx) | - - - - -
+Dattiers Autres | Valeur en douane | - - - - -
+Orangers | Nombre | - - - - -
+Orangers | Production (qx) | - - - - -
+Orangers | Valeur en douane | - - - - -
+Citronniers | Nombre | - - - - -
+Citronniers | Production (qx) | - - - - -
+Citronniers | Valeur en douane | - - - - -
+
+@crops_d view=90 page=157 years=1912-1916
+cols: 1912 1913 1914 1915 1916 m1907_1911 m1912_1916 m1907_1916
+Vigne | Surface (ha) | 17014 17942 17500 19163 20666 16205 18457 17331
+Vigne | Production (hl) | 290000 300000 200000 125000 450000 368464 273000 320732
+Vigne | Rendement (hl/ha) | 17 16.6 11.4 6.5 21.7 21.4 14.6 18
+Vigne | Valeur en douane | - - - - - - - -
+Oliviers | Nombre total | 11653343 11722599 11756073 11774237 11750910 11499907 11731432 11615670
+Oliviers | En production | 7515208 7621567 7649253 7663301 7642163 7500638 7618298 7559468
+Oliviers | Production (qx) | 187780 340648 151906 204205 650000 271136 306907 289021
+Oliviers | Valeur en douane | 1.50 1.30 1.30 1.30 1.30 1.12 1.34 1.23
+Caroubiers | Nombre | - - - - 10000 - - -
+Caroubiers | Production (qx) | - - - - 11300 - - -
+Caroubiers | Valeur en douane | - - - - 14 - - -
+Amandiers | Nombre | - - - - 800000 - - -
+Amandiers | Production (qx) | 10200 9800 2700 11200 8800 8480 8540 8510
+Amandiers | Valeur en douane | 125 125 125 125 125 87 125 106
+Dattiers Dégla | Pieds imposables | 52431 52375 52375 52376 52376 48742 52386 50564
+Dattiers Dégla | Production (qx) | - 11346 8023 8000 12000 - 13123 9842
+Dattiers Dégla | Valeur en douane | - 0.70 0.70 0.70 0.70 - 0.70 0.70
+Dattiers Autres | Pieds | 984781 982465 982465 982428 982315 945297 982890 964094
+Dattiers Autres | Production (qx) | - 360018 139320 139300 209850 - 212122 212122
+Dattiers Autres | Valeur en douane | - 0.25 0.25 0.25 0.25 - 0.25 0.25
+Orangers | Nombre | - - - - 30000 - - -
+Orangers | Production (qx) | - - - - 6000 - - -
+Orangers | Valeur en douane | - - - - 20 - - -
+Citronniers | Nombre | - - - - 50000 - - -
+Citronniers | Production (qx) | - - - - 12000 - - -
+Citronniers | Valeur en douane | - - - - 20 - - -
+
+@surfaces view=91 page=158 crop=wheat
+cols: 1911
+Ensemencées | 568267.05
+Imposées | 560010.03
+Non imposées | 8257.02
+
+@surfaces view=91 page=159 crop=wheat
+cols: 1912 1913 1914 1915 1916
+Ensemencées | 570877.13 614616.99 405965.66 547641.98 600029.48
+Imposées | 380607.83 575551.62 288700.54 515036.43 553112.51
+Non imposées | 190269.30 39115.37 117264.52 32605.55 46916.97
+
+@classes view=91 page=158 crop=wheat
+cols: c1 r1 c2 r2 c3 r3
+1910-1911 | Européens | 23.89 0.0006 208.36 0.0056 590.80 0.0160
+1910-1911 | Indigènes | 6323.19 0.0120 15097.08 0.0288 22123.96 0.0422
+1910-1911 | Totaux | 6347.08 0.0113 15305.44 0.0272 22714.76 0.0405
+1911-1912 | Européens | 879.90 0.0192 1323.64 0.0289 2307.57 0.0504
+1911-1912 | Indigènes | 67750.92 0.2023 58311.43 0.1741 46999.79 0.1403
+1911-1912 | Totaux | 68630.82 0.1803 59635.07 0.1566 49307.36 0.1295
+1912-1913 | Européens | 267.41 0.0053 730.54 0.0145 787.30 0.0156
+1912-1913 | Indigènes | 40643.68 0.0773 60417.54 0.1150 75507.20 0.1437
+1912-1913 | Totaux | 40911.09 0.0710 61148.08 0.1062 76294.50 0.1326
+1913-1914 | Européens | 1873.35 0.0427 3153.96 0.0719 3208.69 0.0731
+1913-1914 | Indigènes | 37825.07 0.1544 38846.87 0.1586 39761.11 0.1623
+1913-1914 | Totaux | 39698.42 0.1375 41999.83 0.1453 42969.80 0.1488
+1914-1915 | Européens | 463.37 0.0069 950.99 0.0142 909.12 0.0136
+1914-1915 | Indigènes | 34993.72 0.0780 50001.78 0.1115 55309.86 0.1238
+1914-1915 | Totaux | 35457.09 0.0688 50952.77 0.0989 56418.98 0.1095
+1915-1916 | Européens | 690.73 0.0108 1231.97 0.0193 1253.31 0.0197
+1915-1916 | Indigènes | 66608.42 0.1365 71262.15 0.1459 78711.42 0.1607
+1915-1916 | Totaux | 67299.15 0.1216 72494.12 0.1311 79964.73 0.1439
+
+@classes view=91 page=159 crop=wheat
+cols: c4 r4 c5 r5 c6 r6 tot
+1910-1911 | Européens | 425.43 0.0116 360.39 0.0095 35142.41 0.9562 36751.28
+1910-1911 | Indigènes | 35531.22 0.0679 33078.52 0.0632 411104.78 0.7854 523258.75
+1910-1911 | Totaux | 35956.65 0.0642 33438.91 0.0597 446247.19 0.7968 560010.03
+1911-1912 | Européens | 2246.41 0.0491 2119.19 0.0463 36835.62 0.8058 45712.36
+1911-1912 | Indigènes | 31016.26 0.0926 18564.98 0.0554 112252.09 0.3351 334893.47
+1911-1912 | Totaux | 33262.70 0.0873 20684.17 0.0543 149087.71 0.3917 380607.83
+1912-1913 | Européens | 1322.95 0.0262 788.64 0.0156 46457.77 0.9226 50354.61
+1912-1913 | Indigènes | 77709.65 0.1479 53186.55 0.1012 217682.39 0.4145 525147.01
+1912-1913 | Totaux | 79032.60 0.1373 53975.19 0.0937 264140.16 0.4589 575501.62
+1913-1914 | Européens | 2331.24 0.0531 2141.70 0.0488 31142.92 0.7102 43850.86
+1913-1914 | Indigènes | 32085.65 0.1310 21569.95 0.0880 74761.03 0.3053 244849.68
+1913-1914 | Totaux | 34416.89 0.1192 23711.65 0.0821 105903.95 0.3668 288700.54
+1914-1915 | Européens | 880.02 0.0132 568.53 0.0085 62883.49 0.9434 66655.52
+1914-1915 | Indigènes | 54161.94 0.1208 32771.70 0.0730 220941.91 0.4927 448380.91
+1914-1915 | Totaux | 55041.96 0.1068 33340.23 0.0647 283825.40 0.5510 515036.43
+1915-1916 | Européens | 2193.27 0.0345 2081.49 0.0327 56401.15 0.8833 63511.92
+1915-1916 | Indigènes | 70431.26 0.1436 44624.75 0.0911 157922.59 0.3225 489560.59
+1915-1916 | Totaux | 72624.53 0.1313 46706.24 0.0958 214023.74 0.3869 553112.51
+
+@surfaces view=92 page=160 crop=barley
+cols: 1911
+Ensemencées | 483873.28
+Imposées | 471764.54
+Non imposées | 12108.74
+
+@surfaces view=92 page=161 crop=barley
+cols: 1912 1913 1914 1915 1916
+Ensemencées | 480042.56 556434.32 318679.90 447195.30 498906.06
+Imposées | 305466.16 529400.26 200337.39 421899.50 464129.13
+Non imposées | 175576.40 27034.06 118342.51 25295.80 34776.93
+
+@classes view=92 page=160 crop=barley
+cols: c1 r1 c2 r2 c3 r3
+1910-1911 | Européens | 84.32 0.0045 434.73 0.0234 572.39 0.0308
+1910-1911 | Indigènes | 20599.90 0.0454 26268.84 0.0579 35742.07 0.0788
+1910-1911 | Totaux | 20684.22 0.0438 26703.57 0.0566 36314.46 0.0769
+1911-1912 | Européens | 589.02 0.0407 1126.32 0.0778 2153.47 0.1491
+1911-1912 | Indigènes | 71143.54 0.2444 70460 0.0024 47688 0.0016
+1911-1912 | Totaux | 71732.56 0.2348 71586.32 0.2343 49841.47 0.1631
+1912-1913 | Européens | 101.32 0.0053 535.14 0.0279 659.05 0.0348
+1912-1913 | Indigènes | 25640.61 0.0502 43201.57 0.0846 57247 0.0011
+1912-1913 | Totaux | 25741.93 0.0486 43736.71 0.0826 57906.06 0.1093
+1913-1914 | Européens | 839.76 0.0945 1002.38 0.1127 1060.34 0.1192
+1913-1914 | Indigènes | 36129.38 0.1888 42963.96 0.2244 38855.88 0.2029
+1913-1914 | Totaux | 36969.14 0.1845 43966.34 0.2194 39916.22 0.1992
+1914-1915 | Européens | 296.31 0.0171 603.97 0.0349 607.63 0.0351
+1914-1915 | Indigènes | 26846.47 0.0663 47471.62 0.1173 52774.74 0.1306
+1914-1915 | Totaux | 27142.78 0.0638 48075.59 0.1131 53382.37 0.1256
+1915-1916 | Européens | 389.21 0.0206 953.44 0.0505 1415.51 0.0751
+1915-1916 | Indigènes | 58392.38 0.1311 73600.18 0.1652 77305.50 0.1736
+1915-1916 | Totaux | 58781.59 0.1266 74553.62 0.1606 78721.01 0.1695
+
+@classes view=92 page=161 crop=barley
+cols: c4 r4 c5 r5 c6 r6 tot
+1910-1911 | Européens | 385.88 0.0208 330.74 0.0178 16734.09 0.9024 18542.15
+1910-1911 | Indigènes | 38807.05 0.0856 25308.12 0.0556 306496.41 0.6762 453222.39
+1910-1911 | Totaux | 39192.93 0.0830 25638.86 0.0543 323230.50 0.6851 471764.54
+1911-1912 | Européens | 1573.16 0.1089 1524.33 0.1055 7474.95 0.5176 14441.25
+1911-1912 | Indigènes | 27607.12 0.0948 15426.65 0.0533 58699.60 0.2019 291024.91
+1911-1912 | Totaux | 29180.28 0.0955 16950.98 0.0554 66174.55 0.2166 305466.16
+1912-1913 | Européens | 664.56 0.0351 367.60 0.0194 16589.81 0.8770 18917.48
+1912-1913 | Indigènes | 63079.38 0.1235 51222.53 0.1003 270091.69 0.5290 510482.78
+1912-1913 | Totaux | 63743.94 0.1279 51590.13 0.0974 286681.50 0.5415 529400.26
+1913-1914 | Européens | 886.53 0.0997 814.86 0.0916 4286.03 0.4821 8889.90
+1913-1914 | Indigènes | 25463.63 0.1330 13568.12 0.0708 34466.52 0.1800 191447.45
+1913-1914 | Totaux | 26350.16 0.1315 14382.98 0.0717 38752.55 0.1934 200337.39
+1914-1915 | Européens | 1182.20 0.0683 545.83 0.0315 14054.15 0.8129 17290.09
+1914-1915 | Indigènes | 44690.73 0.1104 27173.09 0.0671 205652.76 0.5082 404609.41
+1914-1915 | Totaux | 45872.93 0.1079 27718.92 0.0652 219706.91 0.5170 421899.50
+1915-1916 | Européens | 1612.53 0.0855 1348.82 0.0715 13124.58 0.6965 18844.09
+1915-1916 | Indigènes | 57860.87 0.1299 33185.35 0.0745 144940.76 0.3255 445285.04
+1915-1916 | Totaux | 59473.40 0.1281 34534.17 0.0741 158065.34 0.3405 464129.13
+
+@vine view=93 page=162 view2=93 page2=163 year=1916
+cols: fr_n fr_ha it_n it_ha uk_n uk_ha oth_n oth_ha tot_n tot_ha gt10_n gt10_ha
+Béja-Medjez | 55 412.34 5 13.24 0 0 1 100 61 525.55 7 464
+Bizerte | 96 673.85 130 179.15 11 27 1 0.40 238 880.40 13 533.65
+Gabès-Djerba | 6 6.09 1 2 3 1.40 1 0.17 11 9.66 0 0
+Gafsa | 1 1.60 0 0 0 0 0 0 1 1.60 0 0
+Grombalia | 78 1864.85 228 1056.07 3 328.90 1 3 310 3252.82 80 3444.40
+Kairouan | 5 1.79 0 0 0 0 0 0 5 1.79 0 0
+Kef-Téboursouk | 16 104.56 31 32.73 0 0 0 0 47 137.29 1 104
+Maktar | 3 2.75 0 0 0 0 0 0 3 2.75 0 0
+Sfax | 29 149.60 5 51.75 10 8.35 1 3 45 212.70 5 146.35
+Souk-el-Arba-Tabarka | 106 51.80 50 34.32 0 0 0 0 156 86.12 3 65.60
+Sousse | 24 207 212 896.40 10 13.15 1 13.40 247 1129.95 30 685.65
+Thala | 1 0.25 0 0 0 0 0 0 1 0.25 0 0
+Tunis | 396 5680.02 918 4183.30 12 112.60 4 29.85 1330 10005.77 207 8274.40
+Zarzis | 6 29.95 0 0 1 0.15 0 0 7 30.10 0 0
+TOTAUX | 822 9186.45 1580 6448.93 50 491.55 10 149.82 2462 16276.75 346 13718.05
+
+@olive view=93 page=162 year=1916
+cols: taxed unprod total
+Nefzaoua | 7373 12727 20100
+Ouerghemma | 102852 136645 239497
+Arad | 15440 50148 65588
+Skhira (La) | 3104 20368 23472
+Sfax | 668952 2099841 2768793
+Souassi | 24325 98577 122902
+Mahdia | 780691 329200 1109891
+Monastir | 1372584 446104 1818688
+Sousse | 1256737 269808 1526545
+Cap-Bon (Nabeul) | 342074 84430 426504
+Cap-Bon (Soliman) | 1291474 121542 1413016
+Banlieue | 818046 116237 934283
+Zaghouan | 80924 6999 87923
+Béja | 9300 5295 14595
+Medjez-el-Bab | 40113 20577 60690
+Bizerte | 407643 44739 452382
+Mateur | 17205 4775 21980
+Souk-el-Arba | 2419 81379 83798
+Kef | 30530 891 31421
+Tadjerouine | 1060 538 1598
+Téboursouk | 54077 4347 58424
+Ouled Ayar | 26991 11787 38778
+Ouled Aoun | 23122 10403 33525
+Fraïchiche | 1530 5902 7432
+Madjeur | 1020 6429 7449
+Kairouan | 8379 13990 22369
+Djelass | 109138 53357 162495
+Gafsa | 114678 19502 134180
+Hammama | 6366 25728 32094
+Djerid | 24016 6482 30498
+TOTAUX | 7642163 4108747 11750910
+
+@forest_a view=93 page=163 years=1903-1916
+cols: n_delim n_total hp_delim hp_total total n_bornage hp_bornage bornage_total
+1903 | 15082 15082 0 0 15082 0 0 0
+1904 | 16658 31740 13454 13454 45194 0 0 0
+1905 | 14303 46043 29385 42839 88882 0 0 0
+1906 | 20161 66204 118622 161461 227665 0 0 0
+1907 | 29814 96018 39364 200825 296843 0 0 0
+1908 | 44897 140915 71836 272661 413576 0 0 0
+1909 | 57042 197957 205887 478548 676505 0 0 0
+1910 | 49019 246976 82846 561394 808370 0 0 0
+1911 | 0 246976 0 561394 808370 0 0 0
+1912 | 0 246976 287842 849236 1096212 0 0 0
+1913 | 0 246976 0 849236 1096212 0 0 0
+1914 | 0 246976 0 849236 1096212 900 7000 7900
+1915 | 0 246976 0 849236 1096212 2160 5763 15823
+1916 | 0 246976 0 849236 1096212 2740 6000 24563
+
+@forest_b view=94 page=164 year=1916 units=m.q.,stères,quint.,mèt.lin.,quint.,quint.
+cols: ind fuel bark props cork_rep cork_male
+22 mars 1916 | 3360 23000 26195 0 0 19500
+15 juin 1916 | 1301 0 0 0 0 0
+31 août 1916 | 0 5055 0 102980 0 0
+5 octobre 1916 | 0 0 0 0 11411 0
+14 décembre 1916 | 0 32300 0 228875 0 0
+Marchés de gré à gré | 0 0 0 0 24681 0
+Menus produits | Mémoire 0 0 0 0 0
+TOTAL | 4661 60355 26195 331855 36092 19500
+
+@forest_c view=94 page=164 year=1916
+cols: qty price total
+Bois d'industrie (chêne-zéen) (mèt. cub.) | 3360 8 26880
+Bois d'industrie (pin maritime) (mèt. cub.) | 1301 21.85 28400
+Bois de chauffage (chêne-zéen, chêne-liège et pin d'alep) (stères) | 60355 0.75 40765
+Ecorces à tan (chêne-liège) (quint.) | 26195 9.38 245870
+Etais de mine (pin d'alep) (mèt. lin.) | 331855 0.46 86635
+Liège de reproduction (quint.) | 36092 18.10 653328.50
+Liège mâle (quint.) | 19500 1 19500
+Menus produits | 0 0 87350.56
+TOTAL | 0 0 1188729.06
+
+@forest_de view=94 page=164 year=1916
+cols: prosecutions fire_reports ha ares ca damage
+Total | 635 50 7027 66 0 244150
