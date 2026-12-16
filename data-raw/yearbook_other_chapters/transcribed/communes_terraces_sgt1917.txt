@@ -1,0 +1,46 @@
+# SGT 1917 — Communes (Terrasses et étalages)
+# Source: sgt_1917_bc6p06xm9zn.pdf (p. 37; view 29)
+# img: all
+
+@terraces view=29 page=37 year=1917
+cols: terr_n terr_surf terr_prod stall_n stall_surf stall_prod
+Aïn-Draham | 0 0 0 0 0 0
+Bardo | 0 0 0 0 0 0
+Béja | 0 0 0 1210 22543 5063.30
+Ben-Gardane | 0 0 0 0 0 2199.90
+Bizerte | 33 42900 2145 127 956 1514.65
+Djerba | 2621 2621 262.10 1706 3412 341.25
+El-Ariana | 0 60 305 0 15 245
+Ferryville | 200 60 720 27 54 655.30
+Gabès | 32400 8100 405 10 30 80
+Gafsa | 0 0 0 0 0 0
+Ghardimaou | 0 0 0 0 0 0
+Goulette (La) | 9 212 509 8 45 223
+Hammam-Lif | 0 0 0 0 0 0
+Kairouan | 44 368 5380 0 0 16214.80
+Kef | 0 1157 1733.50 0 13678 1367.80
+Kram (Le) | 0 0 0 0 0 0
+Mahdia | 0 0 0 0 0 1002.98
+Marsa | 200 215 340 25 121 160
+Mateur | 20 204 404.40 250 850 2000
+Maxula-Radès | 35 40 120 13 17 45
+Médenine | 145 576 288 354 791 572
+Medjez-el-Bab | 0 0 0 0 0 0
+Monastir | 7 3250 162.50 15 5837 291.85
+Nabeul | 17 137 401 26 76 1394.50
+Philippe-Thomas | 3 2450 245 9 2380 238
+Saint-Germain | 0 0 0 0 0 0
+Sfax | 90 220 3960 220 280 5040
+Sidi-bou-Saïd | 6 19 20.40 4 90 45
+Souk-el-Arba | 196 69 1000.80 16 33 82.80
+Souk-el-Khémis | 5400 5400 540 38 11400 1141.65
+Sousse | 326 163 461.20 402 1687 2719.82
+Tabarka | 0 0 0 0 0 0
+Tébourba | 36 280 280 45 228.80 228.80
+Téboursouk | 10 80 130.60 1520 4561 456.10
+Thala | 0 0 0 0 0 0
+Tozeur | 0 0 0 0 0 0
+Tunis | 278 1613.80 16571.45 55 130.20 1835.05
+Zaghouan | 6 306 177.60 0 0 0
+Zarzis | 0 0 0 0 0 0
+TOTAUX | 42082 70500.80 36562.55 6080 69215 44918.47

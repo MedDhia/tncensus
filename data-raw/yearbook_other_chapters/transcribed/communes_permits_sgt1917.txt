@@ -1,0 +1,46 @@
+# SGT 1917 — Communes (Autorisations de bâtir)
+# Source: sgt_1917_bc6p06xm9zn.pdf (p. 36; view 29)
+# img: all
+
+@permits view=29 page=36 year=1917
+cols: constructions raising n_auth
+Aïn-Draham | 0 0 0
+Bardo | 0 0 0
+Béja | 0 0 0
+Ben-Gardane | 0 0 0
+Bizerte | 6 3 9
+Djerba | 0 0 0
+El-Ariana | 3 0 3
+Ferryville | 7 0 7
+Gabès | 0 0 0
+Gafsa | 0 0 0
+Ghardimaou | 0 0 0
+Goulette (La) | 0 0 0
+Hammam-Lif | 0 0 0
+Kairouan | 4 0 4
+Kef | 55 0 55
+Kram (Le) | 0 0 0
+Mahdia | 0 0 0
+Marsa | 5 0 5
+Mateur | 0 0 0
+Maxula-Radès | 0 0 0
+Médenine | 0 0 0
+Medjez-el-Bab | 0 0 0
+Monastir | 1 0 1
+Nabeul | 12 57 69
+Philippe-Thomas | 0 0 0
+Saint-Germain | 0 0 0
+Sfax | 0 1 1
+Sidi-bou-Saïd | 0 0 0
+Souk-el-Arba | 2 0 2
+Souk-el-Khémis | 0 0 0
+Sousse | 5 2 7
+Tabarka | 0 0 0
+Tébourba | 0 0 0
+Téboursouk | 6 0 6
+Thala | 0 0 0
+Tozeur | 0 0 0
+Tunis | 39 7 46
+Zaghouan | 0 0 0
+Zarzis | 0 0 0
+TOTAUX | 145 70 215

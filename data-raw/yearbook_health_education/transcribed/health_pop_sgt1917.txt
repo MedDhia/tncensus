@@ -1,0 +1,173 @@
+# SGT 1917 — Health Population & Sanitary Statistics
+# Source: sgt_1917_bc6p06xm9zn.pdf (pp. 46-50, 52, 56-57; views 34-37, 39)
+# img: all
+
+@civil_movements view=34 page=46
+1917 ; 490 ; 888 ; 455 ; 1833 ; 426 ; 826 ; 416 ; 1668 ; 64 ; 62 ; 39 ; 165
+
+@civil_ward_days view=34 page=46 years=1916,1917
+A ; 7557 ; 7648 ; 91 ; 0
+B ; 7507 ; 6863 ; 0 ; 644
+C ; 0 ; 0 ; 0 ; 0
+D ; 0 ; 0 ; 0 ; 0
+G ; 12606 ; 12663 ; 57 ; 0
+H ; 11514 ; 10674 ; 0 ; 840
+Maternité ; 6282 ; 6850 ; 568 ; 0
+Nerveux ; 4198 ; 3647 ; 0 ; 551
+Enfants ; 13722 ; 13170 ; 0 ; 552
+Contagieux ; 2602 ; 2323 ; 0 ; 279
+Nord ; 0 ; 0 ; 0 ; 0
+Dispensaire ; 2322 ; 1974 ; 0 ; 348
+Pavillons militaires ; 12780 ; 26493 ; 0 ; 13713
+TOTAUX ; 81090 ; 92305 ; 716 ; 16927
+
+@civil_population view=34 page=47 years=1916,1917
+Journées de malades ; 81090 ; 92305 ; 11215 ; 0
+Journées de malades payants ; 24379 ; 26183 ; 1804 ; 0
+Journées de malades indigents ; 56711 ; 66305 ; 9594 ; 0
+Nombre d'admissions ; 1731 ; 1833 ; 102 ; 0
+Effectif moyen journalier ; 220.50 ; 250.70 ; 30.20 ; 0
+Durée moyenne de séjour par malade ; 46.70 ; 61 ; 14.30 ; 0
+Journées du Personnel nourri ; 31627 ; 0 ; 0 ; 31627
+Journées du Personnel non nourri ; 0 ; 0 ; 0 ; 0
+
+@civil_births view=34 page=47 year=1917
+Légitimes ; 65 ; 62 ; 127
+Illégitimes ; 10 ; 17 ; 27
+TOTAUX ; 75 ; 79 ; 154
+
+@sadiki_movements view=35 page=48
+1915 ; 1918 ; 430 ; 172 ; 2520 ; 1694 ; 422 ; 164 ; 2280 ; 224 ; 8 ; 8 ; 240 ; 3
+1916 ; 2219 ; 572 ; 255 ; 3046 ; 1994 ; 553 ; 249 ; 2796 ; 225 ; 19 ; 6 ; 250 ; 5
+1917 ; 2550 ; 641 ; 283 ; 3474 ; 2349 ; 622 ; 271 ; 3242 ; 201 ; 19 ; 12 ; 232 ; 4
+
+@sadiki_population view=35 page=48 years=1916,1917
+Journées de malades ; 70971 ; 73503 ; 2532 ; 0
+Journées de malades payants ; 12293 ; 13752 ; 1459 ; 0
+Journées de malades administrations ; 0 ; 0 ; 0 ; 0
+Journées de malades accidents de travail ; 0 ; 0 ; 0 ; 0
+Journées de malades blessés militaires ; 2635 ; 0 ; 0 ; 2635
+Journées de malades indigents ; 56043 ; 59751 ; 3708 ; 0
+Nombre d'admissions ; 2926 ; 3276 ; 350 ; 0
+Effectif moyen journalier ; 193.90 ; 201.37 ; 7.47 ; 0
+Durée moyenne du séjour par malade ; 23.56 ; 22.43 ; 0 ; 1.13
+Journées du Personnel nourri ; 37292 ; 37866 ; 574 ; 0
+Journées du Personnel non nourri ; 2562 ; 2555 ; 0 ; 7
+
+@sadiki_consultations view=35 page=49
+1908 ; 36569 ; 1266
+1909 ; 46087 ; 1178
+1910 ; 24584 ; 1482
+1911 ; 20542 ; 1047
+1912 ; 32390 ; 1135
+1913 ; 39905 ; 1445
+1914 ; 41141 ; 1414
+1915 ; 47187 ; 1503
+1916 ; 54681 ; 2420
+1917 ; 62259 ; 2624
+
+@rabta_movements view=35 page=49
+1915 ; 123 ; 14 ; 16 ; 153 ; 95 ; 13 ; 13 ; 121 ; 28 ; 1 ; 3 ; 32
+1916 ; 109 ; 37 ; 63 ; 209 ; 80 ; 32 ; 51 ; 163 ; 29 ; 5 ; 12 ; 46
+1917 ; 35 ; 56 ; 123 ; 214 ; 29 ; 46 ; 114 ; 190 ; 6 ; 10 ; 8 ; 24
+
+@rabta_population view=36 page=50 years=1916,1917
+Journées de malades ; 3337 ; 3791 ; 454 ; 0
+Journées de malades payants ; 71 ; 342 ; 271 ; 0
+Journées de malades indigents ; 3266 ; 3449 ; 183 ; 0
+Nombre d'admissions ; 209 ; 214 ; 5 ; 0
+Effectif moyen journalier ; 9.11 ; 10.386 ; 1.276 ; 0
+Durée moyenne du séjour par malade ; 15.96 ; 17.714 ; 1.754 ; 0
+Journées du Personnel nourri ; 2157 ; 2561 ; 404 ; 0
+Journées du Personnel non nourri ; 1065 ; 1279 ; 214 ; 0
+
+@rabta_diseases view=36 page=50 year=1917
+Peste ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0
+Variole ; 16 ; 4 ; 0 ; 88 ; 8 ; 0 ; 116
+Typhus exanthématique ; 0 ; 7 ; 0 ; 0 ; 0 ; 0 ; 7
+Fièvre récurrente ; 0 ; 2 ; 0 ; 0 ; 0 ; 0 ; 2
+Méningite cérébro-spinale ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0
+Autres maladies ; 12 ; 50 ; 0 ; 20 ; 7 ; 0 ; 89
+TOTAUX ; 28 ; 63 ; 0 ; 108 ; 15 ; 0 ; 214
+
+@rabta_months view=36 page=50 year=1917
+Janvier ; 18 ; 15 ; 0 ; 80 ; 9 ; 0 ; 122
+Février ; 5 ; 5 ; 0 ; 10 ; 5 ; 0 ; 25
+Mars ; 3 ; 6 ; 0 ; 9 ; 1 ; 0 ; 19
+Avril ; 0 ; 5 ; 0 ; 4 ; 0 ; 0 ; 9
+Mai ; 2 ; 2 ; 0 ; 0 ; 0 ; 0 ; 4
+Juin ; 0 ; 4 ; 0 ; 5 ; 0 ; 0 ; 9
+Juillet ; 0 ; 4 ; 0 ; 0 ; 0 ; 0 ; 4
+Août ; 0 ; 10 ; 0 ; 0 ; 0 ; 0 ; 10
+Septembre ; 0 ; 3 ; 0 ; 0 ; 0 ; 0 ; 3
+Octobre ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0
+Novembre ; 0 ; 1 ; 0 ; 0 ; 0 ; 0 ; 1
+Décembre ; 0 ; 8 ; 0 ; 0 ; 0 ; 0 ; 8
+TOTAUX ; 28 ; 63 ; 0 ; 108 ; 15 ; 0 ; 214
+
+@interior view=37 page=52 year=1917
+Medjez-el-Bab ; 24 ; 4 ; 11 ; 1 ; 16 ; 79 ; 24 ; 0 ; 103 ; 1986 ; 3.80 ; 1 ; 0 ; 0 ; 1 ; 5 ; 0 ; 0 ; 5 ; 5475
+Béja ; 17 ; 4 ; 6 ; 4 ; 14 ; 134 ; 35 ; 13 ; 182 ; 3851 ; 2.34 ; 0 ; 0 ; 1 ; 1 ; 15 ; 3 ; 3 ; 21 ; 5137
+Kef ; 14 ; 9 ; 7 ; 4 ; 20 ; 191 ; 46 ; 9 ; 246 ; 4403 ; 2.93 ; 0 ; 0 ; 1 ; 1 ; 20 ; 0 ; 0 ; 20 ; 1676
+Sousse ; 66 ; 76 ; 120 ; 31 ; 227 ; 153 ; 109 ; 13 ; 275 ; 12662 ; 4.02 ; 5 ; 8 ; 2 ; 15 ; 16 ; 3 ; 2 ; 21 ; 1200
+Mahdia ; 12 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0
+Souk-el-Arba ; 20 ; 36 ; 25 ; 30 ; 91 ; 194 ; 93 ; 76 ; 363 ; 8723 ; 2.38 ; 5 ; 1 ; 1 ; 7 ; 5 ; 2 ; 5 ; 12 ; 5500
+Monastir ; 12 ; 1 ; 1 ; 0 ; 2 ; 61 ; 39 ; 3 ; 103 ; 1782 ; 2.50 ; 1 ; 0 ; 0 ; 1 ; 1 ; 0 ; 0 ; 1 ; 1850
+Nabeul ; 31 ; 6 ; 0 ; 0 ; 6 ; 150 ; 29 ; 22 ; 201 ; 3798 ; 2.75 ; 0 ; 0 ; 0 ; 0 ; 8 ; 0 ; 2 ; 10 ; 6780
+Mateur ; 15 ; 5 ; 4 ; 0 ; 9 ; 128 ; 76 ; 12 ; 216 ; 3852 ; 4.32 ; 1 ; 0 ; 0 ; 1 ; 21 ; 0 ; 1 ; 22 ; 968
+Kairouan ; 40 ; 1 ; 9 ; 1 ; 11 ; 199 ; 57 ; 0 ; 256 ; 5374 ; 3.90 ; 0 ; 2 ; 0 ; 2 ; 20 ; 5 ; 0 ; 25 ; 14715
+Grombalia ; 8 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 676
+Thala ; 5 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 2950
+Enfidaville ; 4 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0
+Ferryville ; 11 ; 4 ; 0 ; 0 ; 4 ; 119 ; 0 ; 0 ; 119 ; 2407 ; 4.31 ; 0 ; 0 ; 0 ; 0 ; 4 ; 0 ; 0 ; 4 ; 218
+Aïn-el-Asker ; 8 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0
+Zaghouan ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 1250
+Djerba ; 15 ; 3 ; 0 ; 0 ; 3 ; 70 ; 17 ; 4 ; 91 ; 1641 ; 3.431 ; 0 ; 0 ; 0 ; 0 ; 2 ; 0 ; 0 ; 2 ; 4782
+Mactar ; 12 ; 0 ; 0 ; 0 ; 0 ; 43 ; 20 ; 11 ; 74 ; 1279 ; 0 ; 0 ; 0 ; 0 ; 0 ; 3 ; 1 ; 0 ; 4 ; 9838
+Médenine et annexes ; 30 ; 1 ; 1 ; 0 ; 2 ; 167 ; 84 ; 29 ; 280 ; 3555 ; 1.06 ; 0 ; 0 ; 0 ; 0 ; 29 ; 22 ; 16 ; 67 ; 53542
+TOTAUX ; 338 ; 150 ; 184 ; 71 ; 405 ; 1688 ; 629 ; 212 ; 2529 ; 55313 ; 0 ; 13 ; 11 ; 5 ; 29 ; 249 ; 36 ; 29 ; 214 ; 125458
+
+@tunis_month_nationality view=39 page=56 year=1917
+Janvier ; 39 ; 320 ; 67 ; 103 ; 15 ; 9 ; 533
+Février ; 30 ; 265 ; 71 ; 74 ; 9 ; 3 ; 449
+Mars ; 38 ; 305 ; 67 ; 61 ; 9 ; 3 ; 483
+Avril ; 31 ; 248 ; 50 ; 46 ; 11 ; 3 ; 389
+Mai ; 23 ; 235 ; 46 ; 52 ; 11 ; 2 ; 369
+Juin ; 35 ; 209 ; 49 ; 39 ; 8 ; 4 ; 344
+Juillet ; 35 ; 282 ; 45 ; 46 ; 9 ; 4 ; 421
+Août ; 37 ; 252 ; 50 ; 70 ; 14 ; 3 ; 426
+Septembre ; 32 ; 231 ; 47 ; 56 ; 10 ; 1 ; 377
+Octobre ; 34 ; 255 ; 51 ; 47 ; 15 ; 3 ; 405
+Novembre ; 24 ; 269 ; 36 ; 54 ; 13 ; 3 ; 399
+Décembre ; 31 ; 270 ; 68 ; 53 ; 8 ; 5 ; 435
+TOTAUX ; 389 ; 3141 ; 647 ; 698 ; 132 ; 43 ; 5050
+
+@tunis_month_cause view=39 page=56 year=1917
+Janvier ; 422 ; 20 ; 2 ; 3 ; 0 ; 0 ; 53 ; 0 ; 53 ; 0 ; 0 ; 533
+Février ; 349 ; 7 ; 2 ; 1 ; 0 ; 0 ; 53 ; 1 ; 36 ; 0 ; 0 ; 449
+Mars ; 392 ; 4 ; 2 ; 3 ; 0 ; 0 ; 25 ; 0 ; 57 ; 0 ; 0 ; 483
+Avril ; 306 ; 2 ; 0 ; 3 ; 0 ; 0 ; 20 ; 0 ; 58 ; 0 ; 0 ; 389
+Mai ; 300 ; 0 ; 0 ; 1 ; 0 ; 0 ; 4 ; 0 ; 64 ; 0 ; 0 ; 369
+Juin ; 267 ; 0 ; 0 ; 2 ; 1 ; 0 ; 1 ; 0 ; 73 ; 0 ; 0 ; 344
+Juillet ; 348 ; 0 ; 0 ; 6 ; 0 ; 0 ; 0 ; 0 ; 67 ; 0 ; 0 ; 421
+Août ; 335 ; 0 ; 0 ; 19 ; 0 ; 0 ; 1 ; 0 ; 71 ; 0 ; 0 ; 426
+Septembre ; 306 ; 0 ; 2 ; 14 ; 0 ; 0 ; 0 ; 0 ; 55 ; 0 ; 0 ; 377
+Octobre ; 335 ; 0 ; 3 ; 6 ; 0 ; 0 ; 0 ; 0 ; 61 ; 0 ; 0 ; 405
+Novembre ; 333 ; 1 ; 1 ; 3 ; 0 ; 0 ; 0 ; 0 ; 61 ; 0 ; 0 ; 399
+Décembre ; 374 ; 0 ; 0 ; 4 ; 1 ; 0 ; 0 ; 0 ; 56 ; 0 ; 0 ; 435
+TOTAUX ; 4067 ; 34 ; 12 ; 65 ; 2 ; 0 ; 157 ; 1 ; 712 ; 0 ; 0 ; 5050
+
+@tunis_cause_nationality view=39 page=57 year=1917
+# Note: @tunis_natality_mortality is omitted in SGT 1917
+Maladies ordinaires ; 304 ; 2469 ; 584 ; 562 ; 115 ; 33 ; 4067
+Variole ; 8 ; 6 ; 0 ; 18 ; 2 ; 0 ; 14
+Diphtérie ; 3 ; 0 ; 2 ; 6 ; 1 ; 0 ; 12
+Fièvre typhoïde ; 9 ; 27 ; 7 ; 20 ; 2 ; 0 ; 65
+Typhus ; 0 ; 2 ; 0 ; 0 ; 0 ; 0 ; 2
+Fièvre récurrente ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0
+Rougeole ; 3 ; 107 ; 22 ; 21 ; 4 ; 0 ; 157
+Scarlatine ; 0 ; 0 ; 1 ; 0 ; 0 ; 0 ; 1
+Tuberculose ; 62 ; 530 ; 31 ; 71 ; 8 ; 10 ; 712
+Affections cholériformes ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0
+Peste ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0
+TOTAUX ; 389 ; 3141 ; 647 ; 698 ; 132 ; 43 ; 5050
