@@ -37,7 +37,7 @@ from yb_tables import (COMMON, EDITIONS, ORDER, OUT, TR, Checks, coverage_lines,
 CHAPTER = "Finances"
 SCRIPT = "extract_finance_canoun.py"
 PREFIX = "finance_canoun"
-EDS = ["sgt1921", "sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1929", "sgt1930",
+EDS = ["sgt1919", "sgt1920", "sgt1921", "sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1929", "sgt1930",
        "sgt1931", "sgt1932", "sgt1933", "sgt1934", "sgt1935", "sgt1937", "sgt1938"]
 
 CHK = Checks()
@@ -218,7 +218,8 @@ def cells(M, table):
                     if c == "dime":
                         r.update(tariff="former_tithe_proportional", tariff_fr=DIME_FR)
                     else:
-                        fr = sec["tariffs"].split(";")[int(c[1:]) - 1].strip()
+                        t_cols = [x for x in sec["cols"] if x.startswith("t") and x[1:].isdigit()]
+                        fr = sec["tariffs"].split(";")[t_cols.index(c)].strip()
                         r.update(tariff=tariff_code(fr), tariff_fr=fr)
                 else:
                     p = c.split("_")

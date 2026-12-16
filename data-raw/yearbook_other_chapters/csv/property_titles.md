@@ -44,10 +44,17 @@ Overlap comparison: every printing of sgt1922-sgt1930 (and of sgt1935, sgt1936) 
 
 ## Validation
 
-- Checks against printed totals and identities: 362; passed: 317; failed: 45.
+- Checks against printed totals and identities: 397; passed: 345; failed: 52.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1919 p.87 (f54) titles 1886-1909: total_titles = subdivision + judgment: cells give 15168, printed 15171 (difference 3)
+  - sgt1919 p.87 (f54) titles 1910: total_titles = subdivision + judgment: cells give 934, printed 922 (difference -12)
+  - sgt1919 p.87 (f54) titles 1912: total_titles = subdivision + judgment: cells give 1117, printed 1126 (difference 9)
+  - sgt1920 p.87 (f55) titles 1886-1909: total_titles = subdivision + judgment: cells give 15168, printed 15171 (difference 3)
+  - sgt1920 p.87 (f55) titles 1910: total_titles = subdivision + judgment: cells give 934, printed 922 (difference -12)
+  - sgt1920 p.87 (f55) titles 1912: total_titles = subdivision + judgment: cells give 1117, printed 1126 (difference 9)
+  - sgt1920 p.87 (f55) titles value: lines vs Totaux: cells give 192133543, printed 21543543 (difference -170590000)
   - sgt1921 p.87 (f54) titles 1886-1909: total_titles = subdivision + judgment: cells give 15168, printed 15171 (difference 3)
   - sgt1921 p.87 (f54) titles 1910: total_titles = subdivision + judgment: cells give 934, printed 922 (difference -12)
   - sgt1921 p.87 (f54) titles 1912: total_titles = subdivision + judgment: cells give 1117, printed 1126 (difference 9)
@@ -94,7 +101,7 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1939 p.56 (f62) titles judgment: lines vs Totaux: cells give 19369, printed 19349 (difference -20)
   - sgt1939 p.56 (f62) titles value: lines vs Totaux: cells give 621234214, printed 621233714 (difference -500)
 
-- Overlapping printings: 1080 cell comparisons with other editions printing the same cell; 4 differences.
+- Overlapping printings: 1195 cell comparisons with other editions printing the same cell; 4 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
@@ -111,6 +118,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (19 printings): sgt1921 f54, sgt1922 f111, sgt1923 f595, sgt1924 f1085, sgt1925 f121, sgt1926 f672, sgt1927 f134, sgt1928 f658, sgt1929 f136, sgt1930 f670, sgt1931 f120, sgt1932 f72, sgt1933 f56, sgt1934 f54, sgt1935 f97, sgt1936 f67, sgt1937 f31, sgt1938 f30, sgt1939 f62.
+- Read cell by cell on the page images (21 printings): sgt1919 f54, sgt1920 f55, sgt1921 f54, sgt1922 f111, sgt1923 f595, sgt1924 f1085, sgt1925 f121, sgt1926 f672, sgt1927 f134, sgt1928 f658, sgt1929 f136, sgt1930 f670, sgt1931 f120, sgt1932 f72, sgt1933 f56, sgt1934 f54, sgt1935 f97, sgt1936 f67, sgt1937 f31, sgt1938 f30, sgt1939 f62.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

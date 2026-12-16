@@ -42,10 +42,18 @@ Overlap comparison: every printing of sgt1922-sgt1930 (and of sgt1935, sgt1936) 
 
 ## Validation
 
-- Checks against printed totals and identities: 379; passed: 356; failed: 23.
+- Checks against printed totals and identities: 416; passed: 385; failed: 31.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1919 p.86 (f54) requisitions 1886-1909: number = french + foreign + tunisian: cells give 11083, printed 11093 (difference 10)
+  - sgt1919 p.86 (f54) requisitions 1910: number = french + foreign + tunisian: cells give 340, printed 390 (difference 50)
+  - sgt1919 p.86 (f54) requisitions foreign: lines vs Totaux: cells give 3676, printed 3736 (difference 60)
+  - sgt1919 p.86 (f54) requisitions area: lines vs Totaux: cells give 1669209, printed 1669218 (difference 9)
+  - sgt1920 p.86 (f55) requisitions 1886-1909: number = french + foreign + tunisian: cells give 11083, printed 11093 (difference 10)
+  - sgt1920 p.86 (f55) requisitions 1910: number = french + foreign + tunisian: cells give 340, printed 390 (difference 50)
+  - sgt1920 p.86 (f55) requisitions foreign: lines vs Totaux: cells give 3734, printed 3794 (difference 60)
+  - sgt1920 p.86 (f55) requisitions area: lines vs Totaux: cells give 1702864, printed 1702873 (difference 9)
   - sgt1922 p.86 (f110) requisitions area: lines vs Totaux: cells give 1756361, printed 1756362 (difference 1)
   - sgt1924 p.94 (f1084) requisitions 1924: number = french + foreign + tunisian: cells give 636, printed 645 (difference 9)
   - sgt1924 p.94 (f1084) requisitions tunisian: lines vs Totaux: cells give 6728, printed 6737 (difference 9)
@@ -70,10 +78,16 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1937 p.56 (f31) requisitions 1886-1934: number = french + foreign + tunisian: cells give 22014, printed 21814 (difference -200)
   - sgt1937 p.56 (f31) requisitions tunisian: lines vs Totaux: cells give 11666, printed 11466 (difference -200)
 
-- Overlapping printings: 1080 cell comparisons with other editions printing the same cell; 13 differences.
+- Overlapping printings: 1195 cell comparisons with other editions printing the same cell; 19 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
+| 1886-1909 / foreign | sgt1919 | 3172 | sgt1931 | 3182 |
+| 1886-1909 / foreign | sgt1920 | 3172 | sgt1931 | 3182 |
+| 1886-1909 / area | sgt1919 | 1488642 | sgt1931 | 1488950 |
+| 1886-1909 / area | sgt1920 | 1488642 | sgt1931 | 1488950 |
+| 1910 / foreign | sgt1919 | 33 | sgt1932 | 83 |
+| 1910 / foreign | sgt1920 | 33 | sgt1932 | 83 |
 | 1924 / tunisian | sgt1931 | 459 | sgt1932 | 450 |
 | 1924 / value | sgt1924 | 17872150 | sgt1932 | 17872.50 |
 | 1924 / value | sgt1925 | 17872150 | sgt1932 | 17872.50 |
@@ -96,6 +110,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (19 printings): sgt1921 f54, sgt1922 f110, sgt1923 f594, sgt1924 f1084, sgt1925 f120, sgt1926 f671, sgt1927 f133, sgt1928 f657, sgt1929 f135, sgt1930 f669, sgt1931 f119, sgt1932 f71, sgt1933 f56, sgt1934 f54, sgt1935 f97, sgt1936 f67, sgt1937 f31, sgt1938 f30, sgt1939 f62.
+- Read cell by cell on the page images (21 printings): sgt1919 f54, sgt1920 f55, sgt1921 f54, sgt1922 f110, sgt1923 f594, sgt1924 f1084, sgt1925 f120, sgt1926 f671, sgt1927 f133, sgt1928 f657, sgt1929 f135, sgt1930 f669, sgt1931 f119, sgt1932 f71, sgt1933 f56, sgt1934 f54, sgt1935 f97, sgt1936 f67, sgt1937 f31, sgt1938 f30, sgt1939 f62.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

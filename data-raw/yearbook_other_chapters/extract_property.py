@@ -1065,7 +1065,7 @@ def write_survey():
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1921":
+        if ed < "sgt1919":
             continue
         p = TR / f"property_{ed}.txt"
         if p.exists():

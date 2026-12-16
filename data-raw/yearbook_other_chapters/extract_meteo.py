@@ -65,7 +65,7 @@ class Cell:
             self.flag, t = "derived_from_totals", t[:-1]
         if t.endswith("oi") and len(t) > 2:
             self.obs, t = "incomplete", t[:-2]
-        if t == "?":
+        if "?" in t:
             self.value, self.flag = None, "illegible"
         elif t in ("-", "oi", "x"):
             self.value, self.flag, self.obs = None, "not_applicable", PRINTED[t]
@@ -1161,7 +1161,7 @@ PLANNED = [
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1921" or ed in IN_PROGRESS:
+        if ed < "sgt1919" or ed in IN_PROGRESS:
             continue   # transcription still being written: not built yet
         ag, td = [], []
         for p in sorted(TR.glob(f"{PREFIX}_{ed}.txt")) + sorted(TR.glob(f"{PREFIX}_{ed}_*.txt")):

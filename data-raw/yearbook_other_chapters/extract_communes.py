@@ -41,7 +41,7 @@ TR = HERE / "transcribed"
 OUT = HERE / "csv"
 
 EDITIONS = {
-    "sgt1921": "bc6p06x1hnq",
+    "sgt1919": "bc6p06x1hp2", "sgt1920": "bc6p06xn9c2", "sgt1921": "bc6p06x1hnq",
     "sgt1922": "bpt6k9105649x", "sgt1923": "bpt6k9105649x", "sgt1924": "bpt6k9105649x",
     "sgt1925": "bpt6k9105650k", "sgt1926": "bpt6k9105650k", "sgt1927": "bpt6k91056510",
     "sgt1928": "bpt6k91056510", "sgt1929": "bpt6k9105652d", "sgt1930": "bpt6k9105652d",
@@ -70,7 +70,10 @@ class Cell:
         if raw in (".", "?", "x", "-"):
             self.value = None
         elif self.hidden:
-            self.value = Decimal(raw[:-3] if raw.endswith(".xx") else raw[:-1].rstrip("."))  # franc part only
+            part = raw[:-3] if raw.endswith(".xx") else raw[:-1].rstrip(".")
+            self.value = None if "?" in part else Decimal(part)  # franc part only
+        elif "?" in raw:
+            self.value = None
         else:
             self.value = Decimal(raw)
 
@@ -653,16 +656,16 @@ class MCell:
 
     def __init__(self, raw):
         self.raw, self.hidden, self.flag = raw, raw.endswith((".xx", ".?")), ""
-        if raw in ("x", "-"):
+        if raw in ("x", "-", "divers", "diverses"):
             self.value, self.flag = None, "not_applicable"
-        elif raw == "?":
+        elif self.hidden:
+            self.value, self.flag = Decimal(raw.rsplit(".", 1)[0]), "illegible"
+        elif "?" in raw:
             self.value, self.flag = None, "illegible"
         elif raw == ".":
             self.value, self.flag = None, "absent"
         elif raw in ("néant", "»"):
             self.value = Decimal(0)
-        elif self.hidden:
-            self.value, self.flag = Decimal(raw.rsplit(".", 1)[0]), "illegible"
         else:
             self.value = Decimal(raw)
 
@@ -1281,11 +1284,11 @@ def parse_slaughter(path, ed):
 def sl_num(tok):
     """(value, flag, text): '.' absent, '?' illegible, 'T:' text tariff, '~' covered by a text across the row,
     'NNN.xx' francs legible and centimes hidden in the binding (value solved in build_slaughter)."""
-    if tok.endswith(".xx"):
-        return None, "hidden", Decimal(tok[:-3])
+    if tok.endswith((".xx", ".?")):
+        return None, "hidden", Decimal(tok.rsplit(".", 1)[0])
     if tok == ".":
         return None, "absent", None
-    if tok == "?":
+    if "?" in tok:
         return None, "illegible", None
     if tok.startswith("T:"):
         return None, "not_applicable", tok[2:].replace("_", " ")
@@ -1293,7 +1296,10 @@ def sl_num(tok):
         return None, "not_applicable", None
     if tok.startswith("P:"):            # row total that includes dues not itemised by animal (per kilo)
         return Decimal(tok[2:]), "", None
-    return Decimal(tok), "", None
+    try:
+        return Decimal(tok), "", None
+    except Exception:
+        return None, "not_applicable", tok.replace("_", " ")
 
 
 def is_sl_tot(label):
@@ -1715,7 +1721,7 @@ class WLen:
             self.value, self.flag = None, "absent"
         elif raw in ("-", "x"):
             self.value, self.flag = None, "not_applicable"
-        elif raw == "?":
+        elif "?" in raw:
             self.value, self.flag = None, "illegible"
         elif raw.startswith("p:"):
             self.value, self.flag, self.prefix = None, "illegible", raw[2:]
@@ -1753,7 +1759,7 @@ def money_tok(raw):
         return Decimal(0), "", None
     if raw.startswith("T:"):
         return None, "not_applicable", raw[2:].replace("_", " ")
-    if raw == "?":
+    if "?" in raw:
         return None, "illegible", None
     return Decimal(raw), "", None
 
@@ -2332,7 +2338,7 @@ class ECell:
             self.value = Decimal(0)
         elif raw == ".":
             self.value, self.flag = None, "absent"
-        elif raw == "?":
+        elif "?" in raw:
             self.value, self.flag = None, "illegible"
         elif raw in ("-", "x"):
             self.value, self.flag = None, "not_applicable"

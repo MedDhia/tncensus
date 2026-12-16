@@ -2,13 +2,13 @@
 
 *Communal property: real estate and movable assets owned by each commune at 31 December.*
 
-Source: *Statistique générale de la Tunisie*, chapter II *Communes*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1935, sgt1936, sgt1937, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter II *Communes*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1935, sgt1936, sgt1937, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 27, f24; sgt1922 (`bpt6k9105649x`): p. 27, f51; sgt1923 (`bpt6k9105649x`): p. 27, f529; sgt1924 (`bpt6k9105649x`): p. 27, f1017; sgt1925 (`bpt6k9105650k`): p. 25, f49; sgt1926 (`bpt6k9105650k`): p. 33, f597; sgt1927 (`bpt6k91056510`): p. 33, f61; sgt1929 (`bpt6k9105652d`): p. 33, f61; sgt1930 (`bpt6k9105652d`): p. 33, f591; sgt1931 (`bc6p06z32h3`): p. 37, f54; sgt1932 (`bc6p06xpg03`): p. 37, f31; sgt1933 (`bc6p06xpt1j`): p. 23, f24; sgt1935 (`bpt6k9105653t`): p. 23, f43; sgt1936 (`bpt6k91056547`): p. 18, f29; sgt1937 (`bc6p06xjj40`): p. 18, f12; sgt1939 (`bpt6k9105739w`): p. 19, f25.
+Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 27, f24; sgt1920 (`bc6p06xn9c2`): p. 27, f25; sgt1921 (`bc6p06x1hnq`): p. 27, f24; sgt1922 (`bpt6k9105649x`): p. 27, f51; sgt1923 (`bpt6k9105649x`): p. 27, f529; sgt1924 (`bpt6k9105649x`): p. 27, f1017; sgt1925 (`bpt6k9105650k`): p. 25, f49; sgt1926 (`bpt6k9105650k`): p. 33, f597; sgt1927 (`bpt6k91056510`): p. 33, f61; sgt1929 (`bpt6k9105652d`): p. 33, f61; sgt1930 (`bpt6k9105652d`): p. 33, f591; sgt1931 (`bc6p06z32h3`): p. 37, f54; sgt1932 (`bc6p06xpg03`): p. 37, f31; sgt1933 (`bc6p06xpt1j`): p. 23, f24; sgt1935 (`bpt6k9105653t`): p. 23, f43; sgt1936 (`bpt6k91056547`): p. 18, f29; sgt1937 (`bc6p06xjj40`): p. 18, f12; sgt1939 (`bpt6k9105739w`): p. 19, f25.
 
 Transcriptions: `../transcribed/communes_<edition>.txt`, section `@property`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_communes.py build`. Per-check output: `communes_validation.json`.
 
-Rows: 2835. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937.
+Rows: 3057. Years: 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937.
 
 Unit: francs (French/Tunisian franc), as printed, centimes kept.
 
@@ -38,10 +38,11 @@ Row-check failures (below) were re-read on native-resolution crops and agree wit
 
 ## Validation
 
-- Checks against printed totals: 1122; passed: 1079; failed: 43.
+- Checks against printed totals: 1196; passed: 1152; failed: 44.
 
 Failed checks (printed values kept):
 
+  - sgt1919 p.27 Mahdia: public + private + movable vs total: cells give 339525.00, printed 939525.00 (difference 600000.00)
   - sgt1922 p.27 Monastir: public + private + movable vs total: cells give 88500.00, printed 78500.00 (difference -10000.00)
   - sgt1923 p.27 Tozeur: public + private + movable vs total: cells give 102650.00, printed 102650.20 (difference 0.20)
   - sgt1923 p.27 Tunis: public + private + movable vs total: cells give 11215475.20, printed 11215475.00 (difference -0.20)

@@ -411,7 +411,8 @@ def fill_check(secs):
 # ----------------------------------------------------------------- old-layout tables (sgt1922-sgt1923, second pass)
 
 LOT_TYPE = {"culture": ("culture", "Lots de culture"), "suburban": ("suburban", "Lots suburbains"),
-            "urban": ("urban_industrial", "Lots urbains ou industriels")}
+            "urban": ("urban_industrial", "Lots urbains ou industriels"),
+            "companies": ("companies", "Propriétés cédées à des sociétés")}
 LAND_ORIGIN = {"domanial": ("state_domain", "Patrimoine domanial"),
                "fund": ("purchase_fund", "Achats sur le fonds de colonisation"),
                "all": ("all", "")}
@@ -509,7 +510,7 @@ def cells_soldcc(sec):
             if c.startswith("tot"):
                 continue
             kind, meas = c.split("_")
-            lt = {"cult": "culture", "sub": "suburban", "urb": "urban"}[kind]
+            lt = {"cult": "culture", "sub": "suburban", "urb": "urban", "soc": "companies"}[kind]
             m = ("lots_sold", "Nombre de lots vendus", "count") if meas == "n" else ("area", "Superficie", "hectares")
             cell = r["cells"][c]
             out.append(dict(base(sec, ED_YEAR[sec["ed"]], *where_printed(sec, c)), period_fr=period_of(sec),
@@ -1107,7 +1108,7 @@ def write_survey():
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1921":
+        if ed < "sgt1919":
             continue
         p = TR / f"{PREFIX}_{ed}.txt"
         if p.exists():

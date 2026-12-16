@@ -2,13 +2,13 @@
 
 *French justice: commercial cases, by court.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Justice*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Justice*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 64, f43, p. 66, f44; sgt1922 (`bpt6k9105649x`): p. 64, f88, p. 66, f90; sgt1923 (`bpt6k9105649x`): p. 73, f571, p. 75, f573; sgt1924 (`bpt6k9105649x`): p. 71, f1061, p. 73, f1063; sgt1925 (`bpt6k9105650k`): p. 71, f95; sgt1926 (`bpt6k9105650k`): p. 81, f645; sgt1927 (`bpt6k91056510`): p. 83, f107; sgt1928 (`bpt6k91056510`): p. 79, f631; sgt1929 (`bpt6k9105652d`): p. 81, f109; sgt1931 (`bc6p06z32h3`): p. 91, f95; sgt1932 (`bc6p06xpg03`): p. 91, f58; sgt1933 (`bc6p06xpt1j`): p. 60, f43; sgt1934 (`bc6p06xk6pp`): p. 56, f41; sgt1935 (`bpt6k9105653t`): p. 52, f72; sgt1936 (`bpt6k91056547`): p. 43, f54; sgt1937 (`bc6p06xjj40`): p. 43, f24; sgt1938 (`bc6p06xkf8q`): p. 41, f23; sgt1939 (`bpt6k9105739w`): p. 43, f49.
+Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 64, f43, p. 66, f44; sgt1920 (`bc6p06xn9c2`): p. 64, f44, p. 66, f45; sgt1921 (`bc6p06x1hnq`): p. 64, f43, p. 66, f44; sgt1922 (`bpt6k9105649x`): p. 64, f88, p. 66, f90; sgt1923 (`bpt6k9105649x`): p. 73, f571, p. 75, f573; sgt1924 (`bpt6k9105649x`): p. 71, f1061, p. 73, f1063; sgt1925 (`bpt6k9105650k`): p. 71, f95; sgt1926 (`bpt6k9105650k`): p. 81, f645; sgt1927 (`bpt6k91056510`): p. 83, f107; sgt1928 (`bpt6k91056510`): p. 79, f631; sgt1929 (`bpt6k9105652d`): p. 81, f109; sgt1931 (`bc6p06z32h3`): p. 91, f95; sgt1932 (`bc6p06xpg03`): p. 91, f58; sgt1933 (`bc6p06xpt1j`): p. 60, f43; sgt1934 (`bc6p06xk6pp`): p. 56, f41; sgt1935 (`bpt6k9105653t`): p. 52, f72; sgt1936 (`bpt6k91056547`): p. 43, f54; sgt1937 (`bc6p06xjj40`): p. 43, f24; sgt1938 (`bc6p06xkf8q`): p. 41, f23; sgt1939 (`bpt6k9105739w`): p. 43, f49.
 
 Transcriptions: `../transcribed/justice_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_justice.py build`.
 
-Rows: 336. Years: 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
+Rows: 360. Years: 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Unit: number of judgments / cases.
 
@@ -36,10 +36,17 @@ The page-by-page survey of the chapter in every edition (every table found, with
 
 ## Validation
 
-- Checks against printed totals and identities: 284; passed: 215; failed: 69.
+- Checks against printed totals and identities: 324; passed: 248; failed: 76.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1919 p.66 (f44) fr_commercial [Sousse] 1915: total = contradictory + default + preparatory + on_petition + bankruptcies + liquidations: cells give 139, printed 149 (difference 10)
+  - sgt1919 p.66 (f44) fr_commercial [Sousse] 1916: total = contradictory + default + preparatory + on_petition + bankruptcies + liquidations: cells give 277, printed 377 (difference 100)
+  - sgt1919 p.66 (f44) fr_commercial [Sousse] 1919: total = contradictory + default + preparatory + on_petition + bankruptcies + liquidations: cells give 335, printed 235 (difference -100)
+  - sgt1920 p.66 (f45) fr_commercial [Sousse] 1915: total = contradictory + default + preparatory + on_petition + bankruptcies + liquidations: cells give 139, printed 149 (difference 10)
+  - sgt1920 p.66 (f45) fr_commercial [Sousse] 1916: total = contradictory + default + preparatory + on_petition + bankruptcies + liquidations: cells give 277, printed 377 (difference 100)
+  - sgt1920 p.66 (f45) fr_commercial [Sousse] 1919: total = contradictory + default + preparatory + on_petition + bankruptcies + liquidations: cells give 335, printed 235 (difference -100)
+  - sgt1920 p.66 (f45) fr_commercial [Sousse] 1920: total = contradictory + default + preparatory + on_petition + bankruptcies + liquidations: cells give 310, printed 242 (difference -68)
   - sgt1921 p.66 (f44) fr_commercial [Sousse] 1915: total = contradictory + default + preparatory + on_petition + bankruptcies + liquidations: cells give 139, printed 149 (difference 10)
   - sgt1921 p.66 (f44) fr_commercial [Sousse] 1916: total = contradictory + default + preparatory + on_petition + bankruptcies + liquidations: cells give 277, printed 377 (difference 100)
   - sgt1921 p.66 (f44) fr_commercial [Sousse] 1919: total = contradictory + default + preparatory + on_petition + bankruptcies + liquidations: cells give 335, printed 235 (difference -100)
@@ -110,7 +117,7 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1938 p.41 (f23) fr_commercial 1938: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis + bankruptcies@Tunis + liquidations@Tunis: cells give 1619, printed 0 (difference -1619)
   - sgt1939 p.43 (f49) fr_commercial 1937: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse + bankruptcies@Sousse + liquidations@Sousse: cells give 530, printed 522 (difference -8)
 
-- Overlapping printings: 1380 cell comparisons with other editions printing the same cell; 14 differences.
+- Overlapping printings: 1596 cell comparisons with other editions printing the same cell; 14 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
@@ -135,6 +142,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (12 printings): sgt1921 f43 Tunis, sgt1921 f44 Sousse, sgt1926 f645, sgt1931 f95, sgt1932 f58, sgt1933 f43, sgt1934 f41, sgt1935 f72, sgt1936 f54, sgt1937 f24, sgt1938 f23, sgt1939 f49.
+- Read cell by cell on the page images (16 printings): sgt1919 f43 Tunis, sgt1919 f44 Sousse, sgt1920 f44 Tunis, sgt1920 f45 Sousse, sgt1921 f43 Tunis, sgt1921 f44 Sousse, sgt1926 f645, sgt1931 f95, sgt1932 f58, sgt1933 f43, sgt1934 f41, sgt1935 f72, sgt1936 f54, sgt1937 f24, sgt1938 f23, sgt1939 f49.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (11 printings): sgt1922 f88 Tunis, sgt1922 f90 Sousse, sgt1923 f571 Tunis, sgt1923 f573 Sousse, sgt1924 f1061 Tunis, sgt1924 f1063 Sousse, sgt1925 f95, sgt1927 f107, sgt1928 f631 (1928 line), sgt1929 f109 (1929 line), sgt1930 f643 (1930 line).
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 18.

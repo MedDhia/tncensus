@@ -391,9 +391,27 @@
   }
  },
  "finance_patente": {
-  "rows": 10335,
-  "checks": 1261,
+  "rows": 11100,
+  "checks": 1401,
   "failed": [
+   "sgt1919 Ouled-Aoun-Ouled-Ayar: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 327500, printed 477000 (difference 149500)",
+   "sgt1919 Ouerghemma: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 653500, printed 653000 (difference -500)",
+   "sgt1919 Sfax: Nombre de patentables = sum of the classes: cells give 2751, printed 2754 (difference 3)",
+   "sgt1919 Sfax: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 7285000, printed 7412500 (difference 127500)",
+   "sgt1919 Totaux: Nombre de patentables = sum of the classes: cells give 30351, printed 30051 (difference -300)",
+   "sgt1919 Totaux: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 67627000, printed 67477000 (difference -150000)",
+   "sgt1919 Totaux n: Totaux = sum of the caïdats: cells give 30351, printed 30051 (difference -300)",
+   "sgt1919 Totaux c4: Totaux = sum of the caïdats: cells give 589, printed 586 (difference -3)",
+   "sgt1919 Totaux c6: Totaux = sum of the caïdats: cells give 106, printed 112 (difference 6)",
+   "sgt1919 Totaux montant: Totaux = sum of the caïdats: cells give 67776000, printed 67477000 (difference -299000)",
+   "sgt1920 Medjez-el-Bab: Nombre de patentables = sum of the classes: cells give 204, printed 203 (difference -1)",
+   "sgt1920 Medjez-el-Bab: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 312000, printed 287000 (difference -25000)",
+   "sgt1920 Sfax: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 9075500, printed 10075500 (difference 1000000)",
+   "sgt1920 Tunis: Nombre de patentables = sum of the classes: cells give 9598, printed 9658 (difference 60)",
+   "sgt1920 Tunis: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 49470000, printed 49680000 (difference 210000)",
+   "sgt1920 Totaux: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 86805500, printed 87805500 (difference 1000000)",
+   "sgt1920 Totaux c3: Totaux = sum of the caïdats: cells give 2503, printed 2563 (difference 60)",
+   "sgt1920 Totaux c6: Totaux = sum of the caïdats: cells give 157, printed 156 (difference -1)",
    "sgt1921 Hammama: Nombre de patentables = sum of the classes: cells give 164, printed 154 (difference -10)",
    "sgt1921 Medjez-el-Bab: Nombre de patentables = sum of the classes: cells give 225, printed 235 (difference 10)",
    "sgt1922 Gafsa: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 710500, printed 474500 (difference -236000)",
@@ -1066,6 +1084,8 @@
    "sgt1931 1931 1931 / Matmata / 3 = None (illegible)"
   ],
   "editions": [
+   "sgt1919",
+   "sgt1920",
    "sgt1921",
    "sgt1922",
    "sgt1923",
@@ -1084,6 +1104,8 @@
    "sgt1938"
   ],
   "read_on_image": {
+   "sgt1919": "every cell, native-resolution crops",
+   "sgt1920": "every cell, native-resolution crops",
    "sgt1921": "every cell, native-resolution crops",
    "sgt1922": "every cell, native-resolution crops",
    "sgt1923": "every cell, native-resolution crops",
@@ -1103,9 +1125,12 @@
   }
  },
  "finance_taxe_personnelle": {
-  "rows": 2486,
-  "checks": 849,
+  "rows": 2878,
+  "checks": 983,
   "failed": [
+   "sgt1919 p.139 (f80) taxe L'Arad: Total des Européens = six nationalities: cells give 309, printed 312 (difference 3)",
+   "sgt1919 p.139 (f80) taxe Sousse: Total des Européens = six nationalities: cells give 1258, printed 1288 (difference 30)",
+   "sgt1919 p.139 (f80) taxe Totaux fr: Totaux = sum of the lines: cells give 7635, printed 7668 (difference 33)",
    "sgt1921 p.163 (f92) taxe Mateur: Total des Européens = six nationalities: cells give 769, printed 739 (difference -30)",
    "sgt1921 p.163 (f92) taxe Nefzaoua: Total = Européens + Sujets tunisiens: cells give 8523, printed 8623 (difference 100)",
    "sgt1921 p.163 (f92) taxe Totaux: Total des Européens = six nationalities: cells give 41107, printed 41407 (difference 300)",
@@ -1211,6 +1236,8 @@
    "sgt1930 1930 1930 / Hemmama / italian = 41 (ocr_corrected)"
   ],
   "editions": [
+   "sgt1919",
+   "sgt1920",
    "sgt1921",
    "sgt1922",
    "sgt1923",
@@ -1225,6 +1252,8 @@
    "sgt1932"
   ],
   "read_on_image": {
+   "sgt1919": "every cell, native-resolution crops",
+   "sgt1920": "every cell, native-resolution crops",
    "sgt1921": "every cell, native-resolution crops",
    "sgt1922": "every cell, native-resolution crops",
    "sgt1923": "every cell, native-resolution crops",
@@ -1282,9 +1311,15 @@
   }
  },
  "finance_taxe_betail": {
-  "rows": 6368,
-  "checks": 9913,
+  "rows": 7360,
+  "checks": 11521,
   "failed": [
+   "sgt1920 indigenous Banlieue (Tunis) Bovine: Jeunes + Imposables = Total: cells give 31297, printed 31287 (difference -10)",
+   "sgt1920 indigenous Totaux boi: sum of the lines: cells give 389380, printed 389370 (difference -10)",
+   "sgt1920 recap Totaux Cameline: Jeunes + Imposables = Total: cells give 140862, printed 140762 (difference -100)",
+   "sgt1920 recap Totaux caj: sum of the lines: cells give 14095, printed 14195 (difference 100)",
+   "sgt1920 recap Banlieue (Tunis) boi: Récapitulation = a) + b): cells give 38382, printed 38372 (difference -10)",
+   "sgt1920 recap Totaux caj: Récapitulation = a) + b): cells give 14095, printed 14195 (difference 100)",
    "sgt1921 european Totaux muj: sum of the lines: cells give 276, printed 271 (difference -5)",
    "sgt1921 european Totaux mut: sum of the lines: cells give 9201, printed 9196 (difference -5)",
    "sgt1921 european Totaux asi: sum of the lines: cells give 1809, printed 1779 (difference -30)",
@@ -1514,6 +1549,7 @@
    "sgt1926 1926 1926 / european / Béja / pig / taxable = 2697 (total_mismatch)"
   ],
   "editions": [
+   "sgt1920",
    "sgt1921",
    "sgt1922",
    "sgt1923",
@@ -1522,6 +1558,7 @@
    "sgt1926"
   ],
   "read_on_image": {
+   "sgt1920": "every cell, native-resolution crops",
    "sgt1921": "every cell, native-resolution crops",
    "sgt1922": "every cell, native-resolution crops",
    "sgt1923": "every cell, native-resolution crops",

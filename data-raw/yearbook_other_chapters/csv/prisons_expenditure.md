@@ -2,13 +2,13 @@
 
 *Expenditure and days of detention, by prison (cost per day of detention, products of the work).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Établissements pénitentiaires*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Établissements pénitentiaires*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 75, f48; sgt1922 (`bpt6k9105649x`): p. 75, f99; sgt1923 (`bpt6k9105649x`): p. 81, f583; sgt1924 (`bpt6k9105649x`): p. 83, f1073; sgt1925 (`bpt6k9105650k`): p. 85, f109; sgt1926 (`bpt6k9105650k`): p. 94, f658, p. 95, f659; sgt1927 (`bpt6k91056510`): p. 92, f120, p. 93, f121; sgt1928 (`bpt6k91056510`): p. 92, f644, p. 93, f645; sgt1929 (`bpt6k9105652d`): p. 94, f122, p. 95, f123; sgt1930 (`bpt6k9105652d`): p. 98, f656, p. 99, f657; sgt1931 (`bc6p06z32h3`): p. 104, f108, p. 105, f108; sgt1932 (`bc6p06xpg03`): p. 104, f65, p. 105, f65; sgt1933 (`bc6p06xpt1j`): p. 74, f50, p. 75, f50; sgt1934 (`bc6p06xk6pp`): p. 70, f48, p. 71, f48; sgt1935 (`bpt6k9105653t`): p. 64, f84, p. 65, f85.
+Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 75, f48; sgt1920 (`bc6p06xn9c2`): p. 75, f49; sgt1921 (`bc6p06x1hnq`): p. 75, f48; sgt1922 (`bpt6k9105649x`): p. 75, f99; sgt1923 (`bpt6k9105649x`): p. 81, f583; sgt1924 (`bpt6k9105649x`): p. 83, f1073; sgt1925 (`bpt6k9105650k`): p. 85, f109; sgt1926 (`bpt6k9105650k`): p. 94, f658, p. 95, f659; sgt1927 (`bpt6k91056510`): p. 92, f120, p. 93, f121; sgt1928 (`bpt6k91056510`): p. 92, f644, p. 93, f645; sgt1929 (`bpt6k9105652d`): p. 94, f122, p. 95, f123; sgt1930 (`bpt6k9105652d`): p. 98, f656, p. 99, f657; sgt1931 (`bc6p06z32h3`): p. 104, f108, p. 105, f108; sgt1932 (`bc6p06xpg03`): p. 104, f65, p. 105, f65; sgt1933 (`bc6p06xpt1j`): p. 74, f50, p. 75, f50; sgt1934 (`bc6p06xk6pp`): p. 70, f48, p. 71, f48; sgt1935 (`bpt6k9105653t`): p. 64, f84, p. 65, f85.
 
 Transcriptions: `../transcribed/prisons_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_prisons.py build`.
 
-Rows: 1588. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935.
+Rows: 1792. Years: 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935.
 
 Units: days of detention; francs with centimes; francs per day.
 
@@ -49,10 +49,26 @@ Cells flagged `total_mismatch` (printed value kept, re-read on a native-resoluti
 
 ## Validation
 
-- Checks against printed totals and identities: 575; passed: 519; failed: 56.
+- Checks against printed totals and identities: 662; passed: 582; failed: 80.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1919 p.75 (f48) expenditure Sousse: price per day = total / days (to the last printed decimal): cells give 0.7108, printed 0.7111 (difference 0.0003)
+  - sgt1919 p.75 (f48) expenditure Sfax: total = personnel + food + upkeep: cells give 33430.96, printed 33450.96 (difference 20.00)
+  - sgt1919 p.75 (f48) expenditure Chantiers extérieurs: price per day = total / days (to the last printed decimal): cells give 6.3451, printed 0.7164 (difference -5.6287)
+  - sgt1919 p.75 (f48) expenditure Colonie: price per day = total / days (to the last printed decimal): cells give 0.4973, printed 0.4902 (difference -0.0071)
+  - sgt1919 p.75 (f48) expenditure days: lines vs Totaux: cells give 1153318, printed 1115288 (difference -38030)
+  - sgt1919 p.75 (f48) expenditure personnel: lines vs Totaux: cells give 276607.74, printed 138303.87 (difference -138303.87)
+  - sgt1919 p.75 (f48) expenditure upkeep: lines vs Totaux: cells give 218069.76, printed 115604.68 (difference -102465.08)
+  - sgt1919 p.75 (f48) expenditure food: lines vs Totaux: cells give 1025993.89, printed 541498.57 (difference -484495.32)
+  - sgt1919 p.75 (f48) expenditure total: lines vs Totaux: cells give 1520691.39, printed 795407.12 (difference -725284.27)
+  - sgt1919 p.75 (f48) expenditure products: lines vs Totaux: cells give 182158.62, printed 91079.31 (difference -91079.31)
+  - sgt1919 p.75 (f48) expenditure Totaux: price per day = total / days (to the last printed decimal): cells give 0.7132, printed 0.7164 (difference 0.0032)
+  - sgt1920 p.75 (f49) expenditure Tunis: price per day = total / days (to the last printed decimal): cells give 1.2048, printed 1.2065 (difference 0.0017)
+  - sgt1920 p.75 (f49) expenditure Bardo: price per day = total / days (to the last printed decimal): cells give 1.0188, printed 1.0172 (difference -0.0016)
+  - sgt1920 p.75 (f49) expenditure La Goulette: total = personnel + food + upkeep: cells give 69806.95, printed 69816.95 (difference 10.00)
+  - sgt1920 p.75 (f49) expenditure personnel: lines vs Totaux: cells give 417993.73, printed 418003.73 (difference 10.00)
+  - sgt1920 p.75 (f49) expenditure personnel: lines vs Totaux*: cells give 417993.73, printed 418003.73 (difference 10.00)
   - sgt1921 p.75 (f48) expenditure La Goulette: total = personnel + food + upkeep: cells give 73425.32, printed 73455.32 (difference 30.00)
   - sgt1921 p.75 (f48) expenditure Bizerte: total = personnel + food + upkeep: cells give 30180.39, printed 29880.39 (difference -300.00)
   - sgt1921 p.75 (f48) expenditure personnel: lines vs Totaux: cells give 460443.41, printed 460473.41 (difference 30.00)
@@ -108,6 +124,14 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1935 p.64 (f84) expenditure Tunis: price per day = total / days (to the last printed decimal): cells give 3.231, printed 3.222 (difference -0.009)
   - sgt1935 p.64 (f84) expenditure Djebel Djougar: price per day = total / days (to the last printed decimal): cells give 2.233, printed 2.230 (difference -0.003)
   - sgt1935 p.64 (f84) expenditure Détachés dans les établissements pénitentiaires d'Algérie: price per day = total / days (to the last printed decimal): cells give 6.384, printed 6.387 (difference 0.003)
+  - sgt1919 p.75 (f48) expenditure_note note (1) price_personnel = personnel / days, summed over the lines above the first total line (±0.0001): cells give 0.2398, printed 0.1366 (difference -0.1032)
+  - sgt1919 p.75 (f48) expenditure_note note (1) price_upkeep = upkeep / days, summed over the lines above the first total line (±0.0001): cells give 0.1891, printed 0.1012 (difference -0.0879)
+  - sgt1919 p.75 (f48) expenditure_note note (1) price_food = food / days, summed over the lines above the first total line (±0.0001): cells give 0.8896, printed 0.4786 (difference -0.4110)
+  - sgt1919 p.75 (f48) expenditure_note note (1) price_per_day = total / days, summed over the lines above the first total line (±0.0001): cells give 1.3185, printed 0.7164 (difference -0.6021)
+  - sgt1920 p.75 (f49) expenditure_note note (1): personnel + upkeep + food = price: cells give 1.1510, printed 1.1540 (difference 0.0030)
+  - sgt1920 p.75 (f49) expenditure_note note (1) price_personnel = personnel / days, summed over the lines above the first total line (±0.0001): cells give 0.3938, printed 0.3936 (difference -0.0002)
+  - sgt1920 p.75 (f49) expenditure_note note (1) price_upkeep = upkeep / days, summed over the lines above the first total line (±0.0001): cells give 0.1821, printed 0.1819 (difference -0.0002)
+  - sgt1920 p.75 (f49) expenditure_note note (1) price_food = food / days, summed over the lines above the first total line (±0.0001): cells give 0.5781, printed 0.5755 (difference -0.0026)
   - sgt1921 p.75 (f48) expenditure_note note (1) price_upkeep = upkeep / days, summed over the lines above the first total line (±0.0001): cells give 0.2091, printed 0.2088 (difference -0.0003)
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
@@ -164,6 +188,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (20 printings): sgt1921 f48, sgt1922 f99, sgt1923 f583, sgt1924 f1073, sgt1925 f109, sgt1926 f658, sgt1927 f120, sgt1928 f644, sgt1929 f122, sgt1930 f656, sgt1931 f108, sgt1932 f65, sgt1933 f50, sgt1934 f48, sgt1935 f84, sgt1921 f48, sgt1922 f99, sgt1923 f583, sgt1924 f1073, sgt1925 f109.
+- Read cell by cell on the page images (24 printings): sgt1919 f48, sgt1920 f49, sgt1921 f48, sgt1922 f99, sgt1923 f583, sgt1924 f1073, sgt1925 f109, sgt1926 f658, sgt1927 f120, sgt1928 f644, sgt1929 f122, sgt1930 f656, sgt1931 f108, sgt1932 f65, sgt1933 f50, sgt1934 f48, sgt1935 f84, sgt1919 f48, sgt1920 f49, sgt1921 f48, sgt1922 f99, sgt1923 f583, sgt1924 f1073, sgt1925 f109.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

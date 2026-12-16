@@ -2,13 +2,13 @@
 
 *Tribunal mixte: registration requisitions pending at 31 December, by stage of the proceeding and by year of filing, by judge.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Propriété immobilière / Tribunal mixte / Propriété foncière*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Propriété immobilière / Tribunal mixte / Propriété foncière*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 82, f52; sgt1922 (`bpt6k9105649x`): p. 82, f106; sgt1923 (`bpt6k9105649x`): p. 88, f590; sgt1924 (`bpt6k9105649x`): p. 90, f1080; sgt1925 (`bpt6k9105650k`): p. 92, f116; sgt1926 (`bpt6k9105650k`): p. 103, f667; sgt1927 (`bpt6k91056510`): p. 101, f129; sgt1928 (`bpt6k91056510`): p. 101, f653; sgt1929 (`bpt6k9105652d`): p. 103, f131; sgt1930 (`bpt6k9105652d`): p. 107, f665; sgt1931 (`bc6p06z32h3`): p. 113, f115; sgt1935 (`bpt6k9105653t`): p. 73, f93; sgt1936 (`bpt6k91056547`): p. 53, f64; sgt1939 (`bpt6k9105739w`): p. 53, f59.
+Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 82, f52; sgt1920 (`bc6p06xn9c2`): p. 82, f53; sgt1921 (`bc6p06x1hnq`): p. 82, f52; sgt1922 (`bpt6k9105649x`): p. 82, f106; sgt1923 (`bpt6k9105649x`): p. 88, f590; sgt1924 (`bpt6k9105649x`): p. 90, f1080; sgt1925 (`bpt6k9105650k`): p. 92, f116; sgt1926 (`bpt6k9105650k`): p. 103, f667; sgt1927 (`bpt6k91056510`): p. 101, f129; sgt1928 (`bpt6k91056510`): p. 101, f653; sgt1929 (`bpt6k9105652d`): p. 103, f131; sgt1930 (`bpt6k9105652d`): p. 107, f665; sgt1931 (`bc6p06z32h3`): p. 113, f115; sgt1935 (`bpt6k9105653t`): p. 73, f93; sgt1936 (`bpt6k91056547`): p. 53, f64; sgt1939 (`bpt6k9105739w`): p. 53, f59.
 
 Transcriptions: `../transcribed/property_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_property.py build`.
 
-Rows: 4175. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1935, 1936, 1939.
+Rows: 4555. Years: 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1935, 1936, 1939.
 
 Unit: number of requisitions.
 
@@ -44,10 +44,18 @@ Survey of the whole chapter in every edition: `property_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 903; passed: 872; failed: 31.
+- Checks against printed totals and identities: 1017; passed: 978; failed: 39.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1919 p.82 (f52) pending_age 1917: partial = T.A + T.B + S.C1 + S.C2 + D.1 + D.2 + D.3 + C.1 + C.2 + C.3: cells give 57, printed 54 (difference -3)
+  - sgt1919 p.82 (f52) pending_age Total: partial = T.A + T.B + S.C1 + S.C2 + D.1 + D.2 + D.3 + C.1 + C.2 + C.3: cells give 1122, printed 1289 (difference 167)
+  - sgt1919 p.82 (f52) pending_age T.A: lines vs Total: cells give 435, printed 343 (difference -92)
+  - sgt1919 p.82 (f52) pending_age T.B: lines vs Total: cells give 443, printed 365 (difference -78)
+  - sgt1919 p.82 (f52) pending_age T.A: Total IV = Total I-III: cells give 432, printed 343 (difference -89)
+  - sgt1919 p.82 (f52) pending_age T.B: Total IV = Total I-III: cells give 443, printed 365 (difference -78)
+  - sgt1920 p.82 (f53) pending_age 1918: partial = T.A + T.B + S.C1 + S.C2 + D.1 + D.2 + D.3 + C.1 + C.2 + C.3: cells give 58, printed 57 (difference -1)
+  - sgt1920 p.82 (f53) pending_age 1920: partial = T.A + T.B + S.C1 + S.C2 + D.1 + D.2 + D.3 + C.1 + C.2 + C.3: cells give 271, printed 272 (difference 1)
   - sgt1921 p.82 (f52) pending_age 1912: partial = T.A + T.B + S.C1 + S.C2 + S.C3 + D.1 + D.2 + D.3 + C.1 + C.2 + C.3: cells give 55, printed 54 (difference -1)
   - sgt1921 p.82 (f52) pending_age 1914: partial = T.A + T.B + S.C1 + S.C2 + S.C3 + D.1 + D.2 + D.3 + C.1 + C.2 + C.3: cells give 157, printed 154 (difference -3)
   - sgt1921 p.82 (f52) pending_age 1915: partial = T.A + T.B + S.C1 + S.C2 + S.C3 + D.1 + D.2 + D.3 + C.1 + C.2 + C.3: cells give 45, printed 42 (difference -3)
@@ -95,6 +103,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (28 printings): sgt1921 f52, sgt1921 f52, sgt1922 f106, sgt1922 f106, sgt1923 f590, sgt1923 f590, sgt1924 f1080, sgt1924 f1080, sgt1925 f116, sgt1925 f116, sgt1926 f667, sgt1926 f667, sgt1927 f129, sgt1927 f129, sgt1928 f653, sgt1928 f653, sgt1929 f131, sgt1929 f131, sgt1930 f665, sgt1930 f665, sgt1931 f115, sgt1931 f115, sgt1935 f93, sgt1935 f93, sgt1936 f64, sgt1936 f64, sgt1939 f59, sgt1939 f59.
+- Read cell by cell on the page images (32 printings): sgt1919 f52, sgt1919 f52, sgt1920 f53, sgt1920 f53, sgt1921 f52, sgt1921 f52, sgt1922 f106, sgt1922 f106, sgt1923 f590, sgt1923 f590, sgt1924 f1080, sgt1924 f1080, sgt1925 f116, sgt1925 f116, sgt1926 f667, sgt1926 f667, sgt1927 f129, sgt1927 f129, sgt1928 f653, sgt1928 f653, sgt1929 f131, sgt1929 f131, sgt1930 f665, sgt1930 f665, sgt1931 f115, sgt1931 f115, sgt1935 f93, sgt1935 f93, sgt1936 f64, sgt1936 f64, sgt1939 f59, sgt1939 f59.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

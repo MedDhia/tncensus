@@ -1,4 +1,13 @@
 census,table_id,gallica_ark,source_page,gallica_view,year,locality,measure,measure_fr,value,text_fr,flag
+sgt1919,water,bc6p06x1hp2,38,30,1910,Tunis,pipe_length_m,Développement des canalisations (km. m.),189830,,
+sgt1919,water,bc6p06x1hp2,38,30,1910,Bizerte,pipe_length_m,Développement des canalisations (km. m.),10702,,
+sgt1919,water,bc6p06x1hp2,38,30,1910,Sousse,pipe_length_m,Développement des canalisations (km. m.),212888,,
+sgt1919,water,bc6p06x1hp2,38,30,1910,Sfax,pipe_length_m,Développement des canalisations (km. m.),23100,,
+sgt1920,water,bc6p06xn9c2,38,31,1911,Tunis,pipe_length_m,Développement des canalisations (km. m.),193688,,
+sgt1920,water,bc6p06xn9c2,38,31,1911,Bizerte,pipe_length_m,Développement des canalisations (km. m.),10933,,
+sgt1920,water,bc6p06xn9c2,38,31,1911,Sousse,pipe_length_m,Développement des canalisations (km. m.),214565,,
+sgt1920,water,bc6p06xn9c2,38,31,1911,Sfax,pipe_length_m,Développement des canalisations (km. m.),26800,,
+sgt1920,water,bc6p06xn9c2,38,31,1911,Tebourba,pipe_length_m,Développement des canalisations (km. m.),0,,
 sgt1921,water,bc6p06x1hnq,38,30,1912,Tunis,pipe_length_m,Développement des canalisations (km. m.),201613,,
 sgt1921,water,bc6p06x1hnq,38,30,1912,Bizerte,pipe_length_m,Développement des canalisations (km. m.),10957,,
 sgt1921,water,bc6p06x1hnq,38,30,1912,Sousse,pipe_length_m,Développement des canalisations (km. m.),216248,,

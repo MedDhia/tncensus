@@ -2,17 +2,17 @@
 
 *French Civil Hospital of Tunis: patient-days, admissions, mean stay.*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views used: sgt1921 (`bc6p06x1hnq`): p. 49, f36; sgt1922 (`bpt6k9105649x`): p. 49, f73; sgt1923 (`bpt6k9105649x`): p. 55, f557; sgt1924 (`bpt6k9105649x`): p. 57, f1047; sgt1925 (`bpt6k9105650k`): p. 57, f81; sgt1926 (`bpt6k9105650k`): p. 66, f630; sgt1927 (`bpt6k91056510`): p. 64, f92; sgt1928 (`bpt6k91056510`): p. 64, f616; sgt1929 (`bpt6k9105652d`): p. 66, f94; sgt1930 (`bpt6k9105652d`): p. 70, f628; sgt1931 (`bc6p06z32h3`): p. 76, f80; sgt1932 (`bc6p06xpg03`): p. 76, f51; sgt1933 (`bc6p06xpt1j`): p. 47, f36; sgt1934 (`bc6p06xk6pp`): p. 43, f34; sgt1935 (`bpt6k9105653t`): p. 42, f62; sgt1936 (`bpt6k91056547`): p. 32, f43; sgt1937 (`bc6p06xjj40`): p. 32, f19; sgt1938 (`bc6p06xkf8q`): p. 31, f18; sgt1939 (`bpt6k9105739w`): p. 33, f39.
+Pages and views used: sgt1919 (`bc6p06x1hp2`): p. 49, f35; sgt1920 (`bc6p06xn9c2`): p. 49, f36; sgt1921 (`bc6p06x1hnq`): p. 49, f36; sgt1922 (`bpt6k9105649x`): p. 49, f73; sgt1923 (`bpt6k9105649x`): p. 55, f557; sgt1924 (`bpt6k9105649x`): p. 57, f1047; sgt1925 (`bpt6k9105650k`): p. 57, f81; sgt1926 (`bpt6k9105650k`): p. 66, f630; sgt1927 (`bpt6k91056510`): p. 64, f92; sgt1928 (`bpt6k91056510`): p. 64, f616; sgt1929 (`bpt6k9105652d`): p. 66, f94; sgt1930 (`bpt6k9105652d`): p. 70, f628; sgt1931 (`bc6p06z32h3`): p. 76, f80; sgt1932 (`bc6p06xpg03`): p. 76, f51; sgt1933 (`bc6p06xpt1j`): p. 47, f36; sgt1934 (`bc6p06xk6pp`): p. 43, f34; sgt1935 (`bpt6k9105653t`): p. 42, f62; sgt1936 (`bpt6k91056547`): p. 32, f43; sgt1937 (`bc6p06xjj40`): p. 32, f19; sgt1938 (`bc6p06xkf8q`): p. 31, f18; sgt1939 (`bpt6k9105739w`): p. 33, f39.
 
 Transcriptions: `../transcribed/health_pop_<edition>.txt`, section `@civil_population`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_population.py build`. Per-check output: `health_validation.json`.
 
-Rows: 136. Years: 1920–1939.
+Rows: 152. Years: 1918–1939.
 
 Printed for overlapping year windows: each year is taken from the **latest** edition that prints it (SPEC_ADDENDUM rule 4; `census` = that edition) and every other printing of the same cell is compared below. Duplicate printings are not stored.
 
-Years printed by each edition: sgt1921 1920–1921; sgt1922 1921–1922; sgt1923 1922–1923; sgt1924 1923–1924; sgt1925 1924–1925; sgt1926 1925–1926; sgt1927 1926–1927; sgt1928 1927–1928; sgt1929 1928–1929; sgt1930 1928–1930; sgt1931 1930–1931; sgt1932 1931–1932; sgt1933 1932–1933; sgt1934 1933–1934; sgt1935 1934–1935; sgt1936 1935–1936; sgt1937 1936–1937; sgt1938 1937–1938; sgt1939 1938–1939.
+Years printed by each edition: sgt1919 1918–1919; sgt1920 1919–1920; sgt1921 1920–1921; sgt1922 1921–1922; sgt1923 1922–1923; sgt1924 1923–1924; sgt1925 1924–1925; sgt1926 1925–1926; sgt1927 1926–1927; sgt1928 1927–1928; sgt1929 1928–1929; sgt1930 1928–1930; sgt1931 1930–1931; sgt1932 1931–1932; sgt1933 1932–1933; sgt1934 1933–1934; sgt1935 1934–1935; sgt1936 1935–1936; sgt1937 1936–1937; sgt1938 1937–1938; sgt1939 1938–1939.
 
 ## Columns
 
@@ -39,10 +39,15 @@ Failed difference checks are misprints in the printed "différence" columns (e.g
 
 ## Validation
 
-- Checks against printed totals: 165; passed: 146; failed: 19.
+- Checks against printed totals: 185; passed: 161; failed: 24.
 
 Failed checks (printed values kept; every one was re-read on the page image and the printed figures are as transcribed; see the commentary above for the cells involved):
 
+  - sgt1919 civil_population Journées de malades: difference: cells give 1430, printed 1330
+  - sgt1919 civil_population Journées du personnel nourri: difference: cells give 31076, printed -1782
+  - sgt1919 civil_population Journées du personnel non nourri: difference: cells give 9425, printed -84
+  - sgt1919 civil_population 1918: patient-day categories vs patient days: cells give 72522, printed 72422
+  - sgt1920 civil_population Journées de malades payants: difference: cells give 19121, printed 19131
   - sgt1921 civil_population Effectif moyen journalier: difference: cells give 28, printed 8
   - sgt1921 civil_population Durée moyenne de séjour par malade: difference: cells give 12, printed 2
   - sgt1923 civil_population Journées de malades: difference: cells give -127, printed 0
@@ -63,10 +68,11 @@ Failed checks (printed values kept; every one was re-read on the page image and 
   - sgt1937 civil_population 1936: patient-day categories vs patient days: cells give 150235, printed 150255
   - sgt1938 civil_population Nombre d'admissions: difference: cells give -8, printed 8
 
-- Overlapping printings: 128 cell comparisons between editions; 8 differences.
+- Overlapping printings: 144 cell comparisons between editions; 9 differences.
 
 | year | cell | edition | printed | latest edition | printed | stored (edition, flag) |
 |---|---|---|---|---|---|---|
+| 1920 | mean_stay_days | sgt1920 | 46 | sgt1921 | 16 | 16 (sgt1921) |
 | 1925 | patient_days_paying | sgt1925 | 51258 | sgt1926 | 33426 | 33426 (sgt1926) |
 | 1925 | patient_days_indigent | sgt1925 | 48893 | sgt1926 | 66725 | 66725 (sgt1926) |
 | 1925 | mean_daily_patients | sgt1925 | 274 | sgt1926 | 276 | 276 (sgt1926) |

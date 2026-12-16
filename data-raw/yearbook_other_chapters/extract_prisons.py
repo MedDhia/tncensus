@@ -156,7 +156,7 @@ def write_survey():
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1921":
+        if ed < "sgt1919":
             continue
         p = TR / f"prisons_{ed}.txt"
         if p.exists():
@@ -223,7 +223,7 @@ def build(write=True):
 NAT = {  # nationality line label as printed -> code
     "Français": "french", "— (Algériens)": "algerian", "Algériens": "algerian", "Italiens": "italian",
     "Anglais (Maltais)": "maltese", "Anglo-Maltais": "maltese", "Maltais": "maltese", "Grecs": "greek",
-    "Espagnols": "spanish", "Serbes": "serbian", "Danois": "danish", "Autres européens": "other_european",
+    "Espagnols": "spanish", "Serbes": "serbian", "Russes": "russian", "Orientaux": "oriental", "Danois": "danish", "Autres européens": "other_european",
     "Musulmans (sujet musulmans)": "tunisian_muslim", "Israélites (sujet musulmans)": "tunisian_jewish",
     "Musulmans (sujets musulmans)": "tunisian_muslim", "Israélites (sujets musulmans)": "tunisian_jewish",
     "Tunisiens musulmans": "tunisian_muslim", "Tunisiens israélites": "tunisian_jewish",
@@ -512,6 +512,16 @@ WORK = {  # column code -> printed heading path (the codes are per heading; seve
     "controles_civils": f"{MIX} : Contrôles civils",
     "prisons": f"{MIX} : Établissements pénitentiaires",
     "other": f"{MIX} : Divers",
+    # sgt1919
+    "penitencier_colonie": f"{MIX} : Pénitencier et colonie",
+    "voirie_mun_tp": f"{MIX} : Voirie municipale et travaux publics",
+    "gard_hospitals": f"{MIX} : Jardinage : Hôpitaux",
+    "gard_edu_other": f"{MIX} : Jardinage : Enseignement et divers",
+    "agriculture": f"{MIX} : Agriculture",
+    "monopoles_saline": f"{MIX} : Monopoles et saline",
+    "alfa_scourtins": f"{MIX} : Alfa et scourtins",
+    "mines": f"{MIX} : Mines",
+    "usines_minerais_phosphates": f"{MIX} : Usines, minerais et phosphates",
     # sgt1925
     "emp_agricultural": f"{EMP} : Chantiers agricoles",
     "emp_salines": f"{EMP} : Salines",
@@ -586,7 +596,8 @@ def base_col(sec, col):
 
 
 def chk_work(chk, topic, sec):
-    check_row(chk, topic, sec, "total", [c for c in sec["cols"] if c != "total"])
+    if "total" in sec["cols"]:
+        check_row(chk, topic, sec, "total", [c for c in sec["cols"] if c != "total"])
     check_col_totals(chk, topic, sec)
 
 
@@ -849,7 +860,7 @@ DEST = {  # destination as printed -> code
     "Prisons algériennes": "algerian_prisons", "Maisons centrales": "central_prisons",
     "Maison centrale d'Algérie": "central_prison_algeria", "Maisons centrales (Algérie)": "central_prisons_algeria",
     "Maisons centrales et correction (Algérie)": "central_correction_algeria",
-    "Maison d'arrêt Alger": "algiers_remand_prison", "Marseille": "marseille", "L'Harrach": "el_harrach",
+    "Maison d'arrêt": "remand_prison", "Maison d'arrêt Alger": "algiers_remand_prison", "Marseille": "marseille", "L'Harrach": "el_harrach",
     "Dépôts de forçats Algérie": "convict_depots_algeria", "Dépôts de forçats Tunisie": "convict_depots_tunisia",
     "Frontière algérienne": "algerian_border", "Maison de correction": "correction_house",
     "Maisons de correction": "correction_houses", "Maisons de correction (Tunisie)": "correction_houses_tunisia",

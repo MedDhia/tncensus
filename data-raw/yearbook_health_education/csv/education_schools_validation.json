@@ -1,5 +1,25 @@
 {
  "summary": {
+  "sgt1919/public_schools": {
+   "schools": 240,
+   "cells": 3360,
+   "checks": 932
+  },
+  "sgt1919/private_schools": {
+   "schools": 6,
+   "cells": 96,
+   "checks": 64
+  },
+  "sgt1920/public_schools": {
+   "schools": 243,
+   "cells": 3402,
+   "checks": 941
+  },
+  "sgt1920/private_schools": {
+   "schools": 6,
+   "cells": 96,
+   "checks": 64
+  },
   "sgt1921/public_schools": {
    "schools": 336,
    "cells": 5712,
@@ -121,15 +141,1562 @@
    "checks": 117
   }
  },
- "rows": 92140,
- "checks": 28113,
+ "rows": 99094,
+ "checks": 30114,
  "checks_by_kind": {
-  "row": 21184,
-  "column": 3464,
-  "carry": 3003,
-  "grand": 462
+  "row": 22629,
+  "column": 3742,
+  "carry": 3207,
+  "grand": 536
  },
  "failed": [
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l11 Tunis / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 298,
+   "printed": 9115,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l16 Aïn-Draham / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 30,
+   "printed": 113,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l24 Ariana (L') / mixte (enfantine): boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 51,
+   "printed": 370,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l30 Bardo (Le) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 52,
+   "printed": 113,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l34 Béja / mixte (enfantine): boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 88,
+   "printed": 826,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l47 Bizerte / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 56,
+   "printed": 1591,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l54 Bou-Ficha / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 22,
+   "printed": 40,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l64 Dar-Chabane / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 65,
+   "printed": 105,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l69 Djédeïda / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 28,
+   "printed": 57,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l71 Djemmal / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 15,
+   "printed": 83,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l74 Djerba / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 58,
+   "printed": 644,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l78 Dubosville / de filles (coéducation): boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 30,
+   "printed": 61,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l83 Enfidaville / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 74,
+   "printed": 105,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l90 Ferryville / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 91,
+   "printed": 699,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l93 Fondouk-Djedid / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 21,
+   "printed": 43,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l98 Gabès / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 147,
+   "printed": 717,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l102 Gafsa / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 80,
+   "printed": 370,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l104 Ghardimaou / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 53,
+   "printed": 92,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l108 Goulette (La) / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 173,
+   "printed": 716,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l110 Grombalia / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 95,
+   "printed": 184,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l115 Hammamet / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 20,
+   "printed": 87,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l118 Hammam-Lif / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 40,
+   "printed": 224,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l125 Kairouan / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 130,
+   "printed": 849,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l133 Kef (Le) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 185,
+   "printed": 481,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l135 Kélibia / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 20,
+   "printed": 55,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l142 Kram (Le) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 32,
+   "printed": 62,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l154 Manouba (La) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 21,
+   "printed": 121,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l159 Marsa (La) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 58,
+   "printed": 150,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l162 Mateur / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 223,
+   "printed": 516,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l165 Maxula-Radès / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 159,
+   "printed": 340,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l167 Médenine / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 12,
+   "printed": 74,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l169 Medjez-el-Bab / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 74,
+   "printed": 179,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l171 Mégrine / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 31,
+   "printed": 54,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l183 Monastir / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 118,
+   "printed": 439,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l189 Nabeul / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 249,
+   "printed": 556,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l205 Porto-Farina / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 31,
+   "printed": 71,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l211 Reyville / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 26,
+   "printed": 51,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l223 Sfax / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 138,
+   "printed": 1761,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l235 Soliman / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 76,
+   "printed": 149,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l238 Souk-El-Arba / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 0,
+   "printed": 279,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l240 Souk-El-Khemis / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 78,
+   "printed": 218,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l244 Sousse / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 202,
+   "printed": 2164,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l246 Tabarka / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 105,
+   "printed": 268,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l250 Tébourba / filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 24,
+   "printed": 125,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l252 Téboursouk / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 33,
+   "printed": 148,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l256 Tindja / de filles (coéducation): boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 68,
+   "printed": 154,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l258 Tozeur / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 18,
+   "printed": 56,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l263 Zaghouan / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 99,
+   "printed": 222,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_public l266 Zarzis / filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 29,
+   "printed": 119,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l48 A reporter: schools, printed Report + rows of the page vs printed",
+   "cells": 78,
+   "printed": 77,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l85 A reporter: boys french, printed Report + rows of the page vs printed",
+   "cells": 1833,
+   "printed": 1834,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l85 A reporter: boys muslim, printed Report + rows of the page vs printed",
+   "cells": 2762,
+   "printed": 2763,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l85 A reporter: boys jewish, printed Report + rows of the page vs printed",
+   "cells": 898,
+   "printed": 899,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l85 A reporter: boys italian, printed Report + rows of the page vs printed",
+   "cells": 2167,
+   "printed": 2166,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l85 A reporter: boys maltese, printed Report + rows of the page vs printed",
+   "cells": 537,
+   "printed": 548,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l85 A reporter: boys other, printed Report + rows of the page vs printed",
+   "cells": 32,
+   "printed": 34,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l85 A reporter: boys TOTAUX, printed Report + rows of the page vs printed",
+   "cells": 8229,
+   "printed": 8244,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l85 A reporter: girls french, printed Report + rows of the page vs printed",
+   "cells": 1737,
+   "printed": 1738,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l85 A reporter: girls maltese, printed Report + rows of the page vs printed",
+   "cells": 428,
+   "printed": 429,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l85 A reporter: girls other, printed Report + rows of the page vs printed",
+   "cells": 59,
+   "printed": 57,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l119 A reporter: boys jewish, printed Report + rows of the page vs printed",
+   "cells": 1303,
+   "printed": 1304,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l119 A reporter: boys italian, printed Report + rows of the page vs printed",
+   "cells": 2650,
+   "printed": 2656,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l119 A reporter: boys maltese, printed Report + rows of the page vs printed",
+   "cells": 590,
+   "printed": 592,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l119 A reporter: boys other, printed Report + rows of the page vs printed",
+   "cells": 38,
+   "printed": 37,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l119 A reporter: boys TOTAUX, printed Report + rows of the page vs printed",
+   "cells": 10611,
+   "printed": 10619,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l119 A reporter: girls french, printed Report + rows of the page vs printed",
+   "cells": 2095,
+   "printed": 2092,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l119 A reporter: girls muslim, printed Report + rows of the page vs printed",
+   "cells": 398,
+   "printed": 399,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l119 A reporter: girls TOTAUX, printed Report + rows of the page vs printed",
+   "cells": 7802,
+   "printed": 7800,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l119 A reporter: TOTAUX généraux, printed Report + rows of the page vs printed",
+   "cells": 18421,
+   "printed": 18419,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l155 A reporter: boys jewish, printed Report + rows of the page vs printed",
+   "cells": 1444,
+   "printed": 1449,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l155 A reporter: boys TOTAUX, printed Report + rows of the page vs printed",
+   "cells": 13112,
+   "printed": 13117,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l155 A reporter: girls french, printed Report + rows of the page vs printed",
+   "cells": 2234,
+   "printed": 2243,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l155 A reporter: girls italian, printed Report + rows of the page vs printed",
+   "cells": 2915,
+   "printed": 2925,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l155 A reporter: girls maltese, printed Report + rows of the page vs printed",
+   "cells": 490,
+   "printed": 491,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l155 A reporter: girls TOTAUX, printed Report + rows of the page vs printed",
+   "cells": 8633,
+   "printed": 8653,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l155 A reporter: TOTAUX généraux, printed Report + rows of the page vs printed",
+   "cells": 21342,
+   "printed": 21770,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l231 A reporter: girls muslim, printed Report + rows of the page vs printed",
+   "cells": 846,
+   "printed": 843,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l231 A reporter: girls italian, printed Report + rows of the page vs printed",
+   "cells": 3516,
+   "printed": 3519,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: classes, printed Report + rows of the page vs printed",
+   "cells": 868,
+   "printed": 848,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: girls french, printed Report + rows of the page vs printed",
+   "cells": 3245,
+   "printed": 3247,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: girls jewish, printed Report + rows of the page vs printed",
+   "cells": 3182,
+   "printed": 3183,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: girls italian, printed Report + rows of the page vs printed",
+   "cells": 3856,
+   "printed": 3862,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: girls TOTAUX, printed Report + rows of the page vs printed",
+   "cells": 12369,
+   "printed": 12378,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: schools, sum of all school rows of the table vs printed total",
+   "cells": 314,
+   "printed": 313,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: classes, sum of all school rows of the table vs printed total",
+   "cells": 868,
+   "printed": 848,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: boys french, sum of all school rows of the table vs printed total",
+   "cells": 3573,
+   "printed": 3574,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: boys muslim, sum of all school rows of the table vs printed total",
+   "cells": 9107,
+   "printed": 9108,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: boys jewish, sum of all school rows of the table vs printed total",
+   "cells": 2228,
+   "printed": 2235,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: boys italian, sum of all school rows of the table vs printed total",
+   "cells": 3894,
+   "printed": 3899,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: boys maltese, sum of all school rows of the table vs printed total",
+   "cells": 934,
+   "printed": 947,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: boys other, sum of all school rows of the table vs printed total",
+   "cells": 105,
+   "printed": 106,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: boys TOTAUX, sum of all school rows of the table vs printed total",
+   "cells": 19841,
+   "printed": 19869,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: girls french, sum of all school rows of the table vs printed total",
+   "cells": 3238,
+   "printed": 3247,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: girls muslim, sum of all school rows of the table vs printed total",
+   "cells": 1167,
+   "printed": 1165,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: girls jewish, sum of all school rows of the table vs printed total",
+   "cells": 3182,
+   "printed": 3183,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: girls italian, sum of all school rows of the table vs printed total",
+   "cells": 3843,
+   "printed": 3862,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: girls maltese, sum of all school rows of the table vs printed total",
+   "cells": 785,
+   "printed": 787,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: girls other, sum of all school rows of the table vs printed total",
+   "cells": 136,
+   "printed": 134,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: girls TOTAUX, sum of all school rows of the table vs printed total",
+   "cells": 12351,
+   "printed": 12378,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1919 primary_public l267 TOTAUX des écoles primaires publiques: TOTAUX généraux, sum of all school rows of the table vs printed total",
+   "cells": 31821,
+   "printed": 32247,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_private l275 1° Écoles privées / mixtes: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1355,
+   "printed": 3312,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_private l277 2° Écoles de l'Alliance Israélite (subventionnées) / de filles: girls by column vs printed TOTAUX",
+   "cells": 985,
+   "printed": 1031,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_private l278 2° Écoles de l'Alliance Israélite (subventionnées) / mixtes: girls by column vs printed TOTAUX",
+   "cells": 130,
+   "printed": 123,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1919 primary_private l278 2° Écoles de l'Alliance Israélite (subventionnées) / mixtes: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 981,
+   "printed": 3099,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_private l279 TOTAUX des écoles privées: girls muslim, printed Report + rows of the page vs printed",
+   "cells": 489,
+   "printed": 478,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_private l279 TOTAUX des écoles privées: girls jewish, printed Report + rows of the page vs printed",
+   "cells": 1225,
+   "printed": 1285,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1919 primary_private l279 TOTAUX des écoles privées: girls TOTAUX, printed Report + rows of the page vs printed",
+   "cells": 3350,
+   "printed": 3360,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1919 primary_private l279 TOTAUX des écoles privées: girls muslim, sum of all school rows of the table vs printed total",
+   "cells": 489,
+   "printed": 478,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1919 primary_private l279 TOTAUX des écoles privées: girls jewish, sum of all school rows of the table vs printed total",
+   "cells": 1225,
+   "printed": 1285,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1919 primary_private l279 TOTAUX des écoles privées: girls TOTAUX, sum of all school rows of the table vs printed total",
+   "cells": 3350,
+   "printed": 3360,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l11 Tunis / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 325,
+   "printed": 9312,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l16 Aïn-Draham / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 33,
+   "printed": 73,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l25 Ariana (L') / mixte (classe en plein air): boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 26,
+   "printed": 428,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l31 Bardo (Le) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 75,
+   "printed": 157,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l35 Béja / mixte (enfantine): boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 107,
+   "printed": 886,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l48 Bizerte / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 72,
+   "printed": 1686,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l55 Bou-Ficha / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 15,
+   "printed": 30,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l66 Dar-Chabane / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 104,
+   "printed": 199,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l71 Djédeïda / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 33,
+   "printed": 63,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l73 Djemmal / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 18,
+   "printed": 102,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l76 Djerba / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 53,
+   "printed": 568,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l80 Dubosville / de filles (coéducation): boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 38,
+   "printed": 57,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l85 Enfidaville / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 47,
+   "printed": 101,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l92 Ferryville / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 95,
+   "printed": 740,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l99 Gabès / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 140,
+   "printed": 688,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l103 Gafsa / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 88,
+   "printed": 471,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l105 Ghardimaou / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 44,
+   "printed": 123,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l109 Goulette (La) / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 161,
+   "printed": 734,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l111 Grombalia / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 128,
+   "printed": 224,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l116 Hammamet / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 29,
+   "printed": 121,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l119 Hammam-Lif / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 46,
+   "printed": 234,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l120 AREPORTER / A reporter: girls by column vs printed TOTAUX",
+   "cells": 8063,
+   "printed": 8036,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l122 REPORT / Reports: girls by column vs printed TOTAUX",
+   "cells": 8063,
+   "printed": 8036,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l125 Kairouan / filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 243,
+   "printed": 836,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l133 Kef (Le) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 180,
+   "printed": 532,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l136 Kélibia / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 20,
+   "printed": 56,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l143 Kram (Le) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 44,
+   "printed": 79,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l152 Mahdia / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 177,
+   "printed": 488,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l156 Manouba (La) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 27,
+   "printed": 127,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l157 AREPORTER / A reporter: girls by column vs printed TOTAUX",
+   "cells": 8916,
+   "printed": 8908,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l159 REPORT / Reports: girls by column vs printed TOTAUX",
+   "cells": 8916,
+   "printed": 8908,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l161 Marsa (La) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 65,
+   "printed": 178,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l165 Mateur / enfantine mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 61,
+   "printed": 528,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l168 Maxula-Radès / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 153,
+   "printed": 338,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l170 Médenine / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 9,
+   "printed": 89,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l172 Medjez-el-Bab / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 74,
+   "printed": 178,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l174 Mégrine / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 45,
+   "printed": 68,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l186 Monastir / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 106,
+   "printed": 421,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l188 Moknine / mixte (filles): boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 38,
+   "printed": 248,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l193 Nabeul / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 247,
+   "printed": 562,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l195 AREPORTER / A reporter: girls by column vs printed TOTAUX",
+   "cells": 9893,
+   "printed": 9895,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l197 REPORT / Reports: girls by column vs printed TOTAUX",
+   "cells": 9893,
+   "printed": 9895,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l209 Porto-Farina / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 36,
+   "printed": 81,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l215 Reyville / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 29,
+   "printed": 48,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l227 Sfax / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 127,
+   "printed": 1800,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l239 Soliman / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 82,
+   "printed": 189,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l241 Souk-El-Arba / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 105,
+   "printed": 303,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l243 Souk-El-Khemis / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 76,
+   "printed": 250,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l247 Sousse / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 203,
+   "printed": 2360,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l249 Tabarka / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 106,
+   "printed": 254,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l253 Tébourba / filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 38,
+   "printed": 138,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l255 Téboursouk / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 15,
+   "printed": 108,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l258 Thala / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 16,
+   "printed": 66,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l260 Tindja / de filles (coéducation): boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 92,
+   "printed": 159,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l262 Tozeur / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 17,
+   "printed": 63,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l267 Zaghouan / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 126,
+   "printed": 283,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_public l269 Zarzis / filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 30,
+   "printed": 122,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l49 A reporter: boys muslim, printed Report + rows of the page vs printed",
+   "cells": 2175,
+   "printed": 2173,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l49 A reporter: boys jewish, printed Report + rows of the page vs printed",
+   "cells": 878,
+   "printed": 891,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l49 A reporter: boys italian, printed Report + rows of the page vs printed",
+   "cells": 2090,
+   "printed": 2077,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l49 A reporter: boys maltese, printed Report + rows of the page vs printed",
+   "cells": 467,
+   "printed": 469,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l87 A reporter: boys maltese, printed Report + rows of the page vs printed",
+   "cells": 509,
+   "printed": 516,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l87 A reporter: boys other, printed Report + rows of the page vs printed",
+   "cells": 46,
+   "printed": 48,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l87 A reporter: boys TOTAUX, printed Report + rows of the page vs printed",
+   "cells": 8600,
+   "printed": 8609,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l87 A reporter: girls french, printed Report + rows of the page vs printed",
+   "cells": 1706,
+   "printed": 1703,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l87 A reporter: girls muslim, printed Report + rows of the page vs printed",
+   "cells": 375,
+   "printed": 377,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l87 A reporter: girls italian, printed Report + rows of the page vs printed",
+   "cells": 2216,
+   "printed": 2215,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l87 A reporter: girls TOTAUX, printed Report + rows of the page vs printed",
+   "cells": 6637,
+   "printed": 6635,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l120 A reporter: boys french, printed Report + rows of the page vs printed",
+   "cells": 2259,
+   "printed": 2257,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l120 A reporter: boys jewish, printed Report + rows of the page vs printed",
+   "cells": 1378,
+   "printed": 1377,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l120 A reporter: boys maltese, printed Report + rows of the page vs printed",
+   "cells": 561,
+   "printed": 562,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l120 A reporter: boys TOTAUX, printed Report + rows of the page vs printed",
+   "cells": 11202,
+   "printed": 11200,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l120 A reporter: girls french, printed Report + rows of the page vs printed",
+   "cells": 2115,
+   "printed": 2137,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l120 A reporter: girls jewish, printed Report + rows of the page vs printed",
+   "cells": 2222,
+   "printed": 2225,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l120 A reporter: girls italian, printed Report + rows of the page vs printed",
+   "cells": 2684,
+   "printed": 2690,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l120 A reporter: girls TOTAUX, printed Report + rows of the page vs printed",
+   "cells": 8032,
+   "printed": 8036,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l157 A reporter: girls french, printed Report + rows of the page vs printed",
+   "cells": 2281,
+   "printed": 2268,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l157 A reporter: girls italian, printed Report + rows of the page vs printed",
+   "cells": 3033,
+   "printed": 3023,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l157 A reporter: girls maltese, printed Report + rows of the page vs printed",
+   "cells": 493,
+   "printed": 494,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l157 A reporter: girls other, printed Report + rows of the page vs printed",
+   "cells": 70,
+   "printed": 73,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l195 A reporter: boys french, printed Report + rows of the page vs printed",
+   "cells": 2729,
+   "printed": 2730,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l195 A reporter: boys jewish, printed Report + rows of the page vs printed",
+   "cells": 1784,
+   "printed": 1783,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l195 A reporter: girls french, printed Report + rows of the page vs printed",
+   "cells": 2506,
+   "printed": 2496,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l235 A reporter: girls french, printed Report + rows of the page vs printed",
+   "cells": 2778,
+   "printed": 2780,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l270 TOTAUX des écoles primaires publiques: girls french, printed Report + rows of the page vs printed",
+   "cells": 3225,
+   "printed": 3238,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l270 TOTAUX des écoles primaires publiques: girls muslim, printed Report + rows of the page vs printed",
+   "cells": 1325,
+   "printed": 1326,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l270 TOTAUX des écoles primaires publiques: girls jewish, printed Report + rows of the page vs printed",
+   "cells": 3283,
+   "printed": 3287,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l270 TOTAUX des écoles primaires publiques: girls italian, printed Report + rows of the page vs printed",
+   "cells": 3989,
+   "printed": 3999,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_public l270 TOTAUX des écoles primaires publiques: girls TOTAUX, printed Report + rows of the page vs printed",
+   "cells": 12744,
+   "printed": 12772,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1920 primary_public l270 TOTAUX des écoles primaires publiques: boys french, sum of all school rows of the table vs printed total",
+   "cells": 3604,
+   "printed": 3603,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1920 primary_public l270 TOTAUX des écoles primaires publiques: boys muslim, sum of all school rows of the table vs printed total",
+   "cells": 9904,
+   "printed": 9902,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1920 primary_public l270 TOTAUX des écoles primaires publiques: boys jewish, sum of all school rows of the table vs printed total",
+   "cells": 2343,
+   "printed": 2354,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1920 primary_public l270 TOTAUX des écoles primaires publiques: boys italian, sum of all school rows of the table vs printed total",
+   "cells": 4107,
+   "printed": 4094,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1920 primary_public l270 TOTAUX des écoles primaires publiques: boys maltese, sum of all school rows of the table vs printed total",
+   "cells": 878,
+   "printed": 888,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1920 primary_public l270 TOTAUX des écoles primaires publiques: boys other, sum of all school rows of the table vs printed total",
+   "cells": 125,
+   "printed": 127,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1920 primary_public l270 TOTAUX des écoles primaires publiques: boys TOTAUX, sum of all school rows of the table vs printed total",
+   "cells": 20961,
+   "printed": 20968,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1920 primary_public l270 TOTAUX des écoles primaires publiques: girls french, sum of all school rows of the table vs printed total",
+   "cells": 3227,
+   "printed": 3238,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1920 primary_public l270 TOTAUX des écoles primaires publiques: girls muslim, sum of all school rows of the table vs printed total",
+   "cells": 1323,
+   "printed": 1326,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1920 primary_public l270 TOTAUX des écoles primaires publiques: girls jewish, sum of all school rows of the table vs printed total",
+   "cells": 3280,
+   "printed": 3287,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1920 primary_public l270 TOTAUX des écoles primaires publiques: girls italian, sum of all school rows of the table vs printed total",
+   "cells": 3994,
+   "printed": 3999,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1920 primary_public l270 TOTAUX des écoles primaires publiques: girls maltese, sum of all school rows of the table vs printed total",
+   "cells": 789,
+   "printed": 790,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1920 primary_public l270 TOTAUX des écoles primaires publiques: girls other, sum of all school rows of the table vs printed total",
+   "cells": 129,
+   "printed": 132,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1920 primary_public l270 TOTAUX des écoles primaires publiques: girls TOTAUX, sum of all school rows of the table vs printed total",
+   "cells": 12742,
+   "printed": 12772,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_private l278 1° Écoles privées / mixtes: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1333,
+   "printed": 3918,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1920 primary_private l281 2° Écoles de l'Alliance Israélite (subventionnées) / mixtes: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 989,
+   "printed": 3095,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_private l282 TOTAUX des écoles privées: girls jewish, printed Report + rows of the page vs printed",
+   "cells": 1317,
+   "printed": 1327,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_private l282 TOTAUX des écoles privées: girls TOTAUX, printed Report + rows of the page vs printed",
+   "cells": 3241,
+   "printed": 3251,
+   "explanation": ""
+  },
+  {
+   "kind": "column",
+   "check": "sgt1920 primary_private l282 TOTAUX des écoles privées: TOTAUX généraux, printed Report + rows of the page vs printed",
+   "cells": 7013,
+   "printed": 6293,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1920 primary_private l282 TOTAUX des écoles privées: girls jewish, sum of all school rows of the table vs printed total",
+   "cells": 1317,
+   "printed": 1327,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1920 primary_private l282 TOTAUX des écoles privées: girls TOTAUX, sum of all school rows of the table vs printed total",
+   "cells": 3241,
+   "printed": 3251,
+   "explanation": ""
+  },
+  {
+   "kind": "grand",
+   "check": "sgt1920 primary_private l282 TOTAUX des écoles privées: TOTAUX généraux, sum of all school rows of the table vs printed total",
+   "cells": 7013,
+   "printed": 6293,
+   "explanation": ""
+  },
   {
    "kind": "row",
    "check": "sgt1921 primary_public l214 AREPORTER / A reporter: staff by column vs printed TOTAUX",
@@ -2359,12 +3926,636 @@
  ],
  "cells_derived_from_row_totals": 1651,
  "flags": {
-  "": 90238,
+  "": 97192,
   "not_applicable": 205,
   "derived_from_totals": 1655,
   "total_mismatch": 42
  },
  "cross_checks": [
+  {
+   "edition": "sgt1919",
+   "sector": "public",
+   "cell": "boys french",
+   "other_table": "education_school_population",
+   "schools_summed": 3573,
+   "schools_summed_as_implied_by_totals": 3573,
+   "list_printed_total": 3574,
+   "other_table_value": 3574,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "public",
+   "cell": "boys muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 9107,
+   "schools_summed_as_implied_by_totals": 9107,
+   "list_printed_total": 9108,
+   "other_table_value": 9108,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "public",
+   "cell": "boys jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 2228,
+   "schools_summed_as_implied_by_totals": 2228,
+   "list_printed_total": 2235,
+   "other_table_value": 2235,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "public",
+   "cell": "boys italian",
+   "other_table": "education_school_population",
+   "schools_summed": 3894,
+   "schools_summed_as_implied_by_totals": 3894,
+   "list_printed_total": 3899,
+   "other_table_value": 3899,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "public",
+   "cell": "boys maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 934,
+   "schools_summed_as_implied_by_totals": 934,
+   "list_printed_total": 947,
+   "other_table_value": 947,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "public",
+   "cell": "boys other",
+   "other_table": "education_school_population",
+   "schools_summed": 105,
+   "schools_summed_as_implied_by_totals": 105,
+   "list_printed_total": 106,
+   "other_table_value": 106,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "public",
+   "cell": "girls french",
+   "other_table": "education_school_population",
+   "schools_summed": 3238,
+   "schools_summed_as_implied_by_totals": 3238,
+   "list_printed_total": 3247,
+   "other_table_value": 3247,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "public",
+   "cell": "girls muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 1167,
+   "schools_summed_as_implied_by_totals": 1167,
+   "list_printed_total": 1165,
+   "other_table_value": 1165,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "public",
+   "cell": "girls jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 3182,
+   "schools_summed_as_implied_by_totals": 3182,
+   "list_printed_total": 3183,
+   "other_table_value": 3183,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "public",
+   "cell": "girls italian",
+   "other_table": "education_school_population",
+   "schools_summed": 3843,
+   "schools_summed_as_implied_by_totals": 3843,
+   "list_printed_total": 3862,
+   "other_table_value": 3862,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "public",
+   "cell": "girls maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 785,
+   "schools_summed_as_implied_by_totals": 785,
+   "list_printed_total": 787,
+   "other_table_value": 787,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "public",
+   "cell": "girls other",
+   "other_table": "education_school_population",
+   "schools_summed": 136,
+   "schools_summed_as_implied_by_totals": 136,
+   "list_printed_total": 134,
+   "other_table_value": 134,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "private",
+   "cell": "boys french",
+   "other_table": "education_school_population",
+   "schools_summed": 510,
+   "schools_summed_as_implied_by_totals": 510,
+   "list_printed_total": 510,
+   "other_table_value": 510,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "private",
+   "cell": "boys muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 26,
+   "schools_summed_as_implied_by_totals": 26,
+   "list_printed_total": 26,
+   "other_table_value": 26,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "private",
+   "cell": "boys jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 1931,
+   "schools_summed_as_implied_by_totals": 1931,
+   "list_printed_total": 1931,
+   "other_table_value": 1931,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "private",
+   "cell": "boys italian",
+   "other_table": "education_school_population",
+   "schools_summed": 526,
+   "schools_summed_as_implied_by_totals": 526,
+   "list_printed_total": 526,
+   "other_table_value": 526,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "private",
+   "cell": "boys maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 41,
+   "schools_summed_as_implied_by_totals": 41,
+   "list_printed_total": 41,
+   "other_table_value": 41,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "private",
+   "cell": "boys other",
+   "other_table": "education_school_population",
+   "schools_summed": 17,
+   "schools_summed_as_implied_by_totals": 17,
+   "list_printed_total": 17,
+   "other_table_value": 17,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "private",
+   "cell": "girls french",
+   "other_table": "education_school_population",
+   "schools_summed": 808,
+   "schools_summed_as_implied_by_totals": 808,
+   "list_printed_total": 808,
+   "other_table_value": 808,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "private",
+   "cell": "girls muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 489,
+   "schools_summed_as_implied_by_totals": 489,
+   "list_printed_total": 478,
+   "other_table_value": 478,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "private",
+   "cell": "girls jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 1225,
+   "schools_summed_as_implied_by_totals": 1225,
+   "list_printed_total": 1285,
+   "other_table_value": 1285,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "private",
+   "cell": "girls italian",
+   "other_table": "education_school_population",
+   "schools_summed": 646,
+   "schools_summed_as_implied_by_totals": 646,
+   "list_printed_total": 646,
+   "other_table_value": 646,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "private",
+   "cell": "girls maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 125,
+   "schools_summed_as_implied_by_totals": 125,
+   "list_printed_total": 125,
+   "other_table_value": 125,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1919",
+   "sector": "private",
+   "cell": "girls other",
+   "other_table": "education_school_population",
+   "schools_summed": 18,
+   "schools_summed_as_implied_by_totals": 18,
+   "list_printed_total": 18,
+   "other_table_value": 18,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "public",
+   "cell": "boys french",
+   "other_table": "education_school_population",
+   "schools_summed": 3604,
+   "schools_summed_as_implied_by_totals": 3604,
+   "list_printed_total": 3603,
+   "other_table_value": 3603,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "public",
+   "cell": "boys muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 9904,
+   "schools_summed_as_implied_by_totals": 9904,
+   "list_printed_total": 9902,
+   "other_table_value": 9902,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "public",
+   "cell": "boys jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 2343,
+   "schools_summed_as_implied_by_totals": 2343,
+   "list_printed_total": 2354,
+   "other_table_value": 2354,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "public",
+   "cell": "boys italian",
+   "other_table": "education_school_population",
+   "schools_summed": 4107,
+   "schools_summed_as_implied_by_totals": 4107,
+   "list_printed_total": 4094,
+   "other_table_value": 4094,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "public",
+   "cell": "boys maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 878,
+   "schools_summed_as_implied_by_totals": 878,
+   "list_printed_total": 888,
+   "other_table_value": 888,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "public",
+   "cell": "boys other",
+   "other_table": "education_school_population",
+   "schools_summed": 125,
+   "schools_summed_as_implied_by_totals": 125,
+   "list_printed_total": 127,
+   "other_table_value": 127,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "public",
+   "cell": "girls french",
+   "other_table": "education_school_population",
+   "schools_summed": 3227,
+   "schools_summed_as_implied_by_totals": 3227,
+   "list_printed_total": 3238,
+   "other_table_value": 3238,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "public",
+   "cell": "girls muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 1323,
+   "schools_summed_as_implied_by_totals": 1323,
+   "list_printed_total": 1326,
+   "other_table_value": 1326,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "public",
+   "cell": "girls jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 3280,
+   "schools_summed_as_implied_by_totals": 3280,
+   "list_printed_total": 3287,
+   "other_table_value": 3287,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "public",
+   "cell": "girls italian",
+   "other_table": "education_school_population",
+   "schools_summed": 3994,
+   "schools_summed_as_implied_by_totals": 3994,
+   "list_printed_total": 3999,
+   "other_table_value": 3999,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "public",
+   "cell": "girls maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 789,
+   "schools_summed_as_implied_by_totals": 789,
+   "list_printed_total": 790,
+   "other_table_value": 790,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "public",
+   "cell": "girls other",
+   "other_table": "education_school_population",
+   "schools_summed": 129,
+   "schools_summed_as_implied_by_totals": 129,
+   "list_printed_total": 132,
+   "other_table_value": 132,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "private",
+   "cell": "boys french",
+   "other_table": "education_school_population",
+   "schools_summed": 483,
+   "schools_summed_as_implied_by_totals": 483,
+   "list_printed_total": 483,
+   "other_table_value": 483,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "private",
+   "cell": "boys muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 17,
+   "schools_summed_as_implied_by_totals": 17,
+   "list_printed_total": 17,
+   "other_table_value": 17,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "private",
+   "cell": "boys jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 1970,
+   "schools_summed_as_implied_by_totals": 1970,
+   "list_printed_total": 1970,
+   "other_table_value": 1970,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "private",
+   "cell": "boys italian",
+   "other_table": "education_school_population",
+   "schools_summed": 521,
+   "schools_summed_as_implied_by_totals": 521,
+   "list_printed_total": 521,
+   "other_table_value": 521,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "private",
+   "cell": "boys maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 42,
+   "schools_summed_as_implied_by_totals": 42,
+   "list_printed_total": 42,
+   "other_table_value": 42,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "private",
+   "cell": "boys other",
+   "other_table": "education_school_population",
+   "schools_summed": 9,
+   "schools_summed_as_implied_by_totals": 9,
+   "list_printed_total": 9,
+   "other_table_value": 9,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "private",
+   "cell": "girls french",
+   "other_table": "education_school_population",
+   "schools_summed": 800,
+   "schools_summed_as_implied_by_totals": 800,
+   "list_printed_total": 800,
+   "other_table_value": 800,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "private",
+   "cell": "girls muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 419,
+   "schools_summed_as_implied_by_totals": 419,
+   "list_printed_total": 419,
+   "other_table_value": 419,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "private",
+   "cell": "girls jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 1317,
+   "schools_summed_as_implied_by_totals": 1317,
+   "list_printed_total": 1327,
+   "other_table_value": 1327,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "private",
+   "cell": "girls italian",
+   "other_table": "education_school_population",
+   "schools_summed": 525,
+   "schools_summed_as_implied_by_totals": 525,
+   "list_printed_total": 525,
+   "other_table_value": 525,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "private",
+   "cell": "girls maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 140,
+   "schools_summed_as_implied_by_totals": 140,
+   "list_printed_total": 140,
+   "other_table_value": 140,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
+  {
+   "edition": "sgt1920",
+   "sector": "private",
+   "cell": "girls other",
+   "other_table": "education_school_population",
+   "schools_summed": 40,
+   "schools_summed_as_implied_by_totals": 40,
+   "list_printed_total": 40,
+   "other_table_value": 40,
+   "equal": true,
+   "equal_implied": true,
+   "list_total_equal": true
+  },
   {
    "edition": "sgt1921",
    "sector": "public",
@@ -11200,6 +13391,14 @@
   }
  },
  "chapters": {
+  "sgt1919": [
+   56,
+   67
+  ],
+  "sgt1920": [
+   57,
+   68
+  ],
   "sgt1921": [
    56,
    75

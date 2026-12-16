@@ -2,13 +2,13 @@
 
 *Institut Arloing (veterinary): doses of serums and vaccines distributed, by product and month (sgt1922–sgt1930).*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934. Source gallica.bnf.fr / BnF.
+Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934. Source gallica.bnf.fr / BnF.
 
-Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 57, f39; sgt1922 (`bpt6k9105649x`): p. 57, f81; sgt1923 (`bpt6k9105649x`): p. 63, f565; sgt1924 (`bpt6k9105649x`): p. 66, f1056; sgt1925 (`bpt6k9105650k`): p. 66, f90; sgt1926 (`bpt6k9105650k`): p. 75, f639; sgt1927 (`bpt6k91056510`): p. 73, f101; sgt1928 (`bpt6k91056510`): p. 73, f625; sgt1929 (`bpt6k9105652d`): p. 75, f103; sgt1930 (`bpt6k9105652d`): p. 79, f637; sgt1931 (`bc6p06z32h3`): p. 85, f89; sgt1932 (`bc6p06xpg03`): p. 86, f56; sgt1933 (`bc6p06xpt1j`): p. 56, f41; sgt1934 (`bc6p06xk6pp`): p. 52, f39.
+Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 58, f40; sgt1920 (`bc6p06xn9c2`): p. 57, f40; sgt1921 (`bc6p06x1hnq`): p. 57, f39; sgt1922 (`bpt6k9105649x`): p. 57, f81; sgt1923 (`bpt6k9105649x`): p. 63, f565; sgt1924 (`bpt6k9105649x`): p. 66, f1056; sgt1925 (`bpt6k9105650k`): p. 66, f90; sgt1926 (`bpt6k9105650k`): p. 75, f639; sgt1927 (`bpt6k91056510`): p. 73, f101; sgt1928 (`bpt6k91056510`): p. 73, f625; sgt1929 (`bpt6k9105652d`): p. 75, f103; sgt1930 (`bpt6k9105652d`): p. 79, f637; sgt1931 (`bc6p06z32h3`): p. 85, f89; sgt1932 (`bc6p06xpg03`): p. 86, f56; sgt1933 (`bc6p06xpt1j`): p. 56, f41; sgt1934 (`bc6p06xk6pp`): p. 52, f39.
 
 Transcriptions: `../transcribed/health_finance_<edition>.txt`, sections `[arloing_doses]`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_finance.py build`. Per-check output: `health_finance_validation.json`.
 
-Rows: 1812. Years: 1921–1933. Unit of `value`: doses (or cc. / grammes where unit_fr says so); amounts are as printed, centimes kept as decimals (printed » = 0).
+Rows: 1992. Years: 1919–1933. Unit of `value`: doses (or cc. / grammes where unit_fr says so); amounts are as printed, centimes kept as decimals (printed » = 0).
 
 Printed once per edition; all editions are kept (SPEC_ADDENDUM rule 5).
 
@@ -44,10 +44,13 @@ Failed checks (cells re-read on the images for sgt1922 and sgt1926; printed as t
 
 ## Validation
 
-- Checks against printed totals: 151; passed: 144; failed: 7.
+- Checks against printed totals: 166; passed: 156; failed: 10.
 
 Failed checks (printed values kept, unless a flag below says otherwise; `L<n>` = line of the transcription file). See the commentary above for which ones were re-read on the page images and which are repeated identically in several printings:
 
+  - sgt1919 arloing_doses serum Antitétanique: months vs TOTAUX: cells give 48, printed 68
+  - sgt1919 arloing_doses serum Anticlaveleux: months vs TOTAUX: cells give 21910, printed 22320
+  - sgt1920 arloing_doses serum Anticlaveleux: months vs TOTAUX: cells give 47000, printed 47100
   - sgt1921 arloing_doses serum Antitétanique: months vs TOTAUX: cells give 92, printed 104
   - sgt1922 arloing_doses serum Antistreptococcique: months vs TOTAUX: cells give 66, printed 60
   - sgt1922 arloing_doses vaccine Contre le charbon symptomatique: months vs TOTAUX: cells give 5575, printed 5845

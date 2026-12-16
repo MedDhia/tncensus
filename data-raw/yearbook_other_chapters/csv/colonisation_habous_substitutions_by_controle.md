@@ -2,13 +2,13 @@
 
 *Habous: properties ceded by substitution since 1899, by contrôle civil, with and without a colonisation clause.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1921, sgt1922, sgt1923. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 428, f225; sgt1922 (`bpt6k9105649x`): p. 428, f452; sgt1923 (`bpt6k9105649x`): p. 440, f942.
+Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 384, f203; sgt1920 (`bc6p06xn9c2`): p. 414, f219; sgt1921 (`bc6p06x1hnq`): p. 428, f225; sgt1922 (`bpt6k9105649x`): p. 428, f452; sgt1923 (`bpt6k9105649x`): p. 440, f942.
 
 Transcriptions: `../transcribed/colonisation_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_colonisation.py build`.
 
-Rows: 216. Years: 1921, 1922, 1923.
+Rows: 360. Years: 1919, 1920, 1921, 1922, 1923.
 
 Units: count, hectares and francs (`unit`); suggested value_type: mixed.
 
@@ -42,10 +42,12 @@ Survey of the whole chapter in every edition: `colonisation_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 90; passed: 84; failed: 6.
+- Checks against printed totals and identities: 150; passed: 142; failed: 8.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1919 p.384 (f203) hab_sub_cc TOTAL: s_tot = s_land + s_build: cells give 1592206, printed 1692206 (difference 100000)
+  - sgt1919 p.384 (f203) hab_sub_cc s_tot: TOTAL = sum of the lines: cells give 1592206, printed 1692206 (difference 100000)
   - sgt1921 p.428 (f225) hab_sub_cc Grombalia: c_tot = c_land + c_build: cells give 158610, printed 168610 (difference 10000)
   - sgt1921 p.428 (f225) hab_sub_cc c_tot: TOTAL = sum of the lines: cells give 1970463, printed 1960463 (difference -10000)
   - sgt1922 p.428 (f452) hab_sub_cc Grombalia: c_tot = c_land + c_build: cells give 158610, printed 168610 (difference 10000)
@@ -59,6 +61,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (3 printings): sgt1921 f225, sgt1922 f452, sgt1923 f942.
+- Read cell by cell on the page images (5 printings): sgt1919 f203, sgt1920 f219, sgt1921 f225, sgt1922 f452, sgt1923 f942.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

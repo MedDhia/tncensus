@@ -2,13 +2,13 @@
 
 *Olive trees by caïdat (unproductive and wild, young untaxed, taxed).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 228, f124; sgt1922 (`bpt6k9105649x`): p. 228, f252; sgt1923 (`bpt6k9105649x`): p. 240, f742; sgt1924 (`bpt6k9105649x`): p. 254, f1244; sgt1925 (`bpt6k9105650k`): p. 282, f306; sgt1926 (`bpt6k9105650k`): p. 252, f816; sgt1927 (`bpt6k91056510`): p. 245, f273; sgt1928 (`bpt6k91056510`): p. 245, f797; sgt1929 (`bpt6k9105652d`): p. 247, f275; sgt1930 (`bpt6k9105652d`): p. 251, f809; sgt1931 (`bc6p06z32h3`): p. 257, f225; sgt1932 (`bc6p06xpg03`): p. 251, f139; sgt1933 (`bc6p06xpt1j`): p. 138, f82; sgt1934 (`bc6p06xk6pp`): p. 134, f80; sgt1935 (`bpt6k9105653t`): p. 129, f149; sgt1936 (`bpt6k91056547`): p. 99, f110; sgt1937 (`bc6p06xjj40`): p. 100, f53; sgt1938 (`bc6p06xkf8q`): p. 100, f53; sgt1939 (`bpt6k9105739w`): p. 103, f109.
+Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 202, f112; sgt1920 (`bc6p06xn9c2`): p. 208, f116; sgt1921 (`bc6p06x1hnq`): p. 228, f124; sgt1922 (`bpt6k9105649x`): p. 228, f252; sgt1923 (`bpt6k9105649x`): p. 240, f742; sgt1924 (`bpt6k9105649x`): p. 254, f1244; sgt1925 (`bpt6k9105650k`): p. 282, f306; sgt1926 (`bpt6k9105650k`): p. 252, f816; sgt1927 (`bpt6k91056510`): p. 245, f273; sgt1928 (`bpt6k91056510`): p. 245, f797; sgt1929 (`bpt6k9105652d`): p. 247, f275; sgt1930 (`bpt6k9105652d`): p. 251, f809; sgt1931 (`bc6p06z32h3`): p. 257, f225; sgt1932 (`bc6p06xpg03`): p. 251, f139; sgt1933 (`bc6p06xpt1j`): p. 138, f82; sgt1934 (`bc6p06xk6pp`): p. 134, f80; sgt1935 (`bpt6k9105653t`): p. 129, f149; sgt1936 (`bpt6k91056547`): p. 99, f110; sgt1937 (`bc6p06xjj40`): p. 100, f53; sgt1938 (`bc6p06xkf8q`): p. 100, f53; sgt1939 (`bpt6k9105739w`): p. 103, f109.
 
 Transcriptions: `../transcribed/agriculture_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_agriculture.py build`.
 
-Rows: 1975. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
+Rows: 2155. Years: 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Units: trees (`unit`); value_type: count.
 
@@ -46,7 +46,7 @@ Survey of the whole chapter in every edition: `agriculture_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 744; passed: 654; failed: 90.
+- Checks against printed totals and identities: 814; passed: 724; failed: 90.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -186,6 +186,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (19 printings): sgt1921 f124, sgt1922 f252, sgt1923 f742, sgt1924 f1244, sgt1925 f306, sgt1926 f816, sgt1927 f273, sgt1928 f797, sgt1929 f275, sgt1930 f809, sgt1931 f225, sgt1932 f139, sgt1933 f82, sgt1934 f80, sgt1935 f149, sgt1936 f110, sgt1937 f53, sgt1938 f53, sgt1939 f109.
+- Read cell by cell on the page images (21 printings): sgt1919 f112, sgt1920 f116, sgt1921 f124, sgt1922 f252, sgt1923 f742, sgt1924 f1244, sgt1925 f306, sgt1926 f816, sgt1927 f273, sgt1928 f797, sgt1929 f275, sgt1930 f809, sgt1931 f225, sgt1932 f139, sgt1933 f82, sgt1934 f80, sgt1935 f149, sgt1936 f110, sgt1937 f53, sgt1938 f53, sgt1939 f109.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

@@ -2,13 +2,13 @@
 
 *Land registry: cumulative summary at 31 December (requisitions filed and finally decided, titles created) and enzel rents and mortgage claims registered.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Propriété immobilière / Tribunal mixte / Propriété foncière*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Propriété immobilière / Tribunal mixte / Propriété foncière*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 87, f54; sgt1922 (`bpt6k9105649x`): p. 87, f111; sgt1923 (`bpt6k9105649x`): p. 93, f595; sgt1924 (`bpt6k9105649x`): p. 95, f1085; sgt1925 (`bpt6k9105650k`): p. 97, f121; sgt1926 (`bpt6k9105650k`): p. 108, f672; sgt1927 (`bpt6k91056510`): p. 106, f134; sgt1928 (`bpt6k91056510`): p. 106, f658; sgt1929 (`bpt6k9105652d`): p. 108, f136; sgt1930 (`bpt6k9105652d`): p. 112, f670; sgt1931 (`bc6p06z32h3`): p. 118, f120; sgt1932 (`bc6p06xpg03`): p. 118, f72; sgt1933 (`bc6p06xpt1j`): p. 87, f56; sgt1934 (`bc6p06xk6pp`): p. 83, f54; sgt1935 (`bpt6k9105653t`): p. 77, f97; sgt1936 (`bpt6k91056547`): p. 56, f67; sgt1937 (`bc6p06xjj40`): p. 56, f31; sgt1938 (`bc6p06xkf8q`): p. 54, f30; sgt1939 (`bpt6k9105739w`): p. 56, f62.
+Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 87, f54; sgt1920 (`bc6p06xn9c2`): p. 87, f55; sgt1921 (`bc6p06x1hnq`): p. 87, f54; sgt1922 (`bpt6k9105649x`): p. 87, f111; sgt1923 (`bpt6k9105649x`): p. 93, f595; sgt1924 (`bpt6k9105649x`): p. 95, f1085; sgt1925 (`bpt6k9105650k`): p. 97, f121; sgt1926 (`bpt6k9105650k`): p. 108, f672; sgt1927 (`bpt6k91056510`): p. 106, f134; sgt1928 (`bpt6k91056510`): p. 106, f658; sgt1929 (`bpt6k9105652d`): p. 108, f136; sgt1930 (`bpt6k9105652d`): p. 112, f670; sgt1931 (`bc6p06z32h3`): p. 118, f120; sgt1932 (`bc6p06xpg03`): p. 118, f72; sgt1933 (`bc6p06xpt1j`): p. 87, f56; sgt1934 (`bc6p06xk6pp`): p. 83, f54; sgt1935 (`bpt6k9105653t`): p. 77, f97; sgt1936 (`bpt6k91056547`): p. 56, f67; sgt1937 (`bc6p06xjj40`): p. 56, f31; sgt1938 (`bc6p06xkf8q`): p. 54, f30; sgt1939 (`bpt6k9105739w`): p. 56, f62.
 
 Transcriptions: `../transcribed/property_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_property.py build`.
 
-Rows: 209. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
+Rows: 231. Years: 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Units: count, hectares, francs (`unit`). Mixed table. All figures are cumulative since 1886 at 31 December of the edition year.
 
@@ -36,10 +36,12 @@ Survey of the whole chapter in every edition: `property_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 143; passed: 138; failed: 5.
+- Checks against printed totals and identities: 159; passed: 152; failed: 7.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1920 p.87 (f55) recap area_declared = requisitions Totaux area: cells give 1702873, printed 1703173 (difference 300)
+  - sgt1920 p.87 (f55) recap value_registered = titles Totaux value: cells give 21543543, printed 192133543 (difference 170590000)
   - sgt1924 p.95 (f1085) recap value_registered = titles Totaux value: cells give 232114176, printed 222114176 (difference -10000000)
   - sgt1927 p.106 (f134) recap area_declared = requisitions Totaux area: cells give 1996340, printed 1996430 (difference 90)
   - sgt1930 p.112 (f670) recap value_declared = requisitions Totaux value: cells give 553101391, printed 553301391 (difference 200000)
@@ -52,6 +54,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (38 printings): sgt1921 f54, sgt1921 f54, sgt1922 f111, sgt1922 f111, sgt1923 f595, sgt1923 f595, sgt1924 f1085, sgt1924 f1085, sgt1925 f121, sgt1925 f121, sgt1926 f672, sgt1926 f672, sgt1927 f134, sgt1927 f134, sgt1928 f658, sgt1928 f658, sgt1929 f136, sgt1929 f136, sgt1930 f670, sgt1930 f670, sgt1931 f120, sgt1931 f120, sgt1932 f72, sgt1932 f72, sgt1933 f56, sgt1933 f56, sgt1934 f54, sgt1934 f54, sgt1935 f97, sgt1935 f97, sgt1936 f67, sgt1936 f67, sgt1937 f31, sgt1937 f31, sgt1938 f30, sgt1938 f30, sgt1939 f62, sgt1939 f62.
+- Read cell by cell on the page images (42 printings): sgt1919 f54, sgt1919 f54, sgt1920 f55, sgt1920 f55, sgt1921 f54, sgt1921 f54, sgt1922 f111, sgt1922 f111, sgt1923 f595, sgt1923 f595, sgt1924 f1085, sgt1924 f1085, sgt1925 f121, sgt1925 f121, sgt1926 f672, sgt1926 f672, sgt1927 f134, sgt1927 f134, sgt1928 f658, sgt1928 f658, sgt1929 f136, sgt1929 f136, sgt1930 f670, sgt1930 f670, sgt1931 f120, sgt1931 f120, sgt1932 f72, sgt1932 f72, sgt1933 f56, sgt1933 f56, sgt1934 f54, sgt1934 f54, sgt1935 f97, sgt1935 f97, sgt1936 f67, sgt1936 f67, sgt1937 f31, sgt1937 f31, sgt1938 f30, sgt1938 f30, sgt1939 f62, sgt1939 f62.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

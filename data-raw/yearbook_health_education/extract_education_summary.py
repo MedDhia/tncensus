@@ -39,7 +39,7 @@ TR = HERE / "transcribed"
 OUT = HERE / "csv"
 
 EDITIONS = OrderedDict([
-    ("sgt1921", "bc6p06x1hnq"),
+    ("sgt1919", "bc6p06x1hp2"), ("sgt1920", "bc6p06xn9c2"), ("sgt1921", "bc6p06x1hnq"),
     ("sgt1922", "bpt6k9105649x"), ("sgt1923", "bpt6k9105649x"), ("sgt1924", "bpt6k9105649x"),
     ("sgt1925", "bpt6k9105650k"), ("sgt1926", "bpt6k9105650k"), ("sgt1927", "bpt6k91056510"),
     ("sgt1928", "bpt6k91056510"), ("sgt1929", "bpt6k9105652d"), ("sgt1930", "bpt6k9105652d"),
@@ -68,7 +68,7 @@ COMMON = ["census", "table_id", "gallica_ark", "source_page", "gallica_view", "y
 
 
 def nums(s):
-    return [None if t == "." else int(t) for t in s.split()]
+    return [None if t in (".", "-") else int(t) for t in s.split()]
 
 
 class Section:
@@ -241,8 +241,9 @@ def t_establishments(sec):
                                   measure_fr="Totaux généraux de l'année précédente", sex="total", sex_fr="",
                                   nationality="total", nationality_fr="", value=prev, flag=""))
             col["classes"] += cl or 0
-            col["prev"] += prev
-            EST_PREV[sec.ed][name] = prev
+            col["prev"] += prev or 0
+            if prev is not None:
+                EST_PREV[sec.ed][name] = prev
         col["gen"] += gen
         EST_THIS[sec.ed][name] = gen
     for row in tot:
@@ -1018,7 +1019,7 @@ def cross_checks():
         t = TOTALS.get(ed)
         tg = c.get("TOTAL_GENERAL", {}).get(y)
         X.eq("education_total_pupils", f"{ed} total page vs tableau comparatif, total général {y}", tg, t)
-        if "TOTAL_GENERAL" in pop:
+        if "TOTAL_GENERAL" in pop and "adult_auditors" in c and t is not None:
             X.eq("education_total_pupils", f"{ed} total page vs population table total général + adult auditors",
                  pop["TOTAL_GENERAL"][3] + c["adult_auditors"][y], t)
         if "TOTAL_PUBLIC" in pop:

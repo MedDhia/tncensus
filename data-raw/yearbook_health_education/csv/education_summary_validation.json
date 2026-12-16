@@ -12,8 +12,8 @@
   "overlap_diffs": []
  },
  "education_exams_nationality": {
-  "rows": 8688,
-  "checks": 2894,
+  "rows": 9216,
+  "checks": 3070,
   "failed": [
    "sgt1922 baccalaureat examined boys: nationalities vs TOTAUX: cells give 280, printed 180",
    "sgt1922 baccalaureat examined: boys TOTAUX + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 234, printed 334",
@@ -62,9 +62,12 @@
   "overlap_diffs": []
  },
  "education_civil_personality_establishments": {
-  "rows": 2240,
-  "checks": 960,
+  "rows": 2604,
+  "checks": 1094,
   "failed": [
+   "sgt1920 male column 1 vs Totaux: cells give 832, printed 736",
+   "sgt1920 male column 6 vs Totaux: cells give 2764, printed 2668",
+   "sgt1920 TOTAUX GÉNÉRAUX column vs Totaux: cells give 4074, printed 3978",
    "sgt1921 male column 2 vs Totaux: cells give 454, printed 455",
    "sgt1921 male column 3 vs Totaux: cells give 135, printed 137",
    "sgt1921 male column 4 vs Totaux: cells give 55, printed 53",
@@ -88,7 +91,7 @@
    "sgt1938 male column 0 vs Totaux: cells give 3853, printed 3823",
    "sgt1938 female column 2 vs Totaux: cells give 752, printed 749"
   ],
-  "cross_checks": 375,
+  "cross_checks": 404,
   "cross_differences": [
    "sgt1934 previous-year Totaux vs population table: cells give 6685, printed 6985",
    "sgt1935 'École Normale d'Institutrices' previous-year total vs sgt1934 total: cells give 682, printed 632",
@@ -116,13 +119,21 @@
   "overlap_diffs": []
  },
  "education_libraries": {
-  "rows": 160,
+  "rows": 175,
   "checks": 0,
   "failed": [],
   "cross_checks": 0,
   "cross_differences": [],
-  "overlap_compared": 144,
+  "overlap_compared": 159,
   "overlap_diffs": [
+   [
+    "1919",
+    "('popular_tunis', 'volumes_lent')",
+    "sgt1919",
+    "43227",
+    "sgt1920",
+    "31227"
+   ],
    [
     "1935",
     "('popular_interior', 'loans')",
@@ -134,17 +145,17 @@
   ]
  },
  "education_arabic_courses": {
-  "rows": 71,
+  "rows": 77,
   "checks": 0,
   "failed": [],
   "cross_checks": 0,
   "cross_differences": [],
-  "overlap_compared": 62,
+  "overlap_compared": 68,
   "overlap_diffs": []
  },
  "education_music_school": {
-  "rows": 1050,
-  "checks": 182,
+  "rows": 1122,
+  "checks": 194,
   "failed": [
    "sgt1929 cello: nationalities vs TOTAUX: cells give 6, printed 16"
   ],
@@ -294,9 +305,12 @@
   "overlap_diffs": []
  },
  "education_vocational": {
-  "rows": 367,
-  "checks": 47,
+  "rows": 414,
+  "checks": 53,
   "failed": [
+   "sgt1920 Tunis schools vs bracket total: cells give 177, printed 192",
+   "sgt1920 running sum vs 'A reporter': cells give 257, printed 242",
+   "sgt1920 running sum vs 'Total': cells give 505, printed 490",
    "sgt1924 Tunis schools vs bracket total: cells give 233, printed 224",
    "sgt1937 running sum vs 'A reporter': cells give 690, printed 660",
    "sgt1937 running sum vs 'Total': cells give 1099, printed 1039"
@@ -307,12 +321,12 @@
   "overlap_diffs": []
  },
  "education_canteens": {
-  "rows": 40,
-  "checks": 38,
+  "rows": 44,
+  "checks": 42,
   "failed": [],
   "cross_checks": 0,
   "cross_differences": [],
-  "overlap_compared": 36,
+  "overlap_compared": 40,
   "overlap_diffs": [
    [
     "1938",
@@ -325,9 +339,11 @@
   ]
  },
  "education_school_population": {
-  "rows": 767,
-  "checks": 2337,
+  "rows": 845,
+  "checks": 2584,
   "failed": [
+   "sgt1919 comparison 1916 boys: nationalities vs TOTAUX: cells give 24317, printed 24287",
+   "sgt1920 comparison 1916 boys: nationalities vs TOTAUX: cells give 24317, printed 24287",
    "sgt1921 comparison 1918 boys: nationalities vs TOTAUX: cells give 24043, printed 23743",
    "sgt1921 comparison 1918 french: boys + girls vs garçons et filles: cells give 10313, printed 10013",
    "sgt1923 TOTAL_GENERAL boys: nationalities vs TOTAUX: cells give 34737, printed 34657",
@@ -370,7 +386,7 @@
    "sgt1939 TOTAL_GENERAL french: boys + girls vs garçons et filles: cells give 28310, printed 28355",
    "sgt1939 TOTAL_GENERAL block 0 column 0: rows vs total line: cells give 14394, printed 14349"
   ],
-  "cross_checks": 87,
+  "cross_checks": 92,
   "cross_differences": [
    "sgt1934 'civil_personality' previous-year total vs sgt1933 total: cells give 6985, printed 6685",
    "sgt1938 'public_primary' previous-year total vs sgt1937 total: cells give 73409, printed 78114",
@@ -381,13 +397,29 @@
   "overlap_diffs": []
  },
  "education_school_population_series": {
-  "rows": 264,
+  "rows": 288,
   "checks": 0,
   "failed": [],
   "cross_checks": 0,
   "cross_differences": [],
-  "overlap_compared": 648,
+  "overlap_compared": 732,
   "overlap_diffs": [
+   [
+    "1918",
+    "('male', 'french')",
+    "sgt1919",
+    "5101",
+    "sgt1921",
+    "5401"
+   ],
+   [
+    "1918",
+    "('male', 'french')",
+    "sgt1920",
+    "5101",
+    "sgt1921",
+    "5401"
+   ],
    [
     "1923",
     "('male', 'jewish')",
@@ -503,8 +535,8 @@
   ]
  },
  "education_quinquennial_pupils": {
-  "rows": 108,
-  "checks": 788,
+  "rows": 124,
+  "checks": 880,
   "failed": [
    "sgt1921 1920: boys total + girls total vs total général: cells give 44011, printed 42497",
    "sgt1921 1920: four cells vs total général: cells give 44011, printed 42497",
@@ -577,14 +609,30 @@
    "sgt1939 1925 girls: public + private vs total: cells give 20172, printed 20175",
    "sgt1939 1925: four cells vs total général: cells give 59594, printed 59597"
   ],
-  "cross_checks": 114,
+  "cross_checks": 122,
   "cross_differences": [
    "sgt1921 1921 boys public vs tableau comparatif garçons: cells give 26020, printed 27951",
    "sgt1921 1921 girls public vs tableau comparatif filles: cells give 14774, printed 14816",
    "sgt1926 1926 boys private vs population table écoles privées: cells give 5199, printed 3199"
   ],
-  "overlap_compared": 680,
+  "overlap_compared": 756,
   "overlap_diffs": [
+   [
+    "1905",
+    "('male', 'public')",
+    "sgt1919",
+    "10799",
+    "sgt1939",
+    "10999"
+   ],
+   [
+    "1905",
+    "('male', 'public')",
+    "sgt1920",
+    "10799",
+    "sgt1939",
+    "10999"
+   ],
    [
     "1905",
     "('male', 'public')",

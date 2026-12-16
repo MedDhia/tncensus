@@ -1,4 +1,12 @@
 census,table_id,gallica_ark,source_page,gallica_view,year,category,category_fr,sex,sex_fr,value,flag
+sgt1919,civil_births,bc6p06x1hp2,49,35,1919,legitimate,Légitimes,male,Garçons,67,
+sgt1919,civil_births,bc6p06x1hp2,49,35,1919,legitimate,Légitimes,female,Filles,65,
+sgt1919,civil_births,bc6p06x1hp2,49,35,1919,illegitimate,Illégitimes,male,Garçons,19,
+sgt1919,civil_births,bc6p06x1hp2,49,35,1919,illegitimate,Illégitimes,female,Filles,12,
+sgt1920,civil_births,bc6p06xn9c2,49,36,1920,legitimate,Légitimes,male,Garçons,116,
+sgt1920,civil_births,bc6p06xn9c2,49,36,1920,legitimate,Légitimes,female,Filles,117,
+sgt1920,civil_births,bc6p06xn9c2,49,36,1920,illegitimate,Illégitimes,male,Garçons,14,
+sgt1920,civil_births,bc6p06xn9c2,49,36,1920,illegitimate,Illégitimes,female,Filles,19,
 sgt1921,civil_births,bc6p06x1hnq,49,36,1921,legitimate,Légitimes,male,Garçons,108,
 sgt1921,civil_births,bc6p06x1hnq,49,36,1921,legitimate,Légitimes,female,Filles,122,
 sgt1921,civil_births,bc6p06x1hnq,49,36,1921,illegitimate,Illégitimes,male,Garçons,19,

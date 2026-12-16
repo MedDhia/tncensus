@@ -58,9 +58,9 @@ Article 1 is the allocation on the receipts collected by the Treasury for public
 
 ## Cross-check of budget totals
 
-The total of each budget year printed in the receipt series, the expenditure series, the receipts table and the credits table of every edition that prints it, and the printed difference with the previous budget (totals line) against the two totals: 106 comparisons, 100 equal.
-  - 1919: receipts series TOTAUX (sgt1921) 252937.5 vs expenditure series TOTAUX (sgt1923) 238937.5
-  - 1920: receipts series TOTAUX (sgt1921) 349700 vs expenditure series TOTAUX (sgt1923) 350700
+The total of each budget year printed in the receipt series, the expenditure series, the receipts table and the credits table of every edition that prints it, and the printed difference with the previous budget (totals line) against the two totals: 143 comparisons, 137 equal.
+  - 1919: receipts series TOTAUX (sgt1919) 252937.5 vs expenditure series TOTAUX (sgt1923) 238937.5
+  - 1920: receipts series TOTAUX (sgt1920) 349700 vs expenditure series TOTAUX (sgt1923) 350700
   - 1926: receipts series TOTAUX (sgt1926) 924100 vs budget receipts TOTAUX (sgt1926) 1019100
   - 1926: receipts series TOTAUX (sgt1926) 924100 vs budget receipts TOTAUX (sgt1927) 1019100
   - 1926: receipts series TOTAUX (sgt1926) 924100 vs budget credits TOTAUX (sgt1926) 1019100

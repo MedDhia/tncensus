@@ -2,13 +2,13 @@
 
 *Higher, secondary and special education: establishments with civil personality (classes, pupils by nationality and sex), sgt1922–sgt1936.*
 
-Source: *Statistique générale de la Tunisie*, chapter "Instruction publique et beaux-arts" (VII; VI in sgt1936 and sgt1939), editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter "Instruction publique et beaux-arts" (VII; VI in sgt1936 and sgt1939), editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views used: sgt1921 (`bc6p06x1hnq`): p. 93, f57; sgt1922 (`bpt6k9105649x`): p. 93, f117; sgt1923 (`bpt6k9105649x`): p. 99, f601; sgt1924 (`bpt6k9105649x`): p. 101, f1091; sgt1925 (`bpt6k9105650k`): p. 103, f127; sgt1926 (`bpt6k9105650k`): p. 113, f677; sgt1927 (`bpt6k91056510`): p. 111, f139; sgt1928 (`bpt6k91056510`): p. 111, f663; sgt1929 (`bpt6k9105652d`): p. 113, f141; sgt1930 (`bpt6k9105652d`): p. 117, f675; sgt1931 (`bc6p06z32h3`): p. 123, f125; sgt1932 (`bc6p06xpg03`): p. 123, f74; sgt1933 (`bc6p06xpt1j`): p. 93, f59; sgt1934 (`bc6p06xk6pp`): p. 89, f57; sgt1935 (`bpt6k9105653t`): p. 83, f103; sgt1936 (`bpt6k91056547`): p. 61, f72; sgt1937 (`bc6p06xjj40`): p. 61, f33; sgt1938 (`bc6p06xkf8q`): p. 60, f33.
+Pages and views used: sgt1919 (`bc6p06x1hp2`): p. 93, f57; sgt1920 (`bc6p06xn9c2`): p. 93, f58; sgt1921 (`bc6p06x1hnq`): p. 93, f57; sgt1922 (`bpt6k9105649x`): p. 93, f117; sgt1923 (`bpt6k9105649x`): p. 99, f601; sgt1924 (`bpt6k9105649x`): p. 101, f1091; sgt1925 (`bpt6k9105650k`): p. 103, f127; sgt1926 (`bpt6k9105650k`): p. 113, f677; sgt1927 (`bpt6k91056510`): p. 111, f139; sgt1928 (`bpt6k91056510`): p. 111, f663; sgt1929 (`bpt6k9105652d`): p. 113, f141; sgt1930 (`bpt6k9105652d`): p. 117, f675; sgt1931 (`bc6p06z32h3`): p. 123, f125; sgt1932 (`bc6p06xpg03`): p. 123, f74; sgt1933 (`bc6p06xpt1j`): p. 93, f59; sgt1934 (`bc6p06xk6pp`): p. 89, f57; sgt1935 (`bpt6k9105653t`): p. 83, f103; sgt1936 (`bpt6k91056547`): p. 61, f72; sgt1937 (`bc6p06xjj40`): p. 61, f33; sgt1938 (`bc6p06xkf8q`): p. 60, f33.
 
 Transcriptions: `../transcribed/education_sum_<edition>.txt`; rebuild with `python3 data-raw/yearbook_health_education/extract_education_summary.py build`. Per-check output: `education_summary_validation.json`.
 
-Rows: 2240. Years: 1920–1938.
+Rows: 2604. Years: 1918–1938.
 
 Printed once per edition, for the edition's own year; all editions are kept (SPEC_ADDENDUM rule 5).
 
@@ -45,10 +45,13 @@ Failed checks: sgt1922 Petit Lycée Jules-Ferry girls' TOTAUX printed 592 for 50
 
 ## Validation
 
-- Checks against printed totals: 960; passed: 938; failed: 22.
+- Checks against printed totals: 1094; passed: 1069; failed: 25.
 
 Failed checks (every cell involved was re-read on a native-resolution crop; the printed figures are as transcribed; see the commentary above):
 
+  - sgt1920 male column 1 vs Totaux: cells give 832, printed 736
+  - sgt1920 male column 6 vs Totaux: cells give 2764, printed 2668
+  - sgt1920 TOTAUX GÉNÉRAUX column vs Totaux: cells give 4074, printed 3978
   - sgt1921 male column 2 vs Totaux: cells give 454, printed 455
   - sgt1921 male column 3 vs Totaux: cells give 135, printed 137
   - sgt1921 male column 4 vs Totaux: cells give 55, printed 53
@@ -76,7 +79,7 @@ Failed checks (every cell involved was re-read on a native-resolution crop; the 
 
 ## Cross-checks with other tables of the chapter
 
-- 375 comparisons; equal: 372; different: 3.
+- 404 comparisons; equal: 401; different: 3.
   - sgt1934 previous-year Totaux vs population table: cells give 6685, printed 6985
   - sgt1935 'École Normale d'Institutrices' previous-year total vs sgt1934 total: cells give 682, printed 632
   - sgt1937 Totaux boys column 1 vs population table, établissements à personnalité civile: cells give 1743, printed 1748

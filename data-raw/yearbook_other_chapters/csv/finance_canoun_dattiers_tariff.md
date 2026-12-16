@@ -2,13 +2,13 @@
 
 *Tax on date palms (canoun des dattiers): taxable trees by caïdat and tariff.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views: sgt1921 (`bc6p06x1hnq`): p. 190, f106, p. 191, f106; sgt1922 (`bpt6k9105649x`): p. 190, f214, p. 191, f215; sgt1923 (`bpt6k9105649x`): p. 202, f704, p. 203, f705; sgt1924 (`bpt6k9105649x`): p. 210, f1200, p. 211, f1201; sgt1925 (`bpt6k9105650k`): p. 246, f270, p. 247, f271; sgt1926 (`bpt6k9105650k`): p. 222, f786, p. 223, f787; sgt1927 (`bpt6k91056510`): p. 220, f248, p. 221, f249; sgt1928 (`bpt6k91056510`): p. 220, f772, p. 221, f773; sgt1929 (`bpt6k9105652d`): p. 222, f250, p. 223, f251; sgt1930 (`bpt6k9105652d`): p. 222, f784, p. 223, f785; sgt1931 (`bc6p06z32h3`): p. 232, f209, p. 233, f209.
+Pages and views: sgt1919 (`bc6p06x1hp2`): p. 166, f94, p. 167, f94; sgt1920 (`bc6p06xn9c2`): p. 170, f97, p. 171, f97; sgt1921 (`bc6p06x1hnq`): p. 190, f106, p. 191, f106; sgt1922 (`bpt6k9105649x`): p. 190, f214, p. 191, f215; sgt1923 (`bpt6k9105649x`): p. 202, f704, p. 203, f705; sgt1924 (`bpt6k9105649x`): p. 210, f1200, p. 211, f1201; sgt1925 (`bpt6k9105650k`): p. 246, f270, p. 247, f271; sgt1926 (`bpt6k9105650k`): p. 222, f786, p. 223, f787; sgt1927 (`bpt6k91056510`): p. 220, f248, p. 221, f249; sgt1928 (`bpt6k91056510`): p. 220, f772, p. 221, f773; sgt1929 (`bpt6k9105652d`): p. 222, f250, p. 223, f251; sgt1930 (`bpt6k9105652d`): p. 222, f784, p. 223, f785; sgt1931 (`bc6p06z32h3`): p. 232, f209, p. 233, f209.
 
 Transcriptions: `../transcribed/finance_canoun_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_finance_canoun.py build`.
 
-Rows: 495. Years: 1921, 1922, 1923, 1924, 1926, 1927, 1928, 1929, 1930, 1931.
+Rows: 585. Years: 1919, 1920, 1921, 1922, 1923, 1924, 1926, 1927, 1928, 1929, 1930, 1931.
 
 Unit: number of trees; value_type: count.
 
@@ -38,14 +38,14 @@ Footnotes: none printed under these tables.
 
 ## Validation
 
-- Checks against printed totals and identities: 385; passed: 385; failed: 0.
+- Checks against printed totals and identities: 455; passed: 455; failed: 0.
 
 - Flagged cells: none.
 
 
 ## Image versus OCR
 
-- Read cell by cell on native-resolution crops of the page images (strips of rows, gutter columns on both views of the spread, every failing check re-read zoomed): sgt1921 f106, sgt1921 f106, sgt1922 f214, sgt1922 f215, sgt1923 f704, sgt1923 f705, sgt1924 f1200, sgt1924 f1201, sgt1925 f270, sgt1925 f271, sgt1926 f786, sgt1926 f787, sgt1927 f248, sgt1927 f249, sgt1928 f772, sgt1928 f773, sgt1929 f250, sgt1929 f251, sgt1930 f784, sgt1930 f785, sgt1931 f209, sgt1931 f209.
+- Read cell by cell on native-resolution crops of the page images (strips of rows, gutter columns on both views of the spread, every failing check re-read zoomed): sgt1919 f94, sgt1919 f94, sgt1920 f97, sgt1920 f97, sgt1921 f106, sgt1921 f106, sgt1922 f214, sgt1922 f215, sgt1923 f704, sgt1923 f705, sgt1924 f1200, sgt1924 f1201, sgt1925 f270, sgt1925 f271, sgt1926 f786, sgt1926 f787, sgt1927 f248, sgt1927 f249, sgt1928 f772, sgt1928 f773, sgt1929 f250, sgt1929 f251, sgt1930 f784, sgt1930 f785, sgt1931 f209, sgt1931 f209.
 - The Gallica OCR was not used (no cell is flagged `ocr_corrected`).
 
 Survey of the canoun tables in every edition: `finance_canoun_survey.md`.

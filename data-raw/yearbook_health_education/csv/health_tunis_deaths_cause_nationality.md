@@ -2,13 +2,13 @@
 
 *Health statistics of the city of Tunis: deaths by cause and nationality.*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views used: sgt1921 (`bc6p06x1hnq`): p. 59, f40; sgt1922 (`bpt6k9105649x`): p. 59, f83; sgt1923 (`bpt6k9105649x`): p. 65, f567; sgt1924 (`bpt6k9105649x`): p. 68, f1058; sgt1925 (`bpt6k9105650k`): p. 68, f92; sgt1926 (`bpt6k9105650k`): p. 77, f641; sgt1927 (`bpt6k91056510`): p. 75, f103; sgt1928 (`bpt6k91056510`): p. 75, f627; sgt1929 (`bpt6k9105652d`): p. 77, f105; sgt1930 (`bpt6k9105652d`): p. 81, f639; sgt1931 (`bc6p06z32h3`): p. 87, f91; sgt1932 (`bc6p06xpg03`): p. 88, f57; sgt1933 (`bc6p06xpt1j`): p. 58, f42; sgt1934 (`bc6p06xk6pp`): p. 54, f40; sgt1935 (`bpt6k9105653t`): p. 50, f70; sgt1936 (`bpt6k91056547`): p. 39, f50; sgt1937 (`bc6p06xjj40`): p. 39, f22; sgt1938 (`bc6p06xkf8q`): p. 38, f22; sgt1939 (`bpt6k9105739w`): p. 40, f46.
+Pages and views used: sgt1919 (`bc6p06x1hp2`): p. 60, f41; sgt1920 (`bc6p06xn9c2`): p. 59, f41; sgt1921 (`bc6p06x1hnq`): p. 59, f40; sgt1922 (`bpt6k9105649x`): p. 59, f83; sgt1923 (`bpt6k9105649x`): p. 65, f567; sgt1924 (`bpt6k9105649x`): p. 68, f1058; sgt1925 (`bpt6k9105650k`): p. 68, f92; sgt1926 (`bpt6k9105650k`): p. 77, f641; sgt1927 (`bpt6k91056510`): p. 75, f103; sgt1928 (`bpt6k91056510`): p. 75, f627; sgt1929 (`bpt6k9105652d`): p. 77, f105; sgt1930 (`bpt6k9105652d`): p. 81, f639; sgt1931 (`bc6p06z32h3`): p. 87, f91; sgt1932 (`bc6p06xpg03`): p. 88, f57; sgt1933 (`bc6p06xpt1j`): p. 58, f42; sgt1934 (`bc6p06xk6pp`): p. 54, f40; sgt1935 (`bpt6k9105653t`): p. 50, f70; sgt1936 (`bpt6k91056547`): p. 39, f50; sgt1937 (`bc6p06xjj40`): p. 39, f22; sgt1938 (`bc6p06xkf8q`): p. 38, f22; sgt1939 (`bpt6k9105739w`): p. 40, f46.
 
 Transcriptions: `../transcribed/health_pop_<edition>.txt`, section `@tunis_cause_nationality`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_population.py build`. Per-check output: `health_validation.json`.
 
-Rows: 1488. Years: 1921–1939 (18 years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1935, 1936, 1937, 1938, 1939).
+Rows: 1644. Years: 1919–1939 (20 years: 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1935, 1936, 1937, 1938, 1939).
 
 Printed once per edition, for the edition's own year; all editions are kept (SPEC_ADDENDUM rule 5).
 
@@ -33,10 +33,12 @@ c) "Décès par genre de maladie et par nationalité" (in sgt1935–sgt1939 prin
 
 ## Validation
 
-- Checks against printed totals: 400; passed: 388; failed: 12.
+- Checks against printed totals: 442; passed: 428; failed: 14.
 
 Failed checks (printed values kept; every one was re-read on the page image and the printed figures are as transcribed; see the commentary above for the cells involved):
 
+  - sgt1920 tunis_cause_nationality column tunisian_jewish: rows vs TOTAUX: cells give 688, printed 686
+  - sgt1920 tunis_cause_nationality column italian: rows vs TOTAUX: cells give 949, printed 951
   - sgt1921 tunis_cause_nationality row Rougeole: cells vs row total: cells give 315, printed 285
   - sgt1921 tunis_cause_nationality column tunisian_muslim: rows vs TOTAUX: cells give 3243, printed 3213
   - sgt1932 tunis_cause_nationality row Maladies ordinaires: cells vs row total: cells give 4414, printed 5414
@@ -54,7 +56,9 @@ Failed checks (printed values kept; every one was re-read on the page image and 
 
 ## Cross-checks
 
-- Deaths by month vs deaths by cause and the natality table, per nationality and edition (printed totals and sums of cells): 893 comparisons, 867 equal.
+- Deaths by month vs deaths by cause and the natality table, per nationality and edition (printed totals and sums of cells): 985 comparisons, 957 equal.
+  - sgt1920 tunisian_jewish: deaths by month sum of cells 686 vs deaths by cause sum of cells 688
+  - sgt1920 italian: deaths by month sum of cells 951 vs deaths by cause sum of cells 949
   - sgt1921 tunisian_muslim: deaths by month sum of cells 3213 vs deaths by cause sum of cells 3243
   - sgt1921 tunisian_jewish: deaths by month sum of cells 622 vs deaths by cause sum of cells 619
   - sgt1922 total: deaths by month sum of printed row totals 4607 vs deaths by cause sum of printed row totals 4599

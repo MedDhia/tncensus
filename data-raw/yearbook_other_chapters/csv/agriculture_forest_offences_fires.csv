@@ -1,4 +1,12 @@
 census,table_id,gallica_ark,source_page,gallica_view,year,part,part_fr,measure,measure_fr,unit,value,flag
+sgt1919,forest_de,bc6p06x1hp2,204,113,1919,d,Poursuites des délits,court_reports,Nombre de procès-verbaux adressés aux Tribunaux pour poursuites,count,898,
+sgt1919,forest_de,bc6p06x1hp2,204,113,1919,e,Incendies,fire_reports,Nombre de procès-verbaux dressés,count,44,
+sgt1919,forest_de,bc6p06x1hp2,204,113,1919,e,Incendies,area_burnt,Superficie parcourue par le feu (hectares),hectares,5150,
+sgt1919,forest_de,bc6p06x1hp2,204,113,1919,e,Incendies,damage,Estimation des dommages causés,francs,376570,
+sgt1920,forest_de,bc6p06xn9c2,210,117,1920,d,Poursuites des délits,court_reports,Nombre de procès-verbaux adressés aux Tribunaux pour poursuites,count,1361,
+sgt1920,forest_de,bc6p06xn9c2,210,117,1920,e,Incendies,fire_reports,Nombre de procès-verbaux dressés,count,74,
+sgt1920,forest_de,bc6p06xn9c2,210,117,1920,e,Incendies,area_burnt,Superficie parcourue par le feu (hectares),hectares,4500,
+sgt1920,forest_de,bc6p06xn9c2,210,117,1920,e,Incendies,damage,Estimation des dommages causés,francs,500000,
 sgt1921,forest_de,bc6p06x1hnq,230,125,1921,d,Poursuites des délits,court_reports,Nombre de procès-verbaux adressés aux Tribunaux pour poursuites,count,1345,
 sgt1921,forest_de,bc6p06x1hnq,230,125,1921,e,Incendies,fire_reports,Nombre de procès-verbaux dressés,count,21,
 sgt1921,forest_de,bc6p06x1hnq,230,125,1921,e,Incendies,area_burnt,Superficie parcourue par le feu (hectares),hectares,2283,

@@ -287,7 +287,7 @@ def chk_crops_all(secs):
     for (ed, t, label), d in by.items():
         code, suf = label.rsplit("_", 1)
         for c, printed in d.items():
-            if not c.startswith("m") or printed is None:
+            if not c.startswith("m") or "_" not in c or printed is None:
                 continue
             a, b = map(int, c[1:].split("_"))
             yrs = [str(y) for y in range(a, b + 1)]
@@ -385,7 +385,7 @@ def chk_zones_all(secs):
         if label.endswith("_yield"):
             continue
         for c, printed in d.items():
-            if not c.startswith("m") or printed is None:
+            if not c.startswith("m") or "_" not in c or printed is None:
                 continue
             a, b = map(int, c[1:].split("_"))
             vals = [d.get(str(y)) for y in range(a, b + 1)]
@@ -582,7 +582,7 @@ def chk_split_all(secs):
                 secof[(s["ed"], r["label"], c)] = s
     for (ed, label), d in by.items():
         for c, printed in d.items():
-            if not c.startswith("m") or printed is None:
+            if not c.startswith("m") or "_" not in c or printed is None:
                 continue
             a, b = map(int, c[1:].split("_"))
             vals = [d.get(str(y)) for y in range(a, b + 1)]
@@ -619,7 +619,7 @@ def cells_vine(sec):
             continue
         for c in sec["cols"]:
             nat, m = c.split("_")
-            if nat in ("tot", "gt20"):
+            if nat in ("tot", "gt10", "gt20"):
                 continue
             cell = r["cells"][c]
             n, nfr = VINE_NAT[nat]
@@ -1431,7 +1431,7 @@ FOREST_PRODUCT = {"ind": ("industrial_wood", "Bois d'industrie"), "fuel": ("fuel
                   "bark": ("tan_bark", "Écorces à tan"), "props": ("pit_props", "Étais de mine"),
                   "poles": ("poles", "Perches"), "cork_rep": ("reproduction_cork", "Lièges de reproduction"),
                   "cork_male": ("male_cork", "Liège mâle")}
-FOREST_UNIT = {"m.c.": "cubic_metres", "stères": "steres", "st.": "steres", "quint.": "quintals", "q.": "quintals",
+FOREST_UNIT = {"m.c.": "cubic_metres", "m.q.": "cubic_metres", "stères": "steres", "st.": "steres", "quint.": "quintals", "q.": "quintals",
                "mèt.lin.": "linear_metres", "m.l.": "linear_metres", "unités": "count", "_": "not_printed"}
 
 FLAGS.update({
@@ -1643,7 +1643,8 @@ TABLES.update({
 CHECKERS["forest"] = chk_forest
 
 
-QTY_UNIT = {"mètre cube": "cubic_metres", "stère": "steres", "quintal": "quintals", "mèt. linre": "linear_metres",
+QTY_UNIT = {"mètre cube": "cubic_metres", "mèt. cub.": "cubic_metres", "stère": "steres",
+            "quintal": "quintals", "quint.": "quintals", "mèt. linre": "linear_metres",
             "unité": "count", "—": "quintals"}   # "—" = ditto (only with a quantity: liège mâle, under quintal)
 FLAGS.update({
     ("sgt1923", "forest_c", "Liège de reproduction @@ quintal @@", "price"): "total_mismatch",
@@ -1780,7 +1781,7 @@ TABLES.update({
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1921":
+        if ed < "sgt1919":
             continue
         p = TR / f"{PREFIX}_{ed}.txt"
         if p.exists():

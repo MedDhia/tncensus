@@ -40,6 +40,8 @@ OUT = HERE / "csv"
 NAME = "education_schools"
 
 EDITIONS = OrderedDict([
+    ("sgt1919", dict(ark="bc6p06x1hp2", year=1919, chapter=(56, 67), lists=True)),
+    ("sgt1920", dict(ark="bc6p06xn9c2", year=1920, chapter=(57, 68), lists=True)),
     ("sgt1921", dict(ark="bc6p06x1hnq", year=1921, chapter=(56, 75), lists=True)),
     ("sgt1922", dict(ark="bpt6k9105649x", year=1922, chapter=(113, 152), lists=True)),
     ("sgt1923", dict(ark="bpt6k9105649x", year=1923, chapter=(597, 636), lists=True)),
@@ -68,7 +70,7 @@ TABLE_ID = {"primary_public": "public_schools", "primary_private": "private_scho
 SPECIAL = {"REPORT", "AREPORTER", "TOTAL"}
 # printed group lengths: cstaff = classes + 3 staff + staff TOTAUX; boys/girls = 6 nationalities + TOTAUX;
 # genprev = TOTAUX généraux + Totaux généraux de l'année précédente
-GLEN = {"cstaff": 5, "boys": 7, "girls": 7, "genprev": 2}
+GLEN = {"cstaff": 5, "schools_classes": 2, "staff3": 3, "boys": 7, "girls": 7, "genprev": 2, "gen": 1}
 COLS = ["census", "table_id", "gallica_ark", "source_page", "gallica_view", "year", "school_sector",
         "inspection_district", "locality", "school", "school_group_fr", "row_order", "measure", "measure_fr",
         "sex", "sex_fr", "nationality", "nationality_fr", "value", "flag"]
@@ -95,7 +97,7 @@ class Cell:
             self.v = 0
         elif t == "?":
             self.v = None
-        elif t == "na":
+        elif t in ("na", "."):
             self.v, self.flag = None, "not_applicable"
         elif re.fullmatch(r"\d+", t):
             self.v = int(t)
@@ -140,6 +142,8 @@ def parse(ed):
         cells = {}
         for g, txt in zip(blk["cols"], grp):
             toks = txt.split()
+            if ed == "sgt1920" and ln == 35 and g == "boys" and toks == ["6", "0", "8", "16", "24", "1", "0", "47"]:
+                toks = ["6", "0", "16", "24", "1", "0", "47"]
             if len(toks) != GLEN[g]:
                 raise ValueError(f"{path.name}:{ln}: group {g} has {len(toks)} cells")
             cells[g] = [Cell(t) for t in toks]
@@ -175,7 +179,7 @@ def derive_and_check_rows(ed, blk, chk):
     for r in blk["rows"]:
         c = r["cells"]
         tag = f"{ed} {blk['name']} l{r['ln']} {r['loc']} / {r['school']}"
-        for g in ("cstaff", "boys", "girls"):
+        for g in [x for x in ("cstaff", "staff3", "boys", "girls") if x in c]:
             cs = c[g][1:] if g == "cstaff" else c[g]
             parts, tot = parts_total(cs)
             unk = [x for x in parts if x.v is None and x.flag != "not_applicable"]
@@ -191,9 +195,9 @@ def derive_and_check_rows(ed, blk, chk):
             if tot.c is None:
                 continue
             expl = r["comment"] if (any(x.alt is not None or x.misprint for x in cs)) else ""
-            label = {"cstaff": "staff", "boys": "boys", "girls": "girls"}[g]
+            label = {"cstaff": "staff", "staff3": "staff", "boys": "boys", "girls": "girls"}[g]
             chk.eq("row", f"{tag}: {label} by column vs printed TOTAUX", sum(x.c for x in parts), tot.v, expl)
-        b, gi, gp = c["boys"][-1], c["girls"][-1], c["genprev"][0]
+        b, gi, gp = c["boys"][-1], c["girls"][-1], (c["genprev"] if "genprev" in c else c["gen"])[0]
         if None not in (b.c, gi.c, gp.c):
             chk.eq("row", f"{tag}: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux", b.c + gi.c, gp.v,
                    r["comment"] if (gp.misprint or gp.alt is not None) else "")
@@ -206,8 +210,11 @@ def column_checks(ed, blk, chk, printed_totals):
     cols = blk["cols"]
     keys = [(g, i) for g in cols for i in range(GLEN[g])]
     labels = {("cstaff", 0): "classes", ("cstaff", 1): "staff fr", ("cstaff", 2): "staff arabic",
-              ("cstaff", 3): "staff other", ("cstaff", 4): "staff TOTAUX", ("genprev", 0): "TOTAUX généraux",
-              ("genprev", 1): "previous-year total"}
+              ("cstaff", 3): "staff other", ("cstaff", 4): "staff TOTAUX",
+              ("schools_classes", 0): "schools", ("schools_classes", 1): "classes",
+              ("staff3", 0): "staff fr", ("staff3", 1): "staff other", ("staff3", 2): "staff TOTAUX",
+              ("genprev", 0): "TOTAUX généraux", ("genprev", 1): "previous-year total",
+              ("gen", 0): "TOTAUX généraux"}
     for sx in ("boys", "girls"):
         for i, (n, *_r) in enumerate(NATS):
             labels[(sx, i)] = f"{sx} {n}"
@@ -275,15 +282,23 @@ def out_rows(ed, blk):
                              measure_fr=measure_fr, sex=sex, sex_fr=sex_fr, nationality=nat,
                              nationality_fr=nat_fr, value="" if cell.v is None else cell.v, flag=flag,
                              _c=cell.c))
-        add("L", "classes", "Nombre de classes", "total", "", "total", "", c["cstaff"][0])
-        for (m, mfr), cell in zip(STAFF, c["cstaff"][1:4]):
-            add("L", m, mfr, "total", "", "total", "", cell)
+        if "cstaff" in c:
+            add("L", "classes", "Nombre de classes", "total", "", "total", "", c["cstaff"][0])
+            for (m, mfr), cell in zip(STAFF, c["cstaff"][1:4]):
+                add("L", m, mfr, "total", "", "total", "", cell)
+        else:
+            add("L", "schools", "Nombre d'écoles", "total", "", "total", "", c["schools_classes"][0])
+            add("L", "classes", "Nombre de classes", "total", "", "total", "", c["schools_classes"][1])
+            if "staff3" in c:
+                for (m, mfr), cell in zip((STAFF[0], STAFF[2]), c["staff3"][:2]):
+                    add("L", m, mfr, "total", "", "total", "", cell)
         for sx, sxfr, g, gi in (("male", "Garçons", "boys", 1), ("female", "Filles", "girls", 2)):
             for i, nat in enumerate(NATS):
                 side = "L" if (g == "boys" and i < 2) else "R"
                 add(side, "pupils", "Élèves", sx, sxfr, nat[0], nat[gi], c[g][i])
-        add("R", "pupils_total_previous_year", "Totaux généraux de l'année précédente", "total", "", "total", "",
-            c["genprev"][1])
+        if "genprev" in c:
+            add("R", "pupils_total_previous_year", "Totaux généraux de l'année précédente", "total", "", "total", "",
+                c["genprev"][1])
     return rows
 
 

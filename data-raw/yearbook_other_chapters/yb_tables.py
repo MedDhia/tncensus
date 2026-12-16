@@ -52,7 +52,7 @@ class Cell:
         t = raw
         if t.endswith("!"):
             self.flag, t = "ocr_corrected", t[:-1]
-        if t == "?":
+        if "?" in t:
             self.value, self.flag = None, "illegible"
         elif t in ("-", "supprimé"):
             self.value, self.flag = None, "not_applicable"

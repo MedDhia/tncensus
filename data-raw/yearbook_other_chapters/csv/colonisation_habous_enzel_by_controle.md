@@ -2,13 +2,13 @@
 
 *Habous: cessions à enzel since 1886, by contrôle civil, group of beneficiaries and kind of habous.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1921, sgt1922, sgt1923. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 430, f226, p. 431, f226; sgt1922 (`bpt6k9105649x`): p. 430, f454, p. 431, f455; sgt1923 (`bpt6k9105649x`): p. 442, f944, p. 443, f945.
+Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 386, f204, p. 387, f204; sgt1920 (`bc6p06xn9c2`): p. 416, f220, p. 417, f220; sgt1921 (`bc6p06x1hnq`): p. 430, f226, p. 431, f226; sgt1922 (`bpt6k9105649x`): p. 430, f454, p. 431, f455; sgt1923 (`bpt6k9105649x`): p. 442, f944, p. 443, f945.
 
 Transcriptions: `../transcribed/colonisation_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_colonisation.py build`.
 
-Rows: 684. Years: 1921, 1922, 1923.
+Rows: 1068. Years: 1919, 1920, 1921, 1922, 1923.
 
 Units: count and francs (`unit`); suggested value_type: mixed.
 
@@ -42,7 +42,7 @@ Survey of the whole chapter in every edition: `colonisation_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 225; passed: 225; failed: 0.
+- Checks against printed totals and identities: 357; passed: 357; failed: 0.
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
@@ -50,6 +50,6 @@ Survey of the whole chapter in every edition: `colonisation_survey.md`.
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (3 printings): sgt1921 f226, sgt1922 f454, sgt1923 f944.
+- Read cell by cell on the page images (5 printings): sgt1919 f204, sgt1920 f220, sgt1921 f226, sgt1922 f454, sgt1923 f944.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

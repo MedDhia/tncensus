@@ -39,22 +39,24 @@ Survey of the whole chapter in every edition: `colonisation_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 40; passed: 35; failed: 5.
+- Checks against printed totals and identities: 49; passed: 42; failed: 7.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1919 p.382 (f202) fund rec: TOTAL = sum of the years: cells give 16979024.04, printed 16984024.04 (difference 5000.00)
+  - sgt1920 p.412 (f218) fund rec: TOTAL = sum of the years: cells give 19546872.02, printed 19551872.02 (difference 5000.00)
   - sgt1921 p.426 (f224) fund rec: TOTAL = sum of the years: cells give 23481546.53, printed 23486546.53 (difference 5000.00)
   - sgt1922 p.426 (f450) fund rec: TOTAL = sum of the years: cells give 24860246.53, printed 24865246.53 (difference 5000.00)
   - sgt1922 p.426 (f450) fund dep: TOTAL = sum of the years: cells give 38867043.51, printed 38867034.51 (difference -9.00)
   - sgt1927 p.458 (f486) fund dep: TOTAL = sum of the years: cells give 65881548.53, printed 65881547.53 (difference -1.00)
   - sgt1928 p.462 (f1014) fund dep: TOTAL = sum of the years: cells give 93069401.15, printed 93069400.25 (difference -0.90)
 
-- Overlapping printings: 700 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 864 cell comparisons with other editions printing the same cell; 0 differences.
 
 - Flagged cells: none.
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (8 printings): sgt1921 f224, sgt1922 f450, sgt1923 f940, sgt1924 f1442, sgt1925 f510, sgt1926 f1022, sgt1927 f486, sgt1928 f1014.
+- Read cell by cell on the page images (10 printings): sgt1919 f202, sgt1920 f218, sgt1921 f224, sgt1922 f450, sgt1923 f940, sgt1924 f1442, sgt1925 f510, sgt1926 f1022, sgt1927 f486, sgt1928 f1014.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

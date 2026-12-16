@@ -40,7 +40,7 @@ TR = HERE / "transcribed"
 OUT = HERE / "csv"
 
 EDITIONS = {
-    "sgt1921": "bc6p06x1hnq",
+    "sgt1919": "bc6p06x1hp2", "sgt1920": "bc6p06xn9c2", "sgt1921": "bc6p06x1hnq",
     "sgt1922": "bpt6k9105649x", "sgt1923": "bpt6k9105649x", "sgt1924": "bpt6k9105649x",
     "sgt1925": "bpt6k9105650k", "sgt1926": "bpt6k9105650k", "sgt1927": "bpt6k91056510",
     "sgt1928": "bpt6k91056510", "sgt1929": "bpt6k9105652d", "sgt1930": "bpt6k9105652d",
@@ -63,8 +63,8 @@ def tok(t):
         return 0, t, flag
     if t == "x":
         return None, t, "not_applicable"
-    if t.lower() in ("-", "—", ".", "mémoire", "déficit", "?"):
-        return None, t, flag or ("illegible" if t == "?" else "")
+    if t.lower() in ("-", "—", ".", "mémoire", "déficit", "?") or t.endswith(".?"):
+        return None, t, flag or ("illegible" if "?" in t else "")
     return (int(t) if re.fullmatch(r"-?\d+", t) else float(t)), t, flag
 
 
@@ -602,8 +602,12 @@ def ex_societies(all_secs):
                 continue
             for gi, (g, spec, grp) in enumerate(zip(r["groups"], (SOC_REC, SOC_EXP, SOC_BAL, SOC_STAT),
                                                     ("receipts", "expenditure", "balance", "statistics"))):
-                if grp == "expenditure" and len(g) == 8:
-                    spec = SOC_EXP[:5] + [("other_expenses_2", "Dépenses diverses (col. 6)"), SOC_EXP[5], SOC_EXP[6]]
+                if grp == "receipts" and len(g) > len(SOC_REC):
+                    extra = [(f"other_receipts_{k}", f"Recettes diverses (col. {k})") for k in range(2, 2 + len(g) - len(SOC_REC))]
+                    spec = SOC_REC[:-1] + extra + [SOC_REC[-1]]
+                elif grp == "expenditure" and len(g) >= 8:
+                    extra = [(f"other_expenses_{k}", f"Dépenses diverses (col. {k + 4})") for k in range(2, 2 + len(g) - 7)]
+                    spec = SOC_EXP[:5] + extra + SOC_EXP[5:]
                 elif grp == "balance" and len(g) == 2:
                     g = g[:1]
                 for j, (v, raw, f) in enumerate(g):

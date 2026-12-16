@@ -1,10 +1,146 @@
 {
  "health_assistance_receipts_series": {
-  "rows": 96,
-  "checks": 61,
+  "rows": 105,
+  "checks": 80,
   "failed": [],
-  "overlap_compared": 563,
+  "overlap_compared": 743,
   "overlap_diffs": [
+   [
+    "1914",
+    "produit du droit de 5 francs sur les debits de boissons",
+    "sgt1919",
+    "-",
+    "sgt1923",
+    "»"
+   ],
+   [
+    "1914",
+    "produit du droit de 5 francs sur les debits de boissons",
+    "sgt1920",
+    "-",
+    "sgt1923",
+    "»"
+   ],
+   [
+    "1914",
+    "produit de la taxe sur les theatres, cinemas, music-halls, instituee par le decret du 20 decembre 1919",
+    "sgt1919",
+    "»",
+    "sgt1923",
+    "-"
+   ],
+   [
+    "1914",
+    "produit de la taxe sur les theatres, cinemas, music-halls, instituee par le decret du 20 decembre 1919",
+    "sgt1920",
+    "»",
+    "sgt1923",
+    "-"
+   ],
+   [
+    "1914",
+    "donation josephine virieu",
+    "sgt1919",
+    "»",
+    "sgt1923",
+    "-"
+   ],
+   [
+    "1914",
+    "donation josephine virieu",
+    "sgt1920",
+    "»",
+    "sgt1923",
+    "-"
+   ],
+   [
+    "1915",
+    "produit du droit de 5 francs sur les debits de boissons",
+    "sgt1919",
+    "-",
+    "sgt1925",
+    "»"
+   ],
+   [
+    "1915",
+    "produit du droit de 5 francs sur les debits de boissons",
+    "sgt1920",
+    "-",
+    "sgt1925",
+    "»"
+   ],
+   [
+    "1916",
+    "produit du droit de 5 francs sur les debits de boissons",
+    "sgt1919",
+    "-",
+    "sgt1925",
+    "»"
+   ],
+   [
+    "1916",
+    "produit du droit de 5 francs sur les debits de boissons",
+    "sgt1920",
+    "-",
+    "sgt1925",
+    "»"
+   ],
+   [
+    "1917",
+    "produit du droit de 5 francs sur les debits de boissons",
+    "sgt1919",
+    "-",
+    "sgt1926",
+    "»"
+   ],
+   [
+    "1917",
+    "produit du droit de 5 francs sur les debits de boissons",
+    "sgt1920",
+    "-",
+    "sgt1926",
+    "»"
+   ],
+   [
+    "1918",
+    "produit du droit de 5 francs sur les debits de boissons",
+    "sgt1919",
+    "-",
+    "sgt1926",
+    "»"
+   ],
+   [
+    "1918",
+    "produit du droit de 5 francs sur les debits de boissons",
+    "sgt1920",
+    "-",
+    "sgt1926",
+    "»"
+   ],
+   [
+    "1919",
+    "produit du droit de 5 francs sur les debits de boissons",
+    "sgt1919",
+    "-",
+    "sgt1926",
+    "»"
+   ],
+   [
+    "1919",
+    "produit du droit de 5 francs sur les debits de boissons",
+    "sgt1920",
+    "-",
+    "sgt1926",
+    "»"
+   ],
+   [
+    "1920",
+    "produit du droit de 5 francs sur les debits de boissons",
+    "sgt1920",
+    "-",
+    "sgt1926",
+    "»"
+   ],
    [
     "1923",
     "montant unique imprime en accolade sur les neuf premieres lignes",
@@ -24,9 +160,18 @@
   ]
  },
  "health_assistance_expenditure_series": {
-  "rows": 942,
-  "checks": 40,
+  "rows": 1172,
+  "checks": 59,
   "failed": [
+   "sgt1919 expenditure_series TOTAUX (line 77) group 0 col 1911: rows above vs printed: cells give 141000, printed 140500",
+   "sgt1919 expenditure_series TOTAUX (line 77) group 0 col 1912: rows above vs printed: cells give 147700, printed 148700",
+   "sgt1919 expenditure_series TOTAUX (line 77) group 0 col 1913: rows above vs printed: cells give 168500, printed 168000",
+   "sgt1919 expenditure_series TOTAUX (line 77) group 0 col 1919: rows above vs printed: cells give 253937.5, printed 252937.5",
+   "sgt1920 expenditure_series TOTAUX (line 81) group 0 col 1911: rows above vs printed: cells give 141000, printed 140500",
+   "sgt1920 expenditure_series TOTAUX (line 81) group 0 col 1912: rows above vs printed: cells give 147700, printed 148700",
+   "sgt1920 expenditure_series TOTAUX (line 81) group 0 col 1913: rows above vs printed: cells give 168500, printed 168000",
+   "sgt1920 expenditure_series TOTAUX (line 81) group 0 col 1919: rows above vs printed: cells give 238937.5, printed 252937.5",
+   "sgt1920 expenditure_series TOTAUX (line 81) group 0 col 1920: rows above vs printed: cells give 350700.0, printed 349700",
    "sgt1921 expenditure_series TOTAUX (line 90) group 0 col 1912: rows above vs printed: cells give 127700, printed 148700",
    "sgt1921 expenditure_series TOTAUX (line 90) group 0 col 1913: rows above vs printed: cells give 168500, printed 168000",
    "sgt1921 expenditure_series TOTAUX (line 90) group 0 col 1919: rows above vs printed: cells give 238937.5, printed 252937.5",
@@ -35,8 +180,80 @@
    "sgt1922 expenditure_series TOTAUX (line 92) group 0 col 1919: rows above vs printed: cells give 238937.5, printed 252937.5",
    "sgt1922 expenditure_series TOTAUX (line 92) group 0 col 1920: rows above vs printed: cells give 350700.0, printed 349700"
   ],
-  "overlap_compared": 1197,
+  "overlap_compared": 2070,
   "overlap_diffs": [
+   [
+    "1912",
+    "societe francaise de bienfaisance de tunis",
+    "sgt1919",
+    "58000",
+    "sgt1921",
+    "38000"
+   ],
+   [
+    "1912",
+    "societe francaise de bienfaisance de tunis",
+    "sgt1920",
+    "58000",
+    "sgt1921",
+    "38000"
+   ],
+   [
+    "1919",
+    "societe francaise de bienfaisance de tunis",
+    "sgt1919",
+    "100000",
+    "sgt1923",
+    "80000"
+   ],
+   [
+    "1919",
+    "societe des cuisines populaires israelites",
+    "sgt1919",
+    "4000",
+    "sgt1923",
+    "5000"
+   ],
+   [
+    "1919",
+    "cantines scolaires",
+    "sgt1919",
+    "2000",
+    "sgt1923",
+    "4000"
+   ],
+   [
+    "1919",
+    "le fourneau des pauvres",
+    "sgt1919",
+    "4000",
+    "sgt1923",
+    "5000"
+   ],
+   [
+    "1919",
+    "cuisines populaires musulmanes",
+    "sgt1919",
+    "4000",
+    "sgt1923",
+    "5000"
+   ],
+   [
+    "1919",
+    "TOTAUX",
+    "sgt1919",
+    "252937.50",
+    "sgt1923",
+    "238937.50"
+   ],
+   [
+    "1919",
+    "TOTAUX",
+    "sgt1920",
+    "252937.50",
+    "sgt1923",
+    "238937.50"
+   ],
    [
     "1919",
     "TOTAUX",
@@ -52,6 +269,14 @@
     "252937.50",
     "sgt1923",
     "238937.50"
+   ],
+   [
+    "1920",
+    "TOTAUX",
+    "sgt1920",
+    "349700",
+    "sgt1923",
+    "350700"
    ],
    [
     "1920",
@@ -140,9 +365,45 @@
   "overlap_diffs": []
  },
  "health_subsidised_societies": {
-  "rows": 6908,
-  "checks": 1576,
+  "rows": 7575,
+  "checks": 1658,
   "failed": [
+   "sgt1919 L82 Société de Bienfaisance Française de Tunis: expenditure parts vs total: cells give 111274.5, printed 121274.5",
+   "sgt1919 L83 Société de Bienfaisance Française de Sousse: expenditure parts vs total: cells give 5374.65, printed 5334.65",
+   "sgt1919 L85 Société de Bienfaisance Française de La Goule: expenditure parts vs total: cells give 2292.0, printed 0",
+   "sgt1919 L90 Société Musulmane de Bienfaisance de Bizerte: expenditure parts vs total: cells give 4014.1, printed 4019.1",
+   "sgt1919 L94 Société Musulmane de Bienfaisance de Monastir: expenditure parts vs total: cells give 3869.7, printed 3879.7",
+   "sgt1919 L102 Cuisines Populaires israélites: expenditure parts vs total: cells give 37050.95, printed 30050.95",
+   "sgt1919 L104 TOTAUX: expenditure parts vs total: cells give 364837.84, printed 368798.81",
+   "sgt1919 societies TOTAUX (line 104) group 0 col 0: rows above vs printed: cells give 78518.53, printed 78298.43",
+   "sgt1919 societies TOTAUX (line 104) group 0 col 1: rows above vs printed: cells give 59885.45, printed 61731.52",
+   "sgt1919 societies TOTAUX (line 104) group 0 col 2: rows above vs printed: cells give 123421.07, printed 126200",
+   "sgt1919 societies TOTAUX (line 104) group 0 col 3: rows above vs printed: cells give 153027.13, printed 186175.68",
+   "sgt1919 societies TOTAUX (line 104) group 1 col 0: rows above vs printed: cells give 63813.3, printed 60813.3",
+   "sgt1919 societies TOTAUX (line 104) group 1 col 1: rows above vs printed: cells give 130534.54, printed 170083.24",
+   "sgt1919 societies TOTAUX (line 104) group 1 col 2: rows above vs printed: cells give 81653.96, printed 61432.09",
+   "sgt1919 societies TOTAUX (line 104) group 1 col 3: rows above vs printed: cells give 20851.8, printed 3412",
+   "sgt1919 societies TOTAUX (line 104) group 1 col 4: rows above vs printed: cells give 14907.85, printed 19342.5",
+   "sgt1919 societies TOTAUX (line 104) group 1 col 5: rows above vs printed: cells give 48002.96, printed 49754.71",
+   "sgt1919 societies TOTAUX (line 104) group 1 col 6: rows above vs printed: cells give 273748.56, printed 368798.81",
+   "sgt1919 societies TOTAUX (line 104) group 2 col 0: rows above vs printed: cells give 83769.31, printed 83774.31",
+   "sgt1919 societies TOTAUX (line 104) group 3 col 0: rows above vs printed: cells give 47426, printed 48338",
+   "sgt1919 societies TOTAUX (line 104) group 3 col 1: rows above vs printed: cells give 256923, printed 257200",
+   "sgt1919 societies TOTAUX (line 104) group 3 col 2: rows above vs printed: cells give 8964, printed 9005",
+   "sgt1919 societies TOTAUX (line 104) group 3 col 3: rows above vs printed: cells give 1057, printed 895",
+   "sgt1920 L86 Société de Bienfaisance Française de Tunis: expenditure parts vs total: cells give 158810.36, printed 158830.36",
+   "sgt1920 L92 Société de Bienfaisance Italienne de Tunis: expenditure parts vs total: cells give 49317.25, printed 49647.25",
+   "sgt1920 L95 Société Musulmane de Bienfaisance de Sousse: expenditure parts vs total: cells give 3849.7, printed 0",
+   "sgt1920 L99 Société Internationale « La Croix Verte » de : expenditure parts vs total: cells give 2472.0, printed 0",
+   "sgt1920 L102 Cantines scolaires: expenditure parts vs total: cells give 8944, printed 0",
+   "sgt1920 societies TOTAUX (line 108) group 1 col 1: rows above vs printed: cells give 181083.4, printed 217042.3",
+   "sgt1920 societies TOTAUX (line 108) group 1 col 2: rows above vs printed: cells give 103763.89, printed 83610.74",
+   "sgt1920 societies TOTAUX (line 108) group 1 col 3: rows above vs printed: cells give 17397.75, printed 2212",
+   "sgt1920 societies TOTAUX (line 108) group 1 col 4: rows above vs printed: cells give 45712.55, printed 49724.75",
+   "sgt1920 societies TOTAUX (line 108) group 1 col 5: rows above vs printed: cells give 40095.2, printed 37556.9",
+   "sgt1920 societies TOTAUX (line 108) group 1 col 6: rows above vs printed: cells give 423530.03, printed 521847.58",
+   "sgt1920 societies TOTAUX (line 108) group 2 col 0: rows above vs printed: cells give 170832.4, printed 161161.05",
+   "sgt1920 societies TOTAUX (line 108) group 3 col 2: rows above vs printed: cells give 15625, printed 15617",
    "sgt1921 L99 Société de Bienfaisance Française de Kairouan: receipts - expenditure vs balance: cells give 772.9, printed 672.9",
    "sgt1921 L102 Société Musulmane de Bienfaisance de Bizerte: receipts parts vs total: cells give 8025.22, printed 8022.22",
    "sgt1921 L112 Fourneau des Pauvres: expenditure parts vs total: cells give 84712.0, printed 0",
@@ -501,8 +762,8 @@
   "overlap_diffs": []
  },
  "health_institutes_budget": {
-  "rows": 175,
-  "checks": 56,
+  "rows": 198,
+  "checks": 64,
   "failed": [
    "sgt1923 arloing receipts: lines vs total: cells give 359965.27, printed 359965.87",
    "sgt1925 pasteur receipts: lines vs total: cells give 539107.21, printed 542107.21",
@@ -517,16 +778,19 @@
   "overlap_diffs": []
  },
  "health_serum_vaccine_doses_pasteur": {
-  "rows": 430,
+  "rows": 464,
   "checks": 0,
   "failed": [],
   "overlap_compared": 0,
   "overlap_diffs": []
  },
  "health_serum_vaccine_doses_arloing": {
-  "rows": 1812,
-  "checks": 151,
+  "rows": 1992,
+  "checks": 166,
   "failed": [
+   "sgt1919 arloing_doses serum Antitétanique: months vs TOTAUX: cells give 48, printed 68",
+   "sgt1919 arloing_doses serum Anticlaveleux: months vs TOTAUX: cells give 21910, printed 22320",
+   "sgt1920 arloing_doses serum Anticlaveleux: months vs TOTAUX: cells give 47000, printed 47100",
    "sgt1921 arloing_doses serum Antitétanique: months vs TOTAUX: cells give 92, printed 104",
    "sgt1922 arloing_doses serum Antistreptococcique: months vs TOTAUX: cells give 66, printed 60",
    "sgt1922 arloing_doses vaccine Contre le charbon symptomatique: months vs TOTAUX: cells give 5575, printed 5845",
@@ -539,9 +803,22 @@
   "overlap_diffs": []
  },
  "health_hospital_finance": {
-  "rows": 1830,
-  "checks": 355,
+  "rows": 2126,
+  "checks": 412,
   "failed": [
+   "sgt1919 L191 Kairouan: receipts vs total receipts: cells give 54788.22, printed 54788.2",
+   "sgt1919 L197 Ferryville: receipts vs total receipts: cells give 12171.19, printed 10371.19",
+   "sgt1919 L198 Médenine et annexes: receipts vs total receipts: cells give 47726.88, printed 47727.09",
+   "sgt1919 L200 TOTAL: receipts vs total receipts: cells give 498321.52, printed 496616.71",
+   "sgt1919 column state: hospitals vs TOTAL: cells give 125405, printed 125300",
+   "sgt1919 column patient_day_receipts: hospitals vs TOTAL: cells give 58149.3, printed 58159.3",
+   "sgt1919 column expenditure: hospitals vs TOTAL: cells give 375995.55, printed 379695.96",
+   "sgt1920 L189 Medjez-el-Bab: receipts vs total receipts: cells give 24630.5, printed 24630",
+   "sgt1920 L192 Sousse: receipts vs total receipts: cells give 137174.4, printed 62874.4",
+   "sgt1920 L195 Monastir: receipts vs total receipts: cells give 24178.66, printed 24128.66",
+   "sgt1920 L201 Zaghouan: receipts vs total receipts: cells give 8522.25, printed 23614.25",
+   "sgt1920 column patient_day_receipts: hospitals vs TOTAL: cells give 91788.5, printed 91738.5",
+   "sgt1920 column total_receipts: hospitals vs TOTAL: cells give 560150.69, printed 619359.19",
    "sgt1921 L209 Djerba: receipts vs total receipts: cells give 14847.73, printed 14853.73",
    "sgt1921 column other_receipts: hospitals vs TOTAL: cells give 141275.03, printed 141281.03",
    "sgt1922 L228 Médenine et annexes: receipts vs total receipts: cells give 88807.34, printed 88807.37",
@@ -606,9 +883,15 @@
   "overlap_diffs": []
  },
  "health_hospital_day_cost": {
-  "rows": 284,
-  "checks": 468,
+  "rows": 299,
+  "checks": 508,
   "failed": [
+   "sgt1919 rabta 1916: patient + staff days vs total days: cells give 6559, printed 6659",
+   "sgt1919 rabta 1917: patient + staff days vs total days: cells give 7231, printed 7631",
+   "sgt1919 rabta 1917: expenditure / patient days vs printed cost per day: cells give 10.09, printed 9.025",
+   "sgt1920 rabta 1916: patient + staff days vs total days: cells give 6559, printed 6659",
+   "sgt1920 rabta 1917: patient + staff days vs total days: cells give 7231, printed 7631",
+   "sgt1920 rabta 1917: expenditure / patient days vs printed cost per day: cells give 10.09, printed 9.025",
    "sgt1921 rabta 1917: patient + staff days vs total days: cells give 7231, printed 7631",
    "sgt1921 rabta 1917: expenditure / patient days vs printed cost per day: cells give 10.09, printed 9.025",
    "sgt1922 sadiki 1922: patient + staff days vs total days: cells give 133041, printed 133046",
@@ -661,7 +944,7 @@
    "sgt1935 civil 1934: expenditure / patient days vs printed cost per day: cells give 28.7, printed 27.02",
    "sgt1935 sadiki 1935: patient + staff days vs total days: cells give 135576, printed 155776"
   ],
-  "overlap_compared": 1080,
+  "overlap_compared": 1182,
   "overlap_diffs": [
    [
     "1914",
@@ -670,6 +953,22 @@
     "221088.07",
     "sgt1925",
     "221088.17"
+   ],
+   [
+    "1916",
+    "('sadiki', 'total_days')",
+    "sgt1919",
+    "110825",
+    "sgt1925",
+    "110835"
+   ],
+   [
+    "1916",
+    "('sadiki', 'total_days')",
+    "sgt1920",
+    "110825",
+    "sgt1925",
+    "110835"
    ],
    [
     "1923",
@@ -955,8 +1254,8 @@
  },
  "_cross_checks": {
   "day_cost": {
-   "n": 558,
-   "equal": 527,
+   "n": 654,
+   "equal": 623,
    "differences": [
     "sadiki 1925 staff_days_not_fed: day-cost table (sgt1925) 18505 vs activity table (sgt1926) 18501",
     "sadiki 1925 staff_days_not_fed: day-cost table (sgt1926) 18505 vs activity table (sgt1926) 18501",
@@ -992,11 +1291,11 @@
    ]
   },
   "budget": {
-   "n": 106,
-   "equal": 100,
+   "n": 143,
+   "equal": 137,
    "differences": [
-    "1919: receipts series TOTAUX (sgt1921) 252937.5 vs expenditure series TOTAUX (sgt1923) 238937.5",
-    "1920: receipts series TOTAUX (sgt1921) 349700 vs expenditure series TOTAUX (sgt1923) 350700",
+    "1919: receipts series TOTAUX (sgt1919) 252937.5 vs expenditure series TOTAUX (sgt1923) 238937.5",
+    "1920: receipts series TOTAUX (sgt1920) 349700 vs expenditure series TOTAUX (sgt1923) 350700",
     "1926: receipts series TOTAUX (sgt1926) 924100 vs budget receipts TOTAUX (sgt1926) 1019100",
     "1926: receipts series TOTAUX (sgt1926) 924100 vs budget receipts TOTAUX (sgt1927) 1019100",
     "1926: receipts series TOTAUX (sgt1926) 924100 vs budget credits TOTAUX (sgt1926) 1019100",
@@ -1012,8 +1311,8 @@
    ]
   },
   "societies": {
-   "n": 297,
-   "equal": 137,
+   "n": 340,
+   "equal": 172,
    "differences": [
     "central_clothing_store_tunis 1927: cash at 1 January 72866.66 vs cash remaining end 1926 6254.47",
     "central_clothing_store_tunis 1929: cash at 1 January 119656.98 vs cash remaining end 1928 84772.3",
@@ -1028,6 +1327,8 @@
     "creche_charity_tunis 1932: cash at 1 January 3949.2 vs cash remaining end 1931 3694.55",
     "dames_francaises_beja 1922: cash at 1 January 1315.55 vs cash remaining end 1921 1660.35",
     "dames_francaises_beja 1923: cash at 1 January 1315.55 vs cash remaining end 1922 1660.35",
+    "day_nursery_jewish 1920: cash at 1 January 10064.6 vs cash remaining end 1919 6564.6",
+    "day_nursery_jewish 1921: cash at 1 January 4095.95 vs cash remaining end 1920 7615.95",
     "day_nursery_jewish 1922: cash at 1 January 4095.95 vs cash remaining end 1921 5989.45",
     "day_nursery_jewish 1923: cash at 1 January 11298.95 vs cash remaining end 1922 5989.45",
     "day_nursery_jewish_tunis 1927: cash at 1 January 115554.05 vs cash remaining end 1926 115554.5",
@@ -1046,9 +1347,11 @@
     "french_benevolent_society_sfax 1930: cash at 1 January 16284 vs cash remaining end 1929 16284.9",
     "french_benevolent_society_sfax 1931: cash at 1 January 15442.1 vs cash remaining end 1930 15442",
     "french_benevolent_society_sfax 1932: cash at 1 January 15442.1 vs cash remaining end 1931 9747",
+    "french_benevolent_society_sousse 1920: cash at 1 January 1712.9 vs cash remaining end 1919 1712.95",
     "french_benevolent_society_sousse 1930: cash at 1 January 6185 vs cash remaining end 1929 6185.85",
     "french_benevolent_society_sousse 1931: cash at 1 January 5558.25 vs cash remaining end 1930 5559",
     "french_benevolent_society_sousse 1932: cash at 1 January 5558.25 vs cash remaining end 1931 5865",
+    "french_benevolent_society_tunis 1921: cash at 1 January 9526.76 vs cash remaining end 1920 9396.28",
     "french_benevolent_society_tunis 1922: cash at 1 January 3399.17 vs cash remaining end 1921 3028.42",
     "french_benevolent_society_tunis 1923: cash at 1 January 7402.14 vs cash remaining end 1922 7402",
     "french_benevolent_society_tunis 1924: cash at 1 January 22096.05 vs cash remaining end 1923 22048.15",
@@ -1091,6 +1394,7 @@
     "milk_dispensary_tozeur 1930: cash at 1 January 1360 vs cash remaining end 1929 1301.75",
     "milk_dispensary_zaghouan 1930: cash at 1 January 22854 vs cash remaining end 1929 22854.27",
     "muslim_benevolent_society_beja 1926: cash at 1 January 11417 vs cash remaining end 1925 10748.95",
+    "muslim_benevolent_society_bizerte 1921: cash at 1 January 2754.77 vs cash remaining end 1920 2801.77",
     "muslim_benevolent_society_bizerte 1922: cash at 1 January 2611.52 vs cash remaining end 1921 2650.52",
     "muslim_benevolent_society_bizerte 1923: cash at 1 January 2611.52 vs cash remaining end 1922 1343.02",
     "muslim_benevolent_society_bizerte 1924: cash at 1 January 1356.62 vs cash remaining end 1923 1343.02",
@@ -1105,6 +1409,7 @@
     "muslim_benevolent_society_ferryville 1930: cash at 1 January 1645 vs cash remaining end 1929 1645.55",
     "muslim_benevolent_society_ferryville 1931: cash at 1 January 585.9 vs cash remaining end 1930 1275",
     "muslim_benevolent_society_ferryville 1932: cash at 1 January 585.9 vs cash remaining end 1931 2846",
+    "muslim_benevolent_society_kairouan 1921: cash at 1 January 64.1 vs cash remaining end 1920 1227.75",
     "muslim_benevolent_society_kairouan 1922: cash at 1 January 64.1 vs cash remaining end 1921 1227.75",
     "muslim_benevolent_society_kairouan 1923: cash at 1 January 4368.2 vs cash remaining end 1922 1227.75",
     "muslim_benevolent_society_kairouan 1925: cash at 1 January 1574.75 vs cash remaining end 1924 2034.55",
@@ -1127,6 +1432,7 @@
     "muslim_benevolent_society_nabeul 1924: cash at 1 January 1027.7 vs cash remaining end 1923 1028.15",
     "muslim_benevolent_society_nabeul 1926: cash at 1 January 3822.95 vs cash remaining end 1925 3832.9",
     "muslim_benevolent_society_sfax 1932: cash at 1 January 40621 vs cash remaining end 1931 21512",
+    "muslim_benevolent_society_sousse 1920: cash at 1 January 3546.61 vs cash remaining end 1919 346.61",
     "muslim_benevolent_society_sousse 1922: cash at 1 January 4025.06 vs cash remaining end 1921 6346.51",
     "muslim_benevolent_society_sousse 1923: cash at 1 January 4025.06 vs cash remaining end 1922 6346.51",
     "muslim_benevolent_society_sousse 1924: cash at 1 January 4025.06 vs cash remaining end 1923 6346.51",
@@ -1148,6 +1454,7 @@
     "night_shelter_maternity_jewish_tunis 1930: cash at 1 January 6569 vs cash remaining end 1929 6569.4",
     "night_shelter_maternity_jewish_tunis 1931: cash at 1 January 10527.8 vs cash remaining end 1930 10526",
     "night_shelter_maternity_jewish_tunis 1932: cash at 1 January 10527.2 vs cash remaining end 1931 7632.35",
+    "poor_kitchen 1921: cash at 1 January 4949.54 vs cash remaining end 1920 4281.7",
     "poor_kitchen 1922: cash at 1 January 4949.54 vs cash remaining end 1921 5276.69",
     "poor_kitchen 1923: cash at 1 January 20581.96 vs cash remaining end 1922 4949.54",
     "poor_kitchen 1924: cash at 1 January 0 vs cash remaining end 1923 8472.36",

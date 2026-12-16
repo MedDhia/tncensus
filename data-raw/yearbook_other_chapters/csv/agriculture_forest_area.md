@@ -46,7 +46,7 @@ Survey of the whole chapter in every edition: `agriculture_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 747; passed: 671; failed: 76.
+- Checks against printed totals and identities: 825; passed: 749; failed: 76.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -127,7 +127,7 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1938 p.106 (f56) forest_a 1938: hp_total = previous line + hp_delim: cells give 777740, printed 774526 (difference -3214)
   - sgt1938 p.106 (f56) forest_a 1938: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 3892, printed 219372 (difference 215480)
 
-- Overlapping printings: 1361 cell comparisons with other editions printing the same cell; 152 differences.
+- Overlapping printings: 1529 cell comparisons with other editions printing the same cell; 152 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
@@ -288,6 +288,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (16 printings): sgt1921 f125, sgt1922 f253, sgt1923 f743, sgt1924 f1245, sgt1925 f307, sgt1926 f817, sgt1927 f280, sgt1928 f804, sgt1929 f282, sgt1930 f816, sgt1931 f229, sgt1932 f143, sgt1933 f84, sgt1934 f82, sgt1937 f56, sgt1938 f56.
+- Read cell by cell on the page images (18 printings): sgt1919 f112, sgt1920 f116, sgt1921 f125, sgt1922 f253, sgt1923 f743, sgt1924 f1245, sgt1925 f307, sgt1926 f817, sgt1927 f280, sgt1928 f804, sgt1929 f282, sgt1930 f816, sgt1931 f229, sgt1932 f143, sgt1933 f84, sgt1934 f82, sgt1937 f56, sgt1938 f56.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

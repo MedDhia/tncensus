@@ -597,16 +597,20 @@ def hs_parse_schedule(text):
         return None, None, None, "none", "month", 0, ""
     if not text:
         return None, None, None, None, None, None, "not_applicable"
-    days = sorted({m for m in HS_WD if _re.search(rf"\b{m}s?\b", text)})
+    days = sorted({m for m in HS_WD if _re.search(rf"\b{m}s?\b", text, _re.IGNORECASE)})
     if len(days) > 1:
         return ";".join(HS_WD[d] for d in days), ";".join(days), None, "multiple", "week", None, "not_applicable"
+    if _re.search(r"\bde chaque mois\b", text, _re.IGNORECASE):
+        return None, None, None, "monthly", "month", 1, ""
     if len(days) != 1:
         raise ValueError(f"hearing schedule: no single weekday in {text!r}")
     wd = days[0]
-    if _re.match(r"(Tous les|Chaque)\b", text):
+    if _re.match(r"(Tous les|Chaque)\b", text, _re.IGNORECASE):
         return HS_WD[wd], wd, None, "weekly", "week", 1, ""
     ords = _re.findall(r"\b(1er|2e|3e|4e|dernier)\b", text)
     if not ords:
+        if text.strip().lower() == wd:
+            return HS_WD[wd], wd, None, "monthly", "month", 1, ""
         raise ValueError(f"hearing schedule: no ordinal in {text!r}")
     weeks = ";".join("last" if o == "dernier" else o.rstrip("er").rstrip("e") for o in ords)
     return HS_WD[wd], wd, weeks, HS_FREQ[len(ords)], "month", len(ords), ""
@@ -731,7 +735,7 @@ HS_RESULT = {}
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1921":
+        if ed < "sgt1919":
             continue
         p = TR / f"justice_{ed}.txt"
         if p.exists():

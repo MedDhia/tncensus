@@ -2,9 +2,9 @@
 
 *Pavement concessions: café terraces (chairs and tables of lemonade sellers) and street stalls (goods of all kinds): number, surface and receipts, per commune.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1934, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
+Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1934, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
 
-Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 37, f29; sgt1922 (`bpt6k9105649x`): p. 37, f61; sgt1923 (`bpt6k9105649x`): p. 41, f543; sgt1924 (`bpt6k9105649x`): p. 41, f1031; sgt1925 (`bpt6k9105650k`): p. 41, f65; sgt1926 (`bpt6k9105650k`): p. 49, f613; sgt1927 (`bpt6k91056510`): p. 49, f77; sgt1928 (`bpt6k91056510`): p. 49, f601; sgt1929 (`bpt6k9105652d`): p. 49, f77; sgt1930 (`bpt6k9105652d`): p. 51, f609; sgt1931 (`bc6p06z32h3`): p. 55, f63; sgt1932 (`bc6p06xpg03`): p. 55, f40; sgt1934 (`bc6p06xk6pp`): p. 27, f26; sgt1935 (`bpt6k9105653t`): p. 27, f47.
+Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 37, f29; sgt1920 (`bc6p06xn9c2`): p. 37, f30; sgt1921 (`bc6p06x1hnq`): p. 37, f29; sgt1922 (`bpt6k9105649x`): p. 37, f61; sgt1923 (`bpt6k9105649x`): p. 41, f543; sgt1924 (`bpt6k9105649x`): p. 41, f1031; sgt1925 (`bpt6k9105650k`): p. 41, f65; sgt1926 (`bpt6k9105650k`): p. 49, f613; sgt1927 (`bpt6k91056510`): p. 49, f77; sgt1928 (`bpt6k91056510`): p. 49, f601; sgt1929 (`bpt6k9105652d`): p. 49, f77; sgt1930 (`bpt6k9105652d`): p. 51, f609; sgt1931 (`bc6p06z32h3`): p. 55, f63; sgt1932 (`bc6p06xpg03`): p. 55, f40; sgt1934 (`bc6p06xk6pp`): p. 27, f26; sgt1935 (`bpt6k9105653t`): p. 27, f47.
 
 Rebuild: `python3 data-raw/yearbook_other_chapters/extract_communes.py build` (transcriptions `../transcribed/communes_terraces_<edition>.txt`).
 
@@ -36,8 +36,11 @@ Printed totals: sgt1922–sgt1925 every column (TOTAUX), sgt1926 and sgt1927 the
 
 ## Validation
 
-Rows: 4890.
-Checks (terraces): 32; failed: 13.
+Rows: 5394.
+Checks (terraces): 44; failed: 16.
+  - sgt1919 p.37 communes terr_prod: cells give 38664.45, printed total 37645.25 (difference -1019.20)
+  - sgt1919 p.37 communes stall_prod: cells give 52240.58, printed total 51940.58 (difference -300.00)
+  - sgt1920 p.37 communes stall_prod: cells give 104851.53, printed total 104852.15 (difference 0.62)
   - sgt1922 p.37 communes terr_surf: cells give 80350.30, printed total 79750.30 (difference -600.00)
   - sgt1922 p.37 communes stall_surf: cells give 118138.23, printed total 118238.23 (difference 100.00)
   - sgt1924 p.41 communes terr_surf: cells give 239618.50, printed total 239613.50 (difference -5.00)
@@ -51,7 +54,27 @@ Checks (terraces): 32; failed: 13.
   - sgt1925 p.41 communes stall_prod: cells give 291286.46, printed total 291186.46 (difference -100.00)
   - sgt1926 p.49 communes stall_prod: cells give 262687.49, printed total 263016.49 (difference 329.00)
   - sgt1927 p.49 communes stall_prod: cells give 261758.00, printed total 261714 (difference -44.00)
-Flagged cells: not_applicable: 230.
+Flagged cells: not_applicable: 250.
+  - sgt1919 Ariana (L') stalls_surface_m2: not_applicable
+  - sgt1919 Ben-Gardane stalls_number: not_applicable
+  - sgt1919 Ben-Gardane stalls_surface_m2: not_applicable
+  - sgt1919 Kairouan stalls_number: not_applicable
+  - sgt1919 Kairouan stalls_surface_m2: not_applicable
+  - sgt1919 Nabeul stalls_number: not_applicable
+  - sgt1919 Nabeul stalls_surface_m2: not_applicable
+  - sgt1919 Thala stalls_number: not_applicable
+  - sgt1919 Thala stalls_surface_m2: not_applicable
+  - sgt1920 Béja stalls_number: not_applicable
+  - sgt1920 Béja stalls_surface_m2: not_applicable
+  - sgt1920 Bizerte stalls_number: not_applicable
+  - sgt1920 Bizerte stalls_surface_m2: not_applicable
+  - sgt1920 Kairouan stalls_number: not_applicable
+  - sgt1920 Kairouan stalls_surface_m2: not_applicable
+  - sgt1920 Mateur stalls_number: not_applicable
+  - sgt1920 Maxula-Radès stalls_number: not_applicable
+  - sgt1920 Sousse stalls_number: not_applicable
+  - sgt1920 Thala stalls_number: not_applicable
+  - sgt1920 Tébourba stalls_number: not_applicable
   - sgt1923 Gafsa stalls_number: not_applicable — printed text: Gafsa: stall_n printed "Divers"
   - sgt1923 Kef (Le) terraces_number: not_applicable — printed text: Kef (Le): "Concédés à l'adjudicataire" printed across the row
   - sgt1923 Kef (Le) terraces_surface_m2: not_applicable — printed text: Kef (Le): "Concédés à l'adjudicataire" printed across the row

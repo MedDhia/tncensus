@@ -12,7 +12,7 @@ Rows: 265. Years: 1912–1939.
 
 Printed for overlapping year windows: each year is taken from the **latest** edition that prints it (SPEC_ADDENDUM rule 4; `census` = that edition) and every other printing of the same cell is compared below. Duplicate printings are not stored.
 
-Years printed by each edition: sgt1921 1917–1921; sgt1922 1918–1922; sgt1923 1914–1923; sgt1924 1915–1924; sgt1925 1912–1925; sgt1926 1917–1926; sgt1927 1918–1927; sgt1928 1919–1928; sgt1929 1920–1929; sgt1930 1921–1930; sgt1931 1921–1931; sgt1932 1922–1932; sgt1933 1931–1933; sgt1934 1932–1934; sgt1935 1933–1935; sgt1936 1934–1936; sgt1937 1935–1937; sgt1938 1936–1938; sgt1939 1937–1939.
+Years printed by each edition: sgt1919 1916–1919; sgt1920 1916–1920; sgt1921 1917–1921; sgt1922 1918–1922; sgt1923 1914–1923; sgt1924 1915–1924; sgt1925 1912–1925; sgt1926 1917–1926; sgt1927 1918–1927; sgt1928 1919–1928; sgt1929 1920–1929; sgt1930 1921–1930; sgt1931 1921–1931; sgt1932 1922–1932; sgt1933 1931–1933; sgt1934 1932–1934; sgt1935 1933–1935; sgt1936 1934–1936; sgt1937 1935–1937; sgt1938 1936–1938; sgt1939 1937–1939.
 
 ## Columns
 
@@ -37,7 +37,7 @@ Table a) "Mouvement des entrées et sorties" of the Hôpital Sadiki, printed for
 
 ## Validation
 
-- Checks against printed totals: 412; passed: 396; failed: 16.
+- Checks against printed totals: 439; passed: 423; failed: 16.
 
 Failed checks (printed values kept; every one was re-read on the page image and the printed figures are as transcribed; see the commentary above for the cells involved):
 
@@ -58,10 +58,14 @@ Failed checks (printed values kept; every one was re-read on the page image and 
   - sgt1938 sadiki_movements 1936 rec: m+f+c vs total: cells give 4531, printed 4331
   - sgt1938 sadiki_movements 1936 dth: m+f+c vs total: cells give 323, printed 343
 
-- Overlapping printings: 1318 cell comparisons between editions; 2 differences.
+- Overlapping printings: 1435 cell comparisons between editions; 6 differences.
 
 | year | cell | edition | printed | latest edition | printed | stored (edition, flag) |
 |---|---|---|---|---|---|---|
+| 1916 | stillborn/t | sgt1919 | 5 | sgt1923 | 0 | 0 (sgt1923) |
+| 1916 | stillborn/t | sgt1920 | 5 | sgt1923 | 0 | 0 (sgt1923) |
+| 1917 | stillborn/t | sgt1919 | 4 | sgt1923 | 0 | 0 (sgt1923) |
+| 1917 | stillborn/t | sgt1920 | 4 | sgt1923 | 0 | 0 (sgt1923) |
 | 1917 | stillborn/t | sgt1921 | 4 | sgt1923 | 0 | 0 (sgt1923) |
 | 1935 | adm/f | sgt1935 | 1488 | sgt1937 | 1448 | 1488 (sgt1935, reprint_corrected) |
 

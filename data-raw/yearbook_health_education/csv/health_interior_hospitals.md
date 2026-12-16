@@ -2,13 +2,13 @@
 
 *Hospitals and dispensaries of the interior: beds, patients, patient-days, deaths, consultations.*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views used: sgt1921 (`bc6p06x1hnq`): p. 54, f38; sgt1922 (`bpt6k9105649x`): p. 54, f78; sgt1923 (`bpt6k9105649x`): p. 60, f562; sgt1924 (`bpt6k9105649x`): p. 63, f1053; sgt1925 (`bpt6k9105650k`): p. 63, f87; sgt1926 (`bpt6k9105650k`): p. 72, f636; sgt1927 (`bpt6k91056510`): p. 70, f98; sgt1928 (`bpt6k91056510`): p. 70, f622; sgt1929 (`bpt6k9105652d`): p. 72, f100; sgt1930 (`bpt6k9105652d`): p. 76, f634; sgt1931 (`bc6p06z32h3`): p. 82, f86; sgt1932 (`bc6p06xpg03`): p. 82, f54; sgt1933 (`bc6p06xpt1j`): p. 51, f38; sgt1934 (`bc6p06xk6pp`): p. 47, f36; sgt1935 (`bpt6k9105653t`): p. 48, f68; sgt1936 (`bpt6k91056547`): p. 37, f48; sgt1937 (`bc6p06xjj40`): p. 37, f21; sgt1938 (`bc6p06xkf8q`): p. 36, f21; sgt1939 (`bpt6k9105739w`): p. 38, f44.
+Pages and views used: sgt1919 (`bc6p06x1hp2`): p. 54, f38; sgt1920 (`bc6p06xn9c2`): p. 54, f39; sgt1921 (`bc6p06x1hnq`): p. 54, f38; sgt1922 (`bpt6k9105649x`): p. 54, f78; sgt1923 (`bpt6k9105649x`): p. 60, f562; sgt1924 (`bpt6k9105649x`): p. 63, f1053; sgt1925 (`bpt6k9105650k`): p. 63, f87; sgt1926 (`bpt6k9105650k`): p. 72, f636; sgt1927 (`bpt6k91056510`): p. 70, f98; sgt1928 (`bpt6k91056510`): p. 70, f622; sgt1929 (`bpt6k9105652d`): p. 72, f100; sgt1930 (`bpt6k9105652d`): p. 76, f634; sgt1931 (`bc6p06z32h3`): p. 82, f86; sgt1932 (`bc6p06xpg03`): p. 82, f54; sgt1933 (`bc6p06xpt1j`): p. 51, f38; sgt1934 (`bc6p06xk6pp`): p. 47, f36; sgt1935 (`bpt6k9105653t`): p. 48, f68; sgt1936 (`bpt6k91056547`): p. 37, f48; sgt1937 (`bc6p06xjj40`): p. 37, f21; sgt1938 (`bc6p06xkf8q`): p. 36, f21; sgt1939 (`bpt6k9105739w`): p. 38, f44.
 
 Transcriptions: `../transcribed/health_pop_<edition>.txt`, section `@interior`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_population.py build`. Per-check output: `health_validation.json`.
 
-Rows: 7137. Years: 1921–1939.
+Rows: 7732. Years: 1919–1939.
 
 Printed once per edition, for the edition's own year; all editions are kept (SPEC_ADDENDUM rule 5).
 
@@ -40,10 +40,24 @@ The 92 failed checks are listed below (two are the price TOTAL checks explained 
 
 ## Validation
 
-- Checks against printed totals: 2194; passed: 2047; failed: 147.
+- Checks against printed totals: 2392; passed: 2231; failed: 161.
 
 Failed checks (printed values kept; every one was re-read on the page image and the printed figures are as transcribed; see the commentary above for the cells involved):
 
+  - sgt1919 interior Djerba ind: m+f+c vs total: cells give 71, printed 81
+  - sgt1919 interior Mactar ind: m+f+c vs total: cells give 64, printed 63
+  - sgt1919 interior Médenine et annexes ind: m+f+c vs total: cells give 91, printed 89
+  - sgt1919 interior TOTAL eur: m+f+c vs total: cells give 327, printed 329
+  - sgt1919 interior TOTAL ind: m+f+c vs total: cells give 2254, printed 2253
+  - sgt1919 interior column beds: rows vs TOTAL: cells give 366, printed 346
+  - sgt1919 interior column eur_t: rows vs TOTAL: cells give 327, printed 329
+  - sgt1919 interior column ind_f: rows vs TOTAL: cells give 541, printed 549
+  - sgt1919 interior column patient_days: rows vs TOTAL: cells give 36269, printed 36219
+  - sgt1919 interior column consultations: rows vs TOTAL: cells give 78926, printed 75921
+  - sgt1920 interior TOTAL ind: m+f+c vs total: cells give 2891, printed 2888
+  - sgt1920 interior column ind_f: rows vs TOTAL: cells give 711, printed 721
+  - sgt1920 interior column ind_t: rows vs TOTAL: cells give 2881, printed 2888
+  - sgt1920 interior column consultations: rows vs TOTAL: cells give 88562, printed 88561
   - sgt1922 interior column beds: rows vs TOTAL: cells give 435, printed 438
   - sgt1922 interior column patient_days: rows vs TOTAL: cells give 68184, printed 65884
   - sgt1922 interior cost per day: mean of hospital prices vs TOTAL: cells give 8.49, printed 6.43

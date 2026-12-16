@@ -2,13 +2,13 @@
 
 *Hospitals and infirmaries-dispensaries of the interior: receipts by source and expenditure (sgt1922–sgt1930).*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / BnF.
+Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / BnF.
 
-Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 53, f38; sgt1922 (`bpt6k9105649x`): p. 53, f77; sgt1923 (`bpt6k9105649x`): p. 59, f561; sgt1924 (`bpt6k9105649x`): p. 62, f1052; sgt1925 (`bpt6k9105650k`): p. 62, f86; sgt1926 (`bpt6k9105650k`): p. 71, f635; sgt1927 (`bpt6k91056510`): p. 69, f97; sgt1928 (`bpt6k91056510`): p. 69, f621; sgt1929 (`bpt6k9105652d`): p. 71, f99; sgt1930 (`bpt6k9105652d`): p. 75, f633; sgt1931 (`bc6p06z32h3`): p. 81, f85; sgt1932 (`bc6p06xpg03`): p. 81, f53.
+Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 53, f38; sgt1920 (`bc6p06xn9c2`): p. 53, f39; sgt1921 (`bc6p06x1hnq`): p. 53, f38; sgt1922 (`bpt6k9105649x`): p. 53, f77; sgt1923 (`bpt6k9105649x`): p. 59, f561; sgt1924 (`bpt6k9105649x`): p. 62, f1052; sgt1925 (`bpt6k9105650k`): p. 62, f86; sgt1926 (`bpt6k9105650k`): p. 71, f635; sgt1927 (`bpt6k91056510`): p. 69, f97; sgt1928 (`bpt6k91056510`): p. 69, f621; sgt1929 (`bpt6k9105652d`): p. 71, f99; sgt1930 (`bpt6k9105652d`): p. 75, f633; sgt1931 (`bc6p06z32h3`): p. 81, f85; sgt1932 (`bc6p06xpg03`): p. 81, f53.
 
 Transcriptions: `../transcribed/health_finance_<edition>.txt`, sections `[hospital_finance]`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_finance.py build`. Per-check output: `health_finance_validation.json`.
 
-Rows: 1830. Years: 1921–1932. Unit of `value`: francs; amounts are as printed, centimes kept as decimals (printed » = 0).
+Rows: 2126. Years: 1919–1932. Unit of `value`: francs; amounts are as printed, centimes kept as decimals (printed » = 0).
 
 Printed once per edition; all editions are kept (SPEC_ADDENDUM rule 5).
 
@@ -46,10 +46,23 @@ The remaining failed checks are in the print: the sgt1929 table in particular (S
 
 ## Validation
 
-- Checks against printed totals: 355; passed: 296; failed: 59.
+- Checks against printed totals: 412; passed: 340; failed: 72.
 
 Failed checks (printed values kept, unless a flag below says otherwise; `L<n>` = line of the transcription file). See the commentary above for which ones were re-read on the page images and which are repeated identically in several printings:
 
+  - sgt1919 L191 Kairouan: receipts vs total receipts: cells give 54788.22, printed 54788.2
+  - sgt1919 L197 Ferryville: receipts vs total receipts: cells give 12171.19, printed 10371.19
+  - sgt1919 L198 Médenine et annexes: receipts vs total receipts: cells give 47726.88, printed 47727.09
+  - sgt1919 L200 TOTAL: receipts vs total receipts: cells give 498321.52, printed 496616.71
+  - sgt1919 column state: hospitals vs TOTAL: cells give 125405, printed 125300
+  - sgt1919 column patient_day_receipts: hospitals vs TOTAL: cells give 58149.3, printed 58159.3
+  - sgt1919 column expenditure: hospitals vs TOTAL: cells give 375995.55, printed 379695.96
+  - sgt1920 L189 Medjez-el-Bab: receipts vs total receipts: cells give 24630.5, printed 24630
+  - sgt1920 L192 Sousse: receipts vs total receipts: cells give 137174.4, printed 62874.4
+  - sgt1920 L195 Monastir: receipts vs total receipts: cells give 24178.66, printed 24128.66
+  - sgt1920 L201 Zaghouan: receipts vs total receipts: cells give 8522.25, printed 23614.25
+  - sgt1920 column patient_day_receipts: hospitals vs TOTAL: cells give 91788.5, printed 91738.5
+  - sgt1920 column total_receipts: hospitals vs TOTAL: cells give 560150.69, printed 619359.19
   - sgt1921 L209 Djerba: receipts vs total receipts: cells give 14847.73, printed 14853.73
   - sgt1921 column other_receipts: hospitals vs TOTAL: cells give 141275.03, printed 141281.03
   - sgt1922 L228 Médenine et annexes: receipts vs total receipts: cells give 88807.34, printed 88807.37

@@ -40,10 +40,15 @@ Overlap comparison: every printing of sgt1922-sgt1930 (and of sgt1935, sgt1936) 
 
 ## Validation
 
-- Checks against printed totals and identities: 615; passed: 608; failed: 7.
+- Checks against printed totals and identities: 673; passed: 661; failed: 12.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1919 p.86 (f54) value_brackets Totaux: total = le_3000 + 3001_12000 + 12001_60000 + ge_60001: cells give 13576, printed 13676 (difference 100)
+  - sgt1919 p.86 (f54) value_brackets 3001_12000: lines vs Totaux: cells give 5384, printed 5284 (difference -100)
+  - sgt1920 p.86 (f55) value_brackets Totaux: total = le_3000 + 3001_12000 + 12001_60000 + ge_60001: cells give 14024, printed 13924 (difference -100)
+  - sgt1920 p.86 (f55) value_brackets 3001_12000: lines vs Totaux: cells give 5465, printed 5365 (difference -100)
+  - sgt1920 p.86 (f55) value_brackets 12001_60000: lines vs Totaux: cells give 3283, printed 3483 (difference 200)
   - sgt1926 p.107 (f671) value_brackets Totaux: total = le_3000 + 3001_12000 + 12001_60000 + ge_60001: cells give 16482, printed 15600 (difference -882)
   - sgt1926 p.107 (f671) value_brackets 3001_12000: lines vs Totaux: cells give 6253, printed 6235 (difference -18)
   - sgt1926 p.107 (f671) value_brackets total: lines vs Totaux: cells give 16500, printed 15600 (difference -900)
@@ -52,12 +57,12 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1934 p.83 (f54) value_brackets ge_60001: lines vs Totaux: cells give 2094, printed 2154 (difference 60)
   - sgt1934 p.83 (f54) value_brackets 1886-1931: total = a) number: cells give 20364, printed 20304 (difference -60)
 
-- Overlapping printings: 864 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 956 cell comparisons with other editions printing the same cell; 0 differences.
 
 - Flagged cells: none.
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (19 printings): sgt1921 f54, sgt1922 f110, sgt1923 f594, sgt1924 f1084, sgt1925 f120, sgt1926 f671, sgt1927 f133, sgt1928 f657, sgt1929 f135, sgt1930 f669, sgt1931 f119, sgt1932 f71, sgt1933 f56, sgt1934 f54, sgt1935 f97, sgt1936 f67, sgt1937 f31, sgt1938 f30, sgt1939 f62.
+- Read cell by cell on the page images (21 printings): sgt1919 f54, sgt1920 f55, sgt1921 f54, sgt1922 f110, sgt1923 f594, sgt1924 f1084, sgt1925 f120, sgt1926 f671, sgt1927 f133, sgt1928 f657, sgt1929 f135, sgt1930 f669, sgt1931 f119, sgt1932 f71, sgt1933 f56, sgt1934 f54, sgt1935 f97, sgt1936 f67, sgt1937 f31, sgt1938 f30, sgt1939 f62.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

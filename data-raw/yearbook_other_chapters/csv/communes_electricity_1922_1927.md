@@ -2,13 +2,13 @@
 
 *Electricity by locality, earlier layout (sgt1922–sgt1927): length of the network, installed power at 31 December (hectowatts), subscribers, kilowatt-hours consumed (private customers, public lighting) and gross receipts (private customers, town).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927 (stored values). Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
+Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927 (stored values). Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
 
-Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 38, f30, p. 39, f30; sgt1922 (`bpt6k9105649x`): p. 38, f62, p. 39, f63; sgt1923 (`bpt6k9105649x`): p. 42, f544, p. 43, f545; sgt1924 (`bpt6k9105649x`): p. 42, f1032, p. 43, f1033; sgt1925 (`bpt6k9105650k`): p. 42, f66, p. 43, f67; sgt1926 (`bpt6k9105650k`): p. 50, f614, p. 51, f615; sgt1927 (`bpt6k91056510`): p. 50, f78, p. 51, f79.
+Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 38, f30, p. 39, f30; sgt1920 (`bc6p06xn9c2`): p. 38, f31, p. 39, f31; sgt1921 (`bc6p06x1hnq`): p. 38, f30, p. 39, f30; sgt1922 (`bpt6k9105649x`): p. 38, f62, p. 39, f63; sgt1923 (`bpt6k9105649x`): p. 42, f544, p. 43, f545; sgt1924 (`bpt6k9105649x`): p. 42, f1032, p. 43, f1033; sgt1925 (`bpt6k9105650k`): p. 42, f66, p. 43, f67; sgt1926 (`bpt6k9105650k`): p. 50, f614, p. 51, f615; sgt1927 (`bpt6k91056510`): p. 50, f78, p. 51, f79.
 
 Rebuild: `python3 data-raw/yearbook_other_chapters/extract_communes.py build` (transcriptions `../transcribed/communes_elec_<edition>.txt`). Sections `@elec22`. Per-check output: `communes_validation_elec_1922_1928.json`.
 
-Rows: 638. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927.
+Rows: 759. Years: 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927.
 
 Printed once per edition (SPEC_ADDENDUM rule 5); no year is printed twice, so there is no overlap comparison. Same table, other layouts: the later layouts are in `communes_electricity_1928.csv` (sgt1928) and `communes_electricity_networks.csv` (sgt1929–sgt1930).
 
@@ -40,10 +40,12 @@ Printed once per edition (SPEC_ADDENDUM rule 5); no year is printed twice, so th
 
 ## Validation
 
-- Checks (row totals; TOTAL cells partly in the binding, on their legible digits): 232; passed 217; failed 15. Every failure was re-read on a native-resolution crop; printed values are kept.
+- Checks (row totals; TOTAL cells partly in the binding, on their legible digits): 272; passed 255; failed 17. Every failure was re-read on a native-resolution crop; printed values are kept.
 
 | edition | rows | checks | failed |
 |---|---|---|---|
+| sgt1919 | 55 | 20 | 0 |
+| sgt1920 | 66 | 20 | 2 |
 | sgt1921 | 77 | 28 | 1 |
 | sgt1922 | 77 | 28 | 1 |
 | sgt1923 | 66 | 24 | 4 |
@@ -54,6 +56,8 @@ Printed once per edition (SPEC_ADDENDUM rule 5); no year is printed twice, so th
 
 Failed checks:
 
+  - sgt1920 p.39 Bizerte: rec_p + rec_v vs rec_t: cells give 274905.50, printed 274945.50 (difference 40.00)
+  - sgt1920 p.39 La Goulette: rec_p + rec_v vs rec_t: cells give 81348.42, printed 81347.52 (difference -0.90)
   - sgt1921 p.38 Ferryville: pw_l + pw_o vs pw_t: cells give 500, printed 0 (difference -500)
   - sgt1922 p.39 La Goulette: rec_p + rec_v vs rec_t: cells give 105399.31, printed 105399.23 (difference -0.08)
   - sgt1923 p.43 Tunis: rec_p + rec_v vs rec_t: cells give 5190051.19, printed 5190051.09 (difference -0.10)

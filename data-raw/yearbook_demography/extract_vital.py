@@ -40,6 +40,8 @@ OUT = HERE / "csv"
 
 # edition code -> (volume ark, {table: view})
 EDITIONS = {
+    "sgt1919": ("bc6p06x1hp2", {"eur_marriages": 18, "eur_births_deaths": 19, "muslim": 19, "jewish": 20}),
+    "sgt1920": ("bc6p06xn9c2", {"eur_marriages": 19, "eur_births_deaths": 20, "muslim": 20, "jewish": 21}),
     "sgt1921": ("bc6p06x1hnq", {"eur_marriages": 18, "eur_births_deaths": 19, "muslim": 19, "jewish": 20}),
     "sgt1922": ("bpt6k9105649x", {"eur_marriages": 39, "eur_births_deaths": 40, "muslim": 41, "jewish": 42}),
     "sgt1923": ("bpt6k9105649x", {"eur_marriages": 517, "eur_births_deaths": 518, "muslim": 519, "jewish": 520}),
@@ -202,7 +204,8 @@ CONTROLES = ["Béja", "Bizerte", "Djerba", "Gabès", "Gafsa", "Grombalia", "Kair
              "Mactar", "Medjez-el-Bab", "Sfax", "Souk-el-Arba", "Sousse", "Tabarka",
              "Téboursouk", "Thala", "Tozeur", "Tunis", "Zaghouan", "Territoires du Sud"]
 # Years printed in each edition's indigenous tables (header OCR is unreliable)
-INDIG_YEARS = {"sgt1921": range(1917, 1922), "sgt1922": range(1918, 1923), "sgt1923": range(1918, 1924),
+INDIG_YEARS = {"sgt1919": range(1915, 1920), "sgt1920": range(1916, 1921),
+               "sgt1921": range(1917, 1922), "sgt1922": range(1918, 1923), "sgt1923": range(1918, 1924),
                "sgt1924": range(1920, 1925), "sgt1925": range(1921, 1926),
                "sgt1926": range(1922, 1927), "sgt1927": range(1923, 1928),
                "sgt1928": range(1924, 1929), "sgt1929": range(1925, 1930),
@@ -255,12 +258,13 @@ BRIDE_COLS = [("muslim", "Musulmanes"), ("jewish", "Israélites"), ("french", "F
 
 # Printed page numbers (from the page headers; these volumes' manifests carry no
 # page labels): first page of the four tables, in EDITIONS[...] order.
-FIRST_PAGE = {"sgt1921": 15, "sgt1922": 15, "sgt1923": 15, "sgt1924": 15, "sgt1925": 13, "sgt1926": 18,
+FIRST_PAGE = {"sgt1919": 15, "sgt1920": 15,
+              "sgt1921": 15, "sgt1922": 15, "sgt1923": 15, "sgt1924": 15, "sgt1925": 13, "sgt1926": 18,
               "sgt1927": 18, "sgt1928": 18, "sgt1929": 18, "sgt1930": 18, "sgt1931": 20, "sgt1932": 20,
               "sgt1933": 7, "sgt1934": 7, "sgt1935": 7, "sgt1936": 7, "sgt1937": 7, "sgt1938": 7, "sgt1939": 7}
 EXACT_PAGES = {
     (ed, kind): FIRST_PAGE[ed] + i
-    for ed in ("sgt1921", "sgt1931", "sgt1932", "sgt1933", "sgt1934", "sgt1937", "sgt1938")
+    for ed in ("sgt1919", "sgt1920", "sgt1921", "sgt1931", "sgt1932", "sgt1933", "sgt1934", "sgt1937", "sgt1938")
     for i, kind in enumerate(("eur_marriages", "eur_births_deaths", "muslim", "jewish"))
 }
 PRINTED_PAGE = {}
@@ -314,7 +318,7 @@ def read_european(ed):
             cur = secs[name] = {"years": ys, "rows": {}}
             continue
         n, v = l.split("|")
-        cur["rows"][n.strip()] = [None if x == "." else int(x) for x in v.split()]
+        cur["rows"][n.strip()] = [None if x in (".", "?") else int(x) for x in v.split()]
     return secs
 
 

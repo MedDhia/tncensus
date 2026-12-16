@@ -1,4 +1,13 @@
 census,table_id,gallica_ark,source_page,gallica_view,year,movement,movement_fr,sex_age,sex_age_fr,value,flag
+sgt1920,civil_movements,bc6p06xn9c2,48,36,1919,carried_over_and_admitted,Report au 1er janvier et entrées,male,Hommes,691,
+sgt1920,civil_movements,bc6p06xn9c2,48,36,1919,carried_over_and_admitted,Report au 1er janvier et entrées,female,Femmes,1017,
+sgt1920,civil_movements,bc6p06xn9c2,48,36,1919,carried_over_and_admitted,Report au 1er janvier et entrées,child,Enfants,490,
+sgt1920,civil_movements,bc6p06xn9c2,48,36,1919,discharged_recovered,Sorties par guérison,male,Hommes,616,
+sgt1920,civil_movements,bc6p06xn9c2,48,36,1919,discharged_recovered,Sorties par guérison,female,Femmes,943,
+sgt1920,civil_movements,bc6p06xn9c2,48,36,1919,discharged_recovered,Sorties par guérison,child,Enfants,449,
+sgt1920,civil_movements,bc6p06xn9c2,48,36,1919,discharged_died,Sorties par décès,male,Hommes,75,
+sgt1920,civil_movements,bc6p06xn9c2,48,36,1919,discharged_died,Sorties par décès,female,Femmes,74,
+sgt1920,civil_movements,bc6p06xn9c2,48,36,1919,discharged_died,Sorties par décès,child,Enfants,41,
 sgt1921,civil_movements,bc6p06x1hnq,48,35,1920,carried_over_and_admitted,Report au 1er janvier et entrées,male,Hommes,836,
 sgt1921,civil_movements,bc6p06x1hnq,48,35,1920,carried_over_and_admitted,Report au 1er janvier et entrées,female,Femmes,1220,
 sgt1921,civil_movements,bc6p06x1hnq,48,35,1920,carried_over_and_admitted,Report au 1er janvier et entrées,child,Enfants,630,

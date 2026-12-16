@@ -2,13 +2,13 @@
 
 *Comparative natality and mortality in Tunis, by nationality.*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views used: sgt1921 (`bc6p06x1hnq`): p. 59, f40; sgt1922 (`bpt6k9105649x`): p. 59, f83; sgt1923 (`bpt6k9105649x`): p. 65, f567; sgt1924 (`bpt6k9105649x`): p. 68, f1058; sgt1925 (`bpt6k9105650k`): p. 68, f92; sgt1926 (`bpt6k9105650k`): p. 77, f641; sgt1927 (`bpt6k91056510`): p. 75, f103; sgt1928 (`bpt6k91056510`): p. 75, f627; sgt1929 (`bpt6k9105652d`): p. 77, f105; sgt1930 (`bpt6k9105652d`): p. 81, f639; sgt1931 (`bc6p06z32h3`): p. 87, f91; sgt1932 (`bc6p06xpg03`): p. 88, f57; sgt1933 (`bc6p06xpt1j`): p. 58, f42; sgt1934 (`bc6p06xk6pp`): p. 54, f40; sgt1935 (`bpt6k9105653t`): p. 49, f69; sgt1936 (`bpt6k91056547`): p. 38, f49; sgt1937 (`bc6p06xjj40`): p. 38, f22; sgt1938 (`bc6p06xkf8q`): p. 37, f21; sgt1939 (`bpt6k9105739w`): p. 39, f45.
+Pages and views used: sgt1919 (`bc6p06x1hp2`): p. 60, f41; sgt1920 (`bc6p06xn9c2`): p. 59, f41; sgt1921 (`bc6p06x1hnq`): p. 59, f40; sgt1922 (`bpt6k9105649x`): p. 59, f83; sgt1923 (`bpt6k9105649x`): p. 65, f567; sgt1924 (`bpt6k9105649x`): p. 68, f1058; sgt1925 (`bpt6k9105650k`): p. 68, f92; sgt1926 (`bpt6k9105650k`): p. 77, f641; sgt1927 (`bpt6k91056510`): p. 75, f103; sgt1928 (`bpt6k91056510`): p. 75, f627; sgt1929 (`bpt6k9105652d`): p. 77, f105; sgt1930 (`bpt6k9105652d`): p. 81, f639; sgt1931 (`bc6p06z32h3`): p. 87, f91; sgt1932 (`bc6p06xpg03`): p. 88, f57; sgt1933 (`bc6p06xpt1j`): p. 58, f42; sgt1934 (`bc6p06xk6pp`): p. 54, f40; sgt1935 (`bpt6k9105653t`): p. 49, f69; sgt1936 (`bpt6k91056547`): p. 38, f49; sgt1937 (`bc6p06xjj40`): p. 38, f22; sgt1938 (`bc6p06xkf8q`): p. 37, f21; sgt1939 (`bpt6k9105739w`): p. 39, f45.
 
 Transcriptions: `../transcribed/health_pop_<edition>.txt`, section `@tunis_natality_mortality`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_population.py build`. Per-check output: `health_validation.json`.
 
-Rows: 931. Years: 1921–1939 (18 years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1935, 1936, 1937, 1938, 1939).
+Rows: 1029. Years: 1919–1939 (20 years: 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1935, 1936, 1937, 1938, 1939).
 
 Printed once per edition, for the edition's own year; all editions are kept (SPEC_ADDENDUM rule 5).
 
@@ -37,10 +37,16 @@ Flagged misprints (`total_mismatch`, printed value kept): sgt1924 differences fo
 
 ## Validation
 
-- Checks against printed totals: 532; passed: 485; failed: 47.
+- Checks against printed totals: 588; passed: 535; failed: 53.
 
 Failed checks (printed values kept; every one was re-read on the page image and the printed figures are as transcribed; see the commentary above for the cells involved):
 
+  - sgt1920 tunis_natality_mortality row Naissances déclarées: cells vs row total: cells give 6111, printed 6011
+  - sgt1920 tunis_natality_mortality row Différence entre naissances et décès: cells vs row total: cells give 1157.575, printed 904
+  - sgt1920 natality col 1: births - deaths vs difference: cells give -235, printed -0.235
+  - sgt1920 natality col 3: births - deaths vs difference: cells give 504, printed 404
+  - sgt1920 natality col 4: births - deaths vs difference: cells give -19, printed -0.19
+  - sgt1920 natality col 6: rate vs deaths/population: cells give 29.126, printed 29.3
   - sgt1924 tunis_natality_mortality row Différence entre naissances et décès: cells vs row total: cells give 1279, printed 1771
   - sgt1924 natality col 1: births - deaths vs difference: cells give 253, printed -253
   - sgt1924 natality col 4: births - deaths vs difference: cells give -7, printed 7

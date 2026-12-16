@@ -2,13 +2,13 @@
 
 *Tax on olive trees (canoun des oliviers): taxable trees by caïdat and tariff.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views: sgt1921 (`bc6p06x1hnq`): p. 194, f108, p. 195, f108; sgt1922 (`bpt6k9105649x`): p. 194, f218, p. 195, f219; sgt1923 (`bpt6k9105649x`): p. 206, f708, p. 207, f709; sgt1924 (`bpt6k9105649x`): p. 214, f1204, p. 215, f1205; sgt1925 (`bpt6k9105650k`): p. 250, f274, p. 251, f275; sgt1926 (`bpt6k9105650k`): p. 226, f790, p. 227, f791; sgt1927 (`bpt6k91056510`): p. 224, f252, p. 225, f253; sgt1928 (`bpt6k91056510`): p. 224, f776, p. 225, f777; sgt1929 (`bpt6k9105652d`): p. 226, f254, p. 227, f255; sgt1930 (`bpt6k9105652d`): p. 226, f788, p. 227, f789; sgt1931 (`bc6p06z32h3`): p. 236, f211, p. 237, f211.
+Pages and views: sgt1919 (`bc6p06x1hp2`): p. 170, f96, p. 171, f96; sgt1920 (`bc6p06xn9c2`): p. 174, f99, p. 175, f99; sgt1921 (`bc6p06x1hnq`): p. 194, f108, p. 195, f108; sgt1922 (`bpt6k9105649x`): p. 194, f218, p. 195, f219; sgt1923 (`bpt6k9105649x`): p. 206, f708, p. 207, f709; sgt1924 (`bpt6k9105649x`): p. 214, f1204, p. 215, f1205; sgt1925 (`bpt6k9105650k`): p. 250, f274, p. 251, f275; sgt1926 (`bpt6k9105650k`): p. 226, f790, p. 227, f791; sgt1927 (`bpt6k91056510`): p. 224, f252, p. 225, f253; sgt1928 (`bpt6k91056510`): p. 224, f776, p. 225, f777; sgt1929 (`bpt6k9105652d`): p. 226, f254, p. 227, f255; sgt1930 (`bpt6k9105652d`): p. 226, f788, p. 227, f789; sgt1931 (`bc6p06z32h3`): p. 236, f211, p. 237, f211.
 
 Transcriptions: `../transcribed/finance_canoun_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_finance_canoun.py build`.
 
-Rows: 4047. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931.
+Rows: 4707. Years: 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931.
 
 Unit: number of trees; value_type: count.
 
@@ -36,7 +36,7 @@ Footnotes: none printed under these tables.
 
 ## Validation
 
-- Checks against printed totals and identities: 865; passed: 791; failed: 74.
+- Checks against printed totals and identities: 1013; passed: 933; failed: 80.
 
 Every failure was re-read on zoomed native-resolution crops; printed values are kept. Explanation, by edition:
 
@@ -80,6 +80,12 @@ Failed checks:
   - sgt1931 oliviers_tariff Totaux t7: sum of the lines (f211): cells give 384148, printed 384144 (difference -4)
   - sgt1931 oliviers_tariff Totaux t8: sum of the lines (f211): cells give 416826, printed 416693 (difference -133)
   - sgt1931 oliviers_tariff Totaux t9: sum of the lines (f211): cells give 2110138, printed 2110738 (difference 600)
+  - sgt1920 oliviers_tariff Banlieue: TOTAL = tariff columns: cells give 811241, printed 811193 (difference -48)
+  - sgt1920 oliviers_tariff Kairouan: TOTAL = tariff columns: cells give 8404, printed 8379 (difference -25)
+  - sgt1920 oliviers_tariff Djelass: TOTAL = tariff columns: cells give 157637, printed 109138 (difference -48499)
+  - sgt1920 oliviers_tariff Gafsa: TOTAL = tariff columns: cells give 66173, printed 114592 (difference 48419)
+  - sgt1920 oliviers_tariff Hammama: TOTAL = tariff columns: cells give 6260, printed 6365 (difference 105)
+  - sgt1920 oliviers_tariff Totaux: TOTAL = tariff columns: cells give 8137229, printed 8137181 (difference -48)
   - sgt1921 oliviers_tariff Mahdia: TOTAL = tariff columns: cells give 876296, printed 876293 (difference -3)
   - sgt1921 oliviers_tariff Sousse: TOTAL = tariff columns: cells give 1375845, printed 1375545 (difference -300)
   - sgt1921 oliviers_tariff Kairouan: TOTAL = tariff columns: cells give 8404, printed 8379 (difference -25)
@@ -128,48 +134,48 @@ Failed checks:
 
 - Flagged cells: derived_from_totals: 1, row_realigned: 23, total_mismatch: 14.
 
-  - sgt1922 p.195 Monastir / 0.30 = 441916 (total_mismatch)
+  - sgt1922 p.195 Monastir / 0.05 = 441916 (total_mismatch)
   - sgt1922 p.194 Souk-el-Arba / 0.25 = 285 (derived_from_totals)
   - sgt1923 p.206 Fraichiches / 0.05 = 0 (row_realigned)
   - sgt1923 p.206 Fraichiches / 0.10 = 0 (row_realigned)
   - sgt1923 p.206 Fraichiches / 0.15 = 7 (row_realigned)
   - sgt1923 p.206 Fraichiches / 0.20 = 0 (row_realigned)
-  - sgt1923 p.207 Fraichiches / 0.25 = 0 (row_realigned)
-  - sgt1923 p.207 Fraichiches / 0.30 = 236 (row_realigned)
-  - sgt1923 p.207 Fraichiches / 0.40 = 0 (row_realigned)
-  - sgt1923 p.207 Fraichiches / 0.50 = 1158 (row_realigned)
-  - sgt1923 p.207 Fraichiches / 0.75 = 1359 (row_realigned)
-  - sgt1923 p.207 Fraichiches / 1.00 = 0 (row_realigned)
+  - sgt1923 p.207 Fraichiches / 0.05 = 0 (row_realigned)
+  - sgt1923 p.207 Fraichiches / 0.10 = 236 (row_realigned)
+  - sgt1923 p.207 Fraichiches / 0.15 = 0 (row_realigned)
+  - sgt1923 p.207 Fraichiches / 0.20 = 1158 (row_realigned)
+  - sgt1923 p.207 Fraichiches / 0.25 = 1359 (row_realigned)
+  - sgt1923 p.207 Fraichiches / 0.30 = 0 (row_realigned)
   - sgt1923 p.207 Fraichiches / former_tithe_proportional = 0 (row_realigned)
   - sgt1923 p.206 Majeur / 0.05 = 0 (row_realigned)
   - sgt1923 p.206 Majeur / 0.10 = 0 (row_realigned)
   - sgt1923 p.206 Majeur / 0.15 = 0 (row_realigned)
   - sgt1923 p.206 Majeur / 0.20 = 0 (row_realigned)
-  - sgt1923 p.207 Majeur / 0.25 = 0 (row_realigned)
+  - sgt1923 p.207 Majeur / 0.05 = 0 (row_realigned)
+  - sgt1923 p.207 Majeur / 0.10 = 0 (row_realigned)
+  - sgt1923 p.207 Majeur / 0.15 = 0 (row_realigned)
+  - sgt1923 p.207 Majeur / 0.20 = 528 (row_realigned)
+  - sgt1923 p.207 Majeur / 0.25 = 1110 (total_mismatch)
   - sgt1923 p.207 Majeur / 0.30 = 0 (row_realigned)
-  - sgt1923 p.207 Majeur / 0.40 = 0 (row_realigned)
-  - sgt1923 p.207 Majeur / 0.50 = 528 (row_realigned)
-  - sgt1923 p.207 Majeur / 0.75 = 1110 (total_mismatch)
-  - sgt1923 p.207 Majeur / 1.00 = 0 (row_realigned)
   - sgt1923 p.207 Majeur / former_tithe_proportional = 0 (row_realigned)
   - sgt1924 p.214 Monastir / 0.20 = 123275 (total_mismatch)
-  - sgt1924 p.215 Ouled-Aoun / 0.25 = 6940 (total_mismatch)
-  - sgt1925 p.251 Medjez-el-Bab / 0.75 = 1729 (total_mismatch)
-  - sgt1925 p.251 Sousse / 0.25 = 26443 (total_mismatch)
-  - sgt1925 p.251 Kairouan / 0.20 = 252 (total_mismatch)
-  - sgt1925 p.251 Fraichiches / 0.75 = 1410 (total_mismatch)
-  - sgt1925 p.251 Madjeurs / 0.75 = 1353 (total_mismatch)
+  - sgt1924 p.215 Ouled-Aoun / 0.05 = 6940 (total_mismatch)
+  - sgt1925 p.251 Medjez-el-Bab / 0.30 = 1729 (total_mismatch)
+  - sgt1925 p.251 Sousse / 0.10 = 26443 (total_mismatch)
+  - sgt1925 p.251 Kairouan / 0.05 = 252 (total_mismatch)
+  - sgt1925 p.251 Fraichiches / 0.30 = 1410 (total_mismatch)
+  - sgt1925 p.251 Madjeurs / 0.30 = 1353 (total_mismatch)
   - sgt1925 p.250 Djerid / 0.15 = 2888 (total_mismatch)
-  - sgt1926 p.227 Medjez-el-Bab / 0.75 = 1729 (total_mismatch)
+  - sgt1926 p.227 Medjez-el-Bab / 0.30 = 1729 (total_mismatch)
   - sgt1926 p.226 Fraichiches / 0.15 = 0 (row_realigned)
   - sgt1926 p.226 Madjeurs / 0.15 = 7 (row_realigned)
   - sgt1927 p.224 Téboursouk / 0.10 = 1079 (total_mismatch)
   - sgt1930 p.227 Bizerte / former_tithe_proportional = 429239 (total_mismatch)
-  - sgt1930 p.227 Cap-Bon - Nabeul / 0.75 = 91643 (total_mismatch)
+  - sgt1930 p.227 Cap-Bon - Nabeul / 0.10 = 91643 (total_mismatch)
 
 ## Image versus OCR
 
-- Read cell by cell on native-resolution crops of the page images (strips of rows, gutter columns on both views of the spread, every failing check re-read zoomed): sgt1921 f108, sgt1921 f108, sgt1922 f218, sgt1922 f219, sgt1923 f708, sgt1923 f709, sgt1924 f1204, sgt1924 f1205, sgt1925 f274, sgt1925 f275, sgt1926 f790, sgt1926 f791, sgt1927 f252, sgt1927 f253, sgt1928 f776, sgt1928 f777, sgt1929 f254, sgt1929 f255, sgt1930 f788, sgt1930 f789, sgt1931 f211, sgt1931 f211.
+- Read cell by cell on native-resolution crops of the page images (strips of rows, gutter columns on both views of the spread, every failing check re-read zoomed): sgt1919 f96, sgt1919 f96, sgt1920 f99, sgt1920 f99, sgt1921 f108, sgt1921 f108, sgt1922 f218, sgt1922 f219, sgt1923 f708, sgt1923 f709, sgt1924 f1204, sgt1924 f1205, sgt1925 f274, sgt1925 f275, sgt1926 f790, sgt1926 f791, sgt1927 f252, sgt1927 f253, sgt1928 f776, sgt1928 f777, sgt1929 f254, sgt1929 f255, sgt1930 f788, sgt1930 f789, sgt1931 f211, sgt1931 f211.
 - The Gallica OCR was not used (no cell is flagged `ocr_corrected`).
 
 Survey of the canoun tables in every edition: `finance_canoun_survey.md`.

@@ -2,9 +2,9 @@
 
 *Bond loans of the city of Tunis (1891 and 1897): coupons and bonds due, paid in the year and earlier, lapsed, and outstanding at the close of the year.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
+Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
 
-Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 30, f26, p. 31, f26; sgt1922 (`bpt6k9105649x`): p. 30, f54, p. 31, f55; sgt1923 (`bpt6k9105649x`): p. 30, f532, p. 31, f533; sgt1924 (`bpt6k9105649x`): p. 30, f1020, p. 31, f1021; sgt1925 (`bpt6k9105650k`): p. 28, f52, p. 29, f53; sgt1926 (`bpt6k9105650k`): p. 36, f600, p. 37, f601; sgt1927 (`bpt6k91056510`): p. 36, f64, p. 37, f65; sgt1929 (`bpt6k9105652d`): p. 36, f64, p. 37, f65; sgt1930 (`bpt6k9105652d`): p. 36, f594, p. 37, f595; sgt1931 (`bc6p06z32h3`): p. 40, f56; sgt1932 (`bc6p06xpg03`): p. 40, f33.
+Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 30, f26, p. 31, f26; sgt1920 (`bc6p06xn9c2`): p. 30, f27, p. 31, f27; sgt1921 (`bc6p06x1hnq`): p. 30, f26, p. 31, f26; sgt1922 (`bpt6k9105649x`): p. 30, f54, p. 31, f55; sgt1923 (`bpt6k9105649x`): p. 30, f532, p. 31, f533; sgt1924 (`bpt6k9105649x`): p. 30, f1020, p. 31, f1021; sgt1925 (`bpt6k9105650k`): p. 28, f52, p. 29, f53; sgt1926 (`bpt6k9105650k`): p. 36, f600, p. 37, f601; sgt1927 (`bpt6k91056510`): p. 36, f64, p. 37, f65; sgt1929 (`bpt6k9105652d`): p. 36, f64, p. 37, f65; sgt1930 (`bpt6k9105652d`): p. 36, f594, p. 37, f595; sgt1931 (`bc6p06z32h3`): p. 40, f56; sgt1932 (`bc6p06xpg03`): p. 40, f33.
 
 Rebuild: `python3 data-raw/yearbook_other_chapters/extract_communes.py build` (transcriptions `../transcribed/communes_loans_<edition>.txt, section `@tunis_bonds``).
 
@@ -34,9 +34,9 @@ Top of the first loan spread (columns 1–7 on the left page, 8–17 on the righ
 
 ## Validation
 
-Rows: 352. Years: 1921 (sgt1921), 1922 (sgt1922), 1923 (sgt1923), 1924 (sgt1924), 1925 (sgt1925), 1926 (sgt1926), 1927 (sgt1927), 1928 (sgt1929), 1929 (sgt1930), 1930 (sgt1931), 1931 (sgt1932).
+Rows: 416. Years: 1919 (sgt1919), 1920 (sgt1920), 1921 (sgt1921), 1922 (sgt1922), 1923 (sgt1923), 1924 (sgt1924), 1925 (sgt1925), 1926 (sgt1926), 1927 (sgt1927), 1928 (sgt1929), 1929 (sgt1930), 1930 (sgt1931), 1931 (sgt1932).
 
-- Checks (row identities and commune *Totaux*): 300; passed: 261; failed: 39 (printed values kept; each re-read on the image).
+- Checks (row identities and commune *Totaux*): 352; passed: 313; failed: 39 (printed values kept; each re-read on the image).
   - sgt1926 p.36 Commune de Tunis / 17 février 1891: int_outstanding printed 49026.25, int_due - int_paid_total - int_lapsed = -14796.25
   - sgt1926 p.36 Commune de Tunis / 17 février 1891: cap_outstanding printed 95777.50, cap_due - cap_paid_total - cap_lapsed = 6777.50
   - sgt1926 p.36 Commune de Tunis / 31 janvier 1897: int_outstanding printed 34755, int_due - int_paid_total - int_lapsed = -13203.75
@@ -76,7 +76,11 @@ Rows: 352. Years: 1921 (sgt1921), 1922 (sgt1922), 1923 (sgt1923), 1924 (sgt1924)
   - sgt1932 p.40 Commune de Tunis cap_paid_before: cells give 6857861.50, printed total 5857861.50 (difference -1000000.00)
   - sgt1932 p.40 Commune de Tunis int_lapsed: cells give 3268.25, printed total 2966.25 (difference -302.00)
   - sgt1932 p.40 Commune de Tunis int_outstanding: cells give 108412.25, printed total 108412.50 (difference 0.25)
-- Cross-edition checks (paid before in year N = paid total in year N-1): 40; differences: 6.
+- Cross-edition checks (paid before in year N = paid total in year N-1): 48; differences: 10.
+  - Tunis 17 février 1891: interest_paid_before 1920 (sgt1920) = 3035970.00, interest_paid_total 1919 (sgt1919) = 2861232.50
+  - Tunis 17 février 1891: capital_paid_before 1920 (sgt1920) = 1208950.00, capital_paid_total 1919 (sgt1919) = 1067730.00
+  - Tunis 31 janvier 1897: interest_paid_before 1920 (sgt1920) = 1492338.75, interest_paid_total 1919 (sgt1919) = 1370582.50
+  - Tunis 31 janvier 1897: capital_paid_before 1920 (sgt1920) = 448728.75, capital_paid_total 1919 (sgt1919) = 381246.25
   - Tunis 17 février 1891: interest_paid_before 1929 (sgt1930) = 3663047.50, interest_paid_total 1928 (sgt1929) = 3563047.50
   - Tunis 17 février 1891: interest_paid_before 1930 (sgt1931) = 3704220.00, interest_paid_total 1929 (sgt1930) = 3704225.00
   - Tunis 17 février 1891: interest_paid_before 1931 (sgt1932) = 28000.00, interest_paid_total 1930 (sgt1931) = 3782904.00

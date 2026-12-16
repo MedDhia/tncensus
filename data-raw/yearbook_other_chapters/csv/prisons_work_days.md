@@ -2,13 +2,13 @@
 
 *Days of work of the prisoners, by prison and work site.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Établissements pénitentiaires*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Établissements pénitentiaires*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 74, f48; sgt1922 (`bpt6k9105649x`): p. 74, f98; sgt1923 (`bpt6k9105649x`): p. 80, f582; sgt1924 (`bpt6k9105649x`): p. 82, f1072; sgt1925 (`bpt6k9105650k`): p. 84, f108; sgt1926 (`bpt6k9105650k`): p. 94, f658, p. 95, f659; sgt1927 (`bpt6k91056510`): p. 92, f120, p. 93, f121; sgt1928 (`bpt6k91056510`): p. 92, f644, p. 93, f645; sgt1929 (`bpt6k9105652d`): p. 94, f122, p. 95, f123; sgt1930 (`bpt6k9105652d`): p. 98, f656, p. 99, f657; sgt1931 (`bc6p06z32h3`): p. 104, f108, p. 105, f108; sgt1932 (`bc6p06xpg03`): p. 104, f65, p. 105, f65; sgt1933 (`bc6p06xpt1j`): p. 74, f50, p. 75, f50; sgt1934 (`bc6p06xk6pp`): p. 70, f48, p. 71, f48; sgt1935 (`bpt6k9105653t`): p. 64, f84, p. 65, f85.
+Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 74, f48; sgt1920 (`bc6p06xn9c2`): p. 74, f49; sgt1921 (`bc6p06x1hnq`): p. 74, f48; sgt1922 (`bpt6k9105649x`): p. 74, f98; sgt1923 (`bpt6k9105649x`): p. 80, f582; sgt1924 (`bpt6k9105649x`): p. 82, f1072; sgt1925 (`bpt6k9105650k`): p. 84, f108; sgt1926 (`bpt6k9105650k`): p. 94, f658, p. 95, f659; sgt1927 (`bpt6k91056510`): p. 92, f120, p. 93, f121; sgt1928 (`bpt6k91056510`): p. 92, f644, p. 93, f645; sgt1929 (`bpt6k9105652d`): p. 94, f122, p. 95, f123; sgt1930 (`bpt6k9105652d`): p. 98, f656, p. 99, f657; sgt1931 (`bc6p06z32h3`): p. 104, f108, p. 105, f108; sgt1932 (`bc6p06xpg03`): p. 104, f65, p. 105, f65; sgt1933 (`bc6p06xpt1j`): p. 74, f50, p. 75, f50; sgt1934 (`bc6p06xk6pp`): p. 70, f48, p. 71, f48; sgt1935 (`bpt6k9105653t`): p. 64, f84, p. 65, f85.
 
 Transcriptions: `../transcribed/prisons_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_prisons.py build`.
 
-Rows: 3468. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935.
+Rows: 3847. Years: 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935.
 
 Unit: days of work (prisoner-days).
 
@@ -52,10 +52,12 @@ Cells flagged `row_realigned` (stored on the line their content belongs to): sgt
 
 ## Validation
 
-- Checks against printed totals and identities: 481; passed: 457; failed: 24.
+- Checks against printed totals and identities: 524; passed: 498; failed: 26.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1919 p.74 (f48) work_days gard_hospitals: lines vs Totaux: cells give 17331, printed 17231 (difference -100)
+  - sgt1919 p.74 (f48) work_days gard_edu_other: lines vs Totaux: cells give 54308, printed 54008 (difference -300)
   - sgt1921 p.74 (f48) work_days Totaux: total = ext_agriculture + ext_industry + ext_mines + ext_hopital_sadiki + public_works + roads_municipality + agri_education + agri_hospitals + agri_controles + agri_prisons + agri_other + saline + mines_phosphates + espadrilles_alfa + other: cells give 486316.0, printed 483310.5 (difference -3005.5)
   - sgt1921 p.74 (f48) work_days total: lines vs Totaux: cells give 486316.0, printed 483310.5 (difference -3005.5)
   - sgt1922 p.74 (f98) work_days Sfax: total = ext_agriculture + ext_saline + ext_hopital_sadiki + public_works + roads_municipality + agri_education + agri_hospitals + agri_controles + agri_prisons + agri_other + saline + mines_phosphates + espadrilles_alfa + other: cells give 6512, printed 6482 (difference -30)
@@ -115,6 +117,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (15 printings): sgt1921 f48, sgt1922 f98, sgt1923 f582, sgt1924 f1072, sgt1925 f108, sgt1926 f658, sgt1927 f120, sgt1928 f644, sgt1929 f122, sgt1930 f656, sgt1931 f108, sgt1932 f65, sgt1933 f50, sgt1934 f48, sgt1935 f84.
+- Read cell by cell on the page images (17 printings): sgt1919 f48, sgt1920 f49, sgt1921 f48, sgt1922 f98, sgt1923 f582, sgt1924 f1072, sgt1925 f108, sgt1926 f658, sgt1927 f120, sgt1928 f644, sgt1929 f122, sgt1930 f656, sgt1931 f108, sgt1932 f65, sgt1933 f50, sgt1934 f48, sgt1935 f84.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

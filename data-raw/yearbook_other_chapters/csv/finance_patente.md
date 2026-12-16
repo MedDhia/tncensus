@@ -2,13 +2,13 @@
 
 *Business licence tax (droit de patente): taxpayers by caïdat and class of profit.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1921 (`bc6p06x1hnq`): p. 198, f110, p. 199, f110; sgt1922 (`bpt6k9105649x`): p. 198, f222, p. 199, f223; sgt1923 (`bpt6k9105649x`): p. 210, f712, p. 211, f713; sgt1924 (`bpt6k9105649x`): p. 218, f1208, p. 219, f1209; sgt1925 (`bpt6k9105650k`): p. 254, f278, p. 255, f279; sgt1926 (`bpt6k9105650k`): p. 230, f794, p. 231, f795; sgt1927 (`bpt6k91056510`): p. 228, f256, p. 229, f257; sgt1928 (`bpt6k91056510`): p. 228, f780, p. 229, f781; sgt1929 (`bpt6k9105652d`): p. 231, f259; sgt1930 (`bpt6k9105652d`): p. 235, f793; sgt1931 (`bc6p06z32h3`): p. 241, f215; sgt1932 (`bc6p06xpg03`): p. 236, f131.
+Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 174, f98, p. 175, f98; sgt1920 (`bc6p06xn9c2`): p. 178, f101, p. 179, f101; sgt1921 (`bc6p06x1hnq`): p. 198, f110, p. 199, f110; sgt1922 (`bpt6k9105649x`): p. 198, f222, p. 199, f223; sgt1923 (`bpt6k9105649x`): p. 210, f712, p. 211, f713; sgt1924 (`bpt6k9105649x`): p. 218, f1208, p. 219, f1209; sgt1925 (`bpt6k9105650k`): p. 254, f278, p. 255, f279; sgt1926 (`bpt6k9105650k`): p. 230, f794, p. 231, f795; sgt1927 (`bpt6k91056510`): p. 228, f256, p. 229, f257; sgt1928 (`bpt6k91056510`): p. 228, f780, p. 229, f781; sgt1929 (`bpt6k9105652d`): p. 231, f259; sgt1930 (`bpt6k9105652d`): p. 235, f793; sgt1931 (`bc6p06z32h3`): p. 241, f215; sgt1932 (`bc6p06xpg03`): p. 236, f131.
 
 Transcriptions: `../transcribed/finance_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_finance.py build`.
 
-Rows: 10335. Years: 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932.
+Rows: 11100. Years: 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932.
 
 Unit: number of taxpayers (assujettis); value_type: count.
 
@@ -46,10 +46,28 @@ Survey of the whole chapter in every edition: `finance_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 1261; passed: 917; failed: 344.
+- Checks against printed totals and identities: 1401; passed: 1039; failed: 362.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1919 Ouled-Aoun-Ouled-Ayar: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 327500, printed 477000 (difference 149500)
+  - sgt1919 Ouerghemma: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 653500, printed 653000 (difference -500)
+  - sgt1919 Sfax: Nombre de patentables = sum of the classes: cells give 2751, printed 2754 (difference 3)
+  - sgt1919 Sfax: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 7285000, printed 7412500 (difference 127500)
+  - sgt1919 Totaux: Nombre de patentables = sum of the classes: cells give 30351, printed 30051 (difference -300)
+  - sgt1919 Totaux: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 67627000, printed 67477000 (difference -150000)
+  - sgt1919 Totaux n: Totaux = sum of the caïdats: cells give 30351, printed 30051 (difference -300)
+  - sgt1919 Totaux c4: Totaux = sum of the caïdats: cells give 589, printed 586 (difference -3)
+  - sgt1919 Totaux c6: Totaux = sum of the caïdats: cells give 106, printed 112 (difference 6)
+  - sgt1919 Totaux montant: Totaux = sum of the caïdats: cells give 67776000, printed 67477000 (difference -299000)
+  - sgt1920 Medjez-el-Bab: Nombre de patentables = sum of the classes: cells give 204, printed 203 (difference -1)
+  - sgt1920 Medjez-el-Bab: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 312000, printed 287000 (difference -25000)
+  - sgt1920 Sfax: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 9075500, printed 10075500 (difference 1000000)
+  - sgt1920 Tunis: Nombre de patentables = sum of the classes: cells give 9598, printed 9658 (difference 60)
+  - sgt1920 Tunis: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 49470000, printed 49680000 (difference 210000)
+  - sgt1920 Totaux: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 86805500, printed 87805500 (difference 1000000)
+  - sgt1920 Totaux c3: Totaux = sum of the caïdats: cells give 2503, printed 2563 (difference 60)
+  - sgt1920 Totaux c6: Totaux = sum of the caïdats: cells give 157, printed 156 (difference -1)
   - sgt1921 Hammama: Nombre de patentables = sum of the classes: cells give 164, printed 154 (difference -10)
   - sgt1921 Medjez-el-Bab: Nombre de patentables = sum of the classes: cells give 225, printed 235 (difference 10)
   - sgt1922 Gafsa: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 710500, printed 474500 (difference -236000)
@@ -724,6 +742,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (24 printings): sgt1921 f110, sgt1921 f110, sgt1922 f222, sgt1922 f223, sgt1923 f712, sgt1923 f713, sgt1924 f1208, sgt1924 f1209, sgt1925 f278, sgt1925 f279, sgt1926 f794, sgt1926 f795, sgt1927 f256, sgt1927 f257, sgt1928 f780, sgt1928 f781, sgt1929 f259, sgt1930 f793, sgt1931 f215, sgt1932 f131, sgt1933 f77, sgt1934 f75, sgt1937 f47, sgt1938 f47.
+- Read cell by cell on the page images (28 printings): sgt1919 f98, sgt1919 f98, sgt1920 f101, sgt1920 f101, sgt1921 f110, sgt1921 f110, sgt1922 f222, sgt1922 f223, sgt1923 f712, sgt1923 f713, sgt1924 f1208, sgt1924 f1209, sgt1925 f278, sgt1925 f279, sgt1926 f794, sgt1926 f795, sgt1927 f256, sgt1927 f257, sgt1928 f780, sgt1928 f781, sgt1929 f259, sgt1930 f793, sgt1931 f215, sgt1932 f131, sgt1933 f77, sgt1934 f75, sgt1937 f47, sgt1938 f47.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 49.

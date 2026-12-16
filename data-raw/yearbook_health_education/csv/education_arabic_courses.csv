@@ -1,4 +1,10 @@
 census,table_id,gallica_ark,source_page,gallica_view,year,course,course_fr,value,flag
+sgt1919,arabic_courses,bc6p06x1hp2,93,57,1918,elementary_spoken,Cours élémentaire d'arabe parlé (1re et 2e année),80,
+sgt1919,arabic_courses,bc6p06x1hp2,93,57,1918,elementary_written,Cours élémentaire d'arabe écrit (1re et 2e année),74,
+sgt1919,arabic_courses,bc6p06x1hp2,93,57,1918,higher_written,Cours supérieur d'arabe écrit,17,
+sgt1920,arabic_courses,bc6p06xn9c2,93,58,1919,elementary_spoken,Cours élémentaire d'arabe parlé (1re et 2e année),109,
+sgt1920,arabic_courses,bc6p06xn9c2,93,58,1919,elementary_written,Cours élémentaire d'arabe écrit (1re et 2e année),99,
+sgt1920,arabic_courses,bc6p06xn9c2,93,58,1919,higher_written,Cours supérieur d'arabe écrit,22,
 sgt1921,arabic_courses,bc6p06x1hnq,93,57,1920,elementary_spoken,Cours élémentaire d'arabe parlé (1re et 2e année),57,
 sgt1921,arabic_courses,bc6p06x1hnq,93,57,1920,elementary_written,Cours élémentaire d'arabe écrit (1re et 2e année),149,
 sgt1921,arabic_courses,bc6p06x1hnq,93,57,1920,higher_written,Cours supérieur d'arabe écrit,36,

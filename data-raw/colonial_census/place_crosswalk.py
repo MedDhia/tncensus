@@ -45,7 +45,7 @@ OUT = HERE / "place_crosswalk.csv"
 CONTROLE = {
     "Bizerte": "Bizerte", "Contrôle de Bizerte": "Bizerte",
     "Béja": "Béja", "Contrôle de Béja": "Béja",
-    "Djerba": "Djerba", "Annexe de Djerba": "Djerba",
+    "Djerba": "Djerba", "Annexe de Djerba": "Djerba", "Djerba (annexe)": "Djerba",
     "Gabès": "Gabès", "Contrôle de Gabès": "Gabès",
     "Gafsa": "Gafsa", "Contrôle de Gafsa": "Gafsa",
     "Grombalia": "Grombalia", "Contrôle de Grombalia": "Grombalia",
@@ -80,7 +80,15 @@ CONTROLE = {
     "Territ. milit.": "Territoires militaires du Sud", "Territoires militaires du Sud": "Territoires militaires du Sud",
     "Territoires Militaires du Sud": "Territoires militaires du Sud",
     # 1906 Table G groups two districts in one row.
-    "Béja et Medjez-el-Bab": "Béja et Medjez-el-Bab", "Gafsa et Tozeur": "Gafsa et Tozeur",
+    "Béja et Medjez-el-Bab": "Béja et Medjez-el-Bab", "Béja-Medjez-el-Bab": "Béja et Medjez-el-Bab",
+    "Gafsa et Tozeur": "Gafsa et Tozeur",
+    "Gabès et Djerba": "Gabès", "Gabès-Djerba": "Gabès",
+    "Le Kef et Téboursouk": "Le Kef", "Kef-Téboursouk": "Le Kef",
+    "Souk-el-Arba et Tabarka": "Souk-el-Arba", "Souk-el-Arba-Tabarka": "Souk-el-Arba",
+    "Tunis et Zaghouan": "Tunis", "Tunis-Zaghouan": "Tunis",
+    "Medjez-el-Bab (annexe)": "Medjez-el-Bab", "Tabarka (annexe)": "Tabarka",
+    "Teboursouk (annexe)": "Téboursouk", "Téboursouk (annexe)": "Téboursouk",
+    "Tozeur (annexe)": "Tozeur", "Zaghouan (annexe)": "Zaghouan",
     "Gabès-Zarzis": "Gabès",
     "Ensemble du territoire (printed)": "Tunisie (total)",
 }
