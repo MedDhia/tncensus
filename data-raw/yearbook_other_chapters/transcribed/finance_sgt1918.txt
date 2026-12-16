@@ -1,0 +1,100 @@
+# Finances — SGT 1918
+# Droit de patente (pp. 156-157, view 89) and Taxe personnelle / Istitan (p. 136, view 79)
+
+@patente view=89 page=156 year=1918
+img: all
+cols: n c1 c2 c3 c4 c5 c6
+# Note: Mateur c6 is printed as '»' (0), giving row sum 412 vs printed n=413 (c6 column sum = 133).
+Aïn-Draham | 144 86 52 3 2 1 0
+L'Arad | 2473 2195 200 53 14 9 2
+Béja | 640 488 103 35 7 5 1
+Bizerte | 1401 1058 183 106 38 11 3
+Cap-Bon | 2340 2094 179 43 12 8 3
+Djérid | 523 441 56 25 1 0 0
+Fraichiches Majeurs | 327 230 62 29 6 0 0
+Gafsa | 409 331 50 18 6 3 1
+Hammama | 75 53 7 11 4 0 0
+Kairouan-Djelass | 1387 1288 67 25 5 1 1
+Kef (le)-Tadjerouine | 869 731 90 35 10 3 0
+Mateur | 413 298 70 30 10 3 0
+Medjez-el-Bab | 129 87 20 19 2 1 0
+Mahdia | 1782 1337 394 36 10 2 1
+Monastir | 840 756 49 22 8 2 1
+Nefzaoua | 391 355 30 6 0 0 0
+Ouled-Aoun - Ouled-Ayar | 328 295 15 13 4 0 0
+Ouerghemma | 732 519 166 41 6 0 0
+Sfax | 2794 2151 382 165 45 24 10
+La Skira | 18 17 1 0 0 0 0
+Souk-el-Arba | 1024 727 241 39 14 3 0
+Téboursouk | 450 368 63 16 1 2 0
+Zaghouan | 145 112 24 5 4 0 0
+Sousse | 2261 1763 258 122 50 25 15
+Tunis-banlieue | 832 704 98 25 4 0 0
+Tunis-ville | 6863 4206 1043 798 344 212 94
+Totaux | 29590 22690 3903 1720 607 315 133
+
+@patente view=89 page=157 year=1918
+img: all
+cols: c7 c8 c9 c10 c11 c12 c13 c14 c15 montant
+Aïn-Draham | 0 0 0 0 0 0 0 0 0 161500
+L'Arad | 0 0 0 0 0 0 0 0 0 1873000
+Béja | 0 1 0 0 0 0 0 0 0 736000
+Bizerte | 0 1 0 0 1 0 0 0 0 2112000
+Cap-Bon | 1 0 0 0 0 0 0 0 0 1791000
+Djérid | 0 0 0 0 0 0 0 0 0 399500
+Fraichiches Majeurs | 0 0 0 0 0 0 0 0 0 354500
+Gafsa | 0 0 0 0 0 0 0 0 0 418000
+Hammama | 0 0 0 0 0 0 0 0 0 105500
+Kairouan-Djelass | 0 0 0 0 0 0 0 0 0 909500
+Kef (le)-Tadjerouine | 0 0 0 0 0 0 0 0 0 743000
+Mateur | 1 0 0 0 0 0 0 0 0 544000
+Medjez-el-Bab | 0 0 0 0 0 0 0 0 0 170000
+Mahdia | 2 0 0 0 0 0 0 0 0 1595500
+Monastir | 1 1 0 0 0 0 0 0 0 746000
+Nefzaoua | 0 0 0 0 0 0 0 0 0 243500
+Ouled-Aoun - Ouled-Ayar | 1 0 0 0 0 0 0 0 0 285500
+Ouerghemma | 0 0 0 0 0 0 0 0 0 697000
+Sfax | 9 1 3 2 1 0 0 1 0 7008500
+La Skira | 0 0 0 0 0 0 0 0 0 10000
+Souk-el-Arba | 0 0 0 0 0 0 0 0 0 1011500
+Téboursouk | 0 0 0 0 0 0 0 0 0 372000
+Zaghouan | 0 0 0 0 0 0 0 0 0 139500
+Sousse | 16 5 2 4 0 0 0 0 1 8048000
+Tunis-banlieue | 1 0 0 0 0 0 0 0 0 656500
+Tunis-ville | 75 31 23 19 10 7 1 0 0 34620500
+Totaux | 107 40 28 25 12 7 1 1 1 65752000
+
+@taxe view=79 page=136 year=1918
+img: all
+cols: fr it uk es gr oth eur tun tot
+Aïn-Draham | 121 97 5 9 0 3 235 9309 9544
+L'Arad | 113 59 129 4 11 4 320 29560 29880
+Béja | 167 289 22 8 4 19 509 17637 18146
+Bizerte | 1586 713 122 10 7 48 2486 15322 17808
+Cap-Bon | 222 375 23 19 4 16 659 30335 30994
+Djérid | 30 1 4 0 0 0 35 12066 12101
+Fraichiches-Majeurs | 77 49 3 0 0 2 131 25379 25510
+Gafsa | 175 244 19 1 5 113 557 14618 15175
+Hammama | 38 103 5 1 2 4 153 14783 14936
+Kairouan | 65 34 10 1 3 4 118 17017 17135
+Djelass | 27 65 11 1 1 0 104 20684 20788
+Kef | 119 244 13 1 1 11 391 18008 18399
+Tadjerouine | 122 815 15 6 2 19 977 14080 15057
+Matmata | 7 3 3 0 1 0 14 6108 6122
+Mateur | 152 373 19 4 0 15 563 14253 14816
+Medjez-el-Bab | 149 139 6 3 1 7 305 10654 10959
+Mahdia | 34 41 27 0 0 2 104 18189 18293
+Souassi | 3 0 1 0 0 0 4 9753 9757
+Monastir | 72 40 39 6 1 3 161 20467 20628
+Nefzaoua | 2 0 0 0 0 0 2 8518 8520
+Ouled-Aoun | 10 4 1 1 0 0 16 8293 8309
+Ouled-Ayar | 25 3 1 0 0 0 29 8994 9023
+Ouerghemma | 40 8 16 0 2 13 79 30229 30308
+Sfax | 416 365 316 10 84 62 1253 33843 35096
+La Skhira | 2 1 0 0 0 0 3 5198 5201
+Souk-el-Arba | 199 534 21 7 4 128 893 22759 23652
+Téboursouk | 137 55 7 0 2 18 219 9880 10099
+Zaghouan | 123 185 11 0 1 26 346 10148 10494
+Sousse | 449 623 305 19 3 40 1439 29601 31040
+Tunis et Banlieue | 3907 7754 1929 132 102 741 14565 64352 78917
+TOTAUX | 8589 13216 3083 243 241 1298 26670 550037 576707

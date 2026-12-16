@@ -1,0 +1,240 @@
+# SGT 1918 — Health Finance & Medical Institutes
+# Source: sgt_1918_bc6p06xkhhr.pdf (pp. 42-47, 49, 50, 51, 53, 56-58; views 32-37, 39-40)
+# img: all
+
+[receipts_series views=32 pages=42-43 years=1911,1912,1913,1914,1915,1916,1917,1918]
+# Bracketed rows 1914-1918 combine concessions cimetieres Tunis + debit boissons + droit des pauvres + cimetieres suburbains = 28700
+Produit de la taxe sur les bons de poudre et permis de port et d'achat d'armes | 40800 | 43700 | 65200 | 65700 | 65700 | 65700 | 65700 | 65700
+Droits de la taxe par l'Assistance publique sur les décorations du Nichan-Iftikhar | 43700 | 44300 | 43100 | 43100 | 43100 | 43100 | 43100 | 43100
+Produit des amendes et condamnations prononcées par les Tribunaux français de Tunis en matière criminelle, correctionnelle et de simple police | 27300 | 31400 | 33300 | 34800 | 34800 | 34800 | 34800 | 34800
+Part de 50 % dans les produits des concessions dans les cimetières de Tunis | 6500 | 6500 | 7800 | ? | ? | ? | ? | ?
+Produit du droit de 5 francs sur les débits de boissons | 1500 | 1900 | 0 | ? | ? | ? | ? | ?
+Produit du droit des pauvres et recettes diverses | 20700 | 20900 | 18600 | 28700 | 28700 | 28700 | 28700 | 28700
+Produit des concessions dans les cimetières suburbains | Mémoire | Mémoire | 0 | ? | ? | ? | ? | ?
+Produit de la taxe sur les théâtres, cinémas, music-halls instituée par le décret du 20 décembre 1919 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 60000
+TOTAUX | 140500 | 148700 | 168000 | 172300 | 172300 | 172300 | 172300 | 232300
+
+[expenditure_series views=33 pages=44-45 years=1911,1912,1913,1914,1915,1916,1917,1918]
+# Note: Deuxieme Partie at bottom of p. 44-45 (1916 column): Reconstitution du fonds de reserve de la Societe francaise de bienfaisance de Tunis = 10000; Allocation a la Societe francaise de Tunis pour secours exceptionnels = 20000
+# Section A
+Infirmerie dispensaire de Nabeul | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600
+Infirmerie dispensaire de Medjez-el-Bab | 2400 | 2400 | 2400 | 2400 | 2400 | 2400 | 2400 | 2400
+Infirmerie dispensaire de Ferryville | 1000 | 1000 | 1000 | 1000 | 1000 | 1000 | 1000 | 1500
+Infirmerie dispensaire de Aïn-el-Asker | 1000 | 1000 | 1000 | 1000 | 1000 | 1000 | 1000 | 1000
+Infirmerie dispensaire de Kairouan | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100
+Infirmerie dispensaire de Béja | 2400 | 2400 | 2400 | 2400 | 2400 | 2400 | 2400 | 3000
+Infirmerie dispensaire de Mactar | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 300
+Infirmerie dispensaire de Grombalia | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600
+Infirmerie dispensaire de Tala | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100
+Infirmerie dispensaire de Monastir | 300 | 300 | 300 | 300 | 300 | 300 | 300 | 300
+Infirmerie dispensaire de Mahdia | 300 | 300 | 300 | 300 | 300 | 300 | 300 | 300
+Infirmerie dispensaire de Djerba | 300 | 300 | 300 | 300 | 300 | 300 | 300 | 300
+Infirmerie dispensaire de Kef | 400 | 400 | 400 | 400 | 400 | 400 | 400 | 400
+Infirmerie dispensaire de Enfidaville | 0 | 0 | 0 | 100 | 100 | 100 | 100 | 100
+Infirmerie dispensaire de Souk-el-Arba | 0 | 1000 | 1000 | 1000 | 1000 | 1000 | 1000 | 1000
+Infirmerie dispensaire de Zaghouan | 0 | 0 | 200 | 200 | 200 | 200 | 200 | 200
+Infirmerie dispensaire de Sousse | 0 | 0 | 200 | 600 | 600 | 600 | 600 | 1600
+Infirmerie dispensaire de Mateur | 0 | 0 | 0 | 2400 | 2400 | 2400 | 2400 | 3000
+Entretien d'enfants français en nourrice | 7500 | 7500 | 7500 | 8000 | 8000 | 8000 | 8000 | 8000
+Entretien d'aliénés français dans les asiles de la Métropole | 10000 | 10000 | 12500 | 17500 | 17500 | 17500 | 17500 | 25000
+Secours aux familles de militaires | 800 | 300 | 800 | 800 | 800 | 800 | 800 | 800
+Hospitalisation de sujets étrangers dans les hôpitaux tunisiens | 9000 | 7000 | 6000 | 5500 | 5500 | 5500 | 5500 | 5500
+Entretien des vieillards et incurables | 3000 | 3000 | 2500 | 3000 | 3000 | 3000 | 3000 | 3000
+Sourds-muets et aveugles : frais d'entretien de six personnes | 750 | 1000 | 1200 | 1800 | 1800 | 1800 | 1800 | 4000
+# Section B
+Société française de bienfaisance de Tunis | 55000 | 58000 | 58000 | 65000 | 65000 | 65000 | 65000 | 77000
+Société française de bienfaisance de Sousse | 4500 | 4400 | 4500 | 4500 | 4500 | 4500 | 4500 | 6000
+Société française de bienfaisance de Sfax | 4500 | 4400 | 5000 | 5000 | 5000 | 5000 | 5000 | 6000
+Société française de bienfaisance de La Goulette | 300 | 250 | 300 | 300 | 300 | 300 | 300 | 500
+Société française de bienfaisance de Bizerte | 6000 | 6000 | 6000 | 6000 | 6000 | 6000 | 6000 | 6500
+Société française de bienfaisance de Kairouan | 1000 | 1000 | 1000 | 1000 | 1000 | 1000 | 1000 | 1500
+Société italienne de bienfaisance de Tunis | 1000 | 900 | 1000 | 1000 | 1000 | 1000 | 1000 | 1000
+Société musulmane de bienfaisance de Tunis | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 500
+Société musulmane de bienfaisance de Bizerte | 200 | 200 | 200 | 200 | 200 | 200 | 200 | 200
+Société musulmane de bienfaisance de Sousse | 200 | 200 | 200 | 200 | 200 | 200 | 200 | 500
+Société musulmane de bienfaisance de Nabeul | 200 | 200 | 200 | 200 | 200 | 200 | 200 | 200
+Société musulmane de bienfaisance de Mahdia | 0 | 200 | 200 | 200 | 200 | 200 | 200 | 200
+Société musulmane de bienfaisance de Monastir | 0 | 0 | 200 | 200 | 200 | 200 | 200 | 200
+Société française des dames de Béja | 300 | 300 | 300 | 300 | 300 | 300 | 300 | 300
+Dispensaire des Dames de France de Tunis | 1200 | 1200 | 1200 | 1200 | 1200 | 1200 | 1200 | 1200
+Dispensaire de la Croix Rouge de Tunis | 0 | 1200 | 1200 | 1200 | 1200 | 1200 | 1200 | 1200
+Société internationale la « Croix Verte » de Tunis | 500 | 500 | 500 | 500 | 500 | 500 | 500 | 1000
+Société internationale la « Croix Verte » de Bizerte | 250 | 250 | 250 | 250 | 250 | 250 | 250 | 500
+Clinique du Dr Cuénod : service des indigents | 2400 | 2400 | 3000 | 3000 | 3000 | 3000 | 3000 | 3600
+Société de la Garderie Israélite de Tunis | 0 | 0 | 0 | 1000 | 1000 | 1000 | 1000 | 1000
+Subvention à l'Hôpital israélite de Tunis | 12000 | 12000 | 12000 | 12000 | 12000 | 12000 | 12000 | 12000
+Asile de vieillards israélites de Tunis | 600 | 600 | 600 | 600 | 600 | 600 | 600 | 600
+Société des cuisines populaires israélites | 600 | 1000 | 1000 | 2500 | 2500 | 2500 | 2500 | 4000
+Cantines scolaires | 0 | 1000 | 1000 | 1000 | 1000 | 1000 | 1000 | 2000
+Ferryville : Secours aux indigents | 300 | 300 | 300 | 300 | 300 | 300 | 300 | 300
+Djerba : Secours aux indigents | 300 | 300 | 300 | 300 | 300 | 300 | 300 | 300
+Le Fourneau des pauvres | 0 | 1000 | 1500 | 2500 | 2500 | 2500 | 2500 | 4000
+Cuisines populaires musulmanes | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4000
+# Section C
+Fonds de réserve | 7025 | 7435 | 7400 | 8615 | 8615 | 8615 | 8615 | 11615
+Dépenses imprévues. Cas particuliers | 1975 | 3065 | 19650 | 2735 | 2735 | 2735 | 2735 | 21285
+TOTAUX | 140500 | 148700 | 168000 | 172300 | 172300 | 172300 | 172300 | 232300
+
+[societies views=34 pages=46-47 caisse_debut=1918-01-01 caisse_fin=1919-01-01]
+# Note: Centimes in TOTAL Recettes column (p. 46 right edge) are clipped at the gutter; marked with .?
+# Note: Societe francaise de Tunis printed dep_total = 112288.85 (sum of components = 112291.85)
+Société de Bienfaisance Française de Tunis | 19820.55 | 4023.70 | 77000 | 30366.10 | 131210.? | 7685.65 | 56161.85 | 34206.10 | 1477 | 8744.50 | 4016.75 | 112288.85 | 18921.50 | 5194 | 16127 | 6952 | 64
+Société de Bienfaisance Française de Sousse | 195.35 | 2 | 5000 | 264 | 5461.? | 28.50 | 2834.50 | 0 | 1471 | 788 | 0 | 5122 | 339.35 | 1473 | 687 | 41 | 18
+Société de Bienfaisance Française de Sfax | 3656.80 | 210 | 6000 | 0 | 9866.? | 1059.80 | 3081.50 | 1640 | 0 | 0 | 0 | 5781.20 | 4085.40 | 252 | 220 | 0 | 41
+Société de Bienfaisance Française de La Goulette | 399.02 | 505 | 500 | 111 | 1515.? | 0 | 586 | 0 | 0 | 214.40 | 56.50 | 856.90 | 658.12 | 34 | 699 | 17 | 0
+Société de Bienfaisance Française de Bizerte | 3424.40 | 542 | 6500 | 408.75 | 10575.? | 1020 | 6768.90 | 0 | 0 | 0 | 113.95 | 7902.85 | 2672.30 | 221 | 3285 | 0 | 8
+Société de Bienfaisance Française de Kairouan | 126.45 | 40 | 1500 | 32 | 1698.? | 77.85 | 1540.30 | 0 | 0 | 0 | 0 | 1618.15 | 80.30 | 62 | 59 | 0 | 3
+Société de Bienfaisance Italienne de Tunis | 1349.15 | 9789.70 | 1000 | 14033 | 26171.? | 3429 | 13049 | 5178 | 0 | 2456.90 | 1043.60 | 24857.40 | 1314.45 | 6128 | 7118 | 3220 | 224
+Société Musulmane de Bienfaisance de Tunis | 2928.90 | 18038.75 | 500 | 7615 | 29082.? | 1010.75 | 1907.10 | 3556.95 | 0 | 748.10 | 2577.70 | 18800.60 | 10282.05 | 418 | 436 | 966 | 0
+Société Musulmane de Bienfaisance de Bizerte | 1498.30 | 4789.65 | 200 | 762 | 7249.? | 27.10 | 1868.25 | 370 | 0 | 141.60 | 0 | 2406.95 | 4843 | 1048 | 312 | 7 | 14
+Société Musulmane de Bienfaisance de Sousse | 1493 | 1389.20 | 500 | 900 | 4282.? | 183.40 | 2542.50 | 384 | 0 | 104 | 445.30 | 3659.20 | 623.66 | 1000 | 1000 | 13 | 3
+Société Musulmane de Bienfaisance de Nabeul | 1048.85 | 100 | 200 | 911.95 | 2260.? | 195.30 | 65.55 | 0 | 0 | 0 | 1409.60 | 1670.60 | 590.35 | 634 | 113 | 0 | 1
+Société Musulmane de Bienfaisance de Mahdia | 150 | 0 | 0 | 0 | 150 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 150 | 0 | 0 | 0 | 0
+Société Musulmane de Bienfaisance de Monastir | 1728.50 | 0 | 200 | 2803.30 | 4731.? | 240 | 0 | 3487 | 0 | 0 | 0 | 3727 | 1004.80 | 72 | 0 | 0 | 0
+Société Musulmane de Bienfaisance de Kairouan | 45.30 | 25 | 0 | 0 | 70.? | 0 | 6.20 | 0 | 0 | 0 | 0 | 6.20 | 64.10 | 0 | 0 | 0 | 0
+Société Internationale « La Croix Verte » de Bizerte | 1958.15 | 15 | 500 | 872.10 | 3345.? | 880.65 | 0 | 0 | 0 | 0 | 28.20 | 908.85 | 2436.40 | 38 | 0 | 0 | 0
+Clinique Dr Cuénod | 0 | 1800 | 3600 | 4554.75 | 9954.? | 6251.90 | 3702.85 | 0 | 0 | 0 | 0 | 9954.75 | 0 | 5498 | 0 | 0 | 0
+Garderie Israélite | 6536.55 | 7672.50 | 2000 | 3628.50 | 19837.? | 2015.05 | 5039.50 | 0 | 0 | 0 | 606.10 | 7660.65 | 12176.90 | 80 | 31200 | 0 | 0
+Cantines scolaires | 834.85 | 0 | 2000 | 6000 | 8834.? | 0 | 6885 | 0 | 0 | 0 | 0 | 6885 | 1946.85 | 423 | 0 | 0 | 0
+« Dames Françaises » de Béja | 1540.90 | 550.15 | 300 | 468 | 2859.? | 10.55 | 978.05 | 27.20 | 0 | 40.25 | 77.50 | 1133.55 | 1725.50 | 48 | 13 | 2 | 0
+Fourneau des Pauvres | 1471.15 | 5706 | 4000 | 14665.45 | 25842.? | 4398.15 | 18380.65 | 0 | 0 | 0 | 1033.20 | 23812 | 2030.60 | 25000 | 0 | 0 | 0
+Cuisines Populaires israélites | 1441.15 | 2524.95 | 4000 | 25247.50 | 33213.? | 7502.75 | 20633.45 | 0 | 0 | 0 | 3394.30 | 31530.50 | 1683.10 | 450 | 210000 | 0 | 0
+Cuisines Populaires musulmanes | 8842.35 | 809.55 | 4000 | 59270.20 | 72922.? | 9394.50 | 48773.25 | 0 | 0 | 0 | 0 | 58167.75 | 14754.35 | 3525 | 0 | 0 | 0
+TOTAUX | 60186.67 | 58533.15 | 119500 | 172913.60 | 411133.? | 54440.90 | 194804.40 | 48849.25 | 2948 | 12934.75 | 14802.70 | 328750 | 82383.08 | 51598 | 264269 | 11218 | 376
+
+[day_cost view=35 page=49 hospital=civil]
+1918 | 67875 | 4647 | 32858 | 9509 | 114889 | 519380.55 | 7.1614
+
+[day_cost view=36 page=50 hospital=sadiki]
+1916 | 70971 | 37292 | 2562 | 110825 | 240256.47 | 3.385
+1917 | 73503 | 37866 | 2555 | 113924 | 243876.73 | 3.331
+1918 | 73846 | 38762 | 2555 | 115163 | 310005.55 | 4.198
+
+[day_cost view=36 page=51 hospital=rabta]
+1916 | 3337 | 2457 | 1065 | 6659 | 26660.38 | 7.98
+1917 | 3391 | 2561 | 1279 | 7631 | 34215.76 | 9.025
+1918 | 3985 | 3286 | 1792 | 9063 | 42194.95 | 10.588
+
+[hospital_finance view=37 page=53]
+Medjez-el-Bab | 0 | 2500 | 2400 | 2000 | 1000 | 1169 | 6301.41 | 15370.41 | 18747.81
+Béja | 400 | 5500 | 3000 | 4000 | 2400 | 1295.75 | 6298.21 | 22893.96 | 20501.31
+Kef | 0 | 11000 | 400 | 2500 | 2400 | 3378.75 | 40 | 19718.75 | 16888.33
+Sousse | 10000 | 12000 | 1600 | 10000 | 3000 | 24911.84 | 0 | 61511.84 | 57986.48
+Mahdia | 0 | 0 | 0 | 0 | 0 | 0 | 12000 | 12000 | 7699.11
+Souk-el-Arba | 1200 | 5000 | 1000 | 0 | 2400 | 10075 | 872 | 20547 | 23712.60
+Monastir | 0 | 7000 | 300 | 0 | 1200 | 420 | 11556.18 | 20476.18 | 10045.29
+Nabeul | 0 | 4500 | 600 | 4500 | 2400 | 3751.25 | 75.50 | 15826.75 | 16895.34
+Mateur | 400 | 4000 | 3000 | 2000 | 2000 | 2781.75 | 5 | 14186.75 | 15497.50
+Kairouan | 5000 | 4500 | 100 | 10100 | 5000 | 1545.25 | 44195.61 | 70440.86 | 31304.44
+Grombalia | 0 | 0 | 0 | 0 | 0 | 0 | 3990.33 | 3990.33 | 1683.16
+Tala | 0 | 2500 | 100 | 0 | 0 | 0 | 15 | 2615 | 1423.10
+Zaghouan | 0 | 2300 | 200 | 360 | 0 | 0 | 2636.65 | 5496.65 | 3754.13
+Djerba | 1312.50 | 1400 | 300 | 0 | 4000 | 1049.50 | 116.95 | 8178.95 | 7905.06
+Mactar | 0 | 5100 | 300 | 2000 | 0 | 1346.50 | 2531.90 | 11278.40 | 3959.85
+Ferryville | 2400 | 1500 | 2720 | 0 | 0 | 0 | 522 | 7142 | 8105.24
+Médenine et annexes | 14210 | 8180 | 0 | 0 | 0 | 686.80 | 3673.43 | 26750.23 | 26697.31
+TOTAL | 34922.50 | 76980 | 16020 | 37460 | 25800 | 52411.39 | 94830.17 | 338424.06 | 272806.06
+
+[institute_budget view=39 page=56 institute=pasteur]
+RECETTES | Subventions de l'Etat | 55200
+RECETTES | Subventions particulières | 19650
+RECETTES | Ventes de produits | 40702.75
+RECETTES | TOTAL DES RECETTES | 113542.75
+DEPENSES | Personnel | 38746
+DEPENSES | Personnel subalterne | 13276.40
+DEPENSES | Fonctionnement des Services | 61506
+DEPENSES | TOTAL DES DEPENSES | 113528.40
+
+[pasteur_products view=39 page=56]
+# Service antirabique
+Nombre total des personnes traitées | personnes | 785
+Mordues en Tunisie | personnes | 638
+Mordues en Algérie | personnes | 145
+Mordues ailleurs | personnes | 2
+# Service des analyses
+Nombre total des analyses pratiquées | analyses | 8456
+Analyses d'eaux | analyses | 543
+Examens de crachats pour la recherche du bacille tuberculeux | analyses | 262
+Examens de fausses membranes pour la recherche du bacille diphtérique | analyses | 153
+Examens de sang sur lames (hématozoaires du paludisme, spirilles de la fièvre récurrente) | analyses | 137
+Sérodiagnostics des fièvres typhoïde et paratyphoïde | analyses | 490
+Sérodiagnostic de la fièvre méditerranéenne | analyses | 118
+Recherche du méningocoque dans le liquide céphalo-rachidien | analyses | 46
+Réactions de fixation pour le diagnostic de la syphilis | analyses | 338
+Diagnostics expérimentaux de rage par l'inoculation au cobaye | analyses | 108
+Recherche du gonocoque dans le pus uréthral ou vaginal | analyses | 59
+Hémocultures | analyses | 10
+Recherche de l'amibe dysentérique dans les selles | analyses | 20
+Recherche du bacille dysentérique dans les selles | analyses | 17
+Liquides pleuraux et péritonéaux, pus divers | analyses | 15
+Diagnostic du kala-azar par ponctions de la rate | analyses | 9
+Analyses de vins | analyses | 43
+Analyses histologiques : Tumeurs | analyses | 29
+Analyses histologiques : Sang | analyses | 46
+Analyses histologiques : Selles | analyses | 6
+Détermination de parasites : Intestinaux ou non | analyses | 12
+Analyses chimiques : Urines | analyses | 607
+Analyses chimiques : Lait | analyses | 8
+Analyses chimiques : Urée dans le sang | analyses | 249
+Analyses chimiques : Hémoglobine | analyses | 15
+# Centre vaccinogène
+Vaccin antivariolique, doses préparées et distribuées | doses | 84874
+# Service des vaccins microbiens
+Vaccin antigonococcique | doses | 3662
+Vaccin antistaphylococcique | doses | 1994
+Vaccin anticoquelucheux | doses | 1564
+Vaccin antityphoïdique préventif | doses | 77
+Vaccin antityphoïdique curatif | doses | 358
+Vaccin antiméditerranéen | doses | 90
+# Sérums thérapeutiques préparés à l'Institut
+Sérum antidiphtérique | flacons | 1057
+# Produits divers non préparés à l'Institut
+Sérum antistreptococcique | flacons | 565
+Sérum antitétanique | flacons | 383
+Sérum antidysentérique | flacons | 194
+Sérum antiméningococcique | flacons | 133
+Sérum antivenimeux | flacons | 125
+Tuberculine diluée | doses | 69
+Tuberculine brute | cent. cubes | 58
+# Service des fermentations
+Levures sélectionnées | litres | 2289
+Levain pour la panification | litres | 10
+# Service de la peste
+Nombre de rats examinés | rats | 1067
+
+[institute_budget view=39 page=57 institute=arloing]
+RECETTES | Subvention de l'Etat | 9500
+RECETTES | Ventes de produits | 12614.85
+RECETTES | Recettes diverses | 15097.78
+RECETTES | TOTAL DES RECETTES | 37212.63
+DEPENSES | Personnel | 11322.42
+DEPENSES | Dépenses diverses | 21013.63
+DEPENSES | TOTAL DES DEPENSES | 32336.05
+
+[arloing_doses view=40 page=58]
+c) Doses de sérums distribuées | Janvier | 0 | 0 | 13500 | 130
+c) Doses de sérums distribuées | Février | 0 | 9 | 0 | 30
+c) Doses de sérums distribuées | Mars | 0 | 2 | 0 | 200
+c) Doses de sérums distribuées | Avril | 0 | 2 | 0 | 0
+c) Doses de sérums distribuées | Mai | 0 | 8 | 0 | 0
+c) Doses de sérums distribuées | Juin | 2400 | 0 | 4750 | 0
+c) Doses de sérums distribuées | Juillet | 0 | 0 | 0 | 70
+c) Doses de sérums distribuées | Août | 0 | 0 | 0 | 0
+c) Doses de sérums distribuées | Septembre | 0 | 0 | 0 | 0
+c) Doses de sérums distribuées | Octobre | 0 | 0 | 0 | 0
+c) Doses de sérums distribuées | Novembre | 0 | 0 | 0 | 0
+c) Doses de sérums distribuées | Décembre | 0 | 0 | 0 | 0
+c) Doses de sérums distribuées | TOTAUX | 2400 | 21 | 18250 | 430
+d) Doses de vaccins distribuées | Janvier | 3300 | 1120 | 0 | 0
+d) Doses de vaccins distribuées | Février | 0 | 1875 | 930 | 0
+d) Doses de vaccins distribuées | Mars | 0 | 970 | 875 | 0
+d) Doses de vaccins distribuées | Avril | 0 | 3988 | 310 | 0
+d) Doses de vaccins distribuées | Mai | 0 | 3285 | 170 | 500
+d) Doses de vaccins distribuées | Juin | 5890 | 2580 | 965 | 0
+d) Doses de vaccins distribuées | Juillet | 0 | 1840 | 1050 | 375
+d) Doses de vaccins distribuées | Août | 0 | 680 | 2050 | 350
+d) Doses de vaccins distribuées | Septembre | 3000 | 0 | 2433 | 0
+d) Doses de vaccins distribuées | Octobre | 3500 | 160 | 450 | 0
+d) Doses de vaccins distribuées | Novembre | 0 | 160 | 602 | 0
+d) Doses de vaccins distribuées | Décembre | 2500 | 75 | 1150 | 0
+d) Doses de vaccins distribuées | TOTAUX | 18190 | 16733 | 10985 | 1225
