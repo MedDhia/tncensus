@@ -1,0 +1,221 @@
+# SGT 1913 — Education Summary
+# Source: sgt_1913_bc6p06z339b.pdf (pp. 40-42, 48-51; views 40-42, 48-51)
+# Note: in [establishments], Ecole Jules-Ferry and Ecole normale d'institutrices share bracketed staff 69 / 4 / 73 (placed on Ecole Jules-Ferry, 0 on Ecole normale d'institutrices).
+# Note: in [adult_courses], Totaux row prints 1.364 for Français aux indigènes (sum of rows = 1364) and 2.581 for TOTAUX (sum of row totals = 2581).
+# img: all
+
+[exams views=50,51 pages=50-51 year=1913]
+Certificat d'études primaires élémentaires | Français | 315 | 246 | 561 | 245 | 138 | 383
+Certificat d'études primaires élémentaires | Musulmans | 348 | 1 | 349 | 191 | 0 | 191
+Certificat d'études primaires élémentaires | Israélites | 162 | 98 | 260 | 104 | 53 | 157
+Certificat d'études primaires élémentaires | Italiens | 90 | 50 | 140 | 58 | 25 | 83
+Certificat d'études primaires élémentaires | Maltais | 45 | 17 | 62 | 31 | 7 | 38
+Certificat d'études primaires élémentaires | Divers | 13 | 5 | 18 | 9 | 3 | 12
+Certificat d'études primaires élémentaires | Totaux | 973 | 417 | 1390 | 638 | 226 | 864
+Certificat d'études primaires supérieures | Français | 21 | 0 | 21 | 12 | 0 | 12
+Certificat d'études primaires supérieures | Musulmans | 4 | 0 | 4 | 1 | 0 | 1
+Certificat d'études primaires supérieures | Israélites | 0 | 0 | 0 | 0 | 0 | 0
+Certificat d'études primaires supérieures | Italiens | 1 | 0 | 1 | 0 | 0 | 0
+Certificat d'études primaires supérieures | Maltais | 0 | 0 | 0 | 0 | 0 | 0
+Certificat d'études primaires supérieures | Divers | 0 | 0 | 0 | 0 | 0 | 0
+Certificat d'études primaires supérieures | Totaux | 26 | 0 | 26 | 13 | 0 | 13
+Brevet élémentaire | Français | 62 | 133 | 195 | 16 | 37 | 53
+Brevet élémentaire | Musulmans | 29 | 0 | 29 | 8 | 0 | 8
+Brevet élémentaire | Israélites | 9 | 40 | 49 | 4 | 9 | 13
+Brevet élémentaire | Italiens | 10 | 12 | 22 | 1 | 3 | 4
+Brevet élémentaire | Maltais | 5 | 4 | 9 | 0 | 0 | 0
+Brevet élémentaire | Divers | 1 | 0 | 1 | 1 | 0 | 1
+Brevet élémentaire | Totaux | 116 | 189 | 305 | 30 | 49 | 79
+Brevet supérieur | Français | 17 | 32 | 49 | 13 | 10 | 23
+Brevet supérieur | Musulmans | 0 | 0 | 0 | 0 | 0 | 0
+Brevet supérieur | Israélites | 1 | 2 | 3 | 0 | 2 | 2
+Brevet supérieur | Italiens | 0 | 2 | 2 | 0 | 1 | 1
+Brevet supérieur | Maltais | 0 | 0 | 0 | 0 | 0 | 0
+Brevet supérieur | Divers | 0 | 1 | 1 | 0 | 1 | 1
+Brevet supérieur | Totaux | 18 | 37 | 55 | 13 | 14 | 27
+Diplôme d'études secondaires commerciales | Français | 3 | 0 | 3 | 3 | 0 | 3
+Diplôme d'études secondaires commerciales | Musulmans | 0 | 0 | 0 | 0 | 0 | 0
+Diplôme d'études secondaires commerciales | Israélites | 2 | 0 | 2 | 2 | 0 | 2
+Diplôme d'études secondaires commerciales | Italiens | 1 | 0 | 1 | 1 | 0 | 1
+Diplôme d'études secondaires commerciales | Maltais | 2 | 0 | 2 | 1 | 0 | 1
+Diplôme d'études secondaires commerciales | Divers | 1 | 0 | 1 | 1 | 0 | 1
+Diplôme d'études secondaires commerciales | Totaux | 9 | 0 | 9 | 8 | 0 | 8
+Diplôme de fin d'études secondaires du Collège Sadiki | Musulmans | 4 | 0 | 4 | 3 | 0 | 3
+Diplôme de fin d'études secondaires du Collège Sadiki | Totaux | 4 | 0 | 4 | 3 | 0 | 3
+Baccalauréats | Français | 83 | 15 | 98 | 60 | 13 | 73
+Baccalauréats | Musulmans | 12 | 0 | 12 | 7 | 0 | 7
+Baccalauréats | Israélites | 28 | 0 | 28 | 10 | 0 | 10
+Baccalauréats | Italiens | 7 | 0 | 7 | 1 | 0 | 1
+Baccalauréats | Maltais | 0 | 0 | 0 | 0 | 0 | 0
+Baccalauréats | Divers | 3 | 0 | 3 | 2 | 0 | 2
+Baccalauréats | Totaux | 133 | 15 | 148 | 80 | 13 | 93
+Examens d'arabe : Certificat d'arabe parlé | Français | 90 | 30 | 120 | 67 | 23 | 90
+Examens d'arabe : Certificat d'arabe parlé | Musulmans | 0 | 0 | 0 | 0 | 0 | 0
+Examens d'arabe : Certificat d'arabe parlé | Israélites | 6 | 4 | 10 | 5 | 4 | 9
+Examens d'arabe : Certificat d'arabe parlé | Italiens | 10 | 0 | 10 | 8 | 0 | 8
+Examens d'arabe : Certificat d'arabe parlé | Maltais | 3 | 1 | 4 | 2 | 1 | 3
+Examens d'arabe : Certificat d'arabe parlé | Divers | 0 | 0 | 0 | 0 | 0 | 0
+Examens d'arabe : Certificat d'arabe parlé | Totaux | 109 | 35 | 144 | 82 | 28 | 110
+Examens d'arabe : Brevet élémentaire | Français | 20 | 1 | 21 | 6 | 0 | 6
+Examens d'arabe : Brevet élémentaire | Musulmans | 37 | 0 | 37 | 12 | 0 | 12
+Examens d'arabe : Brevet élémentaire | Israélites | 4 | 0 | 4 | 1 | 0 | 1
+Examens d'arabe : Brevet élémentaire | Italiens | 1 | 0 | 1 | 0 | 0 | 0
+Examens d'arabe : Brevet élémentaire | Maltais | 0 | 0 | 0 | 0 | 0 | 0
+Examens d'arabe : Brevet élémentaire | Divers | 0 | 0 | 0 | 0 | 0 | 0
+Examens d'arabe : Brevet élémentaire | Totaux | 62 | 1 | 63 | 19 | 0 | 19
+Examens d'arabe : Diplôme supérieur | Français | 2 | 0 | 2 | 0 | 0 | 0
+Examens d'arabe : Diplôme supérieur | Musulmans | 2 | 0 | 2 | 0 | 0 | 0
+Examens d'arabe : Diplôme supérieur | Divers | 0 | 0 | 0 | 0 | 0 | 0
+Examens d'arabe : Diplôme supérieur | Totaux | 4 | 0 | 4 | 0 | 0 | 0
+
+[establishments view=40 page=40 year=1913]
+# cols: classes staff_fr staff_ar staff_div staff_tot fr_g fr_f mus_g mus_f isr_g isr_f it_g it_f mal_g mal_f div_g div_f tot_g tot_f tot_gen
+Lycée Carnot | 47 | 61 | 0 | 22 | 83 | 661 | 0 | 107 | 0 | 284 | 0 | 70 | 0 | 13 | 0 | 31 | 0 | 1166 | 0 | 1166
+Ecole Jules-Ferry | 29 | 69 | 0 | 4 | 73 | 0 | 676 | 0 | 5 | 0 | 167 | 0 | 43 | 0 | 11 | 0 | 24 | 0 | 926 | 926
+Ecole normale d'institutrices | 6 | 0 | 0 | 0 | 0 | 22 | 151 | 0 | 110 | 3 | 8 | 0 | 2 | 0 | 3 | 0 | 6 | 25 | 290 | 315
+Collège Alaoui | 11 | 19 | 0 | 5 | 24 | 202 | 0 | 96 | 0 | 28 | 0 | 7 | 0 | 5 | 0 | 4 | 0 | 342 | 0 | 342
+Ecole normale d'instituteurs | 12 | 11 | 1 | 4 | 16 | 141 | 5 | 93 | 0 | 0 | 0 | 2 | 0 | 4 | 0 | 0 | 0 | 240 | 5 | 245
+Collège Sadiki | 13 | 16 | 8 | 11 | 35 | 0 | 0 | 408 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 408 | 0 | 408
+Ecole professionle E.-Loubet | 7 | 17 | 0 | 13 | 30 | 121 | 0 | 19 | 0 | 8 | 0 | 30 | 0 | 4 | 0 | 0 | 0 | 182 | 0 | 182
+Totaux généraux | 125 | 193 | 9 | 59 | 261 | 1147 | 832 | 723 | 115 | 323 | 185 | 109 | 45 | 26 | 14 | 35 | 30 | 2363 | 1221 | 3584
+
+[libraries view=48 page=48 years=1912,1913]
+# Note: 3° Bibliothèque populaire de Tunis and Bibliothèques populaires de l'intérieur share bracketed Nombre de volumes = 39432 (placed on Tunis, 0 on intérieur).
+1° Bibliothèque publique de Tunis | 45000 | 11506 | 13254 | 31632 | 33265
+2° Bibliothèque circulante | 2882 | 366 | 231 | 724 | 464
+3° Bibliothèque populaire de Tunis | 39432 | 4151 | 3975 | 12453 | 11925
+3° Bibliothèques populaires de l'intérieur | 0 | 11703 | 12963 | 26613 | 29220
+TOTAUX | 87014 | 27726 | 30423 | 71422 | 74874
+
+[arabic_courses view=48 page=48 years=1912,1913]
+Cours élémentaire d'arabe parlé : 1re année | 162 | 150
+Cours élémentaire d'arabe parlé : 2e année | 88 | 62
+Cours élémentaire d'arabe écrit : 1re année | 123 | 95
+Cours élémentaire d'arabe écrit : 2e année | 87 | 75
+Cours élémentaire d'arabe écrit : section indigène | 73 | 0
+Cours supérieur d'arabe écrit | 60 | 40
+
+[music_school view=48 page=48 year=1913]
+Nombre d'élèves inscrits | 97 | 0 | 24 | 17 | 0 | 5 | 143
+Classe de piano | 49 | 0 | 17 | 13 | 0 | 3 | 82
+Classe de violon | 48 | 0 | 7 | 4 | 0 | 2 | 61
+
+[vocational view=49 page=49 year=1913]
+TUNIS : Ecole place Halfaouine | 70
+TUNIS : Ecole rue du Tribunal | 96
+TUNIS : Ecole rue du Trésor | 60
+TUNIS : Ecole place aux Moutons | 96
+TUNIS : Ecole rue El Monastiri (Cours spéciaux pour les apprentis) | 42
+Béja | 19
+Bizerte | 6
+Gabès | 25
+Gafsa | 4
+Grombalia | 2
+Kairouan | 20
+Ksar-Hellal | 28
+Mahdia | 5
+Manouba | 10
+Métlaoui | 31
+Potinville | 14
+Sfax | 27
+Souk-el-Arba | 3
+Sousse | 32
+Tabarca | 1
+Tébourba | 8
+TOTAL | 599
+
+[quranic view=49 page=49 year=1913]
+# cols: ecoles moueddebs eleves
+Tunis | 86 | 96 | 2450
+Tunis-banlieue | 29 | 29 | 273
+Aïn-Draham | 2 | 2 | 35
+Arad | 107 | 107 | 2771
+Béja | 36 | 36 | 452
+Bizerte | 33 | 33 | 923
+Cap-Bon | 92 | 92 | 1730
+Djemmal | 29 | 29 | 450
+Djendouba | 28 | 28 | 244
+Djerid | 116 | 116 | 1263
+Fraïchich | 7 | 7 | 118
+Gafsa | 32 | 32 | 470
+Hammama | 4 | 4 | 188
+Kairouan | 60 | 60 | 999
+Kef | 79 | 79 | 469
+Mahdia | 30 | 30 | 627
+Majeur | 31 | 31 | 159
+Mateur | 8 | 8 | 123
+Matmata | 24 | 24 | 289
+Medjez-el-Bab | 17 | 17 | 336
+Monastir | 32 | 32 | 923
+Nefzaoua | 35 | 35 | 701
+Ouerghemma | 35 | 35 | 627
+Ouled-Aoun | 39 | 39 | 392
+Ouled-Ayar | 22 | 22 | 226
+Oulad-bou-Salem | 16 | 16 | 148
+Regba | 18 | 18 | 147
+Sfax | 92 | 92 | 2476
+Skhira | 1 | 1 | 7
+Souassi | 1 | 1 | 79
+Sousse | 73 | 73 | 1685
+Tébourba | 8 | 8 | 135
+Téboursouk | 11 | 11 | 253
+Tadjerouine | 10 | 10 | 120
+Zaghouan | 11 | 11 | 200
+Zlass | 22 | 22 | 178
+TOTAUX | 1273 | 1283 | 22636
+
+[adult_courses view=41 page=41 year=1913]
+# cols: dessin stenographie perfectionnement francais_indigenes arabe_regulier arabe_parle geographie_comm comptabilite arabe_europeens totaux
+Tunis | 21 | 39 | 259 | 820 | 23 | 76 | 0 | 0 | 0 | 1238
+Armand-Colin | 0 | 0 | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 16
+Bardo | 0 | 0 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 10
+Béja | 0 | 0 | 0 | 0 | 0 | 15 | 0 | 0 | 0 | 15
+Ben-Gardane | 0 | 0 | 0 | 14 | 0 | 0 | 0 | 0 | 0 | 14
+Bizerte | 0 | 0 | 58 | 0 | 0 | 45 | 0 | 0 | 0 | 103
+Chenini | 0 | 0 | 0 | 27 | 0 | 0 | 0 | 0 | 0 | 27
+Deggache | 0 | 0 | 0 | 25 | 0 | 0 | 0 | 0 | 0 | 25
+Djerba | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 34 | 0 | 40
+Enfidaville | 0 | 0 | 45 | 0 | 0 | 0 | 0 | 0 | 0 | 45
+Feriana | 0 | 0 | 0 | 18 | 0 | 0 | 0 | 0 | 0 | 18
+Gabès | 0 | 0 | 0 | 50 | 0 | 19 | 0 | 0 | 0 | 69
+Gafsa | 0 | 0 | 0 | 54 | 0 | 0 | 0 | 0 | 0 | 54
+Ghardimaou | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 25 | 25
+Grombalia | 0 | 0 | 39 | 0 | 0 | 0 | 0 | 0 | 0 | 39
+Hammaïm | 0 | 0 | 30 | 0 | 0 | 0 | 0 | 0 | 0 | 30
+Kairouan | 0 | 0 | 30 | 0 | 0 | 50 | 0 | 0 | 0 | 80
+Kalaâ-Kebira | 0 | 0 | 0 | 37 | 0 | 0 | 0 | 0 | 0 | 37
+Le Kef | 0 | 0 | 21 | 0 | 0 | 45 | 0 | 0 | 0 | 66
+Kélibia | 0 | 0 | 26 | 0 | 0 | 0 | 0 | 0 | 0 | 26
+La Marsa | 0 | 0 | 0 | 24 | 0 | 0 | 0 | 0 | 0 | 24
+Médenine | 0 | 0 | 0 | 15 | 0 | 0 | 0 | 0 | 0 | 15
+Medjez-el-Bab | 0 | 0 | 0 | 13 | 0 | 0 | 0 | 0 | 0 | 13
+Métlaoui | 0 | 0 | 0 | 25 | 0 | 0 | 0 | 0 | 0 | 25
+Moknine | 0 | 0 | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 18
+Monastir | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 20 | 20
+Msaken | 0 | 0 | 0 | 29 | 0 | 0 | 0 | 0 | 0 | 29
+Nefta | 0 | 0 | 0 | 37 | 0 | 0 | 0 | 0 | 0 | 37
+Ras-el-Djebel | 0 | 0 | 0 | 25 | 0 | 0 | 0 | 0 | 0 | 25
+Reyville | 0 | 0 | 28 | 0 | 0 | 0 | 0 | 0 | 0 | 28
+Sfax | 27 | 0 | 41 | 38 | 0 | 43 | 0 | 0 | 0 | 149
+Sidi-Amor-ben-Salem | 0 | 0 | 0 | 19 | 0 | 0 | 0 | 0 | 0 | 19
+Soliman | 0 | 0 | 37 | 35 | 0 | 0 | 0 | 0 | 0 | 72
+Souk-el-Arba | 0 | 0 | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 15
+Sousse | 0 | 0 | 0 | 0 | 0 | 34 | 0 | 0 | 0 | 34
+Tatahouine | 0 | 0 | 0 | 23 | 0 | 0 | 0 | 0 | 0 | 23
+Tébourba | 0 | 0 | 0 | 20 | 0 | 13 | 0 | 0 | 0 | 33
+Tozeur | 0 | 0 | 0 | 25 | 0 | 0 | 0 | 0 | 0 | 25
+TOTAUX | 48 | 39 | 682 | 1364 | 23 | 340 | 6 | 34 | 45 | 2581
+
+[canteens view=42 page=42 years=1912,1913]
+Gratuites | 84909 | 130071
+Payantes | 46687 | 39067
+TOTAL | 131596 | 169138
+
+[quinquennial view=42 page=42]
+1885 | 1803 | 1168 | 2971 | 1334 | 349 | 1683 | 4654
+1890 | 5567 | 1679 | 7246 | 2484 | 1261 | 3745 | 10991
+1895 | 7625 | 1582 | 9207 | 3256 | 1478 | 4734 | 13941
+1900 | 8907 | 1819 | 10726 | 4700 | 1790 | 6490 | 17216
+1905 | 10799 | 2159 | 12958 | 6682 | 2119 | 8801 | 21759
+1910 | 17371 | 3101 | 20472 | 9516 | 2746 | 12262 | 32734
+1913 | 24498 | 3035 | 27533 | 12018 | 3243 | 15261 | 42794

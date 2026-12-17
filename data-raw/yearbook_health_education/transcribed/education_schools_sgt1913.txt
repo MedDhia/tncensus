@@ -1,0 +1,17 @@
+# SGT 1913 — Education Schools (Primary Public & Private by Inspection Circumscription)
+# Source: sgt_1913_bc6p06z339b.pdf (p. 40; view 40)
+# Note: Detailed per-locality school list is omitted in SGT 1913 (footnote 1: published separately by Direction Générale de l'Enseignement).
+# img: all
+
+@ primary_public sector=public level=primary cols=classes,staff_fr,staff_ar,staff_div,staff_tot,boys,girls,gen table=a)_Ecoles_primaires_publiques
+Tunis-Est | 185 | 183 | 14 | 12 | 209 | 610 | 738 | 1137 | 204 | 606 | 1263 | 1032 | 1179 | 317 | 257 | 18 | 32 | 3720 | 3673 | 7393
+Tunis-Ouest | 159 | 157 | 22 | 5 | 184 | 955 | 712 | 2056 | 119 | 151 | 110 | 1223 | 1178 | 213 | 105 | 14 | 27 | 4612 | 2251 | 6863
+Bizerte | 150 | 138 | 13 | 5 | 156 | 838 | 695 | 884 | 35 | 312 | 288 | 791 | 826 | 34 | 23 | 10 | 18 | 2869 | 1885 | 4754
+Sousse | 159 | 141 | 42 | 20 | 203 | 369 | 358 | 3279 | 410 | 430 | 506 | 319 | 338 | 117 | 87 | 13 | 6 | 4527 | 1705 | 6232
+Sfax | 117 | 123 | 29 | 5 | 157 | 353 | 328 | 2551 | 132 | 376 | 285 | 264 | 248 | 234 | 238 | 48 | 52 | 3826 | 1283 | 5109
+Totaux généraux | 770 | 742 | 120 | 47 | 909 | 3125 | 2831 | 9907 | 900 | 1875 | 2452 | 3629 | 3769 | 915 | 710 | 103 | 135 | 19554 | 10797 | 30351
+
+@ primary_private sector=private level=primary cols=classes,staff_fr,staff_ar,staff_div,staff_tot,boys,girls,gen table=b)_Ecoles_privees
+Ecoles privées | 95 | 90 | 5 | 51 | 146 | 428 | 643 | 12 | 521 | 113 | 188 | 282 | 417 | 45 | 162 | 14 | 22 | 894 | 1953 | 2847
+Ecoles de l'Alliance Israélite subvention. | 70 | 64 | 0 | 23 | 87 | 49 | 26 | 19 | 0 | 2036 | 1244 | 33 | 12 | 0 | 3 | 4 | 5 | 2141 | 1290 | 3431
+Totaux généraux | 165 | 154 | 5 | 74 | 233 | 477 | 669 | 31 | 521 | 2149 | 1432 | 315 | 429 | 45 | 165 | 18 | 27 | 3035 | 3243 | 6278

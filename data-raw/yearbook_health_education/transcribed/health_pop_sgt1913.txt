@@ -1,0 +1,155 @@
+# SGT 1913 — Health Population & Sanitary Statistics
+# Source: sgt_1913_bc6p06z339b.pdf (pp. 30-36; views 30-36)
+# img: all
+# Note: in @civil_population 1913, payants + indigents = 28340 + 47635 = 75975 vs printed total 75795 (digit transposition).
+# Note: in @sadiki_population, Personnel non nourri 1913 prints 3650 vs 3850 in @day_cost; difference prints 10 (3660 - 3650).
+# Note: in @rabta_population, Journées de malades 1912 prints 5146 (vs 3463 in @day_cost); Effectif moyen journalier difference prints 5.46 (14.06 - 8.6 = 5.46); Durée moyenne prints 13.686 / 22.11 / +8.424.
+# Note: @interior is omitted in SGT 1913.
+
+@civil_population view=30 page=30 years=1912,1913
+Journées de malades ; 74001 ; 75795 ; 1794 ; 0
+Journées de malades payants ; 26709 ; 28340 ; 1631 ; 0
+Journées de malades indigents ; 47292 ; 47635 ; 343 ; 0
+Nombre d'admissions ; 2172 ; 2316 ; 144 ; 0
+Effectif moyen journalier ; 205.5 ; 208.2 ; 2.7 ; 0
+Durée moyenne de séjour par malade ; 34.07 ; 33 ; 0 ; 1.07
+Journées du Personnel nourri ; 32004 ; 32150 ; 146 ; 0
+Journées du Personnel non nourri ; 8004 ; 8108 ; 104 ; 0
+
+@civil_ward_days view=30 page=30 years=1912,1913
+A ; 7312 ; 8457 ; 1145 ; 0
+B ; 10964 ; 11109 ; 145 ; 0
+C ; 5601 ; 5924 ; 323 ; 0
+D ; 6664 ; 6732 ; 68 ; 0
+G ; 7913 ; 7956 ; 43 ; 0
+H ; 8037 ; 8725 ; 688 ; 0
+Maternité ; 11972 ; 9578 ; 0 ; 2394
+Nerveux ; 6392 ; 5897 ; 0 ; 495
+Enfants ; 6885 ; 8225 ; 1340 ; 0
+Contagieux ; 74 ; 131 ; 57 ; 0
+Nord ; 834 ; 1439 ; 605 ; 0
+Dispensaire ; 1353 ; 1622 ; 269 ; 0
+TOTAUX ; 74001 ; 75795 ; 4683 ; 2889
+
+@civil_movements view=31 page=31
+1913 ; 873 ; 890 ; 553 ; 2316 ; 794 ; 844 ; 520 ; 2158 ; 79 ; 46 ; 33 ; 158
+
+@civil_births view=31 page=31 year=1913
+Légitimes ; 60 ; 71 ; 131
+Illégitimes ; 17 ; 14 ; 31
+TOTAUX ; 77 ; 85 ; 162
+
+@sadiki_movements view=32 page=32
+1912 ; 2420 ; 477 ; 209 ; 2806 ; 1898 ; 459 ; 204 ; 2561 ; 222 ; 18 ; 5 ; 245 ; 2
+1913 ; 2279 ; 476 ; 196 ; 2951 ; 2051 ; 456 ; 187 ; 2694 ; 228 ; 20 ; 9 ; 257 ; 3
+
+@sadiki_population view=32 page=32 years=1912,1913
+Journées de malades ; 75680 ; 73036 ; 0 ; 2644
+Journées de malades payants ; 19868 ; 17549 ; 0 ; 2319
+Journées de malades indigents ; 55812 ; 55487 ; 0 ; 325
+Nombre d'admissions ; 2595 ; 2736 ; 141 ; 0
+Effectif moyen journalier ; 206.78 ; 200.10 ; 0 ; 6.68
+Durée moyenne du séjour par malade ; 26.97 ; 26.70 ; 0 ; 0.27
+Journées du Personnel nourri ; 30295 ; 30660 ; 365 ; 0
+Journées du Personnel non nourri ; 3660 ; 3650 ; 0 ; 10
+
+@sadiki_consultations view=33 page=33
+1905 ; 31911 ; 1125
+1906 ; 33176 ; 1490
+1907 ; 35499 ; 873
+1908 ; 36569 ; 1266
+1909 ; 46087 ; 1178
+1910 ; 24584 ; 1482
+1911 ; 20542 ; 1047
+1912 ; 32390 ; 1135
+1913 ; 39905 ; 1445
+
+@rabta_movements view=33 page=33
+1912 ; 341 ; 14 ; 21 ; 376 ; 303 ; 10 ; 16 ; 329 ; 35 ; 4 ; 5 ; 44
+1913 ; 130 ; 6 ; 6 ; 142 ; 101 ; 5 ; 5 ; 111 ; 27 ; 1 ; 1 ; 29
+
+@rabta_population view=34 page=34 years=1912,1913
+Journées de malades ; 5146 ; 3141 ; 0 ; 2005
+Journées de malades payants ; 438 ; 398 ; 0 ; 40
+Journées de malades indigents ; 4708 ; 2743 ; 0 ; 1965
+Nombre d'admissions ; 376 ; 142 ; 0 ; 234
+Effectif moyen journalier ; 14.06 ; 8.6 ; 0 ; 5.46
+Durée moyenne du séjour par malade ; 13.686 ; 22.11 ; 8.424 ; 0
+Journées du Personnel nourri ; 2040 ; 2530 ; 490 ; 0
+Journées du Personnel non nourri ; 1630 ; 1774 ; 144 ; 0
+
+@rabta_diseases view=34 page=34 year=1913
+Peste ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0
+Variole ; 0 ; 2 ; 0 ; 0 ; 0 ; 0 ; 2
+Typhus exanthématique ; 0 ; 2 ; 0 ; 0 ; 0 ; 0 ; 2
+Fièvre récurrente ; 0 ; 25 ; 0 ; 0 ; 0 ; 0 ; 25
+Méningite cérébro-spinale ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0
+Autres maladies ; 1 ; 110 ; 0 ; 0 ; 2 ; 0 ; 113
+TOTAUX ; 1 ; 139 ; 0 ; 0 ; 2 ; 0 ; 142
+
+@rabta_months view=34 page=34 year=1913
+Janvier ; 0 ; 13 ; 0 ; 0 ; 1 ; 0 ; 14
+Février ; 0 ; 17 ; 0 ; 0 ; 0 ; 0 ; 17
+Mars ; 0 ; 12 ; 0 ; 0 ; 0 ; 0 ; 12
+Avril ; 0 ; 23 ; 0 ; 0 ; 0 ; 0 ; 23
+Mai ; 0 ; 13 ; 0 ; 0 ; 0 ; 0 ; 13
+Juin ; 1 ; 15 ; 0 ; 0 ; 1 ; 0 ; 17
+Juillet ; 0 ; 10 ; 0 ; 0 ; 0 ; 0 ; 10
+Août ; 0 ; 14 ; 0 ; 0 ; 0 ; 0 ; 14
+Septembre ; 0 ; 10 ; 0 ; 0 ; 0 ; 0 ; 10
+Octobre ; 0 ; 6 ; 0 ; 0 ; 0 ; 0 ; 6
+Novembre ; 0 ; 4 ; 0 ; 0 ; 0 ; 0 ; 4
+Décembre ; 0 ; 2 ; 0 ; 0 ; 0 ; 0 ; 2
+TOTAUX ; 1 ; 139 ; 0 ; 0 ; 2 ; 0 ; 142
+
+@tunis_month_nationality view=35 page=35 year=1913
+Janvier ; 28 ; 233 ; 54 ; 63 ; 10 ; 3 ; 391
+Février ; 30 ; 229 ; 50 ; 90 ; 7 ; 1 ; 407
+Mars ; 32 ; 254 ; 64 ; 95 ; 13 ; 5 ; 463
+Avril ; 23 ; 262 ; 55 ; 68 ; 7 ; 1 ; 416
+Mai ; 33 ; 256 ; 38 ; 74 ; 9 ; 3 ; 413
+Juin ; 42 ; 256 ; 56 ; 84 ; 12 ; 2 ; 452
+Juillet ; 38 ; 268 ; 51 ; 69 ; 12 ; 2 ; 440
+Août ; 28 ; 251 ; 41 ; 57 ; 14 ; 0 ; 391
+Septembre ; 22 ; 212 ; 42 ; 63 ; 10 ; 1 ; 350
+Octobre ; 29 ; 207 ; 43 ; 77 ; 12 ; 3 ; 371
+Novembre ; 27 ; 218 ; 55 ; 71 ; 13 ; 2 ; 386
+Décembre ; 34 ; 224 ; 59 ; 79 ; 9 ; 0 ; 405
+TOTAUX ; 366 ; 2870 ; 608 ; 890 ; 128 ; 23 ; 4885
+
+@tunis_cause_nationality view=35 page=35 year=1913
+Maladies ordinaires ; 284 ; 2044 ; 535 ; 705 ; 113 ; 20 ; 3701
+Variole ; 0 ; 10 ; 0 ; 0 ; 0 ; 0 ; 10
+Diphtérie ; 6 ; 3 ; 4 ; 6 ; 1 ; 0 ; 20
+Fièvre typhoïde ; 8 ; 46 ; 16 ; 29 ; 2 ; 1 ; 102
+Typhus ; 0 ; 4 ; 0 ; 1 ; 0 ; 0 ; 5
+Fièvre récurrente ; 0 ; 1 ; 0 ; 0 ; 0 ; 0 ; 1
+Rougeole ; 10 ; 223 ; 24 ; 55 ; 3 ; 0 ; 315
+Scarlatine ; 0 ; 0 ; 0 ; 4 ; 0 ; 0 ; 4
+Tuberculose ; 58 ; 539 ; 29 ; 90 ; 9 ; 2 ; 727
+Affections cholériformes ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0
+Peste ; 0 ; 0 ; 0 ; 0 ; 0 ; 0 ; 0
+TOTAUX ; 366 ; 2870 ; 608 ; 890 ; 128 ; 23 ; 4885
+
+@tunis_month_cause view=35 page=35 year=1913
+Janvier ; 329 ; 0 ; 2 ; 7 ; 0 ; 0 ; 1 ; 0 ; 52 ; 0 ; 0 ; 391
+Février ; 321 ; 0 ; 1 ; 8 ; 0 ; 0 ; 12 ; 1 ; 64 ; 0 ; 0 ; 407
+Mars ; 370 ; 1 ; 4 ; 2 ; 0 ; 0 ; 34 ; 1 ; 51 ; 0 ; 0 ; 463
+Avril ; 272 ; 0 ; 1 ; 4 ; 0 ; 0 ; 68 ; 0 ; 71 ; 0 ; 0 ; 416
+Mai ; 279 ; 0 ; 1 ; 6 ; 1 ; 0 ; 60 ; 0 ; 66 ; 0 ; 0 ; 413
+Juin ; 302 ; 4 ; 1 ; 11 ; 1 ; 0 ; 67 ; 0 ; 66 ; 0 ; 0 ; 452
+Juillet ; 332 ; 2 ; 1 ; 7 ; 2 ; 1 ; 29 ; 0 ; 66 ; 0 ; 0 ; 440
+Août ; 312 ; 1 ; 3 ; 11 ; 0 ; 0 ; 7 ; 0 ; 57 ; 0 ; 0 ; 391
+Septembre ; 267 ; 0 ; 1 ; 10 ; 0 ; 0 ; 4 ; 2 ; 66 ; 0 ; 0 ; 350
+Octobre ; 269 ; 1 ; 0 ; 13 ; 1 ; 0 ; 17 ; 0 ; 70 ; 0 ; 0 ; 371
+Novembre ; 316 ; 1 ; 1 ; 12 ; 0 ; 0 ; 9 ; 0 ; 47 ; 0 ; 0 ; 386
+Décembre ; 332 ; 0 ; 4 ; 11 ; 0 ; 0 ; 7 ; 0 ; 51 ; 0 ; 0 ; 405
+TOTAUX ; 3701 ; 10 ; 20 ; 102 ; 5 ; 1 ; 315 ; 4 ; 727 ; 0 ; 0 ; 4885
+
+@tunis_mortality_rate view=36 page=36 years=1909-1913
+1909 ; 14.97 ; 37.62 ; 17.24 ; 16.99 ; 21.46 ; 25.80
+1910 ; 12.94 ; 39.94 ; 19.69 ; 20.91 ; 19.00 ; 27.72
+1911 ; 13.18 ; 44.04 ; 27.81 ; 20.38 ; 19.68 ; 31.23
+1912 ; 11.34 ; 32.66 ; 16.19 ; 13.48 ; 17.37 ; 22.00
+1913 ; 13.20 ; 33.70 ; 20.10 ; 17.10 ; 19.20 ; 24.30
+MOYENNES ; 13.20 ; 37.60 ; 20.10 ; 17.70 ; 19.20 ; 25.00
