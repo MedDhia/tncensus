@@ -182,6 +182,9 @@ TABLES = {
                      title_en="Tunisian justice, ordinary courts: yearly statistics (from sgt1935)"),
     "tn_appeal_rate": dict(out="justice_appeal_rate", kind="entity", entity="tribunal", totals=set(),
                            title_fr="Usage du droit d'appel", title_en="Use of the right of appeal"),
+    "tn_detention": dict(out="justice_preventive_detention", kind="entity", entity="tribunal", totals={"TOTAUX"},
+                         title_fr="Justice tunisienne : détention préventive",
+                         title_en="Tunisian justice: preventive detention"),
     "tn_fees": dict(out="justice_fees_fines", kind="entity", entity="tribunal", totals={"total"},
                     title_fr="Produit des taxes et amendes", title_en="Proceeds of taxes and fines"),
     "tn_fines": dict(out="justice_fees_fines", kind="entity", entity="tribunal", totals={"total"},
@@ -760,7 +763,7 @@ HS_RESULT = {}
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1915":
+        if ed < "sgt1915" and ed != "sgt1913":
             continue
         p = TR / f"justice_{ed}.txt"
         if p.exists():

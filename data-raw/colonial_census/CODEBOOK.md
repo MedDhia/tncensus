@@ -106,9 +106,9 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`vital_european_births`](#vital_european_births) | etat_civil_europeen | by edition | 348 | count | European births registered, by nationality and sex, 1918-1939 |
 | [`vital_european_deaths`](#vital_european_deaths) | etat_civil_europeen | by edition | 348 | count | European deaths registered, by nationality and sex, 1918-1939 |
 | [`vital_european_marriages`](#vital_european_marriages) | etat_civil_europeen | by edition | 406 | count | European marriages registered, by nationality of groom and bride, 1918-1939 |
-| [`vital_jewish_births_deaths`](#vital_jewish_births_deaths) | etat_civil_indigene | by edition | 1,156 | count | Jewish births and deaths recorded (état civil indigène), by contrôle civil, 1918-1939 |
+| [`vital_jewish_births_deaths`](#vital_jewish_births_deaths) | etat_civil_indigene | by edition | 1,434 | count | Jewish births and deaths recorded (état civil indigène), by contrôle civil, 1918-1939 |
 | [`vital_mixed_marriages`](#vital_mixed_marriages) | mariages_mixtes | by edition | 400 | count | Marriages between Europeans and indigenous Tunisians, by group of groom and bride, 1922-1939 |
-| [`vital_muslim_births_deaths`](#vital_muslim_births_deaths) | etat_civil_indigene | by edition | 1,156 | count | Muslim births and deaths recorded (état civil indigène), by contrôle civil, 1918-1939 |
+| [`vital_muslim_births_deaths`](#vital_muslim_births_deaths) | etat_civil_indigene | by edition | 1,434 | count | Muslim births and deaths recorded (état civil indigène), by contrôle civil, 1918-1939 |
 | [`cens1926_age_sex_marital`](#cens1926_age_sex_marital) | e | 7-9 | 624 | count | European population by nationality, age group, sex and marital status, 1926 census |
 | [`cens1926_profession_nationality`](#cens1926_profession_nationality) | f | 10-11 | 216 | count | European population by profession, status (active or family) and nationality, 1926 census |
 | [`cens1926_instruction`](#cens1926_instruction) | g | 12 | 60 | mixed | European population by instruction (illiterate, reads, writes, speaks French or Arabic), 1921 and 1926 |
@@ -118,28 +118,28 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`cens1936_controle_nationality`](#cens1936_controle_nationality) | controle | 2-3 | 380 | count | Civilian population (Europeans by nationality, Muslims, Jews) by contrôle civil, 1936 census |
 | [`cens1936_compare_1931_1936`](#cens1936_compare_1931_1936) | compare | 4-5 | 260 | count | Europeans by circonscription and nationality, 1931 and 1936 censuses |
 | [`cens1936_towns`](#cens1936_towns) | towns | 6 | 272 | count | European and indigenous population of the five largest towns and of all towns over 5,000, 1936 census |
-| [`health_hospital_civil_activity`](#health_hospital_civil_activity) | civil_population | by edition | 184 | mixed | French Civil Hospital of Tunis: patient-days, admissions, mean stay |
-| [`health_hospital_civil_births`](#health_hospital_civil_births) | civil_births | by edition | 45 | count | French Civil Hospital of Tunis: births in the maternity ward |
+| [`health_hospital_civil_activity`](#health_hospital_civil_activity) | civil_population | by edition | 200 | mixed | French Civil Hospital of Tunis: patient-days, admissions, mean stay |
+| [`health_hospital_civil_births`](#health_hospital_civil_births) | civil_births | by edition | 49 | count | French Civil Hospital of Tunis: births in the maternity ward |
 | [`health_hospital_civil_consultations`](#health_hospital_civil_consultations) | civil_consultations | by edition | 68 | count | French Civil Hospital of Tunis: external consultations and dressings; operations |
-| [`health_hospital_civil_movements`](#health_hospital_civil_movements) | civil_movements | by edition | 235 | count | French Civil Hospital of Tunis: admissions and discharges |
-| [`health_hospital_civil_ward_days`](#health_hospital_civil_ward_days) | civil_ward_days | by edition | 191 | count | French Civil Hospital of Tunis: patient-days by ward (pavilion) |
+| [`health_hospital_civil_movements`](#health_hospital_civil_movements) | civil_movements | by edition | 244 | count | French Civil Hospital of Tunis: admissions and discharges |
+| [`health_hospital_civil_ward_days`](#health_hospital_civil_ward_days) | civil_ward_days | by edition | 215 | count | French Civil Hospital of Tunis: patient-days by ward (pavilion) |
 | [`health_hospital_civil_wards`](#health_hospital_civil_wards) | civil_wards | by edition | 235 | count | French Civil Hospital of Tunis: patients by ward, sex, nationality and payment status |
 | [`health_interior_hospitals`](#health_interior_hospitals) | interior | by edition | 8,948 | mixed | Hospitals and dispensaries of the interior: beds, patients, patient-days, deaths, consultations |
 | [`health_manouba_patients`](#health_manouba_patients) | manouba | by edition | 52 | count | Manouba mental hospital: beds and patients |
-| [`health_rabta_activity`](#health_rabta_activity) | rabta_population | by edition | 208 | mixed | Rabta hospital: patient-days, admissions, mean stay |
-| [`health_rabta_admissions_month_nationality`](#health_rabta_admissions_month_nationality) | rabta_months | by edition | 1,524 | count | Rabta hospital: admissions by month and nationality |
-| [`health_rabta_diseases_nationality`](#health_rabta_diseases_nationality) | rabta_diseases | by edition | 2,220 | count | Rabta hospital: diseases treated (admissions) by nationality |
-| [`health_rabta_movements`](#health_rabta_movements) | rabta_movements | by edition | 252 | count | Rabta contagious-diseases hospital (Ernest-Conseil): admissions and discharges |
-| [`health_sadiki_activity`](#health_sadiki_activity) | sadiki_population | by edition | 235 | mixed | Sadiki Hospital: patient-days, admissions, mean stay |
+| [`health_rabta_activity`](#health_rabta_activity) | rabta_population | by edition | 224 | mixed | Rabta hospital: patient-days, admissions, mean stay |
+| [`health_rabta_admissions_month_nationality`](#health_rabta_admissions_month_nationality) | rabta_months | by edition | 1,596 | count | Rabta hospital: admissions by month and nationality |
+| [`health_rabta_diseases_nationality`](#health_rabta_diseases_nationality) | rabta_diseases | by edition | 2,256 | count | Rabta hospital: diseases treated (admissions) by nationality |
+| [`health_rabta_movements`](#health_rabta_movements) | rabta_movements | by edition | 261 | count | Rabta contagious-diseases hospital (Ernest-Conseil): admissions and discharges |
+| [`health_sadiki_activity`](#health_sadiki_activity) | sadiki_population | by edition | 251 | mixed | Sadiki Hospital: patient-days, admissions, mean stay |
 | [`health_sadiki_consultations`](#health_sadiki_consultations) | sadiki_consultations | by edition | 103 | count | Sadiki Hospital: external consultations and dressings; operations |
-| [`health_sadiki_movements`](#health_sadiki_movements) | sadiki_movements | by edition | 266 | count | Sadiki Hospital: admissions and discharges |
+| [`health_sadiki_movements`](#health_sadiki_movements) | sadiki_movements | by edition | 267 | count | Sadiki Hospital: admissions and discharges |
 | [`health_sadiki_wards`](#health_sadiki_wards) | sadiki_wards | by edition | 189 | count | Sadiki Hospital: patients by ward |
-| [`health_tunis_deaths_cause_nationality`](#health_tunis_deaths_cause_nationality) | tunis_cause_nationality | by edition | 1,914 | count | Health statistics of the city of Tunis: deaths by cause and nationality |
-| [`health_tunis_deaths_month_cause`](#health_tunis_deaths_month_cause) | tunis_month_cause | by edition | 3,792 | count | Health statistics of the city of Tunis: deaths by month and cause |
-| [`health_tunis_deaths_month_nationality`](#health_tunis_deaths_month_nationality) | tunis_month_nationality | by edition | 1,800 | count | Health statistics of the city of Tunis: deaths by month and nationality |
+| [`health_tunis_deaths_cause_nationality`](#health_tunis_deaths_cause_nationality) | tunis_cause_nationality | by edition | 1,980 | count | Health statistics of the city of Tunis: deaths by cause and nationality |
+| [`health_tunis_deaths_month_cause`](#health_tunis_deaths_month_cause) | tunis_month_cause | by edition | 3,924 | count | Health statistics of the city of Tunis: deaths by month and cause |
+| [`health_tunis_deaths_month_nationality`](#health_tunis_deaths_month_nationality) | tunis_month_nationality | by edition | 1,872 | count | Health statistics of the city of Tunis: deaths by month and nationality |
 | [`health_tunis_natality_mortality`](#health_tunis_natality_mortality) | tunis_natality_mortality | by edition | 1,078 | mixed | Comparative natality and mortality in Tunis, by nationality |
-| [`health_assistance_receipts_series`](#health_assistance_receipts_series) | receipts_series | by edition | 120 | francs | Public assistance budget: receipts by budget line, ten-year series (sgt1922–sgt1926) |
-| [`health_assistance_expenditure_series`](#health_assistance_expenditure_series) | expenditure_series | by edition | 1,436 | francs | Public assistance budget: expenditure by budget line, ten-year series (sgt1922–sgt1923) |
+| [`health_assistance_receipts_series`](#health_assistance_receipts_series) | receipts_series | by edition | 131 | francs | Public assistance budget: receipts by budget line, ten-year series (sgt1922–sgt1926) |
+| [`health_assistance_expenditure_series`](#health_assistance_expenditure_series) | expenditure_series | by edition | 1,495 | francs | Public assistance budget: expenditure by budget line, ten-year series (sgt1922–sgt1923) |
 | [`health_assistance_budget_receipts`](#health_assistance_budget_receipts) | budget_receipts | by edition | 18 | francs | Public assistance budget: receipts by article, budget year and previous year (sgt1924–sgt1930) |
 | [`health_assistance_budget_credits`](#health_assistance_budget_credits) | budget_expenditure | by edition | 1,909 | francs | Public assistance budget: credits (expenditure) by article (sgt1924–sgt1930) |
 | [`health_child_protection_credits`](#health_child_protection_credits) | child_protection | by edition | 520 | francs | Credits reserved for child-protection and child-assistance works, by work (sgt1924–sgt1930) |
@@ -151,23 +151,23 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`health_serum_vaccine_doses_pasteur`](#health_serum_vaccine_doses_pasteur) | pasteur_products | by edition | 653 | count | Institut Pasteur: vaccines, serums and other products distributed, by product (sgt1922–sgt1930) |
 | [`health_serum_vaccine_doses_arloing`](#health_serum_vaccine_doses_arloing) | arloing_doses | by edition | 2,106 | count | Institut Arloing (veterinary): doses of serums and vaccines distributed, by product and month (sgt1922–sgt1930) |
 | [`health_hospital_finance`](#health_hospital_finance) | hospital_finance | by edition | 2,718 | francs | Hospitals and infirmaries-dispensaries of the interior: receipts by source and expenditure (sgt1922–sgt1930) |
-| [`health_hospital_day_cost`](#health_hospital_day_cost) | day_cost | by edition | 339 | mixed | Average cost of a patient-day, with patient-days, staff-days and expenditure: French Civil Hospital, Sadiki Hospital, Rabta hospital (sgt1922–sgt1935) |
-| [`education_arabic_courses`](#education_arabic_courses) | arabic_courses | by edition | 97 | count | Higher School of Arabic Language and Literature: course auditors |
-| [`education_canteens`](#education_canteens) | canteens | by edition | 52 | count | School canteens: portions served |
-| [`education_civil_personality_establishments`](#education_civil_personality_establishments) | establishments | by edition | 3,228 | count | Higher, secondary and special education: establishments with civil personality (classes, pupils by nationality and sex), sgt1922–sgt1936 |
+| [`health_hospital_day_cost`](#health_hospital_day_cost) | day_cost | by edition | 349 | mixed | Average cost of a patient-day, with patient-days, staff-days and expenditure: French Civil Hospital, Sadiki Hospital, Rabta hospital (sgt1922–sgt1935) |
+| [`education_arabic_courses`](#education_arabic_courses) | arabic_courses | by edition | 109 | count | Higher School of Arabic Language and Literature: course auditors |
+| [`education_canteens`](#education_canteens) | canteens | by edition | 56 | count | School canteens: portions served |
+| [`education_civil_personality_establishments`](#education_civil_personality_establishments) | establishments | by edition | 3,306 | count | Higher, secondary and special education: establishments with civil personality (classes, pupils by nationality and sex), sgt1922–sgt1936 |
 | [`education_commerce_school`](#education_commerce_school) | commerce_school | by edition | 168 | count | School of commerce: pupils by course, nationality and sex (sgt1936, sgt1939) |
 | [`education_comparative`](#education_comparative) | comparative | by edition | 360 | count | Comparative table: establishments, classes, public pupils by nationality and sex, adult auditors, private pupils |
-| [`education_exams_nationality`](#education_exams_nationality) | exams | by edition | 10,176 | count | Examinations: candidates examined and passed, by exam, nationality and sex |
+| [`education_exams_nationality`](#education_exams_nationality) | exams | by edition | 10,416 | count | Examinations: candidates examined and passed, by exam, nationality and sex |
 | [`education_first_degree_sgt1939`](#education_first_degree_sgt1939) | first_degree1939 | by edition | 26 | count | Total first-degree school population (sgt1939) |
-| [`education_libraries`](#education_libraries) | libraries | by edition | 207 | count | Libraries: loans and volumes lent |
-| [`education_music_school`](#education_music_school) | music_school | by edition | 1,218 | count | School of music: pupils by class and nationality |
+| [`education_libraries`](#education_libraries) | libraries | by edition | 215 | count | Libraries: loans and volumes lent |
+| [`education_music_school`](#education_music_school) | music_school | by edition | 1,236 | count | School of music: pupils by class and nationality |
 | [`education_primary_totals`](#education_primary_totals) | primary_total | by edition | 689 | count | Total of primary education, by type, nationality and sex (sgt1922–sgt1936) |
-| [`education_quinquennial_pupils`](#education_quinquennial_pupils) | quinquennial | by edition | 124 | count | Quinquennial series of pupils since 1885: boys and girls, public and private |
+| [`education_quinquennial_pupils`](#education_quinquennial_pupils) | quinquennial | by edition | 128 | count | Quinquennial series of pupils since 1885: boys and girls, public and private |
 | [`education_school_population`](#education_school_population) | population | by edition | 983 | count | Comparative statistics: school population at 31 December by type of school, nationality and sex |
 | [`education_school_population_series`](#education_school_population_series) | population | by edition | 336 | count | School population, all French public and private schools, by nationality and sex (yearly series) |
 | [`education_secondary_establishments_sgt1939`](#education_secondary_establishments_sgt1939) | secondary1939 | by edition | 336 | count | Secondary, higher-primary and technical establishments: pupils by nationality and sex (sgt1939) |
 | [`education_total_pupils`](#education_total_pupils) | total | by edition | 17 | count | Total pupils, public and private education, at 31 December |
-| [`education_vocational`](#education_vocational) | vocational | by edition | 496 | count | Vocational education of the indigenous population: apprentices by school |
+| [`education_vocational`](#education_vocational) | vocational | by edition | 517 | count | Vocational education of the indigenous population: apprentices by school |
 | [`education_schools`](#education_schools) | public_schools | by edition | 111,862 | count | Public primary schools and private schools, school by school: classes, staff and pupils by sex and nationality (sgt1922, sgt1930) |
 | [`communes_budget`](#communes_budget) | budget | by edition | 3,406 | francs | Municipal finances: receipts and expenditure of each commune |
 | [`communes_property`](#communes_property) | property | by edition | 3,501 | francs | Communal property: real estate and movable assets owned by each commune at 31 December |
@@ -188,43 +188,43 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`communes_electricity_lines`](#communes_electricity_lines) | distr2 | by edition | 214 | count | Length of the high- and low-voltage lines by power station and town or region electrified (sgt1935, sgt1936, sgt1939) |
 | [`communes_electricity_1922_1927`](#communes_electricity_1922_1927) | elec22 | by edition | 847 | mixed | Electricity by locality, earlier layout (sgt1922–sgt1927): length of the network, installed power at 31 December (hectowatts), subscribers, kilowatt-hours consumed (private customers, public lighting) and gross receipts (private customers, town) |
 | [`communes_electricity_1928`](#communes_electricity_1928) | elec28 | by edition | 255 | mixed | Electricity by locality, sgt1928: length of the network, installed power at 31 December 1928, subscribers, kilowatt-hours consumed and gross receipts, each split by private customers / town and lighting / power |
-| [`justice_appeal_rate`](#justice_appeal_rate) | tn_appeal_rate | by edition | 1,140 | mixed | Use of the right of appeal |
-| [`justice_caids_presidents`](#justice_caids_presidents) | tn_caids | by edition | 2,798 | count | Jurisdiction of the caïds, kahias or khalifas and of the presidents of the regional courts: civil and penal cases |
-| [`justice_fees_fines`](#justice_fees_fines) | tn_fees | by edition | 747 | francs | Proceeds of taxes and fines |
+| [`justice_appeal_rate`](#justice_appeal_rate) | tn_appeal_rate | by edition | 1,188 | mixed | Use of the right of appeal |
+| [`justice_caids_presidents`](#justice_caids_presidents) | tn_caids | by edition | 2,974 | count | Jurisdiction of the caïds, kahias or khalifas and of the presidents of the regional courts: civil and penal cases |
+| [`justice_fees_fines`](#justice_fees_fines) | tn_fees | by edition | 777 | francs | Proceeds of taxes and fines |
 | [`justice_french_civil`](#justice_french_civil) | fr_civil | by edition | 403 | count | French justice: civil cases, by court |
-| [`justice_french_commercial`](#justice_french_commercial) | fr_commercial | by edition | 613 | count | French justice: commercial cases, by court |
+| [`justice_french_commercial`](#justice_french_commercial) | fr_commercial | by edition | 666 | count | French justice: commercial cases, by court |
 | [`justice_french_criminal`](#justice_french_criminal) | fr_criminal | by edition | 330 | count | French justice: criminal and correctional cases judged, by court |
 | [`justice_french_judgments_execution`](#justice_french_judgments_execution) | fr_judgments_execution | by edition | 45 | count | Execution of French judgments |
 | [`justice_indictment_chamber`](#justice_indictment_chamber) | tn_accusation | by edition | 80 | count | Work of the indictment chamber |
-| [`justice_ouzara_appeals`](#justice_ouzara_appeals) | tn_appeals_civil | by edition | 1,596 | count | Tunisian justice, Ouzara: civil and correctional appeals, by court of first instance |
+| [`justice_ouzara_appeals`](#justice_ouzara_appeals) | tn_appeals_civil | by edition | 1,694 | count | Tunisian justice, Ouzara: civil and correctional appeals, by court of first instance |
 | [`justice_ouzara_correctional_appeals_detail`](#justice_ouzara_correctional_appeals_detail) | tn_appeals_correctional2 | by edition | 648 | count | Tunisian justice, Ouzara: correctional appeals, by kind of judgment appealed and decision |
-| [`justice_ouzara_criminal`](#justice_ouzara_criminal) | tn_ouzara_criminal | by edition | 198 | count | Tunisian justice, Ouzara: criminal cases (movement) |
-| [`justice_regional_courts`](#justice_regional_courts) | tn_regional | by edition | 1,288 | count | Regional courts: civil and correctional proceedings (movement) |
+| [`justice_ouzara_criminal`](#justice_ouzara_criminal) | tn_ouzara_criminal | by edition | 210 | count | Tunisian justice, Ouzara: criminal cases (movement) |
+| [`justice_regional_courts`](#justice_regional_courts) | tn_regional | by edition | 1,344 | count | Regional courts: civil and correctional proceedings (movement) |
 | [`justice_regional_investigation`](#justice_regional_investigation) | tn_instruction | by edition | 869 | count | Work of the investigating chambers of the regional courts |
 | [`justice_regional_prosecutors`](#justice_regional_prosecutors) | tn_parquets | by edition | 640 | count | Work of the public prosecutors' offices of the regional courts |
 | [`justice_revision_chamber`](#justice_revision_chamber) | tn_revision | by edition | 120 | count | Work of the review chamber |
 | [`justice_tunisian_courts_1935_1939`](#justice_tunisian_courts_1935_1939) | tn_stats | by edition | 484 | count | Tunisian justice, ordinary courts: yearly statistics (from sgt1935) |
-| [`prisons_population_recap`](#prisons_population_recap) | recap | by edition | 204 | count | Prison population: yearly summary |
-| [`prisons_condemned_nationality_age`](#prisons_condemned_nationality_age) | condemned_age | by edition | 3,195 | count | Condemned prisoners by nationality, age, sex and penal category |
+| [`prisons_population_recap`](#prisons_population_recap) | recap | by edition | 216 | count | Prison population: yearly summary |
+| [`prisons_condemned_nationality_age`](#prisons_condemned_nationality_age) | condemned_age | by edition | 3,294 | count | Condemned prisoners by nationality, age, sex and penal category |
 | [`prisons_condemned_offence`](#prisons_condemned_offence) | condemned_offence | by edition | 4,464 | count | Condemned prisoners by nationality, offence and sentence |
-| [`prisons_work_days`](#prisons_work_days) | work_days | by edition | 4,449 | count | Days of work of the prisoners, by prison and work site |
-| [`prisons_expenditure`](#prisons_expenditure) | expenditure | by edition | 2,200 | mixed | Expenditure and days of detention, by prison (cost per day of detention, products of the work) |
+| [`prisons_work_days`](#prisons_work_days) | work_days | by edition | 4,617 | count | Days of work of the prisoners, by prison and work site |
+| [`prisons_expenditure`](#prisons_expenditure) | expenditure | by edition | 2,302 | mixed | Expenditure and days of detention, by prison (cost per day of detention, products of the work) |
 | [`prisons_movement`](#prisons_movement) | movement_men;movement_women | by edition | 11,641 | count | Prison population movement by prison: population at 1 January, entries and exits by kind, population at 31 December, days of detention (men and boys; women and girls) |
-| [`prisons_transfers`](#prisons_transfers) | transfers | by edition | 342 | count | Transfers of prisoners by destination |
-| [`prisons_deaths`](#prisons_deaths) | deaths | by edition | 5,656 | count | Deaths of prisoners by prison and by disease |
-| [`prisons_guard_staff`](#prisons_guard_staff) | guard;guard_note | by edition | 1,895 | count | Guard staff compared with the maximum daily number of prisoners, by prison |
-| [`property_tribunal_cases`](#property_tribunal_cases) | activity;cases | by edition | 496 | count | Tribunal mixte (land registration court): cases and work of the court, by seat |
-| [`property_pending_requisitions`](#property_pending_requisitions) | pending;pending_age | by edition | 5,312 | count | Tribunal mixte: registration requisitions pending at 31 December, by stage of the proceeding and by year of filing, by judge |
-| [`property_results_legal_status`](#property_results_legal_status) | legal_status | by edition | 450 | count | Results of the registration proceedings: properties by legal status, outcome and seat |
-| [`property_results_charges`](#property_results_charges) | charges;charges_summary | by edition | 642 | mixed | Results of the registration proceedings: enzel rents and mortgages on the properties, by outcome and seat; number of land titles carrying the mortgages |
-| [`property_results_location`](#property_results_location) | location | by edition | 960 | count | Results of the registration proceedings: urban and rural properties by legal status, outcome and seat |
-| [`property_results_areas`](#property_results_areas) | areas | by edition | 600 | hectares | Results of the registration proceedings: areas registered and areas refused or abandoned, by urban / rural, legal status and seat |
-| [`property_oppositions`](#property_oppositions) | oppositions | by edition | 184 | count | Results of the registration proceedings: oppositions judged, by decision and seat |
-| [`property_claimants`](#property_claimants) | claimant_nationality;claimant_status | by edition | 1,512 | count | Results of the registration proceedings: claimants whose requisition was finally decided, by legal quality and by nationality, outcome and seat |
+| [`prisons_transfers`](#prisons_transfers) | transfers | by edition | 354 | count | Transfers of prisoners by destination |
+| [`prisons_deaths`](#prisons_deaths) | deaths | by edition | 5,851 | count | Deaths of prisoners by prison and by disease |
+| [`prisons_guard_staff`](#prisons_guard_staff) | guard;guard_note | by edition | 1,984 | count | Guard staff compared with the maximum daily number of prisoners, by prison |
+| [`property_tribunal_cases`](#property_tribunal_cases) | activity;cases | by edition | 514 | count | Tribunal mixte (land registration court): cases and work of the court, by seat |
+| [`property_pending_requisitions`](#property_pending_requisitions) | pending;pending_age | by edition | 5,474 | count | Tribunal mixte: registration requisitions pending at 31 December, by stage of the proceeding and by year of filing, by judge |
+| [`property_results_legal_status`](#property_results_legal_status) | legal_status | by edition | 468 | count | Results of the registration proceedings: properties by legal status, outcome and seat |
+| [`property_results_charges`](#property_results_charges) | charges;charges_summary | by edition | 666 | mixed | Results of the registration proceedings: enzel rents and mortgages on the properties, by outcome and seat; number of land titles carrying the mortgages |
+| [`property_results_location`](#property_results_location) | location | by edition | 996 | count | Results of the registration proceedings: urban and rural properties by legal status, outcome and seat |
+| [`property_results_areas`](#property_results_areas) | areas | by edition | 624 | hectares | Results of the registration proceedings: areas registered and areas refused or abandoned, by urban / rural, legal status and seat |
+| [`property_oppositions`](#property_oppositions) | oppositions | by edition | 190 | count | Results of the registration proceedings: oppositions judged, by decision and seat |
+| [`property_claimants`](#property_claimants) | claimant_nationality;claimant_status | by edition | 1,584 | count | Results of the registration proceedings: claimants whose requisition was finally decided, by legal quality and by nationality, outcome and seat |
 | [`property_requisitions`](#property_requisitions) | requisitions | by edition | 310 | mixed | Land registry: registration requisitions filed, by nationality of the claimant, with declared areas and values, by year |
 | [`property_requisitions_value`](#property_requisitions_value) | value_brackets | by edition | 248 | count | Land registry: registration requisitions by bracket of declared value, by year |
 | [`property_titles`](#property_titles) | titles | by edition | 310 | mixed | Land registry: land titles issued (total, from subdivisions, after a registration judgment, with final area and value), by year |
-| [`property_conservation_recap`](#property_conservation_recap) | recap;registered | by edition | 275 | mixed | Land registry: cumulative summary at 31 December (requisitions filed and finally decided, titles created) and enzel rents and mortgage claims registered |
+| [`property_conservation_recap`](#property_conservation_recap) | recap;registered | by edition | 286 | mixed | Land registry: cumulative summary at 31 December (requisitions filed and finally decided, titles created) and enzel rents and mortgage claims registered |
 | [`property_transfers_1939`](#property_transfers_1939) | transfers | by edition | 38 | mixed | Land registry: transfers inter vivos of registered properties in 1939, by contrôle civil (number and value) |
 | [`posts_network`](#posts_network) | network | by edition | 312 | mixed | Posts, telegraphs and telephones: network at 31 December |
 | [`posts_operations`](#posts_operations) | operations | by edition | 1,290 | mixed | Posts, telegraphs and telephones: traffic (correspondence, money orders, registered items, collections, parcels, telegrams, telephone conversations, savings bank) |
@@ -261,7 +261,7 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`colonisation_regrouping_1935`](#colonisation_regrouping_1935) | regroup;reinstall | by edition | 836 | mixed | Regrouping of colonisation lotissements at 31 December 1935: lots taken back, settlers reinstalled, and reinstallations on properties bought by the Domaine |
 | [`colonisation_fund`](#colonisation_fund) | fund | by edition | 173 | mixed | Colonisation fund: endowments, annual receipts and expenditure, and area of the properties bought (1900-1928) |
 | [`agriculture_land`](#agriculture_land) | land_a;land_b;land_c;land_d | by edition | 725 | mixed | Land area: territorial area and population density; productive and unproductive area; use of the productive area; use of the arable area |
-| [`agriculture_crops`](#agriculture_crops) | crops_a;crops_b;crops_c;crops_d | by edition | 2,018 | mixed | Crop production: area, production and yield of cereals, other food plants, industrial plants and tree crops |
+| [`agriculture_crops`](#agriculture_crops) | crops_a;crops_b;crops_c;crops_d | by edition | 2,178 | mixed | Crop production: area, production and yield of cereals, other food plants, industrial plants and tree crops |
 | [`agriculture_cereal_zones`](#agriculture_cereal_zones) | zones | by edition | 552 | mixed | Cereals (durum and soft wheat, barley, oats): area, production and yield per hectare by zone |
 | [`finance_achour`](#finance_achour) | achour_a;achour_b;achour_nat;achour_roll | by edition | 38,416 | hectares | Achour (tithe on cereals): areas sown by caïdat, crop, roll (Europeans / indigenous) and yield class |
 | [`finance_canoun_dattiers_age`](#finance_canoun_dattiers_age) | dattiers_age | by edition | 5,280 | count | Tax on date palms (canoun des dattiers): trees by caïdat, kind and age |
@@ -272,7 +272,7 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`finance_canoun_oliviers_roll`](#finance_canoun_oliviers_roll) | oliviers_roll | by edition | 4,296 | mixed | Tax on olive trees (canoun des oliviers): trees taxed and not taxed on the European and indigenous rolls, articles and individual accounts |
 | [`colonisation_lands_delivered_summary`](#colonisation_lands_delivered_summary) | recap22;recap23 | by edition | 30 | mixed | Lands delivered to colonisation since 1893: area and lots by type of lot (and, in sgt1922, by origin of the land) |
 | [`colonisation_lots_sold_by_controle`](#colonisation_lots_sold_by_controle) | soldcc | by edition | 1,515 | mixed | Colonisation lots sold since 1893, by contrôle civil and type of lot: number and area |
-| [`colonisation_planting_concessions`](#colonisation_planting_concessions) | plant_auth;plant_sale | by edition | 1,689 | mixed | Sales with an obligation to plant: planting authorisations and definitive sales by year, region and nationality of the beneficiaries (1913-1923) |
+| [`colonisation_planting_concessions`](#colonisation_planting_concessions) | plant_auth;plant_sale | by edition | 1,725 | mixed | Sales with an obligation to plant: planting authorisations and definitive sales by year, region and nationality of the beneficiaries (1913-1923) |
 | [`colonisation_planting_by_controle`](#colonisation_planting_by_controle) | plant_cc | by edition | 600 | mixed | Sales with an obligation to plant: planting authorisations and definitive sales since 1893, by contrôle civil and nationality |
 | [`colonisation_habous_substitutions`](#colonisation_habous_substitutions) | hab_sub | by edition | 200 | mixed | Habous: properties ceded by substitution for the rights of the Domaine, by year, with and without a colonisation clause |
 | [`colonisation_habous_substitutions_by_controle`](#colonisation_habous_substitutions_by_controle) | hab_sub_cc | by edition | 504 | mixed | Habous: properties ceded by substitution since 1899, by contrôle civil, with and without a colonisation clause |
@@ -295,8 +295,8 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`posts_exchange_rates`](#posts_exchange_rates) | c | by edition | 3,795 | rate | Exchange rates applied to international money orders, by country and date |
 | [`agriculture_yield_classes`](#agriculture_yield_classes) | classes;surfaces;zclasses | by edition | 2,116 | mixed | Main crops: sown, taxed and untaxed areas, and taxed area by yield class (hectolitres per hectare), European and indigenous farmers |
 | [`agriculture_cereal_farmers`](#agriculture_cereal_farmers) | split | by edition | 152 | hectares | Cereals (durum and soft wheat, barley, oats): sown area of European and indigenous farmers |
-| [`agriculture_vine`](#agriculture_vine) | vine | by edition | 2,248 | mixed | Vineyards: number of vine growers and vineyard area by contrôle civil and nationality |
-| [`agriculture_olive`](#agriculture_olive) | olive | by edition | 2,425 | count | Olive trees by caïdat (unproductive and wild, young untaxed, taxed) |
+| [`agriculture_vine`](#agriculture_vine) | vine | by edition | 2,472 | mixed | Vineyards: number of vine growers and vineyard area by contrôle civil and nationality |
+| [`agriculture_olive`](#agriculture_olive) | olive | by edition | 2,527 | count | Olive trees by caïdat (unproductive and wild, young untaxed, taxed) |
 | [`mutuality_insurance`](#mutuality_insurance) | ins_accident;ins_accident_work;ins_fire;ins_hail;ins_hail_constitution | by edition | 1,080 | mixed | Agricultural mutual insurance: policies, insured values, contributions, subsidies, claims and costs by level of the mutual system (local caisses, regional caisse, reinsurers), fire, hail and accident branches, by year (1913-1935) |
 | [`mutuality_office_credit_agricole`](#mutuality_office_credit_agricole) | office_operations;office_resources | by edition | 58 | francs | Public office for indigenous agricultural credit: resources (endowments, subsidies, loans, sales of State land) and operations (medium- and short-term credit), by year (1925-1934) |
 | [`commerce_trade_by_class`](#commerce_trade_by_class) | general_b | by edition | 240 | francs | General information: imports and exports by class of products (value in francs) |
@@ -336,8 +336,8 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`commerce_slaughter_by_commune`](#commerce_slaughter_by_commune) | slaughter | by edition | 7,304 | count | Consumption: animals slaughtered, by commune |
 | [`commerce_cereals_balance`](#commerce_cereals_balance) | cereals | by edition | 684 | mixed | Cereals: imports and exports by commercial campaign |
 | [`commerce_cereals_stocks`](#commerce_cereals_stocks) | cereals_consumption;cereals_stocks | by edition | 874 | mixed | Cereals: available stocks and average consumption |
-| [`meteo_rainfall_monthly`](#meteo_rainfall_monthly) | rainfall_solar_year | by edition | 63,852 | millimetres | Rainfall record: total rainfall in millimetres by station and month (solar year) |
-| [`meteo_rain_days`](#meteo_rain_days) | rainfall_solar_year | by edition | 63,852 | count | Rainfall record: number of rainy days by station and month (solar year) |
+| [`meteo_rainfall_monthly`](#meteo_rainfall_monthly) | rainfall_solar_year | by edition | 65,316 | millimetres | Rainfall record: total rainfall in millimetres by station and month (solar year) |
+| [`meteo_rain_days`](#meteo_rain_days) | rainfall_solar_year | by edition | 65,316 | count | Rainfall record: number of rainy days by station and month (solar year) |
 | [`commerce_oil_wine_balance`](#commerce_oil_wine_balance) | oil_wine_consumption;oil_wine_stocks;oil_wine_trade | by edition | 388 | mixed | Olive oil and wine: imports and exports by commercial campaign, available stocks and average consumption |
 | [`meteo_rainfall_season`](#meteo_rainfall_season) | rainfall_agricultural_year | by edition | 14,270 | millimetres | Rainfall of the agricultural year: total rainfall by season and station |
 | [`commerce_prices`](#commerce_prices) | prices_animal_products;prices_cereals;prices_live;prices_oils;prices_retail;prices_wine | by edition | 23,966 | francs | Market prices (mercuriales): monthly minimum, maximum and average prices |
@@ -350,7 +350,7 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`meteo_humidity_means`](#meteo_humidity_means) | humidity_means | by edition | 1,581 | percent | Relative humidity: mean and extremes by month, season and year, 1901-1925, by station |
 | [`meteo_rain_by_wind`](#meteo_rain_by_wind) | manoubia_rain_by_wind | by edition | 288 | mixed | Tunis (Manoubia) central station, 1929: rainfall and rainy-wind frequency by wind direction and month, and dominant wind direction on days without rain |
 | [`commerce_country_products`](#commerce_country_products) | country_products | by edition | 13,366 | mixed | Trade with the principal countries of provenance and destination, by product (quantity and value) |
-| [`justice_hearing_schedule`](#justice_hearing_schedule) | hearing_schedule | by edition | 798 | count | Regular and itinerant hearings of the justices of the peace under the courts of Tunis and Sousse |
+| [`justice_hearing_schedule`](#justice_hearing_schedule) | hearing_schedule | by edition | 837 | count | Regular and itinerant hearings of the justices of the peace under the courts of Tunis and Sousse |
 | [`commerce_product_trade`](#commerce_product_trade) | principal_products_ab | by edition | 3,504 | mixed | Trade in the principal products: imports and exports by calendar year (quantity; value in francs) |
 | [`commerce_product_trade_by_country`](#commerce_product_trade_by_country) | principal_products_c | by edition | 9,271 | count | Trade in the principal products: imports and exports by country of provenance and destination (quantity) |
 | [`labour_collective_agreements`](#labour_collective_agreements) | arbitration;conventions | by edition | 14 | count | Collective agreements made binding by order in 1939, and arbitration awards or agreements made binding in 1939 |
@@ -3911,7 +3911,7 @@ Source `sgt`, table etat_civil_europeen, printed pages by edition. 406 rows. Val
 **Naissances et décès constatés dans la population israélite**  
 *Jewish births and deaths recorded (état civil indigène), by contrôle civil, 1918-1939*
 
-Source `sgt`, table etat_civil_indigene, printed pages by edition. 1,156 rows. Value type: count. Flags: (empty) 1,156. Notes and validation: [`../yearbook_demography/csv/vital_jewish_births_deaths.md`](../yearbook_demography/csv/vital_jewish_births_deaths.md).
+Source `sgt`, table etat_civil_indigene, printed pages by edition. 1,434 rows. Value type: count. Flags: (empty) 1,434. Notes and validation: [`../yearbook_demography/csv/vital_jewish_births_deaths.md`](../yearbook_demography/csv/vital_jewish_births_deaths.md).
 
 | Column | Description |
 |---|---|
@@ -3921,7 +3921,7 @@ Source `sgt`, table etat_civil_indigene, printed pages by edition. 1,156 rows. V
 | `source_page` | Printed page number. |
 | `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
 | `year` | Year the figure refers to. |
-| `controle_civil` | Place or label as printed (20 distinct values). |
+| `controle_civil` | Place or label as printed (43 distinct values). |
 | `religion` | Coded dimension. |
 | `religion_fr` | Printed French label for `religion`. |
 | `event` | Coded dimension. |
@@ -3933,14 +3933,14 @@ Source `sgt`, table etat_civil_indigene, printed pages by edition. 1,156 rows. V
 
 | Code | Printed label | N |
 |---|---|---:|
-| `jewish` | Population israélite | 1,156 |
+| `jewish` | Population israélite | 1,434 |
 
 `event`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `births` | Naissances | 578 |
-| `deaths` | Décès | 578 |
+| `births` | Naissances | 717 |
+| `deaths` | Décès | 717 |
 
 ### vital_mixed_marriages
 
@@ -3991,7 +3991,7 @@ Source `sgt`, table mariages_mixtes, printed pages by edition. 400 rows. Value t
 **Naissances et décès constatés dans la population musulmane**  
 *Muslim births and deaths recorded (état civil indigène), by contrôle civil, 1918-1939*
 
-Source `sgt`, table etat_civil_indigene, printed pages by edition. 1,156 rows. Value type: count. Flags: (empty) 1,154, total_mismatch 2. Notes and validation: [`../yearbook_demography/csv/vital_muslim_births_deaths.md`](../yearbook_demography/csv/vital_muslim_births_deaths.md).
+Source `sgt`, table etat_civil_indigene, printed pages by edition. 1,434 rows. Value type: count. Flags: (empty) 1,432, total_mismatch 2. Notes and validation: [`../yearbook_demography/csv/vital_muslim_births_deaths.md`](../yearbook_demography/csv/vital_muslim_births_deaths.md).
 
 | Column | Description |
 |---|---|
@@ -4001,7 +4001,7 @@ Source `sgt`, table etat_civil_indigene, printed pages by edition. 1,156 rows. V
 | `source_page` | Printed page number. |
 | `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
 | `year` | Year the figure refers to. |
-| `controle_civil` | Place or label as printed (20 distinct values). |
+| `controle_civil` | Place or label as printed (43 distinct values). |
 | `religion` | Coded dimension. |
 | `religion_fr` | Printed French label for `religion`. |
 | `event` | Coded dimension. |
@@ -4013,14 +4013,14 @@ Source `sgt`, table etat_civil_indigene, printed pages by edition. 1,156 rows. V
 
 | Code | Printed label | N |
 |---|---|---:|
-| `muslim` | Population musulmane | 1,156 |
+| `muslim` | Population musulmane | 1,434 |
 
 `event`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `births` | Naissances | 578 |
-| `deaths` | Décès | 578 |
+| `births` | Naissances | 717 |
+| `deaths` | Décès | 717 |
 
 ### cens1926_age_sex_marital
 
@@ -4605,7 +4605,7 @@ Source `sgt`, table towns, printed pages 6. 272 rows. Value type: count. Flags: 
 **Hôpital civil français de Tunis : mouvement de la population**  
 *French Civil Hospital of Tunis: patient-days, admissions, mean stay*
 
-Source `sgt`, table civil_population, printed pages by edition. 184 rows. Value type: mixed. Flags: (empty) 181, reprint_corrected 3. Notes and validation: [`../yearbook_health_education/csv/health_hospital_civil_activity.md`](../yearbook_health_education/csv/health_hospital_civil_activity.md).
+Source `sgt`, table civil_population, printed pages by edition. 200 rows. Value type: mixed. Flags: (empty) 197, reprint_corrected 3. Notes and validation: [`../yearbook_health_education/csv/health_hospital_civil_activity.md`](../yearbook_health_education/csv/health_hospital_civil_activity.md).
 
 | Column | Description |
 |---|---|
@@ -4624,21 +4624,21 @@ Source `sgt`, table civil_population, printed pages by edition. 184 rows. Value 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `admissions` | Nombre d'admissions | 26 |
-| `mean_daily_patients` | Effectif moyen journalier | 26 |
-| `mean_stay_days` | Durée moyenne de séjour par malade / Durée moyenne du séjour par malade | 26 |
-| `patient_days` | Journées de malades / Journées de malades (totaux) | 26 |
-| `patient_days_indigent` | Journées de malades indigents | 26 |
-| `patient_days_paying` | Journées de malades payants | 26 |
-| `staff_days_fed` | Journées du Personnel nourri / Journées du personnel nourri | 14 |
-| `staff_days_not_fed` | Journées du Personnel non nourri / Journées du personnel non nourri | 14 |
+| `admissions` | Nombre d'admissions | 28 |
+| `mean_daily_patients` | Effectif moyen journalier | 28 |
+| `mean_stay_days` | Durée moyenne de séjour par malade / Durée moyenne du séjour par malade | 28 |
+| `patient_days` | Journées de malades / Journées de malades (totaux) | 28 |
+| `patient_days_indigent` | Journées de malades indigents | 28 |
+| `patient_days_paying` | Journées de malades payants | 28 |
+| `staff_days_fed` | Journées du Personnel nourri / Journées du personnel nourri | 16 |
+| `staff_days_not_fed` | Journées du Personnel non nourri / Journées du personnel non nourri | 16 |
 
 ### health_hospital_civil_births
 
 **Hôpital civil français de Tunis : naissances à la maternité**  
 *French Civil Hospital of Tunis: births in the maternity ward*
 
-Source `sgt`, table civil_births, printed pages by edition. 45 rows. Value type: count. Flags: (empty) 45. Notes and validation: [`../yearbook_health_education/csv/health_hospital_civil_births.md`](../yearbook_health_education/csv/health_hospital_civil_births.md).
+Source `sgt`, table civil_births, printed pages by edition. 49 rows. Value type: count. Flags: (empty) 49. Notes and validation: [`../yearbook_health_education/csv/health_hospital_civil_births.md`](../yearbook_health_education/csv/health_hospital_civil_births.md).
 
 | Column | Description |
 |---|---|
@@ -4659,16 +4659,16 @@ Source `sgt`, table civil_births, printed pages by edition. 45 rows. Value type:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `illegitimate` | Illégitimes | 22 |
-| `legitimate` | Légitimes | 22 |
+| `illegitimate` | Illégitimes | 24 |
+| `legitimate` | Légitimes | 24 |
 | `stillborn` | Morts-nés | 1 |
 
 `sex`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `female` | Filles | 22 |
-| `male` | Garçons | 22 |
+| `female` | Filles | 24 |
+| `male` | Garçons | 24 |
 | `total` | Total | 1 |
 
 ### health_hospital_civil_consultations
@@ -4706,7 +4706,7 @@ Source `sgt`, table civil_consultations, printed pages by edition. 68 rows. Valu
 **Hôpital civil français de Tunis : mouvement des entrées et sorties**  
 *French Civil Hospital of Tunis: admissions and discharges*
 
-Source `sgt`, table civil_movements, printed pages by edition. 235 rows. Value type: count. Flags: (empty) 235. Notes and validation: [`../yearbook_health_education/csv/health_hospital_civil_movements.md`](../yearbook_health_education/csv/health_hospital_civil_movements.md).
+Source `sgt`, table civil_movements, printed pages by edition. 244 rows. Value type: count. Flags: (empty) 244. Notes and validation: [`../yearbook_health_education/csv/health_hospital_civil_movements.md`](../yearbook_health_education/csv/health_hospital_civil_movements.md).
 
 | Column | Description |
 |---|---|
@@ -4727,18 +4727,18 @@ Source `sgt`, table civil_movements, printed pages by edition. 235 rows. Value t
 
 | Code | Printed label | N |
 |---|---|---:|
-| `carried_over_and_admitted` | Report au 1er janvier et entrées / Restants et entrées | 78 |
-| `discharged_died` | Sorties par décès | 78 |
-| `discharged_recovered` | Sorties par guérison | 78 |
+| `carried_over_and_admitted` | Report au 1er janvier et entrées / Restants et entrées | 81 |
+| `discharged_died` | Sorties par décès | 81 |
+| `discharged_recovered` | Sorties par guérison | 81 |
 | `remaining_31_december` | Observations et restants au 31 décembre 1925 | 1 |
 
 `sex_age`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `child` | Enfants | 78 |
-| `female` | Femmes | 78 |
-| `male` | Hommes | 78 |
+| `child` | Enfants | 81 |
+| `female` | Femmes | 81 |
+| `male` | Hommes | 81 |
 | `total` | Total | 1 |
 
 ### health_hospital_civil_ward_days
@@ -4746,7 +4746,7 @@ Source `sgt`, table civil_movements, printed pages by edition. 235 rows. Value t
 **Hôpital civil français de Tunis : répartition des journées par pavillon**  
 *French Civil Hospital of Tunis: patient-days by ward (pavilion)*
 
-Source `sgt`, table civil_ward_days, printed pages by edition. 191 rows. Value type: count. Flags: (empty) 189, total_mismatch 2. Notes and validation: [`../yearbook_health_education/csv/health_hospital_civil_ward_days.md`](../yearbook_health_education/csv/health_hospital_civil_ward_days.md).
+Source `sgt`, table civil_ward_days, printed pages by edition. 215 rows. Value type: count. Flags: (empty) 213, total_mismatch 2. Notes and validation: [`../yearbook_health_education/csv/health_hospital_civil_ward_days.md`](../yearbook_health_education/csv/health_hospital_civil_ward_days.md).
 
 | Column | Description |
 |---|---|
@@ -4994,7 +4994,7 @@ Source `sgt`, table manouba, printed pages by edition. 52 rows. Value type: coun
 **Hôpital de la Rabta : mouvement de la population**  
 *Rabta hospital: patient-days, admissions, mean stay*
 
-Source `sgt`, table rabta_population, printed pages by edition. 208 rows. Value type: mixed. Flags: (empty) 203, reprint_corrected 3, total_mismatch 2. Notes and validation: [`../yearbook_health_education/csv/health_rabta_activity.md`](../yearbook_health_education/csv/health_rabta_activity.md).
+Source `sgt`, table rabta_population, printed pages by edition. 224 rows. Value type: mixed. Flags: (empty) 219, reprint_corrected 3, total_mismatch 2. Notes and validation: [`../yearbook_health_education/csv/health_rabta_activity.md`](../yearbook_health_education/csv/health_rabta_activity.md).
 
 | Column | Description |
 |---|---|
@@ -5013,21 +5013,21 @@ Source `sgt`, table rabta_population, printed pages by edition. 208 rows. Value 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `admissions` | Nombre d'admissions | 26 |
-| `mean_daily_patients` | Effectif moyen journalier | 26 |
-| `mean_stay_days` | Durée moyenne de séjour par malade / Durée moyenne du séjour par malade | 26 |
-| `patient_days` | Journées de malades | 26 |
-| `patient_days_indigent` | Journées de malades indigents / dont indigents | 26 |
-| `patient_days_paying` | Journées de malades payants / dont payants | 26 |
-| `staff_days_fed` | Journée du Personnel nourri / Journées du Personnel nourri / Journées du personnel nourri | 26 |
-| `staff_days_not_fed` | Journée du Personnel non nourri / Journées du Personnel non nourri / Journées du personnel non nourri | 26 |
+| `admissions` | Nombre d'admissions | 28 |
+| `mean_daily_patients` | Effectif moyen journalier | 28 |
+| `mean_stay_days` | Durée moyenne de séjour par malade / Durée moyenne du séjour par malade | 28 |
+| `patient_days` | Journées de malades | 28 |
+| `patient_days_indigent` | Journées de malades indigents / dont indigents | 28 |
+| `patient_days_paying` | Journées de malades payants / dont payants | 28 |
+| `staff_days_fed` | Journée du Personnel nourri / Journées du Personnel nourri / Journées du personnel nourri | 28 |
+| `staff_days_not_fed` | Journée du Personnel non nourri / Journées du Personnel non nourri / Journées du personnel non nourri | 28 |
 
 ### health_rabta_admissions_month_nationality
 
 **Hôpital de la Rabta : entrées par mois et par nationalité**  
 *Rabta hospital: admissions by month and nationality*
 
-Source `sgt`, table rabta_months, printed pages by edition. 1,524 rows. Value type: count. Flags: (empty) 1,524. Notes and validation: [`../yearbook_health_education/csv/health_rabta_admissions_month_nationality.md`](../yearbook_health_education/csv/health_rabta_admissions_month_nationality.md).
+Source `sgt`, table rabta_months, printed pages by edition. 1,596 rows. Value type: count. Flags: (empty) 1,596. Notes and validation: [`../yearbook_health_education/csv/health_rabta_admissions_month_nationality.md`](../yearbook_health_education/csv/health_rabta_admissions_month_nationality.md).
 
 | Column | Description |
 |---|---|
@@ -5048,37 +5048,37 @@ Source `sgt`, table rabta_months, printed pages by edition. 1,524 rows. Value ty
 
 | Code | Printed label | N |
 |---|---|---:|
-| `april` | Avril | 126 |
-| `august` | Août | 126 |
+| `april` | Avril | 132 |
+| `august` | Août | 132 |
 | `carried_over_1_january` | Reports au 1er janvier 1934 / Reports au 1er janvier 1935 | 12 |
-| `december` | Décembre | 126 |
-| `february` | Février | 126 |
-| `january` | Janvier | 126 |
-| `july` | Juillet | 126 |
-| `june` | Juin | 126 |
-| `march` | Mars | 126 |
-| `may` | Mai | 126 |
-| `november` | Novembre | 126 |
-| `october` | Octobre | 126 |
-| `september` | Septembre | 126 |
+| `december` | Décembre | 132 |
+| `february` | Février | 132 |
+| `january` | Janvier | 132 |
+| `july` | Juillet | 132 |
+| `june` | Juin | 132 |
+| `march` | Mars | 132 |
+| `may` | Mai | 132 |
+| `november` | Novembre | 132 |
+| `october` | Octobre | 132 |
+| `september` | Septembre | 132 |
 
 `nationality`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `anglo_maltese` | Anglo-Maltais | 254 |
-| `french` | Français | 254 |
-| `italian` | Italiens | 254 |
-| `other` | Autres | 254 |
-| `tunisian_jewish` | Israélites tunisiens | 254 |
-| `tunisian_muslim` | Musulmans | 254 |
+| `anglo_maltese` | Anglo-Maltais | 266 |
+| `french` | Français | 266 |
+| `italian` | Italiens | 266 |
+| `other` | Autres | 266 |
+| `tunisian_jewish` | Israélites tunisiens | 266 |
+| `tunisian_muslim` | Musulmans | 266 |
 
 ### health_rabta_diseases_nationality
 
 **Hôpital de la Rabta : maladies traitées par nationalité**  
 *Rabta hospital: diseases treated (admissions) by nationality*
 
-Source `sgt`, table rabta_diseases, printed pages by edition. 2,220 rows. Value type: count. Flags: (empty) 2,218, total_mismatch 2. Notes and validation: [`../yearbook_health_education/csv/health_rabta_diseases_nationality.md`](../yearbook_health_education/csv/health_rabta_diseases_nationality.md).
+Source `sgt`, table rabta_diseases, printed pages by edition. 2,256 rows. Value type: count. Flags: (empty) 2,254, total_mismatch 2. Notes and validation: [`../yearbook_health_education/csv/health_rabta_diseases_nationality.md`](../yearbook_health_education/csv/health_rabta_diseases_nationality.md).
 
 | Column | Description |
 |---|---|
@@ -5102,7 +5102,7 @@ Source `sgt`, table rabta_diseases, printed pages by edition. 2,220 rows. Value 
 | `anthrax` | Charbon | 24 |
 | `bone_tuberculosis` | Tuberculose osseuse | 66 |
 | `bubonic_plague` | Peste bubonique | 60 |
-| `cerebrospinal_meningitis` | Méningite cérébro-spinale | 60 |
+| `cerebrospinal_meningitis` | Méningite cérébro-spinale | 66 |
 | `chickenpox` | Varicelle | 12 |
 | `diphtheria` | Dyphtérie | 66 |
 | `dysentery` | Dysenterie / Dysentérie | 78 |
@@ -5121,37 +5121,37 @@ Source `sgt`, table rabta_diseases, printed pages by edition. 2,220 rows. Value 
 | `mumps` | Oreillons | 126 |
 | `observation` | Observations | 12 |
 | `observation_and_other` | Observations et autres / Observations et autres maladies | 54 |
-| `other_diseases` | Autres maladies | 96 |
-| `plague` | Peste | 84 |
+| `other_diseases` | Autres maladies | 102 |
+| `plague` | Peste | 90 |
 | `pneumonic_plague` | Peste pulmonaire | 60 |
 | `pulmonary_tuberculosis` | Tuberculose pulmonaire | 66 |
 | `rabies` | Rage | 120 |
-| `relapsing_fever` | Fièvre récurrente | 42 |
+| `relapsing_fever` | Fièvre récurrente | 48 |
 | `scarlet_fever` | Scarlatine | 12 |
-| `smallpox` | Variole | 150 |
+| `smallpox` | Variole | 156 |
 | `surgical_tuberculosis` | Tuberculose chirurgicale | 36 |
 | `syphilography_dermatology` | Syphiligr. dermatologie | 54 |
 | `typhoid_fever` | Fièvre typhoïde / Typhoïde | 120 |
-| `typhus` | Typhus / Typhus exanthématique | 150 |
+| `typhus` | Typhus / Typhus exanthématique | 156 |
 | `whooping_cough` | Coqueluche | 78 |
 
 `nationality`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `anglo_maltese` | Anglo-Maltais | 370 |
-| `french` | Français | 370 |
-| `italian` | Italiens | 370 |
-| `other` | Autres | 370 |
-| `tunisian_jewish` | Israélites tunisiens | 370 |
-| `tunisian_muslim` | Musulmans | 370 |
+| `anglo_maltese` | Anglo-Maltais | 376 |
+| `french` | Français | 376 |
+| `italian` | Italiens | 376 |
+| `other` | Autres | 376 |
+| `tunisian_jewish` | Israélites tunisiens | 376 |
+| `tunisian_muslim` | Musulmans | 376 |
 
 ### health_rabta_movements
 
 **Hôpital des contagieux de la Rabta (Ernest-Conseil) : mouvement des entrées et sorties**  
 *Rabta contagious-diseases hospital (Ernest-Conseil): admissions and discharges*
 
-Source `sgt`, table rabta_movements, printed pages by edition. 252 rows. Value type: count. Flags: (empty) 252. Notes and validation: [`../yearbook_health_education/csv/health_rabta_movements.md`](../yearbook_health_education/csv/health_rabta_movements.md).
+Source `sgt`, table rabta_movements, printed pages by edition. 261 rows. Value type: count. Flags: (empty) 261. Notes and validation: [`../yearbook_health_education/csv/health_rabta_movements.md`](../yearbook_health_education/csv/health_rabta_movements.md).
 
 | Column | Description |
 |---|---|
@@ -5172,25 +5172,25 @@ Source `sgt`, table rabta_movements, printed pages by edition. 252 rows. Value t
 
 | Code | Printed label | N |
 |---|---|---:|
-| `carried_over_and_admitted` | Report au 1er janvier et entrées | 81 |
-| `discharged_died` | Sorties par décès | 81 |
-| `discharged_recovered` | Sorties par guérison | 81 |
+| `carried_over_and_admitted` | Report au 1er janvier et entrées | 84 |
+| `discharged_died` | Sorties par décès | 84 |
+| `discharged_recovered` | Sorties par guérison | 84 |
 | `remaining_31_december` | Restants au 31 décembre | 9 |
 
 `sex_age`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `child` | Enfants | 84 |
-| `female` | Femmes | 84 |
-| `male` | Hommes | 84 |
+| `child` | Enfants | 87 |
+| `female` | Femmes | 87 |
+| `male` | Hommes | 87 |
 
 ### health_sadiki_activity
 
 **Hôpital Sadiki : mouvement de la population**  
 *Sadiki Hospital: patient-days, admissions, mean stay*
 
-Source `sgt`, table sadiki_population, printed pages by edition. 235 rows. Value type: mixed. Flags: (empty) 234, reprint_corrected 1. Notes and validation: [`../yearbook_health_education/csv/health_sadiki_activity.md`](../yearbook_health_education/csv/health_sadiki_activity.md).
+Source `sgt`, table sadiki_population, printed pages by edition. 251 rows. Value type: mixed. Flags: (empty) 250, reprint_corrected 1. Notes and validation: [`../yearbook_health_education/csv/health_sadiki_activity.md`](../yearbook_health_education/csv/health_sadiki_activity.md).
 
 | Column | Description |
 |---|---|
@@ -5209,17 +5209,17 @@ Source `sgt`, table sadiki_population, printed pages by edition. 235 rows. Value
 
 | Code | Printed label | N |
 |---|---|---:|
-| `admissions` | Nombre d'admissions | 26 |
-| `mean_daily_patients` | Effectif moyen journalier | 26 |
-| `mean_stay_days` | Durée moyenne du séjour par malade | 26 |
-| `patient_days` | Journées de malades | 26 |
+| `admissions` | Nombre d'admissions | 28 |
+| `mean_daily_patients` | Effectif moyen journalier | 28 |
+| `mean_stay_days` | Durée moyenne du séjour par malade | 28 |
+| `patient_days` | Journées de malades | 28 |
 | `patient_days_administrations` | Journées de malades administrations | 9 |
-| `patient_days_indigent` | Journées de malades indigents | 26 |
-| `patient_days_paying` | Journées de malades non indigents / Journées de malades payants | 26 |
+| `patient_days_indigent` | Journées de malades indigents | 28 |
+| `patient_days_paying` | Journées de malades non indigents / Journées de malades payants | 28 |
 | `patient_days_work_accidents` | Journées de malades accidents de travail | 9 |
 | `patient_days_wounded_soldiers` | Journées de malades blessés militaires | 9 |
-| `staff_days_fed` | Journées du Personnel nourri / Journées du personnel nourri | 26 |
-| `staff_days_not_fed` | Journées du Personnel non nourri / Journées du personnel non nourri | 26 |
+| `staff_days_fed` | Journées du Personnel nourri / Journées du personnel nourri | 28 |
+| `staff_days_not_fed` | Journées du Personnel non nourri / Journées du personnel non nourri | 28 |
 
 ### health_sadiki_consultations
 
@@ -5257,7 +5257,7 @@ Source `sgt`, table sadiki_consultations, printed pages by edition. 103 rows. Va
 **Hôpital Sadiki : mouvement des entrées et sorties**  
 *Sadiki Hospital: admissions and discharges*
 
-Source `sgt`, table sadiki_movements, printed pages by edition. 266 rows. Value type: count. Flags: (empty) 265, reprint_corrected 1. Notes and validation: [`../yearbook_health_education/csv/health_sadiki_movements.md`](../yearbook_health_education/csv/health_sadiki_movements.md).
+Source `sgt`, table sadiki_movements, printed pages by edition. 267 rows. Value type: count. Flags: (empty) 266, reprint_corrected 1. Notes and validation: [`../yearbook_health_education/csv/health_sadiki_movements.md`](../yearbook_health_education/csv/health_sadiki_movements.md).
 
 | Column | Description |
 |---|---|
@@ -5282,7 +5282,7 @@ Source `sgt`, table sadiki_movements, printed pages by edition. 266 rows. Value 
 | `discharged_died` | Sorties par décès | 84 |
 | `discharged_recovered` | Sorties par guérison | 84 |
 | `remaining_31_december` | Restants au 31 décembre | 3 |
-| `stillborn` | Nouveau-nés morts-nés | 11 |
+| `stillborn` | Nouveau-nés morts-nés | 12 |
 
 `sex_age`:
 
@@ -5291,7 +5291,7 @@ Source `sgt`, table sadiki_movements, printed pages by edition. 266 rows. Value 
 | `child` | Enfants | 85 |
 | `female` | Femmes | 85 |
 | `male` | Hommes | 85 |
-| `total` | Total | 11 |
+| `total` | Total | 12 |
 
 ### health_sadiki_wards
 
@@ -5365,7 +5365,7 @@ Source `sgt`, table sadiki_wards, printed pages by edition. 189 rows. Value type
 **Statistique sanitaire de la ville de Tunis : décès par genre de maladie et par nationalité**  
 *Health statistics of the city of Tunis: deaths by cause and nationality*
 
-Source `sgt`, table tunis_cause_nationality, printed pages by edition. 1,914 rows. Value type: count. Flags: (empty) 1,914. Notes and validation: [`../yearbook_health_education/csv/health_tunis_deaths_cause_nationality.md`](../yearbook_health_education/csv/health_tunis_deaths_cause_nationality.md).
+Source `sgt`, table tunis_cause_nationality, printed pages by edition. 1,980 rows. Value type: count. Flags: (empty) 1,980. Notes and validation: [`../yearbook_health_education/csv/health_tunis_deaths_cause_nationality.md`](../yearbook_health_education/csv/health_tunis_deaths_cause_nationality.md).
 
 | Column | Description |
 |---|---|
@@ -5386,39 +5386,39 @@ Source `sgt`, table tunis_cause_nationality, printed pages by edition. 1,914 row
 
 | Code | Printed label | N |
 |---|---|---:|
-| `choleriform_diseases` | Affection cholériforme / Affections cholériformes | 150 |
-| `diphtheria` | Diphtérie | 150 |
+| `choleriform_diseases` | Affection cholériforme / Affections cholériformes | 156 |
+| `diphtheria` | Diphtérie | 156 |
 | `influenza` | Grippe | 132 |
 | `malaria` | Paludisme / Paludisme (malaria) | 126 |
-| `measles` | Rougeole | 150 |
-| `ordinary_diseases` | Maladies ordinaires | 150 |
+| `measles` | Rougeole | 156 |
+| `ordinary_diseases` | Maladies ordinaires | 156 |
 | `other_tuberculosis` | Autres tuberculoses | 6 |
-| `plague` | Peste | 150 |
-| `relapsing_fever` | Fièvre récurrente | 150 |
+| `plague` | Peste | 156 |
+| `relapsing_fever` | Fièvre récurrente | 156 |
 | `respiratory_tuberculosis` | Tuberculose de l'appareil respiratoire | 6 |
-| `scarlet_fever` | Scarlatine | 150 |
-| `smallpox` | Variole | 150 |
-| `tuberculosis` | Tuberculose | 144 |
-| `typhoid_fever` | Fièvre typhoïde | 150 |
-| `typhus` | Typhus / Typhus exanthématique | 150 |
+| `scarlet_fever` | Scarlatine | 156 |
+| `smallpox` | Variole | 156 |
+| `tuberculosis` | Tuberculose | 150 |
+| `typhoid_fever` | Fièvre typhoïde | 156 |
+| `typhus` | Typhus / Typhus exanthématique | 156 |
 
 `nationality`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `anglo_maltese` | Anglo-Maltais | 319 |
-| `french` | Français | 319 |
-| `italian` | Italiens | 319 |
-| `other` | Autres | 319 |
-| `tunisian_jewish` | Israélites tunisiens | 319 |
-| `tunisian_muslim` | Musulmans | 319 |
+| `anglo_maltese` | Anglo-Maltais | 330 |
+| `french` | Français | 330 |
+| `italian` | Italiens | 330 |
+| `other` | Autres | 330 |
+| `tunisian_jewish` | Israélites tunisiens | 330 |
+| `tunisian_muslim` | Musulmans | 330 |
 
 ### health_tunis_deaths_month_cause
 
 **Statistique sanitaire de la ville de Tunis : décès par genre de maladie (par mois)**  
 *Health statistics of the city of Tunis: deaths by month and cause*
 
-Source `sgt`, table tunis_month_cause, printed pages by edition. 3,792 rows. Value type: count. Flags: (empty) 3,790, total_mismatch 2. Notes and validation: [`../yearbook_health_education/csv/health_tunis_deaths_month_cause.md`](../yearbook_health_education/csv/health_tunis_deaths_month_cause.md).
+Source `sgt`, table tunis_month_cause, printed pages by edition. 3,924 rows. Value type: count. Flags: (empty) 3,922, total_mismatch 2. Notes and validation: [`../yearbook_health_education/csv/health_tunis_deaths_month_cause.md`](../yearbook_health_education/csv/health_tunis_deaths_month_cause.md).
 
 | Column | Description |
 |---|---|
@@ -5439,44 +5439,44 @@ Source `sgt`, table tunis_month_cause, printed pages by edition. 3,792 rows. Val
 
 | Code | Printed label | N |
 |---|---|---:|
-| `april` | Avril | 316 |
-| `august` | Août | 316 |
-| `december` | Décembre | 316 |
-| `february` | Février | 316 |
-| `january` | Janvier | 316 |
-| `july` | Juillet | 316 |
-| `june` | Juin | 316 |
-| `march` | Mars | 316 |
-| `may` | Mai | 316 |
-| `november` | Novembre | 316 |
-| `october` | Octobre | 316 |
-| `september` | Septembre | 316 |
+| `april` | Avril | 327 |
+| `august` | Août | 327 |
+| `december` | Décembre | 327 |
+| `february` | Février | 327 |
+| `january` | Janvier | 327 |
+| `july` | Juillet | 327 |
+| `june` | Juin | 327 |
+| `march` | Mars | 327 |
+| `may` | Mai | 327 |
+| `november` | Novembre | 327 |
+| `october` | Octobre | 327 |
+| `september` | Septembre | 327 |
 
 `cause`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `choleriform_diseases` | Affection cholériforme / Affections cholériformes | 300 |
-| `diphtheria` | Diphtérie | 300 |
+| `choleriform_diseases` | Affection cholériforme / Affections cholériformes | 312 |
+| `diphtheria` | Diphtérie | 312 |
 | `influenza` | Grippe | 264 |
 | `malaria` | Paludisme | 252 |
-| `measles` | Rougeole | 300 |
-| `ordinary_diseases` | Maladies ordinaires | 300 |
-| `plague` | Peste | 276 |
+| `measles` | Rougeole | 312 |
+| `ordinary_diseases` | Maladies ordinaires | 312 |
+| `plague` | Peste | 288 |
 | `pulmonary_tuberculosis` | Tuberculose pulmonaire | 12 |
-| `relapsing_fever` | Fièvre récurrente | 300 |
-| `scarlet_fever` | Scarlatine | 300 |
-| `smallpox` | Variole | 300 |
-| `tuberculosis` | Tuberculose | 288 |
-| `typhoid_fever` | Fièvre typhoïde | 300 |
-| `typhus` | Typhus | 300 |
+| `relapsing_fever` | Fièvre récurrente | 312 |
+| `scarlet_fever` | Scarlatine | 312 |
+| `smallpox` | Variole | 312 |
+| `tuberculosis` | Tuberculose | 300 |
+| `typhoid_fever` | Fièvre typhoïde | 312 |
+| `typhus` | Typhus | 312 |
 
 ### health_tunis_deaths_month_nationality
 
 **Statistique sanitaire de la ville de Tunis : décès par nationalité (par mois)**  
 *Health statistics of the city of Tunis: deaths by month and nationality*
 
-Source `sgt`, table tunis_month_nationality, printed pages by edition. 1,800 rows. Value type: count. Flags: (empty) 1,800. Notes and validation: [`../yearbook_health_education/csv/health_tunis_deaths_month_nationality.md`](../yearbook_health_education/csv/health_tunis_deaths_month_nationality.md).
+Source `sgt`, table tunis_month_nationality, printed pages by edition. 1,872 rows. Value type: count. Flags: (empty) 1,872. Notes and validation: [`../yearbook_health_education/csv/health_tunis_deaths_month_nationality.md`](../yearbook_health_education/csv/health_tunis_deaths_month_nationality.md).
 
 | Column | Description |
 |---|---|
@@ -5497,29 +5497,29 @@ Source `sgt`, table tunis_month_nationality, printed pages by edition. 1,800 row
 
 | Code | Printed label | N |
 |---|---|---:|
-| `april` | Avril | 150 |
-| `august` | Août | 150 |
-| `december` | Décembre | 150 |
-| `february` | Février | 150 |
-| `january` | Janvier | 150 |
-| `july` | Juillet | 150 |
-| `june` | Juin | 150 |
-| `march` | Mars | 150 |
-| `may` | Mai | 150 |
-| `november` | Novembre | 150 |
-| `october` | Octobre | 150 |
-| `september` | Septembre | 150 |
+| `april` | Avril | 156 |
+| `august` | Août | 156 |
+| `december` | Décembre | 156 |
+| `february` | Février | 156 |
+| `january` | Janvier | 156 |
+| `july` | Juillet | 156 |
+| `june` | Juin | 156 |
+| `march` | Mars | 156 |
+| `may` | Mai | 156 |
+| `november` | Novembre | 156 |
+| `october` | Octobre | 156 |
+| `september` | Septembre | 156 |
 
 `nationality`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `anglo_maltese` | Anglo-Maltais | 300 |
-| `french` | Français | 300 |
-| `italian` | Italiens | 300 |
-| `other` | Autres | 300 |
-| `tunisian_jewish` | Israélites tunisiens | 300 |
-| `tunisian_muslim` | Musulmans | 300 |
+| `anglo_maltese` | Anglo-Maltais | 312 |
+| `french` | Français | 312 |
+| `italian` | Italiens | 312 |
+| `other` | Autres | 312 |
+| `tunisian_jewish` | Israélites tunisiens | 312 |
+| `tunisian_muslim` | Musulmans | 312 |
 
 ### health_tunis_natality_mortality
 
@@ -5573,7 +5573,7 @@ Source `sgt`, table tunis_natality_mortality, printed pages by edition. 1,078 ro
 **Assistance publique : recettes (séries décennales)**  
 *Public assistance budget: receipts by budget line, ten-year series (sgt1922–sgt1926)*
 
-Source `sgt`, table receipts_series, printed pages by edition. 120 rows. Value type: francs. Flags: (empty) 120. Notes and validation: [`../yearbook_health_education/csv/health_assistance_receipts_series.md`](../yearbook_health_education/csv/health_assistance_receipts_series.md).
+Source `sgt`, table receipts_series, printed pages by edition. 131 rows. Value type: francs. Flags: (empty) 131. Notes and validation: [`../yearbook_health_education/csv/health_assistance_receipts_series.md`](../yearbook_health_education/csv/health_assistance_receipts_series.md).
 
 | Column | Description |
 |---|---|
@@ -5583,7 +5583,7 @@ Source `sgt`, table receipts_series, printed pages by edition. 120 rows. Value t
 | `source_page` | Printed page number. |
 | `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
 | `year` | Year the figure refers to. |
-| `line_fr` | Place or label as printed (14 distinct values). |
+| `line_fr` | Place or label as printed (15 distinct values). |
 | `line_en` | Coded dimension. |
 | `value` | The printed figure. |
 | `flag` | Data-quality flag; see the legend at the top. |
@@ -5596,14 +5596,15 @@ Source `sgt`, table receipts_series, printed pages by edition. 120 rows. Value t
 | `2°_allocations_complementaires_annee_1923` |  | 1 |
 | `augmentation_receipts_diverses_votees_conference_consultative` |  | 15 |
 | `donation_josephine_virieu` |  | 9 |
+| `droits_percus_public_assistance_decorations_nichan_iftikhar` |  | 5 |
 | `droits_tax_public_assistance_decorations_nichan_iftikhar` |  | 13 |
 | `montant_unique_imprime_accolade_neuf_premieres_lignes` |  | 4 |
-| `part_50_%_dans_proceeds_concessions_dans_cimetieres_tunis` |  | 4 |
-| `proceeds_concessions_dans_cimetieres_suburbains` |  | 13 |
-| `proceeds_duty_5_francs_debits_boissons` |  | 13 |
-| `proceeds_duty_pauvres_receipts_diverses` |  | 4 |
-| `proceeds_fines_condamnations_prononcees_tribunaux_french_tunis_matiere` |  | 13 |
-| `proceeds_tax_bons_poudre_permis_port_achat_armes` |  | 13 |
+| `part_50_%_dans_proceeds_concessions_dans_cimetieres_tunis` |  | 5 |
+| `proceeds_concessions_dans_cimetieres_suburbains` |  | 14 |
+| `proceeds_duty_5_francs_debits_boissons` |  | 14 |
+| `proceeds_duty_pauvres_receipts_diverses` |  | 5 |
+| `proceeds_fines_condamnations_prononcees_tribunaux_french_tunis_matiere` |  | 14 |
+| `proceeds_tax_bons_poudre_permis_port_achat_armes` |  | 14 |
 | `proceeds_tax_theatres_cinemas_music_halls_instituee_decret_20_decembre` |  | 17 |
 
 ### health_assistance_expenditure_series
@@ -5611,7 +5612,7 @@ Source `sgt`, table receipts_series, printed pages by edition. 120 rows. Value t
 **Assistance publique : dépenses (séries décennales)**  
 *Public assistance budget: expenditure by budget line, ten-year series (sgt1922–sgt1923)*
 
-Source `sgt`, table expenditure_series, printed pages by edition. 1,436 rows. Value type: francs. Flags: (empty) 1,436. Notes and validation: [`../yearbook_health_education/csv/health_assistance_expenditure_series.md`](../yearbook_health_education/csv/health_assistance_expenditure_series.md).
+Source `sgt`, table expenditure_series, printed pages by edition. 1,495 rows. Value type: francs. Flags: (empty) 1,495. Notes and validation: [`../yearbook_health_education/csv/health_assistance_expenditure_series.md`](../yearbook_health_education/csv/health_assistance_expenditure_series.md).
 
 | Column | Description |
 |---|---|
@@ -5622,8 +5623,8 @@ Source `sgt`, table expenditure_series, printed pages by edition. 1,436 rows. Va
 | `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
 | `year` | Year the figure refers to. |
 | `part_fr` | Place or label as printed (6 distinct values). |
-| `line_fr` | Place or label as printed (146 distinct values). |
-| `line_en` | Text (107 distinct values). |
+| `line_fr` | Place or label as printed (148 distinct values). |
+| `line_en` | Text (109 distinct values). |
 | `value` | The printed figure. |
 | `flag` | Data-quality flag; see the legend at the top. |
 
@@ -6180,7 +6181,7 @@ Source `sgt`, table hospital_finance, printed pages by edition. 2,718 rows. Valu
 **Prix moyen de la journée de traitement**  
 *Average cost of a patient-day, with patient-days, staff-days and expenditure: French Civil Hospital, Sadiki Hospital, Rabta hospital (sgt1922–sgt1935)*
 
-Source `sgt`, table day_cost, printed pages by edition. 339 rows. Value type: mixed. Flags: (empty) 335, illegible 3, reprint_corrected 1. Notes and validation: [`../yearbook_health_education/csv/health_hospital_day_cost.md`](../yearbook_health_education/csv/health_hospital_day_cost.md).
+Source `sgt`, table day_cost, printed pages by edition. 349 rows. Value type: mixed. Flags: (empty) 345, illegible 3, reprint_corrected 1. Notes and validation: [`../yearbook_health_education/csv/health_hospital_day_cost.md`](../yearbook_health_education/csv/health_hospital_day_cost.md).
 
 | Column | Description |
 |---|---|
@@ -6201,26 +6202,26 @@ Source `sgt`, table day_cost, printed pages by edition. 339 rows. Value type: mi
 
 | Code | Printed label | N |
 |---|---|---:|
-| `civil` | Hôpital civil français de Tunis | 108 |
-| `rabta` | Hôpital des contagieux de la Rabta (Ernest-Conseil) | 113 |
+| `civil` | Hôpital civil français de Tunis | 113 |
+| `rabta` | Hôpital des contagieux de la Rabta (Ernest-Conseil) | 118 |
 | `sadiki` | Hôpital Sadiki | 118 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `cost_per_patient_day` | Prix moyen (de revient) de la journée de malade | 66 |
-| `expenditure` | Montant des dépenses | 66 |
-| `patient_days` | Nombre de journées de malades | 69 |
-| `staff_days_fed` | Nombre de journées du personnel nourri | 69 |
-| `staff_days_not_fed` | Nombre de journées du personnel non nourri | 69 |
+| `cost_per_patient_day` | Prix moyen (de revient) de la journée de malade | 68 |
+| `expenditure` | Montant des dépenses | 68 |
+| `patient_days` | Nombre de journées de malades | 71 |
+| `staff_days_fed` | Nombre de journées du personnel nourri | 71 |
+| `staff_days_not_fed` | Nombre de journées du personnel non nourri | 71 |
 
 ### education_arabic_courses
 
 **École supérieure de langue et de littérature arabes : auditeurs des cours**  
 *Higher School of Arabic Language and Literature: course auditors*
 
-Source `sgt`, table arabic_courses, printed pages by edition. 97 rows. Value type: count. Flags: (empty) 96, derived_from_totals 1. Notes and validation: [`../yearbook_health_education/csv/education_arabic_courses.md`](../yearbook_health_education/csv/education_arabic_courses.md).
+Source `sgt`, table arabic_courses, printed pages by edition. 109 rows. Value type: count. Flags: (empty) 108, derived_from_totals 1. Notes and validation: [`../yearbook_health_education/csv/education_arabic_courses.md`](../yearbook_health_education/csv/education_arabic_courses.md).
 
 | Column | Description |
 |---|---|
@@ -6239,24 +6240,25 @@ Source `sgt`, table arabic_courses, printed pages by edition. 97 rows. Value typ
 
 | Code | Printed label | N |
 |---|---|---:|
+| `cours_élémentaire_d_arabe_écrit_section_indigène` | Cours élémentaire d'arabe écrit : section indigène | 2 |
 | `elementary_spoken` | Cours élémentaire d'arabe parlé (1re et 2e année) | 12 |
-| `elementary_spoken_1` | Cours élémentaire d'arabe parlé : 1re année | 4 |
-| `elementary_spoken_2` | Cours élémentaire d'arabe parlé : 2e année | 4 |
+| `elementary_spoken_1` | Cours élémentaire d'arabe parlé : 1re année | 6 |
+| `elementary_spoken_2` | Cours élémentaire d'arabe parlé : 2e année | 6 |
 | `elementary_spoken_y1` | Cours élémentaire d'arabe parlé, 1re année | 10 |
 | `elementary_spoken_y2` | Cours élémentaire d'arabe parlé, 2e année | 10 |
 | `elementary_written` | Cours élémentaire d'arabe écrit (1re et 2e année) | 21 |
-| `elementary_written_1` | Cours élémentaire d'arabe écrit : 1re année | 4 |
-| `elementary_written_2` | Cours élémentaire d'arabe écrit : 2e année | 4 |
+| `elementary_written_1` | Cours élémentaire d'arabe écrit : 1re année | 6 |
+| `elementary_written_2` | Cours élémentaire d'arabe écrit : 2e année | 6 |
 | `elementary_written_y1` | Cours élémentaire d'arabe écrit, 1re année | 1 |
 | `elementary_written_y2` | Cours élémentaire d'arabe écrit, 2e année | 1 |
-| `higher_written` | Cours supérieur d'arabe écrit | 26 |
+| `higher_written` | Cours supérieur d'arabe écrit | 28 |
 
 ### education_canteens
 
 **Cantines scolaires : portions délivrées**  
 *School canteens: portions served*
 
-Source `sgt`, table canteens, printed pages by edition. 52 rows. Value type: count. Flags: (empty) 52. Notes and validation: [`../yearbook_health_education/csv/education_canteens.md`](../yearbook_health_education/csv/education_canteens.md).
+Source `sgt`, table canteens, printed pages by edition. 56 rows. Value type: count. Flags: (empty) 56. Notes and validation: [`../yearbook_health_education/csv/education_canteens.md`](../yearbook_health_education/csv/education_canteens.md).
 
 | Column | Description |
 |---|---|
@@ -6275,15 +6277,15 @@ Source `sgt`, table canteens, printed pages by edition. 52 rows. Value type: cou
 
 | Code | Printed label | N |
 |---|---|---:|
-| `free` | Gratuites | 26 |
-| `paying` | Payantes | 26 |
+| `free` | Gratuites | 28 |
+| `paying` | Payantes | 28 |
 
 ### education_civil_personality_establishments
 
 **Enseignements supérieur, secondaire et spécial : établissements à personnalité civile**  
 *Higher, secondary and special education: establishments with civil personality (classes, pupils by nationality and sex), sgt1922–sgt1936*
 
-Source `sgt`, table establishments, printed pages by edition. 3,228 rows. Value type: count. Flags: (empty) 3,228. Notes and validation: [`../yearbook_health_education/csv/education_civil_personality_establishments.md`](../yearbook_health_education/csv/education_civil_personality_establishments.md).
+Source `sgt`, table establishments, printed pages by edition. 3,306 rows. Value type: count. Flags: (empty) 3,306. Notes and validation: [`../yearbook_health_education/csv/education_civil_personality_establishments.md`](../yearbook_health_education/csv/education_civil_personality_establishments.md).
 
 | Column | Description |
 |---|---|
@@ -6294,7 +6296,7 @@ Source `sgt`, table establishments, printed pages by edition. 3,228 rows. Value 
 | `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
 | `year` | Year the figure refers to. |
 | `locality` | Place or label as printed (5 distinct values). |
-| `establishment` | Coded dimension. |
+| `establishment` | Text (64 distinct values). |
 | `measure` | Coded dimension. |
 | `measure_fr` | Printed French label for `measure`. |
 | `sex` | Coded dimension. |
@@ -6304,97 +6306,33 @@ Source `sgt`, table establishments, printed pages by edition. 3,228 rows. Value 
 | `value` | The printed figure. |
 | `flag` | Data-quality flag; see the legend at the top. |
 
-`establishment`:
-
-| Code | Printed label | N |
-|---|---|---:|
-| `Collège Alaoui` |  | 314 |
-| `Collège Alaoui, Tunis` |  | 12 |
-| `Collège Sadiki` |  | 238 |
-| `Collège Sadiki : Grand Collège` |  | 76 |
-| `Collège Sadiki : Petit Collège` |  | 76 |
-| `Collège Sadiki, Tunis` |  | 12 |
-| `Collège Stéphen-Pichon, Bizerte` |  | 12 |
-| `Collège Stéphen-Pichon, Bizerte (Primaire Supérieur)` |  | 12 |
-| `Collège de Bizerte (Technique)` |  | 12 |
-| `Collège de Sfax` |  | 12 |
-| `Collège de Sfax (Primaire Supérieur)` |  | 12 |
-| `Collège de Sousse` |  | 12 |
-| `Collège de Sousse (Primaire Supérieur)` |  | 12 |
-| `Cours Secondaire de Filles, Bizerte` |  | 12 |
-| `Ecole Emile Loubet` |  | 48 |
-| `Ecole Emile-Loubet, Tunis` |  | 12 |
-| `Ecole Normale d'Institces, Tunis` |  | 12 |
-| `Ecole Normale d'Instituteurs` |  | 14 |
-| `Ecole Normale d'Instituteurs : Ecole d'application` |  | 48 |
-| `Ecole Normale d'Instituteurs : Elèves-maîtres` |  | 48 |
-| `Ecole Normale d'Instituteurs : Elèves-mouderres` |  | 48 |
-| `Ecole Normale d'Instituteurs, Tunis` |  | 12 |
-| `Ecole Normale d'Institutrices` |  | 14 |
-| `Ecole Normale d'Institutrices : Ecole d'application` |  | 48 |
-| `Ecole Normale d'Institutrices : Elèves-maîtresses` |  | 48 |
-| `Ecole Paul-Cambon, Tunis` |  | 12 |
-| `Ecole Paul-Cambon, Tunis (Technique)` |  | 12 |
-| `Ecole Primaire Supérieure, Bizerte` |  | 12 |
-| `Ecole Primaire Supérieure, Bizerte (Technique)` |  | 12 |
-| `Ecole Primaire Supérieure, Radès` |  | 12 |
-| `Ecole Primaire Supérieure, Radès (Technique)` |  | 12 |
-| `Ecole Primaire Supérieure, Sfax` |  | 12 |
-| `Ecole Primaire Supérieure, Sousse` |  | 12 |
-| `Ecole Primaire Supérieure, Sousse (Technique)` |  | 12 |
-| `Ecole Professionnelle E.-Loubet` |  | 14 |
-| `Ecole de Commerce, Tunis (Filles)` |  | 12 |
-| `Ecole de Commerce, Tunis (Garçons)` |  | 12 |
-| `Ecole de Montfleury, Tunis` |  | 12 |
-| `Lycée Armand-Fallières` |  | 160 |
-| `Lycée Armand-Fallières (1)` |  | 154 |
-| `Lycée Armand-Fallières, Tunis` |  | 12 |
-| `Lycée Carnot` |  | 238 |
-| `Lycée Carnot : Grand Lycée` |  | 76 |
-| `Lycée Carnot : Petit Lycée` |  | 76 |
-| `Lycée Carnot, Tunis` |  | 12 |
-| `Lycée Jules-Ferry, Tunis` |  | 12 |
-| `Petit Lycée Jules-Ferry` |  | 160 |
-| `Petit Lycée Jules-Ferry (1)` |  | 154 |
-| `École Normale d'Instituteurs` |  | 224 |
-| `École Normale d'Instituteurs : Normaliens démobilisés` |  | 28 |
-| `École Normale d'Instituteurs : École d'application` |  | 28 |
-| `École Normale d'Instituteurs : Élèves-maîtres` |  | 28 |
-| `École Normale d'Institutrices` |  | 224 |
-| `École Normale d'Institutrices : École d'application` |  | 28 |
-| `École Normale d'Institutrices : Élèves-maîtresses` |  | 28 |
-| `École profession. E.-Loubet` |  | 14 |
-| `École professionn. E.-Loubet` |  | 196 |
-| `École professionnelle E.-Loubet` |  | 14 |
-| `École Émile-Loubet` |  | 28 |
-
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `classes` | Nombre de classes | 162 |
-| `pupils` | Élèves | 2,904 |
+| `classes` | Nombre de classes | 144 |
+| `pupils` | Élèves | 3,000 |
 | `pupils_total_previous_year` | Totaux généraux de l'année précédente | 162 |
 
 `sex`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `female` | Filles | 1,452 |
-| `male` | Garçons | 1,452 |
-| `total` |  | 324 |
+| `female` | Filles | 1,500 |
+| `male` | Garçons | 1,500 |
+| `total` |  | 306 |
 
 `nationality`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `french` | Français / Françaises | 484 |
-| `italian` | Italiennes / Italiens | 484 |
-| `jewish` | Israélites | 484 |
-| `maltese` | Maltais / Maltaises | 484 |
-| `muslim` | Musulmanes / Musulmans | 484 |
-| `other` | Divers / Diverses | 484 |
-| `total` |  | 324 |
+| `french` | Français / Françaises | 500 |
+| `italian` | Italiennes / Italiens | 500 |
+| `jewish` | Israélites | 500 |
+| `maltese` | Maltais / Maltaises | 500 |
+| `muslim` | Musulmanes / Musulmans | 500 |
+| `other` | Divers / Diverses | 500 |
+| `total` |  | 306 |
 
 ### education_commerce_school
 
@@ -6511,7 +6449,7 @@ Source `sgt`, table comparative, printed pages by edition. 360 rows. Value type:
 **Examens : répartition des candidats par nationalité**  
 *Examinations: candidates examined and passed, by exam, nationality and sex*
 
-Source `sgt`, table exams, printed pages by edition. 10,176 rows. Value type: count. Flags: (empty) 10,010, not_applicable 164, derived_from_totals 1, ocr_corrected 1. Notes and validation: [`../yearbook_health_education/csv/education_exams_nationality.md`](../yearbook_health_education/csv/education_exams_nationality.md).
+Source `sgt`, table exams, printed pages by edition. 10,416 rows. Value type: count. Flags: (empty) 10,218, not_applicable 196, derived_from_totals 1, ocr_corrected 1. Notes and validation: [`../yearbook_health_education/csv/education_exams_nationality.md`](../yearbook_health_education/csv/education_exams_nationality.md).
 
 | Column | Description |
 |---|---|
@@ -6536,10 +6474,10 @@ Source `sgt`, table exams, printed pages by edition. 10,176 rows. Value type: co
 
 | Code | Printed label | N |
 |---|---|---:|
-| `arabic_brevet_elementaire` | Examens d'arabe : Brevet élémentaire | 600 |
-| `arabic_diplome_superieur` | Examens d'arabe : Diplôme supérieur | 600 |
-| `arabic_spoken_cert` | Examens d'arabe : Certificat d'arabe parlé | 600 |
-| `baccalaureat` | Baccalauréats | 600 |
+| `arabic_brevet_elementaire` | Examens d'arabe : Brevet élémentaire | 624 |
+| `arabic_diplome_superieur` | Examens d'arabe : Diplôme supérieur | 624 |
+| `arabic_spoken_cert` | Examens d'arabe : Certificat d'arabe parlé | 624 |
+| `baccalaureat` | Baccalauréats | 624 |
 | `beps` | Brevet d'enseignement primaire supérieur | 96 |
 | `beps_agricultural` | Brevet d'enseignement primaire supérieur : Section Agricole / Brevet d'enseignement primaire supérieur : Section agricole | 240 |
 | `beps_arts_crafts` | Brevet d'enseignement primaire supérieur : Section arts et métiers | 120 |
@@ -6547,10 +6485,10 @@ Source `sgt`, table exams, printed pages by edition. 10,176 rows. Value type: co
 | `beps_domestic` | Brevet d'enseignement primaire supérieur : Section Ménagère / Brevet d'enseignement primaire supérieur : Section ménagère | 312 |
 | `beps_general` | Brevet d'enseignement primaire supérieur : Section Générale / Brevet d'enseignement primaire supérieur : Section générale | 360 |
 | `beps_industrial` | Brevet d'enseignement primaire supérieur : Section Arts et Métiers / Brevet d'enseignement primaire supérieur : Section Industrielle / Brevet d'enseignement primaire supérieur : Section industrielle | 312 |
-| `brevet_elementaire` | Brevet élémentaire | 600 |
-| `brevet_superieur` | Brevet supérieur | 600 |
-| `cepe` | Certificat d'études primaires élémentaires | 600 |
-| `ceps` | Certificat d'études primaires supérieures | 120 |
+| `brevet_elementaire` | Brevet élémentaire | 624 |
+| `brevet_superieur` | Brevet supérieur | 624 |
+| `cepe` | Certificat d'études primaires élémentaires | 624 |
+| `ceps` | Certificat d'études primaires supérieures | 144 |
 | `emile_loubet_3e` | Certificat de 3e année de l'École Professionnelle Emile Loubet | 24 |
 | `emile_loubet_3rd_year_cert` | Certificat de 3e année de l'Ecole Emile Loubet / Certificat de 3e année de l'École Émile Loubet | 360 |
 | `emile_loubet_4e` | Certificat de 4e année de l'Ecole Professionnelle / Certificat de 4e année de l'Ecole Professionnelle Emile-Loubet / Certificat de 4e année de l'École Professionnelle Emile-Loubet | 72 |
@@ -6570,33 +6508,34 @@ Source `sgt`, table exams, printed pages by edition. 10,176 rows. Value type: co
 | `paul_cambon_industrial_cert` | Examens de l'École Paul-Cambon : Certificat d'études pratiques industrielles | 96 |
 | `paul_cambon_manual_work_cert` | Ex de l'Ecole Paul-Cambon : Certificat de travaux manuels / Ex de l'École Paul-Cambon : Certificat de travaux manuels / Examens de l'École Paul-Cambon : Certificat de travaux manuels | 360 |
 | `physical_education_teaching_cert` | Certificat d'aptitude à l'éducation physique (degré élémentaire) | 72 |
-| `sadiki_secondary_diploma` | Diplôme de fin d'Etudes secondaires du Collège Sadiki / Diplôme de fin d'études secondaires du Collège Sadiki | 600 |
+| `sadiki_secondary_diploma` | Diplôme de fin d'Etudes secondaires du Collège Sadiki / Diplôme de fin d'études secondaires du Collège Sadiki | 624 |
+| `secondary_commercial_diploma` | Diplôme d'études secondaires commerciales | 24 |
 | `sewing_teaching_cert` | Certificat d'aptitude à l'enseign. élémentaire des travaux de couture / Certificat d'aptitude à l'enseignement élémentaire des travaux de couture | 312 |
 
 `stage`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `examined` | Candidats examinés | 5,088 |
-| `passed` | Candidats reçus | 5,088 |
+| `examined` | Candidats examinés | 5,208 |
+| `passed` | Candidats reçus | 5,208 |
 
 `sex`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `female` | Aspirantes | 5,088 |
-| `male` | Aspirants | 5,088 |
+| `female` | Aspirantes | 5,208 |
+| `male` | Aspirants | 5,208 |
 
 `nationality`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `french` | Français / Françaises | 1,696 |
-| `italian` | Italiennes / Italiens | 1,696 |
-| `jewish` | Israélites | 1,696 |
-| `maltese` | Maltais / Maltaises | 1,696 |
-| `muslim` | Musulmanes / Musulmans | 1,696 |
-| `other` | Divers / Diverses | 1,696 |
+| `french` | Français / Françaises | 1,736 |
+| `italian` | Italiennes / Italiens | 1,736 |
+| `jewish` | Israélites | 1,736 |
+| `maltese` | Maltais / Maltaises | 1,736 |
+| `muslim` | Musulmanes / Musulmans | 1,736 |
+| `other` | Divers / Diverses | 1,736 |
 
 ### education_first_degree_sgt1939
 
@@ -6662,7 +6601,7 @@ Source `sgt`, table first_degree1939, printed pages by edition. 26 rows. Value t
 **Bibliothèques**  
 *Libraries: loans and volumes lent*
 
-Source `sgt`, table libraries, printed pages by edition. 207 rows. Value type: count. Flags: (empty) 207. Notes and validation: [`../yearbook_health_education/csv/education_libraries.md`](../yearbook_health_education/csv/education_libraries.md).
+Source `sgt`, table libraries, printed pages by edition. 215 rows. Value type: count. Flags: (empty) 215. Notes and validation: [`../yearbook_health_education/csv/education_libraries.md`](../yearbook_health_education/csv/education_libraries.md).
 
 | Column | Description |
 |---|---|
@@ -6683,6 +6622,10 @@ Source `sgt`, table libraries, printed pages by edition. 207 rows. Value type: c
 
 | Code | Printed label | N |
 |---|---|---:|
+| `1° Bibliothèque publique de Tunis` | 45000 | 2 |
+| `2° Bibliothèque circulante` | 2882 | 2 |
+| `3° Bibliothèque populaire de Tunis` | 39432 | 2 |
+| `3° Bibliothèques populaires de l'intérieur` | 0 | 2 |
 | `circulating` | 2° Bibliothèque circulante | 52 |
 | `popular_interior` | 3° Bibliothèques populaires de l'intérieur / 3° Bibliothèques populaires de l'intérieur (1) | 51 |
 | `popular_tunis` | 3° Bibliothèque populaire de Tunis | 52 |
@@ -6692,15 +6635,15 @@ Source `sgt`, table libraries, printed pages by edition. 207 rows. Value type: c
 
 | Code | Printed label | N |
 |---|---|---:|
-| `loans` | Prêts | 103 |
-| `volumes_lent` | Volumes prêtés | 104 |
+| `loans` | Prêts | 107 |
+| `volumes_lent` | Volumes prêtés | 108 |
 
 ### education_music_school
 
 **École de musique : répartition des élèves dans les différentes classes**  
 *School of music: pupils by class and nationality*
 
-Source `sgt`, table music_school, printed pages by edition. 1,218 rows. Value type: count. Flags: (empty) 1,218. Notes and validation: [`../yearbook_health_education/csv/education_music_school.md`](../yearbook_health_education/csv/education_music_school.md).
+Source `sgt`, table music_school, printed pages by edition. 1,236 rows. Value type: count. Flags: (empty) 1,236. Notes and validation: [`../yearbook_health_education/csv/education_music_school.md`](../yearbook_health_education/csv/education_music_school.md).
 
 | Column | Description |
 |---|---|
@@ -6726,30 +6669,30 @@ Source `sgt`, table music_school, printed pages by edition. 1,218 rows. Value ty
 | `brass` | Classe d'instrum. à vent (cuivre) / Classe d'instruments à vent (cuivre) | 108 |
 | `cello` | Classe de violoncelle | 114 |
 | `diction` | Classe de diction | 84 |
-| `enrolled` | Nombre d'élèves inscrits | 138 |
-| `piano` | Classe de piano | 150 |
+| `enrolled` | Nombre d'élèves inscrits | 144 |
+| `piano` | Classe de piano | 156 |
 | `singing` | Classe de chant | 150 |
 | `solfege` | Classe de solfège | 114 |
 | `viola` | Classe d'alto | 84 |
-| `violin` | Classe de violon | 150 |
+| `violin` | Classe de violon | 156 |
 | `woodwind` | Classe d'instrum. à vent (bois) / Classe d'instruments à vent (bois) | 126 |
 
 `sex`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `total` |  | 1,218 |
+| `total` |  | 1,236 |
 
 `nationality`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `french` | Français | 203 |
-| `italian` | Italiens | 203 |
-| `jewish` | Israélites | 203 |
-| `maltese` | Maltais | 203 |
-| `muslim` | Musulmans | 203 |
-| `other` | Divers | 203 |
+| `french` | Français | 206 |
+| `italian` | Italiens | 206 |
+| `jewish` | Israélites | 206 |
+| `maltese` | Maltais | 206 |
+| `muslim` | Musulmans | 206 |
+| `other` | Divers | 206 |
 
 ### education_primary_totals
 
@@ -6816,7 +6759,7 @@ Source `sgt`, table primary_total, printed pages by edition. 689 rows. Value typ
 **Statistique quinquennale des élèves (depuis 1885)**  
 *Quinquennial series of pupils since 1885: boys and girls, public and private*
 
-Source `sgt`, table quinquennial, printed pages by edition. 124 rows. Value type: count. Flags: (empty) 121, reprint_corrected 2, total_mismatch 1. Notes and validation: [`../yearbook_health_education/csv/education_quinquennial_pupils.md`](../yearbook_health_education/csv/education_quinquennial_pupils.md).
+Source `sgt`, table quinquennial, printed pages by edition. 128 rows. Value type: count. Flags: (empty) 125, reprint_corrected 2, total_mismatch 1. Notes and validation: [`../yearbook_health_education/csv/education_quinquennial_pupils.md`](../yearbook_health_education/csv/education_quinquennial_pupils.md).
 
 | Column | Description |
 |---|---|
@@ -6837,15 +6780,15 @@ Source `sgt`, table quinquennial, printed pages by edition. 124 rows. Value type
 
 | Code | Printed label | N |
 |---|---|---:|
-| `female` | Filles | 62 |
-| `male` | Garçons | 62 |
+| `female` | Filles | 64 |
+| `male` | Garçons | 64 |
 
 `sector`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `private` | Enseignement privé | 62 |
-| `public` | Enseignement public | 62 |
+| `private` | Enseignement privé | 64 |
+| `public` | Enseignement public | 64 |
 
 ### education_school_population
 
@@ -7053,7 +6996,7 @@ Source `sgt`, table total, printed pages by edition. 17 rows. Value type: count.
 **Enseignement professionnel de la population indigène (apprentissage)**  
 *Vocational education of the indigenous population: apprentices by school*
 
-Source `sgt`, table vocational, printed pages by edition. 496 rows. Value type: count. Flags: (empty) 495, derived_from_totals 1. Notes and validation: [`../yearbook_health_education/csv/education_vocational.md`](../yearbook_health_education/csv/education_vocational.md).
+Source `sgt`, table vocational, printed pages by edition. 517 rows. Value type: count. Flags: (empty) 516, derived_from_totals 1. Notes and validation: [`../yearbook_health_education/csv/education_vocational.md`](../yearbook_health_education/csv/education_vocational.md).
 
 | Column | Description |
 |---|---|
@@ -7063,8 +7006,8 @@ Source `sgt`, table vocational, printed pages by edition. 496 rows. Value type: 
 | `source_page` | Printed page number. |
 | `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
 | `year` | Year the figure refers to. |
-| `locality` | Place or label as printed (49 distinct values). |
-| `school_fr` | Place or label as printed (78 distinct values). |
+| `locality` | Place or label as printed (52 distinct values). |
+| `school_fr` | Place or label as printed (83 distinct values). |
 | `value` | The printed figure. |
 | `flag` | Data-quality flag; see the legend at the top. |
 
@@ -8025,7 +7968,7 @@ Source `sgt`, table elec28, printed pages by edition. 255 rows. Value type: mixe
 **Usage du droit d'appel**  
 *Use of the right of appeal*
 
-Source `sgt`, table tn_appeal_rate, printed pages by edition. 1,140 rows. Value type: mixed. Flags: (empty) 1,118, ocr_corrected 12, not_applicable 10. Notes and validation: [`../yearbook_other_chapters/csv/justice_appeal_rate.md`](../yearbook_other_chapters/csv/justice_appeal_rate.md).
+Source `sgt`, table tn_appeal_rate, printed pages by edition. 1,188 rows. Value type: mixed. Flags: (empty) 1,166, ocr_corrected 12, not_applicable 10. Notes and validation: [`../yearbook_other_chapters/csv/justice_appeal_rate.md`](../yearbook_other_chapters/csv/justice_appeal_rate.md).
 
 | Column | Description |
 |---|---|
@@ -8046,32 +7989,33 @@ Source `sgt`, table tn_appeal_rate, printed pages by edition. 1,140 rows. Value 
 | Code | Printed label | N |
 |---|---|---:|
 | `Béja` |  | 90 |
-| `Driba` |  | 150 |
-| `Gabès` |  | 150 |
-| `Gafsa` |  | 150 |
-| `Kairouan` |  | 150 |
-| `Kef` |  | 90 |
+| `Driba` |  | 156 |
+| `Gabès` |  | 156 |
+| `Gafsa` |  | 156 |
+| `Kairouan` |  | 156 |
+| `Kef` |  | 96 |
 | `Le Kef` |  | 60 |
-| `Sfax` |  | 150 |
-| `Sousse` |  | 150 |
+| `Ouzara` |  | 6 |
+| `Sfax` |  | 156 |
+| `Sousse` |  | 156 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `civil_appealable` | Affaires civiles : affaires appelables | 190 |
-| `civil_appeals` | Affaires civiles : nombre d'appels | 190 |
-| `civil_pct` | Affaires civiles : moyenne pour cent | 190 |
-| `penal_appealable` | Affaires pénales : affaires appelables | 190 |
-| `penal_appeals` | Affaires pénales : nombre d'appels | 190 |
-| `penal_pct` | Affaires pénales : moyenne pour cent | 190 |
+| `civil_appealable` | Affaires civiles : affaires appelables | 198 |
+| `civil_appeals` | Affaires civiles : nombre d'appels | 198 |
+| `civil_pct` | Affaires civiles : moyenne pour cent | 198 |
+| `penal_appealable` | Affaires pénales : affaires appelables | 198 |
+| `penal_appeals` | Affaires pénales : nombre d'appels | 198 |
+| `penal_pct` | Affaires pénales : moyenne pour cent | 198 |
 
 ### justice_caids_presidents
 
 **Juridiction des caïds, kahias ou khalifas délégués et des présidents des tribunaux régionaux : affaires civiles et pénales**  
 *Jurisdiction of the caïds, kahias or khalifas and of the presidents of the regional courts: civil and penal cases*
 
-Source `sgt`, table tn_caids, printed pages by edition. 2,798 rows. Value type: count. Flags: (empty) 2,787, not_applicable 8, ocr_corrected 3. Notes and validation: [`../yearbook_other_chapters/csv/justice_caids_presidents.md`](../yearbook_other_chapters/csv/justice_caids_presidents.md).
+Source `sgt`, table tn_caids, printed pages by edition. 2,974 rows. Value type: count. Flags: (empty) 2,963, not_applicable 8, ocr_corrected 3. Notes and validation: [`../yearbook_other_chapters/csv/justice_caids_presidents.md`](../yearbook_other_chapters/csv/justice_caids_presidents.md).
 
 | Column | Description |
 |---|---|
@@ -8082,7 +8026,7 @@ Source `sgt`, table tn_caids, printed pages by edition. 2,798 rows. Value type: 
 | `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
 | `year` | Year the figure refers to. |
 | `matter` | Coded dimension. |
-| `jurisdiction` | Text (164 distinct values). |
+| `jurisdiction` | Text (168 distinct values). |
 | `measure` | Coded dimension. |
 | `measure_fr` | Printed French label for `measure`. |
 | `value` | The printed figure. |
@@ -8092,21 +8036,21 @@ Source `sgt`, table tn_caids, printed pages by edition. 2,798 rows. Value type: 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `civil` |  | 1,399 |
-| `penal` |  | 1,399 |
+| `civil` |  | 1,487 |
+| `penal` |  | 1,487 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `cases` | Affaires | 2,798 |
+| `cases` | Affaires | 2,974 |
 
 ### justice_fees_fines
 
 **Produit des taxes et amendes**  
 *Proceeds of taxes and fines*
 
-Source `sgt`, table tn_fees, printed pages by edition. 747 rows. Value type: francs. Flags: (empty) 744, ocr_corrected 3. Notes and validation: [`../yearbook_other_chapters/csv/justice_fees_fines.md`](../yearbook_other_chapters/csv/justice_fees_fines.md).
+Source `sgt`, table tn_fees, printed pages by edition. 777 rows. Value type: francs. Flags: (empty) 774, ocr_corrected 3. Notes and validation: [`../yearbook_other_chapters/csv/justice_fees_fines.md`](../yearbook_other_chapters/csv/justice_fees_fines.md).
 
 | Column | Description |
 |---|---|
@@ -8130,38 +8074,38 @@ Source `sgt`, table tn_fees, printed pages by edition. 747 rows. Value type: fra
 | `Bizerte` |  | 3 |
 | `Béja` |  | 42 |
 | `Caïds` |  | 6 |
-| `Caïds et Khalifas` |  | 12 |
+| `Caïds et Khalifas` |  | 15 |
 | `Caïds, Kahias, Khalifas et Présidents des Tribunaux régionaux` |  | 21 |
 | `Djerba` |  | 3 |
-| `Driba` |  | 72 |
+| `Driba` |  | 75 |
 | `Dribal` |  | 3 |
-| `Gabès` |  | 75 |
-| `Gafsa` |  | 75 |
+| `Gabès` |  | 78 |
+| `Gafsa` |  | 78 |
 | `Juges cantonaux (caïds, kahias, khalifats)` |  | 3 |
 | `Juges cantonaux, Caïds, Kahias et Khalifats` |  | 3 |
-| `Kairouan` |  | 75 |
-| `Kef` |  | 45 |
+| `Kairouan` |  | 78 |
+| `Kef` |  | 48 |
 | `Le Kef` |  | 30 |
 | `Moknine` |  | 3 |
 | `Nabeul` |  | 3 |
 | `Officiers de police judiciaire` |  | 3 |
-| `Ouzara` |  | 75 |
-| `Présidents des Tribunaux régionaux` |  | 15 |
+| `Ouzara` |  | 78 |
+| `Présidents des Tribunaux régionaux` |  | 18 |
 | `Présidents des Tribunaux régionaux, Juges cantonaux, Caïds, Kahias et Khalifats` |  | 24 |
 | `Présidents et officiers police judiciaire` |  | 3 |
-| `Sfax` |  | 75 |
-| `Sousse` |  | 75 |
+| `Sfax` |  | 78 |
+| `Sousse` |  | 78 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
 | `chancery_fees` | chancery_fees | 20 |
-| `chancery_stamp_duties` | Droit de timbre et de chancellerie / Droits de chancellerie / Montant des droits de timbre et de chancellerie perçus sur les grosses et expéditions | 229 |
+| `chancery_stamp_duties` | Droit de timbre et de chancellerie / Droits de chancellerie / Montant des droits de timbre et de chancellerie perçus sur les grosses et expéditions | 239 |
 | `fines` | fines | 20 |
-| `fines_proportional_duties` | Amendes / Montant des amendes et des droits proportionnels y afférents | 229 |
+| `fines_proportional_duties` | Amendes / Montant des amendes et des droits proportionnels y afférents | 239 |
 | `reg_fees` | reg_fees | 20 |
-| `registration_stamp_duties` | Droits d'enrôlement / Montant des droits de timbre et d'enregistrement / Montant des taxes d'enrôlement | 229 |
+| `registration_stamp_duties` | Droits d'enrôlement / Montant des droits de timbre et d'enregistrement / Montant des taxes d'enrôlement | 239 |
 
 ### justice_french_civil
 
@@ -8205,7 +8149,7 @@ Source `sgt`, table fr_civil, printed pages by edition. 403 rows. Value type: co
 **Justice française : affaires commerciales, par tribunal**  
 *French justice: commercial cases, by court*
 
-Source `sgt`, table fr_commercial, printed pages by edition. 613 rows. Value type: count. Flags: (empty) 612, ocr_corrected 1. Notes and validation: [`../yearbook_other_chapters/csv/justice_french_commercial.md`](../yearbook_other_chapters/csv/justice_french_commercial.md).
+Source `sgt`, table fr_commercial, printed pages by edition. 666 rows. Value type: count. Flags: (empty) 665, ocr_corrected 1. Notes and validation: [`../yearbook_other_chapters/csv/justice_french_commercial.md`](../yearbook_other_chapters/csv/justice_french_commercial.md).
 
 | Column | Description |
 |---|---|
@@ -8225,8 +8169,8 @@ Source `sgt`, table fr_commercial, printed pages by edition. 613 rows. Value typ
 
 | Code | Printed label | N |
 |---|---|---:|
-| `Sousse` |  | 283 |
-| `Tunis` |  | 330 |
+| `Sousse` |  | 307 |
+| `Tunis` |  | 359 |
 
 `measure`:
 
@@ -8235,6 +8179,7 @@ Source `sgt`, table fr_commercial, printed pages by edition. 613 rows. Value typ
 | `bankruptcies` | Faillites | 105 |
 | `contradictory` | Contradictoires | 105 |
 | `default` | Défaut | 105 |
+| `judicial_liquidations` | judicial_liquidations | 53 |
 | `liquidations` | Liquidations | 105 |
 | `on_petition` | Sur requête | 88 |
 | `preparatory` | Préparatoires | 105 |
@@ -8327,7 +8272,7 @@ Source `sgt`, table tn_accusation, printed pages by edition. 80 rows. Value type
 **Justice tunisienne, Ouzara : appels en matière civile et correctionnelle, par tribunal ayant rendu les décisions frappées d'appel**  
 *Tunisian justice, Ouzara: civil and correctional appeals, by court of first instance*
 
-Source `sgt`, table tn_appeals_civil, printed pages by edition. 1,596 rows. Value type: count. Flags: (empty) 1,590, ocr_corrected 6. Notes and validation: [`../yearbook_other_chapters/csv/justice_ouzara_appeals.md`](../yearbook_other_chapters/csv/justice_ouzara_appeals.md).
+Source `sgt`, table tn_appeals_civil, printed pages by edition. 1,694 rows. Value type: count. Flags: (empty) 1,688, ocr_corrected 6. Notes and validation: [`../yearbook_other_chapters/csv/justice_ouzara_appeals.md`](../yearbook_other_chapters/csv/justice_ouzara_appeals.md).
 
 | Column | Description |
 |---|---|
@@ -8348,33 +8293,33 @@ Source `sgt`, table tn_appeals_civil, printed pages by edition. 1,596 rows. Valu
 
 | Code | Printed label | N |
 |---|---|---:|
-| `civil` |  | 1,050 |
-| `correctional` |  | 546 |
+| `civil` |  | 1,099 |
+| `correctional` |  | 595 |
 
 `tribunal`:
 
 | Code | Printed label | N |
 |---|---|---:|
 | `Béja` |  | 77 |
-| `Driba` |  | 217 |
-| `Gabès` |  | 217 |
-| `Gafsa` |  | 217 |
-| `Kairouan` |  | 217 |
-| `Le Kef` |  | 217 |
-| `Sfax` |  | 217 |
-| `Sousse` |  | 217 |
+| `Driba` |  | 231 |
+| `Gabès` |  | 231 |
+| `Gafsa` |  | 231 |
+| `Kairouan` |  | 231 |
+| `Le Kef` |  | 231 |
+| `Sfax` |  | 231 |
+| `Sousse` |  | 231 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `confirmed` | Affaires sorties : par confirmation | 228 |
-| `entered` | Affaires entrées dans l'année / Procédures inscrites dans l'année | 228 |
-| `fully_reversed` | Affaires sorties : par réformation totale | 228 |
-| `partly_reversed` | Affaires sorties : par réformation partielle | 228 |
-| `pending_end` | Reste (au 31 décembre) | 228 |
-| `pending_start` | Il restait de l'année précédente / Restant à juger au 31 décembre de l'année précédente | 228 |
-| `struck_off` | Affaires sorties : rayées du rôle | 228 |
+| `confirmed` | Affaires sorties : par confirmation | 242 |
+| `entered` | Affaires entrées dans l'année / Procédures inscrites dans l'année | 242 |
+| `fully_reversed` | Affaires sorties : par réformation totale | 242 |
+| `partly_reversed` | Affaires sorties : par réformation partielle | 242 |
+| `pending_end` | Reste (au 31 décembre) | 242 |
+| `pending_start` | Il restait de l'année précédente / Restant à juger au 31 décembre de l'année précédente | 242 |
+| `struck_off` | Affaires sorties : rayées du rôle | 242 |
 
 ### justice_ouzara_correctional_appeals_detail
 
@@ -8436,7 +8381,7 @@ Source `sgt`, table tn_appeals_correctional2, printed pages by edition. 648 rows
 **Justice tunisienne, Ouzara : affaires criminelles**  
 *Tunisian justice, Ouzara: criminal cases (movement)*
 
-Source `sgt`, table tn_ouzara_criminal, printed pages by edition. 198 rows. Value type: count. Flags: (empty) 195, ocr_corrected 2, reprint_corrected 1. Notes and validation: [`../yearbook_other_chapters/csv/justice_ouzara_criminal.md`](../yearbook_other_chapters/csv/justice_ouzara_criminal.md).
+Source `sgt`, table tn_ouzara_criminal, printed pages by edition. 210 rows. Value type: count. Flags: (empty) 207, ocr_corrected 2, reprint_corrected 1. Notes and validation: [`../yearbook_other_chapters/csv/justice_ouzara_criminal.md`](../yearbook_other_chapters/csv/justice_ouzara_criminal.md).
 
 | Column | Description |
 |---|---|
@@ -8455,18 +8400,18 @@ Source `sgt`, table tn_ouzara_criminal, printed pages by edition. 198 rows. Valu
 
 | Code | Printed label | N |
 |---|---|---:|
-| `Affaires entrées dans l'année` | Affaires entrées dans l'année | 7 |
+| `Affaires entrées dans l'année` | Affaires entrées dans l'année | 9 |
 | `Il est sorti (total)` | Il est sorti (total) | 5 |
-| `Il est sorti - Par jugement` | Il est sorti - Par jugement | 5 |
-| `Il est sorti - Par non lieu` | Il est sorti - Par non lieu | 5 |
-| `Il est sorti - Total` | Il est sorti - Total | 5 |
+| `Il est sorti - Par jugement` | Il est sorti - Par jugement | 7 |
+| `Il est sorti - Par non lieu` | Il est sorti - Par non lieu | 7 |
+| `Il est sorti - Total` | Il est sorti - Total | 7 |
 | `Il est sorti : Par jugement` | Il est sorti : Par jugement | 5 |
 | `Il est sorti : Par non lieu` | Il est sorti : Par non lieu | 5 |
 | `Il est sorti : Total` | Il est sorti : Total | 5 |
-| `Il restait de l'année précédente` | Il restait de l'année précédente | 7 |
+| `Il restait de l'année précédente` | Il restait de l'année précédente | 9 |
 | `Par jugement` | Par jugement | 5 |
 | `Par non lieu` | Par non lieu | 5 |
-| `RESTE` | RESTE | 7 |
+| `RESTE` | RESTE | 9 |
 | `acquitted` | Affaires jugées : jugements d'acquittement ou de relaxe | 7 |
 | `convicted` | Affaires jugées : jugements de condamnation | 7 |
 | `decisions_total` | decisions_total | 7 |
@@ -8484,7 +8429,7 @@ Source `sgt`, table tn_ouzara_criminal, printed pages by edition. 198 rows. Valu
 **Tribunaux régionaux : affaires civiles et correctionnelles (procédures)**  
 *Regional courts: civil and correctional proceedings (movement)*
 
-Source `sgt`, table tn_regional, printed pages by edition. 1,288 rows. Value type: count. Flags: (empty) 1,221, not_applicable 64, ocr_corrected 3. Notes and validation: [`../yearbook_other_chapters/csv/justice_regional_courts.md`](../yearbook_other_chapters/csv/justice_regional_courts.md).
+Source `sgt`, table tn_regional, printed pages by edition. 1,344 rows. Value type: count. Flags: (empty) 1,277, not_applicable 64, ocr_corrected 3. Notes and validation: [`../yearbook_other_chapters/csv/justice_regional_courts.md`](../yearbook_other_chapters/csv/justice_regional_courts.md).
 
 | Column | Description |
 |---|---|
@@ -8505,21 +8450,21 @@ Source `sgt`, table tn_regional, printed pages by edition. 1,288 rows. Value typ
 
 | Code | Printed label | N |
 |---|---|---:|
-| `civil` |  | 532 |
-| `correctional` |  | 756 |
+| `civil` |  | 560 |
+| `correctional` |  | 784 |
 
 `tribunal`:
 
 | Code | Printed label | N |
 |---|---|---:|
 | `Béja` |  | 112 |
-| `Driba` |  | 168 |
-| `Gabès` |  | 168 |
-| `Gafsa` |  | 168 |
-| `Kairouan` |  | 168 |
-| `Le Kef` |  | 168 |
-| `Sfax` |  | 168 |
-| `Sousse` |  | 168 |
+| `Driba` |  | 176 |
+| `Gabès` |  | 176 |
+| `Gafsa` |  | 176 |
+| `Kairouan` |  | 176 |
+| `Le Kef` |  | 176 |
+| `Sfax` |  | 176 |
+| `Sousse` |  | 176 |
 
 `measure`:
 
@@ -8527,9 +8472,9 @@ Source `sgt`, table tn_regional, printed pages by edition. 1,288 rows. Value typ
 |---|---|---:|
 | `acquitted` | Affaires jugées : jugements d'acquittement ou de relaxe | 112 |
 | `convicted` | Affaires jugées : jugements de condamnation | 112 |
-| `entered` | Affaires entrées dans l'année / Procédures inscrites dans l'année | 364 |
+| `entered` | Affaires entrées dans l'année / Procédures inscrites dans l'année | 392 |
 | `pending_end` | Reste (au 31 décembre) | 336 |
-| `pending_start` | Il restait de l'année précédente / Restant à juger au 31 décembre de l'année précédente | 364 |
+| `pending_start` | Il restait de l'année précédente / Restant à juger au 31 décembre de l'année précédente | 392 |
 
 ### justice_regional_investigation
 
@@ -8696,7 +8641,7 @@ Source `sgt`, table tn_stats, printed pages by edition. 484 rows. Value type: co
 **Récapitulation du chiffre des détenus**  
 *Prison population: yearly summary*
 
-Source `sgt`, table recap, printed pages by edition. 204 rows. Value type: count. Flags: (empty) 203, reprint_corrected 1. Notes and validation: [`../yearbook_other_chapters/csv/prisons_population_recap.md`](../yearbook_other_chapters/csv/prisons_population_recap.md).
+Source `sgt`, table recap, printed pages by edition. 216 rows. Value type: count. Flags: (empty) 215, reprint_corrected 1. Notes and validation: [`../yearbook_other_chapters/csv/prisons_population_recap.md`](../yearbook_other_chapters/csv/prisons_population_recap.md).
 
 | Column | Description |
 |---|---|
@@ -8715,19 +8660,19 @@ Source `sgt`, table recap, printed pages by edition. 204 rows. Value type: count
 
 | Code | Printed label | N |
 |---|---|---:|
-| `average` | Effectif moyen | 34 |
-| `detention_days` | Nombre de journées de détention | 34 |
-| `end` | Effectif au 31 décembre | 34 |
-| `entries` | Nombre d'entrées | 34 |
-| `exits` | Nombre de sorties | 34 |
-| `start` | Effectif au 1er janvier | 34 |
+| `average` | Effectif moyen | 36 |
+| `detention_days` | Nombre de journées de détention | 36 |
+| `end` | Effectif au 31 décembre | 36 |
+| `entries` | Nombre d'entrées | 36 |
+| `exits` | Nombre de sorties | 36 |
+| `start` | Effectif au 1er janvier | 36 |
 
 ### prisons_condemned_nationality_age
 
 **Répartition des condamnés d'après la nationalité, l'âge, le sexe et la catégorie pénale**  
 *Condemned prisoners by nationality, age, sex and penal category*
 
-Source `sgt`, table condemned_age, printed pages by edition. 3,195 rows. Value type: count. Flags: (empty) 3,169, total_mismatch 26. Notes and validation: [`../yearbook_other_chapters/csv/prisons_condemned_nationality_age.md`](../yearbook_other_chapters/csv/prisons_condemned_nationality_age.md).
+Source `sgt`, table condemned_age, printed pages by edition. 3,294 rows. Value type: count. Flags: (empty) 3,268, total_mismatch 26. Notes and validation: [`../yearbook_other_chapters/csv/prisons_condemned_nationality_age.md`](../yearbook_other_chapters/csv/prisons_condemned_nationality_age.md).
 
 | Column | Description |
 |---|---|
@@ -8749,50 +8694,52 @@ Source `sgt`, table condemned_age, printed pages by edition. 3,195 rows. Value t
 
 | Code | Printed label | N |
 |---|---|---:|
-| `algerian` | Algériens / Algériens (arabes) / Français (Algériens) / — (Algériens) | 269 |
+| `algerian` | Algériens / Algériens (arabes) / Français (Algériens) / — (Algériens) | 278 |
+| `american` | Américains | 9 |
 | `austrian` | Autrichiens | 9 |
 | `danish` | Danois | 31 |
 | `egyptian` | Egyptiens | 9 |
-| `french` | Français | 269 |
-| `german` | Allemands | 9 |
-| `greek` | Grecs | 258 |
-| `italian` | Italiens | 269 |
-| `maltese` | Anglais (Maltais) / Anglais-Maltais / Anglo-Maltais / Maltais | 269 |
+| `french` | Français | 278 |
+| `german` | Allemands | 18 |
+| `greek` | Grecs | 267 |
+| `italian` | Italiens | 278 |
+| `maltese` | Anglais (Maltais) / Anglais-Maltais / Anglo-Maltais / Maltais | 278 |
+| `montenegrin` | Monténégrins | 9 |
 | `moroccan` | Marocains | 269 |
 | `oriental` | Orientaux | 11 |
 | `other` | Divers | 209 |
 | `other_european` | Autres européens | 154 |
 | `russian` | Russes | 22 |
 | `serbian` | Serbes | 64 |
-| `spanish` | Espagnols | 258 |
+| `spanish` | Espagnols | 267 |
 | `sudanese` | Soudanais | 9 |
 | `tripolitanian` | Tripolitains | 269 |
-| `tunisian_jewish` | Israélites / Israélites (sujet musulmans) / Israélites (sujets musulmans) / Sujets tunisiens (israélites) / Tunisiens (israélites) / Tunisiens Israélites / Tunisiens israélites | 269 |
-| `tunisian_muslim` | Musulmans (sujet musulmans) / Musulmans (sujets musulmans) / Sujets Musulmans / Sujets tunisiens (musulmans) / Tunisiens (musulmans) / Tunisiens Musulmans / Tunisiens musulmans | 269 |
+| `tunisian_jewish` | Israélites / Israélites (sujet musulmans) / Israélites (sujets musulmans) / Sujets tunisiens (israélites) / Tunisiens (israélites) / Tunisiens Israélites / Tunisiens israélites | 278 |
+| `tunisian_muslim` | Musulmans (sujet musulmans) / Musulmans (sujets musulmans) / Sujets Musulmans / Sujets tunisiens (musulmans) / Tunisiens (musulmans) / Tunisiens Musulmans / Tunisiens musulmans | 278 |
 
 `breakdown`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `age` |  | 2,079 |
-| `penal_category` |  | 594 |
+| `age` |  | 2,156 |
+| `penal_category` |  | 616 |
 | `sex` |  | 522 |
 
 `category`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `age_0_10` | Catégorie par âge : 10 ans et au-dessous | 297 |
-| `age_11_15` | Catégorie par âge : 11 ans à 15 ans | 297 |
-| `age_16_20` | Catégorie par âge : 16 ans à 20 ans | 297 |
-| `age_21_30` | Catégorie par âge : 21 ans à 30 ans | 297 |
-| `age_31_40` | Catégorie par âge : 31 ans à 40 ans | 297 |
-| `age_41_50` | Catégorie par âge : 41 ans à 50 ans | 297 |
-| `age_51_plus` | Catégorie par âge : 51 ans et au-dessus | 297 |
+| `age_0_10` | Catégorie par âge : 10 ans et au-dessous | 308 |
+| `age_11_15` | Catégorie par âge : 11 ans à 15 ans | 308 |
+| `age_16_20` | Catégorie par âge : 16 ans à 20 ans | 308 |
+| `age_21_30` | Catégorie par âge : 21 ans à 30 ans | 308 |
+| `age_31_40` | Catégorie par âge : 31 ans à 40 ans | 308 |
+| `age_41_50` | Catégorie par âge : 41 ans à 50 ans | 308 |
+| `age_51_plus` | Catégorie par âge : 51 ans et au-dessus | 308 |
 | `female` | Catégorie par sexe : sexe féminin | 261 |
-| `first_offender` | Catégorie pénale : primaires | 297 |
+| `first_offender` | Catégorie pénale : primaires | 308 |
 | `male` | Catégorie par sexe : sexe masculin | 261 |
-| `recidivist` | Catégorie pénale : récidivistes | 297 |
+| `recidivist` | Catégorie pénale : récidivistes | 308 |
 
 ### prisons_condemned_offence
 
@@ -8863,7 +8810,7 @@ Source `sgt`, table condemned_offence, printed pages by edition. 4,464 rows. Val
 **Journées de travail des détenus**  
 *Days of work of the prisoners, by prison and work site*
 
-Source `sgt`, table work_days, printed pages by edition. 4,449 rows. Value type: count. Flags: (empty) 4,422, derived_from_totals 12, illegible 9, row_realigned 4, total_mismatch 2. Notes and validation: [`../yearbook_other_chapters/csv/prisons_work_days.md`](../yearbook_other_chapters/csv/prisons_work_days.md).
+Source `sgt`, table work_days, printed pages by edition. 4,617 rows. Value type: count. Flags: (empty) 4,590, derived_from_totals 12, illegible 9, row_realigned 4, total_mismatch 2. Notes and validation: [`../yearbook_other_chapters/csv/prisons_work_days.md`](../yearbook_other_chapters/csv/prisons_work_days.md).
 
 | Column | Description |
 |---|---|
@@ -8874,7 +8821,7 @@ Source `sgt`, table work_days, printed pages by edition. 4,449 rows. Value type:
 | `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
 | `year` | Year the figure refers to. |
 | `establishment` | Coded dimension. |
-| `work` | Text (108 distinct values). |
+| `work` | Text (112 distinct values). |
 | `work_fr` | Printed French label for `work`. |
 | `value` | The printed figure. |
 | `flag` | Data-quality flag; see the legend at the top. |
@@ -8883,34 +8830,34 @@ Source `sgt`, table work_days, printed pages by edition. 4,449 rows. Value type:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `Bardo` |  | 343 |
+| `Bardo` |  | 355 |
 | `Bizerte` |  | 289 |
-| `Béja` |  | 343 |
+| `Béja` |  | 355 |
 | `Colonie (Jeunes détenus)` |  | 15 |
-| `Colonie (jeunes détenus)` |  | 113 |
-| `Divers Contrôles` |  | 54 |
+| `Colonie (jeunes détenus)` |  | 125 |
+| `Divers Contrôles` |  | 66 |
 | `Dj.-Djougar` |  | 74 |
 | `Djebel Djougar` |  | 182 |
-| `Djebel-Djougar` |  | 69 |
-| `Gabès` |  | 343 |
-| `Gafsa` |  | 343 |
-| `Kairouan` |  | 343 |
+| `Djebel-Djougar` |  | 81 |
+| `Gabès` |  | 355 |
+| `Gafsa` |  | 355 |
+| `Kairouan` |  | 355 |
 | `Kef` |  | 89 |
-| `La Goulette` |  | 161 |
-| `Le Kef` |  | 254 |
-| `Porto-Farina` |  | 343 |
+| `La Goulette` |  | 173 |
+| `Le Kef` |  | 266 |
+| `Porto-Farina` |  | 355 |
 | `Pénitencier du Djougar` |  | 18 |
 | `Salahia` |  | 44 |
-| `Sfax` |  | 343 |
-| `Sousse` |  | 343 |
-| `Tunis` |  | 343 |
+| `Sfax` |  | 355 |
+| `Sousse` |  | 355 |
+| `Tunis` |  | 355 |
 
 ### prisons_expenditure
 
 **Tableau comparatif des dépenses et des journées de détention**  
 *Expenditure and days of detention, by prison (cost per day of detention, products of the work)*
 
-Source `sgt`, table expenditure, printed pages by edition. 2,200 rows. Value type: mixed. Flags: (empty) 2,153, not_applicable 19, total_mismatch 14, illegible 14. Notes and validation: [`../yearbook_other_chapters/csv/prisons_expenditure.md`](../yearbook_other_chapters/csv/prisons_expenditure.md).
+Source `sgt`, table expenditure, printed pages by edition. 2,302 rows. Value type: mixed. Flags: (empty) 2,255, not_applicable 19, total_mismatch 14, illegible 14. Notes and validation: [`../yearbook_other_chapters/csv/prisons_expenditure.md`](../yearbook_other_chapters/csv/prisons_expenditure.md).
 
 | Column | Description |
 |---|---|
@@ -8931,11 +8878,11 @@ Source `sgt`, table expenditure, printed pages by edition. 2,200 rows. Value typ
 
 | Code | Printed label | N |
 |---|---|---:|
-| `Bardo` |  | 147 |
-| `Bizerte` |  | 147 |
-| `Béja` |  | 147 |
+| `Bardo` |  | 154 |
+| `Bizerte` |  | 154 |
+| `Béja` |  | 154 |
 | `Chantiers extérieurs` |  | 77 |
-| `Colonie` |  | 56 |
+| `Colonie` |  | 63 |
 | `Colonie (Djouggar)` |  | 14 |
 | `Dans les Hôpitaux` |  | 28 |
 | `Djebel Djougar` |  | 35 |
@@ -8947,46 +8894,46 @@ Source `sgt`, table expenditure, printed pages by edition. 2,200 rows. Value typ
 | `En Algérie` |  | 35 |
 | `En détention hors de Tunisie` |  | 14 |
 | `En traitement dans les hôpitaux` |  | 14 |
-| `Gabès` |  | 147 |
-| `Gafsa` |  | 147 |
+| `Gabès` |  | 154 |
+| `Gafsa` |  | 154 |
 | `Geôles` |  | 14 |
 | `Géôles` |  | 7 |
-| `Kairouan` |  | 147 |
-| `La Goulette` |  | 84 |
-| `Le Kef` |  | 147 |
-| `Moyenne` |  | 12 |
-| `Porto-Farina` |  | 147 |
+| `Kairouan` |  | 154 |
+| `La Goulette` |  | 91 |
+| `Le Kef` |  | 154 |
+| `Moyenne` |  | 16 |
+| `Porto-Farina` |  | 154 |
 | `Prisons de la Régence (note 1)` |  | 32 |
 | `Pénitencier agricole du Djebel Djougar` |  | 28 |
 | `Pénitencier du Djougar` |  | 7 |
-| `Sfax` |  | 147 |
-| `Sous-total` |  | 21 |
-| `Sousse` |  | 147 |
+| `Sfax` |  | 154 |
+| `Sous-total` |  | 28 |
+| `Sousse` |  | 154 |
 | `Sur les chantiers extérieurs` |  | 14 |
-| `Tunis` |  | 147 |
+| `Tunis` |  | 154 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `days` | Nombre de journées de détention | 308 |
-| `food` | Dépenses totales : entretien des détenus : nourriture des détenus | 308 |
-| `personnel` | Dépenses totales : Personnel (sgt1922 Art. 13; sgt1923 Art. 1er; sgt1924-sgt1925 Art. 9) | 308 |
-| `price_food` | Note (1) : prix de la journée, frais de nourriture | 11 |
-| `price_per_day` | Prix de la journée de détention | 319 |
-| `price_personnel` | Note (1) : prix de la journée, frais de personnel | 11 |
-| `price_upkeep` | Note (1) : prix de la journée, frais d'entretien | 11 |
-| `products` | Produit du travail, produits divers (sgt1922: bénéfices de cantine, produit du travail, produits divers; from sgt1926: … versés au Trésor) | 308 |
-| `total` | Dépenses totales : Total | 308 |
-| `upkeep` | Dépenses totales : entretien des détenus : entretien et dépenses diverses / dépenses diverses | 308 |
+| `days` | Nombre de journées de détention | 322 |
+| `food` | Dépenses totales : entretien des détenus : nourriture des détenus | 322 |
+| `personnel` | Dépenses totales : Personnel (sgt1922 Art. 13; sgt1923 Art. 1er; sgt1924-sgt1925 Art. 9) | 322 |
+| `price_food` | Note (1) : prix de la journée, frais de nourriture | 12 |
+| `price_per_day` | Prix de la journée de détention | 334 |
+| `price_personnel` | Note (1) : prix de la journée, frais de personnel | 12 |
+| `price_upkeep` | Note (1) : prix de la journée, frais d'entretien | 12 |
+| `products` | Produit du travail, produits divers (sgt1922: bénéfices de cantine, produit du travail, produits divers; from sgt1926: … versés au Trésor) | 322 |
+| `total` | Dépenses totales : Total | 322 |
+| `upkeep` | Dépenses totales : entretien des détenus : entretien et dépenses diverses / dépenses diverses | 322 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `days` |  | 308 |
-| `francs` |  | 1,540 |
-| `francs_per_day` |  | 352 |
+| `days` |  | 322 |
+| `francs` |  | 1,610 |
+| `francs_per_day` |  | 370 |
 
 ### prisons_movement
 
@@ -9104,7 +9051,7 @@ Source `sgt`, table movement_men;movement_women, printed pages by edition. 11,64
 **Prison de Tunis : transfèrements (sgt1922-sgt1925); Service des transfèrements (sgt1926-sgt1935)**  
 *Transfers of prisoners by destination*
 
-Source `sgt`, table transfers, printed pages by edition. 342 rows. Value type: count. Flags: (empty) 342. Notes and validation: [`../yearbook_other_chapters/csv/prisons_transfers.md`](../yearbook_other_chapters/csv/prisons_transfers.md).
+Source `sgt`, table transfers, printed pages by edition. 354 rows. Value type: count. Flags: (empty) 354. Notes and validation: [`../yearbook_other_chapters/csv/prisons_transfers.md`](../yearbook_other_chapters/csv/prisons_transfers.md).
 
 | Column | Description |
 |---|---|
@@ -9128,9 +9075,9 @@ Source `sgt`, table transfers, printed pages by edition. 342 rows. Value type: c
 |---|---|---:|
 | `algerian_border` | Frontière algérienne | 14 |
 | `algerian_prisons` | Prisons algériennes | 20 |
-| `algiers` | Alger | 4 |
+| `algiers` | Alger | 6 |
 | `algiers_remand_prison` | Maison d'arrêt Alger | 20 |
-| `bone` | Bône | 4 |
+| `bone` | Bône | 6 |
 | `central_correction_algeria` | Maisons centrales et correction (Algérie) | 12 |
 | `central_prison_algeria` | Maison centrale d'Algérie | 4 |
 | `central_prisons` | Maisons centrales | 20 |
@@ -9142,11 +9089,11 @@ Source `sgt`, table transfers, printed pages by edition. 342 rows. Value type: c
 | `correction_houses` | Maisons de correction | 6 |
 | `correction_houses_tunisia` | Maisons de correction (Tunisie) | 14 |
 | `departmental_prisons` | Prisons départementales | 12 |
-| `el_harrach` | L'Harrach | 22 |
+| `el_harrach` | L'Harrach | 24 |
 | `french_algerian_judicial_remand` | Maisons d'arrêt des autorités judiciaires françaises ou algériennes / Mandats d'arrêt des autorités judiciaires françaises ou algériennes | 10 |
-| `guelma` | Guelma | 4 |
-| `lambessa` | Lambessa | 4 |
-| `marseille` | Marseille | 30 |
+| `guelma` | Guelma | 6 |
+| `lambessa` | Lambessa | 6 |
+| `marseille` | Marseille | 32 |
 | `outside_work_sites` | Chantiers extérieurs | 20 |
 | `remand_prison` | Maison d'arrêt | 14 |
 | `tunisian_prisons` | Prisons tunisiennes | 26 |
@@ -9157,15 +9104,15 @@ Source `sgt`, table transfers, printed pages by edition. 342 rows. Value type: c
 
 | Code | Printed label | N |
 |---|---|---:|
-| `prisoners` | Nombre de détenus transférés | 171 |
-| `transfers` | Nombre de transfèrements | 171 |
+| `prisoners` | Nombre de détenus transférés | 177 |
+| `transfers` | Nombre de transfèrements | 177 |
 
 ### prisons_deaths
 
 **État numérique des décès par prison et par maladie**  
 *Deaths of prisoners by prison and by disease*
 
-Source `sgt`, table deaths, printed pages by edition. 5,656 rows. Value type: count. Flags: (empty) 5,655, total_mismatch 1. Notes and validation: [`../yearbook_other_chapters/csv/prisons_deaths.md`](../yearbook_other_chapters/csv/prisons_deaths.md).
+Source `sgt`, table deaths, printed pages by edition. 5,851 rows. Value type: count. Flags: (empty) 5,850, total_mismatch 1. Notes and validation: [`../yearbook_other_chapters/csv/prisons_deaths.md`](../yearbook_other_chapters/csv/prisons_deaths.md).
 
 | Column | Description |
 |---|---|
@@ -9176,7 +9123,7 @@ Source `sgt`, table deaths, printed pages by edition. 5,656 rows. Value type: co
 | `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
 | `year` | Year the figure refers to. |
 | `establishment` | Coded dimension. |
-| `disease` | Text (97 distinct values). |
+| `disease` | Text (98 distinct values). |
 | `disease_fr` | Printed French label for `disease`. |
 | `value` | The printed figure. |
 | `flag` | Data-quality flag; see the legend at the top. |
@@ -9185,38 +9132,40 @@ Source `sgt`, table deaths, printed pages by edition. 5,656 rows. Value type: co
 
 | Code | Printed label | N |
 |---|---|---:|
-| `Bardo` |  | 30 |
-| `Bizerte` |  | 390 |
+| `Bardo` |  | 45 |
+| `Bizerte` |  | 405 |
 | `Bizerte (2e ligne)` |  | 16 |
-| `Béja` |  | 362 |
+| `Béja` |  | 377 |
 | `Chantiers extérieurs` |  | 39 |
 | `Djebel Djougar` |  | 77 |
-| `Djebel-Djougar` |  | 156 |
+| `Djebel-Djougar` |  | 171 |
 | `Djebel-Djouggar` |  | 46 |
 | `Détachements extérieurs` |  | 18 |
-| `Gabès` |  | 377 |
-| `Gafsa` |  | 390 |
+| `Gabès` |  | 392 |
+| `Gafsa` |  | 405 |
 | `Hôpital Sadiki` |  | 80 |
 | `Hôpital Sadiki et Hôpital civil` |  | 46 |
 | `Hôpital Sadiki et hôpital civil` |  | 46 |
 | `Hôpitaux` |  | 59 |
 | `Kairouan` |  | 347 |
-| `Kef` |  | 30 |
+| `Kef` |  | 45 |
 | `La Goulette` |  | 159 |
 | `Le Bardo` |  | 347 |
 | `Le Kef` |  | 360 |
-| `Porto-Farina` |  | 390 |
+| `Porto-Farina` |  | 405 |
 | `Pénitencier du Djougar` |  | 34 |
 | `Pénitencier du Djouggar` |  | 77 |
-| `Sfax` |  | 377 |
-| `Sousse` |  | 390 |
+| `Sfax` |  | 392 |
+| `Sousse` |  | 405 |
 | `Tunis` |  | 18 |
-| `Tunis - Hôpitaux` |  | 30 |
+| `Tunis - Hôpitaux` |  | 45 |
+| `Tunis - Infirmerie` |  | 15 |
 | `Tunis - Infirmerie Pénitentiaire` |  | 13 |
 | `Tunis - Infirmerie de la Prison` |  | 13 |
 | `Tunis - Infirmerie de la prison` |  | 30 |
 | `Tunis - Infirmerie des femmes` |  | 28 |
 | `Tunis - Infirmerie pénitentiaire` |  | 30 |
+| `Tunis - Rabta` |  | 15 |
 | `Tunis : Détention et hôpitaux` |  | 20 |
 | `Tunis : Hôpitaux` |  | 34 |
 | `Tunis : Infirmerie Pénitentiaire` |  | 50 |
@@ -9233,7 +9182,7 @@ Source `sgt`, table deaths, printed pages by edition. 5,656 rows. Value type: co
 **État comparatif du personnel de garde avec l'effectif journalier maximum de chaque établissement de détention**  
 *Guard staff compared with the maximum daily number of prisoners, by prison*
 
-Source `sgt`, table guard;guard_note, printed pages by edition. 1,895 rows. Value type: count. Flags: (empty) 1,894, not_applicable 1. Notes and validation: [`../yearbook_other_chapters/csv/prisons_guard_staff.md`](../yearbook_other_chapters/csv/prisons_guard_staff.md).
+Source `sgt`, table guard;guard_note, printed pages by edition. 1,984 rows. Value type: count. Flags: (empty) 1,983, not_applicable 1. Notes and validation: [`../yearbook_other_chapters/csv/prisons_guard_staff.md`](../yearbook_other_chapters/csv/prisons_guard_staff.md).
 
 | Column | Description |
 |---|---|
@@ -9255,7 +9204,7 @@ Source `sgt`, table guard;guard_note, printed pages by edition. 1,895 rows. Valu
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 691 |
+| `(empty)` |  | 780 |
 | `juveniles` | Pupilles | 20 |
 | `men` | Hommes | 632 |
 | `mine_detachment` | détachement mines | 12 |
@@ -9265,18 +9214,18 @@ Source `sgt`, table guard;guard_note, printed pages by edition. 1,895 rows. Valu
 
 | Code | Printed label | N |
 |---|---|---:|
-| `agents_french` | Agents français (from sgt1924: Cadre A) | 471 |
-| `agents_indigenous` | Agents indigènes (from sgt1924: Cadre B) | 471 |
-| `agents_indigenous_temporary` | Note (1) : agents indigènes temporaires | 11 |
-| `max_daily` | Effectif maximum journalier | 471 |
-| `wardresses` | Surveillantes | 471 |
+| `agents_french` | Agents français (from sgt1924: Cadre A) | 493 |
+| `agents_indigenous` | Agents indigènes (from sgt1924: Cadre B) | 493 |
+| `agents_indigenous_temporary` | Note (1) : agents indigènes temporaires | 12 |
+| `max_daily` | Effectif maximum journalier | 493 |
+| `wardresses` | Surveillantes | 493 |
 
 ### property_tribunal_cases
 
 **Tribunal mixte. Travaux du Tribunal : a) Statistique des affaires**  
 *Tribunal mixte (land registration court): cases and work of the court, by seat*
 
-Source `sgt`, table activity;cases, printed pages by edition. 496 rows. Value type: count. Flags: (empty) 496. Notes and validation: [`../yearbook_other_chapters/csv/property_tribunal_cases.md`](../yearbook_other_chapters/csv/property_tribunal_cases.md).
+Source `sgt`, table activity;cases, printed pages by edition. 514 rows. Value type: count. Flags: (empty) 514. Notes and validation: [`../yearbook_other_chapters/csv/property_tribunal_cases.md`](../yearbook_other_chapters/csv/property_tribunal_cases.md).
 
 | Column | Description |
 |---|---|
@@ -9297,33 +9246,33 @@ Source `sgt`, table activity;cases, printed pages by edition. 496 rows. Value ty
 
 | Code | Printed label | N |
 |---|---|---:|
-| `sousse` | Siège de Sousse | 248 |
-| `tunis` | Siège de Tunis | 248 |
+| `sousse` | Siège de Sousse | 257 |
+| `tunis` | Siège de Tunis | 257 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
 | `entered` | Entrées pendant l'année / Réquisitions reçues (affaires entrées) pendant l'année | 36 |
-| `expertises` | 7° Expertises effectuées par des hommes de l'art | 34 |
-| `hearings` | 2° Audiences tenues depuis le 1er janvier | 40 |
-| `inspections` | 6° Enquêtes sur les lieux effectuées par les magistrats | 40 |
-| `interlocutory` | 4° Jugements avant faire droit, ordonnant des mesures préparatoires ou des justifications complémentaires | 40 |
-| `judg_radiation` | 3° Jugements définitifs : c) prononçant la radiation de la réquisition à la demande des parties | 40 |
-| `judg_registration` | 3° Jugements définitifs : a) prononçant l'immatriculation | 40 |
-| `judg_rejection` | 3° Jugements définitifs : b) prononçant le rejet de la réquisition | 40 |
+| `expertises` | 7° Expertises effectuées par des hommes de l'art | 36 |
+| `hearings` | 2° Audiences tenues depuis le 1er janvier | 42 |
+| `inspections` | 6° Enquêtes sur les lieux effectuées par les magistrats | 42 |
+| `interlocutory` | 4° Jugements avant faire droit, ordonnant des mesures préparatoires ou des justifications complémentaires | 42 |
+| `judg_radiation` | 3° Jugements définitifs : c) prononçant la radiation de la réquisition à la demande des parties | 42 |
+| `judg_registration` | 3° Jugements définitifs : a) prononçant l'immatriculation | 42 |
+| `judg_rejection` | 3° Jugements définitifs : b) prononçant le rejet de la réquisition | 42 |
 | `judged` | Jugées pendant l'année / Affaires jugées pendant l'année | 36 |
 | `pending_end` | Restant à juger au 31 décembre / Affaires en cours au 31 décembre | 36 |
 | `pending_start` | Restant au 31 décembre de l'année précédente / Affaires en cours au 31 décembre de l'année précédente | 36 |
-| `rectification` | 5° Jugements sur requête tendant à la rectification d'erreurs matérielles (décrets des 15 février et 19 mars 1897) | 40 |
-| `requisitions` | 1° Réquisitions d'immatriculation dont le Tribunal mixte a été saisi depuis le 1er janvier | 38 |
+| `rectification` | 5° Jugements sur requête tendant à la rectification d'erreurs matérielles (décrets des 15 février et 19 mars 1897) | 42 |
+| `requisitions` | 1° Réquisitions d'immatriculation dont le Tribunal mixte a été saisi depuis le 1er janvier | 40 |
 
 ### property_pending_requisitions
 
 **Tribunal mixte. b) Situation des affaires d'immatriculation en cours au 31 décembre**  
 *Tribunal mixte: registration requisitions pending at 31 December, by stage of the proceeding and by year of filing, by judge*
 
-Source `sgt`, table pending;pending_age, printed pages by edition. 5,312 rows. Value type: count. Flags: (empty) 5,304, total_mismatch 7, derived_from_totals 1. Notes and validation: [`../yearbook_other_chapters/csv/property_pending_requisitions.md`](../yearbook_other_chapters/csv/property_pending_requisitions.md).
+Source `sgt`, table pending;pending_age, printed pages by edition. 5,474 rows. Value type: count. Flags: (empty) 5,466, total_mismatch 7, derived_from_totals 1. Notes and validation: [`../yearbook_other_chapters/csv/property_pending_requisitions.md`](../yearbook_other_chapters/csv/property_pending_requisitions.md).
 
 | Column | Description |
 |---|---|
@@ -9347,37 +9296,37 @@ Source `sgt`, table pending;pending_age, printed pages by edition. 5,312 rows. V
 
 | Code | Printed label | N |
 |---|---|---:|
-| `I.1` | I. Réquisitions en suspens pour des causes indépendantes du Tribunal mixte : 1° Procédure préliminaire de publicité et de bornage en cours à la Conservation de la Propriété foncière et au Service topographique | 201 |
-| `I.2` | I. Réquisitions en suspens : 2° Instances pendantes devant une autre juridiction | 201 |
-| `I.3` | I. Réquisitions en suspens : 3° Causes diverses (établissement du plan définitif par le Service topographique ; bornage complémentaire ; nouvelle publicité, etc.) | 201 |
-| `II.1` | II. Réquisitions à l'instruction après accomplissement des formalités préliminaires de publicité et de bornage ou après un jugement avant faire droit : 1° Procédure d'oppositions en cours, recherches et formalités diverses en vue du renvoi à l'audience | 201 |
-| `II.2` | II. Réquisitions à l'instruction : 2° Exécution de mesures préparatoires ordonnées par jugement | 201 |
+| `I.1` | I. Réquisitions en suspens pour des causes indépendantes du Tribunal mixte : 1° Procédure préliminaire de publicité et de bornage en cours à la Conservation de la Propriété foncière et au Service topographique | 210 |
+| `I.2` | I. Réquisitions en suspens : 2° Instances pendantes devant une autre juridiction | 210 |
+| `I.3` | I. Réquisitions en suspens : 3° Causes diverses (établissement du plan définitif par le Service topographique ; bornage complémentaire ; nouvelle publicité, etc.) | 210 |
+| `II.1` | II. Réquisitions à l'instruction après accomplissement des formalités préliminaires de publicité et de bornage ou après un jugement avant faire droit : 1° Procédure d'oppositions en cours, recherches et formalités diverses en vue du renvoi à l'audience | 210 |
+| `II.2` | II. Réquisitions à l'instruction : 2° Exécution de mesures préparatoires ordonnées par jugement | 210 |
 | `III` | III. Réquisitions à l'audience (fixées au rôle ou en délibéré) | 62 |
-| `III.1` | III. Réquisitions à l'audience : 1° Fixées au rôle | 139 |
-| `III.2` | III. Réquisitions à l'audience : 2° En délibéré | 139 |
-| `IV` | IV. Nombre de réquisitions remontant à l'année 1904 / IV. Nombre de réquisitions remontant à l'année 1904-1909 / IV. Nombre de réquisitions remontant à l'année 1904-1910 / IV. Nombre de réquisitions remontant à l'année 1904-1911 / IV. Nombre de réquisitions remontant à l'année 1905 / IV. Nombre de réquisitions remontant à l'année 1906 / IV. Nombre de réquisitions remontant à l'année 1907 / IV. Nombre de réquisitions remontant à l'année 1908 / IV. Nombre de réquisitions remontant à l'année 1909 / IV. Nombre de réquisitions remontant à l'année 1909-1910 / IV. Nombre de réquisitions remontant à l'année 1910 / IV. Nombre de réquisitions remontant à l'année 1911 / IV. Nombre de réquisitions remontant à l'année 1911-1912 / IV. Nombre de réquisitions remontant à l'année 1912 / IV. Nombre de réquisitions remontant à l'année 1913 / IV. Nombre de réquisitions remontant à l'année 1913-1914 / IV. Nombre de réquisitions remontant à l'année 1914 / IV. Nombre de réquisitions remontant à l'année 1915 / IV. Nombre de réquisitions remontant à l'année 1916 / IV. Nombre de réquisitions remontant à l'année 1917 / IV. Nombre de réquisitions remontant à l'année 1918 / IV. Nombre de réquisitions remontant à l'année 1919 / IV. Nombre de réquisitions remontant à l'année 1920 / IV. Nombre de réquisitions remontant à l'année 1921 / IV. Nombre de réquisitions remontant à l'année 1922 / IV. Nombre de réquisitions remontant à l'année 1923 / IV. Nombre de réquisitions remontant à l'année 1924 / IV. Nombre de réquisitions remontant à l'année 1925 / IV. Nombre de réquisitions remontant à l'année 1926 / IV. Nombre de réquisitions remontant à l'année 1927 / IV. Nombre de réquisitions remontant à l'année 1928 / IV. Nombre de réquisitions remontant à l'année 1929 / IV. Nombre de réquisitions remontant à l'année 1930 / IV. Nombre de réquisitions remontant à l'année 1931 / IV. Nombre de réquisitions remontant à l'année 1932 / IV. Nombre de réquisitions remontant à l'année 1933 / IV. Nombre de réquisitions remontant à l'année 1934 / IV. Nombre de réquisitions remontant à l'année 1935 / IV. Nombre de réquisitions remontant à l'année 1936 / IV. Nombre de réquisitions remontant à l'année 1937 / IV. Nombre de réquisitions remontant à l'année 1938 / IV. Nombre de réquisitions remontant à l'année 1939 | 3,780 |
-| `V` | V. Requêtes pour rectifications d'erreurs matérielles (décrets des 25 février et 19 mars 1897) | 187 |
+| `III.1` | III. Réquisitions à l'audience : 1° Fixées au rôle | 148 |
+| `III.2` | III. Réquisitions à l'audience : 2° En délibéré | 148 |
+| `IV` | IV. Nombre de réquisitions remontant à l'année 1904 / IV. Nombre de réquisitions remontant à l'année 1904-1909 / IV. Nombre de réquisitions remontant à l'année 1904-1910 / IV. Nombre de réquisitions remontant à l'année 1904-1911 / IV. Nombre de réquisitions remontant à l'année 1905 / IV. Nombre de réquisitions remontant à l'année 1906 / IV. Nombre de réquisitions remontant à l'année 1907 / IV. Nombre de réquisitions remontant à l'année 1908 / IV. Nombre de réquisitions remontant à l'année 1909 / IV. Nombre de réquisitions remontant à l'année 1909-1910 / IV. Nombre de réquisitions remontant à l'année 1910 / IV. Nombre de réquisitions remontant à l'année 1911 / IV. Nombre de réquisitions remontant à l'année 1911-1912 / IV. Nombre de réquisitions remontant à l'année 1912 / IV. Nombre de réquisitions remontant à l'année 1913 / IV. Nombre de réquisitions remontant à l'année 1913-1914 / IV. Nombre de réquisitions remontant à l'année 1914 / IV. Nombre de réquisitions remontant à l'année 1915 / IV. Nombre de réquisitions remontant à l'année 1916 / IV. Nombre de réquisitions remontant à l'année 1917 / IV. Nombre de réquisitions remontant à l'année 1918 / IV. Nombre de réquisitions remontant à l'année 1919 / IV. Nombre de réquisitions remontant à l'année 1920 / IV. Nombre de réquisitions remontant à l'année 1921 / IV. Nombre de réquisitions remontant à l'année 1922 / IV. Nombre de réquisitions remontant à l'année 1923 / IV. Nombre de réquisitions remontant à l'année 1924 / IV. Nombre de réquisitions remontant à l'année 1925 / IV. Nombre de réquisitions remontant à l'année 1926 / IV. Nombre de réquisitions remontant à l'année 1927 / IV. Nombre de réquisitions remontant à l'année 1928 / IV. Nombre de réquisitions remontant à l'année 1929 / IV. Nombre de réquisitions remontant à l'année 1930 / IV. Nombre de réquisitions remontant à l'année 1931 / IV. Nombre de réquisitions remontant à l'année 1932 / IV. Nombre de réquisitions remontant à l'année 1933 / IV. Nombre de réquisitions remontant à l'année 1934 / IV. Nombre de réquisitions remontant à l'année 1935 / IV. Nombre de réquisitions remontant à l'année 1936 / IV. Nombre de réquisitions remontant à l'année 1937 / IV. Nombre de réquisitions remontant à l'année 1938 / IV. Nombre de réquisitions remontant à l'année 1939 | 3,870 |
+| `V` | V. Requêtes pour rectifications d'erreurs matérielles (décrets des 25 février et 19 mars 1897) | 196 |
 
 `filing_year`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 1,532 |
-| `1904` |  | 48 |
+| `(empty)` |  | 1,604 |
+| `1904` |  | 57 |
 | `1904-1909` |  | 10 |
 | `1904-1910` |  | 20 |
 | `1904-1911` |  | 11 |
-| `1905` |  | 69 |
-| `1906` |  | 110 |
-| `1907` |  | 122 |
-| `1908` |  | 122 |
-| `1909` |  | 144 |
+| `1905` |  | 78 |
+| `1906` |  | 119 |
+| `1907` |  | 131 |
+| `1908` |  | 131 |
+| `1909` |  | 153 |
 | `1909-1910` |  | 24 |
-| `1910` |  | 154 |
-| `1911` |  | 166 |
+| `1910` |  | 163 |
+| `1911` |  | 175 |
 | `1911-1912` |  | 24 |
-| `1912` |  | 177 |
-| `1913` |  | 189 |
+| `1912` |  | 186 |
+| `1913` |  | 198 |
 | `1913-1914` |  | 12 |
 | `1914` |  | 187 |
 | `1915` |  | 199 |
@@ -9410,30 +9359,30 @@ Source `sgt`, table pending;pending_age, printed pages by edition. 5,312 rows. V
 
 | Code | Printed label | N |
 |---|---|---:|
-| `commissioned` | Magistrats du siège spécialement commis par jugement pour certaines formalités ou enquêtes | 1,023 |
-| `delegated` | Magistrats du siège délégués à l'instruction par le Président en remplacement d'un juge rapporteur empêché (art. 6 du décret du 30 avril 1903) | 1,023 |
+| `commissioned` | Magistrats du siège spécialement commis par jugement pour certaines formalités ou enquêtes | 1,077 |
+| `delegated` | Magistrats du siège délégués à l'instruction par le Président en remplacement d'un juge rapporteur empêché (art. 6 du décret du 30 avril 1903) | 1,077 |
 | `delegated_or_commissioned` | Magistrats du siège délégués à l'instruction par le Président en remplacement d'un juge rapporteur empêché ou spécialement commis par jugement pour certaines formalités ou enquêtes (art. 6 du décret du 30 avril 1903) | 1,085 |
-| `rapporteur_sousse` | Juges rapporteurs, siège de Sousse | 1,030 |
-| `rapporteur_tunis` | Juges rapporteurs, siège de Tunis | 1,091 |
+| `rapporteur_sousse` | Juges rapporteurs, siège de Sousse | 1,048 |
+| `rapporteur_tunis` | Juges rapporteurs, siège de Tunis | 1,127 |
 | `seat` | Siège | 60 |
 
 `judge`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `1` | (1) / 1 / 2 / 3 | 866 |
-| `2` | (2) / 1 / 2 / 3 | 866 |
-| `3` | (3) / 1 / 2 / 3 / 4 | 866 |
+| `1` | (1) / 1 / 2 / 3 | 902 |
+| `2` | (2) / 1 / 2 / 3 | 902 |
+| `3` | (3) / 1 / 2 / 3 / 4 | 902 |
 | `4` | 4 / 5 | 155 |
 | `5` | 5 / 6 | 155 |
 | `6` | (6) / 6 / 7 | 155 |
 | `7` | (7) / 7 | 155 |
-| `A` | A | 496 |
-| `B` | B | 468 |
+| `A` | A | 514 |
+| `B` | B | 486 |
 | `B1` | B(1) | 28 |
 | `B2` | B(2) | 28 |
 | `B3` | B(3) | 28 |
-| `C` | C | 248 |
+| `C` | C | 266 |
 | `C1` | C / C(1) / C1 | 191 |
 | `C2` | 1 / C(2) / C2 | 191 |
 | `C3` | 2 / C(3) / C3 | 46 |
@@ -9449,7 +9398,7 @@ Source `sgt`, table pending;pending_age, printed pages by edition. 5,312 rows. V
 **Résultats des instances d'immatriculation. a) État juridique et charge des immeubles (nombre d'immeubles)**  
 *Results of the registration proceedings: properties by legal status, outcome and seat*
 
-Source `sgt`, table legal_status, printed pages by edition. 450 rows. Value type: count. Flags: (empty) 450. Notes and validation: [`../yearbook_other_chapters/csv/property_results_legal_status.md`](../yearbook_other_chapters/csv/property_results_legal_status.md).
+Source `sgt`, table legal_status, printed pages by edition. 468 rows. Value type: count. Flags: (empty) 468. Notes and validation: [`../yearbook_other_chapters/csv/property_results_legal_status.md`](../yearbook_other_chapters/csv/property_results_legal_status.md).
 
 | Column | Description |
 |---|---|
@@ -9472,6 +9421,9 @@ Source `sgt`, table legal_status, printed pages by edition. 450 rows. Value type
 
 | Code | Printed label | N |
 |---|---|---:|
+| `Immeubles enzel` | Immeubles enzel | 6 |
+| `Immeubles habous` | Immeubles habous | 6 |
+| `Immeubles melk` | Immeubles melk | 6 |
 | `enzel` | enzel | 150 |
 | `habous` | habous | 150 |
 | `melk` | melk | 150 |
@@ -9480,23 +9432,23 @@ Source `sgt`, table legal_status, printed pages by edition. 450 rows. Value type
 
 | Code | Printed label | N |
 |---|---|---:|
-| `radiation` | Radiation | 150 |
-| `registration` | Immatriculation | 150 |
-| `rejection` | Rejet | 150 |
+| `radiation` | Radiation | 156 |
+| `registration` | Immatriculation | 156 |
+| `rejection` | Rejet | 156 |
 
 `seat`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `sousse` | Sousse | 225 |
-| `tunis` | Tunis | 225 |
+| `sousse` | Sousse | 234 |
+| `tunis` | Tunis | 234 |
 
 ### property_results_charges
 
 **Résultats des instances d'immatriculation. a) État juridique et charge des immeubles (montant des rentes d'enzel et des hypothèques)**  
 *Results of the registration proceedings: enzel rents and mortgages on the properties, by outcome and seat; number of land titles carrying the mortgages*
 
-Source `sgt`, table charges;charges_summary, printed pages by edition. 642 rows. Value type: mixed. Flags: (empty) 642. Notes and validation: [`../yearbook_other_chapters/csv/property_results_charges.md`](../yearbook_other_chapters/csv/property_results_charges.md).
+Source `sgt`, table charges;charges_summary, printed pages by edition. 666 rows. Value type: mixed. Flags: (empty) 666. Notes and validation: [`../yearbook_other_chapters/csv/property_results_charges.md`](../yearbook_other_chapters/csv/property_results_charges.md).
 
 | Column | Description |
 |---|---|
@@ -9521,15 +9473,15 @@ Source `sgt`, table charges;charges_summary, printed pages by edition. 642 rows.
 
 | Code | Printed label | N |
 |---|---|---:|
-| `enzel_rent` |  | 300 |
-| `mortgage` |  | 342 |
+| `enzel_rent` |  | 312 |
+| `mortgage` |  | 354 |
 
 `amount`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `declared` |  | 300 |
-| `registered` |  | 300 |
+| `declared` |  | 312 |
+| `registered` |  | 312 |
 | `titles` |  | 42 |
 
 `outcome`:
@@ -9537,22 +9489,22 @@ Source `sgt`, table charges;charges_summary, printed pages by edition. 642 rows.
 | Code | Printed label | N |
 |---|---|---:|
 | `(empty)` |  | 42 |
-| `radiation` | Radiation | 200 |
-| `registration` | Immatriculation | 200 |
-| `rejection` | Rejet | 200 |
+| `radiation` | Radiation | 208 |
+| `registration` | Immatriculation | 208 |
+| `rejection` | Rejet | 208 |
 
 `seat`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `sousse` | Sousse | 321 |
-| `tunis` | Tunis | 321 |
+| `sousse` | Sousse | 333 |
+| `tunis` | Tunis | 333 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `francs` |  | 600 |
+| `francs` |  | 624 |
 | `titles` |  | 42 |
 
 ### property_results_location
@@ -9560,7 +9512,7 @@ Source `sgt`, table charges;charges_summary, printed pages by edition. 642 rows.
 **Résultats des instances d'immatriculation. b) Situation des immeubles**  
 *Results of the registration proceedings: urban and rural properties by legal status, outcome and seat*
 
-Source `sgt`, table location, printed pages by edition. 960 rows. Value type: count. Flags: (empty) 959, total_mismatch 1. Notes and validation: [`../yearbook_other_chapters/csv/property_results_location.md`](../yearbook_other_chapters/csv/property_results_location.md).
+Source `sgt`, table location, printed pages by edition. 996 rows. Value type: count. Flags: (empty) 995, total_mismatch 1. Notes and validation: [`../yearbook_other_chapters/csv/property_results_location.md`](../yearbook_other_chapters/csv/property_results_location.md).
 
 | Column | Description |
 |---|---|
@@ -9585,39 +9537,39 @@ Source `sgt`, table location, printed pages by edition. 960 rows. Value type: co
 
 | Code | Printed label | N |
 |---|---|---:|
-| `rural` | Immeubles ruraux | 480 |
-| `urban` | Immeubles urbains | 480 |
+| `rural` | Immeubles ruraux | 498 |
+| `urban` | Immeubles urbains | 498 |
 
 `legal_status`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `enzel` | enzel | 300 |
-| `habous` | habous | 300 |
-| `melk` | melk | 300 |
+| `enzel` | enzel | 312 |
+| `habous` | habous | 312 |
+| `melk` | melk | 312 |
 | `total` | total | 60 |
 
 `outcome`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `radiation` | Radiation | 320 |
-| `registration` | Immatriculation | 320 |
-| `rejection` | Rejet | 320 |
+| `radiation` | Radiation | 332 |
+| `registration` | Immatriculation | 332 |
+| `rejection` | Rejet | 332 |
 
 `seat`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `sousse` | Sousse | 480 |
-| `tunis` | Tunis | 480 |
+| `sousse` | Sousse | 498 |
+| `tunis` | Tunis | 498 |
 
 ### property_results_areas
 
 **Résultats des instances d'immatriculation. c) Superficies**  
 *Results of the registration proceedings: areas registered and areas refused or abandoned, by urban / rural, legal status and seat*
 
-Source `sgt`, table areas, printed pages by edition. 600 rows. Value type: hectares. Flags: (empty) 594, total_mismatch 5, derived_from_totals 1. Notes and validation: [`../yearbook_other_chapters/csv/property_results_areas.md`](../yearbook_other_chapters/csv/property_results_areas.md).
+Source `sgt`, table areas, printed pages by edition. 624 rows. Value type: hectares. Flags: (empty) 618, total_mismatch 5, derived_from_totals 1. Notes and validation: [`../yearbook_other_chapters/csv/property_results_areas.md`](../yearbook_other_chapters/csv/property_results_areas.md).
 
 | Column | Description |
 |---|---|
@@ -9642,37 +9594,37 @@ Source `sgt`, table areas, printed pages by edition. 600 rows. Value type: hecta
 
 | Code | Printed label | N |
 |---|---|---:|
-| `rural` | Immeubles ruraux | 300 |
-| `urban` | Immeubles urbains | 300 |
+| `rural` | Immeubles ruraux | 312 |
+| `urban` | Immeubles urbains | 312 |
 
 `legal_status`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `enzel` | enzel | 200 |
-| `habous` | habous | 200 |
-| `melk` | melk | 200 |
+| `enzel` | enzel | 208 |
+| `habous` | habous | 208 |
+| `melk` | melk | 208 |
 
 `outcome`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `refused_or_abandoned` | Surfaces dont l'immatriculation a été refusée par le Tribunal ou abandonnée par les parties | 300 |
-| `registered` | Surfaces immatriculées | 300 |
+| `refused_or_abandoned` | Surfaces dont l'immatriculation a été refusée par le Tribunal ou abandonnée par les parties | 312 |
+| `registered` | Surfaces immatriculées | 312 |
 
 `seat`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `sousse` | Sousse | 300 |
-| `tunis` | Tunis | 300 |
+| `sousse` | Sousse | 312 |
+| `tunis` | Tunis | 312 |
 
 ### property_oppositions
 
 **Résultats des instances d'immatriculation. d) Jugement des oppositions**  
 *Results of the registration proceedings: oppositions judged, by decision and seat*
 
-Source `sgt`, table oppositions, printed pages by edition. 184 rows. Value type: count. Flags: (empty) 180, not_applicable 3, total_mismatch 1. Notes and validation: [`../yearbook_other_chapters/csv/property_oppositions.md`](../yearbook_other_chapters/csv/property_oppositions.md).
+Source `sgt`, table oppositions, printed pages by edition. 190 rows. Value type: count. Flags: (empty) 186, not_applicable 3, total_mismatch 1. Notes and validation: [`../yearbook_other_chapters/csv/property_oppositions.md`](../yearbook_other_chapters/csv/property_oppositions.md).
 
 | Column | Description |
 |---|---|
@@ -9693,32 +9645,32 @@ Source `sgt`, table oppositions, printed pages by edition. 184 rows. Value type:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `accepted` | accueillies | 30 |
+| `accepted` | accueillies | 32 |
 | `accueillies` | accueillies | 8 |
 | `desistement` | suivies de désistement | 2 |
 | `non_statue` | sur lesquelles il n'a pas été statué | 2 |
 | `not_ruled` | sur lesquelles il n'a pas été statué | 34 |
 | `referred` | renvoyées devant les juridictions de droit commun | 16 |
 | `referred_common_law` | renvoyées devant les juridictions de droit commun | 4 |
-| `rejected` | rejetées | 40 |
+| `rejected` | rejetées | 42 |
 | `rejetees` | rejetées | 2 |
 | `renvoyees_droit_commun` | renvoyées devant les juridictions de droit commun | 2 |
 | `upheld` | accueillies | 4 |
-| `withdrawn` | suivies de désistement | 40 |
+| `withdrawn` | suivies de désistement | 42 |
 
 `seat`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `sousse` | Sousse | 92 |
-| `tunis` | Tunis | 92 |
+| `sousse` | Sousse | 95 |
+| `tunis` | Tunis | 95 |
 
 ### property_claimants
 
 **Résultats des instances d'immatriculation. e) Nombre et qualité juridique, f) Nationalité des personnes dont la réquisition a reçu une solution définitive**  
 *Results of the registration proceedings: claimants whose requisition was finally decided, by legal quality and by nationality, outcome and seat*
 
-Source `sgt`, table claimant_nationality;claimant_status, printed pages by edition. 1,512 rows. Value type: count. Flags: (empty) 1,510, total_mismatch 1, derived_from_totals 1. Notes and validation: [`../yearbook_other_chapters/csv/property_claimants.md`](../yearbook_other_chapters/csv/property_claimants.md).
+Source `sgt`, table claimant_nationality;claimant_status, printed pages by edition. 1,584 rows. Value type: count. Flags: (empty) 1,582, total_mismatch 1, derived_from_totals 1. Notes and validation: [`../yearbook_other_chapters/csv/property_claimants.md`](../yearbook_other_chapters/csv/property_claimants.md).
 
 | Column | Description |
 |---|---|
@@ -9743,43 +9695,43 @@ Source `sgt`, table claimant_nationality;claimant_status, printed pages by editi
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 1,134 |
-| `enzel_holders` | Enzélistes ou co-enzélistes | 126 |
-| `owners` | Propriétaires ou co-propriétaires | 126 |
-| `real_right_holders` | Détenteurs de droits réels divers (art. 22 de la loi foncière) | 126 |
+| `(empty)` |  | 1,188 |
+| `enzel_holders` | Enzélistes ou co-enzélistes | 132 |
+| `owners` | Propriétaires ou co-propriétaires | 132 |
+| `real_right_holders` | Détenteurs de droits réels divers (art. 22 de la loi foncière) | 132 |
 
 `nationality`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 378 |
+| `(empty)` |  | 396 |
 | `belgian` | Belges | 72 |
-| `british` | Anglais | 144 |
+| `british` | Anglais | 150 |
 | `foreign` | Etrangers | 4 |
-| `french` | Français | 148 |
-| `german` | Allemands | 54 |
-| `greek` | Grecs | 102 |
-| `italian` | Italiens | 144 |
-| `other` | Divers | 144 |
-| `real_rights` | Droits réels divers | 24 |
-| `spanish` | Espagnols | 126 |
+| `french` | Français | 154 |
+| `german` | Allemands | 60 |
+| `greek` | Grecs | 108 |
+| `italian` | Italiens | 150 |
+| `other` | Divers | 150 |
+| `real_rights` | Droits réels divers | 30 |
+| `spanish` | Espagnols | 132 |
 | `swiss` | Suisse / Suisses | 24 |
-| `tunisian` | Tunisiens | 148 |
+| `tunisian` | Tunisiens | 154 |
 
 `outcome`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `registration_obtained` | Qui ont obtenu l'immatriculation | 506 |
-| `requisition_rejected` | Dont la réquisition a été rejetée | 506 |
-| `requisition_renounced` | Qui ont renoncé à leur réquisition | 500 |
+| `registration_obtained` | Qui ont obtenu l'immatriculation | 530 |
+| `requisition_rejected` | Dont la réquisition a été rejetée | 530 |
+| `requisition_renounced` | Qui ont renoncé à leur réquisition | 524 |
 
 `seat`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `sousse` | Sousse | 756 |
-| `tunis` | Tunis | 756 |
+| `sousse` | Sousse | 792 |
+| `tunis` | Tunis | 792 |
 
 ### property_requisitions
 
@@ -9906,7 +9858,7 @@ Source `sgt`, table titles, printed pages by edition. 310 rows. Value type: mixe
 **Conservation foncière. Récapitulation : a) Nombre de demandes déposées et de titres créés ; b) Rentes d'enzel et créances hypothécaires inscrites**  
 *Land registry: cumulative summary at 31 December (requisitions filed and finally decided, titles created) and enzel rents and mortgage claims registered*
 
-Source `sgt`, table recap;registered, printed pages by edition. 275 rows. Value type: mixed. Flags: (empty) 275. Notes and validation: [`../yearbook_other_chapters/csv/property_conservation_recap.md`](../yearbook_other_chapters/csv/property_conservation_recap.md).
+Source `sgt`, table recap;registered, printed pages by edition. 286 rows. Value type: mixed. Flags: (empty) 286. Notes and validation: [`../yearbook_other_chapters/csv/property_conservation_recap.md`](../yearbook_other_chapters/csv/property_conservation_recap.md).
 
 | Column | Description |
 |---|---|
@@ -9926,27 +9878,27 @@ Source `sgt`, table recap;registered, printed pages by edition. 275 rows. Value 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `area_declared` | Contenances déclarées (hectares) | 25 |
-| `area_registered` | Contenance des immeubles immatriculés (hectares) | 25 |
-| `demands` | Nombre de demandes déposées | 25 |
+| `area_declared` | Contenances déclarées (hectares) | 26 |
+| `area_registered` | Contenance des immeubles immatriculés (hectares) | 26 |
+| `demands` | Nombre de demandes déposées | 26 |
 | `enzel` | Rentes d'enzel inscrites au 31 décembre | 4 |
-| `enzel_rents` | Rentes d'enzel inscrites au 31 décembre | 21 |
-| `mortgage_claims` | Créances hypothécaires inscrites au 31 décembre | 20 |
+| `enzel_rents` | Rentes d'enzel inscrites au 31 décembre | 22 |
+| `mortgage_claims` | Créances hypothécaires inscrites au 31 décembre | 21 |
 | `mortgages` | Créances hypothécaires inscrites au 31 décembre | 5 |
-| `solved` | Nombre de demandes ayant reçu une solution définitive | 25 |
-| `titles_established` | Nombre de titres établis | 25 |
-| `titles_mutation` | Titres nouveaux créés par suite de mutation partielle | 25 |
-| `titles_total` | Nombre total des titres au 31 décembre | 25 |
-| `value_declared` | Valeurs déclarées (francs) | 25 |
-| `value_registered` | Valeur (francs) | 25 |
+| `solved` | Nombre de demandes ayant reçu une solution définitive | 26 |
+| `titles_established` | Nombre de titres établis | 26 |
+| `titles_mutation` | Titres nouveaux créés par suite de mutation partielle | 26 |
+| `titles_total` | Nombre total des titres au 31 décembre | 26 |
+| `value_declared` | Valeurs déclarées (francs) | 26 |
+| `value_registered` | Valeur (francs) | 26 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `count` |  | 125 |
-| `francs` |  | 100 |
-| `hectares` |  | 50 |
+| `count` |  | 130 |
+| `francs` |  | 104 |
+| `hectares` |  | 52 |
 
 ### property_transfers_1939
 
@@ -12107,7 +12059,7 @@ Source `sgt`, table land_a;land_b;land_c;land_d, printed pages by edition. 725 r
 **Productions végétales. Cultures diverses ; superficie et production**  
 *Crop production: area, production and yield of cereals, other food plants, industrial plants and tree crops*
 
-Source `sgt`, table crops_a;crops_b;crops_c;crops_d, printed pages by edition. 2,018 rows. Value type: mixed. Flags: (empty) 2,017, total_mismatch 1. Notes and validation: [`../yearbook_other_chapters/csv/agriculture_crops.md`](../yearbook_other_chapters/csv/agriculture_crops.md).
+Source `sgt`, table crops_a;crops_b;crops_c;crops_d, printed pages by edition. 2,178 rows. Value type: mixed. Flags: (empty) 2,177, total_mismatch 1. Notes and validation: [`../yearbook_other_chapters/csv/agriculture_crops.md`](../yearbook_other_chapters/csv/agriculture_crops.md).
 
 | Column | Description |
 |---|---|
@@ -12135,13 +12087,13 @@ Source `sgt`, table crops_a;crops_b;crops_c;crops_d, printed pages by edition. 2
 |---|---|---:|
 | `centre_south` | Tunisie centrale et méridionale (4e et 5e Régions et Territoires militaires) | 150 |
 | `north` | Tunisie septentrionale et Hauts plateaux (1re, 2e et 3e Régions) | 150 |
-| `tunisia` | Tunisie (ensemble) | 1,718 |
+| `tunisia` | Tunisie (ensemble) | 1,878 |
 
 `crop_group`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `a` | Céréales | 759 |
+| `a` | Céréales | 919 |
 | `b` | Autres plantes alimentaires | 284 |
 | `c` | Plantes industrielles | 199 |
 | `d` | Plantes arbustives | 776 |
@@ -12153,7 +12105,7 @@ Source `sgt`, table crops_a;crops_b;crops_c;crops_d, printed pages by edition. 2
 | `almond` | Amandiers | 67 |
 | `apple` | Pommiers | 8 |
 | `apricot` | Abricotiers | 8 |
-| `barley` | Orge | 147 |
+| `barley` | Orge | 187 |
 | `broad_beans` | Fèves | 95 |
 | `carob` | Caroubiers | 62 |
 | `chickpeas` | Pois chiches | 90 |
@@ -12164,9 +12116,9 @@ Source `sgt`, table crops_a;crops_b;crops_c;crops_d, printed pages by edition. 2
 | `fig` | Figuiers | 8 |
 | `flax` | Lin | 93 |
 | `lemon` | Citronniers | 72 |
-| `maize_sorghum` | Maïs et sorgho | 147 |
+| `maize_sorghum` | Maïs et sorgho | 187 |
 | `mandarin` | Mandariniers | 18 |
-| `oats` | Avoine | 147 |
+| `oats` | Avoine | 187 |
 | `olive` | Oliviers | 147 |
 | `orange` | Orangers | 72 |
 | `peach` | Pêchers | 8 |
@@ -12179,16 +12131,18 @@ Source `sgt`, table crops_a;crops_b;crops_c;crops_d, printed pages by edition. 2
 | `soft_wheat` | Blé tendre | 144 |
 | `tobacco` | Tabac | 98 |
 | `vine` | Vigne | 127 |
-| `wheat` | Blé dur et blé tendre (accolade) | 30 |
+| `wheat` | Blé dur et blé tendre (accolade) | 70 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `area` | Surface | 543 |
+| `area` | Surface | 567 |
 | `olive_oil_production` | Production en huile d'olive | 32 |
 | `pomace_oil_production` | Production en huile de grignons | 32 |
-| `production` | Production | 644 |
+| `price_per_quintal` | Prix moyen du quintal | 56 |
+| `production` | Production | 668 |
+| `production_hl` | Production (hectolitres) | 56 |
 | `table_grape_production` | Production : raisins de table | 30 |
 | `trees` | Nombre (pieds) / Nombre total (pieds) | 234 |
 | `trees_bearing` | En production (pieds) | 43 |
@@ -12201,10 +12155,11 @@ Source `sgt`, table crops_a;crops_b;crops_c;crops_d, printed pages by edition. 2
 
 | Code | Printed label | N |
 |---|---|---:|
-| `hectares` |  | 543 |
-| `hectolitres` |  | 34 |
+| `francs` |  | 56 |
+| `hectares` |  | 567 |
+| `hectolitres` |  | 90 |
 | `hectolitres_per_hectare` |  | 29 |
-| `quintals` |  | 738 |
+| `quintals` |  | 762 |
 | `quintals_per_hectare` |  | 348 |
 | `trees` |  | 326 |
 
@@ -12902,7 +12857,7 @@ Source `sgt`, table soldcc, printed pages by edition. 1,515 rows. Value type: mi
 **Ventes avec obligation de planter. a) Propriétés livrées à la colonisation (autorisations de planter ; ventes définitives)**  
 *Sales with an obligation to plant: planting authorisations and definitive sales by year, region and nationality of the beneficiaries (1913-1923)*
 
-Source `sgt`, table plant_auth;plant_sale, printed pages by edition. 1,689 rows. Value type: mixed. Flags: (empty) 1,672, illegible 16, row_realigned 1. Notes and validation: [`../yearbook_other_chapters/csv/colonisation_planting_concessions.md`](../yearbook_other_chapters/csv/colonisation_planting_concessions.md).
+Source `sgt`, table plant_auth;plant_sale, printed pages by edition. 1,725 rows. Value type: mixed. Flags: (empty) 1,708, illegible 16, row_realigned 1. Notes and validation: [`../yearbook_other_chapters/csv/colonisation_planting_concessions.md`](../yearbook_other_chapters/csv/colonisation_planting_concessions.md).
 
 | Column | Description |
 |---|---|
@@ -12914,8 +12869,8 @@ Source `sgt`, table plant_auth;plant_sale, printed pages by edition. 1,689 rows.
 | `year` | Year the figure refers to. |
 | `operation` | Coded dimension. |
 | `operation_fr` | Printed French label for `operation`. |
-| `property_fr` | Place or label as printed (30 distinct values). |
-| `controle_civil` | Place or label as printed (8 distinct values). |
+| `property_fr` | Place or label as printed (32 distinct values). |
+| `controle_civil` | Place or label as printed (10 distinct values). |
 | `note_fr` | Place or label as printed (1 distinct values). |
 | `nationality` | Coded dimension. |
 | `nationality_fr` | Printed French label for `nationality`. |
@@ -12929,13 +12884,14 @@ Source `sgt`, table plant_auth;plant_sale, printed pages by edition. 1,689 rows.
 
 | Code | Printed label | N |
 |---|---|---:|
-| `definitive_sale` | Ventes définitives | 795 |
-| `planting_authorisation` | Autorisations de planter | 894 |
+| `definitive_sale` | Ventes définitives | 813 |
+| `planting_authorisation` | Autorisations de planter | 912 |
 
 `nationality`:
 
 | Code | Printed label | N |
 |---|---|---:|
+| `all` | Ensemble | 36 |
 | `french` | Français | 563 |
 | `indigenous` | Indigènes | 563 |
 | `other_european` | Autres Européens | 563 |
@@ -12944,18 +12900,18 @@ Source `sgt`, table plant_auth;plant_sale, printed pages by edition. 1,689 rows.
 
 | Code | Printed label | N |
 |---|---|---:|
-| `area` | Superficies concédées (en hectares) / Superficies vendues (en hectares) | 726 |
-| `concessions` | Nombre de concessions délivrées | 447 |
-| `price` | Prix de vente | 237 |
-| `sales` | Nombre de ventes | 279 |
+| `area` | Superficies concédées (en hectares) / Superficies vendues (en hectares) | 738 |
+| `concessions` | Nombre de concessions délivrées | 453 |
+| `price` | Prix de vente / Redevance ou prix | 249 |
+| `sales` | Nombre de ventes | 285 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `count` |  | 726 |
-| `francs` |  | 237 |
-| `hectares` |  | 726 |
+| `count` |  | 738 |
+| `francs` |  | 249 |
+| `hectares` |  | 738 |
 
 ### colonisation_planting_by_controle
 
@@ -14182,7 +14138,7 @@ Source `sgt`, table split, printed pages by edition. 152 rows. Value type: hecta
 **Vigne. Répartition des viticulteurs par contrôle (sgt1925 : par régions) et par nationalité**  
 *Vineyards: number of vine growers and vineyard area by contrôle civil and nationality*
 
-Source `sgt`, table vine, printed pages by edition. 2,248 rows. Value type: mixed. Flags: (empty) 2,246, total_mismatch 2. Notes and validation: [`../yearbook_other_chapters/csv/agriculture_vine.md`](../yearbook_other_chapters/csv/agriculture_vine.md).
+Source `sgt`, table vine, printed pages by edition. 2,472 rows. Value type: mixed. Flags: (empty) 2,470, total_mismatch 2. Notes and validation: [`../yearbook_other_chapters/csv/agriculture_vine.md`](../yearbook_other_chapters/csv/agriculture_vine.md).
 
 | Column | Description |
 |---|---|
@@ -14207,7 +14163,7 @@ Source `sgt`, table vine, printed pages by edition. 2,248 rows. Value type: mixe
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 1,364 |
+| `(empty)` |  | 1,588 |
 | `1re Région` |  | 208 |
 | `2e Région` |  | 96 |
 | `2me Région` |  | 60 |
@@ -14222,7 +14178,7 @@ Source `sgt`, table vine, printed pages by edition. 2,248 rows. Value type: mixe
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 1,364 |
+| `(empty)` |  | 1,588 |
 | `Bizerte` |  | 208 |
 | `Le Kef` |  | 208 |
 | `Sfax` |  | 156 |
@@ -14233,38 +14189,38 @@ Source `sgt`, table vine, printed pages by edition. 2,248 rows. Value type: mixe
 
 | Code | Printed label | N |
 |---|---|---:|
-| `anglo_maltese` | Anglo-Maltais | 338 |
-| `belgian` | Belges | 28 |
-| `french` | Français | 508 |
-| `german` | Allemands | 28 |
-| `greek` | Grecs | 28 |
-| `italian` | Italiens | 508 |
+| `anglo_maltese` | Anglo-Maltais | 366 |
+| `belgian` | Belges | 56 |
+| `french` | Français | 536 |
+| `german` | Allemands | 56 |
+| `greek` | Grecs | 56 |
+| `italian` | Italiens | 536 |
 | `maltese` | Maltais | 102 |
 | `other_european` | Autres Européens | 480 |
-| `spanish` | Espagnols | 28 |
-| `swiss` | Suisses | 28 |
+| `spanish` | Espagnols | 56 |
+| `swiss` | Suisses | 56 |
 | `tunisian` | Tunisiens | 172 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `area` | Superficie (hect. a.) | 1,124 |
-| `growers` | Nombre | 1,124 |
+| `area` | Superficie (hect. a.) | 1,236 |
+| `growers` | Nombre | 1,236 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `growers` |  | 1,124 |
-| `hectares` |  | 1,124 |
+| `growers` |  | 1,236 |
+| `hectares` |  | 1,236 |
 
 ### agriculture_olive
 
 **Oliviers. Répartition par caïdat (à partir de sgt1925 : par régions)**  
 *Olive trees by caïdat (unproductive and wild, young untaxed, taxed)*
 
-Source `sgt`, table olive, printed pages by edition. 2,425 rows. Value type: count. Flags: (empty) 2,387, not_applicable 20, total_mismatch 17, derived_from_totals 1. Notes and validation: [`../yearbook_other_chapters/csv/agriculture_olive.md`](../yearbook_other_chapters/csv/agriculture_olive.md).
+Source `sgt`, table olive, printed pages by edition. 2,527 rows. Value type: count. Flags: (empty) 2,489, not_applicable 20, total_mismatch 17, derived_from_totals 1. Notes and validation: [`../yearbook_other_chapters/csv/agriculture_olive.md`](../yearbook_other_chapters/csv/agriculture_olive.md).
 
 | Column | Description |
 |---|---|
@@ -14277,7 +14233,7 @@ Source `sgt`, table olive, printed pages by edition. 2,425 rows. Value type: cou
 | `region` | Coded dimension. |
 | `chef_lieu` | Coded dimension. |
 | `controle_civil` | Place or label as printed (20 distinct values). |
-| `caidat` | Place or label as printed (67 distinct values). |
+| `caidat` | Place or label as printed (74 distinct values). |
 | `tree_class` | Coded dimension. |
 | `tree_class_fr` | Printed French label for `tree_class`. |
 | `measure` | Coded dimension. |
@@ -14290,7 +14246,7 @@ Source `sgt`, table olive, printed pages by edition. 2,425 rows. Value type: cou
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 810 |
+| `(empty)` |  | 912 |
 | `1re Région` |  | 274 |
 | `2e Région` |  | 60 |
 | `2me Région` |  | 120 |
@@ -14306,7 +14262,7 @@ Source `sgt`, table olive, printed pages by edition. 2,425 rows. Value type: cou
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 937 |
+| `(empty)` |  | 1,039 |
 | `Bizerte` |  | 274 |
 | `Le Kef` |  | 270 |
 | `Sfax` |  | 350 |
@@ -14318,22 +14274,22 @@ Source `sgt`, table olive, printed pages by edition. 2,425 rows. Value type: cou
 
 | Code | Printed label | N |
 |---|---|---:|
-| `taxed` | Oliviers imposés | 836 |
+| `taxed` | Oliviers imposés | 870 |
 | `total` | Total | 7 |
-| `unproductive_and_wild` | Oliviers improductifs et oléastres | 836 |
-| `young_untaxed` | Jeunes oliviers non imposés | 746 |
+| `unproductive_and_wild` | Oliviers improductifs et oléastres | 870 |
+| `young_untaxed` | Jeunes oliviers non imposés | 780 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `trees` | Nombre d'arbres | 2,425 |
+| `trees` | Nombre d'arbres | 2,527 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `trees` |  | 2,425 |
+| `trees` |  | 2,527 |
 
 ### mutuality_insurance
 
@@ -17214,7 +17170,7 @@ Source `sgt`, table cereals_consumption;cereals_stocks, printed pages by edition
 **Relevé pluviométrique : hauteur totale de pluie en millimètres et dixièmes, par station et par mois**  
 *Rainfall record: total rainfall in millimetres by station and month (solar year)*
 
-Source `sgt`, table rainfall_solar_year, printed pages by edition. 63,852 rows. Value type: millimetres. Flags: (empty) 57,396, not_applicable 6,234, derived_from_totals 186, illegible 36. Notes and validation: [`../yearbook_other_chapters/csv/meteo_rainfall_monthly.md`](../yearbook_other_chapters/csv/meteo_rainfall_monthly.md).
+Source `sgt`, table rainfall_solar_year, printed pages by edition. 65,316 rows. Value type: millimetres. Flags: (empty) 58,735, not_applicable 6,359, derived_from_totals 186, illegible 36. Notes and validation: [`../yearbook_other_chapters/csv/meteo_rainfall_monthly.md`](../yearbook_other_chapters/csv/meteo_rainfall_monthly.md).
 
 | Column | Description |
 |---|---|
@@ -17226,7 +17182,7 @@ Source `sgt`, table rainfall_solar_year, printed pages by edition. 63,852 rows. 
 | `year` | Year the figure refers to. |
 | `region` | Coded dimension. |
 | `controle` | Coded dimension. |
-| `station` | Text (1059 distinct values). |
+| `station` | Text (1083 distinct values). |
 | `month` | Coded dimension. |
 | `month_fr` | Printed French label for `month`. |
 | `measure` | Coded dimension. |
@@ -17240,7 +17196,7 @@ Source `sgt`, table rainfall_solar_year, printed pages by edition. 63,852 rows. 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 18,756 |
+| `(empty)` |  | 20,220 |
 | `Haute Vallée de la Medjerdah` |  | 3,828 |
 | `I. TUNISIE DU NORD` |  | 828 |
 | `I. — Tunisie du Nord` |  | 1,056 |
@@ -17272,7 +17228,7 @@ Source `sgt`, table rainfall_solar_year, printed pages by edition. 63,852 rows. 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 18,756 |
+| `(empty)` |  | 20,220 |
 | `Contrôle de Bizerte` |  | 1,860 |
 | `Contrôle de Béja` |  | 1,164 |
 | `Contrôle de Djerba` |  | 108 |
@@ -17304,39 +17260,39 @@ Source `sgt`, table rainfall_solar_year, printed pages by edition. 63,852 rows. 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `april` | Avril | 5,321 |
-| `august` | Août | 5,321 |
-| `december` | Décembre | 5,321 |
-| `february` | Février | 5,321 |
-| `january` | Janvier | 5,321 |
-| `july` | Juillet | 5,321 |
-| `june` | Juin | 5,321 |
-| `march` | Mars | 5,321 |
-| `may` | Mai | 5,321 |
-| `november` | Novembre | 5,321 |
-| `october` | Octobre | 5,321 |
-| `september` | Septembre | 5,321 |
+| `april` | Avril | 5,443 |
+| `august` | Août | 5,443 |
+| `december` | Décembre | 5,443 |
+| `february` | Février | 5,443 |
+| `january` | Janvier | 5,443 |
+| `july` | Juillet | 5,443 |
+| `june` | Juin | 5,443 |
+| `march` | Mars | 5,443 |
+| `may` | Mai | 5,443 |
+| `november` | Novembre | 5,443 |
+| `october` | Octobre | 5,443 |
+| `september` | Septembre | 5,443 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `rainfall` | Hauteur totale en millimètres et dixièmes | 63,852 |
+| `rainfall` | Hauteur totale en millimètres et dixièmes | 65,316 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `mm` |  | 63,852 |
+| `mm` |  | 65,316 |
 
 `obs`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 55,621 |
-| `days_not_observed` |  | 5 |
+| `(empty)` |  | 56,960 |
+| `days_not_observed` |  | 6 |
 | `incomplete` |  | 32 |
-| `no_observation` |  | 6,143 |
+| `no_observation` |  | 6,267 |
 | `rain_not_measured` |  | 86 |
 | `traces` |  | 1,965 |
 
@@ -17345,7 +17301,7 @@ Source `sgt`, table rainfall_solar_year, printed pages by edition. 63,852 rows. 
 **Relevé pluviométrique : nombre de jours de pluie, par station et par mois**  
 *Rainfall record: number of rainy days by station and month (solar year)*
 
-Source `sgt`, table rainfall_solar_year, printed pages by edition. 63,852 rows. Value type: count. Flags: (empty) 56,311, not_applicable 7,520, total_mismatch 18, derived_from_totals 3. Notes and validation: [`../yearbook_other_chapters/csv/meteo_rain_days.md`](../yearbook_other_chapters/csv/meteo_rain_days.md).
+Source `sgt`, table rainfall_solar_year, printed pages by edition. 65,316 rows. Value type: count. Flags: (empty) 57,629, not_applicable 7,666, total_mismatch 18, derived_from_totals 3. Notes and validation: [`../yearbook_other_chapters/csv/meteo_rain_days.md`](../yearbook_other_chapters/csv/meteo_rain_days.md).
 
 | Column | Description |
 |---|---|
@@ -17357,7 +17313,7 @@ Source `sgt`, table rainfall_solar_year, printed pages by edition. 63,852 rows. 
 | `year` | Year the figure refers to. |
 | `region` | Coded dimension. |
 | `controle` | Coded dimension. |
-| `station` | Text (1059 distinct values). |
+| `station` | Text (1083 distinct values). |
 | `month` | Coded dimension. |
 | `month_fr` | Printed French label for `month`. |
 | `measure` | Coded dimension. |
@@ -17371,7 +17327,7 @@ Source `sgt`, table rainfall_solar_year, printed pages by edition. 63,852 rows. 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 18,756 |
+| `(empty)` |  | 20,220 |
 | `Haute Vallée de la Medjerdah` |  | 3,828 |
 | `I. TUNISIE DU NORD` |  | 828 |
 | `I. — Tunisie du Nord` |  | 1,056 |
@@ -17403,7 +17359,7 @@ Source `sgt`, table rainfall_solar_year, printed pages by edition. 63,852 rows. 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 18,756 |
+| `(empty)` |  | 20,220 |
 | `Contrôle de Bizerte` |  | 1,860 |
 | `Contrôle de Béja` |  | 1,164 |
 | `Contrôle de Djerba` |  | 108 |
@@ -17435,39 +17391,40 @@ Source `sgt`, table rainfall_solar_year, printed pages by edition. 63,852 rows. 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `april` | Avril | 5,321 |
-| `august` | Août | 5,321 |
-| `december` | Décembre | 5,321 |
-| `february` | Février | 5,321 |
-| `january` | Janvier | 5,321 |
-| `july` | Juillet | 5,321 |
-| `june` | Juin | 5,321 |
-| `march` | Mars | 5,321 |
-| `may` | Mai | 5,321 |
-| `november` | Novembre | 5,321 |
-| `october` | Octobre | 5,321 |
-| `september` | Septembre | 5,321 |
+| `april` | Avril | 5,443 |
+| `august` | Août | 5,443 |
+| `december` | Décembre | 5,443 |
+| `february` | Février | 5,443 |
+| `january` | Janvier | 5,443 |
+| `july` | Juillet | 5,443 |
+| `june` | Juin | 5,443 |
+| `march` | Mars | 5,443 |
+| `may` | Mai | 5,443 |
+| `november` | Novembre | 5,443 |
+| `october` | Octobre | 5,443 |
+| `september` | Septembre | 5,443 |
 
 `measure`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `rain_days` | Nombre de jours | 63,852 |
+| `rain_days` | Nombre de jours | 65,316 |
 
 `unit`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `days` |  | 63,852 |
+| `days` |  | 65,316 |
 
 `obs`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 56,331 |
-| `days_not_observed` |  | 165 |
+| `(empty)` |  | 57,649 |
+| `absent` |  | 1 |
+| `days_not_observed` |  | 179 |
 | `incomplete` |  | 196 |
-| `no_observation` |  | 6,621 |
+| `no_observation` |  | 6,752 |
 | `rain_not_measured` |  | 539 |
 
 ### commerce_oil_wine_balance
@@ -18558,7 +18515,7 @@ Source `sgt`, table country_products, printed pages by edition. 13,366 rows. Val
 **Audiences régulières et foraines des justices de paix du ressort des tribunaux de Tunis et de Sousse**  
 *Regular and itinerant hearings of the justices of the peace under the courts of Tunis and Sousse*
 
-Source `sgt`, table hearing_schedule, printed pages by edition. 798 rows. Value type: count. Flags: (empty) 779, not_applicable 19. Notes and validation: [`../yearbook_other_chapters/csv/justice_hearing_schedule.md`](../yearbook_other_chapters/csv/justice_hearing_schedule.md).
+Source `sgt`, table hearing_schedule, printed pages by edition. 837 rows. Value type: count. Flags: (empty) 817, not_applicable 20. Notes and validation: [`../yearbook_other_chapters/csv/justice_hearing_schedule.md`](../yearbook_other_chapters/csv/justice_hearing_schedule.md).
 
 | Column | Description |
 |---|---|
@@ -18570,13 +18527,13 @@ Source `sgt`, table hearing_schedule, printed pages by edition. 798 rows. Value 
 | `year` | Year the figure refers to. |
 | `court` | Coded dimension. |
 | `court_fr` | Printed French label for `court`. |
-| `section_fr` | Place or label as printed (6 distinct values). |
+| `section_fr` | Place or label as printed (8 distinct values). |
 | `justice_of_peace` | Coded dimension. |
 | `hearing_kind` | Coded dimension. |
 | `locality` | Place or label as printed (33 distinct values). |
 | `matter_fr` | Place or label as printed (26 distinct values). |
 | `periodicity_fr` | Place or label as printed (3 distinct values). |
-| `schedule_fr` | Place or label as printed (77 distinct values). |
+| `schedule_fr` | Place or label as printed (79 distinct values). |
 | `weekday` | Coded dimension. |
 | `weekday_fr` | Printed French label for `weekday`. |
 | `weeks_of_month` | Coded dimension. |
@@ -18589,86 +18546,86 @@ Source `sgt`, table hearing_schedule, printed pages by edition. 798 rows. Value 
 
 | Code | Printed label | N |
 |---|---|---:|
-| `Sousse` | Tribunal de Sousse | 518 |
-| `Tunis` | Tribunal de Tunis | 280 |
+| `Sousse` | Tribunal de Sousse | 545 |
+| `Tunis` | Tribunal de Tunis | 292 |
 
 `justice_of_peace`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `Bizerte` |  | 42 |
-| `Béja` |  | 63 |
-| `Djerba` |  | 42 |
-| `Gabès` |  | 60 |
-| `Gafsa` |  | 75 |
-| `Grombalia` |  | 21 |
-| `Kairouan` |  | 54 |
-| `Le Kef` |  | 48 |
+| `Bizerte` |  | 44 |
+| `Béja` |  | 66 |
+| `Djerba` |  | 44 |
+| `Gabès` |  | 63 |
+| `Gafsa` |  | 78 |
+| `Grombalia` |  | 22 |
+| `Kairouan` |  | 57 |
+| `Le Kef` |  | 49 |
 | `Mactar` |  | 1 |
 | `Mahdia` |  | 42 |
-| `Sfax` |  | 75 |
-| `Souk-el-Arba` |  | 42 |
-| `Sousse` |  | 81 |
-| `Thala` |  | 60 |
-| `Tozeur` |  | 16 |
-| `Tunis-Nord` |  | 42 |
-| `Tunis-Sud` |  | 21 |
+| `Sfax` |  | 79 |
+| `Souk-el-Arba` |  | 44 |
+| `Sousse` |  | 86 |
+| `Thala` |  | 63 |
+| `Tozeur` |  | 20 |
+| `Tunis-Nord` |  | 44 |
+| `Tunis-Sud` |  | 22 |
 | `Zarzis` |  | 13 |
 
 `hearing_kind`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `itinerant` |  | 488 |
-| `regular` |  | 310 |
+| `itinerant` |  | 510 |
+| `regular` |  | 327 |
 
 `weekday`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 117 |
-| `Friday` | vendredi | 173 |
-| `Monday` | lundi | 83 |
-| `Saturday` | samedi | 97 |
-| `Thursday` | jeudi | 81 |
-| `Tuesday` | mardi | 136 |
+| `(empty)` |  | 123 |
+| `Friday` | vendredi | 183 |
+| `Monday` | lundi | 88 |
+| `Saturday` | samedi | 100 |
+| `Thursday` | jeudi | 84 |
+| `Tuesday` | mardi | 142 |
 | `Tuesday;Wednesday` | mardi;mercredi | 6 |
-| `Wednesday` | mercredi | 102 |
+| `Wednesday` | mercredi | 108 |
 | `Wednesday;Saturday` | mercredi;samedi | 3 |
 
 `weeks_of_month`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 482 |
-| `1` |  | 75 |
-| `1;2;3` |  | 21 |
-| `1;3` |  | 78 |
-| `1;3;last` |  | 21 |
-| `2` |  | 33 |
-| `2;4` |  | 49 |
-| `3` |  | 31 |
+| `(empty)` |  | 508 |
+| `1` |  | 77 |
+| `1;2;3` |  | 22 |
+| `1;3` |  | 82 |
+| `1;3;last` |  | 22 |
+| `2` |  | 34 |
+| `2;4` |  | 52 |
+| `3` |  | 32 |
 | `4` |  | 8 |
 
 `frequency`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 10 |
-| `monthly` |  | 157 |
+| `(empty)` |  | 11 |
+| `monthly` |  | 162 |
 | `multiple` |  | 9 |
-| `none` |  | 102 |
-| `thrice_monthly` |  | 42 |
-| `twice_monthly` |  | 127 |
-| `weekly` |  | 351 |
+| `none` |  | 107 |
+| `thrice_monthly` |  | 44 |
+| `twice_monthly` |  | 134 |
+| `weekly` |  | 370 |
 
 `period`:
 
 | Code | Printed label | N |
 |---|---|---:|
-| `(empty)` |  | 10 |
-| `month` |  | 428 |
-| `week` |  | 360 |
+| `(empty)` |  | 11 |
+| `month` |  | 447 |
+| `week` |  | 379 |
 
 ### commerce_product_trade
 

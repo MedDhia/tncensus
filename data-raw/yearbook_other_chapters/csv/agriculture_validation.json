@@ -90,7 +90,7 @@
   ]
  },
  "agriculture_crops": {
-  "rows": 2018,
+  "rows": 2178,
   "checks": 3066,
   "failed": [
    "sgt1915 p.154 (f88) crops_a barley_yield 1906: yield = production / area: cells give 2.62, printed 4.4 (difference 1.78)",
@@ -404,8 +404,272 @@
    "sgt1932 p.245 (f136) crops_d orange_prod: average 1923-1927: cells give 13020.00, printed 15020 (difference 2000.00)",
    "sgt1932 p.245 (f136) crops_d orange_prod: average 1923-1932: cells give 19010.00, printed 20010 (difference 1000.00)"
   ],
-  "overlap_compared": 6945,
+  "overlap_compared": 7009,
   "overlap_diffs": [
+   [
+    [
+     1910,
+     "tunisia",
+     "wheat",
+     "area"
+    ],
+    "sgt1913",
+    "456000",
+    "sgt1919",
+    "492000"
+   ],
+   [
+    [
+     1912,
+     "tunisia",
+     "wheat",
+     "area"
+    ],
+    "sgt1913",
+    "570700",
+    "sgt1921",
+    "570877"
+   ],
+   [
+    [
+     1906,
+     "tunisia",
+     "barley",
+     "area"
+    ],
+    "sgt1913",
+    "416718",
+    "sgt1915",
+    "697106"
+   ],
+   [
+    [
+     1907,
+     "tunisia",
+     "barley",
+     "area"
+    ],
+    "sgt1913",
+    "409773",
+    "sgt1916",
+    "456061"
+   ],
+   [
+    [
+     1908,
+     "tunisia",
+     "barley",
+     "area"
+    ],
+    "sgt1915",
+    "439108",
+    "sgt1917",
+    "440607"
+   ],
+   [
+    [
+     1908,
+     "tunisia",
+     "barley",
+     "area"
+    ],
+    "sgt1916",
+    "439108",
+    "sgt1917",
+    "440607"
+   ],
+   [
+    [
+     1909,
+     "tunisia",
+     "barley",
+     "area"
+    ],
+    "sgt1913",
+    "459926",
+    "sgt1918",
+    "450926"
+   ],
+   [
+    [
+     1910,
+     "tunisia",
+     "barley",
+     "area"
+    ],
+    "sgt1913",
+    "505200",
+    "sgt1919",
+    "512376"
+   ],
+   [
+    [
+     1911,
+     "tunisia",
+     "barley",
+     "area"
+    ],
+    "sgt1913",
+    "515598",
+    "sgt1920",
+    "483873"
+   ],
+   [
+    [
+     1912,
+     "tunisia",
+     "barley",
+     "area"
+    ],
+    "sgt1913",
+    "480830",
+    "sgt1921",
+    "481042"
+   ],
+   [
+    [
+     1913,
+     "tunisia",
+     "barley",
+     "area"
+    ],
+    "sgt1913",
+    "556433",
+    "sgt1922",
+    "556434"
+   ],
+   [
+    [
+     1913,
+     "tunisia",
+     "barley",
+     "production"
+    ],
+    "sgt1913",
+    "2000000",
+    "sgt1922",
+    "2050000"
+   ],
+   [
+    [
+     1912,
+     "tunisia",
+     "oats",
+     "area"
+    ],
+    "sgt1913",
+    "54000",
+    "sgt1921",
+    "50000"
+   ],
+   [
+    [
+     1908,
+     "tunisia",
+     "oats",
+     "production"
+    ],
+    "sgt1913",
+    "252000",
+    "sgt1917",
+    "469000"
+   ],
+   [
+    [
+     1908,
+     "tunisia",
+     "oats",
+     "production"
+    ],
+    "sgt1915",
+    "252000",
+    "sgt1917",
+    "469000"
+   ],
+   [
+    [
+     1911,
+     "tunisia",
+     "oats",
+     "production"
+    ],
+    "sgt1913",
+    "675000",
+    "sgt1920",
+    "702000"
+   ],
+   [
+    [
+     1911,
+     "tunisia",
+     "oats",
+     "production"
+    ],
+    "sgt1915",
+    "675000",
+    "sgt1920",
+    "702000"
+   ],
+   [
+    [
+     1913,
+     "tunisia",
+     "oats",
+     "production"
+    ],
+    "sgt1913",
+    "420000",
+    "sgt1922",
+    "524000"
+   ],
+   [
+    [
+     1913,
+     "tunisia",
+     "oats",
+     "production"
+    ],
+    "sgt1915",
+    "420000",
+    "sgt1922",
+    "524000"
+   ],
+   [
+    [
+     1913,
+     "tunisia",
+     "maize_sorghum",
+     "area"
+    ],
+    "sgt1913",
+    "12000",
+    "sgt1922",
+    "10000"
+   ],
+   [
+    [
+     1910,
+     "tunisia",
+     "maize_sorghum",
+     "production"
+    ],
+    "sgt1913",
+    "0",
+    "sgt1919",
+    "62000"
+   ],
+   [
+    [
+     1913,
+     "tunisia",
+     "maize_sorghum",
+     "production"
+    ],
+    "sgt1913",
+    "40000",
+    "sgt1922",
+    "30000"
+   ],
    [
     [
      1915,
@@ -453,30 +717,6 @@
     "5.4",
     "sgt1924",
     "4.1"
-   ],
-   [
-    [
-     1908,
-     "tunisia",
-     "barley",
-     "area"
-    ],
-    "sgt1915",
-    "439108",
-    "sgt1917",
-    "440607"
-   ],
-   [
-    [
-     1908,
-     "tunisia",
-     "barley",
-     "area"
-    ],
-    "sgt1916",
-    "439108",
-    "sgt1917",
-    "440607"
    ],
    [
     [
@@ -549,42 +789,6 @@
     "5.5",
     "sgt1924",
     "5.1"
-   ],
-   [
-    [
-     1908,
-     "tunisia",
-     "oats",
-     "production"
-    ],
-    "sgt1915",
-    "252000",
-    "sgt1917",
-    "469000"
-   ],
-   [
-    [
-     1911,
-     "tunisia",
-     "oats",
-     "production"
-    ],
-    "sgt1915",
-    "675000",
-    "sgt1920",
-    "702000"
-   ],
-   [
-    [
-     1913,
-     "tunisia",
-     "oats",
-     "production"
-    ],
-    "sgt1915",
-    "420000",
-    "sgt1922",
-    "524000"
    ],
    [
     [
@@ -2175,6 +2379,7 @@
    "sgt1925 1925 north / durum_wheat / area = 129774 (total_mismatch)"
   ],
   "editions": [
+   "sgt1913",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -5727,8 +5932,8 @@
   ]
  },
  "agriculture_vine": {
-  "rows": 2248,
-  "checks": 726,
+  "rows": 2472,
+  "checks": 774,
   "failed": [
    "sgt1916 p.162 (f93) vine it_ha: lines vs TOTAUX: cells give 6448.96, printed 6448.93 (difference -0.03)",
    "sgt1916 p.162 (f93) vine Béja-Medjez: nationalities vs TOTAUX (ha): cells give 525.58, printed 525.55 (difference -0.03)",
@@ -5778,6 +5983,7 @@
    "sgt1922 1922  / Tabarka / italian / area = 10.25 (total_mismatch)"
   ],
   "editions": [
+   "sgt1913",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -5797,9 +6003,14 @@
   ]
  },
  "agriculture_olive": {
-  "rows": 2425,
-  "checks": 951,
+  "rows": 2527,
+  "checks": 990,
   "failed": [
+   "sgt1913 p.110 (f104) olive Cap Bon - Nabeul: classes vs total: cells give 409001, printed 408910 (difference -91)",
+   "sgt1913 p.110 (f104) olive Mateur: classes vs total: cells give 22667, printed 22676 (difference 9)",
+   "sgt1913 p.110 (f104) olive sauvages: lines vs TOTAUX: cells give 799498, printed 808416 (difference 8918)",
+   "sgt1913 p.110 (f104) olive imposes: lines vs TOTAUX: cells give 7628786, printed 7619756 (difference -9030)",
+   "sgt1913 p.110 (f104) olive total: lines vs TOTAUX: cells give 11772229, printed 11772199 (difference -30)",
    "sgt1915 p.162 (f92) olive taxed: lines vs TOTAUX: cells give 7649141, printed 7649153 (difference 12)",
    "sgt1915 p.162 (f92) olive unprod: lines vs TOTAUX: cells give 4106240, printed 4106920 (difference 680)",
    "sgt1915 p.162 (f92) olive total: lines vs TOTAUX: cells give 11755381, printed 11756073 (difference 692)",
@@ -5937,6 +6148,7 @@
    "sgt1930 1930 1re Région / Bizerte / Bizerte / taxed = 428234 (total_mismatch)"
   ],
   "editions": [
+   "sgt1913",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -6090,8 +6302,9 @@
  },
  "agriculture_forest_area": {
   "rows": 392,
-  "checks": 1033,
+  "checks": 1064,
   "failed": [
+   "sgt1913 p.126 (f120) forest_a 1913: hp_total = previous line + hp_delim: cells give 1137078, printed 849236 (difference -287842)",
    "sgt1915 p.164 (f93) forest_a 1913: hp_total = previous line + hp_delim: cells give 1137078, printed 849236 (difference -287842)",
    "sgt1915 p.164 (f93) forest_a 1914: hp_total = previous line + hp_delim: cells give 1137078, printed 849236 (difference -287842)",
    "sgt1918 p.179 (f100) forest_a 1908: hp_total = previous line + hp_delim: cells give 272660, printed 272661 (difference 1)",
@@ -6172,8 +6385,20 @@
    "sgt1938 p.106 (f56) forest_a 1938: hp_total = previous line + hp_delim: cells give 777740, printed 774526 (difference -3214)",
    "sgt1938 p.106 (f56) forest_a 1938: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 3892, printed 219372 (difference 215480)"
   ],
-  "overlap_compared": 1890,
+  "overlap_compared": 1945,
   "overlap_diffs": [
+   [
+    [
+     1908,
+     "1908",
+     "high_plateaux",
+     "delimited"
+    ],
+    "sgt1913",
+    "71836",
+    "sgt1918",
+    "71835"
+   ],
    [
     [
      1908,
@@ -6209,6 +6434,18 @@
     "71836",
     "sgt1918",
     "71835"
+   ],
+   [
+    [
+     1913,
+     "1913",
+     "high_plateaux",
+     "delimited"
+    ],
+    "sgt1913",
+    "287842",
+    "sgt1930",
+    "0"
    ],
    [
     [
@@ -8061,6 +8298,7 @@
   ],
   "flagged": [],
   "editions": [
+   "sgt1913",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -8181,6 +8419,7 @@
    "sgt1918 1918 7 / industrial_wood = None (not_applicable)"
   ],
   "editions": [
+   "sgt1913",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -8238,6 +8477,7 @@
    "sgt1923 1923 6 / unit_price = 2872 (total_mismatch)"
   ],
   "editions": [
+   "sgt1913",
    "sgt1915",
    "sgt1916",
    "sgt1917",

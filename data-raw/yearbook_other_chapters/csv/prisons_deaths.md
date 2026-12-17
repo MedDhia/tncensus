@@ -2,13 +2,13 @@
 
 *Deaths of prisoners by prison and by disease.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Établissements pénitentiaires*, editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Établissements pénitentiaires*, editions sgt1913, sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1915 (`bc6p06xjjwk`): p. 70, f46; sgt1916 (`bc6p06xk9vb`): p. 70, f47; sgt1917 (`bc6p06xm9zn`): p. 74, f48; sgt1918 (`bc6p06xkhhr`): p. 77, f49; sgt1919 (`bc6p06x1hp2`): p. 77, f49; sgt1920 (`bc6p06xn9c2`): p. 77, f50; sgt1921 (`bc6p06x1hnq`): p. 77, f50; sgt1922 (`bpt6k9105649x`): p. 77, f101; sgt1923 (`bpt6k9105649x`): p. 83, f585; sgt1924 (`bpt6k9105649x`): p. 85, f1075; sgt1925 (`bpt6k9105650k`): p. 87, f111; sgt1926 (`bpt6k9105650k`): p. 98, f662; sgt1927 (`bpt6k91056510`): p. 96, f124; sgt1928 (`bpt6k91056510`): p. 96, f648; sgt1929 (`bpt6k9105652d`): p. 98, f126; sgt1930 (`bpt6k9105652d`): p. 102, f660; sgt1931 (`bc6p06z32h3`): p. 108, f110; sgt1932 (`bc6p06xpg03`): p. 108, f67; sgt1933 (`bc6p06xpt1j`): p. 78, f52; sgt1934 (`bc6p06xk6pp`): p. 74, f50; sgt1935 (`bpt6k9105653t`): p. 68, f88.
+Pages and views of the stored values: sgt1913 (`bc6p06z339b`): p. 67, f67; sgt1915 (`bc6p06xjjwk`): p. 70, f46; sgt1916 (`bc6p06xk9vb`): p. 70, f47; sgt1917 (`bc6p06xm9zn`): p. 74, f48; sgt1918 (`bc6p06xkhhr`): p. 77, f49; sgt1919 (`bc6p06x1hp2`): p. 77, f49; sgt1920 (`bc6p06xn9c2`): p. 77, f50; sgt1921 (`bc6p06x1hnq`): p. 77, f50; sgt1922 (`bpt6k9105649x`): p. 77, f101; sgt1923 (`bpt6k9105649x`): p. 83, f585; sgt1924 (`bpt6k9105649x`): p. 85, f1075; sgt1925 (`bpt6k9105650k`): p. 87, f111; sgt1926 (`bpt6k9105650k`): p. 98, f662; sgt1927 (`bpt6k91056510`): p. 96, f124; sgt1928 (`bpt6k91056510`): p. 96, f648; sgt1929 (`bpt6k9105652d`): p. 98, f126; sgt1930 (`bpt6k9105652d`): p. 102, f660; sgt1931 (`bc6p06z32h3`): p. 108, f110; sgt1932 (`bc6p06xpg03`): p. 108, f67; sgt1933 (`bc6p06xpt1j`): p. 78, f52; sgt1934 (`bc6p06xk6pp`): p. 74, f50; sgt1935 (`bpt6k9105653t`): p. 68, f88.
 
 Transcriptions: `../transcribed/prisons_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_prisons.py build`.
 
-Rows: 5656. Years: 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935.
+Rows: 5851. Years: 1913, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935.
 
 Unit: deaths.
 
@@ -38,11 +38,11 @@ Every cell was read on the native-resolution page images (one crop per half of t
 
 Cells flagged `total_mismatch` (printed value kept, re-read on a native-resolution crop): sgt1930: Tunis : Infirmerie de la prison / affection_cardiaque (printed 4 under Affectation cardiaque, whose Totaux is printed »; the line's cells sum to 25 for a printed 22).
 
-Comparison (not a check): deaths (Totaux) against the décédés of the mouvement général tables, men + women Totaux (prisons_movement), per edition: sgt1915 150 / 0; sgt1916 103 / 0; sgt1917 134 / 0; sgt1918 208 / 187; sgt1919 147 / 152; sgt1920 166 / 144; sgt1921 169 / 166; sgt1922 203 / 196; sgt1923 138 / 124; sgt1924 112 / 102; sgt1925 114 / 105; sgt1926 74 / 69; sgt1927 134 / 134; sgt1928 136 / 116; sgt1929 115 / 114; sgt1930 95 / 88; sgt1931 82 / 82; sgt1932 33 / 30; sgt1933 45 / 38; sgt1934 58 / 58; sgt1935 61 / 62. Equal in sgt1927; in sgt1922 and sgt1928 the difference is exactly the hospital line of this table (Hôpital Sadiki et hôpital civil 7; Hôpitaux 20); the other editions are not reconciled.
+Comparison (not a check): deaths (Totaux) against the décédés of the mouvement général tables, men + women Totaux (prisons_movement), per edition: sgt1913 74 / 0; sgt1915 150 / 0; sgt1916 103 / 0; sgt1917 134 / 0; sgt1918 208 / 187; sgt1919 147 / 152; sgt1920 166 / 144; sgt1921 169 / 166; sgt1922 203 / 196; sgt1923 138 / 124; sgt1924 112 / 102; sgt1925 114 / 105; sgt1926 74 / 69; sgt1927 134 / 134; sgt1928 136 / 116; sgt1929 115 / 114; sgt1930 95 / 88; sgt1931 82 / 82; sgt1932 33 / 30; sgt1933 45 / 38; sgt1934 58 / 58; sgt1935 61 / 62. Equal in sgt1927; in sgt1922 and sgt1928 the difference is exactly the hospital line of this table (Hôpital Sadiki et hôpital civil 7; Hôpitaux 20); the other editions are not reconciled.
 
 ## Validation
 
-- Checks against printed totals and identities: 734; passed: 713; failed: 21.
+- Checks against printed totals and identities: 764; passed: 743; failed: 21.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -77,5 +77,5 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 ## Image versus OCR
 
 - Read cell by cell on the page images (18 printings): sgt1918 f49, sgt1919 f49, sgt1920 f50, sgt1921 f50, sgt1922 f101, sgt1923 f585, sgt1924 f1075, sgt1925 f111, sgt1926 f662, sgt1927 f124, sgt1928 f648, sgt1929 f126, sgt1930 f660, sgt1931 f110, sgt1932 f67, sgt1933 f52, sgt1934 f50, sgt1935 f88.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (3 printings): sgt1915 f46, sgt1916 f47, sgt1917 f48.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (4 printings): sgt1913 f67, sgt1915 f46, sgt1916 f47, sgt1917 f48.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

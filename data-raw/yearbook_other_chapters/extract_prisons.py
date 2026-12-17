@@ -156,7 +156,7 @@ def write_survey():
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1915":
+        if ed < "sgt1915" and ed != "sgt1913":
             continue
         p = TR / f"prisons_{ed}.txt"
         if p.exists():
@@ -226,6 +226,8 @@ NAT = {  # nationality line label as printed -> code
     "Anglais (Maltais)": "maltese", "Anglais-Maltais": "maltese", "Anglo-Maltais": "maltese", "Maltais": "maltese", "Grecs": "greek",
     "Espagnols": "spanish", "Serbes": "serbian", "Russes": "russian", "Orientaux": "oriental", "Danois": "danish",
     "Autrichiens": "austrian", "Allemands": "german", "Egyptiens": "egyptian", "Soudanais": "sudanese", "Autres européens": "other_european",
+    "Monténégrins": "montenegrin", "Américains": "american",
+    "Monténégrins": "montenegrin",
     "Musulmans (sujet musulmans)": "tunisian_muslim", "Israélites (sujet musulmans)": "tunisian_jewish",
     "Musulmans (sujets musulmans)": "tunisian_muslim", "Israélites (sujets musulmans)": "tunisian_jewish",
     "Sujets tunisiens (musulmans)": "tunisian_muslim", "Sujets tunisiens (israélites)": "tunisian_jewish",
@@ -530,6 +532,14 @@ WORK = {  # column code -> printed heading path (the codes are per heading; seve
     "alfa_scourtins": f"{MIX} : Alfa et scourtins",
     "mines": f"{MIX} : Mines",
     "usines_minerais_phosphates": f"{MIX} : Usines, minerais et phosphates",
+    # sgt1913
+    "couvertures_jours": "Fabrication de couvertures : journées",
+    "couvertures_qte": "Fabrication de couvertures : quantité",
+    "bonnets_jours": "Fabrication de bonnets : journées",
+    "bonnets_qte": "Fabrication de bonnets : quantité",
+    "penitencier_colonie": "Pénitencier et colonie",
+    "saline": f"{MIX} : Saline",
+    "espadrilles": f"{MIX} : Espadrilles",
     # sgt1915-1918
     "voirie_mun": f"{MIX} : Voirie municipale",
     "trav_pub": f"{MIX} : Travaux publics",

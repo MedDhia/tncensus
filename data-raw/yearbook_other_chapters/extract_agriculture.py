@@ -257,6 +257,9 @@ MEASURE = {  # suffix: (measure, measure_fr, unit)
     "trees": ("trees", "Nombre (pieds)", "trees"),
     "bearing": ("trees_bearing", "En production (pieds)", "trees"),
     "oil": ("olive_oil_production", "Production en huile d'olive", "quintals"),
+    "oil_hl": ("olive_oil_production", "Production en huile d'olive (hl)", "hectolitres"),
+    "hl": ("production_hl", "Production (hectolitres)", "hectolitres"),
+    "price": ("price_per_quintal", "Prix moyen du quintal", "francs"),
     "pomace": ("pomace_oil_production", "Production en huile de grignons", "quintals"),
     "treestotal": ("trees", "Nombre total (pieds)", "trees"),
     "total": ("trees", "Nombre total (pieds)", "trees"),
@@ -273,14 +276,14 @@ ZONE = {"tunisia": "Tunisie (ensemble)",
 
 
 CROP_FR_TO_CODE = {
-    "Blés, dur et tendre": "wheat", "Blé dur": "durum", "Blé tendre": "soft", "Orge": "barley", "Avoine": "oats",
+    "Blé": "wheat", "Blés, dur et tendre": "wheat", "Blé dur": "durum", "Blé tendre": "soft", "Orge": "barley", "Avoine": "oats",
     "Maïs et sorgho": "maize", "Fèves": "beans", "Pois chiches": "chickpeas", "Pommes de terre": "potatoes",
     "Lin": "flax", "Tabac": "tobacco", "Cotonnier": "cotton", "Vigne": "vine", "Oliviers": "olive",
     "Caroubiers": "carob", "Amandiers": "almond", "Dattiers Dégla": "degla", "Dattiers Degla": "degla",
     "Dattiers Autres": "otherdates", "Orangers": "orange", "Citronniers": "lemon",
 }
 SUF_FR_TO_CODE = {
-    "Surface (ha)": "area", "Production (qx)": "prod", "Production (hl)": "wine",
+    "Surface (ha)": "area", "Production (qx)": "prod", "Production (q)": "prod", "Production (hl)": "wine",
     "Production vin (hl)": "wine", "Raisins de table (qx)": "grapes",
     "Rendement (qx/ha)": "yield", "Rendement (hl/ha)": "yield", "Rendement": "yield", "Rendement (hl)": "yield",
     "Nombre": "trees", "Nombre (pieds)": "trees", "Pieds": "trees", "pieds": "trees",
@@ -303,6 +306,15 @@ def norm_crop_rows(secs):
             continue
         if not s["table"].startswith("crops"):
             continue
+        if s["table"] == "crops_a" and s["rows"] and s["rows"][0]["label"].isdigit():
+            cmap = {"ble": "wheat", "orge": "barley", "avoine": "oats", "mais": "maize"}
+            smap = {"ha": "area", "hl": "hl", "q": "prod", "val": "price"}
+            yrs = [r["label"] for r in s["rows"]]
+            s["rows"] = [{"label": f"{cmap[c]}_{smap[m]}",
+                          "cells": {r["label"]: r["cells"][col] for r in s["rows"]}, "note": ""}
+                         for col in s["cols"] for c, m in [col.split("_")]]
+            s["cols"] = yrs
+            continue
         out = []
         for r in s["rows"]:
             sep = " | " if " | " in r["label"] else " - " if " - " in r["label"] else None
@@ -310,7 +322,10 @@ def norm_crop_rows(secs):
                 cf, mf = [x.strip() for x in r["label"].split(sep, 1)]
                 if mf.lower().startswith("valeur en douane"):
                     continue
-                r["label"] = f"{CROP_FR_TO_CODE[cf]}_{SUF_FR_TO_CODE[mf]}"
+                if cf == "Huile d'olive" and mf == "Production (hl)":
+                    r["label"] = "olive_oil_hl"
+                else:
+                    r["label"] = f"{CROP_FR_TO_CODE[cf]}_{SUF_FR_TO_CODE[mf]}"
             out.append(r)
         s["rows"] = out
 
@@ -723,8 +738,11 @@ def chk_vine(sec):
 # ----------------------------------------------------------------- oliviers by caïdat / région
 
 OLIVE_COL = {"unprod": ("unproductive_and_wild", "Oliviers improductifs et oléastres"),
+             "sauvages": ("unproductive_and_wild", "Oliviers improductifs et oléastres"),
              "young": ("young_untaxed", "Jeunes oliviers non imposés"),
+             "jeunes": ("young_untaxed", "Jeunes oliviers non imposés"),
              "taxed": ("taxed", "Oliviers imposés"),
+             "imposes": ("taxed", "Oliviers imposés"),
              "total": ("total", "Total")}
 
 
@@ -1575,6 +1593,8 @@ def cells_forest_b(sec):
 
 def chk_forest(sec):
     t = sec["table"]
+    if t not in ("forest_a", "forest_domain", "forest_b"):
+        return
     if t == "forest_b":
         check_col_totals(CHK, "agriculture_forest_products", sec, total=lambda l: l == "Total")
         return
@@ -1871,7 +1891,7 @@ TABLES.update({
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1915":
+        if ed < "sgt1915" and ed != "sgt1913":
             continue
         p = TR / f"{PREFIX}_{ed}.txt"
         if p.exists():

@@ -12,8 +12,8 @@
   "overlap_diffs": []
  },
  "education_exams_nationality": {
-  "rows": 10176,
-  "checks": 3350,
+  "rows": 10416,
+  "checks": 3430,
   "failed": [
    "sgt1917 emile_loubet_4e passed: boys TOTAUX + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 2, printed 0",
    "sgt1917 emile_loubet_4e passed: all cells vs TOTAUX GÉNÉRAUX: cells give 2, printed 0",
@@ -66,9 +66,11 @@
   "overlap_diffs": []
  },
  "education_civil_personality_establishments": {
-  "rows": 3228,
-  "checks": 1362,
+  "rows": 3306,
+  "checks": 1394,
   "failed": [
+   "sgt1913 Ecole normale d'institutrices girls: nationalities vs TOTAUX: cells give 280, printed 290",
+   "sgt1913 Ecole normale d'institutrices: all cells vs TOTAUX GÉNÉRAUX: cells give 305, printed 315",
    "sgt1915 Lycée Carnot : Grand Lycée: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 735, printed 1124",
    "sgt1915 Lycée Carnot : Grand Lycée: all cells vs TOTAUX GÉNÉRAUX: cells give 735, printed 1124",
    "sgt1915 Lycée Carnot : Petit Lycée: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 389, printed 0",
@@ -204,7 +206,7 @@
   "overlap_diffs": []
  },
  "education_libraries": {
-  "rows": 207,
+  "rows": 215,
   "checks": 0,
   "failed": [],
   "cross_checks": 0,
@@ -254,7 +256,7 @@
   ]
  },
  "education_arabic_courses": {
-  "rows": 97,
+  "rows": 109,
   "checks": 0,
   "failed": [],
   "cross_checks": 0,
@@ -263,8 +265,8 @@
   "overlap_diffs": []
  },
  "education_music_school": {
-  "rows": 1218,
-  "checks": 210,
+  "rows": 1236,
+  "checks": 213,
   "failed": [
    "sgt1929 cello: nationalities vs TOTAUX: cells give 6, printed 16"
   ],
@@ -414,8 +416,8 @@
   "overlap_diffs": []
  },
  "education_vocational": {
-  "rows": 496,
-  "checks": 57,
+  "rows": 517,
+  "checks": 58,
   "failed": [
    "sgt1920 Tunis schools vs bracket total: cells give 177, printed 192",
    "sgt1920 running sum vs 'A reporter': cells give 257, printed 242",
@@ -430,8 +432,8 @@
   "overlap_diffs": []
  },
  "education_canteens": {
-  "rows": 52,
-  "checks": 50,
+  "rows": 56,
+  "checks": 52,
   "failed": [],
   "cross_checks": 0,
   "cross_differences": [],
@@ -678,8 +680,8 @@
   ]
  },
  "education_quinquennial_pupils": {
-  "rows": 124,
-  "checks": 1016,
+  "rows": 128,
+  "checks": 1044,
   "failed": [
    "sgt1917 1900 boys: public + private vs total: cells give 10756, printed 10726",
    "sgt1917 1900: four cells vs total général: cells give 17246, printed 17216",
@@ -766,7 +768,7 @@
    "sgt1921 1921 girls public vs tableau comparatif filles: cells give 14774, printed 14816",
    "sgt1926 1926 boys private vs population table écoles privées: cells give 5199, printed 3199"
   ],
-  "overlap_compared": 892,
+  "overlap_compared": 916,
   "overlap_diffs": [
    [
     "1900",
@@ -783,6 +785,14 @@
     "1849",
     "sgt1939",
     "1819"
+   ],
+   [
+    "1905",
+    "('male', 'public')",
+    "sgt1913",
+    "10799",
+    "sgt1939",
+    "10999"
    ],
    [
     "1905",

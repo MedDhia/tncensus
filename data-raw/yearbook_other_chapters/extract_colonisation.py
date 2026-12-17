@@ -437,12 +437,14 @@ RECAP_OLD_M = {"area": ("area", "Superficie totale", "hectares"),
                "reserved": ("lots_reserved_or_available", "Nombre de lots réservés ou disponibles en cours de vente",
                             "count"),
                "sold": ("lots_sold", "Nombre de lots vendus", "count")}
-NAT = {"fr": ("french", "Français"), "eu": ("other_european", "Autres Européens"), "ind": ("indigenous", "Indigènes")}
+NAT = {"fr": ("french", "Français"), "eu": ("other_european", "Autres Européens"), "ind": ("indigenous", "Indigènes"),
+       "all": ("all", "Ensemble")}
 PLANT_OP = {"plant_auth": ("planting_authorisation", "Autorisations de planter"),
             "plant_sale": ("definitive_sale", "Ventes définitives"),
             "a": ("planting_authorisation", "Autorisations de planter"), "s": ("definitive_sale", "Ventes définitives")}
 PLANT_M = {("planting_authorisation", "n"): ("concessions", "Nombre de concessions délivrées", "count"),
            ("planting_authorisation", "ha"): ("area", "Superficies concédées (en hectares)", "hectares"),
+           ("planting_authorisation", "price"): ("price", "Redevance ou prix", "francs"),
            ("definitive_sale", "n"): ("sales", "Nombre de ventes", "count"),
            ("definitive_sale", "ha"): ("area", "Superficies vendues (en hectares)", "hectares"),
            ("definitive_sale", "p"): ("price", "Prix de vente", "francs"),
@@ -576,6 +578,8 @@ def cells_plant_list(sec):
         elif " | " in r["label"]:
             parts = [x.strip() for x in r["label"].split(" | ")]
             year, prop, cc = (parts[0], parts[1], parts[2]) if len(parts) == 3 else (parts[0], parts[1], "")
+        elif " - " in r["label"]:
+            cc, prop, year = [x.strip() for x in r["label"].split(" - ")]
         else:
             year, prop, cc = r["label"], "", ""
         note = ""
@@ -587,7 +591,7 @@ def cells_plant_list(sec):
         for c in sec["cols"]:
             if c.startswith("tot"):
                 continue
-            nat, meas = c.split("_")
+            nat, meas = c.split("_") if "_" in c else ("all", c)
             m, mfr, unit = PLANT_M[(op, meas)]
             cell = r["cells"][c]
             flag = cell.flag
@@ -668,11 +672,12 @@ def chk_old(sec):
         row_totals(sec, out, {"tot_n": ["cult_n", "sub_n", "urb_n"], "tot_ha": ["cult_ha", "sub_ha", "urb_ha"]})
         col_totals(sec, out)
     elif t in ("plant_auth", "plant_sale"):
-        row_totals(sec, "colonisation_planting_concessions", {"tot_n": ["fr_n", "eu_n", "ind_n"],
-                                                               "tot_ha": ["fr_ha", "eu_ha", "ind_ha"]})
+        if "fr_n" in sec["cols"]:
+            row_totals(sec, "colonisation_planting_concessions", {"tot_n": ["fr_n", "eu_n", "ind_n"],
+                                                                   "tot_ha": ["fr_ha", "eu_ha", "ind_ha"]})
     elif t == "plant_cc":
         out = "colonisation_planting_by_controle"
-        row_totals(sec, out, {f"{o}_tot_{m}": [f"{o}_{n}_{m}" for n in NAT] for o in "as" for m in ("n", "ha")})
+        row_totals(sec, out, {f"{o}_tot_{m}": [f"{o}_{n}_{m}" for n in ("fr", "eu", "ind")] for o in "as" for m in ("n", "ha")})
         col_totals(sec, out)
     elif t in ("hab_sub", "hab_sub_cc"):
         out = "colonisation_habous_substitutions" + ("_by_controle" if t.endswith("_cc") else "")
@@ -1135,7 +1140,7 @@ def write_survey():
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1915":
+        if ed < "sgt1915" and ed != "sgt1913":
             continue
         p = TR / f"{PREFIX}_{ed}.txt"
         if p.exists():

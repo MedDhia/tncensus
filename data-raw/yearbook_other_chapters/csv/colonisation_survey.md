@@ -46,7 +46,7 @@ Chapter *Colonisation* (XIII; XIV in sgt1935). First and last views confirmed on
 | `colonisation_fund` | fund | sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928 |
 | `colonisation_lands_delivered_summary` | recap22, recap23 | sgt1922, sgt1923 |
 | `colonisation_lots_sold_by_controle` | soldcc | sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923 |
-| `colonisation_planting_concessions` | plant_auth, plant_sale | sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923 |
+| `colonisation_planting_concessions` | plant_auth, plant_sale | sgt1913, sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923 |
 | `colonisation_planting_by_controle` | plant_cc | sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923 |
 | `colonisation_habous_substitutions` | hab_sub | sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923 |
 | `colonisation_habous_substitutions_by_controle` | hab_sub_cc | sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923 |

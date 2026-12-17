@@ -1,9 +1,9 @@
 {
  "health_assistance_receipts_series": {
-  "rows": 120,
-  "checks": 106,
+  "rows": 131,
+  "checks": 111,
   "failed": [],
-  "overlap_compared": 943,
+  "overlap_compared": 971,
   "overlap_diffs": [
    [
     "1914",
@@ -496,8 +496,8 @@
   ]
  },
  "health_assistance_expenditure_series": {
-  "rows": 1436,
-  "checks": 85,
+  "rows": 1495,
+  "checks": 90,
   "failed": [
    "sgt1915 expenditure_series TOTAUX (line 70) group 0 col 1910: rows above vs printed: cells give 134900, printed 134400",
    "sgt1915 expenditure_series TOTAUX (line 70) group 0 col 1911: rows above vs printed: cells give 141000, printed 140500",
@@ -525,8 +525,32 @@
    "sgt1922 expenditure_series TOTAUX (line 92) group 0 col 1919: rows above vs printed: cells give 238937.5, printed 252937.5",
    "sgt1922 expenditure_series TOTAUX (line 92) group 0 col 1920: rows above vs printed: cells give 350700.0, printed 349700"
   ],
-  "overlap_compared": 3199,
+  "overlap_compared": 3399,
   "overlap_diffs": [
+   [
+    "1910",
+    "secours aux familles de militaires",
+    "sgt1913",
+    "300",
+    "sgt1915",
+    "800"
+   ],
+   [
+    "1911",
+    "secours aux familles de militaires",
+    "sgt1913",
+    "300",
+    "sgt1920",
+    "800"
+   ],
+   [
+    "1912",
+    "entretien d'alienes francais dans les asiles de la metropole",
+    "sgt1913",
+    "11000",
+    "sgt1921",
+    "10000"
+   ],
    [
     "1912",
     "entretien d'alienes francais dans les asiles de la metropole",
@@ -574,6 +598,14 @@
     "58000",
     "sgt1921",
     "38000"
+   ],
+   [
+    "1913",
+    "secours aux familles de militaires",
+    "sgt1913",
+    "300",
+    "sgt1922",
+    "800"
    ],
    [
     "1919",
@@ -1352,8 +1384,8 @@
   "overlap_diffs": []
  },
  "health_hospital_day_cost": {
-  "rows": 339,
-  "checks": 566,
+  "rows": 349,
+  "checks": 576,
   "failed": [
    "sgt1916 civil 1916: patient + staff days vs total days: cells give 112717, printed 0",
    "sgt1916 civil 1916: expenditure / patient days vs printed cost per day: cells give 1.65, printed 421316.61",
@@ -1427,8 +1459,24 @@
    "sgt1935 civil 1934: expenditure / patient days vs printed cost per day: cells give 28.7, printed 27.02",
    "sgt1935 sadiki 1935: patient + staff days vs total days: cells give 135576, printed 155776"
   ],
-  "overlap_compared": 1308,
+  "overlap_compared": 1326,
   "overlap_diffs": [
+   [
+    "1912",
+    "('sadiki', 'patient_days')",
+    "sgt1913",
+    "75680",
+    "sgt1925",
+    "70680"
+   ],
+   [
+    "1912",
+    "('sadiki', 'total_days')",
+    "sgt1913",
+    "109635",
+    "sgt1925",
+    "104635"
+   ],
    [
     "1914",
     "('sadiki', 'expenditure')",
@@ -1809,9 +1857,16 @@
  },
  "_cross_checks": {
   "day_cost": {
-   "n": 801,
-   "equal": 753,
+   "n": 828,
+   "equal": 773,
    "differences": [
+    "rabta 1912 patient_days: day-cost table (sgt1913) 3463 vs activity table (sgt1913) 5146",
+    "rabta 1912 staff_days_fed: day-cost table (sgt1913) 1679 vs activity table (sgt1913) 2040",
+    "rabta 1912 staff_days_not_fed: day-cost table (sgt1913) 1360 vs activity table (sgt1913) 1630",
+    "sadiki 1912 patient_days: day-cost table (sgt1925) 70680 vs activity table (sgt1913) 75680",
+    "sadiki 1913 staff_days_not_fed: day-cost table (sgt1913) 3850 vs activity table (sgt1913) 3650",
+    "sadiki 1913 staff_days_not_fed: day-cost table (sgt1915) 3850 vs activity table (sgt1913) 3650",
+    "sadiki 1913 staff_days_not_fed: day-cost table (sgt1925) 3850 vs activity table (sgt1913) 3650",
     "sadiki 1915 patient_days: day-cost table (sgt1917) 66420 vs activity table (sgt1916) 66120",
     "sadiki 1915 staff_days_fed: day-cost table (sgt1917) 34481 vs activity table (sgt1916) 34181",
     "civil 1916 patient_days: day-cost table (sgt1916) 68310 vs activity table (sgt1917) 81090",
@@ -1863,8 +1918,8 @@
    ]
   },
   "budget": {
-   "n": 194,
-   "equal": 188,
+   "n": 203,
+   "equal": 197,
    "differences": [
     "1919: receipts series TOTAUX (sgt1919) 252937.5 vs expenditure series TOTAUX (sgt1923) 238937.5",
     "1920: receipts series TOTAUX (sgt1920) 349700 vs expenditure series TOTAUX (sgt1923) 350700",

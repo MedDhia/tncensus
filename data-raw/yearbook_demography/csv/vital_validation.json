@@ -1,6 +1,6 @@
 {
  "muslim": {
-  "rows": 1156,
+  "rows": 1434,
   "checks": 252,
   "failures": [
    "sgt1916 1915 deaths column vs TOTAUX: cells sum to 29688, printed 29738",
@@ -71,8 +71,204 @@
    "sgt1939 1936 births column vs TOTAUX: cells sum to 80829, printed 77829",
    "sgt1939 1938 births column vs TOTAUX: cells sum to 65979, printed 65679"
   ],
-  "compared": 4058,
+  "compared": 4120,
   "differences": [
+   [
+    "('Bizerte', 1911, 'births')",
+    "sgt1913",
+    "1203",
+    "sgt1915",
+    "2179"
+   ],
+   [
+    "('Djerba', 1911, 'births')",
+    "sgt1913",
+    "483",
+    "sgt1915",
+    "269"
+   ],
+   [
+    "('Béja', 1911, 'births')",
+    "sgt1913",
+    "1144",
+    "sgt1915",
+    "483"
+   ],
+   [
+    "('Kef', 1911, 'births')",
+    "sgt1913",
+    "1641",
+    "sgt1915",
+    "3090"
+   ],
+   [
+    "('Bizerte', 1911, 'deaths')",
+    "sgt1913",
+    "1759",
+    "sgt1915",
+    "3425"
+   ],
+   [
+    "('Djerba', 1911, 'deaths')",
+    "sgt1913",
+    "515",
+    "sgt1915",
+    "349"
+   ],
+   [
+    "('Béja', 1911, 'deaths')",
+    "sgt1913",
+    "1755",
+    "sgt1915",
+    "515"
+   ],
+   [
+    "('Kef', 1911, 'deaths')",
+    "sgt1913",
+    "1538",
+    "sgt1915",
+    "2668"
+   ],
+   [
+    "('Bizerte', 1912, 'births')",
+    "sgt1913",
+    "1130",
+    "sgt1916",
+    "2020"
+   ],
+   [
+    "('Djerba', 1912, 'births')",
+    "sgt1913",
+    "538",
+    "sgt1916",
+    "487"
+   ],
+   [
+    "('Béja', 1912, 'births')",
+    "sgt1913",
+    "1341",
+    "sgt1916",
+    "538"
+   ],
+   [
+    "('Kef', 1912, 'births')",
+    "sgt1913",
+    "1419",
+    "sgt1916",
+    "3028"
+   ],
+   [
+    "('Bizerte', 1912, 'deaths')",
+    "sgt1913",
+    "659",
+    "sgt1916",
+    "1098"
+   ],
+   [
+    "('Djerba', 1912, 'deaths')",
+    "sgt1913",
+    "638",
+    "sgt1916",
+    "223"
+   ],
+   [
+    "('Béja', 1912, 'deaths')",
+    "sgt1913",
+    "645",
+    "sgt1916",
+    "638"
+   ],
+   [
+    "('Kef', 1912, 'deaths')",
+    "sgt1913",
+    "754",
+    "sgt1916",
+    "1602"
+   ],
+   [
+    "('Bizerte', 1913, 'births')",
+    "sgt1913",
+    "1264",
+    "sgt1917",
+    "2774"
+   ],
+   [
+    "('Djerba', 1913, 'births')",
+    "sgt1913",
+    "769",
+    "sgt1917",
+    "408"
+   ],
+   [
+    "('Béja', 1913, 'births')",
+    "sgt1913",
+    "1583",
+    "sgt1917",
+    "769"
+   ],
+   [
+    "('Kef', 1913, 'births')",
+    "sgt1913",
+    "1392",
+    "sgt1917",
+    "3159"
+   ],
+   [
+    "('Zaghouan', 1913, 'births')",
+    "sgt1913",
+    "604",
+    "sgt1917",
+    "0"
+   ],
+   [
+    "('Gafsa', 1913, 'births')",
+    "sgt1913",
+    "998",
+    "sgt1917",
+    "2209"
+   ],
+   [
+    "('Bizerte', 1913, 'deaths')",
+    "sgt1913",
+    "700",
+    "sgt1917",
+    "1279"
+   ],
+   [
+    "('Djerba', 1913, 'deaths')",
+    "sgt1913",
+    "630",
+    "sgt1917",
+    "184"
+   ],
+   [
+    "('Béja', 1913, 'deaths')",
+    "sgt1913",
+    "689",
+    "sgt1917",
+    "630"
+   ],
+   [
+    "('Kef', 1913, 'deaths')",
+    "sgt1913",
+    "584",
+    "sgt1917",
+    "1246"
+   ],
+   [
+    "('Zaghouan', 1913, 'deaths')",
+    "sgt1913",
+    "294",
+    "sgt1917",
+    "0"
+   ],
+   [
+    "('Gafsa', 1913, 'deaths')",
+    "sgt1913",
+    "538",
+    "sgt1917",
+    "1020"
+   ],
    [
     "('Grombalia', 1913, 'births')",
     "sgt1915",
@@ -328,7 +524,7 @@
   ]
  },
  "jewish": {
-  "rows": 1156,
+  "rows": 1434,
   "checks": 252,
   "failures": [
    "sgt1915 1911 deaths column vs TOTAUX: cells sum to 1098, printed 1068",
@@ -357,8 +553,57 @@
    "sgt1938 1935 deaths column vs TOTAUX: cells sum to 964, printed 957",
    "sgt1939 1935 deaths column vs TOTAUX: cells sum to 964, printed 957"
   ],
-  "compared": 4058,
+  "compared": 4120,
   "differences": [
+   [
+    "('Bizerte', 1911, 'births')",
+    "sgt1913",
+    "35",
+    "sgt1915",
+    "53"
+   ],
+   [
+    "('Bizerte', 1911, 'deaths')",
+    "sgt1913",
+    "24",
+    "sgt1915",
+    "36"
+   ],
+   [
+    "('Djerba', 1911, 'deaths')",
+    "sgt1913",
+    "64",
+    "sgt1915",
+    "94"
+   ],
+   [
+    "('Bizerte', 1912, 'births')",
+    "sgt1913",
+    "39",
+    "sgt1916",
+    "50"
+   ],
+   [
+    "('Bizerte', 1912, 'deaths')",
+    "sgt1913",
+    "17",
+    "sgt1916",
+    "22"
+   ],
+   [
+    "('Bizerte', 1913, 'births')",
+    "sgt1913",
+    "36",
+    "sgt1917",
+    "49"
+   ],
+   [
+    "('Bizerte', 1913, 'deaths')",
+    "sgt1913",
+    "22",
+    "sgt1917",
+    "26"
+   ],
    [
     "('Thala', 1913, 'births')",
     "sgt1915",

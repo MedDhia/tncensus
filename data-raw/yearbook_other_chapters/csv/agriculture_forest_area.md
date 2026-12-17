@@ -46,10 +46,11 @@ Survey of the whole chapter in every edition: `agriculture_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 1033; passed: 954; failed: 79.
+- Checks against printed totals and identities: 1064; passed: 984; failed: 80.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1913 p.126 (f120) forest_a 1913: hp_total = previous line + hp_delim: cells give 1137078, printed 849236 (difference -287842)
   - sgt1915 p.164 (f93) forest_a 1913: hp_total = previous line + hp_delim: cells give 1137078, printed 849236 (difference -287842)
   - sgt1915 p.164 (f93) forest_a 1914: hp_total = previous line + hp_delim: cells give 1137078, printed 849236 (difference -287842)
   - sgt1918 p.179 (f100) forest_a 1908: hp_total = previous line + hp_delim: cells give 272660, printed 272661 (difference 1)
@@ -130,13 +131,15 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1938 p.106 (f56) forest_a 1938: hp_total = previous line + hp_delim: cells give 777740, printed 774526 (difference -3214)
   - sgt1938 p.106 (f56) forest_a 1938: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 3892, printed 219372 (difference 215480)
 
-- Overlapping printings: 1890 cell comparisons with other editions printing the same cell; 157 differences.
+- Overlapping printings: 1945 cell comparisons with other editions printing the same cell; 159 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
+| 1908 / 1908 / high_plateaux / delimited | sgt1913 | 71836 | sgt1918 | 71835 |
 | 1908 / 1908 / high_plateaux / delimited | sgt1915 | 71836 | sgt1918 | 71835 |
 | 1908 / 1908 / high_plateaux / delimited | sgt1916 | 71836 | sgt1918 | 71835 |
 | 1908 / 1908 / high_plateaux / delimited | sgt1917 | 71836 | sgt1918 | 71835 |
+| 1913 / 1913 / high_plateaux / delimited | sgt1913 | 287842 | sgt1930 | 0 |
 | 1913 / 1913 / high_plateaux / delimited | sgt1915 | 287842 | sgt1930 | 0 |
 | 1914 / 1914 / high_plateaux / delimited | sgt1915 | 287842 | sgt1930 | 0 |
 | 1915 / 1915 / north / bounded_in_year | sgt1924 | 2460 | sgt1930 | 2160 |
@@ -297,5 +300,5 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 ## Image versus OCR
 
 - Read cell by cell on the page images (19 printings): sgt1918 f100, sgt1919 f112, sgt1920 f116, sgt1921 f125, sgt1922 f253, sgt1923 f743, sgt1924 f1245, sgt1925 f307, sgt1926 f817, sgt1927 f280, sgt1928 f804, sgt1929 f282, sgt1930 f816, sgt1931 f229, sgt1932 f143, sgt1933 f84, sgt1934 f82, sgt1937 f56, sgt1938 f56.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (3 printings): sgt1915 f93, sgt1916 f93, sgt1917 f93.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (4 printings): sgt1913 f120, sgt1915 f93, sgt1916 f93, sgt1917 f93.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

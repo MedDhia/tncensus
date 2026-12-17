@@ -2,13 +2,13 @@
 
 *Vineyards: number of vine growers and vineyard area by contrôle civil and nationality.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1932, sgt1933, sgt1934, sgt1937, sgt1938. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1913, sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1932, sgt1933, sgt1934, sgt1937, sgt1938. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1915 (`bc6p06xjjwk`): p. 162, f92; sgt1916 (`bc6p06xk9vb`): p. 162, f93; sgt1917 (`bc6p06xm9zn`): p. 164, f93; sgt1918 (`bc6p06xkhhr`): p. 176, f99; sgt1919 (`bc6p06x1hp2`): p. 200, f111; sgt1920 (`bc6p06xn9c2`): p. 206, f115; sgt1921 (`bc6p06x1hnq`): p. 226, f124; sgt1922 (`bpt6k9105649x`): p. 226, f250; sgt1923 (`bpt6k9105649x`): p. 238, f740; sgt1924 (`bpt6k9105649x`): p. 252, f1242; sgt1925 (`bpt6k9105650k`): p. 280, f304; sgt1932 (`bc6p06xpg03`): p. 248, f138; sgt1933 (`bc6p06xpt1j`): p. 136, f81; sgt1934 (`bc6p06xk6pp`): p. 132, f79; sgt1937 (`bc6p06xjj40`): p. 98, f52; sgt1938 (`bc6p06xkf8q`): p. 98, f52.
+Pages and views of the stored values: sgt1913 (`bc6p06z339b`): p. 110, f104; sgt1915 (`bc6p06xjjwk`): p. 162, f92; sgt1916 (`bc6p06xk9vb`): p. 162, f93; sgt1917 (`bc6p06xm9zn`): p. 164, f93; sgt1918 (`bc6p06xkhhr`): p. 176, f99; sgt1919 (`bc6p06x1hp2`): p. 200, f111; sgt1920 (`bc6p06xn9c2`): p. 206, f115; sgt1921 (`bc6p06x1hnq`): p. 226, f124; sgt1922 (`bpt6k9105649x`): p. 226, f250; sgt1923 (`bpt6k9105649x`): p. 238, f740; sgt1924 (`bpt6k9105649x`): p. 252, f1242; sgt1925 (`bpt6k9105650k`): p. 280, f304; sgt1932 (`bc6p06xpg03`): p. 248, f138; sgt1933 (`bc6p06xpt1j`): p. 136, f81; sgt1934 (`bc6p06xk6pp`): p. 132, f79; sgt1937 (`bc6p06xjj40`): p. 98, f52; sgt1938 (`bc6p06xkf8q`): p. 98, f52.
 
 Transcriptions: `../transcribed/agriculture_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_agriculture.py build`.
 
-Rows: 2248. Years: 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1932, 1933, 1934, 1937, 1938.
+Rows: 2472. Years: 1913, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1932, 1933, 1934, 1937, 1938.
 
 Units: growers and hectares (`unit`); value_type: mixed.
 
@@ -43,7 +43,7 @@ Survey of the whole chapter in every edition: `agriculture_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 726; passed: 686; failed: 40.
+- Checks against printed totals and identities: 774; passed: 734; failed: 40.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -98,5 +98,5 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 ## Image versus OCR
 
 - Read cell by cell on the page images (13 printings): sgt1918 f99, sgt1919 f111, sgt1920 f115, sgt1921 f124, sgt1922 f250, sgt1923 f740, sgt1924 f1242, sgt1925 f304, sgt1932 f138, sgt1933 f81, sgt1934 f79, sgt1937 f52, sgt1938 f52.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (3 printings): sgt1915 f92, sgt1916 f93, sgt1917 f93.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (4 printings): sgt1913 f104, sgt1915 f92, sgt1916 f93, sgt1917 f93.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

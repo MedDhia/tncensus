@@ -1,4 +1,13 @@
 census,table_id,gallica_ark,source_page,gallica_view,year,movement,movement_fr,sex_age,sex_age_fr,value,flag
+sgt1913,rabta_movements,bc6p06z339b,33,33,1912,carried_over_and_admitted,Report au 1er janvier et entrées,male,Hommes,341,
+sgt1913,rabta_movements,bc6p06z339b,33,33,1912,carried_over_and_admitted,Report au 1er janvier et entrées,female,Femmes,14,
+sgt1913,rabta_movements,bc6p06z339b,33,33,1912,carried_over_and_admitted,Report au 1er janvier et entrées,child,Enfants,21,
+sgt1913,rabta_movements,bc6p06z339b,33,33,1912,discharged_recovered,Sorties par guérison,male,Hommes,303,
+sgt1913,rabta_movements,bc6p06z339b,33,33,1912,discharged_recovered,Sorties par guérison,female,Femmes,10,
+sgt1913,rabta_movements,bc6p06z339b,33,33,1912,discharged_recovered,Sorties par guérison,child,Enfants,16,
+sgt1913,rabta_movements,bc6p06z339b,33,33,1912,discharged_died,Sorties par décès,male,Hommes,35,
+sgt1913,rabta_movements,bc6p06z339b,33,33,1912,discharged_died,Sorties par décès,female,Femmes,4,
+sgt1913,rabta_movements,bc6p06z339b,33,33,1912,discharged_died,Sorties par décès,child,Enfants,5,
 sgt1915,rabta_movements,bc6p06xjjwk,45,33,1913,carried_over_and_admitted,Report au 1er janvier et entrées,male,Hommes,130,
 sgt1915,rabta_movements,bc6p06xjjwk,45,33,1913,carried_over_and_admitted,Report au 1er janvier et entrées,female,Femmes,6,
 sgt1915,rabta_movements,bc6p06xjjwk,45,33,1913,carried_over_and_admitted,Report au 1er janvier et entrées,child,Enfants,6,

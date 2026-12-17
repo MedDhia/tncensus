@@ -1,8 +1,9 @@
 {
  "justice_french_criminal": {
   "rows": 330,
-  "checks": 448,
+  "checks": 506,
   "failed": [
+   "sgt1913 p.55 (f55) fr_criminal [Sousse] 1903: total = criminal + correctional_contradictory + correctional_default: cells give 337, printed 325 (difference -12)",
    "sgt1917 p.61 (f41) fr_criminal [Tunis] 1917: total = criminal + correctional_contradictory + correctional_default: cells give 1305, printed 1287 (difference -18)",
    "sgt1918 p.63 (f42) fr_criminal [Tunis] 1917: total = criminal + correctional_contradictory + correctional_default: cells give 1305, printed 1287 (difference -18)",
    "sgt1919 p.63 (f42) fr_criminal [Tunis] 1917: total = criminal + correctional_contradictory + correctional_default: cells give 1305, printed 1287 (difference -18)",
@@ -87,10 +88,40 @@
    "sgt1934 p.56 (f41) fr_criminal 1933: total@Tunis = criminal@Tunis + correctional_contradictory@Tunis + correctional_default@Tunis: cells give 3390, printed 3384 (difference -6)",
    "sgt1935 p.52 (f72) fr_criminal 1933: total@Tunis = criminal@Tunis + correctional_contradictory@Tunis + correctional_default@Tunis: cells give 3390, printed 3384 (difference -6)"
   ],
-  "overlap_compared": 1014,
+  "overlap_compared": 1188,
   "overlap_diffs": [
    [
     [
+     1903,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "criminal"
+    ],
+    "sgt1913",
+    "20",
+    "sgt1915",
+    "8"
+   ],
+   [
+    [
+     1910,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "correctional_contradictory"
+    ],
+    "sgt1913",
+    "405",
+    "sgt1919",
+    "454"
+   ],
+   [
+    [
      1910,
      "Sousse",
      null,
@@ -148,6 +179,21 @@
     "405",
     "sgt1919",
     "454"
+   ],
+   [
+    [
+     1910,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "correctional_default"
+    ],
+    "sgt1913",
+    "94",
+    "sgt1919",
+    "89"
    ],
    [
     [
@@ -219,6 +265,21 @@
      null,
      "correctional_contradictory"
     ],
+    "sgt1913",
+    "446",
+    "sgt1920",
+    "461"
+   ],
+   [
+    [
+     1911,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "correctional_contradictory"
+    ],
     "sgt1915",
     "446",
     "sgt1920",
@@ -279,6 +340,21 @@
      null,
      "correctional_default"
     ],
+    "sgt1913",
+    "75",
+    "sgt1920",
+    "100"
+   ],
+   [
+    [
+     1911,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "correctional_default"
+    ],
     "sgt1915",
     "75",
     "sgt1920",
@@ -339,6 +415,21 @@
      null,
      "correctional_contradictory"
     ],
+    "sgt1913",
+    "453",
+    "sgt1921",
+    "506"
+   ],
+   [
+    [
+     1912,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "correctional_contradictory"
+    ],
     "sgt1915",
     "453",
     "sgt1921",
@@ -388,6 +479,21 @@
     "453",
     "sgt1921",
     "506"
+   ],
+   [
+    [
+     1912,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "correctional_default"
+    ],
+    "sgt1913",
+    "99",
+    "sgt1921",
+    "96"
    ],
    [
     [
@@ -694,7 +800,7 @@
  },
  "justice_french_civil": {
   "rows": 403,
-  "checks": 440,
+  "checks": 493,
   "failed": [
    "sgt1915 p.57 (f39) fr_civil [Tunis] 1914: total = contradictory + default + preparatory + on_petition: cells give 2611, printed 2619 (difference 8)",
    "sgt1916 p.57 (f40) fr_civil [Tunis] 1914: total = contradictory + default + preparatory + on_petition: cells give 2611, printed 2619 (difference 8)",
@@ -795,7 +901,7 @@
    "sgt1937 p.43 (f24) fr_civil 1936: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 9825, printed 11456 (difference 1631)",
    "sgt1938 p.41 (f23) fr_civil 1936: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 9825, printed 11456 (difference 1631)"
   ],
-  "overlap_compared": 1343,
+  "overlap_compared": 1531,
   "overlap_diffs": [
    [
     [
@@ -807,6 +913,21 @@
      null,
      "contradictory"
     ],
+    "sgt1913",
+    "864",
+    "sgt1921",
+    "217"
+   ],
+   [
+    [
+     1912,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "contradictory"
+    ],
     "sgt1915",
     "864",
     "sgt1921",
@@ -867,6 +988,21 @@
      null,
      "default"
     ],
+    "sgt1913",
+    "231",
+    "sgt1921",
+    "218"
+   ],
+   [
+    [
+     1912,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "default"
+    ],
     "sgt1915",
     "231",
     "sgt1921",
@@ -927,6 +1063,21 @@
      null,
      "preparatory"
     ],
+    "sgt1913",
+    "40",
+    "sgt1921",
+    "65"
+   ],
+   [
+    [
+     1912,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "preparatory"
+    ],
     "sgt1915",
     "40",
     "sgt1921",
@@ -976,6 +1127,21 @@
     "40",
     "sgt1921",
     "65"
+   ],
+   [
+    [
+     1913,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "contradictory"
+    ],
+    "sgt1913",
+    "254",
+    "sgt1922",
+    "209"
    ],
    [
     [
@@ -1732,9 +1898,10 @@
   ]
  },
  "justice_french_commercial": {
-  "rows": 613,
-  "checks": 441,
+  "rows": 666,
+  "checks": 494,
   "failed": [
+   "sgt1913 p.58 (f58) fr_commercial [Sousse] 1894: total = contradictory + default + preparatory + bankruptcies + judicial_liquidations: cells give 165, printed 162 (difference -3)",
    "sgt1918 p.66 (f44) fr_commercial [Sousse] 1915: total = contradictory + default + preparatory + on_petition + bankruptcies + liquidations: cells give 162, printed 159 (difference -3)",
    "sgt1919 p.66 (f44) fr_commercial [Sousse] 1915: total = contradictory + default + preparatory + on_petition + bankruptcies + liquidations: cells give 139, printed 149 (difference 10)",
    "sgt1919 p.66 (f44) fr_commercial [Sousse] 1916: total = contradictory + default + preparatory + on_petition + bankruptcies + liquidations: cells give 277, printed 377 (difference 100)",
@@ -1813,10 +1980,40 @@
    "sgt1938 p.41 (f23) fr_commercial 1938: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis + bankruptcies@Tunis + liquidations@Tunis: cells give 1619, printed 0 (difference -1619)",
    "sgt1939 p.43 (f49) fr_commercial 1937: total@Sousse = contradictory@Sousse + default@Sousse + preparatory@Sousse + on_petition@Sousse + bankruptcies@Sousse + liquidations@Sousse: cells give 530, printed 522 (difference -8)"
   ],
-  "overlap_compared": 2019,
+  "overlap_compared": 2260,
   "overlap_diffs": [
    [
     [
+     1894,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "default"
+    ],
+    "sgt1913",
+    "34",
+    "sgt1915",
+    "31"
+   ],
+   [
+    [
+     1911,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "preparatory"
+    ],
+    "sgt1913",
+    "25",
+    "sgt1920",
+    "28"
+   ],
+   [
+    [
      1911,
      "Sousse",
      null,
@@ -1885,6 +2082,21 @@
      null,
      "preparatory"
     ],
+    "sgt1913",
+    "49",
+    "sgt1921",
+    "20"
+   ],
+   [
+    [
+     1912,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "preparatory"
+    ],
     "sgt1915",
     "49",
     "sgt1921",
@@ -1934,6 +2146,21 @@
     "49",
     "sgt1921",
     "20"
+   ],
+   [
+    [
+     1913,
+     "Sousse",
+     null,
+     null,
+     null,
+     null,
+     "contradictory"
+    ],
+    "sgt1913",
+    "220",
+    "sgt1922",
+    "151"
    ],
    [
     [
@@ -2434,13 +2661,13 @@
   "reprint_corrected": []
  },
  "justice_ouzara_criminal": {
-  "rows": 198,
+  "rows": 210,
   "checks": 274,
   "failed": [
    "sgt1924 p.74 (f1064) tn_ouzara_criminal 1920: TOTAUX = pending_start + entered: cells give 1375, printed 1385 (difference 10)",
    "sgt1926 p.83 (f647) tn_ouzara_criminal 1923: out_total = out_acquittal + out_conviction: cells give 197, printed 237 (difference 40)"
   ],
-  "overlap_compared": 320,
+  "overlap_compared": 338,
   "overlap_diffs": [
    [
     [
@@ -2747,8 +2974,8 @@
   ]
  },
  "justice_ouzara_appeals": {
-  "rows": 1596,
-  "checks": 1056,
+  "rows": 1694,
+  "checks": 1122,
   "failed": [
    "sgt1918 p.67 (f44) tn_appeals_civil [civil] TOTAUX: out_total = confirmed + partly_reversed + fully_reversed + struck_off: cells give 1163, printed 1169 (difference 6)",
    "sgt1918 p.67 (f44) tn_appeals_civil [civil] fully_reversed: lines vs TOTAUX: cells give 168, printed 162 (difference -6)",
@@ -2781,9 +3008,11 @@
   "reprint_corrected": []
  },
  "justice_regional_courts": {
-  "rows": 1288,
-  "checks": 2346,
+  "rows": 1344,
+  "checks": 2368,
   "failed": [
+   "sgt1913 p.60 (f60) tn_regional [civil] 1909:pending_start: lines vs TOTAUX: cells give 372, printed 342 (difference -30)",
+   "sgt1913 p.60 (f60) tn_regional [civil] 1911:pending_start: lines vs TOTAUX: cells give 1522, printed 1531 (difference 9)",
    "sgt1915 p.62 (f42) tn_regional [correctional] 1915:entered: lines vs TOTAUX: cells give 16163, printed 15863 (difference -300)",
    "sgt1917 p.66 (f44) tn_regional [civil] 1914:entered: lines vs TOTAUX: cells give 11081, printed 10781 (difference -300)",
    "sgt1917 p.66 (f44) tn_regional [correctional] 1915:entered: lines vs TOTAUX: cells give 16163, printed 15863 (difference -300)",
@@ -2912,8 +3141,23 @@
    "sgt1934 p.60 (f43) tn_regional [correctional] TOTAUX 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 4154, printed 4171 (difference 17)",
    "sgt1934 p.60 (f43) tn_regional [correctional] TOTAUX: pending_end 1933 = pending_start 1934: cells give 5678, printed 5698 (difference 20)"
   ],
-  "overlap_compared": 3970,
+  "overlap_compared": 4068,
   "overlap_diffs": [
+   [
+    [
+     1911,
+     null,
+     "civil",
+     null,
+     null,
+     "Driba",
+     "pending_start"
+    ],
+    "sgt1913",
+    "789",
+    "sgt1915",
+    "798"
+   ],
    [
     [
      1914,
@@ -3623,9 +3867,11 @@
   "reprint_corrected": []
  },
  "justice_caids_presidents": {
-  "rows": 2798,
-  "checks": 90,
+  "rows": 2974,
+  "checks": 94,
   "failed": [
+   "sgt1913 p.61 (f61) tn_caids penal:1912: lines vs TOTAL: cells give 21656, printed 22000 (difference 344)",
+   "sgt1913 p.61 (f61) tn_caids penal:1913: lines vs TOTAL: cells give 20858, printed 20860 (difference 2)",
    "sgt1915 p.63 (f42) tn_caids penal:1914: lines vs TOTAL: cells give 23181, printed 23189 (difference 8)",
    "sgt1917 p.67 (f44) tn_caids civil:1917: lines vs TOTAL: cells give 16360, printed 17990 (difference 1630)",
    "sgt1917 p.67 (f44) tn_caids penal:1917: lines vs TOTAL: cells give 23024, printed 22974 (difference -50)",
@@ -4818,9 +5064,17 @@
   ],
   "reprint_corrected": []
  },
+ "justice_preventive_detention": {
+  "rows": 32,
+  "checks": 0,
+  "failed": [],
+  "overlap_compared": 0,
+  "overlap_diffs": [],
+  "reprint_corrected": []
+ },
  "justice_appeal_rate": {
-  "rows": 1140,
-  "checks": 486,
+  "rows": 1188,
+  "checks": 506,
   "failed": [
    "sgt1916 p.64 (f44) tn_appeal_rate penal_appealable: lines vs TOTAUX: cells give 10304, printed 10310 (difference 6)",
    "sgt1916 p.64 (f44) tn_appeal_rate penal_appeals: lines vs TOTAUX: cells give 992, printed 991 (difference -1)",
@@ -4888,8 +5142,8 @@
   "reprint_corrected": []
  },
  "justice_fees_fines": {
-  "rows": 747,
-  "checks": 344,
+  "rows": 777,
+  "checks": 359,
   "failed": [
    "sgt1915 p.64 (f43) tn_fees TOTAUX: total = registration_stamp_duties + chancery_stamp_duties + fines_proportional_duties: cells give 468759.21, printed 468759.41 (difference 0.20)",
    "sgt1915 p.64 (f43) tn_fees total: lines vs TOTAUX: cells give 468759.21, printed 468759.41 (difference 0.20)",
@@ -5078,13 +5332,14 @@
   "reprint_corrected": []
  },
  "justice_hearing_schedule": {
-  "rows": 798,
-  "checks": 279,
+  "rows": 837,
+  "checks": 291,
   "failed": [],
   "flagged": {
-   "not_applicable": 19
+   "not_applicable": 20
   },
   "changes_between_editions": [
+   "sgt1913 → sgt1915: Djerba itinerant: absent → Pas d'audience foraine; Djerba itinerant Zarzis: 1er vendredi de chaque mois → absent; Mahdia itinerant: absent → Pas d'audience foraine; Mahdia regular: absent → Audience le 2e vendredi de chaque mois; Civile, Commerciale et de simple Police et Correctionnelle; Sousse itinerant Mahdia: 1er vendredi de chaque mois → absent; Sousse regular: Tous les mardis audiences Civiles et Commerciales; Le 1er lundi de chaque mois audience de simple police → Tous les lundis audiences Civiles et Commerciales; Le 1er mardi de chaque mois audience de simple police; Zarzis itinerant: absent → Pas d'audience foraine; Zarzis regular: absent → Audience le 15 de chaque mois; Civile, Commerciale de simple Police, et Correctionnelle",
    "sgt1915 → sgt1916: Tozeur regular: Audiences, tous les vendredis (Civiles et Commerciales); Audience de simple Police et Correctionnelle; 3e vendredi de chaque mois → Audiences, tous les vendredis (Civiles et Commerciales); Audience de simple Police et Correctionnelle 3e vendredi de chaque mois",
    "sgt1916 → sgt1917: Djerba regular: Tous les mardis audience Civile, Commerciale, simple Police et Correctionnelle → Tous les mardis audiences Civile, Commerciale, simple Police et Correctionnelle; Mactar itinerant Justice de paix provisoire: absent → Pas d'audience foraine",
    "sgt1917 → sgt1918: Djerba regular: Tous les mardis audiences Civile, Commerciale, simple Police et Correctionnelle → absent; Djerba regular audiences Civile, Commerciale, simple Police et Correctionnelle: absent → Tous les mardis; Gabès regular: Tous les mercredis audience Civile et Commerciale; Audience simple Police et Correctionnelle les 1er et 3e samedis de chaque mois → absent; Gabès regular audience Civile et Commerciale: absent → Tous les mercredis; Gabès regular audience simple Police et Correctionnelle: absent → les 1er et 3e samedis de chaque mois; Gafsa itinerant: absent → Pas d'audience foraine; Gafsa itinerant Metlaoui: absent → 2e vendredi de chaque mois; Gafsa itinerant Métlaoui: 2e vendredi de chaque mois → absent; Gafsa regular: Tous les mardis, audience Civile et Commerciale; 1er et 3e mardis audience Correctionnelle et simple Police → absent; Gafsa regular audience Civile et Commerciale: absent → Tous les mardis; Gafsa regular audience Correctionnelle et simple Police: absent → 1er et 3e mardis; Kairouan regular: Tous les mercredis audiences Civiles et Commerciales; Les 2e et 4e mercredis audiences Correctionnelle et simple Police → absent; Kairouan regular audiences Civiles et Commerciales: absent → Tous les mercredis; Kairouan regular audiences Correctionnelle et simple Police: absent → Les 2e et 4e mercredis; Mahdia regular: Audience le 2e vendredi de chaque mois; Civile, Commerciale et de simple Police et Correctionnelle → absent; Mahdia regular Civile, Commerciale et de simple Police et Correctionnelle: absent → le 2e vendredi de chaque mois; Sfax regular: Tous les mardis audience Civile; Tous les mercredis audience Commerciale; Audience Correctionnelle et simple police les 2e et 4e mercredis de chaque mois → absent; Sfax regular audience Civile: absent → Tous les mardis; Sfax regular audience Commerciale: absent → Tous les mercredis; Sfax regular audience Correctionnelle et simple police: absent → les 2e et 4e mercredis de chaque mois; Sousse regular: Tous les lundis audiences Civiles et Commerciales; Le 1er mardi de chaque mois audience de simple police → absent; Sousse regular audience de simple police: absent → Le 1er mardi de chaque mois; Sousse regular audiences Civiles et Commerciales: absent → Tous les lundis; Thala regular: Tous les lundis audiences Civile et Commerciales; Les 1er et 3e lundis de chaque mois audience de simple Police et Correctionnelle → absent; Thala regular audience de simple Police et Correctionnelle: absent → Les 1er et 3e lundis de chaque mois; Thala regular audiences Civile et Commerciale: absent → Tous les lundis; Tozeur regular: Audiences, tous les vendredis (Civiles et Commerciales); Audience de simple Police et Correctionnelle 3e vendredi de chaque mois → absent; Tozeur regular Civiles et Commerciales: absent → tous les vendredis; Tozeur regular audience de simple Police et Correctionnelle: absent → 3e vendredi de chaque mois; Zarzis regular: Audience le 15 de chaque mois; Civile, Commerciale de simple Police, et Correctionnelle → absent; Zarzis regular Civile, Commerciale et de simple Police et Correctionnelle: absent → le 15 de chaque mois; Mactar itinerant Justice de paix provisoire: Pas d'audience foraine → absent; Souk-el-Arba itinerant Tabarca: 1er et 3e vendredis → absent; Souk-el-Arba itinerant Tabarka: absent → 1er et 3e vendredis",

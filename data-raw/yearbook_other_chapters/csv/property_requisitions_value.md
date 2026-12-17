@@ -40,7 +40,7 @@ Overlap comparison: every printing of sgt1922-sgt1930 (and of sgt1935, sgt1936) 
 
 ## Validation
 
-- Checks against printed totals and identities: 890; passed: 874; failed: 16.
+- Checks against printed totals and identities: 947; passed: 931; failed: 16.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -61,12 +61,12 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1917 p.82 (f52) value_brackets 1902: total = a) number: cells give 725, printed 727 (difference 2)
   - sgt1934 p.83 (f54) value_brackets 1886-1931: total = a) number: cells give 20364, printed 20304 (difference -60)
 
-- Overlapping printings: 1272 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 1384 cell comparisons with other editions printing the same cell; 0 differences.
 
 - Flagged cells: none.
 
 ## Image versus OCR
 
 - Read cell by cell on the page images (22 printings): sgt1918 f54, sgt1919 f54, sgt1920 f55, sgt1921 f54, sgt1922 f110, sgt1923 f594, sgt1924 f1084, sgt1925 f120, sgt1926 f671, sgt1927 f133, sgt1928 f657, sgt1929 f135, sgt1930 f669, sgt1931 f119, sgt1932 f71, sgt1933 f56, sgt1934 f54, sgt1935 f97, sgt1936 f67, sgt1937 f31, sgt1938 f30, sgt1939 f62.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (3 printings): sgt1915 f50, sgt1916 f51, sgt1917 f52.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (4 printings): sgt1913 f160, sgt1915 f50, sgt1916 f51, sgt1917 f52.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

@@ -97,6 +97,18 @@ CONTROLE = {
     "Tozeur (annexe)": "Tozeur", "Zaghouan (annexe)": "Zaghouan",
     "Gabès-Zarzis": "Gabès",
     "Ensemble du territoire (printed)": "Tunisie (total)",
+    # SGT 1913 vital statistics (by caïdat / ville) and colonisation (Sud)
+    "Sud": "Territoires militaires du Sud",
+    "Tunis-Ville": "Tunis", "Tunis-Banlieue": "Tunis",
+    "Sousse-Ville": "Sousse", "Sousse-Caïdat": "Sousse", "Monastir": "Sousse",
+    "Djemmal": "Sousse", "Mahdia": "Sousse", "Enfida": "Sousse",
+    "Cap-Bon": "Grombalia", "Soliman": "Grombalia",
+    "Mateur": "Bizerte", "Tadjerouine": "Le Kef", "Aïn-Draham": "Tabarka",
+    "Djendouba": "Souk-el-Arba", "Regba": "Souk-el-Arba", "Ouled-bou-Salem": "Souk-el-Arba",
+    "Hammama": "Gafsa",
+    "Ouerghemma": "Territoires militaires du Sud", "Ben-Gardane": "Territoires militaires du Sud",
+    "Tatahouine": "Territoires militaires du Sud", "Matmata": "Territoires militaires du Sud",
+    "Nefzaoua": "Territoires militaires du Sud",
 }
 CONTROLE_NOTE = {
     "Gabès-Zarzis": "the 1922-1925 vine table groups Gabès with Zarzis (military territories) in one row",

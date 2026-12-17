@@ -2,17 +2,17 @@
 
 *French Civil Hospital of Tunis: patient-days by ward (pavilion).*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1924, sgt1925. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1913, sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1924, sgt1925. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views used: sgt1915 (`bc6p06xjjwk`): p. 42, f32; sgt1916 (`bc6p06xk9vb`): p. 42, f33; sgt1917 (`bc6p06xm9zn`): p. 46, f34; sgt1918 (`bc6p06xkhhr`): p. 48, f35; sgt1919 (`bc6p06x1hp2`): p. 48, f35; sgt1920 (`bc6p06xn9c2`): p. 48, f36; sgt1921 (`bc6p06x1hnq`): p. 48, f35; sgt1922 (`bpt6k9105649x`): p. 48, f72; sgt1924 (`bpt6k9105649x`): p. 56, f1046; sgt1925 (`bpt6k9105650k`): p. 56, f80.
+Pages and views used: sgt1913 (`bc6p06z339b`): p. 30, f30; sgt1915 (`bc6p06xjjwk`): p. 42, f32; sgt1916 (`bc6p06xk9vb`): p. 42, f33; sgt1917 (`bc6p06xm9zn`): p. 46, f34; sgt1918 (`bc6p06xkhhr`): p. 48, f35; sgt1919 (`bc6p06x1hp2`): p. 48, f35; sgt1920 (`bc6p06xn9c2`): p. 48, f36; sgt1921 (`bc6p06x1hnq`): p. 48, f35; sgt1922 (`bpt6k9105649x`): p. 48, f72; sgt1924 (`bpt6k9105649x`): p. 56, f1046; sgt1925 (`bpt6k9105650k`): p. 56, f80.
 
 Transcriptions: `../transcribed/health_pop_<edition>.txt`, section `@civil_ward_days`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_population.py build`. Per-check output: `health_validation.json`.
 
-Rows: 191. Years: 1914–1925.
+Rows: 215. Years: 1912–1925.
 
 Printed for overlapping year windows: each year is taken from the **latest** edition that prints it (SPEC_ADDENDUM rule 4; `census` = that edition) and every other printing of the same cell is compared below. Duplicate printings are not stored.
 
-Years printed by each edition: sgt1915 1914–1915; sgt1916 1915–1916; sgt1917 1916–1917; sgt1918 1917–1918; sgt1919 1918–1919; sgt1920 1919–1920; sgt1921 1920–1921; sgt1922 1921–1922; sgt1923 1922–1923; sgt1924 1923–1924; sgt1925 1924–1925.
+Years printed by each edition: sgt1913 1912–1913; sgt1915 1914–1915; sgt1916 1915–1916; sgt1917 1916–1917; sgt1918 1917–1918; sgt1919 1918–1919; sgt1920 1919–1920; sgt1921 1920–1921; sgt1922 1921–1922; sgt1923 1922–1923; sgt1924 1923–1924; sgt1925 1924–1925.
 
 ## Columns
 
@@ -38,7 +38,7 @@ sgt1925: Tribeaudeau 9.116 → 10.996 is printed with a difference of 1.180 (1.8
 
 ## Validation
 
-- Checks against printed totals: 233; passed: 199; failed: 34.
+- Checks against printed totals: 250; passed: 216; failed: 34.
 
 Failed checks (printed values kept; every one was re-read on the page image and the printed figures are as transcribed; see the commentary above for the cells involved):
 

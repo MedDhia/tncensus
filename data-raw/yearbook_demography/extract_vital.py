@@ -40,6 +40,7 @@ OUT = HERE / "csv"
 
 # edition code -> (volume ark, {table: view})
 EDITIONS = {
+    "sgt1913": ("bc6p06z339b", {"muslim": 22, "jewish": 23}),
     "sgt1915": ("bc6p06xjjwk", {"eur_marriages": 18, "eur_births_deaths": 19, "muslim": 19, "jewish": 20}),
     "sgt1916": ("bc6p06xk9vb", {"eur_marriages": 19, "eur_births_deaths": 20, "muslim": 20, "jewish": 21}),
     "sgt1917": ("bc6p06xm9zn", {"eur_marriages": 18, "eur_births_deaths": 19, "muslim": 19, "jewish": 20}),
@@ -208,7 +209,8 @@ CONTROLES = ["Béja", "Bizerte", "Djerba", "Gabès", "Gafsa", "Grombalia", "Kair
              "Mactar", "Medjez-el-Bab", "Sfax", "Souk-el-Arba", "Sousse", "Tabarka",
              "Téboursouk", "Thala", "Tozeur", "Tunis", "Zaghouan", "Territoires du Sud"]
 # Years printed in each edition's indigenous tables (header OCR is unreliable)
-INDIG_YEARS = {"sgt1915": range(1911, 1916), "sgt1916": range(1912, 1917),
+INDIG_YEARS = {"sgt1913": range(1909, 1914),
+               "sgt1915": range(1911, 1916), "sgt1916": range(1912, 1917),
                "sgt1917": range(1913, 1918), "sgt1918": range(1914, 1919),
                "sgt1919": range(1915, 1920), "sgt1920": range(1916, 1921),
                "sgt1921": range(1917, 1922), "sgt1922": range(1918, 1923), "sgt1923": range(1918, 1924),
@@ -264,7 +266,7 @@ BRIDE_COLS = [("muslim", "Musulmanes"), ("jewish", "Israélites"), ("french", "F
 
 # Printed page numbers (from the page headers; these volumes' manifests carry no
 # page labels): first page of the four tables, in EDITIONS[...] order.
-FIRST_PAGE = {"sgt1915": 15, "sgt1916": 15, "sgt1917": 15, "sgt1918": 15,
+FIRST_PAGE = {"sgt1913": 18, "sgt1915": 15, "sgt1916": 15, "sgt1917": 15, "sgt1918": 15,
               "sgt1919": 15, "sgt1920": 15,
               "sgt1921": 15, "sgt1922": 15, "sgt1923": 15, "sgt1924": 15, "sgt1925": 13, "sgt1926": 18,
               "sgt1927": 18, "sgt1928": 18, "sgt1929": 18, "sgt1930": 18, "sgt1931": 20, "sgt1932": 20,
@@ -277,7 +279,7 @@ EXACT_PAGES = {
 PRINTED_PAGE = {}
 for _ed, (_ark, _views) in EDITIONS.items():
     for _k, _v in _views.items():
-        PRINTED_PAGE[(_ark, _v)] = FIRST_PAGE[_ed] + (_v - _views["eur_marriages"])
+        PRINTED_PAGE[(_ark, _v)] = FIRST_PAGE[_ed] + (_v - _views.get("eur_marriages", _views["muslim"] - 2))
 
 
 def page_label(ark, view):
@@ -310,13 +312,19 @@ def read_indigenous(ed, table):
         if "|" in l:
             n, v = l.split("|")
             rows[n.strip()] = [int(x) for x in v.split()]
-    assert set(list(rows)[:-1]) <= set(CONTROLES) and list(rows)[-1] == "TOTAUX", (ed, table)
+    if "TOTAUX" in rows:
+        assert set(list(rows)[:-1]) <= set(CONTROLES) and list(rows)[-1] == "TOTAUX", (ed, table)
+    elif ed != "sgt1913":
+        assert set(rows) <= set(CONTROLES), (ed, table)
     return years, rows
 
 
 def read_european(ed):
+    p = TR / f"vital_european_{ed}.txt"
+    if not p.exists():
+        return {}
     secs, cur = {}, None
-    for l in (TR / f"vital_european_{ed}.txt").read_text().splitlines():
+    for l in p.read_text().splitlines():
         if not l.strip() or l.startswith("#"):
             continue
         if l.startswith("["):
@@ -357,11 +365,13 @@ def build_indigenous(table, chk, notes):
         for c in range(2 * len(years)):
             y, ev = years[c // 2], ("births", "deaths")[c % 2]
             col = sum(rows[n][c] for n in rows if n != "TOTAUX")
-            chk.eq(f"{ed} {y} {ev} column vs TOTAUX", col, rows["TOTAUX"][c])
+            if "TOTAUX" in rows:
+                chk.eq(f"{ed} {y} {ev} column vs TOTAUX", col, rows["TOTAUX"][c])
             for n in rows:
                 if n != "TOTAUX":
                     printings[(n, y, ev)][ed] = rows[n][c]
-            totals[(y, ev)][ed] = rows["TOTAUX"][c]
+            if "TOTAUX" in rows:
+                totals[(y, ev)][ed] = rows["TOTAUX"][c]
     out, compared, diffs = {}, 0, []
     for key, by_ed in printings.items():
         eds = [e for e in EDITION_ORDER if e in by_ed]
@@ -388,6 +398,8 @@ def build_european(chk, notes):
     mixed = []
     for ed in EDITION_ORDER:
         s = read_european(ed)
+        if not s:
+            continue
         m = s["marriages"]
         R = m["rows"]
         for i, y in enumerate(m["years"]):
@@ -464,7 +476,7 @@ def cmd_build():
         chk, notes = Checks(), {}
         data = build_indigenous(table, chk, notes)
         rows = []
-        for (ctrl, y, ev), (v, ed) in sorted(data.items(), key=lambda kv: (kv[0][1], CONTROLES.index(kv[0][0]), kv[0][2])):
+        for (ctrl, y, ev), (v, ed) in sorted(data.items(), key=lambda kv: (kv[0][1], CONTROLES.index(kv[0][0]) if kv[0][0] in CONTROLES else 99, kv[0][0], kv[0][2])):
             e, ark, page, view = meta(ed, table)
             rows.append([e, "etat_civil_indigene", ark, page, view, y, ctrl, table, fr, ev,
                          {"births": "Naissances", "deaths": "Décès"}[ev], v,

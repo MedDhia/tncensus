@@ -1,4 +1,8 @@
 census,table_id,gallica_ark,source_page,gallica_view,year,portions,portions_fr,value,flag
+sgt1913,canteens,bc6p06z339b,42,42,1912,free,Gratuites,84909,
+sgt1913,canteens,bc6p06z339b,42,42,1912,paying,Payantes,46687,
+sgt1913,canteens,bc6p06z339b,42,42,1913,free,Gratuites,130071,
+sgt1913,canteens,bc6p06z339b,42,42,1913,paying,Payantes,39067,
 sgt1915,canteens,bc6p06xjjwk,101,61,1914,free,Gratuites,119199,
 sgt1915,canteens,bc6p06xjjwk,101,61,1914,paying,Payantes,28621,
 sgt1916,canteens,bc6p06xk9vb,101,62,1915,free,Gratuites,139696,

@@ -2,17 +2,17 @@
 
 *Public assistance budget: receipts by budget line, ten-year series (sgt1922–sgt1926).*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926. Source gallica.bnf.fr / BnF.
+Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1913, sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926. Source gallica.bnf.fr / BnF.
 
-Pages and views of the stored values: sgt1915 (`bc6p06xjjwk`): p. 38, f30; sgt1918 (`bc6p06xkhhr`): p. 42, f32; sgt1920 (`bc6p06xn9c2`): p. 42, f33; sgt1921 (`bc6p06x1hnq`): p. 42, f32; sgt1922 (`bpt6k9105649x`): p. 42, f66; sgt1923 (`bpt6k9105649x`): p. 46, f548; sgt1925 (`bpt6k9105650k`): p. 46, f70; sgt1926 (`bpt6k9105650k`): p. 54, f618.
+Pages and views of the stored values: sgt1913 (`bc6p06z339b`): p. 28, f29; sgt1915 (`bc6p06xjjwk`): p. 38, f30; sgt1918 (`bc6p06xkhhr`): p. 42, f32; sgt1920 (`bc6p06xn9c2`): p. 42, f33; sgt1921 (`bc6p06x1hnq`): p. 42, f32; sgt1922 (`bpt6k9105649x`): p. 42, f66; sgt1923 (`bpt6k9105649x`): p. 46, f548; sgt1925 (`bpt6k9105650k`): p. 46, f70; sgt1926 (`bpt6k9105650k`): p. 54, f618.
 
 Transcriptions: `../transcribed/health_finance_<edition>.txt`, sections `[receipts_series]`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_finance.py build`. Per-check output: `health_finance_validation.json`.
 
-Rows: 120. Years: 1910–1926. Unit of `value`: francs; amounts are as printed, centimes kept as decimals (printed » = 0).
+Rows: 131. Years: 1909–1926. Unit of `value`: francs; amounts are as printed, centimes kept as decimals (printed » = 0).
 
 Printed for overlapping year windows: each year is taken from the **latest** edition that prints it (SPEC_ADDENDUM rule 4; `census` = that edition) and every other printing of the same cell is compared below. Duplicate printings are not stored.
 
-Years printed by each edition: sgt1915 1910–1915; sgt1916 1911–1916; sgt1917 1912–1917; sgt1918 1911–1918; sgt1919 1911–1919; sgt1920 1911–1920; sgt1921 1912–1921; sgt1922 1913–1922; sgt1923 1914–1923; sgt1924 1915–1924; sgt1925 1915–1925; sgt1926 1917–1926.
+Years printed by each edition: sgt1913 1909–1913; sgt1915 1910–1915; sgt1916 1911–1916; sgt1917 1912–1917; sgt1918 1911–1918; sgt1919 1911–1919; sgt1920 1911–1920; sgt1921 1912–1921; sgt1922 1913–1922; sgt1923 1914–1923; sgt1924 1915–1924; sgt1925 1915–1925; sgt1926 1917–1926.
 
 ## Columns
 
@@ -44,9 +44,9 @@ From the 1923 budget the receipts are one lump-sum allocation: sgt1923 prints 55
 
 ## Validation
 
-- Checks against printed totals: 106; passed: 106; failed: 0.
+- Checks against printed totals: 111; passed: 111; failed: 0.
 
-- Overlapping printings: 943 cell comparisons between editions; 61 differences.
+- Overlapping printings: 971 cell comparisons between editions; 61 differences.
 
 | year | cell | edition | printed | latest edition | printed | stored (edition, flag) |
 |---|---|---|---|---|---|---|
@@ -116,7 +116,7 @@ From the 1923 budget the receipts are one lump-sum allocation: sgt1923 prints 55
 
 ## Cross-check of budget totals
 
-The total of each budget year printed in the receipt series, the expenditure series, the receipts table and the credits table of every edition that prints it, and the printed difference with the previous budget (totals line) against the two totals: 194 comparisons, 188 equal.
+The total of each budget year printed in the receipt series, the expenditure series, the receipts table and the credits table of every edition that prints it, and the printed difference with the previous budget (totals line) against the two totals: 203 comparisons, 197 equal.
   - 1919: receipts series TOTAUX (sgt1919) 252937.5 vs expenditure series TOTAUX (sgt1923) 238937.5
   - 1920: receipts series TOTAUX (sgt1920) 349700 vs expenditure series TOTAUX (sgt1923) 350700
   - 1926: receipts series TOTAUX (sgt1926) 924100 vs budget receipts TOTAUX (sgt1926) 1019100

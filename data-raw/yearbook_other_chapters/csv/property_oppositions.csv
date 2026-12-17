@@ -1,4 +1,10 @@
 census,table_id,gallica_ark,source_page,gallica_view,year,decision,decision_fr,seat,seat_fr,value,flag
+sgt1913,oppositions,bc6p06z339b,167,157,1913,accepted,accueillies,tunis,Tunis,204,
+sgt1913,oppositions,bc6p06z339b,167,157,1913,accepted,accueillies,sousse,Sousse,48,
+sgt1913,oppositions,bc6p06z339b,167,157,1913,rejected,rejetées,tunis,Tunis,179,
+sgt1913,oppositions,bc6p06z339b,167,157,1913,rejected,rejetées,sousse,Sousse,27,
+sgt1913,oppositions,bc6p06z339b,167,157,1913,withdrawn,suivies de désistement,tunis,Tunis,411,
+sgt1913,oppositions,bc6p06z339b,167,157,1913,withdrawn,suivies de désistement,sousse,Sousse,165,
 sgt1915,oppositions,bc6p06xjjwk,76,49,1915,accueillies,accueillies,tunis,Tunis,99,
 sgt1915,oppositions,bc6p06xjjwk,76,49,1915,accueillies,accueillies,sousse,Sousse,69,
 sgt1915,oppositions,bc6p06xjjwk,76,49,1915,rejected,rejetées,tunis,Tunis,31,

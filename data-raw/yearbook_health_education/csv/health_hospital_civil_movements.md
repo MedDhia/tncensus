@@ -2,17 +2,17 @@
 
 *French Civil Hospital of Tunis: admissions and discharges.*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1920, sgt1921, sgt1925, sgt1927, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1913, sgt1915, sgt1916, sgt1917, sgt1918, sgt1920, sgt1921, sgt1925, sgt1927, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views used: sgt1915 (`bc6p06xjjwk`): p. 42, f32; sgt1916 (`bc6p06xk9vb`): p. 42, f33; sgt1917 (`bc6p06xm9zn`): p. 46, f34; sgt1918 (`bc6p06xkhhr`): p. 48, f35; sgt1920 (`bc6p06xn9c2`): p. 48, f36; sgt1921 (`bc6p06x1hnq`): p. 48, f35; sgt1925 (`bpt6k9105650k`): p. 56, f80; sgt1927 (`bpt6k91056510`): p. 64, f92; sgt1929 (`bpt6k9105652d`): p. 66, f94; sgt1930 (`bpt6k9105652d`): p. 70, f628; sgt1931 (`bc6p06z32h3`): p. 76, f80; sgt1932 (`bc6p06xpg03`): p. 76, f51; sgt1933 (`bc6p06xpt1j`): p. 47, f36; sgt1934 (`bc6p06xk6pp`): p. 43, f34; sgt1935 (`bpt6k9105653t`): p. 42, f62; sgt1936 (`bpt6k91056547`): p. 32, f43; sgt1937 (`bc6p06xjj40`): p. 32, f19; sgt1938 (`bc6p06xkf8q`): p. 31, f18; sgt1939 (`bpt6k9105739w`): p. 33, f39.
+Pages and views used: sgt1913 (`bc6p06z339b`): p. 31, f31; sgt1915 (`bc6p06xjjwk`): p. 42, f32; sgt1916 (`bc6p06xk9vb`): p. 42, f33; sgt1917 (`bc6p06xm9zn`): p. 46, f34; sgt1918 (`bc6p06xkhhr`): p. 48, f35; sgt1920 (`bc6p06xn9c2`): p. 48, f36; sgt1921 (`bc6p06x1hnq`): p. 48, f35; sgt1925 (`bpt6k9105650k`): p. 56, f80; sgt1927 (`bpt6k91056510`): p. 64, f92; sgt1929 (`bpt6k9105652d`): p. 66, f94; sgt1930 (`bpt6k9105652d`): p. 70, f628; sgt1931 (`bc6p06z32h3`): p. 76, f80; sgt1932 (`bc6p06xpg03`): p. 76, f51; sgt1933 (`bc6p06xpt1j`): p. 47, f36; sgt1934 (`bc6p06xk6pp`): p. 43, f34; sgt1935 (`bpt6k9105653t`): p. 42, f62; sgt1936 (`bpt6k91056547`): p. 32, f43; sgt1937 (`bc6p06xjj40`): p. 32, f19; sgt1938 (`bc6p06xkf8q`): p. 31, f18; sgt1939 (`bpt6k9105739w`): p. 33, f39.
 
 Transcriptions: `../transcribed/health_pop_<edition>.txt`, section `@civil_movements`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_population.py build`. Per-check output: `health_validation.json`.
 
-Rows: 235. Years: 1914–1939.
+Rows: 244. Years: 1913–1939.
 
 Printed for overlapping year windows: each year is taken from the **latest** edition that prints it (SPEC_ADDENDUM rule 4; `census` = that edition) and every other printing of the same cell is compared below. Duplicate printings are not stored.
 
-Years printed by each edition: sgt1915 1914–1915; sgt1916 1916–1916; sgt1917 1917–1917; sgt1918 1918–1918; sgt1919 1919–1919; sgt1920 1919–1920; sgt1921 1920–1921; sgt1922 1921–1922; sgt1923 1921–1923; sgt1924 1921–1924; sgt1925 1921–1925; sgt1926 1924–1926; sgt1927 1924–1927; sgt1928 1925–1928; sgt1929 1925–1929; sgt1930 1926–1930; sgt1931 1927–1931; sgt1932 1928–1932; sgt1933 1931–1933; sgt1934 1932–1934; sgt1935 1933–1935; sgt1936 1934–1936; sgt1937 1935–1937; sgt1938 1936–1938; sgt1939 1937–1939.
+Years printed by each edition: sgt1913 1913–1913; sgt1915 1914–1915; sgt1916 1916–1916; sgt1917 1917–1917; sgt1918 1918–1918; sgt1919 1919–1919; sgt1920 1919–1920; sgt1921 1920–1921; sgt1922 1921–1922; sgt1923 1921–1923; sgt1924 1921–1924; sgt1925 1921–1925; sgt1926 1924–1926; sgt1927 1924–1927; sgt1928 1925–1928; sgt1929 1925–1929; sgt1930 1926–1930; sgt1931 1927–1931; sgt1932 1928–1932; sgt1933 1931–1933; sgt1934 1932–1934; sgt1935 1933–1935; sgt1936 1934–1936; sgt1937 1935–1937; sgt1938 1936–1938; sgt1939 1937–1939.
 
 ## Columns
 
@@ -39,7 +39,7 @@ No edition prints 1931–1932 (there are no 1931–1934 yearbooks in the series)
 
 ## Validation
 
-- Checks against printed totals: 231; passed: 216; failed: 15.
+- Checks against printed totals: 234; passed: 219; failed: 15.
 
 Failed checks (printed values kept; every one was re-read on the page image and the printed figures are as transcribed; see the commentary above for the cells involved):
 

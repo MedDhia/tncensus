@@ -35,6 +35,7 @@ TR = HERE / "transcribed"
 OUT = HERE / "csv"
 
 EDITIONS = {
+    "sgt1913": "bc6p06z339b",
     "sgt1915": "bc6p06xjjwk", "sgt1916": "bc6p06xk9vb", "sgt1917": "bc6p06xm9zn", "sgt1918": "bc6p06xkhhr",
     "sgt1919": "bc6p06x1hp2", "sgt1920": "bc6p06xn9c2", "sgt1921": "bc6p06x1hnq",
     "sgt1922": "bpt6k9105649x", "sgt1923": "bpt6k9105649x", "sgt1924": "bpt6k9105649x",

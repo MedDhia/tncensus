@@ -748,7 +748,7 @@
   ]
  },
  "colonisation_planting_concessions": {
-  "rows": 1689,
+  "rows": 1725,
   "checks": 1300,
   "failed": [
    "sgt1916 p.346 (f185) plant_auth 1902 | Maknassy | Gafsa: tot_n = fr_n + eu_n + ind_n: cells give 10, printed 110 (difference 100)",
@@ -1312,6 +1312,7 @@
    "sgt1923 1917 1917 / Maknassy / Gafsa / french / area = 99 (row_realigned)"
   ],
   "editions": [
+   "sgt1913",
    "sgt1915",
    "sgt1916",
    "sgt1917",

@@ -1073,7 +1073,7 @@ def write_survey():
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1915":
+        if ed < "sgt1915" and ed != "sgt1913":
             continue
         p = TR / f"property_{ed}.txt"
         if p.exists():
@@ -1099,7 +1099,9 @@ def build(write=True):
                         r["label"] = _CHMAP.get(r["label"], r["label"])
                 elif s["table"] == "oppositions":
                     _OPMAP = {"rejetées": "rejected", "suivies de désistements": "withdrawn",
-                              "suivies de désistement": "withdrawn", "NOMBRE TOTAL des oppositions": "Total@all"}
+                              "suivies de désistement": "withdrawn", "NOMBRE TOTAL des oppositions": "Total@all",
+                              "Oppositions accueillies": "accepted", "Oppositions rejetées": "rejected",
+                              "Oppositions suivies de désistements": "withdrawn"}
                     for r in s["rows"]:
                         r["label"] = _OPMAP.get(r["label"], r["label"])
                 elif s["table"] == "claimant_status":

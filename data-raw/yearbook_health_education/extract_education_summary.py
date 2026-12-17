@@ -39,6 +39,7 @@ TR = HERE / "transcribed"
 OUT = HERE / "csv"
 
 EDITIONS = OrderedDict([
+    ("sgt1913", "bc6p06z339b"),
     ("sgt1915", "bc6p06xjjwk"), ("sgt1916", "bc6p06xk9vb"), ("sgt1917", "bc6p06xm9zn"), ("sgt1918", "bc6p06xkhhr"),
     ("sgt1919", "bc6p06x1hp2"), ("sgt1920", "bc6p06xn9c2"), ("sgt1921", "bc6p06x1hnq"),
     ("sgt1922", "bpt6k9105649x"), ("sgt1923", "bpt6k9105649x"), ("sgt1924", "bpt6k9105649x"),
@@ -259,6 +260,7 @@ EXAM_CODE = {
     "Certificat de fin d'études de l'Ecole Paul Cambon": "paul_cambon_end",
     "Certificat de fin d'études de l'Ecole Paul-Cambon": "paul_cambon_end",
     "Diplôme de fin d'études secondaires du Collège Sadiki": "sadiki_secondary_diploma",
+    "Diplôme d'études secondaires commerciales": "secondary_commercial_diploma",
     "Baccalauréats": "baccalaureat",
     "Examens d'arabe : Certificat d'arabe parlé": "arabic_spoken_cert",
     "Examens d'arabe : Brevet élémentaire": "arabic_brevet_elementaire",
@@ -313,7 +315,11 @@ def t_establishments(sec):
     col = defaultdict(int)
     EST_PREV[sec.ed], EST_THIS[sec.ed] = {}, {}
     for row in data:
-        if len(row) == 16:
+        if len(row) == 21:
+            loc, name = "Tunis", row[0]
+            boys, girls, gen = " ".join(row[6:19:2]), " ".join(row[7:20:2]), row[20]
+            prev, cl = None, nums(row[1])[0]
+        elif len(row) == 16:
             loc, name = "Tunis", row[0]
             boys, girls, gen = " ".join(row[1:15:2]), " ".join(row[2:15:2]), row[15]
             prev, cl = None, None
@@ -330,7 +336,7 @@ def t_establishments(sec):
         CHK.eq(out, what + ": boys + girls TOTAUX vs TOTAUX GÉNÉRAUX", b[6] + g[6], gen)
         CHK.eq(out, what + ": all cells vs TOTAUX GÉNÉRAUX", ssum(b[:6]) + ssum(g[:6]), gen)
         d = dict(locality=loc, establishment=name)
-        if has_classes:
+        if cl is not None:
             ROWS[out].append(dict(sec.base(), year=year, **d, measure="classes", measure_fr="Nombre de classes",
                                   sex="total", sex_fr="", nationality="total", nationality_fr="", value=cl, flag=""))
         for sx, vals in ((SEX[0], b), (SEX[1], g)):
@@ -1242,6 +1248,8 @@ def build(write=True):
                 t_secondary_1939(sec)
             elif n == "first_degree1939":
                 t_first_degree_1939(sec)
+            elif n in ("quranic", "adult_courses"):
+                continue
             else:
                 raise ValueError(f"{ed}: unknown section {n}")
     cross_checks()

@@ -2,13 +2,13 @@
 
 *Sales with an obligation to plant: planting authorisations and definitive sales by year, region and nationality of the beneficiaries (1913-1923).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1915, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1913, sgt1915, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1915 (`bc6p06xjjwk`): p. 345, f183, p. 347, f184; sgt1917 (`bc6p06xm9zn`): p. 363, f192, p. 365, f193; sgt1918 (`bc6p06xkhhr`): p. 337, f179, p. 339, f180; sgt1919 (`bc6p06x1hp2`): p. 379, f200, p. 381, f201; sgt1920 (`bc6p06xn9c2`): p. 409, f216, p. 411, f217; sgt1921 (`bc6p06x1hnq`): p. 423, f222, p. 425, f223; sgt1922 (`bpt6k9105649x`): p. 425, f449; sgt1923 (`bpt6k9105649x`): p. 435, f937, p. 437, f939.
+Pages and views of the stored values: sgt1913 (`bc6p06z339b`): p. 161, f151; sgt1915 (`bc6p06xjjwk`): p. 345, f183, p. 347, f184; sgt1917 (`bc6p06xm9zn`): p. 363, f192, p. 365, f193; sgt1918 (`bc6p06xkhhr`): p. 337, f179, p. 339, f180; sgt1919 (`bc6p06x1hp2`): p. 379, f200, p. 381, f201; sgt1920 (`bc6p06xn9c2`): p. 409, f216, p. 411, f217; sgt1921 (`bc6p06x1hnq`): p. 423, f222, p. 425, f223; sgt1922 (`bpt6k9105649x`): p. 425, f449; sgt1923 (`bpt6k9105649x`): p. 435, f937, p. 437, f939.
 
 Transcriptions: `../transcribed/colonisation_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_colonisation.py build`.
 
-Rows: 1689. Years: 1893, 1894, 1895, 1896, 1897, 1898, 1899, 1900, 1901, 1902, 1903, 1904, 1905, 1906, 1907, 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923.
+Rows: 1725. Years: 1893, 1894, 1895, 1896, 1897, 1898, 1899, 1900, 1901, 1902, 1903, 1904, 1905, 1906, 1907, 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923.
 
 Units: number of concessions / sales and hectares (`unit`); suggested value_type: mixed.
 
@@ -125,5 +125,5 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 ## Image versus OCR
 
 - Read cell by cell on the page images (12 printings): sgt1918 f179, sgt1918 f180, sgt1919 f200, sgt1919 f201, sgt1920 f216, sgt1920 f217, sgt1921 f222, sgt1921 f223, sgt1922 f446, sgt1922 f448, sgt1923 f936, sgt1923 f938.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (6 printings): sgt1915 f182, sgt1915 f184, sgt1916 f185, sgt1916 f186, sgt1917 f192, sgt1917 f193.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (8 printings): sgt1913 f151, sgt1913 f151, sgt1915 f182, sgt1915 f184, sgt1916 f185, sgt1916 f186, sgt1917 f192, sgt1917 f193.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

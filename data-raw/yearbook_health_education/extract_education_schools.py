@@ -40,6 +40,7 @@ OUT = HERE / "csv"
 NAME = "education_schools"
 
 EDITIONS = OrderedDict([
+    ("sgt1913", dict(ark="bc6p06z339b", year=1913, chapter=(40, 40), lists=False)),
     ("sgt1915", dict(ark="bc6p06xjjwk", year=1915, chapter=(54, 61), lists=True)),
     ("sgt1916", dict(ark="bc6p06xk9vb", year=1916, chapter=(55, 62), lists=True)),
     ("sgt1917", dict(ark="bc6p06xm9zn", year=1917, chapter=(56, 63), lists=True)),
@@ -629,7 +630,7 @@ def build(write):
     for ed, e in EDITIONS.items():
         p = TR / f"education_schools_{ed}.txt"
         if not e["lists"]:
-            if p.exists():
+            if p.exists() and ed != "sgt1913":
                 raise ValueError(f"{ed} prints no school lists; unexpected {p.name}")
             continue
         for blk in parse(ed):

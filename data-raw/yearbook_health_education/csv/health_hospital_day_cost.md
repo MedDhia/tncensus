@@ -2,17 +2,17 @@
 
 *Average cost of a patient-day, with patient-days, staff-days and expenditure: French Civil Hospital, Sadiki Hospital, Rabta hospital (sgt1922–sgt1935).*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935. Source gallica.bnf.fr / BnF.
+Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1913, sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935. Source gallica.bnf.fr / BnF.
 
-Pages and views of the stored values: sgt1915 (`bc6p06xjjwk`): p. 43, f32, p. 45, f33; sgt1916 (`bc6p06xk9vb`): p. 43, f33, p. 45, f34; sgt1917 (`bc6p06xm9zn`): p. 47, f34, p. 49, f35; sgt1918 (`bc6p06xkhhr`): p. 49, f35; sgt1919 (`bc6p06x1hp2`): p. 49, f35; sgt1920 (`bc6p06xn9c2`): p. 49, f36, p. 51, f37; sgt1921 (`bc6p06x1hnq`): p. 49, f36, p. 51, f37; sgt1922 (`bpt6k9105649x`): p. 49, f73, p. 51, f75; sgt1923 (`bpt6k9105649x`): p. 55, f557, p. 57, f559; sgt1925 (`bpt6k9105650k`): p. 58, f82; sgt1926 (`bpt6k9105650k`): p. 67, f631, p. 69, f633; sgt1927 (`bpt6k91056510`): p. 64, f92, p. 65, f93, p. 67, f95; sgt1928 (`bpt6k91056510`): p. 65, f617, p. 67, f619; sgt1929 (`bpt6k9105652d`): p. 66, f94, p. 67, f95, p. 69, f97; sgt1930 (`bpt6k9105652d`): p. 70, f628; sgt1931 (`bc6p06z32h3`): p. 76, f80, p. 77, f81, p. 79, f83; sgt1932 (`bc6p06xpg03`): p. 76, f51, p. 77, f51, p. 79, f52; sgt1933 (`bc6p06xpt1j`): p. 47, f36, p. 48, f37, p. 49, f37; sgt1934 (`bc6p06xk6pp`): p. 43, f34, p. 44, f35, p. 45, f35; sgt1935 (`bpt6k9105653t`): p. 42, f62, p. 44, f64, p. 46, f66.
+Pages and views of the stored values: sgt1913 (`bc6p06z339b`): p. 31, f31, p. 33, f33; sgt1915 (`bc6p06xjjwk`): p. 43, f32, p. 45, f33; sgt1916 (`bc6p06xk9vb`): p. 43, f33, p. 45, f34; sgt1917 (`bc6p06xm9zn`): p. 47, f34, p. 49, f35; sgt1918 (`bc6p06xkhhr`): p. 49, f35; sgt1919 (`bc6p06x1hp2`): p. 49, f35; sgt1920 (`bc6p06xn9c2`): p. 49, f36, p. 51, f37; sgt1921 (`bc6p06x1hnq`): p. 49, f36, p. 51, f37; sgt1922 (`bpt6k9105649x`): p. 49, f73, p. 51, f75; sgt1923 (`bpt6k9105649x`): p. 55, f557, p. 57, f559; sgt1925 (`bpt6k9105650k`): p. 58, f82; sgt1926 (`bpt6k9105650k`): p. 67, f631, p. 69, f633; sgt1927 (`bpt6k91056510`): p. 64, f92, p. 65, f93, p. 67, f95; sgt1928 (`bpt6k91056510`): p. 65, f617, p. 67, f619; sgt1929 (`bpt6k9105652d`): p. 66, f94, p. 67, f95, p. 69, f97; sgt1930 (`bpt6k9105652d`): p. 70, f628; sgt1931 (`bc6p06z32h3`): p. 76, f80, p. 77, f81, p. 79, f83; sgt1932 (`bc6p06xpg03`): p. 76, f51, p. 77, f51, p. 79, f52; sgt1933 (`bc6p06xpt1j`): p. 47, f36, p. 48, f37, p. 49, f37; sgt1934 (`bc6p06xk6pp`): p. 43, f34, p. 44, f35, p. 45, f35; sgt1935 (`bpt6k9105653t`): p. 42, f62, p. 44, f64, p. 46, f66.
 
 Transcriptions: `../transcribed/health_finance_<edition>.txt`, sections `[day_cost]`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_finance.py build`. Per-check output: `health_finance_validation.json`.
 
-Rows: 339. Years: 1912–1935. Unit of `value`: days (counts), francs; amounts are as printed, centimes kept as decimals (printed » = 0).
+Rows: 349. Years: 1912–1935. Unit of `value`: days (counts), francs; amounts are as printed, centimes kept as decimals (printed » = 0).
 
 Printed for overlapping year windows: each year is taken from the **latest** edition that prints it (SPEC_ADDENDUM rule 4; `census` = that edition) and every other printing of the same cell is compared below. Duplicate printings are not stored.
 
-Years printed by each edition: sgt1915 1913–1915; sgt1916 1914–1916; sgt1917 1915–1917; sgt1918 1916–1918; sgt1919 1916–1919; sgt1920 1916–1920; sgt1921 1917–1921; sgt1922 1918–1922; sgt1923 1914–1923; sgt1924 1915–1924; sgt1925 1912–1925; sgt1926 1917–1926; sgt1927 1918–1927; sgt1928 1919–1928; sgt1929 1920–1929; sgt1930 1921–1930; sgt1931 1921–1931; sgt1932 1922–1932; sgt1933 1931–1933; sgt1934 1932–1934; sgt1935 1933–1935.
+Years printed by each edition: sgt1913 1912–1913; sgt1915 1913–1915; sgt1916 1914–1916; sgt1917 1915–1917; sgt1918 1916–1918; sgt1919 1916–1919; sgt1920 1916–1920; sgt1921 1917–1921; sgt1922 1918–1922; sgt1923 1914–1923; sgt1924 1915–1924; sgt1925 1912–1925; sgt1926 1917–1926; sgt1927 1918–1927; sgt1928 1919–1928; sgt1929 1920–1929; sgt1930 1921–1930; sgt1931 1921–1931; sgt1932 1922–1932; sgt1933 1931–1933; sgt1934 1932–1934; sgt1935 1933–1935.
 
 ## Columns
 
@@ -51,7 +51,7 @@ Failed checks repeated identically in every printing (print errors): Sadiki 1922
 
 ## Validation
 
-- Checks against printed totals: 566; passed: 495; failed: 71.
+- Checks against printed totals: 576; passed: 505; failed: 71.
 
 Failed checks (printed values kept, unless a flag below says otherwise; `L<n>` = line of the transcription file). See the commentary above for which ones were re-read on the page images and which are repeated identically in several printings:
 
@@ -127,10 +127,12 @@ Failed checks (printed values kept, unless a flag below says otherwise; `L<n>` =
   - sgt1935 civil 1934: expenditure / patient days vs printed cost per day: cells give 28.7, printed 27.02
   - sgt1935 sadiki 1935: patient + staff days vs total days: cells give 135576, printed 155776
 
-- Overlapping printings: 1308 cell comparisons between editions; 47 differences.
+- Overlapping printings: 1326 cell comparisons between editions; 49 differences.
 
 | year | cell | edition | printed | latest edition | printed | stored (edition, flag) |
 |---|---|---|---|---|---|---|
+| 1912 | sadiki/patient_days | sgt1913 | 75680 | sgt1925 | 70680 | 70680 (sgt1925) |
+| 1912 | sadiki/total_days | sgt1913 | 109635 | sgt1925 | 104635 | not stored (printed total) |
 | 1914 | sadiki/expenditure | sgt1923 | 221088.07 | sgt1925 | 221088.17 | 221088.17 (sgt1925) |
 | 1915 | sadiki/patient_days | sgt1917 | 66420 | sgt1925 | 66120 | 66120 (sgt1925) |
 | 1915 | sadiki/staff_days_fed | sgt1917 | 34481 | sgt1925 | 34181 | 34181 (sgt1925) |
@@ -188,7 +190,14 @@ Failed checks (printed values kept, unless a flag below says otherwise; `L<n>` =
 
 ## Cross-check with the hospital activity tables
 
-Patient-days and staff-days (fed, not fed) of every printing of the day-cost tables against `health_hospital_civil_activity.csv`, `health_sadiki_activity.csv` and `health_rabta_activity.csv` (the validated "Mouvement de la population" tables): 801 comparisons, 753 equal, 48 different.
+Patient-days and staff-days (fed, not fed) of every printing of the day-cost tables against `health_hospital_civil_activity.csv`, `health_sadiki_activity.csv` and `health_rabta_activity.csv` (the validated "Mouvement de la population" tables): 828 comparisons, 773 equal, 55 different.
+  - rabta 1912 patient_days: day-cost table (sgt1913) 3463 vs activity table (sgt1913) 5146
+  - rabta 1912 staff_days_fed: day-cost table (sgt1913) 1679 vs activity table (sgt1913) 2040
+  - rabta 1912 staff_days_not_fed: day-cost table (sgt1913) 1360 vs activity table (sgt1913) 1630
+  - sadiki 1912 patient_days: day-cost table (sgt1925) 70680 vs activity table (sgt1913) 75680
+  - sadiki 1913 staff_days_not_fed: day-cost table (sgt1913) 3850 vs activity table (sgt1913) 3650
+  - sadiki 1913 staff_days_not_fed: day-cost table (sgt1915) 3850 vs activity table (sgt1913) 3650
+  - sadiki 1913 staff_days_not_fed: day-cost table (sgt1925) 3850 vs activity table (sgt1913) 3650
   - sadiki 1915 patient_days: day-cost table (sgt1917) 66420 vs activity table (sgt1916) 66120
   - sadiki 1915 staff_days_fed: day-cost table (sgt1917) 34481 vs activity table (sgt1916) 34181
   - civil 1916 patient_days: day-cost table (sgt1916) 68310 vs activity table (sgt1917) 81090
@@ -237,8 +246,6 @@ Patient-days and staff-days (fed, not fed) of every printing of the day-cost tab
   - civil 1934 patient_days: day-cost table (sgt1934) 130634 vs activity table (sgt1935) 130644
   - rabta 1934 staff_days_fed: day-cost table (sgt1934) 21412.6 vs activity table (sgt1935) 21412.5
   - sadiki 1935 staff_days_not_fed: day-cost table (sgt1935) 35645 vs activity table (sgt1936) 55645
-
-Years of the day-cost tables with no patient-days in the activity tables: rabta 1913, sadiki 1912, sadiki 1913.
 
 
 The 11 differences are three cells, each printed identically in every day-cost table: Sadiki 1925 staff days not fed 18.505 (the day-cost total 137.500 needs 18.505; the sgt1926 activity table prints 18.501), civil 1927 staff days fed 76.147 (the day-cost total 225.199 needs 76.147; the sgt1928 activity table prints 76.900), Sadiki 1935 staff days not fed 35.645 (the activity tables print 55.645; neither closes the printed total 155.776). All patient-day counts agree (the 1929 civil patient-days, 110.146, equal the value the activity table took from sgt1929 as `reprint_corrected`; the sgt1930 activity table prints 110.446).

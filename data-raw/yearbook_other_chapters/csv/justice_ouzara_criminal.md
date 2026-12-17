@@ -2,13 +2,13 @@
 
 *Tunisian justice, Ouzara: criminal cases (movement).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Justice*, editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Justice*, editions sgt1913, sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1915 (`bc6p06xjjwk`): p. 61, f41; sgt1916 (`bc6p06xk9vb`): p. 61, f42; sgt1917 (`bc6p06xm9zn`): p. 65, f43; sgt1918 (`bc6p06xkhhr`): p. 67, f44; sgt1919 (`bc6p06x1hp2`): p. 67, f44; sgt1920 (`bc6p06xn9c2`): p. 67, f45; sgt1921 (`bc6p06x1hnq`): p. 67, f44; sgt1922 (`bpt6k9105649x`): p. 67, f91; sgt1923 (`bpt6k9105649x`): p. 76, f574; sgt1924 (`bpt6k9105649x`): p. 74, f1064; sgt1925 (`bpt6k9105650k`): p. 73, f97; sgt1926 (`bpt6k9105650k`): p. 83, f647; sgt1927 (`bpt6k91056510`): p. 85, f109; sgt1928 (`bpt6k91056510`): p. 81, f633; sgt1929 (`bpt6k9105652d`): p. 83, f111; sgt1930 (`bpt6k9105652d`): p. 87, f645; sgt1931 (`bc6p06z32h3`): p. 93, f97; sgt1932 (`bc6p06xpg03`): p. 93, f59; sgt1933 (`bc6p06xpt1j`): p. 63, f44; sgt1934 (`bc6p06xk6pp`): p. 59, f42.
+Pages and views of the stored values: sgt1913 (`bc6p06z339b`): p. 59, f59; sgt1915 (`bc6p06xjjwk`): p. 61, f41; sgt1916 (`bc6p06xk9vb`): p. 61, f42; sgt1917 (`bc6p06xm9zn`): p. 65, f43; sgt1918 (`bc6p06xkhhr`): p. 67, f44; sgt1919 (`bc6p06x1hp2`): p. 67, f44; sgt1920 (`bc6p06xn9c2`): p. 67, f45; sgt1921 (`bc6p06x1hnq`): p. 67, f44; sgt1922 (`bpt6k9105649x`): p. 67, f91; sgt1923 (`bpt6k9105649x`): p. 76, f574; sgt1924 (`bpt6k9105649x`): p. 74, f1064; sgt1925 (`bpt6k9105650k`): p. 73, f97; sgt1926 (`bpt6k9105650k`): p. 83, f647; sgt1927 (`bpt6k91056510`): p. 85, f109; sgt1928 (`bpt6k91056510`): p. 81, f633; sgt1929 (`bpt6k9105652d`): p. 83, f111; sgt1930 (`bpt6k9105652d`): p. 87, f645; sgt1931 (`bc6p06z32h3`): p. 93, f97; sgt1932 (`bc6p06xpg03`): p. 93, f59; sgt1933 (`bc6p06xpt1j`): p. 63, f44; sgt1934 (`bc6p06xk6pp`): p. 59, f42.
 
 Transcriptions: `../transcribed/justice_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_justice.py build`.
 
-Rows: 198. Years: 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934.
+Rows: 210. Years: 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934.
 
 Unit: number of cases (integer); `»` printed = 0.
 
@@ -44,7 +44,7 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1924 p.74 (f1064) tn_ouzara_criminal 1920: TOTAUX = pending_start + entered: cells give 1375, printed 1385 (difference 10)
   - sgt1926 p.83 (f647) tn_ouzara_criminal 1923: out_total = out_acquittal + out_conviction: cells give 197, printed 237 (difference 40)
 
-- Overlapping printings: 320 cell comparisons with other editions printing the same cell; 19 differences.
+- Overlapping printings: 338 cell comparisons with other editions printing the same cell; 19 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
@@ -77,5 +77,5 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 ## Image versus OCR
 
 - Read cell by cell on the page images (14 printings): sgt1918 f44, sgt1919 f44, sgt1920 f45, sgt1921 f44, sgt1924 f1064, sgt1926 f647, sgt1927 f109, sgt1928 f633, sgt1929 f111, sgt1930 f645, sgt1931 f97, sgt1932 f59, sgt1933 f44, sgt1934 f42.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (6 printings): sgt1915 f41, sgt1916 f42, sgt1917 f43, sgt1922 f91, sgt1923 f574, sgt1925 f97.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (7 printings): sgt1913 f59, sgt1915 f41, sgt1916 f42, sgt1917 f43, sgt1922 f91, sgt1923 f574, sgt1925 f97.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 4.

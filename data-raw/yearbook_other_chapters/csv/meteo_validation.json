@@ -316,9 +316,20 @@
   "overlap_diffs": []
  },
  "meteo_rainfall_monthly": {
-  "rows": 63852,
-  "checks": 3840,
+  "rows": 65316,
+  "checks": 3935,
   "failed": [
+   "sgt1913 p.115 (f109) Selma mm: months vs Année: cells give 322.0, printed 352.0 (difference 30.0)",
+   "sgt1913 p.115 (f109) Les Perrières mm: months vs Année: cells give 353.2, printed 350.2 (difference -3.0)",
+   "sgt1913 p.115 (f109) Khanguet-el-Aran mm: months vs Année: cells give 334.4, printed 334.1 (difference -0.3)",
+   "sgt1913 p.115 (f109) Saint-Cyprien mm: months vs Année: cells give 344.6, printed 344.3 (difference -0.3)",
+   "sgt1913 p.115 (f109) Montarnaud mm: months vs Année: cells give 269.6, printed 269.3 (difference -0.3)",
+   "sgt1913 p.116 (f110) Djebel-Mansour mm: months vs Année: cells give 449.7, printed 459.7 (difference 10.0)",
+   "sgt1913 p.116 (f110) Sodga mm: months vs Année: cells give 285.5, printed 283.5 (difference -2.0)",
+   "sgt1913 p.116 (f110) Saâdia (Bargou) mm: months vs Année: cells give 468.0, printed 467.6 (difference -0.4)",
+   "sgt1913 p.116 (f110) Ebba-Ksour mm: months vs Année: cells give 379.6, printed 379.3 (difference -0.3)",
+   "sgt1913 p.116 (f110) Gabès (Ste mil.) mm: months vs Année: cells give 185.8, printed 185 (difference -0.8)",
+   "sgt1913 p.116 (f110) Zarzis mm: months vs Année: cells give 159.8, printed 159.5 (difference -0.3)",
    "sgt1915 p.166 (f94) Aïn-Draham mm: months vs Année: cells give 1579.0, printed 1619.0 (difference 40.0)",
    "sgt1915 p.166 (f94) Porto-Farina mm: months vs Année: cells give 793.4, printed 762.5 (difference -30.9)",
    "sgt1915 p.166 (f94) Tindja mm: months vs Année: cells give 704.7, printed 754.7 (difference 50.0)",
@@ -729,6 +740,7 @@
    "sgt1936 p.132 (f143) Tatahouine mm: months vs Année: cells give 167.8, printed 193.7 (difference 25.9)"
   ],
   "editions": [
+   "sgt1913",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -753,14 +765,23 @@
    "sgt1936"
   ],
   "flagged": 222,
-  "not_applicable": 6234,
+  "not_applicable": 6359,
   "overlap_compared": 0,
   "overlap_diffs": []
  },
  "meteo_rain_days": {
-  "rows": 63852,
-  "checks": 3744,
+  "rows": 65316,
+  "checks": 3831,
   "failed": [
+   "sgt1913 p.115 (f109) Les Perrières days: months vs Année: cells give 90, printed 87 (difference -3)",
+   "sgt1913 p.115 (f109) Enchir-Frendj days: months vs Année: cells give 49, printed 46 (difference -3)",
+   "sgt1913 p.115 (f109) Fedja-Kemaken days: months vs Année: cells give 54, printed 51 (difference -3)",
+   "sgt1913 p.115 (f109) Kélibia days: months vs Année: cells give 81, printed 71 (difference -10)",
+   "sgt1913 p.116 (f110) Ebba-Ksour days: months vs Année: cells give 75, printed 73 (difference -2)",
+   "sgt1913 p.116 (f110) Saadiah days: months vs Année: cells give 26, printed 23 (difference -3)",
+   "sgt1913 p.116 (f110) Sainte-Simone days: months vs Année: cells give 34, printed 35 (difference 1)",
+   "sgt1913 p.116 (f110) Ben-Gardane days: months vs Année: cells give 22, printed 32 (difference 10)",
+   "sgt1913 p.116 (f110) Déhibat days: months vs Année: cells give 22, printed 16 (difference -6)",
    "sgt1915 p.166 (f94) Zaouem days: months vs Année: cells give 42, printed 0 (difference -42)",
    "sgt1915 p.166 (f94) Téboursouk days: months vs Année: cells give 86, printed 0 (difference -86)",
    "sgt1915 p.168 (f95) Bou-Remada days: months vs Année: cells give 66, printed 0 (difference -66)",
@@ -928,6 +949,7 @@
    "sgt1936 p.128 (f139) El-Djem days: months vs Année: cells give 68, printed 74 (difference 6)"
   ],
   "editions": [
+   "sgt1913",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -952,7 +974,7 @@
    "sgt1936"
   ],
   "flagged": 21,
-  "not_applicable": 7520,
+  "not_applicable": 7666,
   "overlap_compared": 0,
   "overlap_diffs": []
  },
