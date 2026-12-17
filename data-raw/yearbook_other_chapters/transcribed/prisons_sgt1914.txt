@@ -1,0 +1,165 @@
+# SGT 1914 — Établissements pénitentiaires (Prisons)
+# Source: sgt_1914_bc6p06z32vj.pdf (pp. 67-70; views 70-73)
+# img: all
+# Note: in @work_days, SGT 1914 includes Couvertures (jours, qte) and Bonnets de coton (jours, qte) before Voirie.
+# Note: in @movement, Bizerte average prints 5, Béja average 35 (45919/365=125.8), Porto-Farina days prints 1984 (average 126).
+
+@condemned_age view=70 page=67 year=1914
+cols: age_0_10 age_11_15 age_16_20 age_21_30 age_31_40 age_41_50 age_51_plus first_offender recidivist total
+Français | 0 5 12 48 14 10 7 51 45 96
+Français (Algériens) | 0 2 20 84 51 22 3 126 56 182
+Italiens | 0 10 55 82 34 21 17 154 61 219
+Anglais (Maltais) | 0 1 9 5 3 2 0 14 6 20
+Grecs | 0 1 5 1 0 0 0 7 0 7
+Espagnols | 0 0 0 3 1 0 0 3 1 4
+Monténégrins | 0 0 0 1 0 0 0 1 0 1
+Allemands | 0 0 0 0 0 0 0 0 0 0
+Américains | 0 0 0 0 0 0 0 0 0 0
+Sujets tunisiens (musulmans) | 134 626 2393 3788 2155 915 745 6718 4042 10756
+Sujets tunisiens (israélites) | 0 1 18 17 16 7 6 46 19 65
+TOTAUX | 134 645 2504 4033 2275 979 780 7120 4230 12920
+
+@condemned_delits view=70 page=67 year=1914
+cols: vol meurtre ivresse coups_blessures pacage attentat_pudeur divers
+Français | 38 0 3 16 0 2 35
+Français (Algériens) | 103 8 9 22 0 0 40
+Italiens | 84 15 3 48 0 6 65
+Anglais (Maltais) | 3 0 1 9 0 1 6
+Grecs | 2 2 0 2 0 0 1
+Espagnols | 0 0 0 4 0 0 0
+Monténégrins | 0 0 0 1 0 0 0
+Allemands | 0 0 0 0 0 0 0
+Américains | 0 0 0 0 0 0 0
+Sujets tunisiens (musulmans) | 5132 334 1547 1607 296 354 1486
+Sujets tunisiens (israélites) | 18 0 0 11 0 0 36
+TOTAUX | 5380 359 1563 1719 296 363 1670
+
+@work_days view=70 page=67 year=1914
+cols: couvertures_jours couvertures_qte bonnets_jours bonnets_qte penitencier_colonie voirie_mun trav_pub jardinage agric_rabta saline espadrilles alfa
+Tunis | 8084 82 0 0 0 0 0 10950 17342 0 0 0
+La Goulette | 0 0 5191 2896 0 0 0 0 0 6790 0 0
+Bardo | 0 0 0 0 0 0 0 2972 0 0 5124 0
+Djebel-Djougar | 0 0 0 0 25120 0 0 0 0 0 0 4111
+Colonie (jeunes détenus) | 0 0 0 0 0 0 0 0 0 0 0 0
+Porto-Farina | 0 0 0 0 3550 0 0 4626 91204 0 0 0
+Sfax | 0 0 0 0 0 0 0 9581 0 0 8671 2683
+Kairouan | 0 0 0 0 0 10233 0 0 0 0 0 0
+Gafsa | 0 0 0 0 0 6091 0 0 0 0 0 0
+Le Kef | 0 0 0 0 0 8852 5686 0 0 0 0 0
+Gabès | 0 0 0 0 0 4993 0 0 0 0 0 6126
+Béja | 0 0 0 0 0 6512 0 0 0 0 0 0
+Sousse | 0 0 0 0 0 0 0 0 0 0 0 0
+Divers Contrôles | 0 0 0 0 0 0 0 0 0 0 0 0
+TOTAL | 8084 82 5191 2896 28670 36681 5686 38522 108546 6790 13795 12920
+
+@expenditure view=71 page=68 year=1914
+cols: days personnel upkeep food total price_per_day products
+Tunis | 347371 60538.95 36756.75 78826.47 176122.17 0.509 6116.80
+Bardo | 73809 7960 3207.02 17620.79 28787.81 0.390 3156.38
+La Goulette | 47097 6780 1822.73 11589.05 20191.78 0.449 2245.39
+Porto-Farina | 46144 7660 1809.57 11790.06 21259.63 0.460 2596.72
+Bizerte | 25825 3500 3712.52 8616.72 15829.24 0.612 236.14
+Béja | 12937 3180 591.66 5132.80 8904.46 0.687 1491.67
+Le Kef | 45919 4280 902.47 13708.32 18890.73 0.411 3375.49
+Sousse | 75370 8780 9785.29 19040.80 37606.09 0.498 1439.82
+Kairouan | 32048 4020 782.02 9554.53 14356.55 0.447 2463.77
+Sfax | 60208 4560 1393.40 18260.43 24213.83 0.402 1009.03
+Gabès | 32356 3600 1313.97 9295.67 14209.64 0.422 1359.74
+Gafsa | 38105 3280 1376.21 12956.02 17612.23 0.462 1804.99
+Sous-total | 837189 118138.95 63453.61 216391.66 397984.22 0.4753 0
+Colonie | 169175 0 3972.85 35210.43 39183.28 0.231 0
+TOTAUX | 1006364 118138.95 67426.46 251602.09 437167.50 0.4753 27295.94
+
+@expenditure_note view=71 page=68 year=1914
+cols: price_personnel price_upkeep price_food price_per_day
+Moyenne | 0.1411 0.0757 0.2585 0.4753
+
+@guard view=71 page=68 year=1914
+cols: max_daily agents_french agents_indigenous wardresses
+Tunis - Hommes | 1064 14 17 0
+Tunis - Femmes | 68 0 0 2
+Bardo | 202 2 4 0
+La Goulette | 127 2 4 0
+Porto-Farina | 123 3 4 0
+Bizerte - Hommes | 70 1 2 0
+Bizerte - Femmes | 1 0 0 0
+Béja - Hommes | 34 1 1 0
+Béja - Femmes | 1 0 0 0
+Le Kef - Hommes | 119 1 3 0
+Le Kef - Femmes | 3 0 0 1
+Sousse - Hommes | 218 4 2 0
+Sousse - Femmes | 6 0 0 1
+Kairouan - Hommes | 84 1 2 0
+Kairouan - Femmes | 2 0 0 1
+Sfax - Hommes | 184 1 3 0
+Sfax - Femmes | 5 0 0 1
+Gabès - Hommes | 86 1 2 0
+Gabès - Femmes | 2 0 0 1
+Gafsa - Hommes | 119 1 2 0
+Gafsa - Femmes | 2 0 0 1
+Djebel-Djougar | 494 13 1 0
+TOTAUX | 0 45 47 8
+
+@guard_note view=71 page=68 year=1914
+cols: agents_indigenous_temporary
+Note | 16
+
+@recap view=72 page=69 years=1904-1914
+cols: start entries exits end detention_days average
+1904 | 1605 13205 13228 1581 602628 1651
+1905 | 1581 17447 17035 1993 689682 1889
+1906 | 1993 16836 17110 1719 706213 1934
+1907 | 1719 15969 16019 1669 637699 1747
+1908 | 1669 19383 18547 2505 801154 2195
+1909 | 2505 19414 19264 2655 1020734 2797
+1910 | 2655 18804 18699 2760 1003677 2750
+1911 | 2760 18273 18365 2668 999047 2737
+1912 | 2668 18383 18331 2720 943034 2585
+1913 | 2801 17421 17398 2724 915590 2510
+1914 | 2786 23598 23061 3147 1015483 2773
+
+@movement view=72 page=69 year=1914
+cols: start entries exits end detention_days average
+Tunis et Rabta - Européens | 162 1552 1456 258 76471 209
+Tunis et Rabta - Indigènes | 682 5363 5239 806 250015 685
+Tunis (femmes) - Européennes | 10 35 38 7 3085 8
+Tunis (femmes) - Indigènes | 62 187 188 61 17800 49
+Bardo | 141 637 599 179 73809 202
+La Goulette | 140 120 158 102 46144 129
+Porto-Farina | 173 66 137 102 1984 126
+Bizerte | 38 2013 1985 67 12937 5
+Béja | 35 322 335 42 45919 35
+Le Kef | 83 1922 1833 172 75370 126
+Sousse | 257 3409 3484 182 32048 201
+Kairouan | 112 1117 1124 105 60208 88
+Sfax | 120 2435 2356 199 32356 165
+Gabès | 64 1284 1262 86 38105 89
+Gafsa | 101 1126 1078 149 50197 104
+Tabarka | 0 0 0 0 0 0
+Djebel-Djougar - Pénitencier | 405 775 727 453 149481 409
+Djebel-Djougar - Colonie de jeunes détenus | 49 102 80 71 19694 53
+Contrôles civils | 64 864 750 71 21674 69
+Hôpitaux | 28 269 253 35 11286 31
+TOTAUX | 2726 23598 23061 3147 1015483 2773
+
+@transfers view=73 page=70 year=1914
+cols: transfers prisoners
+Bône | 2 2
+Lambessa | 17 48
+Alger | 34 139
+Marseille | 7 10
+L'Harrach | 13 21
+Guelma | 4 4
+TOTAUX | 77 224
+
+@deaths view=73 page=70 year=1914
+cols: tuberculose enterite fievre dysenterie maladies_veneriennes cachexie bronchite pleuresie ictere maladie_coeur nephrite lymphangite uremie paraplegie divers total
+Tunis - Infirmerie de la prison | 2 1 0 0 0 2 0 1 0 0 0 0 0 0 1 7
+Tunis - Infirmerie pénitentiaire | 38 5 0 0 0 3 0 1 0 0 0 0 0 0 3 50
+Djebel-Djougar | 0 0 2 0 0 0 4 0 0 0 0 0 0 0 0 6
+Porto-Farina | 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1
+Bardo | 1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 2
+Kef | 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+Sfax | 2 1 0 0 0 0 0 0 0 0 0 0 0 0 1 4
+Bizerte | 4 0 0 0 0 7 0 0 0 0 0 1 1 0 1 14
+TOTAUX | 48 7 2 0 0 12 5 2 0 0 0 1 1 1 6 85

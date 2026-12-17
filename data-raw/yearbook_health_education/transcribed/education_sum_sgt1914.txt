@@ -1,0 +1,154 @@
+# SGT 1914 — Education Summary
+# Source: sgt_1914_bc6p06z32vj.pdf (pp. 84-85, 100-104; views 87-88, 96-98)
+# img: all
+
+[exams view=87 page=84 year=1914]
+Certificat d'études primaires élémentaires | Français | 352 | 302 | 654 | 273 | 233 | 506
+Certificat d'études primaires élémentaires | Musulmans | 336 | 22 | 358 | 202 | 16 | 218
+Certificat d'études primaires élémentaires | Israélites | 208 | 122 | 330 | 155 | 82 | 237
+Certificat d'études primaires élémentaires | Italiens | 98 | 67 | 165 | 65 | 57 | 122
+Certificat d'études primaires élémentaires | Maltais | 38 | 16 | 54 | 26 | 11 | 37
+Certificat d'études primaires élémentaires | Divers | 16 | 13 | 29 | 10 | 7 | 17
+Certificat d'études primaires élémentaires | Totaux | 1048 | 542 | 1590 | 731 | 406 | 1137
+Certificat d'études primaires supérieures | Français | 23 | 0 | 23 | 13 | 0 | 13
+Certificat d'études primaires supérieures | Musulmans | 3 | 0 | 3 | 1 | 0 | 1
+Certificat d'études primaires supérieures | Israélites | 1 | 0 | 1 | 1 | 0 | 1
+Certificat d'études primaires supérieures | Italiens | 3 | 0 | 3 | 2 | 0 | 2
+Certificat d'études primaires supérieures | Maltais | 0 | 0 | 0 | 0 | 0 | 0
+Certificat d'études primaires supérieures | Divers | 0 | 0 | 0 | 0 | 0 | 0
+Certificat d'études primaires supérieures | Totaux | 30 | 0 | 30 | 17 | 0 | 17
+Brevet élémentaire | Français | 66 | 159 | 225 | 27 | 31 | 58
+Brevet élémentaire | Musulmans | 36 | 1 | 37 | 7 | 0 | 7
+Brevet élémentaire | Israélites | 10 | 22 | 32 | 2 | 6 | 8
+Brevet élémentaire | Italiens | 2 | 8 | 10 | 0 | 3 | 3
+Brevet élémentaire | Maltais | 1 | 7 | 8 | 1 | 1 | 2
+Brevet élémentaire | Divers | 0 | 3 | 3 | 0 | 0 | 0
+Brevet élémentaire | Totaux | 115 | 200 | 315 | 37 | 41 | 78
+Brevet supérieur | Français | 17 | 19 | 36 | 15 | 10 | 25
+Brevet supérieur | Musulmans | 0 | 0 | 0 | 0 | 0 | 0
+Brevet supérieur | Israélites | 1 | 0 | 1 | 0 | 0 | 0
+Brevet supérieur | Italiens | 0 | 0 | 0 | 0 | 0 | 0
+Brevet supérieur | Maltais | 0 | 0 | 0 | 0 | 0 | 0
+Brevet supérieur | Divers | 0 | 0 | 0 | 0 | 0 | 0
+Brevet supérieur | Totaux | 18 | 19 | 37 | 15 | 10 | 25
+Diplôme d'études secondaires commerciales | Français | 3 | 0 | 3 | 3 | 0 | 3
+Diplôme d'études secondaires commerciales | Musulmans | 1 | 0 | 1 | 1 | 0 | 1
+Diplôme d'études secondaires commerciales | Israélites | 3 | 0 | 3 | 2 | 0 | 2
+Diplôme d'études secondaires commerciales | Italiens | 2 | 0 | 2 | 2 | 0 | 2
+Diplôme d'études secondaires commerciales | Maltais | 1 | 0 | 1 | 1 | 0 | 1
+Diplôme d'études secondaires commerciales | Divers | 0 | 0 | 0 | 0 | 0 | 0
+Diplôme d'études secondaires commerciales | Totaux | 10 | 0 | 10 | 9 | 0 | 9
+Diplôme de fin d'études secondaires du Collège Sadiki | Musulmans | 6 | 0 | 6 | 2 | 0 | 2
+Baccalauréats | Français | 110 | 15 | 125 | 43 | 11 | 54
+Baccalauréats | Musulmans | 14 | 0 | 14 | 5 | 0 | 5
+Baccalauréats | Israélites | 43 | 1 | 44 | 17 | 1 | 18
+Baccalauréats | Italiens | 18 | 0 | 18 | 3 | 0 | 3
+Baccalauréats | Maltais | 0 | 0 | 0 | 0 | 0 | 0
+Baccalauréats | Divers | 0 | 0 | 0 | 0 | 0 | 0
+Baccalauréats | Totaux | 185 | 16 | 201 | 68 | 12 | 80
+Examens d'arabe : Certificat d'arabe parlé | Français | 78 | 13 | 91 | 56 | 10 | 66
+Examens d'arabe : Certificat d'arabe parlé | Musulmans | 0 | 0 | 0 | 0 | 0 | 0
+Examens d'arabe : Certificat d'arabe parlé | Israélites | 6 | 3 | 9 | 5 | 3 | 8
+Examens d'arabe : Certificat d'arabe parlé | Italiens | 9 | 0 | 9 | 6 | 0 | 6
+Examens d'arabe : Certificat d'arabe parlé | Maltais | 3 | 0 | 3 | 2 | 0 | 2
+Examens d'arabe : Certificat d'arabe parlé | Divers | 0 | 0 | 0 | 0 | 0 | 0
+Examens d'arabe : Certificat d'arabe parlé | Totaux | 96 | 16 | 112 | 69 | 13 | 82
+Examens d'arabe : Brevet élémentaire | Français | 11 | 0 | 11 | 3 | 0 | 3
+Examens d'arabe : Brevet élémentaire | Musulmans | 37 | 0 | 37 | 16 | 0 | 16
+Examens d'arabe : Brevet élémentaire | Israélites | 3 | 0 | 3 | 2 | 0 | 2
+Examens d'arabe : Brevet élémentaire | Italiens | 1 | 0 | 1 | 1 | 0 | 1
+Examens d'arabe : Brevet élémentaire | Maltais | 0 | 0 | 0 | 0 | 0 | 0
+Examens d'arabe : Brevet élémentaire | Divers | 0 | 0 | 0 | 0 | 0 | 0
+Examens d'arabe : Brevet élémentaire | Totaux | 52 | 0 | 52 | 22 | 0 | 22
+Examens d'arabe : Diplôme supérieur | Français | 2 | 0 | 2 | 1 | 0 | 1
+Examens d'arabe : Diplôme supérieur | Musulmans | 6 | 0 | 6 | 2 | 0 | 2
+Examens d'arabe : Diplôme supérieur | Divers | 0 | 0 | 0 | 0 | 0 | 0
+Examens d'arabe : Diplôme supérieur | Totaux | 8 | 0 | 8 | 3 | 0 | 3
+
+[establishments view=88 page=85 year=1914]
+# Note: TOTAUX GENERAUX column has bracketed totals for Carnot (1126), Sadiki (393), Ecole Normale d'Instituteurs (173), Ecole Jules Ferry (841), Ecole Normale d'Institutrices (293)
+Lycée Carnot : Grand Lycée | 430 | 0 | 73 | 0 | 158 | 0 | 35 | 0 | 19 | 0 | 11 | 0 | 726 | 0 | 1126
+Lycée Carnot : Petit Lycée | 201 | 0 | 26 | 0 | 124 | 0 | 29 | 0 | 12 | 0 | 8 | 0 | 400 | 0 | 0
+Collège Sadiki : Grand Collège | 0 | 0 | 118 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 118 | 0 | 393
+Collège Sadiki : Petit Collège | 0 | 0 | 275 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 275 | 0 | 0
+Collège Alaoui | 170 | 0 | 96 | 0 | 31 | 0 | 8 | 0 | 8 | 0 | 6 | 0 | 319 | 0 | 319
+Ecole Emile Loubet | 145 | 0 | 23 | 0 | 20 | 0 | 38 | 0 | 3 | 0 | 0 | 0 | 229 | 0 | 229
+Ecole Normale d'Instituteurs : Elèves-maîtres | 14 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 | 173
+Ecole Normale d'Instituteurs : Elèves-mouderres | 0 | 0 | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 | 0
+Ecole Normale d'Instituteurs : Ecole d'application | 74 | 3 | 58 | 0 | 0 | 0 | 3 | 1 | 4 | 0 | 0 | 0 | 139 | 4 | 0
+Ecole Jules Ferry : Cours secondaires | 0 | 369 | 0 | 0 | 0 | 77 | 0 | 19 | 0 | 5 | 0 | 7 | 0 | 477 | 841
+Ecole Jules Ferry : Classes élémentaires | 0 | 239 | 0 | 2 | 0 | 82 | 0 | 26 | 0 | 7 | 0 | 8 | 0 | 364 | 0
+Ecole Normale d'Institutrices : Elèves-maîtresses | 0 | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 293
+Ecole Normale d'Institutrices : Ecole d'application | 21 | 127 | 0 | 100 | 3 | 17 | 1 | 2 | 0 | 2 | 0 | 3 | 25 | 251 | 0
+TOTAUX | 1055 | 755 | 685 | 102 | 336 | 176 | 114 | 48 | 46 | 14 | 25 | 18 | 2261 | 1113 | 3374
+
+[libraries view=88 page=85 years=1913,1914]
+1° Bibliothèque publique de Tunis | 13254 | 14049 | 33265 | 31707
+2° Bibliothèque circulante | 231 | 156 | 464 | 304
+3° Bibliothèque populaire de Tunis | 3975 | 3909 | 11925 | 11727
+3° Bibliothèques populaires de l'intérieur | 12963 | 0 | 29920 | 0
+
+[arabic_courses view=88 page=85 years=1913,1914]
+Cours élémentaire d'arabe parlé : 1re année | 150 | 92
+Cours élémentaire d'arabe parlé : 2e année | 62 | 13
+Cours élémentaire d'arabe écrit : 1re année | 95 | 95
+Cours élémentaire d'arabe écrit : 2e année | 75 | 5
+Cours élémentaire d'arabe écrit : section indigène | 0 | 0
+Cours supérieur d'arabe écrit | 40 | 35
+
+[music_school view=88 page=85 year=1914]
+Nombre d'élèves inscrits | 77 | 0 | 17 | 8 | 3 | 6 | 111
+Classe de chant | 5 | 0 | 0 | 0 | 0 | 1 | 6
+Classe de piano | 43 | 0 | 15 | 6 | 3 | 4 | 71
+Classe de violon | 29 | 0 | 2 | 2 | 0 | 1 | 34
+
+[vocational view=96 page=100 year=1914]
+TUNIS : Ecole place Alfaouine | 63
+TUNIS : Ecole rue du Tribunal | 84
+TUNIS : Ecole rue du Trésor | 72
+TUNIS : Ecole place aux Moutons | 97
+TUNIS : Ecole rue El-Monastiri | 29
+TUNIS : Ecole rue Sidi-Essourdou | 4
+Béja | 15
+Bizerte | 4
+Gabès | 29
+Gafsa | 3
+Grombalia | 5
+Kairouan | 20
+Ksar-Hellal | 21
+Mahdia | 8
+Manouba | 4
+Menzel-bou-Zelfa | 4
+Metlaoui | 15
+Msaken | 1
+Potinville | 3
+Sfax | 27
+Souk-el-Arba | 6
+Sousse | 45
+Tabarka | 7
+Tébourba | 3
+TOTAL | 569
+
+[canteens view=96 page=101 years=1913,1914]
+Gratuites | 130071 | 119199
+Payantes | 39067 | 28621
+TOTAL | 169138 | 147820
+
+[population views=97 pages=102-103 year=1914]
+Ecoles primaires publiques | 3373 | 3072 | 9819 | 1050 | 1908 | 2654 | 3455 | 3431 | 983 | 704 | 110 | 142 | 19648 | 11053 | 30701
+Etablissements à personnalité civile | 1055 | 755 | 685 | 102 | 336 | 176 | 114 | 48 | 46 | 14 | 25 | 18 | 2261 | 1113 | 3374
+TOTAL de l'Enseignement public | 4428 | 3827 | 10504 | 1152 | 2244 | 2830 | 3569 | 3479 | 1029 | 718 | 135 | 160 | 21909 | 12166 | 34075
+Ecoles privées | 438 | 649 | 24 | 521 | 2175 | 1459 | 368 | 348 | 45 | 161 | 18 | 24 | 3068 | 3162 | 6230
+TOTAL GÉNÉRAL des établissements scolaires français publics et privés | 4866 | 4476 | 10528 | 1673 | 4419 | 4289 | 3937 | 3827 | 1074 | 879 | 153 | 184 | 24977 | 15328 | 40305
+COMPARAISON en 1911 | 4481 | 3738 | 7564 | 944 | 4030 | 3470 | 4050 | 3569 | 921 | 782 | 159 | 160 | 20905 | 12663 | 33568
+COMPARAISON en 1912 | 4496 | 4086 | 9477 | 1310 | 4141 | 3764 | 4045 | 3897 | 976 | 841 | 171 | 169 | 23306 | 14067 | 37373
+COMPARAISON en 1913 | 4749 | 4332 | 10661 | 1536 | 4347 | 4069 | 4053 | 4243 | 986 | 889 | 156 | 192 | 24952 | 15261 | 40213
+
+[quinquennial view=98 page=104]
+1885 | 1803 | 1168 | 2971 | 1334 | 349 | 1683 | 4654
+1890 | 5567 | 1679 | 7246 | 2484 | 1261 | 3745 | 10991
+1895 | 7625 | 1582 | 9207 | 3256 | 1478 | 4734 | 13941
+1900 | 8907 | 1819 | 10726 | 4700 | 1790 | 6490 | 17216
+1905 | 10799 | 2159 | 12958 | 6682 | 2119 | 8801 | 21759
+1910 | 17371 | 3101 | 20472 | 9516 | 2746 | 12262 | 32734
+1914 | 21884 | 3068 | 24952 | 12191 | 3162 | 15353 | 40305

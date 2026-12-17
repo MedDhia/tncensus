@@ -1,0 +1,45 @@
+# sgt1914 (bc6p06z32vj) jewish view 32 (p. 25) - transcribed from the page image
+# Note: no TOTAUX row printed in SGT 1914; footnote (1): "Le caïdat de Djemmal a été rattaché au caïdat de Monastir en 1911."
+years: 1910 1911 1912 1913 1914
+Tunis-Ville | 920 602 944 783 936 467 1027 559 938 548
+Tunis-Banlieue | 28 11 22 4 16 1 24 2 43 21
+Sousse-Ville | 111 55 88 59 95 56 103 22 99 62
+Sousse-Caïdat | 0 0 0 0 0 0 0 0 0 0
+Monastir | 29 24 33 27 22 15 28 18 29 17
+Kairouan | 14 4 13 21 11 6 24 10 21 10
+Djemmal | 0 0 0 0 0 0 0 0 0 0
+Mahdia | 1 1 9 16 7 2 9 0 10 3
+Bizerte | 14 7 35 24 39 17 36 22 38 21
+Cap-Bon | 16 13 10 21 13 9 40 14 64 31
+Djerba | 68 69 95 64 145 92 158 84 150 112
+Enfida | 0 0 1 0 1 0 1 0 1 0
+Béja | 0 0 14 6 14 5 15 4 30 14
+Mateur | 0 0 18 12 11 5 13 4 15 4
+Kef | 0 0 27 17 19 6 29 7 22 6
+Tadjerouine | 0 0 0 0 0 0 0 0 0 0
+Téboursouk | 0 0 0 0 0 0 1 0 0 0
+Sfax | 0 0 41 3 39 5 9 8 59 16
+Aïn-Draham | 0 0 0 0 0 0 0 0 0 0
+Djendouba | 0 0 1 1 0 0 0 0 2 0
+Regba | 0 0 0 0 0 0 0 0 0 0
+Ouled-bou-Salem | 0 0 1 1 1 0 1 1 2 0
+Zaghouan | 0 0 0 0 0 0 0 0 0 0
+Soliman | 0 0 12 9 12 6 10 15 12 5
+Medjez-el-Bab | 0 0 0 0 8 2 3 0 1 0
+Gafsa | 0 0 0 0 0 0 7 4 10 10
+Hammama | 0 0 0 0 0 0 0 0 0 0
+Tozeur | 0 0 0 0 0 0 8 3 6 0
+Ouerghemma | 0 0 0 0 0 0 29 11 9 4
+Ben-Gardane | 0 0 0 0 0 0 0 1 4 3
+Tatahouine | 0 0 0 0 0 0 2 1 12 5
+Zarzis | 0 0 0 0 0 0 2 0 12 9
+Matmata | 0 0 0 0 0 0 1 2 3 1
+Nefzaoua | 0 0 0 0 0 0 5 6 12 7
+Arad | 0 0 0 0 0 0 0 0 119 83
+Zlass | 0 0 0 0 0 0 0 0 0 0
+Ouled Ayar | 0 0 0 0 0 0 0 0 0 0
+Ouled Ooun | 0 0 0 0 0 0 0 0 0 0
+Skira | 0 0 0 0 0 0 0 0 0 0
+Souassi | 0 0 0 0 0 0 0 0 0 0
+Fraïchiches | 0 0 0 0 0 0 0 0 1 0
+Madjeurs | 0 0 0 0 0 0 0 0 0 0
