@@ -1,8 +1,16 @@
 {
  "muslim": {
-  "rows": 1000,
-  "checks": 212,
+  "rows": 1156,
+  "checks": 252,
   "failures": [
+   "sgt1916 1915 deaths column vs TOTAUX: cells sum to 29688, printed 29738",
+   "sgt1916 1916 deaths column vs TOTAUX: cells sum to 30041, printed 30935",
+   "sgt1917 1913 births column vs TOTAUX: cells sum to 38002, printed 37702",
+   "sgt1917 1915 deaths column vs TOTAUX: cells sum to 29738, printed 20738",
+   "sgt1917 1916 deaths column vs TOTAUX: cells sum to 30041, printed 30935",
+   "sgt1918 1914 births column vs TOTAUX: cells sum to 46564, printed 46264",
+   "sgt1918 1916 deaths column vs TOTAUX: cells sum to 30041, printed 30935",
+   "sgt1918 1918 births column vs TOTAUX: cells sum to 36831, printed 36861",
    "sgt1919 1916 deaths column vs TOTAUX: cells sum to 30041, printed 30935",
    "sgt1919 1918 births column vs TOTAUX: cells sum to 36831, printed 36861",
    "sgt1920 1916 births column vs TOTAUX: cells sum to 43875, printed 43925",
@@ -63,14 +71,98 @@
    "sgt1939 1936 births column vs TOTAUX: cells sum to 80829, printed 77829",
    "sgt1939 1938 births column vs TOTAUX: cells sum to 65979, printed 65679"
   ],
-  "compared": 3402,
+  "compared": 4058,
   "differences": [
+   [
+    "('Grombalia', 1913, 'births')",
+    "sgt1915",
+    "3105",
+    "sgt1917",
+    "3405"
+   ],
+   [
+    "('Grombalia', 1913, 'births')",
+    "sgt1916",
+    "3105",
+    "sgt1917",
+    "3405"
+   ],
+   [
+    "('Béja', 1914, 'births')",
+    "sgt1915",
+    "1129",
+    "sgt1918",
+    "1429"
+   ],
+   [
+    "('Béja', 1914, 'births')",
+    "sgt1916",
+    "1129",
+    "sgt1918",
+    "1429"
+   ],
+   [
+    "('Béja', 1914, 'births')",
+    "sgt1917",
+    "1129",
+    "sgt1918",
+    "1429"
+   ],
+   [
+    "('Béja', 1915, 'deaths')",
+    "sgt1916",
+    "932",
+    "sgt1919",
+    "982"
+   ],
+   [
+    "('Djerba', 1916, 'births')",
+    "sgt1916",
+    "1268",
+    "sgt1920",
+    "1263"
+   ],
+   [
+    "('Djerba', 1916, 'births')",
+    "sgt1917",
+    "1268",
+    "sgt1920",
+    "1263"
+   ],
+   [
+    "('Djerba', 1916, 'births')",
+    "sgt1918",
+    "1268",
+    "sgt1920",
+    "1263"
+   ],
    [
     "('Djerba', 1916, 'births')",
     "sgt1919",
     "1268",
     "sgt1920",
     "1263"
+   ],
+   [
+    "('Gafsa', 1916, 'births')",
+    "sgt1916",
+    "2681",
+    "sgt1920",
+    "2631"
+   ],
+   [
+    "('Gafsa', 1916, 'births')",
+    "sgt1917",
+    "2681",
+    "sgt1920",
+    "2631"
+   ],
+   [
+    "('Gafsa', 1916, 'births')",
+    "sgt1918",
+    "2681",
+    "sgt1920",
+    "2631"
    ],
    [
     "('Gafsa', 1916, 'births')",
@@ -81,10 +173,38 @@
    ],
    [
     "('Thala', 1916, 'births')",
+    "sgt1916",
+    "2098",
+    "sgt1920",
+    "2093"
+   ],
+   [
+    "('Thala', 1916, 'births')",
+    "sgt1917",
+    "2098",
+    "sgt1920",
+    "2093"
+   ],
+   [
+    "('Thala', 1916, 'births')",
+    "sgt1918",
+    "2098",
+    "sgt1920",
+    "2093"
+   ],
+   [
+    "('Thala', 1916, 'births')",
     "sgt1919",
     "2098",
     "sgt1920",
     "2093"
+   ],
+   [
+    "('Sousse', 1918, 'births')",
+    "sgt1918",
+    "6214",
+    "sgt1923",
+    "6244"
    ],
    [
     "('Sousse', 1918, 'births')",
@@ -171,6 +291,34 @@
     "4741"
    ],
    [
+    "('TOTAUX', 1915, 'deaths')",
+    "sgt1917",
+    "20738",
+    "sgt1919",
+    "29738"
+   ],
+   [
+    "('TOTAUX', 1916, 'births')",
+    "sgt1916",
+    "43935",
+    "sgt1920",
+    "43925"
+   ],
+   [
+    "('TOTAUX', 1916, 'births')",
+    "sgt1917",
+    "43935",
+    "sgt1920",
+    "43925"
+   ],
+   [
+    "('TOTAUX', 1916, 'births')",
+    "sgt1918",
+    "43935",
+    "sgt1920",
+    "43925"
+   ],
+   [
     "('TOTAUX', 1916, 'births')",
     "sgt1919",
     "43935",
@@ -180,9 +328,21 @@
   ]
  },
  "jewish": {
-  "rows": 1000,
-  "checks": 212,
+  "rows": 1156,
+  "checks": 252,
   "failures": [
+   "sgt1915 1911 deaths column vs TOTAUX: cells sum to 1098, printed 1068",
+   "sgt1915 1913 births column vs TOTAUX: cells sum to 1586, printed 1585",
+   "sgt1915 1914 births column vs TOTAUX: cells sum to 1723, printed 1724",
+   "sgt1915 1915 births column vs TOTAUX: cells sum to 1758, printed 1818",
+   "sgt1916 1915 births column vs TOTAUX: cells sum to 1758, printed 1818",
+   "sgt1917 1914 births column vs TOTAUX: cells sum to 1727, printed 1724",
+   "sgt1917 1915 births column vs TOTAUX: cells sum to 1758, printed 1818",
+   "sgt1917 1917 deaths column vs TOTAUX: cells sum to 1207, printed 1206",
+   "sgt1918 1914 births column vs TOTAUX: cells sum to 1727, printed 1724",
+   "sgt1918 1915 births column vs TOTAUX: cells sum to 1758, printed 1818",
+   "sgt1918 1917 births column vs TOTAUX: cells sum to 1852, printed 1860",
+   "sgt1918 1917 deaths column vs TOTAUX: cells sum to 1207, printed 1206",
    "sgt1919 1915 births column vs TOTAUX: cells sum to 1758, printed 1818",
    "sgt1919 1917 births column vs TOTAUX: cells sum to 1852, printed 1860",
    "sgt1919 1917 deaths column vs TOTAUX: cells sum to 1207, printed 1206",
@@ -197,8 +357,57 @@
    "sgt1938 1935 deaths column vs TOTAUX: cells sum to 964, printed 957",
    "sgt1939 1935 deaths column vs TOTAUX: cells sum to 964, printed 957"
   ],
-  "compared": 3402,
+  "compared": 4058,
   "differences": [
+   [
+    "('Thala', 1913, 'births')",
+    "sgt1915",
+    "1",
+    "sgt1917",
+    "0"
+   ],
+   [
+    "('Medjez-el-Bab', 1914, 'births')",
+    "sgt1915",
+    "1",
+    "sgt1918",
+    "4"
+   ],
+   [
+    "('Medjez-el-Bab', 1914, 'births')",
+    "sgt1916",
+    "1",
+    "sgt1918",
+    "4"
+   ],
+   [
+    "('Thala', 1914, 'births')",
+    "sgt1915",
+    "0",
+    "sgt1918",
+    "1"
+   ],
+   [
+    "('Kairouan', 1916, 'births')",
+    "sgt1916",
+    "11",
+    "sgt1920",
+    "14"
+   ],
+   [
+    "('Kairouan', 1916, 'births')",
+    "sgt1917",
+    "11",
+    "sgt1920",
+    "14"
+   ],
+   [
+    "('Kairouan', 1916, 'births')",
+    "sgt1918",
+    "11",
+    "sgt1920",
+    "14"
+   ],
    [
     "('Kairouan', 1916, 'births')",
     "sgt1919",
@@ -208,10 +417,45 @@
    ],
    [
     "('Territoires du Sud', 1916, 'births')",
+    "sgt1916",
+    "71",
+    "sgt1920",
+    "74"
+   ],
+   [
+    "('Territoires du Sud', 1916, 'births')",
+    "sgt1917",
+    "71",
+    "sgt1920",
+    "74"
+   ],
+   [
+    "('Territoires du Sud', 1916, 'births')",
+    "sgt1918",
+    "71",
+    "sgt1920",
+    "74"
+   ],
+   [
+    "('Territoires du Sud', 1916, 'births')",
     "sgt1919",
     "71",
     "sgt1920",
     "74"
+   ],
+   [
+    "('Gabès', 1917, 'births')",
+    "sgt1917",
+    "129",
+    "sgt1921",
+    "120"
+   ],
+   [
+    "('Gabès', 1917, 'births')",
+    "sgt1918",
+    "121",
+    "sgt1921",
+    "120"
    ],
    [
     "('Gabès', 1917, 'births')",
@@ -251,28 +495,28 @@
   ]
  },
  "marriages": {
-  "rows": 350,
+  "rows": 406,
   "checks": null,
   "failures": null,
   "compared": null,
   "differences": null
  },
  "births": {
-  "rows": 300,
+  "rows": 348,
   "checks": null,
   "failures": null,
   "compared": null,
   "differences": null
  },
  "deaths": {
-  "rows": 300,
+  "rows": 348,
   "checks": null,
   "failures": null,
   "compared": null,
   "differences": null
  },
  "mixed": {
-  "rows": 336,
+  "rows": 400,
   "checks": null,
   "failures": null,
   "compared": null,
@@ -280,8 +524,13 @@
  },
  "european": {
   "rows": null,
-  "checks": 706,
+  "checks": 884,
   "failures": [
+   "sgt1915 births 1915 male: nationalities vs subtotal: cells sum to 789, printed 791",
+   "sgt1916 marriages 1914: grooms vs printed total: cells sum to 436, printed 435",
+   "sgt1916 births 1915 male: nationalities vs subtotal: cells sum to 789, printed 791",
+   "sgt1917 births 1915 male: nationalities vs subtotal: cells sum to 789, printed 791",
+   "sgt1918 births 1915 male: nationalities vs subtotal: cells sum to 789, printed 791",
    "sgt1919 births 1915 male: nationalities vs subtotal: cells sum to 789, printed 791",
    "sgt1921 marriages 1921: grooms vs printed total: cells sum to 558, printed 1107",
    "sgt1922 marriages 1921: grooms vs printed total: cells sum to 558, printed 1107",
@@ -290,14 +539,49 @@
    "sgt1934 births 1933 female: nationalities vs subtotal: cells sum to 3038, printed 3008",
    "sgt1935 births 1933 male: nationalities vs subtotal: cells sum to 3262, printed 3362"
   ],
-  "compared": 1435,
+  "compared": 2091,
   "differences": [
+   [
+    "('marriages', 'Espagnols', 1914, 'groom')",
+    "sgt1916",
+    "1",
+    "sgt1918",
+    "0"
+   ],
+   [
+    "('marriages', 'Autres Européens', 1916, 'bride')",
+    "sgt1916",
+    "5",
+    "sgt1920",
+    "0"
+   ],
+   [
+    "('marriages', 'Autres Européens', 1916, 'bride')",
+    "sgt1917",
+    "5",
+    "sgt1920",
+    "0"
+   ],
+   [
+    "('marriages', 'Autres Européens', 1916, 'bride')",
+    "sgt1918",
+    "5",
+    "sgt1920",
+    "0"
+   ],
    [
     "('marriages', 'Autres Européens', 1916, 'bride')",
     "sgt1919",
     "None",
     "sgt1920",
     "0"
+   ],
+   [
+    "('deaths', 'Autres Européens', 1916, 'male')",
+    "sgt1916",
+    "1885",
+    "sgt1920",
+    "69"
    ],
    [
     "('marriages', 'Nationalité non signalée', 1920, 'bride')",
@@ -368,6 +652,13 @@
     "1",
     "sgt1935",
     "3"
+   ],
+   [
+    "('TOTAUX', 'deaths', 1916)",
+    "sgt1916",
+    "3992",
+    "sgt1920",
+    "2176"
    ],
    [
     "('TOTAUX', 'marriages', 1921)",

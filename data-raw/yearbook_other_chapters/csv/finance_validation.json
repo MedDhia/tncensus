@@ -391,9 +391,14 @@
   }
  },
  "finance_patente": {
-  "rows": 11100,
-  "checks": 1401,
+  "rows": 11490,
+  "checks": 1472,
   "failed": [
+   "sgt1918 Gafsa: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 418500, printed 418000 (difference -500)",
+   "sgt1918 Mateur: Nombre de patentables = sum of the classes: cells give 412, printed 413 (difference 1)",
+   "sgt1918 Mateur: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 519000, printed 544000 (difference 25000)",
+   "sgt1918 Totaux c6: Totaux = sum of the caïdats: cells give 132, printed 133 (difference 1)",
+   "sgt1918 Totaux montant: Totaux = sum of the caïdats: cells give 65751500, printed 65752000 (difference 500)",
    "sgt1919 Ouled-Aoun-Ouled-Ayar: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 327500, printed 477000 (difference 149500)",
    "sgt1919 Ouerghemma: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 653500, printed 653000 (difference -500)",
    "sgt1919 Sfax: Nombre de patentables = sum of the classes: cells give 2751, printed 2754 (difference 3)",
@@ -1084,6 +1089,7 @@
    "sgt1931 1931 1931 / Matmata / 3 = None (illegible)"
   ],
   "editions": [
+   "sgt1918",
    "sgt1919",
    "sgt1920",
    "sgt1921",
@@ -1104,6 +1110,7 @@
    "sgt1938"
   ],
   "read_on_image": {
+   "sgt1918": "every cell, native-resolution crops",
    "sgt1919": "every cell, native-resolution crops",
    "sgt1920": "every cell, native-resolution crops",
    "sgt1921": "every cell, native-resolution crops",
@@ -1125,9 +1132,19 @@
   }
  },
  "finance_taxe_personnelle": {
-  "rows": 2878,
-  "checks": 983,
+  "rows": 3718,
+  "checks": 1267,
   "failed": [
+   "sgt1915 p.127 (f74) taxe TOTAUX: Total des Européens = six nationalities: cells give 39819, printed 39809 (difference -10)",
+   "sgt1915 p.127 (f74) taxe TOTAUX it: Totaux = sum of the lines: cells give 24714, printed 24724 (difference 10)",
+   "sgt1916 p.127 (f75) taxe Gafsa: Total des Européens = six nationalities: cells give 800, printed 796 (difference -4)",
+   "sgt1916 p.127 (f75) taxe TOTAUX oth: Totaux = sum of the lines: cells give 1331, printed 1327 (difference -4)",
+   "sgt1917 p.129 (f75) taxe Sousse: Total des Européens = six nationalities: cells give 1510, printed 1508 (difference -2)",
+   "sgt1917 p.129 (f75) taxe TOTAUX gr: Totaux = sum of the lines: cells give 278, printed 276 (difference -2)",
+   "sgt1918 p.136 (f79) taxe Kairouan: Total des Européens = six nationalities: cells give 117, printed 118 (difference 1)",
+   "sgt1918 p.136 (f79) taxe Djelass: Total des Européens = six nationalities: cells give 105, printed 104 (difference -1)",
+   "sgt1918 p.136 (f79) taxe Kef: Total des Européens = six nationalities: cells give 389, printed 391 (difference 2)",
+   "sgt1918 p.136 (f79) taxe Tadjerouine: Total des Européens = six nationalities: cells give 979, printed 977 (difference -2)",
    "sgt1919 p.139 (f80) taxe L'Arad: Total des Européens = six nationalities: cells give 309, printed 312 (difference 3)",
    "sgt1919 p.139 (f80) taxe Sousse: Total des Européens = six nationalities: cells give 1258, printed 1288 (difference 30)",
    "sgt1919 p.139 (f80) taxe Totaux fr: Totaux = sum of the lines: cells give 7635, printed 7668 (difference 33)",
@@ -1236,6 +1253,10 @@
    "sgt1930 1930 1930 / Hemmama / italian = 41 (ocr_corrected)"
   ],
   "editions": [
+   "sgt1915",
+   "sgt1916",
+   "sgt1917",
+   "sgt1918",
    "sgt1919",
    "sgt1920",
    "sgt1921",
@@ -1252,6 +1273,10 @@
    "sgt1932"
   ],
   "read_on_image": {
+   "sgt1915": "every cell, native-resolution crops",
+   "sgt1916": "every cell, native-resolution crops",
+   "sgt1917": "every cell, native-resolution crops",
+   "sgt1918": "every cell, native-resolution crops",
    "sgt1919": "every cell, native-resolution crops",
    "sgt1920": "every cell, native-resolution crops",
    "sgt1921": "every cell, native-resolution crops",

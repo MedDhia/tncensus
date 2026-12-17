@@ -2,13 +2,13 @@
 
 *Municipal finances: receipts and expenditure of each commune.*
 
-Source: *Statistique générale de la Tunisie*, chapter II *Communes*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter II *Communes*, editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 28, f25; sgt1920 (`bc6p06xn9c2`): p. 28, f26; sgt1921 (`bc6p06x1hnq`): p. 28, f25; sgt1922 (`bpt6k9105649x`): p. 28, f52, p. 29, f53; sgt1923 (`bpt6k9105649x`): p. 28, f530; sgt1924 (`bpt6k9105649x`): p. 28, f1018; sgt1925 (`bpt6k9105650k`): p. 26, f50; sgt1926 (`bpt6k9105650k`): p. 34, f598; sgt1927 (`bpt6k91056510`): p. 34, f62; sgt1928 (`bpt6k91056510`): p. 34, f586; sgt1929 (`bpt6k9105652d`): p. 34, f62; sgt1930 (`bpt6k9105652d`): p. 34, f592; sgt1931 (`bc6p06z32h3`): p. 38, f55, p. 39, f55; sgt1932 (`bc6p06xpg03`): p. 38, f32; sgt1933 (`bc6p06xpt1j`): p. 24, f25; sgt1935 (`bpt6k9105653t`): p. 24, f44, p. 25, f45; sgt1936 (`bpt6k91056547`): p. 19, f30; sgt1937 (`bc6p06xjj40`): p. 19, f12; sgt1938 (`bc6p06xkf8q`): p. 19, f12; sgt1939 (`bpt6k9105739w`): p. 20, f26.
+Pages and views of the stored values: sgt1915 (`bc6p06xjjwk`): p. 26, f24; sgt1916 (`bc6p06xk9vb`): p. 26, f25; sgt1917 (`bc6p06xm9zn`): p. 28, f25; sgt1918 (`bc6p06xkhhr`): p. 28, f25; sgt1919 (`bc6p06x1hp2`): p. 28, f25; sgt1920 (`bc6p06xn9c2`): p. 28, f26; sgt1921 (`bc6p06x1hnq`): p. 28, f25; sgt1922 (`bpt6k9105649x`): p. 28, f52, p. 29, f53; sgt1923 (`bpt6k9105649x`): p. 28, f530; sgt1924 (`bpt6k9105649x`): p. 28, f1018; sgt1925 (`bpt6k9105650k`): p. 26, f50; sgt1926 (`bpt6k9105650k`): p. 34, f598; sgt1927 (`bpt6k91056510`): p. 34, f62; sgt1928 (`bpt6k91056510`): p. 34, f586; sgt1929 (`bpt6k9105652d`): p. 34, f62; sgt1930 (`bpt6k9105652d`): p. 34, f592; sgt1931 (`bc6p06z32h3`): p. 38, f55, p. 39, f55; sgt1932 (`bc6p06xpg03`): p. 38, f32; sgt1933 (`bc6p06xpt1j`): p. 24, f25; sgt1935 (`bpt6k9105653t`): p. 24, f44, p. 25, f45; sgt1936 (`bpt6k91056547`): p. 19, f30; sgt1937 (`bc6p06xjj40`): p. 19, f12; sgt1938 (`bc6p06xkf8q`): p. 19, f12; sgt1939 (`bpt6k9105739w`): p. 20, f26.
 
 Transcriptions: `../transcribed/communes_<edition>.txt`, section `@budget`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_communes.py build`. Per-check output: `communes_validation.json`.
 
-Rows: 2836. Years: 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938.
+Rows: 3406. Years: 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938.
 
 Unit: francs (French/Tunisian franc), as printed, centimes kept.
 
@@ -42,10 +42,52 @@ Failed total checks (below) were re-read on the images; most are repeated identi
 
 ## Validation
 
-- Checks against printed totals: 192; passed: 56; failed: 136.
+- Checks against printed totals: 237; passed: 59; failed: 178.
 
 Failed checks (printed values kept):
 
+  - sgt1915 p.26 rec_1908: communes vs TOTAUX: cells give 6598182.35, printed 6597182.08 (difference -1000.27)
+  - sgt1915 p.26 dep_1908: communes vs TOTAUX: cells give 4557764.36, printed 4532539.36 (difference -25225.00)
+  - sgt1915 p.26 rec_1909: communes vs TOTAUX: cells give 6830196.69, printed 6830153.69 (difference -43.00)
+  - sgt1915 p.26 dep_1909: communes vs TOTAUX: cells give 4669935.08, printed 4660974.08 (difference -8961.00)
+  - sgt1915 p.26 rec_1910: communes vs TOTAUX: cells give 9787383.33, printed 9786573.03 (difference -810.30)
+  - sgt1915 p.26 dep_1910: communes vs TOTAUX: cells give 7991376.49, printed 7991236.39 (difference -140.10)
+  - sgt1915 p.26 rec_1911: communes vs TOTAUX: cells give 7621256.76, printed 7630310.14 (difference 9053.38)
+  - sgt1915 p.26 dep_1911: communes vs TOTAUX: cells give 5856893.68, printed 5826092.43 (difference -30801.25)
+  - sgt1915 p.26 rec_1912: communes vs TOTAUX: cells give 8606758.42, printed 8739468.42 (difference 132710.00)
+  - sgt1915 p.26 dep_1912: communes vs TOTAUX: cells give 5403484.86, printed 5403514.86 (difference 30.00)
+  - sgt1915 p.26 rec_1913: communes vs TOTAUX: cells give 9275814.05, printed 9375142.74 (difference 99328.69)
+  - sgt1915 p.26 dep_1913: communes vs TOTAUX: cells give 6125037.15, printed 6125037.66 (difference 0.51)
+  - sgt1915 p.26 rec_1914: communes vs TOTAUX: cells give 10960945.62, printed 10869698.56 (difference -91247.06)
+  - sgt1915 p.26 dep_1914: communes vs TOTAUX: cells give 7985392.32, printed 7967159.62 (difference -18232.70)
+  - sgt1915 p.26 rec_1915: communes vs TOTAUX: cells give 8703406.41, printed 8703405.32 (difference -1.09)
+  - sgt1915 p.26 dep_1915: communes vs TOTAUX: cells give 5483002.80, printed 5479527.90 (difference -3474.90)
+  - sgt1916 p.26 rec_1912: communes vs TOTAUX: cells give 8709438.42, printed 8709468.42 (difference 30.00)
+  - sgt1916 p.26 rec_1913: communes vs TOTAUX: cells give 9275143.08, printed 9375142.74 (difference 99999.66)
+  - sgt1916 p.26 dep_1913: communes vs TOTAUX: cells give 6125037.27, printed 6125037.66 (difference 0.39)
+  - sgt1916 p.26 rec_1914: communes vs TOTAUX: cells give 10947855.62, printed 10860698.56 (difference -87157.06)
+  - sgt1916 p.26 dep_1914: communes vs TOTAUX: cells give 7985092.32, printed 7967159.62 (difference -17932.70)
+  - sgt1916 p.26 rec_1915: communes vs TOTAUX: cells give 8703706.41, printed 8703405.32 (difference -301.09)
+  - sgt1916 p.26 dep_1915: communes vs TOTAUX: cells give 5483092.80, printed 5479527.90 (difference -3564.90)
+  - sgt1916 p.26 rec_1916: communes vs TOTAUX: cells give 9925328.19, printed 9925029.19 (difference -299.00)
+  - sgt1917 p.28 rec_1913: communes vs TOTAUX: cells give 9275141.78, printed 9375142.74 (difference 100000.96)
+  - sgt1917 p.28 dep_1913: communes vs TOTAUX: cells give 6125037.27, printed 6125037.66 (difference 0.39)
+  - sgt1917 p.28 rec_1914: communes vs TOTAUX: cells give 10947855.62, printed 10860698.56 (difference -87157.06)
+  - sgt1917 p.28 dep_1914: communes vs TOTAUX: cells give 7985092.32, printed 7967159.62 (difference -17932.70)
+  - sgt1917 p.28 rec_1915: communes vs TOTAUX: cells give 8703706.41, printed 8703405.32 (difference -301.09)
+  - sgt1917 p.28 dep_1915: communes vs TOTAUX: cells give 5483392.80, printed 5479527.90 (difference -3864.90)
+  - sgt1917 p.28 rec_1916: communes vs TOTAUX: cells give 9925329.19, printed 9925029.19 (difference -300.00)
+  - sgt1917 p.28 dep_1916: communes vs TOTAUX: cells give 5572576.99, printed 5572576.69 (difference -0.30)
+  - sgt1917 p.28 rec_1917: communes vs TOTAUX: cells give 9299238.24, printed 9299337.24 (difference 99.00)
+  - sgt1918 p.28 rec_1914: communes vs TOTAUX: cells give 10947855.62, printed 10869698.56 (difference -78157.06)
+  - sgt1918 p.28 dep_1914: communes vs TOTAUX: cells give 7985092.41, printed 7967159.62 (difference -17932.79)
+  - sgt1918 p.28 rec_1915: communes vs TOTAUX: cells give 8703406.41, printed 8703405.32 (difference -1.09)
+  - sgt1918 p.28 dep_1915: franc parts give 5483121.3 (+ up to 37.62 hidden centimes), printed 5479527.9
+  - sgt1918 p.28 rec_1916: communes vs TOTAUX: cells give 9934029.21, printed 9925029.19 (difference -9000.02)
+  - sgt1918 p.28 dep_1916: communes vs TOTAUX: cells give 5563577.19, printed 5572576.69 (difference 8999.50)
+  - sgt1918 p.28 rec_1917: communes vs TOTAUX: cells give 9299238.24, printed 9299337.24 (difference 99.00)
+  - sgt1918 p.28 rec_1918: communes vs TOTAUX: cells give 9963031.09, printed 9863021.19 (difference -100009.90)
+  - sgt1918 p.28 dep_1918: communes vs TOTAUX: cells give 5119988.20, printed 5118988.23 (difference -999.97)
   - sgt1919 p.28 rec_1915: communes vs TOTAUX: cells give 8703406.41, printed 8703405.32 (difference -1.09)
   - sgt1919 p.28 dep_1915: communes vs TOTAUX: cells give 5483122.80, printed 5479527.90 (difference -3594.90)
   - sgt1919 p.28 rec_1916: communes vs TOTAUX: cells give 9934029.21, printed 9925029.19 (difference -9000.02)
@@ -183,10 +225,60 @@ Failed checks (printed values kept):
   - sgt1939 p.20 rec_1938: communes vs TOTAUX: cells give 117541294.62, printed 117241294.62 (difference -300000.00)
   - sgt1939 p.20 dep_1938: communes vs TOTAUX: cells give 88819091.39, printed 88819085.39 (difference -6.00)
 
-- Overlapping printings: 8329 cell comparisons between editions; 279 differences.
+- Overlapping printings: 9535 cell comparisons between editions; 329 differences.
 
 | year | commune | column | edition | printed | latest edition | printed |
 |---|---|---|---|---|---|---|
+| 1912 | Kairouan | rec | sgt1915 | 252506.52 | sgt1916 | 352506.52 |
+| 1912 | Sousse | rec | sgt1915 | 497586.77 | sgt1916 | 497566.77 |
+| 1912 | Tunis | dep | sgt1915 | 3174058.50 | sgt1916 | 3174088.50 |
+| 1913 | Kef (Le) | rec | sgt1915 | 40878.45 | sgt1917 | 40878.15 |
+| 1913 | Maxula-Radès | dep | sgt1915 | 53652.90 | sgt1917 | 53652.99 |
+| 1913 | Philippe-Thomas | rec | sgt1915 | 15558.94 | sgt1917 | 15858.94 |
+| 1913 | Saint-Germain | rec | sgt1915 | 10921.26 | sgt1917 | 10925.26 |
+| 1913 | Saint-Germain | rec | sgt1916 | 10926.26 | sgt1917 | 10925.26 |
+| 1913 | Sidi-Bou-Saïd | dep | sgt1915 | 8473.33 | sgt1916 | 8473.36 |
+| 1913 | Téboursouk | rec | sgt1915 | 30854.61 | sgt1917 | 30864.61 |
+| 1913 | Tozeur | rec | sgt1915 | 21945.72 | sgt1917 | 20945.72 |
+| 1913 | Tunis | rec | sgt1915 | 4616440.18 | sgt1917 | 4616449.18 |
+| 1913 | Tunis | rec | sgt1916 | 4616449.48 | sgt1917 | 4616449.18 |
+| 1913 | Zaghouan | rec | sgt1915 | 14821.11 | sgt1917 | 14826.11 |
+| 1913 | Zarzis | rec | sgt1915 | 19474.63 | sgt1917 | 19474.66 |
+| 1914 | Gabès | rec | sgt1915 | 99811.47 | sgt1918 | 90811.47 |
+| 1914 | Mahdia | dep | sgt1915 | 41437.81 | sgt1918 | 41137.81 |
+| 1914 | Mahdia | rec | sgt1915 | 59980.91 | sgt1918 | 50980.91 |
+| 1914 | Maxula-Radès | rec | sgt1915 | 33182.06 | sgt1918 | 38182.06 |
+| 1914 | Monastir | dep | sgt1915 | 31853.13 | sgt1918 | 39767.69 |
+| 1914 | Monastir | dep | sgt1916 | 39767.60 | sgt1918 | 39767.69 |
+| 1914 | Monastir | dep | sgt1917 | 39767.60 | sgt1918 | 39767.69 |
+| 1914 | Souk-El-Arba | dep | sgt1915 | 39767.60 | sgt1918 | 31853.13 |
+| 1914 | Tozeur | rec | sgt1915 | 30893.23 | sgt1918 | 30803.23 |
+| 1915 | Gabès | dep | sgt1915 | 36006.21 | sgt1919 | 36096.21 |
+| 1915 | Ghardimaou | rec | sgt1916 | 7474.46 | sgt1919 | 7174.46 |
+| 1915 | Ghardimaou | rec | sgt1917 | 7474.46 | sgt1919 | 7174.46 |
+| 1915 | Nabeul | dep | sgt1915 | 40465.92 | sgt1919 | 40495.92 |
+| 1915 | Nabeul | dep | sgt1916 | 40465.92 | sgt1919 | 40495.92 |
+| 1915 | Nabeul | dep | sgt1917 | 40465.92 | sgt1919 | 40495.92 |
+| 1915 | Zarzis | dep | sgt1917 | 11497.76 | sgt1919 | 11197.76 |
+| 1916 | Bardo (Le) | rec | sgt1916 | 11493.48 | sgt1920 | 11193.48 |
+| 1916 | Bardo (Le) | rec | sgt1917 | 11493.48 | sgt1920 | 11193.48 |
+| 1916 | Kairouan | dep | sgt1918 | 138968.69 | sgt1920 | 138968.09 |
+| 1916 | Kef (Le) | dep | sgt1916 | 50147.81 | sgt1920 | 50147.84 |
+| 1916 | Kef (Le) | dep | sgt1917 | 50147.81 | sgt1920 | 50147.84 |
+| 1916 | Kef (Le) | dep | sgt1918 | 50147.81 | sgt1920 | 50147.84 |
+| 1916 | Nabeul | rec | sgt1916 | 60063.86 | sgt1920 | 69063.86 |
+| 1916 | Nabeul | rec | sgt1917 | 60063.86 | sgt1920 | 69063.86 |
+| 1916 | Philippe-Thomas | rec | sgt1916 | 15489.46 | sgt1920 | 15489.48 |
+| 1916 | Philippe-Thomas | rec | sgt1917 | 15489.46 | sgt1920 | 15489.48 |
+| 1916 | Sfax | dep | sgt1916 | 1789018.47 | sgt1920 | 1780018.47 |
+| 1916 | Sfax | dep | sgt1917 | 1789018.47 | sgt1920 | 1780018.47 |
+| 1916 | Tébourba | dep | sgt1917 | 25923.50 | sgt1920 | 2923.50 |
+| 1916 | Tébourba | dep | sgt1918 | 25923.50 | sgt1920 | 2923.50 |
+| 1916 | Souk-El-Khemis | dep | sgt1918 | 15158.47 | sgt1920 | 15158.57 |
+| 1916 | Souk-El-Khemis | rec | sgt1916 | 23105.24 | sgt1920 | 23106.24 |
+| 1916 | Ariana (El) | dep | sgt1917 | 10913.46 | sgt1920 | 10913.16 |
+| 1918 | Ghardimaou | rec | sgt1918 | 10953.80 | sgt1922 | 10053.80 |
+| 1918 | Mahdia | dep | sgt1918 | 37178.95 | sgt1922 | 37178.93 |
 | 1918 | Souk-el-Khemis | dep | sgt1921 | 10845.98 | sgt1922 | 40845.98 |
 | 1919 | Ghardimaou | dep | sgt1919 | 6105.65 | sgt1923 | 6105.50 |
 | 1919 | Ghardimaou | dep | sgt1920 | 6105.65 | sgt1923 | 6105.50 |
@@ -228,7 +320,6 @@ Failed checks (printed values kept):
 | 1929 | Béja | dep | sgt1932 | 1043490.? | sgt1933 | 1043426.91 |
 | 1929 | Ben-Gardane | dep | sgt1932 | 52305.? | sgt1933 | 52303.64 |
 | 1929 | Bizerte | dep | sgt1932 | 1504338.? | sgt1933 | 1504335.04 |
-| 1929 | Carthage | dep | sgt1932 | 248394.? | sgt1933 | 248383.47 |
 | 1929 | Djerba | dep | sgt1932 | 200138.? | sgt1933 | 200121.50 |
 | 1929 | Ferryville | dep | sgt1932 | 525686.? | sgt1933 | 525680.16 |
 | 1929 | Gafsa | dep | sgt1932 | 162880.? | sgt1933 | 162882.53 |
@@ -239,12 +330,10 @@ Failed checks (printed values kept):
 | 1929 | Marsa (La) | dep | sgt1932 | 492684.? | sgt1933 | 492686.19 |
 | 1929 | Maxula-Radès | dep | sgt1932 | 194901.? | sgt1933 | 194905.70 |
 | 1929 | Médenine | dep | sgt1932 | 73967.? | sgt1933 | 73963.21 |
-| 1929 | Medjez-el-Bab | dep | sgt1932 | 224087.? | sgt1933 | 224081.12 |
 | 1929 | Monastir | dep | sgt1932 | 161473.? | sgt1933 | 161477.14 |
 | 1929 | Nabeul | dep | sgt1932 | 297914.? | sgt1933 | 297219.38 |
 | 1929 | Philippe-Thomas | dep | sgt1932 | 11906.? | sgt1933 | 11943.74 |
 | 1929 | Sfax | dep | sgt1932 | 3337371.? | sgt1933 | 3337379.24 |
-| 1929 | Sidi-bou-Saïd | dep | sgt1932 | 138834.? | sgt1933 | 138827.42 |
 | 1929 | Sousse | dep | sgt1932 | 2060650.? | sgt1933 | 2060697.10 |
 | 1929 | Tabarka | dep | sgt1932 | 54855.? | sgt1933 | 54684.85 |
 | 1929 | Thala | dep | sgt1932 | 45324.? | sgt1933 | 45328.82 |
@@ -252,6 +341,9 @@ Failed checks (printed values kept):
 | 1929 | Tunis | dep | sgt1932 | 28402546.? | sgt1933 | 28402574.62 |
 | 1929 | Zaghouan | dep | sgt1932 | 79092.? | sgt1933 | 79035.09 |
 | 1929 | Zarzis | dep | sgt1932 | 74797.? | sgt1933 | 74709.88 |
+| 1929 | Medjez-el-Bab | dep | sgt1932 | 224087.? | sgt1933 | 224081.12 |
+| 1929 | Sidi-bou-Saïd | dep | sgt1932 | 138834.? | sgt1933 | 138827.42 |
+| 1929 | Carthage | dep | sgt1932 | 248394.? | sgt1933 | 248383.47 |
 | 1929 | Souk-el-Arba | dep | sgt1932 | 255464.? | sgt1933 | 255430.68 |
 | 1929 | Nefta | dep | sgt1932 | 109356.? | sgt1933 | 109286.11 |
 | 1929 | Syndicat des Communes de la Banlieue Nord de Tunis | dep | sgt1932 | 2418.? | sgt1933 | 2411.02 |
@@ -278,7 +370,6 @@ Failed checks (printed values kept):
 | 1930 | Béja | dep | sgt1933 | 666935 | sgt1935 | 666935.84 |
 | 1930 | Ben-Gardane | dep | sgt1933 | 67379 | sgt1935 | 67379.45 |
 | 1930 | Bizerte | dep | sgt1933 | 1808743 | sgt1935 | 1808743.52 |
-| 1930 | Carthage | dep | sgt1933 | 415059 | sgt1935 | 415059.28 |
 | 1930 | Djerba | dep | sgt1933 | 215481 | sgt1935 | 215481.25 |
 | 1930 | Ferryville | dep | sgt1933 | 725774 | sgt1935 | 725774.52 |
 | 1930 | Gabès | dep | sgt1933 | 577123 | sgt1935 | 577123.14 |
@@ -293,14 +384,12 @@ Failed checks (printed values kept):
 | 1930 | Mateur | dep | sgt1933 | 792899 | sgt1935 | 792899.56 |
 | 1930 | Maxula-Radès | dep | sgt1933 | 377241 | sgt1935 | 377241.03 |
 | 1930 | Médenine | dep | sgt1933 | 94807 | sgt1935 | 94807.03 |
-| 1930 | Medjez-el-Bab | dep | sgt1933 | 170050 | sgt1935 | 170050.02 |
 | 1930 | Monastir | dep | sgt1932 | 220865.04 | sgt1935 | 226855.04 |
 | 1930 | Monastir | dep | sgt1933 | 226855 | sgt1935 | 226855.04 |
 | 1930 | Philippe-Thomas | dep | sgt1933 | 14075 | sgt1935 | 14075.77 |
 | 1930 | Saint-Germain | dep | sgt1933 | 210661 | sgt1935 | 210661.48 |
 | 1930 | Saint-Germain | rec | sgt1932 | 283895.44 | sgt1935 | 283895.46 |
 | 1930 | Sfax | dep | sgt1933 | 3468776 | sgt1935 | 3468776.86 |
-| 1930 | Sidi-bou-Saïd | dep | sgt1933 | 150602 | sgt1935 | 150602.15 |
 | 1930 | Sousse | dep | sgt1933 | 2466430 | sgt1935 | 2466430.68 |
 | 1930 | Tabarka | dep | sgt1933 | 198536 | sgt1935 | 198536.35 |
 | 1930 | Thala | dep | sgt1933 | 50228 | sgt1935 | 50228.32 |
@@ -308,6 +397,9 @@ Failed checks (printed values kept):
 | 1930 | Tunis | dep | sgt1933 | 54921346 | sgt1935 | 54921346.52 |
 | 1930 | Zaghouan | dep | sgt1933 | 52781 | sgt1935 | 52781.56 |
 | 1930 | Zarzis | dep | sgt1933 | 64031 | sgt1935 | 64031.46 |
+| 1930 | Medjez-el-Bab | dep | sgt1933 | 170050 | sgt1935 | 170050.02 |
+| 1930 | Sidi-bou-Saïd | dep | sgt1933 | 150602 | sgt1935 | 150602.15 |
+| 1930 | Carthage | dep | sgt1933 | 415059 | sgt1935 | 415059.28 |
 | 1930 | Souk-el-Arba | dep | sgt1933 | 611938 | sgt1935 | 611938.76 |
 | 1930 | Nefta | dep | sgt1933 | 37067 | sgt1935 | 37067.91 |
 | 1930 | Syndicat des Communes de la Banlieue Nord de Tunis | dep | sgt1933 | 1742 | sgt1935 | 1742.40 |
@@ -604,7 +696,6 @@ Failed checks (printed values kept):
   - sgt1935 1931 Béja expenditure = NA (franc part 1285522) (illegible)
   - sgt1935 1931 Ben-Gardane expenditure = NA (franc part 131961) (illegible)
   - sgt1935 1931 Bizerte expenditure = NA (franc part 2362015) (illegible)
-  - sgt1935 1931 Carthage expenditure = NA (franc part 391553) (illegible)
   - sgt1935 1931 Djerba expenditure = NA (franc part 240559) (illegible)
   - sgt1935 1931 Ferryville expenditure = NA (franc part 700099) (illegible)
   - sgt1935 1931 Gabès expenditure = NA (franc part 659451) (illegible)
@@ -619,13 +710,11 @@ Failed checks (printed values kept):
   - sgt1935 1931 Mateur expenditure = NA (franc part 560543) (illegible)
   - sgt1935 1931 Maxula-Radès expenditure = NA (franc part 264935) (illegible)
   - sgt1935 1931 Médenine expenditure = NA (franc part 104844) (illegible)
-  - sgt1935 1931 Medjez-el-Bab expenditure = NA (franc part 104927) (illegible)
   - sgt1935 1931 Monastir expenditure = NA (franc part 181636) (illegible)
   - sgt1935 1931 Nabeul expenditure = NA (franc part 365858) (illegible)
   - sgt1935 1931 Philippe-Thomas expenditure = NA (franc part 20636) (illegible)
   - sgt1935 1931 Saint-Germain expenditure = NA (franc part 84995) (illegible)
   - sgt1935 1931 Sfax expenditure = NA (franc part 4794601) (illegible)
-  - sgt1935 1931 Sidi-bou-Saïd expenditure = NA (franc part 134356) (illegible)
   - sgt1935 1931 Sousse expenditure = NA (franc part 2429842) (illegible)
   - sgt1935 1931 Tabarka expenditure = NA (franc part 236369) (illegible)
   - sgt1935 1931 Thala expenditure = NA (franc part 74445) (illegible)
@@ -633,6 +722,9 @@ Failed checks (printed values kept):
   - sgt1935 1931 Tunis expenditure = NA (franc part 34472540) (illegible)
   - sgt1935 1931 Zaghouan expenditure = NA (franc part 159098) (illegible)
   - sgt1935 1931 Zarzis expenditure = NA (franc part 83236) (illegible)
+  - sgt1935 1931 Medjez-el-Bab expenditure = NA (franc part 104927) (illegible)
+  - sgt1935 1931 Sidi-bou-Saïd expenditure = NA (franc part 134356) (illegible)
+  - sgt1935 1931 Carthage expenditure = NA (franc part 391553) (illegible)
   - sgt1935 1931 Souk-el-Arba expenditure = NA (franc part 720534) (illegible)
   - sgt1935 1931 Nefta expenditure = NA (franc part 41366) (illegible)
   - sgt1935 1931 Syndicat des Communes de la Banlieue Nord de Tunis expenditure = NA (franc part 1248) (illegible)

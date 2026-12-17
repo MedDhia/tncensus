@@ -1,8 +1,11 @@
 {
  "communes_electricity_1922_1927": {
-  "rows": 759,
-  "checks": 272,
+  "rows": 847,
+  "checks": 304,
   "failed": [
+   "sgt1917 p.39 Sousse: kwh_p + kwh_pub vs kwh_t: cells give 224900, printed 174900 (difference -50000)",
+   "sgt1918 p.38 Bizerte: pw_l + pw_o vs pw_t: cells give 2007, printed 2070 (difference 63)",
+   "sgt1918 p.39 Bizerte: rec_p + rec_v vs rec_t: cells give 127302.45, printed 130302.45 (difference 3000.00)",
    "sgt1920 p.39 Bizerte: rec_p + rec_v vs rec_t: cells give 274905.50, printed 274945.50 (difference 40.00)",
    "sgt1920 p.39 La Goulette: rec_p + rec_v vs rec_t: cells give 81348.42, printed 81347.52 (difference -0.90)",
    "sgt1921 p.38 Ferryville: pw_l + pw_o vs pw_t: cells give 500, printed 0 (difference -500)",
@@ -22,6 +25,16 @@
    "sgt1927 p.51 Gabès: kwh_p + kwh_pub vs kwh_t: cells give 20031, printed 20631 (difference 600)"
   ],
   "by_edition": {
+   "sgt1917": {
+    "rows": 44,
+    "checks": 16,
+    "failed": 1
+   },
+   "sgt1918": {
+    "rows": 44,
+    "checks": 16,
+    "failed": 2
+   },
    "sgt1919": {
     "rows": 55,
     "checks": 20,

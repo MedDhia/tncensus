@@ -2,13 +2,13 @@
 
 *Proceeds of taxes and fines.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Justice*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Justice*, editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 70, f46; sgt1920 (`bc6p06xn9c2`): p. 70, f47; sgt1921 (`bc6p06x1hnq`): p. 70, f46; sgt1922 (`bpt6k9105649x`): p. 70, f94; sgt1923 (`bpt6k9105649x`): p. 79, f577; sgt1924 (`bpt6k9105649x`): p. 77, f1067; sgt1925 (`bpt6k9105650k`): p. 79, f103; sgt1926 (`bpt6k9105650k`): p. 89, f653; sgt1927 (`bpt6k91056510`): p. 91, f115; sgt1928 (`bpt6k91056510`): p. 87, f639; sgt1929 (`bpt6k9105652d`): p. 89, f117; sgt1930 (`bpt6k9105652d`): p. 93, f651; sgt1931 (`bc6p06z32h3`): p. 99, f103; sgt1932 (`bc6p06xpg03`): p. 99, f62; sgt1933 (`bc6p06xpt1j`): p. 69, f47; sgt1934 (`bc6p06xk6pp`): p. 65, f45; sgt1935 (`bpt6k9105653t`): p. 59, f79; sgt1936 (`bpt6k91056547`): p. 46, f57; sgt1937 (`bc6p06xjj40`): p. 46, f26; sgt1938 (`bc6p06xkf8q`): p. 44, f25; sgt1939 (`bpt6k9105739w`): p. 46, f52.
+Pages and views of the stored values: sgt1915 (`bc6p06xjjwk`): p. 64, f43; sgt1916 (`bc6p06xk9vb`): p. 64, f44; sgt1917 (`bc6p06xm9zn`): p. 68, f45; sgt1918 (`bc6p06xkhhr`): p. 70, f46; sgt1919 (`bc6p06x1hp2`): p. 70, f46; sgt1920 (`bc6p06xn9c2`): p. 70, f47; sgt1921 (`bc6p06x1hnq`): p. 70, f46; sgt1922 (`bpt6k9105649x`): p. 70, f94; sgt1923 (`bpt6k9105649x`): p. 79, f577; sgt1924 (`bpt6k9105649x`): p. 77, f1067; sgt1925 (`bpt6k9105650k`): p. 79, f103; sgt1926 (`bpt6k9105650k`): p. 89, f653; sgt1927 (`bpt6k91056510`): p. 91, f115; sgt1928 (`bpt6k91056510`): p. 87, f639; sgt1929 (`bpt6k9105652d`): p. 89, f117; sgt1930 (`bpt6k9105652d`): p. 93, f651; sgt1931 (`bc6p06z32h3`): p. 99, f103; sgt1932 (`bc6p06xpg03`): p. 99, f62; sgt1933 (`bc6p06xpt1j`): p. 69, f47; sgt1934 (`bc6p06xk6pp`): p. 65, f45; sgt1935 (`bpt6k9105653t`): p. 59, f79; sgt1936 (`bpt6k91056547`): p. 46, f57; sgt1937 (`bc6p06xjj40`): p. 46, f26; sgt1938 (`bc6p06xkf8q`): p. 44, f25; sgt1939 (`bpt6k9105739w`): p. 46, f52.
 
 Transcriptions: `../transcribed/justice_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_justice.py build`.
 
-Rows: 627. Years: 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
+Rows: 747. Years: 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Unit: francs, centimes kept (two decimals); printed » = 0.00.
 
@@ -36,10 +36,20 @@ The page-by-page survey of the chapter in every edition (every table found, with
 
 ## Validation
 
-- Checks against printed totals and identities: 284; passed: 251; failed: 33.
+- Checks against printed totals and identities: 344; passed: 301; failed: 43.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1915 p.64 (f43) tn_fees TOTAUX: total = registration_stamp_duties + chancery_stamp_duties + fines_proportional_duties: cells give 468759.21, printed 468759.41 (difference 0.20)
+  - sgt1915 p.64 (f43) tn_fees total: lines vs TOTAUX: cells give 468759.21, printed 468759.41 (difference 0.20)
+  - sgt1916 p.64 (f44) tn_fees Gabès: total = registration_stamp_duties + chancery_stamp_duties + fines_proportional_duties: cells give 23043.20, printed 23083.20 (difference 40.00)
+  - sgt1916 p.64 (f44) tn_fees TOTAUX: total = registration_stamp_duties + chancery_stamp_duties + fines_proportional_duties: cells give 579215.35, printed 579255.35 (difference 40.00)
+  - sgt1917 p.68 (f45) tn_fees Ouzara: total = registration_stamp_duties + chancery_stamp_duties + fines_proportional_duties: cells give 87580.50, printed 87780.50 (difference 200.00)
+  - sgt1917 p.68 (f45) tn_fees Sousse: total = registration_stamp_duties + chancery_stamp_duties + fines_proportional_duties: cells give 110753.21, printed 111753.21 (difference 1000.00)
+  - sgt1917 p.68 (f45) tn_fees Sfax: total = registration_stamp_duties + chancery_stamp_duties + fines_proportional_duties: cells give 42504.10, printed 42404.10 (difference -100.00)
+  - sgt1917 p.68 (f45) tn_fees TOTAUX: total = registration_stamp_duties + chancery_stamp_duties + fines_proportional_duties: cells give 578158.71, printed 579255.35 (difference 1096.64)
+  - sgt1917 p.68 (f45) tn_fees chancery_stamp_duties: lines vs TOTAUX: cells give 132228.65, printed 132428.65 (difference 200.00)
+  - sgt1917 p.68 (f45) tn_fees total: lines vs TOTAUX: cells give 579058.71, printed 579255.35 (difference 196.64)
   - sgt1919 p.70 (f46) tn_fees Ouzara: total = registration_stamp_duties + chancery_stamp_duties + fines_proportional_duties: cells give 76542.80, printed 79542.80 (difference 3000.00)
   - sgt1919 p.70 (f46) tn_fees Gafsa: total = registration_stamp_duties + chancery_stamp_duties + fines_proportional_duties: cells give 41519.39, printed 44219.39 (difference 2700.00)
   - sgt1919 p.70 (f46) tn_fees TOTAUX: total = registration_stamp_duties + chancery_stamp_duties + fines_proportional_duties: cells give 718348.57, printed 724048.57 (difference 5700.00)
@@ -84,6 +94,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (18 printings): sgt1919 f46, sgt1920 f47, sgt1921 f46, sgt1924 f1067, sgt1925 f103, sgt1926 f653, sgt1927 f115, sgt1928 f639, sgt1930 f651, sgt1931 f103, sgt1932 f62, sgt1933 f47, sgt1934 f45, sgt1935 f79, sgt1936 f57, sgt1937 f26, sgt1938 f25, sgt1939 f52.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (3 printings): sgt1922 f94, sgt1923 f577, sgt1929 f117 (Sousse to the end).
+- Read cell by cell on the page images (19 printings): sgt1918 f46, sgt1919 f46, sgt1920 f47, sgt1921 f46, sgt1924 f1067, sgt1925 f103, sgt1926 f653, sgt1927 f115, sgt1928 f639, sgt1930 f651, sgt1931 f103, sgt1932 f62, sgt1933 f47, sgt1934 f45, sgt1935 f79, sgt1936 f57, sgt1937 f26, sgt1938 f25, sgt1939 f52.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (6 printings): sgt1915 f43, sgt1916 f44, sgt1917 f45, sgt1922 f94, sgt1923 f577, sgt1929 f117 (Sousse to the end).
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 4.

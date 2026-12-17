@@ -2,13 +2,13 @@
 
 *Tribunal mixte (land registration court): cases and work of the court, by seat.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Propriété immobilière / Tribunal mixte / Propriété foncière*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Propriété immobilière / Tribunal mixte / Propriété foncière*, editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 81, f51; sgt1920 (`bc6p06xn9c2`): p. 81, f52; sgt1921 (`bc6p06x1hnq`): p. 81, f51; sgt1922 (`bpt6k9105649x`): p. 81, f105; sgt1923 (`bpt6k9105649x`): p. 87, f589; sgt1924 (`bpt6k9105649x`): p. 89, f1079; sgt1925 (`bpt6k9105650k`): p. 91, f115; sgt1926 (`bpt6k9105650k`): p. 102, f666; sgt1927 (`bpt6k91056510`): p. 100, f128; sgt1928 (`bpt6k91056510`): p. 100, f652; sgt1929 (`bpt6k9105652d`): p. 102, f130; sgt1930 (`bpt6k9105652d`): p. 106, f664; sgt1931 (`bc6p06z32h3`): p. 112, f114; sgt1935 (`bpt6k9105653t`): p. 72, f92; sgt1936 (`bpt6k91056547`): p. 52, f63; sgt1939 (`bpt6k9105739w`): p. 52, f58.
+Pages and views of the stored values: sgt1915 (`bc6p06xjjwk`): p. 73, f47; sgt1916 (`bc6p06xk9vb`): p. 73, f48; sgt1917 (`bc6p06xm9zn`): p. 77, f49; sgt1918 (`bc6p06xkhhr`): p. 81, f51; sgt1919 (`bc6p06x1hp2`): p. 81, f51; sgt1920 (`bc6p06xn9c2`): p. 81, f52; sgt1921 (`bc6p06x1hnq`): p. 81, f51; sgt1922 (`bpt6k9105649x`): p. 81, f105; sgt1923 (`bpt6k9105649x`): p. 87, f589; sgt1924 (`bpt6k9105649x`): p. 89, f1079; sgt1925 (`bpt6k9105650k`): p. 91, f115; sgt1926 (`bpt6k9105650k`): p. 102, f666; sgt1927 (`bpt6k91056510`): p. 100, f128; sgt1928 (`bpt6k91056510`): p. 100, f652; sgt1929 (`bpt6k9105652d`): p. 102, f130; sgt1930 (`bpt6k9105652d`): p. 106, f664; sgt1931 (`bc6p06z32h3`): p. 112, f114; sgt1935 (`bpt6k9105653t`): p. 72, f92; sgt1936 (`bpt6k91056547`): p. 52, f63; sgt1939 (`bpt6k9105739w`): p. 52, f58.
 
 Transcriptions: `../transcribed/property_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_property.py build`.
 
-Rows: 410. Years: 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1935, 1936, 1939.
+Rows: 496. Years: 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1935, 1936, 1939.
 
 Unit: number of cases (affaires, réquisitions), hearings, judgments, inspections, expert reports.
 
@@ -33,13 +33,13 @@ Failed checks, all printed errors confirmed on native-resolution crops: sgt1923 
 
 Continuity (comparison, not a check): cases pending at 31 December of year N−1 as printed by edition N against cases pending at 31 December as printed by edition N−1 (consecutive years only): see `property_validation.json` (`continuity`).
 
-Continuity: 26 comparisons, 3 differences: tunis: sgt1925 pending at 31 Dec 1925 = 1149, sgt1926 pending at the start = 1151; tunis: sgt1927 pending at 31 Dec 1927 = 1672, sgt1928 pending at the start = 1670; sousse: sgt1928 pending at 31 Dec 1928 = 342, sgt1929 pending at the start = 350.
+Continuity: 30 comparisons, 5 differences: tunis: sgt1918 pending at 31 Dec 1918 = 690, sgt1919 pending at the start = 778; sousse: sgt1918 pending at 31 Dec 1918 = 363, sgt1919 pending at the start = 368; tunis: sgt1925 pending at 31 Dec 1925 = 1149, sgt1926 pending at the start = 1151; tunis: sgt1927 pending at 31 Dec 1927 = 1672, sgt1928 pending at the start = 1670; sousse: sgt1928 pending at 31 Dec 1928 = 342, sgt1929 pending at the start = 350.
 
 Survey of the whole chapter in every edition: `property_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 236; passed: 227; failed: 9.
+- Checks against printed totals and identities: 287; passed: 278; failed: 9.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -59,6 +59,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (32 printings): sgt1919 f51, sgt1919 f51, sgt1920 f52, sgt1920 f52, sgt1921 f51, sgt1921 f51, sgt1922 f105, sgt1922 f105, sgt1923 f589, sgt1923 f589, sgt1924 f1079, sgt1924 f1079, sgt1925 f115, sgt1925 f115, sgt1926 f666, sgt1926 f666, sgt1927 f128, sgt1927 f128, sgt1928 f652, sgt1928 f652, sgt1929 f130, sgt1929 f130, sgt1930 f664, sgt1930 f664, sgt1931 f114, sgt1931 f114, sgt1935 f92, sgt1935 f92, sgt1936 f63, sgt1936 f63, sgt1939 f58, sgt1939 f58.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
+- Read cell by cell on the page images (34 printings): sgt1918 f51, sgt1918 f51, sgt1919 f51, sgt1919 f51, sgt1920 f52, sgt1920 f52, sgt1921 f51, sgt1921 f51, sgt1922 f105, sgt1922 f105, sgt1923 f589, sgt1923 f589, sgt1924 f1079, sgt1924 f1079, sgt1925 f115, sgt1925 f115, sgt1926 f666, sgt1926 f666, sgt1927 f128, sgt1927 f128, sgt1928 f652, sgt1928 f652, sgt1929 f130, sgt1929 f130, sgt1930 f664, sgt1930 f664, sgt1931 f114, sgt1931 f114, sgt1935 f92, sgt1935 f92, sgt1936 f63, sgt1936 f63, sgt1939 f58, sgt1939 f58.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (4 printings): sgt1915 f47, sgt1916 f48, sgt1917 f49, sgt1917 f49.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

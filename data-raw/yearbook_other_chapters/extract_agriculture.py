@@ -10,6 +10,7 @@ Source of truth: transcribed/agriculture_<edition>.txt (format in yb_tables.py).
 overlapping windows (cultures diverses) follow SPEC_ADDENDUM rule 4 (each year from the latest edition printing
 it, every other printing compared cell by cell); tables printed once per edition follow rule 5.
 """
+import re
 import sys
 from collections import defaultdict
 from decimal import Decimal
@@ -168,14 +169,33 @@ LAND_PART = {"a": "Superficie territoriale", "b": "Répartition en superficie pr
 LAND_TOTAL = {"b": "territoriale", "c": "productive", "d": "labourable"}
 
 
+LAND_ALIASES = {
+    "Superficie territoriale (km2)": "area_km2", "Habitants": "inhabitants", "population": "inhabitants",
+    "Densité": "density", "density_km2": "density",
+    "Superficie productive": "productive", "Superficie improductive": "unproductive",
+    "Terres labourables": "arable", "Prairies naturelles et pâturage": "meadows", "meadow": "meadows",
+    "Cultures arborescentes et arbustives": "tree_crops", "tree": "tree_crops",
+    "Bois et forêts": "forest",
+    "Terres de parcours et terres non cultivées productives": "rangeland", "range": "rangeland",
+    "Céréales": "cereals", "Prairies artificielles et autres cultures fourragères": "fodder",
+    "Plantes alimentaires": "food_plants", "food": "food_plants",
+    "Plantes industrielles": "industrial_plants", "ind": "industrial_plants",
+    "Productions diverses": "other_products", "other": "other_products",
+    "Jachères champs paturés": "fallow",
+}
+LAND_TOTALS = {"total", "Superficie territoriale", "Total superficie productive", "Total superficie labourable"}
+
+
 def cells_land(sec):
     out = []
     part = sec["table"][-1]
     for r in dl(sec):
-        p, item, item_fr, unit = LAND_ITEM[r["label"]]
+        if r["label"] in LAND_TOTALS:
+            continue
+        p, item, item_fr, unit = LAND_ITEM[LAND_ALIASES.get(r["label"], r["label"])]
         for c in sec["cols"]:
             cell = r["cells"][c]
-            if c == "value":
+            if c in ("value", "val"):
                 m, mfr, u = "value", "", unit
             elif c == "ha":
                 m, mfr, u = "area", "Hectares", "hectares"
@@ -193,6 +213,8 @@ def chk_land(sec):
         return
     rows = dl(sec)
     t = row(sec, "Total")
+    if t is None:
+        return
     CHK.eq(out, f"{where(sec)} hectares: parts vs total", ssum(r["cells"]["ha"].value for r in rows), t["ha"].value)
     CHK.eq(out, f"{where(sec)} %: parts vs 100", ssum(r["cells"]["pct"].value for r in rows), Decimal(100),
            tol=Decimal("0.2"))
@@ -212,7 +234,7 @@ CROP = {  # code: (crop, crop_fr, group)
     "maize": ("maize_sorghum", "Maïs et sorgho", "a"),
     "beans": ("broad_beans", "Fèves", "b"), "chickpeas": ("chickpeas", "Pois chiches", "b"),
     "potatoes": ("potatoes", "Pommes de terre", "b"),
-    "flax": ("flax", "Lin", "c"), "tobacco": ("tobacco", "Tabac", "c"),
+    "flax": ("flax", "Lin", "c"), "tobacco": ("tobacco", "Tabac", "c"), "cotton": ("cotton", "Cotonnier", "c"),
     "vine": ("vine", "Vigne", "d"), "olive": ("olive", "Oliviers", "d"), "carob": ("carob", "Caroubiers", "d"),
     "almond": ("almond", "Amandiers", "d"), "degla": ("dates_degla", "Dattiers Dégla", "d"),
     "otherdates": ("dates_other", "Dattiers autres", "d"), "orange": ("orange", "Orangers", "d"),
@@ -248,6 +270,49 @@ MEASURE_CROP = {("vine", "yield"): ("yield_per_hectare", "Rendement à l'hectare
 ZONE = {"tunisia": "Tunisie (ensemble)",
         "north": "Tunisie septentrionale et Hauts plateaux (1re, 2e et 3e Régions)",
         "centre_south": "Tunisie centrale et méridionale (4e et 5e Régions et Territoires militaires)"}
+
+
+CROP_FR_TO_CODE = {
+    "Blés, dur et tendre": "wheat", "Blé dur": "durum", "Blé tendre": "soft", "Orge": "barley", "Avoine": "oats",
+    "Maïs et sorgho": "maize", "Fèves": "beans", "Pois chiches": "chickpeas", "Pommes de terre": "potatoes",
+    "Lin": "flax", "Tabac": "tobacco", "Cotonnier": "cotton", "Vigne": "vine", "Oliviers": "olive",
+    "Caroubiers": "carob", "Amandiers": "almond", "Dattiers Dégla": "degla", "Dattiers Degla": "degla",
+    "Dattiers Autres": "otherdates", "Orangers": "orange", "Citronniers": "lemon",
+}
+SUF_FR_TO_CODE = {
+    "Surface (ha)": "area", "Production (qx)": "prod", "Production (hl)": "wine",
+    "Production vin (hl)": "wine", "Raisins de table (qx)": "grapes",
+    "Rendement (qx/ha)": "yield", "Rendement (hl/ha)": "yield", "Rendement": "yield", "Rendement (hl)": "yield",
+    "Nombre": "trees", "Nombre (pieds)": "trees", "Pieds": "trees", "pieds": "trees",
+    "Pieds imposables": "trees", "Quintaux": "prod", "quintaux": "prod",
+    "Nombre total": "treestotal", "Nombre total (pieds)": "treestotal",
+    "En production": "bearing", "En production (pieds)": "bearing",
+    "Production huile d'olive (qx)": "oil", "Production huile de grignon (qx)": "pomace",
+}
+
+
+def norm_crop_rows(secs):
+    yc_g = {"Européens": "eur", "Indigènes": "ind", "Totaux": "tot", "TOTAUX": "tot"}
+    for s in secs:
+        if s["table"] == "classes":
+            for r in s["rows"]:
+                if "_" not in r["label"]:
+                    sep = " | " if " | " in r["label"] else " "
+                    yr, grp = [x.strip() for x in r["label"].rsplit(sep, 1)]
+                    r["label"] = f"{yr.split('-')[-1]}_{yc_g[grp]}"
+            continue
+        if not s["table"].startswith("crops"):
+            continue
+        out = []
+        for r in s["rows"]:
+            sep = " | " if " | " in r["label"] else " - " if " - " in r["label"] else None
+            if sep:
+                cf, mf = [x.strip() for x in r["label"].split(sep, 1)]
+                if mf.lower().startswith("valeur en douane"):
+                    continue
+                r["label"] = f"{CROP_FR_TO_CODE[cf]}_{SUF_FR_TO_CODE[mf]}"
+            out.append(r)
+        s["rows"] = out
 
 
 def crop_meta(label):
@@ -407,7 +472,10 @@ YC_SURF = {"sown": ("sown", "Surfaces ensemencées"),
            "taxed": ("taxed", "Surfaces imposées (d'un rendement supérieur à 1 hectolitre)"),
            "untaxed_low": ("untaxed_low_yield", "Surfaces non imposées (d'un rendement inférieur à 1 hectolitre)"),
            "untaxed_new": ("untaxed_new_land", "Surfaces non imposées (ensemencées sur terres nouvellement "
-                                               "défrichées)")}
+                                               "défrichées)"),
+           "Ensemencées": ("sown", "Surfaces ensemencées"),
+           "Imposées": ("taxed", "Surfaces imposées (d'un rendement supérieur à 1 hectolitre)"),
+           "Non imposées": ("untaxed_low_yield", "Surfaces non imposées (d'un rendement inférieur à 1 hectolitre)")}
 YC_CLASS = {f"c{k}": (f"yield_{k}_hl", f"{k} hectolitre" + ("s" if k > 1 else "")) for k in range(1, 6)}
 YC_CLASS["c6"] = ("yield_6_hl_plus", "6 hectolitres et au-dessus")
 YC_FARM = {"eur": ("european", "Européens"), "ind": ("indigenous", "Indigènes")}
@@ -526,10 +594,12 @@ def chk_yc_all(secs):
                         continue
                     CHK.eq(out, f"{w(lab, c)} {y} {c}: Européens + Indigènes vs TOTAUX", ssum([e[c], i_[c]]), d[c])
                 sv = surf.get(k, {}).get(y)
-                if sv and "tot" in d:
+                if sv and "tot" in d and "taxed" in sv:
                     CHK.eq(out, f"{w(lab, 'tot')} {y}: TOTAUX vs surfaces imposées", d["tot"], sv["taxed"])
     for k, ys in surf.items():
         for y, d in ys.items():
+            if (k, "sown", y) not in where_of or "taxed" not in d or "untaxed_low" not in d:
+                continue
             s = where_of[(k, "sown", y)]
             a = ssum([d["taxed"], d["untaxed_low"]])
             b = ssum([d["taxed"], d["untaxed_low"], d.get("untaxed_new", Decimal(0))])
@@ -598,6 +668,8 @@ def chk_split_all(secs):
 
 VINE_NAT = {"fr": ("french", "Français"), "it": ("italian", "Italiens"), "am": ("anglo_maltese", "Anglo-Maltais"),
             "uk": ("anglo_maltese", "Anglo-Maltais"), "mt": ("maltese", "Maltais"),
+            "gr": ("greek", "Grecs"), "de": ("german", "Allemands"), "ch": ("swiss", "Suisses"),
+            "be": ("belgian", "Belges"), "es": ("spanish", "Espagnols"),
             "ae": ("other_european", "Autres Européens"), "oth": ("other_european", "Autres Européens"),
             "tn": ("tunisian", "Tunisiens"), "tun": ("tunisian", "Tunisiens")}
 
@@ -639,7 +711,9 @@ def chk_vine(sec):
         for c in sec["cols"]:
             CHK.eq(out, f"{where(sec)} {c}: lines vs TOTAUX", ssum(r["cells"][c].value for r in rows), tot[c].value)
     for m in ("n", "ha"):
-        parts = [c for c in sec["cols"] if c.endswith("_" + m) and not c.startswith(("tot", "gt20"))]
+        if "tot_" + m not in sec["cols"]:
+            continue
+        parts = [c for c in sec["cols"] if c.endswith("_" + m) and not c.startswith(("tot", "gt10", "gt20"))]
         for r in sec["rows"]:
             CHK.eq(out, f"{where(sec)} {r['label']}: nationalities vs TOTAUX ({m})",
                    ssum(r["cells"][c].value for c in parts), r["cells"]["tot_" + m].value)
@@ -697,15 +771,16 @@ def chk_olive(sec):
     cs = [c for c in sec["cols"] if c != "total"]
     rows = [r for r in sec["rows"] if not is_total(r["label"])]
     val = lambda r, c: OLIVE_DERIVED.get((sec["ed"], r["label"], c), r["cells"][c].value)
-    noclass = ssum(r["cells"]["total"].value for r in rows if all(r["cells"][c].value is None for c in cs)
-                   and r["cells"]["total"].value is not None)
-    for r in sec["rows"]:
-        if all(r["cells"][c].value is None for c in cs):
-            continue
-        extra = noclass if is_total(r["label"]) else Decimal(0)   # Djerba: total only
-        CHK.eq(out, f"{where(sec)} {r['label']}: classes vs total" + (" (+ lines printed without classes)"
-               if extra else ""), None if ssum(val(r, c) for c in cs) is None else
-               ssum(val(r, c) for c in cs) + extra, r["cells"]["total"].value)
+    if "total" in sec["cols"]:
+        noclass = ssum(r["cells"]["total"].value for r in rows if all(r["cells"][c].value is None for c in cs)
+                       and r["cells"]["total"].value is not None)
+        for r in sec["rows"]:
+            if all(r["cells"][c].value is None for c in cs):
+                continue
+            extra = noclass if is_total(r["label"]) else Decimal(0)   # Djerba: total only
+            CHK.eq(out, f"{where(sec)} {r['label']}: classes vs total" + (" (+ lines printed without classes)"
+                   if extra else ""), None if ssum(val(r, c) for c in cs) is None else
+                   ssum(val(r, c) for c in cs) + extra, r["cells"]["total"].value)
     tots = [r for r in sec["rows"] if is_total(r["label"])]
     if tots:
         tot = tots[-1]["cells"]
@@ -1485,6 +1560,8 @@ def cells_forest_domain(sec):
 
 
 def cells_forest_b(sec):
+    if "units" not in sec:
+        return []
     units = sec["units"].split(",")
     out = []
     for i, r in enumerate(dl(sec), 1):
@@ -1520,12 +1597,13 @@ def chk_forest(sec):
                                  else -c[add.replace("new", "declassed")])
                 CHK.eq(out, f"{w}: {tot} = previous line + {add}" + (" - declassed" if t == "forest_domain" else ""),
                        ssum(parts), c[tot])
-        if cumulative and prev is not None:
-            CHK.eq(out, f"{w}: bornage_total = previous line + n_bornage + hp_bornage",
-                   ssum([prev["bornage_total"], c["n_bornage"], c["hp_bornage"]]), c["bornage_total"])
-        elif not cumulative:
-            CHK.eq(out, f"{w}: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927)",
-                   ssum([c["n_bornage"], c["hp_bornage"]]), c["bornage_total"])
+        if "bornage_total" in c:
+            if cumulative and prev is not None and "bornage_total" in prev:
+                CHK.eq(out, f"{w}: bornage_total = previous line + n_bornage + hp_bornage",
+                       ssum([prev["bornage_total"], c["n_bornage"], c["hp_bornage"]]), c["bornage_total"])
+            elif not cumulative:
+                CHK.eq(out, f"{w}: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927)",
+                       ssum([c["n_bornage"], c["hp_bornage"]]), c["bornage_total"])
         prev = c
 
 
@@ -1643,18 +1721,28 @@ TABLES.update({
 CHECKERS["forest"] = chk_forest
 
 
-QTY_UNIT = {"mètre cube": "cubic_metres", "mèt. cub.": "cubic_metres", "stère": "steres",
-            "quintal": "quintals", "quint.": "quintals", "mèt. linre": "linear_metres",
-            "unité": "count", "—": "quintals"}   # "—" = ditto (only with a quantity: liège mâle, under quintal)
+QTY_UNIT = {"mètre cube": "cubic_metres", "mèt. cub.": "cubic_metres", "m.c.": "cubic_metres",
+            "stère": "steres", "stères": "steres", "quintal": "quintals", "quint.": "quintals",
+            "mèt. linre": "linear_metres", "mèt. lin.": "linear_metres",
+            "unité": "count", "—": "quintals", "id.": "quintals"}   # "—" = ditto (only with a quantity: liège mâle, under quintal)
 FLAGS.update({
     ("sgt1923", "forest_c", "Liège de reproduction @@ quintal @@", "price"): "total_mismatch",
 })
 
 
 def cells_forest_c(sec):
+    if "qty" not in sec["cols"]:
+        return []
     out = []
     for i, r in enumerate(dl(sec), 1):
-        item, ufr, obs = [x.strip() for x in r["label"].split("@@")]
+        if "@@" in r["label"]:
+            item, ufr, obs = [x.strip() for x in r["label"].split("@@")]
+        else:
+            m = re.match(r"^(.*?)\s*\(([^()]+)\)$", r["label"])
+            if m and m.group(2) in QTY_UNIT:
+                item, ufr, obs = m.group(1).strip(), m.group(2), ""
+            else:
+                item, ufr, obs = r["label"], "—", ""
         memo = item.startswith("MEMO ")
         item = item[5:] if memo else item
         c = r["cells"]
@@ -1675,6 +1763,8 @@ def cells_forest_c(sec):
 
 
 def chk_forest_c(sec):
+    if "qty" not in sec["cols"]:
+        return
     out = "agriculture_forest_revenue"
     lines = [r for r in dl(sec) if not r["label"].startswith("MEMO ")]
     tot = row(sec, "Total")
@@ -1781,11 +1871,12 @@ TABLES.update({
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1919":
+        if ed < "sgt1915":
             continue
         p = TR / f"{PREFIX}_{ed}.txt"
         if p.exists():
             secs += parse(p, ed)
+    norm_crop_rows(secs)
     for s in secs:
         f = CHECKERS.get(s["table"].split("_")[0])
         if f:

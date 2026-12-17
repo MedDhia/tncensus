@@ -32,7 +32,7 @@ from yb_tables import (COMMON, EDITIONS, ORDER, OUT, TR, Checks, coverage_lines,
 CHAPTER = "Finances"
 SCRIPT = "extract_finance_achour.py"
 NAME = "finance_achour"
-EDS = ["sgt1919", "sgt1920", "sgt1921", "sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1929", "sgt1930",
+EDS = ["sgt1915", "sgt1916", "sgt1917", "sgt1918", "sgt1919", "sgt1920", "sgt1921", "sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1929", "sgt1930",
        "sgt1931", "sgt1932", "sgt1933", "sgt1934", "sgt1935"]
 
 CROPS = {  # code: (printed name in the sgt1922-sgt1925 titles, letter and name in sgt1926-sgt1930, sgt1935 row)

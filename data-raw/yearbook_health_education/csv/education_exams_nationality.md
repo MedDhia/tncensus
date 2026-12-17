@@ -2,13 +2,13 @@
 
 *Examinations: candidates examined and passed, by exam, nationality and sex.*
 
-Source: *Statistique générale de la Tunisie*, chapter "Instruction publique et beaux-arts" (VII; VI in sgt1936 and sgt1939), editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter "Instruction publique et beaux-arts" (VII; VI in sgt1936 and sgt1939), editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views used: sgt1919 (`bc6p06x1hp2`): p. 92, f57; sgt1920 (`bc6p06xn9c2`): p. 92, f58; sgt1921 (`bc6p06x1hnq`): p. 92, f56; sgt1922 (`bpt6k9105649x`): p. 92, f116; sgt1923 (`bpt6k9105649x`): p. 98, f600; sgt1924 (`bpt6k9105649x`): p. 100, f1090; sgt1925 (`bpt6k9105650k`): p. 101, f125, p. 102, f126; sgt1926 (`bpt6k9105650k`): p. 111, f675, p. 112, f676; sgt1927 (`bpt6k91056510`): p. 109, f137, p. 110, f138; sgt1928 (`bpt6k91056510`): p. 109, f661, p. 110, f662; sgt1929 (`bpt6k9105652d`): p. 111, f139, p. 112, f140; sgt1930 (`bpt6k9105652d`): p. 115, f673, p. 116, f674; sgt1931 (`bc6p06z32h3`): p. 121, f123, p. 122, f124; sgt1932 (`bc6p06xpg03`): p. 121, f73, p. 122, f74; sgt1933 (`bc6p06xpt1j`): p. 91, f58, p. 92, f59; sgt1934 (`bc6p06xk6pp`): p. 87, f56, p. 88, f57; sgt1935 (`bpt6k9105653t`): p. 81, f101, p. 82, f102; sgt1936 (`bpt6k91056547`): p. 58, f70, p. 60, f71; sgt1937 (`bc6p06xjj40`): p. 59, f32, p. 60, f33; sgt1938 (`bc6p06xkf8q`): p. 57, f31, p. 58, f32; sgt1939 (`bpt6k9105739w`): p. 61, f67, p. 62, f68.
+Pages and views used: sgt1915 (`bc6p06xjjwk`): p. 85, f53; sgt1916 (`bc6p06xk9vb`): p. 85, f54; sgt1917 (`bc6p06xm9zn`): p. 89, f55; sgt1918 (`bc6p06xkhhr`): p. 92, f57; sgt1919 (`bc6p06x1hp2`): p. 92, f57; sgt1920 (`bc6p06xn9c2`): p. 92, f58; sgt1921 (`bc6p06x1hnq`): p. 92, f56; sgt1922 (`bpt6k9105649x`): p. 92, f116; sgt1923 (`bpt6k9105649x`): p. 98, f600; sgt1924 (`bpt6k9105649x`): p. 100, f1090; sgt1925 (`bpt6k9105650k`): p. 101, f125, p. 102, f126; sgt1926 (`bpt6k9105650k`): p. 111, f675, p. 112, f676; sgt1927 (`bpt6k91056510`): p. 109, f137, p. 110, f138; sgt1928 (`bpt6k91056510`): p. 109, f661, p. 110, f662; sgt1929 (`bpt6k9105652d`): p. 111, f139, p. 112, f140; sgt1930 (`bpt6k9105652d`): p. 115, f673, p. 116, f674; sgt1931 (`bc6p06z32h3`): p. 121, f123, p. 122, f124; sgt1932 (`bc6p06xpg03`): p. 121, f73, p. 122, f74; sgt1933 (`bc6p06xpt1j`): p. 91, f58, p. 92, f59; sgt1934 (`bc6p06xk6pp`): p. 87, f56, p. 88, f57; sgt1935 (`bpt6k9105653t`): p. 81, f101, p. 82, f102; sgt1936 (`bpt6k91056547`): p. 58, f70, p. 60, f71; sgt1937 (`bc6p06xjj40`): p. 59, f32, p. 60, f33; sgt1938 (`bc6p06xkf8q`): p. 57, f31, p. 58, f32; sgt1939 (`bpt6k9105739w`): p. 61, f67, p. 62, f68.
 
 Transcriptions: `../transcribed/education_sum_<edition>.txt`; rebuild with `python3 data-raw/yearbook_health_education/extract_education_summary.py build`. Per-check output: `education_summary_validation.json`.
 
-Rows: 9216. Years: 1919–1939.
+Rows: 10176. Years: 1915–1939.
 
 Printed once per edition, for the edition's own year; all editions are kept (SPEC_ADDENDUM rule 5).
 
@@ -39,10 +39,14 @@ Failed checks (listed below): every cell was re-read on native-resolution crops 
 
 ## Validation
 
-- Checks against printed totals: 3070; passed: 3030; failed: 40.
+- Checks against printed totals: 3350; passed: 3306; failed: 44.
 
 Failed checks (every cell involved was re-read on a native-resolution crop; the printed figures are as transcribed; see the commentary above):
 
+  - sgt1917 emile_loubet_4e passed: boys TOTAUX + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 2, printed 0
+  - sgt1917 emile_loubet_4e passed: all cells vs TOTAUX GÉNÉRAUX: cells give 2, printed 0
+  - sgt1918 paul_cambon_end examined: boys TOTAUX + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 9, printed 7
+  - sgt1918 paul_cambon_end examined: all cells vs TOTAUX GÉNÉRAUX: cells give 9, printed 7
   - sgt1922 baccalaureat examined boys: nationalities vs TOTAUX: cells give 280, printed 180
   - sgt1922 baccalaureat examined: boys TOTAUX + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 234, printed 334
   - sgt1922 arabic_spoken_cert examined boys: nationalities vs TOTAUX: cells give 54, printed 51
@@ -84,7 +88,7 @@ Failed checks (every cell involved was re-read on a native-resolution crop; the 
   - sgt1937 arabic_spoken_cert examined girls: nationalities vs TOTAUX: cells give 55, printed 75
   - sgt1937 arabic_spoken_cert examined: all cells vs TOTAUX GÉNÉRAUX: cells give 134, printed 154
 
-- Flagged cells: derived_from_totals: 1, ocr_corrected: 1.
+- Flagged cells: derived_from_totals: 1, not_applicable: 164, ocr_corrected: 1.
 
   - sgt1923 1923 baccalaureat / passed / male / italian = 3 (derived_from_totals)
   - sgt1936 1936 cepe / examined / male / maltese = 44 (ocr_corrected)

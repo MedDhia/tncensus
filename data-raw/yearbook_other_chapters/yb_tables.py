@@ -54,7 +54,7 @@ class Cell:
             self.flag, t = "ocr_corrected", t[:-1]
         if "?" in t:
             self.value, self.flag = None, "illegible"
-        elif t in ("-", "supprimé"):
+        elif t.lower() in ("-", "supprimé", "mémoire"):
             self.value, self.flag = None, "not_applicable"
         else:
             self.value = Decimal(t)
@@ -93,6 +93,10 @@ def parse(path, ed):
         if "||" in line:
             label, txt = line.split("||", 1)
             cur["rows"].append({"label": label.strip(), "text": [t.strip() for t in txt.split(";;")]})
+            continue
+        if cur["table"] == "hearing_schedule":
+            parts = [t.strip() for t in line.split("|")]
+            cur["rows"].append({"label": parts[0], "text": parts[1:]})
             continue
         if ";;" in line and "|" not in line:
             cur["rows"].append({"label": "", "text": [t.strip() for t in line.split(";;")]})

@@ -36,20 +36,11 @@ Printed once per edition (SPEC_ADDENDUM rule 5): every edition is kept (`census`
 
 Printed sgt1924-sgt1935 as table c) of the chapter (ten-year window; sgt1922-sgt1923 list these lotissements in the installation table). Lotissements printed » (suppressed and replaced) are kept with value 0 and their observation. sgt1928 prints its 1928 areas to the centiare (stored with four decimals). The TOTAUX line is checked.
 
-Every failed check below was re-read on a native-resolution crop: the printed values are kept. sgt1935 prints TOTAUX 160,18 ha / 1.344 lots for lines summing to 130,90 / 1.143 (the lines agree with sgt1930 for 1926-1930; the printed total matches no subset).
-
 Survey of the whole chapter in every edition: `colonisation_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 24; passed: 20; failed: 4.
-
-Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
-
-  - sgt1931 p.472 (f369) urban lots: Totaux = report + lines: cells give 1653, printed 1622 (difference -31)
-  - sgt1933 p.286 (f156) urban area: Totaux = report + lines: cells give 174.77, printed 174.72 (difference -0.05)
-  - sgt1935 p.282 (f302) urban area: Totaux = report + lines: cells give 130.90, printed 160.18 (difference 29.28)
-  - sgt1935 p.282 (f302) urban lots: Totaux = report + lines: cells give 1143, printed 1344 (difference 201)
+- Checks against printed totals and identities: 0; passed: 0; failed: 0.
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 

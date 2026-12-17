@@ -81,17 +81,30 @@ FUND_M = {"dot": ("endowment", "Dotations : montant", "francs"),
           "rec": ("receipts", "Recettes annuelles", "francs"),
           "dep": ("expenditure", "Dépenses annuelles", "francs"),
           "ha": ("area_acquired", "Superficie des immeubles acquis sur le fonds de colonisation (en hectares)",
-                 "hectares")}
+                 "hectares"),
+          "carry_over": ("carry_over", "Reliquat disponible", "francs"),
+          "credit": ("endowment", "Dotations", "francs"),
+          "sales": ("receipts", "Recettes provenant des ventes", "francs"),
+          "rev": ("total_available", "Total des ressources", "francs"),
+          "exp": ("expenditure", "Dépenses", "francs"),
+          "balance": ("balance", "Solde disponible", "francs"),
+          "acq_ha": ("area_acquired", "Superficie des immeubles acquis", "hectares")}
 
 
 def cells_fund(sec):
     out = []
     for r in data_rows(sec):
-        year, origin = split(r["label"])
+        if " // " in r["label"]:
+            year, origin = split(r["label"])
+        elif ";;" in r["label"]:
+            year, origin = [x.strip() for x in r["label"].split(";;", 1)]
+        else:
+            year, origin = r["label"], ""
         for c in sec["cols"]:
             m, mfr, unit = FUND_M[c]
             cell = r["cells"][c]
-            out.append(dict(base(sec, int(year), *((int(sec["view2"]), int(sec["page2"])) if c in ("dep", "ha")
+            out.append(dict(base(sec, int(year), *((int(sec["view2"]), int(sec["page2"]))
+                                                  if c in ("dep", "ha", "exp", "balance", "acq_ha")
                                                   else (None, None))),
                             measure=m, measure_fr=mfr, unit=unit,
                             endowment_origin_fr=origin if c == "dot" else "", value=cell.value, flag=cell.flag))
@@ -101,12 +114,14 @@ def cells_fund(sec):
 def chk_fund(sec):
     out = "colonisation_fund"
     t = row(sec, "TOTAL")
-    for c in sec["cols"]:
-        CHK.eq(out, f"{where(sec)} {c}: TOTAL = sum of the years", ssum(r["cells"][c].value for r in data_rows(sec)),
-               t[c].value)
+    if t is not None:
+        for c in sec["cols"]:
+            CHK.eq(out, f"{where(sec)} {c}: TOTAL = sum of the years", ssum(r["cells"][c].value for r in data_rows(sec)),
+                   t[c].value)
     g = row(sec, "grand")
-    CHK.eq(out, f"{where(sec)} dotations + recettes = printed grand total", t["dot"].value + t["rec"].value,
-           g["dot"].value)
+    if t is not None and g is not None:
+        CHK.eq(out, f"{where(sec)} dotations + recettes = printed grand total", t["dot"].value + t["rec"].value,
+               g["dot"].value)
 
 
 # ----------------------------------------------------------------- lists of lotissements (rule 5)
@@ -178,7 +193,7 @@ def chk_list(sec, out):
     acc, lines = None, []
     key = (sec["ed"], sec["table"])
     for r in sec["rows"]:
-        if "cells" not in r:
+        if "cells" not in r or is_total(r["label"]):
             continue
         c = r["cells"]
         if r["label"] == "report":
@@ -264,7 +279,7 @@ def chk_recap(sec):
     area = [c for c in sec["cols"] if c in ("dom", "hab", "ach", "sial")]
     lots = [c for c in sec["cols"] if c in ("rural", "small")]
     for r in sec["rows"]:
-        if "cells" not in r:
+        if "cells" not in r or is_total(r["label"]):
             continue
         c = r["cells"]
         CHK.eq(out, f"{where(sec)} {r['label']}: TOTAUX (area) = sum of origins", ssum(c[k].value for k in area),
@@ -364,7 +379,7 @@ def chk_regroup(sec):
     acc = None
     lines = []
     for r in sub["rows"]:
-        if "cells" not in r:
+        if "cells" not in r or is_total(r["label"]):
             continue
         if r["label"] == "report":
             acc = LAST_CARRY.get((sec["ed"], "regroup"))
@@ -412,7 +427,8 @@ def fill_check(secs):
 
 LOT_TYPE = {"culture": ("culture", "Lots de culture"), "suburban": ("suburban", "Lots suburbains"),
             "urban": ("urban_industrial", "Lots urbains ou industriels"),
-            "companies": ("companies", "Propriétés cédées à des sociétés")}
+            "companies": ("companies", "Propriétés cédées à des sociétés"),
+            "isolated": ("isolated", "Lots isolés")}
 LAND_ORIGIN = {"domanial": ("state_domain", "Patrimoine domanial"),
                "fund": ("purchase_fund", "Achats sur le fonds de colonisation"),
                "all": ("all", "")}
@@ -428,7 +444,9 @@ PLANT_OP = {"plant_auth": ("planting_authorisation", "Autorisations de planter")
 PLANT_M = {("planting_authorisation", "n"): ("concessions", "Nombre de concessions délivrées", "count"),
            ("planting_authorisation", "ha"): ("area", "Superficies concédées (en hectares)", "hectares"),
            ("definitive_sale", "n"): ("sales", "Nombre de ventes", "count"),
-           ("definitive_sale", "ha"): ("area", "Superficies vendues (en hectares)", "hectares")}
+           ("definitive_sale", "ha"): ("area", "Superficies vendues (en hectares)", "hectares"),
+           ("definitive_sale", "p"): ("price", "Prix de vente", "francs"),
+           ("definitive_sale", "price"): ("price", "Prix de vente", "francs")}
 CLAUSE = {"s": ("without_colonisation_clause", "Substitutions consenties sans clause de colonisation"),
           "c": ("with_colonisation_clause", "Substitutions consenties avec clause de colonisation")}
 SUB_M = {"n": ("properties_ceded", "Nombre d'immeubles cédés", "count"),
@@ -478,7 +496,7 @@ def chk_old_recap(sec):
     out = "colonisation_lands_delivered_summary"
     acc, groups = [], {}
     for r in sec["rows"]:
-        if "cells" not in r:
+        if "cells" not in r or is_total(r["label"]):
             continue
         c = r["cells"]
         org, lt = split(r["label"])
@@ -510,7 +528,7 @@ def cells_soldcc(sec):
             if c.startswith("tot"):
                 continue
             kind, meas = c.split("_")
-            lt = {"cult": "culture", "sub": "suburban", "urb": "urban", "soc": "companies"}[kind]
+            lt = {"cult": "culture", "sub": "suburban", "urb": "urban", "soc": "companies", "iso": "isolated"}[kind]
             m = ("lots_sold", "Nombre de lots vendus", "count") if meas == "n" else ("area", "Superficie", "hectares")
             cell = r["cells"][c]
             out.append(dict(base(sec, ED_YEAR[sec["ed"]], *where_printed(sec, c)), period_fr=period_of(sec),
@@ -523,7 +541,7 @@ def cells_soldcc(sec):
 def row_totals(sec, out, groups):
     """groups: {total column: [part columns]} checked on every line (data and TOTAL)"""
     for r in sec["rows"]:
-        if "cells" not in r:
+        if "cells" not in r or is_total(r["label"]):
             continue
         c = r["cells"]
         for t, parts in groups.items():
@@ -548,9 +566,18 @@ def cells_plant_list(sec):
     realign = {x.split(":")[0]: x.split(":")[1] for x in sec.get("realign", "").split(",") if x}
     last_cc = ""
     for r in sec["rows"]:
-        if "cells" not in r:
+        if "cells" not in r or is_total(r["label"]):
             continue
-        year, prop, cc = split(r["label"])
+        if " // " in r["label"]:
+            year, prop, cc = split(r["label"])
+        elif ";;" in r["label"]:
+            parts = [x.strip() for x in r["label"].split(";;")]
+            year, prop, cc = (parts[0], parts[1], parts[2]) if len(parts) == 3 else (parts[0], parts[1], "")
+        elif " | " in r["label"]:
+            parts = [x.strip() for x in r["label"].split(" | ")]
+            year, prop, cc = (parts[0], parts[1], parts[2]) if len(parts) == 3 else (parts[0], parts[1], "")
+        else:
+            year, prop, cc = r["label"], "", ""
         note = ""
         if cc in ("—", "-"):
             cc = last_cc
@@ -623,7 +650,7 @@ def cells_enzel(sec):
             b, h = grp[0], grp[1:]
             m, mfr, unit = ENZ_M[meas]
             cell = r["cells"][c]
-            d = dict(base(sec, ED_YEAR[sec["ed"]] if by_cc else int(r["label"]), *where_printed(sec, c)), buyer=BUYER[b][0],
+            d = dict(base(sec, ED_YEAR[sec["ed"]] if by_cc else int(r["label"].split("-")[-1]), *where_printed(sec, c)), buyer=BUYER[b][0],
                      buyer_fr=BUYER[b][1], habous=HABOUS[h][0], habous_fr=HABOUS[h][1], measure=m, measure_fr=mfr,
                      unit=unit, value=cell.value, flag=cell.flag)
             if by_cc:
@@ -1108,7 +1135,7 @@ def write_survey():
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1919":
+        if ed < "sgt1915":
             continue
         p = TR / f"{PREFIX}_{ed}.txt"
         if p.exists():

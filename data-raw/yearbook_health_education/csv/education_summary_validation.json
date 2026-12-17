@@ -12,9 +12,13 @@
   "overlap_diffs": []
  },
  "education_exams_nationality": {
-  "rows": 9216,
-  "checks": 3070,
+  "rows": 10176,
+  "checks": 3350,
   "failed": [
+   "sgt1917 emile_loubet_4e passed: boys TOTAUX + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 2, printed 0",
+   "sgt1917 emile_loubet_4e passed: all cells vs TOTAUX GÉNÉRAUX: cells give 2, printed 0",
+   "sgt1918 paul_cambon_end examined: boys TOTAUX + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 9, printed 7",
+   "sgt1918 paul_cambon_end examined: all cells vs TOTAUX GÉNÉRAUX: cells give 9, printed 7",
    "sgt1922 baccalaureat examined boys: nationalities vs TOTAUX: cells give 280, printed 180",
    "sgt1922 baccalaureat examined: boys TOTAUX + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 234, printed 334",
    "sgt1922 arabic_spoken_cert examined boys: nationalities vs TOTAUX: cells give 54, printed 51",
@@ -62,9 +66,90 @@
   "overlap_diffs": []
  },
  "education_civil_personality_establishments": {
-  "rows": 2604,
-  "checks": 1094,
+  "rows": 3228,
+  "checks": 1362,
   "failed": [
+   "sgt1915 Lycée Carnot : Grand Lycée: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 735, printed 1124",
+   "sgt1915 Lycée Carnot : Grand Lycée: all cells vs TOTAUX GÉNÉRAUX: cells give 735, printed 1124",
+   "sgt1915 Lycée Carnot : Petit Lycée: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 389, printed 0",
+   "sgt1915 Lycée Carnot : Petit Lycée: all cells vs TOTAUX GÉNÉRAUX: cells give 389, printed 0",
+   "sgt1915 Collège Sadiki : Grand Collège: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 125, printed 378",
+   "sgt1915 Collège Sadiki : Grand Collège: all cells vs TOTAUX GÉNÉRAUX: cells give 125, printed 378",
+   "sgt1915 Collège Sadiki : Petit Collège: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 253, printed 0",
+   "sgt1915 Collège Sadiki : Petit Collège: all cells vs TOTAUX GÉNÉRAUX: cells give 253, printed 0",
+   "sgt1915 Ecole Normale d'Instituteurs : Elèves-maîtres: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 12, printed 167",
+   "sgt1915 Ecole Normale d'Instituteurs : Elèves-maîtres: all cells vs TOTAUX GÉNÉRAUX: cells give 12, printed 167",
+   "sgt1915 Ecole Normale d'Instituteurs : Elèves-mouderres: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 23, printed 0",
+   "sgt1915 Ecole Normale d'Instituteurs : Elèves-mouderres: all cells vs TOTAUX GÉNÉRAUX: cells give 23, printed 0",
+   "sgt1915 Ecole Normale d'Instituteurs : Ecole d'application: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 132, printed 0",
+   "sgt1915 Ecole Normale d'Instituteurs : Ecole d'application: all cells vs TOTAUX GÉNÉRAUX: cells give 132, printed 0",
+   "sgt1915 Ecole Normale d'Institutrices : Elèves-maîtresses: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 24, printed 280",
+   "sgt1915 Ecole Normale d'Institutrices : Elèves-maîtresses: all cells vs TOTAUX GÉNÉRAUX: cells give 24, printed 280",
+   "sgt1915 Ecole Normale d'Institutrices : Ecole d'application: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 262, printed 0",
+   "sgt1915 Ecole Normale d'Institutrices : Ecole d'application: all cells vs TOTAUX GÉNÉRAUX: cells give 262, printed 0",
+   "sgt1915 TOTAUX GÉNÉRAUX column vs Totaux: cells give 3425, printed 3431",
+   "sgt1916 Lycée Carnot : Grand Lycée: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 772, printed 1213",
+   "sgt1916 Lycée Carnot : Grand Lycée: all cells vs TOTAUX GÉNÉRAUX: cells give 772, printed 1213",
+   "sgt1916 Lycée Carnot : Petit Lycée: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 441, printed 0",
+   "sgt1916 Lycée Carnot : Petit Lycée: all cells vs TOTAUX GÉNÉRAUX: cells give 441, printed 0",
+   "sgt1916 Collège Sadiki : Grand Collège: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 125, printed 401",
+   "sgt1916 Collège Sadiki : Grand Collège: all cells vs TOTAUX GÉNÉRAUX: cells give 125, printed 401",
+   "sgt1916 Collège Sadiki : Petit Collège: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 276, printed 0",
+   "sgt1916 Collège Sadiki : Petit Collège: all cells vs TOTAUX GÉNÉRAUX: cells give 276, printed 0",
+   "sgt1916 Ecole Normale d'Instituteurs : Elèves-maîtres: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 25, printed 183",
+   "sgt1916 Ecole Normale d'Instituteurs : Elèves-maîtres: all cells vs TOTAUX GÉNÉRAUX: cells give 25, printed 183",
+   "sgt1916 Ecole Normale d'Instituteurs : Elèves-mouderres: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 16, printed 0",
+   "sgt1916 Ecole Normale d'Instituteurs : Elèves-mouderres: all cells vs TOTAUX GÉNÉRAUX: cells give 16, printed 0",
+   "sgt1916 Ecole Normale d'Instituteurs : Ecole d'application: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 142, printed 0",
+   "sgt1916 Ecole Normale d'Instituteurs : Ecole d'application: all cells vs TOTAUX GÉNÉRAUX: cells give 142, printed 0",
+   "sgt1916 Ecole Normale d'Institutrices : Elèves-maîtresses: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 24, printed 282",
+   "sgt1916 Ecole Normale d'Institutrices : Elèves-maîtresses: all cells vs TOTAUX GÉNÉRAUX: cells give 24, printed 282",
+   "sgt1916 Ecole Normale d'Institutrices : Ecole d'application boys: nationalities vs TOTAUX: cells give 56, printed 25",
+   "sgt1916 Ecole Normale d'Institutrices : Ecole d'application girls: nationalities vs TOTAUX: cells give 232, printed 233",
+   "sgt1916 Ecole Normale d'Institutrices : Ecole d'application: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 258, printed 0",
+   "sgt1916 Ecole Normale d'Institutrices : Ecole d'application: all cells vs TOTAUX GÉNÉRAUX: cells give 288, printed 0",
+   "sgt1916 male column 0 vs Totaux: cells give 1161, printed 1131",
+   "sgt1916 male column 4 vs Totaux: cells give 40, printed 39",
+   "sgt1916 female column 4 vs Totaux: cells give 14, printed 15",
+   "sgt1917 Lycée Carnot : Grand Lycée: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 777, printed 1247",
+   "sgt1917 Lycée Carnot : Grand Lycée: all cells vs TOTAUX GÉNÉRAUX: cells give 777, printed 1247",
+   "sgt1917 Lycée Carnot : Petit Lycée: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 470, printed 0",
+   "sgt1917 Lycée Carnot : Petit Lycée: all cells vs TOTAUX GÉNÉRAUX: cells give 470, printed 0",
+   "sgt1917 Collège Sadiki : Grand Collège: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 119, printed 372",
+   "sgt1917 Collège Sadiki : Grand Collège: all cells vs TOTAUX GÉNÉRAUX: cells give 119, printed 372",
+   "sgt1917 Collège Sadiki : Petit Collège: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 253, printed 0",
+   "sgt1917 Collège Sadiki : Petit Collège: all cells vs TOTAUX GÉNÉRAUX: cells give 253, printed 0",
+   "sgt1917 Ecole Normale d'Instituteurs : Elèves-maîtres: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 36, printed 197",
+   "sgt1917 Ecole Normale d'Instituteurs : Elèves-maîtres: all cells vs TOTAUX GÉNÉRAUX: cells give 36, printed 197",
+   "sgt1917 Ecole Normale d'Instituteurs : Elèves-mouderres: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 10, printed 0",
+   "sgt1917 Ecole Normale d'Instituteurs : Elèves-mouderres: all cells vs TOTAUX GÉNÉRAUX: cells give 10, printed 0",
+   "sgt1917 Ecole Normale d'Instituteurs : Ecole d'application: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 151, printed 0",
+   "sgt1917 Ecole Normale d'Instituteurs : Ecole d'application: all cells vs TOTAUX GÉNÉRAUX: cells give 151, printed 0",
+   "sgt1917 Lycée Armand-Fallières girls: nationalities vs TOTAUX: cells give 542, printed 540",
+   "sgt1917 Lycée Armand-Fallières: all cells vs TOTAUX GÉNÉRAUX: cells give 542, printed 540",
+   "sgt1917 Ecole Normale d'Institutrices : Elèves-maîtresses: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 32, printed 281",
+   "sgt1917 Ecole Normale d'Institutrices : Elèves-maîtresses: all cells vs TOTAUX GÉNÉRAUX: cells give 32, printed 281",
+   "sgt1917 Ecole Normale d'Institutrices : Ecole d'application: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 249, printed 0",
+   "sgt1917 Ecole Normale d'Institutrices : Ecole d'application: all cells vs TOTAUX GÉNÉRAUX: cells give 249, printed 0",
+   "sgt1917 female column 1 vs Totaux: cells give 104, printed 102",
+   "sgt1918 Lycée Carnot : Grand Lycée: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 764, printed 1239",
+   "sgt1918 Lycée Carnot : Grand Lycée: all cells vs TOTAUX GÉNÉRAUX: cells give 764, printed 1239",
+   "sgt1918 Lycée Carnot : Petit Lycée: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 475, printed 0",
+   "sgt1918 Lycée Carnot : Petit Lycée: all cells vs TOTAUX GÉNÉRAUX: cells give 475, printed 0",
+   "sgt1918 Collège Sadiki : Grand Collège: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 109, printed 357",
+   "sgt1918 Collège Sadiki : Grand Collège: all cells vs TOTAUX GÉNÉRAUX: cells give 109, printed 357",
+   "sgt1918 Collège Sadiki : Petit Collège: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 248, printed 0",
+   "sgt1918 Collège Sadiki : Petit Collège: all cells vs TOTAUX GÉNÉRAUX: cells give 248, printed 0",
+   "sgt1918 Ecole Normale d'Instituteurs : Elèves-maîtres: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 27, printed 169",
+   "sgt1918 Ecole Normale d'Instituteurs : Elèves-maîtres: all cells vs TOTAUX GÉNÉRAUX: cells give 27, printed 169",
+   "sgt1918 Ecole Normale d'Instituteurs : Elèves-mouderres: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 5, printed 0",
+   "sgt1918 Ecole Normale d'Instituteurs : Elèves-mouderres: all cells vs TOTAUX GÉNÉRAUX: cells give 5, printed 0",
+   "sgt1918 Ecole Normale d'Instituteurs : Ecole d'application: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 137, printed 0",
+   "sgt1918 Ecole Normale d'Instituteurs : Ecole d'application: all cells vs TOTAUX GÉNÉRAUX: cells give 137, printed 0",
+   "sgt1918 Ecole Normale d'Institutrices : Elèves-maîtresses: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 36, printed 307",
+   "sgt1918 Ecole Normale d'Institutrices : Elèves-maîtresses: all cells vs TOTAUX GÉNÉRAUX: cells give 36, printed 307",
+   "sgt1918 Ecole Normale d'Institutrices : Ecole d'application: boys + girls TOTAUX vs TOTAUX GÉNÉRAUX: cells give 271, printed 0",
+   "sgt1918 Ecole Normale d'Institutrices : Ecole d'application: all cells vs TOTAUX GÉNÉRAUX: cells give 271, printed 0",
    "sgt1920 male column 1 vs Totaux: cells give 832, printed 736",
    "sgt1920 male column 6 vs Totaux: cells give 2764, printed 2668",
    "sgt1920 TOTAUX GÉNÉRAUX column vs Totaux: cells give 4074, printed 3978",
@@ -91,7 +176,7 @@
    "sgt1938 male column 0 vs Totaux: cells give 3853, printed 3823",
    "sgt1938 female column 2 vs Totaux: cells give 752, printed 749"
   ],
-  "cross_checks": 404,
+  "cross_checks": 460,
   "cross_differences": [
    "sgt1934 previous-year Totaux vs population table: cells give 6685, printed 6985",
    "sgt1935 'École Normale d'Institutrices' previous-year total vs sgt1934 total: cells give 682, printed 632",
@@ -119,13 +204,37 @@
   "overlap_diffs": []
  },
  "education_libraries": {
-  "rows": 175,
+  "rows": 207,
   "checks": 0,
   "failed": [],
   "cross_checks": 0,
   "cross_differences": [],
-  "overlap_compared": 159,
+  "overlap_compared": 191,
   "overlap_diffs": [
+   [
+    "1916",
+    "('circulating', 'loans')",
+    "sgt1916",
+    "36",
+    "sgt1917",
+    "49"
+   ],
+   [
+    "1918",
+    "('circulating', 'loans')",
+    "sgt1918",
+    "175",
+    "sgt1919",
+    "182"
+   ],
+   [
+    "1918",
+    "('circulating', 'volumes_lent')",
+    "sgt1918",
+    "350",
+    "sgt1919",
+    "364"
+   ],
    [
     "1919",
     "('popular_tunis', 'volumes_lent')",
@@ -145,17 +254,17 @@
   ]
  },
  "education_arabic_courses": {
-  "rows": 77,
+  "rows": 97,
   "checks": 0,
   "failed": [],
   "cross_checks": 0,
   "cross_differences": [],
-  "overlap_compared": 68,
+  "overlap_compared": 84,
   "overlap_diffs": []
  },
  "education_music_school": {
-  "rows": 1122,
-  "checks": 194,
+  "rows": 1218,
+  "checks": 210,
   "failed": [
    "sgt1929 cello: nationalities vs TOTAUX: cells give 6, printed 16"
   ],
@@ -305,8 +414,8 @@
   "overlap_diffs": []
  },
  "education_vocational": {
-  "rows": 414,
-  "checks": 53,
+  "rows": 496,
+  "checks": 57,
   "failed": [
    "sgt1920 Tunis schools vs bracket total: cells give 177, printed 192",
    "sgt1920 running sum vs 'A reporter': cells give 257, printed 242",
@@ -321,12 +430,12 @@
   "overlap_diffs": []
  },
  "education_canteens": {
-  "rows": 44,
-  "checks": 42,
+  "rows": 52,
+  "checks": 50,
   "failed": [],
   "cross_checks": 0,
   "cross_differences": [],
-  "overlap_compared": 40,
+  "overlap_compared": 48,
   "overlap_diffs": [
    [
     "1938",
@@ -339,9 +448,11 @@
   ]
  },
  "education_school_population": {
-  "rows": 845,
-  "checks": 2584,
+  "rows": 983,
+  "checks": 2800,
   "failed": [
+   "sgt1915 public_primary boys: nationalities vs TOTAUX: cells give 18939, printed 18930",
+   "sgt1915 TOTAL_PUBLIC block 0 column 2: rows vs total line: cells give 2277, printed 2268",
    "sgt1919 comparison 1916 boys: nationalities vs TOTAUX: cells give 24317, printed 24287",
    "sgt1920 comparison 1916 boys: nationalities vs TOTAUX: cells give 24317, printed 24287",
    "sgt1921 comparison 1918 boys: nationalities vs TOTAUX: cells give 24043, printed 23743",
@@ -397,13 +508,45 @@
   "overlap_diffs": []
  },
  "education_school_population_series": {
-  "rows": 288,
+  "rows": 336,
   "checks": 0,
   "failed": [],
   "cross_checks": 0,
   "cross_differences": [],
-  "overlap_compared": 732,
+  "overlap_compared": 876,
   "overlap_diffs": [
+   [
+    "1916",
+    "('male', 'maltese')",
+    "sgt1916",
+    "1012",
+    "sgt1920",
+    "1042"
+   ],
+   [
+    "1916",
+    "('male', 'maltese')",
+    "sgt1917",
+    "1012",
+    "sgt1920",
+    "1042"
+   ],
+   [
+    "1916",
+    "('male', 'maltese')",
+    "sgt1918",
+    "1012",
+    "sgt1920",
+    "1042"
+   ],
+   [
+    "1918",
+    "('male', 'french')",
+    "sgt1918",
+    "5101",
+    "sgt1921",
+    "5401"
+   ],
    [
     "1918",
     "('male', 'french')",
@@ -536,8 +679,16 @@
  },
  "education_quinquennial_pupils": {
   "rows": 124,
-  "checks": 880,
+  "checks": 1016,
   "failed": [
+   "sgt1917 1900 boys: public + private vs total: cells give 10756, printed 10726",
+   "sgt1917 1900: four cells vs total général: cells give 17246, printed 17216",
+   "sgt1917 1916 boys: public + private vs total: cells give 24587, printed 24287",
+   "sgt1917 1916: four cells vs total général: cells give 41217, printed 40917",
+   "sgt1918 1900 boys: public + private vs total: cells give 10756, printed 10726",
+   "sgt1918 1900: four cells vs total général: cells give 17246, printed 17216",
+   "sgt1918 1916 boys: public + private vs total: cells give 24887, printed 24287",
+   "sgt1918 1916: four cells vs total général: cells give 41517, printed 40917",
    "sgt1921 1920: boys total + girls total vs total général: cells give 44011, printed 42497",
    "sgt1921 1920: four cells vs total général: cells give 44011, printed 42497",
    "sgt1922 1920: boys total + girls total vs total général: cells give 44011, printed 42497",
@@ -609,14 +760,62 @@
    "sgt1939 1925 girls: public + private vs total: cells give 20172, printed 20175",
    "sgt1939 1925: four cells vs total général: cells give 59594, printed 59597"
   ],
-  "cross_checks": 122,
+  "cross_checks": 138,
   "cross_differences": [
    "sgt1921 1921 boys public vs tableau comparatif garçons: cells give 26020, printed 27951",
    "sgt1921 1921 girls public vs tableau comparatif filles: cells give 14774, printed 14816",
    "sgt1926 1926 boys private vs population table écoles privées: cells give 5199, printed 3199"
   ],
-  "overlap_compared": 756,
+  "overlap_compared": 892,
   "overlap_diffs": [
+   [
+    "1900",
+    "('male', 'private')",
+    "sgt1917",
+    "1849",
+    "sgt1939",
+    "1819"
+   ],
+   [
+    "1900",
+    "('male', 'private')",
+    "sgt1918",
+    "1849",
+    "sgt1939",
+    "1819"
+   ],
+   [
+    "1905",
+    "('male', 'public')",
+    "sgt1915",
+    "10799",
+    "sgt1939",
+    "10999"
+   ],
+   [
+    "1905",
+    "('male', 'public')",
+    "sgt1916",
+    "10799",
+    "sgt1939",
+    "10999"
+   ],
+   [
+    "1905",
+    "('male', 'public')",
+    "sgt1917",
+    "10799",
+    "sgt1939",
+    "10999"
+   ],
+   [
+    "1905",
+    "('male', 'public')",
+    "sgt1918",
+    "10799",
+    "sgt1939",
+    "10999"
+   ],
    [
     "1905",
     "('male', 'public')",
@@ -680,6 +879,30 @@
     "10799",
     "sgt1939",
     "10999"
+   ],
+   [
+    "1916",
+    "('male', 'public')",
+    "sgt1917",
+    "21421",
+    "sgt1920",
+    "21121"
+   ],
+   [
+    "1916",
+    "('male', 'public')",
+    "sgt1918",
+    "21421",
+    "sgt1920",
+    "21121"
+   ],
+   [
+    "1916",
+    "('male', 'private')",
+    "sgt1918",
+    "3466",
+    "sgt1920",
+    "3166"
    ],
    [
     "1925",

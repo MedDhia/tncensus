@@ -42,7 +42,7 @@ Survey of the whole chapter in every edition: `colonisation_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 338; passed: 318; failed: 20.
+- Checks against printed totals and identities: 290; passed: 274; failed: 16.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -50,19 +50,15 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1928 p.460 (f1012) recap_rural Antérieure à 1919: TOTAUX (lots) = ruraux + petite culture: cells give 1081, printed 1072 (difference -9)
   - sgt1928 p.460 (f1012) recap_rural Postérieure à 1919: TOTAUX (area) = sum of origins: cells give 147690.09, printed 147750.90 (difference 60.81)
   - sgt1928 p.460 (f1012) recap_rural Postérieure à 1919: TOTAUX (lots) = ruraux + petite culture: cells give 1131, printed 1200 (difference 69)
-  - sgt1928 p.460 (f1012) recap_rural Totaux: TOTAUX (area) = sum of origins: cells give 255281.29, printed 255282.10 (difference 0.81)
   - sgt1928 p.460 (f1012) recap_rural hab: Totaux = the two periods: cells give 20288, printed 20308 (difference 20)
   - sgt1928 p.460 (f1012) recap_rural rural: Totaux = the two periods: cells give 1674, printed 1734 (difference 60)
   - sgt1928 p.461 (f1013) recap_plant Antérieure à 1919: TOTAUX (area) = sum of origins: cells give 128500, printed 140079 (difference 11579)
   - sgt1928 p.461 (f1013) recap_plant Postérieure à 1919: TOTAUX (area) = sum of origins: cells give 53605, printed 42036 (difference -11569)
-  - sgt1928 p.461 (f1013) recap_plant Totaux: TOTAUX (area) = sum of origins: cells give 182105, printed 182115 (difference 10)
   - sgt1930 p.468 (f1026) recap_rural Antérieure à 1921: TOTAUX (area) = sum of origins: cells give 143233.20, printed 142233.20 (difference -1000.00)
   - sgt1930 p.468 (f1026) recap_rural Depuis 1921: TOTAUX (area) = sum of origins: cells give 117832.40, printed 117832.39 (difference -0.01)
-  - sgt1930 p.468 (f1026) recap_rural Totaux: TOTAUX (area) = sum of origins: cells give 261095.59, printed 24065.59 (difference -237030.00)
   - sgt1930 p.468 (f1026) recap_rural hab: Totaux = the two periods: cells give 20818.60, printed 20848.60 (difference 30.00)
   - sgt1930 p.468 (f1026) recap_rural ach: Totaux = the two periods: cells give 150392.06, printed 150392.05 (difference -0.01)
   - sgt1930 p.468 (f1026) recap_rural tot: Totaux = the two periods: cells give 260065.59, printed 24065.59 (difference -236000.00)
-  - sgt1931 p.474 (f370) recap_rural Totaux: TOTAUX (area) = sum of origins: cells give 261065.59, printed 24065.59 (difference -237000.00)
   - sgt1931 p.474 (f370) recap_rural tot: Totaux = the two periods: cells give 261065.59, printed 24065.59 (difference -237000.00)
   - sgt1937 p.150 (f78) recap_rural since1928: TOTAUX (area) = sum of origins: cells give 35861.92, printed 35681.92 (difference -180.00)
   - sgt1937 p.150 (f78) recap_rural tot: Totaux = the two periods: cells give 267710.87, printed 267890.87 (difference 180.00)

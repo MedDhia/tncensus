@@ -1,4 +1,12 @@
 census,table_id,gallica_ark,source_page,gallica_view,year,locality,measure,measure_fr,value,text_fr,flag
+sgt1917,water,bc6p06xm9zn,38,30,1917,Tunis,water_sales_receipts,Vente d'eau : Recettes en 1917,6192807.00,,
+sgt1917,water,bc6p06xm9zn,38,30,1917,Bizerte,water_sales_receipts,Vente d'eau : Recettes en 1917,865397.00,,
+sgt1917,water,bc6p06xm9zn,38,30,1917,Sousse,water_sales_receipts,Vente d'eau : Recettes en 1917,1020854.67,,
+sgt1917,water,bc6p06xm9zn,38,30,1917,Sfax,water_sales_receipts,Vente d'eau : Recettes en 1917,642061.00,,
+sgt1918,water,bc6p06xkhhr,38,30,1918,Tunis,water_sales_receipts,Vente d'eau : Recettes en 1918,6874320.30,,
+sgt1918,water,bc6p06xkhhr,38,30,1918,Bizerte,water_sales_receipts,Vente d'eau : Recettes en 1918,957344.05,,
+sgt1918,water,bc6p06xkhhr,38,30,1918,Sousse,water_sales_receipts,Vente d'eau : Recettes en 1918,1146654.67,,
+sgt1918,water,bc6p06xkhhr,38,30,1918,Sfax,water_sales_receipts,Vente d'eau : Recettes en 1918,754056.48,,
 sgt1919,water,bc6p06x1hp2,38,30,1919,Tunis,water_sales_receipts,Vente d'eau : Recettes en 1919,798993.47,,
 sgt1919,water,bc6p06x1hp2,38,30,1919,Bizerte,water_sales_receipts,Vente d'eau : Recettes en 1919,109466.15,,
 sgt1919,water,bc6p06x1hp2,38,30,1919,Sousse,water_sales_receipts,Vente d'eau : Recettes en 1919,125000.00,,

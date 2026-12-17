@@ -2,13 +2,13 @@
 
 *Water service: length of the water-supply pipe network of each locality, ten years per edition (two years from sgt1936).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1931, sgt1932, sgt1934, sgt1935, sgt1936, sgt1937, sgt1939 (stored values). Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
+Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1931, sgt1932, sgt1934, sgt1935, sgt1936, sgt1937, sgt1939 (stored values). Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
 
-Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 38, f30; sgt1920 (`bc6p06xn9c2`): p. 38, f31; sgt1921 (`bc6p06x1hnq`): p. 38, f30; sgt1922 (`bpt6k9105649x`): p. 38, f62; sgt1923 (`bpt6k9105649x`): p. 42, f544; sgt1924 (`bpt6k9105649x`): p. 42, f1032; sgt1925 (`bpt6k9105650k`): p. 42, f66; sgt1926 (`bpt6k9105650k`): p. 50, f614; sgt1927 (`bpt6k91056510`): p. 50, f78; sgt1928 (`bpt6k91056510`): p. 50, f602; sgt1929 (`bpt6k9105652d`): p. 50, f78; sgt1931 (`bc6p06z32h3`): p. 56, f64; sgt1932 (`bc6p06xpg03`): p. 56, f41; sgt1934 (`bc6p06xk6pp`): p. 28, f27; sgt1935 (`bpt6k9105653t`): p. 28, f48, p. 29, f49; sgt1936 (`bpt6k91056547`): p. 21, f32; sgt1937 (`bc6p06xjj40`): p. 21, f13; sgt1939 (`bpt6k9105739w`): p. 22, f28.
+Pages and views of the stored values: sgt1917 (`bc6p06xm9zn`): p. 38, f30; sgt1918 (`bc6p06xkhhr`): p. 38, f30; sgt1919 (`bc6p06x1hp2`): p. 38, f30; sgt1920 (`bc6p06xn9c2`): p. 38, f31; sgt1921 (`bc6p06x1hnq`): p. 38, f30; sgt1922 (`bpt6k9105649x`): p. 38, f62; sgt1923 (`bpt6k9105649x`): p. 42, f544; sgt1924 (`bpt6k9105649x`): p. 42, f1032; sgt1925 (`bpt6k9105650k`): p. 42, f66; sgt1926 (`bpt6k9105650k`): p. 50, f614; sgt1927 (`bpt6k91056510`): p. 50, f78; sgt1928 (`bpt6k91056510`): p. 50, f602; sgt1929 (`bpt6k9105652d`): p. 50, f78; sgt1931 (`bc6p06z32h3`): p. 56, f64; sgt1932 (`bc6p06xpg03`): p. 56, f41; sgt1934 (`bc6p06xk6pp`): p. 28, f27; sgt1935 (`bpt6k9105653t`): p. 28, f48, p. 29, f49; sgt1936 (`bpt6k91056547`): p. 21, f32; sgt1937 (`bc6p06xjj40`): p. 21, f13; sgt1939 (`bpt6k9105739w`): p. 22, f28.
 
 Rebuild: `python3 data-raw/yearbook_other_chapters/extract_communes.py build` (transcriptions `../transcribed/communes_water_<edition>.txt`). Per-check output: `communes_validation_services.json`.
 
-Rows: 1211. Years: 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
+Rows: 1219. Years: 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Printed for overlapping year windows (sgt1922: 1913–1922 … sgt1930: 1921–1930; sgt1935: 1926–1935; sgt1936: 1935–1936; sgt1939: 1938–1939): each year is taken from the **latest** edition that prints it (SPEC_ADDENDUM rule 4; `census` = that edition) and every other printing of the same cell is compared below. 1937 is not printed. The water sales of the same tables, one year per edition, are in `communes_water_sales.csv`.
 
@@ -36,10 +36,11 @@ Printed for overlapping year windows (sgt1922: 1913–1922 … sgt1930: 1921–1
 ## Validation
 
 - No total is printed in any of these tables (no column or row totals), so no sum check is possible; the validation is the comparison of the overlapping printings.
-- Overlapping printings (rule 4): 3471 cell comparisons with the stored (latest) printing; 182 differences (a partly legible sgt1935 1929 cell counts as equal when its legible digits match):
+- Overlapping printings (rule 4): 3543 cell comparisons with the stored (latest) printing; 183 differences (a partly legible sgt1935 1929 cell counts as equal when its legible digits match):
 
 | year | locality (latest) | other edition | printed there | latest edition | printed there |
 |---|---|---|---|---|---|
+| 1915 | Sousse | sgt1917 | 224.312 | sgt1924 | 221.312 |
 | 1920 | Bizerte | sgt1920 | 15.251 | sgt1929 | 11.251 |
 | 1920 | Bizerte | sgt1921 | 15.251 | sgt1929 | 11.251 |
 | 1920 | Bizerte | sgt1922 | 15.251 | sgt1929 | 11.251 |

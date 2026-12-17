@@ -37,7 +37,7 @@ from yb_tables import (COMMON, EDITIONS, ORDER, OUT, TR, Checks, coverage_lines,
 CHAPTER = "Finances"
 SCRIPT = "extract_finance_canoun.py"
 PREFIX = "finance_canoun"
-EDS = ["sgt1919", "sgt1920", "sgt1921", "sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1929", "sgt1930",
+EDS = ["sgt1915", "sgt1916", "sgt1917", "sgt1918", "sgt1919", "sgt1920", "sgt1921", "sgt1922", "sgt1923", "sgt1924", "sgt1925", "sgt1926", "sgt1927", "sgt1928", "sgt1929", "sgt1930",
        "sgt1931", "sgt1932", "sgt1933", "sgt1934", "sgt1935", "sgt1937", "sgt1938"]
 
 CHK = Checks()
@@ -155,7 +155,7 @@ def merged(secs):
     """{(ed, table, kind): {label: {col: (Cell, sec)}}} in printed order."""
     out = {}
     for s in secs:
-        d = out.setdefault((s["ed"], s["table"], s.get("kind", "")), {})
+        d = out.setdefault((s["ed"], s["table"], s.get("kind") or s.get("type", "")), {})
         for r in s["rows"]:
             if "cells" in r:
                 e = d.setdefault(r["label"], {})
@@ -613,12 +613,26 @@ SURVEY = {
 
 # ----------------------------------------------------------------- build
 
+COL_ALIAS = {
+    "males": "m", "sauvages": "sv", "lt1": "a0",
+    "deg_e_imp": "e_dg_i", "deg_e_non": "e_dg_n", "com_e_imp": "e_cm_i", "com_e_non": "e_cm_n",
+    "deg_i_imp": "i_dg_i", "deg_i_non": "i_dg_n", "com_i_imp": "i_cm_i", "com_i_non": "i_cm_n",
+    "e_di": "e_dg_i", "e_dn": "e_dg_n", "e_ci": "e_cm_i", "e_cn": "e_cm_n",
+    "i_di": "i_dg_i", "i_dn": "i_dg_n", "i_ci": "i_cm_i", "i_cn": "i_cm_n",
+}
+
+
 def load():
     secs = []
     for ed in EDS:
         p = TR / f"{PREFIX}_{ed}.txt"
         if p.exists():
-            secs += parse(p, ed)
+            for s in parse(p, ed):
+                s["cols"] = [COL_ALIAS.get(c, c) for c in s["cols"]]
+                for r in s["rows"]:
+                    if "cells" in r:
+                        r["cells"] = {COL_ALIAS.get(k, k): v for k, v in r["cells"].items()}
+                secs.append(s)
     return secs
 
 

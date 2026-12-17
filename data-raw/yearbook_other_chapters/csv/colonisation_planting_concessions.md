@@ -2,13 +2,13 @@
 
 *Sales with an obligation to plant: planting authorisations and definitive sales by year, region and nationality of the beneficiaries (1913-1923).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1915, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 379, f200, p. 381, f201; sgt1920 (`bc6p06xn9c2`): p. 409, f216, p. 411, f217; sgt1921 (`bc6p06x1hnq`): p. 423, f222, p. 425, f223; sgt1922 (`bpt6k9105649x`): p. 425, f449; sgt1923 (`bpt6k9105649x`): p. 435, f937, p. 437, f939.
+Pages and views of the stored values: sgt1915 (`bc6p06xjjwk`): p. 345, f183, p. 347, f184; sgt1917 (`bc6p06xm9zn`): p. 363, f192, p. 365, f193; sgt1918 (`bc6p06xkhhr`): p. 337, f179, p. 339, f180; sgt1919 (`bc6p06x1hp2`): p. 379, f200, p. 381, f201; sgt1920 (`bc6p06xn9c2`): p. 409, f216, p. 411, f217; sgt1921 (`bc6p06x1hnq`): p. 423, f222, p. 425, f223; sgt1922 (`bpt6k9105649x`): p. 425, f449; sgt1923 (`bpt6k9105649x`): p. 435, f937, p. 437, f939.
 
 Transcriptions: `../transcribed/colonisation_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_colonisation.py build`.
 
-Rows: 462. Years: 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923.
+Rows: 1689. Years: 1893, 1894, 1895, 1896, 1897, 1898, 1899, 1900, 1901, 1902, 1903, 1904, 1905, 1906, 1907, 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923.
 
 Units: number of concessions / sales and hectares (`unit`); suggested value_type: mixed.
 
@@ -49,21 +49,81 @@ Survey of the whole chapter in every edition: `colonisation_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 556; passed: 554; failed: 2.
+- Checks against printed totals and identities: 1300; passed: 1295; failed: 5.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1916 p.346 (f185) plant_auth 1902 | Maknassy | Gafsa: tot_n = fr_n + eu_n + ind_n: cells give 10, printed 110 (difference 100)
+  - sgt1917 p.362 (f192) plant_auth 1902 | Maknassy | Gafsa: tot_n = fr_n + eu_n + ind_n: cells give 10, printed 110 (difference 100)
+  - sgt1917 p.362 (f192) plant_auth 1903 | Terres sialines | Sfax: tot_ha = fr_ha + eu_ha + ind_ha: cells give 4771, printed 4741 (difference -30)
   - sgt1922 p.424 (f448) plant_sale 1917 / Terres sialines / Sfax: tot_ha = fr_ha + eu_ha + ind_ha: cells give 6637, printed 6037 (difference -600)
   - sgt1923 p.436 (f938) plant_sale 1917 / Terres sialines / Sfax: tot_ha = fr_ha + eu_ha + ind_ha: cells give 6637, printed 6037 (difference -600)
 
-- Overlapping printings: 1206 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 2625 cell comparisons with other editions printing the same cell; 38 differences.
 
-- Flagged cells: row_realigned: 1.
+| cell | edition | printed | stored from | printed |
+|---|---|---|---|---|
+| planting_authorisation / 1903 / Terres sialines / Sfax / french / area | sgt1916 | 2615 | sgt1917 | 2645 |
+| planting_authorisation / 1905 / Enchir Cherahil / Kairouan / french / area | sgt1916 | 9405 | sgt1917 | 9105 |
+| planting_authorisation / 1906 / Enchir Cherahil / Kairouan / french / area | sgt1916 | 3450 | sgt1917 | 3150 |
+| definitive_sale / 1895 / Terres sialines / Sfax / french / price | sgt1916 | 5637 | sgt1917 |  |
+| definitive_sale / 1896 / Terres sialines / Sfax / french / price | sgt1916 | 36 | sgt1917 |  |
+| definitive_sale / 1897 / Terres sialines / Sfax / french / price | sgt1916 | 7100 | sgt1917 |  |
+| definitive_sale / 1898 / Terres sialines / Sfax / french / price | sgt1916 | 17807 | sgt1917 |  |
+| definitive_sale / 1899 / Terres sialines / Sfax / french / price | sgt1916 | 64369 | sgt1917 |  |
+| definitive_sale / 1900 / Terres sialines / Sfax / french / price | sgt1916 | 37244 | sgt1917 |  |
+| definitive_sale / 1901 / Terres sialines / Sfax / french / price | sgt1916 | 6994 | sgt1917 |  |
+| definitive_sale / 1901 / Terres sialines / Sfax / other_european / sales | sgt1916 | 1 | sgt1917 | 4 |
+| definitive_sale / 1902 / Terres sialines / Sfax / french / price | sgt1916 | 19559 | sgt1917 |  |
+| definitive_sale / 1903 / Terres sialines / Sfax / french / price | sgt1916 | 21157 | sgt1917 |  |
+| definitive_sale / 1904 / Terres sialines / Sfax / french / price | sgt1916 | 14315 | sgt1917 |  |
+| definitive_sale / 1904 / Maknassy / Gafsa / french / price | sgt1916 | 980 | sgt1917 |  |
+| definitive_sale / 1905 / Terres sialines / Sfax / french / price | sgt1916 | 21301 | sgt1917 |  |
+| definitive_sale / 1905 / Terres sialines / Sfax / indigenous / price | sgt1916 | 25525 | sgt1917 | 35525 |
+| definitive_sale / 1906 / Terres sialines / Sfax / french / price | sgt1916 | 57749 | sgt1917 |  |
+| definitive_sale / 1906 / Tozeur / Gafsa / indigenous / sales | sgt1916 | 1 | sgt1917 | 4 |
+| definitive_sale / 1907 / Terres sialines / Sfax / french / price | sgt1916 | 19354 | sgt1917 |  |
+| definitive_sale / 1908 / Terres sialines / Sfax / french / price | sgt1916 | 43743 | sgt1917 |  |
+| definitive_sale / 1908 / Tozeur / Gafsa / french / price | sgt1916 | 593 | sgt1917 |  |
+| definitive_sale / 1909 / Terres sialines / Sfax / french / price | sgt1917 |  | sgt1918 | 1750 |
+| definitive_sale / 1909 / Terres sialines / Sfax / indigenous / price | sgt1917 | 10482 | sgt1918 | 10182 |
+| definitive_sale / 1909 / Maknassy / Gafsa / french / price | sgt1917 |  | sgt1918 | 4550 |
+| definitive_sale / 1910 / Terres sialines / Sfax / french / price | sgt1917 |  | sgt1918 | 71369 |
+| definitive_sale / 1910 / Maknassy / Gafsa / french / price | sgt1917 |  | sgt1918 | 550 |
+| definitive_sale / 1911 / Terres sialines / Sfax / french / price | sgt1917 |  | sgt1918 | 53525 |
+| definitive_sale / 1912 / Terres sialines / Sfax / french / price | sgt1917 |  | sgt1918 | 4799 |
+| definitive_sale / 1912 / Maknassy / Gafsa / french / price | sgt1917 |  | sgt1918 | 4850 |
+| definitive_sale / 1913 / Terres sialines / Sfax / french / price | sgt1917 |  | sgt1918 | 81144 |
+| definitive_sale / 1914 / Terres sialines / Sfax / french / price | sgt1917 |  | sgt1918 | 8468 |
+| definitive_sale / 1914 / Extrême-Sud / Territ. milit. / french / price | sgt1917 |  | sgt1918 | 22 |
+| definitive_sale / 1915 / Terres sialines / Sfax / french / price | sgt1917 |  | sgt1918 | 68384 |
+| definitive_sale / 1915 / Kasserine / Thala / french / price | sgt1917 |  | sgt1918 | 3500 |
+| definitive_sale / 1916 / Terres sialines / Sfax / french / price | sgt1917 |  | sgt1918 | 18729 |
+| definitive_sale / 1917 / Terres sialines / Sfax / french / price | sgt1917 |  | sgt1918 | 72575 |
+| definitive_sale / 1917 / Maknassy / Gafsa / french / price | sgt1917 |  | sgt1918 | 998 |
 
+- Flagged cells: illegible: 16, row_realigned: 1.
+
+  - sgt1917 p.365 1895 definitive_sale / Sfax / french / price / francs = NA (illegible)
+  - sgt1917 p.365 1896 definitive_sale / Sfax / french / price / francs = NA (illegible)
+  - sgt1917 p.365 1897 definitive_sale / Sfax / french / price / francs = NA (illegible)
+  - sgt1917 p.365 1898 definitive_sale / Sfax / french / price / francs = NA (illegible)
+  - sgt1917 p.365 1899 definitive_sale / Sfax / french / price / francs = NA (illegible)
+  - sgt1917 p.365 1900 definitive_sale / Sfax / french / price / francs = NA (illegible)
+  - sgt1917 p.365 1901 definitive_sale / Sfax / french / price / francs = NA (illegible)
+  - sgt1917 p.365 1902 definitive_sale / Sfax / french / price / francs = NA (illegible)
+  - sgt1917 p.365 1903 definitive_sale / Sfax / french / price / francs = NA (illegible)
+  - sgt1917 p.365 1904 definitive_sale / Sfax / french / price / francs = NA (illegible)
+  - sgt1917 p.365 1904 definitive_sale / Gafsa / french / price / francs = NA (illegible)
+  - sgt1917 p.365 1905 definitive_sale / Sfax / french / price / francs = NA (illegible)
+  - sgt1917 p.365 1906 definitive_sale / Sfax / french / price / francs = NA (illegible)
+  - sgt1917 p.365 1907 definitive_sale / Sfax / french / price / francs = NA (illegible)
+  - sgt1917 p.365 1908 definitive_sale / Sfax / french / price / francs = NA (illegible)
+  - sgt1917 p.365 1908 definitive_sale / Gafsa / french / price / francs = NA (illegible)
   - sgt1923 p.437 1917 definitive_sale / Gafsa / french / area / hectares = 99 (row_realigned)
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (10 printings): sgt1919 f200, sgt1919 f201, sgt1920 f216, sgt1920 f217, sgt1921 f222, sgt1921 f223, sgt1922 f446, sgt1922 f448, sgt1923 f936, sgt1923 f938.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
+- Read cell by cell on the page images (12 printings): sgt1918 f179, sgt1918 f180, sgt1919 f200, sgt1919 f201, sgt1920 f216, sgt1920 f217, sgt1921 f222, sgt1921 f223, sgt1922 f446, sgt1922 f448, sgt1923 f936, sgt1923 f938.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (6 printings): sgt1915 f182, sgt1915 f184, sgt1916 f185, sgt1916 f186, sgt1917 f192, sgt1917 f193.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

@@ -1,5 +1,45 @@
 {
  "summary": {
+  "sgt1915/public_schools": {
+   "schools": 215,
+   "cells": 3010,
+   "checks": 645
+  },
+  "sgt1915/private_schools": {
+   "schools": 7,
+   "cells": 112,
+   "checks": 28
+  },
+  "sgt1916/public_schools": {
+   "schools": 214,
+   "cells": 2996,
+   "checks": 642
+  },
+  "sgt1916/private_schools": {
+   "schools": 7,
+   "cells": 112,
+   "checks": 28
+  },
+  "sgt1917/public_schools": {
+   "schools": 225,
+   "cells": 3150,
+   "checks": 675
+  },
+  "sgt1917/private_schools": {
+   "schools": 7,
+   "cells": 112,
+   "checks": 28
+  },
+  "sgt1918/public_schools": {
+   "schools": 226,
+   "cells": 3164,
+   "checks": 678
+  },
+  "sgt1918/private_schools": {
+   "schools": 7,
+   "cells": 112,
+   "checks": 28
+  },
   "sgt1919/public_schools": {
    "schools": 240,
    "cells": 3360,
@@ -141,15 +181,3340 @@
    "checks": 117
   }
  },
- "rows": 99094,
- "checks": 30114,
+ "rows": 111862,
+ "checks": 32866,
  "checks_by_kind": {
-  "row": 22629,
+  "row": 25381,
   "column": 3742,
   "carry": 3207,
   "grand": 536
  },
  "failed": [
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l8 Tunis / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 4696,
+   "printed": 8845,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l9 Tunis / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 3867,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l10 Tunis / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 282,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l13 Aïn-Draham / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 102,
+   "printed": 134,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l14 Aïn-Draham / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 32,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l16 Ariana (L') / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 116,
+   "printed": 316,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l17 Ariana (L') / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 131,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l18 Ariana (L') / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 69,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l22 Bardo (Le) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 56,
+   "printed": 107,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l23 Bardo (Le) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 51,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l25 Béja / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 429,
+   "printed": 747,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l26 Béja / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 318,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l37 Bizerte / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 886,
+   "printed": 1708,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l38 Bizerte / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 725,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l39 Bizerte / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 97,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l41 Bou-Arada / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 23,
+   "printed": 40,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l42 Bou-Arada / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 17,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l44 Bou-Ficha / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 30,
+   "printed": 60,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l45 Bou-Ficha / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 30,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l52 Dar-Chabane / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 50,
+   "printed": 142,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l53 Dar-Chabane / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 92,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l56 Djédéïda / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 20,
+   "printed": 46,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l57 Djédéïda / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 26,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l58 Djemmal / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 121,
+   "printed": 146,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l59 Djemmal / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 25,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l60 Djerba / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 469,
+   "printed": 623,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l61 Djerba / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 154,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l71 Ferryville / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 259,
+   "printed": 535,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l72 Ferryville / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 169,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l73 Ferryville / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 107,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l75 Fondouk-Djedid / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 24,
+   "printed": 44,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l76 Fondouk-Djedid / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 20,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l79 Gabès / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 489,
+   "printed": 625,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l80 Gabès / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 136,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l82 Gafsa / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 143,
+   "printed": 307,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l83 Gafsa / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 96,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l84 Gafsa / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 68,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l85 Ghardimaou / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 79,
+   "printed": 129,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l86 Ghardimaou / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 50,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l89 Goulette (La) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 232,
+   "printed": 580,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l90 Goulette (La) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 224,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l91 Goulette (La) / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 124,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l92 Grombalia / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 107,
+   "printed": 168,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l93 Grombalia / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 61,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l97 Hammam-Lif / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 82,
+   "printed": 244,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l98 Hammam-Lif / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 106,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l99 Hammam-Lif / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 56,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l102 Kairouan / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 625,
+   "printed": 978,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l103 Kairouan / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 353,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l109 Kef (Le) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 279,
+   "printed": 432,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l110 Kef (Le) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 153,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l111 Kélibia / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 48,
+   "printed": 69,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l112 Kélibia / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 21,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l113 Kerkenna / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 399,
+   "printed": 499,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l114 Kerkenna / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 100,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l123 La Laverie / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 42,
+   "printed": 74,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l124 La Laverie / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 32,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l126 Mahdia / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 263,
+   "printed": 454,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l127 Mahdia / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 191,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l130 Manouba (La) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 96,
+   "printed": 136,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l131 Manouba (La) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 40,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l133 Marsa (La) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 98,
+   "printed": 170,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l134 Marsa (La) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 72,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l136 Mateur / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 248,
+   "printed": 440,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l137 Mateur / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 192,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l139 Maxula-Radès / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 213,
+   "printed": 398,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l140 Maxula-Radès / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 185,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l141 Médenine / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 65,
+   "printed": 75,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l142 Médenine / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 10,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l143 Medjez-El-Bab / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 117,
+   "printed": 160,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l144 Medjez-El-Bab / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 43,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l145 Mégrine / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 25,
+   "printed": 44,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l146 Mégrine / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 19,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l153 Monastir / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 277,
+   "printed": 440,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l154 Monastir / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 163,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l159 Nabeul / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 319,
+   "printed": 630,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l160 Nabeul / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 311,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l161 Nassen / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 16,
+   "printed": 32,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l162 Nassen / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 16,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l172 Porto-Farina / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 39,
+   "printed": 59,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l173 Porto-Farina / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 20,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l174 Potinville / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 9,
+   "printed": 82,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l175 Potinville / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 73,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l178 Reyville / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 27,
+   "printed": 67,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l179 Reyville / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 40,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l187 Sfax / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 902,
+   "printed": 1752,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l188 Sfax / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 685,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l189 Sfax / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 165,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l194 Soliman / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 116,
+   "printed": 202,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l195 Soliman / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 86,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l197 Souk-El-Arba / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 150,
+   "printed": 290,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l198 Souk-El-Arba / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 68,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l199 Souk-El-Arba / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 72,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l200 Souk-El-Khemis / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 80,
+   "printed": 165,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l201 Souk-El-Khemis / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 85,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l203 Sousse / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 909,
+   "printed": 1830,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l204 Sousse / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 772,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l205 Sousse / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 149,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l206 Tabarka / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 157,
+   "printed": 301,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l207 Tabarka / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 93,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l208 Tabarka / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 51,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l210 Tébourba / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 123,
+   "printed": 177,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l211 Tébourba / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 54,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l212 Téboursouk / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 127,
+   "printed": 156,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l213 Téboursouk / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 29,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l216 Tindja / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 22,
+   "printed": 138,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l217 Tindja / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 116,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l218 Tozeur / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 61,
+   "printed": 95,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l219 Tozeur / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 34,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l223 Zaghouan / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 81,
+   "printed": 186,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l224 Zaghouan / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 105,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l226 Zarzis / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 68,
+   "printed": 108,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_public l227 Zarzis / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 40,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_private l232 1° Écoles privées / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 529,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_private l233 1° Écoles privées / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1577,
+   "printed": 2889,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_private l234 1° Écoles privées / mixtes: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 783,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_private l235 2° Écoles de l'Alliance Israélite (subventionnées) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1246,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_private l236 2° Écoles de l'Alliance Israélite (subventionnées) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1153,
+   "printed": 3456,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1915 primary_private l237 2° Écoles de l'Alliance Israélite (subventionnées) / mixtes: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1057,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l8 Tunis / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 4607,
+   "printed": 9031,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l9 Tunis / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 4076,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l10 Tunis / mixtes: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 348,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l13 Aïn-Draham / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 105,
+   "printed": 147,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l14 Aïn-Draham / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 42,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l16 Ariana (L') / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 115,
+   "printed": 299,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l17 Ariana (L') / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 128,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l18 Ariana (L') / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 56,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l22 Bardo (Le) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 59,
+   "printed": 104,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l23 Bardo (Le) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 45,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l25 Béja / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 435,
+   "printed": 807,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l26 Béja / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 298,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l27 Béja / mixte: girls by column vs printed TOTAUX",
+   "cells": 38,
+   "printed": 39,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l27 Béja / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 74,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l37 Bizerte / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 905,
+   "printed": 1772,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l38 Bizerte / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 752,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l39 Bizerte / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 100,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l41 Bou-Arada / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 25,
+   "printed": 49,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l42 Bou-Arada / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 24,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l44 Bou-Ficha / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 19,
+   "printed": 52,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l45 Bou-Ficha / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 33,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l51 Dar-Chabane / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 51,
+   "printed": 124,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l52 Dar-Chabane / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 73,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l56 Djédéïda / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 20,
+   "printed": 48,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l57 Djédéïda / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 28,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l58 Djemmal / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 65,
+   "printed": 90,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l59 Djemmal / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 25,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l60 Djerba / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 466,
+   "printed": 620,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l61 Djerba / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 154,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l70 Ferryville / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 241,
+   "printed": 529,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l71 Ferryville / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 186,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l72 Ferryville / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 102,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l74 Fondouk-Djedid / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 34,
+   "printed": 67,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l75 Fondouk-Djedid / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 33,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l78 Gabès / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 495,
+   "printed": 642,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l79 Gabès / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 147,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l81 Gafsa / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 109,
+   "printed": 261,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l82 Gafsa / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 81,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l83 Gafsa / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 71,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l84 Ghardimaou / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 81,
+   "printed": 135,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l85 Ghardimaou / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 54,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l88 Goulette (La) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 268,
+   "printed": 639,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l89 Goulette (La) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 254,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l90 Goulette (La) / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 117,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l91 Grombalia / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 85,
+   "printed": 162,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l92 Grombalia / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 77,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l96 Hammam-Lif / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 83,
+   "printed": 238,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l97 Hammam-Lif / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 100,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l98 Hammam-Lif / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 55,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l101 Kairouan / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 595,
+   "printed": 914,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l102 Kairouan / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 319,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l108 Kef (Le) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 329,
+   "printed": 507,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l109 Kef (Le) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 178,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l110 Kélibia / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 44,
+   "printed": 70,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l111 Kélibia / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 26,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l121 La Laverie / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 47,
+   "printed": 90,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l122 La Laverie / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 43,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l124 Mahdia / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 220,
+   "printed": 418,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l125 Mahdia / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 198,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l128 Manouba (La) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 97,
+   "printed": 124,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l129 Manouba (La) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 27,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l131 Marsa (La) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 95,
+   "printed": 163,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l132 Marsa (La) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 68,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l134 Mateur / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 269,
+   "printed": 484,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l135 Mateur / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 215,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l137 Maxula-Radès / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 219,
+   "printed": 390,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l138 Maxula-Radès / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 171,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l139 Médenine / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 92,
+   "printed": 107,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l140 Médenine / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 15,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l141 Medjez-El-Bab / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 118,
+   "printed": 183,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l142 Medjez-El-Bab / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 65,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l143 Mégrine / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 19,
+   "printed": 35,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l144 Mégrine / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 16,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l151 Monastir / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 281,
+   "printed": 395,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l152 Monastir / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 114,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l157 Nabeul / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 311,
+   "printed": 586,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l158 Nabeul / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 275,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l171 Potinville / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 3,
+   "printed": 94,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l172 Potinville / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 91,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l175 Reyville / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 28,
+   "printed": 67,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l176 Reyville / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 39,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l184 Sfax / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 904,
+   "printed": 1720,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l185 Sfax / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 675,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l186 Sfax / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 141,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l191 Soliman / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 128,
+   "printed": 211,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l192 Soliman / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 83,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l194 Souk-El-Arba / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 138,
+   "printed": 272,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l195 Souk-El-Arba / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 53,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l196 Souk-El-Arba / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 81,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l197 Souk-El-Khemis / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 82,
+   "printed": 173,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l198 Souk-El-Khemis / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 91,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l200 Sousse / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 947,
+   "printed": 1875,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l201 Sousse / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 766,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l202 Sousse / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 162,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l203 Tabarka / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 132,
+   "printed": 262,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l204 Tabarka / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 91,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l205 Tabarka / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 39,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l207 Tébourba / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 147,
+   "printed": 178,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l208 Tébourba / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 31,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l209 Téboursouk / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 97,
+   "printed": 134,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l210 Téboursouk / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 37,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l213 Tindja / de garçons: girls by column vs printed TOTAUX",
+   "cells": 30,
+   "printed": 34,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l213 Tindja / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 69,
+   "printed": 163,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l214 Tindja / de filles: girls by column vs printed TOTAUX",
+   "cells": 51,
+   "printed": 50,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l214 Tindja / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 94,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l215 Tozeur / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 59,
+   "printed": 89,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l216 Tozeur / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 30,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l221 Zaghouan / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 116,
+   "printed": 241,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l222 Zaghouan / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 125,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l224 Zarzis / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 72,
+   "printed": 98,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_public l225 Zarzis / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 26,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_private l230 1° Écoles privées / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 542,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_private l231 1° Écoles privées / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1367,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_private l232 1° Écoles privées / mixtes: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1143,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_private l233 2° Écoles de l'Alliance Israélite (subventionnées) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1291,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_private l234 2° Écoles de l'Alliance Israélite (subventionnées) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1114,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1916 primary_private l235 2° Écoles de l'Alliance Israélite (subventionnées) / mixtes: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1106,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l9 Tunis / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 4462,
+   "printed": 9047,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l10 Tunis / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 4255,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l11 Tunis / mixtes: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 330,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l14 Aïn-Draham / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 101,
+   "printed": 138,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l15 Aïn-Draham / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 37,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l18 Ariana (L') / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 130,
+   "printed": 308,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l19 Ariana (L') / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 121,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l20 Ariana (L') / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 57,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l24 Bardo (Le) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 58,
+   "printed": 110,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l25 Bardo (Le) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 52,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l27 Béja / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 417,
+   "printed": 825,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l28 Béja / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 310,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l29 Béja / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 98,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l39 Bizerte / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 929,
+   "printed": 1723,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l40 Bizerte / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 717,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l41 Bizerte / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 77,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l43 Bou-Arada / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 25,
+   "printed": 46,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l44 Bou-Arada / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 21,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l46 Bou-Ficha / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 26,
+   "printed": 59,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l47 Bou-Ficha / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 33,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l54 Dar-Chabane / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 45,
+   "printed": 119,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l55 Dar-Chabane / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 74,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l59 Djédéïda / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 21,
+   "printed": 53,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l60 Djédéïda / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 32,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l61 Djemmal / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 44,
+   "printed": 59,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l62 Djemmal / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 15,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l63 Djerba / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 429,
+   "printed": 652,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l64 Djerba / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 143,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l65 Djerba / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 80,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l75 Ferryville / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 255,
+   "printed": 560,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l76 Ferryville / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 192,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l77 Ferryville / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 113,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l79 Fondouk-Djedid / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 23,
+   "printed": 59,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l80 Fondouk-Djedid / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 36,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l84 Gabès / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 497,
+   "printed": 665,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l85 Gabès / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 168,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l87 Gafsa / de garçons: boys by column vs printed TOTAUX",
+   "cells": 99,
+   "printed": 96,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l87 Gafsa / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 96,
+   "printed": 255,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l88 Gafsa / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 88,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l89 Gafsa / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 71,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l90 Ghardimaou / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 73,
+   "printed": 119,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l91 Ghardimaou / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 46,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l94 Goulette (La) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 238,
+   "printed": 606,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l95 Goulette (La) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 228,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l96 Goulette (La) / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 140,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l97 Grombalia / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 76,
+   "printed": 163,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l98 Grombalia / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 87,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l101 Hammamet / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 65,
+   "printed": 88,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l102 Hammamet / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 23,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l103 Hammam-Lif / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 85,
+   "printed": 228,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l104 Hammam-Lif / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 85,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l105 Hammam-Lif / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 58,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l108 Kairouan / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 575,
+   "printed": 866,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l109 Kairouan / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 291,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l116 Kef (Le) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 320,
+   "printed": 494,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l117 Kef (Le) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 174,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l118 Kélibia / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 34,
+   "printed": 56,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l119 Kélibia / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 22,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l125 Kram (Le) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 27,
+   "printed": 48,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l126 Kram (Le) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 21,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l130 La Laverie / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 43,
+   "printed": 88,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l131 La Laverie / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 45,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l133 Mahdia / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 222,
+   "printed": 397,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l134 Mahdia / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 175,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l137 Manouba (La) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 94,
+   "printed": 148,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l138 Manouba (La) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 54,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l140 Marsa (La) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 93,
+   "printed": 151,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l141 Marsa (La) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 58,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l143 Mateur / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 280,
+   "printed": 511,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l144 Mateur / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 231,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l146 Maxula-Radès / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 190,
+   "printed": 392,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l147 Maxula-Radès / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 202,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l148 Médenine / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 67,
+   "printed": 81,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l149 Médenine / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 14,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l150 Medjez-El-Bab / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 105,
+   "printed": 159,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l151 Medjez-El-Bab / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 54,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l152 Mégrine / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 17,
+   "printed": 35,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l153 Mégrine / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 18,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l162 Monastir / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 252,
+   "printed": 354,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l163 Monastir / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 102,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l168 Nabeul / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 292,
+   "printed": 556,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l169 Nabeul / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 264,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l181 Porto-Farina / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 39,
+   "printed": 59,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l182 Porto-Farina / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 20,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l187 Reyville / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 31,
+   "printed": 63,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l188 Reyville / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 32,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l196 Sfax / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 921,
+   "printed": 1744,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l197 Sfax / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 698,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l198 Sfax / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 125,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l203 Soliman / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 74,
+   "printed": 149,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l204 Soliman / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 75,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l206 Souk-El-Arba / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 152,
+   "printed": 273,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l207 Souk-El-Arba / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 58,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l208 Souk-El-Arba / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 63,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l209 Souk-El-Khemis / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 77,
+   "printed": 160,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l210 Souk-El-Khemis / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 83,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l212 Sousse / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 988,
+   "printed": 1974,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l213 Sousse / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 784,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l214 Sousse / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 202,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l215 Tabarka / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 134,
+   "printed": 231,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l216 Tabarka / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 69,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l217 Tabarka / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 28,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l220 Tébourba / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 93,
+   "printed": 151,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l221 Tébourba / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 58,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l222 Téboursouk / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 100,
+   "printed": 131,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l223 Téboursouk / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 31,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l226 Tindja / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 78,
+   "printed": 155,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l227 Tindja / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 77,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l228 Tozeur / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 68,
+   "printed": 98,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l229 Tozeur / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 30,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l234 Zaghouan / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 119,
+   "printed": 225,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l235 Zaghouan / de filles: boys by column vs printed TOTAUX",
+   "cells": 26,
+   "printed": 24,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l235 Zaghouan / de filles: girls by column vs printed TOTAUX",
+   "cells": 81,
+   "printed": 82,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l235 Zaghouan / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 106,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l237 Zarzis / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 73,
+   "printed": 109,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_public l238 Zarzis / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 36,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_private l243 1° Écoles privées / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 547,
+   "printed": 3066,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_private l244 1° Écoles privées / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1428,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_private l245 1° Écoles privées / mixtes: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1091,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_private l246 2° Écoles de l'Alliance Israélite (subventionnées) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1241,
+   "printed": 3386,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_private l247 2° Écoles de l'Alliance Israélite (subventionnées) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1095,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1917 primary_private l248 2° Écoles de l'Alliance Israélite (subventionnées) / mixtes: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1050,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l8 Tunis / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 4556,
+   "printed": 9167,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l9 Tunis / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 4284,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l10 Tunis / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 327,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l13 Aïn-Draham / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 89,
+   "printed": 134,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l14 Aïn-Draham / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 45,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l19 Ariana (L') / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 142,
+   "printed": 336,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l20 Ariana (L') / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 142,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l21 Ariana (L') / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 52,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l25 Bardo (Le) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 57,
+   "printed": 93,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l26 Bardo (Le) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 36,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l27 Béja / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 402,
+   "printed": 762,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l28 Béja / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 280,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l29 Béja / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 80,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l39 Bizerte / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 896,
+   "printed": 1641,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l40 Bizerte / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 691,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l41 Bizerte / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 54,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l43 Bou-Arada / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 9,
+   "printed": 27,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l44 Bou-Arada / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 18,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l46 Bou-Ficha / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 21,
+   "printed": 45,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l47 Bou-Ficha / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 24,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l55 Dar-Chabane / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 42,
+   "printed": 98,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l56 Dar-Chabane / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 56,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l60 Djédeïda / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 23,
+   "printed": 46,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l61 Djédeïda / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 23,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l62 Djemmal / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 79,
+   "printed": 100,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l63 Djemmal / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 21,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l64 Djerba / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 376,
+   "printed": 583,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l65 Djerba / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 110,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l66 Djerba / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 97,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l76 Ferryville / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 245,
+   "printed": 495,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l77 Ferryville / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 176,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l78 Ferryville / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 74,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l80 Fondouk-Djedid / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 22,
+   "printed": 57,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l81 Fondouk-Djedid / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 35,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l85 Gabès / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 489,
+   "printed": 651,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l86 Gabès / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 162,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l88 Gafsa / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 115,
+   "printed": 262,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l89 Gafsa / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 76,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l90 Gafsa / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 71,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l91 Ghardimaou / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 62,
+   "printed": 111,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l92 Ghardimaou / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 49,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l94 Goulette (La) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 258,
+   "printed": 614,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l95 Goulette (La) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 237,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l96 Goulette (La) / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 119,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l97 Grombalia / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 101,
+   "printed": 187,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l98 Grombalia / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 86,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l101 Hammamet / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 47,
+   "printed": 65,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l102 Hammamet / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 18,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l103 Hammam-Lif / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 71,
+   "printed": 213,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l104 Hammam-Lif / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 90,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l105 Hammam-Lif / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 52,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l108 Kairouan / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 539,
+   "printed": 810,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l109 Kairouan / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 171,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l110 Kairouan / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 100,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l117 Kef (Le) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 316,
+   "printed": 498,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l118 Kef (Le) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 182,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l119 Kélibia / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 27,
+   "printed": 50,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l120 Kélibia / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 23,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l126 Kram (Le) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 27,
+   "printed": 55,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l127 Kram (Le) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 28,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l133 Mahdia / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 253,
+   "printed": 434,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l134 Mahdia / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 181,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l137 Manouba (La) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 99,
+   "printed": 125,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l138 Manouba (La) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 26,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l140 Marsa (La) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 83,
+   "printed": 148,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l141 Marsa (La) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 65,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l143 Mateur / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 269,
+   "printed": 480,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l144 Mateur / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 211,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l146 Maxula-Radès / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 197,
+   "printed": 347,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l147 Maxula-Radès / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 150,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l148 Médenine / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 89,
+   "printed": 104,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l149 Médenine / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 15,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l150 Medjez-el-Bab / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 94,
+   "printed": 164,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l151 Medjez-el-Bab / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 70,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l152 Mégrine / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 22,
+   "printed": 37,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l153 Mégrine / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 15,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l162 Monastir / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 245,
+   "printed": 353,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l163 Monastir / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 108,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l168 Nabeul / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 338,
+   "printed": 587,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l169 Nabeul / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 249,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l180 Porto-Farina / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 31,
+   "printed": 51,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l181 Porto-Farina / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 20,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l186 Reyville / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 28,
+   "printed": 56,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l187 Reyville / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 28,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l195 Sfax / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 913,
+   "printed": 1754,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l196 Sfax / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 716,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l197 Sfax / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 125,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l206 Soliman / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 80,
+   "printed": 163,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l207 Soliman / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 83,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l208 Souk-El-Arba / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 146,
+   "printed": 281,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l209 Souk-El-Arba / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 65,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l210 Souk-El-Arba / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 70,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l211 Souk-El-Khemis / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 94,
+   "printed": 165,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l212 Souk-El-Khemis / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 71,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l214 Sousse / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1025,
+   "printed": 2051,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l215 Sousse / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 814,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l216 Sousse / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 212,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l217 Tabarka / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 130,
+   "printed": 217,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l218 Tabarka / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 87,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l221 Tébourba / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 78,
+   "printed": 141,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l222 Tébourba / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 63,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l223 Téboursouk / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 91,
+   "printed": 124,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l224 Téboursouk / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 33,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l227 Tindja / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 69,
+   "printed": 152,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l228 Tindja / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 83,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l229 Tozeur / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 45,
+   "printed": 69,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l230 Tozeur / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 24,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l234 Zaghouan / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 107,
+   "printed": 216,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l235 Zaghouan / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 109,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l237 Zarzis / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 80,
+   "printed": 116,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_public l238 Zarzis / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 36,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_private l243 1° Écoles privées / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 540,
+   "printed": 3100,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_private l244 1° Écoles privées / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1383,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_private l245 1° Écoles privées / mixtes: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1177,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_private l246 2° Écoles de l'Alliance Israélite (subventionnées) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1235,
+   "printed": 3295,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_private l247 2° Écoles de l'Alliance Israélite (subventionnées) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1009,
+   "printed": 0,
+   "explanation": ""
+  },
+  {
+   "kind": "row",
+   "check": "sgt1918 primary_private l248 2° Écoles de l'Alliance Israélite (subventionnées) / mixtes: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
+   "cells": 1051,
+   "printed": 0,
+   "explanation": ""
+  },
   {
    "kind": "row",
    "check": "sgt1919 primary_public l11 Tunis / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux",
@@ -3926,12 +7291,1260 @@
  ],
  "cells_derived_from_row_totals": 1651,
  "flags": {
-  "": 97192,
+  "": 109960,
   "not_applicable": 205,
   "derived_from_totals": 1655,
   "total_mismatch": 42
  },
  "cross_checks": [
+  {
+   "edition": "sgt1915",
+   "sector": "public",
+   "cell": "boys french",
+   "other_table": "education_school_population",
+   "schools_summed": 7086,
+   "schools_summed_as_implied_by_totals": 7086,
+   "list_printed_total": null,
+   "other_table_value": 3543,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "public",
+   "cell": "boys muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 17718,
+   "schools_summed_as_implied_by_totals": 17718,
+   "list_printed_total": null,
+   "other_table_value": 8859,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "public",
+   "cell": "boys jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 3868,
+   "schools_summed_as_implied_by_totals": 3868,
+   "list_printed_total": null,
+   "other_table_value": 1943,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "public",
+   "cell": "boys italian",
+   "other_table": "education_school_population",
+   "schools_summed": 7030,
+   "schools_summed_as_implied_by_totals": 7030,
+   "list_printed_total": null,
+   "other_table_value": 3515,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "public",
+   "cell": "boys maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 1962,
+   "schools_summed_as_implied_by_totals": 1962,
+   "list_printed_total": null,
+   "other_table_value": 981,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "public",
+   "cell": "boys other",
+   "other_table": "education_school_population",
+   "schools_summed": 196,
+   "schools_summed_as_implied_by_totals": 196,
+   "list_printed_total": null,
+   "other_table_value": 98,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "public",
+   "cell": "girls french",
+   "other_table": "education_school_population",
+   "schools_summed": 6672,
+   "schools_summed_as_implied_by_totals": 6672,
+   "list_printed_total": null,
+   "other_table_value": 3336,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "public",
+   "cell": "girls muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 2336,
+   "schools_summed_as_implied_by_totals": 2336,
+   "list_printed_total": null,
+   "other_table_value": 1168,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "public",
+   "cell": "girls jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 5560,
+   "schools_summed_as_implied_by_totals": 5560,
+   "list_printed_total": null,
+   "other_table_value": 2780,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "public",
+   "cell": "girls italian",
+   "other_table": "education_school_population",
+   "schools_summed": 7062,
+   "schools_summed_as_implied_by_totals": 7062,
+   "list_printed_total": null,
+   "other_table_value": 3531,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "public",
+   "cell": "girls maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 1462,
+   "schools_summed_as_implied_by_totals": 1462,
+   "list_printed_total": null,
+   "other_table_value": 731,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "public",
+   "cell": "girls other",
+   "other_table": "education_school_population",
+   "schools_summed": 302,
+   "schools_summed_as_implied_by_totals": 302,
+   "list_printed_total": null,
+   "other_table_value": 151,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "private",
+   "cell": "boys french",
+   "other_table": "education_school_population",
+   "schools_summed": 912,
+   "schools_summed_as_implied_by_totals": 912,
+   "list_printed_total": null,
+   "other_table_value": 456,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "private",
+   "cell": "boys muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 44,
+   "schools_summed_as_implied_by_totals": 44,
+   "list_printed_total": null,
+   "other_table_value": 22,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "private",
+   "cell": "boys jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 4154,
+   "schools_summed_as_implied_by_totals": 4154,
+   "list_printed_total": null,
+   "other_table_value": 2077,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "private",
+   "cell": "boys italian",
+   "other_table": "education_school_population",
+   "schools_summed": 870,
+   "schools_summed_as_implied_by_totals": 870,
+   "list_printed_total": null,
+   "other_table_value": 435,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "private",
+   "cell": "boys maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 94,
+   "schools_summed_as_implied_by_totals": 94,
+   "list_printed_total": null,
+   "other_table_value": 47,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "private",
+   "cell": "boys other",
+   "other_table": "education_school_population",
+   "schools_summed": 40,
+   "schools_summed_as_implied_by_totals": 40,
+   "list_printed_total": null,
+   "other_table_value": 20,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "private",
+   "cell": "girls french",
+   "other_table": "education_school_population",
+   "schools_summed": 1426,
+   "schools_summed_as_implied_by_totals": 1426,
+   "list_printed_total": null,
+   "other_table_value": 713,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "private",
+   "cell": "girls muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 1042,
+   "schools_summed_as_implied_by_totals": 1042,
+   "list_printed_total": null,
+   "other_table_value": 521,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "private",
+   "cell": "girls jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 2866,
+   "schools_summed_as_implied_by_totals": 2866,
+   "list_printed_total": null,
+   "other_table_value": 1433,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "private",
+   "cell": "girls italian",
+   "other_table": "education_school_population",
+   "schools_summed": 836,
+   "schools_summed_as_implied_by_totals": 836,
+   "list_printed_total": null,
+   "other_table_value": 418,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "private",
+   "cell": "girls maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 334,
+   "schools_summed_as_implied_by_totals": 334,
+   "list_printed_total": null,
+   "other_table_value": 167,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1915",
+   "sector": "private",
+   "cell": "girls other",
+   "other_table": "education_school_population",
+   "schools_summed": 72,
+   "schools_summed_as_implied_by_totals": 72,
+   "list_printed_total": null,
+   "other_table_value": 36,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "public",
+   "cell": "boys french",
+   "other_table": "education_school_population",
+   "schools_summed": 7090,
+   "schools_summed_as_implied_by_totals": 7090,
+   "list_printed_total": null,
+   "other_table_value": 3552,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "public",
+   "cell": "boys muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 16933,
+   "schools_summed_as_implied_by_totals": 16933,
+   "list_printed_total": null,
+   "other_table_value": 8465,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "public",
+   "cell": "boys jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 4042,
+   "schools_summed_as_implied_by_totals": 4042,
+   "list_printed_total": null,
+   "other_table_value": 2021,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "public",
+   "cell": "boys italian",
+   "other_table": "education_school_population",
+   "schools_summed": 7289,
+   "schools_summed_as_implied_by_totals": 7289,
+   "list_printed_total": null,
+   "other_table_value": 3645,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "public",
+   "cell": "boys maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 1860,
+   "schools_summed_as_implied_by_totals": 1860,
+   "list_printed_total": null,
+   "other_table_value": 930,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "public",
+   "cell": "boys other",
+   "other_table": "education_school_population",
+   "schools_summed": 236,
+   "schools_summed_as_implied_by_totals": 236,
+   "list_printed_total": null,
+   "other_table_value": 118,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "public",
+   "cell": "girls french",
+   "other_table": "education_school_population",
+   "schools_summed": 6946,
+   "schools_summed_as_implied_by_totals": 6946,
+   "list_printed_total": null,
+   "other_table_value": 3473,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "public",
+   "cell": "girls muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 2348,
+   "schools_summed_as_implied_by_totals": 2348,
+   "list_printed_total": null,
+   "other_table_value": 1174,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "public",
+   "cell": "girls jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 5697,
+   "schools_summed_as_implied_by_totals": 5697,
+   "list_printed_total": null,
+   "other_table_value": 2849,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "public",
+   "cell": "girls italian",
+   "other_table": "education_school_population",
+   "schools_summed": 7473,
+   "schools_summed_as_implied_by_totals": 7473,
+   "list_printed_total": null,
+   "other_table_value": 3738,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "public",
+   "cell": "girls maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 1280,
+   "schools_summed_as_implied_by_totals": 1280,
+   "list_printed_total": null,
+   "other_table_value": 640,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "public",
+   "cell": "girls other",
+   "other_table": "education_school_population",
+   "schools_summed": 324,
+   "schools_summed_as_implied_by_totals": 324,
+   "list_printed_total": null,
+   "other_table_value": 162,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "private",
+   "cell": "boys french",
+   "other_table": "education_school_population",
+   "schools_summed": 910,
+   "schools_summed_as_implied_by_totals": 910,
+   "list_printed_total": null,
+   "other_table_value": 455,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "private",
+   "cell": "boys muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 40,
+   "schools_summed_as_implied_by_totals": 40,
+   "list_printed_total": null,
+   "other_table_value": 20,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "private",
+   "cell": "boys jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 4250,
+   "schools_summed_as_implied_by_totals": 4250,
+   "list_printed_total": null,
+   "other_table_value": 2125,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "private",
+   "cell": "boys italian",
+   "other_table": "education_school_population",
+   "schools_summed": 994,
+   "schools_summed_as_implied_by_totals": 994,
+   "list_printed_total": null,
+   "other_table_value": 497,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "private",
+   "cell": "boys maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 86,
+   "schools_summed_as_implied_by_totals": 86,
+   "list_printed_total": null,
+   "other_table_value": 43,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "private",
+   "cell": "boys other",
+   "other_table": "education_school_population",
+   "schools_summed": 52,
+   "schools_summed_as_implied_by_totals": 52,
+   "list_printed_total": null,
+   "other_table_value": 26,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "private",
+   "cell": "girls french",
+   "other_table": "education_school_population",
+   "schools_summed": 1528,
+   "schools_summed_as_implied_by_totals": 1528,
+   "list_printed_total": null,
+   "other_table_value": 764,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "private",
+   "cell": "girls muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 1020,
+   "schools_summed_as_implied_by_totals": 1020,
+   "list_printed_total": null,
+   "other_table_value": 510,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "private",
+   "cell": "girls jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 2926,
+   "schools_summed_as_implied_by_totals": 2926,
+   "list_printed_total": null,
+   "other_table_value": 1463,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "private",
+   "cell": "girls italian",
+   "other_table": "education_school_population",
+   "schools_summed": 956,
+   "schools_summed_as_implied_by_totals": 956,
+   "list_printed_total": null,
+   "other_table_value": 478,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "private",
+   "cell": "girls maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 276,
+   "schools_summed_as_implied_by_totals": 276,
+   "list_printed_total": null,
+   "other_table_value": 138,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1916",
+   "sector": "private",
+   "cell": "girls other",
+   "other_table": "education_school_population",
+   "schools_summed": 88,
+   "schools_summed_as_implied_by_totals": 88,
+   "list_printed_total": null,
+   "other_table_value": 44,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "public",
+   "cell": "boys french",
+   "other_table": "education_school_population",
+   "schools_summed": 7180,
+   "schools_summed_as_implied_by_totals": 7180,
+   "list_printed_total": null,
+   "other_table_value": 3590,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "public",
+   "cell": "boys muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 16422,
+   "schools_summed_as_implied_by_totals": 16422,
+   "list_printed_total": null,
+   "other_table_value": 8196,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "public",
+   "cell": "boys jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 3975,
+   "schools_summed_as_implied_by_totals": 3975,
+   "list_printed_total": null,
+   "other_table_value": 1986,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "public",
+   "cell": "boys italian",
+   "other_table": "education_school_population",
+   "schools_summed": 7448,
+   "schools_summed_as_implied_by_totals": 7448,
+   "list_printed_total": null,
+   "other_table_value": 3724,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "public",
+   "cell": "boys maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 1890,
+   "schools_summed_as_implied_by_totals": 1890,
+   "list_printed_total": null,
+   "other_table_value": 944,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "public",
+   "cell": "boys other",
+   "other_table": "education_school_population",
+   "schools_summed": 246,
+   "schools_summed_as_implied_by_totals": 246,
+   "list_printed_total": null,
+   "other_table_value": 123,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "public",
+   "cell": "girls french",
+   "other_table": "education_school_population",
+   "schools_summed": 6972,
+   "schools_summed_as_implied_by_totals": 6972,
+   "list_printed_total": null,
+   "other_table_value": 3486,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "public",
+   "cell": "girls muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 2098,
+   "schools_summed_as_implied_by_totals": 2098,
+   "list_printed_total": null,
+   "other_table_value": 1049,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "public",
+   "cell": "girls jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 5886,
+   "schools_summed_as_implied_by_totals": 5886,
+   "list_printed_total": null,
+   "other_table_value": 2943,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "public",
+   "cell": "girls italian",
+   "other_table": "education_school_population",
+   "schools_summed": 7504,
+   "schools_summed_as_implied_by_totals": 7504,
+   "list_printed_total": null,
+   "other_table_value": 3752,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "public",
+   "cell": "girls maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 1475,
+   "schools_summed_as_implied_by_totals": 1475,
+   "list_printed_total": null,
+   "other_table_value": 738,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "public",
+   "cell": "girls other",
+   "other_table": "education_school_population",
+   "schools_summed": 320,
+   "schools_summed_as_implied_by_totals": 320,
+   "list_printed_total": null,
+   "other_table_value": 160,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "private",
+   "cell": "boys french",
+   "other_table": "education_school_population",
+   "schools_summed": 928,
+   "schools_summed_as_implied_by_totals": 928,
+   "list_printed_total": null,
+   "other_table_value": 464,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "private",
+   "cell": "boys muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 38,
+   "schools_summed_as_implied_by_totals": 38,
+   "list_printed_total": null,
+   "other_table_value": 19,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "private",
+   "cell": "boys jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 3996,
+   "schools_summed_as_implied_by_totals": 3996,
+   "list_printed_total": null,
+   "other_table_value": 1998,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "private",
+   "cell": "boys italian",
+   "other_table": "education_school_population",
+   "schools_summed": 910,
+   "schools_summed_as_implied_by_totals": 910,
+   "list_printed_total": null,
+   "other_table_value": 455,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "private",
+   "cell": "boys maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 100,
+   "schools_summed_as_implied_by_totals": 100,
+   "list_printed_total": null,
+   "other_table_value": 50,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "private",
+   "cell": "boys other",
+   "other_table": "education_school_population",
+   "schools_summed": 12,
+   "schools_summed_as_implied_by_totals": 12,
+   "list_printed_total": null,
+   "other_table_value": 6,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "private",
+   "cell": "girls french",
+   "other_table": "education_school_population",
+   "schools_summed": 1468,
+   "schools_summed_as_implied_by_totals": 1468,
+   "list_printed_total": null,
+   "other_table_value": 734,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "private",
+   "cell": "girls muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 998,
+   "schools_summed_as_implied_by_totals": 998,
+   "list_printed_total": null,
+   "other_table_value": 499,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "private",
+   "cell": "girls jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 2952,
+   "schools_summed_as_implied_by_totals": 2952,
+   "list_printed_total": null,
+   "other_table_value": 1476,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "private",
+   "cell": "girls italian",
+   "other_table": "education_school_population",
+   "schools_summed": 1098,
+   "schools_summed_as_implied_by_totals": 1098,
+   "list_printed_total": null,
+   "other_table_value": 549,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "private",
+   "cell": "girls maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 300,
+   "schools_summed_as_implied_by_totals": 300,
+   "list_printed_total": null,
+   "other_table_value": 150,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1917",
+   "sector": "private",
+   "cell": "girls other",
+   "other_table": "education_school_population",
+   "schools_summed": 104,
+   "schools_summed_as_implied_by_totals": 104,
+   "list_printed_total": null,
+   "other_table_value": 52,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "public",
+   "cell": "boys french",
+   "other_table": "education_school_population",
+   "schools_summed": 7062,
+   "schools_summed_as_implied_by_totals": 7062,
+   "list_printed_total": null,
+   "other_table_value": 3531,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "public",
+   "cell": "boys muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 16142,
+   "schools_summed_as_implied_by_totals": 16142,
+   "list_printed_total": null,
+   "other_table_value": 8071,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "public",
+   "cell": "boys jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 4182,
+   "schools_summed_as_implied_by_totals": 4182,
+   "list_printed_total": null,
+   "other_table_value": 2091,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "public",
+   "cell": "boys italian",
+   "other_table": "education_school_population",
+   "schools_summed": 7406,
+   "schools_summed_as_implied_by_totals": 7406,
+   "list_printed_total": null,
+   "other_table_value": 3703,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "public",
+   "cell": "boys maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 1882,
+   "schools_summed_as_implied_by_totals": 1882,
+   "list_printed_total": null,
+   "other_table_value": 941,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "public",
+   "cell": "boys other",
+   "other_table": "education_school_population",
+   "schools_summed": 202,
+   "schools_summed_as_implied_by_totals": 202,
+   "list_printed_total": null,
+   "other_table_value": 101,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "public",
+   "cell": "girls french",
+   "other_table": "education_school_population",
+   "schools_summed": 6616,
+   "schools_summed_as_implied_by_totals": 6616,
+   "list_printed_total": null,
+   "other_table_value": 3308,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "public",
+   "cell": "girls muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 2138,
+   "schools_summed_as_implied_by_totals": 2138,
+   "list_printed_total": null,
+   "other_table_value": 1069,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "public",
+   "cell": "girls jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 5998,
+   "schools_summed_as_implied_by_totals": 5998,
+   "list_printed_total": null,
+   "other_table_value": 2999,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "public",
+   "cell": "girls italian",
+   "other_table": "education_school_population",
+   "schools_summed": 7554,
+   "schools_summed_as_implied_by_totals": 7554,
+   "list_printed_total": null,
+   "other_table_value": 3777,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "public",
+   "cell": "girls maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 1400,
+   "schools_summed_as_implied_by_totals": 1400,
+   "list_printed_total": null,
+   "other_table_value": 700,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "public",
+   "cell": "girls other",
+   "other_table": "education_school_population",
+   "schools_summed": 320,
+   "schools_summed_as_implied_by_totals": 320,
+   "list_printed_total": null,
+   "other_table_value": 160,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "private",
+   "cell": "boys french",
+   "other_table": "education_school_population",
+   "schools_summed": 914,
+   "schools_summed_as_implied_by_totals": 914,
+   "list_printed_total": null,
+   "other_table_value": 457,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "private",
+   "cell": "boys muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 18,
+   "schools_summed_as_implied_by_totals": 18,
+   "list_printed_total": null,
+   "other_table_value": 9,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "private",
+   "cell": "boys jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 3976,
+   "schools_summed_as_implied_by_totals": 3976,
+   "list_printed_total": null,
+   "other_table_value": 1988,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "private",
+   "cell": "boys italian",
+   "other_table": "education_school_population",
+   "schools_summed": 980,
+   "schools_summed_as_implied_by_totals": 980,
+   "list_printed_total": null,
+   "other_table_value": 490,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "private",
+   "cell": "boys maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 96,
+   "schools_summed_as_implied_by_totals": 96,
+   "list_printed_total": null,
+   "other_table_value": 48,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "private",
+   "cell": "boys other",
+   "other_table": "education_school_population",
+   "schools_summed": 22,
+   "schools_summed_as_implied_by_totals": 22,
+   "list_printed_total": null,
+   "other_table_value": 11,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "private",
+   "cell": "girls french",
+   "other_table": "education_school_population",
+   "schools_summed": 1586,
+   "schools_summed_as_implied_by_totals": 1586,
+   "list_printed_total": null,
+   "other_table_value": 793,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "private",
+   "cell": "girls muslim",
+   "other_table": "education_school_population",
+   "schools_summed": 906,
+   "schools_summed_as_implied_by_totals": 906,
+   "list_printed_total": null,
+   "other_table_value": 453,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "private",
+   "cell": "girls jewish",
+   "other_table": "education_school_population",
+   "schools_summed": 2742,
+   "schools_summed_as_implied_by_totals": 2742,
+   "list_printed_total": null,
+   "other_table_value": 1371,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "private",
+   "cell": "girls italian",
+   "other_table": "education_school_population",
+   "schools_summed": 1214,
+   "schools_summed_as_implied_by_totals": 1214,
+   "list_printed_total": null,
+   "other_table_value": 607,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "private",
+   "cell": "girls maltese",
+   "other_table": "education_school_population",
+   "schools_summed": 258,
+   "schools_summed_as_implied_by_totals": 258,
+   "list_printed_total": null,
+   "other_table_value": 129,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
+  {
+   "edition": "sgt1918",
+   "sector": "private",
+   "cell": "girls other",
+   "other_table": "education_school_population",
+   "schools_summed": 78,
+   "schools_summed_as_implied_by_totals": 78,
+   "list_printed_total": null,
+   "other_table_value": 39,
+   "equal": false,
+   "equal_implied": false,
+   "list_total_equal": false
+  },
   {
    "edition": "sgt1919",
    "sector": "public",
@@ -13391,6 +18004,22 @@
   }
  },
  "chapters": {
+  "sgt1915": [
+   54,
+   61
+  ],
+  "sgt1916": [
+   55,
+   62
+  ],
+  "sgt1917": [
+   56,
+   63
+  ],
+  "sgt1918": [
+   58,
+   65
+  ],
   "sgt1919": [
    56,
    67

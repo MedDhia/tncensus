@@ -1,8 +1,50 @@
 {
  "communes_budget": {
-  "rows": 2836,
-  "checks": 192,
+  "rows": 3406,
+  "checks": 237,
   "failed": [
+   "sgt1915 p.26 rec_1908: communes vs TOTAUX: cells give 6598182.35, printed 6597182.08 (difference -1000.27)",
+   "sgt1915 p.26 dep_1908: communes vs TOTAUX: cells give 4557764.36, printed 4532539.36 (difference -25225.00)",
+   "sgt1915 p.26 rec_1909: communes vs TOTAUX: cells give 6830196.69, printed 6830153.69 (difference -43.00)",
+   "sgt1915 p.26 dep_1909: communes vs TOTAUX: cells give 4669935.08, printed 4660974.08 (difference -8961.00)",
+   "sgt1915 p.26 rec_1910: communes vs TOTAUX: cells give 9787383.33, printed 9786573.03 (difference -810.30)",
+   "sgt1915 p.26 dep_1910: communes vs TOTAUX: cells give 7991376.49, printed 7991236.39 (difference -140.10)",
+   "sgt1915 p.26 rec_1911: communes vs TOTAUX: cells give 7621256.76, printed 7630310.14 (difference 9053.38)",
+   "sgt1915 p.26 dep_1911: communes vs TOTAUX: cells give 5856893.68, printed 5826092.43 (difference -30801.25)",
+   "sgt1915 p.26 rec_1912: communes vs TOTAUX: cells give 8606758.42, printed 8739468.42 (difference 132710.00)",
+   "sgt1915 p.26 dep_1912: communes vs TOTAUX: cells give 5403484.86, printed 5403514.86 (difference 30.00)",
+   "sgt1915 p.26 rec_1913: communes vs TOTAUX: cells give 9275814.05, printed 9375142.74 (difference 99328.69)",
+   "sgt1915 p.26 dep_1913: communes vs TOTAUX: cells give 6125037.15, printed 6125037.66 (difference 0.51)",
+   "sgt1915 p.26 rec_1914: communes vs TOTAUX: cells give 10960945.62, printed 10869698.56 (difference -91247.06)",
+   "sgt1915 p.26 dep_1914: communes vs TOTAUX: cells give 7985392.32, printed 7967159.62 (difference -18232.70)",
+   "sgt1915 p.26 rec_1915: communes vs TOTAUX: cells give 8703406.41, printed 8703405.32 (difference -1.09)",
+   "sgt1915 p.26 dep_1915: communes vs TOTAUX: cells give 5483002.80, printed 5479527.90 (difference -3474.90)",
+   "sgt1916 p.26 rec_1912: communes vs TOTAUX: cells give 8709438.42, printed 8709468.42 (difference 30.00)",
+   "sgt1916 p.26 rec_1913: communes vs TOTAUX: cells give 9275143.08, printed 9375142.74 (difference 99999.66)",
+   "sgt1916 p.26 dep_1913: communes vs TOTAUX: cells give 6125037.27, printed 6125037.66 (difference 0.39)",
+   "sgt1916 p.26 rec_1914: communes vs TOTAUX: cells give 10947855.62, printed 10860698.56 (difference -87157.06)",
+   "sgt1916 p.26 dep_1914: communes vs TOTAUX: cells give 7985092.32, printed 7967159.62 (difference -17932.70)",
+   "sgt1916 p.26 rec_1915: communes vs TOTAUX: cells give 8703706.41, printed 8703405.32 (difference -301.09)",
+   "sgt1916 p.26 dep_1915: communes vs TOTAUX: cells give 5483092.80, printed 5479527.90 (difference -3564.90)",
+   "sgt1916 p.26 rec_1916: communes vs TOTAUX: cells give 9925328.19, printed 9925029.19 (difference -299.00)",
+   "sgt1917 p.28 rec_1913: communes vs TOTAUX: cells give 9275141.78, printed 9375142.74 (difference 100000.96)",
+   "sgt1917 p.28 dep_1913: communes vs TOTAUX: cells give 6125037.27, printed 6125037.66 (difference 0.39)",
+   "sgt1917 p.28 rec_1914: communes vs TOTAUX: cells give 10947855.62, printed 10860698.56 (difference -87157.06)",
+   "sgt1917 p.28 dep_1914: communes vs TOTAUX: cells give 7985092.32, printed 7967159.62 (difference -17932.70)",
+   "sgt1917 p.28 rec_1915: communes vs TOTAUX: cells give 8703706.41, printed 8703405.32 (difference -301.09)",
+   "sgt1917 p.28 dep_1915: communes vs TOTAUX: cells give 5483392.80, printed 5479527.90 (difference -3864.90)",
+   "sgt1917 p.28 rec_1916: communes vs TOTAUX: cells give 9925329.19, printed 9925029.19 (difference -300.00)",
+   "sgt1917 p.28 dep_1916: communes vs TOTAUX: cells give 5572576.99, printed 5572576.69 (difference -0.30)",
+   "sgt1917 p.28 rec_1917: communes vs TOTAUX: cells give 9299238.24, printed 9299337.24 (difference 99.00)",
+   "sgt1918 p.28 rec_1914: communes vs TOTAUX: cells give 10947855.62, printed 10869698.56 (difference -78157.06)",
+   "sgt1918 p.28 dep_1914: communes vs TOTAUX: cells give 7985092.41, printed 7967159.62 (difference -17932.79)",
+   "sgt1918 p.28 rec_1915: communes vs TOTAUX: cells give 8703406.41, printed 8703405.32 (difference -1.09)",
+   "sgt1918 p.28 dep_1915: franc parts give 5483121.3 (+ up to 37.62 hidden centimes), printed 5479527.9",
+   "sgt1918 p.28 rec_1916: communes vs TOTAUX: cells give 9934029.21, printed 9925029.19 (difference -9000.02)",
+   "sgt1918 p.28 dep_1916: communes vs TOTAUX: cells give 5563577.19, printed 5572576.69 (difference 8999.50)",
+   "sgt1918 p.28 rec_1917: communes vs TOTAUX: cells give 9299238.24, printed 9299337.24 (difference 99.00)",
+   "sgt1918 p.28 rec_1918: communes vs TOTAUX: cells give 9963031.09, printed 9863021.19 (difference -100009.90)",
+   "sgt1918 p.28 dep_1918: communes vs TOTAUX: cells give 5119988.20, printed 5118988.23 (difference -999.97)",
    "sgt1919 p.28 rec_1915: communes vs TOTAUX: cells give 8703406.41, printed 8703405.32 (difference -1.09)",
    "sgt1919 p.28 dep_1915: communes vs TOTAUX: cells give 5483122.80, printed 5479527.90 (difference -3594.90)",
    "sgt1919 p.28 rec_1916: communes vs TOTAUX: cells give 9934029.21, printed 9925029.19 (difference -9000.02)",
@@ -140,8 +182,458 @@
    "sgt1939 p.20 rec_1938: communes vs TOTAUX: cells give 117541294.62, printed 117241294.62 (difference -300000.00)",
    "sgt1939 p.20 dep_1938: communes vs TOTAUX: cells give 88819091.39, printed 88819085.39 (difference -6.00)"
   ],
-  "overlap_compared": 8329,
+  "overlap_compared": 9535,
   "overlap_diffs": [
+   [
+    "1912",
+    "Kairouan",
+    "rec",
+    "sgt1915",
+    "252506.52",
+    "sgt1916",
+    "352506.52"
+   ],
+   [
+    "1912",
+    "Sousse",
+    "rec",
+    "sgt1915",
+    "497586.77",
+    "sgt1916",
+    "497566.77"
+   ],
+   [
+    "1912",
+    "Tunis",
+    "dep",
+    "sgt1915",
+    "3174058.50",
+    "sgt1916",
+    "3174088.50"
+   ],
+   [
+    "1913",
+    "Kef (Le)",
+    "rec",
+    "sgt1915",
+    "40878.45",
+    "sgt1917",
+    "40878.15"
+   ],
+   [
+    "1913",
+    "Maxula-Radès",
+    "dep",
+    "sgt1915",
+    "53652.90",
+    "sgt1917",
+    "53652.99"
+   ],
+   [
+    "1913",
+    "Philippe-Thomas",
+    "rec",
+    "sgt1915",
+    "15558.94",
+    "sgt1917",
+    "15858.94"
+   ],
+   [
+    "1913",
+    "Saint-Germain",
+    "rec",
+    "sgt1915",
+    "10921.26",
+    "sgt1917",
+    "10925.26"
+   ],
+   [
+    "1913",
+    "Saint-Germain",
+    "rec",
+    "sgt1916",
+    "10926.26",
+    "sgt1917",
+    "10925.26"
+   ],
+   [
+    "1913",
+    "Sidi-Bou-Saïd",
+    "dep",
+    "sgt1915",
+    "8473.33",
+    "sgt1916",
+    "8473.36"
+   ],
+   [
+    "1913",
+    "Téboursouk",
+    "rec",
+    "sgt1915",
+    "30854.61",
+    "sgt1917",
+    "30864.61"
+   ],
+   [
+    "1913",
+    "Tozeur",
+    "rec",
+    "sgt1915",
+    "21945.72",
+    "sgt1917",
+    "20945.72"
+   ],
+   [
+    "1913",
+    "Tunis",
+    "rec",
+    "sgt1915",
+    "4616440.18",
+    "sgt1917",
+    "4616449.18"
+   ],
+   [
+    "1913",
+    "Tunis",
+    "rec",
+    "sgt1916",
+    "4616449.48",
+    "sgt1917",
+    "4616449.18"
+   ],
+   [
+    "1913",
+    "Zaghouan",
+    "rec",
+    "sgt1915",
+    "14821.11",
+    "sgt1917",
+    "14826.11"
+   ],
+   [
+    "1913",
+    "Zarzis",
+    "rec",
+    "sgt1915",
+    "19474.63",
+    "sgt1917",
+    "19474.66"
+   ],
+   [
+    "1914",
+    "Gabès",
+    "rec",
+    "sgt1915",
+    "99811.47",
+    "sgt1918",
+    "90811.47"
+   ],
+   [
+    "1914",
+    "Mahdia",
+    "dep",
+    "sgt1915",
+    "41437.81",
+    "sgt1918",
+    "41137.81"
+   ],
+   [
+    "1914",
+    "Mahdia",
+    "rec",
+    "sgt1915",
+    "59980.91",
+    "sgt1918",
+    "50980.91"
+   ],
+   [
+    "1914",
+    "Maxula-Radès",
+    "rec",
+    "sgt1915",
+    "33182.06",
+    "sgt1918",
+    "38182.06"
+   ],
+   [
+    "1914",
+    "Monastir",
+    "dep",
+    "sgt1915",
+    "31853.13",
+    "sgt1918",
+    "39767.69"
+   ],
+   [
+    "1914",
+    "Monastir",
+    "dep",
+    "sgt1916",
+    "39767.60",
+    "sgt1918",
+    "39767.69"
+   ],
+   [
+    "1914",
+    "Monastir",
+    "dep",
+    "sgt1917",
+    "39767.60",
+    "sgt1918",
+    "39767.69"
+   ],
+   [
+    "1914",
+    "Souk-El-Arba",
+    "dep",
+    "sgt1915",
+    "39767.60",
+    "sgt1918",
+    "31853.13"
+   ],
+   [
+    "1914",
+    "Tozeur",
+    "rec",
+    "sgt1915",
+    "30893.23",
+    "sgt1918",
+    "30803.23"
+   ],
+   [
+    "1915",
+    "Gabès",
+    "dep",
+    "sgt1915",
+    "36006.21",
+    "sgt1919",
+    "36096.21"
+   ],
+   [
+    "1915",
+    "Ghardimaou",
+    "rec",
+    "sgt1916",
+    "7474.46",
+    "sgt1919",
+    "7174.46"
+   ],
+   [
+    "1915",
+    "Ghardimaou",
+    "rec",
+    "sgt1917",
+    "7474.46",
+    "sgt1919",
+    "7174.46"
+   ],
+   [
+    "1915",
+    "Nabeul",
+    "dep",
+    "sgt1915",
+    "40465.92",
+    "sgt1919",
+    "40495.92"
+   ],
+   [
+    "1915",
+    "Nabeul",
+    "dep",
+    "sgt1916",
+    "40465.92",
+    "sgt1919",
+    "40495.92"
+   ],
+   [
+    "1915",
+    "Nabeul",
+    "dep",
+    "sgt1917",
+    "40465.92",
+    "sgt1919",
+    "40495.92"
+   ],
+   [
+    "1915",
+    "Zarzis",
+    "dep",
+    "sgt1917",
+    "11497.76",
+    "sgt1919",
+    "11197.76"
+   ],
+   [
+    "1916",
+    "Bardo (Le)",
+    "rec",
+    "sgt1916",
+    "11493.48",
+    "sgt1920",
+    "11193.48"
+   ],
+   [
+    "1916",
+    "Bardo (Le)",
+    "rec",
+    "sgt1917",
+    "11493.48",
+    "sgt1920",
+    "11193.48"
+   ],
+   [
+    "1916",
+    "Kairouan",
+    "dep",
+    "sgt1918",
+    "138968.69",
+    "sgt1920",
+    "138968.09"
+   ],
+   [
+    "1916",
+    "Kef (Le)",
+    "dep",
+    "sgt1916",
+    "50147.81",
+    "sgt1920",
+    "50147.84"
+   ],
+   [
+    "1916",
+    "Kef (Le)",
+    "dep",
+    "sgt1917",
+    "50147.81",
+    "sgt1920",
+    "50147.84"
+   ],
+   [
+    "1916",
+    "Kef (Le)",
+    "dep",
+    "sgt1918",
+    "50147.81",
+    "sgt1920",
+    "50147.84"
+   ],
+   [
+    "1916",
+    "Nabeul",
+    "rec",
+    "sgt1916",
+    "60063.86",
+    "sgt1920",
+    "69063.86"
+   ],
+   [
+    "1916",
+    "Nabeul",
+    "rec",
+    "sgt1917",
+    "60063.86",
+    "sgt1920",
+    "69063.86"
+   ],
+   [
+    "1916",
+    "Philippe-Thomas",
+    "rec",
+    "sgt1916",
+    "15489.46",
+    "sgt1920",
+    "15489.48"
+   ],
+   [
+    "1916",
+    "Philippe-Thomas",
+    "rec",
+    "sgt1917",
+    "15489.46",
+    "sgt1920",
+    "15489.48"
+   ],
+   [
+    "1916",
+    "Sfax",
+    "dep",
+    "sgt1916",
+    "1789018.47",
+    "sgt1920",
+    "1780018.47"
+   ],
+   [
+    "1916",
+    "Sfax",
+    "dep",
+    "sgt1917",
+    "1789018.47",
+    "sgt1920",
+    "1780018.47"
+   ],
+   [
+    "1916",
+    "Tébourba",
+    "dep",
+    "sgt1917",
+    "25923.50",
+    "sgt1920",
+    "2923.50"
+   ],
+   [
+    "1916",
+    "Tébourba",
+    "dep",
+    "sgt1918",
+    "25923.50",
+    "sgt1920",
+    "2923.50"
+   ],
+   [
+    "1916",
+    "Souk-El-Khemis",
+    "dep",
+    "sgt1918",
+    "15158.47",
+    "sgt1920",
+    "15158.57"
+   ],
+   [
+    "1916",
+    "Souk-El-Khemis",
+    "rec",
+    "sgt1916",
+    "23105.24",
+    "sgt1920",
+    "23106.24"
+   ],
+   [
+    "1916",
+    "Ariana (El)",
+    "dep",
+    "sgt1917",
+    "10913.46",
+    "sgt1920",
+    "10913.16"
+   ],
+   [
+    "1918",
+    "Ghardimaou",
+    "rec",
+    "sgt1918",
+    "10953.80",
+    "sgt1922",
+    "10053.80"
+   ],
+   [
+    "1918",
+    "Mahdia",
+    "dep",
+    "sgt1918",
+    "37178.95",
+    "sgt1922",
+    "37178.93"
+   ],
    [
     "1918",
     "Souk-el-Khemis",
@@ -513,15 +1005,6 @@
    ],
    [
     "1929",
-    "Carthage",
-    "dep",
-    "sgt1932",
-    "248394.?",
-    "sgt1933",
-    "248383.47"
-   ],
-   [
-    "1929",
     "Djerba",
     "dep",
     "sgt1932",
@@ -612,15 +1095,6 @@
    ],
    [
     "1929",
-    "Medjez-el-Bab",
-    "dep",
-    "sgt1932",
-    "224087.?",
-    "sgt1933",
-    "224081.12"
-   ],
-   [
-    "1929",
     "Monastir",
     "dep",
     "sgt1932",
@@ -654,15 +1128,6 @@
     "3337371.?",
     "sgt1933",
     "3337379.24"
-   ],
-   [
-    "1929",
-    "Sidi-bou-Saïd",
-    "dep",
-    "sgt1932",
-    "138834.?",
-    "sgt1933",
-    "138827.42"
    ],
    [
     "1929",
@@ -726,6 +1191,33 @@
     "74797.?",
     "sgt1933",
     "74709.88"
+   ],
+   [
+    "1929",
+    "Medjez-el-Bab",
+    "dep",
+    "sgt1932",
+    "224087.?",
+    "sgt1933",
+    "224081.12"
+   ],
+   [
+    "1929",
+    "Sidi-bou-Saïd",
+    "dep",
+    "sgt1932",
+    "138834.?",
+    "sgt1933",
+    "138827.42"
+   ],
+   [
+    "1929",
+    "Carthage",
+    "dep",
+    "sgt1932",
+    "248394.?",
+    "sgt1933",
+    "248383.47"
    ],
    [
     "1929",
@@ -963,15 +1455,6 @@
    ],
    [
     "1930",
-    "Carthage",
-    "dep",
-    "sgt1933",
-    "415059",
-    "sgt1935",
-    "415059.28"
-   ],
-   [
-    "1930",
     "Djerba",
     "dep",
     "sgt1933",
@@ -1098,15 +1581,6 @@
    ],
    [
     "1930",
-    "Medjez-el-Bab",
-    "dep",
-    "sgt1933",
-    "170050",
-    "sgt1935",
-    "170050.02"
-   ],
-   [
-    "1930",
     "Monastir",
     "dep",
     "sgt1932",
@@ -1158,15 +1632,6 @@
     "3468776",
     "sgt1935",
     "3468776.86"
-   ],
-   [
-    "1930",
-    "Sidi-bou-Saïd",
-    "dep",
-    "sgt1933",
-    "150602",
-    "sgt1935",
-    "150602.15"
    ],
    [
     "1930",
@@ -1230,6 +1695,33 @@
     "64031",
     "sgt1935",
     "64031.46"
+   ],
+   [
+    "1930",
+    "Medjez-el-Bab",
+    "dep",
+    "sgt1933",
+    "170050",
+    "sgt1935",
+    "170050.02"
+   ],
+   [
+    "1930",
+    "Sidi-bou-Saïd",
+    "dep",
+    "sgt1933",
+    "150602",
+    "sgt1935",
+    "150602.15"
+   ],
+   [
+    "1930",
+    "Carthage",
+    "dep",
+    "sgt1933",
+    "415059",
+    "sgt1935",
+    "415059.28"
    ],
    [
     "1930",
@@ -3817,9 +4309,18 @@
   "shifted_cells": []
  },
  "communes_property": {
-  "rows": 3057,
-  "checks": 1196,
+  "rows": 3501,
+  "checks": 1344,
   "failed": [
+   "sgt1915 p.25 Djerba: public + private + movable vs total: cells give 103850, printed 143850 (difference 40000)",
+   "sgt1915 p.25 Medjez-el-Bab: public + private + movable vs total: cells give 43271.15, printed 43471.15 (difference 200.00)",
+   "sgt1915 p.25 Zarzis: public + private + movable vs total: cells give 63820, printed 43820 (difference -20000)",
+   "sgt1915 p.25 Tunis: public + private + movable vs total: cells give 8492894.20, printed 8456894.20 (difference -36000.00)",
+   "sgt1916 p.25 Djerba: public + private + movable vs total: cells give 103850, printed 113850 (difference 10000)",
+   "sgt1916 p.25 Medjez-el-Bab: public + private + movable vs total: cells give 43271.15, printed 43471.15 (difference 200.00)",
+   "sgt1916 p.25 Zarzis: public + private + movable vs total: cells give 63820, printed 43820 (difference -20000)",
+   "sgt1916 p.25 Tunis: public + private + movable vs total: cells give 8492894.20, printed 8156894.20 (difference -336000.00)",
+   "sgt1918 p.27 Mahdia: public + private + movable vs total: cells give 339525.00, printed 939525.00 (difference 600000.00)",
    "sgt1919 p.27 Mahdia: public + private + movable vs total: cells give 339525.00, printed 939525.00 (difference 600000.00)",
    "sgt1922 p.27 Monastir: public + private + movable vs total: cells give 88500.00, printed 78500.00 (difference -10000.00)",
    "sgt1923 p.27 Tozeur: public + private + movable vs total: cells give 102650.00, printed 102650.20 (difference 0.20)",

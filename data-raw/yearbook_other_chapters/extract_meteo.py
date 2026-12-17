@@ -67,8 +67,8 @@ class Cell:
             self.obs, t = "incomplete", t[:-2]
         if "?" in t:
             self.value, self.flag = None, "illegible"
-        elif t in ("-", "oi", "x"):
-            self.value, self.flag, self.obs = None, "not_applicable", PRINTED[t]
+        elif t.lower() in ("-", "oi", "x"):
+            self.value, self.flag, self.obs = None, "not_applicable", PRINTED[t.lower()]
         elif t == "g":
             self.value, self.obs = Decimal(0), PRINTED[t]
         elif t == "n":   # printed "»" (néant, sgt1929 Manoubia wind table): nothing, value 0
@@ -98,6 +98,8 @@ def parse(path, ed):
     secs, cur, region, controle, station = [], None, "", "", ""
     for n, line in enumerate(path.read_text().splitlines(), 1):
         line = line.rstrip()
+        if line.startswith("# d) Pluies, moyennes décennales"):
+            break
         if not line.strip() or line.lstrip().startswith("#"):
             continue
         if line.startswith("@"):
@@ -126,13 +128,18 @@ def parse(path, ed):
         if line.startswith("controle:"):
             controle = line[9:].strip()
             continue
-        label, vals = line.rsplit("|", 1)
+        if line.count("|") > 1:
+            parts = [x.strip() for x in line.split("|")]
+            label, toks = parts[0], parts[1:]
+        else:
+            label, vals = line.rsplit("|", 1)
+            toks = vals.split()
         if cur["cols"] is None:
             raise ValueError(f"{path.name}:{n}: no cols: line")
-        cells = [(Text if col in TEXT_COLS else Cell)(x) for col, x in zip(cur["cols"], vals.split())]
-        if len(vals.split()) != len(cur["cols"]):
-            raise ValueError(f"{path.name}:{n} row {label!r}: {len(vals.split())} values for {len(cur['cols'])} "
+        if len(toks) != len(cur["cols"]):
+            raise ValueError(f"{path.name}:{n} row {label!r}: {len(toks)} values for {len(cur['cols'])} "
                              "columns")
+        cells = [(Text if col in TEXT_COLS else Cell)(x) for col, x in zip(cur["cols"], toks)]
         cur["rows"].append({"label": label.strip(), "region": region, "controle": controle, "station": station,
                             "cells": dict(zip(cur["cols"], cells)), "line": n})
     return secs
@@ -367,14 +374,26 @@ def season_cells(sec):
     per = f"{y - 1}-{y}"
     for r in sec["rows"]:
         c = r["cells"]
-        vals = [c[k].value for k, _, _ in SEASONS]
-        if all(c[k].obs in ("", "traces") and c[k].flag != "illegible" for k, _, _ in SEASONS):
-            CHK.eq("meteo_rainfall_season", f"{where(sec, r)}: seasons vs Année {per}", ssum(vals), c["yr"].value)
+        if "aw" in c:
+            seasons = [("aw", "autumn_winter", "1re période (sept.-fév.)"),
+                       ("spr", "spring", "2e période (mars-mai)")] + (
+                       [("sum", "summer", "3e période (juin-août)")] if "sum" in c else [])
+            if all(c[k].obs in ("", "traces") and c[k].flag != "illegible" for k in ("aw", "spr", "aws")):
+                CHK.eq("meteo_rainfall_season", f"{where(sec, r)}: aw + spr vs aws",
+                       ssum([c["aw"].value, c["spr"].value]), c["aws"].value)
+            if "yr" in c and all(c[k].obs in ("", "traces") and c[k].flag != "illegible" for k, _, _ in seasons):
+                CHK.eq("meteo_rainfall_season", f"{where(sec, r)}: seasons vs Année {per}",
+                       ssum([c[k].value for k, _, _ in seasons]), c["yr"].value)
+        else:
+            seasons = SEASONS
+            vals = [c[k].value for k, _, _ in seasons]
+            if all(c[k].obs in ("", "traces") and c[k].flag != "illegible" for k, _, _ in seasons):
+                CHK.eq("meteo_rainfall_season", f"{where(sec, r)}: seasons vs Année {per}", ssum(vals), c["yr"].value)
         base = {"census": sec["ed"], "table_id": "rainfall_agricultural_year", "gallica_ark": sec["ark"],
                 "source_page": sec["page"], "gallica_view": sec["view"], "region": r["region"],
                 "controle": r["controle"], "station": r["label"], "measure": "rainfall",
                 "measure_fr": "Relevé des pluies totales par saison et pour l'année", "unit": "mm"}
-        for k, en, fr in SEASONS:
+        for k, en, fr in seasons:
             cell = c[k]
             out.append(dict(base, year=y, period=per, season=en, season_fr=fr, value=cell.value, obs=cell.obs,
                             flag=FLAGS.get((sec["ed"], r["label"], k), cell.flag)))
@@ -1161,7 +1180,7 @@ PLANNED = [
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1919" or ed in IN_PROGRESS:
+        if ed < "sgt1915" or ed in IN_PROGRESS:
             continue   # transcription still being written: not built yet
         ag, td = [], []
         for p in sorted(TR.glob(f"{PREFIX}_{ed}.txt")) + sorted(TR.glob(f"{PREFIX}_{ed}_*.txt")):

@@ -2,13 +2,13 @@
 
 *Institut Arloing (veterinary): doses of serums and vaccines distributed, by product and month (sgt1922–sgt1930).*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934. Source gallica.bnf.fr / BnF.
+Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934. Source gallica.bnf.fr / BnF.
 
-Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 58, f40; sgt1920 (`bc6p06xn9c2`): p. 57, f40; sgt1921 (`bc6p06x1hnq`): p. 57, f39; sgt1922 (`bpt6k9105649x`): p. 57, f81; sgt1923 (`bpt6k9105649x`): p. 63, f565; sgt1924 (`bpt6k9105649x`): p. 66, f1056; sgt1925 (`bpt6k9105650k`): p. 66, f90; sgt1926 (`bpt6k9105650k`): p. 75, f639; sgt1927 (`bpt6k91056510`): p. 73, f101; sgt1928 (`bpt6k91056510`): p. 73, f625; sgt1929 (`bpt6k9105652d`): p. 75, f103; sgt1930 (`bpt6k9105652d`): p. 79, f637; sgt1931 (`bc6p06z32h3`): p. 85, f89; sgt1932 (`bc6p06xpg03`): p. 86, f56; sgt1933 (`bc6p06xpt1j`): p. 56, f41; sgt1934 (`bc6p06xk6pp`): p. 52, f39.
+Pages and views of the stored values: sgt1915 (`bc6p06xjjwk`): p. 51, f37; sgt1916 (`bc6p06xk9vb`): p. 52, f38; sgt1917 (`bc6p06xm9zn`): p. 55, f38; sgt1918 (`bc6p06xkhhr`): p. 58, f40; sgt1919 (`bc6p06x1hp2`): p. 58, f40; sgt1920 (`bc6p06xn9c2`): p. 57, f40; sgt1921 (`bc6p06x1hnq`): p. 57, f39; sgt1922 (`bpt6k9105649x`): p. 57, f81; sgt1923 (`bpt6k9105649x`): p. 63, f565; sgt1924 (`bpt6k9105649x`): p. 66, f1056; sgt1925 (`bpt6k9105650k`): p. 66, f90; sgt1926 (`bpt6k9105650k`): p. 75, f639; sgt1927 (`bpt6k91056510`): p. 73, f101; sgt1928 (`bpt6k91056510`): p. 73, f625; sgt1929 (`bpt6k9105652d`): p. 75, f103; sgt1930 (`bpt6k9105652d`): p. 79, f637; sgt1931 (`bc6p06z32h3`): p. 85, f89; sgt1932 (`bc6p06xpg03`): p. 86, f56; sgt1933 (`bc6p06xpt1j`): p. 56, f41; sgt1934 (`bc6p06xk6pp`): p. 52, f39.
 
 Transcriptions: `../transcribed/health_finance_<edition>.txt`, sections `[arloing_doses]`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_finance.py build`. Per-check output: `health_finance_validation.json`.
 
-Rows: 1992. Years: 1919–1933. Unit of `value`: doses (or cc. / grammes where unit_fr says so); amounts are as printed, centimes kept as decimals (printed » = 0).
+Rows: 2106. Years: 1915–1933. Unit of `value`: doses (or cc. / grammes where unit_fr says so); amounts are as printed, centimes kept as decimals (printed » = 0).
 
 Printed once per edition; all editions are kept (SPEC_ADDENDUM rule 5).
 
@@ -35,6 +35,9 @@ Failed checks (cells re-read on the images for sgt1922 and sgt1926; printed as t
 
 ## Remarks recorded in the transcriptions
 
+- sgt1915: Note: d) Analyses: Analyses et examens divers gratuits = 1450
+- sgt1916: Note: SGT 1916 prints annual totals; d) Analyses: Analyses et examens divers gratuits = 2414
+- sgt1917: Note: SGT 1917 prints annual totals rather than monthly breakdowns; d) Analyses: Analyses et examens divers gratuits = 2412
 - sgt1922: totals printed "620 cc." and "60 cc."
 - sgt1923: Anticlaveleux is printed in two sub-columns (e.g. "100 40"); stored as 100.40 (unit not printed).
 - sgt1925: "Typanblaï" printed for trypan blue ("Trypanbleu"); "typhon aviaire" as printed (fowl typhoid).

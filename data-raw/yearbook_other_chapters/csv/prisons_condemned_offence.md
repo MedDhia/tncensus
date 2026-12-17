@@ -2,13 +2,13 @@
 
 *Condemned prisoners by nationality, offence and sentence.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Établissements pénitentiaires*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Établissements pénitentiaires*, editions sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 73, f47; sgt1920 (`bc6p06xn9c2`): p. 73, f48; sgt1921 (`bc6p06x1hnq`): p. 73, f47; sgt1922 (`bpt6k9105649x`): p. 73, f97; sgt1923 (`bpt6k9105649x`): p. 79, f581; sgt1924 (`bpt6k9105649x`): p. 81, f1071; sgt1925 (`bpt6k9105650k`): p. 83, f107; sgt1926 (`bpt6k9105650k`): p. 93, f657; sgt1927 (`bpt6k91056510`): p. 91, f119; sgt1928 (`bpt6k91056510`): p. 91, f643; sgt1929 (`bpt6k9105652d`): p. 93, f121; sgt1930 (`bpt6k9105652d`): p. 97, f655; sgt1931 (`bc6p06z32h3`): p. 103, f107; sgt1932 (`bc6p06xpg03`): p. 103, f64; sgt1933 (`bc6p06xpt1j`): p. 73, f49; sgt1934 (`bc6p06xk6pp`): p. 69, f47; sgt1935 (`bpt6k9105653t`): p. 63, f83; sgt1936 (`bpt6k91056547`): p. 47, f58; sgt1937 (`bc6p06xjj40`): p. 47, f26; sgt1938 (`bc6p06xkf8q`): p. 45, f25; sgt1939 (`bpt6k9105739w`): p. 47, f53.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 73, f47; sgt1919 (`bc6p06x1hp2`): p. 73, f47; sgt1920 (`bc6p06xn9c2`): p. 73, f48; sgt1921 (`bc6p06x1hnq`): p. 73, f47; sgt1922 (`bpt6k9105649x`): p. 73, f97; sgt1923 (`bpt6k9105649x`): p. 79, f581; sgt1924 (`bpt6k9105649x`): p. 81, f1071; sgt1925 (`bpt6k9105650k`): p. 83, f107; sgt1926 (`bpt6k9105650k`): p. 93, f657; sgt1927 (`bpt6k91056510`): p. 91, f119; sgt1928 (`bpt6k91056510`): p. 91, f643; sgt1929 (`bpt6k9105652d`): p. 93, f121; sgt1930 (`bpt6k9105652d`): p. 97, f655; sgt1931 (`bc6p06z32h3`): p. 103, f107; sgt1932 (`bc6p06xpg03`): p. 103, f64; sgt1933 (`bc6p06xpt1j`): p. 73, f49; sgt1934 (`bc6p06xk6pp`): p. 69, f47; sgt1935 (`bpt6k9105653t`): p. 63, f83; sgt1936 (`bpt6k91056547`): p. 47, f58; sgt1937 (`bc6p06xjj40`): p. 47, f26; sgt1938 (`bc6p06xkf8q`): p. 45, f25; sgt1939 (`bpt6k9105739w`): p. 47, f53.
 
 Transcriptions: `../transcribed/prisons_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_prisons.py build`.
 
-Rows: 4304. Years: 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
+Rows: 4464. Years: 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Unit: persons (condemned prisoners).
 
@@ -51,7 +51,7 @@ Cells flagged `row_realigned` (stored on the line their content belongs to): sgt
 
 ## Validation
 
-- Checks against printed totals and identities: 1422; passed: 1394; failed: 28.
+- Checks against printed totals and identities: 1483; passed: 1454; failed: 29.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -82,6 +82,7 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1938 p.45 (f25) condemned_offence hl.Musulmans: lines vs TOTAUX: cells give 41, printed 38 (difference -3)
   - sgt1938 p.45 (f25) condemned_offence rc.Musulmans: lines vs TOTAUX: cells give 10, printed 7 (difference -3)
   - sgt1938 p.45 (f25) condemned_offence rc.Total: lines vs TOTAUX: cells give 16, printed 13 (difference -3)
+  - sgt1918 p.73 (f47) condemned_offence Totaux, all sentences vs the nationality / age table's total (sgt1918 p.73 (f47) condemned_age): cells give 9449, printed 8084 (difference -1365)
   - sgt1926 p.93 (f657) condemned_offence Totaux, all sentences vs the nationality / age table's total (sgt1926 p.93 (f657) condemned_age): cells give 9148, printed 9149 (difference 1)
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
@@ -93,6 +94,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (21 printings): sgt1919 f47, sgt1920 f48, sgt1921 f47, sgt1922 f97, sgt1923 f581, sgt1924 f1071, sgt1925 f107, sgt1926 f657, sgt1927 f119, sgt1928 f643, sgt1929 f121, sgt1930 f655, sgt1931 f107, sgt1932 f64, sgt1933 f49, sgt1934 f47, sgt1935 f83, sgt1936 f58, sgt1937 f26, sgt1938 f25, sgt1939 f53.
+- Read cell by cell on the page images (22 printings): sgt1918 f47, sgt1919 f47, sgt1920 f48, sgt1921 f47, sgt1922 f97, sgt1923 f581, sgt1924 f1071, sgt1925 f107, sgt1926 f657, sgt1927 f119, sgt1928 f643, sgt1929 f121, sgt1930 f655, sgt1931 f107, sgt1932 f64, sgt1933 f49, sgt1934 f47, sgt1935 f83, sgt1936 f58, sgt1937 f26, sgt1938 f25, sgt1939 f53.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

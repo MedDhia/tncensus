@@ -2,13 +2,13 @@
 
 *Forests: area of the wooded state lands, delimitation and boundary-marking (bornage), by region, 1903-1930.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1930, sgt1931, sgt1932, sgt1934, sgt1937, sgt1938. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1918, sgt1930, sgt1931, sgt1932, sgt1934, sgt1937, sgt1938. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1930 (`bpt6k9105652d`): p. 258, f816; sgt1931 (`bc6p06z32h3`): p. 264, f229; sgt1932 (`bc6p06xpg03`): p. 258, f143; sgt1934 (`bc6p06xk6pp`): p. 138, f82; sgt1937 (`bc6p06xjj40`): p. 106, f56; sgt1938 (`bc6p06xkf8q`): p. 106, f56.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 179, f100; sgt1930 (`bpt6k9105652d`): p. 258, f816; sgt1931 (`bc6p06z32h3`): p. 264, f229; sgt1932 (`bc6p06xpg03`): p. 258, f143; sgt1934 (`bc6p06xk6pp`): p. 138, f82; sgt1937 (`bc6p06xjj40`): p. 106, f56; sgt1938 (`bc6p06xkf8q`): p. 106, f56.
 
 Transcriptions: `../transcribed/agriculture_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_agriculture.py build`.
 
-Rows: 328. Years: 1891, 1902, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938.
+Rows: 392. Years: 1891, 1902, 1903, 1904, 1905, 1906, 1907, 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938.
 
 Units: hectares (`unit`); value_type: area.
 
@@ -46,10 +46,13 @@ Survey of the whole chapter in every edition: `agriculture_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 825; passed: 749; failed: 76.
+- Checks against printed totals and identities: 1033; passed: 954; failed: 79.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1915 p.164 (f93) forest_a 1913: hp_total = previous line + hp_delim: cells give 1137078, printed 849236 (difference -287842)
+  - sgt1915 p.164 (f93) forest_a 1914: hp_total = previous line + hp_delim: cells give 1137078, printed 849236 (difference -287842)
+  - sgt1918 p.179 (f100) forest_a 1908: hp_total = previous line + hp_delim: cells give 272660, printed 272661 (difference 1)
   - sgt1924 p.255 (f1245) forest_a 1915: bornage_total = previous line + n_bornage + hp_bornage: cells give 16123, printed 15823 (difference -300)
   - sgt1924 p.255 (f1245) forest_a 1924: bornage_total = previous line + n_bornage + hp_bornage: cells give 87843, printed 88843 (difference 1000)
   - sgt1931 p.264 (f229) forest_a 1921: n_total = previous line + n_delim: cells give 246976, printed 0 (difference -246976)
@@ -127,10 +130,15 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1938 p.106 (f56) forest_a 1938: hp_total = previous line + hp_delim: cells give 777740, printed 774526 (difference -3214)
   - sgt1938 p.106 (f56) forest_a 1938: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 3892, printed 219372 (difference 215480)
 
-- Overlapping printings: 1529 cell comparisons with other editions printing the same cell; 152 differences.
+- Overlapping printings: 1890 cell comparisons with other editions printing the same cell; 157 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
+| 1908 / 1908 / high_plateaux / delimited | sgt1915 | 71836 | sgt1918 | 71835 |
+| 1908 / 1908 / high_plateaux / delimited | sgt1916 | 71836 | sgt1918 | 71835 |
+| 1908 / 1908 / high_plateaux / delimited | sgt1917 | 71836 | sgt1918 | 71835 |
+| 1913 / 1913 / high_plateaux / delimited | sgt1915 | 287842 | sgt1930 | 0 |
+| 1914 / 1914 / high_plateaux / delimited | sgt1915 | 287842 | sgt1930 | 0 |
 | 1915 / 1915 / north / bounded_in_year | sgt1924 | 2460 | sgt1930 | 2160 |
 | 1921 / 1921 / north / total_area | sgt1921 | 246976 | sgt1931 | 0 |
 | 1921 / 1921 / north / total_area | sgt1922 | 246976 | sgt1931 | 0 |
@@ -288,6 +296,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (18 printings): sgt1919 f112, sgt1920 f116, sgt1921 f125, sgt1922 f253, sgt1923 f743, sgt1924 f1245, sgt1925 f307, sgt1926 f817, sgt1927 f280, sgt1928 f804, sgt1929 f282, sgt1930 f816, sgt1931 f229, sgt1932 f143, sgt1933 f84, sgt1934 f82, sgt1937 f56, sgt1938 f56.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
+- Read cell by cell on the page images (19 printings): sgt1918 f100, sgt1919 f112, sgt1920 f116, sgt1921 f125, sgt1922 f253, sgt1923 f743, sgt1924 f1245, sgt1925 f307, sgt1926 f817, sgt1927 f280, sgt1928 f804, sgt1929 f282, sgt1930 f816, sgt1931 f229, sgt1932 f143, sgt1933 f84, sgt1934 f82, sgt1937 f56, sgt1938 f56.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (3 printings): sgt1915 f93, sgt1916 f93, sgt1917 f93.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

@@ -2,13 +2,13 @@
 
 *School of music: pupils by class and nationality.*
 
-Source: *Statistique générale de la Tunisie*, chapter "Instruction publique et beaux-arts" (VII; VI in sgt1936 and sgt1939), editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter "Instruction publique et beaux-arts" (VII; VI in sgt1936 and sgt1939), editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views used: sgt1919 (`bc6p06x1hp2`): p. 93, f57; sgt1920 (`bc6p06xn9c2`): p. 93, f58; sgt1921 (`bc6p06x1hnq`): p. 93, f57; sgt1922 (`bpt6k9105649x`): p. 93, f117; sgt1923 (`bpt6k9105649x`): p. 99, f601; sgt1924 (`bpt6k9105649x`): p. 101, f1091; sgt1925 (`bpt6k9105650k`): p. 103, f127; sgt1926 (`bpt6k9105650k`): p. 113, f677; sgt1927 (`bpt6k91056510`): p. 111, f139; sgt1928 (`bpt6k91056510`): p. 111, f663; sgt1929 (`bpt6k9105652d`): p. 113, f141; sgt1930 (`bpt6k9105652d`): p. 117, f675; sgt1931 (`bc6p06z32h3`): p. 123, f125; sgt1932 (`bc6p06xpg03`): p. 123, f74; sgt1933 (`bc6p06xpt1j`): p. 93, f59; sgt1934 (`bc6p06xk6pp`): p. 89, f57; sgt1935 (`bpt6k9105653t`): p. 83, f103; sgt1936 (`bpt6k91056547`): p. 61, f72; sgt1937 (`bc6p06xjj40`): p. 61, f33; sgt1938 (`bc6p06xkf8q`): p. 59, f32; sgt1939 (`bpt6k9105739w`): p. 63, f69.
+Pages and views used: sgt1915 (`bc6p06xjjwk`): p. 84, f53; sgt1916 (`bc6p06xk9vb`): p. 84, f54; sgt1917 (`bc6p06xm9zn`): p. 88, f55; sgt1918 (`bc6p06xkhhr`): p. 93, f57; sgt1919 (`bc6p06x1hp2`): p. 93, f57; sgt1920 (`bc6p06xn9c2`): p. 93, f58; sgt1921 (`bc6p06x1hnq`): p. 93, f57; sgt1922 (`bpt6k9105649x`): p. 93, f117; sgt1923 (`bpt6k9105649x`): p. 99, f601; sgt1924 (`bpt6k9105649x`): p. 101, f1091; sgt1925 (`bpt6k9105650k`): p. 103, f127; sgt1926 (`bpt6k9105650k`): p. 113, f677; sgt1927 (`bpt6k91056510`): p. 111, f139; sgt1928 (`bpt6k91056510`): p. 111, f663; sgt1929 (`bpt6k9105652d`): p. 113, f141; sgt1930 (`bpt6k9105652d`): p. 117, f675; sgt1931 (`bc6p06z32h3`): p. 123, f125; sgt1932 (`bc6p06xpg03`): p. 123, f74; sgt1933 (`bc6p06xpt1j`): p. 93, f59; sgt1934 (`bc6p06xk6pp`): p. 89, f57; sgt1935 (`bpt6k9105653t`): p. 83, f103; sgt1936 (`bpt6k91056547`): p. 61, f72; sgt1937 (`bc6p06xjj40`): p. 61, f33; sgt1938 (`bc6p06xkf8q`): p. 59, f32; sgt1939 (`bpt6k9105739w`): p. 63, f69.
 
 Transcriptions: `../transcribed/education_sum_<edition>.txt`; rebuild with `python3 data-raw/yearbook_health_education/extract_education_summary.py build`. Per-check output: `education_summary_validation.json`.
 
-Rows: 1122. Years: 1919–1939.
+Rows: 1218. Years: 1915–1939.
 
 Printed once per edition, for the edition's own year; all editions are kept (SPEC_ADDENDUM rule 5).
 
@@ -35,7 +35,7 @@ Printed totals (TOTAUX, Totaux généraux, subtotals, A reporter) are not stored
 
 ## Validation
 
-- Checks against printed totals: 194; passed: 193; failed: 1.
+- Checks against printed totals: 210; passed: 209; failed: 1.
 
 Failed checks (every cell involved was re-read on a native-resolution crop; the printed figures are as transcribed; see the commentary above):
 

@@ -2,13 +2,13 @@
 
 *Health statistics of the city of Tunis: deaths by month and cause.*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter III (health), editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views used: sgt1919 (`bc6p06x1hp2`): p. 59, f40; sgt1920 (`bc6p06xn9c2`): p. 58, f41; sgt1921 (`bc6p06x1hnq`): p. 58, f40; sgt1922 (`bpt6k9105649x`): p. 58, f82; sgt1923 (`bpt6k9105649x`): p. 64, f566; sgt1924 (`bpt6k9105649x`): p. 67, f1057; sgt1925 (`bpt6k9105650k`): p. 67, f91; sgt1926 (`bpt6k9105650k`): p. 76, f640; sgt1927 (`bpt6k91056510`): p. 74, f102; sgt1928 (`bpt6k91056510`): p. 74, f626; sgt1929 (`bpt6k9105652d`): p. 76, f104; sgt1930 (`bpt6k9105652d`): p. 80, f638; sgt1931 (`bc6p06z32h3`): p. 86, f90; sgt1932 (`bc6p06xpg03`): p. 87, f56; sgt1933 (`bc6p06xpt1j`): p. 57, f41; sgt1934 (`bc6p06xk6pp`): p. 53, f39; sgt1935 (`bpt6k9105653t`): p. 50, f70; sgt1936 (`bpt6k91056547`): p. 39, f50; sgt1937 (`bc6p06xjj40`): p. 39, f22; sgt1938 (`bc6p06xkf8q`): p. 38, f22; sgt1939 (`bpt6k9105739w`): p. 40, f46.
+Pages and views used: sgt1915 (`bc6p06xjjwk`): p. 52, f37; sgt1916 (`bc6p06xk9vb`): p. 53, f38; sgt1917 (`bc6p06xm9zn`): p. 56, f39; sgt1918 (`bc6p06xkhhr`): p. 59, f40; sgt1919 (`bc6p06x1hp2`): p. 59, f40; sgt1920 (`bc6p06xn9c2`): p. 58, f41; sgt1921 (`bc6p06x1hnq`): p. 58, f40; sgt1922 (`bpt6k9105649x`): p. 58, f82; sgt1923 (`bpt6k9105649x`): p. 64, f566; sgt1924 (`bpt6k9105649x`): p. 67, f1057; sgt1925 (`bpt6k9105650k`): p. 67, f91; sgt1926 (`bpt6k9105650k`): p. 76, f640; sgt1927 (`bpt6k91056510`): p. 74, f102; sgt1928 (`bpt6k91056510`): p. 74, f626; sgt1929 (`bpt6k9105652d`): p. 76, f104; sgt1930 (`bpt6k9105652d`): p. 80, f638; sgt1931 (`bc6p06z32h3`): p. 86, f90; sgt1932 (`bc6p06xpg03`): p. 87, f56; sgt1933 (`bc6p06xpt1j`): p. 57, f41; sgt1934 (`bc6p06xk6pp`): p. 53, f39; sgt1935 (`bpt6k9105653t`): p. 50, f70; sgt1936 (`bpt6k91056547`): p. 39, f50; sgt1937 (`bc6p06xjj40`): p. 39, f22; sgt1938 (`bc6p06xkf8q`): p. 38, f22; sgt1939 (`bpt6k9105739w`): p. 40, f46.
 
 Transcriptions: `../transcribed/health_pop_<edition>.txt`, section `@tunis_month_cause`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_population.py build`. Per-check output: `health_validation.json`.
 
-Rows: 3252. Years: 1919–1939 (20 years: 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1935, 1936, 1937, 1938, 1939).
+Rows: 3792. Years: 1915–1939 (24 years: 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1935, 1936, 1937, 1938, 1939).
 
 Printed once per edition, for the edition's own year; all editions are kept (SPEC_ADDENDUM rule 5).
 
@@ -35,10 +35,29 @@ Identified misprints (`total_mismatch`): sgt1925 July diphtheria printed » (the
 
 ## Validation
 
-- Checks against printed totals: 565; passed: 537; failed: 28.
+- Checks against printed totals: 665; passed: 618; failed: 47.
 
 Failed checks (printed values kept; every one was re-read on the page image and the printed figures are as transcribed; see the commentary above for the cells involved):
 
+  - sgt1915 tunis_month_cause row Avril: cells vs row total: cells give 381, printed 391
+  - sgt1915 tunis_month_cause row Septembre: cells vs row total: cells give 357, printed 537
+  - sgt1915 tunis_month_cause column Fièvre typhoïde: rows vs TOTAUX: cells give 113, printed 123
+  - sgt1915 tunis_month_cause column TOTAUX: rows vs TOTAUX: cells give 5159, printed 4979
+  - sgt1917 tunis_month_cause row Janvier: cells vs row total: cells give 553, printed 533
+  - sgt1917 tunis_month_cause column TOTAUX: rows vs TOTAUX: cells give 5030, printed 5050
+  - sgt1918 tunis_month_cause row Janvier: cells vs row total: cells give 499, printed 501
+  - sgt1918 tunis_month_cause row Février: cells vs row total: cells give 393, printed 401
+  - sgt1918 tunis_month_cause row Mars: cells vs row total: cells give 505, printed 507
+  - sgt1918 tunis_month_cause row Avril: cells vs row total: cells give 440, printed 441
+  - sgt1918 tunis_month_cause row Mai: cells vs row total: cells give 377, printed 378
+  - sgt1918 tunis_month_cause row Juin: cells vs row total: cells give 409, printed 416
+  - sgt1918 tunis_month_cause row Août: cells vs row total: cells give 449, printed 459
+  - sgt1918 tunis_month_cause row Septembre: cells vs row total: cells give 475, printed 561
+  - sgt1918 tunis_month_cause row Octobre: cells vs row total: cells give 451, printed 526
+  - sgt1918 tunis_month_cause row Novembre: cells vs row total: cells give 517, printed 584
+  - sgt1918 tunis_month_cause row Décembre: cells vs row total: cells give 461, printed 515
+  - sgt1918 tunis_month_cause row TOTAUX: cells vs row total: cells give 5435, printed 5745
+  - sgt1918 tunis_month_cause column Tuberculose: rows vs TOTAUX: cells give 802, printed 805
   - sgt1920 tunis_month_cause row Mars: cells vs row total: cells give 410, printed 419
   - sgt1920 tunis_month_cause column Maladies ordinaires: rows vs TOTAUX: cells give 4230, printed 4239
   - sgt1922 tunis_month_cause row Septembre: cells vs row total: cells give 378, printed 379
@@ -75,7 +94,17 @@ Failed checks (printed values kept; every one was re-read on the page image and 
 
 ## Cross-checks
 
-- Deaths by month vs deaths by cause and the natality table, per nationality and edition (printed totals and sums of cells): 985 comparisons, 957 equal.
+- Deaths by month vs deaths by cause and the natality table, per nationality and edition (printed totals and sums of cells): 1144 comparisons, 1106 equal.
+  - sgt1915 french: deaths by month sum of cells 435 vs deaths by cause sum of cells 385
+  - sgt1915 italian: deaths by month sum of cells 754 vs deaths by cause sum of cells 756
+  - sgt1915 total: deaths by month sum of printed row totals 4976 vs deaths by cause sum of printed row totals 4979
+  - sgt1915 Juillet: month x cause total 518 vs month x nationality total 515
+  - sgt1915 Septembre: month x cause total 537 vs month x nationality total 357
+  - sgt1916 total: deaths by month sum of printed row totals 4574 vs deaths by cause sum of printed row totals 4573
+  - sgt1916 Variole: month x cause TOTAUX 110 vs cause x nationality total 109
+  - sgt1917 italian: deaths by month sum of cells 701 vs deaths by cause sum of cells 698
+  - sgt1917 Variole: month x cause TOTAUX 34 vs cause x nationality total 14
+  - sgt1918 Grippe: month x cause TOTAUX 0 vs cause x nationality total 310
   - sgt1920 tunisian_jewish: deaths by month sum of cells 686 vs deaths by cause sum of cells 688
   - sgt1920 italian: deaths by month sum of cells 951 vs deaths by cause sum of cells 949
   - sgt1921 tunisian_muslim: deaths by month sum of cells 3213 vs deaths by cause sum of cells 3243

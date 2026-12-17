@@ -4,6 +4,10 @@ Tables of the tax on date palms and olive trees in the *Finances* chapter (see `
 
 | edition | ark | views | transcribed |
 |---|---|---|---|
+| sgt1915 | `bc6p06xjjwk` |  | yes, every cell read on the image |
+| sgt1916 | `bc6p06xk9vb` |  | yes, every cell read on the image |
+| sgt1917 | `bc6p06xm9zn` |  | yes, every cell read on the image |
+| sgt1918 | `bc6p06xkhhr` |  | yes, every cell read on the image |
 | sgt1919 | `bc6p06x1hp2` |  | yes, every cell read on the image |
 | sgt1920 | `bc6p06xn9c2` |  | yes, every cell read on the image |
 | sgt1921 | `bc6p06x1hnq` |  | yes, every cell read on the image |
@@ -28,12 +32,12 @@ Tables of the tax on date palms and olive trees in the *Finances* chapter (see `
 
 | CSV | rows | editions | checks | failed | flagged |
 |---|---|---|---|---|---|
-| `finance_canoun_dattiers_age` | 4400 | sgt1919 sgt1920 sgt1921 sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 sgt1931 sgt1932 sgt1933 sgt1934 sgt1935 sgt1937 sgt1938 | 1388 | 39 | 2 |
-| `finance_canoun_dattiers_tariff` | 585 | sgt1919 sgt1920 sgt1921 sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 sgt1931 | 455 | 0 | 0 |
-| `finance_canoun_dattiers_roll` | 780 | sgt1919 sgt1920 sgt1921 sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 sgt1931 | 650 | 17 | 2 |
-| `finance_canoun_oliviers_age` | 12118 | sgt1919 sgt1920 sgt1921 sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 sgt1931 sgt1932 sgt1933 sgt1934 sgt1935 | 1476 | 134 | 61 |
-| `finance_canoun_oliviers_tariff` | 4707 | sgt1919 sgt1920 sgt1921 sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 sgt1931 | 1013 | 80 | 38 |
-| `finance_canoun_oliviers_roll` | 3336 | sgt1919 sgt1920 sgt1921 sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 sgt1931 | 2718 | 106 | 22 |
+| `finance_canoun_dattiers_age` | 5280 | sgt1915 sgt1916 sgt1917 sgt1918 sgt1919 sgt1920 sgt1921 sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 sgt1931 sgt1932 sgt1933 sgt1934 sgt1935 sgt1937 sgt1938 | 1676 | 54 | 2 |
+| `finance_canoun_dattiers_tariff` | 765 | sgt1915 sgt1916 sgt1917 sgt1918 sgt1919 sgt1920 sgt1921 sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 sgt1931 | 591 | 0 | 0 |
+| `finance_canoun_dattiers_roll` | 1020 | sgt1915 sgt1916 sgt1917 sgt1918 sgt1919 sgt1920 sgt1921 sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 sgt1931 | 842 | 24 | 2 |
+| `finance_canoun_oliviers_age` | 14758 | sgt1915 sgt1916 sgt1917 sgt1918 sgt1919 sgt1920 sgt1921 sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 sgt1931 sgt1932 sgt1933 sgt1934 sgt1935 | 1820 | 171 | 61 |
+| `finance_canoun_oliviers_tariff` | 5787 | sgt1915 sgt1916 sgt1917 sgt1918 sgt1919 sgt1920 sgt1921 sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 sgt1931 | 1301 | 84 | 38 |
+| `finance_canoun_oliviers_roll` | 4296 | sgt1915 sgt1916 sgt1917 sgt1918 sgt1919 sgt1920 sgt1921 sgt1922 sgt1923 sgt1924 sgt1925 sgt1926 sgt1927 sgt1928 sgt1929 sgt1930 sgt1931 | 3510 | 118 | 22 |
 
 ## Image reading
 

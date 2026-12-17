@@ -129,7 +129,8 @@ CLAIMANT_ALIAS = {"proprietaires": "owners", "enzelistes": "enzel_holders",
 NATIONALITY = {"Français": "french", "Italiens": "italian", "Anglais": "british", "Grecs": "greek",
                "Suisse": "swiss",
                "Tunisiens": "tunisian", "Allemands": "german", "Espagnols": "spanish", "Divers": "other",
-               "Suisses": "swiss", "Belges": "belgian", "Étrangers": "foreign", "Etrangers": "foreign"}
+               "Suisses": "swiss", "Belges": "belgian", "Étrangers": "foreign", "Etrangers": "foreign",
+               "Droits réels divers": "real_rights"}
 CHARGE = {"enzel_registered": ("enzel_rent", "registered", "Montant des rentes d'enzel : inscrites"),
           "enzel_declared": ("enzel_rent", "declared", "Montant des rentes d'enzel : déclarées"),
           "mortgage_registered": ("mortgage", "registered", "Montant des hypothèques : inscrites"),
@@ -277,9 +278,10 @@ def chk_activity(sec, cases):
                g["Total@judgments"]["total"].value)
     if cases is not None:
         c = {r["label"]: r["cells"] for r in cases["rows"]}
-        for s in ("tunis", "sousse"):
-            CHK.eq(t, f"{where(sec)} {s}: cases judged = jugements définitifs a + b + c",
-                   ssum(g[x][s].value for x in jl), c["judged"][s].value)
+        if "judged" in c:
+            for s in ("tunis", "sousse"):
+                CHK.eq(t, f"{where(sec)} {s}: cases judged = jugements définitifs a + b + c",
+                       ssum(g[x][s].value for x in jl), c["judged"][s].value)
 
 
 def judge_cols(sec):
@@ -364,8 +366,10 @@ def chk_location_vs_legal(sec, legal):
         return
     for st in STATUS:
         lr = row(legal, st)
+        u, r_ = row(sec, f"urban.{st}"), row(sec, f"rural.{st}")
+        if lr is None or u is None or r_ is None:
+            continue
         for c in legal["cols"]:
-            u, r_ = row(sec, f"urban.{st}"), row(sec, f"rural.{st}")
             CHK.eq(t, f"{where(sec)} {st} {c}: urban + rural = a)", ssum([u[c].value, r_[c].value]), lr[c].value)
 
 
@@ -1031,10 +1035,14 @@ def continuity(secs):
     cs = {s["ed"]: s for s in secs if s["table"] == "cases"}
     for e0, e1 in zip(ORDER, ORDER[1:]):
         if e0 in cs and e1 in cs and int(cs[e1]["year"]) == int(cs[e0]["year"]) + 1:
+            pe = row(cs[e0], "pending_end")
+            ps = row(cs[e1], "pending_start")
+            if pe is None or ps is None:
+                continue
             for st in ("tunis", "sousse"):
                 n += 1
-                a = row(cs[e0], "pending_end")[st].value
-                b = row(cs[e1], "pending_start")[st].value
+                a = pe[st].value
+                b = ps[st].value
                 if a != b:
                     out.append(f"{st}: {e0} pending at 31 Dec {cs[e0]['year']} = {a}, {e1} pending at the start = {b}")
     return n, out
@@ -1065,7 +1073,7 @@ def write_survey():
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1919":
+        if ed < "sgt1915":
             continue
         p = TR / f"property_{ed}.txt"
         if p.exists():
@@ -1074,6 +1082,62 @@ def build(write=True):
                 if s["table"] in ("location", "areas"):
                     for r in s["rows"]:
                         r["label"] = re.sub(r"^(urbain|urban|rural)_", lambda m: ("urban" if m.group(1) != "rural" else "rural") + ".", r["label"])
+                        r["label"] = re.sub(r"^Immeubles urbains\s*-\s*", "urban.", r["label"])
+                        r["label"] = re.sub(r"^Immeubles ruraux\s*-\s*", "rural.", r["label"])
+                        if r["label"] == "TOTAL des immeubles urbains":
+                            r["label"] = "Total@urban"
+                        elif r["label"] == "TOTAL des immeubles ruraux":
+                            r["label"] = "Total@rural"
+                elif s["table"] == "charges":
+                    _CHMAP = {
+                        "Montant des rentes d'enzel inscrites": "enzel_registered",
+                        "Montant des rentes d'enzel déclarées": "enzel_declared",
+                        "Montant des hypothèques inscrites": "mortgage_registered",
+                        "Montant des hypothèques déclarées": "mortgage_declared",
+                    }
+                    for r in s["rows"]:
+                        r["label"] = _CHMAP.get(r["label"], r["label"])
+                elif s["table"] == "oppositions":
+                    _OPMAP = {"rejetées": "rejected", "suivies de désistements": "withdrawn",
+                              "suivies de désistement": "withdrawn", "NOMBRE TOTAL des oppositions": "Total@all"}
+                    for r in s["rows"]:
+                        r["label"] = _OPMAP.get(r["label"], r["label"])
+                elif s["table"] == "claimant_status":
+                    _CSMAP = {"Propriétaires ou co-propriétaires": "owners",
+                              "Enzélistes ou co-enzélistes": "enzel_holders",
+                              "Détenteurs de droits réels divers": "real_right_holders"}
+                    for r in s["rows"]:
+                        r["label"] = _CSMAP.get(r["label"], r["label"])
+                elif s["table"] == "registered":
+                    for r in s["rows"]:
+                        if r["label"].startswith("Rentes d'enzel inscrites"):
+                            r["label"] = "enzel_rents"
+                        elif r["label"].startswith("Créances hypothécaires inscrites"):
+                            r["label"] = "mortgage_claims"
+                elif s["table"] in ("pending", "pending_groups", "pending_age"):
+                    for r in s["rows"]:
+                        m = re.match(r"^(I{1,3}\.[123]|I{1,3}|V)(?:°|\.)\s", r["label"])
+                        if m:
+                            r["label"] = m.group(1)
+                elif s["table"] in ("cases", "activity"):
+                    _CMAP = [
+                        ("Restant au 31 décembre", "pending_start"), ("Entrées pendant", "entered"),
+                        ("Jugées pendant", "judged"), ("Restant à juger", "pending_end"),
+                        ("Réquisitions d'immatriculation", "requisitions"), ("Audiences tenues", "hearings"),
+                        ("Jugements définitifs prononçant l'immatriculation", "judg_registration"),
+                        ("Jugements définitifs prononçant le rejet", "judg_rejection"),
+                        ("Jugements définitifs prononçant la radiation", "judg_radiation"),
+                        ("Jugements avant faire droit", "interlocutory"), ("Jugements sur requête", "rectification"),
+                        ("Enquêtes sur les lieux", "inspections"), ("Expertises effectuées", "expertises"),
+                    ]
+                    for r in s["rows"]:
+                        if r["label"] == "Total" and s["table"] == "cases":
+                            r["label"] = "Total@in"
+                        else:
+                            for pfx, code in _CMAP:
+                                if r["label"].startswith(pfx):
+                                    r["label"] = code
+                                    break
             secs += parsed
     by = {(s["table"], s["ed"]): s for s in secs}
     for s in secs:

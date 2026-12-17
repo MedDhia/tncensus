@@ -4,7 +4,7 @@ annexe,Medjez-el-Bab,Béja,,Medjez-el-Bab,Béja,,,,0,,,,,,eur1906_t1_circonscrip
 annexe,Tabarca,Souk-el-Arba,,Tabarka,Souk-el-Arba,,,,0,,,,,,eur1906_t1_circonscription_nationality;eur1906_t2_locality_nationality
 annexe,Teboursouk,Le Kef,,Téboursouk,Le Kef,,,,0,,,,,,eur1906_t1_circonscription_nationality;eur1906_t2_locality_nationality
 annexe,Tozeur,Gafsa,,Tozeur,Gafsa,,,,0,,,,,,eur1906_t1_circonscription_nationality;eur1906_t2_locality_nationality
-caidat,Arad,,,Arad,,,,,0,,,,,,agriculture_olive
+caidat,Arad,,,Arad,,,,,0,,,,,,agriculture_olive;finance_taxe_personnelle
 caidat,Arad (Djerba non compris),,,Arad (Djerba non compris),,,,,0,,,,,,agriculture_olive
 caidat,Aradh,,,Aradh,Gabès,,,,0,,,,,,ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes;ind1931_t8_localities
 caidat,Aïn-Draham,,,Aïn-Draham,Tabarka,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t6_caidat_profession;ind1931_t7_communes
@@ -18,7 +18,11 @@ caidat,Banlieue de Tunis,,,Banlieue de Tunis,,,,,0,,,,,,agriculture_animals;agri
 caidat,Bizerte,,,Bizerte,Bizerte,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes;ind1931_t8_localities
 caidat,Béja,,,Béja,Béja,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes;ind1931_t8_localities
 caidat,Cap Bon,,,Cap Bon,,,,,0,,,,,,finance_patente;finance_taxe_personnelle
+caidat,Cap Bon - Nabeul,,,Cap Bon - Nabeul,,,,,0,,,,,,agriculture_olive
+caidat,Cap Bon - Soliman,,,Cap Bon - Soliman,,,,,0,,,,,,agriculture_olive
 caidat,Cap-Bon,,,Cap-Bon,,,,,0,,,,,,finance_achour;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle
+caidat,Cap-Bon (Nabeul),,,Cap-Bon (Nabeul),,,,,0,,,,,,agriculture_olive;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff
+caidat,Cap-Bon (Soliman),,,Cap-Bon (Soliman),,,,,0,,,,,,agriculture_olive;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff
 caidat,Cap-Bon - Nabeul,,,Cap-Bon - Nabeul,,,,,0,,,,,,finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_taxe_betail
 caidat,Cap-Bon - Soliman,,,Cap-Bon - Soliman,,,,,0,,,,,,finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_taxe_betail
 caidat,Cap-Bon : Nabeul,,,Cap-Bon : Nabeul,,,,,0,,,,,,agriculture_animals;agriculture_olive
@@ -41,12 +45,16 @@ caidat,Djérid,,,Djerid,Tozeur,,,,0,,,,,,finance_achour;finance_canoun_dattiers_
 caidat,Foum-Tatahouine,,,Foum-Tatahouine,,,,,0,,,,,,finance_patente
 caidat,Fraichiche,,,Fraichiche,,,,,0,,,,,,agriculture_olive
 caidat,Fraichiches,,,Fraichiches,Thala,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes;ind1931_t8_localities
+caidat,Fraichiches Majeurs,,,Fraichiches Majeurs,,,,,0,,,,,,finance_patente
 caidat,Fraichiches-Majeurs,,,Fraichiches-Majeurs,,,,,0,,,,,,finance_patente;finance_taxe_personnelle
+caidat,Fraïchiche,,,Fraïchiche,,,,,0,,,,,,agriculture_olive
+caidat,Fraïchiches,,,Fraïchiches,,,,,0,,,,,,finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff
+caidat,Fraïchiches-Majeurs,,,Fraïchiches-Majeurs,,,,,0,,,,,,finance_taxe_personnelle
 caidat,Gabès,,,Gabès,,,,,0,,,,,,agriculture_dates;finance_canoun_dattiers_age;finance_canoun_dattiers_roll;finance_canoun_dattiers_tariff;finance_canoun_oliviers_age;finance_taxe_betail
 caidat,Gafsa,,,Gafsa,Gafsa,,,,0,,,,,,agriculture_animals;agriculture_dates;agriculture_olive;finance_achour;finance_canoun_dattiers_age;finance_canoun_dattiers_roll;finance_canoun_dattiers_tariff;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes;ind1931_t8_localities
 caidat,Grombalia,,,Grombalia,,,,,0,,,,,,finance_canoun_oliviers_age
 caidat,Hammama,,,Hammama,Gafsa,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t8_localities
-caidat,Hemmama,,,Hemmama,,,,,0,,,,,,finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_taxe_betail;finance_taxe_personnelle
+caidat,Hemmama,,,Hemmama,,,,,0,,,,,,agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_taxe_betail;finance_taxe_personnelle
 caidat,Kairouan,,,Kairouan,Kairouan,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes
 caidat,Kairouan-Djelass,,,Kairouan-Djelass,,,,,0,,,,,,finance_patente;finance_taxe_personnelle
 caidat,Kef,,,Le Kef,Le Kef,,,,0,,,,,,agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_taxe_betail;finance_taxe_personnelle;ind1931_t3_cheikhat_nationality
@@ -54,6 +62,7 @@ caidat,Kef (le)-Tadjerouine,,,Kef (le)-Tadjerouine,,,,,0,,,,,,finance_patente
 caidat,Kef-Tadjerouine,,,Kef-Tadjerouine,,,,,0,,,,,,finance_taxe_personnelle
 caidat,L'Arad,,,L'Arad,,,,,0,,,,,,finance_achour;finance_canoun_dattiers_age;finance_canoun_dattiers_roll;finance_canoun_dattiers_tariff;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle
 caidat,L'Arad et Djerba,,,L'Arad et Djerba,,,,,0,,,,,,finance_taxe_betail
+caidat,L'Arade,,,L'Arade,,,,,0,,,,,,finance_achour;finance_canoun_dattiers_age;finance_canoun_dattiers_roll;finance_canoun_dattiers_tariff;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff
 caidat,L'Aradh,,,L'Aradh,,,,,0,,,,,,agriculture_animals
 caidat,La Skhira,,,La Skhira,Sfax,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes;ind1931_t8_localities
 caidat,La Skira,,,La Skira,,,,,0,,,,,,finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail
@@ -70,8 +79,11 @@ caidat,Majeurs,,,Majeurs,,,,,0,,,,,,agriculture_olive;finance_patente
 caidat,Maktar,,,Maktar,,,,,0,,,,,,finance_canoun_oliviers_age
 caidat,Mateur,,,Mateur,Bizerte,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes;ind1931_t8_localities
 caidat,Matmata,,,Matmata,Territoires militaires du Sud,,,,0,,,,,,agriculture_animals;agriculture_dates;agriculture_olive;finance_achour;finance_canoun_dattiers_age;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t8_localities
+caidat,Medjez,,,Medjez,,,,,0,,,,,,finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff
+caidat,Medjez (rôle suppl.),,,Medjez (rôle suppl.),,,,,0,,,,,,finance_achour
 caidat,Medjez-El-Bab,,,Medjez-el-Bab,Medjez-el-Bab,,,,0,,,,,,ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes;ind1931_t8_localities
 caidat,Medjez-el-Bab,,,Medjez-el-Bab,Medjez-el-Bab,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality
+caidat,Mehdia,,,Mehdia,,,,,0,,,,,,finance_taxe_personnelle
 caidat,Monastir,,,Monastir,Sousse,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes;ind1931_t8_localities
 caidat,Médenine-Tatahouine,,,Médenine-Tatahouine,,,,,0,,,,,,agriculture_animals
 caidat,Nabeul,,,Nabeul,Grombalia,,,,0,,,,,,finance_achour;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes;ind1931_t8_localities
@@ -85,7 +97,10 @@ caidat,Oulad Aoun,,,Oulad Aoun,,,,,0,,,,,,agriculture_animals;agriculture_olive;
 caidat,Oulad Ayar,,,Oulad Ayar,,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_taxe_betail;finance_taxe_personnelle
 caidat,Oulad-Aoun,,,Oulad-Aoun,Maktar,,,,0,,,,,,finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_taxe_betail;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t8_localities
 caidat,Oulad-Ayar,,,Oulad-Ayar,Maktar,,,,0,,,,,,finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_taxe_betail;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession
+caidat,Ouled Aoun,,,Ouled Aoun,,,,,0,,,,,,agriculture_olive
+caidat,Ouled Ayar,,,Ouled Ayar,,,,,0,,,,,,agriculture_olive
 caidat,Ouled-Aoun,,,Oulad-Aoun,Maktar,,,,0,,,,,,agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t8_localities
+caidat,Ouled-Aoun - Ouled-Ayar,,,Ouled-Aoun - Ouled-Ayar,,,,,0,,,,,,finance_patente
 caidat,"Ouled-Aoun, Ouled-Ayar",,,"Ouled-Aoun, Ouled-Ayar",,,,,0,,,,,,finance_taxe_personnelle
 caidat,Ouled-Aoun-Ouled-Ayar,,,Ouled-Aoun-Ouled-Ayar,,,,,0,,,,,,finance_patente;finance_taxe_personnelle
 caidat,Ouled-Ayar,,,Oulad-Ayar,Maktar,,,,0,,,,,,agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t8_localities
@@ -93,9 +108,13 @@ caidat,Ourghemma,,,Ourghemma,,,,,0,,,,,,finance_taxe_betail
 caidat,Sbeitla,,,Sbeitla,,,,,0,,,,,,agriculture_olive
 caidat,Sbeïtla,,,Sbeïtla,,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age
 caidat,Sfax,,,Sfax,Sfax,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes;ind1931_t8_localities
+caidat,Skhira,,,Skhira,,,,,0,,,,,,agriculture_olive;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff
 caidat,Skhira (La),,,Skhira (La),,,,,0,,,,,,agriculture_olive
+caidat,Skira,,,Skira,,,,,0,,,,,,finance_taxe_personnelle
 caidat,Soliman,,,Soliman,Grombalia,,,,0,,,,,,finance_achour;finance_canoun_oliviers_roll;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes;ind1931_t8_localities
 caidat,Souassi,,,Souassi,Sousse,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession
+caidat,Souassis,,,Souassis,,,,,0,,,,,,finance_taxe_personnelle
+caidat,Souk el-Arba,,,Souk el-Arba,,,,,0,,,,,,finance_achour
 caidat,Souk-El-Arba,,,Souk-el-Arba,Souk-el-Arba,,,,0,,,,,,ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes
 caidat,Souk-El-Khemis,,,Souk-el-Khemis,Souk-el-Arba,,,,0,,,,,,ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes
 caidat,Souk-el-Arba,,,Souk-el-Arba,Souk-el-Arba,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_taxe_betail;finance_taxe_personnelle;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality
@@ -111,6 +130,7 @@ caidat,Teboursouk,,,Teboursouk,,,,,0,,,,,,finance_achour
 caidat,Thala,,,Thala,,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age
 caidat,Tozeur,,,Tozeur,,,,,0,,,,,,agriculture_dates;finance_canoun_dattiers_age;finance_canoun_dattiers_roll;finance_canoun_dattiers_tariff;finance_canoun_oliviers_age
 caidat,Tunis,,,Tunis-Ville,Tunis,,,,0,,,,,,finance_canoun_oliviers_age;finance_patente;ind1931_t7_communes
+caidat,Tunis (rôle suppl.),,,Tunis (rôle suppl.),,,,,0,,,,,,finance_achour
 caidat,Tunis et Banlieue,,,Tunis et Banlieue,,,,,0,,,,,,finance_patente;finance_taxe_personnelle
 caidat,Tunis-Banlieue,,,Tunis-Banlieue,Tunis,,,,0,,,,,,ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes;ind1931_t8_localities
 caidat,Tunis-Ville,,,Tunis-Ville,Tunis,,,,0,,,,,,agriculture_animals;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession
@@ -120,7 +140,7 @@ caidat,Tunis-banlieue,,,Tunis-banlieue,,,,,0,,,,,,finance_patente
 caidat,Tunis-ville,,,Tunis-ville,,,,,0,,,,,,finance_patente
 caidat,Téboursouk,,,Téboursouk,Téboursouk,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes;ind1931_t8_localities
 caidat,Zaghouan,,,Zaghouan,Zaghouan,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes;ind1931_t8_localities
-caidat,Zlass,,,Zlass,,,,,0,,,,,,finance_patente;finance_patente_caidat
+caidat,Zlass,,,Zlass,,,,,0,,,,,,agriculture_olive;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_personnelle
 cheikhat,Ababsa,Bizerte,Mateur,Ababsa,Bizerte,Mateur,,exact,1,519,Ababsa,,37.181225,9.377826,ind1931_t3_cheikhat_nationality
 cheikhat,Abida Est,Kairouan,Kairouan,Abida Est,Kairouan,Kairouan,,none,0,,,,,,ind1931_t3_cheikhat_nationality
 cheikhat,Abida Ouest,Kairouan,Kairouan,Abida Ouest,Kairouan,Kairouan,,none,0,,,,,,ind1931_t3_cheikhat_nationality
@@ -959,7 +979,7 @@ commune,Ebba-Ksour (1),,,Ebba-Ksour,,,,qualifier_stripped,1,138,Ebba-Ksour,,35.9
 commune,Ebba-Ksour (2),,,Ebba-Ksour,,,,qualifier_stripped,1,138,Ebba-Ksour,,35.946201894084,8.83074324008434,communes_building_permits;communes_slaughter_dues;communes_terraces
 commune,El Djem,,,El Djem,,,,exact,1,148,El-Jem,,35.2964650075559,10.7068982120322,commerce_slaughter_by_commune;communes_building_permits;communes_terraces
 commune,El Djem (2),,,El Djem,,,,qualifier_stripped,1,148,El-Jem,,35.2964650075559,10.7068982120322,communes_building_permits;communes_terraces
-commune,El-Ariana,,,El-Ariana,,,,exact,1,143,Ariana,,36.858639,10.187773,commerce_slaughter_by_commune;communes_slaughter_dues
+commune,El-Ariana,,,El-Ariana,,,,exact,1,143,Ariana,,36.858639,10.187773,commerce_slaughter_by_commune;communes_budget;communes_building_permits;communes_slaughter_dues;communes_terraces
 commune,El-Djem,,Mahdia,El-Djem,Sousse,Mahdia,,exact,1,148,El-Jem,,35.2964650075559,10.7068982120322,ind1931_t7_communes
 commune,El-Djem,,,El-Djem,,,,exact,1,148,El-Jem,,35.2964650075559,10.7068982120322,commerce_slaughter_by_commune;communes_budget;communes_building_permits;communes_building_values_1939;communes_property;communes_slaughter_dues;communes_terraces;ind1931_t7annex_communes_1921_1931
 commune,El-Djem (1),,,El-Djem,,,,qualifier_stripped,1,148,El-Jem,,35.2964650075559,10.7068982120322,communes_building_permits;communes_slaughter_dues;communes_terraces
@@ -1040,7 +1060,7 @@ commune,Kef (Le),,Le Kef,Kef (Le),Le Kef,Le Kef,,exact,1,38,Le Kef,,36.169628,8.
 commune,Kef (Le),,,Kef (Le),,,,exact,1,38,Le Kef,,36.169628,8.707127,commerce_slaughter_by_commune;communes_budget;communes_building_permits;communes_property;communes_slaughter_dues;communes_terraces;ind1931_t7annex_communes_1921_1931
 commune,Kef (Le) (2),,,Kef (Le),,,,qualifier_stripped,1,38,Le Kef,,36.169628,8.707127,communes_building_permits;communes_terraces
 commune,Kef (Le) (4),,,Kef (Le),,,,qualifier_stripped,1,38,Le Kef,,36.169628,8.707127,communes_building_permits;communes_terraces
-commune,Kram,,,Kram,,,,exact,1,357,Le Kram,,36.834315,10.316352,commerce_slaughter_by_commune
+commune,Kram,,,Kram,,,,exact,1,357,Le Kram,,36.834315,10.316352,commerce_slaughter_by_commune;communes_slaughter_dues
 commune,Kram (Le),,,Kram (Le),,,,exact,1,357,Le Kram,,36.834315,10.316352,commerce_slaughter_by_commune;communes_budget;communes_building_permits;communes_property;communes_slaughter_dues;communes_terraces
 commune,Kram (Le),Tunis,,Kram (Le),Tunis,,,exact,1,357,Le Kram,,36.834315,10.316352,cens1926_communes
 commune,Kram (Le) (1),,,Kram (Le),,,,qualifier_stripped,1,357,Le Kram,,36.834315,10.316352,communes_budget
@@ -1075,7 +1095,7 @@ commune,Maharès (5),,,Maharès,,,,qualifier_stripped,1,734,Al-Maharas,,34.52763
 commune,Mahdia,,Mahdia,Mahdia,Sousse,Mahdia,,exact,1,43,Mahdia,,35.503843,11.062875,ind1931_t7_communes
 commune,Mahdia,,,Mahdia,,,,exact,1,43,Mahdia,,35.503843,11.062875,commerce_slaughter_by_commune;communes_budget;communes_building_permits;communes_building_values_1939;communes_loans_caisse;communes_property;communes_slaughter_dues;communes_terraces;ind1931_t7annex_communes_1921_1931
 commune,Mahdia,Sousse,,Mahdia,Sousse,,,exact,1,43,Mahdia,,35.503843,11.062875,cens1926_communes
-commune,Marsa,,,Marsa,,,,exact,1,46,La Marsa,,36.894009,10.312697,commerce_slaughter_by_commune
+commune,Marsa,,,Marsa,,,,exact,1,46,La Marsa,,36.894009,10.312697,commerce_slaughter_by_commune;communes_building_permits;communes_slaughter_dues;communes_terraces
 commune,Marsa (La),,,Marsa (La),,,,exact,1,46,La Marsa,,36.894009,10.312697,commerce_slaughter_by_commune;communes_budget;communes_building_permits;communes_building_values_1939;communes_property;communes_slaughter_dues;communes_terraces;ind1931_t7annex_communes_1921_1931
 commune,Marsa (La),,Tunis-Banlieue,Marsa (La),Tunis,Tunis-Banlieue,,exact,1,46,La Marsa,,36.894009,10.312697,ind1931_t7_communes
 commune,Marsa (La),Tunis,,Marsa (La),Tunis,,,exact,1,46,La Marsa,,36.894009,10.312697,cens1926_communes
@@ -1086,7 +1106,7 @@ commune,Maxula-Radès,,,Maxula-Radès,,,,exact,1,51,Maxula-Rades,,36.771457,10.2
 commune,Maxula-Radès,,Tunis-Banlieue,Maxula-Radès,Tunis,Tunis-Banlieue,,exact,1,51,Maxula-Rades,,36.771457,10.280813,ind1931_t7_communes
 commune,Maxula-Radès,Tunis,,Maxula-Radès,Tunis,,,exact,1,51,Maxula-Rades,,36.771457,10.280813,cens1926_communes
 commune,Medjez-El-Bab,,Medjez-El-Bab,Medjez-El-Bab,Medjez-el-Bab,Medjez-el-Bab,,exact,1,52,Medjez-El-Bab,,36.647829,9.612908,ind1931_t7_communes
-commune,Medjez-El-Bab,,,Medjez-El-Bab,,,,exact,1,52,Medjez-El-Bab,,36.647829,9.612908,ind1931_t7annex_communes_1921_1931
+commune,Medjez-El-Bab,,,Medjez-El-Bab,,,,exact,1,52,Medjez-El-Bab,,36.647829,9.612908,communes_budget;ind1931_t7annex_communes_1921_1931
 commune,Medjez-el-Bab,Medjez-el-Bab,,Medjez-el-Bab,Medjez-el-Bab,,,exact,1,52,Medjez-El-Bab,,36.647829,9.612908,cens1926_communes
 commune,Medjez-el-Bab,,,Medjez-el-Bab,,,,exact,1,52,Medjez-El-Bab,,36.647829,9.612908,commerce_slaughter_by_commune;communes_budget;communes_building_permits;communes_property;communes_slaughter_dues;communes_terraces
 commune,Menzel-Bou-Zelfa,Grombalia,,Menzel-Bou-Zelfa,Grombalia,,,exact,1,998,Menzel-Bou-Zelfa,,36.683053,10.58443,cens1926_communes
@@ -1138,11 +1158,12 @@ commune,Sbeïtla,,,Sbeïtla,,,,exact,1,665,Sbeitla,,35.2293172832342,9.129854054
 commune,Sfax,,,Sfax,,,,exact,1,80,Sfax,,34.73309867816,10.7583704515768,commerce_slaughter_by_commune;communes_budget;communes_building_permits;communes_building_values_1939;communes_loans_caisse;communes_property;communes_slaughter_dues;communes_terraces;ind1931_t7annex_communes_1921_1931
 commune,Sfax,,Sfax,Sfax,Sfax,Sfax,,exact,1,80,Sfax,,34.73309867816,10.7583704515768,ind1931_t7_communes
 commune,Sfax,Sfax,,Sfax,Sfax,,,exact,1,80,Sfax,,34.73309867816,10.7583704515768,cens1926_communes
-commune,Sidi-Bou-Saïd,,,Sidi-Bou-Saïd,,,,exact,1,84,Sidi-Bou-Said,,36.870357,10.34204,communes_slaughter_dues;ind1931_t7annex_communes_1921_1931
+commune,Sidi-Bou-Saïd,,,Sidi-Bou-Saïd,,,,exact,1,84,Sidi-Bou-Said,,36.870357,10.34204,communes_budget;communes_property;communes_slaughter_dues;ind1931_t7annex_communes_1921_1931
 commune,Sidi-Bou-Saïd,,Tunis-Banlieue,Sidi-Bou-Saïd,Tunis,Tunis-Banlieue,,exact,1,84,Sidi-Bou-Said,,36.870357,10.34204,ind1931_t7_communes
 commune,Sidi-bou-Saïd,,,Sidi-bou-Saïd,,,,exact,1,84,Sidi-Bou-Said,,36.870357,10.34204,commerce_slaughter_by_commune;communes_budget;communes_building_permits;communes_loans_caisse;communes_property;communes_slaughter_dues;communes_terraces
 commune,Sidi-bou-Saïd,Tunis,,Sidi-bou-Saïd,Tunis,,,exact,1,84,Sidi-Bou-Said,,36.870357,10.34204,cens1926_communes
 commune,Sidi-bou-Saïd - Marsa,,,Sidi-bou-Saïd - Marsa,,,,none,0,,,,,,commerce_slaughter_by_commune
+commune,Sidi-bou-Saïd et Marsa,,,Sidi-bou-Saïd et Marsa,,,,none,0,,,,,,communes_slaughter_dues
 commune,Soliman,Grombalia,,Soliman,Grombalia,,,exact,1,997,Soliman,,36.7,10.49,cens1926_communes
 commune,Soliman,,,Soliman,,,,exact,1,997,Soliman,,36.7,10.49,commerce_slaughter_by_commune;communes_budget;communes_building_permits;communes_property;communes_slaughter_dues;communes_terraces;ind1931_t7annex_communes_1921_1931
 commune,Soliman,,Soliman,Soliman,Grombalia,Soliman,,exact,1,997,Soliman,,36.7,10.49,ind1931_t7_communes
@@ -1153,6 +1174,7 @@ commune,Souk-El-Arba,,,Souk-El-Arba,,,,exact,1,87,Souk El-Arba (Jendouba),,36.49
 commune,Souk-El-Arba,,Souk-El-Arba,Souk-El-Arba,Souk-el-Arba,Souk-el-Arba,,exact,1,87,Souk El-Arba (Jendouba),,36.4969326358885,8.77643419432405,ind1931_t7_communes
 commune,Souk-El-Khemis,,,Souk-El-Khemis,,,,exact,1,88,Souk El-Khemis (Bou Salem),,36.6075297328957,8.96956890839965,communes_budget;ind1931_t7annex_communes_1921_1931
 commune,Souk-El-Khemis,,Souk-El-Khemis,Souk-El-Khemis,Souk-el-Arba,Souk-el-Khemis,,exact,1,88,Souk El-Khemis (Bou Salem),,36.6075297328957,8.96956890839965,ind1931_t7_communes
+commune,Souk-El-Khémis,,,Souk-El-Khémis,,,,exact,1,88,Souk El-Khemis (Bou Salem),,36.6075297328957,8.96956890839965,communes_budget
 commune,Souk-el-Arba,,,Souk-el-Arba,,,,exact,1,87,Souk El-Arba (Jendouba),,36.4969326358885,8.77643419432405,commerce_slaughter_by_commune;communes_budget;communes_building_permits;communes_loans_caisse;communes_property;communes_slaughter_dues;communes_terraces
 commune,Souk-el-Arba,Souk-el-Arba,,Souk-el-Arba,Souk-el-Arba,,,exact,1,87,Souk El-Arba (Jendouba),,36.4969326358885,8.77643419432405,cens1926_communes
 commune,Souk-el-Khemis,,,Souk-el-Khemis,,,,exact,1,88,Souk El-Khemis (Bou Salem),,36.6075297328957,8.96956890839965,commerce_slaughter_by_commune;communes_budget;communes_building_permits;communes_loans_caisse;communes_property;communes_slaughter_dues;communes_terraces
@@ -1210,7 +1232,9 @@ controle_civil,Annexe de Teboursouk,,,Téboursouk,Téboursouk,,an annexe (sub-di
 controle_civil,Annexe de Tozeur,,,Tozeur,Tozeur,,an annexe (sub-district) in 1906; a contrôle civil in its own right by 1921,,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
 controle_civil,Bizerte,,,Bizerte,Bizerte,,,,0,,,,,,agriculture_animals;agriculture_olive;agriculture_vine;cens1921_circonscription_1911_1921;cens1921_controle_population;cens1926_communes;cens1926_controle_nationality;cens1926_towns;cens1931_compare_1926_1931;cens1931_controle_nationality;cens1931_towns;cens1936_compare_1931_1936;cens1936_controle_nationality;cens1936_towns;colonisation_habous_enzel_by_controle;colonisation_habous_substitutions_by_controle;colonisation_installation_lots;colonisation_lots_sold_by_controle;colonisation_urban_lots;eur1906_t1_circonscription_nationality;eur1906_t2_locality_nationality;eur1906_t4_residence_duration;eur1906_t7_profession_circonscription;eur1906_ta_nationality_shares_density;eur1906_tb_french_population_1891_1906;eur1906_tc_french_growth_coefficients;eur1906_tg_french_by_occupation_1901_1906;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t1_controle_nationality;ind1931_t3_cheikhat_nationality;ind1931_t4_controle_1926_1931;property_transfers_1939;vital_jewish_births_deaths;vital_muslim_births_deaths
 controle_civil,Béja,,,Béja,Béja,,,,0,,,,,,agriculture_animals;agriculture_olive;agriculture_vine;cens1921_circonscription_1911_1921;cens1921_controle_population;cens1926_communes;cens1926_controle_nationality;cens1926_towns;cens1931_compare_1926_1931;cens1931_controle_nationality;cens1931_towns;cens1936_compare_1931_1936;cens1936_controle_nationality;cens1936_towns;colonisation_habous_enzel_by_controle;colonisation_habous_substitutions_by_controle;colonisation_installation_lots;colonisation_lots_sold_by_controle;colonisation_urban_lots;eur1906_t1_circonscription_nationality;eur1906_t2_locality_nationality;eur1906_t4_residence_duration;eur1906_t7_profession_circonscription;eur1906_ta_nationality_shares_density;eur1906_tb_french_population_1891_1906;eur1906_tc_french_growth_coefficients;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t1_controle_nationality;ind1931_t3_cheikhat_nationality;ind1931_t4_controle_1926_1931;property_transfers_1939;vital_jewish_births_deaths;vital_muslim_births_deaths
-controle_civil,Béja et Medjez-el-Bab,,,Béja et Medjez-el-Bab,Béja et Medjez-el-Bab,,1906 Table G groups Béja and its annexe Medjez-el-Bab in one row,,0,,,,,,colonisation_habous_enzel_by_controle;eur1906_tg_french_by_occupation_1901_1906
+controle_civil,Béja et Medjez-el-Bab,,,Béja et Medjez-el-Bab,Béja et Medjez-el-Bab,,1906 Table G groups Béja and its annexe Medjez-el-Bab in one row,,0,,,,,,colonisation_habous_enzel_by_controle;colonisation_habous_substitutions_by_controle;eur1906_tg_french_by_occupation_1901_1906
+controle_civil,Béja et annexe de Medjez-el-Bab,,,Béja et Medjez-el-Bab,Béja et Medjez-el-Bab,,,,0,,,,,,colonisation_lots_sold_by_controle
+controle_civil,Béja-Medjez,,,Béja et Medjez-el-Bab,Béja et Medjez-el-Bab,,,,0,,,,,,agriculture_vine
 controle_civil,Béja-Medjez-el-Bab,,,Béja et Medjez-el-Bab,Béja et Medjez-el-Bab,,,,0,,,,,,agriculture_vine
 controle_civil,Cercle militaire de Tatahouine,,,Territoires militaires du Sud,Territoires militaires du Sud,,1931 subdivision of the military territories (caidat of Tatahouine),,0,,,,,,ind1931_t3_cheikhat_nationality
 controle_civil,"Cercles de Médenine, Ben-Gardane et Zarzis",,,Territoires militaires du Sud,Territoires militaires du Sud,,1931 subdivision of the military territories (caidat of Ouerghemma),,0,,,,,,ind1931_t3_cheikhat_nationality
@@ -1233,10 +1257,12 @@ controle_civil,Ensemble du territoire (printed),,,Tunisie (total),Tunisie (total
 controle_civil,Extrême-Sud,,,Territoires militaires du Sud,Territoires militaires du Sud,,,,0,,,,,,colonisation_installation_lots;colonisation_urban_lots
 controle_civil,Gabès,,,Gabès,Gabès,,,,0,,,,,,agriculture_animals;agriculture_olive;agriculture_vine;cens1921_circonscription_1911_1921;cens1921_controle_population;cens1926_communes;cens1926_controle_nationality;cens1926_towns;cens1931_compare_1926_1931;cens1931_controle_nationality;cens1931_towns;cens1936_compare_1931_1936;cens1936_controle_nationality;cens1936_towns;colonisation_habous_enzel_by_controle;colonisation_lots_sold_by_controle;eur1906_t1_circonscription_nationality;eur1906_t2_locality_nationality;eur1906_t4_residence_duration;eur1906_t7_profession_circonscription;eur1906_ta_nationality_shares_density;eur1906_tb_french_population_1891_1906;eur1906_tc_french_growth_coefficients;eur1906_tg_french_by_occupation_1901_1906;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t1_controle_nationality;ind1931_t3_cheikhat_nationality;ind1931_t4_controle_1926_1931;property_transfers_1939;vital_jewish_births_deaths;vital_muslim_births_deaths
 controle_civil,Gabès et Djerba,,,Gabès,Gabès,,,,0,,,,,,colonisation_habous_enzel_by_controle
+controle_civil,Gabès et annexe de Djerba,,,Gabès,Gabès,,,,0,,,,,,colonisation_lots_sold_by_controle
 controle_civil,Gabès-Djerba,,,Gabès,Gabès,,,,0,,,,,,agriculture_vine
 controle_civil,Gabès-Zarzis,,,Gabès,Gabès,,the 1922-1925 vine table groups Gabès with Zarzis (military territories) in one row,,0,,,,,,agriculture_vine
 controle_civil,Gafsa,,,Gafsa,Gafsa,,,,0,,,,,,agriculture_animals;agriculture_olive;agriculture_vine;cens1921_circonscription_1911_1921;cens1921_controle_population;cens1926_communes;cens1926_controle_nationality;cens1926_towns;cens1931_compare_1926_1931;cens1931_controle_nationality;cens1931_towns;cens1936_compare_1931_1936;cens1936_controle_nationality;cens1936_towns;colonisation_habous_enzel_by_controle;colonisation_lots_sold_by_controle;colonisation_planting_by_controle;colonisation_planting_concessions;colonisation_planting_lots;eur1906_t1_circonscription_nationality;eur1906_t2_locality_nationality;eur1906_t4_residence_duration;eur1906_t7_profession_circonscription;eur1906_ta_nationality_shares_density;eur1906_tb_french_population_1891_1906;eur1906_tc_french_growth_coefficients;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t1_controle_nationality;ind1931_t3_cheikhat_nationality;ind1931_t4_controle_1926_1931;property_transfers_1939;vital_jewish_births_deaths;vital_muslim_births_deaths
 controle_civil,Gafsa et Tozeur,,,Gafsa et Tozeur,Gafsa et Tozeur,,1906 Table G groups Gafsa and its annexe Tozeur in one row,,0,,,,,,colonisation_habous_enzel_by_controle;eur1906_tg_french_by_occupation_1901_1906
+controle_civil,Gafsa et annexe de Tozeur,,,Gafsa et Tozeur,Gafsa et Tozeur,,,,0,,,,,,colonisation_lots_sold_by_controle;colonisation_planting_by_controle
 controle_civil,Grombalia,,,Grombalia,Grombalia,,,,0,,,,,,agriculture_animals;agriculture_olive;agriculture_vine;cens1921_circonscription_1911_1921;cens1921_controle_population;cens1926_communes;cens1926_controle_nationality;cens1926_towns;cens1931_compare_1926_1931;cens1931_controle_nationality;cens1931_towns;cens1936_compare_1931_1936;cens1936_controle_nationality;cens1936_towns;colonisation_habous_enzel_by_controle;colonisation_habous_substitutions_by_controle;colonisation_installation_lots;colonisation_lots_sold_by_controle;eur1906_t1_circonscription_nationality;eur1906_t2_locality_nationality;eur1906_t4_residence_duration;eur1906_t7_profession_circonscription;eur1906_ta_nationality_shares_density;eur1906_tb_french_population_1891_1906;eur1906_tc_french_growth_coefficients;eur1906_tg_french_by_occupation_1901_1906;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t1_controle_nationality;ind1931_t3_cheikhat_nationality;ind1931_t4_controle_1926_1931;property_transfers_1939;vital_jewish_births_deaths;vital_muslim_births_deaths
 controle_civil,Kairouan,,,Kairouan,Kairouan,,,,0,,,,,,agriculture_animals;agriculture_olive;agriculture_vine;cens1921_circonscription_1911_1921;cens1921_controle_population;cens1926_communes;cens1926_controle_nationality;cens1926_towns;cens1931_compare_1926_1931;cens1931_controle_nationality;cens1931_towns;cens1936_compare_1931_1936;cens1936_controle_nationality;cens1936_towns;colonisation_habous_enzel_by_controle;colonisation_installation_lots;colonisation_lots_sold_by_controle;colonisation_planting_by_controle;colonisation_planting_concessions;colonisation_planting_lots;colonisation_urban_lots;eur1906_t1_circonscription_nationality;eur1906_t2_locality_nationality;eur1906_t4_residence_duration;eur1906_t7_profession_circonscription;eur1906_ta_nationality_shares_density;eur1906_tb_french_population_1891_1906;eur1906_tc_french_growth_coefficients;eur1906_tg_french_by_occupation_1901_1906;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t1_controle_nationality;ind1931_t3_cheikhat_nationality;ind1931_t4_controle_1926_1931;property_transfers_1939;vital_jewish_births_deaths;vital_muslim_births_deaths
 controle_civil,Kef,,,Le Kef,Le Kef,,,,0,,,,,,agriculture_vine;colonisation_installation_lots;property_transfers_1939;vital_jewish_births_deaths;vital_muslim_births_deaths
@@ -1244,7 +1270,9 @@ controle_civil,Kef (Le),,,Le Kef,Le Kef,,,,0,,,,,,cens1921_circonscription_1911_
 controle_civil,Kef (le),,,Le Kef,Le Kef,,,,0,,,,,,colonisation_lots_sold_by_controle
 controle_civil,Kef-Téboursouk,,,Le Kef,Le Kef,,,,0,,,,,,agriculture_vine
 controle_civil,Le Kef,,,Le Kef,Le Kef,,,,0,,,,,,agriculture_animals;agriculture_olive;agriculture_vine;cens1926_communes;cens1926_towns;cens1931_compare_1926_1931;cens1931_controle_nationality;cens1931_towns;cens1936_compare_1931_1936;cens1936_controle_nationality;cens1936_towns;colonisation_habous_enzel_by_controle;colonisation_habous_substitutions_by_controle;colonisation_installation_lots;colonisation_urban_lots;eur1906_t1_circonscription_nationality;eur1906_t2_locality_nationality;eur1906_t4_residence_duration;eur1906_t7_profession_circonscription;eur1906_ta_nationality_shares_density;eur1906_tb_french_population_1891_1906;eur1906_tc_french_growth_coefficients;eur1906_tg_french_by_occupation_1901_1906;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t1_controle_nationality;ind1931_t3_cheikhat_nationality;ind1931_t4_controle_1926_1931
-controle_civil,Le Kef et Téboursouk,,,Le Kef,Le Kef,,,,0,,,,,,colonisation_habous_enzel_by_controle
+controle_civil,Le Kef et Teboursouk,,,Le Kef,Le Kef,,,,0,,,,,,colonisation_habous_substitutions_by_controle
+controle_civil,Le Kef et Téboursouk,,,Le Kef,Le Kef,,,,0,,,,,,colonisation_habous_enzel_by_controle;colonisation_habous_substitutions_by_controle
+controle_civil,Le Kef et annexe de Téboursouk,,,Le Kef,Le Kef,,,,0,,,,,,colonisation_lots_sold_by_controle
 controle_civil,Mactar,,,Maktar,Maktar,,,,0,,,,,,agriculture_animals;cens1921_circonscription_1911_1921;colonisation_habous_enzel_by_controle;colonisation_lots_sold_by_controle;eur1906_t1_circonscription_nationality;eur1906_t2_locality_nationality;eur1906_t4_residence_duration;eur1906_t7_profession_circonscription;eur1906_ta_nationality_shares_density;eur1906_tb_french_population_1891_1906;eur1906_tc_french_growth_coefficients;eur1906_tg_french_by_occupation_1901_1906;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_taxe_betail;finance_taxe_personnelle;vital_jewish_births_deaths;vital_muslim_births_deaths
 controle_civil,Maktar,,,Maktar,Maktar,,,,0,,,,,,agriculture_animals;agriculture_olive;agriculture_vine;cens1921_controle_population;cens1926_controle_nationality;cens1931_compare_1926_1931;cens1931_controle_nationality;cens1936_compare_1931_1936;cens1936_controle_nationality;colonisation_habous_enzel_by_controle;colonisation_installation_lots;colonisation_urban_lots;finance_patente;finance_patente_caidat;ind1931_t1_controle_nationality;ind1931_t3_cheikhat_nationality;ind1931_t4_controle_1926_1931;property_transfers_1939
 controle_civil,Mdejez-el-Bab,,,Medjez-el-Bab,Medjez-el-Bab,,,,0,,,,,,colonisation_installation_lots
@@ -1256,7 +1284,12 @@ controle_civil,Sfax,,,Sfax,Sfax,,,,0,,,,,,agriculture_animals;agriculture_olive;
 controle_civil,Souk el Arba,,,Souk-el-Arba,Souk-el-Arba,,,,0,,,,,,colonisation_installation_lots
 controle_civil,Souk-El-Arba,,,Souk-el-Arba,Souk-el-Arba,,,,0,,,,,,ind1931_t4_controle_1926_1931
 controle_civil,Souk-el-Arba,,,Souk-el-Arba,Souk-el-Arba,,,,0,,,,,,agriculture_animals;agriculture_olive;agriculture_vine;cens1921_circonscription_1911_1921;cens1921_controle_population;cens1926_communes;cens1926_controle_nationality;cens1931_compare_1926_1931;cens1931_controle_nationality;cens1936_compare_1931_1936;cens1936_controle_nationality;colonisation_habous_enzel_by_controle;colonisation_habous_substitutions_by_controle;colonisation_installation_lots;colonisation_lots_sold_by_controle;eur1906_t1_circonscription_nationality;eur1906_t2_locality_nationality;eur1906_t4_residence_duration;eur1906_t7_profession_circonscription;eur1906_ta_nationality_shares_density;eur1906_tb_french_population_1891_1906;eur1906_tc_french_growth_coefficients;eur1906_tg_french_by_occupation_1901_1906;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t1_controle_nationality;ind1931_t3_cheikhat_nationality;property_transfers_1939;vital_jewish_births_deaths;vital_muslim_births_deaths
+controle_civil,Souk-el-Arba (Tabarca),,,Souk-el-Arba,Souk-el-Arba,,,,0,,,,,,colonisation_habous_substitutions_by_controle
+controle_civil,Souk-el-Arba et Tabarca,,,Souk-el-Arba,Souk-el-Arba,,,,0,,,,,,colonisation_habous_enzel_by_controle;colonisation_habous_substitutions_by_controle
 controle_civil,Souk-el-Arba et Tabarka,,,Souk-el-Arba,Souk-el-Arba,,,,0,,,,,,colonisation_habous_enzel_by_controle
+controle_civil,Souk-el-Arba et annexe de Tabarca,,,Souk-el-Arba,Souk-el-Arba,,,,0,,,,,,colonisation_lots_sold_by_controle
+controle_civil,Souk-el-Arba et annexe de Tabarka,,,Souk-el-Arba,Souk-el-Arba,,,,0,,,,,,colonisation_lots_sold_by_controle
+controle_civil,Souk-el-Arba-Tabarca,,,Souk-el-Arba,Souk-el-Arba,,,,0,,,,,,agriculture_vine
 controle_civil,Souk-el-Arba-Tabarka,,,Souk-el-Arba,Souk-el-Arba,,,,0,,,,,,agriculture_vine
 controle_civil,Sousse,,,Sousse,Sousse,,,,0,,,,,,agriculture_animals;agriculture_olive;agriculture_vine;cens1921_circonscription_1911_1921;cens1921_controle_population;cens1926_communes;cens1926_controle_nationality;cens1926_towns;cens1931_compare_1926_1931;cens1931_controle_nationality;cens1931_towns;cens1936_compare_1931_1936;cens1936_controle_nationality;cens1936_towns;colonisation_habous_enzel_by_controle;colonisation_installation_lots;colonisation_lots_sold_by_controle;colonisation_urban_lots;eur1906_t1_circonscription_nationality;eur1906_t2_locality_nationality;eur1906_t4_residence_duration;eur1906_t7_profession_circonscription;eur1906_ta_nationality_shares_density;eur1906_tb_french_population_1891_1906;eur1906_tc_french_growth_coefficients;eur1906_tg_french_by_occupation_1901_1906;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t1_controle_nationality;ind1931_t3_cheikhat_nationality;ind1931_t4_controle_1926_1931;property_transfers_1939;vital_jewish_births_deaths;vital_muslim_births_deaths
 controle_civil,Tabarca,,,Tabarka,Tabarka,,,,0,,,,,,cens1921_circonscription_1911_1921;colonisation_habous_enzel_by_controle;eur1906_t4_residence_duration;eur1906_t7_profession_circonscription;eur1906_ta_nationality_shares_density;eur1906_tb_french_population_1891_1906;eur1906_tc_french_growth_coefficients;eur1906_tg_french_by_occupation_1901_1906
@@ -1275,12 +1308,14 @@ controle_civil,Territoires Militaires,,,Territoires militaires du Sud,Territoire
 controle_civil,Territoires Militaires du Sud,,,Territoires militaires du Sud,Territoires militaires du Sud,,,,0,,,,,,agriculture_olive
 controle_civil,Territoires du Sud,,,Territoires militaires du Sud,Territoires militaires du Sud,,,,0,,,,,,cens1921_circonscription_1911_1921;cens1921_controle_population;cens1931_compare_1926_1931;cens1936_compare_1931_1936;eur1906_t1_circonscription_nationality;eur1906_t2_locality_nationality;eur1906_t4_residence_duration;eur1906_t7_profession_circonscription;eur1906_ta_nationality_shares_density;eur1906_tb_french_population_1891_1906;eur1906_tc_french_growth_coefficients;eur1906_tg_french_by_occupation_1901_1906;vital_jewish_births_deaths;vital_muslim_births_deaths
 controle_civil,Territoires militaires,,,Territoires militaires du Sud,Territoires militaires du Sud,,,,0,,,,,,cens1926_communes;cens1926_controle_nationality;cens1931_controle_nationality;cens1936_controle_nationality;colonisation_lots_sold_by_controle;ind1931_t1_controle_nationality
-controle_civil,Territoires militaires du Sud,,,Territoires militaires du Sud,Territoires militaires du Sud,,,,0,,,,,,agriculture_animals;colonisation_planting_by_controle
+controle_civil,Territoires militaires du Sud,,,Territoires militaires du Sud,Territoires militaires du Sud,,,,0,,,,,,agriculture_animals;colonisation_habous_enzel_by_controle;colonisation_lots_sold_by_controle;colonisation_planting_by_controle
 controle_civil,Thala,,,Thala,Thala,,,,0,,,,,,agriculture_animals;agriculture_olive;agriculture_vine;cens1921_circonscription_1911_1921;cens1921_controle_population;cens1926_communes;cens1926_controle_nationality;cens1931_compare_1926_1931;cens1931_controle_nationality;cens1936_compare_1931_1936;cens1936_controle_nationality;colonisation_habous_enzel_by_controle;colonisation_installation_lots;colonisation_lots_sold_by_controle;colonisation_planting_by_controle;colonisation_planting_concessions;colonisation_planting_lots;colonisation_urban_lots;eur1906_t1_circonscription_nationality;eur1906_t2_locality_nationality;eur1906_t4_residence_duration;eur1906_t7_profession_circonscription;eur1906_ta_nationality_shares_density;eur1906_tb_french_population_1891_1906;eur1906_tc_french_growth_coefficients;eur1906_tg_french_by_occupation_1901_1906;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t1_controle_nationality;ind1931_t3_cheikhat_nationality;ind1931_t4_controle_1926_1931;property_transfers_1939;vital_jewish_births_deaths;vital_muslim_births_deaths
 controle_civil,Tozeur,,,Tozeur,Tozeur,,,,0,,,,,,agriculture_animals;agriculture_olive;cens1921_circonscription_1911_1921;cens1921_controle_population;cens1926_communes;cens1926_controle_nationality;cens1926_towns;cens1931_compare_1926_1931;cens1931_controle_nationality;cens1931_towns;cens1936_compare_1931_1936;cens1936_controle_nationality;cens1936_towns;colonisation_habous_enzel_by_controle;colonisation_lots_sold_by_controle;colonisation_planting_by_controle;colonisation_planting_concessions;eur1906_t4_residence_duration;eur1906_t7_profession_circonscription;eur1906_ta_nationality_shares_density;eur1906_tb_french_population_1891_1906;eur1906_tc_french_growth_coefficients;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t1_controle_nationality;ind1931_t3_cheikhat_nationality;ind1931_t4_controle_1926_1931;property_transfers_1939;vital_jewish_births_deaths;vital_muslim_births_deaths
+controle_civil,Tozeur (Gafsa),,,Tozeur,Tozeur,,,,0,,,,,,colonisation_planting_concessions
 controle_civil,Tozeur (annexe),,,Tozeur,Tozeur,,,,0,,,,,,colonisation_lots_sold_by_controle;colonisation_planting_by_controle
 controle_civil,Tunis,,,Tunis,Tunis,,,,0,,,,,,agriculture_animals;agriculture_olive;agriculture_vine;cens1921_circonscription_1911_1921;cens1921_controle_population;cens1926_communes;cens1926_controle_nationality;cens1926_towns;cens1931_compare_1926_1931;cens1931_controle_nationality;cens1931_towns;cens1936_compare_1931_1936;cens1936_controle_nationality;cens1936_towns;colonisation_habous_enzel_by_controle;colonisation_habous_substitutions_by_controle;colonisation_installation_lots;colonisation_lots_sold_by_controle;colonisation_urban_lots;eur1906_t1_circonscription_nationality;eur1906_t2_locality_nationality;eur1906_t4_residence_duration;eur1906_t7_profession_circonscription;eur1906_ta_nationality_shares_density;eur1906_tb_french_population_1891_1906;eur1906_tc_french_growth_coefficients;eur1906_tg_french_by_occupation_1901_1906;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t1_controle_nationality;ind1931_t3_cheikhat_nationality;ind1931_t4_controle_1926_1931;property_transfers_1939;vital_jewish_births_deaths;vital_muslim_births_deaths
-controle_civil,Tunis et Zaghouan,,,Tunis,Tunis,,,,0,,,,,,colonisation_habous_enzel_by_controle
+controle_civil,Tunis et Zaghouan,,,Tunis,Tunis,,,,0,,,,,,colonisation_habous_enzel_by_controle;colonisation_habous_substitutions_by_controle
+controle_civil,Tunis et annexe de Zaghouan,,,Tunis,Tunis,,,,0,,,,,,colonisation_lots_sold_by_controle
 controle_civil,Tunis-Ville et banlieue,,,Tunis,Tunis,,,,0,,,,,,finance_taxe_personnelle
 controle_civil,Tunis-Zaghouan,,,Tunis,Tunis,,,,0,,,,,,agriculture_vine
 controle_civil,Téboursouk,,,Téboursouk,Téboursouk,,,,0,,,,,,agriculture_animals;agriculture_olive;agriculture_vine;cens1921_circonscription_1911_1921;cens1926_communes;cens1931_compare_1926_1931;cens1931_controle_nationality;cens1936_compare_1931_1936;cens1936_controle_nationality;colonisation_habous_enzel_by_controle;colonisation_installation_lots;colonisation_lots_sold_by_controle;eur1906_t4_residence_duration;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t1_controle_nationality;ind1931_t3_cheikhat_nationality;ind1931_t4_controle_1926_1931;property_transfers_1939;vital_jewish_births_deaths;vital_muslim_births_deaths
@@ -1298,6 +1333,7 @@ locality,Adjim,Gabès,,Adjim,Gabès,,,exact,1,597,Adjim,,33.73,10.76,eur1906_t2_
 locality,Adjim,,,Adjim,,,,exact,1,597,Adjim,,33.73,10.76,education_vocational
 locality,Adjim (Djerba),,,Adjim (Djerba),,,,none,0,,,,,,education_schools
 locality,Affar,Annexe de Djerba,,Affar,Djerba,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
+locality,Afrane (El),,,Afrane (El),,,,exact,1,1264,El Afrane,,,,education_schools
 locality,Afrane (El) (Voir Dubosville),,,Afrane (El) (Voir Dubosville),,,,none,0,,,,,,education_schools
 locality,Agareb (El),,,Agareb (El),,,,exact,1,1,Agareb,,34.741726,10.526864,education_schools
 locality,Aghir,Gabès,,Aghir,Gabès,,,exact,1,152,Aghir,,33.763479,11.017629,eur1906_t2_locality_nationality
@@ -1445,7 +1481,7 @@ locality,Bir-Droudj,Tunis,,Bir-Droudj,Tunis,,,exact,1,389,Bir-Drouj,,,,eur1906_t
 locality,Bir-Halima,,,Bir-Halima,,,,exact,1,107,Bir-Halima,,36.395754,10.04325,education_schools
 locality,Bir-Halima,Tunis,,Bir-Halima,Tunis,,,exact,1,107,Bir-Halima,,36.395754,10.04325,eur1906_t2_locality_nationality
 locality,Bir-M'Cherga,Contrôle de Tunis,,Bir-M'Cherga,Tunis,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
-locality,Bir-M'Cherga,,,Bir-M'Cherga,,,,none,0,,,,,,communes_water_pipes;communes_water_sales
+locality,Bir-M'Cherga,,,Bir-M'Cherga,,,,none,0,,,,,,communes_water_pipes;communes_water_sales;education_schools
 locality,Bir-M'cherga,,,Bir-M'cherga,,,,none,0,,,,,,education_schools
 locality,Bir-M'roua,,,Bir-M'roua,,,,exact,1,103,Bir-M'roua,,36.793189,10.625039,education_schools
 locality,Bir-Mcherga,Tunis,,Bir-Mcherga,Tunis,,,exact,1,98,Bir-Mcherga,,36.516241,9.95827,eur1906_t2_locality_nationality
@@ -1472,6 +1508,8 @@ locality,Blidat (El),,Nefzaoua,Blidat (El),Territoires militaires du Sud,Nefzaou
 locality,Bordj-Chakir,Tunis,,Bordj-Chakir,Tunis,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Bordj-Djelidj,Gabès,,Bordj-Djelidj,Gabès,,,exact,1,155,Bordj-Djellidj,,33.886893,10.746657,eur1906_t2_locality_nationality
 locality,Bordj-Djellidj,Annexe de Djerba,,Bordj-Djellidj,Djerba,,,exact,1,155,Bordj-Djellidj,,33.886893,10.746657,eur1906_td_french_population_by_locality_1891_1901
+locality,Bordj-El-Youdi,,,Bordj-El-Youdi,,,,none,0,,,,,,education_schools
+locality,Bordj-El-Youdi (voir Furna),,,Bordj-El-Youdi (voir Furna),,,,none,0,,,,,,education_schools
 locality,Bordj-French,Annexe de Medjez-el-Bab,,Bordj-French,Medjez-el-Bab,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
 locality,Bordj-Frendj,,,Bordj-Frendj,,,,exact,1,369,Bordj-Frendj,,36.69078,9.81001,education_schools
 locality,Bordj-Gourbal,Tunis,,Bordj-Gourbal,Tunis,,,none,0,,,,,,eur1906_t2_locality_nationality
@@ -1669,6 +1707,7 @@ locality,Djouana,Annexe de Djerba,,Djouana,Djerba,,,none,0,,,,,,eur1906_td_frenc
 locality,Djouggar,,,Djouggar,,,,exact,1,132,Djouggar,,36.2672503111265,9.94300807639639,education_schools
 locality,Djédeida,,,Djédeida,,,,exact,1,1150,Djedeida,,36.85,9.929745,education_vocational
 locality,Djédeïda,,,Djédeïda,,,,exact,1,1150,Djedeida,,36.85,9.929745,education_schools;education_vocational
+locality,Djédéïda,,,Djédéïda,,,,exact,1,1150,Djedeida,,36.85,9.929745,education_schools
 locality,Dne Vernisse,,,Dne Vernisse,,,,none,0,,,,,,communes_electricity_networks
 locality,Douala,,Soliman,Douala,Grombalia,Soliman,,none,0,,,,,,ind1931_t8_localities
 locality,Douar Neffet,Annexe de Teboursouk,,Douar Neffet,Téboursouk,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
@@ -1685,6 +1724,7 @@ locality,Draà ben-Djouder,Tunis,,Draà ben-Djouder,Tunis,,,exact,1,136,Draa Ben
 locality,Dubosville,,,Dubosville,,,,exact,1,137,Dubosville,,36.7800456445957,10.1923712831916,education_schools
 locality,Ebba-Ksour,Le Kef,,Ebba-Ksour,Le Kef,,,exact,1,138,Ebba-Ksour,,35.946201894084,8.83074324008434,eur1906_t2_locality_nationality
 locality,Ebba-Ksour,,,Ebba-Ksour,,,,exact,1,138,Ebba-Ksour,,35.946201894084,8.83074324008434,education_schools;justice_hearing_schedule
+locality,Ebba-Ksour (école fermée),,,Ebba-Ksour (école fermée),,,,none,0,,,,,,education_schools
 locality,Eddekhila,,,Eddekhila,,,,exact,1,139,Eddekhila,,36.86343,9.710727,communes_water_pipes;communes_water_sales;education_schools
 locality,El Mahrine,Tunis,,El Mahrine,Tunis,,,exact,1,394,El-Mahrine,,36.76225,9.85601,eur1906_t2_locality_nationality
 locality,El Mellaha (Lansarine),Tunis,,El Mellaha (Lansarine),Tunis,,,none,0,,,,,,eur1906_t2_locality_nationality
@@ -1775,6 +1815,7 @@ locality,Fouchana,,,Fouchana,,,,exact,1,417,Fouchana,,36.699714,10.167437,educat
 locality,Foum-Tatahouine,,,Foum-Tatahouine,,,,none,0,,,,,,education_schools
 locality,Frïet (El),,Sousse,Frïet (El),Sousse,Sousse,,exact,1,1068,El-Friet,,35.77,10.63,ind1931_t8_localities
 locality,Furna,,,Furna,,,,ambiguous,2,,,,,,education_schools
+locality,Furna (Bordj-el-Youdi),,,Furna (Bordj-el-Youdi),,,,none,0,,,,,,education_schools
 locality,Fériana,,,Fériana,,,,exact,1,649,Feriana,,34.9430540101271,8.56531927971463,communes_water_pipes;communes_water_sales;education_schools
 locality,Gabès,Gabès,,Gabès,Gabès,,,exact,1,7,Gabès,,33.8857096933919,10.0996046929066,eur1906_t2_locality_nationality
 locality,Gabès,,,Gabès,,,,exact,1,7,Gabès,,33.8857096933919,10.0996046929066,communes_electricity_1922_1927;communes_electricity_1928;communes_electricity_networks;communes_water_pipes;communes_water_sales;education_schools;education_vocational;justice_hearing_schedule
@@ -1892,6 +1933,7 @@ locality,Jalta,Contrôle de Bizerte,,Jalta,Bizerte,,,exact,1,464,Jalta,,37.07417
 locality,Jalta,,,Jalta,,,,exact,1,464,Jalta,,37.07417,9.53222,education_schools
 locality,Jama,,,Jama,,,,exact,1,21,Jema (Siliana),,36.1123814873654,9.2848002252173,education_schools
 locality,Jama,,Ouled-Aoun,Jama,Maktar,Oulad-Aoun,,exact,1,21,Jema (Siliana),,36.1123814873654,9.2848002252173,ind1931_t8_localities
+locality,Justice de paix provisoire,,,Justice de paix provisoire,,,,none,0,,,,,,justice_hearing_schedule
 locality,K'sar-Beni-Aïssa,,Matmata,K'sar-Beni-Aïssa,Territoires militaires du Sud,Matmata,,none,0,,,,,,ind1931_t8_localities
 locality,Kairouan,Kairouan,,Kairouan,Kairouan,,,exact,1,22,Kairouan,,35.675914,10.091924,eur1906_t2_locality_nationality
 locality,Kairouan,,,Kairouan,,,,exact,1,22,Kairouan,,35.675914,10.091924,communes_electricity_1922_1927;communes_electricity_1928;communes_electricity_networks;communes_water_pipes;communes_water_sales;education_schools;education_vocational;justice_hearing_schedule
@@ -1900,7 +1942,9 @@ locality,Kalaa-Djerda,,,Kalaa-Djerda,,,,exact,1,230,Kalaa-Djerda,,35.66334923370
 locality,Kalaa-Djerda,,Tadjerouine,Kalaa-Djerda,Le Kef,Tadjerouine,,exact,1,230,Kalaa-Djerda,,35.6633492337049,8.58598584079496,ind1931_t8_localities
 locality,Kalaa-Kebira,,,Kalaa-Kebira,,,,exact,1,23,Kalaa-Kebira,,35.869824,10.535237,education_schools
 locality,Kalaa-Srira,,,Kalaa-Srira,,,,none,0,,,,,,education_schools
+locality,Kalaa-el-Andleus,,,Kalaa-el-Andleus,,,,none,0,,,,,,education_schools
 locality,Kalaa-el-Andleuss,,,Kalaa-el-Andleuss,,,,none,0,,,,,,education_schools
+locality,KalaaDjerda,,,KalaaDjerda,,,,none,0,,,,,,education_schools
 locality,Kalaat-Es-Senam,,,Kalaat-Es-Senam,,,,none,0,,,,,,communes_water_pipes;communes_water_sales
 locality,Kalaat-Es-Senam-Gare,,,Kalaat-Es-Senam-Gare,,,,none,0,,,,,,education_schools
 locality,Kalaat-Senam (Mine),,,Kalaat-Senam (Mine),,,,none,0,,,,,,education_schools
@@ -2147,6 +2191,7 @@ locality,Maârif (El),,Tadjerouine,Maârif (El),Le Kef,Tadjerouine,,none,0,,,,,,
 locality,Mdilla,,,Mdilla,,,,none,0,,,,,,labour_strike_details
 locality,Medenine,Territoire du Sud,,Medenine,Territoires militaires du Sud,,,exact,1,903,Medenine,,33.34,10.49,eur1906_td_french_population_by_locality_1891_1901
 locality,Medioula,,Ouled-Aoun,Medioula,Maktar,Oulad-Aoun,,none,0,,,,,,ind1931_t8_localities
+locality,Medjez-El-Bab,,,Medjez-El-Bab,,,,exact,1,52,Medjez-El-Bab,,36.647829,9.612908,education_schools
 locality,Medjez-el-Bab,Annexe de Medjez-el-Bab,,Medjez-el-Bab,Medjez-el-Bab,,,exact,1,52,Medjez-El-Bab,,36.647829,9.612908,eur1906_td_french_population_by_locality_1891_1901
 locality,Medjez-el-Bab,Béja,,Medjez-el-Bab,Béja,,,exact,1,52,Medjez-El-Bab,,36.647829,9.612908,eur1906_t2_locality_nationality
 locality,Medjez-el-Bab,,,Medjez-el-Bab,,,,exact,1,52,Medjez-El-Bab,,36.647829,9.612908,communes_water_pipes;communes_water_sales;education_schools;justice_hearing_schedule
@@ -2189,7 +2234,7 @@ locality,Menzel-Temime,Grombalia,,Menzel-Temime,Grombalia,,,exact,1,860,Menzel-T
 locality,Menzel-Temime,,,Menzel-Temime,,,,exact,1,860,Menzel-Temime,,36.78,10.98853,education_schools;education_vocational
 locality,Menzel-bou-Zelfa,Contrôle de Grombalia,,Menzel-bou-Zelfa,Grombalia,,,exact,1,998,Menzel-Bou-Zelfa,,36.683053,10.58443,eur1906_td_french_population_by_locality_1891_1901
 locality,Menzel-bou-Zelfa,Grombalia,,Menzel-bou-Zelfa,Grombalia,,,exact,1,998,Menzel-Bou-Zelfa,,36.683053,10.58443,eur1906_t2_locality_nationality
-locality,Menzel-bou-Zelfa,,,Menzel-bou-Zelfa,,,,exact,1,998,Menzel-Bou-Zelfa,,36.683053,10.58443,communes_electricity_networks;education_schools
+locality,Menzel-bou-Zelfa,,,Menzel-bou-Zelfa,,,,exact,1,998,Menzel-Bou-Zelfa,,36.683053,10.58443,communes_electricity_networks;education_schools;education_vocational
 locality,Menzel-dar-bel-Ouar,Contrôle de Sousse,,Menzel-dar-bel-Ouar,Sousse,,,exact,1,306,Menzel-Dar-bel-Ouar,,36.039999,10.324091,eur1906_td_french_population_by_locality_1891_1901
 locality,Merira,,,Merira,,,,none,0,,,,,,education_schools
 locality,Merira-Enzel,,,Merira-Enzel,,,,none,0,,,,,,education_schools
@@ -2212,12 +2257,14 @@ locality,Mezawack,Sousse,,Mezawack,Sousse,,,none,0,,,,,,eur1906_t2_locality_nati
 locality,Mezzouna,Sfax,,Mezzouna,Sfax,,,exact,1,279,Mezzouna,,34.577636,9.842697,eur1906_t2_locality_nationality
 locality,Michaud,Bizerte,,Michaud,Bizerte,,,exact,1,57,Michaud,,37.063356,9.597683,eur1906_t2_locality_nationality
 locality,Michaud,,,Michaud,,,,exact,1,57,Michaud,,37.063356,9.597683,education_schools
+locality,Michaud (école fermée temporairement),,,Michaud (école fermée temporairement),,,,none,0,,,,,,education_schools
 locality,Midoun,Annexe de Djerba,,Midoun,Djerba,,,exact,1,609,Midoun,,33.807084,10.991436,eur1906_td_french_population_by_locality_1891_1901
 locality,Midoun,Gabès,,Midoun,Gabès,,,exact,1,609,Midoun,,33.807084,10.991436,eur1906_t2_locality_nationality
 locality,Midoun,,,Midoun,,,,exact,1,609,Midoun,,33.807084,10.991436,education_vocational
 locality,Midoun (Djerba),,,Midoun (Djerba),,,,none,0,,,,,,education_schools
 locality,Moghrane,,,Moghrane,,,,exact,1,58,Moghrane,,36.4221103901326,10.0904015798556,education_schools
 locality,Moghrane,Tunis,,Moghrane,Tunis,,,exact,1,58,Moghrane,,36.4221103901326,10.0904015798556,eur1906_t2_locality_nationality
+locality,Moghrene,,,Moghrene,,,,none,0,,,,,,education_schools
 locality,Mohammedia,Contrôle de Tunis,,Mohammedia,Tunis,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
 locality,"Mohammedia, Fouchana",Tunis,,Mohammedia,Tunis,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Moknine,Contrôle de Sousse,,Moknine,Sousse,,,exact,1,59,Moknine,,35.62915752625,10.8997464194273,eur1906_td_french_population_by_locality_1891_1901
@@ -2236,7 +2283,7 @@ locality,Mornaghia,,,Mornaghia,,,,exact,1,372,Mornaguia,,36.757159,10.015531,edu
 locality,Mouamena El,,Sfax,Mouamena El,Sfax,Sfax,,none,0,,,,,,ind1931_t8_localities
 locality,Mouareddine,,Sousse,Mouareddine,Sousse,Sousse,,none,0,,,,,,ind1931_t8_localities
 locality,Moâtamer,,Sousse,Moâtamer,Sousse,Sousse,,exact,1,1073,Moatamer,,35.75,10.69,ind1931_t8_localities
-locality,Msaken,,,Msaken,,,,exact,1,61,Msaken,,35.725724,10.580434,communes_electricity_networks;education_schools
+locality,Msaken,,,Msaken,,,,exact,1,61,Msaken,,35.725724,10.580434,communes_electricity_networks;education_schools;education_vocational
 locality,Munchar,,,Munchar,,,,ambiguous,2,,,,,,education_schools
 locality,Mutuelleville,,,Mutuelleville,,,,exact,1,1277,Mutuelleville,,36.8320335425145,10.1716791126975,communes_electricity_networks
 locality,Médenine,,,Médenine,,,,exact,1,903,Medenine,,33.34,10.49,education_schools;justice_hearing_schedule
@@ -2251,6 +2298,7 @@ locality,Mélita (Djerba),,,Mélita (Djerba),,,,none,0,,,,,,education_schools
 locality,Mélita (Kerkenna),,,Mélita (Kerkenna),,,,none,0,,,,,,education_schools
 locality,Métameur,,,Métameur,,,,exact,1,441,Metameur,,33.372689,10.441974,education_schools
 locality,Métameur,,Ouerghemma (Terr. de Médenine),Métameur,Territoires militaires du Sud,Ouerghemma,,exact,1,441,Metameur,,33.372689,10.441974,ind1931_t8_localities
+locality,Métlaoui,,,Métlaoui,,,,exact,1,166,Metlaoui,,34.326044,8.40181,justice_hearing_schedule
 locality,M’Saken,Sousse,,M’Saken,Sousse,,,exact,1,61,Msaken,,35.725724,10.580434,eur1906_t2_locality_nationality
 locality,Nabeul,Contrôle de Grombalia,,Nabeul,Grombalia,,,exact,1,63,Nabeul,,36.4512808841432,10.735593849038,eur1906_td_french_population_by_locality_1891_1901
 locality,Nabeul,Grombalia,,Nabeul,Grombalia,,,exact,1,63,Nabeul,,36.4512808841432,10.735593849038,eur1906_t2_locality_nationality
@@ -2293,6 +2341,7 @@ locality,Oued-Melah,Contrôle de Gabès,,Oued-Melah,Gabès,,,exact,1,150,Oued-Me
 locality,Oued-Melah,Gabès,,Oued-Melah,Gabès,,,exact,1,150,Oued-Melah,,,,eur1906_t2_locality_nationality
 locality,Oued-Meliz,,,Oued-Meliz,,,,exact,1,1036,Oued-Meliz,,36.47,8.55,education_schools
 locality,Oued-Meliz,Souk-el-Arba,,Oued-Meliz,Souk-el-Arba,,,exact,1,1036,Oued-Meliz,,36.47,8.55,eur1906_t2_locality_nationality
+locality,Oued-Meliz (école fermée),,,Oued-Meliz (école fermée),,,,none,0,,,,,,education_schools
 locality,Oued-Meliz-Chemtou,Contrôle de Souk-el-Arba,,Oued-Meliz-Chemtou,Souk-el-Arba,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
 locality,Oued-Remel,Contrôle du Kef,,Oued-Remel,Le Kef,,,exact,1,774,Oued-Remel,,36.19179,8.65015,eur1906_td_french_population_by_locality_1891_1901
 locality,Oued-Sahil,,,Oued-Sahil,,,,none,0,,,,,,communes_electricity_networks
@@ -2344,7 +2393,7 @@ locality,Porto-Farina,,Bizerte,Porto-Farina,Bizerte,Bizerte,,exact,1,512,Porto-F
 locality,Porto-Farina,,,Porto-Farina,,,,exact,1,512,Porto-Farina,,37.156795,10.232743,communes_water_pipes;communes_water_sales;education_schools
 locality,Porto-Farina et El-Aousdja,Bizerte,,Porto-Farina et El-Aousdja,Bizerte,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Potinville,Contrôle de Tunis,,Potinville,Tunis,,,exact,1,69,Bordj-Cédria,,36.695423,10.387659,eur1906_td_french_population_by_locality_1891_1901
-locality,Potinville,,,Potinville,,,,exact,1,69,Bordj-Cédria,,36.695423,10.387659,education_schools
+locality,Potinville,,,Potinville,,,,exact,1,69,Bordj-Cédria,,36.695423,10.387659,education_schools;education_vocational
 locality,Potinville,Tunis,,Potinville,Tunis,,,exact,1,69,Bordj-Cédria,,36.695423,10.387659,eur1906_t2_locality_nationality
 locality,Protville,,,Protville,,,,exact,1,484,Protville,,36.992086,10.06452,education_schools
 locality,Protville (Région de Guclaât-Andless),Tunis,,Protville (Région de Guclaât-Andless),Tunis,,,none,0,,,,,,eur1906_t2_locality_nationality
@@ -2535,7 +2584,7 @@ locality,Somaâ,,,Somaâ,,,,exact,1,855,Somaa,,36.54,10.780334,education_schools
 locality,Souassi,Contrôle de Sousse,,Souassi,Sousse,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
 locality,Souiniettes,Tunis,,Souiniettes,Tunis,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Souk-El-Arba,,,Souk-El-Arba,,,,exact,1,87,Souk El-Arba (Jendouba),,36.4969326358885,8.77643419432405,education_schools
-locality,Souk-El-Khemis,,,Souk-El-Khemis,,,,exact,1,88,Souk El-Khemis (Bou Salem),,36.6075297328957,8.96956890839965,education_schools
+locality,Souk-El-Khemis,,,Souk-El-Khemis,,,,exact,1,88,Souk El-Khemis (Bou Salem),,36.6075297328957,8.96956890839965,education_schools;education_vocational
 locality,Souk-el-Arba,Contrôle de Souk-el-Arba,,Souk-el-Arba,Souk-el-Arba,,,exact,1,87,Souk El-Arba (Jendouba),,36.4969326358885,8.77643419432405,eur1906_td_french_population_by_locality_1891_1901
 locality,Souk-el-Arba,,,Souk-el-Arba,,,,exact,1,87,Souk El-Arba (Jendouba),,36.4969326358885,8.77643419432405,communes_electricity_networks;communes_water_pipes;communes_water_sales;education_schools;education_vocational
 locality,Souk-el-Arba,Souk-el-Arba,,Souk-el-Arba,Souk-el-Arba,,,exact,1,87,Souk El-Arba (Jendouba),,36.4969326358885,8.77643419432405,eur1906_t2_locality_nationality
@@ -2566,12 +2615,14 @@ locality,Ste-Marie-de-Thibar,Annexe de Teboursouk,,Ste-Marie-de-Thibar,Tébourso
 locality,Ste-Monique,,,Ste-Monique,,,,none,0,,,,,,communes_electricity_networks
 locality,"Ste-Monique, Sidi-bou-Saïd, Archevêché",,,Ste-Monique,,,,none,0,,,,,,communes_electricity_networks
 locality,TOTAUX,,,TOTAUX,,,,none,0,,,,,,education_schools
+locality,TOTAUX des écoles primaires publiques,,,TOTAUX des écoles primaires publiques,,,,none,0,,,,,,education_schools
+locality,TOTAUX des écoles privées,,,TOTAUX des écoles privées,,,,none,0,,,,,,education_schools
 locality,Tabak-el Kelb,Sousse,,Tabak-el Kelb,Sousse,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Tabarca,Annexe de Tabarca,,Tabarca,Tabarka,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
-locality,Tabarca,,,Tabarca,,,,none,0,,,,,,education_schools
+locality,Tabarca,,,Tabarca,,,,none,0,,,,,,education_schools;justice_hearing_schedule
 locality,Tabarca,Souk-el-Arba,,Tabarca,Souk-el-Arba,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Tabarca (Banlieue),Souk-el-Arba,,Tabarca,Souk-el-Arba,,,none,0,,,,,,eur1906_t2_locality_nationality
-locality,Tabarka,,,Tabarka,,,,exact,1,287,Tabarka,,36.9501862203016,8.75421451089274,communes_water_pipes;communes_water_sales;education_schools;justice_hearing_schedule
+locality,Tabarka,,,Tabarka,,,,exact,1,287,Tabarka,,36.9501862203016,8.75421451089274,communes_water_pipes;communes_water_sales;education_schools;education_vocational;justice_hearing_schedule
 locality,Tabia-el-Oubira,Sousse,,Tabia-el-Oubira,Sousse,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Tadjerouine,Le Kef,,Tadjerouine,Le Kef,,,exact,1,1088,Tadjerouine,,35.89,8.55,eur1906_t2_locality_nationality
 locality,Tadjerouine,,,Tadjerouine,,,,exact,1,1088,Tadjerouine,,35.89,8.55,communes_water_pipes;communes_water_sales;education_schools;justice_hearing_schedule
@@ -2637,6 +2688,7 @@ locality,Tozeur,Gafsa,,Tozeur,Gafsa,,,exact,1,96,Tozeur,,33.918534,8.122933,eur1
 locality,Tozeur,,,Tozeur,,,,exact,1,96,Tozeur,,33.918534,8.122933,communes_water_pipes;communes_water_sales;education_schools;education_vocational;justice_hearing_schedule
 locality,Triaga,,,Triaga,,,,exact,1,280,Triaga,,34.966791,10.369416,education_schools
 locality,Triaga,Sfax,,Triaga,Sfax,,,exact,1,280,Triaga,,34.966791,10.369416,eur1906_t2_locality_nationality
+locality,Triaga (école fermée temporairement),,,Triaga (école fermée temporairement),,,,none,0,,,,,,education_schools
 locality,Tunis,Contrôle de Tunis,,Tunis,Tunis,,,exact,1,325,Tunis,,36.799257,10.176146,eur1906_td_french_population_by_locality_1891_1901
 locality,Tunis,,,Tunis,,,,exact,1,325,Tunis,,36.799257,10.176146,communes_electricity_1922_1927;communes_electricity_1928;communes_electricity_networks;communes_water_pipes;communes_water_sales;education_civil_personality_establishments;education_schools;education_vocational;labour_strike_details
 locality,Tunis,Tunis,,Tunis,Tunis,,,exact,1,325,Tunis,,36.799257,10.176146,eur1906_t2_locality_nationality
@@ -2647,7 +2699,7 @@ locality,Tunis et banlieue Nord,,,Tunis et banlieue Nord,,,,none,0,,,,,,labour_s
 locality,Turganess,Gabès,,Turganess,Gabès,,,none,0,,,,,,eur1906_t2_locality_nationality
 locality,Turki,Contrôle de Grombalia,,Turki,Grombalia,,,exact,1,190,Turki,,36.575238,10.514759,eur1906_td_french_population_by_locality_1891_1901
 locality,Turki,,,Turki,,,,exact,1,190,Turki,,36.575238,10.514759,education_schools
-locality,Téboulba,,,Téboulba,,,,exact,1,90,Teboulba,,35.641863053178,10.9658633597544,education_schools
+locality,Téboulba,,,Téboulba,,,,exact,1,90,Teboulba,,35.641863053178,10.9658633597544,education_schools;education_vocational
 locality,Tébourba,,,Tébourba,,,,exact,1,1146,Tebourba,,36.84,9.85,communes_water_pipes;communes_water_sales;education_schools;education_vocational;justice_hearing_schedule
 locality,Téboursouk,Le Kef,,Téboursouk,Le Kef,,,exact,1,92,Téboursouk,,36.4578701666472,9.24907540240675,eur1906_t2_locality_nationality
 locality,Téboursouk,,,Téboursouk,,,,exact,1,92,Téboursouk,,36.4578701666472,9.24907540240675,communes_electricity_networks;communes_water_pipes;communes_water_sales;education_schools;justice_hearing_schedule
@@ -2656,6 +2708,7 @@ locality,Téchine,,Matmata,Téchine,Territoires militaires du Sud,Matmata,,exact
 locality,Téhente,,Mateur,Téhente,Bizerte,Mateur,,none,0,,,,,,ind1931_t8_localities
 locality,Tériaka,,,Tériaka,,,,none,0,,,,,,communes_water_pipes;communes_water_sales
 locality,Utique,,,Utique,,,,exact,1,99,Utique,,37.05038,9.97594,education_schools
+locality,Utique (école fermée temporairement),,,Utique (école fermée temporairement),,,,none,0,,,,,,education_schools
 locality,"Ville de Kairouan, quartier : Banlieue",Contrôle de Kairouan,,Ville de Kairouan,Kairouan,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
 locality,"Ville de Kairouan, quartier : Chorfa",Contrôle de Kairouan,,Ville de Kairouan,Kairouan,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901
 locality,"Ville de Kairouan, quartier : Djelbia",Contrôle de Kairouan,,Ville de Kairouan,Kairouan,,,none,0,,,,,,eur1906_td_french_population_by_locality_1891_1901

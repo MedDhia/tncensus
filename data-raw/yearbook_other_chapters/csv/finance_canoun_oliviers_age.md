@@ -2,13 +2,13 @@
 
 *Tax on olive trees (canoun des oliviers): trees by caïdat and age.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views: sgt1919 (`bc6p06x1hp2`): p. 168, f95, p. 169, f95; sgt1920 (`bc6p06xn9c2`): p. 172, f98, p. 173, f98; sgt1921 (`bc6p06x1hnq`): p. 192, f107, p. 193, f107; sgt1922 (`bpt6k9105649x`): p. 192, f216, p. 193, f217; sgt1923 (`bpt6k9105649x`): p. 204, f706, p. 205, f707; sgt1924 (`bpt6k9105649x`): p. 212, f1202, p. 213, f1203; sgt1925 (`bpt6k9105650k`): p. 248, f272, p. 249, f273; sgt1926 (`bpt6k9105650k`): p. 224, f788, p. 225, f789; sgt1927 (`bpt6k91056510`): p. 222, f250, p. 223, f251; sgt1928 (`bpt6k91056510`): p. 222, f774, p. 223, f775; sgt1929 (`bpt6k9105652d`): p. 224, f252, p. 225, f253; sgt1930 (`bpt6k9105652d`): p. 224, f786, p. 225, f787; sgt1931 (`bc6p06z32h3`): p. 234, f210, p. 235, f210; sgt1932 (`bc6p06xpg03`): p. 234, f130, p. 235, f130; sgt1933 (`bc6p06xpt1j`): p. 126, f76, p. 127, f76; sgt1934 (`bc6p06xk6pp`): p. 122, f74, p. 123, f74; sgt1935 (`bpt6k9105653t`): p. 116, f136, p. 117, f137.
+Pages and views: sgt1915 (`bc6p06xjjwk`): p. 138, f80, p. 139, f80; sgt1916 (`bc6p06xk9vb`): p. 138, f81, p. 139, f81; sgt1917 (`bc6p06xm9zn`): p. 140, f81, p. 141, f81; sgt1918 (`bc6p06xkhhr`): p. 150, f86, p. 151, f86; sgt1919 (`bc6p06x1hp2`): p. 168, f95, p. 169, f95; sgt1920 (`bc6p06xn9c2`): p. 172, f98, p. 173, f98; sgt1921 (`bc6p06x1hnq`): p. 192, f107, p. 193, f107; sgt1922 (`bpt6k9105649x`): p. 192, f216, p. 193, f217; sgt1923 (`bpt6k9105649x`): p. 204, f706, p. 205, f707; sgt1924 (`bpt6k9105649x`): p. 212, f1202, p. 213, f1203; sgt1925 (`bpt6k9105650k`): p. 248, f272, p. 249, f273; sgt1926 (`bpt6k9105650k`): p. 224, f788, p. 225, f789; sgt1927 (`bpt6k91056510`): p. 222, f250, p. 223, f251; sgt1928 (`bpt6k91056510`): p. 222, f774, p. 223, f775; sgt1929 (`bpt6k9105652d`): p. 224, f252, p. 225, f253; sgt1930 (`bpt6k9105652d`): p. 224, f786, p. 225, f787; sgt1931 (`bc6p06z32h3`): p. 234, f210, p. 235, f210; sgt1932 (`bc6p06xpg03`): p. 234, f130, p. 235, f130; sgt1933 (`bc6p06xpt1j`): p. 126, f76, p. 127, f76; sgt1934 (`bc6p06xk6pp`): p. 122, f74, p. 123, f74; sgt1935 (`bpt6k9105653t`): p. 116, f136, p. 117, f137.
 
 Transcriptions: `../transcribed/finance_canoun_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_finance_canoun.py build`.
 
-Rows: 12118. Years: 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935.
+Rows: 14758. Years: 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935.
 
 Unit: number of trees; value_type: count.
 
@@ -36,7 +36,7 @@ Footnotes: none printed under these tables.
 
 ## Validation
 
-- Checks against printed totals and identities: 1476; passed: 1342; failed: 134.
+- Checks against printed totals and identities: 1820; passed: 1649; failed: 171.
 
 Every failure was re-read on zoomed native-resolution crops; printed values are kept. Explanation, by edition:
 
@@ -51,6 +51,27 @@ Every failure was re-read on zoomed native-resolution crops; printed values are 
 
 Failed checks:
 
+  - sgt1915 oliviers_age Totaux sv: sum of the lines (f80): cells give 828990, printed 827990 (difference -1000)
+  - sgt1915 oliviers_age Totaux a4: sum of the lines (f80): cells give 112354, printed 112204 (difference -150)
+  - sgt1915 oliviers_age Totaux a9: sum of the lines (f80): cells give 210212, printed 210203 (difference -9)
+  - sgt1915 oliviers_age Totaux a10: sum of the lines (f80): cells give 52134, printed 52334 (difference 200)
+  - sgt1915 oliviers_age Totaux a13: sum of the lines (f80): cells give 795757, printed 792604 (difference -3153)
+  - sgt1915 oliviers_age Totaux a14: sum of the lines (f80): cells give 89501, printed 92854 (difference 3353)
+  - sgt1915 oliviers_age Totaux a19: sum of the lines (f80): cells give 471793, printed 471293 (difference -500)
+  - sgt1915 oliviers_age Totaux tj: sum of the lines (f80): cells give 3283246, printed 3282946 (difference -300)
+  - sgt1916 oliviers_age Totaux a12: sum of the lines (f81): cells give 11073, printed 10773 (difference -300)
+  - sgt1916 oliviers_age Totaux a17: sum of the lines (f81): cells give 62496, printed 62495 (difference -1)
+  - sgt1916 oliviers_age Totaux tj: sum of the lines (f81): cells give 3312728, printed 3282728 (difference -30000)
+  - sgt1917 oliviers_age Totaux a13: sum of the lines (f81): cells give 11073, printed 10773 (difference -300)
+  - sgt1917 oliviers_age Totaux a16: sum of the lines (f81): cells give 92814, printed 92823 (difference 9)
+  - sgt1917 oliviers_age Totaux a17: sum of the lines (f81): cells give 157132, printed 127147 (difference -29985)
+  - sgt1917 oliviers_age Totaux a18: sum of the lines (f81): cells give 62530, printed 62506 (difference -24)
+  - sgt1918 oliviers_age Totaux a8: sum of the lines (f86): cells give 122488, printed 122407 (difference -81)
+  - sgt1918 oliviers_age Totaux a11: sum of the lines (f86): cells give 435863, printed 435861 (difference -2)
+  - sgt1918 oliviers_age Totaux a16: sum of the lines (f86): cells give 789249, printed 792519 (difference 3270)
+  - sgt1918 oliviers_age Totaux a17: sum of the lines (f86): cells give 96083, printed 92813 (difference -3270)
+  - sgt1918 oliviers_age Totaux a18: sum of the lines (f86): cells give 125611, printed 127136 (difference 1525)
+  - sgt1918 oliviers_age Totaux a19: sum of the lines (f86): cells give 824347, printed 822822 (difference -1525)
   - sgt1919 oliviers_age Totaux a10: sum of the lines (f95): cells give 170911, printed 140911 (difference -30000)
   - sgt1919 oliviers_age Totaux a17: sum of the lines (f95): cells give 490539, printed 493809 (difference 3270)
   - sgt1919 oliviers_age Totaux a18: sum of the lines (f95): cells give 96083, printed 92813 (difference -3270)
@@ -123,6 +144,22 @@ Failed checks:
   - sgt1934 oliviers_age Totaux tot: sum of the lines (f74): cells give 16770104, printed 16770114 (difference 10)
   - sgt1935 oliviers_age Totaux a13: sum of the lines (f137): cells give 1056829, printed 1056837 (difference 8)
   - sgt1935 oliviers_age Totaux tot: sum of the lines (f137): cells give 16801740, printed 16801750 (difference 10)
+  - sgt1915 oliviers_age Sousse: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 153561, printed 153061 (difference -500)
+  - sgt1915 oliviers_age Cap-Bon - Soliman: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 20019, printed 20210 (difference 191)
+  - sgt1915 oliviers_age Téboursouk: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 711, printed 681 (difference -30)
+  - sgt1915 oliviers_age Oulad-Ayar: Total = col. 2 + Total des jeunes + 20 ans imposables: cells give 39778, printed 38778 (difference -1000)
+  - sgt1915 oliviers_age Oulad-Aoun: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 3237, printed 3737 (difference 500)
+  - sgt1915 oliviers_age Zlass: Total = col. 2 + Total des jeunes + 20 ans imposables: cells give 163982, printed 163682 (difference -300)
+  - sgt1915 oliviers_age Hammama: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 24118, printed 24088 (difference -30)
+  - sgt1915 oliviers_age TOTAUX: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 3282856, printed 3282946 (difference 90)
+  - sgt1916 oliviers_age Monastir: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 377988, printed 377688 (difference -300)
+  - sgt1916 oliviers_age Djelass: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 15602, printed 45602 (difference 30000)
+  - sgt1916 oliviers_age Djelass: Total = col. 2 + Total des jeunes + 20 ans imposables: cells give 192495, printed 162495 (difference -30000)
+  - sgt1916 oliviers_age TOTAUX: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 3282727, printed 3282728 (difference 1)
+  - sgt1917 oliviers_age Monastir: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 377987, printed 377687 (difference -300)
+  - sgt1917 oliviers_age Sousse: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 183061, printed 153061 (difference -30000)
+  - sgt1918 oliviers_age Sousse: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 153063, printed 153061 (difference -2)
+  - sgt1918 oliviers_age Kairouan: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 12405, printed 12324 (difference -81)
   - sgt1919 oliviers_age Monastir: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 407666, printed 377666 (difference -30000)
   - sgt1920 oliviers_age La Skhira: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 17271, printed 19204 (difference 1933)
   - sgt1920 oliviers_age Mahdia: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 274813, printed 274880 (difference 67)
@@ -252,7 +289,7 @@ Failed checks:
 
 ## Image versus OCR
 
-- Read cell by cell on native-resolution crops of the page images (strips of rows, gutter columns on both views of the spread, every failing check re-read zoomed): sgt1919 f95, sgt1919 f95, sgt1920 f98, sgt1920 f98, sgt1921 f107, sgt1921 f107, sgt1922 f216, sgt1922 f217, sgt1923 f706, sgt1923 f707, sgt1924 f1202, sgt1924 f1203, sgt1925 f272, sgt1925 f273, sgt1926 f788, sgt1926 f789, sgt1927 f250, sgt1927 f251, sgt1928 f774, sgt1928 f775, sgt1929 f252, sgt1929 f253, sgt1930 f786, sgt1930 f787, sgt1931 f210, sgt1931 f210, sgt1932 f130, sgt1932 f130, sgt1933 f76, sgt1933 f76, sgt1934 f74, sgt1934 f74, sgt1935 f136, sgt1935 f137.
+- Read cell by cell on native-resolution crops of the page images (strips of rows, gutter columns on both views of the spread, every failing check re-read zoomed): sgt1915 f80, sgt1915 f80, sgt1916 f81, sgt1916 f81, sgt1917 f81, sgt1917 f81, sgt1918 f86, sgt1918 f86, sgt1919 f95, sgt1919 f95, sgt1920 f98, sgt1920 f98, sgt1921 f107, sgt1921 f107, sgt1922 f216, sgt1922 f217, sgt1923 f706, sgt1923 f707, sgt1924 f1202, sgt1924 f1203, sgt1925 f272, sgt1925 f273, sgt1926 f788, sgt1926 f789, sgt1927 f250, sgt1927 f251, sgt1928 f774, sgt1928 f775, sgt1929 f252, sgt1929 f253, sgt1930 f786, sgt1930 f787, sgt1931 f210, sgt1931 f210, sgt1932 f130, sgt1932 f130, sgt1933 f76, sgt1933 f76, sgt1934 f74, sgt1934 f74, sgt1935 f136, sgt1935 f137.
 - The Gallica OCR was not used (no cell is flagged `ocr_corrected`).
 
 Survey of the canoun tables in every edition: `finance_canoun_survey.md`.

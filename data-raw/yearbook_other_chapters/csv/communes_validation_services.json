@@ -1,9 +1,17 @@
 {
  "communes_water_pipes": {
-  "rows": 1211,
+  "rows": 1219,
   "checks": 0,
-  "overlap_compared": 3471,
+  "overlap_compared": 3543,
   "overlap_diffs": [
+   [
+    "1915",
+    "Sousse",
+    "sgt1917",
+    "224.312",
+    "sgt1924",
+    "221.312"
+   ],
    [
     "1920",
     "Bizerte",
@@ -1463,7 +1471,7 @@
   ]
  },
  "communes_water_sales": {
-  "rows": 628,
+  "rows": 636,
   "checks": 0
  },
  "sales_1927_vs_1926": {

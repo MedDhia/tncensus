@@ -2,13 +2,13 @@
 
 *Regional courts: civil and correctional proceedings (movement).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Justice*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Justice*, editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 68, f45; sgt1920 (`bc6p06xn9c2`): p. 68, f46; sgt1921 (`bc6p06x1hnq`): p. 68, f45; sgt1922 (`bpt6k9105649x`): p. 68, f92; sgt1923 (`bpt6k9105649x`): p. 77, f575; sgt1924 (`bpt6k9105649x`): p. 75, f1065; sgt1925 (`bpt6k9105650k`): p. 74, f98; sgt1926 (`bpt6k9105650k`): p. 84, f648; sgt1927 (`bpt6k91056510`): p. 86, f110; sgt1928 (`bpt6k91056510`): p. 82, f634; sgt1929 (`bpt6k9105652d`): p. 84, f112; sgt1930 (`bpt6k9105652d`): p. 88, f646; sgt1931 (`bc6p06z32h3`): p. 94, f98; sgt1932 (`bc6p06xpg03`): p. 94, f60; sgt1933 (`bc6p06xpt1j`): p. 64, f45; sgt1934 (`bc6p06xk6pp`): p. 60, f43.
+Pages and views of the stored values: sgt1915 (`bc6p06xjjwk`): p. 62, f42; sgt1916 (`bc6p06xk9vb`): p. 62, f43; sgt1917 (`bc6p06xm9zn`): p. 66, f44; sgt1918 (`bc6p06xkhhr`): p. 68, f45; sgt1919 (`bc6p06x1hp2`): p. 68, f45; sgt1920 (`bc6p06xn9c2`): p. 68, f46; sgt1921 (`bc6p06x1hnq`): p. 68, f45; sgt1922 (`bpt6k9105649x`): p. 68, f92; sgt1923 (`bpt6k9105649x`): p. 77, f575; sgt1924 (`bpt6k9105649x`): p. 75, f1065; sgt1925 (`bpt6k9105650k`): p. 74, f98; sgt1926 (`bpt6k9105650k`): p. 84, f648; sgt1927 (`bpt6k91056510`): p. 86, f110; sgt1928 (`bpt6k91056510`): p. 82, f634; sgt1929 (`bpt6k9105652d`): p. 84, f112; sgt1930 (`bpt6k9105652d`): p. 88, f646; sgt1931 (`bc6p06z32h3`): p. 94, f98; sgt1932 (`bc6p06xpg03`): p. 94, f60; sgt1933 (`bc6p06xpt1j`): p. 64, f45; sgt1934 (`bc6p06xk6pp`): p. 60, f43.
 
 Transcriptions: `../transcribed/justice_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_justice.py build`.
 
-Rows: 1148. Years: 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934.
+Rows: 1288. Years: 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934.
 
 Unit: number of cases (integer); `»` printed = 0.
 
@@ -35,10 +35,16 @@ The page-by-page survey of the chapter in every edition (every table found, with
 
 ## Validation
 
-- Checks against printed totals and identities: 2024; passed: 1903; failed: 121.
+- Checks against printed totals and identities: 2346; passed: 2219; failed: 127.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1915 p.62 (f42) tn_regional [correctional] 1915:entered: lines vs TOTAUX: cells give 16163, printed 15863 (difference -300)
+  - sgt1917 p.66 (f44) tn_regional [civil] 1914:entered: lines vs TOTAUX: cells give 11081, printed 10781 (difference -300)
+  - sgt1917 p.66 (f44) tn_regional [correctional] 1915:entered: lines vs TOTAUX: cells give 16163, printed 15863 (difference -300)
+  - sgt1918 p.68 (f45) tn_regional [correctional] 1914:entered: lines vs TOTAUX: cells give 15430, printed 15680 (difference 250)
+  - sgt1918 p.68 (f45) tn_regional [correctional] 1915:entered: lines vs TOTAUX: cells give 16163, printed 15863 (difference -300)
+  - sgt1918 p.68 (f45) tn_regional [correctional] 1916:entered: lines vs TOTAUX: cells give 15857, printed 15854 (difference -3)
   - sgt1919 p.68 (f45) tn_regional [correctional] 1915:entered: lines vs TOTAUX: cells give 16163, printed 15863 (difference -300)
   - sgt1919 p.68 (f45) tn_regional [correctional] 1916:entered: lines vs TOTAUX: cells give 15857, printed 15854 (difference -3)
   - sgt1920 p.68 (f46) tn_regional [correctional] 1916:entered: lines vs TOTAUX: cells give 15857, printed 15854 (difference -3)
@@ -161,10 +167,17 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1934 p.60 (f43) tn_regional [correctional] TOTAUX 1930: pending_end = pending_start + entered - convicted - acquitted: cells give 4154, printed 4171 (difference 17)
   - sgt1934 p.60 (f43) tn_regional [correctional] TOTAUX: pending_end 1933 = pending_start 1934: cells give 5678, printed 5698 (difference 20)
 
-- Overlapping printings: 3312 cell comparisons with other editions printing the same cell; 40 differences.
+- Overlapping printings: 3970 cell comparisons with other editions printing the same cell; 47 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
+| 1914 /  / civil /  /  / Sfax / entered | sgt1917 | 1490 | sgt1918 | 1190 |
+| 1914 /  / correctional /  /  / Driba / entered | sgt1915 | 4832 | sgt1918 | 4582 |
+| 1914 /  / correctional /  /  / Driba / entered | sgt1916 | 4832 | sgt1918 | 4582 |
+| 1914 /  / correctional /  /  / Driba / entered | sgt1917 | 4832 | sgt1918 | 4582 |
+| 1915 /  / correctional /  /  / Sousse / entered | sgt1916 | 2100 | sgt1919 | 2400 |
+| 1916 /  / correctional /  /  / Driba / entered | sgt1916 | 5351 | sgt1920 | 5354 |
+| 1916 /  / correctional /  /  / Driba / entered | sgt1917 | 5351 | sgt1920 | 5354 |
 | 1924 /  / civil /  /  / Gafsa / pending_end | sgt1924 | 143 | sgt1928 | 113 |
 | 1926 /  / civil /  /  / Gabès / entered | sgt1926 | 605 | sgt1930 | 805 |
 | 1927 /  / civil /  /  / Sousse / pending_start | sgt1927 | 512 | sgt1931 | 542 |
@@ -278,6 +291,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (27 printings): sgt1919 f45 civil, sgt1919 f45 correctional, sgt1920 f46 civil, sgt1920 f46 correctional, sgt1921 f45 civil, sgt1921 f45 correctional, sgt1922 f92 civil, sgt1922 f92 correctional, sgt1923 f575 civil, sgt1923 f575 correctional, sgt1924 f1065 civil, sgt1924 f1065 correctional, sgt1925 f98 civil, sgt1925 f98 correctional, sgt1926 f648 civil, sgt1927 f110 civil, sgt1928 f634 civil, sgt1928 f634 correctional, sgt1930 f646 civil, sgt1931 f98 civil, sgt1931 f98 correctional, sgt1932 f60 civil, sgt1932 f60 correctional, sgt1933 f45 civil, sgt1933 f45 correctional, sgt1934 f43 civil, sgt1934 f43 correctional.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (5 printings): sgt1926 f648 correctional, sgt1927 f110 correctional (1923-1924 on f110 (the 1924 'Reste' column partly in the binding), 1925-1927 on f111), sgt1929 f112 civil, sgt1929 f112 correctional (1927-1929 (f113)), sgt1930 f646 correctional (1926-1927 on f646, 1928-1930 rows checked on f647 crops).
+- Read cell by cell on the page images (29 printings): sgt1918 f45 civil, sgt1918 f45 correctional, sgt1919 f45 civil, sgt1919 f45 correctional, sgt1920 f46 civil, sgt1920 f46 correctional, sgt1921 f45 civil, sgt1921 f45 correctional, sgt1922 f92 civil, sgt1922 f92 correctional, sgt1923 f575 civil, sgt1923 f575 correctional, sgt1924 f1065 civil, sgt1924 f1065 correctional, sgt1925 f98 civil, sgt1925 f98 correctional, sgt1926 f648 civil, sgt1927 f110 civil, sgt1928 f634 civil, sgt1928 f634 correctional, sgt1930 f646 civil, sgt1931 f98 civil, sgt1931 f98 correctional, sgt1932 f60 civil, sgt1932 f60 correctional, sgt1933 f45 civil, sgt1933 f45 correctional, sgt1934 f43 civil, sgt1934 f43 correctional.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (11 printings): sgt1915 f42 civil, sgt1915 f42 correctional, sgt1916 f43 civil, sgt1916 f43 correctional, sgt1917 f44 civil, sgt1917 f44 correctional, sgt1926 f648 correctional, sgt1927 f110 correctional (1923-1924 on f110 (the 1924 'Reste' column partly in the binding), 1925-1927 on f111), sgt1929 f112 civil, sgt1929 f112 correctional (1927-1929 (f113)), sgt1930 f646 correctional (1926-1927 on f646, 1928-1930 rows checked on f647 crops).
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 16.

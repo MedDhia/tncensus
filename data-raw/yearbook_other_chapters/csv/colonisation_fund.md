@@ -2,13 +2,13 @@
 
 *Colonisation fund: endowments, annual receipts and expenditure, and area of the properties bought (1900-1928).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1928. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1918, sgt1928. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1928 (`bpt6k91056510`): p. 462, f1014, p. 463, f1015.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 340, f181, p. 341, f181; sgt1928 (`bpt6k91056510`): p. 462, f1014, p. 463, f1015.
 
 Transcriptions: `../transcribed/colonisation_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_colonisation.py build`.
 
-Rows: 116. Years: 1900, 1901, 1902, 1903, 1904, 1905, 1906, 1907, 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928.
+Rows: 173. Years: 1900, 1901, 1902, 1903, 1904, 1905, 1906, 1907, 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928.
 
 Units: francs (centimes as decimals) and hectares (`unit`); suggested value_type: mixed.
 
@@ -51,12 +51,46 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1927 p.458 (f486) fund dep: TOTAL = sum of the years: cells give 65881548.53, printed 65881547.53 (difference -1.00)
   - sgt1928 p.462 (f1014) fund dep: TOTAL = sum of the years: cells give 93069401.15, printed 93069400.25 (difference -0.90)
 
-- Overlapping printings: 864 cell comparisons with other editions printing the same cell; 0 differences.
+- Overlapping printings: 1297 cell comparisons with other editions printing the same cell; 31 differences.
+
+| cell | edition | printed | stored from | printed |
+|---|---|---|---|---|
+| 1901 / balance | sgt1915 | 509102.23 | sgt1918 | 509102.33 |
+| 1901 / balance | sgt1916 | 509102.23 | sgt1918 | 509102.33 |
+| 1902 / carry_over | sgt1915 | 509102.23 | sgt1918 | 509102.33 |
+| 1902 / carry_over | sgt1916 | 509102.23 | sgt1918 | 509102.33 |
+| 1902 / expenditure | sgt1915 | 558399.13 | sgt1928 | 558390.13 |
+| 1902 / expenditure | sgt1916 | 558399.13 | sgt1928 | 558390.13 |
+| 1902 / expenditure | sgt1917 | 558399.13 | sgt1928 | 558390.13 |
+| 1902 / expenditure | sgt1918 | 558399.13 | sgt1928 | 558390.13 |
+| 1907 / endowment | sgt1915 | 900000 | sgt1928 | 400000 |
+| 1907 / endowment | sgt1916 | 900000 | sgt1928 | 400000 |
+| 1907 / endowment | sgt1917 | 900000 | sgt1928 | 400000 |
+| 1907 / endowment | sgt1918 | 900000 | sgt1928 | 400000 |
+| 1907 / expenditure | sgt1915 | 2498832.70 | sgt1928 | 1998832.70 |
+| 1907 / expenditure | sgt1916 | 2498832.70 | sgt1928 | 1998832.70 |
+| 1907 / expenditure | sgt1917 | 2499332.70 | sgt1928 | 1998832.70 |
+| 1907 / expenditure | sgt1918 | 2499332.70 | sgt1928 | 1998832.70 |
+| 1912 / total_available | sgt1915 | 2667584.84 | sgt1918 | 2667584.64 |
+| 1915 / receipts | sgt1915 | 640802.65 | sgt1928 | 610802.65 |
+| 1915 / receipts | sgt1916 | 640802.65 | sgt1928 | 610802.65 |
+| 1915 / total_available | sgt1915 | 799132.65 | sgt1918 | 769132.65 |
+| 1915 / total_available | sgt1916 | 799132.65 | sgt1918 | 769132.65 |
+| 1915 / balance | sgt1915 | 297155.21 | sgt1918 | 267155.21 |
+| 1915 / balance | sgt1916 | 297155.21 | sgt1918 | 267155.21 |
+| 1916 / carry_over | sgt1916 | 297155.21 | sgt1918 | 267155.21 |
+| 1916 / receipts | sgt1916 | 688330.08 | sgt1928 | 683330.08 |
+| 1916 / receipts | sgt1917 | 688330.08 | sgt1928 | 683330.08 |
+| 1916 / receipts | sgt1918 | 688330.08 | sgt1928 | 683330.08 |
+| 1916 / total_available | sgt1916 | 985485.29 | sgt1918 | 955485.29 |
+| 1916 / balance | sgt1916 | 809929.81 | sgt1918 | 779929.81 |
+| 1917 / expenditure | sgt1917 | 1186130.86 | sgt1928 | 1156130.86 |
+| 1917 / balance | sgt1917 | 564314.86 | sgt1918 | 594314.86 |
 
 - Flagged cells: none.
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (10 printings): sgt1919 f202, sgt1920 f218, sgt1921 f224, sgt1922 f450, sgt1923 f940, sgt1924 f1442, sgt1925 f510, sgt1926 f1022, sgt1927 f486, sgt1928 f1014.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
+- Read cell by cell on the page images (11 printings): sgt1918 f181, sgt1919 f202, sgt1920 f218, sgt1921 f224, sgt1922 f450, sgt1923 f940, sgt1924 f1442, sgt1925 f510, sgt1926 f1022, sgt1927 f486, sgt1928 f1014.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (3 printings): sgt1915 f179, sgt1916 f187, sgt1917 f194.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

@@ -41,6 +41,7 @@ TR = HERE / "transcribed"
 OUT = HERE / "csv"
 
 EDITIONS = {
+    "sgt1915": "bc6p06xjjwk", "sgt1916": "bc6p06xk9vb", "sgt1917": "bc6p06xm9zn", "sgt1918": "bc6p06xkhhr",
     "sgt1919": "bc6p06x1hp2", "sgt1920": "bc6p06xn9c2", "sgt1921": "bc6p06x1hnq",
     "sgt1922": "bpt6k9105649x", "sgt1923": "bpt6k9105649x", "sgt1924": "bpt6k9105649x",
     "sgt1925": "bpt6k9105650k", "sgt1926": "bpt6k9105650k", "sgt1927": "bpt6k91056510",
@@ -707,10 +708,14 @@ def parse_more(path, ed):
             head = line[1:].strip()
             continue
         label, vals = line.rsplit("|", 1)
+        if "|" in label:
+            rhead, label = (p.strip() for p in label.split("|", 1))
+        else:
+            rhead = head
         cells = [MCell(x) for x in vals.split()]
         if len(cells) != len(cur["cols"]):
             raise ValueError(f"{path.name} {label!r}: {len(cells)} values for {len(cur['cols'])} columns")
-        cur["rows"].append({"label": label.strip(), "head": head, "cells": dict(zip(cur["cols"], cells)),
+        cur["rows"].append({"label": label.strip(), "head": rhead, "cells": dict(zip(cur["cols"], cells)),
                             "note": " ".join(comment)})
         comment = []
     return secs
@@ -1273,7 +1278,7 @@ def parse_slaughter(path, ed):
             cur["animals_fr"] = dict(x.split("=", 1) for x in line[11:].split(";"))
             continue
         label, vals = line.rsplit("|", 1)
-        toks = vals.split()
+        toks = [x.strip() for x in vals.split(";")] if ";" in vals else vals.split()
         if len(toks) != len(cur["cols"]):
             raise ValueError(f"{path.name} {label!r}: {len(toks)} values for {len(cur['cols'])} columns")
         cur["rows"].append({"label": label.strip(), "cells": dict(zip(cur["cols"], toks)), "note": comment})

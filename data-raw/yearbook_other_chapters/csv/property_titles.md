@@ -2,13 +2,13 @@
 
 *Land registry: land titles issued (total, from subdivisions, after a registration judgment, with final area and value), by year.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Propriété immobilière / Tribunal mixte / Propriété foncière*, editions sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Propriété immobilière / Tribunal mixte / Propriété foncière*, editions sgt1917, sgt1918, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1931 (`bc6p06z32h3`): p. 118, f120; sgt1932 (`bc6p06xpg03`): p. 118, f72; sgt1933 (`bc6p06xpt1j`): p. 87, f56; sgt1934 (`bc6p06xk6pp`): p. 83, f54; sgt1935 (`bpt6k9105653t`): p. 77, f97; sgt1936 (`bpt6k91056547`): p. 56, f67; sgt1939 (`bpt6k9105739w`): p. 56, f62.
+Pages and views of the stored values: sgt1917 (`bc6p06xm9zn`): p. 83, f52; sgt1918 (`bc6p06xkhhr`): p. 87, f54; sgt1931 (`bc6p06z32h3`): p. 118, f120; sgt1932 (`bc6p06xpg03`): p. 118, f72; sgt1933 (`bc6p06xpt1j`): p. 87, f56; sgt1934 (`bc6p06xk6pp`): p. 83, f54; sgt1935 (`bpt6k9105653t`): p. 77, f97; sgt1936 (`bpt6k91056547`): p. 56, f67; sgt1939 (`bpt6k9105739w`): p. 56, f62.
 
 Transcriptions: `../transcribed/property_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_property.py build`.
 
-Rows: 185. Years: 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 18861909.
+Rows: 310. Years: 1886, 1887, 1888, 1889, 1890, 1891, 1892, 1893, 1894, 1895, 1896, 1897, 1898, 1899, 1900, 1901, 1902, 1903, 1904, 1905, 1906, 1907, 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 18861909.
 
 Units: titles (`count`), hectares as a decimal with four places (`hectares`; printed h. a. c.), francs (`francs`). Mixed table.
 
@@ -44,10 +44,20 @@ Overlap comparison: every printing of sgt1922-sgt1930 (and of sgt1935, sgt1936) 
 
 ## Validation
 
-- Checks against printed totals and identities: 397; passed: 345; failed: 52.
+- Checks against printed totals and identities: 510; passed: 448; failed: 62.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1915 p.79 (f50) titles 1910: total_titles = subdivision + judgment: cells give 934, printed 922 (difference -12)
+  - sgt1915 p.79 (f50) titles 1912: total_titles = subdivision + judgment: cells give 1117, printed 1126 (difference 9)
+  - sgt1915 p.79 (f50) titles TOTAUX: total_titles = subdivision + judgment: cells give 20597, printed 20594 (difference -3)
+  - sgt1916 p.79 (f51) titles 1910: total_titles = subdivision + judgment: cells give 934, printed 922 (difference -12)
+  - sgt1916 p.79 (f51) titles 1912: total_titles = subdivision + judgment: cells give 1117, printed 1126 (difference 9)
+  - sgt1917 p.83 (f52) titles 1910: total_titles = subdivision + judgment: cells give 934, printed 922 (difference -12)
+  - sgt1917 p.83 (f52) titles 1912: total_titles = subdivision + judgment: cells give 1117, printed 1126 (difference 9)
+  - sgt1918 p.87 (f54) titles 1886-1908: total_titles = subdivision + judgment: cells give 14308, printed 14311 (difference 3)
+  - sgt1918 p.87 (f54) titles 1910: total_titles = subdivision + judgment: cells give 934, printed 922 (difference -12)
+  - sgt1918 p.87 (f54) titles 1912: total_titles = subdivision + judgment: cells give 1117, printed 1126 (difference 9)
   - sgt1919 p.87 (f54) titles 1886-1909: total_titles = subdivision + judgment: cells give 15168, printed 15171 (difference 3)
   - sgt1919 p.87 (f54) titles 1910: total_titles = subdivision + judgment: cells give 934, printed 922 (difference -12)
   - sgt1919 p.87 (f54) titles 1912: total_titles = subdivision + judgment: cells give 1117, printed 1126 (difference 9)
@@ -101,10 +111,17 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1939 p.56 (f62) titles judgment: lines vs Totaux: cells give 19369, printed 19349 (difference -20)
   - sgt1939 p.56 (f62) titles value: lines vs Totaux: cells give 621234214, printed 621233714 (difference -500)
 
-- Overlapping printings: 1195 cell comparisons with other editions printing the same cell; 4 differences.
+- Overlapping printings: 1590 cell comparisons with other editions printing the same cell; 11 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
+| 1898 / area | sgt1915 | 113517.8715 | sgt1917 | 113517.8745 |
+| 1898 / area | sgt1916 | 113517.8715 | sgt1917 | 113517.8745 |
+| 1906 / subdivision | sgt1915 | 471 | sgt1917 | 571 |
+| 1906 / judgment | sgt1915 | 473 | sgt1917 | 373 |
+| 1914 / value | sgt1915 | 5208913 | sgt1932 | 5208013 |
+| 1914 / value | sgt1916 | 5208913 | sgt1932 | 5208013 |
+| 1914 / value | sgt1917 | 5208913 | sgt1932 | 5208013 |
 | 1886-1934 / area | sgt1937 | 1427131.9609 | sgt1939 | 1427131.9639 |
 | 1886-1934 / value | sgt1937 | 465873829 | sgt1939 | 465873823 |
 | 1937 / value | sgt1937 | 39645120 | sgt1939 | 39645420 |
@@ -118,6 +135,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (21 printings): sgt1919 f54, sgt1920 f55, sgt1921 f54, sgt1922 f111, sgt1923 f595, sgt1924 f1085, sgt1925 f121, sgt1926 f672, sgt1927 f134, sgt1928 f658, sgt1929 f136, sgt1930 f670, sgt1931 f120, sgt1932 f72, sgt1933 f56, sgt1934 f54, sgt1935 f97, sgt1936 f67, sgt1937 f31, sgt1938 f30, sgt1939 f62.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
+- Read cell by cell on the page images (22 printings): sgt1918 f54, sgt1919 f54, sgt1920 f55, sgt1921 f54, sgt1922 f111, sgt1923 f595, sgt1924 f1085, sgt1925 f121, sgt1926 f672, sgt1927 f134, sgt1928 f658, sgt1929 f136, sgt1930 f670, sgt1931 f120, sgt1932 f72, sgt1933 f56, sgt1934 f54, sgt1935 f97, sgt1936 f67, sgt1937 f31, sgt1938 f30, sgt1939 f62.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (3 printings): sgt1915 f50, sgt1916 f51, sgt1917 f52.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

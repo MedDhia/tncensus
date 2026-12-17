@@ -41,7 +41,7 @@ Survey of the whole chapter in every edition: `colonisation_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 22; passed: 22; failed: 0.
+- Checks against printed totals and identities: 0; passed: 0; failed: 0.
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 

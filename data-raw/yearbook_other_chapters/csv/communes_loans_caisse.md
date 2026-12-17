@@ -2,9 +2,9 @@
 
 *Municipal loans from the Caisse des Prêts Communaux: one block per commune, one line per loan, with terms, annuities due and paid, arrears and capital amortised / outstanding at the end of the year.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
+Source: *Statistique générale de la Tunisie*, chapter *Communes*, editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
 
-Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 30, f26, p. 31, f26, p. 32, f27, p. 33, f27; sgt1920 (`bc6p06xn9c2`): p. 30, f27, p. 31, f27, p. 32, f28, p. 33, f28; sgt1921 (`bc6p06x1hnq`): p. 30, f26, p. 31, f26, p. 32, f27, p. 33, f27; sgt1922 (`bpt6k9105649x`): p. 30, f54, p. 31, f55, p. 32, f56, p. 33, f57; sgt1923 (`bpt6k9105649x`): p. 30, f532, p. 31, f533, p. 32, f534, p. 33, f535; sgt1924 (`bpt6k9105649x`): p. 30, f1020, p. 31, f1021, p. 32, f1022, p. 33, f1023; sgt1925 (`bpt6k9105650k`): p. 28, f52, p. 29, f53, p. 30, f54, p. 31, f55, p. 32, f56, p. 33, f57; sgt1926 (`bpt6k9105650k`): p. 36, f600, p. 37, f601, p. 38, f602, p. 39, f603, p. 40, f604, p. 41, f605; sgt1927 (`bpt6k91056510`): p. 36, f64, p. 37, f65, p. 38, f66, p. 39, f67, p. 40, f68, p. 41, f69; sgt1929 (`bpt6k9105652d`): p. 36, f64, p. 37, f65, p. 38, f66, p. 39, f67, p. 40, f68, p. 41, f69; sgt1930 (`bpt6k9105652d`): p. 36, f594, p. 37, f595, p. 38, f596, p. 39, f597, p. 40, f598, p. 41, f599, p. 42, f600, p. 43, f601; sgt1931 (`bc6p06z32h3`): p. 40, f56; sgt1932 (`bc6p06xpg03`): p. 40, f33, p. 42, f34, p. 44, f35, p. 46, f36.
+Pages and views of the stored values: sgt1915 (`bc6p06xjjwk`): p. 28, f25, p. 29, f25, p. 30, f26, p. 31, f26; sgt1916 (`bc6p06xk9vb`): p. 28, f26, p. 29, f26, p. 30, f27, p. 31, f27; sgt1917 (`bc6p06xm9zn`): p. 30, f26, p. 31, f26, p. 32, f27, p. 33, f27; sgt1918 (`bc6p06xkhhr`): p. 30, f26, p. 31, f26, p. 32, f27, p. 33, f27; sgt1919 (`bc6p06x1hp2`): p. 30, f26, p. 31, f26, p. 32, f27, p. 33, f27; sgt1920 (`bc6p06xn9c2`): p. 30, f27, p. 31, f27, p. 32, f28, p. 33, f28; sgt1921 (`bc6p06x1hnq`): p. 30, f26, p. 31, f26, p. 32, f27, p. 33, f27; sgt1922 (`bpt6k9105649x`): p. 30, f54, p. 31, f55, p. 32, f56, p. 33, f57; sgt1923 (`bpt6k9105649x`): p. 30, f532, p. 31, f533, p. 32, f534, p. 33, f535; sgt1924 (`bpt6k9105649x`): p. 30, f1020, p. 31, f1021, p. 32, f1022, p. 33, f1023; sgt1925 (`bpt6k9105650k`): p. 28, f52, p. 29, f53, p. 30, f54, p. 31, f55, p. 32, f56, p. 33, f57; sgt1926 (`bpt6k9105650k`): p. 36, f600, p. 37, f601, p. 38, f602, p. 39, f603, p. 40, f604, p. 41, f605; sgt1927 (`bpt6k91056510`): p. 36, f64, p. 37, f65, p. 38, f66, p. 39, f67, p. 40, f68, p. 41, f69; sgt1929 (`bpt6k9105652d`): p. 36, f64, p. 37, f65, p. 38, f66, p. 39, f67, p. 40, f68, p. 41, f69; sgt1930 (`bpt6k9105652d`): p. 36, f594, p. 37, f595, p. 38, f596, p. 39, f597, p. 40, f598, p. 41, f599, p. 42, f600, p. 43, f601; sgt1931 (`bc6p06z32h3`): p. 40, f56; sgt1932 (`bc6p06xpg03`): p. 40, f33, p. 42, f34, p. 44, f35, p. 46, f36.
 
 Rebuild: `python3 data-raw/yearbook_other_chapters/extract_communes.py build` (transcriptions `../transcribed/communes_loans_<edition>.txt, section `@caisse``).
 
@@ -38,9 +38,47 @@ Text cells: Médenine 23 mai 1924, capital remaining printed "(1)" with footnote
 
 ## Validation
 
-Rows: 6193. Years: 1919 (sgt1919), 1920 (sgt1920), 1921 (sgt1921), 1922 (sgt1922), 1923 (sgt1923), 1924 (sgt1924), 1925 (sgt1925), 1926 (sgt1926), 1927 (sgt1927), 1928 (sgt1929), 1929 (sgt1930), 1930 (sgt1931), 1931 (sgt1932).
+Rows: 7057. Years: 1914 (sgt1915), 1916 (sgt1916), 1917 (sgt1917), 1918 (sgt1918), 1919 (sgt1919), 1920 (sgt1920), 1921 (sgt1921), 1922 (sgt1922), 1923 (sgt1923), 1924 (sgt1924), 1925 (sgt1925), 1926 (sgt1926), 1927 (sgt1927), 1928 (sgt1929), 1929 (sgt1930), 1930 (sgt1931), 1931 (sgt1932).
 
-- Checks (row identities and commune *Totaux*): 3373; passed: 3177; failed: 196 (printed values kept; each re-read on the image); skipped (a cell of the column NA): 3.
+- Checks (row identities and commune *Totaux*): 3759; passed: 3525; failed: 234 (printed values kept; each re-read on the image); skipped (a cell of the column NA): 5.
+  - sgt1915 p.28 Commune de Tunis dur: cells give 115, printed total 0 (difference -115)
+  - sgt1915 p.28 Commune de Tunis rate: cells give 11.25, printed total 0 (difference -11.25)
+  - sgt1915 p.28 Commune de Tunis annuity: cells give 280365.46, printed total 280365.47 (difference 0.01)
+  - sgt1915 p.30 Commune de Monastir / 3 mars 1908: paid_total printed 9858.12, paid_year + paid_before = 10858.12
+  - sgt1915 p.30 Commune de Tébourba / 25 avril 1907: paid_total printed 9679.11, paid_year + paid_before = 9643.11
+  - sgt1915 p.30 Commune de Tébourba / 25 avril 1907: remaining printed 0, cap_nom - amortised = 17252.31
+  - sgt1915 p.30 Commune de Sfax dur: cells give 178, printed total 0 (difference -178)
+  - sgt1915 p.30 Commune de Sfax cap_net: cells give 7400000, printed total 0 (difference -7400000)
+  - sgt1915 p.30 Commune de Sfax rate: cells give 11.25, printed total 0 (difference -11.25)
+  - sgt1915 p.30 Commune de Sousse dur: cells give 150, printed total 0 (difference -150)
+  - sgt1915 p.30 Commune de Sousse rate: cells give 11.25, printed total 0 (difference -11.25)
+  - sgt1916 p.28 Commune de Tunis dur: cells give 115, printed total 0 (difference -115)
+  - sgt1916 p.28 Commune de Tunis rate: cells give 11.25, printed total 0 (difference -11.25)
+  - sgt1916 p.28 Commune de Tunis annuity: cells give 280365.46, printed total 280365.47 (difference 0.01)
+  - sgt1916 p.30 Commune de Kairouan / 19 octobre 1912: remaining printed 206395.02, cap_nom - amortised = 233395.02
+  - sgt1916 p.30 Commune de Mahdia / 27 mars 1909: remaining printed 91191.45, cap_nom - amortised = 91191.50
+  - sgt1916 p.30 Commune de Monastir / 3 mars 1908: paid_total printed 9858.12, paid_year + paid_before = 10858.12
+  - sgt1916 p.30 Commune de Tébourba / 25 avril 1907: paid_total printed 9679.11, paid_year + paid_before = 9643.11
+  - sgt1916 p.30 Commune de Sfax dur: cells give 178, printed total 0 (difference -178)
+  - sgt1916 p.30 Commune de Sfax rate: cells give 11.25, printed total 0 (difference -11.25)
+  - sgt1916 p.30 Commune de Sousse dur: cells give 150, printed total 0 (difference -150)
+  - sgt1916 p.30 Commune de Sousse rate: cells give 11.25, printed total 0 (difference -11.25)
+  - sgt1917 p.30 Commune de Tunis dur: cells give 115, printed total 0 (difference -115)
+  - sgt1917 p.30 Commune de Tunis rate: cells give 11.25, printed total 0 (difference -11.25)
+  - sgt1917 p.32 Commune de Kairouan / 19 octobre 1912: remaining printed 197557.19, cap_nom - amortised = 224557.19
+  - sgt1917 p.32 Commune de Tébourba / 25 avril 1907: paid_total printed 12359.38, paid_year + paid_before = 12323.38
+  - sgt1917 p.32 Commune de Tébourba / 25 avril 1907: remaining printed 15874.19, cap_nom - amortised = 15847.19
+  - sgt1917 p.32 Commune de Sfax dur: cells give 178, printed total 0 (difference -178)
+  - sgt1917 p.32 Commune de Sfax rate: cells give 11.25, printed total 0 (difference -11.25)
+  - sgt1917 p.32 Commune de Sousse dur: cells give 150, printed total 0 (difference -150)
+  - sgt1917 p.32 Commune de Sousse rate: cells give 11.25, printed total 0 (difference -11.25)
+  - sgt1918 p.32 Commune de Mahdia / 27 mars 1909: paid_total printed 56849.70, paid_year + paid_before = 57049.70
+  - sgt1918 p.32 Commune de Sfax / 22 juin 1909: paid_total printed 1709480.24, paid_year + paid_before = 1709480.34
+  - sgt1918 p.32 Commune de Sfax / 22 juin 1909: arrears printed 0, due - paid_total = 0.10
+  - sgt1918 p.32 Commune de Sousse / 1er mars 1911: paid_total printed 93293.85, paid_year + paid_before = 93313.85
+  - sgt1918 p.32 Commune de Sousse / Totaux: paid_total printed 405148.23, paid_year + paid_before = 405168.23
+  - sgt1918 p.32 Commune de Tébourba / 25 avril 1907: arrears printed 0, due - paid_total = -1340.13
+  - sgt1918 p.32 Commune de Sfax paid_total: cells give 1975425.32, printed total 1975425.42 (difference 0.10)
   - sgt1919 p.32 Commune de Mahdia / 27 mars 1909: paid_total printed 56849.70, paid_year + paid_before = 57049.70
   - sgt1919 p.32 Commune de Sfax / 22 juin 1909: paid_total printed 1709480.24, paid_year + paid_before = 1709480.34
   - sgt1919 p.32 Commune de Sfax / 22 juin 1909: arrears printed 0, due - paid_total = 0.10
@@ -237,7 +275,43 @@ Rows: 6193. Years: 1919 (sgt1919), 1920 (sgt1920), 1921 (sgt1921), 1922 (sgt1922
   - sgt1932 p.46 Commune de Mateur amortised: cells give 72374.75, printed total 72374.85 (difference 0.10)
   - sgt1932 p.46 Commune de Saint-Germain due: cells give 62387.21, printed total 62387.23 (difference 0.02)
   - sgt1932 p.46 Commune d'Ebba-Ksour remaining: cells give 819822.50, printed total 819882.50 (difference 60.00)
-- Cross-edition checks (paid before in year N = paid total in year N-1): 409; differences: 51.
+- Cross-edition checks (paid before in year N = paid total in year N-1): 461; differences: 87.
+  - Tunis 28 août 1903: paid_before 1917 (sgt1917) = 994770.24, paid_total 1916 (sgt1916) = 911872.72
+  - Tunis 1er octobre 1907: paid_before 1917 (sgt1917) = 93626.13, paid_total 1916 (sgt1916) = 81589.73
+  - Tunis 30 juin 1908: paid_before 1917 (sgt1917) = 770764.58, paid_total 1916 (sgt1916) = 585333.03
+  - Béja 3 avril 1907: paid_before 1917 (sgt1917) = 82863.62, paid_total 1916 (sgt1916) = 72828.22
+  - Bizerte 20 février 1904: paid_before 1917 (sgt1917) = 447626.40, paid_total 1916 (sgt1916) = 403140.60
+  - Ferryville 16 mars 1911: paid_before 1917 (sgt1917) = 9389.55, paid_total 1916 (sgt1916) = 6042.43
+  - Hammam-Lif 1er décembre 1908: paid_before 1917 (sgt1917) = 7634.10, paid_total 1916 (sgt1916) = 6482.70
+  - Kairouan 19 octobre 1912: paid_before 1917 (sgt1917) = 36109.20, paid_total 1916 (sgt1916) = 24072.80
+  - Mahdia 27 mars 1909: paid_before 1917 (sgt1917) = 43473.30, paid_total 1916 (sgt1916) = 36785.10
+  - Monastir 3 mars 1908: paid_before 1917 (sgt1917) = 12528.60, paid_total 1916 (sgt1916) = 9858.12
+  - Nabeul 5 avril 1910: paid_before 1917 (sgt1917) = 7315.04, paid_total 1916 (sgt1916) = 5901.02
+  - Sfax 1er août 1904 et 22 juin 1909: paid_before 1917 (sgt1917) = 211396.86, paid_total 1916 (sgt1916) = 202377.64
+  - Sfax 22 juin 1909: paid_before 1917 (sgt1917) = 27407.14, paid_total 1916 (sgt1916) = 22855.82
+  - Sfax 22 juin 1909 (2): paid_before 1917 (sgt1917) = 935793.89, paid_total 1916 (sgt1916) = 576154.48
+  - Sousse 21 février 1906 et 1er mars 1911: paid_before 1917 (sgt1917) = 138580.76, paid_total 1916 (sgt1916) = 125055.06
+  - Sousse 2 mars 1908 et 1er mars 1911: paid_before 1917 (sgt1917) = 119757.66, paid_total 1916 (sgt1916) = 106525.38
+  - Sousse 1er mars 1911: paid_before 1917 (sgt1917) = 64588.05, paid_total 1916 (sgt1916) = 50235.15
+  - Tébourba 25 avril 1907: paid_before 1917 (sgt1917) = 11019.25, paid_total 1916 (sgt1916) = 9679.11
+  - Sousse 1er mars 1911: paid_before 1918 (sgt1918) = 78960.95, paid_total 1917 (sgt1917) = 78940.95
+  - Tunis 1er octobre 1907: paid_before 1919 (sgt1919) = 105662.53, paid_total 1918 (sgt1918) = 117698.93
+  - Tunis 30 juin 1908: paid_before 1919 (sgt1919) = 956196.13, paid_total 1918 (sgt1918) = 1141627.68
+  - Béja 3 avril 1907: paid_before 1919 (sgt1919) = 92899.02, paid_total 1918 (sgt1918) = 102934.42
+  - Bizerte 20 février 1904: paid_before 1919 (sgt1919) = 492112.20, paid_total 1918 (sgt1918) = 536598.00
+  - Ferryville 16 mars 1911: paid_before 1919 (sgt1919) = 12737.07, paid_total 1918 (sgt1918) = 16084.59
+  - Hammam-Lif 1er décembre 1908: paid_before 1919 (sgt1919) = 8785.50, paid_total 1918 (sgt1918) = 9936.90
+  - Kairouan 19 octobre 1912: paid_before 1919 (sgt1919) = 48145.60, paid_total 1918 (sgt1918) = 60182.00
+  - Mahdia 27 mars 1909: paid_before 1919 (sgt1919) = 50161.50, paid_total 1918 (sgt1918) = 56849.70
+  - Monastir 3 mars 1908: paid_before 1919 (sgt1919) = 14199.08, paid_total 1918 (sgt1918) = 15869.56
+  - Nabeul 5 avril 1910: paid_before 1919 (sgt1919) = 8729.06, paid_total 1918 (sgt1918) = 10143.08
+  - Sfax 1er août 1904 et 22 juin 1909: paid_before 1919 (sgt1919) = 220416.08, paid_total 1918 (sgt1918) = 229435.30
+  - Sfax 22 juin 1909: paid_before 1919 (sgt1919) = 31958.46, paid_total 1918 (sgt1918) = 36509.78
+  - Sfax 22 juin 1909 (2): paid_before 1919 (sgt1919) = 1307010.11, paid_total 1918 (sgt1918) = 1709480.24
+  - Sousse 21 février 1906 et 1er mars 1911: paid_before 1919 (sgt1919) = 152106.46, paid_total 1918 (sgt1918) = 165632.16
+  - Sousse 2 mars 1908 et 1er mars 1911: paid_before 1919 (sgt1919) = 132989.94, paid_total 1918 (sgt1918) = 146222.22
+  - Sousse 1er mars 1911: paid_before 1919 (sgt1919) = 78960.95, paid_total 1918 (sgt1918) = 93293.85
+  - Tébourba 25 avril 1907: paid_before 1919 (sgt1919) = 12359.38, paid_total 1918 (sgt1918) = 13699.51
   - Tunis 28 août 1903: paid_before 1920 (sgt1920) = 1326360.32, paid_total 1919 (sgt1919) = 1160565.28
   - Tunis 1er octobre 1907: paid_before 1920 (sgt1920) = 141771.73, paid_total 1919 (sgt1919) = 117698.93
   - Tunis 30 juin 1908: paid_before 1920 (sgt1920) = 1512490.78, paid_total 1919 (sgt1919) = 1141627.68
@@ -336,7 +410,9 @@ Rows: 6193. Years: 1919 (sgt1919), 1920 (sgt1920), 1921 (sgt1921), 1922 (sgt1922
   - Commune de Ferryville / 16 mars 1911 capital_nominal: 75100 (sgt1924 = sgt1926)
   - Commune de Ferryville / 16 mars 1911 interest_rate_pct: 3.75 (sgt1924 = sgt1926)
   - Commune de Ferryville / 16 mars 1911 annuity: 3333.36 (sgt1924 = sgt1926)
-Flagged cells: illegible: 111, not_applicable: 2, reprint_corrected: 34.
+Flagged cells: illegible: 113, not_applicable: 2, reprint_corrected: 34.
+  - sgt1915 Sousse / 21 février 1906 et 1er mars 1911 capital_nominal: illegible
+  - sgt1918 Tunis / 28 août 1903 paid_before: illegible
   - sgt1919 Tunis / 28 août 1903 paid_before: illegible
   - sgt1922 Tunis / 28 août 1903 annuity: illegible (franc part 81656)
   - sgt1922 Tunis / 1er octobre 1907 annuity: illegible (franc part 11912)

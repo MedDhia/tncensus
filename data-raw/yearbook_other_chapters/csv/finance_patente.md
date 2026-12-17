@@ -2,13 +2,13 @@
 
 *Business licence tax (droit de patente): taxpayers by caïdat and class of profit.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 174, f98, p. 175, f98; sgt1920 (`bc6p06xn9c2`): p. 178, f101, p. 179, f101; sgt1921 (`bc6p06x1hnq`): p. 198, f110, p. 199, f110; sgt1922 (`bpt6k9105649x`): p. 198, f222, p. 199, f223; sgt1923 (`bpt6k9105649x`): p. 210, f712, p. 211, f713; sgt1924 (`bpt6k9105649x`): p. 218, f1208, p. 219, f1209; sgt1925 (`bpt6k9105650k`): p. 254, f278, p. 255, f279; sgt1926 (`bpt6k9105650k`): p. 230, f794, p. 231, f795; sgt1927 (`bpt6k91056510`): p. 228, f256, p. 229, f257; sgt1928 (`bpt6k91056510`): p. 228, f780, p. 229, f781; sgt1929 (`bpt6k9105652d`): p. 231, f259; sgt1930 (`bpt6k9105652d`): p. 235, f793; sgt1931 (`bc6p06z32h3`): p. 241, f215; sgt1932 (`bc6p06xpg03`): p. 236, f131.
+Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 156, f89, p. 157, f89; sgt1919 (`bc6p06x1hp2`): p. 174, f98, p. 175, f98; sgt1920 (`bc6p06xn9c2`): p. 178, f101, p. 179, f101; sgt1921 (`bc6p06x1hnq`): p. 198, f110, p. 199, f110; sgt1922 (`bpt6k9105649x`): p. 198, f222, p. 199, f223; sgt1923 (`bpt6k9105649x`): p. 210, f712, p. 211, f713; sgt1924 (`bpt6k9105649x`): p. 218, f1208, p. 219, f1209; sgt1925 (`bpt6k9105650k`): p. 254, f278, p. 255, f279; sgt1926 (`bpt6k9105650k`): p. 230, f794, p. 231, f795; sgt1927 (`bpt6k91056510`): p. 228, f256, p. 229, f257; sgt1928 (`bpt6k91056510`): p. 228, f780, p. 229, f781; sgt1929 (`bpt6k9105652d`): p. 231, f259; sgt1930 (`bpt6k9105652d`): p. 235, f793; sgt1931 (`bc6p06z32h3`): p. 241, f215; sgt1932 (`bc6p06xpg03`): p. 236, f131.
 
 Transcriptions: `../transcribed/finance_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_finance.py build`.
 
-Rows: 11100. Years: 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932.
+Rows: 11490. Years: 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932.
 
 Unit: number of taxpayers (assujettis); value_type: count.
 
@@ -46,10 +46,15 @@ Survey of the whole chapter in every edition: `finance_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 1401; passed: 1039; failed: 362.
+- Checks against printed totals and identities: 1472; passed: 1105; failed: 367.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1918 Gafsa: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 418500, printed 418000 (difference -500)
+  - sgt1918 Mateur: Nombre de patentables = sum of the classes: cells give 412, printed 413 (difference 1)
+  - sgt1918 Mateur: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 519000, printed 544000 (difference 25000)
+  - sgt1918 Totaux c6: Totaux = sum of the caïdats: cells give 132, printed 133 (difference 1)
+  - sgt1918 Totaux montant: Totaux = sum of the caïdats: cells give 65751500, printed 65752000 (difference 500)
   - sgt1919 Ouled-Aoun-Ouled-Ayar: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 327500, printed 477000 (difference 149500)
   - sgt1919 Ouerghemma: Montant du bénéfice moyen = sum of count x bénéfice moyen: cells give 653500, printed 653000 (difference -500)
   - sgt1919 Sfax: Nombre de patentables = sum of the classes: cells give 2751, printed 2754 (difference 3)
@@ -742,6 +747,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (28 printings): sgt1919 f98, sgt1919 f98, sgt1920 f101, sgt1920 f101, sgt1921 f110, sgt1921 f110, sgt1922 f222, sgt1922 f223, sgt1923 f712, sgt1923 f713, sgt1924 f1208, sgt1924 f1209, sgt1925 f278, sgt1925 f279, sgt1926 f794, sgt1926 f795, sgt1927 f256, sgt1927 f257, sgt1928 f780, sgt1928 f781, sgt1929 f259, sgt1930 f793, sgt1931 f215, sgt1932 f131, sgt1933 f77, sgt1934 f75, sgt1937 f47, sgt1938 f47.
+- Read cell by cell on the page images (30 printings): sgt1918 f89, sgt1918 f89, sgt1919 f98, sgt1919 f98, sgt1920 f101, sgt1920 f101, sgt1921 f110, sgt1921 f110, sgt1922 f222, sgt1922 f223, sgt1923 f712, sgt1923 f713, sgt1924 f1208, sgt1924 f1209, sgt1925 f278, sgt1925 f279, sgt1926 f794, sgt1926 f795, sgt1927 f256, sgt1927 f257, sgt1928 f780, sgt1928 f781, sgt1929 f259, sgt1930 f793, sgt1931 f215, sgt1932 f131, sgt1933 f77, sgt1934 f75, sgt1937 f47, sgt1938 f47.
 - Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 49.

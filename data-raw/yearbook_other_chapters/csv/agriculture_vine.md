@@ -2,13 +2,13 @@
 
 *Vineyards: number of vine growers and vineyard area by contrôle civil and nationality.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1932, sgt1933, sgt1934, sgt1937, sgt1938. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1932, sgt1933, sgt1934, sgt1937, sgt1938. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 200, f111; sgt1920 (`bc6p06xn9c2`): p. 206, f115; sgt1921 (`bc6p06x1hnq`): p. 226, f124; sgt1922 (`bpt6k9105649x`): p. 226, f250; sgt1923 (`bpt6k9105649x`): p. 238, f740; sgt1924 (`bpt6k9105649x`): p. 252, f1242; sgt1925 (`bpt6k9105650k`): p. 280, f304; sgt1932 (`bc6p06xpg03`): p. 248, f138; sgt1933 (`bc6p06xpt1j`): p. 136, f81; sgt1934 (`bc6p06xk6pp`): p. 132, f79; sgt1937 (`bc6p06xjj40`): p. 98, f52; sgt1938 (`bc6p06xkf8q`): p. 98, f52.
+Pages and views of the stored values: sgt1915 (`bc6p06xjjwk`): p. 162, f92; sgt1916 (`bc6p06xk9vb`): p. 162, f93; sgt1917 (`bc6p06xm9zn`): p. 164, f93; sgt1918 (`bc6p06xkhhr`): p. 176, f99; sgt1919 (`bc6p06x1hp2`): p. 200, f111; sgt1920 (`bc6p06xn9c2`): p. 206, f115; sgt1921 (`bc6p06x1hnq`): p. 226, f124; sgt1922 (`bpt6k9105649x`): p. 226, f250; sgt1923 (`bpt6k9105649x`): p. 238, f740; sgt1924 (`bpt6k9105649x`): p. 252, f1242; sgt1925 (`bpt6k9105650k`): p. 280, f304; sgt1932 (`bc6p06xpg03`): p. 248, f138; sgt1933 (`bc6p06xpt1j`): p. 136, f81; sgt1934 (`bc6p06xk6pp`): p. 132, f79; sgt1937 (`bc6p06xjj40`): p. 98, f52; sgt1938 (`bc6p06xkf8q`): p. 98, f52.
 
 Transcriptions: `../transcribed/agriculture_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_agriculture.py build`.
 
-Rows: 1728. Years: 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1932, 1933, 1934, 1937, 1938.
+Rows: 2248. Years: 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1932, 1933, 1934, 1937, 1938.
 
 Units: growers and hectares (`unit`); value_type: mixed.
 
@@ -43,57 +43,18 @@ Survey of the whole chapter in every edition: `agriculture_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 562; passed: 483; failed: 79.
+- Checks against printed totals and identities: 726; passed: 686; failed: 40.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
-  - sgt1919 p.200 (f111) vine Béja-Medjez-el-Bab: nationalities vs TOTAUX (n): cells give 76, printed 69 (difference -7)
-  - sgt1919 p.200 (f111) vine Bizerte: nationalities vs TOTAUX (n): cells give 265, printed 253 (difference -12)
-  - sgt1919 p.200 (f111) vine Grombalia: nationalities vs TOTAUX (n): cells give 498, printed 408 (difference -90)
-  - sgt1919 p.200 (f111) vine Kef-Téboursouk: nationalities vs TOTAUX (n): cells give 42, printed 41 (difference -1)
-  - sgt1919 p.200 (f111) vine Sfax: nationalities vs TOTAUX (n): cells give 34, printed 29 (difference -5)
-  - sgt1919 p.200 (f111) vine Souk-el-Arba-Tabarka: nationalities vs TOTAUX (n): cells give 69, printed 66 (difference -3)
-  - sgt1919 p.200 (f111) vine Sousse: nationalities vs TOTAUX (n): cells give 196, printed 182 (difference -14)
-  - sgt1919 p.200 (f111) vine Tunis-Zaghouan: nationalities vs TOTAUX (n): cells give 1415, printed 1213 (difference -202)
-  - sgt1919 p.200 (f111) vine TOTAUX: nationalities vs TOTAUX (n): cells give 2616, printed 2282 (difference -334)
-  - sgt1919 p.200 (f111) vine Béja-Medjez-el-Bab: nationalities vs TOTAUX (ha): cells give 969.35, printed 505.35 (difference -464.00)
-  - sgt1919 p.200 (f111) vine Bizerte: nationalities vs TOTAUX (ha): cells give 1422.35, printed 809.70 (difference -612.65)
-  - sgt1919 p.200 (f111) vine Grombalia: nationalities vs TOTAUX (ha): cells give 9108.55, printed 5408.65 (difference -3699.90)
-  - sgt1919 p.200 (f111) vine Kef-Téboursouk: nationalities vs TOTAUX (ha): cells give 267.55, printed 165.10 (difference -102.45)
-  - sgt1919 p.200 (f111) vine Sfax: nationalities vs TOTAUX (ha): cells give 480.05, printed 233.70 (difference -246.35)
-  - sgt1919 p.200 (f111) vine Souk-el-Arba-Tabarka: nationalities vs TOTAUX (ha): cells give 192.65, printed 130.05 (difference -62.60)
-  - sgt1919 p.200 (f111) vine Sousse: nationalities vs TOTAUX (ha): cells give 1558.30, printed 1268.85 (difference -289.45)
-  - sgt1919 p.200 (f111) vine Tunis-Zaghouan: nationalities vs TOTAUX (ha): cells give 20517.59, printed 12449.09 (difference -8068.50)
-  - sgt1919 p.200 (f111) vine TOTAUX: nationalities vs TOTAUX (ha): cells give 34565.04, printed 21019.14 (difference -13545.90)
+  - sgt1916 p.162 (f93) vine it_ha: lines vs TOTAUX: cells give 6448.96, printed 6448.93 (difference -0.03)
+  - sgt1916 p.162 (f93) vine Béja-Medjez: nationalities vs TOTAUX (ha): cells give 525.58, printed 525.55 (difference -0.03)
+  - sgt1917 p.164 (f93) vine fr_ha: lines vs TOTAUX: cells give 9513.20, printed 9514.20 (difference 1.00)
+  - sgt1917 p.164 (f93) vine Souk-el-Arba-Tabarca: nationalities vs TOTAUX (ha): cells give 161.25, printed 162.25 (difference 1.00)
+  - sgt1918 p.176 (f99) vine gt10_ha: lines vs TOTAUX: cells give 13572.90, printed 13581.90 (difference 9.00)
   - sgt1920 p.206 (f115) vine it_ha: lines vs TOTAUX: cells give 12668.90, printed 12688.90 (difference 20.00)
   - sgt1920 p.206 (f115) vine gt10_ha: lines vs TOTAUX: cells give 11996.70, printed 14996.70 (difference 3000.00)
-  - sgt1920 p.206 (f115) vine Béja: nationalities vs TOTAUX (n): cells give 25, printed 22 (difference -3)
-  - sgt1920 p.206 (f115) vine Medjez-el-Bab: nationalities vs TOTAUX (n): cells give 41, printed 36 (difference -5)
-  - sgt1920 p.206 (f115) vine Bizerte: nationalities vs TOTAUX (n): cells give 270, printed 259 (difference -11)
-  - sgt1920 p.206 (f115) vine Grombalia: nationalities vs TOTAUX (n): cells give 526, printed 395 (difference -131)
-  - sgt1920 p.206 (f115) vine Téboursouk: nationalities vs TOTAUX (n): cells give 11, printed 10 (difference -1)
-  - sgt1920 p.206 (f115) vine Sfax: nationalities vs TOTAUX (n): cells give 37, printed 32 (difference -5)
-  - sgt1920 p.206 (f115) vine Tabarka: nationalities vs TOTAUX (n): cells give 44, printed 43 (difference -1)
-  - sgt1920 p.206 (f115) vine Souk-el-Arba: nationalities vs TOTAUX (n): cells give 16, printed 14 (difference -2)
-  - sgt1920 p.206 (f115) vine Sousse: nationalities vs TOTAUX (n): cells give 185, printed 159 (difference -26)
-  - sgt1920 p.206 (f115) vine Tunis: nationalities vs TOTAUX (n): cells give 1507, printed 1290 (difference -217)
-  - sgt1920 p.206 (f115) vine Zaghouan: nationalities vs TOTAUX (n): cells give 90, printed 81 (difference -9)
-  - sgt1920 p.206 (f115) vine Zarzis: nationalities vs TOTAUX (n): cells give 8, printed 7 (difference -1)
-  - sgt1920 p.206 (f115) vine TOTAUX: nationalities vs TOTAUX (n): cells give 2808, printed 2396 (difference -412)
-  - sgt1920 p.206 (f115) vine Béja: nationalities vs TOTAUX (ha): cells give 214.70, printed 117.55 (difference -97.15)
-  - sgt1920 p.206 (f115) vine Medjez-el-Bab: nationalities vs TOTAUX (ha): cells give 949.50, printed 502.15 (difference -447.35)
-  - sgt1920 p.206 (f115) vine Bizerte: nationalities vs TOTAUX (ha): cells give 1378.30, printed 923.25 (difference -455.05)
-  - sgt1920 p.206 (f115) vine Grombalia: nationalities vs TOTAUX (ha): cells give 8263.25, printed 6662.90 (difference -1600.35)
   - sgt1920 p.206 (f115) vine Kef: nationalities vs TOTAUX (ha): cells give 19.90, printed 39.90 (difference 20.00)
-  - sgt1920 p.206 (f115) vine Téboursouk: nationalities vs TOTAUX (ha): cells give 226.40, printed 123.95 (difference -102.45)
-  - sgt1920 p.206 (f115) vine Sfax: nationalities vs TOTAUX (ha): cells give 661.00, printed 353.65 (difference -307.35)
-  - sgt1920 p.206 (f115) vine Tabarka: nationalities vs TOTAUX (ha): cells give 67.10, printed 55.10 (difference -12.00)
-  - sgt1920 p.206 (f115) vine Souk-el-Arba: nationalities vs TOTAUX (ha): cells give 114.15, printed 63.55 (difference -50.60)
-  - sgt1920 p.206 (f115) vine Sousse: nationalities vs TOTAUX (ha): cells give 1764.15, printed 1344.75 (difference -419.40)
-  - sgt1920 p.206 (f115) vine Tunis: nationalities vs TOTAUX (ha): cells give 21134.30, printed 12839.35 (difference -8294.95)
-  - sgt1920 p.206 (f115) vine Zaghouan: nationalities vs TOTAUX (ha): cells give 518.65, printed 333.60 (difference -185.05)
-  - sgt1920 p.206 (f115) vine Zarzis: nationalities vs TOTAUX (ha): cells give 63.05, printed 38.05 (difference -25.00)
-  - sgt1920 p.206 (f115) vine TOTAUX: nationalities vs TOTAUX (ha): cells give 38411.15, printed 23414.45 (difference -14996.70)
   - sgt1921 p.226 (f124) vine fr_ha: lines vs TOTAUX: cells give 10232.18, printed 10226.18 (difference -6.00)
   - sgt1921 p.226 (f124) vine gt20_n: lines vs TOTAUX: cells give 228, printed 237 (difference 9)
   - sgt1921 p.226 (f124) vine gt20_ha: lines vs TOTAUX: cells give 14461, printed 14464 (difference 3)
@@ -136,6 +97,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (12 printings): sgt1919 f111, sgt1920 f115, sgt1921 f124, sgt1922 f250, sgt1923 f740, sgt1924 f1242, sgt1925 f304, sgt1932 f138, sgt1933 f81, sgt1934 f79, sgt1937 f52, sgt1938 f52.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
+- Read cell by cell on the page images (13 printings): sgt1918 f99, sgt1919 f111, sgt1920 f115, sgt1921 f124, sgt1922 f250, sgt1923 f740, sgt1924 f1242, sgt1925 f304, sgt1932 f138, sgt1933 f81, sgt1934 f79, sgt1937 f52, sgt1938 f52.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (3 printings): sgt1915 f92, sgt1916 f93, sgt1917 f93.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

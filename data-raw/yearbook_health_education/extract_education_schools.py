@@ -40,6 +40,10 @@ OUT = HERE / "csv"
 NAME = "education_schools"
 
 EDITIONS = OrderedDict([
+    ("sgt1915", dict(ark="bc6p06xjjwk", year=1915, chapter=(54, 61), lists=True)),
+    ("sgt1916", dict(ark="bc6p06xk9vb", year=1916, chapter=(55, 62), lists=True)),
+    ("sgt1917", dict(ark="bc6p06xm9zn", year=1917, chapter=(56, 63), lists=True)),
+    ("sgt1918", dict(ark="bc6p06xkhhr", year=1918, chapter=(58, 65), lists=True)),
     ("sgt1919", dict(ark="bc6p06x1hp2", year=1919, chapter=(56, 67), lists=True)),
     ("sgt1920", dict(ark="bc6p06xn9c2", year=1920, chapter=(57, 68), lists=True)),
     ("sgt1921", dict(ark="bc6p06x1hnq", year=1921, chapter=(56, 75), lists=True)),
@@ -116,6 +120,12 @@ def parse(ed):
     for ln, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         s = raw.split("  #")[0].rstrip()
         comment = raw.split("  #", 1)[1].strip() if "  #" in raw else ""
+        m_vw = re.fullmatch(r"#\s*views=(\d+)(?:,(\d+))?\s+pages=(\d+)-(\d+)", s.strip())
+        if m_vw and blk is not None:
+            v1, v2, p1, p2 = int(m_vw.group(1)), int(m_vw.group(2) or m_vw.group(1)), int(m_vw.group(3)), int(m_vw.group(4))
+            spread = dict(L=(v1, p1), R=(v2, p2))
+            blk["spreads"].append(spread)
+            continue
         if not s.strip() or s.startswith("# ") or s == "#" or s.startswith("img:"):
             continue
         if s.startswith("@ "):
@@ -137,6 +147,17 @@ def parse(ed):
             continue
         f = [x.strip() for x in s.split("|")]
         loc, school, grp = f[0], f[1], f[2:]
+        if len(grp) == sum(GLEN[g] for g in blk["cols"]) and "boys" in blk["cols"] and "girls" in blk["cols"]:
+            sc = " ".join(grp[:2])
+            if "staff3" in blk["cols"]:
+                st = " ".join(grp[2:5])
+                bg = grp[5:19]
+                gn = grp[19]
+                grp = [sc, st, " ".join(bg[0::2]), " ".join(bg[1::2]), gn]
+            else:
+                bg = grp[2:16]
+                gn = grp[16]
+                grp = [sc, " ".join(bg[0::2]), " ".join(bg[1::2]), gn]
         if len(grp) != len(blk["cols"]):
             raise ValueError(f"{path.name}:{ln}: {len(grp)} groups")
         cells = {}

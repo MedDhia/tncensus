@@ -226,17 +226,20 @@ def run_checks(sec):
     elif t == "tn_ouzara_criminal":
         for y in sec["cols"]:
             g = {r["label"]: r["cells"][y].value for r in sec["rows"]}
-            CHK.eq(t, f"{where(sec)} {y}: TOTAUX = pending_start + entered",
-                   ssum([g["pending_start"], g["entered"]]), g["TOTAUX"])
+            if "pending_start" in g and "entered" in g and "TOTAUX" in g:
+                CHK.eq(t, f"{where(sec)} {y}: TOTAUX = pending_start + entered",
+                       ssum([g["pending_start"], g["entered"]]), g["TOTAUX"])
             if "out_total" in g:
                 a, b = ("out_no_case", "out_judgment") if "out_no_case" in g else ("out_acquittal", "out_conviction")
                 CHK.eq(t, f"{where(sec)} {y}: out_total = {a} + {b}", ssum([g[a], g[b]]), g["out_total"])
-                CHK.eq(t, f"{where(sec)} {y}: pending_end = TOTAUX - out_total",
-                       ssum([g["TOTAUX"], -g["out_total"]]), g["pending_end"])
+                if "TOTAUX" in g:
+                    CHK.eq(t, f"{where(sec)} {y}: pending_end = TOTAUX - out_total",
+                           ssum([g["TOTAUX"], -g["out_total"]]), g["pending_end"])
         ys = sec["cols"]
-        for a, b in zip(ys, ys[1:]):
-            CHK.eq(t, f"{where(sec)} pending_end {a} = pending_start {b}",
-                   v_(sec, "pending_end", a), v_(sec, "pending_start", b))
+        if any(r["label"] == "pending_end" for r in sec["rows"]) and any(r["label"] == "pending_start" for r in sec["rows"]):
+            for a, b in zip(ys, ys[1:]):
+                CHK.eq(t, f"{where(sec)} pending_end {a} = pending_start {b}",
+                       v_(sec, "pending_end", a), v_(sec, "pending_start", b))
     elif t in ("tn_appeals_civil", "tn_appeals_correctional"):
         check_row(CHK, t, sec, "total_to_judge", ["pending_start", "entered"])
         check_row(CHK, t, sec, "out_total", ["confirmed", "partly_reversed", "fully_reversed", "struck_off"])
@@ -260,8 +263,9 @@ def run_checks(sec):
                                                    -c[f"{y}:convicted"].value, -c[f"{y}:acquitted"].value]),
                            c[f"{y}:pending_end"].value)
             for a, b in zip(ys, ys[1:]):
-                CHK.eq(t, f"{where(sec)} {r['label']}: pending_end {a} = pending_start {b}",
-                       r["cells"][f"{a}:pending_end"].value, r["cells"][f"{b}:pending_start"].value)
+                if f"{a}:pending_end" in c and f"{b}:pending_start" in c:
+                    CHK.eq(t, f"{where(sec)} {r['label']}: pending_end {a} = pending_start {b}",
+                           c[f"{a}:pending_end"].value, c[f"{b}:pending_start"].value)
     elif t == "tn_caids":
         check_col_totals(CHK, t, sec, total=lambda l: is_total(l) or l.startswith("A reporter"))
     elif t == "tn_parquets":
@@ -600,12 +604,14 @@ def hs_parse_schedule(text):
     days = sorted({m for m in HS_WD if _re.search(rf"\b{m}s?\b", text, _re.IGNORECASE)})
     if len(days) > 1:
         return ";".join(HS_WD[d] for d in days), ";".join(days), None, "multiple", "week", None, "not_applicable"
-    if _re.search(r"\bde chaque mois\b", text, _re.IGNORECASE):
+    if not days and _re.search(r"\bde chaque mois\b", text, _re.IGNORECASE):
         return None, None, None, "monthly", "month", 1, ""
     if len(days) != 1:
+        if not days:
+            return None, None, None, None, None, None, "not_applicable"
         raise ValueError(f"hearing schedule: no single weekday in {text!r}")
     wd = days[0]
-    if _re.match(r"(Tous les|Chaque)\b", text, _re.IGNORECASE):
+    if _re.search(r"\b(Tous les|Chaque)\b", text, _re.IGNORECASE):
         return HS_WD[wd], wd, None, "weekly", "week", 1, ""
     ords = _re.findall(r"\b(1er|2e|3e|4e|dernier)\b", text)
     if not ords:
@@ -620,25 +626,44 @@ def hs_rows(hsecs):
     rows, nchk, fails = [], 0, []
     for s in hsecs:
         for r in s["rows"]:
-            if "text" not in r or len(r["text"]) != 5:
+            if "text" not in r:
                 raise ValueError(f"hearing schedule row {r!r} ({s['ed']} f{s['view']})")
-            kind, loc, per, sched, matter = r["text"]
-            if not sched and per and per not in HS_PERIODICITY:
-                sched, per = per, ""
-            if kind not in ("regular", "itinerant"):
-                raise ValueError(f"hearing kind {kind!r}")
-            wd, wdfr, weeks, freq, period, value, flag = hs_parse_schedule(sched)
-            if per:
-                nchk += 1
-                if HS_PERIODICITY[per] != value:
-                    fails.append(f"{s['ed']} f{s['view']} {r['label']} {loc}: {per} but {value} days printed")
-            rows.append({"census": s["ed"], "table_id": "hearing_schedule", "gallica_ark": s["ark"],
-                         "source_page": s["page"], "gallica_view": s["view"], "year": int(s["ed"][3:]),
-                         "court": s["court"], "court_fr": HS_COURT_FR[s["court"]], "section_fr": s["section_fr"],
-                         "justice_of_peace": r["label"], "hearing_kind": kind, "locality": loc or None,
-                         "matter_fr": matter or None, "periodicity_fr": per or None, "schedule_fr": sched or None,
-                         "weekday": wd, "weekday_fr": wdfr, "weeks_of_month": weeks, "frequency": freq,
-                         "period": period, "value": value, "flag": flag})
+            if len(r["text"]) == 3:
+                if s["court"] == "Tunis":
+                    loc, per, sched = r["text"]
+                    items = [("itinerant", "" if loc == HS_NONE else loc, "" if per in ("0", "-") else per,
+                              HS_NONE if loc == HS_NONE else sched, "")]
+                else:
+                    reg_txt, iloc, isched = r["text"]
+                    items = [("regular", "", "", cl.strip(), "") for cl in reg_txt.split(" - ") if cl.strip()]
+                    if iloc == HS_NONE:
+                        items.append(("itinerant", "", "", HS_NONE, ""))
+                    else:
+                        locs = [x.strip() for x in iloc.split(",")]
+                        scheds = [x.strip() for x in isched.split(",")]
+                        for lc, sc in zip(locs, scheds):
+                            items.append(("itinerant", lc, "", sc, ""))
+            elif len(r["text"]) == 5:
+                items = [tuple(r["text"])]
+            else:
+                raise ValueError(f"hearing schedule row {r!r} ({s['ed']} f{s['view']})")
+            for kind, loc, per, sched, matter in items:
+                if not sched and per and per not in HS_PERIODICITY:
+                    sched, per = per, ""
+                if kind not in ("regular", "itinerant"):
+                    raise ValueError(f"hearing kind {kind!r}")
+                wd, wdfr, weeks, freq, period, value, flag = hs_parse_schedule(sched)
+                if per:
+                    nchk += 1
+                    if HS_PERIODICITY[per] != value:
+                        fails.append(f"{s['ed']} f{s['view']} {r['label']} {loc}: {per} but {value} days printed")
+                rows.append({"census": s["ed"], "table_id": "hearing_schedule", "gallica_ark": s["ark"],
+                             "source_page": s["page"], "gallica_view": s["view"], "year": int(s["ed"][3:]),
+                             "court": s["court"], "court_fr": HS_COURT_FR[s["court"]], "section_fr": s["section_fr"],
+                             "justice_of_peace": r["label"], "hearing_kind": kind, "locality": loc or None,
+                             "matter_fr": matter or None, "periodicity_fr": per or None, "schedule_fr": sched or None,
+                             "weekday": wd, "weekday_fr": wdfr, "weeks_of_month": weeks, "frequency": freq,
+                             "period": period, "value": value, "flag": flag})
     return rows, nchk, fails
 
 
@@ -735,11 +760,20 @@ HS_RESULT = {}
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1919":
+        if ed < "sgt1915":
             continue
         p = TR / f"justice_{ed}.txt"
         if p.exists():
-            secs += parse(p, ed)
+            for s in parse(p, ed):
+                if s["table"] == "tn_ouzara_appeal":
+                    s["table"] = "tn_appeals_civil" if s.get("matter") == "civil" else "tn_appeals_correctional"
+                    cmap = {"total": "total_to_judge", "partial_rev": "partly_reversed",
+                            "total_rev": "fully_reversed", "total_out": "out_total"}
+                    s["cols"] = [cmap.get(c, c) for c in s["cols"]]
+                    for r in s["rows"]:
+                        if "cells" in r:
+                            r["cells"] = {cmap.get(k, k): v for k, v in r["cells"].items()}
+                secs.append(s)
     hsecs = [s for s in secs if s["table"] == "hearing_schedule"]
     secs = [s for s in secs if s["table"] != "hearing_schedule"]
     HS_RESULT.clear()

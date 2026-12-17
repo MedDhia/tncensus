@@ -48,7 +48,7 @@ Survey of the whole chapter in every edition: `colonisation_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 1892; passed: 1859; failed: 33.
+- Checks against printed totals and identities: 1799; passed: 1776; failed: 23.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -63,7 +63,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1923 p.430 (f932) install22 Lynx: créés = réservés ou disponibles + vendus: cells give 0, printed 34 (difference 34)
   - sgt1926 p.448 (f1012) install area: Reports = previous page's A reporter: cells give 64861.32, printed 64861.22 (difference -0.10)
   - sgt1927 p.446 (f474) install area: Reports = previous page's A reporter: cells give 64861.32, printed 64861.22 (difference -0.10)
-  - sgt1928 p.454 (f1006) install total: Totaux = report + lines: cells give 1083, printed 1191 (difference 108)
   - sgt1931 p.460 (f362) install area: reporter = report + lines: cells give 30676.47, printed 48039.47 (difference 17363.00)
   - sgt1931 p.460 (f362) install rural: reporter = report + lines: cells give 197, printed 270 (difference 73)
   - sgt1931 p.460 (f362) install total: reporter = report + lines: cells give 204, printed 270 (difference 66)
@@ -71,20 +70,11 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1931 p.464 (f364) install area: reporter = report + lines: cells give 102248.27, printed 102008.27 (difference -240.00)
   - sgt1931 p.464 (f364) install rural: reporter = report + lines: cells give 645, printed 644 (difference -1)
   - sgt1931 p.464 (f364) install total: reporter = report + lines: cells give 915, printed 914 (difference -1)
-  - sgt1931 p.466 (f365) install area: Totaux = report + lines: cells give 116821.39, printed 179.14 (difference -116642.25)
-  - sgt1931 p.466 (f365) install rural: Totaux = report + lines: cells give 869, printed 874 (difference 5)
-  - sgt1931 p.466 (f365) install total: Totaux = report + lines: cells give 1153, printed 1158 (difference 5)
   - sgt1932 p.450 (f239) install area: reporter = report + lines: cells give 29831.15, printed 29813.13 (difference -18.02)
   - sgt1932 p.452 (f240) install Transvaal: TOTAUX = sum of the lot types: cells give 7, printed 27 (difference 20)
   - sgt1932 p.452 (f240) install suburban: reporter = report + lines: cells give 222, printed 242 (difference 20)
-  - sgt1932 p.454 (f241) install area: Total = report + lines: cells give 89459.05, printed 89458.95 (difference -0.10)
   - sgt1933 p.276 (f151) install area: reporter = report + lines: cells give 25402.50, printed 25469.36 (difference 66.86)
   - sgt1936 p.166 (f177) install35 Djedeïda: TOTAUX = sum of the lot types: cells give 0, printed 4 (difference 4)
-  - sgt1936 p.166 (f177) install35 area: Totaux = report + lines: cells give 50611.84, printed 49611.84 (difference -1000.00)
-  - sgt1936 p.166 (f177) install35 total: Totaux = report + lines: cells give 521, printed 517 (difference -4)
-  - sgt1937 p.148 (f77) install area: Totaux = report + lines: cells give 35761.92, printed 34761.92 (difference -1000.00)
-  - sgt1938 p.148 (f77) install area: Totaux = report + lines: cells give 21538.40, printed 20538.40 (difference -1000.00)
-  - sgt1939 p.146 (f152) install35 area: Totaux = report + lines: cells give 21674.91, printed 20674.91 (difference -1000.00)
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 

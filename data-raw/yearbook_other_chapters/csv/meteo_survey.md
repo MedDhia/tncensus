@@ -47,10 +47,10 @@ Common columns: census, table_id, gallica_ark, source_page, gallica_view, year, 
 
 | CSV | editions | rows | checks | failed |
 |---|---|---|---|---|
-| `meteo_rainfall_season` | sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932 | 13076 | 2281 | 114 |
-| `meteo_rainfall_monthly` | sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936 | 57348 | 3444 | 322 |
-| `meteo_rain_days` | sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936 | 57348 | 3359 | 132 |
-| `meteo_climate` | sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1937, sgt1938 | 10749 | 2001 | 95 |
+| `meteo_rainfall_season` | sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932 | 14270 | 2836 | 286 |
+| `meteo_rainfall_monthly` | sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936 | 63852 | 3840 | 408 |
+| `meteo_rain_days` | sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936 | 63852 | 3744 | 165 |
+| `meteo_climate` | sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1937, sgt1938 | 13072 | 2475 | 139 |
 | `meteo_means` | sgt1923, sgt1924, sgt1925, sgt1927, sgt1930 | 4766 | 1526 | 88 |
 | `meteo_temperature_means` | sgt1922, sgt1926 | 2200 | 2798 | 27 |
 | `meteo_humidity_means` | sgt1928 | 1581 | 1507 | 3 |

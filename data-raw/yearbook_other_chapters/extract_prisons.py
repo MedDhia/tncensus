@@ -156,7 +156,7 @@ def write_survey():
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1919":
+        if ed < "sgt1915":
             continue
         p = TR / f"prisons_{ed}.txt"
         if p.exists():
@@ -221,11 +221,16 @@ def build(write=True):
 # (select_latest). Printed total lines and total columns are used for the checks only.
 
 NAT = {  # nationality line label as printed -> code
-    "Français": "french", "— (Algériens)": "algerian", "Algériens": "algerian", "Italiens": "italian",
-    "Anglais (Maltais)": "maltese", "Anglo-Maltais": "maltese", "Maltais": "maltese", "Grecs": "greek",
-    "Espagnols": "spanish", "Serbes": "serbian", "Russes": "russian", "Orientaux": "oriental", "Danois": "danish", "Autres européens": "other_european",
+    "Français": "french", "Français (Algériens)": "algerian", "— (Algériens)": "algerian", "Algériens": "algerian",
+    "Algériens (arabes)": "algerian", "Italiens": "italian",
+    "Anglais (Maltais)": "maltese", "Anglais-Maltais": "maltese", "Anglo-Maltais": "maltese", "Maltais": "maltese", "Grecs": "greek",
+    "Espagnols": "spanish", "Serbes": "serbian", "Russes": "russian", "Orientaux": "oriental", "Danois": "danish",
+    "Autrichiens": "austrian", "Allemands": "german", "Egyptiens": "egyptian", "Soudanais": "sudanese", "Autres européens": "other_european",
     "Musulmans (sujet musulmans)": "tunisian_muslim", "Israélites (sujet musulmans)": "tunisian_jewish",
     "Musulmans (sujets musulmans)": "tunisian_muslim", "Israélites (sujets musulmans)": "tunisian_jewish",
+    "Sujets tunisiens (musulmans)": "tunisian_muslim", "Sujets tunisiens (israélites)": "tunisian_jewish",
+    "Tunisiens (musulmans)": "tunisian_muslim", "Tunisiens (israélites)": "tunisian_jewish",
+    "Sujets Musulmans": "tunisian_muslim", "Israélites": "tunisian_jewish",
     "Tunisiens musulmans": "tunisian_muslim", "Tunisiens israélites": "tunisian_jewish",
     "Tunisiens Musulmans": "tunisian_muslim", "Tunisiens Israélites": "tunisian_jewish",
     "Tripolitains": "tripolitanian", "Marocains": "moroccan", "Divers": "other",
@@ -365,7 +370,8 @@ def chk_condemned(chk, topic, sec):
     check_row(chk, topic, sec, "total", AGE_COLS)
     if has_age_total:
         check_row(chk, topic, sec, "age_total", AGE_COLS)
-    check_row(chk, topic, sec, "total", ["male", "female"])
+    if "male" in sec["cols"]:
+        check_row(chk, topic, sec, "total", ["male", "female"])
     check_row(chk, topic, sec, "total", ["first_offender", "recidivist"])
     check_col_totals(chk, topic, sec)
 
@@ -376,6 +382,8 @@ def cells_condemned(sec):
         if is_total(r["label"]):
             continue
         for col, (bd, fr) in CONDEMNED_COLS.items():
+            if col not in r["cells"]:
+                continue
             c = r["cells"][col]
             out.append(dict(base(sec), nationality=NAT[r["label"]], nationality_fr=r["label"], breakdown=bd,
                             category=col, category_fr=fr, value=c.value, flag=c.flag, _row=r["label"], _col=col))
@@ -522,6 +530,20 @@ WORK = {  # column code -> printed heading path (the codes are per heading; seve
     "alfa_scourtins": f"{MIX} : Alfa et scourtins",
     "mines": f"{MIX} : Mines",
     "usines_minerais_phosphates": f"{MIX} : Usines, minerais et phosphates",
+    # sgt1915-1918
+    "voirie_mun": f"{MIX} : Voirie municipale",
+    "trav_pub": f"{MIX} : Travaux publics",
+    "jardinage": f"{MIX} : Jardinage",
+    "agric_rabta": f"{MIX} : Agriculture et Rabta",
+    "ile_zembra": f"{MIX} : Île de Zembra",
+    "criquets": f"{MIX} : Criquets",
+    "alfa": f"{MIX} : Alfa",
+    "douane": f"{MIX} : Douane",
+    "minerais_phosphates": f"{MIX} : Minerais et phosphates",
+    "alfa_balais": f"{MIX} : Alfa et balais",
+    "marine": f"{MIX} : Marine",
+    "balais": f"{MIX} : Balais",
+    "divers": f"{MIX} : Divers",
     # sgt1925
     "emp_agricultural": f"{EMP} : Chantiers agricoles",
     "emp_salines": f"{EMP} : Salines",
@@ -860,7 +882,8 @@ DEST = {  # destination as printed -> code
     "Prisons algériennes": "algerian_prisons", "Maisons centrales": "central_prisons",
     "Maison centrale d'Algérie": "central_prison_algeria", "Maisons centrales (Algérie)": "central_prisons_algeria",
     "Maisons centrales et correction (Algérie)": "central_correction_algeria",
-    "Maison d'arrêt": "remand_prison", "Maison d'arrêt Alger": "algiers_remand_prison", "Marseille": "marseille", "L'Harrach": "el_harrach",
+    "Maison d'arrêt": "remand_prison", "Maison d'arrêt Alger": "algiers_remand_prison", "Marseille": "marseille", "L'Harrach": "el_harrach", "Bône": "bone", "Lambessa": "lambessa", "Alger": "algiers", "Guelma": "guelma",
+    "Mandats d'arrêt des autorités judiciaires françaises ou algériennes": "french_algerian_judicial_remand",
     "Dépôts de forçats Algérie": "convict_depots_algeria", "Dépôts de forçats Tunisie": "convict_depots_tunisia",
     "Frontière algérienne": "algerian_border", "Maison de correction": "correction_house",
     "Maisons de correction": "correction_houses", "Maisons de correction (Tunisie)": "correction_houses_tunisia",
@@ -908,8 +931,10 @@ def transfers_vs_movement(tables):
 
 # ----------------------------------------------------------------- décès par prison et par maladie
 def _heads(sec):
-    hs = [h.strip() for h in sec["heads"].split(";")]
     cs = [c for c in sec["cols"] if c != "total"]
+    if "heads" not in sec:
+        return {c: c.replace("_", " ").capitalize() for c in cs}
+    hs = [h.strip() for h in sec["heads"].split(";")]
     if len(hs) != len(cs):
         raise ValueError(f"{where(sec)}: {len(hs)} headings for {len(cs)} disease columns")
     return dict(zip(cs, hs))

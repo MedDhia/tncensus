@@ -35,6 +35,7 @@ TR = HERE / "transcribed"
 OUT = HERE / "csv"
 
 EDITIONS = {
+    "sgt1915": "bc6p06xjjwk", "sgt1916": "bc6p06xk9vb", "sgt1917": "bc6p06xm9zn", "sgt1918": "bc6p06xkhhr",
     "sgt1919": "bc6p06x1hp2", "sgt1920": "bc6p06xn9c2", "sgt1921": "bc6p06x1hnq",
     "sgt1922": "bpt6k9105649x", "sgt1923": "bpt6k9105649x", "sgt1924": "bpt6k9105649x",
     "sgt1925": "bpt6k9105650k", "sgt1926": "bpt6k9105650k", "sgt1927": "bpt6k91056510",
@@ -49,10 +50,50 @@ ORDER = list(EDITIONS)
 # ----------------------------------------------------------------- parsing
 
 def num(s):
-    if s in (".", "x"):
+    if s in (".", "x", "-") or "?" in s:
         return None
     v = float(s)
     return int(v) if re.fullmatch(r"-?\d+", s) else v
+
+
+NAT_COLS = ['french', 'tunisian_muslim', 'tunisian_jewish', 'italian', 'anglo_maltese', 'other', 'total']
+MOV_COLS = ['adm_m', 'adm_f', 'adm_c', 'adm_t', 'rec_m', 'rec_f', 'rec_c', 'rec_t', 'dth_m', 'dth_f', 'dth_c', 'dth_t']
+DEFAULT_COLS = {
+    'civil_movements': MOV_COLS,
+    'rabta_movements': MOV_COLS,
+    'sadiki_movements': MOV_COLS + ['stillborn'],
+    'civil_births': ['boys', 'girls', 'total'],
+    'sadiki_consultations': ['consultations_and_dressings', 'operations'],
+    'rabta_diseases': NAT_COLS,
+    'rabta_months': NAT_COLS,
+    'tunis_month_nationality': NAT_COLS,
+    'tunis_cause_nationality': NAT_COLS,
+    'tunis_natality_mortality': NAT_COLS,
+    'interior': ['beds', 'eur_m', 'eur_f', 'eur_c', 'eur_t', 'ind_m', 'ind_f', 'ind_c', 'ind_t',
+                 'patient_days', 'cost_per_day', 'deu_m', 'deu_f', 'deu_c', 'deu_t',
+                 'din_m', 'din_f', 'din_c', 'din_t', 'consultations'],
+}
+NATALITY_CODE = {
+    'Nombre de décès': 'deaths', 'Morts-nés': 'stillbirths', 'Non résidents': 'non_residents',
+    'Mortalité rectifiée': 'deaths_corrected', 'Naissances déclarées': 'births',
+    'Différence entre naissances et décès': 'births_minus_deaths',
+    'Population approximative': 'population', 'Mortalité par 1.000 habitants': 'mortality_per_1000',
+}
+POP_CODE = {
+    'journées de malades': 'patient_days',
+    'journées de malades payants': 'patient_days_paying',
+    'journées de malades non indigents': 'patient_days_paying',
+    'journées de malades administrations': 'patient_days_administrations',
+    'journées de malades accidents de travail': 'patient_days_work_accidents',
+    'journées de malades blessés militaires': 'patient_days_wounded_soldiers',
+    'journées de malades indigents': 'patient_days_indigent',
+    "nombre d'admissions": 'admissions',
+    'effectif moyen journalier': 'mean_daily_patients',
+    'durée moyenne de séjour par malade': 'mean_stay_days',
+    'durée moyenne du séjour par malade': 'mean_stay_days',
+    'journées du personnel nourri': 'staff_days_fed',
+    'journées du personnel non nourri': 'staff_days_not_fed',
+}
 
 
 def parse(ed):
@@ -71,7 +112,16 @@ def parse(ed):
             cur["view"] = int(cur["view"])
             cur["page"] = int(cur["page"]) if cur.get("page", "").isdigit() else ""
             if "years" in cur:
-                cur["years"] = [int(y) for y in cur["years"].split()]
+                ys = []
+                for y in re.split(r"[,\s]+", cur["years"].strip()):
+                    if not y:
+                        continue
+                    if "-" in y:
+                        a, b = map(int, y.split("-"))
+                        ys.extend(range(a, b + 1))
+                    else:
+                        ys.append(int(y))
+                cur["years"] = ys
             if "year" in cur:
                 cur["year"] = int(cur["year"])
             secs.append(cur)
@@ -80,16 +130,35 @@ def parse(ed):
             c = line[5:].strip()
             cur["cols"] = [x.strip() for x in c.split(";")] if ";" in c else c.split()
             continue
-        label, vals = line.rsplit("|", 1)
-        label = label.strip()
-        code = None
-        if " ; " in label:
-            code, label = [x.strip() for x in label.split(" ; ", 1)]
-        raw = vals.split()
+        if "|" in line:
+            label, vals = line.rsplit("|", 1)
+            label = label.strip()
+            code = None
+            if " ; " in label:
+                code, label = [x.strip() for x in label.split(" ; ", 1)]
+            raw = vals.split()
+        else:
+            parts = [x.strip() for x in line.split(";")]
+            if cur["cols"] and len(parts) == len(cur["cols"]) + 2:
+                code, label, raw = parts[0], parts[1], parts[2:]
+            else:
+                code, label, raw = None, parts[0], parts[1:]
+        if cur["table"] == "tunis_natality_mortality" and code is None:
+            code = NATALITY_CODE.get(label)
+        elif cur["table"].endswith("_population") and code is None:
+            code = POP_CODE.get(label.lower())
         vals = [num(x) for x in raw]
         if cur["cols"] and len(vals) != len(cur["cols"]):
             raise ValueError(f"{ed} {cur['table']} row {label!r}: {len(vals)} values, {len(cur['cols'])} cols")
         cur["rows"].append({"label": label, "code": code, "v": vals, "raw": raw})
+    for sec in secs:
+        if sec["cols"] is None:
+            if sec["table"] in DEFAULT_COLS:
+                sec["cols"] = DEFAULT_COLS[sec["table"]]
+            elif sec["table"] == "tunis_month_cause":
+                cn = next((s for s in secs if s["table"] == "tunis_cause_nationality"), None)
+                if cn:
+                    sec["cols"] = [r["label"] for r in cn["rows"]]
     return secs
 
 
@@ -535,9 +604,19 @@ def ex_movements(all_secs, table):
     S = Series(table)
     for sec in secs_of(all_secs, table):
         cols = sec["cols"]
+        by_yr = {}
         for r in sec["rows"]:
-            year = int(r["label"])
-            d = dict(zip(cols, zip(r["v"], r["raw"])))
+            yr = int(r["label"].split()[0])
+            if yr not in by_yr:
+                by_yr[yr] = (list(r["v"]), list(r["raw"]))
+            else:
+                pv, pr = by_yr[yr]
+                for i, (nv, nr) in enumerate(zip(r["v"], r["raw"])):
+                    if nv is not None:
+                        pv[i] = (pv[i] or 0) + nv
+                        pr[i] = str(pv[i])
+        for year, (rv, rraw) in by_yr.items():
+            d = dict(zip(cols, zip(rv, rraw)))
             for c, (v, raw) in d.items():
                 if raw == ".":
                     continue
@@ -581,9 +660,19 @@ def ex_consultations(all_secs, table):
     S = Series(table)
     for sec in secs_of(all_secs, table):
         cols = sec["cols"]
+        by_yr = {}
         for r in sec["rows"]:
-            year = int(r["label"])
-            d = dict(zip(cols, zip(r["v"], r["raw"])))
+            yr = int(r["label"].split()[0])
+            if yr not in by_yr:
+                by_yr[yr] = (list(r["v"]), list(r["raw"]))
+            else:
+                pv, pr = by_yr[yr]
+                for i, (nv, nr) in enumerate(zip(r["v"], r["raw"])):
+                    if nv is not None:
+                        pv[i] = (pv[i] or 0) + nv
+                        pr[i] = str(pv[i])
+        for year, (rv, rraw) in by_yr.items():
+            d = dict(zip(cols, zip(rv, rraw)))
             parts = [c for c in cols if c not in ("total", "operations", "consultations_and_dressings")]
             for c, (v, raw) in d.items():
                 if raw == ".":

@@ -2,13 +2,13 @@
 
 *Forests: forest products sold, by adjudication or private sale (wood, tan bark, pit props, poles, cork).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Agriculture*, editions sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 204, f113; sgt1920 (`bc6p06xn9c2`): p. 210, f117; sgt1921 (`bc6p06x1hnq`): p. 230, f125; sgt1922 (`bpt6k9105649x`): p. 230, f254; sgt1923 (`bpt6k9105649x`): p. 242, f744; sgt1924 (`bpt6k9105649x`): p. 256, f1246; sgt1925 (`bpt6k9105650k`): p. 284, f308; sgt1926 (`bpt6k9105650k`): p. 254, f818; sgt1927 (`bpt6k91056510`): p. 253, f281; sgt1928 (`bpt6k91056510`): p. 253, f805; sgt1929 (`bpt6k9105652d`): p. 255, f283; sgt1930 (`bpt6k9105652d`): p. 259, f817; sgt1931 (`bc6p06z32h3`): p. 265, f230; sgt1932 (`bc6p06xpg03`): p. 259, f143; sgt1933 (`bc6p06xpt1j`): p. 142, f84; sgt1934 (`bc6p06xk6pp`): p. 138, f82; sgt1935 (`bpt6k9105653t`): p. 133, f153; sgt1936 (`bpt6k91056547`): p. 104, f115; sgt1937 (`bc6p06xjj40`): p. 106, f56; sgt1938 (`bc6p06xkf8q`): p. 106, f56; sgt1939 (`bpt6k9105739w`): p. 108, f114.
+Pages and views of the stored values: sgt1916 (`bc6p06xk9vb`): p. 164, f94; sgt1917 (`bc6p06xm9zn`): p. 166, f94; sgt1918 (`bc6p06xkhhr`): p. 180, f101; sgt1919 (`bc6p06x1hp2`): p. 204, f113; sgt1920 (`bc6p06xn9c2`): p. 210, f117; sgt1921 (`bc6p06x1hnq`): p. 230, f125; sgt1922 (`bpt6k9105649x`): p. 230, f254; sgt1923 (`bpt6k9105649x`): p. 242, f744; sgt1924 (`bpt6k9105649x`): p. 256, f1246; sgt1925 (`bpt6k9105650k`): p. 284, f308; sgt1926 (`bpt6k9105650k`): p. 254, f818; sgt1927 (`bpt6k91056510`): p. 253, f281; sgt1928 (`bpt6k91056510`): p. 253, f805; sgt1929 (`bpt6k9105652d`): p. 255, f283; sgt1930 (`bpt6k9105652d`): p. 259, f817; sgt1931 (`bc6p06z32h3`): p. 265, f230; sgt1932 (`bc6p06xpg03`): p. 259, f143; sgt1933 (`bc6p06xpt1j`): p. 142, f84; sgt1934 (`bc6p06xk6pp`): p. 138, f82; sgt1935 (`bpt6k9105653t`): p. 133, f153; sgt1936 (`bpt6k91056547`): p. 104, f115; sgt1937 (`bc6p06xjj40`): p. 106, f56; sgt1938 (`bc6p06xkf8q`): p. 106, f56; sgt1939 (`bpt6k9105739w`): p. 108, f114.
 
 Transcriptions: `../transcribed/agriculture_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_agriculture.py build`.
 
-Rows: 743. Years: 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
+Rows: 893. Years: 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Units: cubic metres, steres, quintals, linear metres, count (`unit`); value_type: quantity.
 
@@ -43,7 +43,7 @@ Survey of the whole chapter in every edition: `agriculture_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 89; passed: 88; failed: 1.
+- Checks against printed totals and identities: 94; passed: 93; failed: 1.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
@@ -51,10 +51,14 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 - Overlapping printings: 0 cell comparisons with other editions printing the same cell; 0 differences.
 
-- Flagged cells: none.
+- Flagged cells: not_applicable: 3.
+
+  - sgt1916 p.164 1916 7 / industrial_wood / cubic_metres = NA (not_applicable)
+  - sgt1917 p.166 1917 9 / industrial_wood / cubic_metres = NA (not_applicable)
+  - sgt1918 p.180 1918 7 / industrial_wood / cubic_metres = NA (not_applicable)
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (21 printings): sgt1919 f113, sgt1920 f117, sgt1921 f125, sgt1922 f254, sgt1923 f744, sgt1924 f1246, sgt1925 f308, sgt1926 f818, sgt1927 f281, sgt1928 f805, sgt1929 f283, sgt1930 f817, sgt1931 f230, sgt1932 f143, sgt1933 f84, sgt1934 f82, sgt1935 f153, sgt1936 f115, sgt1937 f56, sgt1938 f56, sgt1939 f114.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (0 printings): none.
+- Read cell by cell on the page images (22 printings): sgt1918 f101, sgt1919 f113, sgt1920 f117, sgt1921 f125, sgt1922 f254, sgt1923 f744, sgt1924 f1246, sgt1925 f308, sgt1926 f818, sgt1927 f281, sgt1928 f805, sgt1929 f283, sgt1930 f817, sgt1931 f230, sgt1932 f143, sgt1933 f84, sgt1934 f82, sgt1935 f153, sgt1936 f115, sgt1937 f56, sgt1938 f56, sgt1939 f114.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (3 printings): sgt1915 f93, sgt1916 f94, sgt1917 f94.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

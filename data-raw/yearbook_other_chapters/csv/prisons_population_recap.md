@@ -2,13 +2,13 @@
 
 *Prison population: yearly summary.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Établissements pénitentiaires*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Établissements pénitentiaires*, editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1934, sgt1935, sgt1936, sgt1937, sgt1938, sgt1939. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 78, f50; sgt1920 (`bc6p06xn9c2`): p. 78, f51; sgt1921 (`bc6p06x1hnq`): p. 78, f50; sgt1922 (`bpt6k9105649x`): p. 78, f102; sgt1923 (`bpt6k9105649x`): p. 84, f586; sgt1924 (`bpt6k9105649x`): p. 86, f1076; sgt1925 (`bpt6k9105650k`): p. 88, f112; sgt1926 (`bpt6k9105650k`): p. 99, f663; sgt1927 (`bpt6k91056510`): p. 101, f125; sgt1928 (`bpt6k91056510`): p. 97, f649; sgt1929 (`bpt6k9105652d`): p. 99, f127; sgt1930 (`bpt6k9105652d`): p. 103, f661; sgt1931 (`bc6p06z32h3`): p. 109, f111; sgt1934 (`bc6p06xk6pp`): p. 75, f50; sgt1935 (`bpt6k9105653t`): p. 69, f89; sgt1936 (`bpt6k91056547`): p. 50, f61; sgt1937 (`bc6p06xjj40`): p. 50, f28; sgt1938 (`bc6p06xkf8q`): p. 48, f27; sgt1939 (`bpt6k9105739w`): p. 50, f56.
+Pages and views of the stored values: sgt1915 (`bc6p06xjjwk`): p. 69, f45; sgt1916 (`bc6p06xk9vb`): p. 69, f46; sgt1917 (`bc6p06xm9zn`): p. 73, f48; sgt1918 (`bc6p06xkhhr`): p. 78, f50; sgt1919 (`bc6p06x1hp2`): p. 78, f50; sgt1920 (`bc6p06xn9c2`): p. 78, f51; sgt1921 (`bc6p06x1hnq`): p. 78, f50; sgt1922 (`bpt6k9105649x`): p. 78, f102; sgt1923 (`bpt6k9105649x`): p. 84, f586; sgt1924 (`bpt6k9105649x`): p. 86, f1076; sgt1925 (`bpt6k9105650k`): p. 88, f112; sgt1926 (`bpt6k9105650k`): p. 99, f663; sgt1927 (`bpt6k91056510`): p. 101, f125; sgt1928 (`bpt6k91056510`): p. 97, f649; sgt1929 (`bpt6k9105652d`): p. 99, f127; sgt1930 (`bpt6k9105652d`): p. 103, f661; sgt1931 (`bc6p06z32h3`): p. 109, f111; sgt1934 (`bc6p06xk6pp`): p. 75, f50; sgt1935 (`bpt6k9105653t`): p. 69, f89; sgt1936 (`bpt6k91056547`): p. 50, f61; sgt1937 (`bc6p06xjj40`): p. 50, f28; sgt1938 (`bc6p06xkf8q`): p. 48, f27; sgt1939 (`bpt6k9105739w`): p. 50, f56.
 
 Transcriptions: `../transcribed/prisons_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_prisons.py build`.
 
-Rows: 180. Years: 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
+Rows: 204. Years: 1906, 1907, 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939.
 
 Unit: persons (population figures and average), entries / releases (count), days of detention.
 
@@ -39,10 +39,54 @@ Survey of the whole chapter in every edition: `prisons_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 295; passed: 205; failed: 90.
+- Checks against printed totals and identities: 411; passed: 277; failed: 134.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1915 p.69 (f45) recap 1908: average = detention days / 366 (to 1): cells give 2189, printed 2195 (difference 6)
+  - sgt1915 p.69 (f45) recap 1912: end = start + entries - exits: cells give 2920, printed 2720 (difference -200)
+  - sgt1915 p.69 (f45) recap 1912: average = detention days / 366 (to 1): cells give 2577, printed 2585 (difference 8)
+  - sgt1915 p.69 (f45) recap start 1913 = end 1912: cells give 2720, printed 2801 (difference 81)
+  - sgt1915 p.69 (f45) recap 1913: end = start + entries - exits: cells give 2824, printed 2724 (difference -100)
+  - sgt1915 p.69 (f45) recap 1913: average = detention days / 365 (to 1): cells give 2508, printed 2510 (difference 2)
+  - sgt1915 p.69 (f45) recap start 1914 = end 1913: cells give 2724, printed 2726 (difference 2)
+  - sgt1915 p.69 (f45) recap 1914: end = start + entries - exits: cells give 3263, printed 3147 (difference -116)
+  - sgt1915 p.69 (f45) recap 1914: average = detention days / 365 (to 1): cells give 2782, printed 2773 (difference -9)
+  - sgt1915 p.69 (f45) recap 1915: end = start + entries - exits: cells give 3082, printed 2874 (difference -208)
+  - sgt1915 p.69 (f45) recap 1915: average = detention days / 365 (to 1): cells give 2992, printed 2969 (difference -23)
+  - sgt1916 p.69 (f46) recap 1908: average = detention days / 366 (to 1): cells give 2189, printed 2195 (difference 6)
+  - sgt1916 p.69 (f46) recap 1912: end = start + entries - exits: cells give 2920, printed 2720 (difference -200)
+  - sgt1916 p.69 (f46) recap 1912: average = detention days / 366 (to 1): cells give 2577, printed 2585 (difference 8)
+  - sgt1916 p.69 (f46) recap start 1913 = end 1912: cells give 2720, printed 2801 (difference 81)
+  - sgt1916 p.69 (f46) recap 1913: end = start + entries - exits: cells give 2824, printed 2724 (difference -100)
+  - sgt1916 p.69 (f46) recap 1913: average = detention days / 365 (to 1): cells give 2508, printed 2510 (difference 2)
+  - sgt1916 p.69 (f46) recap start 1914 = end 1913: cells give 2724, printed 2726 (difference 2)
+  - sgt1916 p.69 (f46) recap 1914: end = start + entries - exits: cells give 3263, printed 3147 (difference -116)
+  - sgt1916 p.69 (f46) recap 1914: average = detention days / 365 (to 1): cells give 2782, printed 2773 (difference -9)
+  - sgt1916 p.69 (f46) recap 1915: end = start + entries - exits: cells give 2782, printed 2874 (difference 92)
+  - sgt1916 p.69 (f46) recap 1915: average = detention days / 365 (to 1): cells give 2992, printed 2969 (difference -23)
+  - sgt1917 p.73 (f48) recap 1908: average = detention days / 366 (to 1): cells give 2189, printed 2195 (difference 6)
+  - sgt1917 p.73 (f48) recap 1912: end = start + entries - exits: cells give 2920, printed 2720 (difference -200)
+  - sgt1917 p.73 (f48) recap 1912: average = detention days / 366 (to 1): cells give 2577, printed 2585 (difference 8)
+  - sgt1917 p.73 (f48) recap start 1913 = end 1912: cells give 2720, printed 2801 (difference 81)
+  - sgt1917 p.73 (f48) recap 1913: end = start + entries - exits: cells give 2824, printed 2724 (difference -100)
+  - sgt1917 p.73 (f48) recap 1913: average = detention days / 365 (to 1): cells give 2508, printed 2510 (difference 2)
+  - sgt1917 p.73 (f48) recap start 1914 = end 1913: cells give 2724, printed 2726 (difference 2)
+  - sgt1917 p.73 (f48) recap 1914: end = start + entries - exits: cells give 3263, printed 3147 (difference -116)
+  - sgt1917 p.73 (f48) recap 1914: average = detention days / 365 (to 1): cells give 2782, printed 2773 (difference -9)
+  - sgt1917 p.73 (f48) recap 1915: end = start + entries - exits: cells give 2782, printed 2874 (difference 92)
+  - sgt1917 p.73 (f48) recap 1915: average = detention days / 365 (to 1): cells give 2992, printed 2969 (difference -23)
+  - sgt1918 p.78 (f50) recap 1912: end = start + entries - exits: cells give 2920, printed 2720 (difference -200)
+  - sgt1918 p.78 (f50) recap 1912: average = detention days / 366 (to 1): cells give 2577, printed 2585 (difference 8)
+  - sgt1918 p.78 (f50) recap start 1913 = end 1912: cells give 2720, printed 2801 (difference 81)
+  - sgt1918 p.78 (f50) recap 1913: end = start + entries - exits: cells give 2824, printed 2724 (difference -100)
+  - sgt1918 p.78 (f50) recap 1913: average = detention days / 365 (to 1): cells give 2508, printed 2510 (difference 2)
+  - sgt1918 p.78 (f50) recap start 1914 = end 1913: cells give 2724, printed 2726 (difference 2)
+  - sgt1918 p.78 (f50) recap 1914: end = start + entries - exits: cells give 3263, printed 3147 (difference -116)
+  - sgt1918 p.78 (f50) recap 1914: average = detention days / 365 (to 1): cells give 2782, printed 2773 (difference -9)
+  - sgt1918 p.78 (f50) recap 1915: end = start + entries - exits: cells give 3082, printed 2874 (difference -208)
+  - sgt1918 p.78 (f50) recap 1915: average = detention days / 365 (to 1): cells give 2992, printed 2969 (difference -23)
+  - sgt1918 p.78 (f50) recap start 1918 = end 1917: cells give 3128, printed 3012 (difference -116)
   - sgt1919 p.78 (f50) recap start 1912 = end 1911: cells give 2668, printed 2663 (difference -5)
   - sgt1919 p.78 (f50) recap 1912: end = start + entries - exits: cells give 2915, printed 2720 (difference -195)
   - sgt1919 p.78 (f50) recap 1912: average = detention days / 366 (to 1): cells give 2577, printed 2585 (difference 8)
@@ -134,27 +178,47 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1938 p.48 (f27) recap 1936: average = detention days / 366 (to 1): cells give 3190, printed 3198 (difference 8)
   - sgt1939 p.50 (f56) recap 1936: average = detention days / 366 (to 1): cells give 3190, printed 3198 (difference 8)
 
-- Overlapping printings: 456 cell comparisons with other editions printing the same cell; 27 differences.
+- Overlapping printings: 672 cell comparisons with other editions printing the same cell; 47 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
 | 1912 / start | sgt1919 | 2663 | sgt1921 | 2668 |
 | 1912 / start | sgt1920 | 2663 | sgt1921 | 2668 |
+| 1912 / entries | sgt1915 | 18583 | sgt1921 | 18383 |
+| 1912 / entries | sgt1916 | 18583 | sgt1921 | 18383 |
+| 1912 / entries | sgt1917 | 18583 | sgt1921 | 18383 |
+| 1912 / entries | sgt1918 | 18583 | sgt1921 | 18383 |
 | 1912 / entries | sgt1919 | 18583 | sgt1921 | 18383 |
 | 1912 / entries | sgt1920 | 18583 | sgt1921 | 18383 |
+| 1914 / exits | sgt1915 | 23061 | sgt1923 | 23961 |
+| 1914 / exits | sgt1916 | 23061 | sgt1923 | 23961 |
+| 1914 / exits | sgt1917 | 23061 | sgt1923 | 23961 |
+| 1914 / exits | sgt1918 | 23061 | sgt1923 | 23961 |
 | 1914 / exits | sgt1919 | 23061 | sgt1923 | 23961 |
 | 1914 / exits | sgt1920 | 23061 | sgt1923 | 23961 |
 | 1914 / exits | sgt1921 | 23061 | sgt1923 | 23961 |
+| 1915 / exits | sgt1916 | 23409 | sgt1924 | 23109 |
+| 1915 / exits | sgt1917 | 23409 | sgt1924 | 23109 |
+| 1915 / end | sgt1915 | 2874 | sgt1924 | 3082 |
+| 1915 / end | sgt1916 | 2874 | sgt1924 | 3082 |
+| 1915 / end | sgt1917 | 2874 | sgt1924 | 3082 |
+| 1915 / end | sgt1918 | 2874 | sgt1924 | 3082 |
 | 1915 / end | sgt1919 | 2874 | sgt1924 | 3082 |
 | 1915 / end | sgt1920 | 2874 | sgt1924 | 3082 |
 | 1915 / end | sgt1921 | 2874 | sgt1924 | 3082 |
 | 1915 / end | sgt1922 | 2874 | sgt1924 | 3082 |
 | 1915 / end | sgt1923 | 2874 | sgt1924 | 3082 |
+| 1915 / detention_days | sgt1915 | 1092231 | sgt1924 | 1012231 |
+| 1915 / detention_days | sgt1916 | 1092231 | sgt1924 | 1012231 |
+| 1915 / detention_days | sgt1917 | 1092231 | sgt1924 | 1012231 |
+| 1915 / detention_days | sgt1918 | 1092231 | sgt1924 | 1012231 |
 | 1915 / detention_days | sgt1919 | 1092231 | sgt1924 | 1012231 |
 | 1915 / detention_days | sgt1920 | 1092231 | sgt1924 | 1012231 |
 | 1915 / detention_days | sgt1921 | 1092231 | sgt1924 | 1012231 |
 | 1915 / detention_days | sgt1922 | 1092231 | sgt1924 | 1012231 |
 | 1915 / detention_days | sgt1923 | 1092231 | sgt1924 | 1012231 |
+| 1917 / entries | sgt1917 | 17481 | sgt1924 | 18481 |
+| 1917 / entries | sgt1918 | 17481 | sgt1924 | 18481 |
 | 1917 / entries | sgt1919 | 17481 | sgt1924 | 18481 |
 | 1917 / entries | sgt1920 | 17481 | sgt1924 | 18481 |
 | 1930 / start | sgt1930 | 1979 | sgt1931 | 2523 |
@@ -172,6 +236,6 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 
 ## Image versus OCR
 
-- Read cell by cell on the page images (19 printings): sgt1919 f50, sgt1920 f51, sgt1921 f50, sgt1923 f586, sgt1925 f112, sgt1926 f663, sgt1927 f125, sgt1928 f649, sgt1929 f127, sgt1930 f661, sgt1931 f111, sgt1932 f67, sgt1933 f52, sgt1934 f50, sgt1935 f89, sgt1936 f61, sgt1937 f28, sgt1938 f27, sgt1939 f56.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (2 printings): sgt1922 f102, sgt1924 f1076.
+- Read cell by cell on the page images (20 printings): sgt1918 f50, sgt1919 f50, sgt1920 f51, sgt1921 f50, sgt1923 f586, sgt1925 f112, sgt1926 f663, sgt1927 f125, sgt1928 f649, sgt1929 f127, sgt1930 f661, sgt1931 f111, sgt1932 f67, sgt1933 f52, sgt1934 f50, sgt1935 f89, sgt1936 f61, sgt1937 f28, sgt1938 f27, sgt1939 f56.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (5 printings): sgt1915 f45, sgt1916 f46, sgt1917 f48, sgt1922 f102, sgt1924 f1076.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

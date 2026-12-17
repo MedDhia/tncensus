@@ -40,6 +40,7 @@ TR = HERE / "transcribed"
 OUT = HERE / "csv"
 
 EDITIONS = {
+    "sgt1915": "bc6p06xjjwk", "sgt1916": "bc6p06xk9vb", "sgt1917": "bc6p06xm9zn", "sgt1918": "bc6p06xkhhr",
     "sgt1919": "bc6p06x1hp2", "sgt1920": "bc6p06xn9c2", "sgt1921": "bc6p06x1hnq",
     "sgt1922": "bpt6k9105649x", "sgt1923": "bpt6k9105649x", "sgt1924": "bpt6k9105649x",
     "sgt1925": "bpt6k9105650k", "sgt1926": "bpt6k9105650k", "sgt1927": "bpt6k91056510",
@@ -59,7 +60,7 @@ def tok(t):
     if m:
         t, f = m.groups()
         flag = TOKFLAG.get(f, "")
-    if t in ("»", "0"):
+    if t.lower() in ("»", "0", "nulle"):
         return 0, t, flag
     if t == "x":
         return None, t, "not_applicable"
@@ -75,23 +76,35 @@ def parse(ed):
     secs, cur = [], None
     for ln, line in enumerate(p.read_text().splitlines(), 1):
         line = line.rstrip()
-        if not line.strip() or line.startswith("#") or line.startswith("img:"):
+        if line.startswith("#"):
+            if cur is not None and cur["table"] == "pasteur_products" and re.match(r"#\s*(Service|Centre|Sérums|Produits)", line):
+                cur["service"] = line[1:].strip()
+            continue
+        if not line.strip() or line.startswith("img:"):
             continue
         if line.startswith("["):
-            m = re.match(r"\[(\w+)\]\s*(.*)", line)
+            m = re.match(r"\[(\w+)\]?\s*(.*?)\]?$", line)
             cur = {"table": m.group(1), "ed": ed, "ark": EDITIONS[ed], "rows": [], "cols": None, "units": None}
             for k, v in re.findall(r"(\w+)=(.+?)(?=\s+\w+=|$)", m.group(2)):
                 cur[k] = v.strip()
-            cur["views"] = [int(x) for x in (cur.get("views") or cur.get("view")).split(",")]
-            cur["pages"] = [int(x) for x in (cur.get("pages") or cur.get("page")).split(",")]
+            cur["views"] = [int(x) for x in re.split(r"[,\-]+", (cur.get("views") or cur.get("view")))]
+            cur["pages"] = [int(x) for x in re.split(r"[,\-]+", (cur.get("pages") or cur.get("page")))]
             if "years" in cur:
-                cur["years"] = [int(y) for y in cur["years"].split()]
+                cur["years"] = [int(y) for y in re.split(r"[,\s]+", cur["years"].strip()) if y]
             if "year" in cur:
                 cur["year"] = int(cur["year"])
             if isinstance(cur.get("cols"), str):
                 cur["cols"] = [x.strip() for x in cur["cols"].split(";")]
                 if cur["table"] == "societies" and cur["cols"][:3] == ["recettes", "depenses", "reste_en_caisse"]:
                     cur["table"] = "societies_summary"
+            elif cur["table"] == "hospital_finance":
+                cur["cols"] = ["state", "temporary_indigenous_contributions", "public_assistance", "habous",
+                               "municipalities", "patient_day_receipts", "other_receipts", "total_receipts", "expenditure"]
+                cur.setdefault("year", int(ed[3:]))
+            elif cur["table"] == "day_cost":
+                cur["cols"] = ["patient_days", "staff_days_fed", "staff_days_not_fed", "total_days",
+                               "expenditure", "cost_per_patient_day"]
+            cur.setdefault("year", int(ed[3:]))
             secs.append(cur)
             continue
         if line.startswith("cols:"):
@@ -110,11 +123,16 @@ def parse(ed):
             cur["rows"].append({"kind": "H", "code": "", "label": line[8:].strip(), "groups": [], "line": ln})
             continue
         parts = [x.strip() for x in line.split("|")]
-        r = {"line": ln, "kind": None, "code": "", "at": cur.get("at")}
+        r = {"line": ln, "kind": None, "code": "", "at": cur.get("at"), "service": cur.get("service", "")}
         if parts[0] in ("A", "H", "S", "T", "D", "N", "I", "B", "R") and len(parts) >= 2:
             r["kind"] = parts.pop(0)
             if r["kind"] == "A":
                 r["code"] = parts.pop(0)
+        if cur["table"] == "institute_budget" and len(parts) == 3 and parts[0] in ("RECETTES", "DEPENSES", "DÉPENSES", "SOLDE"):
+            parts = [f"{parts[0]}: {parts[1]}", parts[2]]
+        elif cur["table"] == "arloing_doses" and len(parts) >= 3 and re.match(r"^[a-z]\)\s", parts[0]):
+            r["kind_fr"] = parts[0]
+            parts = [parts[1], " ".join(parts[2:])]
         r["label"] = parts[0]
         if cur["table"] == "pasteur_products":
             r["unit"] = parts[1]
@@ -324,7 +342,8 @@ def run_checks(secs):
         elif t == "institute_budget":
             check_kv(sec)
         elif t == "arloing_doses":
-            check_grid(sec)
+            if sec["cols"]:
+                check_grid(sec)
         elif t == "hospital_finance":
             check_hospfin(sec)
 
@@ -657,6 +676,7 @@ def ex_etat_receipts(all_secs):
 
 INST_EN = {"subvention de l'etat": "state_subsidy", "subventions de l'etat": "state_subsidy",
            "subventions particulieres": "private_subsidies", "ventes de produits": "sales_of_products",
+           "ventes de produits, etc": "sales_of_products",
            "recettes diverses": "miscellaneous_receipts", "(2e partie) recettes nouvelles": "part2_new_receipts",
            "(2e partie) recettes reportees": "part2_receipts_carried_forward",
            "(3e partie) reste a payer": "part3_outstanding_payments", "(3e partie) restes a payer": "part3_outstanding_payments",
@@ -667,7 +687,10 @@ INST_EN = {"subvention de l'etat": "state_subsidy", "subventions de l'etat": "st
            "ventes de produits medicaux": "sales_of_medical_products",
            "vente de produits veterinaires": "sales_of_veterinary_products",
            "recettes exceptionnelles": "exceptional_receipts",
-           "3e partie, depenses des exercices clos": "part3_expenditure_closed_years"}
+           "3e partie, depenses des exercices clos": "part3_expenditure_closed_years",
+           "excedent disponible a la cloture de l'exercice 1915": "available_surplus_close_of_year",
+           "excedent disponible a la cloture de l'exercice 1916": "available_surplus_close_of_year",
+           "excedent disponible a la cloture de l'exercice 1917": "available_surplus_close_of_year"}
 
 
 def ex_institutes(all_secs):
@@ -675,7 +698,7 @@ def ex_institutes(all_secs):
     for sec in secs_of(all_secs, "institute_budget"):
         for r in sec["rows"]:
             side, lab = [x.strip() for x in r["label"].split(":", 1)]
-            if "TOTAL" in lab:
+            if "TOTAL" in lab.upper():
                 continue
             v, raw, f = r["groups"][0][0]
             out.append(dict(**base(sec), year=sec["year"], institute=sec["institute"],
@@ -699,8 +722,10 @@ def ex_pasteur(all_secs):
             m = re.match(r"^([XVCSPF]|VET): (.*)$", lab)
             if m:
                 grp, prod = PREFIX[m.group(1)], m.group(2)
-            else:
+            elif " / " in lab:
                 grp, prod = [x.strip() for x in lab.split(" / ", 1)]
+            else:
+                grp, prod = r.get("service", ""), lab
             v, raw, f = r["groups"][0][0]
             out.append(dict(**base(sec), year=sec["year"], service_fr=grp, product_fr=prod, product_en=en_code(prod),
                             unit_fr="" if r["unit"] == "-" else r["unit"], value=v, flag=f))
@@ -715,12 +740,32 @@ MONTHS = {"Janvier": "january", "Février": "february", "Mars": "march", "Avril"
 def ex_arloing(all_secs):
     out = []
     for sec in secs_of(all_secs, "arloing_doses"):
+        if not sec["cols"]:
+            for r in sec["rows"]:
+                if is_total(r["label"]):
+                    continue
+                k = "serums" if "sérum" in r.get("kind_fr", "").lower() else "vaccins"
+                if r["label"] in MONTHS:
+                    cols = (['Contre le charbon symptomatique', 'Antitétanique', 'Anticlaveleux', 'Divers']
+                            if k == "serums" else
+                            ['Claveleux', 'Contre le charbon symptomatique', 'Contre la fièvre charbonneuse', 'Divers'])
+                    for c, (v, raw, f) in zip(cols, r["groups"][0]):
+                        out.append(dict(**base(sec), year=sec["year"], kind=k, product_fr=c,
+                                        product_en=en_code(c), unit_fr="doses", month=MONTHS[r["label"]],
+                                        month_fr=r["label"], value=v, flag=f))
+                else:
+                    v, raw, f = r["groups"][0][0]
+                    out.append(dict(**base(sec), year=sec["year"], kind=k, product_fr=r["label"],
+                                    product_en=en_code(r["label"]), unit_fr="doses", month="total",
+                                    month_fr="TOTAUX", value=v, flag=f))
+            continue
         units = sec["units"] or [""] * len(sec["cols"])
         for r in sec["rows"]:
             if is_total(r["label"]):
                 continue
+            k = sec.get("kind") or ("serums" if "sérum" in r.get("kind_fr", "").lower() else "vaccins")
             for c, u, (v, raw, f) in zip(sec["cols"], units, r["groups"][0]):
-                out.append(dict(**base(sec), year=sec["year"], kind=sec["kind"], product_fr=c, product_en=en_code(c),
+                out.append(dict(**base(sec), year=sec["year"], kind=k, product_fr=c, product_en=en_code(c),
                                 unit_fr=u, month=MONTHS[r["label"]], month_fr=r["label"], value=v, flag=f))
     return out
 
@@ -1123,7 +1168,10 @@ def tr_remarks(all_secs, tables):
             if line.startswith("["):
                 if cur is None:
                     buf = []          # file header comments
-                cur = re.match(r"\[(\w+)\]", line).group(1)
+                m = re.match(r"\[(?:table\s+)?(\w+)", line)
+                if not m:
+                    continue
+                cur = m.group(1)
                 if cur in tables:
                     lines += buf      # comments written just above a section belong to it
                 buf = []

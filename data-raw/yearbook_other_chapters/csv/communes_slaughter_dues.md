@@ -2,15 +2,15 @@
 
 *Slaughter dues collected by each commune: tariff per head and sums collected for each kind of animal, and the total collected.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Communes*, table d) *Droits d'abatage [perçus en <année>]*, editions sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
+Source: *Statistique générale de la Tunisie*, chapter *Communes*, table d) *Droits d'abatage [perçus en <année>]*, editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères (NoC-CR).
 
-Pages and views of the stored values: sgt1919 (`bc6p06x1hp2`): p. 34, f28, p. 35, f28; sgt1920 (`bc6p06xn9c2`): p. 34, f29, p. 35, f29; sgt1921 (`bc6p06x1hnq`): p. 34, f28, p. 35, f28; sgt1922 (`bpt6k9105649x`): p. 34, f58, p. 35, f59; sgt1923 (`bpt6k9105649x`): p. 34, f536, p. 35, f537, p. 36, f538, p. 37, f539, p. 38, f540, p. 39, f541; sgt1924 (`bpt6k9105649x`): p. 34, f1024, p. 35, f1025, p. 36, f1026, p. 37, f1027, p. 38, f1028, p. 39, f1029; sgt1925 (`bpt6k9105650k`): p. 34, f58, p. 35, f59, p. 36, f60, p. 37, f61, p. 38, f62, p. 39, f63; sgt1926 (`bpt6k9105650k`): p. 34, f606, p. 35, f607, p. 36, f608, p. 37, f609, p. 38, f610, p. 39, f611; sgt1927 (`bpt6k91056510`): p. 42, f70, p. 43, f71, p. 44, f72, p. 45, f73, p. 46, f74, p. 47, f75; sgt1928 (`bpt6k91056510`): p. 42, f594, p. 43, f595, p. 44, f596, p. 45, f597, p. 46, f598, p. 47, f599; sgt1929 (`bpt6k9105652d`): p. 42, f70, p. 43, f71, p. 44, f72, p. 45, f73, p. 46, f74, p. 47, f75; sgt1930 (`bpt6k9105652d`): p. 44, f602, p. 45, f603, p. 46, f604, p. 47, f605, p. 48, f606, p. 49, f607; sgt1931 (`bc6p06z32h3`): p. 48, f60, p. 49, f60, p. 50, f61, p. 51, f61, p. 52, f62, p. 53, f62; sgt1932 (`bc6p06xpg03`): p. 48, f37, p. 49, f37.
+Pages and views of the stored values: sgt1915 (`bc6p06xjjwk`): p. 32, f27, p. 33, f27; sgt1916 (`bc6p06xk9vb`): p. 32, f28, p. 33, f28; sgt1917 (`bc6p06xm9zn`): p. 34, f28, p. 35, f28; sgt1918 (`bc6p06xkhhr`): p. 34, f28, p. 35, f28; sgt1919 (`bc6p06x1hp2`): p. 34, f28, p. 35, f28; sgt1920 (`bc6p06xn9c2`): p. 34, f29, p. 35, f29; sgt1921 (`bc6p06x1hnq`): p. 34, f28, p. 35, f28; sgt1922 (`bpt6k9105649x`): p. 34, f58, p. 35, f59; sgt1923 (`bpt6k9105649x`): p. 34, f536, p. 35, f537, p. 36, f538, p. 37, f539, p. 38, f540, p. 39, f541; sgt1924 (`bpt6k9105649x`): p. 34, f1024, p. 35, f1025, p. 36, f1026, p. 37, f1027, p. 38, f1028, p. 39, f1029; sgt1925 (`bpt6k9105650k`): p. 34, f58, p. 35, f59, p. 36, f60, p. 37, f61, p. 38, f62, p. 39, f63; sgt1926 (`bpt6k9105650k`): p. 34, f606, p. 35, f607, p. 36, f608, p. 37, f609, p. 38, f610, p. 39, f611; sgt1927 (`bpt6k91056510`): p. 42, f70, p. 43, f71, p. 44, f72, p. 45, f73, p. 46, f74, p. 47, f75; sgt1928 (`bpt6k91056510`): p. 42, f594, p. 43, f595, p. 44, f596, p. 45, f597, p. 46, f598, p. 47, f599; sgt1929 (`bpt6k9105652d`): p. 42, f70, p. 43, f71, p. 44, f72, p. 45, f73, p. 46, f74, p. 47, f75; sgt1930 (`bpt6k9105652d`): p. 44, f602, p. 45, f603, p. 46, f604, p. 47, f605, p. 48, f606, p. 49, f607; sgt1931 (`bc6p06z32h3`): p. 48, f60, p. 49, f60, p. 50, f61, p. 51, f61, p. 52, f62, p. 53, f62; sgt1932 (`bc6p06xpg03`): p. 48, f37, p. 49, f37.
 
 Rebuild: `python3 data-raw/yearbook_other_chapters/extract_communes.py build` (transcriptions `../transcribed/communes_slaughter_<edition>.txt`).
 
-Rows: 12876 (sgt1919 630, sgt1920 752, sgt1921 922, sgt1922 968, sgt1923 963, sgt1924 959, sgt1925 962, sgt1926 952, sgt1927 977, sgt1928 949, sgt1929 957, sgt1930 963, sgt1931 967, sgt1932 955). Printed once per edition (SPEC_ADDENDUM rule 5); `year` = the year in the heading.
+Rows: 15264 (sgt1915 613, sgt1916 535, sgt1917 611, sgt1918 629, sgt1919 630, sgt1920 752, sgt1921 922, sgt1922 968, sgt1923 963, sgt1924 959, sgt1925 962, sgt1926 952, sgt1927 977, sgt1928 949, sgt1929 957, sgt1930 963, sgt1931 967, sgt1932 955). Printed once per edition (SPEC_ADDENDUM rule 5); `year` = the year in the heading.
 
-**Coverage:** sgt1919 (views ?), sgt1920 (views ?), sgt1921 (views ?), sgt1922 (views 58–59), sgt1923 (views 536–541), sgt1924 (views 1024–1029), sgt1925 (views 58–63), sgt1926 (views 606–611), sgt1927 (views 70–75), sgt1928 (views 594–599), sgt1929 (views 70–75), sgt1930 (views 602–607), sgt1931 (views ?), sgt1932 (views ?) transcribed. The table is not printed in sgt1935–sgt1939.
+**Coverage:** sgt1915 (views ?), sgt1916 (views ?), sgt1917 (views ?), sgt1918 (views ?), sgt1919 (views ?), sgt1920 (views ?), sgt1921 (views ?), sgt1922 (views 58–59), sgt1923 (views 536–541), sgt1924 (views 1024–1029), sgt1925 (views 58–63), sgt1926 (views 606–611), sgt1927 (views 70–75), sgt1928 (views 594–599), sgt1929 (views 70–75), sgt1930 (views 602–607), sgt1931 (views ?), sgt1932 (views ?) transcribed. The table is not printed in sgt1935–sgt1939.
 
 ## Columns
 
@@ -29,7 +29,69 @@ Observations column (printed text, translated below): Bizerte (sgt1923): *La per
 
 ## Validation
 
-Checks, all editions: 631 (each itemised row against its *Totaux*; every column of each page against the *A reporter* / *Totaux* line, with the carried *Report*; each sum solved from the row total against its printed francs); passed 448; failed 183. Every failure was re-read on a native-resolution crop.
+Checks, all editions: 803 (each itemised row against its *Totaux*; every column of each page against the *A reporter* / *Totaux* line, with the carried *Report*; each sum solved from the row total against its printed francs); passed 582; failed 221. Every failure was re-read on a native-resolution crop.
+
+### sgt1915 (`bc6p06xjjwk`, views ?)
+
+- Rows: 613. 
+- Image versus OCR: 
+- Checks: 42; passed 32; failed 10. 
+  - sgt1915 p.32 Bizerte: sums vs Totaux: cells give 59989.50, printed 79989.50 (difference 20000.00)
+  - sgt1915 p.32 Djerba: sums vs Totaux: cells give 2576.55, printed 2577.25 (difference 0.70)
+  - sgt1915 p.32 Goulette (La): sums vs Totaux: cells give 18009.20, printed 18009.10 (difference -0.10)
+  - sgt1915 p.32 Mateur: sums vs Totaux: cells give 6499.05, printed 6498.25 (difference -0.80)
+  - sgt1915 p.32 Nabeul: sums vs Totaux: cells give 5238.20, printed 5308.20 (difference 70.00)
+  - sgt1915 p.32 Sfax: sums vs Totaux: cells give 50631.20, printed 50630.80 (difference -0.40)
+  - sgt1915 p.32 Tunis: sums vs Totaux: cells give 286693.00, printed 288693.10 (difference 2000.10)
+  - sgt1915 p.32 TOTAUX beef_s: cells give 312958.03, printed 332657.73 (difference 19699.70)
+  - sgt1915 p.32 TOTAUX veal_s: cells give 7832.35, printed 9832.95 (difference 2000.60)
+  - sgt1915 p.32 TOTAUX goat_s: cells give 44866.13, printed 45235.33 (difference 369.20)
+
+### sgt1916 (`bc6p06xk9vb`, views ?)
+
+- Rows: 535. 
+- Image versus OCR: 
+- Checks: 43; passed 29; failed 14. 
+  - sgt1916 p.32 Bizerte: sums vs Totaux: cells give 124800.00, printed 124803 (difference 3.00)
+  - sgt1916 p.32 Hammam-Lif: sums vs Totaux: cells give 2163.30, printed 2159.40 (difference -3.90)
+  - sgt1916 p.32 Médenine: sums vs Totaux: cells give 3760.60, printed 3770.50 (difference 9.90)
+  - sgt1916 p.32 Monastir: sums vs Totaux: cells give 5852.20, printed 4272.70 (difference -1579.50)
+  - sgt1916 p.32 Sfax: sums vs Totaux: cells give 47312.10, printed 47318.10 (difference 6.00)
+  - sgt1916 p.32 Sousse: sums vs Totaux: cells give 38683.20, printed 38383.20 (difference -300.00)
+  - sgt1916 p.32 Tozeur: sums vs Totaux: cells give 1310.60, printed 1311.40 (difference 0.80)
+  - sgt1916 p.32 Zarzis: sums vs Totaux: cells give 2038.60, printed 2038.80 (difference 0.20)
+  - sgt1916 p.32 TOTAUX beef_s: cells give 317230.00, printed 316939.90 (difference -290.10)
+  - sgt1916 p.32 TOTAUX veal_s: cells give 10992.60, printed 10998.60 (difference 6.00)
+  - sgt1916 p.32 TOTAUX sheep_s: cells give 223614.60, printed 223615.40 (difference 0.80)
+  - sgt1916 p.32 TOTAUX goat_s: cells give 49582.55, printed 48003.05 (difference -1579.50)
+  - sgt1916 p.32 TOTAUX pig_s: cells give 34646.25, printed 31645.35 (difference -3000.90)
+  - sgt1916 p.32 TOTAUX total: cells give 639915.07, printed 629914.87 (difference -10000.20)
+
+### sgt1917 (`bc6p06xm9zn`, views ?)
+
+- Rows: 611. 
+- Image versus OCR: 
+- Checks: 44; passed 39; failed 5. 
+  - sgt1917 p.34 Gabès: sums vs Totaux: cells give 26217.50, printed 25917.50 (difference -300.00)
+  - sgt1917 p.34 Goulette (La): sums vs Totaux: cells give 8586.80, printed 8596.80 (difference 10.00)
+  - sgt1917 p.34 TOTAUX goat_s: cells give 42657.30, printed 42667.30 (difference 10.00)
+  - sgt1917 p.34 TOTAUX pig_s: cells give 38819.60, printed 38519.60 (difference -300.00)
+  - sgt1917 p.34 TOTAUX horse_s: cells give 4665.20, printed 4665.50 (difference 0.30)
+
+### sgt1918 (`bc6p06xkhhr`, views ?)
+
+- Rows: 629. 
+- Image versus OCR: 
+- Checks: 43; passed 34; failed 9. 
+  - sgt1918 p.34 Ferryville: sums vs Totaux: cells give 10938, printed 11008 (difference 70)
+  - sgt1918 p.34 Ghardimaou: sums vs Totaux: cells give 1487.80, printed 1488.60 (difference 0.80)
+  - sgt1918 p.34 Nabeul: goat_s solved from Totaux vs francs printed: cells give 158, printed 161 (difference 3)
+  - sgt1918 p.34 Souk-el-Arba: goat_s solved from Totaux vs francs printed: cells give 2094, printed 2044 (difference -50)
+  - sgt1918 p.34 Sousse: goat_s solved from Totaux vs francs printed: cells give 1073, printed 1074 (difference 1)
+  - sgt1918 p.34 Totaux beef_s: cells give 251128.28, printed 251198.28 (difference 70.00)
+  - sgt1918 p.34 Totaux goat_s (francs; centimes hidden): cells give 50145, printed 50147 (difference 2)
+  - sgt1918 p.34 Totaux pig_s: cells give 45369.80, printed 45405.90 (difference 36.10)
+  - sgt1918 p.34 Totaux camel_s: cells give 4908.30, printed 4903.30 (difference -5.00)
 
 ### sgt1919 (`bc6p06x1hp2`, views ?)
 
@@ -300,7 +362,29 @@ Checks, all editions: 631 (each itemised row against its *Totaux*; every column 
 
 ## Flagged cells
 
-- derived_from_totals: 74, illegible: 31, not_applicable: 993, total_mismatch: 8.
+- derived_from_totals: 96, illegible: 31, not_applicable: 1050, total_mismatch: 11.
+  - sgt1918 Aïn-Draham goat sums_collected: derived_from_totals = 188.10
+  - sgt1918 Béja goat sums_collected: derived_from_totals = 2210.40
+  - sgt1918 Ben-Gardane goat sums_collected: derived_from_totals = 553.95
+  - sgt1918 Bizerte goat sums_collected: derived_from_totals = 9768.00
+  - sgt1918 Djerba goat sums_collected: derived_from_totals = 247.20
+  - sgt1918 Gabès goat sums_collected: derived_from_totals = 2157.60
+  - sgt1918 Gafsa goat sums_collected: derived_from_totals = 1701.00
+  - sgt1918 Hammam-Lif goat sums_collected: derived_from_totals = 59.45
+  - sgt1918 Kairouan goat sums_collected: derived_from_totals = 2652.30
+  - sgt1918 Kef goat sums_collected: derived_from_totals = 1976.40
+  - sgt1918 Mahdia goat sums_collected: derived_from_totals = 52.00
+  - sgt1918 Mateur goat sums_collected: derived_from_totals = 2302.40
+  - sgt1918 Maxula-Radès goat sums_collected: derived_from_totals = 8.40
+  - sgt1918 Médenine goat sums_collected: derived_from_totals = 750.80
+  - sgt1918 Monastir goat sums_collected: derived_from_totals = 103.50
+  - sgt1918 Sfax goat sums_collected: derived_from_totals = 3144.00
+  - sgt1918 Souk-el-Khémis goat sums_collected: derived_from_totals = 354.00
+  - sgt1918 Téboursouk goat sums_collected: derived_from_totals = 1419.10
+  - sgt1918 Tozeur goat sums_collected: derived_from_totals = 529.65
+  - sgt1918 Tunis goat sums_collected: derived_from_totals = 14583.60
+  - sgt1918 Zaghouan goat sums_collected: derived_from_totals = 794.70
+  - sgt1918 Zarzis goat sums_collected: derived_from_totals = 125.50
   - sgt1919 Aïn-Draham goat sums_collected: derived_from_totals = 172.20
   - sgt1919 Béja goat sums_collected: derived_from_totals = 1980.45
   - sgt1919 Ben-Gardane goat sums_collected: derived_from_totals = 977.70
@@ -406,6 +490,63 @@ Checks, all editions: 631 (each itemised row against its *Totaux*; every column 
   - sgt1932 Tozeur goat sums_collected: illegible
   - sgt1932 Zaghouan goat sums_collected: illegible
   - sgt1932 Zarzis goat sums_collected: illegible
+  - sgt1915 Bizerte beef tariff_per_head: not_applicable (printed "5 à 6.50")
+  - sgt1915 Bizerte sheep tariff_per_head: not_applicable (printed "0.50 à 1.50")
+  - sgt1915 Goulette (La) sheep tariff_per_head: not_applicable (printed "0.85 à 1.05")
+  - sgt1915 Mateur beef tariff_per_head: not_applicable (printed "3 à 2.50")
+  - sgt1915 Mateur sheep tariff_per_head: not_applicable (printed "0.75, 0.50, 0.55")
+  - sgt1915 Mateur goat tariff_per_head: not_applicable (printed "0.75 à 0.50")
+  - sgt1915 Souk-el-Khémis beef tariff_per_head: not_applicable (printed "2 à 2.50")
+  - sgt1915 Tunis beef tariff_per_head: not_applicable (printed "7.10, 6.20, 5.70")
+  - sgt1915 Tunis sheep tariff_per_head: not_applicable (printed "1.55, 1.05, 0.55")
+  - sgt1915 Tunis goat tariff_per_head: not_applicable (printed "0.75 à 0.35")
+  - sgt1916 Bizerte beef tariff_per_head: not_applicable (printed "5 et 6.50")
+  - sgt1916 Bizerte sheep tariff_per_head: not_applicable (printed "0.50, 1 et 1.50")
+  - sgt1916 Bizerte goat tariff_per_head: not_applicable (printed "0.50, 1 et 1.50")
+  - sgt1916 Goulette (La) sheep tariff_per_head: not_applicable (printed "0.80, 0.50")
+  - sgt1916 Mateur beef tariff_per_head: not_applicable (printed "2.50 et 3")
+  - sgt1916 Mateur sheep tariff_per_head: not_applicable (printed "0.75, 0.50, 0.35")
+  - sgt1916 Mateur goat tariff_per_head: not_applicable (printed "0.75, 0.50, 0.35")
+  - sgt1916 Maxula-Radès sheep tariff_per_head: not_applicable (printed "0.60, 0.40")
+  - sgt1916 Sidi-bou-Saïd sheep tariff_per_head: not_applicable (printed "0.60, 0.45")
+  - sgt1916 Tunis beef tariff_per_head: not_applicable (printed "7.50, 6.30, 5.80")
+  - sgt1916 Tunis sheep tariff_per_head: not_applicable (printed "1.55, 1.05, 0.55")
+  - sgt1916 Tunis goat tariff_per_head: not_applicable (printed "0.75, 0.35")
+  - sgt1916 Tunis other tariff_per_head: not_applicable (printed "5, 6, 3")
+  - sgt1917 Bizerte beef tariff_per_head: not_applicable (printed "5 et 6.50")
+  - sgt1917 Bizerte sheep tariff_per_head: not_applicable (printed "0.50, 1 et 1.50")
+  - sgt1917 Bizerte goat tariff_per_head: not_applicable (printed "0.50 et 1")
+  - sgt1917 Ferryville goat tariff_per_head: not_applicable (printed "comptées avec les moutons")
+  - sgt1917 Kram sheep tariff_per_head: not_applicable (printed "0.55 et 0.85")
+  - sgt1917 Mateur beef tariff_per_head: not_applicable (printed "2.50 et 3")
+  - sgt1917 Mateur sheep tariff_per_head: not_applicable (printed "0.50 et 0.75")
+  - sgt1917 Mateur goat tariff_per_head: not_applicable (printed "0.50 et 0.75")
+  - sgt1917 Medjez-el-Bab beef tariff_per_head: not_applicable (printed "2 et 3")
+  - sgt1917 Philippe-Thomas veal tariff_per_head: not_applicable (printed "1.50 et 2")
+  - sgt1917 Sidi-bou-Saïd et Marsa sheep tariff_per_head: not_applicable (printed "0.45 et 0.60")
+  - sgt1917 Tunis beef tariff_per_head: not_applicable (printed "5.70, 6.20, 7.70")
+  - sgt1917 Tunis sheep tariff_per_head: not_applicable (printed "0.55, 1.05, 1.55")
+  - sgt1917 Tunis goat tariff_per_head: not_applicable (printed "0.35 et 0.75")
+  - sgt1917 Tunis other tariff_per_head: not_applicable (printed "1 et 3")
+  - sgt1918 Bizerte beef tariff_per_head: not_applicable (printed "6 50-5 »")
+  - sgt1918 Bizerte sheep tariff_per_head: not_applicable (printed "1 50,1 » 0 50")
+  - sgt1918 Bizerte goat tariff_per_head: not_applicable (printed "1 50,1 » 0 50")
+  - sgt1918 Ferryville goat tariff_per_head: not_applicable (printed "comptés avec les moutons")
+  - sgt1918 Goulette (La) sheep tariff_per_head: not_applicable (printed "0 85-0 55")
+  - sgt1918 Kram (Le) sheep tariff_per_head: not_applicable (printed "0 85-0 55")
+  - sgt1918 Marsa (La) sheep tariff_per_head: not_applicable (printed "0 60-0 45")
+  - sgt1918 Mateur beef tariff_per_head: not_applicable (printed "3 »-2 50")
+  - sgt1918 Mateur sheep tariff_per_head: not_applicable (printed "0 75,0 50,0 35")
+  - sgt1918 Mateur goat tariff_per_head: not_applicable (printed "0 35,0 75,0 50")
+  - sgt1918 Maxula-Radès sheep tariff_per_head: not_applicable (printed "0 60-0 40")
+  - sgt1918 Sidi-bou-Saïd sheep tariff_per_head: not_applicable (printed "0 60-0 45")
+  - sgt1918 Téboursouk beef tariff_per_head: not_applicable (printed "2 50-3 »")
+  - sgt1918 Téboursouk veal tariff_per_head: not_applicable (printed "0 35-0 45")
+  - sgt1918 Téboursouk goat tariff_per_head: not_applicable (printed "0 40-0 30")
+  - sgt1918 Tunis beef tariff_per_head: not_applicable (printed "5 70,6 20,7 70")
+  - sgt1918 Tunis sheep tariff_per_head: not_applicable (printed "0 55,1 05,1 55")
+  - sgt1918 Tunis goat tariff_per_head: not_applicable (printed "0 35-0 75")
+  - sgt1918 Tunis horse tariff_per_head: not_applicable (printed "1 »-3 »")
   - sgt1919 Aïn-Draham sheep tariff_per_head: not_applicable (printed "0 40-0 50")
   - sgt1919 Aïn-Draham goat tariff_per_head: not_applicable (printed "0 30-0 40")
   - sgt1919 Bizerte beef tariff_per_head: not_applicable (printed "6 50-5 »")
@@ -1399,6 +1540,9 @@ Checks, all editions: 631 (each itemised row against its *Totaux*; every column 
   - sgt1932 Sousse goat tariff_per_head: not_applicable (printed "0,44 par kil")
   - sgt1932 Sousse pig tariff_per_head: not_applicable (printed "0,44 par kil")
   - sgt1932 Sousse camel tariff_per_head: not_applicable (printed "0,44 par kil")
+  - sgt1918 Nabeul goat sums_collected: total_mismatch = 161.00
+  - sgt1918 Souk-el-Arba goat sums_collected: total_mismatch = 2044.00
+  - sgt1918 Sousse goat sums_collected: total_mismatch = 1074.00
   - sgt1919 Gabès goat sums_collected: total_mismatch = 2977.00
   - sgt1919 Kairouan goat sums_collected: total_mismatch = 6242.00
   - sgt1919 Tabarka goat sums_collected: total_mismatch = 365.00

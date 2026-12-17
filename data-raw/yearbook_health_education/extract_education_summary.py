@@ -39,6 +39,7 @@ TR = HERE / "transcribed"
 OUT = HERE / "csv"
 
 EDITIONS = OrderedDict([
+    ("sgt1915", "bc6p06xjjwk"), ("sgt1916", "bc6p06xk9vb"), ("sgt1917", "bc6p06xm9zn"), ("sgt1918", "bc6p06xkhhr"),
     ("sgt1919", "bc6p06x1hp2"), ("sgt1920", "bc6p06xn9c2"), ("sgt1921", "bc6p06x1hnq"),
     ("sgt1922", "bpt6k9105649x"), ("sgt1923", "bpt6k9105649x"), ("sgt1924", "bpt6k9105649x"),
     ("sgt1925", "bpt6k9105650k"), ("sgt1926", "bpt6k9105650k"), ("sgt1927", "bpt6k91056510"),
@@ -75,10 +76,12 @@ class Section:
     def __init__(self, name, attrs, ed):
         self.name, self.attrs, self.ed = name, attrs, ed
         self.lines, self.notes, self.years, self.flags = [], [], None, {}
+        if "years" in attrs:
+            self.years = [int(x) for x in re.split(r"[,\s]+", attrs["years"]) if x]
         v = attrs.get("view") or attrs.get("views")
         p = attrs.get("page") or attrs.get("pages")
-        self.views = [int(x) for x in v.split(",")]
-        self.pages = [int(x) for x in p.split(",")]
+        self.views = [int(x) for x in re.split(r"[,\-]+", v) if x]
+        self.pages = [int(x) for x in re.split(r"[,\-]+", p) if x]
 
     def base(self, which=0):
         i = min(which, len(self.views) - 1)
@@ -107,7 +110,65 @@ def read_edition(ed):
             if "?" in l:
                 raise ValueError(f"{ed}: unresolved '?' in {l}")
             cur.lines.append([f.strip() for f in l.split("|")])
+    for s in secs:
+        _norm_section(s)
     return secs
+
+
+def _norm_section(s):
+    if not s.lines:
+        return
+    n = s.name
+    if n == "libraries" and len(s.lines[0]) == 5:
+        codes = ["public_tunis", "circulating", "popular_tunis", "popular_interior"]
+        s.lines = [[c, r[0], f"{r[1]} {r[2]}", f"{r[3]} {r[4]}"] for c, r in zip(codes, s.lines)]
+    elif n == "arabic_courses" and len(s.lines[0]) == 3 and not s.lines[0][0].isidentifier():
+        amap = {"parlé : 1": "elementary_spoken_1", "parlé : 2": "elementary_spoken_2",
+                "écrit : 1": "elementary_written_1", "écrit : 2": "elementary_written_2",
+                "parlé": "elementary_spoken", "écrit (": "elementary_written", "supérieur": "higher_written"}
+        out = []
+        for r in s.lines:
+            c = next((v for k, v in amap.items() if k in r[0]), re.sub(r"\W+", "_", r[0].lower()).strip("_"))
+            out.append([c, r[0], f"{r[1]} {r[2]}"])
+        s.lines = out
+    elif n == "music_school" and len(s.lines[0]) == 8:
+        mmap = {"inscrits": "enrolled", "chant": "singing", "piano": "piano", "violon": "violin",
+                "bois": "woodwind", "cuivre": "brass", "solfège": "solfege"}
+        out = []
+        for r in s.lines:
+            c = next((v for k, v in mmap.items() if k in r[0].lower()), re.sub(r"\W+", "_", r[0].lower()).strip("_"))
+            out.append([c, r[0], " ".join(r[1:])])
+        s.lines = out
+    elif n == "canteens" and len(s.lines[0]) == 3 and s.lines[0][0] in ("Gratuites", "Payantes"):
+        s.lines = [[("free" if "Gratuites" in r[0] else "paying" if "Payantes" in r[0] else "TOTAUX"),
+                    r[0], f"{r[1]} {r[2]}"] for r in s.lines]
+    elif n == "vocational" and len(s.lines[0]) == 2:
+        out = []
+        for r in s.lines:
+            if r[0].startswith("TUNIS : "):
+                out.append(["TUNIS", r[0][8:], r[1]])
+            elif r[0].upper().startswith("TOTAL"):
+                out.append(["TOTAL", r[0], r[1]])
+            else:
+                out.append([r[0], r[0], r[1]])
+        s.lines = out
+    elif n == "population" and len(s.lines[0]) == 16:
+        pmap = {"primaires publiques": "public_primary", "personnalité civile": "civil_personality",
+                "enseignement public": "TOTAL_PUBLIC", "privées": "private",
+                "général": "TOTAL_GENERAL"}
+        out = []
+        for r in s.lines:
+            lab = r[0]
+            if lab.startswith("COMPARAISON"):
+                yr = re.search(r"\d{4}", lab).group()
+                c = f"compare {yr}"
+                out.append([c, " ".join(r[1:15:2]), " ".join(r[2:15:2]), r[15]])
+            else:
+                c = next((v for k, v in pmap.items() if k in lab.lower()), lab)
+                out.append([c, lab, " ".join(r[1:15:2]), " ".join(r[2:15:2]), r[15]])
+        s.lines = out
+    elif n == "quinquennial" and len(s.lines[0]) == 8:
+        s.lines = [[r[0], " ".join(r[1:4]), " ".join(r[4:7]), r[7]] for r in s.lines]
 
 
 # ---------------------------------------------------------------- checks
@@ -188,11 +249,47 @@ def t_total(sec):
 EXAM_EN = {}
 
 
+EXAM_CODE = {
+    "Certificat d'études primaires élémentaires": "cepe",
+    "Certificat d'études primaires supérieures": "ceps",
+    "Certificat de 4e année de l'Ecole Professionnelle": "emile_loubet_4e",
+    "Certificat de 4e année de l'Ecole Professionnelle Emile-Loubet": "emile_loubet_4e",
+    "Brevet élémentaire": "brevet_elementaire",
+    "Brevet supérieur": "brevet_superieur",
+    "Certificat de fin d'études de l'Ecole Paul Cambon": "paul_cambon_end",
+    "Certificat de fin d'études de l'Ecole Paul-Cambon": "paul_cambon_end",
+    "Diplôme de fin d'études secondaires du Collège Sadiki": "sadiki_secondary_diploma",
+    "Baccalauréats": "baccalaureat",
+    "Examens d'arabe : Certificat d'arabe parlé": "arabic_spoken_cert",
+    "Examens d'arabe : Brevet élémentaire": "arabic_brevet_elementaire",
+    "Examens d'arabe : Diplôme supérieur": "arabic_diplome_superieur",
+}
+NAT_IDX = {"Français": 0, "Françaises": 0, "Musulmans": 1, "Musulmanes": 1, "Israélites": 2,
+           "Italiens": 3, "Italiennes": 3, "Maltais": 4, "Maltaises": 4,
+           "Divers": 5, "Diverses": 5, "Totaux": 6, "TOTAUX": 6}
+
+
 def t_exams(sec):
     out = "education_exams_nationality"
     add_notes(out, sec)
     year = YEAR[sec.ed]
-    for code, label, stage, boys, girls, gen in sec.lines:
+    lines = sec.lines
+    if lines and len(lines[0]) == 8:
+        by_ex = OrderedDict()
+        for label, nat, eb, eg, et, pb, pg, pt in lines:
+            d = by_ex.setdefault(label, {"examined": [[".", ".", ".", ".", ".", ".", "."], [".", ".", ".", ".", ".", ".", "."], "."],
+                                         "passed": [[".", ".", ".", ".", ".", ".", "."], [".", ".", ".", ".", ".", ".", "."], "."]})
+            idx = NAT_IDX[nat]
+            d["examined"][0][idx], d["examined"][1][idx] = eb, eg
+            d["passed"][0][idx], d["passed"][1][idx] = pb, pg
+            if idx == 6:
+                d["examined"][2], d["passed"][2] = et, pt
+        lines = []
+        for label, d in by_ex.items():
+            code = EXAM_CODE[label]
+            for stage in ("examined", "passed"):
+                lines.append([code, label, stage, " ".join(d[stage][0]), " ".join(d[stage][1]), d[stage][2]])
+    for code, label, stage, boys, girls, gen in lines:
         b, g, gen = nums(boys), nums(girls), nums(gen)[0]
         what = f"{sec.ed} {code} {stage}"
         ok1 = check_block(out, what + " boys", b)
@@ -216,7 +313,11 @@ def t_establishments(sec):
     col = defaultdict(int)
     EST_PREV[sec.ed], EST_THIS[sec.ed] = {}, {}
     for row in data:
-        if has_classes:
+        if len(row) == 16:
+            loc, name = "Tunis", row[0]
+            boys, girls, gen = " ".join(row[1:15:2]), " ".join(row[2:15:2]), row[15]
+            prev, cl = None, None
+        elif has_classes:
             loc, name, classes, boys, girls, gen, prev = row
             prev, cl = nums(prev)[0], nums(classes)[0]
         else:
@@ -247,7 +348,9 @@ def t_establishments(sec):
         col["gen"] += gen
         EST_THIS[sec.ed][name] = gen
     for row in tot:
-        if has_classes:
+        if len(row) == 16:
+            boys, girls, gen = " ".join(row[1:15:2]), " ".join(row[2:15:2]), row[15]
+        elif has_classes:
             _, _, classes, boys, girls, gen, prev = row
             CHK.eq(out, f"{sec.ed} classes column vs Totaux", col["classes"], nums(classes)[0])
             CHK.eq(out, f"{sec.ed} previous-year column vs Totaux", col["prev"], nums(prev)[0])
@@ -312,7 +415,7 @@ def t_population(sec, out, store_codes):
     res = {}
     for code, (label, bl) in rows.items():
         b, g = bl[0], bl[1]
-        gen, prev = bl[-2][0], bl[-1][0]
+        gen, prev = (bl[-1][0], None) if len(bl) == 3 else (bl[-2][0], bl[-1][0])
         what = f"{sec.ed} {code}"
         check_block(out, what + " boys", b)
         check_block(out, what + " girls", g)
@@ -327,8 +430,9 @@ def t_population(sec, out, store_codes):
         d = dict(school_type=code, school_type_fr=label)
         for sx, vals in ((SEX[0], b), (SEX[1], g)):
             nat_rows(out, sec, 0 if sx[0] == "male" else 1, year, dict(d, measure="pupils"), vals, sx, (code,))
-        ROWS[out].append(dict(sec.base(1), year=year - 1, **d, measure="pupils_total_previous_year", sex="total",
-                              sex_fr="", nationality="total", nationality_fr="", value=prev, flag=""))
+        if prev is not None:
+            ROWS[out].append(dict(sec.base(1), year=year - 1, **d, measure="pupils_total_previous_year", sex="total",
+                                  sex_fr="", nationality="total", nationality_fr="", value=prev, flag=""))
 
     def colcheck(tot, members):
         if tot not in rows or not all(m in rows for m in members):
@@ -350,10 +454,11 @@ def t_population(sec, out, store_codes):
         b, g = bl[0], bl[1]
         check_block(out, f"{sec.ed} comparison {y} boys", b)
         check_block(out, f"{sec.ed} comparison {y} girls", g)
-        CHK.eq(out, f"{sec.ed} comparison {y}: boys + girls vs TOTAUX", b[6] + g[6], bl[3][0])
-        for k in range(6):
-            CHK.eq(out, f"{sec.ed} comparison {y} {NATS[k][0]}: boys + girls vs garçons et filles", b[k] + g[k],
-                   bl[2][k])
+        CHK.eq(out, f"{sec.ed} comparison {y}: boys + girls vs TOTAUX", b[6] + g[6], bl[-1][0])
+        if len(bl) == 4:
+            for k in range(6):
+                CHK.eq(out, f"{sec.ed} comparison {y} {NATS[k][0]}: boys + girls vs garçons et filles", b[k] + g[k],
+                       bl[2][k])
         if not isinstance(y, int):
             continue
         for sx, vals in ((SEX[0], b), (SEX[1], g)):
