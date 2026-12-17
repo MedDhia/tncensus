@@ -1,0 +1,45 @@
+# SGT 1915 — Communes (Building Permits)
+# Source: sgt_1915_bc6p06xjjwk.pdf (p. 34; view 28)
+# img: all
+
+@permits view=28 page=34 year=1915
+cols: constructions raising n_auth
+Aïn-Draham | 0 0 0
+Bardo | 0 0 0
+Béja | 5 1 6
+Ben-Gardane | 0 0 0
+Bizerte | 2 2 4
+Djerba | 4 0 4
+El-Ariana | 0 0 0
+Ferryville | 9 0 9
+Gabès | 1 0 1
+Gafsa | 0 0 0
+Ghardimaou | 0 0 0
+Goulette (La) | 8 4 12
+Hammam-Lif | 0 0 0
+Kairouan | 8 0 8
+Kef | 1 0 1
+Mahdia | 0 0 0
+Marsa | 1 0 1
+Mateur | 0 0 0
+Médenine | 47 60 107
+Maxula-Radès | 0 0 0
+Medjez-el-Bab | 3 0 3
+Monastir | 1 2 3
+Nabeul | 0 6 6
+Philippe-Thomas | 0 0 0
+Saint-Germain | 0 0 0
+Sfax | 4 0 4
+Sidi-bou-Saïd | 0 0 0
+Souk-el-Arba | 0 0 0
+Souk-el-Khémis | 1 0 1
+Sousse | 13 0 13
+Tabarka | 1 0 1
+Thala | 0 0 0
+Tébourba | 0 0 0
+Téboursouk | 0 0 0
+Tozeur | 1 1 2
+Tunis | 51 15 66
+Zaghouan | 0 0 0
+Zarzis | 3 0 3
+TOTAUX | 164 91 255

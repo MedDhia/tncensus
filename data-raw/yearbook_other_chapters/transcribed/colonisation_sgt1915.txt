@@ -1,0 +1,206 @@
+# SGT 1915 — Colonisation
+# Source: sgt_1915_bc6p06xjjwk.pdf (pp. 334-351; views 178-186)
+# img: all
+
+@soldcc view=178 page=334 view2=178 page2=335 years=1893-1915
+cols: cult_n cult_ha cult_p sub_n sub_ha sub_p urb_n urb_ha urb_p iso_n iso_ha iso_p tot_n tot_ha tot_p
+Béja et annexe de Medjez-el-Bab | 283 27387 4046399 26 132.67 43252 106 22.61 53544 15 528 70219 430 28070.28 4213414
+Bizerte | 97 6154 1569740 34 7.55 16287 45 2.14 20716 15 596 257001 191 6759.69 1863744
+Gabès et annexe de Djerba | 0 0 0 0 0 0 9 0.37 382 0 0 0 9 0.37 382
+Gafsa et annexe de Tozeur | 0 0 0 8 15.28 1318 143 40.25 44580 0 0 0 151 55.53 45898
+Grombalia | 83 6461 1656293 4 8.36 1571 17 4.33 8161 9 107 11398 113 6277.69 1677423
+Kairouan | 35 7492 84884 0 0 0 49 5.86 3465 2 8092 858420 86 15589.86 946769
+Le Kef et annexe de Téboursouk | 51 7886 707726 2 2.69 1048 64 6.18 16232 3 173 14263 120 8067.87 739269
+Mactar | 11 725 38093 0 0 0 33 0.47 686 0 0 0 44 725.47 38779
+Sfax | 0 0 0 15 15.35 11676 54 6.41 124398 1 1 30 70 22.76 136104
+Souk-el-Arba et annexe de Tabarca | 192 9779 1086846 16 62.86 15148 201 30.72 87374 13 208 24722 422 10080.58 1214090
+Sousse | 47 3932 813768 1 7.80 1950 4 0.20 29119 3 3 4550 55 3943.00 849387
+Thala | 6 1342 49783 15 9.13 6895 48 4.76 16309 1 1 300 70 1356.89 73287
+Tunis et annexe de Zaghouan | 432 30001 4550378 90 145.64 62684 442 94.03 301101 19 1050 67991 983 31290.67 4982154
+Territoires militaires du Sud | 0 0 0 0 0 0 2 0.22 257 0 0 0 2 0.22 257
+TOTAL GÉNÉRAL | 1237 100859 14603910 211 407.33 161829 1217 215.55 706324 81 10759 1308894 2746 112240.88 16780957
+
+@fund view=179 page=336 view2=179 page2=337 years=1900-1915
+cols: carry_over credit sales rev exp balance acq_ha
+1900 | 0 1500000 296173.51 1796173.51 556390.34 1239783.17 3878
+1901 | 1239783.17 0 398804.07 1638587.24 1129485.01 509102.23 9966
+1902 | 509102.23 0 551303.19 1060405.42 558399.13 502006.29 2477
+1903 | 502006.29 0 537417.98 1039424.27 601280.41 438143.86 3570
+1904 | 438143.86 800000 527966.26 1766110.12 1201048.08 565062.04 8805
+1905 | 565062.04 700000 646876.50 1911938.54 1167439.09 744499.45 4787
+1906 | 744499.45 0 733145.43 1477644.88 560500.25 917144.63 3718
+1907 | 917144.63 900000 873037.16 2690181.79 2498832.70 191349.09 9986
+1908 | 191349.09 4100000 690585.20 4981934.29 1523077.01 3458857.28 10832
+1909 | 3458857.28 0 817745.28 4276602.56 1156757.76 3119844.80 5829
+1910 | 3119844.80 0 1044756.02 4164600.82 3365542.32 799058.50 16243
+1911 | 799058.50 0 1303284.60 2102343.10 384993.32 1717349.98 517
+1912 | 1717349.98 0 950234.86 2667584.84 541984.98 2125599.66 4711
+1913 | 2125599.66 0 1090513.85 3216113.51 1177160.06 2038953.45 8248
+1914 | 2038953.45 0 522290.70 2561244.15 2402914.15 158330 16756
+1915 | 158330 0 640802.65 799132.65 501977.44 297155.21 633
+
+@fund_receivables view=182 page=342 year=1915
+cols: ha_sold price_contract receipts balance
+Béja et annexe de Medjez-el-Bab | 26550 4148992 1954998 2193994
+Bizerte | 5624 1776720 876054 900666
+Gabès et annexe de Djerba | 13 2833 2833 0
+Gafsa et annexe de Tozeur | 14056 149484 145221 4263
+Grombalia | 6273 1676012 1105043 570969
+Kairouan | 32819 1031538 173538 858000
+Le Kef et annexe de Téboursouk | 7471 706266 444358 261908
+Maktar | 731 45334 45334 0
+Sfax | 82209 1368685 1291999 76686
+Souk-el-Arba et annexe de Tabarca | 10058 1226453 983430 243023
+Sousse | 3943 849416 655179 194237
+Thala | 1708 78766 43781 34985
+Tunis et annexe de Zaghouan | 30443 4907525 2954758 1952767
+Territoires militaires du Sud | 3918 26274 22697 3577
+TOTAL | 235816 17994298 10699223 7295075
+
+@cessions view=182 page=342 years=1914-1915
+cols: n amount
+1914 | Le Kef (annexe de Téboursouk) | 1 10000
+1914 | Tunis | 1 10000
+1914 | Béja (annexe de Medjez-el-Bab) | 2 30000
+1914 | Bizerte | 1 4000
+1915 | Le Kef (annexe de Téboursouk) | 1 10000
+1915 | Béja (annexe de Medjez-el-Bab) | 4 21000
+1915 | Bizerte | 1 3000
+
+@plant_auth view=182 page=343 view2=183 page2=345 years=1893-1915
+cols: fr_n fr_ha eu_n eu_ha ind_n ind_ha tot_n tot_ha
+1893 | Sfax : terres sialines | 16 4725 1 13 2 174 19 4912
+1894 | Sfax : terres sialines | 7 4933 1 20 45 1788 53 6741
+1895 | Sfax : terres sialines | 6 2852 4 142 169 3171 179 6165
+1895 | Extrême-Sud : territoires militaires | 0 0 0 0 3 8 3 8
+1896 | Sfax : terres sialines | 15 7826 4 31 301 4820 320 12677
+1896 | Extrême-Sud : territoires militaires | 1 2 0 0 19 51 20 53
+1897 | Sfax : terres sialines | 6 1622 4 435 103 2126 113 4183
+1897 | Extrême-Sud : territoires militaires | 1 10 0 0 0 0 1 10
+1898 | Sfax : terres sialines | 14 8939 5 346 194 5450 213 14735
+1898 | Extrême-Sud : territoires militaires | 1 4 0 0 0 0 1 4
+1899 | Sfax : terres sialines | 8 30717 4 228 287 3173 299 34118
+1900 | Sfax : terres sialines | 12 10381 1 261 97 607 110 11249
+1901 | Sfax : terres sialines | 12 5517 1 3 27 192 40 5712
+1901 | Extrême-Sud : territoires militaires | 1 2 0 0 37 135 38 137
+1901 | Centre : Kasserine | 1 150 0 0 0 0 1 150
+1902 | Sfax : terres sialines | 10 3140 0 0 66 1467 76 4607
+1902 | Extrême-Sud : Territoires militaires | 0 0 0 0 45 304 45 304
+1902 | Extrême-Sud : Tozeur | 0 0 0 0 1 42 1 42
+1902 | Sud : Maknassy | 9 7416 0 0 1 100 10 7516
+1903 | Sfax : terres sialines | 9 2615 4 639 129 1487 142 4741
+1903 | Extrême-Sud : Territoires militaires | 0 0 0 0 57 535 57 535
+1903 | Extrême-Sud : Tozeur | 1 59 0 0 1 42 2 101
+1903 | Sud : Maknassy | 1 485 0 0 0 0 1 485
+1903 | Centre : Kasserine | 1 200 0 0 0 0 1 200
+1904 | Sfax : terres sialines | 7 1395 1 377 22 437 30 2209
+1904 | Extrême-Sud : territoires militaires | 0 0 0 0 2 10 2 10
+1905 | Sfax : terres sialines | 12 3418 1 171 17 838 30 4427
+1905 | Extrême-Sud : territoires militaires | 0 0 0 0 94 281 94 281
+1905 | Centre : Cherahil | 6 9105 0 0 0 0 6 9105
+1906 | Sfax : terres sialines | 9 6328 1 1 36 618 46 6947
+1906 | Extrême-Sud : territoires militaires | 0 0 0 0 359 1079 359 1079
+1906 | Centre : Cherahil | 3 3150 0 0 0 0 3 3150
+1907 | Sfax : terres sialines | 5 635 1 13 4 311 10 959
+1907 | Extrême-Sud : territoires militaires | 0 0 0 0 35 110 35 110
+1907 | Centre : Cherahil | 5 3131 0 0 8 1141 13 4272
+1907 | Sud : Maknassy | 2 550 0 0 0 0 2 550
+1908 | Sfax : terres sialines | 4 332 0 0 11 735 15 1067
+1908 | Extrême-Sud : territoires militaires | 0 0 0 0 153 157 153 157
+1908 | Centre : Cherahil | 2 700 0 0 0 0 2 700
+1908 | Sud : Maknassy | 3 992 0 0 0 0 3 992
+1909 | Sfax : terres sialines | 7 4453 2 42 34 323 43 4818
+1909 | Extrême-Sud : territoires militaires | 0 0 0 0 75 113 75 113
+1909 | Centre : Cherahil | 1 400 0 0 0 0 1 400
+1910 | Sfax : terres sialines | 1 80 0 0 23 566 24 646
+1910 | Extrême-Sud : territoires militaires | 0 0 0 0 276 219 276 219
+1911 | Sfax : terres sialines | 2 580 0 0 41 406 43 986
+1911 | Extrême-Sud : territoires militaires | 0 0 0 0 88 209 88 209
+1912 | Sfax : terres sialines | 2 49 0 0 29 525 31 574
+1912 | Extrême-Sud : territoires militaires | 0 0 0 0 68 82 68 82
+1912 | Sud : Maknassy | 2 1265 0 0 0 0 2 1265
+1913 | Sfax : terres sialines | 3 426 0 0 10 64 13 490
+1913 | Extrême-Sud : territoires militaires | 0 0 0 0 22 60 22 60
+1913 | Centre : Cherahil | 1 250 0 0 0 0 1 250
+1913 | Sud : Maknassy | 3 2673 0 0 0 0 3 2673
+1914 | Sfax : terres sialines | 0 0 0 0 1 216 1 216
+1914 | Extrême-Sud : territoires militaires | 0 0 0 0 289 588 289 588
+1914 | Centre : Gamouda | 0 0 0 0 14 252 14 252
+1915 | Sfax : terres sialines | 4 13 2 6 41 134 47 153
+1915 | Extrême-Sud : Territoires militaires | 0 0 0 0 1 19 1 19
+1915 | Extrême-Sud : Tamerza | 0 0 0 0 7 37 7 37
+1915 | Centre : Gamouda | 0 0 0 0 1 18 1 18
+1915 | Centre : Sidi-bou-Zid | 0 0 0 0 25 50 25 50
+TOTAL GÉNÉRAL | TOTAL GÉNÉRAL | 216 131520 37 2728 3370 35270 3623 169518
+
+@plant_sale view=184 page=346 view2=184 page2=347 years=1894-1915
+cols: fr_n fr_ha fr_p eu_n eu_ha eu_p ind_n ind_ha ind_p tot_n tot_ha tot_p
+1894 | Terres sialines à Sfax | 0 0 0 0 0 0 17 397 3972 17 397 3972
+1895 | Terres sialines à Sfax | 1 563 5637 1 110 1100 77 861 8610 79 1534 15347
+1896 | Terres sialines à Sfax | 1 3 36 3 31 310 200 1455 14594 204 1489 14940
+1897 | Terres sialines à Sfax | 5 710 7100 1 1 10 44 331 3319 50 1042 10429
+1898 | Terres sialines à Sfax | 6 1379 17807 4 137 1375 92 554 5559 102 2070 24741
+1899 | Terres sialines à Sfax | 7 5406 64369 4 52 524 266 1357 13595 277 6815 78488
+1900 | Terres sialines à Sfax | 10 3647 37244 3 142 1426 122 1191 12038 135 4980 50708
+1901 | Terres sialines à Sfax | 6 646 6994 1 261 3468 104 1371 14217 111 2278 24679
+1902 | Terres sialines à Sfax | 11 1877 19559 0 0 0 99 2665 26704 110 4542 46263
+1903 | Terres sialines à Sfax | 5 1916 21157 11 609 6207 1028 8862 98522 1044 11387 125886
+1904 | Terres sialines à Sfax | 6 1409 14315 0 0 0 848 2731 28713 854 4140 43028
+1904 | Région du Sud : Maknassy | 2 98 980 0 0 0 0 0 0 2 98 980
+1905 | Terres sialines à Sfax | 3 2106 21301 1 171 1710 255 2541 35525 259 4818 58536
+1906 | Terres sialines à Sfax | 10 5592 57749 1 41 441 1138 5219 59068 1149 10852 117228
+1906 | Extrême-Sud : Tozeur | 0 0 0 0 0 0 1 84 847 1 84 847
+1907 | Terres sialines à Sfax | 4 1935 19354 0 0 0 393 1980 29260 397 3915 48614
+1907 | Extrême-Sud : territoires militaires | 0 0 0 0 0 0 18 50 503 18 50 503
+1908 | Terres sialines à Sfax | 8 4372 43743 7 60 606 1004 3301 35307 1019 7733 79656
+1908 | Extrême-Sud : Territoires militaires | 0 0 0 0 0 0 30 157 1577 30 157 1577
+1908 | Extrême-Sud : Tozeur | 1 59 593 0 0 0 0 0 0 1 59 593
+1909 | Terres sialines à Sfax | 4 160 1750 1 377 3885 98 915 10182 103 1452 15817
+1909 | Extrême-Sud : territoires militaires | 0 0 0 0 0 0 7 15 152 7 15 152
+1909 | Sud : Maknassy | 1 455 4550 0 0 0 0 0 0 1 455 4550
+1910 | Terres sialines à Sfax | 18 7131 71369 0 0 0 14 908 9333 32 8039 80702
+1910 | Sud : Maknassy | 1 55 550 0 0 0 0 0 0 1 55 550
+1911 | Terres sialines à Sfax | 8 5310 53525 0 0 0 12 276 5406 20 5586 58931
+1912 | Terres sialines à Sfax | 5 479 4799 1 614 6149 12 525 5253 18 1618 16201
+1912 | Extrême-Sud : territoires militaires | 0 0 0 0 0 0 5 2 27 5 2 27
+1912 | Sud : Maknassy | 1 485 4850 0 0 0 0 0 0 1 485 4850
+1913 | Terres sialines à Sfax | 7 3145 81144 0 0 0 5 12 130 12 3157 81274
+1913 | Extrême-Sud : territoires militaires | 0 0 0 0 0 0 89 295 2954 89 295 2954
+1914 | Terres sialines à Sfax | 4 846 8468 0 0 0 27 472 4734 31 1318 13202
+1914 | Extrême-Sud : territoires militaires | 2 2 22 0 0 0 10 30 308 12 32 330
+1915 | Terres sialines à Sfax | 6 5385 68384 0 0 0 10 144 1488 16 5529 69872
+1915 | Extrême-Sud : territoires militaires | 0 0 0 0 0 0 1 9 91 1 9 91
+1915 | Centre : Kasserine | 1 350 3500 0 0 0 0 0 0 1 350 3500
+TOTAL GÉNÉRAL | TOTAL GÉNÉRAL | 144 55521 640849 39 2606 27181 6026 38710 431988 6209 96837 1100018
+
+@nonfr_urb view=186 page=351 years=1896-1915
+cols: n ha price
+Béja et annexe de Medjez-el-Bab | 16 1.49 3183
+Bizerte | 15 4.62 6311
+Gabès et annexe de Djerba | 233 5.90 2451
+Gafsa et annexe de Tozeur | 243 19.78 27510
+Grombalia | 2 0.12 1033
+Kairouan | 73 7.14 3501
+Kef et annexe de Téboursouk | 69 6.06 7157
+Maktar | 245 5.36 6555
+Sfax | 73 41.71 18886
+Souk-el-Arba et annexe de Tabarka | 146 29.45 39317
+Sousse | 1 0.02 29
+Thala | 33 2.00 2279
+Tunis et annexe de Zaghouan | 23 2.92 3182
+Territoires militaires du Sud | 346 11.23 3617
+TOTAL | 1518 137.80 125011
+
+@habous_enzel view=186 page=351 year=1915
+cols: pub_ha pub_enzel priv_ha priv_enzel
+Français | 17.93 690 12.30 725
+Indigènes | 5.97 520 382.49 6105
+Divers | 1.97 600 85.30 1364
+TOTAL | 25.87 1810 480.09 8194
+
+@habous_decree view=186 page=351 year=1915
+cols: pub_ha pub_enzel priv_ha priv_enzel
+1° Henchir Es-Sagui (Dakhlet oulad Bou-Salem) | 0 0 523 11946
+2° Restant de l'henchir Khalled (Téboursouk) | 606.44 1855 0 0
+3° Parcelle restante de l'henchir Lorbeus (Le Kef) | 67.15 59.62 0 0
+TOTAL | 673.59 1914.62 523 11946

@@ -1,0 +1,39 @@
+# SGT 1915 — Finances (Taxe personnelle / Istitan)
+# Source: sgt_1915_bc6p06xjjwk.pdf (p. 127; view 74)
+# Note: Patente table is omitted in SGT 1915.
+# Note: in @taxe TOTAUX, sum of European columns is 39819 vs printed 39809.
+# img: all
+
+@taxe view=74 page=127 year=1915
+cols: fr it uk es gr oth eur tun tot
+Aïn-Draham | 167 243 2 7 0 0 419 9569 9988
+Arad | 150 112 151 5 14 5 437 27991 28428
+Béja | 260 662 30 3 4 4 963 17407 18370
+Bizerte | 1311 1248 104 8 8 17 2696 14976 17672
+Cap-Bon | 247 479 27 16 5 6 780 28462 29242
+Djérid | 81 93 2 0 0 1 177 11569 11746
+Fraïchiches-Majeurs | 118 122 3 0 0 1 244 24241 24485
+Gafsa | 288 621 17 3 9 2 940 17603 18543
+Hammama | 66 113 4 1 2 3 189 14712 14901
+Kairouan | 70 63 13 1 3 2 152 16868 17020
+Zlass | 43 145 26 1 1 0 216 20010 20226
+Kef | 114 344 13 1 0 4 476 17583 18059
+Tadjerouine | 101 1124 26 5 2 4 1262 16936 18198
+Matmata | 2 0 0 0 0 0 2 5493 5495
+Mateur | 197 783 38 3 0 7 1028 14278 15306
+Medjez-el-Bab | 176 315 9 3 2 0 505 10687 11192
+Mehdia | 51 75 29 0 0 1 156 17863 18019
+Souassis | 0 0 1 0 0 0 1 9970 9971
+Monastir | 76 64 42 6 1 0 189 20454 20643
+Nefzaoua | 7 0 0 0 0 0 7 8223 8230
+Ouled-Aoun | 7 7 3 1 0 0 18 7517 7535
+Ouled-Ayar | 22 34 0 0 0 0 56 8883 8939
+Ouerghemma | 31 16 30 1 4 2 84 28949 29033
+Sfax | 539 585 353 12 82 21 1592 34800 36392
+Skira | 8 12 0 0 0 0 20 5036 5056
+Souk-el-Arba | 224 764 30 4 12 8 1042 22907 23949
+Téboursouk | 207 218 10 0 2 25 462 9781 10243
+Zaghouan | 155 374 9 1 0 4 543 9934 10477
+Sousse | 560 973 328 7 3 13 1884 29220 31104
+Tunis et Banlieue | 4709 15125 2930 80 95 330 23269 69801 93070
+TOTAUX | 9987 24724 4230 169 249 460 39809 551723 591532

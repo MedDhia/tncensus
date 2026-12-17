@@ -1,0 +1,45 @@
+# SGT 1915 — Communes (Terraces & Stalls)
+# Source: sgt_1915_bc6p06xjjwk.pdf (p. 35; view 28)
+# img: all
+
+@terraces view=28 page=35 year=1915
+cols: terr_n terr_surf terr_prod stall_n stall_surf stall_prod
+Aïn-Draham | 0 0 0 0 0 0
+Bardo | 0 0 0 0 0 0
+Béja | 0 0 0 25329 25646 4594.60
+Ben-Gardane | 0 0 0 0 0 7018.95
+Bizerte | 36 45600 2280 30705 61410 7695.30
+Djerba | 182 2900 290.80 1993 1993 199.30
+El-Ariana | 4 120 239.20 0 0 0
+Ferryville | 8 36 432 10 3 71.60
+Gabès | 37 0 354 0 0 0
+Gafsa | 0 0 0 0 0 0
+Ghardimaou | 0 0 0 0 0 0
+Goulette (La) | 9 277 489 7 35 187
+Hammam-Lif | 0 0 0 0 0 0
+Kairouan | 39 280 4310 0 0 17864
+Kef | 0 0 0 0 0 0
+Mahdia | 164 440 563.20 259 366 461.48
+Marsa | 250 2000 200 200 1640 157
+Mateur | 15 10 300 250 6 2196.35
+Médenine | 5 1190 0 364 683 5235
+Maxula-Radès | 104 1670 595 1130 9100 910
+Medjez-el-Bab | 15 4950 860 8 2927 146.35
+Monastir | 0 0 247.50 0 0 0
+Nabeul | 8 133 0 0 2665 1332.50
+Philippe-Thomas | 10 1 399 12 1 317.95
+Saint-Germain | 0 0 365 0 0 0
+Sfax | 81 234 0 212 264 4752
+Sidi-bou-Saïd | 15 0 18 0 0 0
+Souk-el-Arba | 7 30 1845 19 6 619.20
+Souk-el-Khémis | 855 221 22.10 11 225 22.50
+Sousse | 13 855 829.25 0 1375 1348.75
+Tabarka | 0 0 13 0 0 0
+Thala | 3 0 0 0 0 0
+Tébourba | 11 30 360 18 15 180
+Téboursouk | 0 3704 185.20 40 4536 435.60
+Tozeur | 0 0 0 0 0 0
+Tunis | 289 16437 17094.85 458 74318 4659.30
+Zaghouan | 4 8 4.80 0 0 0
+Zarzis | 0 0 0 0 0 0
+TOTAUX | 2164 81216 32035.90 61005 187214 62483.68
