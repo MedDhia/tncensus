@@ -42,11 +42,12 @@ Overlap comparison: every printing of sgt1922-sgt1930 (and of sgt1935, sgt1936) 
 
 ## Validation
 
-- Checks against printed totals and identities: 559; passed: 519; failed: 40.
+- Checks against printed totals and identities: 589; passed: 548; failed: 41.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
   - sgt1913 p.170 (f160) requisitions 1901: number = french + foreign + tunisian: cells give 897, printed 907 (difference 10)
+  - sgt1914 p.78 (f81) requisitions 1901: number = french + foreign + tunisian: cells give 897, printed 907 (difference 10)
   - sgt1915 p.78 (f50) requisitions 1901: number = french + foreign + tunisian: cells give 898, printed 907 (difference 9)
   - sgt1916 p.78 (f51) requisitions 1901: number = french + foreign + tunisian: cells give 898, printed 907 (difference 9)
   - sgt1917 p.82 (f52) requisitions 1901: number = french + foreign + tunisian: cells give 928, printed 907 (difference -21)
@@ -87,22 +88,25 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1937 p.56 (f31) requisitions 1886-1934: number = french + foreign + tunisian: cells give 22014, printed 21814 (difference -200)
   - sgt1937 p.56 (f31) requisitions tunisian: lines vs Totaux: cells give 11666, printed 11466 (difference -200)
 
-- Overlapping printings: 1730 cell comparisons with other editions printing the same cell; 30 differences.
+- Overlapping printings: 1875 cell comparisons with other editions printing the same cell; 33 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
 | 1887 / value | sgt1913 | 444257 | sgt1917 | 414257 |
 | 1890 / area | sgt1913 | 38407 | sgt1917 | 38107 |
 | 1893 / value | sgt1913 | 13498059 | sgt1917 | 13198059 |
+| 1893 / value | sgt1914 | 13498059 | sgt1917 | 13198059 |
 | 1893 / value | sgt1915 | 13498059 | sgt1917 | 13198059 |
 | 1894 / value | sgt1913 | 10334640 | sgt1917 | 10333640 |
 | 1901 / tunisian | sgt1913 | 411 | sgt1917 | 442 |
+| 1901 / tunisian | sgt1914 | 411 | sgt1917 | 442 |
 | 1901 / tunisian | sgt1915 | 412 | sgt1917 | 442 |
 | 1901 / tunisian | sgt1916 | 412 | sgt1917 | 442 |
 | 1902 / value | sgt1913 | 9633884 | sgt1917 | 9633881 |
 | 1910 / foreign | sgt1918 | 33 | sgt1932 | 83 |
 | 1910 / foreign | sgt1919 | 33 | sgt1932 | 83 |
 | 1910 / foreign | sgt1920 | 33 | sgt1932 | 83 |
+| 1910 / value | sgt1914 | 5474200 | sgt1932 | 5174200 |
 | 1910 / value | sgt1915 | 5474200 | sgt1932 | 5174200 |
 | 1886-1909 / foreign | sgt1919 | 3172 | sgt1931 | 3182 |
 | 1886-1909 / foreign | sgt1920 | 3172 | sgt1931 | 3182 |
@@ -131,5 +135,5 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 ## Image versus OCR
 
 - Read cell by cell on the page images (22 printings): sgt1918 f54, sgt1919 f54, sgt1920 f55, sgt1921 f54, sgt1922 f110, sgt1923 f594, sgt1924 f1084, sgt1925 f120, sgt1926 f671, sgt1927 f133, sgt1928 f657, sgt1929 f135, sgt1930 f669, sgt1931 f119, sgt1932 f71, sgt1933 f56, sgt1934 f54, sgt1935 f97, sgt1936 f67, sgt1937 f31, sgt1938 f30, sgt1939 f62.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (4 printings): sgt1913 f160, sgt1915 f50, sgt1916 f51, sgt1917 f52.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (5 printings): sgt1913 f160, sgt1914 f81, sgt1915 f50, sgt1916 f51, sgt1917 f52.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

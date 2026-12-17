@@ -91,7 +91,26 @@ Failed checks (printed values kept, unless a flag below says otherwise; `L<n>` =
 
 ## Cross-check of budget totals
 
-The total of each budget year printed in the receipt series, the expenditure series, the receipts table and the credits table of every edition that prints it, and the printed difference with the previous budget (totals line) against the two totals: 203 comparisons, 197 equal.
+The total of each budget year printed in the receipt series, the expenditure series, the receipts table and the credits table of every edition that prints it, and the printed difference with the previous budget (totals line) against the two totals: 215 comparisons, 190 equal.
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs receipts series TOTAUX (sgt1915) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs receipts series TOTAUX (sgt1916) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs receipts series TOTAUX (sgt1917) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs receipts series TOTAUX (sgt1918) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs receipts series TOTAUX (sgt1919) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs receipts series TOTAUX (sgt1920) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs receipts series TOTAUX (sgt1921) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs receipts series TOTAUX (sgt1922) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs receipts series TOTAUX (sgt1923) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs expenditure series TOTAUX (sgt1914) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs expenditure series TOTAUX (sgt1915) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs expenditure series TOTAUX (sgt1916) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs expenditure series TOTAUX (sgt1917) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs expenditure series TOTAUX (sgt1918) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs expenditure series TOTAUX (sgt1919) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs expenditure series TOTAUX (sgt1920) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs expenditure series TOTAUX (sgt1921) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs expenditure series TOTAUX (sgt1922) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs expenditure series TOTAUX (sgt1923) 172300
   - 1919: receipts series TOTAUX (sgt1919) 252937.5 vs expenditure series TOTAUX (sgt1923) 238937.5
   - 1920: receipts series TOTAUX (sgt1920) 349700 vs expenditure series TOTAUX (sgt1923) 350700
   - 1926: receipts series TOTAUX (sgt1926) 924100 vs budget receipts TOTAUX (sgt1926) 1019100

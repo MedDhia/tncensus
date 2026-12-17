@@ -8,7 +8,7 @@ Pages and views: sgt1922 public pp. 94–119, f118–f143, private pp. 120–123
 
 Transcriptions: `../transcribed/education_schools_<edition>.txt`; rebuild with `python3 data-raw/yearbook_health_education/extract_education_schools.py build`. Every check is listed in `education_schools_validation.json`.
 
-Rows: 111862 (one per printed cell). Schools: sgt1915/public_schools 215; sgt1915/private_schools 7; sgt1916/public_schools 214; sgt1916/private_schools 7; sgt1917/public_schools 225; sgt1917/private_schools 7; sgt1918/public_schools 226; sgt1918/private_schools 7; sgt1919/public_schools 240; sgt1919/private_schools 6; sgt1920/public_schools 243; sgt1920/private_schools 6; sgt1921/public_schools 336; sgt1921/private_schools 29; sgt1922/public_schools 350; sgt1922/private_schools 32; sgt1923/public_schools 377; sgt1923/private_schools 32; sgt1924/public_schools 396; sgt1924/private_schools 32; sgt1925/public_schools 412; sgt1925/private_schools 32; sgt1926/public_schools 428; sgt1926/private_schools 31; sgt1927/public_schools 432; sgt1927/private_schools 31; sgt1928/public_schools 441; sgt1928/private_schools 31; sgt1929/public_schools 451; sgt1929/private_schools 31; sgt1930/public_schools 466; sgt1930/private_schools 31; sgt1931/public_schools 474; sgt1931/private_schools 32; sgt1932/public_schools 479; sgt1932/private_schools 33.
+Rows: 114942 (one per printed cell). Schools: sgt1914/public_schools 212; sgt1914/private_schools 7; sgt1915/public_schools 215; sgt1915/private_schools 7; sgt1916/public_schools 214; sgt1916/private_schools 7; sgt1917/public_schools 225; sgt1917/private_schools 7; sgt1918/public_schools 226; sgt1918/private_schools 7; sgt1919/public_schools 240; sgt1919/private_schools 6; sgt1920/public_schools 243; sgt1920/private_schools 6; sgt1921/public_schools 336; sgt1921/private_schools 29; sgt1922/public_schools 350; sgt1922/private_schools 32; sgt1923/public_schools 377; sgt1923/private_schools 32; sgt1924/public_schools 396; sgt1924/private_schools 32; sgt1925/public_schools 412; sgt1925/private_schools 32; sgt1926/public_schools 428; sgt1926/private_schools 31; sgt1927/public_schools 432; sgt1927/private_schools 31; sgt1928/public_schools 441; sgt1928/private_schools 31; sgt1929/public_schools 451; sgt1929/private_schools 31; sgt1930/public_schools 466; sgt1930/private_schools 31; sgt1931/public_schools 474; sgt1931/private_schools 32; sgt1932/public_schools 479; sgt1932/private_schools 33.
 
 ## Coverage
 
@@ -52,11 +52,136 @@ Both editions print the same table: Localités | Désignation des établissement
 
 ## Validation
 
-- Checks against printed totals: 32866; passed: 31852; failed: 1014. Kinds: row checks (staff, boys, girls, boys + girls = Totaux généraux) 25381; page column checks (printed Report + the page's rows = printed A reporter or final total, every column) 3742; carry-over checks (each Report = the previous page's A reporter) 3207; grand-total checks (all school rows of a table = its printed final total, every column) 536.
+- Checks against printed totals: 33530; passed: 32391; failed: 1139. Kinds: row checks (staff, boys, girls, boys + girls = Totaux généraux) 26045; page column checks (printed Report + the page's rows = printed A reporter or final total, every column) 3742; carry-over checks (each Report = the previous page's A reporter) 3207; grand-total checks (all school rows of a table = its printed final total, every column) 536.
 - Cells solved from row totals: 1651 (their groups have no independent row check).
 
 Failed checks. Every cell involved was re-read on a native-resolution crop (and against the Gallica OCR); the printed figures are kept:
 
+  - sgt1914 primary_public l8 Tunis / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 4820, printed 8812
+  - sgt1914 primary_public l9 Tunis / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 3846, printed 0
+  - sgt1914 primary_public l10 Tunis / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 146, printed 0
+  - sgt1914 primary_public l12 Aïn-Draham / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 100, printed 142
+  - sgt1914 primary_public l13 Aïn-Draham / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 42, printed 0
+  - sgt1914 primary_public l15 Ariana (L') / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 129, printed 288
+  - sgt1914 primary_public l16 Ariana (L') / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 159, printed 0
+  - sgt1914 primary_public l20 Bardo (Le) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 53, printed 111
+  - sgt1914 primary_public l21 Bardo (Le) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 58, printed 0
+  - sgt1914 primary_public l24 Béja / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 516, printed 833
+  - sgt1914 primary_public l25 Béja / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 317, printed 0
+  - sgt1914 primary_public l34 Bizerte / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 861, printed 1580
+  - sgt1914 primary_public l35 Bizerte / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 616, printed 0
+  - sgt1914 primary_public l36 Bizerte / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 103, printed 0
+  - sgt1914 primary_public l38 Bou-Arada / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 28, printed 50
+  - sgt1914 primary_public l39 Bou-Arada / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 22, printed 0
+  - sgt1914 primary_public l41 Bou-Ficha / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 25, printed 48
+  - sgt1914 primary_public l42 Bou-Ficha / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 23, printed 0
+  - sgt1914 primary_public l48 Créteville / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 27, printed 50
+  - sgt1914 primary_public l49 Créteville / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 23, printed 0
+  - sgt1914 primary_public l53 Djédéïda / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 23, printed 40
+  - sgt1914 primary_public l54 Djédéïda / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 17, printed 0
+  - sgt1914 primary_public l55 Djemmal / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 104, printed 122
+  - sgt1914 primary_public l56 Djemmal / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 18, printed 0
+  - sgt1914 primary_public l57 Djerba / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 528, printed 693
+  - sgt1914 primary_public l58 Djerba / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 165, printed 0
+  - sgt1914 primary_public l65 Enfidaville / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 62, printed 111
+  - sgt1914 primary_public l66 Enfidaville / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 49, printed 0
+  - sgt1914 primary_public l69 Ferryville / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 244, printed 507
+  - sgt1914 primary_public l70 Ferryville / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 163, printed 0
+  - sgt1914 primary_public l71 Ferryville / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 100, printed 0
+  - sgt1914 primary_public l73 Fondouk-Djedid / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 32, printed 57
+  - sgt1914 primary_public l74 Fondouk-Djedid / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 25, printed 0
+  - sgt1914 primary_public l77 Gabès / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 485, printed 634
+  - sgt1914 primary_public l78 Gabès / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 149, printed 0
+  - sgt1914 primary_public l79 Gafour / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 38, printed 78
+  - sgt1914 primary_public l80 Gafour / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 40, printed 0
+  - sgt1914 primary_public l81 Gafsa / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 183, printed 325
+  - sgt1914 primary_public l82 Gafsa / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 90, printed 0
+  - sgt1914 primary_public l83 Gafsa / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 52, printed 0
+  - sgt1914 primary_public l84 Ghardimaou / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 80, printed 129
+  - sgt1914 primary_public l85 Ghardimaou / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 49, printed 0
+  - sgt1914 primary_public l88 Goulette (La) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 288, printed 732
+  - sgt1914 primary_public l89 Goulette (La) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 286, printed 0
+  - sgt1914 primary_public l90 Goulette (La) / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 158, printed 0
+  - sgt1914 primary_public l91 Grombalia / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 117, printed 179
+  - sgt1914 primary_public l92 Grombalia / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 62, printed 0
+  - sgt1914 primary_public l96 Hammam-Lif / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 74, printed 209
+  - sgt1914 primary_public l97 Hammam-Lif / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 80, printed 0
+  - sgt1914 primary_public l98 Hammam-Lif / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 55, printed 0
+  - sgt1914 primary_public l101 Kairouan / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 627, printed 897
+  - sgt1914 primary_public l102 Kairouan / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 270, printed 0
+  - sgt1914 primary_public l103 KalaaDjerda / mixte: girls by column vs printed TOTAUX: cells give 47, printed 48
+  - sgt1914 primary_public l104 Kalaat-Es-Senam-Gare / mixte: boys by column vs printed TOTAUX: cells give 17, printed 16
+  - sgt1914 primary_public l104 Kalaat-Es-Senam-Gare / mixte: girls by column vs printed TOTAUX: cells give 27, printed 26
+  - sgt1914 primary_public l108 Kef (Le) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 289, printed 441
+  - sgt1914 primary_public l109 Kef (Le) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 152, printed 0
+  - sgt1914 primary_public l110 Kélibia / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 52, printed 71
+  - sgt1914 primary_public l111 Kélibia / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 19, printed 0
+  - sgt1914 primary_public l112 Kerkenna / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 427, printed 479
+  - sgt1914 primary_public l113 Kerkenna / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 52, printed 0
+  - sgt1914 primary_public l118 Kram (Le) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 24, printed 47
+  - sgt1914 primary_public l119 Kram (Le) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 23, printed 0
+  - sgt1914 primary_public l124 Mahdia / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 288, printed 469
+  - sgt1914 primary_public l125 Mahdia / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 181, printed 0
+  - sgt1914 primary_public l128 Manouba (La) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 109, printed 154
+  - sgt1914 primary_public l129 Manouba (La) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 45, printed 0
+  - sgt1914 primary_public l131 Marsa (La) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 115, printed 183
+  - sgt1914 primary_public l132 Marsa (La) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 68, printed 0
+  - sgt1914 primary_public l134 Mateur / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 281, printed 492
+  - sgt1914 primary_public l135 Mateur / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 211, printed 0
+  - sgt1914 primary_public l137 Maxula-Radès / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 187, printed 367
+  - sgt1914 primary_public l138 Maxula-Radès / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 145, printed 0
+  - sgt1914 primary_public l139 Maxula-Radès / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 35, printed 0
+  - sgt1914 primary_public l140 Médenine / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 71, printed 84
+  - sgt1914 primary_public l141 Médenine / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 13, printed 0
+  - sgt1914 primary_public l142 Medjez-El-Bab / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 134, printed 185
+  - sgt1914 primary_public l143 Medjez-El-Bab / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 51, printed 0
+  - sgt1914 primary_public l151 Monastir / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 367, printed 522
+  - sgt1914 primary_public l152 Monastir / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 155, printed 0
+  - sgt1914 primary_public l157 Nabeul / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 329, printed 600
+  - sgt1914 primary_public l158 Nabeul / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 271, printed 0
+  - sgt1914 primary_public l159 Nassen / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 15, printed 28
+  - sgt1914 primary_public l160 Nassen / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 13, printed 0
+  - sgt1914 primary_public l171 Porto-Farina / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 39, printed 56
+  - sgt1914 primary_public l172 Porto-Farina / de filles: boys by column vs printed TOTAUX: cells give 9, printed 10
+  - sgt1914 primary_public l172 Porto-Farina / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 17, printed 0
+  - sgt1914 primary_public l173 Potinville / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 13, printed 98
+  - sgt1914 primary_public l174 Potinville / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 85, printed 0
+  - sgt1914 primary_public l177 Reyville / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 30, printed 71
+  - sgt1914 primary_public l178 Reyville / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 41, printed 0
+  - sgt1914 primary_public l186 Sfax / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 917, printed 1755
+  - sgt1914 primary_public l187 Sfax / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 695, printed 0
+  - sgt1914 primary_public l188 Sfax / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 143, printed 0
+  - sgt1914 primary_public l192 Soliman / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 141, printed 232
+  - sgt1914 primary_public l193 Soliman / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 91, printed 0
+  - sgt1914 primary_public l195 Souk-El-Arba / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 154, printed 263
+  - sgt1914 primary_public l196 Souk-El-Arba / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 73, printed 0
+  - sgt1914 primary_public l197 Souk-El-Arba / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 36, printed 0
+  - sgt1914 primary_public l198 Souk-El-Khemis / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 63, printed 158
+  - sgt1914 primary_public l199 Souk-El-Khemis / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 95, printed 0
+  - sgt1914 primary_public l201 Sousse / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 993, printed 1844
+  - sgt1914 primary_public l202 Sousse / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 737, printed 0
+  - sgt1914 primary_public l203 Sousse / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 114, printed 0
+  - sgt1914 primary_public l204 Tabarka / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 194, printed 351
+  - sgt1914 primary_public l205 Tabarka / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 101, printed 0
+  - sgt1914 primary_public l206 Tabarka / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 56, printed 0
+  - sgt1914 primary_public l208 Tébourba / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 129, printed 181
+  - sgt1914 primary_public l209 Tébourba / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 52, printed 0
+  - sgt1914 primary_public l210 Téboursouk / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 103, printed 135
+  - sgt1914 primary_public l211 Téboursouk / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 32, printed 0
+  - sgt1914 primary_public l214 Tindja / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 39, printed 107
+  - sgt1914 primary_public l215 Tindja / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 68, printed 0
+  - sgt1914 primary_public l216 Tozeur / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 64, printed 79
+  - sgt1914 primary_public l217 Tozeur / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 15, printed 0
+  - sgt1914 primary_public l220 Zaghouan / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 107, printed 226
+  - sgt1914 primary_public l221 Zaghouan / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 119, printed 0
+  - sgt1914 primary_public l223 Zarzis / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 109, printed 134
+  - sgt1914 primary_public l224 Zarzis / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 25, printed 0
+  - sgt1914 primary_private l229 1° Écoles privées / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 712, printed 0
+  - sgt1914 primary_private l230 1° Écoles privées / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 1304, printed 2684
+  - sgt1914 primary_private l231 1° Écoles privées / mixtes: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 668, printed 0
+  - sgt1914 primary_private l232 2° Écoles de l'Alliance Israélite (subventionnées) / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 1301, printed 0
+  - sgt1914 primary_private l233 2° Écoles de l'Alliance Israélite (subventionnées) / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 1133, printed 3546
+  - sgt1914 primary_private l234 2° Écoles de l'Alliance Israélite (subventionnées) / mixtes: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 1112, printed 0
   - sgt1915 primary_public l8 Tunis / de garçons: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 4696, printed 8845
   - sgt1915 primary_public l9 Tunis / de filles: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 3867, printed 0
   - sgt1915 primary_public l10 Tunis / mixte: boys TOTAUX + girls TOTAUX vs printed TOTAUX généraux: cells give 282, printed 0
@@ -1121,10 +1246,34 @@ Cells flagged `total_mismatch`:
 
 The school rows of each list were summed by sex and nationality and compared, cell by cell, with the same edition's "Total général de l'enseignement primaire" (`education_primary_totals.csv`, rows `public_primary`, `private`) and comparative school-population table (`education_school_population.csv`, same rows). The list's own printed final total is compared too.
 
-- 768 comparisons (2 editions x 2 sectors x 13 cells: 12 sex x nationality cells and the previous-year total, against each of the 2 tables). Summed printed school cells equal to the other table: 482; different: 286. Summed with the values the totals imply for the `total_mismatch` cells: equal 512, different 256. The list's own printed final total equals the other table in 616 of 768.
+- 792 comparisons (2 editions x 2 sectors x 13 cells: 12 sex x nationality cells and the previous-year total, against each of the 2 tables). Summed printed school cells equal to the other table: 482; different: 310. Summed with the values the totals imply for the `total_mismatch` cells: equal 512, different 280. The list's own printed final total equals the other table in 616 of 792.
 
 Differences (schools summed as printed / as implied by the totals / the list's printed total / the other table):
 
+  - sgt1914 public boys french vs `education_school_population`: 6746 / 6746 / None / 3373
+  - sgt1914 public boys muslim vs `education_school_population`: 19638 / 19638 / None / 9819
+  - sgt1914 public boys jewish vs `education_school_population`: 3816 / 3816 / None / 1908
+  - sgt1914 public boys italian vs `education_school_population`: 6910 / 6910 / None / 3455
+  - sgt1914 public boys maltese vs `education_school_population`: 1966 / 1966 / None / 983
+  - sgt1914 public boys other vs `education_school_population`: 220 / 220 / None / 110
+  - sgt1914 public girls french vs `education_school_population`: 6144 / 6144 / None / 3072
+  - sgt1914 public girls muslim vs `education_school_population`: 2100 / 2100 / None / 1050
+  - sgt1914 public girls jewish vs `education_school_population`: 5308 / 5308 / None / 2654
+  - sgt1914 public girls italian vs `education_school_population`: 6862 / 6862 / None / 3431
+  - sgt1914 public girls maltese vs `education_school_population`: 1408 / 1408 / None / 704
+  - sgt1914 public girls other vs `education_school_population`: 284 / 284 / None / 142
+  - sgt1914 private boys french vs `education_school_population`: 876 / 876 / None / 438
+  - sgt1914 private boys muslim vs `education_school_population`: 48 / 48 / None / 24
+  - sgt1914 private boys jewish vs `education_school_population`: 4350 / 4350 / None / 2175
+  - sgt1914 private boys italian vs `education_school_population`: 736 / 736 / None / 368
+  - sgt1914 private boys maltese vs `education_school_population`: 90 / 90 / None / 45
+  - sgt1914 private boys other vs `education_school_population`: 36 / 36 / None / 18
+  - sgt1914 private girls french vs `education_school_population`: 1298 / 1298 / None / 649
+  - sgt1914 private girls muslim vs `education_school_population`: 1042 / 1042 / None / 521
+  - sgt1914 private girls jewish vs `education_school_population`: 2918 / 2918 / None / 1459
+  - sgt1914 private girls italian vs `education_school_population`: 696 / 696 / None / 348
+  - sgt1914 private girls maltese vs `education_school_population`: 322 / 322 / None / 161
+  - sgt1914 private girls other vs `education_school_population`: 48 / 48 / None / 24
   - sgt1915 public boys french vs `education_school_population`: 7086 / 7086 / None / 3543
   - sgt1915 public boys muslim vs `education_school_population`: 17718 / 17718 / None / 8859
   - sgt1915 public boys jewish vs `education_school_population`: 3868 / 3868 / None / 1943

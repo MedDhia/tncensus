@@ -2,13 +2,13 @@
 
 *Colonisation fund: endowments, annual receipts and expenditure, and area of the properties bought (1900-1928).*
 
-Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1918, sgt1928. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Colonisation*, editions sgt1914, sgt1918, sgt1928. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1918 (`bc6p06xkhhr`): p. 340, f181, p. 341, f181; sgt1928 (`bpt6k91056510`): p. 462, f1014, p. 463, f1015.
+Pages and views of the stored values: sgt1914 (`bc6p06z32vj`): p. 250, f205; sgt1918 (`bc6p06xkhhr`): p. 340, f181, p. 341, f181; sgt1928 (`bpt6k91056510`): p. 462, f1014, p. 463, f1015.
 
 Transcriptions: `../transcribed/colonisation_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_colonisation.py build`.
 
-Rows: 173. Years: 1900, 1901, 1902, 1903, 1904, 1905, 1906, 1907, 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928.
+Rows: 206. Years: 1900, 1901, 1902, 1903, 1904, 1905, 1906, 1907, 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928.
 
 Units: francs (centimes as decimals) and hectares (`unit`); suggested value_type: mixed.
 
@@ -51,10 +51,19 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1927 p.458 (f486) fund dep: TOTAL = sum of the years: cells give 65881548.53, printed 65881547.53 (difference -1.00)
   - sgt1928 p.462 (f1014) fund dep: TOTAL = sum of the years: cells give 93069401.15, printed 93069400.25 (difference -0.90)
 
-- Overlapping printings: 1297 cell comparisons with other editions printing the same cell; 31 differences.
+- Overlapping printings: 1308 cell comparisons with other editions printing the same cell; 40 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
+| 1906 / area_acquired | sgt1914 | 3718.8633 | sgt1928 | 3718 |
+| 1907 / area_acquired | sgt1914 | 9986.6600 | sgt1928 | 9986 |
+| 1908 / area_acquired | sgt1914 | 10832.2150 | sgt1928 | 10832 |
+| 1909 / area_acquired | sgt1914 | 5829.9100 | sgt1928 | 5829 |
+| 1910 / area_acquired | sgt1914 | 16243.0892 | sgt1928 | 16243 |
+| 1911 / area_acquired | sgt1914 | 517.5260 | sgt1928 | 517 |
+| 1912 / area_acquired | sgt1914 | 4711.2330 | sgt1928 | 4711 |
+| 1913 / area_acquired | sgt1914 | 8248.9258 | sgt1928 | 8248 |
+| 1914 / area_acquired | sgt1914 | 16756.4559 | sgt1928 | 16756 |
 | 1901 / balance | sgt1915 | 509102.23 | sgt1918 | 509102.33 |
 | 1901 / balance | sgt1916 | 509102.23 | sgt1918 | 509102.33 |
 | 1902 / carry_over | sgt1915 | 509102.23 | sgt1918 | 509102.33 |
@@ -92,5 +101,5 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 ## Image versus OCR
 
 - Read cell by cell on the page images (11 printings): sgt1918 f181, sgt1919 f202, sgt1920 f218, sgt1921 f224, sgt1922 f450, sgt1923 f940, sgt1924 f1442, sgt1925 f510, sgt1926 f1022, sgt1927 f486, sgt1928 f1014.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (3 printings): sgt1915 f179, sgt1916 f187, sgt1917 f194.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (4 printings): sgt1914 f205, sgt1915 f179, sgt1916 f187, sgt1917 f194.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

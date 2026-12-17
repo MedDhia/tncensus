@@ -1,7 +1,7 @@
 {
  "prisons_population_recap": {
   "rows": 216,
-  "checks": 440,
+  "checks": 472,
   "failed": [
    "sgt1913 p.68 (f68) recap 1904: end = start + entries - exits: cells give 1583, printed 1581 (difference -2)",
    "sgt1913 p.68 (f68) recap 1904: average = detention days / 366 (to 1): cells give 1647, printed 1651 (difference 4)",
@@ -12,6 +12,16 @@
    "sgt1913 p.68 (f68) recap start 1913 = end 1912: cells give 2720, printed 2801 (difference 81)",
    "sgt1913 p.68 (f68) recap 1913: end = start + entries - exits: cells give 2824, printed 2724 (difference -100)",
    "sgt1913 p.68 (f68) recap 1913: average = detention days / 365 (to 1): cells give 2508, printed 2510 (difference 2)",
+   "sgt1914 p.69 (f72) recap 1904: end = start + entries - exits: cells give 1582, printed 1581 (difference -1)",
+   "sgt1914 p.69 (f72) recap 1904: average = detention days / 366 (to 1): cells give 1647, printed 1651 (difference 4)",
+   "sgt1914 p.69 (f72) recap 1908: average = detention days / 366 (to 1): cells give 2189, printed 2195 (difference 6)",
+   "sgt1914 p.69 (f72) recap 1912: average = detention days / 366 (to 1): cells give 2577, printed 2585 (difference 8)",
+   "sgt1914 p.69 (f72) recap start 1913 = end 1912: cells give 2720, printed 2801 (difference 81)",
+   "sgt1914 p.69 (f72) recap 1913: end = start + entries - exits: cells give 2824, printed 2724 (difference -100)",
+   "sgt1914 p.69 (f72) recap 1913: average = detention days / 365 (to 1): cells give 2508, printed 2510 (difference 2)",
+   "sgt1914 p.69 (f72) recap start 1914 = end 1913: cells give 2724, printed 2786 (difference 62)",
+   "sgt1914 p.69 (f72) recap 1914: end = start + entries - exits: cells give 3323, printed 3147 (difference -176)",
+   "sgt1914 p.69 (f72) recap 1914: average = detention days / 365 (to 1): cells give 2782, printed 2773 (difference -9)",
    "sgt1915 p.69 (f45) recap 1908: average = detention days / 366 (to 1): cells give 2189, printed 2195 (difference 6)",
    "sgt1915 p.69 (f45) recap 1912: end = start + entries - exits: cells give 2920, printed 2720 (difference -200)",
    "sgt1915 p.69 (f45) recap 1912: average = detention days / 366 (to 1): cells give 2577, printed 2585 (difference 8)",
@@ -147,8 +157,18 @@
    "sgt1938 p.48 (f27) recap 1936: average = detention days / 366 (to 1): cells give 3190, printed 3198 (difference 8)",
    "sgt1939 p.50 (f56) recap 1936: average = detention days / 366 (to 1): cells give 3190, printed 3198 (difference 8)"
   ],
-  "overlap_compared": 720,
+  "overlap_compared": 786,
   "overlap_diffs": [
+   [
+    [
+     1904,
+     "start"
+    ],
+    "sgt1913",
+    "1606",
+    "sgt1914",
+    "1605"
+   ],
    [
     [
      1909,
@@ -248,6 +268,26 @@
     "18583",
     "sgt1921",
     "18383"
+   ],
+   [
+    [
+     1914,
+     "start"
+    ],
+    "sgt1914",
+    "2786",
+    "sgt1923",
+    "2726"
+   ],
+   [
+    [
+     1914,
+     "exits"
+    ],
+    "sgt1914",
+    "23061",
+    "sgt1923",
+    "23961"
    ],
    [
     [
@@ -720,8 +760,8 @@
  },
  "_not_transcribed": "Every table of the chapter is transcribed, in every edition that prints it: the récapitulation (prisons_population_recap), condemned prisoners by nationality, age, sex and penal category (prisons_condemned_nationality_age), by nationality, offence and sentence (prisons_condemned_offence), c) days of work (prisons_work_days, sgt1922-sgt1935), d) expenditure and days of detention (prisons_expenditure, sgt1922-sgt1935), the two mouvement général tables (prisons_movement, sgt1922-sgt1939), transfers (prisons_transfers, sgt1922-sgt1935), deaths by prison and disease (prisons_deaths, sgt1922-sgt1935) and guard staff against the maximum daily population (prisons_guard_staff, sgt1922-sgt1935). The page-by-page re-survey of every view listed above (contact sheets of every view from the chapter title to the next chapter, each table then read on native-resolution crops) found one table the first survey had missed, sgt1935 c) journées de travail (f84-f85, now in prisons_work_days), and nothing else: the remaining views are titles, blank pages and the next chapter. Footnotes are kept in the notes files (expenditure and guard-staff footnotes (1) are also stored as cells).",
  "prisons_expenditure": {
-  "rows": 2302,
-  "checks": 865,
+  "rows": 2404,
+  "checks": 906,
   "failed": [
    "sgt1913 p.69 (f69) expenditure days: lines vs TOTAUX: cells give 1627031, printed 887215 (difference -739816)",
    "sgt1913 p.69 (f69) expenditure personnel: lines vs TOTAUX: cells give 231347.66, printed 115673.83 (difference -115673.83)",
@@ -729,6 +769,16 @@
    "sgt1913 p.69 (f69) expenditure food: lines vs TOTAUX: cells give 448177.82, printed 236990.31 (difference -211187.51)",
    "sgt1913 p.69 (f69) expenditure total: lines vs TOTAUX: cells give 780372.39, printed 405538.93 (difference -374833.46)",
    "sgt1913 p.69 (f69) expenditure TOTAUX: price per day = total / days (to the last printed decimal): cells give 0.4571, printed 0.5067 (difference 0.0496)",
+   "sgt1914 p.68 (f71) expenditure Tunis: price per day = total / days (to the last printed decimal): cells give 0.507, printed 0.509 (difference 0.002)",
+   "sgt1914 p.68 (f71) expenditure La Goulette: price per day = total / days (to the last printed decimal): cells give 0.429, printed 0.449 (difference 0.020)",
+   "sgt1914 p.68 (f71) expenditure Le Kef: total = personnel + food + upkeep: cells give 18890.79, printed 18890.73 (difference -0.06)",
+   "sgt1914 p.68 (f71) expenditure Gabès: price per day = total / days (to the last printed decimal): cells give 0.439, printed 0.422 (difference -0.017)",
+   "sgt1914 p.68 (f71) expenditure days: lines vs TOTAUX: cells give 1843553, printed 1006364 (difference -837189)",
+   "sgt1914 p.68 (f71) expenditure personnel: lines vs TOTAUX: cells give 236277.90, printed 118138.95 (difference -118138.95)",
+   "sgt1914 p.68 (f71) expenditure upkeep: lines vs TOTAUX: cells give 130880.07, printed 67426.46 (difference -63453.61)",
+   "sgt1914 p.68 (f71) expenditure food: lines vs TOTAUX: cells give 467993.75, printed 251602.09 (difference -216391.66)",
+   "sgt1914 p.68 (f71) expenditure total: lines vs TOTAUX: cells give 835151.66, printed 437167.50 (difference -397984.16)",
+   "sgt1914 p.68 (f71) expenditure TOTAUX: price per day = total / days (to the last printed decimal): cells give 0.4344, printed 0.4753 (difference 0.0409)",
    "sgt1915 p.68 (f45) expenditure Bizerte: price per day = total / days (to the last printed decimal): cells give 0.531, printed 0.561 (difference 0.030)",
    "sgt1915 p.68 (f45) expenditure Béja: price per day = total / days (to the last printed decimal): cells give 0.665, printed 0.637 (difference -0.028)",
    "sgt1915 p.68 (f45) expenditure Sousse: price per day = total / days (to the last printed decimal): cells give 0.471, printed 0.473 (difference 0.002)",
@@ -839,6 +889,10 @@
    "sgt1913 p.69 (f69) expenditure_note note (1) price_upkeep = upkeep / days, summed over the lines above the first total line (±0.0001): cells give 0.0620, printed 0.0648 (difference 0.0028)",
    "sgt1913 p.69 (f69) expenditure_note note (1) price_food = food / days, summed over the lines above the first total line (±0.0001): cells give 0.2755, printed 0.2855 (difference 0.0100)",
    "sgt1913 p.69 (f69) expenditure_note note (1) price_per_day = total / days, summed over the lines above the first total line (±0.0001): cells give 0.4796, printed 0.5067 (difference 0.0271)",
+   "sgt1914 p.68 (f71) expenditure_note note (1) price_personnel = personnel / days, summed over the lines above the first total line (±0.0001): cells give 0.1282, printed 0.1411 (difference 0.0129)",
+   "sgt1914 p.68 (f71) expenditure_note note (1) price_upkeep = upkeep / days, summed over the lines above the first total line (±0.0001): cells give 0.0710, printed 0.0757 (difference 0.0047)",
+   "sgt1914 p.68 (f71) expenditure_note note (1) price_food = food / days, summed over the lines above the first total line (±0.0001): cells give 0.2539, printed 0.2585 (difference 0.0046)",
+   "sgt1914 p.68 (f71) expenditure_note note (1) price_per_day = total / days, summed over the lines above the first total line (±0.0001): cells give 0.4530, printed 0.4753 (difference 0.0223)",
    "sgt1915 p.68 (f45) expenditure_note note (1) price_personnel = personnel / days, summed over the lines above the first total line (±0.0001): cells give 0.1160, printed 0.1153 (difference -0.0007)",
    "sgt1915 p.68 (f45) expenditure_note note (1) price_upkeep = upkeep / days, summed over the lines above the first total line (±0.0001): cells give 0.0605, printed 0.0623 (difference 0.0018)",
    "sgt1915 p.68 (f45) expenditure_note note (1) price_food = food / days, summed over the lines above the first total line (±0.0001): cells give 0.2894, printed 0.2974 (difference 0.0080)",
@@ -1060,8 +1114,8 @@
   ]
  },
  "prisons_transfers": {
-  "rows": 354,
-  "checks": 44,
+  "rows": 366,
+  "checks": 46,
   "failed": [
    "sgt1919 p.76 (f49) transfers transfers: lines vs Totaux: cells give 204, printed 116 (difference -88)",
    "sgt1920 p.76 (f50) transfers transfers: lines vs Totaux: cells give 154, printed 159 (difference 5)",
@@ -1071,8 +1125,8 @@
   "overlap_diffs": []
  },
  "prisons_deaths": {
-  "rows": 5851,
-  "checks": 764,
+  "rows": 5971,
+  "checks": 789,
   "failed": [
    "sgt1915 p.70 (f46) deaths Bizerte: total = tuberculose + enterite + fievre + dysenterie + maladies_veneriennes + cachexie + bronchite + pleuresie + hemoragie_interne + maladie_coeur + peritonite + congestion_pulmonaire + albuminurie + embolie + divers: cells give 16, printed 15 (difference -1)",
    "sgt1915 p.70 (f46) deaths TOTAUX: total = tuberculose + enterite + fievre + dysenterie + maladies_veneriennes + cachexie + bronchite + pleuresie + hemoragie_interne + maladie_coeur + peritonite + congestion_pulmonaire + albuminurie + embolie + divers: cells give 151, printed 150 (difference -1)",
@@ -1100,10 +1154,11 @@
   "overlap_diffs": []
  },
  "prisons_guard_staff": {
-  "rows": 1984,
-  "checks": 80,
+  "rows": 2073,
+  "checks": 84,
   "failed": [
    "sgt1913 p.69 (f69) guard max_daily: lines vs TOTAUX: cells give 3298, printed 0 (difference -3298)",
+   "sgt1914 p.68 (f71) guard max_daily: lines vs TOTAUX: cells give 3014, printed 0 (difference -3014)",
    "sgt1915 p.68 (f45) guard max_daily: lines vs TOTAUX: cells give 3780, printed 0 (difference -3780)",
    "sgt1916 p.68 (f46) guard max_daily: lines vs TOTAUX: cells give 3677, printed 0 (difference -3677)",
    "sgt1917 p.72 (f47) guard max_daily: lines vs TOTAUX: cells give 3654, printed 0 (difference -3654)",
@@ -1116,10 +1171,11 @@
   "overlap_diffs": []
  },
  "prisons_work_days": {
-  "rows": 4617,
-  "checks": 579,
+  "rows": 4785,
+  "checks": 591,
   "failed": [
    "sgt1913 p.67 (f67) work_days voirie_mun: lines vs TOTAL: cells give 30172, printed 80172 (difference 50000)",
+   "sgt1914 p.67 (f70) work_days jardinage: lines vs TOTAL: cells give 28129, printed 38522 (difference 10393)",
    "sgt1918 p.74 (f48) work_days gard_edu_other: lines vs Totaux: cells give 41396, printed 45656 (difference 4260)",
    "sgt1918 p.74 (f48) work_days agriculture: lines vs Totaux: cells give 104360, printed 104260 (difference -100)",
    "sgt1919 p.74 (f48) work_days gard_hospitals: lines vs Totaux: cells give 17331, printed 17231 (difference -100)",
@@ -1190,13 +1246,24 @@
   "overlap_diffs": []
  },
  "prisons_condemned_nationality_age": {
-  "rows": 3294,
-  "checks": 1380,
+  "rows": 3393,
+  "checks": 1414,
   "failed": [
    "sgt1913 p.67 (f67) condemned_age age_21_30: lines vs TOTAUX: cells give 4244, printed 4243 (difference -1)",
    "sgt1913 p.67 (f67) condemned_age age_31_40: lines vs TOTAUX: cells give 2265, printed 2266 (difference 1)",
    "sgt1913 p.67 (f67) condemned_age age_41_50: lines vs TOTAUX: cells give 711, printed 710 (difference -1)",
    "sgt1913 p.67 (f67) condemned_age age_51_plus: lines vs TOTAUX: cells give 453, printed 454 (difference 1)",
+   "sgt1914 p.67 (f70) condemned_age TOTAUX: total = age_0_10 + age_11_15 + age_16_20 + age_21_30 + age_31_40 + age_41_50 + age_51_plus: cells give 11350, printed 12920 (difference 1570)",
+   "sgt1914 p.67 (f70) condemned_age Italiens: total = first_offender + recidivist: cells give 215, printed 219 (difference 4)",
+   "sgt1914 p.67 (f70) condemned_age Sujets tunisiens (musulmans): total = first_offender + recidivist: cells give 10760, printed 10756 (difference -4)",
+   "sgt1914 p.67 (f70) condemned_age TOTAUX: total = first_offender + recidivist: cells give 11350, printed 12920 (difference 1570)",
+   "sgt1914 p.67 (f70) condemned_age age_11_15: lines vs TOTAUX: cells give 646, printed 645 (difference -1)",
+   "sgt1914 p.67 (f70) condemned_age age_16_20: lines vs TOTAUX: cells give 2512, printed 2504 (difference -8)",
+   "sgt1914 p.67 (f70) condemned_age age_21_30: lines vs TOTAUX: cells give 4029, printed 4033 (difference 4)",
+   "sgt1914 p.67 (f70) condemned_age age_31_40: lines vs TOTAUX: cells give 2274, printed 2275 (difference 1)",
+   "sgt1914 p.67 (f70) condemned_age age_41_50: lines vs TOTAUX: cells give 977, printed 979 (difference 2)",
+   "sgt1914 p.67 (f70) condemned_age age_51_plus: lines vs TOTAUX: cells give 778, printed 780 (difference 2)",
+   "sgt1914 p.67 (f70) condemned_age total: lines vs TOTAUX: cells give 11350, printed 12920 (difference 1570)",
    "sgt1916 p.67 (f45) condemned_age Tunisiens (musulmans): total = first_offender + recidivist: cells give 10066, printed 9966 (difference -100)",
    "sgt1916 p.67 (f45) condemned_age recidivist: lines vs TOTAUX: cells give 4287, printed 4187 (difference -100)",
    "sgt1917 p.71 (f46) condemned_age Italiens: total = age_0_10 + age_11_15 + age_16_20 + age_21_30 + age_31_40 + age_41_50 + age_51_plus: cells give 139, printed 109 (difference -30)",

@@ -156,7 +156,7 @@ def write_survey():
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1915" and ed != "sgt1913":
+        if ed < "sgt1913":
             continue
         p = TR / f"prisons_{ed}.txt"
         if p.exists():

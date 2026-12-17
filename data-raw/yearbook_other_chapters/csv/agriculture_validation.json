@@ -1,6 +1,6 @@
 {
  "agriculture_land": {
-  "rows": 725,
+  "rows": 754,
   "checks": 462,
   "failed": [
    "sgt1919 p.179 (f100) land_c forest: % = hectares / total: cells give 12.18, printed 11.1 (difference -1.08)",
@@ -62,6 +62,7 @@
    "sgt1936 1936 d / fallow_grazed / area = 1770898 (total_mismatch)"
   ],
   "editions": [
+   "sgt1914",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -90,9 +91,11 @@
   ]
  },
  "agriculture_crops": {
-  "rows": 2178,
-  "checks": 3066,
+  "rows": 2232,
+  "checks": 3165,
   "failed": [
+   "sgt1914 p.156 (f138) crops_a maize_yield 1913: yield = production / area: cells give 3.00, printed 2 (difference -1.00)",
+   "sgt1914 p.156 (f138) crops_a tobacco_yield 1913: yield = production / area: cells give 14.75, printed 11.8 (difference -2.95)",
    "sgt1915 p.154 (f88) crops_a barley_yield 1906: yield = production / area: cells give 2.62, printed 4.4 (difference 1.78)",
    "sgt1915 p.154 (f88) crops_a barley_yield 1907: yield = production / area: cells give 4.41, printed 4.1 (difference -0.31)",
    "sgt1915 p.154 (f88) crops_a barley_yield 1911: yield = production / area: cells give 5.99, printed 5.6 (difference -0.39)",
@@ -162,6 +165,19 @@
    "sgt1927 p.236 (f264) crops_b potatoes_yield 1920: yield = production / area: cells give 33.90, printed 36 (difference 2.10)",
    "sgt1928 p.236 (f788) crops_b potatoes_yield 1920: yield = production / area: cells give 33.90, printed 36 (difference 2.10)",
    "sgt1929 p.238 (f266) crops_b potatoes_yield 1920: yield = production / area: cells give 33.90, printed 36 (difference 2.10)",
+   "sgt1914 p.156 (f138) crops_a barley_area: average 1905-1909: cells give 436976.40, printed 438780 (difference 1803.60)",
+   "sgt1914 p.156 (f138) crops_a maize_prod: average 1905-1909: cells give 76092.20, printed 75770 (difference -322.20)",
+   "sgt1914 p.156 (f138) crops_a maize_prod: average 1910-1914: cells give 49200.00, printed 45800 (difference -3400.00)",
+   "sgt1914 p.156 (f138) crops_a maize_prod: average 1905-1914: cells give 62646.10, printed 61946 (difference -700.10)",
+   "sgt1914 p.156 (f138) crops_a vine_wine: average 1905-1909: cells give 352464.00, printed 354464 (difference 2000.00)",
+   "sgt1914 p.156 (f138) crops_a vine_wine: average 1905-1914: cells give 353632.00, printed 354632 (difference 1000.00)",
+   "sgt1914 p.156 (f138) crops_a tobacco_prod: average 1910-1914: cells give 1420.20, printed 1371 (difference -49.20)",
+   "sgt1914 p.156 (f138) crops_a tobacco_prod: average 1905-1914: cells give 901.80, printed 877 (difference -24.80)",
+   "sgt1914 p.156 (f138) crops_a cotton_area: average 1905-1909: cells give 0.00, printed 107 (difference 107.00)",
+   "sgt1914 p.156 (f138) crops_a cotton_area: average 1910-1914: cells give 64.40, printed 0 (difference -64.40)",
+   "sgt1914 p.156 (f138) crops_a cotton_area: average 1905-1914: cells give 32.20, printed 0 (difference -32.20)",
+   "sgt1914 p.156 (f138) crops_a cotton_prod: average 1910-1914: cells give 200.00, printed 0 (difference -200.00)",
+   "sgt1914 p.156 (f138) crops_a cotton_prod: average 1905-1914: cells give 100.00, printed 0 (difference -100.00)",
    "sgt1915 p.154 (f88) crops_a wheat_area: average 1906-1910: cells give 439819.40, printed 459819 (difference 19999.60)",
    "sgt1915 p.154 (f88) crops_a wheat_area: average 1906-1915: cells give 490626.30, printed 499626 (difference 8999.70)",
    "sgt1915 p.154 (f88) crops_a barley_area: average 1906-1910: cells give 511115.40, printed 471115 (difference -40000.40)",
@@ -404,7 +420,7 @@
    "sgt1932 p.245 (f136) crops_d orange_prod: average 1923-1927: cells give 13020.00, printed 15020 (difference 2000.00)",
    "sgt1932 p.245 (f136) crops_d orange_prod: average 1923-1932: cells give 19010.00, printed 20010 (difference 1000.00)"
   ],
-  "overlap_compared": 7009,
+  "overlap_compared": 7245,
   "overlap_diffs": [
    [
     [
@@ -432,12 +448,60 @@
    ],
    [
     [
+     1912,
+     "tunisia",
+     "wheat",
+     "area"
+    ],
+    "sgt1914",
+    "570680",
+    "sgt1921",
+    "570877"
+   ],
+   [
+    [
+     1905,
+     "tunisia",
+     "wheat",
+     "production"
+    ],
+    "sgt1913",
+    "1707000",
+    "sgt1914",
+    "1107000"
+   ],
+   [
+    [
+     1905,
+     "tunisia",
+     "barley",
+     "area"
+    ],
+    "sgt1913",
+    "333878",
+    "sgt1914",
+    "383858"
+   ],
+   [
+    [
      1906,
      "tunisia",
      "barley",
      "area"
     ],
     "sgt1913",
+    "416718",
+    "sgt1915",
+    "697106"
+   ],
+   [
+    [
+     1906,
+     "tunisia",
+     "barley",
+     "area"
+    ],
+    "sgt1914",
     "416718",
     "sgt1915",
     "697106"
@@ -451,6 +515,18 @@
     ],
     "sgt1913",
     "409773",
+    "sgt1916",
+    "456061"
+   ],
+   [
+    [
+     1907,
+     "tunisia",
+     "barley",
+     "area"
+    ],
+    "sgt1914",
+    "492773",
     "sgt1916",
     "456061"
    ],
@@ -516,6 +592,18 @@
    ],
    [
     [
+     1911,
+     "tunisia",
+     "barley",
+     "area"
+    ],
+    "sgt1914",
+    "515598",
+    "sgt1920",
+    "483873"
+   ],
+   [
+    [
      1912,
      "tunisia",
      "barley",
@@ -528,12 +616,36 @@
    ],
    [
     [
+     1912,
+     "tunisia",
+     "barley",
+     "area"
+    ],
+    "sgt1914",
+    "480839",
+    "sgt1921",
+    "481042"
+   ],
+   [
+    [
      1913,
      "tunisia",
      "barley",
      "area"
     ],
     "sgt1913",
+    "556433",
+    "sgt1922",
+    "556434"
+   ],
+   [
+    [
+     1913,
+     "tunisia",
+     "barley",
+     "area"
+    ],
+    "sgt1914",
     "556433",
     "sgt1922",
     "556434"
@@ -564,12 +676,36 @@
    ],
    [
     [
+     1905,
+     "tunisia",
+     "oats",
+     "production"
+    ],
+    "sgt1913",
+    "0",
+    "sgt1914",
+    "358000"
+   ],
+   [
+    [
      1908,
      "tunisia",
      "oats",
      "production"
     ],
     "sgt1913",
+    "252000",
+    "sgt1917",
+    "469000"
+   ],
+   [
+    [
+     1908,
+     "tunisia",
+     "oats",
+     "production"
+    ],
+    "sgt1914",
     "252000",
     "sgt1917",
     "469000"
@@ -594,6 +730,18 @@
      "production"
     ],
     "sgt1913",
+    "675000",
+    "sgt1920",
+    "702000"
+   ],
+   [
+    [
+     1911,
+     "tunisia",
+     "oats",
+     "production"
+    ],
+    "sgt1914",
     "675000",
     "sgt1920",
     "702000"
@@ -618,6 +766,18 @@
      "production"
     ],
     "sgt1913",
+    "420000",
+    "sgt1922",
+    "524000"
+   ],
+   [
+    [
+     1913,
+     "tunisia",
+     "oats",
+     "production"
+    ],
+    "sgt1914",
     "420000",
     "sgt1922",
     "524000"
@@ -648,6 +808,18 @@
    ],
    [
     [
+     1905,
+     "tunisia",
+     "maize_sorghum",
+     "production"
+    ],
+    "sgt1913",
+    "0",
+    "sgt1914",
+    "136650"
+   ],
+   [
+    [
      1910,
      "tunisia",
      "maize_sorghum",
@@ -672,27 +844,27 @@
    ],
    [
     [
-     1915,
+     1914,
      "tunisia",
      "wheat",
      "area"
     ],
-    "sgt1915",
-    "547441",
-    "sgt1924",
-    "547641"
+    "sgt1914",
+    "405821",
+    "sgt1923",
+    "405965"
    ],
    [
     [
-     1915,
+     1914,
      "tunisia",
      "wheat",
-     "production"
+     "yield_per_hectare"
     ],
-    "sgt1915",
-    "3000000",
-    "sgt1924",
-    "2250000"
+    "sgt1914",
+    "1.5",
+    "sgt1923",
+    "1.4"
    ],
    [
     [
@@ -708,39 +880,27 @@
    ],
    [
     [
-     1915,
-     "tunisia",
-     "wheat",
-     "yield_per_hectare"
-    ],
-    "sgt1915",
-    "5.4",
-    "sgt1924",
-    "4.1"
-   ],
-   [
-    [
-     1915,
+     1914,
      "tunisia",
      "barley",
      "area"
     ],
-    "sgt1915",
-    "497195",
-    "sgt1924",
-    "447195"
+    "sgt1914",
+    "318452",
+    "sgt1923",
+    "318679"
    ],
    [
     [
-     1915,
+     1908,
      "tunisia",
      "barley",
-     "production"
+     "yield_per_hectare"
     ],
-    "sgt1915",
-    "2500000",
-    "sgt1924",
-    "2300000"
+    "sgt1914",
+    "2.5",
+    "sgt1917",
+    "2.4"
    ],
    [
     [
@@ -773,6 +933,18 @@
      "barley",
      "yield_per_hectare"
     ],
+    "sgt1914",
+    "2.2",
+    "sgt1923",
+    "2.1"
+   ],
+   [
+    [
+     1914,
+     "tunisia",
+     "barley",
+     "yield_per_hectare"
+    ],
     "sgt1915",
     "2.2",
     "sgt1923",
@@ -780,15 +952,15 @@
    ],
    [
     [
-     1915,
+     1914,
      "tunisia",
-     "barley",
-     "yield_per_hectare"
+     "oats",
+     "production"
     ],
-    "sgt1915",
-    "5.5",
-    "sgt1924",
-    "5.1"
+    "sgt1914",
+    "100000",
+    "sgt1923",
+    "149000"
    ],
    [
     [
@@ -804,15 +976,15 @@
    ],
    [
     [
-     1915,
+     1908,
      "tunisia",
      "oats",
-     "production"
+     "yield_per_hectare"
     ],
-    "sgt1915",
-    "500000",
-    "sgt1924",
-    "640000"
+    "sgt1914",
+    "6.6",
+    "sgt1917",
+    "12.3"
    ],
    [
     [
@@ -833,6 +1005,18 @@
      "oats",
      "yield_per_hectare"
     ],
+    "sgt1914",
+    "11.2",
+    "sgt1920",
+    "11.7"
+   ],
+   [
+    [
+     1911,
+     "tunisia",
+     "oats",
+     "yield_per_hectare"
+    ],
     "sgt1915",
     "11.2",
     "sgt1920",
@@ -845,10 +1029,34 @@
      "oats",
      "yield_per_hectare"
     ],
+    "sgt1914",
+    "7.6",
+    "sgt1922",
+    "9.5"
+   ],
+   [
+    [
+     1913,
+     "tunisia",
+     "oats",
+     "yield_per_hectare"
+    ],
     "sgt1915",
     "7.6",
     "sgt1922",
     "9.5"
+   ],
+   [
+    [
+     1914,
+     "tunisia",
+     "oats",
+     "yield_per_hectare"
+    ],
+    "sgt1914",
+    "2.5",
+    "sgt1923",
+    "3.7"
    ],
    [
     [
@@ -888,6 +1096,618 @@
    ],
    [
     [
+     1910,
+     "tunisia",
+     "vine",
+     "wine_production"
+    ],
+    "sgt1914",
+    "250000",
+    "sgt1919",
+    "350000"
+   ],
+   [
+    [
+     1910,
+     "tunisia",
+     "vine",
+     "wine_production"
+    ],
+    "sgt1915",
+    "250000",
+    "sgt1919",
+    "350000"
+   ],
+   [
+    [
+     1910,
+     "tunisia",
+     "vine",
+     "wine_production"
+    ],
+    "sgt1916",
+    "250000",
+    "sgt1919",
+    "350000"
+   ],
+   [
+    [
+     1914,
+     "tunisia",
+     "vine",
+     "wine_production"
+    ],
+    "sgt1914",
+    "494000",
+    "sgt1923",
+    "200000"
+   ],
+   [
+    [
+     1914,
+     "tunisia",
+     "vine",
+     "wine_production"
+    ],
+    "sgt1915",
+    "494000",
+    "sgt1923",
+    "200000"
+   ],
+   [
+    [
+     1914,
+     "tunisia",
+     "vine",
+     "yield_per_hectare"
+    ],
+    "sgt1914",
+    "28",
+    "sgt1923",
+    "11.4"
+   ],
+   [
+    [
+     1914,
+     "tunisia",
+     "vine",
+     "yield_per_hectare"
+    ],
+    "sgt1915",
+    "28",
+    "sgt1923",
+    "11.4"
+   ],
+   [
+    [
+     1906,
+     "tunisia",
+     "olive",
+     "trees"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1915",
+    "10719776"
+   ],
+   [
+    [
+     1907,
+     "tunisia",
+     "olive",
+     "trees"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1916",
+    "11428661"
+   ],
+   [
+    [
+     1908,
+     "tunisia",
+     "olive",
+     "trees"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1917",
+    "11428724"
+   ],
+   [
+    [
+     1909,
+     "tunisia",
+     "olive",
+     "trees"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1918",
+    "11426522"
+   ],
+   [
+    [
+     1910,
+     "tunisia",
+     "olive",
+     "trees"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1919",
+    "11574895"
+   ],
+   [
+    [
+     1911,
+     "tunisia",
+     "olive",
+     "trees"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1920",
+    "11640736"
+   ],
+   [
+    [
+     1912,
+     "tunisia",
+     "olive",
+     "trees"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1921",
+    "11653343"
+   ],
+   [
+    [
+     1913,
+     "tunisia",
+     "olive",
+     "trees"
+    ],
+    "sgt1914",
+    "2",
+    "sgt1922",
+    "11722599"
+   ],
+   [
+    [
+     1906,
+     "tunisia",
+     "olive",
+     "trees_bearing"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1915",
+    "7420704"
+   ],
+   [
+    [
+     1907,
+     "tunisia",
+     "olive",
+     "trees_bearing"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1916",
+    "7421267"
+   ],
+   [
+    [
+     1908,
+     "tunisia",
+     "olive",
+     "trees_bearing"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1917",
+    "7440942"
+   ],
+   [
+    [
+     1909,
+     "tunisia",
+     "olive",
+     "trees_bearing"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1918",
+    "7442996"
+   ],
+   [
+    [
+     1910,
+     "tunisia",
+     "olive",
+     "trees_bearing"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1919",
+    "7623674"
+   ],
+   [
+    [
+     1911,
+     "tunisia",
+     "olive",
+     "trees_bearing"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1920",
+    "7574315"
+   ],
+   [
+    [
+     1912,
+     "tunisia",
+     "olive",
+     "trees_bearing"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1921",
+    "7515208"
+   ],
+   [
+    [
+     1913,
+     "tunisia",
+     "olive",
+     "trees_bearing"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1922",
+    "7621567"
+   ],
+   [
+    [
+     1909,
+     "tunisia",
+     "olive",
+     "production"
+    ],
+    "sgt1915",
+    "503200",
+    "sgt1916",
+    "503800"
+   ],
+   [
+    [
+     1914,
+     "tunisia",
+     "olive",
+     "production"
+    ],
+    "sgt1914",
+    "181224",
+    "sgt1916",
+    "151906"
+   ],
+   [
+    [
+     1914,
+     "tunisia",
+     "olive",
+     "production"
+    ],
+    "sgt1915",
+    "76944",
+    "sgt1916",
+    "151906"
+   ],
+   [
+    [
+     1913,
+     "tunisia",
+     "tobacco",
+     "production"
+    ],
+    "sgt1914",
+    "1490",
+    "sgt1922",
+    "1190"
+   ],
+   [
+    [
+     1913,
+     "tunisia",
+     "tobacco",
+     "production"
+    ],
+    "sgt1915",
+    "1490",
+    "sgt1922",
+    "1190"
+   ],
+   [
+    [
+     1914,
+     "tunisia",
+     "tobacco",
+     "yield_per_hectare"
+    ],
+    "sgt1914",
+    "14",
+    "sgt1923",
+    "14.2"
+   ],
+   [
+    [
+     1914,
+     "tunisia",
+     "tobacco",
+     "yield_per_hectare"
+    ],
+    "sgt1915",
+    "14",
+    "sgt1923",
+    "14.2"
+   ],
+   [
+    [
+     1913,
+     "tunisia",
+     "cotton",
+     "area"
+    ],
+    "sgt1914",
+    "2",
+    "sgt1915",
+    "20"
+   ],
+   [
+    [
+     1914,
+     "tunisia",
+     "cotton",
+     "area"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1915",
+    "20"
+   ],
+   [
+    [
+     1906,
+     "tunisia",
+     "dates_other",
+     "trees"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1915",
+    "929121"
+   ],
+   [
+    [
+     1907,
+     "tunisia",
+     "dates_other",
+     "trees"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1916",
+    "941128"
+   ],
+   [
+    [
+     1908,
+     "tunisia",
+     "dates_other",
+     "trees"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1917",
+    "941114"
+   ],
+   [
+    [
+     1909,
+     "tunisia",
+     "dates_other",
+     "trees"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1918",
+    "941299"
+   ],
+   [
+    [
+     1910,
+     "tunisia",
+     "dates_other",
+     "trees"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1919",
+    "942290"
+   ],
+   [
+    [
+     1911,
+     "tunisia",
+     "dates_other",
+     "trees"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1920",
+    "960657"
+   ],
+   [
+    [
+     1912,
+     "tunisia",
+     "dates_other",
+     "trees"
+    ],
+    "sgt1914",
+    "0",
+    "sgt1921",
+    "984781"
+   ],
+   [
+    [
+     1908,
+     "tunisia",
+     "dates_other",
+     "production"
+    ],
+    "sgt1914",
+    "941114",
+    "sgt1917",
+    "0"
+   ],
+   [
+    [
+     1909,
+     "tunisia",
+     "dates_other",
+     "production"
+    ],
+    "sgt1914",
+    "941299",
+    "sgt1917",
+    "0"
+   ],
+   [
+    [
+     1910,
+     "tunisia",
+     "dates_other",
+     "production"
+    ],
+    "sgt1914",
+    "942290",
+    "sgt1917",
+    "0"
+   ],
+   [
+    [
+     1911,
+     "tunisia",
+     "dates_other",
+     "production"
+    ],
+    "sgt1914",
+    "960657",
+    "sgt1917",
+    "0"
+   ],
+   [
+    [
+     1912,
+     "tunisia",
+     "dates_other",
+     "production"
+    ],
+    "sgt1914",
+    "984781",
+    "sgt1921",
+    "0"
+   ],
+   [
+    [
+     1915,
+     "tunisia",
+     "wheat",
+     "area"
+    ],
+    "sgt1915",
+    "547441",
+    "sgt1924",
+    "547641"
+   ],
+   [
+    [
+     1915,
+     "tunisia",
+     "wheat",
+     "production"
+    ],
+    "sgt1915",
+    "3000000",
+    "sgt1924",
+    "2250000"
+   ],
+   [
+    [
+     1915,
+     "tunisia",
+     "wheat",
+     "yield_per_hectare"
+    ],
+    "sgt1915",
+    "5.4",
+    "sgt1924",
+    "4.1"
+   ],
+   [
+    [
+     1915,
+     "tunisia",
+     "barley",
+     "area"
+    ],
+    "sgt1915",
+    "497195",
+    "sgt1924",
+    "447195"
+   ],
+   [
+    [
+     1915,
+     "tunisia",
+     "barley",
+     "production"
+    ],
+    "sgt1915",
+    "2500000",
+    "sgt1924",
+    "2300000"
+   ],
+   [
+    [
+     1915,
+     "tunisia",
+     "barley",
+     "yield_per_hectare"
+    ],
+    "sgt1915",
+    "5.5",
+    "sgt1924",
+    "5.1"
+   ],
+   [
+    [
+     1915,
+     "tunisia",
+     "oats",
+     "production"
+    ],
+    "sgt1915",
+    "500000",
+    "sgt1924",
+    "640000"
+   ],
+   [
+    [
      1915,
      "tunisia",
      "vine",
@@ -912,54 +1732,6 @@
    ],
    [
     [
-     1910,
-     "tunisia",
-     "vine",
-     "wine_production"
-    ],
-    "sgt1915",
-    "250000",
-    "sgt1919",
-    "350000"
-   ],
-   [
-    [
-     1910,
-     "tunisia",
-     "vine",
-     "wine_production"
-    ],
-    "sgt1916",
-    "250000",
-    "sgt1919",
-    "350000"
-   ],
-   [
-    [
-     1914,
-     "tunisia",
-     "vine",
-     "wine_production"
-    ],
-    "sgt1915",
-    "494000",
-    "sgt1923",
-    "200000"
-   ],
-   [
-    [
-     1914,
-     "tunisia",
-     "vine",
-     "yield_per_hectare"
-    ],
-    "sgt1915",
-    "28",
-    "sgt1923",
-    "11.4"
-   ],
-   [
-    [
      1915,
      "tunisia",
      "vine",
@@ -969,30 +1741,6 @@
     "7",
     "sgt1924",
     "6.5"
-   ],
-   [
-    [
-     1909,
-     "tunisia",
-     "olive",
-     "production"
-    ],
-    "sgt1915",
-    "503200",
-    "sgt1916",
-    "503800"
-   ],
-   [
-    [
-     1914,
-     "tunisia",
-     "olive",
-     "production"
-    ],
-    "sgt1915",
-    "76944",
-    "sgt1916",
-    "151906"
    ],
    [
     [
@@ -1008,18 +1756,6 @@
    ],
    [
     [
-     1913,
-     "tunisia",
-     "tobacco",
-     "production"
-    ],
-    "sgt1915",
-    "1490",
-    "sgt1922",
-    "1190"
-   ],
-   [
-    [
      1915,
      "tunisia",
      "tobacco",
@@ -1029,18 +1765,6 @@
     "1707",
     "sgt1924",
     "1714"
-   ],
-   [
-    [
-     1914,
-     "tunisia",
-     "tobacco",
-     "yield_per_hectare"
-    ],
-    "sgt1915",
-    "14",
-    "sgt1923",
-    "14.2"
    ],
    [
     [
@@ -2380,6 +3104,7 @@
   ],
   "editions": [
    "sgt1913",
+   "sgt1914",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -5932,8 +6657,8 @@
   ]
  },
  "agriculture_vine": {
-  "rows": 2472,
-  "checks": 774,
+  "rows": 2696,
+  "checks": 822,
   "failed": [
    "sgt1916 p.162 (f93) vine it_ha: lines vs TOTAUX: cells give 6448.96, printed 6448.93 (difference -0.03)",
    "sgt1916 p.162 (f93) vine Béja-Medjez: nationalities vs TOTAUX (ha): cells give 525.58, printed 525.55 (difference -0.03)",
@@ -5984,6 +6709,7 @@
   ],
   "editions": [
    "sgt1913",
+   "sgt1914",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -6003,8 +6729,8 @@
   ]
  },
  "agriculture_olive": {
-  "rows": 2527,
-  "checks": 990,
+  "rows": 2587,
+  "checks": 1024,
   "failed": [
    "sgt1913 p.110 (f104) olive Cap Bon - Nabeul: classes vs total: cells give 409001, printed 408910 (difference -91)",
    "sgt1913 p.110 (f104) olive Mateur: classes vs total: cells give 22667, printed 22676 (difference 9)",
@@ -6149,6 +6875,7 @@
   ],
   "editions": [
    "sgt1913",
+   "sgt1914",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -6302,9 +7029,11 @@
  },
  "agriculture_forest_area": {
   "rows": 392,
-  "checks": 1064,
+  "checks": 1098,
   "failed": [
    "sgt1913 p.126 (f120) forest_a 1913: hp_total = previous line + hp_delim: cells give 1137078, printed 849236 (difference -287842)",
+   "sgt1914 p.166 (f145) forest_a 1913: hp_total = previous line + hp_delim: cells give 1137078, printed 849236 (difference -287842)",
+   "sgt1914 p.166 (f145) forest_a 1914: hp_total = previous line + hp_delim: cells give 1137078, printed 849236 (difference -287842)",
    "sgt1915 p.164 (f93) forest_a 1913: hp_total = previous line + hp_delim: cells give 1137078, printed 849236 (difference -287842)",
    "sgt1915 p.164 (f93) forest_a 1914: hp_total = previous line + hp_delim: cells give 1137078, printed 849236 (difference -287842)",
    "sgt1918 p.179 (f100) forest_a 1908: hp_total = previous line + hp_delim: cells give 272660, printed 272661 (difference 1)",
@@ -6385,7 +7114,7 @@
    "sgt1938 p.106 (f56) forest_a 1938: hp_total = previous line + hp_delim: cells give 777740, printed 774526 (difference -3214)",
    "sgt1938 p.106 (f56) forest_a 1938: bornage_total = n_bornage + hp_bornage (hectares bornés in the year, from 1927): cells give 3892, printed 219372 (difference 215480)"
   ],
-  "overlap_compared": 1945,
+  "overlap_compared": 2005,
   "overlap_diffs": [
    [
     [
@@ -6395,6 +7124,18 @@
      "delimited"
     ],
     "sgt1913",
+    "71836",
+    "sgt1918",
+    "71835"
+   ],
+   [
+    [
+     1908,
+     "1908",
+     "high_plateaux",
+     "delimited"
+    ],
+    "sgt1914",
     "71836",
     "sgt1918",
     "71835"
@@ -6454,7 +7195,31 @@
      "high_plateaux",
      "delimited"
     ],
+    "sgt1914",
+    "287842",
+    "sgt1930",
+    "0"
+   ],
+   [
+    [
+     1913,
+     "1913",
+     "high_plateaux",
+     "delimited"
+    ],
     "sgt1915",
+    "287842",
+    "sgt1930",
+    "0"
+   ],
+   [
+    [
+     1914,
+     "1914",
+     "high_plateaux",
+     "delimited"
+    ],
+    "sgt1914",
     "287842",
     "sgt1930",
     "0"
@@ -8299,6 +9064,7 @@
   "flagged": [],
   "editions": [
    "sgt1913",
+   "sgt1914",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -8420,6 +9186,7 @@
   ],
   "editions": [
    "sgt1913",
+   "sgt1914",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -8478,6 +9245,7 @@
   ],
   "editions": [
    "sgt1913",
+   "sgt1914",
    "sgt1915",
    "sgt1916",
    "sgt1917",

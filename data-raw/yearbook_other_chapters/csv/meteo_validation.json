@@ -1,8 +1,12 @@
 {
  "meteo_rainfall_season": {
-  "rows": 14270,
-  "checks": 2836,
+  "rows": 14470,
+  "checks": 2934,
   "failed": [
+   "sgt1914 p.174 (f150) Loukanda: aw + spr vs aws: cells give 244.9, printed 234.9 (difference -10.0)",
+   "sgt1914 p.174 (f150) Dra-B.-Djouder: aw + spr vs aws: cells give 264.2, printed 264.0 (difference -0.2)",
+   "sgt1914 p.174 (f150) Kairouan: aw + spr vs aws: cells give 101.5, printed 101.8 (difference 0.3)",
+   "sgt1914 p.174 (f150) Sousse: aw + spr vs aws: cells give 118.8, printed 118.1 (difference -0.7)",
    "sgt1915 p.177 (f99) Tabarca: aw + spr vs aws: cells give 286.1, printed 0 (difference -286.1)",
    "sgt1915 p.177 (f99) Thuburnic: aw + spr vs aws: cells give 591.8, printed 0 (difference -591.8)",
    "sgt1915 p.177 (f99) Khanguet-Kef-Tout (Henchir Medera): aw + spr vs aws: cells give 269.7, printed 0 (difference -269.7)",
@@ -291,6 +295,7 @@
    "sgt1932 p.267 (f147) Gafsa II (Dne de Bonne Entente): seasons vs Année 1931-1932: cells give 230.4, printed 530.4 (difference 300.0)"
   ],
   "editions": [
+   "sgt1914",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -311,13 +316,13 @@
    "sgt1932"
   ],
   "flagged": 6,
-  "not_applicable": 1553,
+  "not_applicable": 1556,
   "overlap_compared": 0,
   "overlap_diffs": []
  },
  "meteo_rainfall_monthly": {
-  "rows": 65316,
-  "checks": 3935,
+  "rows": 66960,
+  "checks": 3978,
   "failed": [
    "sgt1913 p.115 (f109) Selma mm: months vs Année: cells give 322.0, printed 352.0 (difference 30.0)",
    "sgt1913 p.115 (f109) Les Perrières mm: months vs Année: cells give 353.2, printed 350.2 (difference -3.0)",
@@ -330,6 +335,19 @@
    "sgt1913 p.116 (f110) Ebba-Ksour mm: months vs Année: cells give 379.6, printed 379.3 (difference -0.3)",
    "sgt1913 p.116 (f110) Gabès (Ste mil.) mm: months vs Année: cells give 185.8, printed 185 (difference -0.8)",
    "sgt1913 p.116 (f110) Zarzis mm: months vs Année: cells give 159.8, printed 159.5 (difference -0.3)",
+   "sgt1914 p.168 (f147) Aïn-Draham mm: months vs Année: cells give 1185.5, printed 1185.2 (difference -0.3)",
+   "sgt1914 p.168 (f147) El-Feidja mm: months vs Année: cells give 1140.8, printed 1140.5 (difference -0.3)",
+   "sgt1914 p.168 (f147) Michaud mm: months vs Année: cells give 435.4, printed 430.4 (difference -5.0)",
+   "sgt1914 p.168 (f147) Tindja mm: months vs Année: cells give 432.2, printed 392.2 (difference -40.0)",
+   "sgt1914 p.168 (f147) Mabtouha mm: months vs Année: cells give 393.2, printed 382.9 (difference -10.3)",
+   "sgt1914 p.168 (f147) Le Thibar mm: months vs Année: cells give 536.0, printed 526.0 (difference -10.0)",
+   "sgt1914 p.168 (f147) Medjez-el-Bab mm: months vs Année: cells give 337.8, printed 322.8 (difference -15.0)",
+   "sgt1914 p.168 (f147) Le Goubellat mm: months vs Année: cells give 258.5, printed 258.2 (difference -0.3)",
+   "sgt1914 p.168 (f147) Massicault mm: months vs Année: cells give 315.3, printed 310.5 (difference -4.8)",
+   "sgt1914 p.172 (f149) Sbeïtla mm: months vs Année: cells give 253.8, printed 233.8 (difference -20.0)",
+   "sgt1914 p.172 (f149) Sousse mm: months vs Année: cells give 172.0, printed 171.4 (difference -0.6)",
+   "sgt1914 p.172 (f149) Triaga mm: months vs Année: cells give 146.1, printed 141.1 (difference -5.0)",
+   "sgt1914 p.172 (f149) Gabès (jardin d'essais) mm: months vs Année: cells give 234.4, printed 229.4 (difference -5.0)",
    "sgt1915 p.166 (f94) Aïn-Draham mm: months vs Année: cells give 1579.0, printed 1619.0 (difference 40.0)",
    "sgt1915 p.166 (f94) Porto-Farina mm: months vs Année: cells give 793.4, printed 762.5 (difference -30.9)",
    "sgt1915 p.166 (f94) Tindja mm: months vs Année: cells give 704.7, printed 754.7 (difference 50.0)",
@@ -741,6 +759,7 @@
   ],
   "editions": [
    "sgt1913",
+   "sgt1914",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -765,13 +784,13 @@
    "sgt1936"
   ],
   "flagged": 222,
-  "not_applicable": 6359,
+  "not_applicable": 6583,
   "overlap_compared": 0,
   "overlap_diffs": []
  },
  "meteo_rain_days": {
-  "rows": 65316,
-  "checks": 3831,
+  "rows": 66960,
+  "checks": 3907,
   "failed": [
    "sgt1913 p.115 (f109) Les Perrières days: months vs Année: cells give 90, printed 87 (difference -3)",
    "sgt1913 p.115 (f109) Enchir-Frendj days: months vs Année: cells give 49, printed 46 (difference -3)",
@@ -782,6 +801,16 @@
    "sgt1913 p.116 (f110) Sainte-Simone days: months vs Année: cells give 34, printed 35 (difference 1)",
    "sgt1913 p.116 (f110) Ben-Gardane days: months vs Année: cells give 22, printed 32 (difference 10)",
    "sgt1913 p.116 (f110) Déhibat days: months vs Année: cells give 22, printed 16 (difference -6)",
+   "sgt1914 p.168 (f147) Beauce Tunisienne days: months vs Année: cells give 61, printed 62 (difference 1)",
+   "sgt1914 p.168 (f147) Gliat-Redga days: months vs Année: cells give 80, printed 62 (difference -18)",
+   "sgt1914 p.168 (f147) Porto-Farina days: months vs Année: cells give 60, printed 61 (difference 1)",
+   "sgt1914 p.168 (f147) Mabtouha days: months vs Année: cells give 90, printed 87 (difference -3)",
+   "sgt1914 p.168 (f147) Sidi-Tabet days: months vs Année: cells give 79, printed 76 (difference -3)",
+   "sgt1914 p.168 (f147) Souk-el-Arba days: months vs Année: cells give 90, printed 87 (difference -3)",
+   "sgt1914 p.170 (f148) Kelibia days: months vs Année: cells give 112, printed 92 (difference -20)",
+   "sgt1914 p.172 (f149) Feriana days: months vs Année: cells give 51, printed 46 (difference -5)",
+   "sgt1914 p.172 (f149) La Fauconnerie days: months vs Année: cells give 33, printed 32 (difference -1)",
+   "sgt1914 p.172 (f149) Guemouda days: months vs Année: cells give 38, printed 35 (difference -3)",
    "sgt1915 p.166 (f94) Zaouem days: months vs Année: cells give 42, printed 0 (difference -42)",
    "sgt1915 p.166 (f94) Téboursouk days: months vs Année: cells give 86, printed 0 (difference -86)",
    "sgt1915 p.168 (f95) Bou-Remada days: months vs Année: cells give 66, printed 0 (difference -66)",
@@ -950,6 +979,7 @@
   ],
   "editions": [
    "sgt1913",
+   "sgt1914",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -974,7 +1004,7 @@
    "sgt1936"
   ],
   "flagged": 21,
-  "not_applicable": 7666,
+  "not_applicable": 7891,
   "overlap_compared": 0,
   "overlap_diffs": []
  },

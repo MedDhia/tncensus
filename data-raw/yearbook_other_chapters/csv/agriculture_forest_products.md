@@ -60,5 +60,5 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 ## Image versus OCR
 
 - Read cell by cell on the page images (22 printings): sgt1918 f101, sgt1919 f113, sgt1920 f117, sgt1921 f125, sgt1922 f254, sgt1923 f744, sgt1924 f1246, sgt1925 f308, sgt1926 f818, sgt1927 f281, sgt1928 f805, sgt1929 f283, sgt1930 f817, sgt1931 f230, sgt1932 f143, sgt1933 f84, sgt1934 f82, sgt1935 f153, sgt1936 f115, sgt1937 f56, sgt1938 f56, sgt1939 f114.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (4 printings): sgt1913 f119, sgt1915 f93, sgt1916 f94, sgt1917 f94.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (5 printings): sgt1913 f119, sgt1914 f145, sgt1915 f93, sgt1916 f94, sgt1917 f94.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

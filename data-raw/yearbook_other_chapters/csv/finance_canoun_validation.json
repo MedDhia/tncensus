@@ -1,8 +1,9 @@
 {
  "finance_canoun_dattiers_age": {
-  "rows": 5280,
-  "checks": 1676,
+  "rows": 5500,
+  "checks": 1748,
   "failed": [
+   "sgt1914 dattiers_age communs Totaux m: sum of the lines (f129): cells give 474375, printed 444375 (difference -30000)",
    "sgt1915 dattiers_age communs Totaux tj: sum of the lines (f78): cells give 615240, printed 615239 (difference -1)",
    "sgt1917 dattiers_age communs Totaux a15: sum of the lines (f79): cells give 197467, printed 87102 (difference -110365)",
    "sgt1917 dattiers_age communs Totaux a16: sum of the lines (f79): cells give 10798, printed 121163 (difference 110365)",
@@ -25,6 +26,9 @@
    "sgt1934 dattiers_age communs Totaux a9: sum of the lines (f73): cells give 294379, printed 0 (difference -294379)",
    "sgt1937 dattiers_age degla Totaux tj: sum of the lines (f54): cells give 102413, printed 102403 (difference -10)",
    "sgt1937 dattiers_age communs Totaux tot: sum of the lines (f54): cells give 2481410, printed 2481110 (difference -300)",
+   "sgt1914 dattiers_age communs Ouerghemma: Total = col. 2 + Total des jeunes + 20 ans imposables: cells give 94247, printed 64247 (difference -30000)",
+   "sgt1914 dattiers_age communs Gafsa: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 3480, printed 3959 (difference 479)",
+   "sgt1914 dattiers_age communs Djérid: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 108842, printed 108363 (difference -479)",
    "sgt1915 dattiers_age communs Gafsa: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 3480, printed 3959 (difference 479)",
    "sgt1915 dattiers_age communs Djérid: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 108842, printed 108363 (difference -479)",
    "sgt1915 dattiers_age communs TOTAUX: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 615240, printed 615239 (difference -1)",
@@ -59,6 +63,7 @@
    "sgt1937 dattiers_age communs Totaux: Total = col. 2 + Total des jeunes + 20 ans imposables: cells give 2481410, printed 2481110 (difference -300)"
   ],
   "editions": [
+   "sgt1914",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -89,10 +94,11 @@
   ]
  },
  "finance_canoun_dattiers_tariff": {
-  "rows": 765,
-  "checks": 591,
+  "rows": 810,
+  "checks": 626,
   "failed": [],
   "editions": [
+   "sgt1914",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -114,14 +120,19 @@
   "flagged": []
  },
  "finance_canoun_dattiers_roll": {
-  "rows": 1020,
-  "checks": 842,
+  "rows": 1080,
+  "checks": 892,
   "failed": [
+   "sgt1914 dattiers_roll Totaux e_cm_n: sum of the lines (f130): cells give 11234, printed 11224 (difference -10)",
+   "sgt1914 dattiers_roll Totaux ar_e: sum of the lines (f130): cells give 224, printed 225 (difference 1)",
    "sgt1918 dattiers_roll Totaux e_cm_i: sum of the lines (f85): cells give 11773, printed 11473 (difference -300)",
    "sgt1918 dattiers_roll Totaux e_cm_n: sum of the lines (f85): cells give 13965, printed 13975 (difference 10)",
    "sgt1921 dattiers_roll Totaux e_cm_i: sum of the lines (f106): cells give 9246, printed 9250 (difference 4)",
    "sgt1922 dattiers_roll Totaux i_dg_n: sum of the lines (f214): cells give 60136, printed 60135 (difference -1)",
    "sgt1925 dattiers_roll Totaux i_cm_i: sum of the lines (f270): cells give 1130479, printed 1130481 (difference 2)",
+   "sgt1914 dattiers_roll TOTAUX: ar TOTAL = Européens + Indigènes: cells give 39961, printed 39960 (difference -1)",
+   "sgt1914 dattiers_roll Ouerghemma communs: non imposés E + I = a) mâles + Total des jeunes: cells give 26197, printed 56197 (difference 30000)",
+   "sgt1914 dattiers_roll L'Arade communs: non imposés E + I = a) mâles + Total des jeunes: cells give 401844, printed 401834 (difference -10)",
    "sgt1915 dattiers_roll TOTAUX communs: non imposés E + I = a) mâles + Total des jeunes: cells give 1059615, printed 1059614 (difference -1)",
    "sgt1918 dattiers_roll Djérid degla: non imposés E + I = a) mâles + Total des jeunes: cells give 39101, printed 39401 (difference 300)",
    "sgt1918 dattiers_roll Ouerghemma communs: non imposés E + I = a) mâles + Total des jeunes: cells give 26187, printed 56197 (difference 30010)",
@@ -143,6 +154,7 @@
    "sgt1931 dattiers_roll Totaux communs: non imposés E + I = a) mâles + Total des jeunes: cells give 1173840, printed 1173835 (difference -5)"
   ],
   "editions": [
+   "sgt1914",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -167,9 +179,18 @@
   ]
  },
  "finance_canoun_oliviers_age": {
-  "rows": 14758,
-  "checks": 1820,
+  "rows": 15418,
+  "checks": 1906,
   "failed": [
+   "sgt1914 oliviers_age Totaux a8: sum of the lines (f131): cells give 210280, printed 216180 (difference 5900)",
+   "sgt1914 oliviers_age Totaux a11: sum of the lines (f131): cells give 300722, printed 298124 (difference -2598)",
+   "sgt1914 oliviers_age Totaux a12: sum of the lines (f131): cells give 790072, printed 792670 (difference 2598)",
+   "sgt1914 oliviers_age Totaux a13: sum of the lines (f131): cells give 69696, printed 92791 (difference 23095)",
+   "sgt1914 oliviers_age Totaux a14: sum of the lines (f131): cells give 158394, printed 135299 (difference -23095)",
+   "sgt1914 oliviers_age Totaux a17: sum of the lines (f131): cells give 108661, printed 108643 (difference -18)",
+   "sgt1914 oliviers_age Totaux a18: sum of the lines (f131): cells give 30874, printed 113991 (difference 83117)",
+   "sgt1914 oliviers_age Totaux a19: sum of the lines (f131): cells give 458385, printed 375268 (difference -83117)",
+   "sgt1914 oliviers_age Totaux tj: sum of the lines (f131): cells give 3278062, printed 3278052 (difference -10)",
    "sgt1915 oliviers_age Totaux sv: sum of the lines (f80): cells give 828990, printed 827990 (difference -1000)",
    "sgt1915 oliviers_age Totaux a4: sum of the lines (f80): cells give 112354, printed 112204 (difference -150)",
    "sgt1915 oliviers_age Totaux a9: sum of the lines (f80): cells give 210212, printed 210203 (difference -9)",
@@ -263,6 +284,13 @@
    "sgt1934 oliviers_age Totaux tot: sum of the lines (f74): cells give 16770104, printed 16770114 (difference 10)",
    "sgt1935 oliviers_age Totaux a13: sum of the lines (f137): cells give 1056829, printed 1056837 (difference 8)",
    "sgt1935 oliviers_age Totaux tot: sum of the lines (f137): cells give 16801740, printed 16801750 (difference 10)",
+   "sgt1914 oliviers_age Nefzaoua: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 10303, printed 10285 (difference -18)",
+   "sgt1914 oliviers_age Medjez: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 3161, printed 3061 (difference -100)",
+   "sgt1914 oliviers_age Kef: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 348, printed 368 (difference 20)",
+   "sgt1914 oliviers_age Kef: Total = col. 2 + Total des jeunes + 20 ans imposables: cells give 31441, printed 31421 (difference -20)",
+   "sgt1914 oliviers_age Oulad-Aoun: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 3737, printed 3727 (difference -10)",
+   "sgt1914 oliviers_age Oulad-Aoun: Total = col. 2 + Total des jeunes + 20 ans imposables: cells give 33515, printed 33525 (difference 10)",
+   "sgt1914 oliviers_age TOTAUX: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 3284052, printed 3278052 (difference -6000)",
    "sgt1915 oliviers_age Sousse: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 153561, printed 153061 (difference -500)",
    "sgt1915 oliviers_age Cap-Bon - Soliman: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 20019, printed 20210 (difference 191)",
    "sgt1915 oliviers_age Téboursouk: Total des jeunes = moins d'un an + 1 .. 19 ans: cells give 711, printed 681 (difference -30)",
@@ -343,6 +371,7 @@
    "sgt1935 oliviers_age 2me Région (Tunis) ; Zaghouan ; Zaghouan: Total = col. 2 + Total des jeunes + 20 ans imposables: cells give 128554, printed 128544 (difference -10)"
   ],
   "editions": [
+   "sgt1914",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -430,9 +459,10 @@
   ]
  },
  "finance_canoun_oliviers_tariff": {
-  "rows": 5787,
-  "checks": 1301,
+  "rows": 6057,
+  "checks": 1373,
   "failed": [
+   "sgt1914 oliviers_tariff Totaux t5: sum of the lines (f132): cells give 920909, printed 920891 (difference -18)",
    "sgt1917 oliviers_tariff Totaux t6: sum of the lines (f82): cells give 891277, printed 891227 (difference -50)",
    "sgt1918 oliviers_tariff Totaux t4: sum of the lines (f87): cells give 1395083, printed 1388083 (difference -7000)",
    "sgt1921 oliviers_tariff Totaux t3: sum of the lines (f108): cells give 299376, printed 299373 (difference -3)",
@@ -464,6 +494,7 @@
    "sgt1931 oliviers_tariff Totaux t7: sum of the lines (f211): cells give 384148, printed 384144 (difference -4)",
    "sgt1931 oliviers_tariff Totaux t8: sum of the lines (f211): cells give 416826, printed 416693 (difference -133)",
    "sgt1931 oliviers_tariff Totaux t9: sum of the lines (f211): cells give 2110138, printed 2110738 (difference 600)",
+   "sgt1914 oliviers_tariff Gafsa: TOTAL = tariff columns: cells give 114900, printed 114882 (difference -18)",
    "sgt1917 oliviers_tariff TOTAUX: TOTAL = tariff columns: cells give 7623891, printed 7623941 (difference 50)",
    "sgt1918 oliviers_tariff Sfax: TOTAL = tariff columns: cells give 666857, printed 659857 (difference -7000)",
    "sgt1920 oliviers_tariff Banlieue: TOTAL = tariff columns: cells give 811241, printed 811193 (difference -48)",
@@ -506,6 +537,8 @@
    "sgt1931 oliviers_tariff Territoires militaires du Sud ;  ; Matmata: TOTAL = tariff columns: cells give 108729, printed 108741 (difference 12)",
    "sgt1931 oliviers_tariff Territoires militaires du Sud ;  ; Ouerghema: TOTAL = tariff columns: cells give 194505, printed 194484 (difference -21)",
    "sgt1931 oliviers_tariff Totaux: TOTAL = tariff columns: cells give 10725656, printed 10425656 (difference -300000)",
+   "sgt1914 oliviers_tariff Cap-Bon - Nabeul: TOTAL = a) 20 ans imposables: cells give 1305396, printed 342123 (difference -963273)",
+   "sgt1914 oliviers_tariff Cap-Bon - Soliman: TOTAL = a) 20 ans imposables: cells give 342123, printed 1305396 (difference 963273)",
    "sgt1921 oliviers_tariff Djelass: TOTAL = a) 20 ans imposables: cells give 109099, printed 114592 (difference 5493)",
    "sgt1921 oliviers_tariff Gafsa: TOTAL = a) 20 ans imposables: cells give 114592, printed 6365 (difference -108227)",
    "sgt1921 oliviers_tariff Hammama: TOTAL = a) 20 ans imposables: cells give 6365, printed 19743 (difference 13378)",
@@ -519,6 +552,7 @@
    "sgt1929 oliviers_tariff 1re Région (Bizerte) ; Souk-el-Arba ; Souk-el-Khemis: TOTAL = a) 20 ans imposables: cells give 4657, printed 4656 (difference -1)"
   ],
   "editions": [
+   "sgt1914",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -579,9 +613,15 @@
   ]
  },
  "finance_canoun_oliviers_roll": {
-  "rows": 4296,
-  "checks": 3510,
+  "rows": 4536,
+  "checks": 3708,
   "failed": [
+   "sgt1914 oliviers_roll Totaux non_e: sum of the lines (f133): cells give 1045921, printed 1015921 (difference -30000)",
+   "sgt1914 oliviers_roll Totaux non_t: sum of the lines (f133): cells give 4106920, printed 4406920 (difference 300000)",
+   "sgt1914 oliviers_roll Totaux ar_e: sum of the lines (f133): cells give 15473, printed 15477 (difference 4)",
+   "sgt1914 oliviers_roll Totaux ar_t: sum of the lines (f133): cells give 340847, printed 340848 (difference 1)",
+   "sgt1914 oliviers_roll Totaux co_e: sum of the lines (f133): cells give 3804, printed 3805 (difference 1)",
+   "sgt1914 oliviers_roll Totaux co_t: sum of the lines (f133): cells give 147460, printed 147461 (difference 1)",
    "sgt1916 oliviers_roll Totaux imp_e: sum of the lines (f83): cells give 780786, printed 780486 (difference -300)",
    "sgt1916 oliviers_roll Totaux co_e: sum of the lines (f83): cells give 3846, printed 3842 (difference -4)",
    "sgt1916 oliviers_roll Totaux co_t: sum of the lines (f83): cells give 150835, printed 150831 (difference -4)",
@@ -623,6 +663,8 @@
    "sgt1929 oliviers_roll Totaux imp_e: sum of the lines (f256): cells give 905477, printed 905876 (difference 399)",
    "sgt1929 oliviers_roll Totaux imp_i: sum of the lines (f256): cells give 9197344, printed 9197453 (difference 109)",
    "sgt1929 oliviers_roll Totaux non_t: sum of the lines (f257): cells give 5880840, printed 5880843 (difference 3)",
+   "sgt1914 oliviers_roll Cap-Bon - Nabeul: ar TOTAL = Européens + Indigènes: cells give 18053, printed 18056 (difference 3)",
+   "sgt1914 oliviers_roll TOTAUX: non TOTAL = Européens + Indigènes: cells give 4076920, printed 4406920 (difference 330000)",
    "sgt1916 oliviers_roll Banlieue: imp TOTAL = Européens + Indigènes: cells give 818346, printed 818046 (difference -300)",
    "sgt1918 oliviers_roll Totaux: co TOTAL = Européens + Indigènes: cells give 154324, printed 154320 (difference -4)",
    "sgt1919 oliviers_roll Monastir: co TOTAL = Européens + Indigènes: cells give 38232, printed 37932 (difference -300)",
@@ -657,6 +699,13 @@
    "sgt1929 oliviers_roll 3me Région (Le Kef) ; Le Kef ; Le Kef: imp TOTAL = Européens + Indigènes: cells give 29994, printed 29993 (difference -1)",
    "sgt1929 oliviers_roll Territoires militaires du Sud ;  ; Matmata: imp TOTAL = Européens + Indigènes: cells give 108713, printed 108806 (difference 93)",
    "sgt1929 oliviers_roll Territoires militaires du Sud ;  ; Ouerghema: imp TOTAL = Européens + Indigènes: cells give 194697, printed 194604 (difference -93)",
+   "sgt1914 oliviers_roll Cap-Bon - Nabeul: imposés TOTAL = a) 20 ans imposables: cells give 1305396, printed 342123 (difference -963273)",
+   "sgt1914 oliviers_roll Cap-Bon - Nabeul: non imposés TOTAL = a) sauvages + Total des jeunes: cells give 122588, printed 84449 (difference -38139)",
+   "sgt1914 oliviers_roll Cap-Bon - Soliman: imposés TOTAL = a) 20 ans imposables: cells give 342123, printed 1305396 (difference 963273)",
+   "sgt1914 oliviers_roll Cap-Bon - Soliman: non imposés TOTAL = a) sauvages + Total des jeunes: cells give 84449, printed 122588 (difference 38139)",
+   "sgt1914 oliviers_roll Kef: non imposés TOTAL = a) sauvages + Total des jeunes: cells give 911, printed 891 (difference -20)",
+   "sgt1914 oliviers_roll Oulad-Aoun: non imposés TOTAL = a) sauvages + Total des jeunes: cells give 10393, printed 10403 (difference 10)",
+   "sgt1914 oliviers_roll TOTAUX: non imposés TOTAL = a) sauvages + Total des jeunes: cells give 4106920, printed 4406920 (difference 300000)",
    "sgt1915 oliviers_roll Oulad-Ayar: non imposés TOTAL = a) sauvages + Total des jeunes: cells give 12787, printed 11787 (difference -1000)",
    "sgt1915 oliviers_roll Zlass: non imposés TOTAL = a) sauvages + Total des jeunes: cells give 54413, printed 54113 (difference -300)",
    "sgt1916 oliviers_roll Djelass: non imposés TOTAL = a) sauvages + Total des jeunes: cells give 83357, printed 53357 (difference -30000)",
@@ -702,6 +751,7 @@
    "sgt1931 oliviers_roll Territoires militaires du Sud ;  ; Ouerghema: non imposés TOTAL = a) sauvages + Total des jeunes: cells give 369465, printed 319465 (difference -50000)"
   ],
   "editions": [
+   "sgt1914",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -758,6 +808,7 @@
   "sgt1935": "f134|f135 canoun des dattiers (1935); f136|f137 canoun des oliviers (1935)"
  },
  "_transcribed": [
+  "sgt1914",
   "sgt1915",
   "sgt1916",
   "sgt1917",

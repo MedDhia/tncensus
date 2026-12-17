@@ -2,13 +2,13 @@
 
 *Tunisian justice: preventive detention.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Justice*, editions sgt1913. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Justice*, editions sgt1913, sgt1914. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1913 (`bc6p06z339b`): p. 62, f62.
+Pages and views of the stored values: sgt1913 (`bc6p06z339b`): p. 62, f62; sgt1914 (`bc6p06z32vj`): p. 62, f65.
 
 Transcriptions: `../transcribed/justice_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_justice.py build`.
 
-Rows: 32. Years: 1913.
+Rows: 56. Years: 1913, 1914.
 
 Unit: number of cases.
 
@@ -38,5 +38,5 @@ The page-by-page survey of the chapter in every edition (every table found, with
 ## Image versus OCR
 
 - Read cell by cell on the page images (0 printings): none.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (1 printings): sgt1913 f62.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (2 printings): sgt1913 f62, sgt1914 f65.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 0.

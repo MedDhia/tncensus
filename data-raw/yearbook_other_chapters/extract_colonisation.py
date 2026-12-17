@@ -88,7 +88,10 @@ FUND_M = {"dot": ("endowment", "Dotations : montant", "francs"),
           "rev": ("total_available", "Total des ressources", "francs"),
           "exp": ("expenditure", "Dépenses", "francs"),
           "balance": ("balance", "Solde disponible", "francs"),
-          "acq_ha": ("area_acquired", "Superficie des immeubles acquis", "hectares")}
+          "acq_ha": ("area_acquired", "Superficie des immeubles acquis", "hectares"),
+          "price_achat": ("purchase_price", "Prix d'achat", "francs"),
+          "dep_acc": ("incidental_expenses", "Dépenses accessoires", "francs"),
+          "tot": ("total", "Total", "francs")}
 
 
 def cells_fund(sec):
@@ -104,7 +107,7 @@ def cells_fund(sec):
             m, mfr, unit = FUND_M[c]
             cell = r["cells"][c]
             out.append(dict(base(sec, int(year), *((int(sec["view2"]), int(sec["page2"]))
-                                                  if c in ("dep", "ha", "exp", "balance", "acq_ha")
+                                                  if c in ("dep", "ha", "exp", "balance", "acq_ha") and "view2" in sec
                                                   else (None, None))),
                             measure=m, measure_fr=mfr, unit=unit,
                             endowment_origin_fr=origin if c == "dot" else "", value=cell.value, flag=cell.flag))
@@ -1140,7 +1143,7 @@ def write_survey():
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1915" and ed != "sgt1913":
+        if ed < "sgt1913":
             continue
         p = TR / f"{PREFIX}_{ed}.txt"
         if p.exists():

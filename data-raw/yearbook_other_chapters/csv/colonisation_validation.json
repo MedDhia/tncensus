@@ -273,7 +273,7 @@
   ]
  },
  "colonisation_fund": {
-  "rows": 173,
+  "rows": 206,
   "checks": 49,
   "failed": [
    "sgt1919 p.382 (f202) fund rec: TOTAL = sum of the years: cells give 16979024.04, printed 16984024.04 (difference 5000.00)",
@@ -284,8 +284,98 @@
    "sgt1927 p.458 (f486) fund dep: TOTAL = sum of the years: cells give 65881548.53, printed 65881547.53 (difference -1.00)",
    "sgt1928 p.462 (f1014) fund dep: TOTAL = sum of the years: cells give 93069401.15, printed 93069400.25 (difference -0.90)"
   ],
-  "overlap_compared": 1297,
+  "overlap_compared": 1308,
   "overlap_diffs": [
+   [
+    [
+     1906,
+     "area_acquired"
+    ],
+    "sgt1914",
+    "3718.8633",
+    "sgt1928",
+    "3718"
+   ],
+   [
+    [
+     1907,
+     "area_acquired"
+    ],
+    "sgt1914",
+    "9986.6600",
+    "sgt1928",
+    "9986"
+   ],
+   [
+    [
+     1908,
+     "area_acquired"
+    ],
+    "sgt1914",
+    "10832.2150",
+    "sgt1928",
+    "10832"
+   ],
+   [
+    [
+     1909,
+     "area_acquired"
+    ],
+    "sgt1914",
+    "5829.9100",
+    "sgt1928",
+    "5829"
+   ],
+   [
+    [
+     1910,
+     "area_acquired"
+    ],
+    "sgt1914",
+    "16243.0892",
+    "sgt1928",
+    "16243"
+   ],
+   [
+    [
+     1911,
+     "area_acquired"
+    ],
+    "sgt1914",
+    "517.5260",
+    "sgt1928",
+    "517"
+   ],
+   [
+    [
+     1912,
+     "area_acquired"
+    ],
+    "sgt1914",
+    "4711.2330",
+    "sgt1928",
+    "4711"
+   ],
+   [
+    [
+     1913,
+     "area_acquired"
+    ],
+    "sgt1914",
+    "8248.9258",
+    "sgt1928",
+    "8248"
+   ],
+   [
+    [
+     1914,
+     "area_acquired"
+    ],
+    "sgt1914",
+    "16756.4559",
+    "sgt1928",
+    "16756"
+   ],
    [
     [
      1901,
@@ -599,6 +689,7 @@
   ],
   "flagged": [],
   "editions": [
+   "sgt1914",
    "sgt1915",
    "sgt1916",
    "sgt1917",

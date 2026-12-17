@@ -67,7 +67,7 @@ class Cell:
             self.obs, t = "incomplete", t[:-2]
         if "?" in t:
             self.value, self.flag = None, "illegible"
-        elif t.lower() in ("-", "oi", "x", "."):
+        elif t.lower() in ("-", "oi", "x", ".", "na"):
             self.value, self.flag, self.obs = None, "not_applicable", PRINTED.get(t.lower(), "absent")
         elif t == "g":
             self.value, self.obs = Decimal(0), PRINTED[t]
@@ -1180,7 +1180,7 @@ PLANNED = [
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if (ed < "sgt1915" and ed != "sgt1913") or ed in IN_PROGRESS:
+        if ed < "sgt1913" or ed in IN_PROGRESS:
             continue   # transcription still being written: not built yet
         ag, td = [], []
         for p in sorted(TR.glob(f"{PREFIX}_{ed}.txt")) + sorted(TR.glob(f"{PREFIX}_{ed}_*.txt")):

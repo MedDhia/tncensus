@@ -12,7 +12,7 @@ Rows: 103. Years: 1905–1939.
 
 Printed for overlapping year windows: each year is taken from the **latest** edition that prints it (SPEC_ADDENDUM rule 4; `census` = that edition) and every other printing of the same cell is compared below. Duplicate printings are not stored.
 
-Years printed by each edition: sgt1913 1905–1913; sgt1915 1906–1915; sgt1916 1907–1916; sgt1917 1908–1917; sgt1918 1908–1918; sgt1919 1915–1919; sgt1920 1916–1920; sgt1921 1917–1921; sgt1922 1918–1922; sgt1923 1914–1923; sgt1924 1905–1924; sgt1925 1905–1925; sgt1926 1917–1926; sgt1927 1918–1927; sgt1928 1919–1928; sgt1929 1920–1929; sgt1930 1921–1930; sgt1931 1921–1931; sgt1932 1922–1932; sgt1933 1931–1933; sgt1934 1932–1934; sgt1935 1933–1935; sgt1936 1934–1936; sgt1937 1935–1937; sgt1938 1936–1938; sgt1939 1937–1939.
+Years printed by each edition: sgt1913 1905–1913; sgt1914 1905–1914; sgt1915 1906–1915; sgt1916 1907–1916; sgt1917 1908–1917; sgt1918 1908–1918; sgt1919 1915–1919; sgt1920 1916–1920; sgt1921 1917–1921; sgt1922 1918–1922; sgt1923 1914–1923; sgt1924 1905–1924; sgt1925 1905–1925; sgt1926 1917–1926; sgt1927 1918–1927; sgt1928 1919–1928; sgt1929 1920–1929; sgt1930 1921–1930; sgt1931 1921–1931; sgt1932 1922–1932; sgt1933 1931–1933; sgt1934 1932–1934; sgt1935 1933–1935; sgt1936 1934–1936; sgt1937 1935–1937; sgt1938 1936–1938; sgt1939 1937–1939.
 
 ## Columns
 
@@ -51,7 +51,7 @@ Failed checks (printed values kept; every one was re-read on the page image and 
   - sgt1938 sadiki_consultations 1936: parts vs total: cells give 338787, printed 338786
   - sgt1938 sadiki_consultations 1938: parts vs total: cells give 381088, printed 381188
 
-- Overlapping printings: 558 cell comparisons between editions; 12 differences.
+- Overlapping printings: 578 cell comparisons between editions; 12 differences.
 
 | year | cell | edition | printed | latest edition | printed | stored (edition, flag) |
 |---|---|---|---|---|---|---|

@@ -1,6 +1,6 @@
 {
  "muslim": {
-  "rows": 1434,
+  "rows": 1560,
   "checks": 252,
   "failures": [
    "sgt1916 1915 deaths column vs TOTAUX: cells sum to 29688, printed 29738",
@@ -71,11 +71,53 @@
    "sgt1939 1936 births column vs TOTAUX: cells sum to 80829, printed 77829",
    "sgt1939 1938 births column vs TOTAUX: cells sum to 65979, printed 65679"
   ],
-  "compared": 4120,
+  "compared": 4414,
   "differences": [
+   [
+    "('Djerba', 1910, 'births')",
+    "sgt1913",
+    "344",
+    "sgt1914",
+    "0"
+   ],
+   [
+    "('Béja', 1910, 'births')",
+    "sgt1913",
+    "0",
+    "sgt1914",
+    "344"
+   ],
+   [
+    "('Tunis-Banlieue', 1910, 'deaths')",
+    "sgt1913",
+    "1007",
+    "sgt1914",
+    "1097"
+   ],
+   [
+    "('Djerba', 1910, 'deaths')",
+    "sgt1913",
+    "423",
+    "sgt1914",
+    "0"
+   ],
+   [
+    "('Béja', 1910, 'deaths')",
+    "sgt1913",
+    "0",
+    "sgt1914",
+    "423"
+   ],
    [
     "('Bizerte', 1911, 'births')",
     "sgt1913",
+    "1203",
+    "sgt1915",
+    "2179"
+   ],
+   [
+    "('Bizerte', 1911, 'births')",
+    "sgt1914",
     "1203",
     "sgt1915",
     "2179"
@@ -86,6 +128,13 @@
     "483",
     "sgt1915",
     "269"
+   ],
+   [
+    "('Enfida', 1911, 'births')",
+    "sgt1913",
+    "269",
+    "sgt1914",
+    "1144"
    ],
    [
     "('Béja', 1911, 'births')",
@@ -102,8 +151,22 @@
     "3090"
    ],
    [
+    "('Kef', 1911, 'births')",
+    "sgt1914",
+    "1641",
+    "sgt1915",
+    "3090"
+   ],
+   [
     "('Bizerte', 1911, 'deaths')",
     "sgt1913",
+    "1759",
+    "sgt1915",
+    "3425"
+   ],
+   [
+    "('Bizerte', 1911, 'deaths')",
+    "sgt1914",
     "1759",
     "sgt1915",
     "3425"
@@ -114,6 +177,13 @@
     "515",
     "sgt1915",
     "349"
+   ],
+   [
+    "('Enfida', 1911, 'deaths')",
+    "sgt1913",
+    "349",
+    "sgt1914",
+    "1755"
    ],
    [
     "('Béja', 1911, 'deaths')",
@@ -130,8 +200,29 @@
     "2668"
    ],
    [
+    "('Kef', 1911, 'deaths')",
+    "sgt1914",
+    "1538",
+    "sgt1915",
+    "2668"
+   ],
+   [
+    "('Zaghouan', 1911, 'deaths')",
+    "sgt1913",
+    "969",
+    "sgt1914",
+    "939"
+   ],
+   [
     "('Bizerte', 1912, 'births')",
     "sgt1913",
+    "1130",
+    "sgt1916",
+    "2020"
+   ],
+   [
+    "('Bizerte', 1912, 'births')",
+    "sgt1914",
     "1130",
     "sgt1916",
     "2020"
@@ -142,6 +233,13 @@
     "538",
     "sgt1916",
     "487"
+   ],
+   [
+    "('Enfida', 1912, 'births')",
+    "sgt1913",
+    "487",
+    "sgt1914",
+    "1311"
    ],
    [
     "('Béja', 1912, 'births')",
@@ -158,8 +256,22 @@
     "3028"
    ],
    [
+    "('Kef', 1912, 'births')",
+    "sgt1914",
+    "1419",
+    "sgt1916",
+    "3028"
+   ],
+   [
     "('Bizerte', 1912, 'deaths')",
     "sgt1913",
+    "659",
+    "sgt1916",
+    "1098"
+   ],
+   [
+    "('Bizerte', 1912, 'deaths')",
+    "sgt1914",
     "659",
     "sgt1916",
     "1098"
@@ -170,6 +282,13 @@
     "638",
     "sgt1916",
     "223"
+   ],
+   [
+    "('Enfida', 1912, 'deaths')",
+    "sgt1913",
+    "223",
+    "sgt1914",
+    "615"
    ],
    [
     "('Béja', 1912, 'deaths')",
@@ -186,8 +305,22 @@
     "1602"
    ],
    [
+    "('Kef', 1912, 'deaths')",
+    "sgt1914",
+    "754",
+    "sgt1916",
+    "1602"
+   ],
+   [
     "('Bizerte', 1913, 'births')",
     "sgt1913",
+    "1264",
+    "sgt1917",
+    "2774"
+   ],
+   [
+    "('Bizerte', 1913, 'births')",
+    "sgt1914",
     "1264",
     "sgt1917",
     "2774"
@@ -198,6 +331,13 @@
     "769",
     "sgt1917",
     "408"
+   ],
+   [
+    "('Enfida', 1913, 'births')",
+    "sgt1913",
+    "408",
+    "sgt1914",
+    "1583"
    ],
    [
     "('Béja', 1913, 'births')",
@@ -214,8 +354,22 @@
     "3159"
    ],
    [
+    "('Kef', 1913, 'births')",
+    "sgt1914",
+    "1392",
+    "sgt1917",
+    "3159"
+   ],
+   [
     "('Zaghouan', 1913, 'births')",
     "sgt1913",
+    "604",
+    "sgt1917",
+    "0"
+   ],
+   [
+    "('Zaghouan', 1913, 'births')",
+    "sgt1914",
     "604",
     "sgt1917",
     "0"
@@ -228,6 +382,20 @@
     "2209"
    ],
    [
+    "('Gafsa', 1913, 'births')",
+    "sgt1914",
+    "998",
+    "sgt1917",
+    "2209"
+   ],
+   [
+    "('Zarzis', 1913, 'births')",
+    "sgt1913",
+    "53",
+    "sgt1914",
+    "54"
+   ],
+   [
     "('Bizerte', 1913, 'deaths')",
     "sgt1913",
     "700",
@@ -235,11 +403,32 @@
     "1279"
    ],
    [
+    "('Bizerte', 1913, 'deaths')",
+    "sgt1914",
+    "700",
+    "sgt1917",
+    "1279"
+   ],
+   [
+    "('Cap-Bon', 1913, 'deaths')",
+    "sgt1913",
+    "1464",
+    "sgt1914",
+    "1161"
+   ],
+   [
     "('Djerba', 1913, 'deaths')",
     "sgt1913",
     "630",
     "sgt1917",
     "184"
+   ],
+   [
+    "('Enfida', 1913, 'deaths')",
+    "sgt1913",
+    "184",
+    "sgt1914",
+    "689"
    ],
    [
     "('Béja', 1913, 'deaths')",
@@ -256,8 +445,22 @@
     "1246"
    ],
    [
+    "('Kef', 1913, 'deaths')",
+    "sgt1914",
+    "584",
+    "sgt1917",
+    "1246"
+   ],
+   [
     "('Zaghouan', 1913, 'deaths')",
     "sgt1913",
+    "294",
+    "sgt1917",
+    "0"
+   ],
+   [
+    "('Zaghouan', 1913, 'deaths')",
+    "sgt1914",
     "294",
     "sgt1917",
     "0"
@@ -270,6 +473,111 @@
     "1020"
    ],
    [
+    "('Gafsa', 1913, 'deaths')",
+    "sgt1914",
+    "538",
+    "sgt1917",
+    "1020"
+   ],
+   [
+    "('Kairouan', 1914, 'births')",
+    "sgt1914",
+    "1312",
+    "sgt1918",
+    "2656"
+   ],
+   [
+    "('Bizerte', 1914, 'births')",
+    "sgt1914",
+    "1382",
+    "sgt1918",
+    "2284"
+   ],
+   [
+    "('Béja', 1914, 'births')",
+    "sgt1914",
+    "1129",
+    "sgt1918",
+    "1429"
+   ],
+   [
+    "('Béja', 1914, 'births')",
+    "sgt1915",
+    "1129",
+    "sgt1918",
+    "1429"
+   ],
+   [
+    "('Béja', 1914, 'births')",
+    "sgt1916",
+    "1129",
+    "sgt1918",
+    "1429"
+   ],
+   [
+    "('Béja', 1914, 'births')",
+    "sgt1917",
+    "1129",
+    "sgt1918",
+    "1429"
+   ],
+   [
+    "('Kef', 1914, 'births')",
+    "sgt1914",
+    "2243",
+    "sgt1918",
+    "3751"
+   ],
+   [
+    "('Zaghouan', 1914, 'births')",
+    "sgt1914",
+    "712",
+    "sgt1918",
+    "0"
+   ],
+   [
+    "('Gafsa', 1914, 'births')",
+    "sgt1914",
+    "1194",
+    "sgt1918",
+    "2178"
+   ],
+   [
+    "('Kairouan', 1914, 'deaths')",
+    "sgt1914",
+    "1442",
+    "sgt1918",
+    "2522"
+   ],
+   [
+    "('Bizerte', 1914, 'deaths')",
+    "sgt1914",
+    "760",
+    "sgt1918",
+    "1331"
+   ],
+   [
+    "('Kef', 1914, 'deaths')",
+    "sgt1914",
+    "1025",
+    "sgt1918",
+    "1735"
+   ],
+   [
+    "('Zaghouan', 1914, 'deaths')",
+    "sgt1914",
+    "455",
+    "sgt1918",
+    "0"
+   ],
+   [
+    "('Gafsa', 1914, 'deaths')",
+    "sgt1914",
+    "979",
+    "sgt1918",
+    "1725"
+   ],
+   [
     "('Grombalia', 1913, 'births')",
     "sgt1915",
     "3105",
@@ -282,27 +590,6 @@
     "3105",
     "sgt1917",
     "3405"
-   ],
-   [
-    "('Béja', 1914, 'births')",
-    "sgt1915",
-    "1129",
-    "sgt1918",
-    "1429"
-   ],
-   [
-    "('Béja', 1914, 'births')",
-    "sgt1916",
-    "1129",
-    "sgt1918",
-    "1429"
-   ],
-   [
-    "('Béja', 1914, 'births')",
-    "sgt1917",
-    "1129",
-    "sgt1918",
-    "1429"
    ],
    [
     "('Béja', 1915, 'deaths')",
@@ -524,7 +811,7 @@
   ]
  },
  "jewish": {
-  "rows": 1434,
+  "rows": 1560,
   "checks": 252,
   "failures": [
    "sgt1915 1911 deaths column vs TOTAUX: cells sum to 1098, printed 1068",
@@ -553,11 +840,18 @@
    "sgt1938 1935 deaths column vs TOTAUX: cells sum to 964, printed 957",
    "sgt1939 1935 deaths column vs TOTAUX: cells sum to 964, printed 957"
   ],
-  "compared": 4120,
+  "compared": 4414,
   "differences": [
    [
     "('Bizerte', 1911, 'births')",
     "sgt1913",
+    "35",
+    "sgt1915",
+    "53"
+   ],
+   [
+    "('Bizerte', 1911, 'births')",
+    "sgt1914",
     "35",
     "sgt1915",
     "53"
@@ -570,8 +864,22 @@
     "36"
    ],
    [
+    "('Bizerte', 1911, 'deaths')",
+    "sgt1914",
+    "24",
+    "sgt1915",
+    "36"
+   ],
+   [
     "('Djerba', 1911, 'deaths')",
     "sgt1913",
+    "64",
+    "sgt1915",
+    "94"
+   ],
+   [
+    "('Djerba', 1911, 'deaths')",
+    "sgt1914",
     "64",
     "sgt1915",
     "94"
@@ -584,8 +892,22 @@
     "50"
    ],
    [
+    "('Bizerte', 1912, 'births')",
+    "sgt1914",
+    "39",
+    "sgt1916",
+    "50"
+   ],
+   [
     "('Bizerte', 1912, 'deaths')",
     "sgt1913",
+    "17",
+    "sgt1916",
+    "22"
+   ],
+   [
+    "('Bizerte', 1912, 'deaths')",
+    "sgt1914",
     "17",
     "sgt1916",
     "22"
@@ -598,6 +920,20 @@
     "49"
    ],
    [
+    "('Bizerte', 1913, 'births')",
+    "sgt1914",
+    "36",
+    "sgt1917",
+    "49"
+   ],
+   [
+    "('Sousse-Ville', 1913, 'deaths')",
+    "sgt1913",
+    "52",
+    "sgt1914",
+    "22"
+   ],
+   [
     "('Bizerte', 1913, 'deaths')",
     "sgt1913",
     "22",
@@ -605,11 +941,32 @@
     "26"
    ],
    [
-    "('Thala', 1913, 'births')",
-    "sgt1915",
-    "1",
+    "('Bizerte', 1913, 'deaths')",
+    "sgt1914",
+    "22",
     "sgt1917",
-    "0"
+    "26"
+   ],
+   [
+    "('Ouerghemma', 1913, 'deaths')",
+    "sgt1913",
+    "14",
+    "sgt1914",
+    "11"
+   ],
+   [
+    "('Bizerte', 1914, 'births')",
+    "sgt1914",
+    "38",
+    "sgt1918",
+    "53"
+   ],
+   [
+    "('Medjez-el-Bab', 1914, 'births')",
+    "sgt1914",
+    "1",
+    "sgt1918",
+    "4"
    ],
    [
     "('Medjez-el-Bab', 1914, 'births')",
@@ -624,6 +981,20 @@
     "1",
     "sgt1918",
     "4"
+   ],
+   [
+    "('Bizerte', 1914, 'deaths')",
+    "sgt1914",
+    "21",
+    "sgt1918",
+    "28"
+   ],
+   [
+    "('Thala', 1913, 'births')",
+    "sgt1915",
+    "1",
+    "sgt1917",
+    "0"
    ],
    [
     "('Thala', 1914, 'births')",
@@ -740,21 +1111,21 @@
   ]
  },
  "marriages": {
-  "rows": 406,
+  "rows": 418,
   "checks": null,
   "failures": null,
   "compared": null,
   "differences": null
  },
  "births": {
-  "rows": 348,
+  "rows": 360,
   "checks": null,
   "failures": null,
   "compared": null,
   "differences": null
  },
  "deaths": {
-  "rows": 348,
+  "rows": 360,
   "checks": null,
   "failures": null,
   "compared": null,
@@ -769,8 +1140,12 @@
  },
  "european": {
   "rows": null,
-  "checks": 884,
+  "checks": 919,
   "failures": [
+   "sgt1914 marriages 1911: grooms vs printed total: cells sum to 470, printed 490",
+   "sgt1914 marriages 1912: grooms vs printed total: cells sum to 477, printed 470",
+   "sgt1914 marriages 1913: grooms vs printed total: cells sum to 417, printed 474",
+   "sgt1914 marriages 1914: grooms vs printed total: cells sum to 329, printed 477",
    "sgt1915 births 1915 male: nationalities vs subtotal: cells sum to 789, printed 791",
    "sgt1916 marriages 1914: grooms vs printed total: cells sum to 436, printed 435",
    "sgt1916 births 1915 male: nationalities vs subtotal: cells sum to 789, printed 791",
@@ -784,7 +1159,7 @@
    "sgt1934 births 1933 female: nationalities vs subtotal: cells sum to 3038, printed 3008",
    "sgt1935 births 1933 male: nationalities vs subtotal: cells sum to 3262, printed 3362"
   ],
-  "compared": 2091,
+  "compared": 2247,
   "differences": [
    [
     "('marriages', 'Espagnols', 1914, 'groom')",
@@ -792,6 +1167,13 @@
     "1",
     "sgt1918",
     "0"
+   ],
+   [
+    "('deaths', 'Espagnols', 1913, 'female')",
+    "sgt1914",
+    "4",
+    "sgt1917",
+    "1"
    ],
    [
     "('marriages', 'Autres Européens', 1916, 'bride')",
@@ -897,6 +1279,41 @@
     "1",
     "sgt1935",
     "3"
+   ],
+   [
+    "('TOTAUX', 'marriages', 1911)",
+    "sgt1914",
+    "490",
+    "sgt1915",
+    "474"
+   ],
+   [
+    "('TOTAUX', 'marriages', 1912)",
+    "sgt1914",
+    "470",
+    "sgt1916",
+    "485"
+   ],
+   [
+    "('TOTAUX', 'marriages', 1913)",
+    "sgt1914",
+    "474",
+    "sgt1917",
+    "453"
+   ],
+   [
+    "('TOTAUX', 'marriages', 1914)",
+    "sgt1914",
+    "477",
+    "sgt1918",
+    "435"
+   ],
+   [
+    "('TOTAUX', 'deaths', 1913)",
+    "sgt1914",
+    "2146",
+    "sgt1917",
+    "2143"
    ],
    [
     "('TOTAUX', 'deaths', 1916)",

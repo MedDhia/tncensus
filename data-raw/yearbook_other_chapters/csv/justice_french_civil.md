@@ -36,10 +36,11 @@ The page-by-page survey of the chapter in every edition (every table found, with
 
 ## Validation
 
-- Checks against printed totals and identities: 493; passed: 395; failed: 98.
+- Checks against printed totals and identities: 548; passed: 449; failed: 99.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1914 p.55 (f58) fr_civil [Tunis] 1914: total = contradictory + default + preparatory + on_petition: cells give 2611, printed 2619 (difference 8)
   - sgt1915 p.57 (f39) fr_civil [Tunis] 1914: total = contradictory + default + preparatory + on_petition: cells give 2611, printed 2619 (difference 8)
   - sgt1916 p.57 (f40) fr_civil [Tunis] 1914: total = contradictory + default + preparatory + on_petition: cells give 2611, printed 2619 (difference 8)
   - sgt1916 p.59 (f41) fr_civil [Sousse] 1908: total = contradictory + default + preparatory + on_petition: cells give 1014, printed 1004 (difference -10)
@@ -139,30 +140,35 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1937 p.43 (f24) fr_civil 1936: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 9825, printed 11456 (difference 1631)
   - sgt1938 p.41 (f23) fr_civil 1936: total@Tunis = contradictory@Tunis + default@Tunis + preparatory@Tunis + on_petition@Tunis: cells give 9825, printed 11456 (difference 1631)
 
-- Overlapping printings: 1531 cell comparisons with other editions printing the same cell; 61 differences.
+- Overlapping printings: 1726 cell comparisons with other editions printing the same cell; 66 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
 | 1912 / Sousse /  /  /  /  / contradictory | sgt1913 | 864 | sgt1921 | 217 |
+| 1912 / Sousse /  /  /  /  / contradictory | sgt1914 | 864 | sgt1921 | 217 |
 | 1912 / Sousse /  /  /  /  / contradictory | sgt1915 | 864 | sgt1921 | 217 |
 | 1912 / Sousse /  /  /  /  / contradictory | sgt1916 | 864 | sgt1921 | 217 |
 | 1912 / Sousse /  /  /  /  / contradictory | sgt1917 | 864 | sgt1921 | 217 |
 | 1912 / Sousse /  /  /  /  / contradictory | sgt1918 | 864 | sgt1921 | 217 |
 | 1912 / Sousse /  /  /  /  / default | sgt1913 | 231 | sgt1921 | 218 |
+| 1912 / Sousse /  /  /  /  / default | sgt1914 | 231 | sgt1921 | 218 |
 | 1912 / Sousse /  /  /  /  / default | sgt1915 | 231 | sgt1921 | 218 |
 | 1912 / Sousse /  /  /  /  / default | sgt1916 | 231 | sgt1921 | 218 |
 | 1912 / Sousse /  /  /  /  / default | sgt1917 | 231 | sgt1921 | 218 |
 | 1912 / Sousse /  /  /  /  / default | sgt1918 | 231 | sgt1921 | 218 |
 | 1912 / Sousse /  /  /  /  / preparatory | sgt1913 | 40 | sgt1921 | 65 |
+| 1912 / Sousse /  /  /  /  / preparatory | sgt1914 | 40 | sgt1921 | 65 |
 | 1912 / Sousse /  /  /  /  / preparatory | sgt1915 | 40 | sgt1921 | 65 |
 | 1912 / Sousse /  /  /  /  / preparatory | sgt1916 | 40 | sgt1921 | 65 |
 | 1912 / Sousse /  /  /  /  / preparatory | sgt1917 | 40 | sgt1921 | 65 |
 | 1912 / Sousse /  /  /  /  / preparatory | sgt1918 | 40 | sgt1921 | 65 |
 | 1913 / Sousse /  /  /  /  / contradictory | sgt1913 | 254 | sgt1922 | 209 |
+| 1913 / Sousse /  /  /  /  / contradictory | sgt1914 | 254 | sgt1922 | 209 |
 | 1913 / Sousse /  /  /  /  / contradictory | sgt1915 | 254 | sgt1922 | 209 |
 | 1913 / Sousse /  /  /  /  / contradictory | sgt1916 | 254 | sgt1922 | 209 |
 | 1913 / Sousse /  /  /  /  / contradictory | sgt1917 | 254 | sgt1922 | 209 |
 | 1913 / Sousse /  /  /  /  / contradictory | sgt1918 | 254 | sgt1922 | 209 |
+| 1914 / Sousse /  /  /  /  / contradictory | sgt1914 | 364 | sgt1923 | 287 |
 | 1914 / Sousse /  /  /  /  / contradictory | sgt1915 | 364 | sgt1923 | 287 |
 | 1914 / Sousse /  /  /  /  / contradictory | sgt1916 | 364 | sgt1923 | 287 |
 | 1914 / Sousse /  /  /  /  / contradictory | sgt1917 | 364 | sgt1923 | 287 |
@@ -216,5 +222,5 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 ## Image versus OCR
 
 - Read cell by cell on the page images (19 printings): sgt1918 f42 Tunis, sgt1918 f43 Sousse, sgt1919 f42 Tunis, sgt1919 f43 Sousse, sgt1920 f43 Tunis, sgt1920 f44 Sousse, sgt1921 f42 Tunis, sgt1921 f43 Sousse, sgt1925 f94, sgt1926 f644, sgt1931 f94, sgt1932 f58, sgt1933 f43, sgt1934 f41, sgt1935 f72, sgt1936 f54, sgt1937 f24, sgt1938 f23, sgt1939 f49.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (18 printings): sgt1913 f55 Tunis, sgt1913 f57 Sousse, sgt1915 f39 Tunis, sgt1915 f40 Sousse, sgt1916 f40 Tunis, sgt1916 f41 Sousse, sgt1917 f41 Tunis, sgt1917 f42 Sousse, sgt1922 f87 Tunis, sgt1922 f89 Sousse, sgt1923 f570 Tunis, sgt1923 f572 Sousse, sgt1924 f1060 Tunis, sgt1924 f1062 Sousse, sgt1927 f106, sgt1928 f630 (1928 line), sgt1929 f108 (1929 line), sgt1930 f642 (1928 and 1930 lines).
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (20 printings): sgt1913 f55 Tunis, sgt1913 f57 Sousse, sgt1914 f58 Tunis, sgt1914 f60 Sousse, sgt1915 f39 Tunis, sgt1915 f40 Sousse, sgt1916 f40 Tunis, sgt1916 f41 Sousse, sgt1917 f41 Tunis, sgt1917 f42 Sousse, sgt1922 f87 Tunis, sgt1922 f89 Sousse, sgt1923 f570 Tunis, sgt1923 f572 Sousse, sgt1924 f1060 Tunis, sgt1924 f1062 Sousse, sgt1927 f106, sgt1928 f630 (1928 line), sgt1929 f108 (1929 line), sgt1930 f642 (1928 and 1930 lines).
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 1.

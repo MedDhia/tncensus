@@ -2,13 +2,13 @@
 
 *Tax on olive trees (canoun des oliviers): taxable trees by caïdat and tariff.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1914, sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views: sgt1915 (`bc6p06xjjwk`): p. 140, f81, p. 141, f81; sgt1916 (`bc6p06xk9vb`): p. 140, f82, p. 141, f82; sgt1917 (`bc6p06xm9zn`): p. 142, f82, p. 143, f82; sgt1918 (`bc6p06xkhhr`): p. 152, f87, p. 153, f87; sgt1919 (`bc6p06x1hp2`): p. 170, f96, p. 171, f96; sgt1920 (`bc6p06xn9c2`): p. 174, f99, p. 175, f99; sgt1921 (`bc6p06x1hnq`): p. 194, f108, p. 195, f108; sgt1922 (`bpt6k9105649x`): p. 194, f218, p. 195, f219; sgt1923 (`bpt6k9105649x`): p. 206, f708, p. 207, f709; sgt1924 (`bpt6k9105649x`): p. 214, f1204, p. 215, f1205; sgt1925 (`bpt6k9105650k`): p. 250, f274, p. 251, f275; sgt1926 (`bpt6k9105650k`): p. 226, f790, p. 227, f791; sgt1927 (`bpt6k91056510`): p. 224, f252, p. 225, f253; sgt1928 (`bpt6k91056510`): p. 224, f776, p. 225, f777; sgt1929 (`bpt6k9105652d`): p. 226, f254, p. 227, f255; sgt1930 (`bpt6k9105652d`): p. 226, f788, p. 227, f789; sgt1931 (`bc6p06z32h3`): p. 236, f211, p. 237, f211.
+Pages and views: sgt1914 (`bc6p06z32vj`): p. 148, f132; sgt1915 (`bc6p06xjjwk`): p. 140, f81, p. 141, f81; sgt1916 (`bc6p06xk9vb`): p. 140, f82, p. 141, f82; sgt1917 (`bc6p06xm9zn`): p. 142, f82, p. 143, f82; sgt1918 (`bc6p06xkhhr`): p. 152, f87, p. 153, f87; sgt1919 (`bc6p06x1hp2`): p. 170, f96, p. 171, f96; sgt1920 (`bc6p06xn9c2`): p. 174, f99, p. 175, f99; sgt1921 (`bc6p06x1hnq`): p. 194, f108, p. 195, f108; sgt1922 (`bpt6k9105649x`): p. 194, f218, p. 195, f219; sgt1923 (`bpt6k9105649x`): p. 206, f708, p. 207, f709; sgt1924 (`bpt6k9105649x`): p. 214, f1204, p. 215, f1205; sgt1925 (`bpt6k9105650k`): p. 250, f274, p. 251, f275; sgt1926 (`bpt6k9105650k`): p. 226, f790, p. 227, f791; sgt1927 (`bpt6k91056510`): p. 224, f252, p. 225, f253; sgt1928 (`bpt6k91056510`): p. 224, f776, p. 225, f777; sgt1929 (`bpt6k9105652d`): p. 226, f254, p. 227, f255; sgt1930 (`bpt6k9105652d`): p. 226, f788, p. 227, f789; sgt1931 (`bc6p06z32h3`): p. 236, f211, p. 237, f211.
 
 Transcriptions: `../transcribed/finance_canoun_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_finance_canoun.py build`.
 
-Rows: 5787. Years: 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931.
+Rows: 6057. Years: 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931.
 
 Unit: number of trees; value_type: count.
 
@@ -36,7 +36,7 @@ Footnotes: none printed under these tables.
 
 ## Validation
 
-- Checks against printed totals and identities: 1301; passed: 1217; failed: 84.
+- Checks against printed totals and identities: 1373; passed: 1285; failed: 88.
 
 Every failure was re-read on zoomed native-resolution crops; printed values are kept. Explanation, by edition:
 
@@ -51,6 +51,7 @@ Every failure was re-read on zoomed native-resolution crops; printed values are 
 
 Failed checks:
 
+  - sgt1914 oliviers_tariff Totaux t5: sum of the lines (f132): cells give 920909, printed 920891 (difference -18)
   - sgt1917 oliviers_tariff Totaux t6: sum of the lines (f82): cells give 891277, printed 891227 (difference -50)
   - sgt1918 oliviers_tariff Totaux t4: sum of the lines (f87): cells give 1395083, printed 1388083 (difference -7000)
   - sgt1921 oliviers_tariff Totaux t3: sum of the lines (f108): cells give 299376, printed 299373 (difference -3)
@@ -82,6 +83,7 @@ Failed checks:
   - sgt1931 oliviers_tariff Totaux t7: sum of the lines (f211): cells give 384148, printed 384144 (difference -4)
   - sgt1931 oliviers_tariff Totaux t8: sum of the lines (f211): cells give 416826, printed 416693 (difference -133)
   - sgt1931 oliviers_tariff Totaux t9: sum of the lines (f211): cells give 2110138, printed 2110738 (difference 600)
+  - sgt1914 oliviers_tariff Gafsa: TOTAL = tariff columns: cells give 114900, printed 114882 (difference -18)
   - sgt1917 oliviers_tariff TOTAUX: TOTAL = tariff columns: cells give 7623891, printed 7623941 (difference 50)
   - sgt1918 oliviers_tariff Sfax: TOTAL = tariff columns: cells give 666857, printed 659857 (difference -7000)
   - sgt1920 oliviers_tariff Banlieue: TOTAL = tariff columns: cells give 811241, printed 811193 (difference -48)
@@ -124,6 +126,8 @@ Failed checks:
   - sgt1931 oliviers_tariff Territoires militaires du Sud ;  ; Matmata: TOTAL = tariff columns: cells give 108729, printed 108741 (difference 12)
   - sgt1931 oliviers_tariff Territoires militaires du Sud ;  ; Ouerghema: TOTAL = tariff columns: cells give 194505, printed 194484 (difference -21)
   - sgt1931 oliviers_tariff Totaux: TOTAL = tariff columns: cells give 10725656, printed 10425656 (difference -300000)
+  - sgt1914 oliviers_tariff Cap-Bon - Nabeul: TOTAL = a) 20 ans imposables: cells give 1305396, printed 342123 (difference -963273)
+  - sgt1914 oliviers_tariff Cap-Bon - Soliman: TOTAL = a) 20 ans imposables: cells give 342123, printed 1305396 (difference 963273)
   - sgt1921 oliviers_tariff Djelass: TOTAL = a) 20 ans imposables: cells give 109099, printed 114592 (difference 5493)
   - sgt1921 oliviers_tariff Gafsa: TOTAL = a) 20 ans imposables: cells give 114592, printed 6365 (difference -108227)
   - sgt1921 oliviers_tariff Hammama: TOTAL = a) 20 ans imposables: cells give 6365, printed 19743 (difference 13378)
@@ -179,7 +183,7 @@ Failed checks:
 
 ## Image versus OCR
 
-- Read cell by cell on native-resolution crops of the page images (strips of rows, gutter columns on both views of the spread, every failing check re-read zoomed): sgt1915 f81, sgt1915 f81, sgt1916 f82, sgt1916 f82, sgt1917 f82, sgt1917 f82, sgt1918 f87, sgt1918 f87, sgt1919 f96, sgt1919 f96, sgt1920 f99, sgt1920 f99, sgt1921 f108, sgt1921 f108, sgt1922 f218, sgt1922 f219, sgt1923 f708, sgt1923 f709, sgt1924 f1204, sgt1924 f1205, sgt1925 f274, sgt1925 f275, sgt1926 f790, sgt1926 f791, sgt1927 f252, sgt1927 f253, sgt1928 f776, sgt1928 f777, sgt1929 f254, sgt1929 f255, sgt1930 f788, sgt1930 f789, sgt1931 f211, sgt1931 f211.
+- Read cell by cell on native-resolution crops of the page images (strips of rows, gutter columns on both views of the spread, every failing check re-read zoomed): sgt1914 f132, sgt1915 f81, sgt1915 f81, sgt1916 f82, sgt1916 f82, sgt1917 f82, sgt1917 f82, sgt1918 f87, sgt1918 f87, sgt1919 f96, sgt1919 f96, sgt1920 f99, sgt1920 f99, sgt1921 f108, sgt1921 f108, sgt1922 f218, sgt1922 f219, sgt1923 f708, sgt1923 f709, sgt1924 f1204, sgt1924 f1205, sgt1925 f274, sgt1925 f275, sgt1926 f790, sgt1926 f791, sgt1927 f252, sgt1927 f253, sgt1928 f776, sgt1928 f777, sgt1929 f254, sgt1929 f255, sgt1930 f788, sgt1930 f789, sgt1931 f211, sgt1931 f211.
 - The Gallica OCR was not used (no cell is flagged `ocr_corrected`).
 
 Survey of the canoun tables in every edition: `finance_canoun_survey.md`.

@@ -1,7 +1,7 @@
 {
  "health_hospital_civil_movements": {
   "rows": 244,
-  "checks": 234,
+  "checks": 240,
   "failed": [
    "sgt1926 civil_movements 1926 dth: m+f+c vs total: cells give 189, printed 201",
    "sgt1927 civil_movements 1926 dth: m+f+c vs total: cells give 189, printed 201",
@@ -19,7 +19,7 @@
    "sgt1937 civil_movements 1937 rec: m+f+c vs total: cells give 5359, printed 5357",
    "sgt1938 civil_movements 1937 rec: m+f+c vs total: cells give 6400, printed 6174"
   ],
-  "overlap_compared": 600,
+  "overlap_compared": 624,
   "overlap_diffs": [
    [
     "1933",
@@ -65,9 +65,11 @@
  },
  "health_hospital_civil_activity": {
   "rows": 200,
-  "checks": 235,
+  "checks": 245,
   "failed": [
    "sgt1913 civil_population 1913: patient-day categories vs patient days: cells give 75975, printed 75795",
+   "sgt1914 civil_population Durée moyenne de séjour par malade: difference: cells give 6.04, printed -6.4",
+   "sgt1914 civil_population 1913: patient-day categories vs patient days: cells give 75975, printed 75795",
    "sgt1915 civil_population Effectif moyen journalier: difference: cells give 12.2, printed 15.2",
    "sgt1916 civil_population Journées de malades payants: difference: cells give -9603, printed -9168",
    "sgt1916 civil_population Journées de malades indigents: difference: cells give 13508, printed 13073",
@@ -106,8 +108,16 @@
    "sgt1937 civil_population 1936: patient-day categories vs patient days: cells give 150235, printed 150255",
    "sgt1938 civil_population Nombre d'admissions: difference: cells give -8, printed 8"
   ],
-  "overlap_compared": 176,
+  "overlap_compared": 192,
   "overlap_diffs": [
+   [
+    "1914",
+    "mean_stay_days",
+    "sgt1914",
+    "39.04",
+    "sgt1915",
+    "39.4"
+   ],
    [
     "1917",
     "patient_days_paying",
@@ -200,8 +210,11 @@
  },
  "health_hospital_civil_ward_days": {
   "rows": 215,
-  "checks": 250,
+  "checks": 267,
   "failed": [
+   "sgt1914 ward days col 0: wards vs TOTAUX: cells give 76095, printed 75795",
+   "sgt1914 ward days col 2: wards vs TOTAUX: cells give 8393, printed 7806",
+   "sgt1914 ward days col 3: wards vs TOTAUX: cells give 11858, printed 10971",
    "sgt1916 civil_ward_days B: difference: cells give 2104, printed 0",
    "sgt1916 civil_ward_days C: difference: cells give -2964, printed 0",
    "sgt1916 civil_ward_days G: difference: cells give 3286, printed 2104",
@@ -237,8 +250,16 @@
    "sgt1925 civil_ward_days Tribeaudeau: difference: cells give 1880, printed 1180",
    "sgt1925 ward days col 2: wards vs TOTAUX: cells give 4528, printed 5228"
   ],
-  "overlap_compared": 138,
+  "overlap_compared": 162,
   "overlap_diffs": [
+   [
+    "1913",
+    "Contagieux",
+    "sgt1913",
+    "131",
+    "sgt1914",
+    "431"
+   ],
    [
     "1917",
     "B",
@@ -298,8 +319,8 @@
   ]
  },
  "health_hospital_civil_births": {
-  "rows": 49,
-  "checks": 72,
+  "rows": 53,
+  "checks": 78,
   "failed": [
    "sgt1918 civil_births row Légitimes: cells vs row total: cells give 149, printed 90",
    "sgt1918 civil_births row Illégitimes: cells vs row total: cells give 24, printed 83"
@@ -393,9 +414,10 @@
  },
  "health_sadiki_movements": {
   "rows": 267,
-  "checks": 481,
+  "checks": 490,
   "failed": [
    "sgt1913 sadiki_movements 1912 adm: m+f+c vs total: cells give 3106, printed 2806",
+   "sgt1914 sadiki_movements 1914 adm: m+f+c vs total: cells give 6459, printed 2458",
    "sgt1915 sadiki_movements 1914 adm: m+f+c vs total: cells give 6459, printed 2458",
    "sgt1916 sadiki_movements 1914 adm: m+f+c vs total: cells give 6459, printed 2458",
    "sgt1925 sadiki_movements 1912 dth: m+f+c vs total: cells give 243, printed 245",
@@ -415,7 +437,7 @@
    "sgt1938 sadiki_movements 1936 rec: m+f+c vs total: cells give 4531, printed 4331",
    "sgt1938 sadiki_movements 1936 dth: m+f+c vs total: cells give 323, printed 343"
   ],
-  "overlap_compared": 1615,
+  "overlap_compared": 1654,
   "overlap_diffs": [
    [
     "1912",
@@ -434,9 +456,25 @@
     "16"
    ],
    [
+    "1912",
+    "('dth', 'f')",
+    "sgt1914",
+    "18",
+    "sgt1925",
+    "16"
+   ],
+   [
     "1913",
     "('adm', 'c')",
     "sgt1913",
+    "196",
+    "sgt1925",
+    "195"
+   ],
+   [
+    "1913",
+    "('adm', 'c')",
+    "sgt1914",
     "196",
     "sgt1925",
     "195"
@@ -448,6 +486,14 @@
     "196",
     "sgt1925",
     "195"
+   ],
+   [
+    "1914",
+    "('adm', 'm')",
+    "sgt1914",
+    "5892",
+    "sgt1925",
+    "1891"
    ],
    [
     "1914",
@@ -464,6 +510,14 @@
     "5892",
     "sgt1925",
     "1891"
+   ],
+   [
+    "1914",
+    "('stillborn', 't')",
+    "sgt1914",
+    "5",
+    "sgt1923",
+    "0"
    ],
    [
     "1914",
@@ -597,7 +651,7 @@
  },
  "health_sadiki_activity": {
   "rows": 251,
-  "checks": 284,
+  "checks": 294,
   "failed": [
    "sgt1919 sadiki_population Effectif moyen journalier: difference: cells give -181.403, printed 6.76",
    "sgt1919 sadiki_population Durée moyenne du séjour par malade: difference: cells give -18.064, printed 0.62",
@@ -633,8 +687,16 @@
    "sgt1936 sadiki_population 1935: patient-day categories vs patient days: cells give 83502, printed 83506",
    "sgt1938 sadiki_population 1937: patient-day categories vs patient days: cells give 93803, printed 92803"
   ],
-  "overlap_compared": 213,
+  "overlap_compared": 229,
   "overlap_diffs": [
+   [
+    "1914",
+    "patient_days_paying",
+    "sgt1914",
+    "15728",
+    "sgt1915",
+    "6804"
+   ],
    [
     "1915",
     "patient_days_paying",
@@ -725,7 +787,7 @@
    "sgt1938 sadiki_consultations 1936: parts vs total: cells give 338787, printed 338786",
    "sgt1938 sadiki_consultations 1938: parts vs total: cells give 381088, printed 381188"
   ],
-  "overlap_compared": 558,
+  "overlap_compared": 578,
   "overlap_diffs": [
    [
     "1906",
@@ -834,7 +896,7 @@
  },
  "health_rabta_movements": {
   "rows": 261,
-  "checks": 312,
+  "checks": 321,
   "failed": [
    "sgt1917 rabta_movements 1917 rec: m+f+c vs total: cells give 189, printed 190",
    "sgt1918 rabta_movements 1917 rec: m+f+c vs total: cells give 189, printed 190",
@@ -853,7 +915,7 @@
    "sgt1935 rabta_movements 1933 rec: m+f+c vs total: cells give 1990, printed 1989",
    "sgt1937 rabta_movements 1935 rec: m+f+c vs total: cells give 2095, printed 2145"
   ],
-  "overlap_compared": 900,
+  "overlap_compared": 936,
   "overlap_diffs": [
    [
     "1935",
@@ -875,7 +937,7 @@
  },
  "health_rabta_activity": {
   "rows": 224,
-  "checks": 260,
+  "checks": 270,
   "failed": [
    "sgt1918 rabta_population Journées du Personnel nourri: difference: cells give 725, printed 726",
    "sgt1920 rabta_population Effectif moyen journalier: difference: cells give 12.212, printed 12.012",
@@ -901,7 +963,7 @@
    "sgt1939 rabta_population Journées de malades indigents: difference: cells give 2513, printed 2423",
    "sgt1939 rabta_population 1939: patient-day categories vs patient days: cells give 70820, printed 70730"
   ],
-  "overlap_compared": 192,
+  "overlap_compared": 208,
   "overlap_diffs": [
    [
     "1925",
@@ -1034,8 +1096,8 @@
   ]
  },
  "health_rabta_diseases_nationality": {
-  "rows": 2256,
-  "checks": 584,
+  "rows": 2292,
+  "checks": 598,
   "failed": [
    "sgt1919 rabta_diseases row Oreillons: cells vs row total: cells give 42, printed 40",
    "sgt1919 rabta_diseases column anglo_maltese: rows vs TOTAUX: cells give 2, printed 0",
@@ -1055,9 +1117,11 @@
   "overlap_diffs": []
  },
  "health_rabta_admissions_month_nationality": {
-  "rows": 1596,
-  "checks": 442,
+  "rows": 1668,
+  "checks": 462,
   "failed": [
+   "sgt1914 rabta_months row Juin: cells vs row total: cells give 18, printed 17",
+   "sgt1914 rabta_months column french: rows vs TOTAUX: cells give 2, printed 1",
    "sgt1919 rabta_months row Avril: cells vs row total: cells give 24, printed 23",
    "sgt1919 rabta_months column tunisian_jewish: rows vs TOTAUX: cells give 2, printed 1",
    "sgt1930 rabta_months row Mai: cells vs row total: cells give 62, printed 52",
@@ -1078,8 +1142,8 @@
   "overlap_diffs": []
  },
  "health_interior_hospitals": {
-  "rows": 8948,
-  "checks": 2744,
+  "rows": 9252,
+  "checks": 2820,
   "failed": [
    "sgt1915 interior Medjez-el-Bab din: m+f+c vs total: cells give 1, printed 3",
    "sgt1916 interior Béja ind: m+f+c vs total: cells give 200, printed 209",
@@ -1260,9 +1324,12 @@
   "overlap_diffs": []
  },
  "health_tunis_deaths_month_nationality": {
-  "rows": 1872,
-  "checks": 520,
+  "rows": 1944,
+  "checks": 540,
   "failed": [
+   "sgt1914 tunis_month_nationality row Mars: cells vs row total: cells give 479, printed 477",
+   "sgt1914 tunis_month_nationality row Septembre: cells vs row total: cells give 315, printed 314",
+   "sgt1914 tunis_month_nationality column tunisian_muslim: rows vs TOTAUX: cells give 2661, printed 2658",
    "sgt1915 tunis_month_nationality row Janvier: cells vs row total: cells give 443, printed 413",
    "sgt1915 tunis_month_nationality row Février: cells vs row total: cells give 453, printed 433",
    "sgt1915 tunis_month_nationality row Mars: cells vs row total: cells give 465, printed 464",
@@ -1299,9 +1366,15 @@
   "overlap_diffs": []
  },
  "health_tunis_deaths_month_cause": {
-  "rows": 3924,
-  "checks": 690,
+  "rows": 4056,
+  "checks": 715,
   "failed": [
+   "sgt1914 tunis_month_cause row Mai: cells vs row total: cells give 352, printed 357",
+   "sgt1914 tunis_month_cause row Août: cells vs row total: cells give 283, printed 300",
+   "sgt1914 tunis_month_cause row TOTAUX: cells vs row total: cells give 4297, printed 4227",
+   "sgt1914 tunis_month_cause column Scarlatine: rows vs TOTAUX: cells give 22, printed 27",
+   "sgt1914 tunis_month_cause column Tuberculose: rows vs TOTAUX: cells give 785, printed 802",
+   "sgt1914 tunis_month_cause column TOTAUX: rows vs TOTAUX: cells give 4297, printed 4227",
    "sgt1915 tunis_month_cause row Avril: cells vs row total: cells give 381, printed 391",
    "sgt1915 tunis_month_cause row Septembre: cells vs row total: cells give 357, printed 537",
    "sgt1915 tunis_month_cause column Fièvre typhoïde: rows vs TOTAUX: cells give 113, printed 123",
@@ -1354,9 +1427,13 @@
   "overlap_diffs": []
  },
  "health_tunis_deaths_cause_nationality": {
-  "rows": 1980,
-  "checks": 538,
+  "rows": 2046,
+  "checks": 557,
   "failed": [
+   "sgt1914 tunis_cause_nationality row Affections cholériformes: cells vs row total: cells give 1, printed 0",
+   "sgt1914 tunis_cause_nationality column french: rows vs TOTAUX: cells give 307, printed 310",
+   "sgt1914 tunis_cause_nationality column italian: rows vs TOTAUX: cells give 716, printed 713",
+   "sgt1914 tunis_cause_nationality column other: rows vs TOTAUX: cells give 26, printed 25",
    "sgt1915 tunis_cause_nationality row Fièvre typhoïde: cells vs row total: cells give 120, printed 123",
    "sgt1915 tunis_cause_nationality column italian: rows vs TOTAUX: cells give 756, printed 759",
    "sgt1916 tunis_cause_nationality row Maladies ordinaires: cells vs row total: cells give 3499, printed 3518",
@@ -1453,9 +1530,26 @@
   "overlap_diffs": []
  },
  "_cross_checks": {
-  "n": 1182,
-  "equal": 1144,
+  "n": 1220,
+  "equal": 1165,
   "differences": [
+   "sgt1914 french: deaths by month sum of cells 310 vs deaths by cause sum of cells 307",
+   "sgt1914 tunisian_muslim: deaths by month printed TOTAUX 2658 vs deaths by cause printed TOTAUX 2669",
+   "sgt1914 tunisian_muslim: deaths by month sum of cells 2661 vs deaths by cause sum of cells 2669",
+   "sgt1914 tunisian_jewish: deaths by month printed TOTAUX 477 vs deaths by cause printed TOTAUX 467",
+   "sgt1914 tunisian_jewish: deaths by month sum of cells 477 vs deaths by cause sum of cells 467",
+   "sgt1914 italian: deaths by month sum of cells 713 vs deaths by cause sum of cells 716",
+   "sgt1914 other: deaths by month printed TOTAUX 26 vs deaths by cause printed TOTAUX 25",
+   "sgt1914 Janvier: month x cause total 371 vs month x nationality total 372",
+   "sgt1914 Février: month x cause total 379 vs month x nationality total 370",
+   "sgt1914 Avril: month x cause total 410 vs month x nationality total 411",
+   "sgt1914 Juin: month x cause total 348 vs month x nationality total 349",
+   "sgt1914 Juillet: month x cause total 365 vs month x nationality total 371",
+   "sgt1914 Septembre: month x cause total 316 vs month x nationality total 314",
+   "sgt1914 Octobre: month x cause total 272 vs month x nationality total 274",
+   "sgt1914 TOTAUX: month x cause total 4227 vs month x nationality total 4297",
+   "sgt1914 Diphtérie: month x cause TOTAUX 25 vs cause x nationality total 24",
+   "sgt1914 Tuberculose: month x cause TOTAUX 802 vs cause x nationality total 803",
    "sgt1915 french: deaths by month sum of cells 435 vs deaths by cause sum of cells 385",
    "sgt1915 italian: deaths by month sum of cells 754 vs deaths by cause sum of cells 756",
    "sgt1915 total: deaths by month sum of printed row totals 4976 vs deaths by cause sum of printed row totals 4979",
@@ -1502,6 +1596,12 @@
    "year": 1913,
    "city": 2870,
    "controle": 3847
+  },
+  {
+   "religion": "muslim",
+   "year": 1914,
+   "city": 2661,
+   "controle": 4190
   },
   {
    "religion": "muslim",
@@ -1652,6 +1752,12 @@
    "year": 1913,
    "city": 608,
    "controle": 561
+  },
+  {
+   "religion": "jewish",
+   "year": 1914,
+   "city": 477,
+   "controle": 569
   },
   {
    "religion": "jewish",

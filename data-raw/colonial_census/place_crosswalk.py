@@ -109,6 +109,9 @@ CONTROLE = {
     "Ouerghemma": "Territoires militaires du Sud", "Ben-Gardane": "Territoires militaires du Sud",
     "Tatahouine": "Territoires militaires du Sud", "Matmata": "Territoires militaires du Sud",
     "Nefzaoua": "Territoires militaires du Sud",
+    # SGT 1914 vital statistics (additional caïdat names)
+    "Arad": "Gabès", "Skhira": "Sfax", "Skira": "Sfax", "Souassi": "Sousse", "Zlass": "Kairouan",
+    "Ouled Ayar": "Maktar", "Ouled Ooun": "Maktar", "Madjeurs": "Thala", "Fraïchiches": "Thala",
 }
 CONTROLE_NOTE = {
     "Gabès-Zarzis": "the 1922-1925 vine table groups Gabès with Zarzis (military territories) in one row",

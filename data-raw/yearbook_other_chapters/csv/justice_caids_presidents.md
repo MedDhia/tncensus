@@ -2,13 +2,13 @@
 
 *Jurisdiction of the caïds, kahias or khalifas and of the presidents of the regional courts: civil and penal cases.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Justice*, editions sgt1913, sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Justice*, editions sgt1913, sgt1914, sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932, sgt1933, sgt1934. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1913 (`bc6p06z339b`): p. 61, f61; sgt1915 (`bc6p06xjjwk`): p. 63, f42; sgt1916 (`bc6p06xk9vb`): p. 63, f43; sgt1917 (`bc6p06xm9zn`): p. 67, f44; sgt1918 (`bc6p06xkhhr`): p. 69, f45; sgt1919 (`bc6p06x1hp2`): p. 69, f45; sgt1920 (`bc6p06xn9c2`): p. 69, f46; sgt1921 (`bc6p06x1hnq`): p. 69, f45; sgt1922 (`bpt6k9105649x`): p. 69, f93; sgt1923 (`bpt6k9105649x`): p. 78, f576; sgt1924 (`bpt6k9105649x`): p. 76, f1066; sgt1925 (`bpt6k9105650k`): p. 77, f101; sgt1926 (`bpt6k9105650k`): p. 87, f651; sgt1927 (`bpt6k91056510`): p. 89, f113; sgt1928 (`bpt6k91056510`): p. 85, f637; sgt1929 (`bpt6k9105652d`): p. 87, f115; sgt1930 (`bpt6k9105652d`): p. 91, f649; sgt1931 (`bc6p06z32h3`): p. 97, f101; sgt1932 (`bc6p06xpg03`): p. 97, f61; sgt1933 (`bc6p06xpt1j`): p. 67, f46; sgt1934 (`bc6p06xk6pp`): p. 63, f45.
+Pages and views of the stored values: sgt1913 (`bc6p06z339b`): p. 61, f61; sgt1914 (`bc6p06z32vj`): p. 61, f64; sgt1915 (`bc6p06xjjwk`): p. 63, f42; sgt1916 (`bc6p06xk9vb`): p. 63, f43; sgt1917 (`bc6p06xm9zn`): p. 67, f44; sgt1918 (`bc6p06xkhhr`): p. 69, f45; sgt1919 (`bc6p06x1hp2`): p. 69, f45; sgt1920 (`bc6p06xn9c2`): p. 69, f46; sgt1921 (`bc6p06x1hnq`): p. 69, f45; sgt1922 (`bpt6k9105649x`): p. 69, f93; sgt1923 (`bpt6k9105649x`): p. 78, f576; sgt1924 (`bpt6k9105649x`): p. 76, f1066; sgt1925 (`bpt6k9105650k`): p. 77, f101; sgt1926 (`bpt6k9105650k`): p. 87, f651; sgt1927 (`bpt6k91056510`): p. 89, f113; sgt1928 (`bpt6k91056510`): p. 85, f637; sgt1929 (`bpt6k9105652d`): p. 87, f115; sgt1930 (`bpt6k9105652d`): p. 91, f649; sgt1931 (`bc6p06z32h3`): p. 97, f101; sgt1932 (`bc6p06xpg03`): p. 97, f61; sgt1933 (`bc6p06xpt1j`): p. 67, f46; sgt1934 (`bc6p06xk6pp`): p. 63, f45.
 
 Transcriptions: `../transcribed/justice_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_justice.py build`.
 
-Rows: 2974. Years: 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934.
+Rows: 2980. Years: 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932, 1933, 1934.
 
 Unit: number of cases (integer); `»` printed = 0.
 
@@ -39,12 +39,13 @@ The page-by-page survey of the chapter in every edition (every table found, with
 
 ## Validation
 
-- Checks against printed totals and identities: 94; passed: 61; failed: 33.
+- Checks against printed totals and identities: 98; passed: 64; failed: 34.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
   - sgt1913 p.61 (f61) tn_caids penal:1912: lines vs TOTAL: cells give 21656, printed 22000 (difference 344)
   - sgt1913 p.61 (f61) tn_caids penal:1913: lines vs TOTAL: cells give 20858, printed 20860 (difference 2)
+  - sgt1914 p.61 (f64) tn_caids penal:1914: lines vs TOTAL: cells give 23181, printed 23189 (difference 8)
   - sgt1915 p.63 (f42) tn_caids penal:1914: lines vs TOTAL: cells give 23181, printed 23189 (difference 8)
   - sgt1917 p.67 (f44) tn_caids civil:1917: lines vs TOTAL: cells give 16360, printed 17990 (difference 1630)
   - sgt1917 p.67 (f44) tn_caids penal:1917: lines vs TOTAL: cells give 23024, printed 22974 (difference -50)
@@ -77,10 +78,16 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
   - sgt1934 p.63 (f45) tn_caids penal:1933: lines vs TOTAUX: cells give 114637, printed 42863 (difference -71774)
   - sgt1934 p.63 (f45) tn_caids penal:1934: lines vs TOTAUX: cells give 114942, printed 41312 (difference -73630)
 
-- Overlapping printings: 2326 cell comparisons with other editions printing the same cell; 77 differences.
+- Overlapping printings: 2500 cell comparisons with other editions printing the same cell; 83 differences.
 
 | cell | edition | printed | stored from | printed |
 |---|---|---|---|---|
+| 1913 /  / penal /  /  / ouledaoun / cases | sgt1913 | 173 | sgt1914 | 175 |
+| 1913 /  / penal /  /  / ouledayar / cases | sgt1913 | 169 | sgt1914 | 160 |
+| 1913 /  / penal /  /  / regba / cases | sgt1913 | 145 | sgt1914 | 154 |
+| 1914 /  / penal /  /  / eldjem / cases | sgt1914 | 208 | sgt1915 | 203 |
+| 1914 /  / penal /  /  / P:kef / cases | sgt1914 | 268 | sgt1915 | 263 |
+| 1914 /  / penal /  /  / P:gabes / cases | sgt1914 | 638 | sgt1915 | 648 |
 | 1917 /  / civil /  /  / majeur / cases | sgt1917 | 12 | sgt1918 | 42 |
 | 1917 /  / penal /  /  / medjezelbab / cases | sgt1917 | 34 | sgt1918 | 24 |
 | 1918 /  / penal /  /  / beja / cases | sgt1918 | 395 | sgt1919 | 595 |
@@ -176,5 +183,5 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 ## Image versus OCR
 
 - Read cell by cell on the page images (14 printings): sgt1918 f45, sgt1919 f45, sgt1920 f46, sgt1921 f45, sgt1923 f576, sgt1924 f1066, sgt1925 f101, sgt1926 f651, sgt1927 f113, sgt1928 f637, sgt1931 f101, sgt1932 f61, sgt1933 f46, sgt1934 f45.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (7 printings): sgt1913 f61, sgt1915 f42, sgt1916 f43, sgt1917 f44, sgt1922 f93 (civil 1921 column (whole column re-read on the image: sum 14.939, printed 14.844)), sgt1929 f115, sgt1930 f649 (Kairouan to Mateur; the rest OCR).
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (8 printings): sgt1913 f61, sgt1914 f64, sgt1915 f42, sgt1916 f43, sgt1917 f44, sgt1922 f93 (civil 1921 column (whole column re-read on the image: sum 14.939, printed 14.844)), sgt1929 f115, sgt1930 f649 (Kairouan to Mateur; the rest OCR).
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 8.

@@ -245,6 +245,7 @@ CROP = {  # code: (crop, crop_fr, group)
     "apricot": ("apricot", "Abricotiers", "d"), "quince": ("quince", "Cognassiers", "d"),
     "pomegranate": ("pomegranate", "Grenadiers", "d"), "peach": ("peach", "Pêchers", "d"),
     "pear": ("pear", "Poiriers", "d"), "apple": ("apple", "Pommiers", "d"), "plum": ("plum", "Pruniers", "d"),
+    "cork_oak": ("cork_oak", "Chêne-liège", "d"),
 }
 CROP_GROUP = {"a": "Céréales", "b": "Autres plantes alimentaires", "c": "Plantes industrielles",
               "d": "Plantes arbustives"}
@@ -276,11 +277,11 @@ ZONE = {"tunisia": "Tunisie (ensemble)",
 
 
 CROP_FR_TO_CODE = {
-    "Blé": "wheat", "Blés, dur et tendre": "wheat", "Blé dur": "durum", "Blé tendre": "soft", "Orge": "barley", "Avoine": "oats",
+    "Froment": "wheat", "Blé": "wheat", "Blés, dur et tendre": "wheat", "Blé dur": "durum", "Blé tendre": "soft", "Orge": "barley", "Avoine": "oats",
     "Maïs et sorgho": "maize", "Fèves": "beans", "Pois chiches": "chickpeas", "Pommes de terre": "potatoes",
     "Lin": "flax", "Tabac": "tobacco", "Cotonnier": "cotton", "Vigne": "vine", "Oliviers": "olive",
     "Caroubiers": "carob", "Amandiers": "almond", "Dattiers Dégla": "degla", "Dattiers Degla": "degla",
-    "Dattiers Autres": "otherdates", "Orangers": "orange", "Citronniers": "lemon",
+    "Dattiers Autres": "otherdates", "Orangers": "orange", "Citronniers": "lemon", "Chêne-liège": "cork_oak",
 }
 SUF_FR_TO_CODE = {
     "Surface (ha)": "area", "Production (qx)": "prod", "Production (q)": "prod", "Production (hl)": "wine",
@@ -1891,7 +1892,7 @@ TABLES.update({
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1915" and ed != "sgt1913":
+        if ed < "sgt1913":
             continue
         p = TR / f"{PREFIX}_{ed}.txt"
         if p.exists():

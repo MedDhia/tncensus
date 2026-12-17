@@ -2,17 +2,17 @@
 
 *Public assistance budget: expenditure by budget line, ten-year series (sgt1922–sgt1923).*
 
-Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1913, sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923. Source gallica.bnf.fr / BnF.
+Source: *Statistique générale de la Tunisie*, chapter III (health and assistance), editions sgt1913, sgt1914, sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923. Source gallica.bnf.fr / BnF.
 
-Pages and views of the stored values: sgt1913 (`bc6p06z339b`): p. 29, f29; sgt1915 (`bc6p06xjjwk`): p. 39, f30; sgt1916 (`bc6p06xk9vb`): p. 39, f31; sgt1917 (`bc6p06xm9zn`): p. 43, f32; sgt1918 (`bc6p06xkhhr`): p. 44, f33; sgt1919 (`bc6p06x1hp2`): p. 44, f33; sgt1920 (`bc6p06xn9c2`): p. 44, f34; sgt1921 (`bc6p06x1hnq`): p. 44, f33; sgt1922 (`bpt6k9105649x`): p. 44, f68; sgt1923 (`bpt6k9105649x`): p. 48, f550.
+Pages and views of the stored values: sgt1913 (`bc6p06z339b`): p. 29, f29; sgt1914 (`bc6p06z32vj`): p. 39, f43; sgt1915 (`bc6p06xjjwk`): p. 39, f30; sgt1916 (`bc6p06xk9vb`): p. 39, f31; sgt1917 (`bc6p06xm9zn`): p. 43, f32; sgt1918 (`bc6p06xkhhr`): p. 44, f33; sgt1919 (`bc6p06x1hp2`): p. 44, f33; sgt1920 (`bc6p06xn9c2`): p. 44, f34; sgt1921 (`bc6p06x1hnq`): p. 44, f33; sgt1922 (`bpt6k9105649x`): p. 44, f68; sgt1923 (`bpt6k9105649x`): p. 48, f550.
 
 Transcriptions: `../transcribed/health_finance_<edition>.txt`, sections `[expenditure_series]`; rebuild with `python3 data-raw/yearbook_health_education/extract_health_finance.py build`. Per-check output: `health_finance_validation.json`.
 
-Rows: 1495. Years: 1909–1923. Unit of `value`: francs; amounts are as printed, centimes kept as decimals (printed » = 0).
+Rows: 1505. Years: 1909–1923. Unit of `value`: francs; amounts are as printed, centimes kept as decimals (printed » = 0).
 
 Printed for overlapping year windows: each year is taken from the **latest** edition that prints it (SPEC_ADDENDUM rule 4; `census` = that edition) and every other printing of the same cell is compared below. Duplicate printings are not stored.
 
-Years printed by each edition: sgt1913 1909–1913; sgt1915 1910–1915; sgt1916 1911–1916; sgt1917 1912–1917; sgt1918 1911–1918; sgt1919 1911–1919; sgt1920 1911–1920; sgt1921 1912–1921; sgt1922 1913–1922; sgt1923 1914–1923.
+Years printed by each edition: sgt1913 1909–1913; sgt1914 1909–1914; sgt1915 1910–1915; sgt1916 1911–1916; sgt1917 1912–1917; sgt1918 1911–1918; sgt1919 1911–1919; sgt1920 1911–1920; sgt1921 1912–1921; sgt1922 1913–1922; sgt1923 1914–1923.
 
 ## Columns
 
@@ -41,10 +41,11 @@ Failed checks, sgt1922 TOTAUX: 1913 (lines 168.500, printed 168.000), 1919 (line
 
 ## Validation
 
-- Checks against printed totals: 90; passed: 65; failed: 25.
+- Checks against printed totals: 96; passed: 70; failed: 26.
 
 Failed checks (printed values kept, unless a flag below says otherwise; `L<n>` = line of the transcription file). See the commentary above for which ones were re-read on the page images and which are repeated identically in several printings:
 
+  - sgt1914 expenditure_series TOTAUX (line 72) group 0 col 1914: rows above vs printed: cells give 171800, printed 172300
   - sgt1915 expenditure_series TOTAUX (line 70) group 0 col 1910: rows above vs printed: cells give 134900, printed 134400
   - sgt1915 expenditure_series TOTAUX (line 70) group 0 col 1911: rows above vs printed: cells give 141000, printed 140500
   - sgt1915 expenditure_series TOTAUX (line 70) group 0 col 1913: rows above vs printed: cells give 168500, printed 168000
@@ -71,13 +72,16 @@ Failed checks (printed values kept, unless a flag below says otherwise; `L<n>` =
   - sgt1922 expenditure_series TOTAUX (line 92) group 0 col 1919: rows above vs printed: cells give 238937.5, printed 252937.5
   - sgt1922 expenditure_series TOTAUX (line 92) group 0 col 1920: rows above vs printed: cells give 350700.0, printed 349700
 
-- Overlapping printings: 3399 cell comparisons between editions; 22 differences.
+- Overlapping printings: 3719 cell comparisons between editions; 27 differences.
 
 | year | cell | edition | printed | latest edition | printed | stored (edition, flag) |
 |---|---|---|---|---|---|---|
 | 1910 | secours aux familles de militaires | sgt1913 | 300 | sgt1915 | 800 | 800 (sgt1915) |
+| 1910 | secours aux familles de militaires | sgt1914 | 300 | sgt1915 | 800 | 800 (sgt1915) |
 | 1911 | secours aux familles de militaires | sgt1913 | 300 | sgt1920 | 800 | 800 (sgt1920) |
+| 1911 | secours aux familles de militaires | sgt1914 | 300 | sgt1920 | 800 | 800 (sgt1920) |
 | 1912 | entretien d'alienes francais dans les asiles de la metropole | sgt1913 | 11000 | sgt1921 | 10000 | 10000 (sgt1921) |
+| 1912 | entretien d'alienes francais dans les asiles de la metropole | sgt1914 | 11000 | sgt1921 | 10000 | 10000 (sgt1921) |
 | 1912 | entretien d'alienes francais dans les asiles de la metropole | sgt1915 | 11000 | sgt1921 | 10000 | 10000 (sgt1921) |
 | 1912 | entretien d'alienes francais dans les asiles de la metropole | sgt1916 | 11000 | sgt1921 | 10000 | 10000 (sgt1921) |
 | 1912 | entretien d'alienes francais dans les asiles de la metropole | sgt1917 | 11000 | sgt1921 | 10000 | 10000 (sgt1921) |
@@ -85,6 +89,8 @@ Failed checks (printed values kept, unless a flag below says otherwise; `L<n>` =
 | 1912 | societe francaise de bienfaisance de tunis | sgt1919 | 58000 | sgt1921 | 38000 | 38000 (sgt1921) |
 | 1912 | societe francaise de bienfaisance de tunis | sgt1920 | 58000 | sgt1921 | 38000 | 38000 (sgt1921) |
 | 1913 | secours aux familles de militaires | sgt1913 | 300 | sgt1922 | 800 | 800 (sgt1922) |
+| 1913 | secours aux familles de militaires | sgt1914 | 300 | sgt1922 | 800 | 800 (sgt1922) |
+| 1914 | secours aux familles de militaires | sgt1914 | 300 | sgt1923 | 800 | 800 (sgt1923) |
 | 1919 | cantines scolaires | sgt1919 | 2000 | sgt1923 | 4000 | 4000 (sgt1923) |
 | 1919 | TOTAUX | sgt1919 | 252937.50 | sgt1923 | 238937.50 | not stored (printed total) |
 | 1919 | TOTAUX | sgt1920 | 252937.50 | sgt1923 | 238937.50 | not stored (printed total) |
@@ -102,7 +108,26 @@ Failed checks (printed values kept, unless a flag below says otherwise; `L<n>` =
 
 ## Cross-check of budget totals
 
-The total of each budget year printed in the receipt series, the expenditure series, the receipts table and the credits table of every edition that prints it, and the printed difference with the previous budget (totals line) against the two totals: 203 comparisons, 197 equal.
+The total of each budget year printed in the receipt series, the expenditure series, the receipts table and the credits table of every edition that prints it, and the printed difference with the previous budget (totals line) against the two totals: 215 comparisons, 190 equal.
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs receipts series TOTAUX (sgt1915) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs receipts series TOTAUX (sgt1916) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs receipts series TOTAUX (sgt1917) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs receipts series TOTAUX (sgt1918) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs receipts series TOTAUX (sgt1919) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs receipts series TOTAUX (sgt1920) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs receipts series TOTAUX (sgt1921) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs receipts series TOTAUX (sgt1922) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs receipts series TOTAUX (sgt1923) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs expenditure series TOTAUX (sgt1914) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs expenditure series TOTAUX (sgt1915) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs expenditure series TOTAUX (sgt1916) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs expenditure series TOTAUX (sgt1917) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs expenditure series TOTAUX (sgt1918) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs expenditure series TOTAUX (sgt1919) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs expenditure series TOTAUX (sgt1920) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs expenditure series TOTAUX (sgt1921) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs expenditure series TOTAUX (sgt1922) 172300
+  - 1914: receipts series TOTAUX (sgt1914) 170300 vs expenditure series TOTAUX (sgt1923) 172300
   - 1919: receipts series TOTAUX (sgt1919) 252937.5 vs expenditure series TOTAUX (sgt1923) 238937.5
   - 1920: receipts series TOTAUX (sgt1920) 349700 vs expenditure series TOTAUX (sgt1923) 350700
   - 1926: receipts series TOTAUX (sgt1926) 924100 vs budget receipts TOTAUX (sgt1926) 1019100

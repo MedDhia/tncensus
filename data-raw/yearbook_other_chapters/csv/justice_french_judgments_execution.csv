@@ -1,4 +1,12 @@
 census,table_id,gallica_ark,source_page,gallica_view,year,measure,measure_fr,value,flag
+sgt1914,fr_judgments_execution,bc6p06z32vj,63,66,1914,Débiteurs introuvables,Débiteurs introuvables,2,
+sgt1914,fr_judgments_execution,bc6p06z32vj,63,66,1914,Jugements déposés du 1er janvier au 31 décembre 1914,Jugements déposés du 1er janvier au 31 décembre 1914,88,
+sgt1914,fr_judgments_execution,bc6p06z32vj,63,66,1914,Jugements en cours,Jugements en cours,40,
+sgt1914,fr_judgments_execution,bc6p06z32vj,63,66,1914,Jugements exécutés partiellement,Jugements exécutés partiellement,9,
+sgt1914,fr_judgments_execution,bc6p06z32vj,63,66,1914,Jugements exécutés totalement,Jugements exécutés totalement,3,
+sgt1914,fr_judgments_execution,bc6p06z32vj,63,66,1914,Jugements non exécutés pour cause d'insolvabilité,Jugements non exécutés pour cause d'insolvabilité,22,
+sgt1914,fr_judgments_execution,bc6p06z32vj,63,66,1914,Protégés européens,Protégés européens,2,
+sgt1914,fr_judgments_execution,bc6p06z32vj,63,66,1914,Retirés avant exécution,Retirés avant exécution,10,
 sgt1929,fr_judgments_execution,bpt6k9105652d,90,118,1929,attempted,Tentatives d'exécution,33,
 sgt1930,fr_judgments_execution,bpt6k9105652d,94,652,1930,attempted,Tentatives d'exécution,34,
 sgt1931,fr_judgments_execution,bc6p06z32h3,100,104,1931,attempted,Tentatives d'exécution,39,

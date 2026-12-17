@@ -1132,9 +1132,14 @@
   }
  },
  "finance_taxe_personnelle": {
-  "rows": 3718,
-  "checks": 1267,
+  "rows": 3942,
+  "checks": 1342,
   "failed": [
+   "sgt1914 p.135 (f125) taxe Kairouan: Total des Européens = six nationalities: cells give 214, printed 224 (difference 10)",
+   "sgt1914 p.135 (f125) taxe Kairouan: Total = Européens + Sujets tunisiens: cells give 15941, printed 15931 (difference -10)",
+   "sgt1914 p.135 (f125) taxe TOTAUX fr: Totaux = sum of the lines: cells give 14829, printed 14826 (difference -3)",
+   "sgt1914 p.135 (f125) taxe TOTAUX eur: Totaux = sum of the lines: cells give 47517, printed 47504 (difference -13)",
+   "sgt1914 p.135 (f125) taxe TOTAUX tot: Totaux = sum of the lines: cells give 553601, printed 553598 (difference -3)",
    "sgt1915 p.127 (f74) taxe TOTAUX: Total des Européens = six nationalities: cells give 39819, printed 39809 (difference -10)",
    "sgt1915 p.127 (f74) taxe TOTAUX it: Totaux = sum of the lines: cells give 24714, printed 24724 (difference 10)",
    "sgt1916 p.127 (f75) taxe Gafsa: Total des Européens = six nationalities: cells give 800, printed 796 (difference -4)",
@@ -1253,6 +1258,7 @@
    "sgt1930 1930 1930 / Hemmama / italian = 41 (ocr_corrected)"
   ],
   "editions": [
+   "sgt1914",
    "sgt1915",
    "sgt1916",
    "sgt1917",
@@ -1273,6 +1279,7 @@
    "sgt1932"
   ],
   "read_on_image": {
+   "sgt1914": "every cell, native-resolution crops",
    "sgt1915": "every cell, native-resolution crops",
    "sgt1916": "every cell, native-resolution crops",
    "sgt1917": "every cell, native-resolution crops",

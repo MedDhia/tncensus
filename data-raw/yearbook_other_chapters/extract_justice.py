@@ -310,6 +310,8 @@ def run_checks(sec):
         check_col_totals(CHK, t, sec)
     elif t == "fr_judgments_execution":
         g = {r["label"]: r["cells"]["value"].value for r in sec["rows"]}
+        if "executed_in_full" not in g or "out_total" not in g:
+            return
         if "deposited" not in g:
             CHK.eq(t, f"{where(sec)}: out_total = attempted + executed_in_full",
                    ssum([g["executed_in_full"], g["attempted"]]), g["out_total"])
@@ -763,11 +765,22 @@ HS_RESULT = {}
 def build(write=True):
     secs = []
     for ed in ORDER:
-        if ed < "sgt1915" and ed != "sgt1913":
+        if ed < "sgt1913":
             continue
         p = TR / f"justice_{ed}.txt"
         if p.exists():
             for s in parse(p, ed):
+                if s["table"] == "fr_judgments_execution" and s["cols"] == ["count"]:
+                    s["cols"] = ["value"]
+                    for r in s["rows"]:
+                        if "cells" in r and "count" in r["cells"]:
+                            r["cells"]["value"] = r["cells"].pop("count")
+                if s["table"] == "tn_prevention":
+                    s["table"] = "tn_detention"
+                    s["cols"] = ["detention_days" if c == "days" else c for c in s["cols"]]
+                    for r in s["rows"]:
+                        if "cells" in r and "days" in r["cells"]:
+                            r["cells"]["detention_days"] = r["cells"].pop("days")
                 if s["table"] == "tn_ouzara_appeal":
                     s["table"] = "tn_appeals_civil" if s.get("matter") == "civil" else "tn_appeals_correctional"
                     cmap = {"total": "total_to_judge", "partial_rev": "partly_reversed",

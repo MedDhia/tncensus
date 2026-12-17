@@ -2,13 +2,13 @@
 
 *Personal tax (taxe personnelle): taxpayers by caïdat and nationality.*
 
-Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
+Source: *Statistique générale de la Tunisie*, chapter *Finances*, editions sgt1914, sgt1915, sgt1916, sgt1917, sgt1918, sgt1919, sgt1920, sgt1921, sgt1922, sgt1923, sgt1924, sgt1925, sgt1926, sgt1927, sgt1928, sgt1929, sgt1930, sgt1931, sgt1932. Source gallica.bnf.fr / Ministère des Affaires étrangères.
 
-Pages and views of the stored values: sgt1915 (`bc6p06xjjwk`): p. 127, f74; sgt1916 (`bc6p06xk9vb`): p. 127, f75; sgt1917 (`bc6p06xm9zn`): p. 129, f75; sgt1918 (`bc6p06xkhhr`): p. 136, f79; sgt1919 (`bc6p06x1hp2`): p. 139, f80; sgt1920 (`bc6p06xn9c2`): p. 143, f83; sgt1921 (`bc6p06x1hnq`): p. 163, f92; sgt1922 (`bpt6k9105649x`): p. 163, f187; sgt1923 (`bpt6k9105649x`): p. 175, f677; sgt1924 (`bpt6k9105649x`): p. 183, f1173; sgt1925 (`bpt6k9105650k`): p. 194, f218; sgt1926 (`bpt6k9105650k`): p. 210, f774; sgt1927 (`bpt6k91056510`): p. 208, f236; sgt1928 (`bpt6k91056510`): p. 208, f760; sgt1929 (`bpt6k9105652d`): p. 210, f238; sgt1930 (`bpt6k9105652d`): p. 214, f772; sgt1931 (`bc6p06z32h3`): p. 220, f199; sgt1932 (`bc6p06xpg03`): p. 222, f124.
+Pages and views of the stored values: sgt1914 (`bc6p06z32vj`): p. 135, f125; sgt1915 (`bc6p06xjjwk`): p. 127, f74; sgt1916 (`bc6p06xk9vb`): p. 127, f75; sgt1917 (`bc6p06xm9zn`): p. 129, f75; sgt1918 (`bc6p06xkhhr`): p. 136, f79; sgt1919 (`bc6p06x1hp2`): p. 139, f80; sgt1920 (`bc6p06xn9c2`): p. 143, f83; sgt1921 (`bc6p06x1hnq`): p. 163, f92; sgt1922 (`bpt6k9105649x`): p. 163, f187; sgt1923 (`bpt6k9105649x`): p. 175, f677; sgt1924 (`bpt6k9105649x`): p. 183, f1173; sgt1925 (`bpt6k9105650k`): p. 194, f218; sgt1926 (`bpt6k9105650k`): p. 210, f774; sgt1927 (`bpt6k91056510`): p. 208, f236; sgt1928 (`bpt6k91056510`): p. 208, f760; sgt1929 (`bpt6k9105652d`): p. 210, f238; sgt1930 (`bpt6k9105652d`): p. 214, f772; sgt1931 (`bc6p06z32h3`): p. 220, f199; sgt1932 (`bc6p06xpg03`): p. 222, f124.
 
 Transcriptions: `../transcribed/finance_<edition>.txt`; rebuild with `python3 data-raw/yearbook_other_chapters/extract_finance.py build`.
 
-Rows: 3718. Years: 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932.
+Rows: 3942. Years: 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1925, 1926, 1927, 1928, 1929, 1930, 1931, 1932.
 
 Unit: number of taxpayers (contribuables imposés); value_type: count.
 
@@ -40,10 +40,15 @@ Survey of the whole chapter in every edition: `finance_survey.md`.
 
 ## Validation
 
-- Checks against printed totals and identities: 1267; passed: 1235; failed: 32.
+- Checks against printed totals and identities: 1342; passed: 1305; failed: 37.
 
 Failed checks (printed values kept; every failure was re-read on a native-resolution crop, or recurs unchanged in another edition's printing of the same cells):
 
+  - sgt1914 p.135 (f125) taxe Kairouan: Total des Européens = six nationalities: cells give 214, printed 224 (difference 10)
+  - sgt1914 p.135 (f125) taxe Kairouan: Total = Européens + Sujets tunisiens: cells give 15941, printed 15931 (difference -10)
+  - sgt1914 p.135 (f125) taxe TOTAUX fr: Totaux = sum of the lines: cells give 14829, printed 14826 (difference -3)
+  - sgt1914 p.135 (f125) taxe TOTAUX eur: Totaux = sum of the lines: cells give 47517, printed 47504 (difference -13)
+  - sgt1914 p.135 (f125) taxe TOTAUX tot: Totaux = sum of the lines: cells give 553601, printed 553598 (difference -3)
   - sgt1915 p.127 (f74) taxe TOTAUX: Total des Européens = six nationalities: cells give 39819, printed 39809 (difference -10)
   - sgt1915 p.127 (f74) taxe TOTAUX it: Totaux = sum of the lines: cells give 24714, printed 24724 (difference 10)
   - sgt1916 p.127 (f75) taxe Gafsa: Total des Européens = six nationalities: cells give 800, printed 796 (difference -4)
@@ -165,5 +170,5 @@ Failed checks (printed values kept; every failure was re-read on a native-resolu
 ## Image versus OCR
 
 - Read cell by cell on the page images (15 printings): sgt1918 f79, sgt1919 f80, sgt1920 f83, sgt1921 f92, sgt1922 f187, sgt1923 f677, sgt1924 f1173, sgt1925 f218, sgt1926 f774, sgt1927 f236, sgt1928 f760, sgt1929 f238, sgt1930 f772, sgt1931 f199, sgt1932 f124.
-- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (3 printings): sgt1915 f74, sgt1916 f75, sgt1917 f75.
+- Drafted from the Gallica OCR and accepted on the checks above, with every failing check and every unclear OCR token re-read on a native-resolution crop (4 printings): sgt1914 f125, sgt1915 f74, sgt1916 f75, sgt1917 f75.
 - Cells whose image reading differs from the OCR (flag `ocr_corrected`): 79.

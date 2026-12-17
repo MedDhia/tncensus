@@ -41,6 +41,7 @@ OUT = HERE / "csv"
 # edition code -> (volume ark, {table: view})
 EDITIONS = {
     "sgt1913": ("bc6p06z339b", {"muslim": 22, "jewish": 23}),
+    "sgt1914": ("bc6p06z32vj", {"eur_marriages": 28, "eur_births_deaths": 30, "muslim": 31, "jewish": 32}),
     "sgt1915": ("bc6p06xjjwk", {"eur_marriages": 18, "eur_births_deaths": 19, "muslim": 19, "jewish": 20}),
     "sgt1916": ("bc6p06xk9vb", {"eur_marriages": 19, "eur_births_deaths": 20, "muslim": 20, "jewish": 21}),
     "sgt1917": ("bc6p06xm9zn", {"eur_marriages": 18, "eur_births_deaths": 19, "muslim": 19, "jewish": 20}),
@@ -209,7 +210,7 @@ CONTROLES = ["Béja", "Bizerte", "Djerba", "Gabès", "Gafsa", "Grombalia", "Kair
              "Mactar", "Medjez-el-Bab", "Sfax", "Souk-el-Arba", "Sousse", "Tabarka",
              "Téboursouk", "Thala", "Tozeur", "Tunis", "Zaghouan", "Territoires du Sud"]
 # Years printed in each edition's indigenous tables (header OCR is unreliable)
-INDIG_YEARS = {"sgt1913": range(1909, 1914),
+INDIG_YEARS = {"sgt1913": range(1909, 1914), "sgt1914": range(1910, 1915),
                "sgt1915": range(1911, 1916), "sgt1916": range(1912, 1917),
                "sgt1917": range(1913, 1918), "sgt1918": range(1914, 1919),
                "sgt1919": range(1915, 1920), "sgt1920": range(1916, 1921),
@@ -266,7 +267,7 @@ BRIDE_COLS = [("muslim", "Musulmanes"), ("jewish", "Israélites"), ("french", "F
 
 # Printed page numbers (from the page headers; these volumes' manifests carry no
 # page labels): first page of the four tables, in EDITIONS[...] order.
-FIRST_PAGE = {"sgt1913": 18, "sgt1915": 15, "sgt1916": 15, "sgt1917": 15, "sgt1918": 15,
+FIRST_PAGE = {"sgt1913": 18, "sgt1914": 19, "sgt1915": 15, "sgt1916": 15, "sgt1917": 15, "sgt1918": 15,
               "sgt1919": 15, "sgt1920": 15,
               "sgt1921": 15, "sgt1922": 15, "sgt1923": 15, "sgt1924": 15, "sgt1925": 13, "sgt1926": 18,
               "sgt1927": 18, "sgt1928": 18, "sgt1929": 18, "sgt1930": 18, "sgt1931": 20, "sgt1932": 20,
@@ -314,7 +315,7 @@ def read_indigenous(ed, table):
             rows[n.strip()] = [int(x) for x in v.split()]
     if "TOTAUX" in rows:
         assert set(list(rows)[:-1]) <= set(CONTROLES) and list(rows)[-1] == "TOTAUX", (ed, table)
-    elif ed != "sgt1913":
+    elif ed not in ("sgt1913", "sgt1914"):
         assert set(rows) <= set(CONTROLES), (ed, table)
     return years, rows
 
@@ -403,26 +404,28 @@ def build_european(chk, notes):
         m = s["marriages"]
         R = m["rows"]
         for i, y in enumerate(m["years"]):
-            g = sum(R[n][2 * i] for n in NAT)
+            g = sum(R[n][2 * i] for n in NAT if n in R)
             chk.eq(f"{ed} marriages {y}: grooms vs printed total", g, R["TOTAUX"][i])
             for n in NAT:
-                cells[("marriages", n, y, "groom")][ed] = R[n][2 * i]
-                cells[("marriages", n, y, "bride")][ed] = R[n][2 * i + 1]
+                if n in R:
+                    cells[("marriages", n, y, "groom")][ed] = R[n][2 * i]
+                    cells[("marriages", n, y, "bride")][ed] = R[n][2 * i + 1]
             tot[("marriages", y)][ed] = R["TOTAUX"][i]
-        x = s["mixed"]["rows"]
-        year = s["births"]["years"][-1]
-        for grp, names, cols in (("TOTAL_EUROPEAN_GROOMS", ["Français", "Italiens", "Maltais", "Etrangers autres"], [0, 1, 2]),
-                                 ("TOTAL_INDIGENOUS_GROOMS", ["Musulmans", "Israélites"], [0, 3, 4, 5, 6])):
-            if grp in x:
-                for c in cols:
-                    if x[grp][c] is not None:
-                        chk.eq(f"{ed} mixed marriages {grp} col {c}", sum(x[n][c] or 0 for n in names), x[grp][c])
-            for n in names:
-                chk.eq(f"{ed} mixed marriages {n}: number vs brides", sum(x[n][c] or 0 for c in cols[1:]), x[n][0])
-                for c in cols[1:]:
-                    bn, bfr = BRIDE_COLS[c - 1]
-                    mixed.append(dict(year=year, edition=ed, groom=GROOM_NAT[n], groom_fr=n, bride=bn,
-                                      bride_fr=bfr, value=x[n][c] if x[n][c] is not None else 0))
+        if "mixed" in s:
+            x = s["mixed"]["rows"]
+            year = s["births"]["years"][-1]
+            for grp, names, cols in (("TOTAL_EUROPEAN_GROOMS", ["Français", "Italiens", "Maltais", "Etrangers autres"], [0, 1, 2]),
+                                     ("TOTAL_INDIGENOUS_GROOMS", ["Musulmans", "Israélites"], [0, 3, 4, 5, 6])):
+                if grp in x:
+                    for c in cols:
+                        if x[grp][c] is not None:
+                            chk.eq(f"{ed} mixed marriages {grp} col {c}", sum(x[n][c] or 0 for n in names), x[grp][c])
+                for n in names:
+                    chk.eq(f"{ed} mixed marriages {n}: number vs brides", sum(x[n][c] or 0 for c in cols[1:]), x[n][0])
+                    for c in cols[1:]:
+                        bn, bfr = BRIDE_COLS[c - 1]
+                        mixed.append(dict(year=year, edition=ed, groom=GROOM_NAT[n], groom_fr=n, bride=bn,
+                                          bride_fr=bfr, value=x[n][c] if x[n][c] is not None else 0))
         for sec in ("births", "deaths"):
             b = s[sec]
             R = b["rows"]
