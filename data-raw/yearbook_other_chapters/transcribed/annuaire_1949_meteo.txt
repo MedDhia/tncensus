@@ -1,0 +1,432 @@
+# Annuaire statistique de la Tunisie 1949-1950 (ark bc6p06wqmnx), 1re Partie: Climatologie (pp. 1-5, views 6-8).
+# Every cell read from 2.0x page images (img: all).
+# Tokens: g = "gttes" (traces); '-' = "»" (absence de renseignements) or "—"; o.i. = observations incomplètes (noted in comments).
+
+@meteo_stations_1949 view=6 page=1 year=1949
+# Situation Géographique des Stations (Longitude Est et Latitude Nord en Grades, Altitude en Mètres).
+img: all
+cols: lon_est_gr lat_nord_gr alt_m
+Bizerte (Port) | 8.38 41.41 0
+Béja | 7.61 40.80 234
+Tabarka | 7.13 41.06 12
+Tunis (av. Gambetta) | 8.72 40.90 1
+Grombalia | 9.07 40.67 50
+Zaghouan (Ville) | 8.68 40.44 184
+Souk-el-Arba | 7.16 40.56 143
+Téboursouk | 7.68 40.51 410
+Medjez-el-Bab | 8.08 40.72 54
+Le Kef | 7.09 40.20 674
+Maktar | 7.63 39.84 937
+Kasserine | 7.22 39.07 670
+Kairouan | 8.63 39.64 66
+Mahdia | 9.71 39.45 3
+Sousse | 9.23 39.81 2
+Sfax | 9.36 38.59 10
+Gafsa | 7.16 38.24 300
+Djerba | 9.47 37.64 5
+Gabès | 8.62 37.65 4
+Tozeur | 6.46 37.69 50
+Zarzis | 9.76 37.22 11
+Ben-Gardane | 9.87 36.82 12
+Kébili | 7.38 37.44 56
+Médenine | 9.07 37.04 125
+
+@meteo_nebulosite_1949 view=6 page=1 year=1949
+# Relevé Général de la Nébulosité (Année 1949): nombre de jours beau, nuageux, très nuageux ou couvert.
+img: all
+cols: beau nuageux couvert
+Tabarka (o.i.) | 180 49 80
+Aïn-Draham (o.i.) | 147 47 140
+Souk-el-Arba (o.i.) | 197 62 100
+Béja (o.i.) | 109 104 83
+Bizerte | 154 100 111
+Tunis | 121 149 95
+Grombalia | 239 87 39
+Hammamet | 195 77 93
+Medjez-el-Bab (o.i.) | 128 75 46
+Téboursouk (o.i.) | 207 45 46
+Le Kef (o.i.) | 152 66 81
+Maktar (o.i.) | 285 43 35
+Thala (o.i.) | 249 53 62
+Zaghouan | 225 100 40
+Kairouan (o.i.) | 235 73 56
+Sousse (o.i.) | 133 155 68
+Sfax (o.i.) | 134 129 90
+Gafsa (o.i.) | 201 94 64
+Tozeur (o.i.) | 194 65 27
+Gabès | 217 80 68
+Djerba | 183 158 24
+Zarzis | 184 107 74
+Médenine | 228 75 62
+Kébili | 311 37 17
+
+@temp_rain_sirocco_1949 view=7 page=2 year=1949
+# Température — Pluie — Sirocco, Année 1949 (pp. 2-4, views 7-8).
+# Note: Souk-el-Arba, Maktar, Medjez-el-Bab, Le Kef, Kairouan annual sirocco are marked (o.i.). Mahdia is a rainfall station only.
+img: all
+cols: temp_moy temp_min temp_max pluie_mm pluie_j sirocco_j
+station: Bizerte-Karouba
+Janvier | 12.1 3.2 19.1 112.5 19 1
+Février | 11.7 1.8 20.9 78.6 14 1
+Mars | 11.9 2.9 22.2 37.8 16 3
+Avril | 16.6 6.8 27.6 7.0 3 5
+Mai | 18.5 10.4 30.4 16.4 8 2
+Juin | 23.3 15.0 33.0 2.1 4 4
+Juillet | 25.6 17.8 39.7 17.2 3 3
+Août | 25.9 18.0 34.0 31.0 1 3
+Septembre | 26.7 20.2 39.6 17.5 5 7
+Octobre | 20.9 12.8 28.9 63.5 14 3
+Novembre | 15.9 8.0 24.8 113.4 21 3
+Décembre | 14.3 6.0 22.0 44.1 21 1
+Année | 18.6 1.8 39.7 541.2 129 36
+station: Tunis-Manoubia
+Janvier | 11.2 3.0 18.2 72.6 15 2
+Février | 11.1 0.4 19.6 82.5 15 2
+Mars | 11.6 2.0 22.0 40.3 17 3
+Avril | 17.1 6.6 29.2 5.1 4 4
+Mai | 19.0 10.8 32.9 35.0 12 4
+Juin | 24.3 14.3 36.2 2.8 8 5
+Juillet | 26.2 17.5 40.2 6.7 4 4
+Août | 26.1 16.2 36.4 0.6 4 5
+Septembre | 27.0 18.8 41.2 5.9 4 10
+Octobre | 20.4 10.4 31.6 53.0 14 4
+Novembre | 15.5 6.8 24.9 37.7 13 3
+Décembre | 13.4 5.3 22.0 17.6 17 2
+Année | 18.6 0.4 41.2 359.8 127 48
+station: Mateur
+Janvier | 11.2 1.0 19.0 71.2 9 1
+Février | 11.0 0.0 20.0 68.5 10 2
+Mars | 11.4 1.0 24.5 59.5 12 3
+Avril | 16.2 2.5 29.0 24.0 2 3
+Mai | 18.8 8.0 35.0 16.0 8 5
+Juin | 24.2 12.5 38.0 1.0 1 4
+Juillet | 26.3 15.0 42.0 11.5 2 1
+Août | 26.0 15.0 37.2 0.0 0 4
+Septembre | 27.9 19.0 40.0 4.2 3 7
+Octobre | 21.3 12.8 32.0 67.0 3 4
+Novembre | 15.4 7.5 24.0 94.2 13 3
+Décembre | 13.7 5.0 21.5 38.0 8 3
+Année | 18.6 0.0 42.0 455.1 77 40
+station: Grombalia
+Janvier | 9.2 1.0 17.0 120.0 11 1
+Février | 9.4 -1.0 18.0 103.9 15 1
+Mars | 10.0 -1.0 24.0 43.4 14 4
+Avril | 15.4 2.0 27.0 7.5 2 7
+Mai | 17.3 8.0 30.0 48.4 8 5
+Juin | 21.9 12.0 33.0 g 3 4
+Juillet | 24.2 14.0 36.0 23.6 4 7
+Août | 24.0 14.0 35.0 3.7 3 4
+Septembre | 24.5 16.0 34.0 g 1 8
+Octobre | 18.8 10.0 31.0 46.2 10 4
+Novembre | 13.9 5.0 21.0 38.1 10 2
+Décembre | 11.3 2.0 21.0 7.5 9 2
+Année | 16.7 -1.0 36.0 442.3 90 49
+station: Béja
+Janvier | 9.8 0.0 19.9 68.9 10 0
+Février | 9.9 -6.0 20.0 95.6 13 0
+Mars | 11.2 1.0 24.0 119.8 16 0
+Avril | 17.9 7.0 32.0 36.8 4 0
+Mai | 18.8 9.0 38.0 41.9 12 -
+Juin | 24.6 11.0 40.0 1.5 1 -
+Juillet | 25.4 17.0 43.0 g 1 -
+Août | 26.7 16.0 40.0 g 1 -
+Septembre | 26.8 13.0 42.0 g 1 -
+Octobre | 20.7 11.0 33.0 35.1 9 1
+Novembre | 13.4 4.0 22.0 79.9 16 2
+Décembre | 11.6 3.0 19.0 48.7 10 0
+Année | 18.1 -6.0 43.0 528.2 94 -
+station: Nabeul
+Janvier | 13.5 6.0 22.0 88.0 7 2
+Février | 12.6 0.5 20.0 33.0 7 2
+Mars | 12.2 2.0 23.0 28.0 8 3
+Avril | 16.4 8.0 27.0 6.0 2 2
+Mai | 19.2 11.0 29.0 34.0 5 4
+Juin | 24.1 16.0 32.0 0.0 0 4
+Juillet | 25.2 18.0 33.0 23.0 2 5
+Août | 25.1 17.0 33.0 1.0 1 8
+Septembre | 25.4 19.0 34.0 0.0 0 4
+Octobre | 21.9 13.0 31.0 19.0 6 3
+Novembre | 16.7 8.0 27.0 30.0 3 4
+Décembre | 14.6 5.0 23.0 5.0 4 2
+Année | 18.9 0.5 34.0 267.0 45 43
+station: Tabarka
+Janvier | 10.8 21.0 21.0 125.0 10 1
+Février | 10.9 0.0 21.0 84.6 9 1
+Mars | 11.7 2.0 26.0 123.4 11 0
+Avril | 16.7 5.0 32.0 38.0 4 -
+Mai | 17.5 9.0 26.0 58.2 9 -
+Juin | 22.8 11.0 37.0 8.8 4 -
+Juillet | 20.8 17.0 41.0 12.1 2 -
+Août | 25.9 15.0 36.0 0.0 0 -
+Septembre | 26.0 16.0 39.0 3.5 3 3
+Octobre | 20.3 11.0 28.0 81.7 8 0
+Novembre | 14.2 4.0 26.0 350.1 17 1
+Décembre | - 3.0 - 84.1 12 3
+Année | 18.0 0.0 41.0 969.5 89 -
+station: Zaghouan
+Janvier | 10.0 3.0 15.0 84.2 10 0
+Février | 10.1 1.0 17.0 80.3 13 0
+Mars | 10.6 3.0 21.0 73.4 18 2
+Avril | 16.3 6.0 26.0 22.8 4 5
+Mai | 19.5 10.0 32.0 62.5 9 5
+Juin | 25.3 15.0 37.0 0.6 5 9
+Juillet | 26.2 17.0 41.6 18.0 5 8
+Août | 26.7 17.0 38.0 g 2 7
+Septembre | 26.3 18.0 39.0 1.2 6 10
+Octobre | 20.4 12.0 32.0 39.0 11 3
+Novembre | 15.0 8.0 22.0 28.1 13 1
+Décembre | 12.9 7.0 20.0 12.5 11 0
+Année | 18.4 1.0 41.6 451.5 107 50
+station: Souk-el-Arba
+Janvier | 10.1 -1.0 21.0 85.7 11 1
+Février | 10.3 0.0 20.0 59.7 8 0
+Mars | 11.2 1.0 23.0 78.2 13 0
+Avril | 16.2 2.0 31.0 84.8 3 -
+Mai | 18.5 7.0 38.0 31.1 9 -
+Juin | 25.3 11.0 41.0 1.1 6 2
+Juillet | 28.3 14.0 44.0 1.9 2 7
+Août | 27.9 15.0 43.0 g 2 3
+Septembre | 28.2 15.0 44.0 3.5 1 5
+Octobre | 21.1 10.0 34.0 25.0 10 0
+Novembre | 14.4 3.0 21.0 47.4 13 0
+Décembre | 11.8 10.0 20.0 13.7 10 0
+Année | 18.6 -1.0 44.0 432.1 88 18
+station: Maktar
+Janvier | 4.9 -1.0 12.0 95.1 11 0
+Février | 6.0 -4.0 16.0 92.0 9 1
+Mars | 7.2 -3.0 23.0 93.3 12 1
+Avril | 13.9 2.0 30.0 57.8 4 -
+Mai | 16.1 5.0 34.0 59.3 10 1
+Juin | 22.8 9.0 38.0 9.6 7 3
+Juillet | 24.4 13.0 39.0 36.3 3 7
+Août | 22.9 13.0 34.0 g 1 -
+Septembre | 23.7 12.0 38.0 3.5 3 -
+Octobre | 16.7 7.0 32.0 33.0 6 1
+Novembre | 10.2 2.0 20.0 22.1 8 0
+Décembre | 8.7 -2.0 18.0 10.0 8 0
+Année | 14.8 -4.0 39.0 512.0 82 14
+station: Téboursouk
+Janvier | 9.2 1.0 17.0 96.0 7 0
+Février | 8.9 -3.0 20.0 55.0 5 0
+Mars | 9.9 1.0 23.0 109.0 10 1
+Avril | 16.1 2.0 31.0 45.0 3 2
+Mai | 17.6 9.0 36.0 46.5 8 3
+Juin | 23.8 12.0 40.0 g 3 4
+Juillet | 27.7 15.0 43.0 15.5 2 6
+Août | 26.8 14.0 42.0 g 1 6
+Septembre | 27.3 16.0 42.0 0.0 0 8
+Octobre | 19.8 11.0 34.0 52.0 7 1
+Novembre | 13.5 7.0 23.0 55.5 7 0
+Décembre | 12.0 4.0 22.0 33.0 5 1
+Année | 17.7 -3.0 43.0 507.5 58 32
+station: Kasserine
+Janvier | 7.7 -2.0 15.0 39.8 8 0
+Février | 7.4 -4.0 19.0 13.0 5 2
+Mars | 8.7 1.0 23.0 65.0 5 3
+Avril | 14.0 4.0 25.0 61.5 6 3
+Mai | 16.3 5.0 32.0 33.3 6 2
+Juin | 22.8 10.0 37.5 27.9 4 3
+Juillet | 25.7 12.0 41.0 10.3 2 4
+Août | 24.7 12.0 38.0 0.0 0 8
+Septembre | 23.7 14.0 35.0 10.0 2 6
+Octobre | 18.6 8.0 32.0 28.5 5 1
+Novembre | 12.2 3.0 22.0 0.4 3 4
+Décembre | 10.0 1.0 19.0 4.0 6 1
+Année | 15.9 -4.0 41.0 293.7 55 37
+station: Medjez-el-Bab
+Janvier | 10.4 0.0 19.4 71.0 7 2
+Février | 10.6 1.0 19.9 45.0 5 1
+Mars | 11.1 0.0 24.2 78.0 13 4
+Avril | 16.1 2.0 30.6 23.9 3 3
+Mai | 18.5 8.0 35.4 23.0 8 4
+Juin | 25.0 13.4 39.2 1.0 1 6
+Juillet | 27.4 14.2 43.0 10.0 2 5
+Août | 27.0 14.4 39.0 5.3 1 -
+Septembre | 27.4 17.0 42.0 17.2 2 -
+Octobre | 20.4 10.2 33.1 24.5 8 2
+Novembre | 14.2 5.0 24.2 49.0 9 2
+Décembre | 12.3 2.0 21.0 27.0 6 0
+Année | 18.4 0.0 43.6 374.0 66 29
+station: Kairouan
+Janvier | 11.0 1.0 19.2 43.3 6 0
+Février | 11.2 1.0 21.0 51.6 10 0
+Mars | 11.8 2.4 27.2 81.8 7 3
+Avril | 16.5 6.0 28.8 15.4 4 3
+Mai | 20.1 9.2 33.8 50.2 10 3
+Juin | 25.7 14.0 38.6 6.8 2 2
+Juillet | 27.7 16.0 43.4 4.3 3 3
+Août | 27.2 16.8 39.4 1.4 1 2
+Septembre | 26.6 14.8 41.2 0.0 0 4
+Octobre | 21.5 10.0 36.6 50.6 9 -
+Novembre | 16.5 6.0 26.8 3.6 5 2
+Décembre | 13.9 3.2 24.0 3.4 6 3
+Année | 19.1 1.0 43.4 312.4 63 25
+station: Le Kef
+Janvier | 7.5 0.6 16.1 118.0 12 1
+Février | 7.7 -7.6 19.6 36.0 6 2
+Mars | 8.6 -0.8 21.2 103.5 18 4
+Avril | 15.6 5.8 28.9 46.0 6 2
+Mai | 16.6 6.2 34.6 57.0 14 1
+Juin | 24.0 10.0 36.8 23.0 5 4
+Juillet | 26.8 15.2 41.2 35.5 2 4
+Août | 25.4 13.1 37.4 0.0 0 -
+Septembre | 25.5 14.1 38.1 6.0 3 1
+Octobre | 18.8 10.2 32.4 31.0 7 0
+Novembre | 12.0 3.4 21.8 22.0 15 1
+Décembre | 10.5 1.8 19.2 22.0 8 1
+Année | 16.6 -7.6 41.2 500.0 96 21
+station: Sousse
+Janvier | 11.8 4.3 21.2 35.6 4 3
+Février | 12.1 2.0 21.3 12.3 9 2
+Mars | 12.3 1.2 26.0 73.0 12 3
+Avril | 16.9 7.2 31.0 7.8 2 3
+Mai | 19.0 10.2 31.0 42.2 10 4
+Juin | 22.9 15.0 32.0 3.3 4 1
+Juillet | 26.0 18.4 39.6 2.3 4 6
+Août | 25.8 18.8 35.0 3.0 1 4
+Septembre | 25.9 18.0 40.0 g 2 7
+Octobre | 21.8 12.5 36.6 42.0 8 3
+Novembre | 17.8 10.0 26.1 3.7 6 3
+Décembre | 15.3 7.0 25.0 2.2 6 4
+Année | 19.0 1.2 40.0 227.4 68 43
+station: Mahdia
+Janvier | - - - 38.1 5 -
+Février | - - - 48.8 10 -
+Mars | - - - 36.9 6 -
+Avril | - - - 13.8 2 -
+Mai | - - - 60.0 7 -
+Juin | - - - 2.5 2 -
+Juillet | - - - 9.3 2 -
+Août | - - - 5.5 1 -
+Septembre | - - - 0.0 0 -
+Octobre | - - - 108.8 6 -
+Novembre | - - - 4.4 4 -
+Décembre | - - - 9.2 5 -
+Année | - - - 337.3 50 -
+station: Gabès
+Janvier | 10.9 0.6 19.8 71.6 10 2
+Février | 11.2 0.6 21.9 55.4 6 1
+Mars | 13.3 3.0 27.8 47.6 8 5
+Avril | 17.0 5.8 28.1 2.5 5 3
+Mai | 21.0 10.0 34.4 2.3 5 5
+Juin | 24.9 14.4 36.1 0.3 3 4
+Juillet | 26.8 16.3 40.4 4.6 3 2
+Août | 26.8 18.2 36.2 g 2 3
+Septembre | 25.8 15.8 41.7 g 1 6
+Octobre | 22.1 11.6 37.2 15.7 11 5
+Novembre | 17.3 6.2 30.9 4.9 5 3
+Décembre | 15.0 5.4 24.4 20.2 12 3
+Année | 19.3 0.6 41.7 225.1 71 42
+station: Sfax
+Janvier | 10.8 0.0 19.6 60.4 5 0
+Février | 11.1 1.0 20.4 86.7 8 2
+Mars | 11.5 1.2 23.6 52.4 13 3
+Avril | 15.7 4.8 30.0 1.3 2 3
+Mai | 19.2 9.8 28.2 21.4 7 3
+Juin | 23.7 12.8 35.2 0.3 3 3
+Juillet | 25.5 15.6 36.4 4.1 3 3
+Août | 25.3 16.6 36.6 0.5 2 8
+Septembre | 25.0 15.6 41.6 g 2 3
+Octobre | 21.4 12.3 31.0 22.5 9 5
+Novembre | 16.9 6.2 27.7 13.3 6 3
+Décembre | 14.4 4.2 23.6 10.9 13 1
+Année | 18.4 0.0 41.6 273.8 73 37
+station: Tozeur
+Janvier | 10.1 3.0 18.0 21.4 5 0
+Février | 11.1 0.5 20.0 g 1 0
+Mars | 14.3 4.0 26.0 4.5 4 3
+Avril | 18.8 8.0 34.0 40.1 5 -
+Mai | 23.5 12.5 40.0 g 1 2
+Juin | 29.6 18.0 42.0 0.0 0 5
+Juillet | 31.8 22.0 45.0 2.2 1 -
+Août | 29.9 20.0 40.0 g 1 -
+Septembre | 28.3 19.0 39.0 0.0 0 -
+Octobre | 22.9 14.6 35.0 0.0 0 -
+Novembre | 16.1 6.0 26.0 g 1 0
+Décembre | 13.3 5.5 20.0 20.3 5 0
+Année | 20.8 0.5 45.0 88.5 25 -
+station: Gafsa
+Janvier | 9.1 0.0 17.9 39.2 6 3
+Février | 9.9 -1.2 20.5 16.7 4 2
+Mars | 11.6 1.1 22.9 72.5 11 6
+Avril | 15.8 4.4 30.5 58.6 6 4
+Mai | 20.6 9.8 36.1 19.0 8 5
+Juin | 26.8 12.2 40.0 g 2 8
+Juillet | 28.5 18.0 42.2 1.0 1 5
+Août | 27.2 16.5 39.0 49.6 4 5
+Septembre | 25.8 15.7 37.2 0.0 0 7
+Octobre | 20.8 9.2 34.4 6.2 3 7
+Novembre | 14.4 3.5 24.9 0.3 4 3
+Décembre | 11.7 1.6 20.8 13.6 11 4
+Année | 18.5 -1.2 42.2 276.7 60 59
+station: Zarzis
+Janvier | 12.9 4.0 21.0 92.4 6 2
+Février | 13.2 3.0 22.0 31.1 7 1
+Mars | 14.8 4.0 26.0 46.7 8 3
+Avril | 18.9 8.0 31.0 g 2 2
+Mai | 21.5 13.0 30.0 11.2 4 4
+Juin | 25.4 15.0 33.0 0.1 1 2
+Juillet | 27.6 20.0 38.0 0.0 0 3
+Août | 27.6 19.0 36.0 0.0 0 2
+Septembre | 26.8 19.0 43.0 g 1 2
+Octobre | 23.4 16.0 32.0 77.7 5 5
+Novembre | 18.3 8.0 28.0 25.3 2 4
+Décembre | 15.6 6.0 26.0 57.6 10 4
+Année | 20.5 3.0 43.0 342.1 46 34
+station: Djerba
+Janvier | 12.2 5.0 18.0 33.5 7 3
+Février | 12.3 4.0 19.0 13.5 3 3
+Mars | 14.3 6.0 26.0 8.3 5 5
+Avril | 17.5 10.0 27.0 0.6 1 5
+Mai | 21.3 14.0 33.0 1.5 1 6
+Juin | 24.9 16.0 40.5 0.0 0 7
+Juillet | 26.6 19.0 36.6 g 1 8
+Août | 26.9 20.0 34.0 0.0 0 7
+Septembre | 26.7 18.0 36.0 0.0 0 9
+Octobre | 22.8 16.0 31.0 34.8 4 4
+Novembre | 18.8 10.0 28.0 4.6 1 5
+Décembre | 15.5 8.0 22.0 13.1 6 3
+Année | 20.0 4.0 40.5 109.9 29 65
+station: Médenine
+Janvier | 11.1 2.0 23.0 49.6 8 3
+Février | 11.5 1.0 22.0 7.8 5 2
+Mars | 13.7 5.0 30.0 70.6 7 6
+Avril | 18.4 8.0 36.0 4.5 3 4
+Mai | 23.1 15.0 37.0 8.0 2 12
+Juin | 27.3 15.0 46.0 0.0 0 5
+Juillet | 29.0 20.0 43.0 g 1 6
+Août | 27.4 19.0 37.0 g 1 4
+Septembre | 27.3 18.0 41.0 0.0 0 9
+Octobre | 22.9 16.0 38.0 67.9 7 5
+Novembre | 18.0 7.0 31.0 g 2 3
+Décembre | 14.7 5.0 25.0 22.3 2 5
+Année | 20.4 1.0 46.0 230.7 38 64
+
+@rainfall_1940_1950 view=8 page=5 year=1950
+# Relevé pluviométrique (en millimètres), années agricoles 1940-1941 à 1949-1950 et valeurs normales (1901-1940).
+img: all
+cols: y1940_41 y1941_42 y1942_43 y1943_44 y1944_45 y1945_46 y1946_47 y1947_48 y1948_49 y1949_50 norm_1901_40
+Tabarka | 1064 1302 688 - - 792 1294 787 825 980 1025
+Mateur | 456 602 - 484 464 337 473 452 537 542 -
+Béja | 620 684 - - 495 565 640 487 745 559 622
+Téboursouk | 539 425 - 307 - 437 328 366 699 539 549
+Medjez-el-Bab | 365 542 - - 605 394 271 284 547 547 405
+Souk-el-Arba | 500 578 - 372 329 565 368 346 567 497 449
+Tunis | 393 407 280 352 301 275 279 221 615 460 442
+Nabeul | 360 348 507 400 368 274 260 299 517 317 -
+Grombalia | 324 364 475 554 369 321 444 337 693 440 487
+Zaghouan | 452 434 513 324 363 304 373 422 707 511 513
+Le Kef | 601 556 344 418 411 439 411 408 837 488 525
+Maktar | - 394 - 339 313 436 309 453 717 - 501
+Thala | - 487 - - - - - 327 668 476 465
+Kasserine | 366 222 - 209 147 322 161 252 354 240 -
+Kairouan | 184 279 318 167 180 114 167 274 482 311 288
+Sousse | 229 328 - 313 283 135 173 230 424 343 319
+El Djem | 109 - - - 158 104 105 199 578 283 268
+Sfax (Port) | 149 157 - - - - 37 264 430 185 202
+Gabès | 240 195 - - 87 227 39 155 242 172 172
+Djerba | 98 119 206 159 88 454 104 229 218 174 212
+Zarzis | 201 192 - - 109 268 173 151 329 312 -
+Medenine | 130 66 - 157 138 206 129 110 185 171 137
+Tozeur | 116 31 16 173 43 86 19 57 - - 93
+Ghadamès | - - - - 68 33 g 15 - 42 -

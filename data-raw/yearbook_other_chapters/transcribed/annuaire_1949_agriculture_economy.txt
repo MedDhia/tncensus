@@ -1,0 +1,202 @@
+# Annuaire statistique de la Tunisie 1949-1950 (ark bc6p06wqmnx), Agriculture, Pêche, Energie, Transports, Impôts, Consommations.
+# Every cell read from 2.0x page images (img: all).
+# '-' = printed dash or blank cell.
+
+@oliviers_regions_1948_1949 view=33 page=55 years=1948-1949
+# Oliviers par régions (Nombre de pieds en milliers), 1948 et 1949.
+# Note: Sfax non compris Djerba (400000 pieds dont 313000 en production).
+img: all
+cols: sauvages_48 imposables_48 jeunes_48 tot_48 sauvages_49 imposables_49 jeunes_49 tot_49
+Bizerte | 183 664 296 1143 284 663 325 1272
+Tunis | 148 2956 983 4087 147 2939 1044 4130
+Le Kef | 97 196 196 489 97 196 196 489
+Sousse | 327 6911 2507 9745 329 6893 2575 9797
+Sfax | 68 4143 1622 5833 60 3994 1680 5734
+Territoires du Sud | 16 936 256 1208 16 974 231 1221
+Totaux | 839 15806 5860 22505 933 15659 6051 22643
+
+@dattiers_caidats_1948_1949 view=33 page=55 years=1948-1949
+# Dattiers par caïdats (Nombre de pieds en milliers), 1948 et 1949.
+# Note: Djerid et Nefzaoua 1949: résultats du recensement effectué en 1949.
+img: all
+cols: degla_48 communs_48 tot_48 males_48 degla_49 communs_49 tot_49 males_49
+Gafsa | 4.5 79.7 84.2 7.3 4.8 77.1 81.8 7.3
+Djerid | 274.8 745.5 1020.3 89.0 306.0 747.2 1053.2 83.2
+Nefzaoua | 64.5 561.2 625.7 99.1 88.4 561 649.5 99.1
+Aradh | - 831.2 831.2 54.9 - 826.5 826.5 54.9
+Ouerghemma | - 202.4 202.4 7.9 - 201.9 201.9 7.8
+Matmata | - 62.3 62.3 2.8 - 62.3 62.3 2.9
+Totaux | 343.8 2482.3 2826.1 261.0 399.2 2476.0 2875.2 255.2
+
+@cultures_fruitieres_regions_1949 view=34 page=56 year=1949
+# Cultures fruitières par régions: Nombre d'arbres en milliers (Année 1949).
+img: all
+cols: bizerte tunis le_kef sousse sfax terr_sud tot_1949 tot_1948
+Agrumes | 160 1734 1.5 38 29 0.4 1963 1452
+Autres arbres fruitiers | 1004 2917 248 1404 2659 1110 9342 8117
+Totaux | 1164 4651 250 1442 2688 1110 11305 9569
+
+@tracteurs_controle_1949 view=35 page=58 year=1949
+# Tracteurs agricoles (Situation au 31 Décembre 1949): Répartition par Contrôle Civil.
+img: all
+cols: chenilles roues total
+Béja | 153 175 328
+Bizerte | 193 309 502
+Gabès | 5 3 8
+Gafsa | 10 33 43
+Grombalia | 162 191 353
+Kairouan | 70 98 168
+Kasserine | 23 39 62
+Le Kef | 202 270 472
+Mahdia | 3 4 7
+Maktar | 92 88 180
+Medjez-El-Bab | 495 229 724
+Sfax | 47 205 252
+Souk-El-Arba | 186 186 372
+Sousse | 25 60 85
+Téboursouk | 3 4 7
+Tabarka | 161 114 275
+Tozeur | - 5 5
+Tunis | 698 590 1288
+Zaghouan | 279 270 549
+Territoires du Sud | - 18 18
+Non déclaré | - 1 1
+Totaux | 2807 2892 5699
+Totaux au 31 Mars 1949 | 2659 2634 5293
+
+@peche_centres_1944_1949 view=36 page=61 years=1944-1949
+# Pêche en mer (non compris éponges, thonaires, et crustacés en 1946-1949): Production par principaux centres de pêche (Quantités en tonnes, Valeurs en millions de frs).
+# Note: La Skira 1944 et 1945 compris dans Sfax.
+img: all
+cols: q44 v44 q45 v45 q46 v46 q47 v47 q48 v48 q49 v49
+Sfax | 1083 34.5 1008 34.0 1213 50.7 1606 84.4 1729 116.4 2180 170.2
+Sousse | 1000 16.4 1265 23.8 1833 43.4 2475 70.3 3332 97.6 3554 145.4
+Tunis-Goulette | 354 8.9 911 22.4 861 31.2 982 45.0 1177 61.8 957 62.7
+Mahdia | 3720 39.8 2034 24.9 2132 32.3 1626 41.7 2395 52.1 1987 45.2
+Bizerte | 287 10.2 633 16.0 781 33.4 672 30.0 820 50.1 507 36.4
+Houmt-Souk | 215 12.8 212 16.5 173 11.0 193 16.3 248 20.0 231 28.4
+Gabès | 249 5.7 175 5.4 96 3.7 141 6.4 270 23.3 173 19.3
+La Chebba | 192 6.2 153 4.8 211 9.5 242 14.1 277 18.3 242 18.6
+La Galite | 25 1.4 47 3.0 52 4.3 87 8.2 59 8.7 67 12.4
+Kélibia | 137 2.1 378 7.6 472 7.4 323 8.5 434 12.6 355 11.9
+La Skira | - - 63 2.1 64 2.7 17 1.3 164 9.1 91 10.8
+Zarzis | 48 1.4 111 2.6 66 2.1 91 4.1 131 9.2 92 7.8
+Adjim | 81 1.9 66 2.1 89 2.6 79 2.7 99 4.1 129 7.4
+Hammamet | 288 5.3 152 3.9 178 5.6 233 13.5 159 11.7 83 4.8
+Tabarka | 155 2.4 156 3.1 128 3.9 60 4.5 57 3.5 43 3.7
+Autres centres | 319 10.1 186 6.9 249 12.3 358 34.4 171 12.4 122 11.2
+Totaux | 8153 159.1 7550 179.1 8598 256.1 9185 385.4 11522 510.9 10793 596.2
+
+@electricite_centrales_1949 view=41 page=70 year=1949
+# Energie: Production et distribution d'électricité par centrales et sociétés distributrices (Année 1949).
+img: all
+cols: puiss_kw prod_mkwh recu_mkwh km_ht km_bt ab_ecl ab_aut ab_ht ht_trac ht_aut ht_sp bt_lum bt_for bt_ecl bt_sp tot_mkwh
+C. La Goulette | 37800 108632 - 1097.0 816.3 22324 3511 389 11998 19964 4833 6251 3644 202.5 289.7 47188
+C+SD Ferryville | 305 4 276 8.0 15.0 1975 47 2 - - 29 125 25 14.8 10.0 203
+SD Bizerte | - - 2884 51.2 65.2 5878 137 17 - 475 381 1001 169 58.7 323.4 2537
+C+SD Béja | 156 69 472 47.9 11.2 1250 79 - - - - 255 125 8.9 17.1 406
+C+SD Souk-el-Arba | 568 354 1748 233.0 27.1 2143 141 29 - 822 - 366 208 27.8 145.7 1570
+C U.E.T. Sousse | 4784 6675 - 246.5 173.0 6496 551 6 - 401 - 616 755 50.7 41.6 1864
+SD S.D.E.S. Sousse | - - 2910 16.0 42.0 4986 336 12 - 852 47 1034 343 44.6 126.6 2448
+SD S.D.E.S. Kairouan | - - 986 2.3 19.5 2356 74 4 - 192 14 318 77 20.8 25.3 646
+C Sfax | 6464 9418 - 50.1 62.8 10254 844 20 - 4097 134 2280 1625 121.1 80.7 8338
+C Gabès | 376 564 - 3.5 17.0 1804 104 - - - - 238 112 21.7 92.0 464
+C Gafsa | 392 478 - 11.8 13.8 1222 45 2 - - 24 168 141 19.3 26.7 379
+SD C.G.E.T. | - - 33449 99.8 232.3 50015 3368 99 - 23120 2374 16990 3433 717.6 1093.4 41638
+SD C.G.E.T. (Dj-Djeloud) | - - 10565 - - - - - - - - - - - - -
+Totaux | 50845 126194 53290 1868 1495 110703 9235 580 11998 49923 7755 29659 10657 1308 2188 107481
+Totaux 1948 | 49172 119663 47491 1804 1390 105441 8562 528 12179 47460 8322 28876 9602 1073 2105 101617
+Totaux 1947 | 34512 106370 40865 1501 1230 99079 7913 508 11226 41844 7085 18211 7929 858 1933 89085
+Totaux 1946 | 32449 92759 33605 1496 1202 93544 6201 473 10414 34489 8004 15754 7718 597 1323 78299
+Totaux 1938 | 42673 66963 - 1471 1024 71727 3805 402 8784 17282 7882 12972 5498 2006 1094 55518
+
+@vehicules_automobiles_controle_1949 view=42 page=73 year=1949
+# Nombre de véhicules automobiles déclarés au 31 décembre 1949 par Contrôle Civil.
+img: all
+cols: tourisme motos autocars camions remorques comm autres
+Béja | 251 26 4 117 13 8 14
+Bizerte | 1096 432 13 543 48 24 26
+Djerba | 67 18 19 16 - - -
+Gabès | 112 46 5 107 10 2 9
+Gafsa | 99 45 6 49 7 5 2
+Grombalia | 656 179 21 492 19 22 19
+Kairouan | 234 16 8 114 13 10 -
+Kasserine | 87 23 11 48 14 2 6
+Le Kef | 406 73 6 174 7 8 4
+Mahdia | 83 9 20 111 3 2 1
+Maktar | 141 10 - 47 8 5 -
+Medjez El Bab | 458 43 3 221 18 12 7
+Sfax | 814 318 80 566 88 22 54
+Souk El Arba | 245 43 - 168 10 12 2
+Sousse | 676 160 76 427 68 6 13
+Tabarka | 78 36 - 75 7 2 2
+Téboursouk | 170 28 - 86 2 6 3
+Tozeur | 31 16 8 19 3 1 -
+Tunis | 7105 2144 143 3565 563 167 190
+Zaghouan | 388 75 2 179 5 13 6
+Territoires du Sud | 79 23 13 79 3 3 3
+Totaux au 31-12-1949 | 13276 3763 438 7203 909 332 361
+Situation au 31-12-1950 | 16830 4241 523 8507 960 561 480
+Situation au 31-3-1949 | 11062 3323 413 6465 799 255 290
+Situation au 31-3-1948 | 8157 2552 368 5599 690 219 193
+
+@droit_patente_caidats_1947_1949 view=67 page=123 years=1947-1949
+# Revenus soumis à l'impôt - Droit de Patente par Caïdat (Années d'imposition 1947, 1948, 1949; bénéfice moyen en milliers de frs).
+# Note: En 1949, Sfax et La Skira sont réunis (4276 patentables, 372848 milliers de frs).
+img: all
+cols: pat47 ben47 pat48 ben48 pat49 ben49
+Béja | 785 28164 927 50474 772 47415
+Bizerte | 2117 111686 2126 132183 1982 268384
+Mateur | 684 17800 749 34320 566 28462
+Aïn-Draham | 282 11370 259 20555 298 38749
+S.-el-Arba et S.-el-Khemis | 790 15987 964 22217 866 25938
+Tunis et sa banlieue | 16950 1831215 18546 3117839 19674 5739862
+Zaghouan | 350 7186 408 10970 382 10243
+Cap Bon | 2161 50988 2310 49589 2227 53422
+Medjez-el-Bab | 374 7123 349 12802 398 14662
+Téboursouk | 303 10269 378 14095 306 10021
+Le Kef | 770 45351 1285 106737 917 460476
+Tadjerouine | 208 3950 232 4759 314 6783
+Ouled-Ayar | 217 2552 257 3460 390 7266
+Ouled-Aoun | 220 4687 239 7263 173 6250
+Souassi | 68 1133 67 1322 62 1108
+Mahdia | 630 15486 642 17865 545 26296
+Monastir | 587 9680 751 13458 635 11207
+Sousse | 1607 109207 1778 153901 1864 256587
+Kairouan | 548 12834 656 15148 886 22214
+Zlass | 97 2097 122 2964 224 6348
+Thala | 282 7029 338 9217 244 6486
+Kasserine | 149 2054 147 3149 184 3383
+Sfax | 2862 117061 3816 169307 4276 372848
+La Skira | 21 249 18 237 - -
+Debeniana | 156 1544 142 1572 244 2507
+Gafsa | 1034 14844 942 16019 1029 23695
+Djerid | 699 12249 737 12363 492 8627
+Djerba | 675 12054 558 11699 699 14211
+L'Arad | 826 18282 842 21526 1109 41874
+Hammama | 198 3670 215 4120 197 4132
+Nefzaoua | 471 5913 509 14653 452 6842
+Ouerghemma | 1270 23634 1061 21682 622 27380
+Totaux | 38391 2517348 42370 4077465 43029 7553678
+
+@abattages_centres_1949 view=70 page=129 year=1949
+# Consommation de viande: Abattages effectués en 1949 dans les principaux centres (Nombre d'animaux et Poids en tonnes).
+img: all
+cols: n_bov n_ov n_cap n_porc n_eq n_cam t_bov t_ov t_cap t_porc t_eq t_cam t_tot
+Tunis | 27100 135697 27786 18657 3149 136 2624.2 1637.9 232.7 1451.1 314.4 27.3 6287.6
+Bizerte | 2050 11333 4067 3127 517 304 165.9 95.5 27.4 254.2 10.4 42.5 596.0
+Goulette et Sidi-B.Saïd | 2817 4157 33 1234 2789 - 240.1 57.0 0.4 108.7 28.9 - 435.1
+Sfax | 1465 9737 6136 405 - 49 117.2 112.9 55.3 28.4 - 4.9 318.7
+Sousse | 2548 11245 4109 737 74 33 188.3 115.9 34.6 44.4 6.0 4.5 393.7
+Ferryville | 1158 10134 1247 2092 230 - 104.2 111.5 11.1 167.8 23.0 - 417.6
+Kairouan | 292 3521 2382 - - 65 30.2 38.2 23.8 - - 12.3 104.5
+Grombalia | 633 2496 1696 76 - 9 63.3 29.9 15.3 5.7 - 0.9 115.1
+Béja | 527 10472 5013 202 - 3 55.7 115.2 46.8 15.3 - 0.4 233.4
+Souk-el-Arba | 445 4240 4377 97 - - 36.1 45.7 43.7 5.3 - - 130.8
+Nabeul | 1016 3431 1088 - - 12 70.9 37.2 8.8 - - 1.2 118.1
+Mateur | 282 4690 3435 599 - 1 28.2 51.6 32.5 47.9 - 0.1 160.3
+Medjez-el-Bab | 190 5100 3870 138 - - 19.3 68.6 44.1 10.4 - - 142.4
+Gafsa | 146 5333 4465 75 - 38 13.8 58.7 40.1 5.6 - 4.0 122.2
+Souk-el-Khemis | 374 5210 2438 8 - - 26.1 63.5 20.6 0.4 - - 110.6
+Téboursouk | 50 3160 3060 20 - - 4.6 40.0 34.8 1.8 - - 81.2
+Testour | 44 2420 2300 - - - 4.9 34.9 25.9 - - - 65.7

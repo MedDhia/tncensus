@@ -1,0 +1,141 @@
+# Annuaire statistique de la Tunisie 1949-1950 (ark bc6p06wqmnx), Instruction et Assistance et Santé Publiques.
+# Every cell read from 2.0x page images (img: all).
+# '-' = printed dash or blank cell.
+
+@secondary_schools_1949 view=15 page=19 year=1949
+# Liste et effectifs scolaires des établissements d'enseignement secondaire (Année 1949).
+img: all
+cols: total internes
+Lycée de Garçons à Tunis | 2432 126
+Lycée de Filles à Tunis | 1570 34
+Collège de Garçons Musulmans à Tunis | 2206 255
+Collège de Filles Musulmanes à Tunis | 1010 -
+Collège Alaoui (Garçons) à Tunis | 887 117
+Collège Louise-René Millet (Filles) à Tunis | 564 -
+Collège de Filles à Radès (Banlieue de Tunis) | 669 98
+Annexe du Lycée de Garçons de Tunis à Carthage | 459 -
+Collège Mixte à Bizerte | 1053 98
+Collège de Garçons à Sousse | 1064 152
+Collège de Garçons à Sfax | 950 -
+Collège de Filles à Sousse | 412 20
+Collège de Filles à Sfax | 583 30
+Collège Mixte au Kef | 87 38
+Annexe du Collège de Bizerte à Ferryville | 852 -
+
+@doctors_pharmacists_by_city_1949 view=19 page=27 year=1949
+# Médecins et Pharmaciens, par ville, en 1949.
+img: all
+cols: medecins pharmaciens
+Tunis-Ville | 272 69
+Tunis-Banlieue | 30 18
+Sousse | 31 8
+Sfax | 26 8
+Bizerte | 14 6
+Ferryville | 6 2
+Kairouan | 6 2
+Le Kef | 6 2
+Béja | 5 2
+Gabès | 5 3
+Gafsa | 4 1
+Autres localités | 85 17
+Totaux | 490 138
+
+@hospitals_general_1949 view=22 page=33 year=1949
+# Etablissements hospitaliers: Renseignements généraux (Année 1949).
+img: all
+cols: lits malades journees_k eff_moy duree_moy taux_occ consultations_k
+Hôpitaux de Tunis : Hôpital Charles Nicolle | 859 9131 233 638 26 74 70
+Hôpitaux de Tunis : Hôpital Sadiki | 415 8539 129 353 15 85 121
+Hôpitaux de Tunis : Hôpital de la Libération | 334 6926 104 285 15 85 29
+Hôpitaux de Tunis : Hôpital Ernest Conseil | 397 4648 130 356 28 90 -
+Hôpitaux de Tunis : Totaux | 2005 29244 596 1632 20 82 -
+Hôpitaux Régionaux : Sousse | 388 4973 81 222 16 57 27
+Hôpitaux Régionaux : Sfax | 280 4347 84 230 19 82 17
+Hôpitaux Régionaux : Totaux | 668 9320 165 452 18 68 44
+Infirmeries-Dispensaires | 927 14226 209 572 15 62 -
+Ensemble | 3600 52790 970 2656 18 74 -
+Hôpital pour les maladies mentales de La Manouba | 350 738 145 400 196 100 -
+
+@hospitals_movements_1949 view=23 page=34 year=1949
+# Etablissements hospitaliers - Hôpitaux et hôpitaux régionaux: Mouvements des hospitalisés (Année 1949).
+img: all
+cols: rep_entrees deces guerison sorties_tot restant journees_k
+Hôpital Charles Nicolle : Hommes | 4052 393 3405 3798 254 103.2
+Hôpital Charles Nicolle : Femmes | 3227 183 2759 2942 285 93.1
+Hôpital Charles Nicolle : Enfants | 1852 184 1582 1766 86 36.4
+Hôpital Charles Nicolle : Total | 9131 760 7746 8506 625 233
+Hôpital Sadiki : Hommes | 3147 227 2774 3001 146 54.1
+Hôpital Sadiki : Femmes | 3295 155 2973 3128 167 53.1
+Hôpital Sadiki : Clinique (H+F) | 104 15 81 96 8 0.9
+Hôpital Sadiki : Enfants | 1993 267 1663 1930 63 20.6
+Hôpital Sadiki : Total | 8539 664 7491 8155 384 129
+Hôpital de la Libération : Hommes | 1844 78 1669 1747 97 -
+Hôpital de la Libération : Femmes | 2873 38 2737 2775 98 -
+Hôpital de la Libération : Enfants | 2209 131 2000 2131 78 -
+Hôpital de la Libération : Total | 6926 247 6406 6653 273 104
+Hôpital Ernest Conseil : Hommes | 2955 205 2492 2697 258 90.9
+Hôpital Ernest Conseil : Femmes | 838 107 674 781 57 20.3
+Hôpital Ernest Conseil : Enfants | 855 79 757 836 19 18.4
+Hôpital Ernest Conseil : Total | 4648 391 3923 4314 334 130
+Hôp. Rég. de Sousse : Européens Hommes | 141 12 121 133 8 -
+Hôp. Rég. de Sousse : Européens Femmes | 178 4 165 169 9 6.4
+Hôp. Rég. de Sousse : Européens Enfants | 120 5 112 117 3 -
+Hôp. Rég. de Sousse : Tunisiens Hommes | 1379 105 1186 1291 88 -
+Hôp. Rég. de Sousse : Tunisiens Femmes | 1559 63 1438 1501 58 62.1
+Hôp. Rég. de Sousse : Tunisiens Enfants | 928 69 819 888 40 -
+Hôp. Rég. de Sousse : Total | 4305 258 3841 4099 206 68
+Hôp. Rég. de Sfax : Militaires | 668 3 635 638 30 12.6
+Hôp. Rég. de Sfax : Européens Hommes | 592 9 565 574 18 14.5
+Hôp. Rég. de Sfax : Européens Femmes | 173 8 160 168 5 1.6
+Hôp. Rég. de Sfax : Européens Enfants | 46 5 41 46 - 0.3
+Hôp. Rég. de Sfax : Tunisiens Hommes | 1393 116 1206 1322 71 25.6
+Hôp. Rég. de Sfax : Tunisiens Femmes | 1234 39 1158 1197 37 16.1
+Hôp. Rég. de Sfax : Tunisiens Enfants | 909 59 804 863 46 26.1
+Hôp. Rég. de Sfax : Total | 4347 236 3934 4170 177 84
+Récapitulation : Hôpitaux de Tunis | 29244 2062 25566 27628 1616 596
+Récapitulation : Hôpitaux Régionaux | 9320 497 8410 8907 413 165
+Récapitulation : Ensemble | 38564 2559 33976 36535 2029 761
+Récapitulation : Totaux en 1948 | 36860 2238 32646 34884 1976 710
+
+@infirmeries_dispensaires_1949 view=24 page=37 year=1949
+# Infirmeries-Dispensaires de l'Intérieur: Mouvement des Malades (Année 1949).
+img: all
+cols: lits pres_jan admis traites deces guer_autres sorties_tot rest_dec journees consultations
+Béja | 100 63 1879 1942 88 1757 1845 97 28759 24525
+Ben Gardane | - - 3 3 - 3 3 - - 5542
+Bizerte | 50 29 677 706 21 668 689 17 10058 6873
+Djerba | 15 3 272 275 13 251 264 11 3577 6450
+Enfidaville | 10 - - - - - - - - -
+Ferryville | 14 6 118 124 9 109 118 6 2140 23180
+Gabès | 41 32 743 775 16 737 753 22 9829 5421
+Gafsa | 16 17 233 250 25 207 232 18 5920 15444
+Grombalia | 4 3 110 113 5 105 110 3 793 2484
+Kairouan | 50 34 710 744 39 667 706 38 15573 12954
+Kebili | 11 2 105 107 - 106 106 1 661 41237
+Mahdia | 50 37 800 837 25 762 787 50 13732 3887?
+Maktar | 10 3 82 85 4 81 85 - 1018 -
+Mateur | 36 12 341 353 - 304 336 17 4820 7030
+Matmata | - - - - - - - - - 6600
+Medenine | 25 10 182 192 5 170 175 17 4401 2153
+Medjez El Bab | 6 3 88 91 5 81 86 5 1192 17290
+Menzel Temime | 12 - 119 119 3 115 118 1 1650 8519
+Monastir | 80 65 1386 1451 34 1352 1386 65 16388 39168
+Nabeul | 20 6 161 167 12 153 165 2 2350 28561
+Sidi Bou Zid | 12 - - - - - - - - 3940
+Souk El Arba | 55 38 1187 1225 37 1156 1193 32 17665 68306
+Souk El Khemis | 95 59 1845 1904 54 1795 1849 55 23483 7976
+Tabarka | 4 - - - - - - - - 6901
+Tatahouine | 18 - 43 43 - 36? 43 - 297 2563
+Tébourba | 4 2 17 19 1 16 17 2 98 12532
+Téboursouk | 21 13 358 371 15 335 350 21 3224 190?
+Thala | 9 4 33 37 3 34 37 - 525 6167
+Tozeur | 23 18 559 577 31 524 555 22 6493 8211
+Zaghouan | 10 2 80 82 8 70 78 4 713 6070
+Zarzis | - - - - - - - - - 2016
+Le Kef | 106 88 1418 1506 113 1297 1410 96 31750 9500
+Bou Arada | 4 - 57 57 3 52 55 2 649 7326
+Ras El Djebel | - - - - - - - - - 1600
+Ghardimaou | 4 - 71 71 1 66 67 4 751 4726
+Pichon | - - - - - - - - - 4419
+Tadjerouine | 4 - - - - - - - - 2405
+Totaux | 927 549 13677 14226 609 13009 13618 608 208509 -

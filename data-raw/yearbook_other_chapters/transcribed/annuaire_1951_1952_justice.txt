@@ -1,0 +1,259 @@
+# Annuaire statistique de la Tunisie 1951-1952 (ark bc6p06wqmrz), Justice et Propriété Immobilière (pp. 37-44, views 25-29).
+# Every cell read from 1.7x page images (img: all).
+# '-' = printed dash or blank cell.
+
+@justice_fr_tpi_1950_1951 view=25 page=37 years=1950-1951
+# Travaux des Tribunaux de Première Instance (Nombre d'affaires jugées, Années 1950 et 1951).
+img: all
+cols: crim_50 corr_50 civ_50 comm_50 crim_51 corr_51 civ_51 comm_51
+Tunis | 39 3799 1906 1107 32 3654 2016 1629
+Bizerte | 6 572 557 92 9 705 737 100
+Sousse | 1 504 305 188 7 496 303 204
+Sfax | 1 543 393 170 3 576 500 264
+Totaux | 47 5418 3161 1557 51 5431 3556 2197
+
+@justice_fr_paix_1950_1951 view=25 page=37 years=1950-1951
+# Travaux des Justices de Paix (Nombre d'affaires jugées - simple police, Années 1950 et 1951).
+img: all
+cols: tunis sousse sfax bizerte total
+1950 | 12553 437 392 1087 14469
+1951 | 9371 452 466 1027 11316
+
+@justice_fr_criminelles_1950_1951 view=26 page=38 years=1950-1951
+# Justice Française - Affaires Criminelles (Années 1950 et 1951).
+img: all
+cols: pers_aff pers_prev pers_cond publ_aff publ_prev publ_cond prop_aff prop_prev prop_cond tot_aff tot_prev tot_cond
+1950 : Tunis | 28 34 24 11 27 18 - - - 39 61 42
+1950 : Bizerte | 2 2 1 2 2 2 2 3 1 6 7 4
+1950 : Sousse | 1 8 7 - - - - - - 1 8 7
+1950 : Sfax | - - - 1 1 1 - - - 1 1 1
+1950 : Totaux | 31 44 32 14 30 21 2 3 1 47 77 54
+1951 : Tunis | 24 31 19 8 13 3 - - - 32 44 22
+1951 : Bizerte | 6 9 9 2 2 2 1 1 1 9 12 12
+1951 : Sousse | 7 15 14 - - - - - - 7 15 14
+1951 : Sfax | 3 3 1 - - - - - - 3 3 1
+1951 : Totaux | 40 58 43 10 15 5 1 1 1 51 74 49
+
+@justice_fr_correctionnelles_1950_1951 view=26 page=38 years=1950-1951
+# Justice Française - Affaires Correctionnelles (Années 1950 et 1951).
+img: all
+cols: com_aff com_prev com_cond spec_aff spec_prev spec_cond prev_h_maj prev_h_min prev_f_maj prev_f_min cond_h_maj cond_h_min cond_f_maj cond_f_min
+1950 : Tunis | 3665 4572 3641 134 134 107 3992 221 315 44 3306 143 162 30
+1950 : Bizerte | 533 800 630 39 43 39 629 148 60 6 490 125 48 6
+1950 : Sousse | 488 628 519 16 17 10 508 98 29 10 465 37 24 3
+1950 : Sfax | 372 533 439 171 242 212 592 136 37 10 510 105 31 5
+1950 : Totaux | 5058 6533 5229 360 436 368 5721 603 441 70 4771 410 265 44
+1951 : Tunis | 3541 5225 3995 113 113 78 4038 796 336 55 3449 249 251 46
+1951 : Bizerte | 696 1034 859 9 10 9 855 127 58 4 717 99 48 4
+1951 : Sousse | 463 791 675 33 112 97 682 181 38 2 596 141 33 2
+1951 : Sfax | 436 708 608 140 202 178 713 165 28 4 615 146 21 4
+1951 : Totaux | 5136 7758 6137 295 437 362 6288 1269 460 65 5377 635 353 56
+
+@justice_tn_ouzara_civils_1950_1951 view=26 page=39 years=1950-1951
+# Justice Tunisienne - Tribunaux d'Appel de l'Ouzara, 1° Chambre des Appels Civils (Années 1950 et 1951).
+img: all
+cols: ent_50 conf_50 refp_50 reft_50 ray_50 sort_50 ent_51 conf_51 refp_51 reft_51 sort_51
+Tunis (Driba) | 523 356 11 101 3 471 579 420 21 77 518
+Sousse | 371 148 2 27 - 177 511 170 7 40 217
+Kairouan | 99 70 0 15 - 85 97 57 3 19 79
+Le Kef | 209 78 1 26 - 105 225 81 14 22 117
+Sfax | 210 153 2 35 - 190 181 131 4 33 168
+Gafsa | 60 48 1 12 - 61 78 60 2 7 69
+Gabès | 100 106 0 17 - 123 128 65 3 16 84
+Béja | 125 83 3 16 - 102 168 83 3 15 101
+Totaux | 1697 1042 20 249 3 1314 1967 1067 57 229 1353
+
+@justice_tn_ouzara_correctionnels_1950_1951 view=26 page=39 years=1950-1951
+# Justice Tunisienne - Tribunaux d'Appel de l'Ouzara, 2° Chambre des Appels Correctionnels (Années 1950 et 1951).
+img: all
+cols: entrees cond_conf cond_dim cond_aug cond_inf acq_conf acq_inf tot_reglees
+1950 : Tunis (Driba) | 424 389 69 26 30 23 19 556
+1950 : Sousse | 307 140 33 16 14 14 10 227
+1950 : Kairouan | 223 132 20 15 7 6 5 185
+1950 : Le Kef | 208 74 14 11 9 3 3 114
+1950 : Sfax | 147 141 31 8 10 2 3 195
+1950 : Gafsa | 114 93 12 6 6 3 1 121
+1950 : Gabès | 124 126 12 6 7 3 3 157
+1950 : Béja | 113 94 8 7 4 3 1 117
+1950 : Totaux | 1660 1189 199 95 87 57 45 1672
+1951 : Tunis (Driba) | 637 401 69 29 30 20 18 567
+1951 : Sousse | 273 138 33 16 16 12 8 223
+1951 : Kairouan | 230 124 20 14 9 5 3 175
+1951 : Le Kef | 168 76 14 10 4 4 2 110
+1951 : Sfax | 158 113 27 8 8 3 2 161
+1951 : Gafsa | 127 69 15 8 6 3 2 103
+1951 : Gabès | 142 95 12 6 5 1 2 121
+1951 : Béja | 175 85 11 7 4 2 - 109
+1951 : Totaux | 1910 1101 201 98 82 50 37 1569
+1952 : Totaux | 2457 1184 208 84 64 45 35 1620
+
+@justice_tn_regionaux_parquets_1950_1951 view=27 page=40 years=1950-1951
+# Justice Tunisienne - Tribunaux régionaux: Travaux des Parquets (Années 1950 et 1951).
+img: all
+cols: entrees classees cit_dir simp_pol instruc dess_fr dess_tn tot_sorties
+1950 : Tunis (Driba) | 72277 14527 8354 45173 893 62 2241 71250
+1950 : Sousse | 15746 5825 4284 5858 183 67 477 16694
+1950 : Kairouan | 7692 3147 1751 2030 94 13 460 7495
+1950 : Le Kef | 6059 2180 1783 1621 125 55 322 6086
+1950 : Sfax | 16002 4864 1159 8742 215 44 993 16017
+1950 : Gafsa | 3923 1501 1000 899 76 13 399 3888
+1950 : Gabès | 4222 1645 800 1413 87 18 221 4184
+1950 : Béja | 5766 2316 1184 864 121 - 1332 5817
+1950 : Totaux | 131687 36005 20315 66600 1794 272 6445 131431
+1951 : Tunis (Driba) | 68210 19532 8412 36927 893 80 1976 67820
+1951 : Sousse | 19408 7791 4356 7287 231 73 623 20361
+1951 : Kairouan | 9260 3635 1724 2784 97 27 748 9015
+1951 : Le Kef | 5632 1735 2024 1454 139 45 235 5632
+1951 : Sfax | 17935 4724 887 11728 199 22 377 17937
+1951 : Gafsa | 5068 2014 1163 1034 76 8 724 5019
+1951 : Gabès | 7008 3120 1441 1851 112 17 323 6864
+1951 : Béja | 5943 2350 1240 432 146 1 1774 5943
+1951 : Totaux | 138464 44901 21247 63497 1893 273 6780 138591
+1952 : Totaux | 117580 46074 21518 43179 1708 432 5528 118439
+
+@justice_tn_regionaux_instruction_1950_1951 view=27 page=41 years=1950-1951
+# Justice Tunisienne - Tribunaux régionaux: Travaux des Chambres d'Instruction (Années 1950 et 1951).
+img: all
+cols: ent_crimes ent_delits ent_tot nl_crimes nl_delits dess_fr dess_tn renv_sp renv_crime renv_corr renv_acc tot_sorties
+1950 : Tunis (Driba) | 290 549 839 132 265 10 30 1 82 402 60 982
+1950 : Sousse | 138 45 183 80 18 1 - 1 66 51 48 265
+1950 : Kairouan | 55 39 94 24 5 - - 2 19 14 14 78
+1950 : Le Kef | 66 59 125 30 20 4 1 1 15 46 19 136
+1950 : Sfax | 80 135 215 38 63 - 1 2 19 65 12 200
+1950 : Gafsa | 39 36 75 11 10 - - 1 9 24 6 61
+1950 : Gabès | 50 37 87 17 10 - 2 2 24 22 8 85
+1950 : Béja | 52 65 117 48 40 5 3 2 3 65 7 173
+1950 : Totaux | 770 965 1735 380 431 20 37 12 237 689 174 1980
+1951 : Tunis (Driba) | 292 647 939 130 243 7 13 5 90 336 48 872
+1951 : Sousse | 165 66 231 55 16 - 16 - 44 34 35 200
+1951 : Kairouan | 42 55 97 18 15 1 5 - 20 40 13 112
+1951 : Le Kef | 62 77 139 30 27 - 2 2 15 53 18 147
+1951 : Sfax | 69 130 199 28 37 - 11 2 21 43 7 149
+1951 : Gafsa | 45 31 76 21 8 - - 4 8 29 12 82
+1951 : Gabès | 72 41 113 19 11 1 2 - 33 27 10 103
+1951 : Béja | 71 75 146 40 25 2 8 - - 54 12 141
+1951 : Totaux | 818 1122 1940 341 382 11 57 13 231 616 155 1806
+1952 : Totaux | 844 868 1712 398 318 26 41 60 265 537 168 1813
+
+@justice_tn_regionaux_mouvement_1950_1951 view=27 page=41 years=1950-1951
+# Justice Tunisienne - Tribunaux régionaux: Mouvement des Affaires (Années 1950 et 1951).
+img: all
+cols: civ_ent civ_jug corr_ent corr_cond corr_acq corr_tot
+1950 : Tunis (Driba) | 2085 1655 7947 6708 1141 7849
+1950 : Sousse | 1342 1670 3006 3245 644 3889
+1950 : Kairouan | 727 602 1784 1471 308 1779
+1950 : Le Kef | 897 728 1706 1958 129 2087
+1950 : Sfax | 883 953 1267 1041 226 1267
+1950 : Gafsa | 403 401 1030 807 105 912
+1950 : Gabès | 1015 1077 847 709 118 827
+1950 : Béja | 616 617 1282 1417 1247 2664
+1950 : Totaux | 7968 7703 18905 17356 3918 21274
+1951 : Tunis (Driba) | 1837 1654 7206 6762 1044 7806
+1951 : Sousse | 1318 1349 3936 3420 230 3650
+1951 : Kairouan | 572 599 1785 1493 324 1817
+1951 : Le Kef | 894 931 2377 1718 467 2185
+1951 : Sfax | 686 863 993 765 212 977
+1951 : Gafsa | 415 433 1199 1187 150 1337
+1951 : Gabès | 1082 1064 1425 1089 217 1306
+1951 : Béja | 572 644 1457 1205 150 1355
+1951 : Totaux | 7376 7537 20378 17639 2794 20433
+1952 : Totaux | 6955 7328 21073 17032 2072 19104
+
+@justice_tn_presidents_1950_1951 view=28 page=42 years=1950-1951
+# Justice Tunisienne - Juridictions des Présidents des Tribunaux régionaux (compétence restreinte, Années 1950 et 1951).
+img: all
+cols: civ_ent_50 civ_jug_50 ref_50 sp_ent_50 sp_jug_50 civ_ent_51 civ_jug_51 ref_51 sp_ent_51 sp_jug_51
+Tunis (Driba) | 1152 1185 5030 36527 30495 1479 1020 2364 29921 29042
+Sousse | 879 836 677 2449 3686 943 934 773 3442 2987
+Kairouan | 8 11 314 1116 1116 25 14 227 1623 1510
+Le Kef | 315 305 323 486 415 452 445 301 543 542
+Sfax | 815 794 - 8742 8820 767 755 - 11728 11714
+Gafsa | 183 200 191 665 559 169 158 133 809 898
+Gabès | 153 154 60 766 800 156 171 72 765 752
+Béja | 333 356 - 595 582 320 269 - 411 420
+Totaux | 3838 3841 6595 51346 46473 4311 3766 3870 49242 47865
+
+@tribunal_mixte_travaux_1950_1951 view=28 page=43 years=1950-1951
+# Propriété Immobilière - Tribunal Mixte: Travaux du Tribunal (Années 1950 et 1951).
+img: all
+cols: req_dep imm rejet rad tot_jug mes_prep audiences enquetes
+1950 : Tunis | 433 383 29 4 416 316 198 146
+1950 : Sousse | 128 63 8 8 79 75 19 46
+1950 : Sfax | 58 42 3 132 177 39 12 12
+1950 : Totaux | 619 488 40 144 672 430 229 204
+1951 : Tunis | 402 261 35 9 305 417 186 196
+1951 : Sousse | 134 88 10 4 102 72 16 49
+1951 : Sfax | 101 55 9 45 109 66 10 21
+1951 : Souk-el-Arba | 77 22 14 - 36 53 22 24
+1951 : Totaux | 714 426 68 58 552 608 234 290
+
+@tribunal_mixte_cours_1950_1951 view=28 page=43 years=1950-1951
+# Situation des Affaires d'immatriculation en cours au 31 décembre 1950 et 1951.
+img: all
+cols: suspens instruc audience tot_req p1920_24 p1925_29 p1930_34 p1935_39 p1940_44 p1945_49 y1950 y1951
+1950 : Tunis | 956 606 210 1772 2 26 21 41 235 1073 374 -
+1950 : Sousse | 997 14 15 1026 - 11 15 14 484 261 128 -
+1950 : Sfax | 429 42 6 477 - - 1 23 182 213 58 -
+1950 : Totaux | 2382 662 231 3275 2 37 37 191 901 1547 560 -
+1951 : Tunis | 1391 267 233 1891 2 21 20 33 208 845 360 402
+1951 : Sousse | 889 111 31 1031 - 5 14 112 446 201 119 134
+1951 : Sfax | 429 51 12 492 - 5 1 26 143 160 56 101
+1951 : Souk-el-Arba | 67 207 12 286 - 3 13 3 31 114 45 77
+1951 : Totaux | 2776 636 288 3700 2 34 48 174 828 1320 580 714
+
+@tribunal_mixte_etat_immeubles_1950_1951 view=28 page=43 years=1950-1951
+# Etat juridique, charge et situation des immeubles (Années 1950 et 1951).
+img: all
+cols: urb_melk_50 urb_enz_50 urb_hab_50 rur_melk_50 rur_enz_50 rur_hab_50 urb_melk_51 urb_enz_51 urb_hab_51 rur_melk_51 rur_enz_51 rur_hab_51
+Immatriculation : Tunis | 61 11 1 189 9 112 86 25 7 116 7 20
+Immatriculation : Sousse | 26 2 1 32 - 2 38 5 - 42 1 2
+Immatriculation : Sfax | 7 1 - 30 2 2 29 - - 26 - -
+Immatriculation : Souk-el-Arba | - - - - - - 8 1 1 9 1 2
+Rejet : Tunis | 6 1 - 12 - 10 6 1 1 25 - 2
+Rejet : Sousse | 2 1 - 6 - - 3 - - 7 - -
+Rejet : Sfax | - - - 3 - - 2 - 1 6 - -
+Rejet : Souk-el-Arba | - - - - - - 3 - 4 6 - 1
+Radiation : Tunis | 2 - - 2 - - 4 - - 3 - 2
+Radiation : Sousse | - - - 8 - - - - - - 4 -
+Radiation : Sfax | - - - 132 - - 4 - - 41 - -
+Totaux | 104 15 2 414 11 126 183 32 14 281 13 29
+
+@tribunal_mixte_superficie_1950_1951 view=29 page=44 years=1950-1951
+# Tribunal Mixte: Superficie des immeubles (Années 1950 et 1951; Urbains en ares, Ruraux en ha).
+img: all
+cols: imm_tunis imm_sousse imm_sfax imm_sea ref_tunis ref_sousse ref_sfax ref_sea tot
+1950 : Immeubles Urbains (ares) : Melk | 4309 334 51 - 88 8 - - 4790
+1950 : Immeubles Urbains (ares) : Enzel | 90 4 2 - - - - - 96
+1950 : Immeubles Urbains (ares) : Habous | 30 11 - - - - - - 41
+1950 : Immeubles Urbains (ares) : Totaux | 4429 349 53 - 88 8 - - 4927
+1950 : Immeubles Ruraux (ha) : Melk | 9324 47130 209 - 1005 122 1088 - 58878
+1950 : Immeubles Ruraux (ha) : Enzel | 0.2 - 1.8 - - - - - 2
+1950 : Immeubles Ruraux (ha) : Habous | 4180 1319 2194 - - 8768 - - 16461
+1950 : Immeubles Ruraux (ha) : Totaux | 13504 48449 2405 - 1005 8890 1088 - 75341
+1950 : Totaux généraux (ha) | 13549 48453 2405 - 1006 8890 1088 - 75390
+1951 : Immeubles Urbains (ares) : Melk | 1027 410 8067 60 1785 - 1459 144 12952
+1951 : Immeubles Urbains (ares) : Enzel | 89 11 - 11 - - - - 111
+1951 : Immeubles Urbains (ares) : Habous | 119 110 - 2 2 - - 41785 42018
+1951 : Immeubles Urbains (ares) : Totaux | 1235 531 8067 73 1787 - 1459 41929 55081
+1951 : Immeubles Ruraux (ha) : Melk | 20716 1258 702 118 4246 - - 187 27227
+1951 : Immeubles Ruraux (ha) : Enzel | 972 3 - 1.2 - - - - 976
+1951 : Immeubles Ruraux (ha) : Habous | 2419 7 5 13 39 - 420 100 3003
+1951 : Immeubles Ruraux (ha) : Totaux | 24107 1268 707 132 4285 - 420 287 31206
+1951 : Totaux généraux (ha) | 24119 1273 788 133 4303 - 434 706 31757
+
+@tribunal_mixte_nationalite_1950_1951 view=29 page=44 years=1950-1951
+# Tribunal Mixte: Nationalité des requérants (Années 1950 et 1951).
+img: all
+cols: obt_tunis obt_sousse obt_sfax obt_sea rej_tunis rej_sousse rej_sfax rej_sea ren_tunis ren_sousse ren_sfax tot
+1950 : Français | 70 32 25 - 17 - - - 1 - - 145
+1950 : Tunisiens | 1331 107 55 - 146 15 21 - 3 15 239 1932
+1950 : Italiens | 40 8 1 - - 6 - - - - - 55
+1950 : Anglais | 20 1 3 - 13 - - - - - - 24
+1950 : Divers | 1 - - - 1 - - - - - - 2
+1950 : Totaux | 1462 148 84 - 164 21 21 - 4 15 239 2158
+1951 : Français | 63 19 26 18 5 1 1 3 1 - 4 141
+1951 : Tunisiens | 630 83 73 63 86 20 29 73 8 4 74 1143
+1951 : Italiens | 55 5 1 11 4 3 - - - - - 79
+1951 : Anglais | 3 - 6 - - - 7 - - - - 16
+1951 : Divers | 2 - 1 - - - - - - - - 3
+1951 : Totaux | 753 107 107 92 95 24 37 76 9 4 78 1382

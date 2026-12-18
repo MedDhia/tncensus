@@ -1,0 +1,126 @@
+# Annuaire statistique de la Tunisie 1953 (ark bc6p06wqms9), Etat Sanitaire et Assistance et Santé Publiques (pp. 29, 36-37; views 21, 25).
+# Every cell read from 1.7x page images (img: all).
+# '-' = printed dash or blank cell.
+
+@medical_personnel_controle_1953 view=21 page=29 year=1953
+# Personnel Médical et Pharmaceutique au début de l'année 1953 par Contrôle Civil.
+img: all
+cols: medecins pharmaciens dentistes
+Béja | 5 3 -
+Bizerte | 27 12 6
+Djerba | 4 2 1
+Gabès | 5 3 2
+Gafsa | 9 1 1
+Grombalia | 13 7 1
+Kairouan | 7 3 -
+Kasserine | 3 - -
+Le Kef | 11 2 -
+Mahdia | 1 1 -
+Maktar | 3 - -
+Medjez-el-Bab | 4 2 -
+Sfax | 34 9 5
+Souk-el-Arba | 6 2 1
+Sousse | 38 12 7
+Tabarka | 4 1 -
+Téboursouk | 2 1 -
+Tozeur | 2 1 -
+Tunis-Ville | 303 79 44
+Tunis-Banlieue | 38 22 3
+Zaghouan | 2 1 -
+Territoires du Sud | 2 1 -
+Totaux | 523 165 71
+
+@hospitals_general_1952_1953 view=25 page=36 years=1952-1953
+# Etablissements hospitaliers: Renseignements généraux (Années 1952 et 1953).
+img: all
+cols: lits malades journees_k eff_moy duree_moy taux_occ
+Année 1952 : Hôpitaux de Tunis : Hôpital Charles Nicolle | 954 13690 342 934 25 98
+Année 1952 : Hôpitaux de Tunis : Hôpital Sadiki | 435 10494 138 377 13 87
+Année 1952 : Hôpitaux de Tunis : Hôpital de la Libération | 352 7647 116 317 15 90
+Année 1952 : Hôpitaux de Tunis : Hôpital Ernest Conseil | 423 4201 143 391 34 92
+Année 1952 : Hôpitaux de Tunis : Hôpital Lamine 1er Le Bardo | 150 829 - - - -
+Année 1952 : Hôpitaux de Tunis : Totaux | 2314 36861 739 2019 21 93
+Année 1952 : Hôpitaux Régionaux : Sousse | 576 9311 134 366 14 64
+Année 1952 : Hôpitaux Régionaux : Sfax | 320 5044 100 273 20 85
+Année 1952 : Hôpitaux Régionaux : Le Kef | 145 1667 29 79 17 55
+Année 1952 : Hôpitaux Régionaux : Totaux | 1041 16022 263 718 16 69
+Année 1952 : Infirmeries-Dispensaires | 1311 - 269 735 - 56
+Année 1952 : Ensemble | 4666 52883 1271 3472 - 74
+Année 1952 : Hôpital pour les maladies mentales de La Manouba | 450 912 200 546 219 100
+Année 1953 : Hôpitaux de Tunis : Hôpital Charles Nicolle | 946 15616 375 1025 24 100
+Année 1953 : Hôpitaux de Tunis : Hôpital Sadiki | 437 10915 140 382 13 87
+Année 1953 : Hôpitaux de Tunis : Hôpital de la Libération | 352 9240 121 331 13 94
+Année 1953 : Hôpitaux de Tunis : Hôpital Ernest Conseil | 402 4038 144 393 36 96
+Année 1953 : Hôpitaux de Tunis : Hôpital Lamine 1er Le Bardo | 150 794 52 142 66 95
+Année 1953 : Hôpitaux de Tunis : Totaux | 2287 40603 832 2273 21 99
+Année 1953 : Hôpitaux Régionaux : Sousse | 576 9602 155 423 16 73
+Année 1953 : Hôpitaux Régionaux : Sfax | 372 5535 107 292 19 79
+Année 1953 : Hôpitaux Régionaux : Le Kef | 175 1987 37 101 19 58
+Année 1953 : Hôpitaux Régionaux : Béja | 111 2164 36 98 17 88
+Année 1953 : Hôpitaux Régionaux : Totaux | 1234 19288 335 914 17 74
+Année 1953 : Infirmeries-dispensaires | 1131 - 280 765 - 68
+Année 1953 : Ensemble | 4652 59891 1447 3952 - 85
+Année 1953 : Hôpital pour les maladies mentales de La Manouba | 555 1071 220 601 205 100
+
+@hospitals_consultations_1952_1953 view=25 page=36 years=1952-1953
+# Consultations externes, pansements et petites interventions (en milliers), 1952 et 1953.
+img: all
+cols: cons_52 pans_52 interv_52 cons_53 pans_53 interv_53
+Hôpital Charles Nicolle | 87.8 38.5 20.9 100.2 37.3 50.1
+Hôpital Sadiki | 131.6 135.7 2.5 133.4 135.9 2.4
+Hôpital de la Libération | 45.0 142.7 58.0 56.8 178.9 80.9
+Hôpital Régional de Sousse | 43.7 82.6 3.9 54.3 92.0 1.6
+Hôpital Régional de Sfax | 29.6 45.0 2.4 45.4 53.6 3.0
+Hôpital Régional du Kef | 8.9 8.8 0.6 12.8 12.8 0.7
+Hôpital Régional de Béjà | - - - 15.2 4.2 5.9
+Infirmeries dispensaires | 392.3 339.0 39.2 423.1 457.9 34.2
+Totaux | 738.9 792.3 127.5 841.9 972.6 178.8
+
+@hospitals_movements_1952_1953 view=25 page=37 years=1952-1953
+# Etablissements hospitaliers - Hôpitaux et hôpitaux régionaux: Mouvement des Malades (Années 1952 et 1953).
+img: all
+cols: rep_52 sort_52 dec_52 jrn_52 rep_53 sort_53 dec_53 jrn_53
+Hôpital Charles Nicolle : Hommes | 4131 3806 316 - 4798 4358 288 -
+Hôpital Charles Nicolle : Femmes | 5920 5483 292 - 6473 6125 235 -
+Hôpital Charles Nicolle : Enfants | 3639 3435 474 - 4345 4070 479 -
+Hôpital Charles Nicolle : Total | 13690 12724 1082 342 15616 14553 1002 375
+Hôpital Sadiki : Hommes | 3325 3174 209 55 3508 3347 237 54
+Hôpital Sadiki : Femmes | 4376 4207 187 61 4542 4370 123 60
+Hôpital Sadiki : Enfants | 2793 2722 215 22 2865 2776 228 26
+Hôpital Sadiki : Total | 10494 10103 611 138 10915 10493 588 140
+Hôpital Ernest Conseil : Hommes | 2975 2898 188 105 2542 2560 152 100
+Hôpital Ernest Conseil : Femmes | 473 350 33 18 653 414 26 20
+Hôpital Ernest Conseil : Enfants | 753 564 33 20 843 675 16 24
+Hôpital Ernest Conseil : Total | 4201 3812 254 143 4038 3649 194 144
+Hôpital de la Libération : Hommes | 2507 2402 75 42 2855 2735 79 44
+Hôpital de la Libération : Femmes | 3232 3115 46 52 3843 3703 65 53
+Hôpital de la Libération : Enfants | 1908 1841 109 22 2542 2479 111 24
+Hôpital de la Libération : Total | 7647 7358 230 116 9240 8917 255 121
+Hôpital Lamine 1er du Bardo : Hommes | 611 519 4 - 550 443 4 -
+Hôpital Lamine 1er du Bardo : Femmes | 166 139 2 - 154 128 3 -
+Hôpital Lamine 1er du Bardo : Enfants | 52 23 - - 90 74 - -
+Hôpital Lamine 1er du Bardo : Total | 829 681 6 - 794 645 7 52
+Hôpital Régional de Sousse : Hommes | 2758 2610 124 48 2965 2815 110 59
+Hôpital Régional de Sousse : Femmes | 3745 3614 59 48 3895 3747 59 57
+Hôpital Régional de Sousse : Enfants | 2235 2169 118 27 2228 2147 133 31
+Hôpital Régional de Sousse : Militaires | 573 534 1 11 514 501 2 8
+Hôpital Régional de Sousse : Total | 9311 8927 302 134 9602 9210 304 155
+Hôpital Régional de Sfax : Hommes | 1857 1743 107 45 2011 1913 111 49
+Hôpital Régional de Sfax : Femmes | 1785 1711 46 30 1815 1713 59 32
+Hôpital Régional de Sfax : Enfants | 973 908 90 18 1298 1240 83 20
+Hôpital Régional de Sfax : Militaires | 429 409 5 7 411 401 - 6
+Hôpital Régional de Sfax : Total | 5044 4771 248 100 5535 5267 253 107
+Hôpital Régional du Kef : Hommes | 839 803 48 16.8 920 854 64 20.3
+Hôpital Régional du Kef : Femmes | 534 506 24 8.3 725 686 29 12.1
+Hôpital Régional du Kef : Enfants | 186 172 14 2.4 228 216 21 3.6
+Hôpital Régional du Kef : Militaires | 108 106 2 1.0 114 109 5 1.0
+Hôpital Régional du Kef : Total | 1667 1587 88 28.5 1987 1865 119 37
+Hôpital Régional de Béjà : Hommes | - - - - 749 712 34 14.6
+Hôpital Régional de Béjà : Femmes | - - - - 1057 1022 25 15.4
+Hôpital Régional de Béjà : Enfants | - - - - 358 344 25 5.5
+Hôpital Régional de Béjà : Total | - - - - 2164 2078 84 36
+Hôpital de la Manouba : Hommes | 624 242 4 - 727 282 14 -
+Hôpital de la Manouba : Femmes | 252 95 8 - 294 127 7 -
+Hôpital de la Manouba : Enfants | 4 - - - 19 - - -
+Hôpital de la Manouba : Militaires | 32 15 - - 31 12 - -
+Hôpital de la Manouba : Total | 912 352 12 200 1071 421 21 220

@@ -1,0 +1,253 @@
+# Annuaire Statistique de la Tunisie 1955 (Année 1955)
+# Justice Tunisienne & Propriété Immobilière (Tribunal Mixte, Cadastre) - spatial tables
+# Source: annuaire_1955_bc6p06wqmv0.pdf, pages 32-35, 40-42 (PDF views 21-22, 25-26).
+
+@justice_tn_ouzara_1ere_civils_1954_1955 view=21 page=32 years=1954-1955
+# Justice Tunisienne - Tribunaux d'Appel de l'Ouzara: 1re Chambre des Appels Civils (Années 1954 et 1955).
+img: all
+cols: entrees confirmation ref_partielle ref_totale tot_sorties
+1954 : Tunis (Driba) | 426 479 16 188 683
+1954 : Sousse | 300 230 4 57 291
+1954 : Kairouan | 74 78 2 22 102
+1954 : Le Kef | 203 117 1 44 162
+1954 : Sfax | 136 102 5 33 140
+1954 : Gafsa | 74 67 - 20 87
+1954 : Gabès | 84 97 7 32 136
+1954 : Béjà | 165 135 6 47 188
+1954 : Totaux | 1462 1305 41 443 1789
+1955 : Tunis (Driba) | 534 419 16 139 574
+1955 : Sousse | 191 278 15 39 332
+1955 : Kairouan | 88 146 6 46 198
+1955 : Le Kef | 129 148 8 72 228
+1955 : Sfax | 140 77 4 24 105
+1955 : Gafsa | 39 53 3 17 73
+1955 : Gabès | 107 94 3 32 129
+1955 : Béjà | 101 119 6 43 168
+1955 : Totaux | 1329 1334 61 412 1807
+
+@justice_tn_ouzara_2eme_corr_1954_1955 view=21 page=32 years=1954-1955
+# Justice Tunisienne - Tribunaux d'Appel de l'Ouzara: 2e Chambre des Appels Correctionnels (Années 1954 et 1955).
+img: all
+cols: entrees cond_conf cond_dim cond_aug cond_inf acq_conf acq_inf tot_reglees
+1954 : Tunis (Driba) | 772 440 112 38 21 20 11 642
+1954 : Sousse | 544 305 66 23 15 12 5 426
+1954 : Kairouan | 176 181 38 20 10 7 6 262
+1954 : Le Kef | 275 170 53 20 6 5 3 257
+1954 : Sfax | 278 211 57 17 3 3 1 292
+1954 : Gafsa | 165 134 34 18 3 4 3 196
+1954 : Gabès | 132 103 32 12 4 2 3 156
+1954 : Béjà | 169 119 30 12 4 4 - 169
+1954 : Totaux | 2511 1663 422 160 66 57 32 2400
+1955 : Tunis (Driba) | 720 577 157 45 35 24 17 855
+1955 : Sousse | 212 294 68 27 17 14 8 428
+1955 : Kairouan | 176 190 41 16 12 7 2 268
+1955 : Le Kef | 215 196 63 27 11 8 6 311
+1955 : Sfax | 305 254 74 20 5 3 2 358
+1955 : Gafsa | 140 146 36 20 7 5 5 219
+1955 : Gabès | 184 158 41 16 6 4 3 228
+1955 : Béjà | 170 212 37 15 7 2 2 275
+1955 : Totaux | 2122 2027 517 186 100 67 45 2942
+
+@justice_tn_regionaux_parquets_1954_1955 view=21 page=33 years=1954-1955
+# Justice Tunisienne - Tribunaux régionaux: Travaux des Parquets (Années 1954 et 1955).
+img: all
+cols: entrees classees_ss_suite cit_directe simple_police instruction dess_fr dess_tn tot_sorties
+1954 : Tunis (Driba) | 89345 24408 8680 51339 943 167 2521 88058
+1954 : Sousse | 22873 8769 2466 10676 244 88 805 23048
+1954 : Kairouan | 8474 3713 1475 2693 83 8 412 8384
+1954 : Le Kef | 6386 2227 1447 1960 166 66 364 6230
+1954 : Sfax | 22878 5788 1037 14681 103 88 574 22271
+1954 : Gafsa | 3699 1552 690 725 74 29 472 3542
+1954 : Gabès | 6400 2954 1460 1528 81 1 397 6441
+1954 : Béjà | 7556 3437 1115 836 148 1 1415 6952
+1954 : Totaux | 167611 52848 18390 84438 1842 448 6960 164926
+1955 : Tunis (Driba) | 77003 19285 7528 46697 1011 307 2734 77562
+1955 : Sousse | 23851 9256 2871 9483 212 62 924 22808
+1955 : Kairouan | 7940 3513 1519 2346 80 6 317 7781
+1955 : Le Kef | 5839 2090 1290 1959 221 64 190 5814
+1955 : Sfax | 22383 5778 1268 14294 120 18 819 22297
+1955 : Gafsa | 4140 1872 717 735 93 12 507 3936
+1955 : Gabès | 6257 3378 1428 1126 92 7 179 6210
+1955 : Béjà | 5860 2477 1089 1160 321 - 774 5841
+1955 : Totaux | 153173 47649 17710 77820 2150 476 6444 152249
+
+@justice_tn_regionaux_instruction_1954_1955 view=22 page=34 years=1954-1955
+# Justice Tunisienne - Tribunaux régionaux: Travaux des Chambres d'Instruction (Années 1954 et 1955).
+img: all
+cols: ent_crimes ent_delits ent_tot nl_crimes nl_delits dess_fr dess_tn renv_sp renv_crime renv_corr renv_acc tot_sorties
+1954 : Tunis (Driba) | 518 539 1057 220 176 14 22 4 136 343 54 969
+1954 : Sousse | 181 59 240 70 35 3 1 17 44 28 29 227
+1954 : Kairouan | 57 29 66 31 9 5 2 - 9 19 15 90
+1954 : Le Kef | 110 141 251 41 25 - 1 1 20 66 14 168
+1954 : Sfax | 76 29 105 30 33 - - 1 59 51 25 199
+1954 : Gafsa | 52 22 74 20 10 1 - 1 4 19 16 71
+1954 : Gabès | 44 74 118 15 7 2 2 - 24 30 3 83
+1954 : Béjà | 115 73 188 38 16 5 2 - 40 29 6 136
+1954 : Totaux | 1153 966 2119 465 311 30 30 24 336 585 162 1943
+1955 : Tunis (Driba) | 592 494 1086 176 169 60 46 16 139 280 68 954
+1955 : Sousse | 192 56 248 55 12 3 - - 66 20 18 174
+1955 : Kairouan | 60 20 80 29 10 - 1 1 12 15 13 81
+1955 : Le Kef | 113 108 221 41 29 3 1 3 23 75 15 190
+1955 : Sfax | 88 32 120 24 7 - 2 - 27 34 25 119
+1955 : Gafsa | 63 30 93 22 11 4 3 1 1 39 10 91
+1955 : Gabès | 59 34 93 14 10 - - - 21 21 4 70
+1955 : Béjà | 79 99 178 43 16 3 - - 62 15 7 146
+1955 : Totaux | 1246 873 2119 404 264 73 53 21 351 499 160 1825
+
+@justice_tn_regionaux_mouvement_1954_1955 view=22 page=34 years=1954-1955
+# Justice Tunisienne - Tribunaux régionaux: Mouvement des Affaires (Années 1954 et 1955).
+img: all
+cols: civ_ent civ_jug corr_ent corr_cond corr_acq corr_tot
+1954 : Tunis (Driba) | 2254 2299 6637 9013 1175 10188
+1954 : Sousse | 1186 1363 2971 2781 230 3011
+1954 : Kairouan | 602 619 1092 777 166 943
+1954 : Le Kef | 867 931 1447 1278 72 1350
+1954 : Sfax | 582 666 1357 1169 150 1319
+1954 : Gafsa | 397 297 724 698 98 796
+1954 : Gabès | 746 879 1505 1141 54 1195
+1954 : Béjà | 655 788 1633 1492 196 1688
+1954 : Totaux | 7289 7842 17366 18349 2141 20490
+1955 : Tunis (Driba) | 2770 2402 6798 9401 843 10244
+1955 : Sousse | 1289 1299 2679 2924 190 3114
+1955 : Kairouan | 655 524 1080 779 234 1013
+1955 : Le Kef | 847 763 1311 1074 116 1190
+1955 : Sfax | 697 649 1586 1173 184 1357
+1955 : Gafsa | 735 798 1409 1465 253 1718
+1955 : Gabès | 391 346 763 527 164 691
+1955 : Béjà | 639 573 1686 1461 183 1644
+1955 : Totaux | 8023 7354 17312 18804 2167 20971
+
+@justice_tn_presidents_regionaux_1954_1955 view=22 page=35 years=1954-1955
+# Justice Tunisienne - Juridictions des Présidents des Tribunaux régionaux (compétence restreinte, Années 1954 et 1955).
+img: all
+cols: civ_ent civ_jug referes sp_ent sp_jug
+1954 : Tunis (Driba) | 3385 3084 1154 45412 40650
+1954 : Sousse | 809 949 837 5700 5190
+1954 : Kairouan | 33 42 289 1623 1783
+1954 : Le Kef | 310 309 218 1163 1212
+1954 : Sfax | 637 584 - 15281 15117
+1954 : Gafsa | 180 187 155 675 709
+1954 : Gabès | - - 294 863 817
+1954 : Béjà | 294 314 - 539 570
+1954 : Totaux | 5648 5469 2947 71256 66048
+1955 : Tunis (Driba) | 3955 3484 1002 39857 42692
+1955 : Sousse | 855 864 795 4069 5144
+1955 : Kairouan | 6 24 210 1512 1440
+1955 : Le Kef | 125 148 92 501 539
+1955 : Sfax | 596 575 - 13994 14236
+1955 : Gafsa | 138 130 177 686 659
+1955 : Gabès | - - 308 474 569
+1955 : Béjà | 292 264 - 485 453
+1955 : Totaux | 5967 5489 2584 61578 65732
+
+@tribunal_mixte_travaux_1955 view=25 page=40 year=1955
+# Propriété Immobilière - Tribunal Mixte: Travaux du Tribunal (Année 1955).
+img: all
+cols: req_deposees imm rejet radiation tot_jug jug_prep audiences enquetes expertises
+Tunis | 200 199 26 6 231 175 119 88 -
+Sousse | 72 104 17 1 122 164 11 70 -
+Sfax | 33 38 9 4 51 46 9 17 -
+Souk-el-Arba | 29 15 9 4 28 43 10 35 -
+Le Kef | 20 23 10 - 33 57 15 21 -
+Bizerte | 38 32 4 2 38 61 14 15 -
+Total | 392 411 75 17 503 546 178 246 -
+
+@tribunal_mixte_en_cours_1955 view=25 page=40 year=1955
+# Tribunal Mixte: Situation des Affaires en cours d'immatriculation au 31 décembre 1955.
+img: all
+cols: Tunis Sousse Sfax Souk_el_Arba Le_Kef Bizerte Total
+Réquisitions en suspens | 884 612 339 141 125 199 2300
+Réquisitions à l'instruction | 417 110 39 50 107 48 771
+Réquisitions à l'audience | 150 79 12 15 20 25 301
+Total des réquisitions | 1451 801 390 206 252 272 3372
+Remontant 1925-29 | 10 5 2 2 2 2 23
+Remontant 1930-34 | 10 7 2 6 3 3 31
+Remontant 1935-39 | 14 62 4 2 3 - 85
+Remontant 1940-44 | 125 262 62 15 24 13 501
+Remontant 1945-49 | 330 102 73 29 54 59 647
+Remontant 1950 | 85 49 21 22 23 18 218
+Remontant 1951 | 118 62 59 35 41 33 348
+Remontant 1952 | 127 45 30 14 13 24 253
+Remontant 1953 | 212 63 60 33 38 42 448
+Remontant 1954 | 220 72 44 19 31 40 426
+Remontant 1955 | 200 72 33 29 20 38 392
+Total par année | 1451 801 390 206 252 272 3372
+
+@tribunal_mixte_etat_juridique_1955 view=25 page=41 year=1955
+# Tribunal Mixte: État juridique, charge et situation des immeubles (Année 1955).
+img: all
+cols: imm_melk imm_enzel imm_habous rej_melk rej_enzel rej_habous rad_melk rad_enzel rad_habous total
+Urbains : Tunis | 60 12 7 8 - 2 - - - 89
+Urbains : Sousse | 57 6 - 2 - - - - - 65
+Urbains : Sfax | 16 - - 1 - - - - - 17
+Urbains : Souk El Arba | 8 - - - - - - - - 8
+Urbains : Le Kef | 4 - - - - - - - - 4
+Urbains : Bizerte | 6 2 - 1 - - - 1 - 10
+Urbains : Total | 151 20 7 12 - 2 - 1 - 193
+Ruraux : Tunis | 101 10 9 12 1 3 5 - 1 142
+Ruraux : Sousse | 35 1 5 14 - 1 1 - - 57
+Ruraux : Sfax | 22 - - 8 - - 4 - - 34
+Ruraux : Souk El Arba | 7 - - 8 - 1 4 - - 20
+Ruraux : Le Kef | 18 - 1 9 - 1 - - - 29
+Ruraux : Bizerte | 18 4 2 2 - 1 1 - - 28
+Ruraux : Total | 201 15 17 53 1 7 15 - 1 310
+Total général | 352 35 24 65 1 9 15 1 1 503
+
+@tribunal_mixte_superficies_1955 view=25 page=41 year=1955
+# Tribunal Mixte: Superficie des immeubles (Année 1955). Urbains en ares, Ruraux et Total général en hectares.
+img: all
+cols: imm_melk imm_enzel imm_habous ref_melk ref_enzel ref_habous total
+Urbains (ares) : Tunis | 2735 122 605 102 - 1 3565
+Urbains (ares) : Sousse | 627 19 - 15 - - 661
+Urbains (ares) : Sfax | 2104 - - 91 - - 2195
+Urbains (ares) : Souk-el-Arba | 152 - - - - - 152
+Urbains (ares) : Le Kef | 364 - - - - - 364
+Urbains (ares) : Bizerte | 144 220 - 107 1 - 472
+Urbains (ares) : Total | 6126 361 605 315 1 1 7409
+Ruraux (ha) : Tunis | 12379 1596 2256 2669 - 821 19721
+Ruraux (ha) : Sousse | 28495 6 42 420 - 2 28965
+Ruraux (ha) : Sfax | 610 - - 99 - - 709
+Ruraux (ha) : Souk-el-Arba | 157 - - 242 - 671 1070
+Ruraux (ha) : Le Kef | 5496 - 32 882 - 57 6467
+Ruraux (ha) : Bizerte | 6438 20 159 75 - 250 6942
+Ruraux (ha) : Total | 53575 1622 2489 4387 - 1801 63874
+Total général (ha) | 53636 1626 2495 4390 - 1801 63948
+
+@tribunal_mixte_nationalite_1955 view=26 page=42 year=1955
+# Tribunal Mixte: Nationalité des requérants (Année 1955).
+img: all
+cols: imm_fr imm_tn imm_it imm_div rej_fr rej_tn rej_it rej_div ren_fr ren_tn ren_it ren_div totaux
+Tunis | 58 503 10 1 - 171 - - 1 7 - - 751
+Sousse | 42 153 11 2 1 42 - - - 4 - - 255
+Sfax | 22 31 - 3 2 41 - - - 9 - - 108
+Souk El Arba | 12 151 - - 4 5 - - 4 2 - - 178
+Le Kef | 13 112 1 3 1 20 - - - - - - 150
+Bizerte | 8 18 4 2 - 4 - - - 2 - - 38
+Total | 155 968 26 11 8 283 - - 5 24 - - 1480
+
+@cadastre_1948_1955 view=26 page=42 years=1948-1955
+# Opérations de cadastre effectuées de 1948 à 1955. Note (1): Non déterminées (-). Note (2): Données incomplètes.
+img: all
+cols: parcelles_cadastrees sup_cadastrees_ha req_immatriculees sup_immatriculees_ha titres_nb titres_sup_ha
+Souk-el-Arba : 1948-1950 | 6375 21294 1766 15148 - -
+Souk-el-Arba : 1951 | - - 230 1901 - -
+Souk-el-Arba : 1952 | 3144 10066 1012 7098 - -
+Souk-el-Arba : 1953 | 1426 3788 653 3228 - -
+Souk-el-Arba : 1954 | 544 - 188 725 - -
+Souk-el-Arba : 1955 | 474 711 221 213 246 710
+Basse vallée de la Medjerdah : 1950 | 701 3063 - - - -
+Basse vallée de la Medjerdah : 1951 | 1047 4849 521 5079 - -
+Basse vallée de la Medjerdah : 1952 | 2357 - 1421 1759 - -
+Basse vallée de la Medjerdah : 1953 | 1513 2267 1169 2533 - -
+Basse vallée de la Medjerdah : 1954 | 2616 6482 788 5138 - -
+Basse vallée de la Medjerdah : 1955 | - - 878 10034 329 667
+El-Ansarine : 1952 | 26 837 - - - -
+El-Ansarine : 1953 | - - 9 263 - -
+El-Ansarine : 1955 | - - 13 568 2 4.2
+Sfax-el-Maou : 1953 | 787 - 463 - - -
+Sfax-el-Maou : 1954 | - - 36 14.6 - -
+Sfax-el-Maou : 1955 | - - 1 - 9 9.9
+Nefza : 1955 | 1383 - 291 - 416 -
+Zaghouan : 1955 | 250 - 45 - 63 -
+Cap Bon : 1955 | 400 - - - - -
+Sousse : 1955 | 1242 - - - - -

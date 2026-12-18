@@ -1,0 +1,226 @@
+# Annuaire statistique de la Tunisie 1949-1950 (ark bc6p06wqmnx), Justice et Propriété Immobilière (pp. 38-45, views 25-28).
+# Every cell read from 2.0x page images (img: all).
+# '-' = printed dash or blank cell.
+
+@justice_fr_tpi_1949 view=25 page=38 year=1949
+# Travaux des Tribunaux de Première Instance (Nombre d'affaires jugées, Année 1949).
+img: all
+cols: criminelles correctionnelles civiles commerciales requete referes
+Tunis | 34 4302 2448 1534 512 1165
+Bizerte | 11 714 672 149 401 330
+Sousse | 5 523 418 168 65 160
+Sfax | 4 546 455 134 142 144
+Totaux | 54 6085 3993 1985 1120 1799
+Totaux en 1948 | 53 6365 3839 1547 936 2769
+
+@justice_fr_criminelles_1949 view=25 page=38 year=1949
+# Justice Française - Affaires Criminelles (Année 1949).
+img: all
+cols: pers_aff pers_prev pers_cond publ_aff publ_prev publ_cond prop_aff prop_prev prop_cond tot_aff tot_prev tot_cond
+Tunis | 21 26 23 3 3 3 10 22 15 34 51 41
+Bizerte | 6 10 6 2 2 2 3 8 7 11 20 15
+Sousse | 3 5 3 - - - 2 6 5 5 11 8
+Sfax | 2 2 2 - - - 2 3 3 4 5 5
+Totaux | 32 43 34 5 5 5 17 39 30 54 87 69
+Totaux en 1948 | 37 72 56 5 6 4 11 80 37 53 158 97
+
+@justice_fr_correctionnelles_1949 view=25 page=39 year=1949
+# Justice Française - Affaires Correctionnelles (Année 1949).
+img: all
+cols: com_aff com_prev com_cond spec_aff spec_prev spec_cond prev_h_maj prev_h_min prev_f_maj prev_f_min cond_h_maj cond_h_min cond_f_maj cond_f_min
+Tunis | 4245 5427 4613 57 63 54 4048 874 480 88 3499 727 367 74
+Bizerte | 691 1062 928 23 26 23 738 230 110 10 633 211 97 10
+Sousse | 509 704 603 14 20 19 635 62 26 1 551 52 18 1
+Sfax | 546 750 594 - - - 656 69 16 9 531 47 10 6
+Totaux | 5991 7943 6738 94 109 96 6077 1235 632 108 5214 1037 492 91
+Totaux en 1948 | 6263 9686 8293 102 135 114 7250 1715 612 244 6265 1390 557 195
+
+@justice_fr_paix_1949 view=25 page=39 year=1949
+# Travaux des Justices de Paix par arrondissement judiciaire (Année 1949).
+img: all
+cols: sp_aff sp_prev sp_acq sp_cond sp_inc ce_aff ce_prev ce_acq ce_cond
+Tunis | 16468 16484 872 15612 - 302 346 31 315
+Sousse | 359 423 33 371 19 32 46 7 39
+Sfax | 707 763 38 725 - 66 72 11 61
+Bizerte | 1023 1053 24 1029 - 52 70 9 61
+Totaux | 18557 18723 967 17737 19 452 534 58 476
+Totaux en 1948 | 18805 19190 1187 18003 - 488 577 74 503
+
+@justice_tn_ouzara_civils_1949 view=26 page=40 year=1949
+# Justice Tunisienne - Tribunaux d'Appel de l'Ouzara, 1° Chambre des Appels Civils (Année 1949).
+img: all
+cols: entrees confirm ref_part ref_tot rayees tot_sorties
+Tunis (Driba) | 754 493 34 175 4 706
+Sousse | 195 151 11 56 1 219
+Kairouan | 104 56 5 24 - 85
+Le Kef | 166 89 7 31 1 128
+Sfax | 265 180 13 50 - 243
+Gafsa | 71 37 4 15 - 56
+Gabès | 131 82 3 23 - 108
+Béja | 176 79 3 23 - 105
+Totaux | 1862 1167 80 397 6 1650
+Totaux en 1948 | 1572 1183 80 350 2 1615
+Totaux en 1947 | 1507 745 60 229 3 1037
+Totaux en 1946 | 1430 1272 76 186 8 1542
+
+@justice_tn_ouzara_correctionnels_1949 view=26 page=40 year=1949
+# Justice Tunisienne - Tribunaux d'Appel de l'Ouzara, 2° Chambre des Appels Correctionnels (Année 1949).
+img: all
+cols: entrees cond_conf cond_dim cond_aug cond_inf acq_conf acq_inf tot_reglees
+Tunis (Driba) | 691 337 51 26 34 27 22 497
+Sousse | 159 184 38 25 22 14 11 294
+Kairouan | 178 131 19 16 11 9 4 190
+Le Kef | 115 68 18 9 9 5 7 116
+Sfax | 156 143 29 9 4 6 3 194
+Gafsa | 117 106 15 12 7 6 3 149
+Gabès | 135 198 33 14 13 8 9 275
+Béja | 80 98 13 9 5 5 2 132
+Totaux | 1631 1265 216 120 105 80 61 1847
+Totaux en 1948 | 2024 1804 359 195 171 93 80 2702
+Totaux en 1947 | 2364 1610 277 190 147 89 73 2386
+Totaux en 1946 | 2330 1853 179 116 101 76 63 2388
+
+@justice_tn_regionaux_parquets_1949 view=26 page=41 year=1949
+# Justice Tunisienne - Tribunaux régionaux: Travaux des Parquets (Année 1949).
+img: all
+cols: entrees classees cit_dir simp_pol instruc dess_fr dess_tn tot_sorties
+Tunis (Driba) | 78265 13883 12904 48467 1024 81 1586 77945
+Sousse | 17753 4608 4413 8020 206 39 557 17843
+Kairouan | 8191 3165 1899 2489 104 10 418 8085
+Le Kef | 5608 2198 1549 1504 146 40 199 5636
+Sfax | 17412 4504 1066 10568 196 54 1032 17420
+Gafsa | 3720 1290 961 1301 50 13 116 3731
+Gabès | 4037 1390 943 1566 81 18 179 4177
+Béja | 5339 1824 2001 1314 165 - 2 5306
+Totaux | 140325 32862 25736 75229 1972 255 4089 140143
+Totaux en 1948 | 150538 35032 27955 77106 2590 329 4877 147889
+Totaux en 1947 | 153092 44408 22254 78534 3413 205 5022 153836
+Totaux en 1946 | 118470 36397 22366 54222 2661 1089 1954 118689
+
+@justice_tn_regionaux_instruction_1949 view=27 page=42 year=1949
+# Justice Tunisienne - Tribunaux régionaux: Travaux des Chambres d'Instruction (Année 1949).
+img: all
+cols: ent_crimes ent_delits ent_tot nl_crimes nl_delits dess_fr dess_tn renv_sp renv_crime renv_corr renv_acc tot_sorties
+Tunis (Driba) | 350 650 1000 161 292 12 21 12 92 430 85 1105
+Sousse | 142 64 206 64 19 2 9 6 46 39 38 223
+Kairouan | 59 46 105 34 8 2 1 - 17 25 8 95
+Le Kef | 53 93 146 21 32 3 7 2 12 61 23 161
+Sfax | 63 134 197 40 73 2 7 5 28 54 7 216
+Gafsa | 14 36 50 9 15 - 1 - 26 8 15 74
+Gabès | 57 24 81 16 13 - 3 - 22 13 5 72
+Béja | 92 73 165 48 11 4 - 1 15 7 5 91
+Totaux | 830 1120 1950 393 463 25 49 26 258 637 186 2037
+Totaux en 1948 | 992 1519 2511 478 539 21 69 22 273 792 137 2331
+Totaux en 1947 | 940 1501 2441 497 537 27 63 28 326 771 103 2352
+Totaux en 1946 | 1037 1628 2665 479 560 46 49 77 273 875 197 2556
+
+@justice_tn_regionaux_mouvement_1949 view=27 page=42 year=1949
+# Justice Tunisienne - Tribunaux régionaux: Mouvement des Affaires (Année 1949).
+img: all
+cols: civ_ent civ_jug corr_ent corr_cond corr_acq corr_tot
+Tunis (Driba) | 2385 1969 12315 7191 2435 9626
+Sousse | 1598 1166 4122 3460 924 4384
+Kairouan | 579 471 1949 1794 260 2054
+Le Kef | 719 843 1549 2069 239 2308
+Sfax | 866 796 1182 1015 355 1370
+Gafsa | 395 353 991 919 111 1030
+Gabès | 1050 978 976 855 168 1023
+Béja | 739 752 2144 1028 237 1265
+Totaux | 8331 7328 25228 18331 4729 23060
+Totaux en 1948 | 8365 7469 26810 18719 4024 22743
+Totaux en 1947 | 7763 8190 22179 18689 4979 23668
+Totaux en 1946 | 8511 9388 22704 18330 5193 23523
+
+@justice_tn_presidents_1949 view=27 page=43 year=1949
+# Justice Tunisienne - Juridictions des Présidents des Tribunaux régionaux (compétence restreinte, Année 1949).
+img: all
+cols: civ_ent civ_jug referes sp_ent sp_jug
+Tunis (Driba) | 314 395 2314 40215 36679
+Sousse | 1383 1427 1265 3538 3311
+Kairouan | 18 13 541 1649 1668
+Le Kef | 297 292 313 381 571
+Sfax | 945 900 98 10568 10476
+Gafsa | 270 257 243 991 1011
+Gabès | 131 117 79 1086 1035
+Béja | 227 252 126 620 644
+Totaux | 3585 3653 4979 59108 55395
+Totaux en 1948 | 3012 2804 4423 63655 65634
+Totaux en 1947 | 2187 2257 3641 67242 62337
+Totaux en 1946 | 2056 1846 2523 44870 47766
+
+@tribunal_mixte_travaux_1949 view=28 page=44 year=1949
+# Propriété Immobilière - Tribunal Mixte: Travaux du Tribunal (Année 1949).
+# Note: Tunis audiences include 29 audiences cadastrales à Souk-el-Arba.
+img: all
+cols: req_dep imm rejet rad tot_jug mes_prep audiences enquetes
+Tunis | 766 404 22 15 441 307 183 223
+Sousse | 115 92 2 12 106 58 10 -
+Sfax | 94 59 7 27 93 104 9 -
+Totaux | 975 555 31 54 640 469 202 223
+Totaux en 1948 | 551 461 49 37 547 432 178 185
+
+@tribunal_mixte_cours_1949 view=28 page=44 year=1949
+# Situation des Affaires d'immatriculation en cours au 31 décembre 1949.
+img: all
+cols: suspens instruc audience tot_req p1911_24 p1925_29 p1930_34 p1935_39 p1940_44 p1945_49
+Tunis | 1450 224 229 1903 2 33 40 59 314 1455
+Sousse | 901 66 15 982 - 12 15 144 511 300
+Sfax | 558 22 13 593 - 1 3 55 291 243
+Totaux | 2909 312 257 3478 2 46 58 258 1116 1998
+
+@tribunal_mixte_etat_immeubles_1949 view=28 page=44 year=1949
+# Etat juridique, charge et situation des immeubles (Année 1949).
+img: all
+cols: imm_tunis imm_sousse imm_sfax rej_tunis rej_sousse rej_sfax rad_tunis rad_sousse rad_sfax tot
+Immeubles Urbains : Melk | 88 35 16 2 1 3 6 - - 151
+Immeubles Urbains : Enzel | 33 5 - - - - - - - 38
+Immeubles Urbains : Habous | 5 3 - 3 - - 2 - - 13
+Immeubles Urbains : Totaux | 126 43 16 5 1 3 8 - - 202
+Immeubles Ruraux : Melk | 222 45 41 13 1 4 7 12 27 372
+Immeubles Ruraux : Enzel | 22 - - 1 - - - - - 23
+Immeubles Ruraux : Habous | 34 4 2 3 - - - - - 43
+Immeubles Ruraux : Totaux | 278 49 43 17 1 4 7 12 27 438
+Montant des hypothèques inscrites (1000 frs) | 10660 531 - - - - - - - 11191
+
+@tribunal_mixte_superficie_1949 view=28 page=45 year=1949
+# Tribunal Mixte: Superficie des immeubles (Année 1949; Immeubles Urbains en ares, Immeubles Ruraux en ha).
+img: all
+cols: imm_tunis imm_sousse imm_sfax imm_ens ref_tunis ref_sousse ref_sfax ref_ens tot
+Immeubles Urbains (ares) : Melk | 1112 631 200 1943 1012 3 3 1018 2961
+Immeubles Urbains (ares) : Enzel | 216 17 - 233 - - - - 233
+Immeubles Urbains (ares) : Habous | 74 289 - 363 7 - - 7 370
+Immeubles Urbains (ares) : Totaux | 1402 937 200 2539 1019 3 3 1025 3564
+Immeubles Ruraux (ha) : Melk | 8916 277 164 9357 1593 1 2960 4554 13911
+Immeubles Ruraux (ha) : Enzel | 1362 - - 1362 348 - - 348 1710
+Immeubles Ruraux (ha) : Habous | 2366 29 1048 3443 298 - - 298 3741
+Immeubles Ruraux (ha) : Totaux | 12644 306 1212 14162 2239 1 2960 5200 19362
+Totaux généraux (ha) | 12658 315 1214 14187 2249 1 2960 5210 19398
+Totaux généraux en 1948 (ha) | 26983 2887 949 30819 1826 1910 9503 13239 44058
+
+@tribunal_mixte_nationalite_1949 view=28 page=45 year=1949
+# Tribunal Mixte: Nationalité des requérants (Année 1949).
+img: all
+cols: obt_tunis obt_sousse obt_sfax rej_tunis rej_sousse rej_sfax ren_tunis ren_sousse ren_sfax tot
+Français | 102 33 15 1 - - 4 - 1 156
+Tunisiens | 1458 138 68 70 5 44 26 23 54 1886
+Italiens | 51 6 2 - - - - - - 59
+Anglais | 13 3 1 - - 1 - - - 18
+Divers | 10 2 3 - - 1 - - - 16
+Totaux | 1634 182 89 71 5 46 30 23 55 2135
+Totaux en 1948 | 2005 175 121 67 59 72 28 15 18 2560
+
+@cadastre_souk_el_arba_1949 view=28 page=45 year=1949
+# Cadastre de 1948 à 1949 (Contrôle Civil de Souk-el-Arba).
+# Note: Djérid Sud operations to finish in 1950.
+img: all
+cols: souk_es_sebt ben_bachir souk_el_arba_rebia mellah_djerid_nord djerid_sud
+Nombre de parcelles cadastrées | 1533 692 1400 974 613
+Réquisitions déposées | 268 275 507 366 195
+Réquisitions immatriculées | 506 574 - 123 -
+Réquisitions rejetées | 65 4 - 21 -
+Affaires en cours (fixées à l'audience) | - - 507 222 -
+Superficies cadastrées (ha) | 4151 3265 4159 3075 2350
+Superficies immatriculées (ha) | 1594 2640 2968 1729 -
+Superficies rejetées (ha) | 183 301 142 33 -
+Superficies non requises à l'immatriculation (ha) | 2365 88 477 317 -
+Superficies des parcelles en cours d'immatriculation (ha) | - - 572 996 -

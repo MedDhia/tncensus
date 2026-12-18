@@ -1,0 +1,447 @@
+# Annuaire Statistique de la Tunisie 1956 (Année 1956)
+# Agriculture, Forêts, Pêche, Bâtiment, Industrie oléicole, Spectacles & Budget des Communes - spatial tables
+# Source: annuaire_1956_bc6p06wqmwb.pdf, pages 50, 54-63, 72, 78, 156-157, 168 (PDF views 30, 32-36, 41, 44, 83, 89).
+
+@superficie_agricole_gouvernorat_1949_1950 view=30 page=50 years=1949-1950
+# Agriculture: Répartition de la Superficie agricole par Gouvernorat (en milliers d'hectares, Recensement Agricole Mondial 1949-50).
+img: all
+cols: labourables prairies pacages vignes fruitiers improductives total irriguees non_irriguees
+Souk El Arba | 161.5 0.3 12.4 0.3 5.1 3.4 182.9 0.9 182.0
+Béja | 313.4 0.5 20.5 0.4 4.4 8.4 347.7 0.5 347.2
+Bizerte | 174.1 3.2 11.7 4.2 10.0 2.6 205.8 2.4 203.4
+Tunis | 328.9 0.4 25.9 9.8 17.8 17.8 400.6 5.1 395.5
+Nabeul | 128.4 0.5 7.1 16.4 28.0 8.8 189.3 12.6 176.7
+Le Kef | 422.0 6.9 58.1 - 3.4 16.9 507.4 1.6 505.8
+Kairouan | 261.8 1.6 69.4 - 30.0 24.5 387.4 33.0 354.4
+Sousse | 135.1 0.4 25.2 6.8 95.7 4.0 267.2 4.9 262.3
+Sbeïtla | 273.3 0.2 121.9 - 10.9 2.0 408.3 3.7 404.6
+Gafsa | 107.8 0.7 656.4 0.1 27.1 4.9 797.1 17.9 779.2
+Sfax | 247.7 5.7 13.3 - 358.9 171.5 797.1 0.3 796.8
+Gabès | 147.4 33.5 167.0 0.4 99.5 91.2 539.0 12.1 526.9
+Tozeur | 12.7 42.5 291.4 0.1 24.5 1932.5 2303.8 26.1 2277.7
+Médenine | 341.5 - 2032.0 - 36.4 139.8 2549.7 0.6 2549.1
+Total | 3056 96 3512 39 752 2428 9883 122 9761
+
+@cultures_maraicheres_gouvernorats_1956 view=32 page=54 year=1956
+# Cultures maraîchères: Superficie cultivée (ares par Gouvernorat, Année 1956; a = irriguées, b = non irriguées). Totaux 1950-1956 en hectares.
+img: all
+cols: art_tn art_eur pdt_tn pdt_eur mel_tn mel_eur pim_tn pim_eur tom_tn tom_eur aut_tn aut_eur tot_tn tot_eur
+Béja : a | 1876 52 1061 - 5907 535 7312 183 8066 262 7442 421 31664 1453
+Béja : b | 36 15 1981 50 92545 7747 65 - 82 32 5861 631 100570 8475
+Bizerte : a | 8966 2666 33140 225 15830 862 8762 907 42810 2721 10216 2464 119724 9845
+Bizerte : b | 400 949 14273 1087 15994 4834 497 19 865 203 3314 1619 35363 8711
+Gabès : a | 53 30 15 - 4531 490 16705 220 14262 10 23397 140 59043 890
+Gabès : b | - - - - 988 - - - - - - - 988 -
+Gafsa : a | 2 - 520 2 1748 1 6153 1 4738 10 9554 2 22715 16
+Gafsa : b | - - - - 1253 - - - 3 - 4 - 1262 -
+Kairouan : a | 55 - 67 - 1962 52 20731 630 4927 565 8312 60 36054 1307
+Kairouan : b | - - - - 30132 - 12 - 203 - - - 30348 -
+Kef : a | 262 41 529 86 903 5 2764 55 3007 97 4783 193 12278 477
+Kef : b | - - - - 1188 86 3 - 21 - 2406 13 3618 99
+Médenine : a | - 14 - 16 520 26 1454 34 641 22 2410 218 5025 330
+Médenine : b | - - - - 643 - 9 - 299 - 320 - 1271 -
+Nabeul : a | 1051 260 24452 330 5991 231 128426 1860 40148 1585 58358 1022 258426 5288
+Nabeul : b | - - 1013 - 30135 1700 85 - 4181 80 13982 - 49396 1780
+Sfax : a | 10 100 - - 873 9 3453 60 3909 60 4956 160 13210 280
+Sfax : b | - - - - 40491 - - - 766 - 110 - 41367 -
+Souk-el-Arba : a | 268 6 275 10 6237 124 6180 34 6319 160 4711 59 23990 393
+Souk-el-Arba : b | 46 1 3131 41 27837 1001 161 2 162 2 3631 415 35554 1480
+Sousse : a | 13 2 661 - 12464 2 23992 2 8579 2 10479 5787 56188 5795
+Sousse : b | - - 48 - 145654 - 91 - 17433 - 2855 125 166081 327
+Tozeur : a | 2 - 7 - 3152 6 7605 13 2983 38 7749 212 21498 269
+Tozeur : b | - - - - 19 - - - - - - - 19 -
+Tunis : a | 38444 43998 1558 1162 31024 7173 7612 1591 51443 9322 41839 13083 171920 76229
+Tunis : b | - 35 350 - 11600 400 50 - 2136 - 141 1115 14277 1570
+Tot. 1956 (ha) : a | 510 472 625 18 920 96 2445 56 1972 149 1985 248 8457 1039
+Tot. 1956 (ha) : b | 5 10 208 12 3985 160 15 0.2 262 3 326 39 4801 224
+
+@vignobles_regions_1955_1957 view=32 page=55 years=1955-1957
+# Vignobles: Surfaces complantées par région (hectares), Années 1955, 1956 et 1957.
+img: all
+cols: tn_1955 eur_1955 tot_1955 tn_1956 eur_1956 tot_1956 tn_1957 eur_1957 tot_1957
+Grombalia | 2339.1 16119.5 18459 2447.1 16014.2 18461 2607.5 15801.9 18409
+Tunis | 681.8 16332.8 17014 778.0 15854.7 16633 834.3 15782.8 16617
+Bizerte | 895.1 2749.2 3644 1023.2 2727.4 3751 1120.1 2691.0 3811
+Djerba | 843.8 5.6 849 843.8 5.6 849 843.8 5.6 849
+Zaghouan | 20.0 450.5 471 25.0 446.6 472 25.0 416.2 441
+Sousse | 112.4 147.4 260 123.0 149.9 273 131.6 151.4 283
+Téboursouk | - 176.4 - - 176.4 - - 160.8 -
+Souk-el-Arba | - 157.7 - - 137.7 - - 153.5 -
+Medjez-el-Bab | - 156.2 - - 156.4 - - 156.1 -
+Tabarka | - 73.5 - - 73.5 - - 57.4 -
+Béja | 211.8 59.3 920 193.5 60.3 903 193.4 57.2 864
+Sfax | - 37.1 - - 37.1 - - 37.1 -
+Zarzis | - 18.0 - - 18.0 - - 18.0 -
+Le Kef | - 12.8 - - 12.8 - - 12.3 -
+Thala | - 12.8 - - 12.8 - - 12.8 -
+Kairouan | - 3.9 - - 3.9 - - 3.9 -
+Gabès | - 0.7 - - 0.7 - - 0.7 -
+Totaux | 5104 36513 41617 5434 35908 41342 5756 35518 41274
+
+@recolte_vins_regions_1956 view=33 page=56 year=1956
+# Répartition par tranche de production de l'ensemble de la récolte des vins par régions viticoles (Année 1956).
+img: all
+cols: Grombalia Tunis Bizerte Menzel_Bourguiba Beja Souk_El_Arba Nabeul Mateur Tebourba Menzel_Temime Ensemble
+0 à 50 hl | 48 90 3 4 2 3 1 2 21 50 224
+51 à 100 hl | 53 81 1 - - 2 - 1 16 22 176
+101 à 200 hl | 99 75 2 9 3 - - 10 20 16 234
+201 à 300 hl | 73 62 2 7 - - 4 8 6 8 170
+301 à 400 hl | 58 29 1 8 1 - - 2 7 3 108
+401 à 500 hl | 41 31 1 2 1 - 3 3 3 1 86
+501 à 1000 hl | 96 48 4 4 - 1 1 11 6 8 179
+1001 à 2000 hl | 62 27 1 1 - 1 - 11 2 2 107
+2001 à 5000 hl | 35 12 3 1 1 - 1 5 1 1 60
+5001 à 10000 hl | 13 8 - - - 1 - 1 - - 23
+Plus de 10000 hl | 11 7 - - 1 - - - 1 - 20
+Total | 589 470 18 36 9 8 10 54 83 111 1388
+
+@dattiers_gouvernorats_1956 view=33 page=56 year=1956
+# Dattiers: Nombre de pieds en milliers par Gouvernorat (Année 1956).
+img: all
+cols: deglas_jeunes deglas_imp deglas_tot comm_males comm_jeunes comm_imp comm_tot allighs_jeunes allighs_imp allighs_tot
+Tozeur : Tunisiens | 250.5 140.7 391.2 199.8 466.6 457.1 1123.5 129.7 242.4 372.1
+Tozeur : Européens | 15.7 21.2 36.9 1.2 2.6 1.9 5.7 0.5 0.9 1.4
+Gafsa : Tunisiens | 5.8 4.5 10.3 16.5 24.2 41.4 82.1 5.1 11.4 16.5
+Gafsa : Européens | - - - 0.05 0.05 0.04 0.14 - 0.01 0.01
+Gabès : Tunisiens | - - - 145.5 479.5 408.9 1033.9 - - -
+Gabès : Européens | - - - 0.25 1.0 0.3 1.6 - - -
+Médenine | - - - 27.5 83.2 207.0 317.7 - - -
+Totaux 1956 | 272 166 438 390 1057 1117 2564 135 255 390
+Totaux 1955 | 272 166 438 390 1061 1113 2564 137 253 390
+Totaux 1954 | 278 160 438 391 1152 1024 2567 151 239 390
+
+@oliviers_gouvernorats_1956 view=33 page=57 year=1956
+# Oliviers: Nombre de pieds en milliers par Gouvernorat (Année 1956) et surface recensée en 1950 (1.000 ha). Note (2): Non compris Djerba (400.000 pieds / 4.000 ha).
+img: all
+cols: sauvages_non_imp moins_15_ans prod_15_20_ans prod_20_plus_imp prod_tot total_gen surf_1950_kha
+Béja | 99.6 353.2 85.1 258.3 343.4 796 4.8
+Bizerte | 62.2 187.0 31.2 534.9 566.1 815 5.3
+Gabès | 9.7 139.5 38.4 294.0 332.4 482 7.2
+Gafsa | 5.8 143.6 86.9 311.1 398.0 547 14.7
+Kairouan | 135.6 87.3 315.9 629.9 945.8 1169 59.2
+Kef | 139.6 275.6 39.7 142.8 182.5 598 2.5
+Médenine | 10.4 571.8 165.2 656.5 821.7 1404 31.2
+Nabeul | 89.3 1283.0 138.9 1669.4 1808.3 3181 18.1
+Sbeïtla | 4.5 74.8 24.3 69.0 93.3 172 3.4
+Sfax | 3.9 1899.3 279.2 3848.4 4127.6 6031 292.1
+Souk-El-Arba | 411.9 288.0 56.9 204.9 261.8 962 4.6
+Sousse | 149.8 1425.8 395.2 6981.4 7376.6 8952 186.4
+Tozeur | 3.9 42.7 11.1 51.1 62.2 109 0.8
+Tunis | 51.0 858.7 183.8 1072.4 1256.2 2166 16.0
+Totaux 1956 | 1177 7630 1852 16724 18576 27383 646
+Totaux 1955 | 1172 7603 2303 16313 18616 27391 -
+Totaux 1954 | 1174 5367 2377 16729 19106 25647 -
+Totaux 1953 | 1119 4598 2388 16863 19251 24968 -
+Totaux 1952 | 1151 3829 2638 16839 19477 24457 -
+Totaux 1951 | 1000 3376 2773 16214 18987 23363 -
+
+@arbres_fruitiers_gouvernorats_1956 view=33 page=57 year=1956
+# Arbres Fruitiers: Nombre d'arbres en milliers par Gouvernorat (Année 1956).
+img: all
+cols: agr_tn_imp agr_tn_j agr_eur_imp agr_eur_j agr_tot aut_tn_imp aut_tn_j aut_eur_imp aut_eur_j aut_tot
+Béja | 7.6 3.5 3.2 1.4 15.9 277.3 43.1 36.9 17.4 375
+Bizerte | 84.2 10.1 32.5 28.5 155.3 638.4 72.9 63.6 27.4 802
+Gabès | 0.04 - - - 0.04 398.7 103.8 1.9 0.1 505
+Gafsa | 1.2 0.5 0.01 - 1.7 633.5 308.1 63.5 35.9 1041
+Kairouan | 0.4 0.4 1.0 0.4 2.2 324.1 108.5 24.0 121.7 578
+Kef | 0.3 0.1 0.1 0.03 0.5 209.1 53.6 17.4 5.8 286
+Médenine | - - - - - 307.3 280.2 4.9 0.7 592
+Nabeul | 979.0 302.4 212.9 18.7 1513.0 722.4 395.4 38.4 25.6 1182
+Sbeïtla | 0.1 0.1 0.1 0.01 0.3 208.2 49.9 23.6 19.1 301
+Sfax | 13.4 3.2 1.2 0.6 18.4 1795.5 396.2 80.4 18.3 2290
+Souk-El-Arba | 9.8 2.5 10.6 2.4 25.3 193.5 26.5 15.0 6.6 242
+Sousse | 34.2 6.7 2.8 0.3 44.0 947.9 259.2 20.5 5.5 1233
+Tozeur | 9.1 2.8 0.2 0.2 12.3 287.9 66.9 2.1 1.0 358
+Tunis | 91.5 13.5 151.5 22.0 278.5 415.2 136.3 517.8 476.2 1546
+Totaux 1956 | 1231 346 416 75 2068 7360 2301 909 761 11331
+Totaux 1955 | 1241 340 422 87 2090 7574 2490 953 629 11646
+Totaux 1954 | 944 644 362 130 2080 6420 3555 830 650 11455
+Totaux 1953 | 887 618 381 122 2008 6449 3570 793 937 11749
+
+@tracteurs_gouvernorat_1956 view=34 page=58 year=1956
+# Tracteurs agricoles: Répartition par Gouvernorat (Situation au 31 décembre 1956).
+img: all
+cols: tracteurs
+Tunis et Tunis-Banlieue : Tunis-Ville | 472
+Tunis et Tunis-Banlieue : Tunis-Banlieue | 1616
+Tunis et Tunis-Banlieue : ex-caïdat de Zaghouan | 898
+Bizerte | 810
+Béja : ex-caïdat de Béja | 449
+Béja : ex-caïdat de Medjez-El-Bab | 1070
+Béja : ex-caïdat de Téboursouk | 448
+Souk-El-Arba | 607
+Le Kef : Le Kef | 925
+Le Kef : Maktar | 405
+Sbeïtla | 219
+Gafsa | 96
+Tozeur | 5
+Médenine | 43
+Gabès | 26
+Sfax | 497
+Kairouan | 262
+Sousse | 217
+Nabeul | 729
+Total | 9794
+
+@cheptel_gouvernorats_1956 view=35 page=60 year=1956
+# Animaux de ferme: Répartition du cheptel par Gouvernorat (1956, nombre en milliers).
+img: all
+cols: chev_anes_mul bovins ovins caprins porcins chameaux
+Tunis et Tunis banlieue | 21.4 52.2 163.6 61.5 3.6 3.4
+Bizerte | 18.4 71.8 138.4 54.9 2.9 0.8
+Béja | 34.8 87.2 194.9 92.5 6.0 0.6
+Souk El Arba | 26.5 84.2 108.4 93.2 2.1 0.2
+Le Kef | 52.1 75.0 369.0 125.3 0.2 2.9
+Sbeïtla | 26.5 13.8 368.0 160.6 0.1 20.1
+Gafsa | 14.2 4.7 357.9 103.8 0.2 63.3
+Tozeur | 4.8 0.5 40.8 49.0 - 9.2
+Médenine | 11.3 0.1 127.1 176.2 - 30.0
+Gabès | 13.2 0.6 96.1 84.1 - 16.4
+Sfax | 14.3 1.9 181.8 48.7 0.1 34.5
+Kairouan | 20.3 36.6 335.6 121.0 - 42.9
+Sousse | 27.6 18.5 332.4 25.8 0.1 37.0
+Nabeul | 15.9 43.6 77.2 44.8 0.7 5.2
+Total | 301.3 490.7 2891.2 1241.4 16.0 266.5
+
+@forets_caidats_1949_1950 view=35 page=61 years=1949-1950
+# Forêts: Superficies des forêts et zones alfatières par Caïdat (milliers d'hectares, Recensement agricole mondial 1949-50).
+img: all
+cols: privees domaniales total
+Aïn-Draham | 0.2 79.3 79.5
+Souk-el-Arba | 2.6 29.5 32.1
+Bizerte | 0.9 7.6 8.5
+Mateur | 4.1 35.5 39.6
+Béja | 2.9 10.6 13.5
+Souk-el-Khémis | 1.0 3.5 4.5
+Tunis-Banlieue | 3.2 2.5 5.7
+Soliman | 21.4 16.2 37.6
+Nabeul | 15.5 12.0 27.5
+Zaghouan | 25.0 38.6 63.6
+Medjez-el-Bab | 30.3 5.6 35.9
+Le Kef | 28.3 76.7 105.0
+Tadjerouine | 8.9 15.8 24.7
+Ouled Ayar | 22.8 11.1 33.9
+Ouled Aoun | 6.2 20.0 26.2
+Téboursouk | 3.6 26.5 30.1
+Sousse | 3.6 - 3.6
+Mahdia | - - -
+Souassi | - - -
+Djemmal | - - -
+Monastir | - - -
+Kasserine | 193.8 150.3 344.1
+Thala | 1.9 30.0 31.9
+Kairouan | 1.5 2.4 3.9
+Zlass | 2.2 20.0 22.2
+Djérid | - - -
+Gafsa | 33.4 131.1 164.5
+Hammama | 37.2 64.6 101.8
+Sfax | 0.8 0.9 1.7
+Djebeniana | - - -
+Skhira | 6.9 9.3 16.2
+Aradh | 20.1 2.0 22.1
+Matmata | 67.3 - 67.3
+Nefzaoua | 11.3 - 11.3
+Ouerghemma | 17.3 - 17.3
+Tatahouine | 81.3 - 81.3
+Total | 656 802 1458
+
+@peche_mer_centres_1956 view=36 page=63 year=1956
+# Pêche en mer: Production par principaux centres de pêche (Année 1956, quantités en tonnes, valeurs en millions de francs).
+img: all
+cols: cot_q cot_v feu_q feu_v chalut_q chalut_v tot_q tot_v
+Sfax | 1686.7 288.6 170.6 4.1 754.6 98.7 2612 391.4
+Sousse | 169.9 40.5 638.1 29.7 456.2 42.3 1264 112.5
+Bizerte | 437.6 86.4 68.8 5.7 91.5 10.4 598 102.5
+Mahdia | 126.5 15.4 3061.5 116.0 148.5 12.4 3336 143.8
+Tunis-Goulette | 64.1 8.7 - - 519.6 68.4 584 77.1
+La Chebba | 434.5 60.9 - - - - 434 60.9
+Houmt-Souk | 136.7 19.8 - - - - 137 19.8
+Monastir | 133.7 15.9 - - - - 134 15.9
+La Skira | 141.5 15.3 - - - - 141 15.3
+Maharès | 122.9 13.6 - - - - 123 13.6
+Zarzis | 85.6 12.8 - - - - 86 12.8
+Gabès | 79.3 12.0 - - - - 79 12.0
+Kélibia | 21.9 2.9 154.6 6.6 - - 176 9.5
+Kerkennah | 80.1 9.3 - - - - 80 9.3
+Adjim | 75.1 8.8 - - - - 75 8.8
+Tabarka | 33.5 5.7 - - - - 34 5.7
+Hammamet | 18.8 2.6 - - - - 19 2.6
+Total | 3848 619 4094 162 1970 232 9912 1013
+
+@peche_langouste_thonaires_eponges_1956 view=36 page=63 year=1956
+# Pêche à la langouste, thonaires et éponges par centres (Année 1956).
+img: all
+cols: cat q_1 q_2 q_3 v_1 v_2 tot_q tot_v
+Langouste : Bizerte | langouste 8.6 - - 4.8 - 8.6 4.8
+Langouste : Tabarka | langouste 1.5 - - 1.0 - 1.5 1.0
+Langouste : La Galite | langouste 24.5 - - 11.7 - 24.5 11.7
+Langouste : Total | langouste 34.6 - - 17.5 - 34.6 17.5
+Thonaires : Sidi-Daoud | thon_pelam 486.6 127.4 - 157.7 25.6 - -
+Thonaires : Kuriat | thon_pelam 48.5 109.2 - 15.7 21.9 - -
+Thonaires : Ras El Ahmar | thon_pelam 4.8 0.9 - 1.5 0.2 - -
+Thonaires : Total | thon_pelam 539.9 237.5 - 174.9 47.7 - -
+Eponges : Sfax | gang_kam_scaph_noir 56.3 53.6 8.5 289.9 28.6 142.4 318.5
+Eponges : La Skira | gang_kam_scaph_noir 1.8 - - 3.6 - 1.8 3.6
+Eponges : Houmt-Souk | gang_kam_scaph_noir 0.6 - - 1.3 3.3 4.7 4.6
+Eponges : Zarzis | gang_kam_scaph_noir - - - - 44.7 149.2 44.7
+Eponges : Adjim | gang_kam_scaph_noir - - - - 10.3 14.7 10.3
+Eponges : Total | gang_kam_scaph_noir 58.7 53.6 8.5 294.8 86.9 312.8 381.7
+
+@demandes_batir_delegations_1955_1957 view=41 page=72 years=1955-1957
+# Demandes d'autorisation de bâtir par délégation (Années 1955, 1956 et 1957). Note (1): Tunis 1956 = résultats des 9 derniers mois.
+img: all
+cols: aut_1955 hab_100m2_1955 ind_100m2_1955 val_mfr_1955 aut_1956 hab_100m2_1956 ind_100m2_1956 val_mfr_1956 aut_1957_fin_prive_hab log_1957 surf_tot_100m2_1957 val_mfr_1957
+Tunis | 1391 1985 245 4118 893 1049 258 2483 372 445 634.7 1099
+Bizerte | 270 391 94 867 230 242 47 521 213 243 236.8 426
+Sousse | 258 373 100 854 245 300 52 387 147 136 219.6 277
+Sfax | 425 463 133 1011 345 248 148 663 370 222 409.0 697
+Total | 2344 3212 572 6850 1713 1839 505 4054 1102 1046 1500.1 2499
+
+@huileries_centres_1956 view=44 page=78 year=1956
+# Équipement industriel oléicole de la Tunisie au 31 décembre 1956 par centre oléicole.
+img: all
+cols: anim therm elec gaz_pauvre nb_huileries cap_24h_caffis
+Bizerte | 16 20 1 - 37 427
+Béja | 1 1 1 - 3 34
+Souk el Arba | 3 9 1 - 13 191
+Tunis | 1 13 18 3 35 1023
+Grombalia | 26 35 31 1 93 1466
+Zaghouan | 5 4 3 - 12 195
+Medjez el Bab | 3 8 1 - 12 247
+Le Kef | 5 3 1 - 9 72
+Téboursouk | 5 5 1 - 11 214
+Maktar | 8 1 - - 9 54
+Sousse | 384 116 100 - 600 7194
+Mahdia | 131 45 40 - 216 2192
+Kairouan | 90 14 - - 104 650
+Kasserine | 1 3 - - 4 44
+Sfax | 143 93 108 17 361 7655
+Gafsa | 31 4 2 - 37 223
+Djerba | 84 23 - - 107 523
+Tozeur | 3 1 - - 4 13
+Gabès | 15 3 - - 18 55
+Zarzis | 7 38 - - 45 967
+Territoires du Sud | 283 2 - - 285 92
+TOTAL TUNISIE 1956 | 1245 441 308 21 2015 23531
+TOTAL TUNISIE 1955 | 1245 430 297 21 1993 23077
+
+@recettes_spectacles_villes_1953_1956 view=83 page=156 years=1953-1956
+# Recettes des spectacles (en millions de francs, Années 1953 à 1956).
+img: all
+cols: tunis_cinemas tunis_theatre tunis_divers bizerte_cinemas bizerte_divers sousse_cinemas sousse_divers sfax_cinemas sfax_divers total
+1953 | 619.4 40.5 92.7 53.4 2.5 42.4 0.8 - - -
+1954 | 655.2 47.0 142.7 55.1 4.3 46.2 0.8 64.3 7.9 1024
+1955 | 738.5 49.9 86.6 85.3 4.9 56.7 0.5 66.5 8.8 1098
+1956 | 766.4 56.7 87.8 101.5 2.6 52.7 1.4 70.5 3.2 1143
+
+@equipement_cinema_villes_1956 view=83 page=157 year=1956
+# Équipement cinématographique de la Tunisie (Principales salles 35 mm par ville).
+img: all
+cols: pop_k salles places places_par_salle hab_par_place
+Tunis | 410.0 22 16500 750 25
+Sfax | 65.6 5 2218 444 30
+Sousse | 48.2 4 2600 650 19
+Bizerte | 44.7 4 2458 615 18
+Menzel Bourguiba | 34.7 4 3768 942 9
+Kairouan | 34.0 1 274 274 120
+La Goulette, le Kram | 26.3 4 1710 428 15
+Gabès | 24.4 1 500 500 49
+Gafsa | 24.3 1 226 226 108
+Béja | 22.7 2 840 420 27
+Hammam-Lif | 22.1 3 1250 417 18
+Villes de 10.000 à 20.000 habitants (7 villes) | 97.1 7 2430 347 40
+Total | 854.1 58 34774 600 25
+
+@recettes_cinemas_villes_1957 view=83 page=157 year=1957
+# Recettes des Cinémas en 1957 par ville.
+img: all
+cols: entrees_k recettes_mfr
+Tunis | 3356 731.6
+Bizerte | 647 99.9
+Sfax | 468 72.9
+Sousse | 259 45.7
+Menzel Bourguiba | 262 40.2
+La Goulette | 232 30.1
+Gabès | 165 25.2
+Le Kef | 85 14.4
+Béja | 106 12.8
+Hammam-Lif | 141 12.6
+Le Bardo | 72 9.4
+La Marsa | 62 8.0
+Nabeul | 63 6.5
+Souk-El-Arba | 71 5.5
+Autres villes | 253 27.0
+Total | 6242 1142
+
+@budget_communes_1955_1958 view=89 page=168 years=1955-1958
+# Budget des Communes: Recettes et dépenses (millions de francs, Exercices 1955-56, 1956-57, 1957-58).
+img: all
+cols: ex_1955_56 ex_1956_57 ex_1957_58
+Tunis | 1927.5 2157.5 2150.9
+Sfax | 213.0 226.7 260.7
+Bizerte | 167.8 175.3 206.5
+Sousse | 138.2 167.0 155.9
+La Goulette | 96.5 107.5 170.0
+Menzel Bourguiba | 60.0 74.5 79.0
+Hammam-Lif | 87.0 67.6 77.3
+Béjà | 34.8 39.0 40.3
+Gabès | 30.5 37.4 41.9
+Kairouan | 36.9 33.8 37.0
+Mateur | 30.7 31.8 33.0
+Ariana | 25.0 29.0 35.7
+La Marsa | 26.5 28.5 55.0
+Souk El Arba | 28.0 28.3 28.8
+Nabeul | 24.0 27.4 30.8
+Carthage | 22.3 26.9 28.3
+Gafsa | 23.5 23.9 27.1
+Le Kef | 20.6 23.0 24.4
+Maxula-Radès | 21.3 22.9 25.8
+Bardo (Le) | 17.7 21.4 26.1
+Ben-Arous | 11.7 20.7 19.8
+Mégrine | 12.4 14.9 16.8
+Sbeïtla | 3.6 13.7 5.5
+Monastir | 12.2 13.5 16.4
+Saint-Germain | 12.2 13.0 15.0
+Medjez El Bab | 9.5 12.2 12.3
+La Manouba | 9.0 11.6 14.8
+Moknine | 10.3 11.2 13.5
+Grombalia | 9.7 11.2 12.3
+M'Saken | 8.0 10.4 12.5
+Menzel Témime | 8.0 9.1 10.0
+Djerba | 11.0 9.0 13.3
+Médenine | 8.0 8.6 10.3
+Pont du Fahs | 5.9 8.1 8.7
+Menzel Bou Zelfa | 7.0 8.0 9.0
+Souk El Khémis | 8.9 7.9 9.1
+Mahdia | 12.7 8.9 22.0
+Zarzis | 7.9 7.5 7.9
+Tozeur | 8.9 7.2 7.0
+Téboursouk | 7.0 7.2 9.0
+Ksour Essaf | 7.0 7.1 8.2
+Ebba Ksour | 4.9 7.1 7.5
+Tabarka | 6.3 6.8 7.2
+Sidi Bou Saïd | 5.9 6.7 6.9
+Soliman | 5.3 6.4 7.2
+Djemmal | 6.0 6.0 9.0
+Kalâa Kébira | 6.0 6.0 7.8
+Bou Arada | 4.6 5.6 5.9
+Nefta | 6.3 5.5 6.1
+El Djem | 4.7 5.3 5.2
+Tébourba | 4.9 5.1 5.6
+Zaghouan | 5.8 5.1 5.3
+Ghardimaou | 4.3 5.0 6.2
+Siliana | 5.8 5.0 6.4
+Ksar Ellal | 5.6 4.7 6.0
+Hammamet | 4.2 4.5 4.6
+Ben Gardane | 3.6 4.4 4.6
+Aïn Draham | 4.2 4.3 5.5
+Maharès | 4.0 3.9 6.3
+Thala | 3.3 3.5 3.4
+Sidi Amor Bou-Hadjela | 3.0 3.5 4.0
+Tatahouine | 2.8 3.5 3.9
+Kasserine | 2.7 3.0 4.1
+El Hamma | 2.4 2.6 3.2
+Hadjeb El Aïoun | 2.4 2.5 2.5
+Fériana | 1.8 2.1 2.1
+Métlaoui | 1.1 1.0 1.2
+Totaux | 3334.6 3689.5 3925.6

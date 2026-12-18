@@ -1,0 +1,302 @@
+# Annuaire statistique de la Tunisie 1951-1952 (ark bc6p06wqmrz), Agriculture, Pêche, Energie, Transports, P.T.T., Impôts, Consommations.
+# Every cell read from 1.7x page images (img: all).
+# '-' = printed dash or blank/braced cell.
+
+@oliviers_caidats_1951 view=34 page=55 year=1951
+# Oliviers par Caïdat (Nombre de pieds en milliers, Année 1951).
+img: all
+cols: sauvages moins_15ans prod_15_20 prod_20plus total
+Aïn-Draham | 102.6 16.8 2.8 23.7 145.9
+Souk-el-Arba | 81.2 35.5 64.9 81.9 263.5
+Bizerte | 14.1 22.6 23.1 460.5 520.3
+Mateur | 52.4 65.2 10.4 67.5 195.5
+Béja | 40.6 34.5 7.1 22.1 104.3
+Souk-el-Khémis | 19.4 90.8 9.5 35.5 155.2
+Tunis-Banlieue | 48.6 235.0 92.7 911.6 1287.9
+Soliman | 71.0 68.9 89.2 1201.5 1430.6
+Nabeul | 8.6 197.7 104.5 595.3 906.1
+Zaghouan | 7.2 107.4 66.6 144.7 325.9
+Medjez-el-Bab | 50.0 262.5 31.5 111.4 455.4
+Le Kef | 25.5 11.8 6.2 41.2 84.7
+Tadjerouine | 0.2 9.5 0.9 1.5 12.1
+Ouled Ayar | 22.7 18.8 4.5 41.6 87.6
+Ouled Ayoun | 38.9 43.4 8.1 31.6 122.0
+Téboursouk | 10.2 89.0 5.8 79.5 184.5
+Sousse | 60.0 97.3 329.9 2324.3 2811.5
+Mahdia | 79.8 64.5 304.9 1782.6 2231.8
+Souassi | 5.7 26.2 240.7 447.0 719.6
+Djemmal | 21.4 36.3 132.2 1351.1 1541.0
+Monastir | 13.0 117.4 33.5 1046.5 1210.4
+Kasserine | 4.3 95.0 27.8 34.0 161.1
+Thala | 0.2 2.2 3.1 4.5 10.0
+Kairouan | 16.4 310.5 85.4 230.1 642.4
+Zlass | 121.8 126.9 77.9 192.4 519.0
+Djérid | 1.1 17.6 1.9 28.4 49.0
+Gafsa | 4.4 143.2 19.0 185.0 351.6
+Hammama | 2.0 79.0 77.0 91.3 249.3
+Sfax | 17.3 301.0 289.5 2018.2 2626.0
+Djebeniana | 32.9 191.6 218.7 1108.0 1551.2
+Skhira | 3.6 148.0 258.7 600.6 1010.9
+Aradh | 8.3 141.7 20.2 88.7 258.9
+Matmata | 1.5 35.2 10.3 157.5 204.5
+Nefzaoua | 2.9 36.4 4.3 16.4 60.0
+Ouerghemma | 7.4 35.5 95.4 580.0 718.3
+Tatahouine | 2.8 61.1 14.2 76.7 154.8
+Totaux | 1000 3376 2773 16214 23363
+
+@dattiers_caidats_1951 view=34 page=55 year=1951
+# Dattiers par Caïdat (Nombre de pieds en milliers, Année 1951).
+img: all
+cols: deg_jeunes deg_imp deg_tot com_males com_jeunes com_imp com_tot all_jeunes all_imp all_tot
+Gafsa | 6.4 3.9 10.3 16.3 27.8 37.8 81.9 6.2 10.3 16.5
+Djérid | 188.4 117.5 305.9 86.2 221.4 227.2 534.8 97.0 201.1 298.2
+Nefzaoua | 100.8 20.7 121.5 114.7 293.0 187.4 595.1 48.4 27.4 75.8
+Aradh | - - - 145.9 543.4 346.4 1035.7 - - -
+Ouerghemma | - - - 7.9 6.6 195.2 209.7 - - -
+Matmata | - - - 3.7 25.1 74.5 103.3 - - -
+Totaux | 296 142 438 375 1117 1069 2561 152 239 391
+
+@arbres_fruitiers_caidats_1951 view=35 page=56 year=1951
+# Arbres fruitiers par Caïdat (Nombres d'arbres en milliers, Année 1951).
+img: all
+cols: agr_eur agr_tun agr_tot aut_eur aut_tun aut_tot
+Aïn-Draham | 6.4 6.6 13.0 7.0 76.7 83.7
+Souk-El-Arba | 1.8 2.4 4.2 7.8 86.8 94.6
+Bizerte | 19.6 94.7 114.3 41.6 726.8 768.4
+Mateur | 20.9 2.8 23.7 26.7 73.7 100.4
+Béja | 2.7 9.9 12.6 9.1 120.5 129.6
+Souk-El-Khémis | 4.9 3.3 8.2 8.6 50.9 59.5
+Tunis-Banlieue | 174.1 91.9 266.0 893.1 473.0 1366.1
+Soliman | 176.1 880.6 1056.7 126.4 548.1 674.5
+Nabeul | 70.3 382.6 452.9 42.4 589.8 632.2
+Zaghouan | 6.7 - 6.7 80.2 81.1 161.3
+Medjez-El-Bab | 1.4 0.6 2.0 35.0 143.7 178.7
+Le Kef | - 0.4 0.5 13.8 108.3 122.1
+Tadjerouine | 0.1 - - 4.9 49.4 54.3
+Ouled Ayar | - - - 2.8 62.8 65.6
+Ouled Aoun | 0.1 - 0.1 5.3 30.5 35.8
+Téboursouk | 0.7 0.5 1.2 11.9 88.6 100.5
+Sousse | 1.6 7.6 9.2 22.7 428.6 451.3
+Mahdia | 1.6 30.8 32.4 3.3 460.1 463.4
+Souassi | - - - 0.2 121.9 122.1
+Djemmal | - 0.5 0.5 4.6 160.0 164.6
+Monastir | 0.1 3.0 3.1 0.5 178.6 179.1
+Kasserine | 0.1 0.2 0.3 41.1 217.8 258.9
+Thala | - - - 0.1 35.2 35.3
+Kairouan | 0.3 0.3 0.6 4.4 248.9 253.3
+Zlass | 1.9 0.5 2.4 139.6 183.5 323.1
+Djerid | - 12.0 12.0 1.3 302.9 304.2
+Gafsa | - 1.7 1.7 9.7 264.8 274.5
+Hammama | - - - 60.2 681.3 741.5
+Sfax | 1.5 16.4 17.9 62.3 1471.1 1533.4
+Djebeniana | - - - 9.4 452.2 461.6
+Skhira | - - - 20.7 303.9 324.6
+Aradh | - - - 1.6 398.7 400.3
+Matmata | - - - - 107.3 107.3
+Nefzaoua | - - - 0.4 53.1 53.5
+Ouerghemma | - - - 4.9 415.1 420.0
+Tatahouine | - - - - 186.0 186.0
+Totaux | 493 1550 2043 1704 9982 11686
+
+@tracteurs_controle_1951 view=35 page=57 year=1951
+# Tracteurs agricoles (Situation au 31 Décembre 1951): Répartition par Contrôle Civil.
+img: all
+cols: total
+Béja | 404
+Bizerte | 617
+Djerba | 1
+Gabès | 11
+Gafsa | 67
+Grombalia | 473
+Kairouan | 205
+Kasserine | 99
+Le Kef | 583
+Mahdia | 24
+Maktar | 232
+Medjez-el-Bab | 869
+Sfax | 418
+Souk-el-Arba | 454
+Sousse | 133
+Tabarka | 11
+Téboursouk | 342
+Tozeur | 5
+Tunis | 1982
+Zaghouan | 659
+Territoires du Sud | 23
+Totaux | 7612
+
+@peche_centres_1948_1951 view=37 page=60 years=1948-1951
+# Pêche en mer: Production par principaux centres de pêche (Quantités en tonnes, Valeurs en millions de frs, 1948-1951).
+img: all
+cols: q48 v48 q49 v49 q50 v50 q51 v51
+Sfax | 1729 116.4 2180 170.2 2166 204.5 2274 204.9
+Mahdia | 2395 52.1 1987 45.2 1233 39.7 5201 181.7
+Sousse | 3332 97.6 3554 145.4 3524 151.5 2989 168.0
+Tunis-Goulette | 1177 61.8 957 62.7 1262 108.2 1110 100.1
+Bizerte | 820 50.1 507 36.4 568 65.5 580 85.6
+Gabès | 270 23.3 173 19.3 216 32.5 270 38.0
+Houmt-Souk | 248 20.0 231 28.4 251 35.2 275 35.2
+La Chebba | 277 18.3 242 18.6 276 26.8 224 25.0
+Zarzis | 131 9.2 92 7.8 111 10.3 117 15.8
+La Galite | 59 8.7 67 12.4 30 16.5 28 8.8
+Tabarka | 57 3.5 43 3.7 27 3.0 61 8.6
+Monastir | 36 2.1 21 2.2 45 4.1 82 8.2
+El Kantara | 20 2.9 18 2.9 75 11.2 54 7.0
+Adjim | 99 4.1 129 7.4 96 5.7 75 5.3
+La Skira | 164 9.1 91 10.8 42 4.9 69 4.8
+Kélibia | 434 12.6 355 11.9 315 13.3 145 4.3
+Autres Centres | 274 19.1 166 10.9 85 10.2 143 6.3
+Totaux | 11522 510.9 10793 596.2 10322 743.1 13697 907.6
+
+@electricite_centrales_1951 view=42 page=71 year=1951
+# Energie: Production et distribution d'électricité par centrales et sociétés distributrices (Année 1951).
+img: all
+cols: puiss_kw prod_mkwh recu_mkwh km_ht km_bt ab_ecl ab_aut ab_ht ht_trac ht_aut ht_sp bt_lum bt_for bt_ecl bt_sp tot_mkwh
+C. La Goulette | 52800 134239 - 1133.3 1072.1 28748 4014 463 11804 21874 8844 8023 4052 265 428 55290
+SD Bizerte | - - 3492 70.2 65.6 6736 164 18 - 582 249 1295 204 114 307 2751
+SD Béja | 70 5 654 48.6 11.5 1421 108 1 - 7 - 325 153 11 29 525
+C+SD Souk-el-Arba | 570 1061 4080 272.7 35.4 2497 196 33 - 3515 - 503 282 42 165 4508
+SD Sahel | - - - 247.2 172.9 7834 668 6 - 374 91 915 561 79 49 2069
+C UET Sousse | 5600 7734 - 17.1 42.6 5864 366 17 - 1039 121 1404 388 64 215 3232
+SD Kairouan | - - - 2.3 20.0 2562 90 3 - 188 13 445 48 26 54 774
+C Sfax | 6460 9950 - 58.1 67.6 11275 1029 21 - 3982 139 2836 1357 230 112 8656
+C Gabès | 375 722 - 3.6 21.1 1979 134 - - - - 313 146 22 113 594
+C Gafsa | 390 532 - 11.3 13.8 1459 61 2 - - 27 212 138 38 33 443
+C Tozeur | 100 59 - - 11.1 269 6 - - - - 35 7 10 5 57
+SD C.G.E.T. | - - 43808 120.3 246.5 53569 2961 106 - 31030 3008 14265 4061 1013 1117 54494
+SD C.G.E.T. (Dj-Djeloud) | - - 13588 - - - - - - - - - - - - -
+Totaux | 66365 154302 65622 1986 1780 124213 9797 670 11804 62591 12492 30571 11397 1914 2627 133397
+Totaux 1950 | 66335 141239 56590 1910 1616 117735 9199 624 12022 54759 9341 27857 12159 1669 2275 122082
+Totaux 1949 | 50845 126194 53290 1868 1495 110703 9235 580 11998 49923 7755 29659 10657 1308 2188 107481
+
+@vehicules_automobiles_controle_1952 view=44 page=74 year=1952
+# Nombre de véhicules automobiles déclarés au 30 septembre 1952 par Contrôle Civil.
+img: all
+cols: tourisme motos autocars camions comm autres remorques
+Béja | 400 47 7 179 40 2 26
+Bizerte | 2078 593 15 763 54 23 115
+Djerba | 102 36 16 24 3 - -
+Gabès | 212 103 8 135 7 5 16
+Gafsa | 218 100 9 77 10 1 15
+Grombalia | 964 209 30 647 50 7 49
+Kairouan | 320 26 11 171 17 1 17
+Kasserine | 152 35 19 83 7 6 19
+Le Kef | 665 129 6 275 28 2 18
+Mahdia | 125 17 28 182 9 1 1
+Maktar | 207 10 5 71 14 - 26
+Medjez-El-Bab | 667 43 4 317 46 4 40
+Sfax | 1565 502 110 730 67 16 139
+Souk-El-Arba | 456 48 2 213 24 4 30
+Sousse | 1118 230 106 628 35 10 136
+Tabarka | 135 53 1 92 9 - 12
+Téboursouk | 267 36 - 121 12 - 8
+Tozeur | 55 24 6 20 - - 3
+Tunis | 13092 3138 200 5048 662 196 1293
+Zaghouan | 547 79 4 239 31 5 10
+Territoires du Sud | 175 38 27 118 1 1 2
+Non déclaré | 5 2 - 3 - - 2
+Totaux | 23525 5498 614 10136 1126 284 1977
+Totaux au 31-12-52 | 24310 5595 611 10190 1203 299 1950
+
+@tsf_controle_1949_1951 view=49 page=85 years=1949-1951
+# Appareils de T.S.F. déclarés par Contrôle Civil au 31 décembre (1949, 1950, 1951).
+img: all
+cols: y1949 y1950 y1951
+Béja | 719 852 974
+Bizerte | 4126 5193 5797
+Djerba | 128 203 251
+Gabès | 511 719 791
+Gafsa | 821 1172 1373
+Grombalia | 1837 2561 2928
+Kairouan | 844 1038 1084
+Kasserine | 145 267 367
+Le Kef | 835 1350 1531
+Mahdia | 299 401 479
+Maktar | 85 129 149
+Medjez-El-Bab | 358 533 602
+Sfax | 3409 5257 6283
+Souk-El-Arba | 748 978 1122
+Sousse | 3714 5229 6004
+Tabarka | 341 402 426
+Téboursouk | 245 300 328
+Tozeur | 81 112 147
+Tunis-Banlieue | 7040 8835 9964
+Tunis-Ville | 24912 28963 32195
+Zaghouan | 366 537 604
+Territoires du Sud | 210 367 483
+Totaux | 51774 65398 73882
+
+@droit_patente_caidats_1950_1951 view=67 page=120 years=1950-1951
+# Revenus soumis à l'impôt - Droit de Patente par Caïdat (Années d'imposition 1950 et 1951; bénéfice moyen en milliers de frs).
+img: all
+cols: bic_n_50 bic_m_50 lib_n_50 lib_m_50 bic_n_51 bic_m_51 lib_n_51 lib_m_51
+Béja | 736 49448 - - 1101 69916 11 4190
+Bizerte | 1858 355696 47 10822 1852 324156 59 18985
+Mateur | 636 27747 9 1279 549 40236 13 3210
+Aïn-Draham | 256 22148 2 450 245 21433 2 400
+S.-el-Arba et S.-el-Khemis | 754 25497 11 2547 781 34271 17 3115
+Tunis et sa banlieue | 15809 6993074 814 206958 15133 7581976 896 300755
+Zaghouan | 393 13204 7 1219 555 19631 6 1955
+Cap Bon | 1939 60618 35 1478 1713 67640 23 2740
+Medjez-el-Bab | 439 15553 7 704 334 19642 7 1735
+Téboursouk | 318 10815 3 665 295 17489 3 305
+Le Kef | 828 258479 27 1589 867 304697 18 535
+Tadjerouine | 281 6823 3 220 258 6172 4 525
+Ouled-Ayar | 247 4194 1 125 243 4202 1 325
+Ouled-Aoun | 165 5600 - - 169 12443 1 225
+Souassi | - - - - 46 773 1 5
+Mahdia | 513 21682 11 398 723 87034 16 1205
+Monastir | 491 9560 13 222 586 15310 7 535
+Sousse | 1633 299917 74 13952 1451 333728 88 17590
+Kairouan | 565 15583 15 1259 444 14614 20 2185
+Zlass | 238 6354 - - 186 5525 - -
+Thala | 206 5996 - - 201 6632 - -
+Kasserine | 170 2990 - - 135 2726 - -
+Sfax | 4059 401603 95 16868 4451 744515 104 26935
+Djebeniana | 136 1458 - - 90 188 - -
+Gafsa | 680 18969 17 1544 554 15702 14 695
+Djérid | 406 8499 - - 495 9767 1 50
+Djerba | 524 12124 7 194 490 12966 6 245
+L'Arad | 978 36355 - - 579 29990 - -
+Hammama | 172 3327 1 225 185 4088 1 175
+Nefzaoua | 420 6921 6 54 311 6481 12 560
+Ouerghemma | 535 13921 4 26 623 17564 1 325
+Totaux | 36385 8714155 1209 262798 35645 9831507 1332 389505
+
+@abattages_centres_1950_1951 view=70 page=126 years=1950-1951
+# Consommation de viande: Abattages effectués en 1950 et 1951 dans les principaux centres.
+img: all
+cols: n_bov n_ov n_cap n_porc n_eq n_cam t_bov t_ov t_cap t_porc t_eq t_cam t_tot
+1950 : Tunis | 29406 139984 26815 17621 3152 20 3107 1601 209 1305 293 4 6519
+1950 : Sfax | 1224 11975 4713 357 - 3 120 97 35 29 - 0.3 281
+1950 : Bizerte | 2174 5480 3112 3301 245 - 203 55 25 210 25 - 518
+1950 : Sousse | 2686 13397 2697 547 21 2 215 130 18 35 2 0.3 400
+1950 : Ferryville | 1408 8598 1097 1961 106 - 141 86 10 157 16 - 410
+1950 : Gabès | 907 6197 3408 21 - 4 95 77 26 2 - 1 201
+1950 : Béja | 656 10600 5088 156 - 4 79 101 41 13 - 1 235
+1950 : Mateur | 304 4190 3814 427 - 2 21 34 25 20 - 0.2 100
+1950 : Gafsa | 213 6515 2361 117 - 27 15 78 21 8 - 3 125
+1950 : Nabeul | 1199 2571 641 - - 1 106 22 4 - - 1 133
+1950 : La Goulette | 2171 2615 9 1503 318 - 161 25 - 113 27 - 326
+1950 : Souk El Arba | 645 4084 5827 67 - - 44 44 49 4 - - 141
+1950 : Téboursouk | 68 3328 2882 8 - - 5 31 23 1 - - 60
+1950 : Grombalia | 787 2525 1717 86 - - 69 22 11 6 - - 108
+1950 : Medjez El Bab | 265 5450 4000 120 - - 27 80 47 12 - - 166
+1950 : Souk El Khemis | 393 5183 6021 - - - 32 64 37 - - - 133
+1951 : Tunis | 36378 221485 38210 10058 5071 71 3594 2390 253 748 351 12 7348
+1951 : Sfax | 1547 13797 5805 357 8 3 106 138 52 24 1 0.4 321
+1951 : Bizerte | 3428 10557 3708 2472 379 11 273 101 23 176 31 1 605
+1951 : Sousse | 4374 17550 6157 427 - 12 312 150 35 29 - 2 528
+1951 : Kairouan | 783 9266 12520 - - 95 68 103 89 - - 18 278
+1951 : Ferryville | 1937 14040 1105 1367 126 - 206 156 11 103 19 - 495
+1951 : Gabès | 1002 9242 4865 - 3 2 111 117 38 - 0.4 0.4 266
+1951 : Béja | 913 11298 5598 78 - 3 98 120 45 6 - 0.3 269
+1951 : Mateur | 480 5122 4001 226 - - 38 43 36 10 - - 127
+1951 : Gafsa | 511 9095 3905 58 - 29 38 95 34 3 - 5 175
+1951 : Nabeul | 3106 3823 644 - - 5 125 49 6 - - 0.3 180
+1951 : La Goulette | 2851 4141 13 885 443 - - - - - - - -
+1951 : Souk El Arba | 1241 5971 3658 12 - - 70 62 28 1 - - 161
+1951 : Grombalia | 999 3783 1993 30 - 1 76 43 19 2 - 0.1 140
+1951 : Souk El Khemis | 473 6415 2837 4 - - 37 86 26 0.2 - - 149
+1951 : Sidi Bou Saïd | 983 3535 2 - - - 67 41 - - - - 108
+1951 : Ghardimaou | 155 1784 2681 36 - - 10 19 21 1 - - 51

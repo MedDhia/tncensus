@@ -1,0 +1,47 @@
+# Annuaire Statistique de la Tunisie 1956 (Année 1956)
+# État et Mouvement de la Population par Gouvernorat - spatial tables
+# Source: annuaire_1956_bc6p06wqmwb.pdf, pages 5-6 (PDF views 7-8).
+
+@census1956_gouvernorats view=7 page=5 year=1956
+# Résultats provisoires du Recensement Général de la Population du 1er février 1956: Population par Gouvernorat d'après la nationalité et le sexe.
+img: all
+cols: tn_mus tn_isr alg_mus aut_mus fr it aut_eur total
+Béja | 232854 751 8598 118 4846 1234 124 248525
+Bizerte | 220873 1399 6972 655 23772 4493 380 258544
+Gabès | 183071 5090 87 473 2185 71 113 191090
+Gafsa | 191603 416 6976 4588 3085 348 69 207085
+Kairouan | 203268 82 412 216 988 57 16 205039
+Le Kef | 247657 419 12001 695 3166 1424 140 265502
+Médenine | 169515 1830 161 527 855 24 89 173001
+Nabeul | 229623 1302 663 2475 3664 2554 72 240353
+Sbeïtla | 159376 136 3998 221 544 61 59 164395
+Sfax | 322670 3196 329 1406 8957 1235 475 338268
+Souk El Arba | 189997 293 1601 55 3498 514 155 196113
+Sousse | 429960 3595 449 1090 9010 2592 397 447093
+Tozeur | 95714 325 3949 35 158 12 1 100194
+Tunis | 507723 38958 20649 6750 115712 52291 5884 747967
+Total pour la Tunisie | 3383904 57792 66845 19304 180440 66910 7974 3783169
+Sexe masculin | 1758278 28676 36578 10977 86176 32462 4124 1957271
+Sexe féminin | 1625626 29116 30267 8327 94264 34448 3850 1825898
+
+@vital_tn_1956_gouvernorats view=8 page=6 year=1956
+# Mouvement de la Population Tunisienne: Naissances et Décès déclarés en 1956 par Gouvernorat.
+img: all
+cols: nais_m nais_f nais_tot dec_m dec_f dec_tot
+Tunis et Banlieue | 12887 11587 24474 4645 3763 8408
+Bizerte | 4347 3636 7983 1120 777 1897
+Béja | 5020 3930 8950 863 611 1474
+Souk-El-Arba | 3611 2755 6366 442 237 679
+Le Kef | 5547 3738 9285 757 489 1246
+Sbeïtla | 2699 1683 4382 383 251 634
+Gafsa | 4271 2944 7215 643 425 1068
+Tozeur | 2409 1947 4356 488 394 882
+Médenine | 3684 2647 6331 826 575 1401
+Gabès | 3981 3630 7611 1087 875 1962
+Sfax | 6858 5624 12482 1512 1194 2706
+Kairouan | 3904 2805 6709 1137 934 2071
+Sousse | 8874 6747 15521 1847 1415 3262
+Cap-Bon | 4890 3985 8875 1078 742 1820
+Total Tunisiens Musulmans | 72882 57658 130540 16828 12682 29510
+Autres Musulmans | 1439 1301 2740 550 442 992
+Tunisiens Israélites | 793 723 1516 295 279 574

@@ -1,0 +1,198 @@
+# Annuaire Statistique de la Tunisie 1956 (Année 1956)
+# Instruction, Jeunesse et Sports, Assistance et Santé Publiques - spatial tables
+# Source: annuaire_1956_bc6p06wqmwb.pdf, pages 18, 26, 31-33 (PDF views 14, 18, 20-21).
+
+@scolarisation_primaire_gouvernorats_1957_1958 view=14 page=18 years=1957-1958
+# La scolarisation en Tunisie: Répartition par Gouvernorats des effectifs de l'Enseignement Primaire (Année scolaire 1957-58).
+img: all
+cols: pop_scolarisable educ_nat mission_cult ens_cath total_scol taux_scol_pct
+Garçons : Tunis | 84680 40632 10124 1802 52558 62
+Garçons : Bizerte | 34580 12022 2288 812 15122 44
+Garçons : Souk-El-Arba | 29250 7135 180 - 7315 25
+Garçons : Béja | 34930 6816 438 - 7254 21
+Garçons : Le Kef | 34340 8162 219 - 8381 24
+Garçons : Sbeïtla | 21620 3114 12 - 3126 15
+Garçons : Gafsa | 30050 9317 80 - 9397 31
+Garçons : Tozeur | 10360 4812 - - 4812 46
+Garçons : Médenine | 17600 5142 18 - 5160 29
+Garçons : Gabès | 24400 12270 183 - 12453 51
+Garçons : Sfax | 44460 23236 440 138 23814 53
+Garçons : Kairouan | 27000 6988 70 - 7075 26
+Garçons : Sousse | 55730 30366 631 53 31050 56
+Garçons : Cap-Bon | 32650 13962 274 55 14291 44
+Garçons : Total | 481600 183974 14957 2877 201808 42
+Filles : Tunis | 80480 25648 6247 4217 36112 45
+Filles : Bizerte | 33190 6933 1719 1403 10055 30
+Filles : Souk-El-Arba | 25530 1597 385 75 2057 8
+Filles : Béja | 30370 2700 364 115 3179 11
+Filles : Le Kef | 30010 2568 198 - 2766 9
+Filles : Sbeïtla | 19110 639 8 - 647 3
+Filles : Gafsa | 26620 2781 75 - 2856 11
+Filles : Tozeur | 9950 1512 - - 1512 15
+Filles : Médenine | 16660 1450 15 - 1465 9
+Filles : Gabès | 22580 4634 169 - 4803 22
+Filles : Sfax | 39700 11414 1191 115 12720 32
+Filles : Kairouan | 24420 2608 27 90 2725 11
+Filles : Sousse | 51450 11488 362 287 12137 24
+Filles : Cap-Bon | 30810 6342 206 43 6591 21
+Filles : Total | 440880 82314 10966 6345 99625 23
+Ensemble : Tunis | 165160 66280 16371 6019 88670 54
+Ensemble : Bizerte | 67720 18955 4007 2215 25177 37
+Ensemble : Souk-El-Arba | 54780 8732 565 75 9372 17
+Ensemble : Béja | 65300 9516 802 115 10433 16
+Ensemble : Le Kef | 64350 10730 417 - 11147 17
+Ensemble : Sbeïtla | 40730 3753 20 - 3773 9
+Ensemble : Gafsa | 56670 12098 155 - 12253 22
+Ensemble : Tozeur | 20310 6324 - - 6324 31
+Ensemble : Médenine | 34260 6592 33 - 6625 19
+Ensemble : Gabès | 46980 16904 352 - 17256 37
+Ensemble : Sfax | 84160 34650 1631 253 36534 43
+Ensemble : Kairouan | 51420 9596 97 107 9800 19
+Ensemble : Sousse | 107180 41854 993 340 43187 40
+Ensemble : Cap-Bon | 63460 20304 480 98 20882 33
+Ensemble : Total | 922480 266288 25923 9222 301433 33
+
+@sports_associations_gouvernorats_1958 view=18 page=26 year=1958
+# Sports Civils, Scolaires et Universitaires: Nombre d'associations et de licenciés par Gouvernorat (fin Mars 1958).
+img: all
+cols: assoc_civiles assoc_scol assoc_tot lic_civils lic_scol lic_tot
+Béja | 9 3 12 246 42 288
+Bizerte | 19 14 33 1075 155 1230
+Gabès | 3 - 3 175 - 175
+Gafsa | 7 3 10 198 43 241
+Kairouan | 1 1 2 42 7 49
+Le Kef | 4 12 16 177 156 333
+Médenine | 4 - 4 81 - 81
+Nabeul | 6 - 6 181 - 181
+Sbeïtla | - - - - - -
+Sfax | 8 51 59 326 531 857
+Souk-E-Arba | 4 1 5 82 13 95
+Sousse | 14 28 42 601 397 998
+Tozeur | 1 - 1 31 - 31
+Tunis | 111 106 217 6576 1426 8002
+Total | 191 219 410 9791 2770 12561
+
+@hospitals_general_1955_1956 view=20 page=31 years=1955-1956
+# Établissements Hospitaliers: Renseignements généraux (Années 1955 et 1956). Note (1): Infirmeries-Dispensaires y compris l'Hospice des Vieillards de Kassar-Saïd.
+img: all
+cols: lits malades journees_k eff_moy_jour duree_moy_j taux_occ_pct
+1955 : Hôpital Charles Nicolle | 1043 20581 420 1151 20 100
+1955 : Hôpital Sadiki | 398 10434 133 365 13 98
+1955 : Hôpital Habib Thameur | 360 11263 135 370 12 100
+1955 : Hôpital Ernest Conseil | 544 8111 181 496 22 91
+1955 : Hôpital Lamine Ier Le Bardo | 270 1100 81 222 74 82
+1955 : Totaux Hôpitaux de Tunis | 2615 51489 950 2604 18 100
+1955 : Hôpital Régional Sousse | 590 14071 191 523 14 89
+1955 : Hôpital Régional Sfax | 515 9992 184 504 18 98
+1955 : Hôpital Régional Le Kef | 175 2786 55 151 20 86
+1955 : Hôpital Régional Béjà | 111 2784 33 90 12 81
+1955 : Hôpital Régional Kairouan | 126 2037 37 101 18 80
+1955 : Totaux Hôpitaux Régionaux | 1517 31670 500 1369 16 90
+1955 : Infirmeries-Dispensaires | 1003 18098 311 852 17 85
+1955 : Ensemble | 5135 101257 1761 4825 17 94
+1955 : Hôpital maladies mentales La Manouba | 600 1716 309 847 180 100
+1956 : Hôpital Charles Nicolle | 1043 23154 432 1180 19 100
+1956 : Hôpital Sadiki | 321 6709 80 219 12 68
+1956 : Hôpital Habib Thameur | 360 10592 135 369 13 100
+1956 : Hôpital Ernest Conseil | 688 13538 239 653 18 95
+1956 : Hôpital Lamine Ier Le Bardo | 300 1739 102 279 59 93
+1956 : Totaux Hôpitaux de Tunis | 2712 55732 988 2700 18 100
+1956 : Hôpital Régional Sousse | 705 17309 229 626 13 89
+1956 : Hôpital Régional Sfax | 585 12832 221 604 17 100
+1956 : Hôpital Régional Le Kef | 196 3681 62 169 17 86
+1956 : Hôpital Régional Béjà | 111 3255 40 109 12 98
+1956 : Hôpital Régional Kairouan | 126 2582 44 120 17 95
+1956 : Totaux Hôpitaux Régionaux | 1723 39659 596 1628 15 95
+1956 : Infirmeries-Dispensaires | 1035 24076 352 962 15 93
+1956 : Ensemble | 5470 119467 1936 5290 16 97
+1956 : Hôpital maladies mentales La Manouba | 605 1909 355 970 186 100
+
+@hospitals_consultations_1955_1956 view=20 page=31 years=1955-1956
+# Consultations externes, pansements et petites interventions (en milliers, Années 1955 et 1956).
+img: all
+cols: consult_1955 pansements_1955 interv_1955 consult_1956 pansements_1956 interv_1956
+Hôpital Charles Nicolle | 142.7 30.2 210.6 165.8 28.8 220.5
+Hôpital Sadiki | 146.7 141.8 3.9 114.4 100.2 2.8
+Hôpital Habib Thameur | 83.7 138.3 131.5 71.6 42.8 139.8
+Hôpital Ernest Conseil | 27.8 28.7 0.1 83.7 258.0 4.3
+Hôpital de la Manouba | 0.5 - - 0.3 - -
+Hôpital Farhat Hached (Sousse) | 53.7 53.1 0.5 108.9 122.6 1.2
+Hôpital Hédi Chaker (Sfax) | 72.2 68.5 3.4 136.8 112.9 4.8
+Hôpital Régional du Kef | 16.8 19.5 0.7 19.5 22.9 0.8
+Hôpital Régional de Béjà | 28.4 33.9 0.8 163.7 36.5 0.8
+Hôpital Régional de Kairouan | - - - 21.5 8.6 0.8
+Infirmeries dispensaires | 385.3 679.0 56.7 506.2 1051.9 113.8
+Totaux | 958 1193 408 1392 1785 490
+
+@hospitals_movements_1955_1956 view=21 page=32 years=1955-1956
+# Établissements Hospitaliers: Mouvement des Malades (Années 1955 et 1956).
+img: all
+cols: rep_ent_1955 sort_tot_1955 deces_1955 journ_k_1955 rep_ent_1956 sort_tot_1956 deces_1956 journ_k_1956
+Hôpital Charles Nicolle : Hommes | 5585 4872 433 - 7320 6981 627 -
+Hôpital Charles Nicolle : Femmes | 10037 10127 347 - 9622 9157 323 -
+Hôpital Charles Nicolle : Enfants | 4959 4426 544 - 6212 6120 776 -
+Hôpital Charles Nicolle : Total | 20581 19425 1324 420 23154 22258 1726 432
+Hôpital Sadiki : Hommes | 5646 5496 56 66 2319 2197 75 -
+Hôpital Sadiki : Femmes | 3943 3742 39 53 3932 3832 37 -
+Hôpital Sadiki : Enfants | 845 799 130 14 458 441 11 -
+Hôpital Sadiki : Total | 10434 10037 225 133 6709 6470 123 80
+Hôpital Ernest Conseil : Hommes | 3636 3296 213 116 5059 4747 211 -
+Hôpital Ernest Conseil : Femmes | 2394 2180 54 40 4329 4138 67 -
+Hôpital Ernest Conseil : Enfants | 2081 2082 152 25 4150 4024 255 -
+Hôpital Ernest Conseil : Total | 8111 7558 419 181 13538 12909 533 239
+Hôpital Habib Thameur : Hommes | 3618 3462 126 51 2947 2788 139 -
+Hôpital Habib Thameur : Femmes | 4457 4298 67 56 4094 3942 74 -
+Hôpital Habib Thameur : Enfants | 3188 3105 147 28 3417 3333 277 -
+Hôpital Habib Thameur : Militaires | - - - - 134 120 1 -
+Hôpital Habib Thameur : Total | 11263 10865 340 135 10592 10173 491 135
+Hôpital Lamine Ier du Bardo : Hommes | 772 582 15 55 1336 1097 27 -
+Hôpital Lamine Ier du Bardo : Femmes | 280 212 4 24 324 256 5 -
+Hôpital Lamine Ier du Bardo : Enfants | 48 39 1 2 79 59 1 -
+Hôpital Lamine Ier du Bardo : Total | 1100 833 20 81 1739 1412 33 102
+Hôpital Farhat Hached (Sousse) : Hommes | 3619 3244 132 66 4280 4177 128 -
+Hôpital Farhat Hached (Sousse) : Femmes | 5590 5348 61 64 7470 7302 67 -
+Hôpital Farhat Hached (Sousse) : Enfants | 3441 3298 144 39 4443 4506 204 -
+Hôpital Farhat Hached (Sousse) : Militaires | 1421 1359 1 22 1116 1096 9 -
+Hôpital Farhat Hached (Sousse) : Total | 14071 13249 338 191 17309 17081 408 229
+Hôpital Hédi Chaker (Sfax) : Hommes | 3083 2843 162 56 3911 3695 222 -
+Hôpital Hédi Chaker (Sfax) : Femmes | 3736 3596 132 67 4735 4532 106 -
+Hôpital Hédi Chaker (Sfax) : Enfants | 2200 2091 149 39 3484 3350 245 -
+Hôpital Hédi Chaker (Sfax) : Militaires | 973 935 2 22 702 684 - -
+Hôpital Hédi Chaker (Sfax) : Total | 9992 9465 445 184 12832 12261 573 221
+Hôpital Régional du Kef : Hommes | 983 932 67 25 1675 1552 82 -
+Hôpital Régional du Kef : Femmes | 902 859 25 16 1201 1121 35 -
+Hôpital Régional du Kef : Enfants | 390 364 65 9 413 382 56 -
+Hôpital Régional du Kef : Militaires | 511 489 9 5 392 385 3 -
+Hôpital Régional du Kef : Total | 2786 2644 166 55 3681 3440 176 62
+Hôpital Régional de Kairouan : Hommes | 1149 1103 42 23 1377 1256 60 -
+Hôpital Régional de Kairouan : Femmes | 888 832 23 14 1205 1153 60 -
+Hôpital Régional de Kairouan : Total | 2037 1935 65 37 2582 2409 120 44
+Hôpital Régional de Béjà : Hommes | 911 864 37 13 1045 992 53 -
+Hôpital Régional de Béjà : Femmes | 1255 1205 28 14 1612 1554 41 -
+Hôpital Régional de Béjà : Enfants | 618 608 73 6 598 572 41 -
+Hôpital Régional de Béjà : Total | 2784 2677 138 33 3255 3118 135 40
+Hôpital maladies mentales La Manouba : Hommes | 1231 570 17 - 1356 612 20 -
+Hôpital maladies mentales La Manouba : Femmes | 433 210 4 - 515 270 6 -
+Hôpital maladies mentales La Manouba : Enfants | 4 4 - - - - - -
+Hôpital maladies mentales La Manouba : Militaires | 48 38 - - 38 35 - -
+Hôpital maladies mentales La Manouba : Total | 1716 822 21 309 1909 917 26 355
+
+@formations_sanitaires_gouvernorats_1956 view=21 page=33 year=1956
+# Formations Sanitaires: Nombre d'établissements dépendant du Secrétariat d'État à la Santé Publique par Gouvernorat (non compris l'Institut Pasteur de Tunis).
+img: all
+cols: hop_reg hop_aux hospices disp_ruraux disp_oph disp_poly disp_quartier depots_pharm depots_hyg
+Tunis et Banlieue | 7 3 2 17 2 - 19 1 -
+Bizerte | 1 3 - 11 2 1 - 1 -
+Béja | 1 3 - 12 - - - 1 -
+Souk-El-Arba | 1 4 - 3 - - - 1 -
+Le Kef | 1 3 - 15 - 1 - 1 1
+Sbeïtla | 1 1 - 11 - - - 1 -
+Gafsa | 1 1 - 17 1 - - 1 -
+Tozeur | 1 1 - 8 2 - - 1 -
+Médenine | 1 3 - 11 1 - - 1 -
+Gabès | 1 2 - 17 2 1 - 2 -
+Sfax | 1 1 - 15 1 - 1 1 1
+Kairouan | 1 1 - 8 - - - 1 -
+Sousse | 1 3 - 35 - 1 1 1 1
+Nabeul | 1 2 - 24 1 - - 1 -
+Total | 20 31 2 204 12 4 21 15 3
