@@ -1,0 +1,72 @@
+# Justice (2e Partie, H), Annuaire statistique de la Tunisie 1940-1946 (ark bc6p06wqmtn),
+# views 50-51, printed pages 84, 86. Spatial tables: Tribunaux de 1re Instance (Tunis, Sousse, Sfax, Bizerte)
+# and Tribunaux Régionaux (Driba, Sousse, Kairouan, Le Kef, Sfax, Gafsa, Gabès, Béja).
+# Format: see yb_tables.py. Every cell read directly on the page images (img: all).
+# Note: '-' = 0 or not applicable.
+
+@fr_first_instance view=50 page=84 years=1938-1946
+img: all
+cols: y1938 y1939 y1940 y1941 y1942 y1943 y1944 y1945 y1946
+Tunis:criminal | 42 24 26 24 38 25 30 38 54
+Tunis:correctional | 4140 3245 3242 5758 4074 6135 6035 9955 6826
+Tunis:civil | 7729 6233 3506 3876 3338 1470 1466 1682 1394
+Tunis:commercial | 1619 1223 1595 1338 728 456 529 527 587
+Sousse:criminal | 21 13 5 16 5 - - 9 9
+Sousse:correctional | 1351 754 771 1477 1148 1196 930 473 358
+Sousse:civil | 788 817 725 1081 755 78 321 342 369
+Sousse:commercial | 473 395 393 289 159 80 78 95 82
+Sfax:criminal | - - - - - - - - 3
+Sfax:correctional | - - - - 78 538 546 473 499
+Sfax:civil | - - - - 5 51 153 261 348
+Sfax:commercial | - - - - 6 27 43 70 63
+Bizerte:criminal | - - - - - - 6 8 3
+Bizerte:correctional | - - - - 190 564 1296 908 887
+Bizerte:civil | - - - - 2 - 48 95 280
+Bizerte:commercial | - - - - 2 2 7 9 21
+Bizerte:referes | - - - - 53 56 140 159 500
+Bizerte:petitions | - - - - 10 33 66 65 130
+
+@tn_regional_civil_entered view=51 page=86 years=1942-1946
+img: all
+cols: driba sousse kairouan le_kef sfax gafsa gabes beja total
+check: total = driba + sousse + kairouan + le_kef + sfax + gafsa + gabes + beja
+1942 | 3033 2043 677 611 898 518 1087 652 9519
+1943 | 2342 1243 621 493 811 234 897 400 7041
+1944 | 3396 1974 995 728 1264 394 1279 746 10776
+1945 | 3286 1996 919 673 1444 306 946 782 10252
+1946 | 2128 1513 816 630 1409 349 947 719 8511
+
+@tn_regional_civil_judgments view=51 page=86 years=1942-1946
+img: all
+cols: driba sousse kairouan le_kef sfax gafsa gabes beja total
+check: total = driba + sousse + kairouan + le_kef + sfax + gafsa + gabes + beja
+1942 | 2793 1573 595 600 777 473 978 586 8375
+1943 | 1949 1252 491 479 710 292 777 564 6514
+1944 | 3313 2014 1010 480 1170 367 1331 675 10360
+1945 | 3346 1968 865 771 1205 342 1065 776 10338
+1946 | 3348 1439 849 648 1132 348 922 702 9388
+
+@tn_regional_corr_entered view=51 page=86 years=1942-1946
+img: all
+cols: driba sousse kairouan le_kef sfax gafsa gabes beja total
+check: total = driba + sousse + kairouan + le_kef + sfax + gafsa + gabes + beja
+1942 | 9803 6345 2374 2314 1412 2519 2755 1436 28958
+1943 | 12316 4007 1387 1239 1528 918 1649 1169 24213
+1944 | 10626 6094 1387 2161 1430 1227 1345 998 25268
+1945 | 9932 5483 1629 1585 1608 1146 1184 919 23486
+1946 | 9530 5548 1480 1337 1551 945 1038 1265 22704
+
+@tn_regional_corr_judgments view=51 page=86 years=1942-1946
+img: all
+cols: driba sousse kairouan le_kef sfax gafsa gabes beja total
+check: total = driba + sousse + kairouan + le_kef + sfax + gafsa + gabes + beja
+1942:convictions | 8182 5632 2109 2259 1214 2486 2354 925 25161
+1942:acquittals | 370 414 215 177 221 270 308 286 2261
+1943:convictions | 5244 2443 1310 930 1124 1011 1448 1308 14818
+1943:acquittals | 453 82 138 130 200 87 147 145 1382
+1944:convictions | 9884 6094 1264 1899 1256 1099 1303 1035 23834
+1944:acquittals | 1303 758 150 476 322 135 139 174 3457
+1945:convictions | 10118 5082 1376 1179 1068 980 1141 783 21727
+1945:acquittals | 1089 626 133 324 323 169 188 122 2974
+1946:convictions | 7724 4489 1340 906 1124 762 914 1071 18330
+1946:acquittals | 3400 571 213 296 321 143 126 123 5193

@@ -1,0 +1,221 @@
+# Annuaire Statistique de la Tunisie — 1948 (Industrie, Energie, Transports, PTT)
+# Source: annuaire_1948_bc6p06wqmxp.pdf, pp. 76, 78, 81, 82, 85, 96 (views 46-50, 56)
+# Note: '-' = zero or not applicable/missing; decimal separator = '.'
+
+@mines_phosphates_1946_1948 unit=milliers_tonnes
+img: all
+cols: y1946 y1947 y1948
+check: Total = Gafsa + M'Dilla + Kalaa-Djerda + Ain-Kerma
+Gafsa | 994 1228 1328
+M'Dilla | 213 312 299
+Kalaa-Djerda | 179 192 219
+Ain-Kerma | 17.4 22.6 17.6
+Total | 1400 1755 1864
+
+@mines_fer_1946_1948 unit=milliers_tonnes
+img: all
+cols: y1946 y1947 y1948
+check: Total = Djérissa + Douaria
+Djérissa | 183.7 403.7 667.9
+Douaria | - - 28.2
+Total | 183.7 403.7 696.1
+
+@mines_plomb_1946_1948 unit=tonnes
+img: all
+cols: y1946 y1947 y1948
+check: Total = Djebel-Hallouf + Sakiet Sidi Youssef + Sidi Bou Aouane + Sidi Amor Ben Salem + El Grefa + Oued Maden + Djebel-Ressas + Ressas Touireuf + Bou Kehil + Divers
+Djebel-Hallouf | 3100 3000 3000
+Sakiet Sidi Youssef | 535 493 1227
+Sidi Bou Aouane | 2100 2730 3003
+Sidi Amor Ben Salem | 1770 2463 2830
+El Grefa | 1591 4155 4048
+Oued Maden | 1496 1361 1636
+Djebel-Ressas | 288 1262 1285
+Ressas Touireuf | 1054 1008 1274
+Bou Kehil | 306 406 481
+Divers | 1396 2763 2836
+Total | 13636 19641 21620
+
+@mines_zinc_1946_1948 unit=tonnes
+img: all
+cols: y1946 y1947 y1948
+check: Total = Blende - Sakiet Sidi Youssef + Blende - Djebel-Ressas + Blende - Bou Kehil + Blende - Divers + Calamine - Garn Alfaya + Calamine - Bou Kehil + Calamine - Sekarna + Calamine - Divers
+Blende - Sakiet Sidi Youssef | 1770 2095 2320
+Blende - Djebel-Ressas | 929 2818 2397
+Blende - Bou Kehil | 169 69 -
+Blende - Divers | 77 11 -
+Calamine - Garn Alfaya | 24 - -
+Calamine - Bou Kehil | 85 123 -
+Calamine - Sekarna | 130 243 113
+Calamine - Divers | - 112 110
+Total | 3184 5471 4940
+
+@mines_lignite_1946_1948 unit=milliers_tonnes
+img: all
+cols: y1946 y1947 y1948
+check: Total = Bir El Oudiane + Oum Douil + Zeramdine
+Bir El Oudiane | 50.3 32.3 41.2
+Oum Douil | 43.7 43.0 29.3
+Zeramdine | 0.9 0.5 -
+Total | 94.9 75.8 70.5
+
+@mines_barytine_1946_1948 unit=tonnes
+img: all
+cols: y1946 y1947 y1948
+check: Total = Hannoum Zriba + Djebel bou Jaber + Divers
+Hannoum Zriba | 262 102 47
+Djebel bou Jaber | 146 1097 33
+Divers | - 291 148
+Total | 408 1490 228
+
+@mines_autres_1946_1948 unit=tonnes
+img: all
+cols: y1946 y1947 y1948
+Strontianite - Bazina | 69 188 -
+Strontianite - Djebel Mezzouna | 45 - -
+Strontianite - Total | 114 188 -
+Pyrite de fer - Ain Grich | 2774 6343 3215
+Célestine - Djebel Mezzouna | - 45 -
+Manganèse - Bâtoum | - 25 -
+Fluorine - Hammam Zriba | - - 522
+
+@demandes_batir_1945_1948 unit=dossiers
+img: all
+cols: exam_1945 fav_1945 exam_1946 fav_1946 exam_1947 fav_1947 exam_1948 fav_1948
+Tunis | 714 570 1209 741 606 382 465 382
+Tunis-Banlieue - Le Bardo | 52 38 39 17 - - 61 51
+Tunis-Banlieue - La Manouba | - - 5 2 - - 13 12
+Tunis-Banlieue - L'Ariana | 44 33 36 16 - - 63 55
+Tunis-Banlieue - La Goulette | 41 30 63 24 - - 164 137
+Tunis-Banlieue - Carthage | 22 15 26 8 - - 81 67
+Tunis-Banlieue - Sidi-Bou-Saïd | 13 11 6 4 - - 17 15
+Tunis-Banlieue - La Marsa | 45 31 50 26 - - 54 44
+Tunis-Banlieue - Radès | 23 17 22 10 - - 47 43
+Tunis-Banlieue - Saint-Germain | - - - - - - 72 60
+Tunis-Banlieue - Hammam-Lif | 46 27 64 23 - - 77 63
+Tunis-Banlieue - Ben-Arous, Fochville | - - - - - - 67 58
+Tunis-Banlieue - Autres | - - - - - - 40 36
+Tunis-Banlieue (ensemble 1947) | - - - - 645 391 - -
+Bizerte | 494 196 356 342 185 128 187 166
+Ferryville | - - 75 68 54 39 66 54
+Mateur | 1 - - - 21 18 17 11
+Béja | - - - - 3 3 22 14
+Tabarka | - - - - 1 1 - -
+Béja et Tabarka (ensemble 1945-1946) | 4 2 30 24 - - - -
+Souk-el-Arba | - - - - - - 22 15
+Nabeul | 19 8 29 17 11 6 27 23
+Sousse | 80 39 256 201 157 107 120 89
+Kairouan | 18 9 34 13 36 25 42 37
+Sfax | 8 5 - - 250 182 306 242
+Gabès | 16 10 - - 20 9 19 13
+Djerba | - - - - - - - -
+Sfax, Gabès et Djerba (ensemble 1946) | - - 209 138 - - - -
+Autres villes ou localités | 27 18 21 12 59 30 55 45
+TOTAL | 1667 1059 2530 1686 2048 1321 2104 1732
+
+@huileries_olive_1948_1949 camp=1948_1949
+img: all
+cols: huile_t grignons_t huileries_animale huileries_thermique huileries_electrique huileries_gaz_pauvre huileries_total huileries_utilisees
+Bizerte | 58 155 16 19 2 - 37 12
+Béjà | 19 45 1 1 1 - 3 1
+Souk-El-Arba | 236 562 3 8 1 - 12 11
+Tunis | 419 892 - 10 15 2 27 21
+Grombalia | 548 1257 25 30 29 1 85 43
+Zaghouan | 108 195 5 5 2 - 12 6
+Medjez-El-Bab | 22 62 4 7 - - 11 6
+Le Kef | 16 56 5 3 1 - 9 9
+Téboursouk | 4 15 5 5 - - 10 6
+Maktar | 14 28 8 1 - - 9 5
+Tabarka | - - - - - - - -
+Sousse | 5943 14659 - - - - - 439
+Mahdia | 687 1549 - - - - - 80
+Sousse et Mahdia (équipement) | - - 514 133 122 1 770 -
+Kairouan | 502 1079 87 13 - - 100 69
+Kasserine | 10 42 - 3 - - 3 2
+Sfax | 15474 30468 149 83 96 15 343 226
+Gafsa | 171 238 31 3 1 - 35 28
+Gabès | 76 80 14 3 - - 17 5
+Djerba | 467 797 83 20 - - 103 87
+Tozeur | 22 31 3 1 - - 4 2
+Zarzis | 1316 1644 8 33 - - 41 39
+Territoires Militaires | - - 283 2 - - 285 -
+Total | 26112 53854 1244 383 270 19 1916 1097
+
+@electricite_by_centrale_1948 year=1948
+img: all
+cols: puissance_kw prod_kwh recue_kwh lignes_ht_km lignes_bt_km abonnes_eclairage abonnes_autres_bt abonnes_ht ht_traction_kwh ht_autres_kwh ht_services_kwh bt_lumiere_kwh bt_force_kwh bt_eclairage_pub_kwh bt_services_pub_kwh total_general_kwh
+check: total_general_kwh = ht_traction_kwh + ht_autres_kwh + ht_services_kwh + bt_lumiere_kwh + bt_force_kwh + bt_eclairage_pub_kwh + bt_services_pub_kwh
+C. — La Goulette | 37800 102602 - 1064.9 719.8 20951 3263 351 12179 20012 5809 5339 3334 168 317 47158
+C. — Radès | 400 - - - - - - - - - - - - - - -
+C. + SD. — Ferryville | 305 173 558 8.0 15.0 1950 46 2 - 73 - 351 74 39 22 559
+SD. — Bizerte | - - 2474 51.0 65.2 5488 117 16 - 283 365 911 141 35 325 2040
+C. + SD. — Béjà | 170 266 229 47.9 11.2 1176 75 - - - - 194 200 6.6 14 415
+C. + SD. — Souk-el-Arba | 430 856 418 217.8 27.1 1935 126 27 - 231 2.5 253 275 22 141 924
+C. — U.E.T. Sousse | 4950 5846 - 248.3 172.8 5989 504 6 - 300 - 575 465 59 40 1439
+SD. — S.D.E.S. Sousse | - - 2736 15.0 41.5 4652 319 11 - 824 37 911 346 39 126 2285
+SD. — S.D.E.S. Kairouan | - - 765 2.4 20.0 2270 68 3 - 282 16 299 49 21 27 694
+C. — Sfax | 4502 8981 - 59.0 74.4 9690 744 18 - 4151 109 1879 1132 80 88 7439
+C. — Gabès | 265 494 - 3.5 17.0 1703 84 - - - - 199 136 18 65 418
+C. — Gafsa | 350 445 - 8.3 13.8 1149 44 1 - - 2.6 157 140 34 25 359
+SD. — C.G.E.T. (autres) | - - 30415 96.1 227.3 48448 3172 93 - 21324 1981 9806 3310 551 915 37887
+SD. — C.G.E.T. (Dj. Djelloud) | - - 9896 - - - - - - - - - - - - -
+Totaux | 49172 119663 47491 1804 1390 105441 8562 528 12179 47460 8322 20876 9602 1073 2105 101617
+Totaux 1947 | 34512 106370 40865 1501 1230 99079 7913 508 11226 41844 7085 18211 7929 858 1933 89085
+Totaux 1946 | 32428 92759 33605 1496 1188 93544 6201 473 10414 34489 8004 15754 7718 597 1323 78299
+Totaux 1938 | 42673 66965 - 1471 1024 71727 3805 402 8784 17282 7882 12972 5498 2006 1094 55518
+
+@vehicules_automobiles_1949 date=1949-03-31
+img: all
+cols: tourisme motocyclettes autocars camions_camionnettes remorques autres
+Béjà | 226 20 4 120 12 11
+Bizerte | 931 387 12 529 45 23
+Djerba | 57 17 19 13 - -
+Gabès | 90 45 4 98 9 6
+Gafsa | 72 36 5 47 5 2
+Grombalia | 576 178 23 481 18 14
+Kairouan | 171 18 7 103 8 -
+Kasserine | 68 18 11 44 11 2
+Le Kef | 318 45 6 129 7 2
+Mahdia | 63 9 18 99 2 1
+Maktar | 100 8 - 46 7 -
+Medjez El Bab | 391 41 2 216 12 2
+Sfax | 597 236 69 458 73 38
+Souk-El-Arba | 202 33 - 149 10 2
+Sousse | 511 134 74 384 63 8
+Tabarka | 68 26 - 71 7 2
+Téboursouk | 151 20 - 70 2 3
+Tozeur | 28 10 7 18 3 1
+Tunis | 6040 1946 137 3388 499 165
+Zaghouan | 341 75 3 172 4 5
+Territoires du Sud | 61 21 12 85 2 3
+Total | 11062 3323 413 6720 799 290
+Mis en service avant 1944 | 7341 2380 250 3700 726 161
+Mis en service depuis 1944 | 3721 943 163 3020 73 129
+Totaux au 1er mars 1948 | 8157 2552 368 5818 690 193
+
+@tsf_by_controle_1947_1948
+img: all
+cols: y1947 y1948
+Béja | 429 604
+Bizerte | 2658 3275
+Djerba | 56 83
+Gabès | 305 438
+Gafsa | 422 651
+Grombalia | 1042 1574
+Kairouan | 628 741
+Kasserine | 75 109
+Le Kef | 415 636
+Mahdia | 217 255
+Maktar | 57 72
+Medjez-el-Bab | 254 305
+Sfax | 1857 2529
+Souk-El-Arba | 425 544
+Sousse | 2073 2906
+Tabarka | 147 239
+Téboursouk | 156 205
+Tozeur | 42 56
+Tunis - Banlieue | 4677 5878
+Tunis - Ville | 16876 21188
+Zaghouan | 270 295
+Territoires du Sud | 72 111
+Total | 33150 42691

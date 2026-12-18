@@ -21,7 +21,7 @@
 - **Fast Parquet Storage:** High-dimensional tables (28 disaggregated 2014 tables and full 2024 indicator suites) are backed by Zstandard-compressed Apache Parquet (`arrow`) for lightning-fast loads.
 - **Built-in Administrative GeoJSON & Spatial Boundaries (`load_geojson()`):** Seamlessly load ready-to-map `sf` polygons for National (1), Regional (6), Governorate (24), and Delegation (264) tiers, enriched with Arabic (`_name_ar`), French (`_name`), and alternate romanizations (`_name_alt`).
 - **Deep Historical & Colonial Archives:** Digitized and harmonized from [Ben Salah et al. (2024)](https://doi.org/10.1016/j.jce.2024.09.002), including 1,276 historical geonames, 1984–2014 boundary transition matrices, and colonial population tables.
-- **Original Colonial Census and Statistical Publications (`load_colonial_census()`):** 327 tables (750,144 cells) transcribed from Gallica scans: the 1906 European and 1931 indigenous census volumes (down to 333 localities and 804 cheikhats), and the *Démographie* chapter of 12 *Statistique générale de la Tunisie* yearbooks, which reprint the 1921, 1926, 1931 and 1936 censuses and give yearly births, deaths, marriages, expulsions, naturalisations, foreigners' movements and recruitment (1902–1939), plus hospital activity, Tunis mortality by cause and nationality, the public-assistance budget, school enrolment by nationality and sex (with a pupil series from 1885), municipal finances, the courts, the prisons, land registration, the posts and telegraphs, public works and mines, the state budget, debt and taxes, colonisation lotissements, crops, mutual credit, labour, foreign trade, research institutions, and rainfall. Every table is checked against its printed totals and its reprints, and every cell keeps its page and Gallica view, so it can be checked against the scan.
+- **Original Colonial Census and Statistical Publications (`load_colonial_census()`):** 337 tables (838,411 cells) transcribed from Gallica scans: the 1906 European and 1931 indigenous census volumes (down to 333 localities and 804 cheikhats), and the *Démographie* chapter of 12 *Statistique générale de la Tunisie* yearbooks, which reprint the 1921, 1926, 1931 and 1936 censuses and give yearly births, deaths, marriages, expulsions, naturalisations, foreigners' movements and recruitment (1902–1939), plus hospital activity, Tunis mortality by cause and nationality, the public-assistance budget, school enrolment by nationality and sex (with a pupil series from 1885), municipal finances, the courts, the prisons, land registration, the posts and telegraphs, public works and mines, the state budget, debt and taxes, colonisation lotissements, crops, mutual credit, labour, foreign trade, research institutions, and rainfall. Every table is checked against its printed totals and its reprints, and every cell keeps its page and Gallica view, so it can be checked against the scan.
 - **Inequality Metrics:** Built-in functions for calculating Gini coefficients (`gini()`) and Generalized Entropy Theil inequality decompositions (`theil_decompose()`).
 
 ---
@@ -388,7 +388,7 @@ head(delegation_matrix_merged, 10)
 ### 6. Working with the Original Colonial Census and Yearbook Tables
 
 ```r
-# List the 327 transcribed tables
+# List the 337 transcribed tables
 idx <- colonial_census_tables()
 idx[, c("table", "title_en", "n_rows")]
 

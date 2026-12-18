@@ -1,0 +1,111 @@
+# Revenus soumis à l'impôt, Consommations et Budgets annexes (4e & 5e Parties),
+# Annuaire statistique de la Tunisie 1947 (ark bc6p06wqmp8), views 79, 83, 89, printed pages 144, 152-153, 165.
+# Spatial tables: Droit de Patente par Caïdat (1946-1947), Abattages par centre (1946-1947),
+# Consommations de Tunis, Budgets annexes des établissements publics (1948).
+# Format: see yb_tables.py. Every cell read directly on the page images (img: all).
+# Note: '-' = 0 or not applicable.
+
+@patente_by_caidat view=79 page=144 years=1946-1947
+img: all
+cols: n1946 m1946 n1947 m1947
+Béja | 745 8182 785 28164
+Bizerte | 2350 44634 2117 111686
+Mateur | 685 6766 684 17800
+Aïn-Draham | 298 5713 282 11370
+Souk-el-Arba_et_Souk-el-Khémis | 835 7321 790 15987
+Tunis_et_banlieue | 17547 750207 16950 1831215
+Zaghouan | 366 2882 350 7186
+Cap_Bon | 2468 18751 2161 50988
+Medjez-el-Bab | 363 2310 374 7123
+Téboursouk | 355 1841 303 10269
+Le_Kef | 837 52875 770 45351
+Tadjerouine | 228 886 208 3950
+Ouled-Ayar | 455 1660 217 2552
+Ouled-Aoun | 229 1593 220 4687
+Souassi | 81 562 68 1133
+Mahdia | 810 11400 630 15486
+Monastir | 853 3090 587 9680
+Sousse | 2093 49895 1607 109207
+Kairouan | 1013 5892 548 12834
+Zlass | 138 436 97 2097
+Thala | 341 2124 282 7029
+Kasserine | 180 603 149 2054
+Sfax | 4666 53447 2862 117061
+La_Skira | 24 97 21 249
+Djebeniana | 164 310 156 1544
+Gafsa | 1000 3398 1034 14844
+Djerid | 722 3871 699 12249
+Djerba | 883 3380 675 12054
+L'Arad | 1998 14586 326 18282
+Hammama | 273 2134 198 3670
+Nefzaoua | 1303 9595 471 5913
+Ouerghemma | 486 2184 1270 23634
+TOTAUX | 44789 1072625 38391 2517348
+
+@slaughter_by_center view=83 page=152 years=1946-1947
+img: all
+cols: cattle_46 cattle_47 sheep_goats_46 sheep_goats_47 pigs_46 pigs_47 equids_46 equids_47 camels_46 camels_47
+Tunis | 43578 34432 156934 190795 8546 11486 6411 5512 56 180
+Goulette_et_Marsa | 5810 4859 3378 4943 1207 844 661 916 - 5
+Bizerte | 4784 3136 10542 11543 1258 1641 663 915 40 81
+Sousse | 6279 3541 9796 17907 344 330 490 296 60 134
+Sfax | 4290 3772 28516 28916 189 341 59 57 33 54
+Kairouan | 1814 1057 6846 19325 - - - - 233 441
+Béja | 1830 877 20789 8057 92 138 - - 6 8
+Mateur | 1036 478 7704 10860 253 233 - - 2 -
+Totaux | 69421 52152 244705 286590 11889 15013 8284 7696 430 903
+
+@tunis_consumption_1938_1947 view=83 page=153 years=1938-1947
+img: all
+cols: veg_kt fruit_kt poultry_t fish_t eggs_k gas_mm3 gas_subs_k gas_rev_mfr gas_km
+1938 | 35.6 18.9 410 4383 6619 6.3 12.5 8.9 161
+1939 | 35.4 17.3 385 3628 6381 6.0 12.8 9.2 166
+1940 | 36.3 15.8 631 3995 15632 6.2 13.7 10.1 166
+1941 | 40.3 17.7 173 2622 7179 7.9 15.3 16.3 169
+1942 | 37.0 16.5 169 1592 4503 8.0 17.5 17.5 171
+1943 | 21.9 12.6 7 441 2358 7.9 17.2 36.2 169
+1944 | 46.5 20.9 321 1762 6955 9.7 17.2 42.0 170
+1945 | 44.8 24.0 279 2022 7915 8.7 17.3 38.1 174
+1946 | 54.0 30.8 338 3770 7069 11.7 17.6 46.1 176
+1947 | 51.0 26.1 430 5753 2756 11.3 17.9 84.9 178
+
+@annex_budgets_1948 view=89 page=165 year=1948 unit=millions_fr
+img: all
+cols: credits_1948
+Office_Tunisien_Anciens_Combattants | 16.2
+Grande_Mosquée | 145.0
+Imprimerie_Officielle_Tunisie | 24.0
+Hôpital_Charles_Nicolle | 74.3
+Hôpital_de_la_Libération | 46.9
+Hôpital_Sadiki | 49.4
+Hôpital_Ernest_Conseil | 36.1
+Hôpital_La_Manouba | 35.6
+Hôpital_Régional_Sousse | 40.4
+Hôpital_Régional_Sfax | 31.5
+Institut_Pasteur | 22.2
+Ecole_Coloniale_Agriculture_Tunis | 15.2
+Ecole_Agriculture_Sidi-Naceur_Smindja | 19.8
+Service_Botanique_Agronomique_Tunis | 12.3
+Institut_Arloing_Tunis | 5.7
+Etablissement_Elevage_Sidi-Tabet | 26.0
+Etablissement_hippique_Tebourba | 11.8
+Lycée_Carnot_Tunis | 61.9
+Lycée_Jeunes_Filles_Tunis | 32.8
+Ecole_Normale_Instituteurs_Tunis | 23.9
+Ecole_Normale_Institutrices_Tunis | 22.7
+Collège_Alaoui_Tunis | 26.2
+Collège_Emile_Loubet_Tunis | 46.3
+Collège_Jeunes_Filles_Montfleury | 9.4
+Collège_Jeunes_Filles_Radès | 15.4
+Etablissement_Djedeida | 5.8
+Etablissement_Ariana | 5.8
+Office_Arts_Tunisiens | 17.0
+Musée_Alaoui_Bardo | 8.9
+Collège_Sadiki | 34.3
+Institut_Hautes_Etudes_Tunis | 19.6
+Collège_Louise-René_Millet | 9.3
+Régie_distributions_eau | 79.2
+Régie_ports_commerce | 240.5
+Régie_exploitation_pêcheries | 69.4
+Pénitencier_agricole_Djouggar | 9.5
+TOTAL | 1344.3

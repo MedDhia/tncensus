@@ -1,0 +1,222 @@
+# Etat sanitaire et Etablissements hospitaliers (2e Partie, F & G),
+# Annuaire statistique de la Tunisie 1940-1946 (ark bc6p06wqmtn), views 45-49, printed pages 74-82.
+# Format: see yb_tables.py. Every cell read directly on the page images (img: all).
+# Blank cells in printed tables represent 0; '-' = 0 or not applicable.
+
+@medical_personnel_by_city view=45 page=74 year=1940-1946
+img: all
+cols: med_dipl med_tol pharm dent_dipl dent_tol dent_op_tol midw_dipl midw_tol vet_dipl
+Béja | 3 0 4 0 2 0 2 0 1
+Bizerte | 10 0 6 5 1 0 8 1 1
+Ferryville | 4 0 4 2 0 0 5 0 0
+Tunis_et_Banlieue | 258 1 94 35 25 18 54 1 8
+Le_Kef | 6 0 4 0 1 0 0 0 1
+Kairouan | 5 0 2 0 1 0 0 1 1
+Sousse | 20 0 8 4 2 0 8 0 0
+Gabès | 4 0 3 0 0 0 0 1 0
+Gafsa | 3 0 1 0 0 0 0 0 0
+Sfax | 20 2 12 5 0 2 4 1 1
+Territoires_du_Sud | 2 0 0 0 0 0 0 0 0
+Autres_villes | 59 0 23 2 1 0 20 6 7
+Total_1940 | 404 3 161 53 33 20 101 11 20
+Total_1946_09_01 | 434 - 144 57 23 20 94 7 25
+
+@tunis_deaths_by_cause_1920_1945 view=45 page=74 years=1920-1945
+img: all
+cols: ordinary smallpox diphtheria typhoid typhus relapsing_fever measles scarlet_fever tb flu malaria plague total rate_per_1000
+check: total = ordinary + smallpox + diphtheria + typhoid + typhus + relapsing_fever + measles + scarlet_fever + tb + flu + malaria + plague
+1920_1924_mean | 4248 59 11 73 9 0 226 1 632 45 36 1 5341 12
+1925_1929_mean | 4584 137 17 103 10 0 89 4 645 23 22 6 5641 11
+1930_1934_mean | 5171 0 13 57 0 0 35 2 596 46 37 0 5957 10
+1935_1939_mean | 5252 0 15 63 33 0 101 2 673 68 27 4 6238 11
+1940 | 5003 0 10 79 20 0 40 0 722 49 49 7 5979 12
+1941 | 5680 0 14 102 141 0 124 0 975 17 27 1 7081 14
+1942 | 6958 0 18 134 624 0 29 2 948 10 30 0 8753 11
+1943 | 8784 0 11 173 239 1 0 0 1209 7 30 0 10454 12
+1944 | 7400 0 5 90 33 0 405 1 1194 17 24 4 9173 13
+1945 | 6458 0 12 105 5 0 44 0 1127 4 16 0 7771 15
+
+@tunis_deaths_by_cause_1946 view=45 page=75 year=1946
+img: all
+cols: eur_m eur_f mus_m mus_f jew_m jew_f tot_m tot_f tot_all per_1000
+check: tot_m = eur_m + mus_m + jew_m
+check: tot_f = eur_f + mus_f + jew_f
+check: tot_all = tot_m + tot_f
+Typhoid_paratyphoid | 8 13 37 15 4 4 49 32 81 12
+Measles | 4 2 99 86 4 1 107 89 196 30
+Respiratory_TB | 82 43 433 199 16 7 531 249 780 118
+Other_TB | 18 12 78 35 7 4 103 51 154 23
+Other_infectious_parasitic | 44 5 102 39 5 1 149 45 194 29
+I_Infectious_parasitic_tot | 156 75 747 374 36 17 939 466 1405 212
+II_Cancer_tumors | 54 44 40 37 11 15 105 96 201 30
+III_V_General_poisonings | 30 23 84 24 9 5 123 52 175 26
+Cerebral_hemorrhage | 52 46 37 32 23 11 112 89 201 31
+Other_nervous | 40 28 60 32 9 19 109 79 188 28
+VI_Nervous_tot | 92 74 97 64 32 30 221 168 389 59
+VII_Circulatory | 129 100 175 115 29 27 333 242 575 87
+Bronchitis | 7 2 48 37 6 2 61 41 102 15
+Pneumonia | 31 24 261 211 21 25 313 260 573 86
+Other_respiratory | 23 16 79 38 13 7 115 61 176 27
+VIII_Respiratory_tot | 61 42 388 286 40 34 489 362 851 128
+Diarrhea_enteritis | 71 57 524 364 27 28 622 449 1071 163
+Liver_biliary | 19 5 32 15 1 3 52 23 75 11
+Other_digestive | 27 13 63 11 13 2 103 26 129 19
+IX_Digestive_tot | 117 75 619 390 41 33 777 498 1275 193
+Nephritis | 58 41 131 93 15 14 204 148 352 53
+Other_genito_urinary | 6 8 26 7 3 1 35 16 51 8
+X_Genito_urinary_tot | 64 49 157 100 18 15 239 164 403 61
+XI_Pregnancy_puerperal | 0 13 0 47 0 6 0 66 66 10
+XII_XIII_Skin_bone | 3 2 30 8 1 1 34 11 45 7
+XIV_XV_Congenital | 37 33 250 152 20 19 307 204 511 77
+XVI_Senility | 17 24 50 53 2 5 69 82 151 23
+XVII_Violent_accidental | 23 4 67 11 1 1 91 16 107 16
+XVIII_Undetermined | 59 41 256 105 10 7 325 153 478 71
+All_causes | 842 599 2960 1766 250 215 4052 2580 6632 1000
+
+@hospital_beds view=46 page=77 years=1939-1946
+img: all
+cols: beds_1939 beds_1942 beds_1945 beds_1946
+Tunis:Hôpital_Charles_Nicolle | 520 673 788 756
+Tunis:Hôpital_de_la_Libération | - - 402 396
+Tunis:Hôpital_Sadiki | 256 300 337 385
+Tunis:Hôpital_Ernest_Conseil | 220 431 344 360
+Tunis:Hôpital_La_Manouba | 220 310 320 300
+Tunis_total | 1216 1714 2191 2197
+Sousse:Hôpital_régional | 150 350 179 184
+Sfax:Hôpital_régional | 219 250 280 232
+Bizerte:Hôpital | 60 60 100 50
+Béja:Infirmerie_dispensaire | 40 32 38 37
+Djerba:Infirmerie_dispensaire | 10 12 17 13
+Enfidaville:Infirmerie_dispensaire | 11 9 12 13
+Ferryville:Infirmerie_dispensaire | 13 14 60 14
+Gabès:Infirmerie_dispensaire | 12 15 18 18
+Gafsa:Infirmerie_dispensaire | - - 20 18
+Grombalia:Infirmerie_dispensaire | 12 13 - -
+Kairouan:Infirmerie_dispensaire | 60 60 86 83
+Le_Kef:Infirmerie_dispensaire | 64 80 100 100
+Mahdia:Infirmerie_dispensaire | 20 26 45 40
+Maktar:Infirmerie_dispensaire | 12 11 10 10
+Mateur:Infirmerie_dispensaire | 32 33 39 35
+Médenine:Infirmerie_dispensaire | 12 40 43 52
+Medjez-el-Bab:Infirmerie_dispensaire | 18 20 2 -
+Menzel-Témime:Infirmerie_dispensaire | 12 4 13 8
+Monastir:Infirmerie_dispensaire | 40 50 45 46
+Nabeul:Infirmerie_dispensaire | 21 23 20 12
+Sidi_Bou_Zid:Infirmerie_dispensaire | 9 11 3 3
+Souk-el-Arba:Infirmerie_dispensaire | 55 65 54 66
+Souk-el-Khémis:Infirmerie_dispensaire | 76 64 76 76
+Tabarka:Infirmerie_dispensaire | 3 0 3 2
+Tébourba:Infirmerie_dispensaire | 6 - - -
+Téboursouk:Infirmerie_dispensaire | 12 12 17 17
+Thala:Infirmerie_dispensaire | 12 12 12 13
+Tozeur:Infirmerie_dispensaire | 21 22 20 20
+Zaghouan:Infirmerie_dispensaire | 8 9 12 8
+Interior_total | 1020 1297 1324 1176
+Total_général | 2236 3011 3515 3373
+
+@interior_hospitals_admissions view=47 page=79 years=1938-1945
+img: all
+cols: y1938 y1939 y1940 y1941 y1942 y1943 y1944 y1945
+Sousse:Hôpital_régional | 1687 2618 2716 3020 3608 2466 2455 2730
+Sfax:Hôpital_régional | 2662 4450 5480 3156 3224 2798 3306 3240
+Bizerte:Hôpital | 431 453 - - - - - 355
+Béja:Infirmerie_dispensaire | 318 445 480 477 568 640 604 611
+Djerba:Infirmerie_dispensaire | 121 117 - - - 291 159 162
+Enfidaville:Infirmerie_dispensaire | 32 21 - - - - - -
+Ferryville:Infirmerie_dispensaire | 119 117 99 128 146 186 377 183
+Gabès:Infirmerie_dispensaire | 196 117 130 110 199 159 234 256
+Gafsa:Infirmerie_dispensaire | - - - - - - 97 119
+Grombalia:Infirmerie_dispensaire | 169 146 115 238 162 111 75 55
+Kairouan:Infirmerie_dispensaire | 751 547 - 587 462 864 869 915
+Le_Kef:Infirmerie_dispensaire | 708 659 712 890 1173 2010 1173 768
+Mahdia:Infirmerie_dispensaire | 248 225 238 244 405 620 495 472
+Maktar:Infirmerie_dispensaire | 130 104 135 110 89 32 129 75
+Mateur:Infirmerie_dispensaire | 571 605 603 618 859 488 506 480
+Médenine:Infirmerie_dispensaire | 190 82 - - - 169 188 209
+Medjez-el-Bab:Infirmerie_dispensaire | 354 150 131 132 - - - -
+Menzel-Témime:Infirmerie_dispensaire | 189 193 - - - - - -
+Monastir:Infirmerie_dispensaire | 644 448 557 429 497 782 857 728
+Nabeul:Infirmerie_dispensaire | 239 244 199 254 241 317 289 279
+Sidi_Bou_Zid:Infirmerie_dispensaire | 0 18 - - - - - -
+Souk-el-Arba:Infirmerie_dispensaire | 917 810 569 1144 960 972 1161 955
+Souk-el-Khémis:Infirmerie_dispensaire | 1049 1138 836 605 807 976 1113 1958
+Tabarka:Infirmerie_dispensaire | 0 13 - - - - - -
+Tébourba:Infirmerie_dispensaire | 0 4 - - - - - -
+Téboursouk:Infirmerie_dispensaire | 93 77 - - - 32 108 87
+Thala:Infirmerie_dispensaire | 153 104 - - - - - -
+Tozeur:Infirmerie_dispensaire | 264 253 257 328 120 285 336 264
+Zaghouan:Infirmerie_dispensaire | 68 63 - - - - - -
+Totaux | 12302 14221 13257 12470 13520 14198 14531 14901
+
+@interior_hospitals_bed_days view=48 page=80 years=1938-1945 unit=thousands
+img: all
+cols: y1938 y1939 y1940 y1941 y1942 y1943 y1944 y1945
+Sousse:Hôpital_régional | 22.5 37.3 57.2 54.2 53.7 37.5 33.8 38.4
+Sfax:Hôpital_régional | 47.9 68.3 53.0 60.4 50.5 64.0 68.3 68.3
+Bizerte:Hôpital | 6.5 6.6 - - - - - 5.4
+Béja:Infirmerie_dispensaire | 3.5 5.4 5.1 5.6 5.9 9.0 9.9 7.8
+Djerba:Infirmerie_dispensaire | 0 2.3 - - - 1.9 2.8 2.3
+Enfidaville:Infirmerie_dispensaire | 0.4 0.2 - - - - - 0.2
+Ferryville:Infirmerie_dispensaire | 1.9 1.9 1.7 3.3 2.8 3.1 6.9 2.5
+Gabès:Infirmerie_dispensaire | 2.7 2.3 1.9 2.0 2.5 3.2 3.7 4.6
+Gafsa:Infirmerie_dispensaire | - - - - - - 2.5 2.8
+Grombalia:Infirmerie_dispensaire | 2.4 1.5 1.5 2.9 1.8 1.5 1.0 0.4
+Kairouan:Infirmerie_dispensaire | 13.1 7.3 - 10.4 9.5 15.6 18.4 19.8
+Le_Kef:Infirmerie_dispensaire | 14.1 13.4 15.3 21.2 21.6 22.0 26.3 15.4
+Mahdia:Infirmerie_dispensaire | 3.8 4.0 4.2 3.5 3.6 7.9 7.1 7.5
+Maktar:Infirmerie_dispensaire | 2.2 1.4 1.8 1.0 1.0 0.2 1.1 0.6
+Mateur:Infirmerie_dispensaire | 7.7 6.9 6.2 5.7 8.0 5.0 8.6 5.8
+Médenine:Infirmerie_dispensaire | 2.5 0.6 - - - 1.4 1.6 1.7
+Medjez-el-Bab:Infirmerie_dispensaire | 2.8 1.2 - - - - - -
+Menzel-Témime:Infirmerie_dispensaire | 1.6 2.5 - - - - - -
+Monastir:Infirmerie_dispensaire | 10.1 9.1 8.2 5.5 6.3 8.0 8.9 7.7
+Nabeul:Infirmerie_dispensaire | 3.2 3.4 2.2 2.1 2.9 4.8 3.0 2.7
+Sidi_Bou_Zid:Infirmerie_dispensaire | 0 0.3 - - - - - -
+Souk-el-Arba:Infirmerie_dispensaire | 20.6 17.0 10.4 18.0 17.5 21.7 17.2 14.2
+Souk-el-Khémis:Infirmerie_dispensaire | 15.6 17.5 16.9 14.4 15.7 19.3 20.6 24.0
+Tabarka:Infirmerie_dispensaire | 0 0.1 - - - - - -
+Tébourba:Infirmerie_dispensaire | 0 0.2 - - - - - -
+Téboursouk:Infirmerie_dispensaire | 1.3 1.8 - - - 0.6 1.9 1.8
+Thala:Infirmerie_dispensaire | 3.0 2.7 - - - 4.6 4.3 3.6
+Tozeur:Infirmerie_dispensaire | 4.8 5.3 4.4 4.4 2.8 2.9 2.7 2.3
+Zaghouan:Infirmerie_dispensaire | 1.4 1.0 - - - - - -
+Totaux | 195.6 221.5 206.0 220.5 214.2 220.7 246.3 239.8
+
+@hospital_consultations view=48 page=81 years=1938-1945 unit=thousands
+img: all
+cols: y1938 y1939 y1940 y1941 y1942 y1943 y1944 y1945
+Tunis:Hôpital_Charles_Nicolle | 487.0 453.5 444.0 301.1 320.9 301.0 325.6 295.7
+Tunis:Hôpital_Sadiki | 381.1 369.1 357.6 335.8 260.3 224.9 290.5 303.5
+Tunis:Hôpital_de_la_Libération | - - - - - - 14.2 14.9
+Tunis_total | 868.1 822.6 801.6 636.9 581.2 525.9 630.3 614.1
+Sousse:Hôpital_régional | 86.4 53.1 32.1 32.7 22.6 18.6 12.1 8.4
+Sfax:Hôpital_régional | 11.5 15.1 11.6 20.8 19.4 15.7 19.8 19.2
+Bizerte:Hôpital | - - - - - - - 9.6
+Béja:Infirmerie_dispensaire | 11.0 12.4 17.3 15.4 5.3 8.4 10.1 27.1
+Djerba:Infirmerie_dispensaire | 1.0 8.0 - - - 4.4 5.1 4.0
+Enfidaville:Infirmerie_dispensaire | 8.0 6.6 - - - - 1.4 3.3
+Ferryville:Infirmerie_dispensaire | 5.8 6.9 8.9 10.4 9.9 8.6 15.3 9.4
+Gabès:Infirmerie_dispensaire | 23.1 8.0 5.6 7.0 7.5 8.2 11.8 12.5
+Gafsa:Infirmerie_dispensaire | - - - - - - 15.7 15.0
+Grombalia:Infirmerie_dispensaire | 20.6 21.8 - - - - - 3.6
+Kairouan:Infirmerie_dispensaire | 70.4 10.6 - - - - - 2.2
+Le_Kef:Infirmerie_dispensaire | 8.7 6.6 6.9 5.1 10.8 8.5 2.2 -
+Mahdia:Infirmerie_dispensaire | 11.1 12.2 - - - - - 6.1
+Maktar:Infirmerie_dispensaire | 6.6 4.6 - 1.4 1.3 4.0 8.1 3.4
+Mateur:Infirmerie_dispensaire | 26.8 4.9 12.0 12.1 1.0 1.7 2.1 2.6
+Médenine:Infirmerie_dispensaire | 55.5 4.9 - - - 1.9 2.0 9.0
+Medjez-el-Bab:Infirmerie_dispensaire | 4.6 - - 8.1 - - 9.0 -
+Menzel-Témime:Infirmerie_dispensaire | 9.0 10.9 - - - - - 25.5
+Monastir:Infirmerie_dispensaire | 30.8 17.2 11.8 9.7 15.2 22.1 23.0 20.0
+Nabeul:Infirmerie_dispensaire | 5.1 7.1 31.4 13.6 11.5 12.2 14.7 4.8
+Sidi_Bou_Zid:Infirmerie_dispensaire | 0 2.2 - - - 1.4 2.7 51.1
+Souk-el-Arba:Infirmerie_dispensaire | 3.3 3.6 26.6 18.6 16.7 - 52.4 22.0
+Souk-el-Khémis:Infirmerie_dispensaire | 17.8 17.5 17.5 14.0 15.6 16.1 19.6 7.6
+Tabarka:Infirmerie_dispensaire | 9.9 13.4 - - - 8.9 7.6 12.1
+Tébourba:Infirmerie_dispensaire | 5.5 5.0 - - - 6.4 9.0 6.4
+Téboursouk:Infirmerie_dispensaire | 7.1 6.0 - - - 1.0 2.3 -
+Thala:Infirmerie_dispensaire | 21.9 26.4 - - - - - -
+Tozeur:Infirmerie_dispensaire | 13.7 15.7 2.1 2.3 1.5 1.3 2.0 2.6
+Zaghouan:Infirmerie_dispensaire | 4.2 3.6 3.3 4.2 4.5 4.9 6.0 6.2
+Interior_total | 479.4 346.3 187.1 175.4 142.8 154.3 254.0 289.3
+Totaux_généraux | 1347.5 1168.9 988.7 812.3 724.0 680.2 884.3 903.4

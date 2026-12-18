@@ -1,0 +1,94 @@
+# Propriété immobilière - Tribunal Mixte (2e Partie, H.c),
+# Annuaire statistique de la Tunisie 1940-1946 (ark bc6p06wqmtn), views 52-53, printed pages 89-91.
+# Spatial tables by seat (Tunis, Sousse, Sfax). Format: see yb_tables.py.
+# Every cell read directly on the page images (img: all). Note: '-' = 0 or not applicable.
+
+@tm_activity view=52 page=89 years=1938-1946
+img: all
+cols: pending_jan1 req_received judg_immat judg_reject judg_rad judg_total pending_dec31 prep_judg hearings inspections
+check: judg_total = judg_immat + judg_reject + judg_rad
+Tunis:1938 | 1325 341 308 47 5 360 1306 237 106 165
+Tunis:1939 | 1306 298 267 21 0 288 1316 183 80 114
+Tunis:1940 | 1316 336 208 30 5 243 1409 134 69 70
+Tunis:1941 | 1409 335 353 54 7 414 1330 228 121 82
+Tunis:1942 | 1330 481 263 18 12 293 1518 251 105 89
+Tunis:1943 | 1518 121 177 7 1 185 1454 103 62 17
+Tunis:1944 | 1454 206 108 1 0 109 1551 68 43 22
+Tunis:1945 | 1551 164 288 30 8 326 1389 260 102 212
+Tunis:1946 | 1389 505 376 48 28 452 1442 294 130 242
+Sousse:1938 | 540 115 114 14 4 132 523 60 8 25
+Sousse:1939 | 523 584 66 14 1 81 1026 51 7 21
+Sousse:1940 | 1026 641 82 9 1 92 1575 36 9 10
+Sousse:1941 | 1575 369 154 16 2 172 1772 99 11 19
+Sousse:1942 | 1772 180 124 2 2 383 1569 106 8 16
+Sousse:1943 | 1569 50 55 0 0 86 1533 33 24 0
+Sousse:1944 | 1533 14 34 0 9 43 1504 19 0 0
+Sousse:1945 | 1504 28 138 16 2 156 1376 130 12 66
+Sousse:1946 | 1376 49 81 21 14 292 1133 140 8 79
+Sfax:1942 | 241 167 0 0 0 0 408 30 3 0
+Sfax:1943 | 408 142 11 2 0 13 539 11 3 0
+Sfax:1944 | 539 96 19 0 0 19 616 13 0 0
+Sfax:1945 | 616 26 31 1 5 37 605 0 0 6
+Sfax:1946 | 605 52 46 12 1 81 576 63 8 37
+
+@tm_properties_registered view=52 page=89 years=1939-1945
+img: all
+cols: urb_melk urb_enzel urb_habous rur_melk rur_enzel rur_habous total
+check: total = urb_melk + urb_enzel + urb_habous + rur_melk + rur_enzel + rur_habous
+Tunis:1939 | 45 33 1 148 31 9 267
+Tunis:1940 | 37 22 7 117 12 13 208
+Tunis:1941 | 51 37 4 203 26 32 353
+Tunis:1942 | 43 21 4 161 16 18 263
+Tunis:1943 | 28 22 2 99 17 9 177
+Tunis:1944 | 27 12 0 52 13 4 108
+Tunis:1945 | - - - - - - 288
+Sousse:1939 | 27 1 0 35 0 3 66
+Sousse:1940 | 38 7 0 35 2 0 82
+Sousse:1941 | 23 5 2 123 0 1 154
+Sousse:1942 | 24 6 0 94 0 0 124
+Sousse:1943 | 6 0 0 49 0 0 55
+Sousse:1944 | 3 1 0 30 0 0 34
+Sousse:1945 | 15 4 1 116 1 1 138
+Sfax:1943 | 1 2 0 8 0 0 11
+Sfax:1944 | 2 0 0 17 0 0 19
+Sfax:1945 | 0 0 0 31 0 0 31
+
+@tm_area_ha view=53 page=90 years=1938-1946
+img: all
+cols: urban rural_melk rural_enzel rural_habous rural_total refused_abandoned total_decided
+check: total_decided = urban + rural_total + refused_abandoned
+Tunis:1938 | 2 20560 916 2672 24150 8286 32436
+Tunis:1939 | 37 8870 691 2080 11678 5476 17154
+Tunis:1940 | 6 20078 191 6747 27022 2744 29766
+Tunis:1941 | 4 5224 1067 13433 19728 7738 27466
+Tunis:1942 | 97 6358 261 2316 9032 5421 14453
+Tunis:1943 | 5 2006 83 92 2186 56 2242
+Tunis:1944 | 1 3465 29 424 3919 117 4036
+Tunis:1945 | 32 - 13692 - 13724 3370 17094
+Tunis:1946 | 34 - 15327 - 15361 10177 25538
+Sousse:1938 | 4 2393 0 260 2657 2873 5530
+Sousse:1939 | 4 4018 0 2408 6430 781 7211
+Sousse:1940 | 65 1930 0 834 2829 1079 3908
+Sousse:1941 | 7 8684 35 0 8726 3147 11873
+Sousse:1942 | 85 738 0 0 823 401 1224
+Sousse:1943 | 1 440 0 0 441 9 450
+Sousse:1944 | 2 99 0 0 101 17 118
+Sousse:1945 | 21 437 3 64 525 1194 1719
+Sousse:1946 | 22 - 16144 - 16166 1917 18083
+Sfax:1943 | 1 25 0 0 26 0 26
+Sfax:1944 | 12 117 0 0 129 0 129
+Sfax:1945 | 0 154 0 0 154 37 191
+Sfax:1946 | 6 - 3141 - 3147 58 3205
+
+@tm_mortgages view=53 page=91 years=1938-1946
+img: all
+cols: num_properties enzel_kfr mortgages_kfr titres_tunis titres_sousse titres_sfax
+1938 | 492 52.2 6446 74 8 0
+1939 | 369 21.0 5034 64 17 0
+1940 | 335 21.5 5221 62 14 0
+1941 | 586 103.8 14998 120 102 0
+1942 | 421 27.3 7808 71 77 0
+1943 | 256 31.3 4498 51 35 7
+1944 | 171 9.3 2624 24 29 11
+1945 | 519 12.6 8171 81 43 22
+1946 | 627 19.3 7556 152 47 30

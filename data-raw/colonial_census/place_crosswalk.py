@@ -82,12 +82,18 @@ CONTROLE = {
     # 1906 Table G groups two districts in one row.
     "Béja et Medjez-el-Bab": "Béja et Medjez-el-Bab", "Béja-Medjez-el-Bab": "Béja et Medjez-el-Bab",
     "Béja et annexe de Medjez-el-Bab": "Béja et Medjez-el-Bab", "Béja-Medjez": "Béja et Medjez-el-Bab",
+    "Béja / Medjez-el-Bab": "Béja et Medjez-el-Bab",
+    "Territoires du Sud Tunisien": "Territoires militaires du Sud",
     "Gafsa et Tozeur": "Gafsa et Tozeur", "Gafsa et annexe de Tozeur": "Gafsa et Tozeur",
+    "Gafsa / Tozeur": "Gafsa et Tozeur",
     "Tozeur (Gafsa)": "Tozeur",
     "Gabès et Djerba": "Gabès", "Gabès-Djerba": "Gabès", "Gabès et annexe de Djerba": "Gabès",
+    "Gabès / Djerba": "Gabès",
     "Le Kef et Téboursouk": "Le Kef", "Kef-Téboursouk": "Le Kef",
+    "Le Kef / Téboursouk": "Le Kef", "Kef / Téboursouk": "Le Kef",
     "Le Kef et Teboursouk": "Le Kef", "Le Kef et annexe de Téboursouk": "Le Kef",
     "Souk-el-Arba et Tabarka": "Souk-el-Arba", "Souk-el-Arba-Tabarka": "Souk-el-Arba",
+    "Souk-el-Arba / Tabarca": "Souk-el-Arba",
     "Souk-el-Arba-Tabarca": "Souk-el-Arba", "Souk-el-Arba et Tabarca": "Souk-el-Arba",
     "Souk-el-Arba (Tabarca)": "Souk-el-Arba", "Souk-el-Arba et annexe de Tabarca": "Souk-el-Arba",
     "Souk-el-Arba et annexe de Tabarka": "Souk-el-Arba",
@@ -101,7 +107,10 @@ CONTROLE = {
     "Sud": "Territoires militaires du Sud",
     "Tunis-Ville": "Tunis", "Tunis-Banlieue": "Tunis",
     "Sousse-Ville": "Sousse", "Sousse-Caïdat": "Sousse", "Monastir": "Sousse",
-    "Djemmal": "Sousse", "Mahdia": "Sousse", "Enfida": "Sousse",
+    "Mahdia": "Mahdia", "Contrôle de Mahdia": "Mahdia",
+    "Kasserine": "Kasserine", "Contrôle de Kasserine": "Kasserine",
+    "Tunis et Banlieue": "Tunis",
+    "Djemmal": "Sousse", "Enfida": "Sousse",
     "Cap-Bon": "Grombalia", "Soliman": "Grombalia",
     "Mateur": "Bizerte", "Tadjerouine": "Le Kef", "Aïn-Draham": "Tabarka",
     "Djendouba": "Souk-el-Arba", "Regba": "Souk-el-Arba", "Ouled-bou-Salem": "Souk-el-Arba",
@@ -129,7 +138,23 @@ for k in ("Annexe de Djerba", "Annexe de Medjez-el-Bab", "Annexe de Tabarca", "A
 CAIDAT = {"Aïn-Drahâm": "Aïn-Draham", "Djérid": "Djerid", "Kef": "Le Kef", "Madjeur": "Madjeurs",
           "Medjez-El-Bab": "Medjez-el-Bab", "Ouerghemma (Terr. de Médenine)": "Ouerghemma",
           "Ouerghemma (Terr. de Zarzis)": "Ouerghemma", "Ouled-Aoun": "Oulad-Aoun", "Ouled-Ayar": "Oulad-Ayar",
-          "Souk-El-Arba": "Souk-el-Arba", "Souk-El-Khemis": "Souk-el-Khemis", "Tunis": "Tunis-Ville"}
+          "Souk-El-Arba": "Souk-el-Arba", "Souk-El-Khemis": "Souk-el-Khemis", "Tunis": "Tunis-Ville",
+          "Djemmal": "Djemmal", "Sidi-Bou-Zid": "Sidi-Bou-Zid", "Siliana": "Siliana",
+          "Kasserine (Sbeitla)": "Sbeïtla", "Sbeitla": "Sbeïtla", "Sbeïtla": "Sbeïtla", "Thala": "Thala",
+          "Tozeur": "Djerid", "Gabès (Aradh)": "Aradh", "Zlass": "Djelass", "Ouled Ayoun": "Oulad-Aoun",
+          "Sousse-Ville": "Sousse", "Sousse Caïdat": "Sousse", "Sfax-Ville": "Sfax", "Sfax Caïdat": "Sfax"}
+GOUVERNORAT = {
+    "Béja": "Béja", "Bizerte": "Bizerte", "Cap-Bon": "Cap-Bon", "Gabès": "Gabès",
+    "Gafsa": "Gafsa", "Kairouan": "Kairouan", "Le Kef": "Le Kef", "Médenine": "Médenine",
+    "Sbeïtla": "Sbeïtla", "Sfax": "Sfax", "Souk-El-Arba": "Souk-El-Arba",
+    "Souk-el-Arba": "Souk-El-Arba", "Sousse": "Sousse", "Tozeur": "Tozeur",
+    "Tunis et Banlieue": "Tunis et Banlieue", "Tunis et banlieue": "Tunis et Banlieue",
+    "Tunisie (Total)": "Tunisie (Total)",
+}
+COMMUNE = {
+    "Fochville-Ben-Arous": "Fochville",
+    "Sidi-Amor-bou-Hadja": "Sidi Amor Bou Hadjla",
+}
 # Gazetteer contrôle names that are equivalent to a canonical contrôle.
 GAZ_CONTROLE = {"Soliman": "Grombalia", "Kef": "Le Kef", "Kebili": "Territoires militaires du Sud",
                 "Matmata": "Territoires militaires du Sud", "Territoires du Sud": "Territoires militaires du Sud",
@@ -182,7 +207,7 @@ def collect():
         if f.stem == "index":
             continue
         d = pd.read_parquet(f)
-        cols = [c for c in ("controle_civil", "annexe", "caidat", "commune", "cheikhat", "locality") if c in d.columns]
+        cols = [c for c in ("governorate", "controle_civil", "annexe", "caidat", "commune", "cheikhat", "locality") if c in d.columns]
         if not cols:
             continue
         for _, r in d[cols].drop_duplicates().iterrows():
@@ -217,7 +242,9 @@ def main():
         ctl_std = CONTROLE.get(ctl) if ctl else None
         cai_std = CAIDAT.get(cai, cai) if cai else None
         note = ""
-        if lvl == "controle_civil":
+        if lvl == "governorate":
+            name_std = GOUVERNORAT.get(name, name)
+        elif lvl == "controle_civil":
             ctl_std = CONTROLE[name]
             note = CONTROLE_NOTE.get(name, "")
             name_std = ctl_std
@@ -230,12 +257,14 @@ def main():
             name_std = CONTROLE.get(f"Annexe de {name}", name)
             ctl_std = ctl_std or name_std
         else:
-            name_std = QUALIFIER.sub("", name).strip() or name
+            mapped = COMMUNE.get(name, name) if lvl == "commune" else name
+            name_std = QUALIFIER.sub("", mapped).strip() or mapped
             if not ctl_std and cai_std:
                 ctl_std = caidat_ctl.get(cai_std)
         match, cand, link = "none", [], None
         if lvl in ("commune", "cheikhat", "locality"):
-            for method, key in (("exact", norm(name)), ("qualifier_stripped", norm(name_std))):
+            qname = COMMUNE.get(name, name) if lvl == "commune" else name
+            for method, key in (("exact", norm(qname)), ("qualifier_stripped", norm(name_std))):
                 cand = sorted(gidx.get(key, ()))
                 if not cand:
                     continue

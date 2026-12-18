@@ -19,7 +19,7 @@ test_that("every colonial table loads with the common columns", {
                       "value", "flag") %in% names(df)), info = idx$table[i])
     if (idx$census[i] == "sgt") {
       # yearbook tables: one Statistique generale edition per row
-      expect_true(all(grepl("^sgt(19[0-9]{2})$", df$census)), info = idx$table[i])
+      expect_true(all(grepl("^(sgt19[0-9]{2}|ann19[0-9]{2}(_19[0-9]{2})?|ec19[0-9]{2})$", df$census)), info = idx$table[i])
       expect_true("gallica_ark" %in% names(df), info = idx$table[i])
     } else {
       expect_true(all(df$census == idx$census[i]), info = idx$table[i])
@@ -56,5 +56,5 @@ test_that("colonial_place_crosswalk covers every printed place name", {
                  paste(name_printed, caidat_printed))
   expect_true(all(key_ch %in% key_xw))
   # canonical controles are a small closed set
-  expect_lte(length(unique(xw$controle_civil_std[xw$level == "controle_civil"])), 23)
+  expect_lte(length(unique(xw$controle_civil_std[xw$level == "controle_civil"])), 25)
 })

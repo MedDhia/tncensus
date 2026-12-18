@@ -1,0 +1,172 @@
+# Industrie, Energie et Transports (3e Partie), Annuaire statistique de la Tunisie 1947 (ark bc6p06wqmp8),
+# views 55-60, printed pages 97-106. Spatial tables: Phosphates par mine, Plomb par fonderie,
+# Demandes d'autorisation de bâtir par ville, Minoterie/Pâtes par ville, Huileries par Contrôle civil,
+# Electricité par centrale, Véhicules automobiles par Contrôle civil.
+# Format: see yb_tables.py. Every cell read directly on the page images (img: all).
+# Note: '-' = 0 or not applicable.
+
+@phosphates_by_mine view=55 page=97 years=1938-1947 unit=thousands_tonnes
+img: all
+cols: y1938 y1939 y1940 y1941 y1942 y1943 y1944 y1945 y1946 y1947
+Gafsa | 1446 1108 769 766 618 282 390 525 991 1228
+M'Dilla | 311 301 235 162 149 32 74 67 213 312
+Kalaa-Djerda | 214 173 158 124 99 21 43 98 178 192
+Rebiba | 41 27 10 0 0 0 0 0 0 0
+Aïn-Kerma | 22 19 16 24 14 0 15 16 17 23
+Totaux | 2034 1628 1188 1076 880 335 522 706 1399 1755
+
+@lead_smelting_by_foundry view=56 page=98 years=1940-1947 unit=thousands_tonnes
+img: all
+cols: y1940 y1941 y1942 y1943 y1944 y1945 y1946 y1947
+Mégrine | 22.5 12.6 5.6 1.6 3.4 5.5 5.4 8.1
+Djebel_Hallouf | 1.2 1.7 1.3 0.2 1.5 1.5 1.8 1.5
+Bizerte | 1.8 1.1 1.3 0.1 0.4 0 0.3 0.5
+Totaux | 25.5 15.4 8.2 1.9 5.3 7.0 7.5 10.1
+
+@building_permits_by_city view=56 page=99 years=1944-1947
+img: all
+cols: exam_1944 fav_1944 exam_1945 fav_1945 exam_1946 fav_1946 exam_1947 fav_1947
+Tunis | 950 830 714 570 1209 741 606 382
+Le_Bardo | 50 36 52 38 39 17 0 0
+La_Manouba | 0 0 0 0 5 2 0 0
+L'Ariana | 42 33 44 33 36 16 0 0
+La_Goulette | 10 8 41 30 63 24 0 0
+Carthage | 13 7 22 15 26 8 645 391
+Sidi_Bou_Saïd | 3 3 13 11 6 4 0 0
+La_Marsa | 15 7 45 31 50 26 0 0
+Radès | 10 9 23 17 22 10 0 0
+Hammam-Lif | 32 22 46 27 64 23 0 0
+Nabeul | 7 5 19 8 29 17 11 6
+Hammamet | 2 1 5 3 5 2 10 6
+Zaghouan | 10 10 11 9 6 5 - -
+Bizerte | 520 307 494 196 356 342 185 128
+Ferryville | 0 0 0 0 75 68 54 39
+Béja | 7 6 4 2 0 0 3 3
+Mateur | 0 0 1 0 30 24 21 18
+Tabarka | 0 0 0 0 0 0 1 1
+Téboursouk | 2 1 8 5 10 5 7 -
+Sousse | 7 7 80 39 256 201 157 107
+Kairouan | 10 8 18 9 34 13 36 25
+Sfax | 21 9 8 5 0 0 250 182
+Gabès | 0 0 16 10 209 138 20 9
+Djerba | 0 0 0 0 0 0 - -
+Le_Kef | 0 0 0 0 0 0 12 5
+Autres_villes | 10 10 3 1 0 0 30 19
+Totaux | 1721 1319 1667 1059 2530 1686 2048 1321
+
+@flour_mills_by_city view=57 page=101 year=1947
+img: all
+cols: mills_count capacity_kqx
+Tunis | 15 2000
+Sousse | 3 140
+Sfax | 2 70
+Autres_villes | 3 110
+Total | 23 2320
+
+@pasta_factories_by_city view=57 page=101 year=1947
+img: all
+cols: factories_count monthly_capacity_qx
+Tunis | 67 27200
+Sousse | 6 900
+Sfax | 16 3000
+Autres_villes | 15 2060
+Total | 104 33160
+
+@olive_oil_mills_by_controle view=58 page=102 year=1947-1948
+img: all
+cols: oil_tonnes pomace_tonnes mills_animal mills_thermal mills_elec mills_gas mills_total mills_active
+check: mills_total = mills_animal + mills_thermal + mills_elec + mills_gas
+Bizerte | 469 1154 16 19 2 0 37 31
+Béja | 116 269 1 1 1 0 3 3
+Souk-El-Arba | 291 687 2 7 1 0 10 8
+Tunis | 1337 2716 0 10 15 2 27 25
+Grombalia | 1187 2137 25 27 29 1 82 60
+Zaghouan | 102 195 5 4 2 0 11 4
+Medjez-El-Bab | 114 238 4 7 0 0 11 8
+Le_Kef | 7.1 28 5 3 1 0 9 7
+Téboursouk | 41.7 70 5 4 0 0 9 7
+Maktar | 0.4 0.9 7 0 0 0 7 1
+Tabarka | 0 0 0 0 0 0 0 0
+Sousse | 1531 5514 504 132 115 1 752 336
+Mahdia | 926 - 0 0 0 0 0 0
+Kairouan | 10.9 29 84 12 0 0 96 5
+Kasserine | 0 0 0 3 0 0 3 0
+Sfax | 4143 7969 149 82 95 15 341 111
+Gafsa | 57 125 28 3 1 0 32 13
+Gabès | 0 0 14 3 0 0 17 0
+Djerba | 32.7 67 72 19 0 0 91 34
+Tozeur | 0 0 3 1 0 0 4 0
+Zarzis | 205 262 7 31 0 0 38 17
+Territoires_Militaires | 0 0 283 2 0 0 285 0
+TOTAL | 10570 21460.9 1214 370 262 19 1865 670
+
+@electricity_by_plant_1947 view=58 page=103 year=1947
+img: all
+cols: kw_installed kwh_prod kwh_recv km_ht km_bt sub_light sub_other sub_ht kwh_ht_trac kwh_ht_other kwh_ht_pub kwh_bt_light kwh_bt_force kwh_bt_pub_light kwh_bt_pub_serv kwh_total_deliv
+La_Goulette | 24800 90762 0 829.5 600.0 19514 3628 325 11226 18245 4733 4333 3069 138.3 302.3 42206
+Radès | 400 33 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Ferryville | 305 44 643 8.0 14.7 1868 47 1 0 44 0 300 101 35.5 19.7 500
+Bizerte | - - 2350 49.5 64.7 5006 122 17 0 354 344 808 123 37.7 335.1 2001
+Béja | 170 422 0 1.2 11.2 1053 72 0 0 0 0 206 125 4.9 13.6 350
+Souk-el-Arba | 430 1049 0 211.9 27.1 1793 101 26 0 125 2.1 268 357 44.3 30.0 761
+UET_Sousse | 3290 5144 0 248.3 172.8 4387 258 6 0 187 0 531 357 44.3 30.0 1119
+SDES_Sousse | - - 2474 11.3 29.7 4387 258 10 0 875 42.0 750 258 36.2 40.3 2065
+SDES_Kairouan | - - 947 2.4 13.9 2163 65 3 0 197 29.1 263 44 17.7 28.1 569
+Sfax | 4502 8001 0 37.7 55.2 8829 706 17 0 4240 94.2 1608 699 57.5 79.9 6779
+Gabès | 425 492 0 3.5 17.0 1542 78 0 0 0 0 205 83 12.3 71.8 372
+Gafsa | 230 423 0 11.1 13.2 1105 43 1 0 0 3.0 138 141 33.0 20.9 336
+CGET | - - 34451 86.4 219.2 46388 2905 92 0 17617 1818 8600 2757 423.0 800.3 31996
+Totaux | 34512 106370 40865 1501 1230 99079 7913 508 11226 41844 7085 18210 7929 857 1983 89084
+
+@motor_vehicles_by_controle_1948 view=60 page=106 year=1948
+img: all
+cols: cars motorcycles buses trucks_vans trailers other
+Béja | 184 12 4 102 10 8
+Bizerte | 660 298 10 461 44 26
+Djerba | 40 9 15 12 0 1
+Gabès | 55 30 2 84 7 9
+Gafsa | 52 21 5 43 5 2
+Grombalia | 418 155 20 398 19 14
+Kairouan | 136 16 6 75 5 5
+Kasserine | 56 16 10 35 19 2
+Le_Kef | 222 36 5 103 6 3
+Mahdia | 51 10 18 97 2 1
+Maktar | 79 5 0 38 6 1
+Medjez_El_Bab | 338 42 2 195 11 8
+Sfax | 409 158 65 366 59 42
+Souk-El-Arba | 142 23 0 122 8 4
+Sousse | 401 95 73 343 58 9
+Tabarka | 49 22 0 72 7 2
+Téboursouk | 132 19 0 65 0 2
+Tozeur | 20 6 6 16 2 1
+Tunis | 4357 1511 114 2738 426 250
+Zaghouan | 311 58 3 149 4 17
+Territoires_du_Sud | 45 10 10 85 1 5
+Total | 8157 2552 368 5599 690 412
+
+@tsf_by_controle_1947 view=65 page=117 year=1947
+img: all
+cols: radios
+Béja | 429
+Bizerte | 2658
+Djerba | 56
+Gabès | 305
+Gafsa | 422
+Grombalia | 1042
+Kairouan | 628
+Kasserine | 75
+Le_Kef | 415
+Mahdia | 217
+Maktar | 57
+Medjez-el-Bab | 251
+Sfax | 1857
+Souk-El-Arba | 425
+Sousse | 2073
+Tabarka | 147
+Téboursouk | 156
+Tozeur | 42
+Tunis_Banlieue | 4677
+Tunis_Ville | 16876
+Zaghouan | 270
+Territoires_du_Sud | 72
+Total | 33150

@@ -1,0 +1,189 @@
+# Mouvement de la Population (2e Partie, B), Annuaire statistique de la Tunisie 1940-1946 (ark bc6p06wqmtn),
+# views 35, 36, 38, printed pages 54-57, 60. Spatial tables: Ville de Tunis (c) and Indices démographiques par Contrôle civil (d).
+# Format: see yb_tables.py. Every cell read directly on the page images (img: all).
+# Note: '-' = 0 or not applicable.
+
+@tunis_vital_by_nationality view=35 page=54 years=1938-1945
+img: all
+cols: births_live stillborn births_total deaths_res deaths_nonres deaths_total
+check: births_total = births_live + stillborn
+check: deaths_total = deaths_res + deaths_nonres
+1938:Français | 1002 42 1044 618 53 671
+1938:Italiens | 1778 84 1862 749 49 798
+1938:Anglo-Maltais | 122 6 128 93 2 95
+1938:Musulmans | 4478 281 4759 3273 393 3666
+1938:Israélites_Tunisiens | 854 42 896 467 18 485
+1938:Autres | 61 6 67 33 1 34
+1938:Totaux | 8295 461 8756 5233 516 5749
+1939:Français | 1111 55 1166 707 56 763
+1939:Italiens | 1647 71 1717 797 45 842
+1939:Anglo-Maltais | 103 7 110 93 6 99
+1939:Musulmans | 4483 323 4806 3730 382 4112
+1939:Israélites_Tunisiens | 966 31 997 577 15 592
+1939:Autres | 50 5 55 52 4 56
+1939:Totaux | 8360 492 8852 5956 508 6464
+1940:Européens | 2987 140 3127 1544 118 1661
+1940:Musulmans | 4749 281 5030 3479 304 3783
+1940:Israélites_Tunisiens | 1003 44 1047 506 9 515
+1940:Totaux | 8739 465 9204 5548 431 5979
+1941:Européens | 3183 124 3307 1610 122 1732
+1941:Musulmans | 4653 260 4913 4202 478 4680
+1941:Israélites_Tunisiens | 970 42 1012 643 26 669
+1941:Totaux | 8806 426 9232 6455 626 7081
+1942:Européens | 3111 140 3251 1992 130 2122
+1942:Musulmans | 5240 286 5526 5388 548 5936
+1942:Israélites_Tunisiens | 1150 60 1210 677 18 695
+1942:Totaux | 9501 486 9987 8057 696 8753
+1943:Européens | 2848 108 2956 3060 125 3185
+1943:Musulmans | 4898 243 5141 5747 390 6137
+1943:Israélites_Tunisiens | 1019 40 1059 1096 36 1132
+1943:Totaux | 8765 391 9156 9903 551 10454
+1944:Européens | 3038 100 3138 1937 100 2037
+1944:Musulmans | 5940 420 6360 5747 635 6382
+1944:Israélites_Tunisiens | 1383 44 1427 736 18 754
+1944:Totaux | 10361 564 10925 8420 753 9173
+1945:Européens | 2657 84 2751 1691 105 1796
+1945:Musulmans | 6656 365 7011 4802 576 5378
+1945:Israélites_Tunisiens | 1281 63 1344 576 21 597
+1945:Totaux | 10594 512 11106 7069 702 7771
+
+@tunis_deaths_by_month view=35 page=55 years=1940-1945
+img: all
+cols: y1940 y1941 y1942 y1943 y1944 y1945 daily_idx_1940_1945
+Janvier | 669 646 778 952 848 915 115
+Février | 516 524 796 794 778 680 107
+Mars | 505 632 782 1219 900 711 114
+Avril | 450 531 768 762 687 532 92
+Mai | 423 514 915 1074 763 548 94
+Juin | 374 481 657 981 737 579 94
+Juillet | 479 598 663 852 777 609 96
+Août | 453 607 590 762 761 653 92
+Septembre | 422 596 645 755 776 647 95
+Octobre | 529 660 683 753 790 632 97
+Novembre | 542 606 768 806 690 601 99
+Décembre | 617 686 1008 718 676 664 105
+Totaux | 5979 7081 8753 10454 9173 7771 -
+
+@tunis_infant_mortality view=35 page=55 years=1940-1946
+img: all
+cols: live_m live_f live_tot inf_deaths_m inf_deaths_f inf_deaths_eur inf_deaths_mus inf_deaths_jew inf_deaths_tot rate_m rate_f rate_eur rate_mus rate_jew rate_tot
+check: live_tot = live_m + live_f
+check: inf_deaths_tot = inf_deaths_m + inf_deaths_f
+check: inf_deaths_tot = inf_deaths_eur + inf_deaths_mus + inf_deaths_jew
+1940 | 4476 4263 8739 711 563 246 921 107 1274 159 132 82 194 107 146
+1941 | 4586 4220 8806 793 676 264 1406 159 1469 173 160 83 225 164 167
+1942 | 4948 4553 9501 928 772 323 1225 152 1700 188 170 104 234 132 179
+1943 | 4553 4212 8765 1123 865 450 1267 271 1988 247 205 158 259 266 227
+1944 | 5412 4949 10361 1221 989 365 1665 180 2210 226 200 120 280 130 213
+1945 | 5440 5154 10594 1094 838 278 1488 166 1932 201 163 105 224 130 182
+1946 | 5617 5232 10849 1026 747 254 1398 121 1773 183 143 97 199 101 163
+
+@tunis_vital_1946_by_month view=36 page=56 year=1946
+img: all
+cols: live_m live_f still_m still_f births_m births_f births_tot res_deaths_m res_deaths_f nonres_deaths_m nonres_deaths_f deaths_m deaths_f deaths_tot
+check: births_m = live_m + still_m
+check: births_f = live_f + still_f
+check: births_tot = births_m + births_f
+check: deaths_m = res_deaths_m + nonres_deaths_m
+check: deaths_f = res_deaths_f + nonres_deaths_f
+check: deaths_tot = deaths_m + deaths_f
+Janvier | 632 614 51 24 683 638 1321 334 236 49 12 383 248 631
+Février | 519 448 22 26 541 474 1015 282 213 30 10 312 223 535
+Mars | 305 216 26 14 331 230 561 305 216 33 8 338 224 562
+Avril | 470 447 22 21 492 468 960 265 174 17 2 282 176 458
+Mai | 444 455 22 22 466 477 943 243 173 44 6 287 179 466
+Juin | 355 383 28 12 383 395 778 334 213 40 13 374 226 600
+Juillet | 485 417 32 17 517 434 951 272 193 40 12 312 205 517
+Août | 454 434 30 18 484 452 936 307 183 42 12 349 195 544
+Septembre | 484 434 33 18 517 452 969 345 203 31 15 376 218 594
+Octobre | 493 415 33 19 526 434 960 298 182 30 10 328 192 520
+Novembre | 458 418 32 16 490 434 924 290 222 27 10 317 232 549
+Décembre | 518 551 48 28 566 579 1145 345 244 49 18 394 262 656
+Totaux | 5617 5232 382 228 5999 5460 11459 3620 2452 432 128 4052 2580 6632
+
+@tunis_vital_1946_by_nationality view=36 page=56 year=1946
+img: all
+cols: live_m live_f still_m still_f births_m births_f births_tot res_deaths_m res_deaths_f nonres_deaths_m nonres_deaths_f deaths_m deaths_f deaths_tot
+check: births_m = live_m + still_m
+check: births_f = live_f + still_f
+check: births_tot = births_m + births_f
+check: deaths_m = res_deaths_m + nonres_deaths_m
+check: deaths_f = res_deaths_f + nonres_deaths_f
+check: deaths_tot = deaths_m + deaths_f
+Français | 1254 1119 44 29 1298 1148 2446 440 319 32 22 472 341 813
+Italiens | 89 71 27 23 116 94 210 273 216 21 7 294 223 517
+Anglo-Maltais | 16 9 6 1 22 10 32 45 27 0 0 45 27 72
+Musulmans | 3615 3409 273 147 3888 3556 7444 2595 1677 365 89 2960 1766 4726
+Israélites_Tunisiens | 608 590 27 19 635 609 1244 239 205 11 10 250 215 465
+Autres | 35 34 5 9 40 43 83 28 8 3 0 31 8 39
+Totaux | 5617 5232 382 228 5999 5460 11459 3620 2452 432 128 4052 2580 6632
+
+@tunis_deaths_1946_age_nationality view=36 page=56 year=1946
+img: all
+cols: d_0_30d d_1m_1y tot_lt1y d_1_2y tot_lt2y d_2_9y d_10_19y d_20_39y d_40_59y d_60plus total
+check: tot_lt1y = d_0_30d + d_1m_1y
+check: tot_lt2y = tot_lt1y + d_1_2y
+check: total = tot_lt2y + d_2_9y + d_10_19y + d_20_39y + d_40_59y + d_60plus
+Français:M | 32 85 117 29 146 15 17 76 102 116 472
+Français:F | 29 76 105 13 118 15 10 42 52 106 341
+Italiens:M | 2 11 13 5 18 4 21 43 61 147 294
+Italiens:F | 2 4 6 2 8 4 7 27 51 126 223
+Anglo-Maltais:M | 3 4 7 1 8 0 1 3 6 27 45
+Anglo-Maltais:F | 0 1 1 3 4 0 0 2 2 19 27
+Musulmans:M | 279 546 825 251 1076 241 175 576 473 419 2960
+Musulmans:F | 170 403 573 205 778 197 110 239 172 270 1766
+Israélites_Tunisiens:M | 23 36 59 17 76 13 13 23 48 77 250
+Israélites_Tunisiens:F | 17 45 62 15 77 8 6 26 34 64 215
+Autres:M | 3 2 5 2 7 0 0 11 8 5 31
+Autres:F | 0 0 0 0 0 0 0 2 4 2 8
+Totaux:M | 342 684 1026 305 1331 273 227 732 698 791 4052
+Totaux:F | 218 529 747 238 985 222 133 338 315 587 2580
+Totaux:Ensemble | 560 1213 1773 543 2316 495 360 1070 1013 1378 6632
+
+@muslim_birth_rate_controle view=36 page=57 years=1919-1938
+img: all
+cols: rate_1934_1938 rate_1919_1923
+Tozeur | 380 262
+Gabès | 355 216
+Djerba | 352 210
+Kairouan | 316 197
+Grombalia | 315 299
+Territoires_du_Sud | 314 257
+Sousse | 301 250
+Maktar | 301 241
+Tunis | 297 250
+Kasserine | 296 209
+Medjez-el-Bab | 283 291
+Bizerte | 275 218
+Sfax | 273 167
+Gafsa | 248 204
+Souk-el-Arba | 247 248
+Zaghouan | 242 192
+Béja | 240 258
+Tabarka | 240 170
+Téboursouk | 229 190
+Le_Kef | 228 221
+
+@muslim_death_rate_controle view=38 page=60 years=1919-1938
+img: all
+cols: rate_1934_1938 rate_1919_1923
+Tozeur | 251 169
+Djerba | 236 164
+Tunis | 225 248
+Gabès | 223 148
+Territoires_du_Sud | 194 152
+Kairouan | 188 184
+Sousse | 185 173
+Grombalia | 174 196
+Maktar | 156 178
+Medjez-el-Bab | 155 179
+Bizerte | 149 150
+Sfax | 147 129
+Kasserine | 137 146
+Le_Kef | 125 155
+Béja | 124 148
+Zaghouan | 118 124
+Téboursouk | 115 133
+Souk-el-Arba | 114 155
+Tabarka | 106 103
+Gafsa | 101 119

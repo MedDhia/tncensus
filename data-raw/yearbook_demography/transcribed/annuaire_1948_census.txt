@@ -1,0 +1,86 @@
+# Etat de la population (2e Partie), Annuaire statistique de la Tunisie 1948 (ark bc6p06wqmxp),
+# views 12, 15, printed pages 8-9, 14. Spatial tables: Superficie, population et densité par Contrôle civil (1946, chiffres rectifiés),
+# Superficie et population non européenne par Caïdat (1946), et Répartition des logements et ménages dans les localités > 5.000 hab.
+# Format: see yb_tables.py. Every cell read directly on the page images (img: all).
+# Note: '-' = 0 or not applicable.
+
+@census1946_caidat_area_pop view=12 page=9 year=1946
+img: all
+cols: area_km2 muslim jewish other total
+check: total = muslim + jewish + other
+Béja:Béja | 1432 98247 1011 119 99377
+Bizerte:Bizerte | 1200 119093 1364 4867 125324
+Bizerte:Mateur | 2322 85135 402 1693 87230
+Djerba:Djerba | 510 54281 4294 28 58603
+Gabès:Gabès_(Aradh) | 4518 86384 3663 604 90651
+Gafsa:Gafsa | 6404 65972 725 6672 73369
+Gafsa:Hammama-Dahara | 5706 73907 71 424 74402
+Grombalia:Soliman | 1179 58432 211 3696 62339
+Grombalia:Nabeul | 1708 137203 2105 2240 141548
+Kairouan:Djelass | 4722 67285 0 189 67474
+Kairouan:Kairouan | 2246 111953 275 192 112420
+Kasserine:Kasserine | 3152 83192 224 2487 85903
+Kasserine:Thala | 6165 34348 37 2023 36408
+Le_Kef:Le_Kef | 2928 91796 522 6411 98729
+Le_Kef:Tadjerouine | 2364 57972 13 3503 61488
+Mahdia:Mahdia | 1225 76537 302 151 76990
+Maktar:Ouled_Aoun | 1286 35171 120 1841 37132
+Maktar:Ouled_Ayar | 1589 39582 24 88 39694
+Medjez-el-Bab:Medjez-el-Bab | 2303 60707 149 643 61499
+Sfax:Djebeniana | 5304 53270 12 293 53575
+Sfax:Sfax | - 173953 4223 3512 181688
+Sfax:La_Skira | 3522 39884 17 1105 41006
+Souk-el-Arba:Souk-el-Arba | 1344 72234 247 2018 74499
+Souk-el-Arba:Souk-el-Khemis | 554 36857 111 86 37054
+Sousse:Djemmal | 620 33257 0 0 33257
+Sousse:Monastir | 240 60993 736 42 61771
+Sousse:Souassi | 1355 32024 0 91 32115
+Sousse:Sousse | 2899 123436 3679 50 127165
+Tabarka:Aïn-Draham | 1266 46044 26 347 46417
+Téboursouk:Téboursouk | 1234 50852 54 6742 57648
+Tozeur:Djerid | 651 40929 227 3666 44822
+Tunis:Tunis-Banlieue | 2860 181828 8007 6638 196473
+Tunis:Tunis-Ville | - 189393 34193 21785 245371
+Zaghouan:Zaghouan | 2370 55771 12 2006 57789
+Territoires_du_Sud:Matmata | - 21451 145 49 21645
+Territoires_du_Sud:Nefzaoua | - 39756 471 436 40663
+Territoires_du_Sud:Ouerghemma | - 96236 2529 530 99295
+Territoires_du_Sud:Tatahouine | - 47613 770 187 48570
+Totaux | 125180 2832978 70971 87454 2991403
+
+@housing_by_locality_1946 view=15 page=14 year=1946
+img: all
+cols: pct_1room pct_2rooms pct_3rooms pct_4rooms pct_5plus_rooms hh_1p hh_2p hh_3_4p hh_5_6p hh_7plus_p
+Béja | 73 15 7 3 2 7 9 30 28 26
+Bizerte | 53 28 12 5 2 11 14 32 24 19
+Ferryville | 43 34 15 6 2 12 15 33 22 18
+Mateur | 70 17 9 3 1 10 12 31 27 20
+Gabès | 74 13 7 4 2 6 14 36 28 16
+Ksar_el_Hamma | 55 34 8 2 1 2 9 32 31 26
+Gafsa | 55 29 10 4 2 7 12 30 28 23
+Redeyef | 51 30 14 3 2 13 12 29 26 20
+Grombalia | 53 28 12 5 2 4 13 32 29 22
+Hammamet | 61 21 12 4 2 5 13 31 25 26
+Menzel-Bou-Zelfa | 82 13 3 1 1 4 11 28 29 28
+Menzel-Temime | 68 23 6 2 1 5 11 28 27 29
+Kairouan | 66 21 9 3 1 6 12 32 27 23
+Le_Kef | 50 23 16 8 3 8 7 23 26 36
+El_Djem | 62 27 8 2 1 1 4 28 32 35
+Ksour-Essaf | 58 31 8 2 1 3 9 31 28 29
+Mahdia_(ville) | 22 37 30 7 4 5 10 29 26 30
+Sfax | 54 25 13 6 2 10 14 31 24 21
+Maharès | 69 19 7 3 2 14 10 26 25 25
+Djemmal | 53 30 10 5 2 4 12 30 28 26
+Kalaa-Kebira | 77 18 4 1 - 5 13 36 28 18
+Moknine | 60 27 9 3 1 5 13 38 27 17
+Monastir | 56 28 11 4 1 7 14 33 26 20
+M'Saken | 45 35 13 5 2 4 10 28 28 30
+Sousse | 51 24 17 6 2 11 14 33 24 18
+Téboursouk | 77 15 5 2 1 5 12 34 23 26
+Tunis_(Européens) | 26 35 24 10 5 11 19 39 21 10
+Tunis_(Médina) | 72 16 7 3 2 18 11 27 23 21
+Ariana_(L') | 47 31 17 4 1 10 14 31 23 22
+Le_Bardo | 19 30 28 18 5 10 19 36 22 13
+La_Goulette | 28 37 25 7 3 9 14 36 24 17
+Hammam-Lif | 48 27 15 8 2 8 12 28 25 27
+La_Marsa | 49 20 17 8 6 11 12 28 22 27

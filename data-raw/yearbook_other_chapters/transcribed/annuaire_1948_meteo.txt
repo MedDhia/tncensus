@@ -1,0 +1,468 @@
+# Climatologie (1re Partie), Annuaire statistique de la Tunisie 1948 (ark bc6p06wqmxp),
+# views 9-11, printed pages 2-6. Format: see yb_tables.py.
+# Every cell read directly on the page images (img: all).
+# Note: '»' = absence de renseignements ('-'); 'gouttes'/'gttes' -> 0; 'o.i.' (observations incomplètes) -> '-'.
+
+@nebulosity_1948 view=9 page=2 year=1948
+img: all
+cols: clear cloudy overcast
+Tabarka | 153 81 76
+Aïn-Draham | 171 56 139
+Souk-el-Arba | 216 67 83
+Béja | 131 105 55
+Bizerte | 150 108 108
+Tunis | 128 139 99
+Grombalia | 241 56 68
+Hammamet | 196 104 63
+Medjez-el-Bab | 153 121 32
+Téboursouk | 213 38 49
+Le_Kef | 177 101 88
+Maktar | 283 34 49
+Thala | 241 73 49
+Zaghouan | 244 98 24
+Kairouan | 241 71 54
+Sousse | 117 163 86
+Sfax | 155 141 70
+Gafsa | 204 89 73
+Tozeur | 238 105 23
+Gabès | 229 77 60
+Djerba | 195 155 16
+Zarzis | 190 109 67
+Médenine | 227 90 49
+Kébili | 322 31 13
+
+@meteo_1948 view=9 page=3 year=1948 station=Bizerte
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 13.0 4.8 22.4 36.8 16 3
+Février | 13.2 4.8 22.2 60.3 14 2
+Mars | 13.1 5.3 22.2 0 1 2
+Avril | 16.3 7.4 28.0 48.2 14 3
+Mai | 19.5 10.7 29.0 41.4 13 1
+Juin | 22.1 13.4 35.8 9.1 9 2
+Juillet | 23.3 16.0 37.4 0.8 1 2
+Août | 25.3 19.0 37.9 0.0 0 2
+Septembre | 23.0 16.4 32.4 23.9 6 4
+Octobre | 21.7 10.8 32.6 36.7 11 3
+Novembre | 16.4 7.4 26.8 100.4 15 2
+Décembre | 13.2 6.4 19.8 114.8 19 2
+Année | 18.34 4.8 37.9 472.4 119 28
+
+@meteo_1948 view=9 page=3 year=1948 station=Mateur
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 12.3 3.5 23.0 48.7 15 2
+Février | 12.8 3.0 25.0 56.5 11 1
+Mars | 13.0 3.0 24.0 3.0 4 1
+Avril | 16.6 5.0 30.0 77.3 12 3
+Mai | 20.3 10.0 34.0 62.2 8 3
+Juin | 22.9 11.0 40.0 5.5 3 3
+Juillet | 24.1 14.0 40.0 1.5 1 7
+Août | 26.8 17.0 42.0 0.0 0 5
+Septembre | 23.8 14.0 36.0 12.1 3 1
+Octobre | 21.7 10.0 33.0 71.4 12 2
+Novembre | 16.2 5.0 28.0 76.4 12 1
+Décembre | 11.7 4.5 20.0 125.0 13 0
+Année | 18.46 3.0 42.0 538.1 92 32
+
+@meteo_1948 view=9 page=3 year=1948 station=Béja
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 12.1 2.0 23.0 66.8 10 0
+Février | 14.1 3.0 24.0 64.0 13 1
+Mars | 13.8 3.0 25.0 10.2 6 0
+Avril | 18.1 8.0 33.0 82.4 15 1
+Mai | 22.0 10.0 37.0 27.9 8 -
+Juin | 25.5 15.0 43.0 14.8 7 -
+Juillet | 27.0 14.0 42.0 1.2 1 -
+Août | 29.3 17.0 43.0 0.0 0 -
+Septembre | - - - 24.2 5 -
+Octobre | - - 32.0 66.9 10 -
+Novembre | 13.9 3.0 24.0 151.5 10 0
+Décembre | 10.2 2.0 17.0 128.8 10 0
+Année | - 2.0 43.0 643.5 95 -
+
+@meteo_1948 view=9 page=3 year=1948 station=Tabarka
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 11.9 2.4 22.6 120.8 13 3
+Février | 13.1 3.4 23.8 29.4 9 2
+Mars | 13.2 4.2 25.6 3.0 2 4
+Avril | 15.9 6.4 32.0 172.0 13 2
+Mai | 19.1 9.0 32.4 39.7 7 5
+Juin | 21.1 11.6 33.6 29.9 7 1
+Juillet | 21.7 14.0 35.8 11.3 1 4
+Août | 23.5 15.0 32.6 1.8 2 2
+Septembre | 21.1 13.0 30.0 29.4 5 1
+Octobre | 20.0 10.0 31.0 97.8 13 2
+Novembre | 15.2 5.0 25.0 129.3 9 0
+Décembre | 11.8 4.0 19.0 118.6 13 1
+Année | 17.28 2.4 35.8 724.9 93 27
+
+@meteo_1948 view=9 page=3 year=1948 station=Tunis
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 12.1 3.6 22.4 20.6 16 5
+Février | 12.9 4.0 25.0 49.8 11 3
+Mars | 13.2 4.7 25.8 3.8 5 2
+Avril | 16.5 8.0 28.8 35.6 15 6
+Mai | 20.3 9.8 32.3 35.7 14 5
+Juin | 22.5 13.0 37.0 5.6 12 4
+Juillet | 24.4 15.8 40.8 0 3 5
+Août | 26.1 17.2 37.4 0.1 1 5
+Septembre | 23.3 16.0 36.3 11.9 7 6
+Octobre | 21.7 10.9 33.2 35.7 13 7
+Novembre | 15.4 5.2 27.2 135.0 14 4
+Décembre | 12.4 5.2 18.8 191.2 18 2
+Année | 18.4 3.6 40.8 521.0 129 54
+
+@meteo_1948 view=9 page=3 year=1948 station=Grombalia
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 10.4 2.0 19.0 11.4 12 2
+Février | 11.3 3.0 22.0 70.4 8 3
+Mars | 10.9 4.0 25.0 0.9 2 2
+Avril | 14.8 5.0 26.0 42.7 13 4
+Mai | 19.3 9.0 31.0 96.0 8 3
+Juin | 21.4 11.0 37.0 5.1 9 4
+Juillet | 22.6 13.0 40.0 0 1 4
+Août | 24.5 14.0 39.0 1.8 1 7
+Septembre | 21.9 13.0 34.0 64.0 6 4
+Octobre | 19.5 11.0 32.0 14.5 6 5
+Novembre | 13.5 5.0 24.0 76.9 11 2
+Décembre | 10.4 4.0 16.0 175.6 19 0
+Année | 16.75 2.0 40.0 559.3 96 40
+
+@meteo_1948 view=9 page=3 year=1948 station=Nabeul
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 12.8 4.0 25.0 5.4 7 1
+Février | 13.8 5.0 24.0 73.0 6 0
+Mars | 14.5 6.0 24.0 5.0 2 0
+Avril | 16.9 8.0 28.0 28.5 8 3
+Mai | 20.6 11.0 32.0 29.0 9 3
+Juin | 22.9 14.0 32.0 6.5 4 3
+Juillet | 24.7 16.0 38.0 0.0 0 6
+Août | 26.0 18.0 36.0 0.0 0 3
+Septembre | 24.0 15.0 33.0 52.0 6 4
+Octobre | 22.7 13.0 33.0 28.0 6 3
+Novembre | 17.1 7.0 28.0 64.0 5 3
+Décembre | 13.8 6.0 23.0 175.0 13 4
+Année | 19.1 4.0 38.0 465.4 66 33
+
+@meteo_1948 view=9 page=3 year=1948 station=Zaghouan
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 9.8 1.0 20.0 26.2 8 1
+Février | 10.7 2.0 21.0 133.7 7 1
+Mars | 11.4 4.0 22.0 9.2 2 0
+Avril | 15.8 5.0 27.0 42.7 12 2
+Mai | 20.2 8.0 34.0 66.2 8 4
+Juin | 23.7 13.0 38.0 43.5 9 4
+Juillet | 25.9 16.0 42.0 0 1 4
+Août | 27.1 17.0 39.0 12.0 1 7
+Septembre | 23.4 17.0 36.0 28.8 4 2
+Octobre | 21.3 13.0 32.0 20.2 9 5
+Novembre | 14.3 6.0 25.0 68.2 8 1
+Décembre | 11.5 6.0 17.0 218.6 13 0
+Année | 17.84 1.0 42.0 669.3 82 28
+
+@meteo_1948 view=10 page=4 year=1948 station=Souk-el-Arba
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 12.5 1.0 25.0 34.8 8 0
+Février | 12.9 0.0 24.0 28.8 5 0
+Mars | 13.4 1.0 29.0 5.4 3 0
+Avril | 16.5 4.0 33.0 46.0 11 -
+Mai | 20.9 7.0 38.0 43.9 7 1
+Juin | 23.4 10.0 42.0 24.7 7 2
+Juillet | 25.7 12.0 42.0 5.3 1 7
+Août | 27.9 16.0 45.0 0.0 0 7
+Septembre | 24.3 12.0 38.0 7.9 5 2
+Octobre | 21.0 8.0 35.0 51.3 9 -
+Novembre | 14.6 1.0 28.0 58.0 8 0
+Décembre | 11.1 -1.0 19.0 107.1 9 0
+Année | 18.65 -1.0 45.0 413.2 73 -
+
+@meteo_1948 view=10 page=4 year=1948 station=Maktar
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 8.9 1.0 18.0 27.0 6 1
+Février | 10.6 2.0 21.0 131.0 6 3
+Mars | 10.6 2.0 22.0 27.0 4 4
+Avril | 13.7 4.0 28.0 118.3 11 3
+Mai | 18.4 6.0 30.0 29.9 8 3
+Juin | 19.2 9.0 34.0 26.4 9 0
+Juillet | 23.3 13.0 35.0 0.0 0 -
+Août | 25.0 17.0 38.0 2.6 1 -
+Septembre | 19.7 10.0 30.0 17.0 4 0
+Octobre | 17.2 7.0 27.0 33.0 7 0
+Novembre | 9.1 0.0 19.0 104.6 6 0
+Décembre | 5.9 1.0 12.0 118.5 13 0
+Année | 15.13 0.0 38.0 635.3 75 -
+
+@meteo_1948 view=10 page=4 year=1948 station=Téboursouk
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 11.1 2.0 22.0 41.5 7 1
+Février | 11.6 3.0 24.0 52.0 5 3
+Mars | 11.8 3.0 23.0 18.5 3 3
+Avril | 15.5 6.0 28.0 45.0 10 4
+Mai | 19.4 9.0 35.0 22.5 7 6
+Juin | 23.4 11.0 39.0 31.0 7 4
+Juillet | 25.4 13.0 40.0 0 1 8
+Août | 27.6 16.0 42.0 0.0 0 5
+Septembre | 22.4 16.0 37.0 10.0 2 2
+Octobre | 20.9 10.0 31.0 100.5 10 2
+Novembre | 13.9 4.0 25.0 95.0 4 0
+Décembre | 11.2 6.0 19.0 167.5 9 0
+Année | 17.9 2.0 42.0 583.5 70 38
+
+@meteo_1948 view=10 page=4 year=1948 station=Kasserine
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 8.7 0.0 22.0 2.0 3 3
+Février | 11.0 1.0 23.0 77.3 4 2
+Mars | 10.7 2.0 24.0 30.4 5 2
+Avril | 14.1 5.0 27.0 40.7 9 4
+Mai | 18.5 6.0 34.0 11.6 7 4
+Juin | 21.5 9.0 35.0 17.8 13 7
+Juillet | 24.3 12.0 38.0 3.2 2 6
+Août | 25.6 14.0 41.0 1.5 1 6
+Septembre | 22.3 10.0 33.0 14.4 4 6
+Octobre | 17.8 6.0 30.0 12.3 7 6
+Novembre | 10.4 -2.0 25.0 34.2 4 2
+Décembre | 7.6 2.0 15.0 42.2 9 1
+Année | 15.8 -2.0 41.0 286.1 68 46
+
+@meteo_1948 view=10 page=4 year=1948 station=Medjez-el-Bab
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 11.3 2.0 21.0 21.0 9 0
+Février | 12.9 2.0 24.0 52.5 6 0
+Mars | 12.9 3.0 25.0 4.0 4 1
+Avril | 16.6 6.0 31.0 30.0 10 1
+Mai | 21.1 9.0 34.0 68.0 6 4
+Juin | 23.5 12.0 38.0 12.0 2 4
+Juillet | 25.7 13.6 41.6 0.0 0 7
+Août | 27.0 15.0 42.6 0 1 6
+Septembre | 23.7 14.4 36.0 9.0 2 3
+Octobre | 21.1 12.0 33.0 25.0 6 2
+Novembre | 15.0 4.8 25.6 65.5 11 0
+Décembre | 11.1 4.4 18.6 166.0 10 0
+Année | 18.46 2.0 42.6 487.0 71 25
+
+@meteo_1948 view=10 page=4 year=1948 station=Kairouan
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 12.6 3.0 24.4 0.4 1 2
+Février | 13.9 1.4 25.6 54.9 4 2
+Mars | 13.8 2.4 27.0 34.9 6 2
+Avril | 17.5 6.4 30.2 21.8 6 2
+Mai | 21.7 9.8 35.4 16.4 10 1
+Juin | 24.9 13.4 42.6 18.1 8 5
+Juillet | 26.7 14.0 45.0 0.7 2 4
+Août | 27.9 17.2 43.2 3.0 2 1
+Septembre | 25.2 14.6 39.2 23.9 7 2
+Octobre | 22.5 11.8 35.8 20.2 9 4
+Novembre | 15.6 3.6 29.4 53.0 7 2
+Décembre | 12.3 1.8 19.0 130.1 10 2
+Année | 19.49 1.4 45.0 397.5 79 -
+
+@meteo_1948 view=10 page=4 year=1948 station=Le_Kef
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 9.3 1.0 20.8 31.0 8 1
+Février | 10.9 2.6 24.8 49.5 6 2
+Mars | 11.9 2.2 24.6 3.5 3 2
+Avril | 13.9 3.2 27.4 74.0 16 5
+Mai | 19.4 5.6 33.6 28.0 9 7
+Juin | 21.7 10.4 38.1 26.0 4 7
+Juillet | 24.6 11.6 39.1 0.0 0 4
+Août | 26.6 14.2 41.5 0.1 3 7
+Septembre | 21.8 11.8 35.4 1.5 4 2
+Octobre | 19.5 5.8 31.8 67.0 11 2
+Novembre | 11.4 2.6 24.8 226.6 8 0
+Décembre | 9.1 3.2 16.2 123.0 10 0
+Année | 16.6 1.0 41.5 630.2 87 36
+
+@meteo_1948 view=10 page=4 year=1948 station=Sousse
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 13.2 4.0 25.3 0 8 3
+Février | 14.3 5.2 27.0 40.2 7 2
+Mars | 14.7 7.0 25.6 10.9 4 3
+Avril | 16.3 8.8 28.0 33.5 11 6
+Mai | 20.7 11.2 35.0 13.5 9 5
+Juin | 22.9 15.0 36.0 18.8 7 5
+Juillet | 24.8 18.0 42.0 0 1 5
+Août | 26.3 19.0 38.6 2.0 2 3
+Septembre | 24.7 18.0 37.0 29.0 5 3
+Octobre | 22.9 13.6 33.0 30.2 7 6
+Novembre | 17.2 7.0 29.0 96.2 13 2
+Décembre | 13.7 6.8 22.0 89.0 16 2
+Année | 19.30 4.0 42.0 370.4 90 45
+
+@meteo_1948 view=10 page=5 year=1948 station=Mahdia
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | - - - 0.4 4 -
+Février | - - - 41.3 5 -
+Mars | - - - 12.0 5 -
+Avril | - - - 19.3 12 -
+Mai | - - - 5.5 1 -
+Juin | - - - 1.7 3 -
+Juillet | - - - 0 1 -
+Août | - - - 0 1 -
+Septembre | - - - 13.9 3 -
+Octobre | - - - 16.1 7 -
+Novembre | - - - 131.0 7 -
+Décembre | - - - 199.3 12 -
+Année | - - - 440.5 61 -
+
+@meteo_1948 view=10 page=5 year=1948 station=Gabès
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 12.5 -2.0 24.2 0 2 4
+Février | 13.3 -0.1 28.2 61.4 3 4
+Mars | 14.6 5.2 29.4 25.1 8 3
+Avril | 18.5 11.0 30.0 21.9 5 7
+Mai | 23.1 11.6 36.2 0.0 0 4
+Juin | 24.5 14.2 40.4 0 5 4
+Juillet | 25.8 16.2 44.4 0.0 0 4
+Août | 26.6 16.4 36.1 0.0 0 4
+Septembre | 25.5 16.0 39.4 0.8 6 5
+Octobre | 23.1 12.4 37.2 19.2 7 5
+Novembre | 16.5 5.6 28.3 23.6 4 5
+Décembre | 12.4 2.0 21.2 13.7 9 0
+Année | 19.7 -2.0 44.4 146.5 53 51
+
+@meteo_1948 view=10 page=5 year=1948 station=Sfax
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 12.1 2.2 22.8 1.0 1 6
+Février | 12.8 2.4 25.2 50.9 6 2
+Mars | 13.6 5.2 26.0 13.3 6 5
+Avril | 16.7 7.2 27.4 36.8 9 4
+Mai | 21.1 9.4 36.0 14.3 7 6
+Juin | 23.3 14.4 35.8 43.5 8 3
+Juillet | 24.3 15.8 43.4 0.0 0 4
+Août | 25.4 17.6 35.2 0.0 0 5
+Septembre | 24.3 16.6 34.8 2.8 4 5
+Octobre | 22.2 13.0 30.6 116.2 10 5
+Novembre | 15.8 5.0 26.2 50.3 7 2
+Décembre | 12.6 2.8 20.4 33.6 11 1
+Année | 18.68 2.2 43.4 372.9 68 45
+
+@meteo_1948 view=10 page=5 year=1948 station=Tozeur
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 11.4 0.0 23.0 1.5 2 4
+Février | 14.3 3.0 27.0 16.5 3 4
+Mars | 15.3 6.0 27.0 8.5 6 3
+Avril | 18.6 9.0 34.0 7.0 2 2
+Mai | 26.1 12.0 39.0 0.0 0 4
+Juin | 28.5 18.0 42.0 1.1 3 6
+Juillet | 30.9 21.0 43.0 0.0 0 4
+Août | 32.0 21.5 45.0 0.0 0 4
+Septembre | 27.5 18.5 39.0 1.2 1 2
+Octobre | 22.3 12.5 35.0 38.3 7 -
+Novembre | 16.5 8.0 26.0 4.5 2 -
+Décembre | 12.1 3.5 20.5 14.5 5 1
+Année | 21.58 0.0 45.0 93.6 31 -
+
+@meteo_1948 view=10 page=5 year=1948 station=Gafsa
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 9.7 -1.3 20.7 0.1 2 2
+Février | 12.8 2.0 24.4 20.7 4 2
+Mars | 13.2 4.5 25.0 4.0 4 2
+Avril | 17.6 8.0 29.7 40.6 11 6
+Mai | 23.1 10.3 36.8 0.5 2 9
+Juin | 26.1 16.0 38.3 37.1 5 7
+Juillet | 27.9 16.9 39.7 0.0 0 5
+Août | 29.3 19.6 41.6 0.0 0 6
+Septembre | 25.9 14.0 36.8 18.4 4 5
+Octobre | 21.7 8.6 32.7 4.3 7 8
+Novembre | 13.9 1.1 25.8 7.0 5 6
+Décembre | 10.2 1.0 17.2 22.9 6 1
+Année | 19.2 -1.3 41.6 164.1 45 60
+
+@meteo_1948 view=10 page=5 year=1948 station=Zarzis
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 13.7 3.0 26.0 0 2 3
+Février | 15.0 4.0 29.0 11.1 2 1
+Mars | 15.5 4.0 28.0 51.6 7 2
+Avril | 18.5 9.0 28.0 3.5 3 5
+Mai | 23.6 13.0 39.0 0.0 1 6
+Juin | 24.8 15.0 37.0 0 2 4
+Juillet | 27.4 19.0 40.0 0.0 0 3
+Août | 27.4 19.0 35.0 0.0 0 3
+Septembre | 26.4 19.0 39.0 0 2 2
+Octobre | 24.1 14.0 34.0 19.7 7 4
+Novembre | 18.1 7.0 28.0 103.7 11 4
+Décembre | 14.6 6.0 22.0 31.9 7 2
+Année | 20.74 3.0 40.0 224.8 41 39
+
+@meteo_1948 view=10 page=5 year=1948 station=Djerba
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 13.3 5.0 22.0 0.0 0 5
+Février | 14.8 6.0 23.0 25.3 2 6
+Mars | 15.1 8.0 26.0 27.4 4 4
+Avril | 18.5 11.0 30.0 2.7 3 7
+Mai | 23.4 13.0 40.5 0.0 0 7
+Juin | 24.6 16.0 38.0 0.0 0 8
+Juillet | 25.6 18.0 42.0 0.0 0 6
+Août | 26.9 20.0 40.0 0.0 0 8
+Septembre | 25.9 17.0 39.0 0.0 0 6
+Octobre | 24.4 16.0 36.0 36.3 4 8
+Novembre | 17.9 10.0 26.0 58.6 3 4
+Décembre | 13.9 7.0 19.0 66.0 5 2
+Année | 20.35 5.0 42.0 216.6 19 71
+
+@meteo_1948 view=10 page=5 year=1948 station=Médenine
+img: all
+cols: temp_mean temp_min temp_max rain_mm rain_days sirocco_days
+Janvier | 13.9 4.0 25.0 0 1 2
+Février | 14.4 2.0 30.0 32.3 1 4
+Mars | 14.4 6.0 27.0 44.9 9 2
+Avril | 18.8 8.0 36.0 14.7 5 5
+Mai | 24.1 11.0 40.0 0.0 0 9
+Juin | 26.0 14.0 43.0 0 3 8
+Juillet | 27.3 16.0 44.0 0.0 0 7
+Août | 28.3 19.0 45.0 0.0 0 6
+Septembre | 26.2 17.0 42.0 10.0 1 7
+Octobre | 24.0 14.0 37.0 12.4 4 8
+Novembre | 16.2 4.0 30.0 12.2 6 3
+Décembre | 12.7 4.0 23.0 9.4 7 0
+Année | 20.57 2.0 45.0 135.9 37 61
+
+@rain_agricultural_years_1940_1949 view=11 page=6 years=1940-1949 unit=mm
+img: all
+cols: y1940_41 y1941_42 y1942_43 y1943_44 y1944_45 y1945_46 y1946_47 y1947_48 y1948_49 normal_1901_40
+Tabarka | 1064 1302 688 - - 792 1294 787 825 1025
+Mateur | 456 602 - 484 464 337 473 452 537 -
+Béja | 620 684 - - 495 565 640 487 745 622
+Téboursouk | 539 425 - 307 - 437 328 366 699 549
+Medjez-el-Bab | 365 542 - - 605 394 271 284 547 405
+Souk-el-Arba | 500 578 - 372 329 565 368 346 567 449
+Tunis | 393 407 280 352 301 275 279 221 615 442
+Nabeul | 360 348 507 400 368 274 260 299 517 -
+Grombalia | 324 364 475 554 369 321 444 337 693 487
+Zaghouan | 452 434 513 324 363 304 373 422 707 513
+Le_Kef | 601 556 344 418 411 439 411 408 837 525
+Maktar | - 394 - 339 313 436 309 453 717 501
+Thala | - 487 - - - - - 327 668 465
+Kasserine | 366 222 - 209 147 322 161 252 354 -
+Kairouan | 184 279 318 167 180 114 167 274 482 288
+Sousse | 229 328 - 313 283 135 173 230 424 319
+El_Djem | 109 - - - 158 104 105 199 578 268
+Sfax_(Port) | 149 157 - - - - 37 264 430 202
+Gabès | 240 195 - - 87 227 39 155 242 172
+Djerba | 98 119 206 159 88 454 104 229 218 212
+Zarzis | 201 192 - - 109 268 173 151 329 -
+Medenine | 130 66 - 157 138 206 129 110 185 137
+Tozeur | 116 31 16 173 43 86 19 57 - 93
+Ghadamès | - - - - 68 33 0 15 - -

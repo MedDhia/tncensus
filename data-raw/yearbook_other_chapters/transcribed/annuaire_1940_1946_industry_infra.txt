@@ -1,0 +1,102 @@
+# Industrie et Energie (3e Partie, B & C), Annuaire statistique de la Tunisie 1940-1946 (ark bc6p06wqmtn),
+# views 64-67, printed pages 112-118. Spatial tables: Mines par mine, Fonderies, Demandes d'autorisation de bâtir par ville,
+# Energie électrique par centrale. Format: see yb_tables.py. Every cell read directly on the page images (img: all).
+# Note: '-' = 0 or not applicable.
+
+@phosphates_by_mine view=64 page=112 years=1938-1946 unit=thousands_tonnes
+img: all
+cols: y1938 y1939 y1940 y1941 y1942 y1943 y1944 y1945 y1946
+Gafsa | 1446.0 1107.9 769.4 766.2 618.0 281.6 390.4 525.2 990.8
+M'Dilla | 311.0 300.8 234.9 161.5 148.8 31.8 73.7 67.1 212.8
+Kalaa-Djerda | 214.4 173.2 157.3 124.5 98.6 21.2 43.3 98.3 178.8
+Rebiba | 41.2 27.1 9.8 0 0 0 0 0 0
+Aïn-Kerma | 21.6 18.9 16.4 23.9 14.3 0 14.9 15.8 17.4
+Total | 2034.2 1627.9 1187.8 1076.1 879.7 334.6 522.3 706.4 1399.8
+
+@iron_ore_by_mine view=64 page=112 years=1938-1946 unit=thousands_tonnes
+img: all
+cols: y1938 y1939 y1940 y1941 y1942 y1943 y1944 y1945 y1946
+Djerissa | 647.6 602.5 275.6 0 31.0 29.7 88.9 132.4 183.7
+Douaria | 77.9 67.1 34.2 0 0 0 0 0 0
+Slata | 50.9 48.8 22.6 0 0 0 0 0 0
+Tamera | 24.5 24.4 11.0 0 0 0 0 0 0
+Djebel_Harrech | 11.2 10.2 0 0 0 0 0 0 0
+Ghériffa | 4.7 8.7 0 0 0 0 0 0 0
+Djebel_Oust | 4.1 1.7 0 0 0 0 0 0 0
+Nebeur | 1.2 0.3 0.2 0.9 0 0 0 0 0
+Total | 822.1 764.7 343.6 0.9 31.0 29.7 88.9 132.4 183.7
+
+@lead_smelting_by_foundry view=64 page=113 years=1940-1945 unit=tonnes
+img: all
+cols: y1940 y1941 y1942 y1943 y1944 y1945
+Mégrine | 22548 12537 5627 1645 3422 5545
+Djebel_Hallouf | 1182 1730 1338 170 1535 1478
+Bizerte | 1768 1092 1244 65 378 0
+Totaux | 25498 15359 8209 1880 5335 7023
+
+@building_permits_by_city view=65 page=114 years=1944-1946
+img: all
+cols: exam_1944 fav_1944 exam_1945 fav_1945 exam_1946 fav_1946
+Tunis-Ville | 950 830 714 570 1209 741
+Le_Bardo | 50 36 52 38 39 17
+La_Manouba | - - - - 5 2
+L'Ariana | 42 33 44 33 36 16
+La_Goulette | 10 8 41 30 63 24
+Carthage | 13 7 22 15 26 8
+Sidi_Bou_Saïd | 3 3 13 11 6 4
+La_Marsa | 15 7 45 31 50 26
+Radès | 10 9 23 17 22 10
+Hammam-Lif | 32 22 46 27 64 23
+Tébourba | 1 1 0 0 0 0
+Medjez_El_Bab | 1 1 3 1 0 0
+Grombalia | 2 2 0 0 0 0
+Soliman | 4 4 0 0 0 0
+Nabeul | 7 5 19 8 29 17
+Hammamet | 2 1 5 3 5 2
+Zaghouan | 10 10 11 9 6 5
+Bizerte | 520 307 494 196 356 342
+Ferryville | 0 0 0 0 75 68
+Béja | 7 6 4 2 0 0
+Mateur | 0 0 1 0 30 24
+Tabarka | 0 0 0 0 0 0
+Aïn_Draham | 1 1 0 0 0 0
+Téboursouk | 2 1 8 5 10 5
+Sousse | 7 7 80 39 256 201
+Monastir | 2 1 0 0 0 0
+Kairouan | 10 8 18 9 34 13
+Sfax | 21 9 8 5 0 0
+Gabès | 0 0 16 10 209 138
+Djerba | 0 0 0 0 0 0
+Totaux | 1721 1319 1667 1059 2530 1686
+
+@electricity_by_plant_1946 view=66 page=117 year=1946
+img: all
+cols: kw_installed kwh_prod kwh_recv km_ht km_bt sub_light sub_other sub_ht kwh_ht_trac kwh_ht_other kwh_ht_pub kwh_bt_light kwh_bt_force kwh_bt_pub_light kwh_bt_pub_serv kwh_total_deliv
+La_Goulette | 24800 79884 0 829 573 18668 2691 312 10413 16477 5782 3983 3036 75 274 40040
+Radès | 400 475 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Ferryville | 305 105 541 7 14 1764 45 1 0 42 0 289 102 31 14 478
+Bizerte | - - 2246 49 63 4574 97 17 0 197 417 675 121 23 335 1770
+Béja | 170 357 0 1 11 971 60 0 0 0 0 156 127 0 14 297
+Souk-el-Arba | 430 840 0 211 28 1654 91 26 0 111 1 199 210 80 0 600
+UET_Sousse | 1725 4479 0 247 173 4763 439 5 0 164 0 486 444 17 38 1148
+SDES_Sousse | - - 2031 11 21 4128 158 11 0 646 0 727 223 0 0 1596
+SDES_Kairouan | - - 762 2 14 2064 39 3 0 156 0 259 52 0 0 467
+Sfax | 3400 5986 0 38 55 8078 536 16 0 3120 90 994 810 21 51 5087
+Gabès | 205 331 0 4 18 1433 59 0 0 0 0 150 74 44 0 268
+Gafsa | 220 301 0 11 13 1036 39 1 0 2 0 124 100 34 18 278
+CGET | - - 28025 86 219 44411 1947 81 0 13576 1712 7712 2418 272 580 26270
+Totaux | 31655 92758 33605 1496 1202 93544 6201 473 10413 34489 8004 15754 7717 597 1324 78299
+
+@electricity_prod_by_plant view=67 page=118 years=1938-1946 unit=thousands_kwh
+img: all
+cols: y1938 y1939 y1940 y1941 y1942 y1943 y1944 y1945 y1946 kw_1946
+Bizerte | 2335 2122 2117 2466 2261 490 - - - -
+Ferryville | 281 349 328 282 192 259 197 78 105 305
+Béja | 279 278 290 272 186 176 248 277 357 170
+Souk_El_Arba | 715 740 737 732 608 693 646 701 840 430
+La_Goulette | 55755 58226 51162 67369 75543 35519 65275 73213 79684 24800
+Sousse | 3128 3298 3437 3309 3576 1325 2780 3511 4479 1725
+Sfax | 3950 5360 4143 3731 3613 590 2858 4281 5986 3400
+Gabès | 372 420 343 260 283 94 172 286 331 205
+Gafsa | 202 244 252 191 161 119 176 205 301 220
+Totaux | 67017 71037 62809 78612 86423 39265 72352 82552 92283 31255

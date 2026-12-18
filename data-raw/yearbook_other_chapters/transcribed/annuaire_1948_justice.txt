@@ -1,0 +1,114 @@
+# Justice (2e Partie), Annuaire statistique de la Tunisie 1948 (ark bc6p06wqmxp),
+# views 31-33, printed pages 47-51. Spatial tables: Justice française (Tunis, Sousse, Sfax, Bizerte)
+# et Justice tunisienne (Ouzara et Tribunaux régionaux: Driba, Sousse, Kairouan, Le Kef, Sfax, Gafsa, Gabès, Béja).
+# Format: see yb_tables.py. Every cell read directly on the page images (img: all).
+# Note: '-' = 0 or not applicable.
+
+@fr_first_instance_1948 view=31 page=47 year=1948
+img: all
+cols: criminal correctional civil commercial petitions referes
+Tunis | 28 4388 2578 1245 616 2153
+Sousse | 9 718 295 120 87 170
+Sfax | 6 571 386 110 90 133
+Bizerte | 10 688 580 72 143 313
+
+@fr_criminal_1948 view=31 page=47 year=1948
+img: all
+cols: pers_cases pers_accused pers_conv pub_cases pub_accused pub_conv prop_cases prop_accused prop_conv tot_cases tot_accused tot_conv
+check: tot_cases = pers_cases + pub_cases + prop_cases
+check: tot_accused = pers_accused + pub_accused + prop_accused
+check: tot_conv = pers_conv + pub_conv + prop_conv
+Tunis | 20 33 22 3 3 1 5 19 14 28 55 37
+Sousse | 6 10 6 0 0 0 3 17 12 9 27 18
+Sfax | 3 18 17 2 3 3 1 40 9 6 61 29
+Bizerte | 8 11 11 0 0 0 2 4 2 10 15 13
+Totaux | 37 72 56 5 6 4 11 80 37 53 158 97
+
+@fr_correctional_1948 view=32 page=48 year=1948
+img: all
+cols: common_cases common_accused common_conv spec_cases spec_accused spec_conv acc_m_maj acc_m_min acc_f_maj acc_f_min conv_m_maj conv_m_min conv_f_maj conv_f_min
+Tunis | 4314 6867 5882 74 76 61 4977 1327 438 201 4312 1059 405 167
+Sousse | 701 982 849 17 35 32 829 115 58 15 731 94 49 7
+Sfax | 571 835 721 0 0 0 708 78 31 18 618 64 28 11
+Bizerte | 677 1002 841 11 24 21 736 195 85 10 604 173 75 10
+Totaux | 6263 9686 8293 102 135 114 7250 1715 612 244 6265 1390 557 195
+
+@fr_justices_paix_1948 view=32 page=48 year=1948
+img: all
+cols: ext_cases ext_accused ext_acq ext_conv police_cases police_accused police_acq police_conv
+Tunis | 344 410 58 352 16332 16588 1090 15498
+Sousse | 19 30 5 25 701 720 17 703
+Sfax | 96 101 4 97 1024 1038 23 1015
+Bizerte | 29 36 7 29 748 844 57 787
+Totaux | 588 577 74 503 18805 19190 1187 18003
+
+@tn_ouzara_civil_1948 view=32 page=49 year=1948
+img: all
+cols: entered confirmed partial_rev full_rev struck total_out
+check: total_out = confirmed + partial_rev + full_rev + struck
+Driba | 636 397 29 150 0 576
+Sousse | 190 205 11 37 1 254
+Kairouan | 95 69 3 13 0 85
+Le_Kef | 102 78 5 29 0 112
+Sfax | 237 141 9 42 1 193
+Gafsa | 69 71 4 26 0 101
+Gabès | 122 116 7 17 0 140
+Béja | 121 106 12 36 0 154
+Totaux | 1572 1183 80 350 2 1615
+
+@tn_ouzara_corr_1948 view=32 page=49 year=1948
+img: all
+cols: entered conv_conf conv_red conv_inc conv_rev acq_conf acq_rev total_out
+check: total_out = conv_conf + conv_red + conv_inc + conv_rev + acq_conf + acq_rev
+Driba | 663 505 105 69 64 38 29 810
+Sousse | 227 257 74 41 37 18 11 438
+Kairouan | 309 193 49 22 16 9 9 298
+Le_Kef | 108 135 19 10 13 6 6 189
+Sfax | 208 203 48 11 8 5 7 282
+Gafsa | 166 152 19 11 14 3 4 203
+Gabès | 224 234 26 22 9 11 9 311
+Béja | 119 125 19 9 10 3 5 171
+Totaux | 2024 1804 359 195 171 93 80 2702
+
+@tn_regional_parquets_1948 view=33 page=50 year=1948
+img: all
+cols: entered no_action direct_cit simple_police instruction des_fr des_tn total_out
+check: total_out = no_action + direct_cit + simple_police + instruction + des_fr + des_tn
+Driba | 86011 15753 13257 52601 1268 111 2258 85248
+Sousse | 15555 3540 4309 5292 299 26 379 13845
+Kairouan | 9166 3002 2477 2875 115 13 449 8931
+Le_Kef | 6392 2071 1925 1768 321 41 260 6386
+Sfax | 18143 4801 1391 10501 278 84 1151 18206
+Gafsa | 4231 1513 1166 1316 59 28 108 4190
+Gabès | 4352 1551 1427 1124 111 22 186 4421
+Béja | 6688 2801 2003 1629 139 4 86 6662
+Totaux | 150538 35032 27955 77106 2590 329 4877 147889
+
+@tn_regional_instruction_1948 view=33 page=51 year=1948
+img: all
+cols: in_crimes in_delits in_tot nl_crimes nl_delits des_fr des_tn renv_police renv_crime renv_corr renv_acc total_out
+check: in_tot = in_crimes + in_delits
+check: total_out = nl_crimes + nl_delits + des_fr + des_tn + renv_police + renv_crime + renv_corr + renv_acc
+Driba | 408 784 1192 196 311 10 34 13 117 463 63 1207
+Sousse | 193 100 293 92 22 2 3 5 51 23 29 232
+Kairouan | 59 55 114 34 14 2 4 0 12 43 7 116
+Le_Kef | 98 222 320 51 56 4 13 1 27 112 7 271
+Sfax | 107 171 278 53 70 2 7 0 14 38 3 187
+Gafsa | 31 28 59 7 13 0 0 2 13 13 11 59
+Gabès | 45 66 111 21 17 0 3 0 23 54 6 124
+Béja | 51 93 144 24 36 1 0 1 16 46 11 135
+Totaux | 992 1519 2511 478 539 21 69 22 273 792 137 2331
+
+@tn_regional_movement_1948 view=33 page=51 year=1948
+img: all
+cols: civil_in civil_out corr_in corr_conv corr_acq corr_tot
+check: corr_tot = corr_conv + corr_acq
+Driba | 3021 2322 12133 7407 2219 9626
+Sousse | 1115 944 3807 2568 258 2826
+Kairouan | 551 543 2530 2179 277 2456
+Le_Kef | 748 752 1922 1535 276 1811
+Sfax | 908 1092 1532 1191 604 1795
+Gafsa | 350 329 1195 971 101 1072
+Gabès | 845 826 1510 1398 119 1517
+Béja | 827 661 1821 1470 170 1640
+Totaux | 8365 7469 26810 18719 4024 22743

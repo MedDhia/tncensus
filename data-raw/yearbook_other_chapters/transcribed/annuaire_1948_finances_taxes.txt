@@ -1,0 +1,148 @@
+# Annuaire Statistique de la Tunisie — 1948 (Finances, Impôts, Consommations)
+# Source: annuaire_1948_bc6p06wqmxp.pdf, pp. 135, 141, 143, 156 (views 75, 79, 80, 86)
+# Note: '-' = zero or not applicable/missing; decimal separator = '.'
+
+@patente_by_caidat_1946_1948 unit=milliers_frs
+img: all
+cols: n_1946 ben_1946 n_1947 ben_1947 n_1948 ben_1948
+Béja | 745 8182 785 28164 927 50474
+Bizerte | 2350 44634 2117 111686 2126 132183
+Mateur | 685 6766 684 17800 749 34320
+Ain-Draham | 298 5713 282 11370 259 20555
+S.-el-Arba et S.-el-Khémis | 835 7321 790 15987 964 22217
+Tunis et sa banlieue | 17547 750207 16950 1831215 18546 3117839
+Zaghouan | 366 2882 350 7186 408 10970
+Cap Bon | 2468 18751 2161 50988 2310 49589
+Medjez-el-Bab | 363 2310 374 7123 349 12802
+Téboursouk | 355 1841 303 10269 378 14095
+Le Kef | 837 52875 770 45351 1285 106737
+Tadjerouine | 228 886 208 3950 232 4759
+Ouled-Ayar | 455 1660 217 2552 257 3460
+Ouled-Aoun | 229 1593 220 4687 239 7263
+Souassi | 81 562 68 1133 67 1322
+Mahdia | 810 11400 636 15486 642 17865
+Monastir | 853 3090 587 9680 751 13458
+Sousse | 2093 49895 1607 109207 1778 153901
+Kairouan | 1013 5892 548 12834 656 15148
+Zlass | 138 436 97 2097 122 2964
+Thala | 341 2124 282 7029 338 9217
+Kasserine | 180 603 149 2054 147 3149
+Sfax | 4666 53447 2862 117061 3816 169307
+La Skira | 24 97 21 249 18 237
+Djebeniana | 164 310 156 1544 142 1572
+Gafsa | 1000 3398 1034 14844 942 16019
+Djerid | 722 3871 699 12249 737 12363
+Djerba | 883 3380 675 12054 558 11699
+L'Arad | 1998 14586 826 18282 842 21526
+Hammama | 273 2134 198 3670 215 4120
+Nefzaoua | 1303 9595 471 5913 509 14653
+Ouerghemma | 486 2184 1270 23634 1061 21682
+Total | 44789 1072625 38391 2517348 42370 4077465
+
+@abattages_by_center_1948 year=1948
+img: all
+cols: n_bovins n_ovins n_caprins n_porcins n_equides n_camelides t_bovins t_ovins t_caprins t_porcins t_equides t_camelides t_total
+check: t_total = t_bovins + t_ovins + t_caprins + t_porcins + t_equides + t_camelides
+Tunis | 30632 147558 26232 16324 5857 330 2845.7 1634.5 223.1 1280.5 554.0 65.9 6603.7
+Bizerte | 2719 8650 4205 2539 1197 107 227.5 86.5 30.6 203.1 107.8 12.3 667.8
+Goulette et Sidi-B.-Saïd | 4159 4586 33 1233 1107 1 332.7 50.4 0.2 90.6 11.9 0.2 486.0
+Sfax | 3772 15481 7679 341 157 54 202.3 144.8 61.4 27.3 15.7 10.8 462.3
+Sousse | 2707 11789 3809 333 110 58 183.1 110.1 28.7 23.4 12.2 8.4 365.9
+Ferryville | 1520 10235 1369 1975 430 15 121.6 11.3 9.6 158.0 33.0 2.5 336.0
+Kairouan | 443 9001 6409 - - 202 46.4 105.1 48.9 - - 28.0 228.4
+Gabès | 881 7211 5424 15 - 36 81.0 86.6 54.2 0.9 - 5.5 228.2
+Béja | 475 6792 5123 201 - 2 45.1 96.9 42.7 18.3 - 0.3 203.3
+Souk-el-Arba | 455 5106 1572 51 - 3 37.9 58.5 51.5 2.7 - 0.4 151.0
+Nabeul | 1466 4452 1221 - - 23 79.2 55.3 7.9 - - 3.0 145.4
+Mateur | 378 4513 3541 425 - 3 30.2 49.5 24.8 34.0 - 0.6 139.1
+Medjez-el-Bab | 200 5500 2000 80 - - 16.0 88.0 24.0 7.2 - - 135.2
+Gafsa | 335 4545 3164 - - 183 32.8 51.0 23.5 - - 27.6 134.9
+Souk-el-Khémis | 412 4810 2677 2 - 2 31.3 76.3 24.9 0.1 - 0.3 132.9
+
+@tunis_abattages_1938_1948 city=Tunis
+img: all
+cols: kn_bovins kn_ovins kn_caprins kn_porcins kn_equides kn_camelides t_bovins t_ovins t_caprins t_porcins t_equides t_camelides t_total
+check: t_total = t_bovins + t_ovins + t_caprins + t_porcins + t_equides + t_camelides
+1938 | 40.1 253 15.2 8.4 4.5 0.2 3045 2446 141 509 343 30.8 6515
+1939 | 36.6 206 49.1 6.8 5.3 0.1 2848 2113 395 429 401 17.2 6203
+1940 | 28.9 142 53.5 5.1 9.6 0.2 2563 1634 441 400 677 43.6 5757
+1941 | 31.3 138 31.4 6.9 9.7 0.6 2559 1553 244 518 672 95.0 5641
+1942 | 12.5 93 29.5 4.8 6.9 0.1 1736 1112 270 365 468 13.1 3964
+1943 | 28.5 88 16.2 3.5 2.7 - 2787 1150 158 267 311 1.1 4673
+1944 | 39.9 193 30.3 8.5 4.1 - 3709 2080 253 620 506 0.4 7169
+1945 | 43.3 164 16.1 4.8 5.9 - 3928 1807 149 354 728 0.6 6966
+1946 | 43.5 120 36.9 8.5 6.4 0.1 4066 1559 325 630 737 11.2 7227
+1947 | 34.4 166 25.0 11.5 5.5 0.2 3200 1800 204 920 610 35.4 6769
+1948 | 30.6 148 26.2 16.3 5.9 0.3 2846 1635 223 1280 554 65.9 6604
+
+@tunis_marche_central_1938_1948 city=Tunis
+img: all
+cols: legumes_kt fruits_kt volailles_t poissons_t oeufs_k
+1938 | 35.6 18.9 410 4383 6619
+1939 | 35.4 17.3 385 3628 6381
+1940 | 36.3 15.8 631 3995 15632
+1941 | 40.3 17.7 173 2622 7179
+1942 | 37.0 16.5 169 1592 4503
+1943 | 21.9 12.6 7 441 2358
+1944 | 46.5 20.9 321 1762 6955
+1945 | 44.8 24.0 279 2022 7915
+1946 | 54.0 30.8 338 3770 7069
+1947 | 51.0 26.1 430 5753 2756
+1948 | 57.2 22.1 384 6358 2313
+
+@tunis_gaz_1940_1948 city=Tunis
+img: all
+cols: y1940 y1941 y1942 y1943 y1944 y1945 y1946 y1947 y1948
+Consommation (millions de M3) | 6.2 7.9 8.0 7.9 9.7 8.7 11.7 11.3 12.0
+Nombre d'abonnés au 31 Déc. (milliers) | 13.7 15.3 17.5 17.2 17.2 17.3 17.6 17.9 18.8
+Recettes (millions de frs) | 10.1 16.3 20.1 26.2 42.0 38.1 46.1 84.9 156.1
+Longueur totale des canalisations (km) | 166 169 171 169 170 174 176 178 193
+
+@tunis_spectacles_1946_1948 city=Tunis unit=millions_frs
+img: all
+cols: cinemas theatre_municipal spectacles_divers total
+check: total = cinemas + theatre_municipal + spectacles_divers
+1946 | 125.3 2.9 13.7 141.9
+1947 | 189.1 7.9 9.3 206.3
+1948 | 259.5 18.4 14.4 292.3
+
+@budgets_annexes_1948_1949 unit=millions_frs
+img: all
+cols: y1948 y1949_50
+Office Tunisien des Anciens Combattants et Victimes de la Guerre | 16.2 33.5
+Grande Mosquée | 145.0 203.0
+Imprimerie Officielle de la Tunisie | 24.0 74.0
+Hôpital Charles Nicolle | 74.3 138.8
+Hôpital de la Libération | 46.9 78.8
+Hôpital Sadiki | 49.4 82.6
+Hôpital Ernest Conseil | 36.1 59.0
+Hôpital pour les maladies mentales de la Manouba | 35.6 62.8
+Hôpital Régional de Sousse | 40.4 85.3
+Hôpital Régional de Sfax | 31.5 62.2
+Institut Pasteur | 22.2 40.2
+Ecole Coloniale d'Agriculture de Tunis | 15.2 35.0
+Ecole d'Agriculture Sidi-Naceur de Smindja | 19.8 35.0
+Service Botanique et Agronomique de Tunis | 12.3 26.0
+Institut Arloing de Tunis | 5.7 8.3
+Etablissement d'Elevage de Sidi-Tabet | 26.0 40.0
+Service des Haras de Tunisie | 11.8 18.5
+Lycée Carnot de Tunis | 61.9 93.3
+Lycée de Jeunes Filles de Tunis | 32.8 51.3
+Ecole Normale d'Instituteurs de Tunis | 23.9 42.1
+Ecole Normale d'Institutrices de Tunis | 22.7 43.3
+Collège Alaoui de Tunis | 20.2 34.4
+Collège Emile Loubet de Tunis | 46.3 76.0
+Collège de Jeunes Filles de Montfleury | 9.4 14.8
+Collège de Jeunes Filles de Radès | 15.4 26.2
+Etablissement de Djedeida | 5.8 11.0
+Etablissement de l'Ariana (enfants victimes de la guerre) | 5.8 12.8
+Office des Arts Tunisiens | 17.0 27.1
+Musée Alaoui du Bardo | 8.9 13.9
+Collège Sadiki | 34.3 63.7
+Institut des Hautes Etudes de Tunis | 19.6 34.8
+Collège Louise-Renée Millet | 9.3 18.0
+Régie des distributions d'eau | 79.2 144.0
+Régie des ports de commerce | 240.5 461.0
+Régie d'exploitation des pêcheries | 69.4 118.2
+Pénitencier agricole du Djouggar | 9.5 19.1
+TOTAL | 1344.3 2388.0

@@ -1,0 +1,37 @@
+# Instruction (2e Partie), Annuaire statistique de la Tunisie 1947 (ark bc6p06wqmp8),
+# view 31, printed pages 48-49. Spatial tables: Liste et effectifs scolaires des établissements
+# d'enseignement secondaire (1947-1948) et d'enseignement technique (1947).
+# Format: see yb_tables.py. Every cell read directly on the page images (img: all).
+# Note: '-' = 0 or not applicable.
+
+@secondary_schools_1947_1948 view=31 page=48 year=1947-1948
+img: all
+cols: students_total boarders
+Tunis_et_Banlieue:1_lycée_garçons | 2430 112
+Tunis_et_Banlieue:1_lycée_filles | 1133 33
+Tunis_et_Banlieue:1_collège_garçons_musulmans | 2059 255
+Tunis_et_Banlieue:1_collège_filles_musulmanes | 780 -
+Tunis_et_Banlieue:1_collège_garçons | 725 78
+Tunis_et_Banlieue:1_collège_filles | 458 -
+Tunis_et_Banlieue:1_collège_filles_Radès | 565 140
+Tunis_et_Banlieue:1_annexe_lycée_garçons_Carthage | 400 -
+Bizerte:1_collège_mixte | 1264 126
+Ferryville:1_annexe_collège_Bizerte | - -
+Sousse:1_collège_garçons | 1090 100
+Sousse:1_collège_filles | 560 23
+Sfax:1_collège_garçons | 842 -
+Sfax:1_collège_filles | 670 33
+Kef:1_collège_mixte | 85 -
+
+@technical_schools_1947 view=31 page=49 year=1947
+img: all
+cols: students_total boarders
+Tunis:1_Ecole_supérieure_commerce | 90 -
+Tunis:1_collège_technique_garçons | 1146 240
+Tunis:1_collège_technique_filles | 602 -
+Tunis:1_école_industrielle_garçons | 411 40
+Sfax:1_collège_technique_garçons | 395 76
+Sousse:1_école_industrielle_garçons | 183 50
+Ferryville:1_internat_apprentissage | 90 90
+Tunisie:20_CFP_masculin | 2472 350
+Tunisie:27_CFP_féminin | 2516 -

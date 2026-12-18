@@ -1,0 +1,49 @@
+# Instruction (2e Partie), Annuaire statistique de la Tunisie 1948 (ark bc6p06wqmxp),
+# views 21-22, printed pages 27-28. Spatial tables: Liste et effectifs scolaires des établissements
+# d'enseignement secondaire (1947-1948) et d'enseignement technique (1948).
+# Format: see yb_tables.py. Every cell read directly on the page images (img: all).
+# Note: '-' = 0 or not applicable.
+
+@secondary_schools_1947_1948 view=21 page=27 years=1947-1948
+img: all
+cols: total_1947 boarders_1947 total_1948 boarders_1948
+Tunis:1_Lycée_Garçons | 2430 112 2551 126
+Tunis:1_Lycée_Filles | 1133 33 1550 36
+Tunis:1_Collège_Garçons_Musulmans | 2059 255 2005 265
+Tunis:1_Collège_Filles_Musulmanes | 780 - 819 -
+Tunis:1_Collège_Garçons | 725 78 789 109
+Tunis:1_Collège_Filles | 458 - 522 -
+Radès:1_Collège_Filles | 565 140 564 170
+Carthage:1_Annexe_Lycée_Garçons_Tunis | 400 - 455 -
+Bizerte:1_Collège_Mixte | 1264 126 1133 124
+Sousse:1_Collège_Garçons | 1090 100 1045 100
+Sfax:1_Collège_Garçons | 812 - 911 -
+Sousse:1_Collège_Filles | 560 23 598 20
+Sfax:1_Collège_Filles | 670 33 644 33
+Le_Kef:1_Collège_Mixte | 85 - 101 38
+Ferryville:1_Annexe_Collège_Bizerte | - - 857 -
+
+@technical_schools_1948 view=22 page=28 year=1948
+img: all
+cols: fr_g fr_f mus_g mus_f jew_g jew_f div_g div_f ens_g ens_f
+check: ens_g = fr_g + mus_g + jew_g + div_g
+check: ens_f = fr_f + mus_f + jew_f + div_f
+2e_deg:Tunis_Ecole_Supérieure_Commerce | 33 30 7 2 26 14 6 5 72 51
+2e_deg:Tunis_Collège_Technique_Garçons | 697 0 146 0 83 0 204 0 1130 0
+2e_deg:Sfax_Collège_Technique_Garçons | 76 0 73 0 21 0 4 0 174 0
+2e_deg:Tunis_Collège_Technique_Filles | 0 330 0 18 0 161 0 61 0 570
+2e_deg:Tunis_Section_Tech_Collège_Alaoui | 45 73 25 2 3 13 15 15 88 103
+2e_deg:Bizerte_Section_Tech_Collège | 75 56 10 0 5 6 7 1 97 63
+2e_deg:Sfax_Section_Tech_Collège | 13 64 57 0 25 33 4 13 99 110
+2e_deg:Sousse_Section_Tech_Collège | 11 48 18 2 9 49 4 2 42 101
+2e_deg:Sousse_Section_Tech_Ecole_Ind | 10 0 31 0 2 0 0 0 43 0
+2e_deg:Ferryville_Section_Commerciale | 10 32 7 0 1 2 1 1 19 35
+2e_deg:Totaux_1948 | 970 633 374 24 175 278 245 98 1764 1033
+1er_deg:Tunis_Collège_Technique_Garçons | 31 0 46 0 12 0 10 0 99 0
+1er_deg:Sfax_Collège_Technique_Garçons | 59 0 195 0 32 0 3 0 289 0
+1er_deg:Tunis_Ecole_Industrielle | 165 0 197 0 18 0 53 0 433 0
+1er_deg:Sousse_Ecole_Industrielle | 50 0 188 0 8 0 4 0 250 0
+1er_deg:Ferryville_Internat_Apprentissage | 82 0 26 0 13 0 0 0 121 0
+1er_deg:Centres_FP_masc_19 | 279 0 1516 0 53 0 79 0 1927 0
+1er_deg:Centres_FP_fem_28 | 0 742 0 1996 0 393 0 290 0 3421
+1er_deg:Totaux_1948 | 666 742 2168 1996 136 393 149 290 3119 3421

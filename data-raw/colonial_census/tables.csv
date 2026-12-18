@@ -326,3 +326,13 @@ justice_hearing_schedule,sgt,hearing_schedule,Audiences régulières et foraines
 commerce_product_trade,sgt,principal_products_ab,Commerce des principaux produits : importation et exportation par année solaire (quantité ; valeur en francs),Trade in the principal products: imports and exports by calendar year (quantity; value in francs),by edition,mixed
 commerce_product_trade_by_country,sgt,principal_products_c,Commerce des principaux produits : importation et exportation par pays de provenance et de destination,Trade in the principal products: imports and exports by country of provenance and destination (quantity),by edition,count
 labour_collective_agreements,sgt,arbitration;conventions,Liste des conventions collectives rendues obligatoires par arrêtés au cours de l'année 1939 ; Sentences arbitrales ou accords rendus obligatoires en 1939,"Collective agreements made binding by order in 1939, and arbitration awards or agreements made binding in 1939",by edition,count
+post1940_census,sgt,post1940_census,Recensements et démographie (1940–1956),Post-1940 population censuses and demographic breakdowns (1940–1956),by edition,mixed
+post1940_vital,sgt,post1940_vital,Mouvement de la population (1940–1956),"Post-1940 vital statistics: births, deaths, marriages (1940–1956)",by edition,mixed
+post1940_health,sgt,post1940_health,Santé publique et assistance (1940–1956),"Post-1940 public health, hospitals, and social assistance (1940–1956)",by edition,mixed
+post1940_education,sgt,post1940_education,Instruction publique (1940–1956),Post-1940 public and private education statistics (1940–1956),by edition,mixed
+post1940_agriculture,sgt,post1940_agriculture,"Agriculture, forêts et élevage (1940–1956)","Post-1940 agriculture, crops, livestock, and forestry (1940–1956)",by edition,mixed
+post1940_finances_taxes,sgt,post1940_finances_taxes,Finances publiques et impôts (1940–1956),"Post-1940 public finances, budgets, and taxation (1940–1956)",by edition,mixed
+post1940_industry_infra,sgt,post1940_industry_infra,"Industrie, mines et infrastructure (1940–1956)","Post-1940 industry, mining, energy, and infrastructure (1940–1956)",by edition,mixed
+post1940_justice,sgt,post1940_justice,Justice (1940–1956),Post-1940 French and Tunisian courts statistics (1940–1956),by edition,mixed
+post1940_meteo,sgt,post1940_meteo,Météorologie (1940–1956),Post-1940 meteorological observations by station (1940–1956),by edition,mixed
+post1940_property,sgt,post1940_property,Propriété foncière (1940–1956),Post-1940 land registration and property statistics (1940–1956),by edition,mixed

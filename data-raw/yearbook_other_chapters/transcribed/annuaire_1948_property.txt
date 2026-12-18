@@ -1,0 +1,45 @@
+# Propriété immobilière - Tribunal Mixte et Cadastre (2e Partie),
+# Annuaire statistique de la Tunisie 1948 (ark bc6p06wqmxp), view 35, printed page 54.
+# Spatial tables by seat (Tunis, Sousse, Sfax) and Cadastre (Contrôle Civil de Souk-el-Arba).
+# Format: see yb_tables.py. Every cell read directly on the page images (img: all).
+# Note: '-' = 0 or not applicable.
+
+@tm_area_1948 view=35 page=54 year=1948
+img: all
+cols: reg_tunis reg_sousse reg_sfax reg_tot ref_tunis ref_sousse ref_sfax ref_tot grand_tot
+check: reg_tot = reg_tunis + reg_sousse + reg_sfax
+check: ref_tot = ref_tunis + ref_sousse + ref_sfax
+check: grand_tot = reg_tot + ref_tot
+Urbains_Melk_ares | 1988 588 1516 4092 848 12 10 870 4962
+Urbains_Enzel_ares | 118 28 12 158 1 0 0 1 159
+Urbains_Habous_ares | 24 13 8 45 0 0 0 0 45
+Urbains_Totaux_ares | 2130 629 1536 4295 849 12 10 871 5166
+Ruraux_Melk_ha | 23665 1948 933 26546 1818 409 9503 11730 38276
+Ruraux_Enzel_ha | 751 0 0 751 0 0 0 0 751
+Ruraux_Habous_ha | 2546 933 0 3479 0 1501 0 1501 4980
+Ruraux_Totaux_ha | 26962 2881 933 30776 1818 1910 9503 13231 44007
+Totaux_généraux_ha | 26983 2887 949 30819 1826 1910 9503 13239 44058
+
+@tm_claimants_nationality_1948 view=35 page=54 year=1948
+img: all
+cols: reg_tunis reg_sousse reg_sfax rej_tunis rej_sousse rej_sfax ren_tunis ren_sousse ren_sfax total
+check: total = reg_tunis + reg_sousse + reg_sfax + rej_tunis + rej_sousse + rej_sfax + ren_tunis + ren_sousse + ren_sfax
+Français | 938 23 4 6 2 34 5 3 1 1016
+Tunisiens | 1035 142 117 59 55 34 23 12 17 1494
+Italiens | 25 2 0 2 1 3 0 0 0 33
+Anglais | 6 7 0 0 1 1 0 0 0 15
+Divers | 1 1 0 0 0 0 0 0 0 2
+Totaux | 2005 175 121 67 59 72 28 15 18 2560
+
+@cadastre_souk_el_arba_1948 view=35 page=54 year=1948
+img: all
+cols: souk_es_sebt ben_bachir souk_el_arba_rebia
+Parcelles_cadastrées | 1533 692 1400
+Réquisitions_déposées | 268 275 507
+Parcelles_immatriculées | 506 574 -
+Réquisitions_rejetées | 65 35 -
+Affaires_en_cours | - - 507
+Superficies_cadastrées_ha | 4151 3265 6000
+Superficies_immatriculées_ha | 1594 2640 -
+Superficies_rejetées_ha | 183 301 -
+Superficies_non_requises_ha | 2365 88 -

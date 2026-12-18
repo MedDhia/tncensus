@@ -1,0 +1,181 @@
+# Etat sanitaire et Assistance et Santé Publiques (2e Partie), Annuaire statistique de la Tunisie 1948 (ark bc6p06wqmxp),
+# views 25-31, printed pages 35-46. Spatial tables: Médecins par Contrôle civil et par ville,
+# Ville de Tunis décès par cause, Etablissements hospitaliers (Tunis, Hôpitaux régionaux, Infirmeries-dispensaires).
+# Format: see yb_tables.py. Every cell read directly on the page images (img: all).
+# Note: '-' = 0 or not applicable.
+
+@physicians_by_controle view=25 page=35 year=1948
+img: all
+cols: physicians
+Béja | 6
+Bizerte | 26
+Djerba | 4
+Gabès | 4
+Gafsa | 7
+Grombalia | 15
+Kairouan | 6
+Kasserine | 3
+Le_Kef | 8
+Mahdia | 2
+Maktar | 3
+Medjez-El-Bab | 4
+Sfax | 25
+Souk-El-Arba | 6
+Sousse | 41
+Tabarka | 4
+Teboursouk | 2
+Tozeur | 1
+Tunis | 297
+Zaghouan | 4
+Territoires_du_Sud | 4
+Total | 472
+
+@physicians_by_city view=25 page=35 year=1948
+img: all
+cols: physicians
+Béja | 6
+Bizerte | 14
+Ferryville | 6
+Tunis-Ville | 271
+Tunis-Banlieue | 26
+Le_Kef | 5
+Kairouan | 5
+Sousse | 31
+Sfax | 23
+Gabès | 4
+Gafsa | 3
+Autres_localités | 78
+Total | 472
+
+@tunis_deaths_by_cause_1948 view=26 page=37-38 year=1948
+img: all
+cols: eur_m eur_f mus_m mus_f jew_m jew_f tot_m tot_f tot_all
+check: tot_m = eur_m + mus_m + jew_m
+check: tot_f = eur_f + mus_f + jew_f
+check: tot_all = tot_m + tot_f
+1_Typhoid_paratyphoid | 3 3 21 24 0 1 24 28 52
+2_Typhus | 0 0 9 5 1 0 10 5 15
+3_Smallpox | 2 1 17 11 1 0 20 12 32
+4_Measles | 0 1 31 34 1 1 32 36 68
+5_Scarlet_fever | 0 0 0 0 0 0 0 0 0
+6_Whooping_cough | 1 5 13 8 0 2 14 15 29
+7_Diphtheria | 3 0 6 1 1 1 10 2 12
+8_Influenza | 0 0 0 3 0 0 0 3 3
+9_Plague | 0 0 0 0 0 0 0 0 0
+10_Respiratory_TB | 59 24 392 230 13 4 464 258 722
+11_Other_TB | 15 9 56 56 8 4 79 69 148
+12_Syphilis | 1 0 13 9 1 1 15 10 25
+13_Malaria | 0 2 11 5 0 0 11 7 18
+14_Other_infectious | 18 12 51 26 5 6 74 44 118
+15_Cancer_tumors | 54 50 35 31 13 9 102 90 192
+16_Nonmalignant_tumors | 5 6 4 0 1 0 10 6 16
+17_Rheumatism_gout | 0 1 1 3 0 0 1 4 5
+18_Diabetes | 9 8 10 6 2 0 21 14 35
+19_Alcoholism | 1 2 3 0 0 0 4 2 6
+20_Other_general | 5 2 20 9 0 0 25 11 36
+21_Tabes_paralysis | 1 0 3 0 0 1 4 1 5
+22_Cerebral_hemorrhage | 73 64 47 42 20 15 140 121 261
+23_Other_nervous | 14 11 70 43 6 4 90 58 148
+24_Heart_diseases | 110 95 154 128 29 29 293 252 545
+25_Other_circulatory | 8 3 2 2 3 1 13 6 19
+26_Bronchitis | 2 2 47 38 1 0 50 40 89
+27_Pneumonia | 19 22 317 223 13 19 349 264 613
+28_Other_respiratory | 26 28 106 70 10 3 142 101 243
+29_Diarrhea_enteritis | 35 31 533 478 20 14 588 523 1111
+30_Appendicitis | 2 2 3 2 1 0 6 4 10
+31_Liver_biliary | 13 11 28 13 3 1 44 25 69
+32_Other_digestive | 16 11 36 14 2 6 54 31 85
+33_Nephritis | 51 35 113 84 13 12 177 131 308
+34_Other_genito_urinary | 1 1 14 4 4 0 19 5 24
+35_Puerperal_septicemia | 0 0 0 3 0 0 0 3 3
+36_Other_pregnancy | 0 2 0 11 0 0 0 13 13
+37_Skin_bone | 2 0 12 4 2 1 16 5 21
+38_Congenital | 34 24 223 151 13 7 270 182 452
+39_Senility | 24 37 57 60 5 3 86 100 186
+40_Suicide | 0 3 0 0 1 0 1 3 4
+41_Homicide | 0 0 1 0 0 0 1 0 1
+42_Violent_accidental | 22 6 50 15 4 1 76 22 98
+43_Undetermined | 28 14 140 36 3 3 171 53 224
+Totaux | 659 528 2649 1882 199 150 3507 2560 6067
+
+@hospitals_general_1948 view=28 page=41 year=1948
+img: all
+cols: beds patients_treated bed_days_k avg_daily avg_stay_days occ_pct
+Tunis:Hôpital_Charles_Nicolle | 770 8448 216 590 26 77
+Tunis:Hôpital_Sadiki | 360 7831 122 336 16 93
+Tunis:Hôpital_de_la_Libération | 330 6276 83 227 13 69
+Tunis:Hôpital_Ernest_Conseil | 389 4863 130 355 27 91
+Tunis_total | 1849 27418 551 1508 20 82
+Regional:Sousse | 302 5125 77 210 15 70
+Regional:Sfax | 232 4317 81 221 19 95
+Regional_total | 534 9442 158 431 17 81
+Infirmeries_Dispensaires | 922 10722 163 445 15 67
+Ensemble | 3305 47582 872 2384 18 78
+La_Manouba_mental | 320 675 129 352 191 100
+
+@hospitals_movement_1948 view=29 page=42 year=1948
+img: all
+cols: treated exit_deaths exit_cured exit_total present_dec31 bed_days_k
+check: exit_total = exit_deaths + exit_cured
+Tunis:Charles_Nicolle_H | 2929 234 2486 2720 209 101.9
+Tunis:Charles_Nicolle_F | 3569 143 3195 3308 261 82.3
+Tunis:Charles_Nicolle_E | 1950 144 1654 1798 152 31.5
+Tunis:Charles_Nicolle_tot | 8448 491 7335 7826 622 215.7
+Tunis:Sadiki_H | 3095 212 2724 2936 159 55.5
+Tunis:Sadiki_F | 2722 143 2446 2589 133 45.7
+Tunis:Sadiki_Clinique_HF | 284 23 255 278 6 3.2
+Tunis:Sadiki_E | 1730 145 1540 1685 45 18.2
+Tunis:Sadiki_tot | 7831 523 6965 7488 343 122.6
+Tunis:Libération_H | 1699 52 1576 1628 71 -
+Tunis:Libération_F | 2648 32 2514 2546 102 -
+Tunis:Libération_E | 1929 101 1757 1858 71 -
+Tunis:Libération_tot | 6276 185 5847 6032 244 82.8
+Tunis:Ernest_Conseil_H | 3387 409 2698 3107 280 89.1
+Tunis:Ernest_Conseil_F | 757 65 650 715 42 19.5
+Tunis:Ernest_Conseil_E | 719 54 650 704 15 21.6
+Tunis:Ernest_Conseil_tot | 4863 528 3998 4526 337 130.2
+Regional:Sousse_Eur_H | 146 9 134 143 3 -
+Regional:Sousse_Eur_F | 242 6 230 236 6 -
+Regional:Sousse_Eur_E | 123 8 113 121 2 -
+Regional:Sousse_Tun_H | 1351 130 1138 1268 83 -
+Regional:Sousse_Tun_F | 1504 46 1405 1451 53 -
+Regional:Sousse_Tun_E | 910 61 821 882 28 -
+Regional:Sousse_tot | 4276 260 3841 4101 175 61.7
+Regional:Sfax_Eur_H | 312 5 272 277 35 5.1
+Regional:Sfax_Eur_F | 140 4 134 138 2 1.6
+Regional:Sfax_Eur_E | 55 0 49 49 6 0.4
+Regional:Sfax_Tun_H | 1899 162 1578 1740 159 34.9
+Regional:Sfax_Tun_F | 1078 61 1005 1066 12 14.1
+Regional:Sfax_Tun_E | 833 15 807 822 11 25.2
+Regional:Sfax_tot | 4317 247 3845 4092 225 81.3
+Recap:Tunis_tot | 27418 1727 24145 25872 1546 551
+Recap:Regional_tot | 8593 507 7686 8193 400 143
+Recap:Ensemble | 36011 2234 31831 34065 1946 694
+
+@interior_infirmeries_movement_1948 view=31 page=46 year=1948
+img: all
+cols: beds present_jan1 admitted treated exit_deaths exit_other exit_total present_dec31 bed_days consults
+check: treated = present_jan1 + admitted
+check: exit_total = exit_deaths + exit_other
+Béja | 64 21 2107 2128 77 1988 2065 63 23096 32626
+Ben_Gardane | 2 0 2 2 0 2 2 0 32 9738
+Bizerte | 50 23 689 712 33 650 683 29 9267 7877
+Djerba | 15 3 290 293 8 282 290 3 3279 4772
+Ferryville | 14 2 132 134 2 126 128 6 1979 24619
+Gafsa | 18 8 183 191 19 155 174 17 4198 15825
+Grombalia | - 0 92 92 2 87 89 3 626 2202
+Kairouan | 50 45 558 603 20 549 569 34 12126 29289
+Kebili | 12 7 48 55 2 51 53 2 857 7569
+Mahdia | 50 40 767 807 19 751 770 37 13886 25349
+Mateur | 36 20 398 418 26 380 406 12 5468 6820
+Medenine | 25 8 263 271 17 244 261 10 5187 2376
+Monastir | 80 65 1144 1209 22 1122 1144 65 24291 51100
+Sidi_Bou_Zid | - - - - - - - - - 6339
+Souk_El_Khemis | 95 56 1646 1702 58 1585 1643 59 20202 12761
+Tatahouine | 18 2 62 64 6 58 64 0 357 1193
+Thala | 10 0 30 30 4 22 26 4 639 5593
+Tozeur | 23 15 587 602 44 540 584 18 5573 11691
+Le_Kef | 100 90 1319 1409 95 1226 1321 88 31786 13590
+Totaux_1948 | 662 405 10317 10722 454 9818 10272 450 162549 271329
+Totaux_1947 | 614 306 8746 9052 517 8151 8668 384 135623 308422
+Totaux_1946 | 598 249 7389 7638 544 6788 7332 306 112042 247580

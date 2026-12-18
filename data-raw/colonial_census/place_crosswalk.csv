@@ -112,7 +112,7 @@ caidat,Ouled-Aoun-Ouled-Ayar,,,Ouled-Aoun-Ouled-Ayar,,,,,0,,,,,,finance_patente;
 caidat,Ouled-Ayar,,,Oulad-Ayar,Maktar,,,,0,,,,,,agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t8_localities
 caidat,Ourghemma,,,Ourghemma,,,,,0,,,,,,finance_taxe_betail
 caidat,Regba,,,Regba,,,,,0,,,,,,agriculture_olive;finance_taxe_personnelle
-caidat,Sbeitla,,,Sbeitla,,,,,0,,,,,,agriculture_olive
+caidat,Sbeitla,,,Sbeïtla,,,,,0,,,,,,agriculture_olive
 caidat,Sbeïtla,,,Sbeïtla,,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age
 caidat,Sfax,,,Sfax,Sfax,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes;ind1931_t8_localities
 caidat,Skhira,,,Skhira,,,,,0,,,,,,agriculture_olive;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff
@@ -137,7 +137,7 @@ caidat,Tatahouine,,,Tatahouine,Territoires militaires du Sud,,,,0,,,,,,agricultu
 caidat,Tataouine,,,Tataouine,,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_taxe_betail
 caidat,Teboursouk,,,Teboursouk,,,,,0,,,,,,finance_achour
 caidat,Thala,,,Thala,,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age
-caidat,Tozeur,,,Tozeur,,,,,0,,,,,,agriculture_dates;finance_canoun_dattiers_age;finance_canoun_dattiers_roll;finance_canoun_dattiers_tariff;finance_canoun_oliviers_age
+caidat,Tozeur,,,Djerid,Tozeur,,,,0,,,,,,agriculture_dates;finance_canoun_dattiers_age;finance_canoun_dattiers_roll;finance_canoun_dattiers_tariff;finance_canoun_oliviers_age
 caidat,Tunis,,,Tunis-Ville,Tunis,,,,0,,,,,,finance_canoun_oliviers_age;finance_patente;finance_taxe_personnelle;ind1931_t7_communes
 caidat,Tunis (rôle suppl.),,,Tunis (rôle suppl.),,,,,0,,,,,,finance_achour
 caidat,Tunis et Banlieue,,,Tunis et Banlieue,,,,,0,,,,,,finance_patente;finance_taxe_personnelle
@@ -149,7 +149,7 @@ caidat,Tunis-banlieue,,,Tunis-banlieue,,,,,0,,,,,,finance_patente
 caidat,Tunis-ville,,,Tunis-ville,,,,,0,,,,,,finance_patente
 caidat,Téboursouk,,,Téboursouk,Téboursouk,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes;ind1931_t8_localities
 caidat,Zaghouan,,,Zaghouan,Zaghouan,,,,0,,,,,,agriculture_animals;agriculture_olive;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_betail;finance_taxe_personnelle;ind1931_t2_caidat_nationality;ind1931_t3_cheikhat_nationality;ind1931_t5_caidat_sex_age;ind1931_t6_caidat_profession;ind1931_t7_communes;ind1931_t8_localities
-caidat,Zlass,,,Zlass,,,,,0,,,,,,agriculture_olive;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_personnelle
+caidat,Zlass,,,Djelass,Kairouan,,,,0,,,,,,agriculture_olive;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_patente_caidat;finance_taxe_personnelle
 cheikhat,Ababsa,Bizerte,Mateur,Ababsa,Bizerte,Mateur,,exact,1,519,Ababsa,,37.181225,9.377826,ind1931_t3_cheikhat_nationality
 cheikhat,Abida Est,Kairouan,Kairouan,Abida Est,Kairouan,Kairouan,,none,0,,,,,,ind1931_t3_cheikhat_nationality
 cheikhat,Abida Ouest,Kairouan,Kairouan,Abida Ouest,Kairouan,Kairouan,,none,0,,,,,,ind1931_t3_cheikhat_nationality
@@ -1293,7 +1293,7 @@ controle_civil,Le Kef et Téboursouk,,,Le Kef,Le Kef,,,,0,,,,,,colonisation_habo
 controle_civil,Le Kef et annexe de Téboursouk,,,Le Kef,Le Kef,,,,0,,,,,,colonisation_lots_sold_by_controle
 controle_civil,Mactar,,,Maktar,Maktar,,,,0,,,,,,agriculture_animals;cens1921_circonscription_1911_1921;colonisation_habous_enzel_by_controle;colonisation_lots_sold_by_controle;eur1906_t1_circonscription_nationality;eur1906_t2_locality_nationality;eur1906_t4_residence_duration;eur1906_t7_profession_circonscription;eur1906_ta_nationality_shares_density;eur1906_tb_french_population_1891_1906;eur1906_tc_french_growth_coefficients;eur1906_tg_french_by_occupation_1901_1906;finance_achour;finance_canoun_oliviers_age;finance_canoun_oliviers_roll;finance_canoun_oliviers_tariff;finance_patente;finance_taxe_betail;finance_taxe_personnelle;vital_jewish_births_deaths;vital_muslim_births_deaths
 controle_civil,Madjeurs,,,Thala,Thala,,,,0,,,,,,vital_jewish_births_deaths;vital_muslim_births_deaths
-controle_civil,Mahdia,,,Sousse,Sousse,,,,0,,,,,,vital_jewish_births_deaths;vital_muslim_births_deaths
+controle_civil,Mahdia,,,Mahdia,Mahdia,,,,0,,,,,,vital_jewish_births_deaths;vital_muslim_births_deaths
 controle_civil,Maktar,,,Maktar,Maktar,,,,0,,,,,,agriculture_animals;agriculture_olive;agriculture_vine;cens1921_controle_population;cens1926_controle_nationality;cens1931_compare_1926_1931;cens1931_controle_nationality;cens1936_compare_1931_1936;cens1936_controle_nationality;colonisation_habous_enzel_by_controle;colonisation_installation_lots;colonisation_urban_lots;finance_patente;finance_patente_caidat;ind1931_t1_controle_nationality;ind1931_t3_cheikhat_nationality;ind1931_t4_controle_1926_1931;property_transfers_1939
 controle_civil,Mateur,,,Bizerte,Bizerte,,,,0,,,,,,vital_jewish_births_deaths;vital_muslim_births_deaths
 controle_civil,Matmata,,,Territoires militaires du Sud,Territoires militaires du Sud,,,,0,,,,,,vital_jewish_births_deaths;vital_muslim_births_deaths

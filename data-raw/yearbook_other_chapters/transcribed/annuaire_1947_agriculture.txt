@@ -1,0 +1,123 @@
+# Agriculture, Forêts, Pêche (3e Partie), Annuaire statistique de la Tunisie 1947 (ark bc6p06wqmp8),
+# views 50-54, printed pages 86-95. Spatial tables: Céréales par zone, Oliviers par Caïdat, Dattiers par Caïdat,
+# Animaux de ferme par Région, Forêts par Région, Pêche par principaux centres.
+# Format: see yb_tables.py. Every cell read directly on the page images (img: all).
+# Note: '-' = 0 or not applicable.
+
+@cereals_by_zone view=50 page=86 years=1921-1947
+img: all
+cols: bd_s_n bd_s_cs bd_p_n bd_p_cs bd_r_n bd_r_cs bt_s_n bt_s_cs bt_p_n bt_p_cs bt_r_n bt_r_cs orge_s_n orge_s_cs orge_p_n orge_p_cs orge_r_n orge_r_cs av_s_n av_s_cs av_p_n av_p_cs av_r_n av_r_cs
+1921-25 | 317 200 1417 341 4.5 1.7 48.8 0.66 388 2.3 8.0 3.5 160 258 833 657 5.2 2.5 47 3.8 338 16 7.2 4.2
+1926-30 | 400 250 2042 472 5.1 1.9 66 2 607 13 9.2 6.5 190 309 1084 769 5.7 2.5 40 3.8 354 - - -
+1931-35 | 400 300 1898 662 4.7 2.2 100 9 1270 50 12.7 5.5 157 345 853 1427 5.4 4.1 23 3.1 207 11 9.0 3.6
+1936-40 | 363 235 1755 245 4.8 1.0 161 - 1306 46 - - 185 287 923 627 5.0 2.2 35 1.9 241 5.5 6.9 3.0
+1941-45 | 363 225 1478 113 4.1 0.5 127 9 1122 31 8.8 3.4 229 253 1002 272 4.4 1.1 29 1.9 180 7.7 6.2 4.1
+1946 | 332 190 1846 104 5.7 0.5 126 5 1273 27 10.1 5.4 157 330 1365 135 8.7 0.4 27 2 97 3 3.6 1.5
+1947 | 324 143 1350 50 4.2 0.3 126 14 1080 20 8.6 1.4 192 208 900 100 4.7 0.5 29 1 58 2 2.0 2.0
+
+@olives_by_caidat view=51 page=88 year=1947 unit=thousands_trees
+img: all
+cols: taxable young_0_19 unproductive_oleastres total_trees in_production
+Bizerte:Aïn_Draham | 9.9 22.0 1.4 33.3 19.1
+Bizerte:Souk_el_Arba | 86.1 100.6 55.8 242.5 152.5
+Bizerte:Bizerte | 447.2 56.7 14.3 518.2 463.1
+Bizerte:Mateur | 53.5 45.7 68.3 167.5 72.2
+Bizerte:Béja | 23.8 31.4 2.2 57.5 23.9
+Bizerte:Souk_el_Khémis | 47.9 57.9 1.5 77.3 46.1
+Région_Bizerte | 638 314 144 1096 777
+Tunis:Banlieue_de_Tunis | 931.1 228.5 49.6 1209.2 1019.9
+Tunis:Soliman | 1156.8 218.3 71.7 1446.8 1226.0
+Tunis:Nabeul | 601.0 299.6 8.6 909.2 706.4
+Tunis:Zaghouan | 97.4 202.3 7.0 306.7 145.2
+Tunis:Medjez_el_Bab | 77.6 129.4 11.3 218.3 134.0
+Région_Tunis | 2864 1078 148 4090 3231
+Le_Kef:Le_Kef | 34.0 23.7 25.4 83.1 44.4
+Le_Kef:Tadjerouine | 1.7 3.7 0.9 6.3 1.8
+Le_Kef:Oulad_Aoun | 39.9 24.5 18.6 83.1 46.6
+Le_Kef:Oulad_Ayar | 41.3 18.9 10.3 70.4 47.5
+Le_Kef:Téboursouk | 66.2 63.6 6.0 135.8 85.4
+Région_Le_Kef | 183 135 61 379 223
+Sousse:Sousse | 2134.4 581.6 60.3 2776.3 2340.5
+Sousse:Mahdia | 1584.0 539.1 53.9 2177.0 1780.2
+Sousse:Souassi | 323.5 389.8 5.7 719.0 447.7
+Sousse:Djemmal | 1233.2 292.9 21.5 1546.6 1375.7
+Sousse:Monastir | 1144.8 101.4 24.3 1270.5 1205.0
+Sousse:Kasserine | 32.4 51.6 0.7 84.7 53.4
+Sousse:Thala | 4.6 5.3 0.2 10.1 7.7
+Sousse:Kairouan | 334.6 447.2 16.8 798.6 506.0
+Sousse:Zlass | 166.3 120.8 119.1 406.2 221.4
+Région_Sousse | 6954 2530 328 9812 7938
+Sfax:Djerid | 32.5 5.4 1.6 39.5 34.0
+Sfax:Gafsa | 190.7 67.2 3.1 261.0 227.0
+Sfax:Hammama | 90.0 163.7 2.0 255.7 116.0
+Sfax:Djebeniana | 4127.9 352.3 33.5 4513.7 4343.9
+Sfax:Sfax | 2429.0 502.7 25.0 2956.8 2428.0
+Sfax:Skhira | 617.6 368.3 3.6 989.5 879.3
+Région_Sfax | 4488 1459 69 5716 5028
+Territoires_du_Sud:Aradh | 129.7 19.5 1.4 150.6 143.8
+Territoires_du_Sud:Matmata | 137.8 18.9 3.9 160.6 156.1
+Territoires_du_Sud:Nefzaoua | 28.5 7.9 0.3 36.7 32.2
+Territoires_du_Sud:Ouerghemma | 552.5 166.8 7.0 726.3 575.4
+Territoires_du_Sud:Tatahouine | 72.9 52.0 2.8 127.7 76.7
+Territoires_du_Sud | 922 265 15 1202 984
+TOTAUX | 15749 5781 765 22295 18184
+
+@dates_by_caidat_1947 view=51 page=88 year=1947 unit=thousands_trees
+img: all
+cols: gafsa djerid nefzaoua aradh ouerghemma matmata total
+Degla_jeunes | 1.9 116.2 45.8 0 0 0 163.9
+Degla_imposables | 2.5 158.6 18.6 0 0 0 179.7
+Communs_jeunes | 11.5 128.0 102.5 3.1 16.5 11.9 273.5
+Communs_imposables | 69.1 617.5 458.8 828.2 185.9 50.4 2208.9
+Communs_males | 7.3 89.0 99.1 54.9 7.9 2.8 261.0
+
+@livestock_by_region_1947 view=53 page=92 year=1947 unit=thousands
+img: all
+cols: horses camels cattle mules pigs donkeys goats sheep
+Bizerte | 26.5 1.2 165.7 10.3 13.3 17.8 219 305
+Tunis | 19.7 8.2 104.9 15.4 12.7 22.9 205 293
+Le_Kef | 15.0 2.7 47.6 8.9 3.2 18.1 192 196
+Sousse | 9.0 64.8 40.1 8.2 1.1 30.6 208 435
+Sfax | 3.8 71.1 6.4 4.9 0.7 22.5 136 306
+Territoires_du_Sud | 2.0 55.3 1.1 3.0 0.1 24.2 331 277
+Total_1947 | 76 203 366 50.7 31.1 136 1291 1812
+Total_1946 | 85 204 401 57.3 21.4 146 1455 1788
+
+@forest_area_by_region view=53 page=93 years=1938-1947 unit=thousands_ha
+img: all
+cols: nord hauts_plateaux total_domanial total_delimited
+check: total_domanial = nord + hauts_plateaux
+1938 | 218 774 992 219
+1939 | 218 776 994 220
+1940 | 218 776 994 222
+1941 | 218 774 991 222
+1942 | 217 772 988 224
+1943 | 217 772 988 224
+1944 | 217 770 987 224
+1945 | 217 769 985 231
+1946 | 216 769 985 232
+1947 | 214 767 981 -
+
+@fishing_by_center view=54 page=95 years=1938-1947 unit=tonnes_and_millions_fr
+img: all
+cols: sfax sousse tunis_goulette mahdia bizerte houmt_souk la_chebba hammamet kelibia la_galite gabes autres total
+1938:Q | 1008 1610 729 1934 1256 212 165 122 248 67 102 1314 8827
+1938:V | 3.2 3.6 1.8 3.9 3.3 0.7 0.4 0.3 0.5 0.6 0.3 5.8 24.4
+1939:Q | 1137 1246 779 1092 860 230 79 89 131 47 308 766 6764
+1939:V | 3.9 3.7 2.4 2.4 2.5 0.9 0.2 0.3 0.3 0.4 0.7 5.8 23.7
+1940:Q | 1648 2438 1039 1862 803 166 119 156 249 37 210 1016 9743
+1940:V | 9.0 8.3 3.9 3.2 3.2 0.9 0.5 0.6 1.0 0.4 1.3 3.3 35.6
+1941:Q | 1151 1620 1082 2095 711 123 1005 156 223 52 258 708 9184
+1941:V | 9.0 6.2 6.9 10.0 5.8 0.8 3.4 0.7 1.2 1.2 2.2 5.0 52.5
+1942:Q | 651 1254 726 1301 551 52 61 126 195 66 168 585 5801
+1942:V | 7.6 5.6 6.1 6.4 4.2 0.6 0.7 1.4 1.3 1.3 1.7 5.5 42.4
+1943:Q | 436 - 121 18 27 76 81 6 9 11 220 191 1196
+1943:V | 7.8 - 2.9 0.3 0.9 1.6 1.2 0.1 0.4 0.3 5.3 3.5 24.3
+1944:Q | 1083 1000 354 3720 287 215 192 288 137 25 249 603 8153
+1944:V | 34.5 16.4 8.9 39.8 10.2 12.8 6.2 5.3 2.1 1.4 5.7 15.8 159.1
+1945:Q | 1008 1265 911 2034 633 212 153 152 378 47 175 582 7550
+1945:V | 34.0 24.0 22.4 24.9 16.6 16.5 4.8 3.9 7.6 3.0 5.4 16.8 179.1
+1946:Q | 1213 1833 861 2132 781 173 211 178 472 52 96 596 8598
+1946:V | 50.7 43.4 31.2 32.3 33.4 11.0 9.5 5.6 7.4 4.3 3.7 23.6 256.1
+1947:Q | 1606 2475 982 1636 672 193 242 233 323 87 141 605 9185
+1947:V | 84.4 70.3 45.0 41.7 30.0 16.3 14.1 13.5 8.5 8.2 6.4 47.0 385.4

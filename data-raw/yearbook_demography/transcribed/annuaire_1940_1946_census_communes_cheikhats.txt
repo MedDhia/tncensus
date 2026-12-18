@@ -1,0 +1,1091 @@
+# Territoire et Population - Etat de la population (Recensement de 1946),
+# Annuaire statistique de la Tunisie 1940-1946 (ark bc6p06wqmtn), views 25-30, printed pages 34-44.
+# Tableau VIII: Liste des Communes classées par importance de population totale (p. 34-35).
+# Tableau IX: Répartition de la population tunisienne par Cheikhats (p. 36-44).
+# Format: see yb_tables.py. Every cell read directly on the page images (img: all).
+# Blank cells in printed tables represent 0; '-' = absence de renseignements.
+
+@census1946_communes view=25 page=34-35 year=1946
+img: all
+cols: french italian maltese other_eur eur_total muslim jewish other pop_1946 pop_1936 pop_1931
+check: eur_total = french + italian + maltese + other_eur
+check: pop_1946 = eur_total + muslim + jewish + other
+Tunis:Tunis | 66422 46629 4312 1859 119222 189393 34193 21765 364573 219578 202405
+Djerba:Djerba | 563 10 116 39 728 54281 4294 28 59331 52007 4973
+Sfax:Sfax | 6185 1682 384 383 8634 41186 4223 584 54637 43333 39969
+Bizerte:Bizerte | 7781 1872 44 186 9883 26463 1357 1624 39327 28468 23206
+Sousse:Sousse | 5097 2055 208 190 7550 25132 3674 168 36566 28465 25324
+Kairouan:Kairouan | 948 90 4 17 1059 30619 266 90 32290 22991 21532
+Ferryville:Bizerte | 9343 2376 26 169 11914 16376 323 840 29353 6323 6123
+Gabès:Gabès | 1276 84 171 17 1548 17588 3210 156 22512 18611 15598
+Béja:Béja | 970 827 28 7 1832 19262 1011 103 22208 13292 11612
+Gafsa:Gafsa | 863 235 8 7 1113 18987 694 42 20936 11320 11264
+Mateur:Bizerte | 1919 242 15 63 2239 11876 399 601 15115 7655 7299
+Hammam-Lif:Tunis | 1924 1418 2 63 3407 10945 674 944 15969 6700 4923
+Moknine:Sousse | 36 3 0 0 39 15045 612 3 15699 14205 13185
+La_Goulette:Tunis | 4562 3386 307 95 8350 3537 2311 1409 15607 10862 9250
+Kalaa_Kebira:Sousse | 11 5 0 0 16 14259 10 0 14285 13736 12650
+Nabeul:Grombalia | 647 411 1 7 1066 10858 1978 247 14149 9104 8246
+Menzel-Temime:Grombalia | 0 0 0 0 0 0 0 0 0 0 0
+Tozeur:Tozeur | 114 4 0 1 119 10095 63 2187 12464 11698 11890
+Gafsa_Ksar:Gafsa | 0 0 0 0 0 0 0 0 0 0 0
+Le_Kef:Le_Kef | 846 405 21 5 1277 9140 357 672 11246 8835 8513
+Ben_Gardane:Territoires_du_Sud | 0 0 0 0 0 0 0 0 0 0 0
+Mahdia:Mahdia | 318 108 20 1 447 8275 298 21 9041 8498 8619
+Ksar_Hellal:Sousse | 31 0 0 0 31 9915 0 0 9946 9107 8544
+Ariana:Tunis | 949 418 40 19 1426 5097 3128 17 9668 5530 5144
+Zarzis:Territoires_du_Sud | 155 7 2 3 167 7857 1026 96 9146 7641 7157
+Monastir:Sousse | 278 42 43 1 364 8136 124 27 8651 10572 9423
+Menzel-Bouzelfa:Grombalia | 0 0 0 0 0 0 0 0 0 0 0
+Hammamet:Grombalia | 243 116 0 13 372 7341 47 18 7778 - -
+Manouba:Tunis | 877 753 6 31 1667 5970 21 120 7778 - -
+El_Hamma:Gabès | 29 0 0 0 29 6729 453 16 7227 5889 5162
+Bardo:Tunis | 2393 1180 63 32 3668 3333 0 84 7085 968 800
+Soliman:Grombalia | 38 47 1 1 87 6489 161 43 6780 4484 4243
+Souk-el-Arba:Souk-el-Arba | 690 430 9 17 1146 4684 221 785 6836 4011 3126
+Marsa:Tunis | 1973 1432 36 82 3523 2334 58 227 6142 5689 5094
+Kasserine:Kasserine | 119 20 1 53 193 5449 73 110 5825 - -
+Menzel_bou_Zelfa:Grombalia | 35 32 0 0 67 5380 0 0 5447 5397 5018
+Médenine:Territoires_du_Sud | 221 11 0 12 244 4526 575 197 5542 4413 3448
+Téboursouk:Téboursouk | 224 47 2 4 277 5103 54 0 5434 4413 4730
+El_Djem:Mahdia | 47 2 0 0 49 5251 0 0 5300 5084 5347
+Grombalia:Grombalia | 339 822 1 6 1168 3784 2 89 5043 3826 3095
+Carthage:Tunis | 1635 685 73 82 2475 821 1387 205 4888 3081 -
+Sidi_Amor_bou_Hadjila:Kairouan | 0 0 0 0 0 4654 0 0 4654 - -
+Zaghouan:Zaghouan | 245 130 5 5 385 4019 0 32 4436 4077 3727
+Fériana:Kasserine | 30 3 0 0 33 3875 8 418 4334 350 2246
+Médenine_2:Territoires_du_Sud | 0 0 0 0 0 0 0 0 0 0 0
+Medjez-el-Bab:Medjez-el-Bab | 306 90 1 18 415 2962 58 34 3469 2760 2578
+Tebourba:Tunis | 139 184 5 8 336 2899 387 122 3744 2652 2166
+Béja_2:Béja | 0 0 0 0 0 0 0 0 0 0 0
+Souk-el-Khemis:Souk-el-Arba | 281 115 5 12 413 1883 111 41 2448 1313 1475
+Sbeitla:Kasserine | 201 19 4 2 226 1750 128 211 2315 1866 2020
+Saint-Germain:Tunis | 1397 467 16 25 1905 319 0 21 2245 1368 1221
+Ben-Gardane:Territoires_du_Sud | 41 3 0 0 44 1893 176 0 2113 1344 1201
+Pont_du_Fahs:Zaghouan | 143 121 2 2 268 1057 9 489 1823 - -
+Bou-Arada:Medjez-el-Bab | 229 40 0 3 272 1468 0 0 1740 - -
+Siliana:Maktar | 50 25 0 0 75 1612 120 68 1875 1594 1144
+Haffouz_el_Aioun:Kairouan | 67 9 0 1 77 1504 107 68 1756 1395 1088
+Kelibia:Grombalia | 0 0 0 0 0 0 0 0 0 0 0
+Thala:Kasserine | 117 39 2 0 158 1471 37 25 1691 2283 1758
+Sidi_bou_Saïd:Tunis | 127 36 2 14 179 1463 0 0 1642 1368 1110
+Ghardimaou:Souk-el-Arba | 235 140 7 0 382 628 13 288 1311 986 716
+Krib:Téboursouk | 121 18 2 8 149 877 0 0 1026 332 281
+Tabarka:Tabarka | 623 156 1 22 802 195 10 0 1007 800 974
+Philippe_Thomas:Gafsa | 110 2 0 1 113 343 162 103 721 2734 689
+Aïn-Draham:Tabarka | 312 72 0 5 389 162 16 44 611 777 438
+Foussana:Kasserine | 0 0 0 0 0 57 0 0 57 - -
+
+@census1946_cheikhats view=26 page=36 year=1946 controle=Béja caidat=Béja
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Azra | 4360 0 0 4360
+Béja_Ville | 19262 1011 103 20376
+Béni_Malek | 1421 0 0 1421
+Béni_Said | 2531 0 0 2531
+Bou_Hazem | 6676 0 16 6692
+Fatnassa | 3077 0 0 3077
+Fraïjia | 2073 0 0 2073
+Ghéraba | 3221 0 0 3221
+Gram_Kouka | 3701 0 0 3701
+Hebbaba | 1629 0 0 1629
+Kedhaa | 3210 0 0 3210
+Messaadia | 1430 0 0 1430
+Messaïria | 1820 0 0 1820
+Munchar | 6750 0 0 6750
+Ouchtata | 3510 0 0 3510
+Ouled_Bou_Ali | 1625 0 0 1625
+Ouled_Gacem | 2541 0 0 2541
+Ouled_Ghezia | 1286 0 0 1286
+Ouled_Haouimel | 1373 0 0 1373
+Ouled_Moussa | 3212 0 0 3212
+Ouled_Salem | 2733 0 0 2733
+Remadhenia | 2021 0 0 2021
+Sidi_Sehili | 3275 0 0 3275
+Tarhouni | 2668 0 0 2668
+Tebaba | 4603 0 0 4603
+Zaouiet_Medien | 2234 0 0 2234
+Zouacha | 6005 0 0 6005
+Population_totale_Caidat | 98247 1011 119 99377
+
+@census1946_cheikhats view=26 page=36 year=1946 controle=Bizerte caidat=Bizerte
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Accara | 2401 0 8 2409
+El_Alia | 6816 0 67 6883
+Aoudja | 4337 0 0 4337
+Bizerte_Banlieue | 13986 0 780 14766
+Bizerte_Est | 7794 1037 531 9362
+Bizerte_Ouest | 9452 0 715 10167
+Ferryville | 16376 323 840 17539
+Ghar_El_Mellah | 4148 0 0 4148
+Hicher | 2881 0 136 3017
+Gabtena_El_Loula | 3244 0 308 3552
+Gabtena_Et_Tania | 3098 0 783 3881
+Louata | 4387 0 246 4633
+Marnissa | 4211 0 0 4211
+Menzel_Abderrahman | 4101 0 56 4157
+Menzel_Djemil | 7713 0 0 7713
+Metline | 4657 0 0 4657
+Raf_Raf | 5742 0 0 5742
+Ras_Djebel | 8643 4 15 8662
+Trabelsia | 3061 0 382 3443
+Troud | 2045 0 0 2045
+Population_totale_Caidat | 119093 1364 4867 125324
+
+@census1946_cheikhats view=26 page=36 year=1946 controle=Bizerte caidat=Mateur
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+El_Ababessa | 4188 0 123 4311
+El_Arab | 6857 0 62 6919
+Arab_Majour | 2658 0 34 2692
+Behaya | 4628 0 118 4746
+Berraïs | 4766 0 22 4788
+Chennana | 6075 0 0 6075
+Dhouaouda | 5037 0 6 5043
+Ghezalla | 5711 0 339 6050
+El_Hachachena | 3869 0 0 3869
+Kef_Gherab | 3762 0 0 3762
+El_Maalia | 3237 0 0 3237
+Mateur_Ville | 11876 399 601 12876
+Neffat | 2904 3 258 3165
+Oulad_Ghanem | 2264 0 0 2264
+Oulad_El_May | 2337 0 4 2341
+Sehabna | 3396 0 0 3396
+Semmane | 3457 0 0 3457
+Tahent | 3025 0 126 3151
+Touadjenia | 3088 0 0 3088
+Population_totale_Caidat | 85135 402 1693 87230
+
+@census1946_cheikhats view=26 page=36 year=1946 controle=Djerba caidat=Djerba
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Djemaa_Taourit | 5823 0 19 5842
+Adjim | 6987 7 0 6994
+Arkou | 1239 0 0 1239
+Béni_Diss | 5704 0 1 5705
+Béni_Maquel | 2539 0 0 2539
+El_May | 4581 0 0 4581
+Guellala | 4387 0 0 4387
+Mahboubine | 2785 0 0 2785
+Otiar | 6603 0 0 6603
+Ouallagh | 1758 0 6 1764
+Sedghiane | 6334 0 0 6334
+Sedouikèche | 3407 0 0 3407
+Zefafra | 2134 0 0 2134
+Cheikhat_des_Israélites | 0 4287 2 4289
+Population_totale_Caidat | 54281 4294 28 58603
+
+@census1946_cheikhats view=26 page=36-37 year=1946 controle=Gabès caidat=Gabès
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Arram | 1689 0 0 1689
+Bogta | 2576 0 0 2576
+Bou_Chemma | 1002 0 6 1008
+Chaal | 4163 0 0 4163
+Chelakcha_Oulad_Amor | 1591 0 0 1591
+Chelakcha_Oulad_Khelifa | 3082 0 0 3082
+Chenini_Nord | 1491 0 0 1491
+Chenini_Sud | 1583 0 0 1583
+Chiab | 1587 0 0 1587
+Debdaba | 4186 86 0 4272
+Djara_Est | 6635 0 104 6739
+Djara_Ouest | 5285 0 41 5326
+Ghanouche | 4249 0 37 4286
+Kouaina | 2844 0 2 2846
+Khettana | 1989 0 0 1989
+Kherja | 1722 0 0 1722
+Ksar_El_Hamma | 2543 367 16 2926
+Mareith | 3817 0 0 3817
+Matmat | 2475 0 0 2475
+Menzel_Est | 3917 0 19 3936
+Menzel_Ouest | 6251 0 0 6251
+Methouia | 6166 0 209 6375
+Ouadref | 3523 0 76 3599
+Soumta | 2290 0 8 2298
+Téboulbou | 2142 0 86 2228
+Zarath | 1910 0 0 1910
+Zerkine | 3351 0 0 3351
+Zouai | 2325 0 0 2325
+Cheikhat_des_Israélites | 0 3210 0 3210
+Population_totale_Caidat | 86384 3663 604 90651
+
+@census1946_cheikhats view=26 page=37 year=1946 controle=Gafsa caidat=Gafsa
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Alim | 2231 0 0 2231
+El_Ayacha | 1838 0 0 1838
+Decherat_Lala | 1719 0 0 1719
+Gafsa_Nord | 6054 639 20 6713
+Gafsa_Sud | 4026 0 99 4125
+El_Guettar_Nord | 2986 24 40 3050
+El_Guettar_Sud | 2154 0 17 2171
+El_Kemailia | 2411 0 7 2418
+El_Ksar | 3432 13 27 3472
+Mahoura | 4228 0 1109 5337
+Masfoura | 1761 0 0 1761
+Oudaïnia | 1673 0 0 1673
+Oulad_Ali_ben_Aïssa | 6851 1 3433 10285
+Oulad_Ali_des_Oulads_Abdelkrim | 2498 0 0 2498
+Oulad_Belhassen | 1149 0 0 1149
+Oulad_Bou_Omrane | 983 0 13 996
+Oulad_Bou_Saad | 2158 0 0 2158
+Oulad_Cheraïet | 1820 0 1 1821
+Oulad_Maamar | 3322 0 500 3822
+Oulad_Mansour | 1727 0 0 1727
+Oulad_Radhouan | 3243 0 7 3250
+Oulad_M'Barek_des_Oulads_Yahia | 1037 48 103 1188
+Oulad_Naceur | 3463 0 1203 4666
+Oulad_Oucaïef | 1446 0 3 1449
+Sened | 1762 0 90 1852
+Population_totale_Caidat | 65972 725 6672 73369
+
+@census1946_cheikhats view=26 page=37 year=1946 controle=Gafsa caidat=Hammama-Dahara
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+El_Akerma | 4106 0 0 4106
+Beddours_Douadnia | 1689 0 0 1689
+Douali | 4067 0 9 4076
+Fatnassa | 1386 0 0 1386
+Guemamdia | 3385 71 88 3544
+El_Hania | 3937 0 4 3941
+El_Horchane_Est | 2549 0 2 2551
+El_Horchane_Ouest | 3093 0 0 3093
+El_Khodma | 2386 0 0 2386
+El_Mlikate | 4242 0 1 4243
+Oulad_Ahmed | 2071 0 0 2071
+Oulad_Amor | 2334 0 3 2337
+Oulad_Bel_Hadi | 1110 0 0 1110
+Oulad_Ben_Beya | 2163 0 0 2163
+Oulad_Bou_Allag | 3459 0 0 3459
+Oulad_Bou_Aziz | 3511 0 106 3617
+Oulad_El_Hadj | 1700 0 0 1700
+Oulad_Farhane | 1905 0 1 1906
+Oulad_M'Barek_et_Zoura | 2594 0 96 2690
+Oulad_M'Hamed | 1347 0 0 1347
+Oulad_Sidi_Ali_Ben_Aoun | 4498 0 0 4498
+Oulad_Sidi_Khelifa | 2759 0 0 2759
+Oulad_Sidi_Tlil | 3143 0 43 3186
+Oulad_Youssef | 3061 0 0 3061
+Segdal | 1979 0 4 1983
+Zaafris | 3880 0 67 3947
+Messatria | 1553 0 0 1553
+Population_totale_Caidat | 73907 71 424 74402
+
+@census1946_cheikhats view=26 page=37 year=1946 controle=Cap-Bon_(Grombalia) caidat=Soliman
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Belli | 5318 0 453 5771
+Béni_Khalled | 8099 0 4 8103
+Djebel_Trif | 2904 0 776 3680
+Fondouk_Djédid | 3188 0 863 4051
+Grombalia | 8649 2 408 9059
+Menzel_Bou_Zelfa | 8469 48 176 8693
+Nianou | 4275 0 0 4275
+Soliman | 10646 161 43 10850
+Takelsa | 6884 0 973 7857
+Population_totale_Caidat | 58432 211 3696 62339
+
+@census1946_cheikhats view=26 page=37-38 year=1946 controle=Cap-Bon_(Grombalia) caidat=Nabeul
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Béni_Khiar | 5559 0 21 5580
+Bir_Bou_Rekba | 2940 0 64 3004
+Dar_Chaabane | 6433 0 92 6525
+Dradra | 5384 0 0 5384
+Nabeul_Banlieue | 5740 0 571 6311
+Hammamet | 8517 47 72 8636
+El_Houaria | 8276 0 6 8282
+Kélibia | 15812 0 119 15931
+Korba_et_Béni_Aïchoune | 15781 0 0 15781
+Maamoura | 1884 0 0 1884
+Medaissa | 8659 0 123 8782
+Menzel_Témime | 11007 0 23 11030
+M'Rada_Et_Ferdjen | 4757 0 214 4971
+Nabeul | 8469 2058 86 10613
+Oum_Dhouil_Et_Fartouna | 4659 0 625 5284
+Somaa | 5103 0 223 5326
+Tazerka | 1957 0 0 1957
+Bou_Krim | 2433 0 0 2433
+Zaouiet_Fehri | 3397 0 1 3398
+Menzel_Horr | 3409 0 0 3409
+Skalba | 3536 0 0 3536
+Tozoghrane | 3491 0 0 3491
+Population_totale_Caidat | 137203 2105 2240 141548
+
+@census1946_cheikhats view=27 page=38 year=1946 controle=Kairouan caidat=Djelass
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Bein_El_Adjebal | 4240 0 0 4240
+El_Briket | 2595 0 18 2613
+Chott | 3073 0 1 3074
+Djebel_Ouslat | 2444 0 7 2451
+Djerirat | 3916 0 0 3916
+Fjij | 3534 0 22 3556
+Ghoulba_Es_Souda | 2702 0 0 2702
+El_Hedaya | 2923 0 2 2925
+El_Khantera | 2143 0 7 2150
+Khit_El_Oued | 2611 0 2 2613
+Maarouf | 1879 0 0 1879
+Messaid | 2920 0 0 2920
+Oued_Djebbas | 3755 0 0 3755
+Oulad_Chehaieb | 4506 0 16 4522
+Oulad_Hadj_Et_Kaoul | 3353 0 0 3353
+Oulad_Neggaz | 2315 0 2 2317
+Sidi_Khlif | 3872 0 0 3872
+Oulad_Zaied | 2560 0 0 2560
+Saanine | 4052 0 114 4166
+Toual | 3396 0 0 3396
+Zeug_El_Aicha | 4494 0 0 4494
+Population_totale_Caidat | 67285 0 189 67474
+
+@census1946_cheikhats view=27 page=38 year=1946 controle=Kairouan caidat=Kairouan
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Abida_Cherkia | 2188 0 0 2188
+Abida_Gharbia | 2886 0 0 2886
+El_Alem | 2388 0 0 2388
+Chraitia | 2860 0 0 2860
+Chararda | 2641 0 0 2641
+Chouggafia | 3033 0 0 3033
+Dekhliat | 1926 0 0 1926
+Dhraiat | 2876 0 0 2876
+Djouaouda | 4984 0 0 4984
+Douibet | 1710 0 30 1740
+Drag_Et_Thammar | 3649 0 0 3649
+El_Guefai | 2740 0 0 2740
+Ghezazia | 5334 107 68 5509
+Grimit | 2415 0 0 2415
+Houmt_Lacheraf | 5715 65 0 5780
+Houmt_Djeblia | 8546 0 36 8582
+Houmt_Djamaa | 9972 36 54 10062
+Houmt_El_Gueblia | 7108 67 0 7175
+Jhina | 2283 0 0 2283
+El_Khodra | 2869 0 0 2869
+El_Ksour | 2773 0 0 2773
+Merg_El_Lil | 2678 0 0 2678
+Metbasseta | 1722 0 0 1722
+El_Moussat | 3004 0 0 3004
+Oulad_Achour | 1472 0 0 1472
+Oulad_El_Hadj_Et_N'Cir | 3020 0 0 3020
+Oulad_Fardjallah | 2224 0 0 2224
+Oulad_M'Barek | 1576 0 0 1576
+Rouissat | 1821 0 0 1821
+Sbikha | 3314 0 0 3314
+Sidi_Amor_Bou_Hadjila | 4654 0 0 4654
+Sidi_Messaoud | 2547 0 0 2547
+Sisseb | 3025 0 0 3025
+Population_totale_Caidat | 111953 275 192 112420
+
+@census1946_cheikhats view=27 page=38-39 year=1946 controle=Kasserine caidat=Kasserine
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+El_Abiodh | 2805 0 4 2809
+El_Afial | 5562 0 138 5700
+Bahassa | 2340 0 375 2715
+Bou_Hadjeur | 1633 0 0 1633
+Djediliane | 3291 0 0 3291
+Djelma | 2931 12 32 2975
+Fériana | 3673 8 458 4139
+El_Fordha | 2050 0 0 2050
+El_Garaa | 1692 0 0 1692
+El_Guemna | 2003 0 2 2005
+El_Hanadra | 1768 0 0 1768
+Kasserine | 5449 73 110 5632
+Meghila | 3136 0 0 3136
+Oulad_Asker | 6237 0 0 6237
+Oulad_El_Hattab | 2758 0 0 2758
+Oulad_Ghilane | 3287 0 0 3287
+Oulad_Messahel | 2088 0 16 2104
+Oulad_Moussa | 2366 0 0 2366
+Oulad_Sidi_Tlil | 6500 3 638 7141
+Oulad_Sidi_Zid | 4554 0 0 4554
+Sbeitla | 4659 128 311 5098
+Sbiba | 5358 0 52 5410
+Semama | 5061 0 0 5061
+Zaaba | 1991 0 351 2342
+Population_totale_Caidat | 83192 224 2487 85903
+
+@census1946_cheikhats view=27 page=38-39 year=1946 controle=Kasserine caidat=Thala
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Aïn_El_Hamadna | 2479 0 202 2681
+Bou_Lahnèche | 1611 0 11 1622
+Guemata | 2180 0 0 2180
+El_Hanadra_Foussana_Sud | 3148 0 0 3148
+Faouadeth | 2481 0 0 2481
+Haouafedh | 2980 0 449 3429
+Hraktia | 2344 0 0 2344
+Oulad_Ali | 2924 0 54 2978
+Oulad_El_Hadj | 1030 0 5 1035
+Oulad_Mahfoudh | 2693 0 13 2706
+Oueldjet_Ed_Dhol | 1393 0 24 1417
+Smaala | 3918 0 0 3918
+Thala_Banlieue | 2435 0 836 3271
+Thala_Ville | 2732 37 429 3198
+Population_totale_Caidat | 34348 37 2023 36408
+
+@census1946_cheikhats view=27 page=39 year=1946 controle=Le_Kef caidat=Le_Kef
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Bahra | 3946 0 1232 5178
+Béni_Anine | 9620 291 79 9990
+Bouslia | 2377 0 0 2377
+Cheriine | 5301 66 662 6029
+Djeradou | 2112 0 34 2146
+Ebba_Ksour | 5012 145 264 5421
+Elles | 1997 0 3 2000
+Farchane | 1902 0 4 1906
+Ghorfa_Nord | 3555 1 0 3556
+El_Ghorfa_Sud | 5361 0 108 5469
+El_Ksar | 3379 0 0 3379
+Lorbeus | 2233 0 153 2386
+Maiza | 3842 19 49 3910
+Mellala | 5476 0 333 5809
+El_Marja | 2120 0 22 2142
+El_Mor | 2607 0 125 2732
+Nebeur | 3359 0 373 3732
+Oued_Remel | 2815 0 90 2905
+Oued_Souani | 3990 0 162 4152
+Sakiet_Sidi_Youssef | 4527 0 1780 6307
+Sebaa_Biar | 1686 0 145 1831
+Sidi_Amor | 3461 0 441 3902
+Es_Sra | 2815 0 242 3057
+Thermida | 3433 0 110 3543
+Et_Touaba | 3786 0 0 3786
+Population_totale_Caidat | 91796 522 6411 98729
+
+@census1946_cheikhats view=27 page=39 year=1946 controle=Le_Kef caidat=Tadjerouine
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+El_Adjerda | 1452 0 632 2084
+Aïn_El_Ksiba | 1966 0 0 1966
+Bahiret_Zouarine | 2569 0 0 2569
+Banoua | 1715 0 0 1715
+Besseriana | 1135 0 0 1135
+Djezza | 2069 0 123 2192
+El_Falta | 2572 0 152 2724
+Guern_Halfaya | 4027 0 259 4286
+El_Houdh | 3424 0 92 3516
+Kalaa_Djerda | 2453 0 626 3079
+Kalaat_Senane | 5188 3 1070 6261
+Koudiat_Chaïr | 2061 0 0 2061
+El_Ksour | 2730 10 0 2740
+El_Meskhia | 4218 0 96 4314
+Mzita | 2021 0 80 2101
+Sidi_Abdel_Bacet | 2859 0 22 2881
+Sidi_Ahmed_Es_Salah | 1672 0 78 1750
+Sidi_Barkat | 2711 0 0 2711
+Sidi_Métir | 3498 0 0 3498
+Slata | 3934 0 90 4024
+Tadjerouine | 3698 0 183 3881
+Population_totale_Caidat | 57972 13 3503 61488
+
+@census1946_cheikhats view=27 page=39 year=1946 controle=Mahdia caidat=Mahdia
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Ababsa | 1514 0 0 1514
+Bou_Merdès | 3075 0 0 3075
+Beradaa | 2321 0 0 2321
+Chhiba | 1327 0 0 1327
+Hekaïma | 2126 0 51 2177
+El_Ayaïcha | 4300 0 0 4300
+Bekalta_Houmt_El_Mendra | 5247 0 0 5247
+Mérabtine | 3751 4 41 3796
+Sidi_Messaoud | 5595 0 0 5595
+Houmt_Es_Souk_de_Téboulba | 3689 0 0 3689
+Zaouia | 3136 0 0 3136
+Zéraraa | 5801 0 0 5801
+Kerker | 1799 0 0 1799
+Mahdia_Banlieue | 6248 0 0 6248
+Mahdia_Ville | 8391 298 21 8710
+Oued_Béja | 2276 0 0 2276
+Oued_Guellat | 1579 0 0 1579
+Recharcha | 2820 0 0 2820
+Redjiche | 2316 0 0 2316
+Sidi_Alouane | 1883 0 0 1883
+Sidi_Assaker | 3074 0 10 3084
+Telaïsa | 2698 0 9 2707
+Zelba | 1571 0 19 1590
+Population_totale_Caidat | 76537 302 151 76990
+
+@census1946_cheikhats view=27 page=39-40 year=1946 controle=Maktar caidat=Oulad_Aoun
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+El_Alaouna_Siliana | 4489 120 0 4609
+El_Arab | 3085 0 0 3085
+El_Assakra | 983 0 0 983
+El_Bahirine | 961 0 0 961
+Bargou | 1079 0 0 1079
+El_Ghar | 3260 0 0 3260
+El_Khalsa | 1719 0 0 1719
+Médiouna | 1172 0 0 1172
+El_Mégherha | 973 0 0 973
+Oulad_Ayar_de_Massouje | 2033 0 0 2033
+Oulad_El_Aouer | 952 0 0 952
+Oulad_Es_Samet | 1652 0 0 1652
+Sidi_Abid | 1383 0 0 1383
+Oulad_Sid_Fredj | 3805 0 0 3805
+Oulad_Zenag | 1463 0 0 1463
+Rhamna | 1137 0 0 1137
+Es_Sfina | 1586 0 0 1586
+Sidi_Hamada | 1793 0 0 1793
+Zribet_Siliana | 1646 0 0 1646
+Cheikhat_des_Algériens | 0 0 1841 1841
+Population_totale_Caidat | 35171 120 1841 37132
+
+@census1946_cheikhats view=28 page=40 year=1946 controle=Maktar caidat=Oulad_Ayar
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+El_Ababsa | 2480 0 0 2480
+Ahel_El_Baze | 4052 0 0 4052
+El_Guéria | 1847 0 0 1847
+La_Kesra | 2381 0 0 2381
+Louata | 1406 0 0 1406
+El_Mansoura | 1993 0 0 1993
+Messahla | 1439 0 0 1439
+Oulad_Ahmed_ben_Ali | 1479 0 0 1479
+Oulad_Khezam | 1328 0 0 1328
+Saadna | 437 0 0 437
+Oulad_Mouellah | 1449 0 0 1449
+Oulad_Said | 2673 0 0 2673
+Oulad_Salah | 2498 0 0 2498
+Rohia | 2952 0 0 2952
+Sayar_Et_Akbas | 4954 24 88 5066
+Skarna | 2612 0 0 2612
+Soualem | 3346 0 0 3346
+Population_totale_Caidat | 39582 24 88 39694
+
+@census1946_cheikhats view=28 page=40 year=1946 controle=Medjez-el-Bab caidat=Medjez-el-Bab
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Chaouache | 4295 0 44 4339
+Ed_Drouaa | 6824 14 99 6937
+Medjez_El_Bab | 5866 58 44 5968
+Messaid | 3771 0 98 3869
+El_Ousseltia | 5722 0 0 5722
+Oued_Zarga | 6849 0 10 6859
+Oulad_Abdennour | 2446 0 25 2471
+Oulad_Akrim | 2679 0 66 2745
+Oulad_Lamir | 5063 0 7 5070
+Oulad_Manaa | 2503 0 5 2508
+Sidi_Medien | 2033 0 32 2065
+Slouguia | 3017 0 0 3017
+Ouled_Khezam | 1785 0 212 1997
+Testour_et_Ouled_Slama | 8054 77 1 8132
+Population_totale_Caidat | 60707 149 643 61499
+
+@census1946_cheikhats view=28 page=40 year=1946 controle=Sfax caidat=Djebeniana
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+El_Adjenga | 2778 0 0 2778
+La_Chebba | 7909 12 7 7928
+Djebeniana | 3510 0 21 3531
+Djemal | 3941 0 0 3941
+El_Ghraïba_Oulad_Meslem | 2242 0 136 2378
+Hzeg_Louza | 2572 0 0 2572
+La_Hencha | 3714 0 0 3714
+El_Kecharma | 2519 0 2 2521
+Ktetna | 2545 0 50 2595
+La_Khriba | 3121 0 18 3139
+Mellounèche | 2602 0 0 2602
+El_Messatria | 4800 0 0 4800
+Oulad_El_Hadj | 2711 0 0 2711
+Oulad_El_Massekh | 2368 0 0 2368
+Sidi_Hassen_Bel_Hassen | 4675 0 39 4714
+Toualbia | 1263 0 20 1283
+Population_totale_Caidat | 53270 12 293 53575
+
+@census1946_cheikhats view=28 page=40 year=1946 controle=Sfax caidat=Sfax
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+El_Aouabed | 2977 0 96 3073
+El_Aouadna | 3495 0 52 3547
+El_Aouiet_Es_Seghar | 1540 0 109 1649
+Araba | 1958 0 94 2052
+El_Attaia_Kerkennah | 2008 0 0 2008
+El_Attaia_Ouled_Naceur | 2503 0 67 2570
+El_Bédarna | 844 0 42 886
+Bou_Thadi | 5879 0 406 6285
+Cherki | 973 0 0 973
+Diouaouda | 2820 0 168 2988
+Cheikhat_des_Israélites | 0 4223 11 4234
+Kellabine | 1212 0 0 1212
+El_Kheraïeb | 2351 0 0 2351
+Mellita | 2252 0 0 2252
+Merkez_Abbès | 9540 0 192 9732
+Merkez_Ben_Halima | 13145 0 210 13355
+Merkez_Demak | 14910 0 443 15353
+Sakiet_Ez_Zit | 22760 0 472 23232
+Merkez_Kamoun | 13912 0 546 14458
+Merkez_Sakiet_Ed_Daier | 18571 0 140 18711
+Remla | 2084 0 0 2084
+Oulad_Ameur | 2829 0 173 3002
+Oulad_Gacem | 2590 0 0 2590
+Oulad_Fodda | 1824 0 20 1844
+Oulad_Yanègue | 1065 0 0 1065
+Oulad_Youcef | 2607 0 45 2652
+Sfax_Banlieue | 15846 0 35 15881
+Sfax_Est | 8467 0 13 8480
+Sfax_Ouest | 7821 0 0 7821
+Soualah | 2499 0 56 2555
+Traka | 1274 0 122 1396
+Zouaid | 1597 0 0 1597
+Population_totale_Caidat | 173953 4223 3512 181688
+
+@census1946_cheikhats view=28 page=40-41 year=1946 controle=Sfax caidat=La_Skhira
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Aouin_Et_Brabra | 1945 0 13 1958
+El_Attaïat_Nord | 1693 0 2 1695
+El_Attaïat_Sud | 1859 0 6 1865
+Chematra | 2603 0 84 2687
+Dkhaïlla | 3108 0 83 3191
+Ghraïba | 1793 0 118 1911
+Ghraïra | 2526 0 14 2540
+El_Hedara | 1937 0 98 2035
+Kraïma | 1519 0 0 1519
+Krata | 1960 0 0 1960
+Letaïfa | 1519 0 109 1628
+Mahrès_Et_Nakta | 5635 14 214 5863
+Oulad_Hamed | 2105 0 0 2105
+Oulad_El_Hadj_Moussa | 1335 0 138 1473
+Oulad_Ghida | 1834 0 50 1884
+Oulad_M'Hamed_El_Khioud | 2360 3 144 2507
+Rebayaa | 1630 0 0 1630
+Smaala | 2523 0 32 2555
+Population_totale_Caidat | 39884 17 1105 41006
+
+@census1946_cheikhats view=28 page=41 year=1946 controle=Souk-el-Arba caidat=Souk-el-Arba
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Béni_Béchir | 2414 0 3 2417
+Bardaï | 2528 0 0 2528
+Chouïchia | 3782 0 40 3822
+Dekhaïlia | 5129 0 11 5140
+El_Jérif | 2930 0 0 2930
+Dhraa_En_Nefik | 2924 0 0 2924
+Ghardimaou | 7449 13 774 8236
+Hakim | 4529 0 84 4613
+El_Maleh | 4644 0 0 4644
+Ouchtata | 2970 0 70 3040
+Oued_Ghéris | 3872 0 0 3872
+Oued_Méliz | 2023 0 140 2163
+M'Rassen | 5713 0 128 5841
+Oulad_M'Fedda | 3961 0 24 3985
+Rébia | 4909 0 7 4916
+Souk_El_Arba | 7716 234 737 8687
+Souk_Essebt | 4587 0 0 4587
+Population_totale_Caidat | 72234 247 2018 74499
+
+@census1946_cheikhats view=28 page=41 year=1946 controle=Souk-el-Arba caidat=Souk-el-Khémis
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Aouaoudha | 3106 0 0 3106
+Balta | 5476 0 0 5476
+Beldia | 2966 0 4 2970
+Béni_M'Hamed | 1444 0 0 1444
+Bir_Lakhdar | 2704 0 0 2704
+Méganine | 3872 0 0 3872
+El_Merdja | 3872 0 3 3875
+Oulad_El_Abed | 3894 0 0 3894
+Souk_El_Khémis | 6767 111 66 6944
+Zemamza | 2756 0 13 2769
+Population_totale_Caidat | 36857 111 86 37054
+
+@census1946_cheikhats view=28 page=41 year=1946 controle=Sousse caidat=Djemmal
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Béni_Hassen | 3037 0 0 3037
+Béni_Rébia | 615 0 0 615
+Bir_Taieb | 548 0 0 548
+El_Bordjine | 1169 0 0 1169
+Bou_Gabrine | 1604 0 0 1604
+Damous | 2060 0 0 2060
+Djemmal_Nord | 5339 0 0 5339
+Djemmal_Sud | 4186 0 0 4186
+Djenaiha | 995 0 0 995
+Mazdour | 1266 0 0 1266
+Menzel_Kamel | 2232 0 0 2232
+Menzel_Khir_et_Bou_Othmane | 600 0 0 600
+Mesjed_Aïssa | 445 0 0 445
+Mézaougha | 715 0 0 715
+Touza_Beldia | 1261 0 0 1261
+Touza_Oueltia | 781 0 0 781
+Zaouiet_Kenteche | 1381 0 0 1381
+Zéramdine_Beldia | 2397 0 0 2397
+Zéramdine_M'Rabtine | 2626 0 0 2626
+Population_totale_Caidat | 33257 0 0 33257
+
+@census1946_cheikhats view=28 page=41 year=1946 controle=Sousse caidat=Monastir
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Echrahil | 885 0 0 885
+Bembla | 2866 0 0 2866
+Bennane | 2762 0 0 2762
+Boudher | 449 0 0 449
+Bou_Hadjeur | 918 0 0 918
+El_Fehoul | 1294 0 0 1294
+El_Hadjaj | 771 0 0 771
+Khénis | 2601 0 1 2602
+Ksar_Hellal_Nord | 5331 0 0 5331
+Ksar_Hellal_Sud | 4822 0 0 4822
+Ksibet_El_Médiouni | 3132 0 11 3143
+Lemta | 1707 0 0 1707
+Médina_Et_Bab_El_Gharbi | 8136 124 27 8287
+Moknine_Nord | 3591 138 3 3732
+Moknine_Ouest | 4512 233 0 4745
+Moknine_Sud | 2990 92 0 3082
+Moknine_Est | 3972 149 0 4121
+Rebot | 3362 0 0 3362
+Sayada | 3895 0 0 3895
+Sidi_Bennour | 944 0 0 944
+Sidi_Naija | 754 0 0 754
+Touazra | 1319 0 0 1319
+Population_totale_Caidat | 60993 736 42 61771
+
+@census1946_cheikhats view=28 page=41-42 year=1946 controle=Sousse caidat=Souassi
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+El_Adjilat | 1684 0 0 1684
+Chéhimat_Nord | 1362 0 0 1362
+Chéhimat_Sud | 1293 0 9 1302
+Chéhada | 1728 0 6 1734
+El_Frada | 795 0 0 795
+El_Gouacem | 2085 0 14 2099
+El_Gradha | 1203 0 20 1223
+Habira | 2345 0 30 2375
+El_Ksasba | 1300 0 0 1300
+El_Maala | 2414 0 4 2418
+Méharza | 1262 0 0 1262
+El_Mélichat | 2118 0 0 2118
+Mnadla | 1505 0 0 1505
+Oulad_Sidi_Bou_Hellal | 1612 0 0 1612
+Oulad_Bou_Hellal_El_Ali | 1394 0 0 1394
+Oulad_Chamekh | 1720 0 0 1720
+Oulad_El_Hannachi | 997 0 8 1005
+Oulad_Moulahem | 1356 0 0 1356
+Oulad_Sidi_Naceur_Smaala | 2365 0 0 2365
+Es_Somra | 1486 0 0 1486
+Population_totale_Caidat | 32024 0 91 32115
+
+@census1946_cheikhats view=29 page=42 year=1946 controle=Sousse caidat=Sousse
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Akouda | 6223 0 0 6223
+Béni_Khaltoum | 711 0 0 711
+Bou_Ficha | 2698 0 10 2708
+Dar_El_Bey | 2835 99 11 2945
+Khalifalik_de_Kalaa_Kébira | 14266 0 0 14266
+Essed | 2197 0 11 2208
+El_Friat | 625 0 1 626
+Ghraïba | 1989 0 0 1989
+Hammam_Sousse | 7090 0 0 7090
+Hergla | 1683 0 0 1683
+Kalaa_Srira | 6033 0 1 6034
+Kendar | 1939 0 2 1941
+Kenaïs | 1452 0 0 1452
+Kroussia | 1417 0 0 1417
+Ksibet_Sousse | 1741 0 2 1743
+Méhadba | 1255 0 0 1255
+Khalifalik_de_M'Saken | 21756 6 1 21763
+Menzel_Dar_El_Aouer | 2198 0 0 2198
+Messadine | 1612 0 0 1612
+Moatamer | 500 0 1 501
+Mourreddine | 1004 0 0 1004
+Ouardenine | 4762 0 0 4762
+Sidi_El_Hani | 2177 0 0 2177
+Ourima_Trabelsia | 832 0 0 832
+Riah | 1149 0 10 1159
+Saheline | 2725 0 0 2725
+Sidi_Ameur | 1343 0 0 1343
+Sidi_Bou_Ali | 1858 0 0 1858
+Sousse_Nord_et_Sud | 25144 3574 0 28718
+Takhrouna | 291 0 0 291
+Zaouiet_Sousse | 1931 0 0 1931
+Population_totale_Caidat | 123436 3679 50 127165
+
+@census1946_cheikhats view=29 page=42 year=1946 controle=Tabarka caidat=Aïn-Draham
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+El_Adjarda | 1557 0 0 1557
+El_Asma_Seloul | 2790 4 41 2835
+Ataïfa | 2492 12 29 2533
+Fernana | 2821 0 28 2849
+Gloub_Thirane | 3110 0 1 3111
+Gouaidia | 1489 0 0 1489
+Haouamdia | 1944 0 0 1944
+Hédhil | 5318 0 0 5318
+El_Khémaïria | 1420 0 9 1429
+Omrane | 2947 0 0 2947
+Oulad_Amor | 3553 10 4 3567
+Oulad_Cédra | 2157 0 103 2260
+Oulad_M'Sallem | 3391 0 132 3523
+Oulad_Saïd | 2093 0 0 2093
+Oulad_Yahia | 2455 0 0 2455
+Ourahnia | 1352 0 0 1352
+Tébaïnia | 2901 0 0 2901
+Touadjenia | 2254 0 0 2254
+Population_totale_Caidat | 46044 26 347 46417
+
+@census1946_cheikhats view=29 page=42 year=1946 controle=Téboursouk caidat=Téboursouk
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+El_Aksab | 3025 0 0 3025
+Djebba | 4120 0 0 4120
+Dougga | 3250 0 0 3250
+Fourna | 3892 0 0 3892
+Gafour | 5467 0 88 5555
+Hammamet | 6270 0 0 6270
+El_Kelekh_Le_Krib | 5597 0 0 5597
+Kouka | 3197 0 0 3197
+Oued_Yahia | 4175 0 0 4175
+Téboursouk_Banlieue | 6472 0 0 6472
+Téboursouk_Ville | 5251 54 0 5305
+Cheikhat_des_Algériens | 136 0 6654 6790
+Population_totale_Caidat | 50852 54 6742 57648
+
+@census1946_cheikhats view=29 page=42-43 year=1946 controle=Tozeur caidat=Djerid
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Béni_Ali | 1965 1 183 2149
+Béni_Zid | 1378 0 108 1486
+Bled_El_Hader | 2011 0 0 2011
+Cédada | 1300 0 0 1300
+Ech_Chabbia | 1307 0 0 1307
+Degache_Ouled_Amor | 2799 16 0 2815
+El_Guitna | 2637 0 0 2637
+Hamaïda | 356 0 0 356
+El_Hamma | 1980 0 0 1980
+El_Haballa | 1390 0 0 1390
+Kriz | 1908 0 4 1912
+Mesghouna | 1395 0 0 1395
+Messatra | 1799 0 0 1799
+El_Mouaada | 1335 0 151 1486
+En_Nouasra | 2098 102 60 2260
+Braïmia_Et_Oulad_Aïssa | 2726 0 360 3086
+Oulad_Boubaker | 368 0 0 368
+Oulad_El_Hadef | 2885 69 0 2954
+Oulad_Majed | 1775 0 0 1775
+Rékarka | 417 0 0 417
+Tamerza | 2008 0 114 2122
+Ez_Zaïbine | 1601 0 121 1722
+Ez_Zebda_Nefta | 1891 39 401 2331
+Ez_Zebda_Tozeur | 1600 0 0 1600
+Cheikhat_des_Algériens | 0 0 2164 2164
+Population_totale_Caidat | 40929 227 3666 44822
+
+@census1946_cheikhats view=29 page=43 year=1946 controle=Tunis caidat=Tunis-Banlieue
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Aïn_Chelal | 4890 0 910 5800
+L'Ariana | 13523 3128 17 16668
+Bordj_El_Amri | 4839 0 0 4839
+Bordj_Et_Toumi | 3577 0 11 3588
+Cébalat_El_Kahia | 11246 0 548 11794
+Djebel_Lansarine | 4839 0 0 4839
+Djedeïda | 7029 0 1069 8098
+La_Goulette | 10974 3754 459 15187
+Kalaat_El_Andalous | 5655 0 0 5655
+La_Manouba | 25520 21 1519 27060
+La_Marsa | 16944 405 50 17399
+La_Mohammédia | 10809 0 0 10809
+Mornag | 13832 0 577 14409
+La_Mornaghia | 6311 0 275 6586
+Radès | 31439 699 1082 33220
+Tébourba | 10052 0 54 10106
+Population_totale_Caidat | 181828 8007 6638 196473
+
+@census1946_cheikhats view=29 page=43 year=1946 controle=Tunis caidat=Tunis-Ville
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+El_Azzafine | 5723 0 232 5955
+Bab_Bénat | 7246 0 554 7800
+Bab_Lakouas | 4432 0 499 4931
+Bab_Ménara | 7370 0 1181 8551
+Bab_Sidi_Abdesselam | 2927 0 184 3111
+Bethet_Essoly | 3500 0 104 3604
+Bir_Fdal | 6816 0 735 7551
+Darb_El_Assel | 5258 0 172 5430
+Darb_Ezzitoune | 2668 0 376 3044
+Djebel_Djelloud | 5454 0 3294 8748
+Djebel_Lahmar | 5861 0 185 6046
+Dour_El_Hara | 2211 0 275 2486
+El_Ghasroun | 3083 0 101 3184
+El_Hadjamine | 5635 0 1396 7031
+El_Hafir | 2716 0 102 2818
+Hammam_Rémimi | 8822 0 454 9276
+Houanet_Achour | 12609 0 392 13001
+Houmet_El_Asli | 3408 0 647 4055
+Houmet_Essouahel | 3035 0 67 3102
+Israélites | 0 34193 505 34698
+El_Khadra | 3334 0 143 3477
+Mélassine | 11657 0 3364 15021
+Ras_Darb | 8285 0 1141 9426
+Ras_Tabia | 4596 0 39 4635
+Saïda_El_Manoubia | 3883 0 280 4163
+Sebbaghine | 1852 0 196 2048
+Sebka | 3301 0 497 3798
+Sidi_Chali | 1873 0 162 2035
+Sidi_Fathallah | 2613 0 127 2740
+Sidi_Mansour | 4583 0 675 5258
+Souk_Aouled_Bou_Zid | 6548 0 543 7091
+Souk_El_Blatt | 5766 0 556 6322
+Souk_Bel_Khir | 8765 0 675 9440
+Taoufik_Et_Najah | 1637 0 172 1809
+Tourbet_El_Bey | 2679 0 248 2927
+Trondja | 9304 0 631 9935
+Zaiara | 4105 0 272 4377
+Zaouia_El_Bokria | 2372 0 432 2804
+Zitoune_Djerbi | 3466 0 177 3643
+Population_totale_Tunis-Ville | 189393 34193 21785 245371
+
+@census1946_cheikhats view=29 page=43 year=1946 controle=Zaghouan caidat=Zaghouan
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Aïn_Saf_Saf | 2356 0 0 2356
+Bir_M'Cherga | 3761 0 286 4047
+Djebibina | 3281 0 43 3324
+Djeradou | 1625 0 0 1625
+Ed_Droa | 3866 0 45 3911
+Pont_du_Fahs | 7706 9 845 8560
+El_Korzia | 3491 0 4 3495
+Oued_Remel | 2961 0 126 3087
+El_Ourazla | 5707 0 44 5751
+Saouaf | 2596 0 0 2596
+Smindja | 3559 3 49 3611
+Zaghouan_Banlieue | 6969 0 268 7237
+Zaghouan_Ville | 5840 0 151 5991
+Zriba | 2053 0 145 2198
+Population_totale_Caidat | 55771 12 2006 57789
+
+@census1946_cheikhats view=30 page=44 year=1946 controle=Territoires_du_Sud caidat=Matmata
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Achèche_Matmata | 3905 15 3 3923
+Béni_Aïssa | 2246 3 18 2267
+Béni_Zelten | 3180 7 8 3195
+Hedaj | 2891 0 1 2892
+Ouled_Slimane | 1919 57 1 1977
+Tamezred | 1739 55 5 1799
+Toudjane | 4017 5 6 4028
+Zraoua | 1554 3 7 1564
+Population_totale | 21451 145 49 21645
+
+@census1946_cheikhats view=30 page=44 year=1946 controle=Territoires_du_Sud caidat=Nefzaoua
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+El_Adara | 2203 0 18 2221
+El_Aouina | 2108 124 29 2261
+Béchelli | 1226 0 15 1241
+Bechri | 2251 0 0 2251
+Bou_Abdellah | 2110 0 12 2122
+Djemna | 2294 0 19 2313
+Zarcine | 1115 0 0 1115
+Douz_Cherqui | 1908 0 11 1919
+Douz_El_Gharbi | 1645 0 108 1753
+Guérib | 1409 0 0 1409
+El_Golaa | 2047 0 61 2108
+Kébili | 5367 339 68 5774
+El_Mansoura | 3414 0 29 3443
+El_Menchia | 2122 8 0 2130
+Oulad_Yacoub | 3002 0 0 3002
+Oum_Somaa | 1616 0 6 1622
+Sabria | 1541 0 60 1601
+Telmine | 2378 0 0 2378
+Population_totale | 39756 471 436 40663
+
+@census1946_cheikhats view=30 page=44 year=1946 controle=Territoires_du_Sud caidat=Ouerghemma
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+Chaoua_El_Loula | 1518 0 0 1518
+Chaoua_Et_Tania | 1580 0 0 1580
+Jebbah | 1698 0 0 1698
+Zliten_Et_Jelalta | 4212 0 0 4212
+Djouamaa | 741 0 5 746
+El_Khelaïfa | 5376 248 281 5905
+El_Kraïna | 4978 0 0 4978
+Lemalma | 2169 0 0 2169
+Maztoura | 3460 0 0 3460
+Médenine | 7004 826 2 7832
+El_Mhabel | 1854 0 19 1873
+El_Mehadha | 3262 0 0 3262
+El_Mekazra | 827 2 0 829
+Nebahna_Et_Mélalha | 5044 0 0 5044
+El_Mouensa | 5768 0 7 5775
+Oulad_Aounnalah_Et_Barrani | 3766 675 0 4441
+Oulad_Belgacem | 2239 0 2 2241
+Oulad_Bou_Ali | 6310 778 37 7125
+Oulad_Hamed | 4227 0 0 4227
+Oulad_Khelifa_Chougman | 3642 0 0 3642
+Oulad_Khelifa_Djera | 3304 0 0 3304
+Oulad_Mahdia | 2489 0 0 2489
+Oulad_Said | 3637 0 28 3665
+Ghebenten | 4168 0 7 4175
+Rebaya_Et_Aouine | 4165 0 0 4165
+Temmara | 688 0 0 688
+Ez_Zaouia | 6709 0 142 6851
+Zemamra | 1601 0 0 1601
+Population_totale | 96236 2529 530 99295
+
+@census1946_cheikhats view=30 page=44 year=1946 controle=Territoires_du_Sud caidat=Tatahouine
+img: all
+cols: muslim jewish other total
+check: total = muslim + jewish + other
+El_Abassa | 1558 0 0 1558
+El_Adjarda | 713 0 6 719
+El_Amarna | 2107 0 0 2107
+Chenini | 995 0 6 1001
+Deghaghra | 3078 0 1 3079
+Dehibat | 1321 0 39 1360
+Douirat | 3466 0 11 3477
+Garmassa | 915 0 12 927
+Ghomrassen_Haddada | 3866 0 0 3866
+Ghomrassen_Ville | 5837 0 0 5837
+Guétoufa | 2390 0 6 2396
+El_Hamidia | 1136 0 0 1136
+Djelidat_Béni_Bellal | 3195 0 0 3195
+Djelidat_Tatahouine | 3957 0 0 3957
+El_Krachoua | 2250 0 1 2251
+Oulad_Chihida | 3911 0 0 3911
+Oulad_Dabbab | 3274 0 0 3274
+Tatahouine_Ville | 1507 770 105 2382
+Ezzourgane | 2137 0 0 2137
+Population_totale | 47613 770 187 48570

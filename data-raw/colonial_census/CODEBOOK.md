@@ -354,6 +354,16 @@ Every table is tidy: one row per printed cell. Printed subtotals and totals are 
 | [`commerce_product_trade`](#commerce_product_trade) | principal_products_ab | by edition | 3,504 | mixed | Trade in the principal products: imports and exports by calendar year (quantity; value in francs) |
 | [`commerce_product_trade_by_country`](#commerce_product_trade_by_country) | principal_products_c | by edition | 9,271 | count | Trade in the principal products: imports and exports by country of provenance and destination (quantity) |
 | [`labour_collective_agreements`](#labour_collective_agreements) | arbitration;conventions | by edition | 14 | count | Collective agreements made binding by order in 1939, and arbitration awards or agreements made binding in 1939 |
+| [`post1940_census`](#post1940_census) | post1940_census | by edition | 15,454 | mixed | Post-1940 population censuses and demographic breakdowns (1940–1956) |
+| [`post1940_vital`](#post1940_vital) | post1940_vital | by edition | 8,808 | mixed | Post-1940 vital statistics: births, deaths, marriages (1940–1956) |
+| [`post1940_health`](#post1940_health) | post1940_health | by edition | 4,298 | mixed | Post-1940 public health, hospitals, and social assistance (1940–1956) |
+| [`post1940_education`](#post1940_education) | post1940_education | by edition | 4,770 | mixed | Post-1940 public and private education statistics (1940–1956) |
+| [`post1940_agriculture`](#post1940_agriculture) | post1940_agriculture | by edition | 13,858 | mixed | Post-1940 agriculture, crops, livestock, and forestry (1940–1956) |
+| [`post1940_finances_taxes`](#post1940_finances_taxes) | post1940_finances_taxes | by edition | 1,776 | mixed | Post-1940 public finances, budgets, and taxation (1940–1956) |
+| [`post1940_industry_infra`](#post1940_industry_infra) | post1940_industry_infra | by edition | 2,605 | mixed | Post-1940 industry, mining, energy, and infrastructure (1940–1956) |
+| [`post1940_justice`](#post1940_justice) | post1940_justice | by edition | 9,974 | mixed | Post-1940 French and Tunisian courts statistics (1940–1956) |
+| [`post1940_meteo`](#post1940_meteo) | post1940_meteo | by edition | 25,999 | mixed | Post-1940 meteorological observations by station (1940–1956) |
+| [`post1940_property`](#post1940_property) | post1940_property | by edition | 725 | mixed | Post-1940 land registration and property statistics (1940–1956) |
 
 ### eur1906_t1_circonscription_nationality
 
@@ -18942,3 +18952,488 @@ Source `sgt`, table arbitration;conventions, printed pages by edition. 14 rows. 
 | Code | Printed label | N |
 |---|---|---:|
 | `items_listed` |  | 14 |
+
+### post1940_census
+
+**Recensements et démographie (1940–1956)**  
+*Post-1940 population censuses and demographic breakdowns (1940–1956)*
+
+Source `sgt`, table post1940_census, printed pages by edition. 15,454 rows. Value type: mixed. Flags: (empty) 15,225, not_applicable 229. Notes and validation: [`../yearbook_demography/csv/post1940_census.md`](../yearbook_demography/csv/post1940_census.md).
+
+| Column | Description |
+|---|---|
+| `census` | Source volume: `eur1906` (1906 European census), `ind1931` (1931 indigenous census), or the *Statistique générale* edition the value is taken from (`sgt1922` ... `sgt1939`). |
+| `table_id` | Table number or letter as printed (`text` for tables printed in the commentary). |
+| `source_page` | Printed page number. |
+| `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
+| `gallica_ark` | Gallica ark of the bound volume holding that edition (views are numbered within it). |
+| `year` | Year the figure refers to. |
+| `group_heading` | Coded dimension. |
+| `station` | Coded dimension. |
+| `row_label` | Text (1020 distinct values). |
+| `measure` | Text (142 distinct values). |
+| `value` | The printed figure. |
+| `flag` | Data-quality flag; see the legend at the top. |
+
+`group_heading`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 15,454 |
+
+`station`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 15,454 |
+
+### post1940_vital
+
+**Mouvement de la population (1940–1956)**  
+*Post-1940 vital statistics: births, deaths, marriages (1940–1956)*
+
+Source `sgt`, table post1940_vital, printed pages by edition. 8,808 rows. Value type: mixed. Flags: (empty) 8,528, not_applicable 280. Notes and validation: [`../yearbook_demography/csv/post1940_vital.md`](../yearbook_demography/csv/post1940_vital.md).
+
+| Column | Description |
+|---|---|
+| `census` | Source volume: `eur1906` (1906 European census), `ind1931` (1931 indigenous census), or the *Statistique générale* edition the value is taken from (`sgt1922` ... `sgt1939`). |
+| `table_id` | Table number or letter as printed (`text` for tables printed in the commentary). |
+| `source_page` | Printed page number. |
+| `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
+| `gallica_ark` | Gallica ark of the bound volume holding that edition (views are numbered within it). |
+| `year` | Year the figure refers to. |
+| `group_heading` | Coded dimension. |
+| `station` | Coded dimension. |
+| `row_label` | Text (431 distinct values). |
+| `measure` | Text (179 distinct values). |
+| `value` | The printed figure. |
+| `flag` | Data-quality flag; see the legend at the top. |
+
+`group_heading`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 8,808 |
+
+`station`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 8,808 |
+
+### post1940_health
+
+**Santé publique et assistance (1940–1956)**  
+*Post-1940 public health, hospitals, and social assistance (1940–1956)*
+
+Source `sgt`, table post1940_health, printed pages by edition. 4,298 rows. Value type: mixed. Flags: (empty) 3,999, not_applicable 299. Notes and validation: [`../yearbook_health_education/csv/post1940_health.md`](../yearbook_health_education/csv/post1940_health.md).
+
+| Column | Description |
+|---|---|
+| `census` | Source volume: `eur1906` (1906 European census), `ind1931` (1931 indigenous census), or the *Statistique générale* edition the value is taken from (`sgt1922` ... `sgt1939`). |
+| `table_id` | Table number or letter as printed (`text` for tables printed in the commentary). |
+| `source_page` | Printed page number. |
+| `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
+| `gallica_ark` | Gallica ark of the bound volume holding that edition (views are numbered within it). |
+| `year` | Year the figure refers to. |
+| `group_heading` | Coded dimension. |
+| `station` | Coded dimension. |
+| `row_label` | Text (231 distinct values). |
+| `measure` | Text (84 distinct values). |
+| `value` | The printed figure. |
+| `flag` | Data-quality flag; see the legend at the top. |
+
+`group_heading`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 4,298 |
+
+`station`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 4,298 |
+
+### post1940_education
+
+**Instruction publique (1940–1956)**  
+*Post-1940 public and private education statistics (1940–1956)*
+
+Source `sgt`, table post1940_education, printed pages by edition. 4,770 rows. Value type: mixed. Flags: (empty) 4,290, not_applicable 477, illegible 3. Notes and validation: [`../yearbook_health_education/csv/post1940_education.md`](../yearbook_health_education/csv/post1940_education.md).
+
+| Column | Description |
+|---|---|
+| `census` | Source volume: `eur1906` (1906 European census), `ind1931` (1931 indigenous census), or the *Statistique générale* edition the value is taken from (`sgt1922` ... `sgt1939`). |
+| `table_id` | Table number or letter as printed (`text` for tables printed in the commentary). |
+| `source_page` | Printed page number. |
+| `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
+| `gallica_ark` | Gallica ark of the bound volume holding that edition (views are numbered within it). |
+| `year` | Year the figure refers to. |
+| `group_heading` | Coded dimension. |
+| `station` | Coded dimension. |
+| `row_label` | Text (447 distinct values). |
+| `measure` | Text (123 distinct values). |
+| `value` | The printed figure. |
+| `flag` | Data-quality flag; see the legend at the top. |
+
+`group_heading`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 4,770 |
+
+`station`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 4,770 |
+
+### post1940_agriculture
+
+**Agriculture, forêts et élevage (1940–1956)**  
+*Post-1940 agriculture, crops, livestock, and forestry (1940–1956)*
+
+Source `sgt`, table post1940_agriculture, printed pages by edition. 13,858 rows. Value type: mixed. Flags: (empty) 12,318, not_applicable 1,540. Notes and validation: [`../yearbook_other_chapters/csv/post1940_agriculture.md`](../yearbook_other_chapters/csv/post1940_agriculture.md).
+
+| Column | Description |
+|---|---|
+| `census` | Source volume: `eur1906` (1906 European census), `ind1931` (1931 indigenous census), or the *Statistique générale* edition the value is taken from (`sgt1922` ... `sgt1939`). |
+| `table_id` | Table number or letter as printed (`text` for tables printed in the commentary). |
+| `source_page` | Printed page number. |
+| `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
+| `gallica_ark` | Gallica ark of the bound volume holding that edition (views are numbered within it). |
+| `year` | Year the figure refers to. |
+| `group_heading` | Coded dimension. |
+| `station` | Coded dimension. |
+| `row_label` | Text (570 distinct values). |
+| `measure` | Text (442 distinct values). |
+| `value` | The printed figure. |
+| `flag` | Data-quality flag; see the legend at the top. |
+
+`group_heading`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 13,662 |
+| `gang_kam_scaph_noir` |  | 84 |
+| `langouste` |  | 56 |
+| `thon_pelam` |  | 56 |
+
+`station`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 13,858 |
+
+### post1940_finances_taxes
+
+**Finances publiques et impôts (1940–1956)**  
+*Post-1940 public finances, budgets, and taxation (1940–1956)*
+
+Source `sgt`, table post1940_finances_taxes, printed pages by edition. 1,776 rows. Value type: mixed. Flags: (empty) 1,663, not_applicable 113. Notes and validation: [`../yearbook_other_chapters/csv/post1940_finances_taxes.md`](../yearbook_other_chapters/csv/post1940_finances_taxes.md).
+
+| Column | Description |
+|---|---|
+| `census` | Source volume: `eur1906` (1906 European census), `ind1931` (1931 indigenous census), or the *Statistique générale* edition the value is taken from (`sgt1922` ... `sgt1939`). |
+| `table_id` | Table number or letter as printed (`text` for tables printed in the commentary). |
+| `source_page` | Printed page number. |
+| `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
+| `gallica_ark` | Gallica ark of the bound volume holding that edition (views are numbered within it). |
+| `year` | Year the figure refers to. |
+| `group_heading` | Coded dimension. |
+| `station` | Coded dimension. |
+| `row_label` | Text (153 distinct values). |
+| `measure` | Text (87 distinct values). |
+| `value` | The printed figure. |
+| `flag` | Data-quality flag; see the legend at the top. |
+
+`group_heading`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 1,776 |
+
+`station`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 1,776 |
+
+### post1940_industry_infra
+
+**Industrie, mines et infrastructure (1940–1956)**  
+*Post-1940 industry, mining, energy, and infrastructure (1940–1956)*
+
+Source `sgt`, table post1940_industry_infra, printed pages by edition. 2,605 rows. Value type: mixed. Flags: (empty) 2,344, not_applicable 261. Notes and validation: [`../yearbook_other_chapters/csv/post1940_industry_infra.md`](../yearbook_other_chapters/csv/post1940_industry_infra.md).
+
+| Column | Description |
+|---|---|
+| `census` | Source volume: `eur1906` (1906 European census), `ind1931` (1931 indigenous census), or the *Statistique générale* edition the value is taken from (`sgt1922` ... `sgt1939`). |
+| `table_id` | Table number or letter as printed (`text` for tables printed in the commentary). |
+| `source_page` | Printed page number. |
+| `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
+| `gallica_ark` | Gallica ark of the bound volume holding that edition (views are numbered within it). |
+| `year` | Year the figure refers to. |
+| `group_heading` | Coded dimension. |
+| `station` | Coded dimension. |
+| `row_label` | Text (145 distinct values). |
+| `measure` | Text (87 distinct values). |
+| `value` | The printed figure. |
+| `flag` | Data-quality flag; see the legend at the top. |
+
+`group_heading`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 2,605 |
+
+`station`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 2,605 |
+
+### post1940_justice
+
+**Justice (1940–1956)**  
+*Post-1940 French and Tunisian courts statistics (1940–1956)*
+
+Source `sgt`, table post1940_justice, printed pages by edition. 9,974 rows. Value type: mixed. Flags: (empty) 8,697, not_applicable 1,277. Notes and validation: [`../yearbook_other_chapters/csv/post1940_justice.md`](../yearbook_other_chapters/csv/post1940_justice.md).
+
+| Column | Description |
+|---|---|
+| `census` | Source volume: `eur1906` (1906 European census), `ind1931` (1931 indigenous census), or the *Statistique générale* edition the value is taken from (`sgt1922` ... `sgt1939`). |
+| `table_id` | Table number or letter as printed (`text` for tables printed in the commentary). |
+| `source_page` | Printed page number. |
+| `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
+| `gallica_ark` | Gallica ark of the bound volume holding that edition (views are numbered within it). |
+| `year` | Year the figure refers to. |
+| `group_heading` | Coded dimension. |
+| `station` | Coded dimension. |
+| `row_label` | Text (345 distinct values). |
+| `measure` | Text (361 distinct values). |
+| `value` | The printed figure. |
+| `flag` | Data-quality flag; see the legend at the top. |
+
+`group_heading`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 9,974 |
+
+`station`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 9,974 |
+
+### post1940_meteo
+
+**Météorologie (1940–1956)**  
+*Post-1940 meteorological observations by station (1940–1956)*
+
+Source `sgt`, table post1940_meteo, printed pages by edition. 25,999 rows. Value type: mixed. Flags: (empty) 24,563, not_applicable 1,436. Notes and validation: [`../yearbook_other_chapters/csv/post1940_meteo.md`](../yearbook_other_chapters/csv/post1940_meteo.md).
+
+| Column | Description |
+|---|---|
+| `census` | Source volume: `eur1906` (1906 European census), `ind1931` (1931 indigenous census), or the *Statistique générale* edition the value is taken from (`sgt1922` ... `sgt1939`). |
+| `table_id` | Table number or letter as printed (`text` for tables printed in the commentary). |
+| `source_page` | Printed page number. |
+| `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
+| `gallica_ark` | Gallica ark of the bound volume holding that edition (views are numbered within it). |
+| `year` | Year the figure refers to. |
+| `group_heading` | Coded dimension. |
+| `station` | Coded dimension. |
+| `row_label` | Text (430 distinct values). |
+| `measure` | Text (81 distinct values). |
+| `value` | The printed figure. |
+| `flag` | Data-quality flag; see the legend at the top. |
+
+`group_heading`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 25,999 |
+
+`station`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 12,895 |
+| `Bizerte-Karouba` |  | 546 |
+| `Béja` |  | 546 |
+| `Djerba` |  | 468 |
+| `Djerba (Houmt-Souk)` |  | 78 |
+| `Gabès` |  | 546 |
+| `Gafsa` |  | 546 |
+| `Grombalia` |  | 546 |
+| `Hammamet` |  | 312 |
+| `Kairouan` |  | 546 |
+| `Kasserine` |  | 546 |
+| `Le Kef` |  | 468 |
+| `Le Kef (Forêt)` |  | 78 |
+| `Mahdia` |  | 78 |
+| `Maktar` |  | 546 |
+| `Mateur` |  | 546 |
+| `Medjez-el-Bab` |  | 546 |
+| `Médenine` |  | 546 |
+| `Nabeul` |  | 234 |
+| `Sfax` |  | 546 |
+| `Souk-el-Arba` |  | 546 |
+| `Sousse` |  | 546 |
+| `Tabarka` |  | 546 |
+| `Tozeur` |  | 546 |
+| `Tunis-El-Aouina` |  | 468 |
+| `Tunis-Manoubia` |  | 546 |
+| `Téboursouk` |  | 546 |
+| `Zaghouan` |  | 546 |
+| `Zarzis` |  | 546 |
+
+### post1940_property
+
+**Propriété foncière (1940–1956)**  
+*Post-1940 land registration and property statistics (1940–1956)*
+
+Source `sgt`, table post1940_property, printed pages by edition. 725 rows. Value type: mixed. Flags: (empty) 704, not_applicable 21. Notes and validation: [`../yearbook_other_chapters/csv/post1940_property.md`](../yearbook_other_chapters/csv/post1940_property.md).
+
+| Column | Description |
+|---|---|
+| `census` | Source volume: `eur1906` (1906 European census), `ind1931` (1931 indigenous census), or the *Statistique générale* edition the value is taken from (`sgt1922` ... `sgt1939`). |
+| `table_id` | Table number or letter as printed (`text` for tables printed in the commentary). |
+| `source_page` | Printed page number. |
+| `gallica_view` | Gallica page view; the scan is at https://gallica.bnf.fr/ark:/12148/<ark>/f<view>. |
+| `gallica_ark` | Gallica ark of the bound volume holding that edition (views are numbered within it). |
+| `year` | Year the figure refers to. |
+| `group_heading` | Coded dimension. |
+| `station` | Coded dimension. |
+| `row_label` | Coded dimension. |
+| `measure` | Coded dimension. |
+| `value` | The printed figure. |
+| `flag` | Data-quality flag; see the legend at the top. |
+
+`group_heading`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 725 |
+
+`station`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `(empty)` |  | 725 |
+
+`row_label`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `1938` |  | 6 |
+| `1939` |  | 6 |
+| `1940` |  | 6 |
+| `1941` |  | 6 |
+| `1942` |  | 6 |
+| `1943` |  | 6 |
+| `1944` |  | 6 |
+| `1945` |  | 6 |
+| `1946` |  | 6 |
+| `Affaires_en_cours` |  | 3 |
+| `Anglais` |  | 10 |
+| `Divers` |  | 10 |
+| `Français` |  | 10 |
+| `Italiens` |  | 10 |
+| `Parcelles_cadastrées` |  | 3 |
+| `Parcelles_immatriculées` |  | 3 |
+| `Ruraux_Enzel_ha` |  | 9 |
+| `Ruraux_Habous_ha` |  | 9 |
+| `Ruraux_Melk_ha` |  | 9 |
+| `Ruraux_Totaux_ha` |  | 9 |
+| `Réquisitions_déposées` |  | 3 |
+| `Réquisitions_rejetées` |  | 3 |
+| `Sfax:1942` |  | 10 |
+| `Sfax:1943` |  | 24 |
+| `Sfax:1944` |  | 24 |
+| `Sfax:1945` |  | 24 |
+| `Sfax:1946` |  | 17 |
+| `Sousse:1938` |  | 17 |
+| `Sousse:1939` |  | 24 |
+| `Sousse:1940` |  | 24 |
+| `Sousse:1941` |  | 24 |
+| `Sousse:1942` |  | 24 |
+| `Sousse:1943` |  | 24 |
+| `Sousse:1944` |  | 24 |
+| `Sousse:1945` |  | 24 |
+| `Sousse:1946` |  | 17 |
+| `Superficies_cadastrées_ha` |  | 3 |
+| `Superficies_immatriculées_ha` |  | 3 |
+| `Superficies_non_requises_ha` |  | 3 |
+| `Superficies_rejetées_ha` |  | 3 |
+| `Totaux` |  | 10 |
+| `Totaux_généraux_ha` |  | 9 |
+| `Tunis:1938` |  | 17 |
+| `Tunis:1939` |  | 24 |
+| `Tunis:1940` |  | 24 |
+| `Tunis:1941` |  | 24 |
+| `Tunis:1942` |  | 24 |
+| `Tunis:1943` |  | 24 |
+| `Tunis:1944` |  | 24 |
+| `Tunis:1945` |  | 24 |
+| `Tunis:1946` |  | 17 |
+| `Tunisiens` |  | 10 |
+| `Urbains_Enzel_ares` |  | 9 |
+| `Urbains_Habous_ares` |  | 9 |
+| `Urbains_Melk_ares` |  | 9 |
+| `Urbains_Totaux_ares` |  | 9 |
+
+`measure`:
+
+| Code | Printed label | N |
+|---|---|---:|
+| `ben_bachir` |  | 9 |
+| `enzel_kfr` |  | 9 |
+| `grand_tot` |  | 9 |
+| `hearings` |  | 23 |
+| `inspections` |  | 23 |
+| `judg_immat` |  | 23 |
+| `judg_rad` |  | 23 |
+| `judg_reject` |  | 23 |
+| `judg_total` |  | 23 |
+| `mortgages_kfr` |  | 9 |
+| `num_properties` |  | 9 |
+| `pending_dec31` |  | 23 |
+| `pending_jan1` |  | 23 |
+| `prep_judg` |  | 23 |
+| `ref_sfax` |  | 9 |
+| `ref_sousse` |  | 9 |
+| `ref_tot` |  | 9 |
+| `ref_tunis` |  | 9 |
+| `refused_abandoned` |  | 22 |
+| `reg_sfax` |  | 15 |
+| `reg_sousse` |  | 15 |
+| `reg_tot` |  | 9 |
+| `reg_tunis` |  | 15 |
+| `rej_sfax` |  | 6 |
+| `rej_sousse` |  | 6 |
+| `rej_tunis` |  | 6 |
+| `ren_sfax` |  | 6 |
+| `ren_sousse` |  | 6 |
+| `ren_tunis` |  | 6 |
+| `req_received` |  | 23 |
+| `rur_enzel` |  | 17 |
+| `rur_habous` |  | 17 |
+| `rur_melk` |  | 17 |
+| `rural_enzel` |  | 22 |
+| `rural_habous` |  | 22 |
+| `rural_melk` |  | 22 |
+| `rural_total` |  | 22 |
+| `souk_el_arba_rebia` |  | 9 |
+| `souk_es_sebt` |  | 9 |
+| `titres_sfax` |  | 9 |
+| `titres_sousse` |  | 9 |
+| `titres_tunis` |  | 9 |
+| `total` |  | 23 |
+| `total_decided` |  | 22 |
+| `urb_enzel` |  | 17 |
+| `urb_habous` |  | 17 |
+| `urb_melk` |  | 17 |
+| `urban` |  | 22 |

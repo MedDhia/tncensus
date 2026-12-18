@@ -77,7 +77,7 @@ def main():
     for _, r in idx.iterrows():
         df = load(r["table"])
         if r["census"] == "sgt":
-            if not df["census"].str.startswith("sgt").all() or "gallica_ark" not in df.columns:
+            if not df["census"].str.startswith(("sgt", "ann", "ec")).all() or "gallica_ark" not in df.columns:
                 raise SystemExit(f"{r['table']}: yearbook rows need sgt* census codes and gallica_ark")
             ark = ";".join(sorted(df["gallica_ark"].dropna().unique()))
         else:

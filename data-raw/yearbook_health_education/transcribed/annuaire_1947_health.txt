@@ -1,0 +1,207 @@
+# Etat sanitaire et Assistance et Santé Publiques (2e Partie), Annuaire statistique de la Tunisie 1947 (ark bc6p06wqmp8),
+# views 35-40, printed pages 56-67. Spatial tables: Médecins par Contrôle civil et par ville,
+# Ville de Tunis décès par cause, Etablissements hospitaliers (Tunis, Hôpitaux régionaux, Infirmeries-dispensaires).
+# Format: see yb_tables.py. Every cell read directly on the page images (img: all).
+# Note: '-' = 0 or not applicable.
+
+@physicians_by_controle view=35 page=56 year=1947
+img: all
+cols: physicians
+Béja | 3
+Bizerte | 28
+Djerba | 3
+Gabès | 4
+Gafsa | 8
+Grombalia | 14
+Kairouan | 5
+Kasserine | 2
+Le_Kef | 10
+Mahdia | 3
+Maktar | 2
+Medjez_el_Bab | 3
+Sfax | 24
+Souk_el_Arba | 6
+Sousse | 33
+Tabarka | 4
+Téboursouk | 2
+Tozeur | 2
+Tunis | 286
+Zaghouan | 4
+Territoires_du_Sud | 6
+Total | 452
+
+@physicians_by_city view=35 page=56 year=1947
+img: all
+cols: total specialists
+Béja | 3 0
+Bizerte | 11 1
+Ferryville | 7 0
+Tunis_Ville | 258 74
+Tunis_Banlieue | 28 0
+Le_Kef | 5 3
+Kairouan | 4 1
+Sousse | 19 8
+Sfax | 24 8
+Gabès | 4 0
+Gafsa | 2 1
+Autres_localités | 87 4
+Totaux | 452 100
+
+@tunis_deaths_by_cause_1947 view=36 page=58-59 year=1947
+img: all
+cols: eur_m eur_f mus_m mus_f jew_m jew_f d_0_1m d_0_1f d_1_2m d_1_2f d_2_9m d_2_9f d_10_19m d_10_19f d_20_39m d_20_39f d_40_59m d_40_59f d_60plus_m d_60plus_f tot_m tot_f tot_all tot_1946
+check: tot_m = eur_m + mus_m + jew_m
+check: tot_f = eur_f + mus_f + jew_f
+check: tot_all = tot_m + tot_f
+1_Typhoid_paratyphoid | 12 12 40 29 4 2 0 0 1 1 6 3 16 16 27 16 4 5 2 2 56 43 99 81
+2_Typhus | 0 2 4 2 0 0 0 0 0 0 1 0 1 0 1 1 2 1 0 0 4 4 8 4
+3_Smallpox | 2 2 25 11 0 1 3 3 1 0 8 6 11 2 4 2 0 1 0 0 27 14 41 2
+4_Measles | 0 0 9 8 0 0 2 1 4 4 3 3 0 0 0 0 0 0 0 0 9 8 17 196
+5_Scarlet_fever | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+6_Whooping_cough | 3 1 7 2 1 0 10 3 1 0 0 0 0 0 0 0 0 0 0 0 11 3 14 15
+7_Diphtheria | 6 3 0 1 1 1 2 0 5 3 0 2 0 0 0 0 0 0 0 0 7 5 12 5
+8_Influenza | 0 0 4 0 1 1 3 0 0 0 0 0 0 0 0 0 0 0 2 1 5 1 6 1
+9_Plague | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+10_Respiratory_TB | 81 40 508 226 16 7 7 16 24 10 30 49 57 60 275 117 165 39 47 12 605 273 878 780
+11_Other_TB | 20 16 66 32 4 2 4 5 7 6 24 13 17 9 19 12 16 5 3 0 90 50 140 154
+12_Syphilis | 1 1 9 5 0 0 4 4 0 0 0 1 0 1 0 0 6 0 0 0 10 6 16 15
+13_Malaria | 2 0 11 6 0 0 0 0 0 0 3 3 2 0 4 1 2 0 0 0 13 6 19 23
+14_Other_infectious | 15 6 57 18 4 0 13 8 6 1 6 3 5 1 25 3 17 5 4 3 76 24 100 129
+15_Cancer_tumors | 53 51 37 20 16 17 0 0 0 0 2 0 1 0 7 10 48 31 48 47 106 88 194 184
+16_Nonmalignant_tumors | 3 2 4 5 0 0 0 0 0 0 1 0 0 0 2 1 1 3 3 3 7 7 14 17
+17_Rheumatism_gout | 1 2 1 6 0 0 0 0 0 0 0 0 0 1 1 1 0 3 1 3 2 8 10 16
+18_Diabetes | 7 5 8 6 3 4 0 0 0 0 0 0 0 1 0 2 5 4 10 11 18 15 33 26
+19_Alcoholism | 2 2 2 0 2 0 0 0 0 0 0 0 0 0 3 0 2 1 1 1 6 2 8 4
+20_Other_general | 9 9 50 15 0 1 2 1 2 0 2 2 0 2 20 5 18 7 15 8 59 25 84 129
+21_Tabes_paralysis | 2 1 2 0 0 0 0 0 0 0 0 0 0 0 1 0 1 1 2 0 4 1 5 2
+22_Cerebral_hemorrhage | 46 62 36 26 13 16 2 1 0 0 1 0 0 0 5 2 25 21 63 79 95 104 199 201
+23_Other_nervous | 21 32 55 39 8 13 23 15 2 2 8 6 5 7 5 9 15 16 26 29 84 84 168 186
+24_Heart_diseases | 111 118 142 122 34 43 2 4 1 0 3 4 12 10 38 34 73 60 158 171 287 283 570 539
+25_Other_circulatory | 16 12 9 3 6 2 0 0 0 0 0 0 1 0 6 2 8 4 16 11 31 17 48 36
+26_Bronchitis | 8 4 39 32 2 0 17 21 2 5 4 0 3 0 2 0 8 1 11 4 49 36 85 102
+27_Pneumonia | 22 20 226 177 18 12 130 104 42 35 20 28 10 2 15 10 15 14 34 16 266 209 475 573
+28_Other_respiratory | 40 30 80 50 10 13 18 23 4 6 9 4 3 0 20 10 26 12 50 38 130 93 223 176
+29_Diarrhea_enteritis | 74 58 647 587 28 27 514 459 149 145 40 41 8 5 9 6 11 7 18 9 749 672 1421 1071
+30_Appendicitis | 1 1 4 1 1 0 0 0 0 0 0 0 3 1 2 1 1 0 0 0 6 2 8 11
+31_Liver_biliary | 21 17 30 15 7 1 5 4 1 1 2 3 1 0 13 4 21 8 15 13 58 33 91 75
+32_Other_digestive | 23 12 68 14 3 5 2 3 0 0 4 0 3 0 25 7 35 5 25 15 94 31 125 118
+33_Nephritis | 55 28 133 90 19 18 6 2 4 3 9 7 3 0 15 13 58 31 112 80 207 136 343 352
+34_Other_genito_urinary | 4 3 20 8 5 0 0 0 0 0 0 0 0 0 2 7 9 2 18 2 29 11 40 51
+35_Puerperal_septicemia | 0 6 0 21 0 2 0 0 0 0 0 0 0 4 0 18 0 5 0 2 0 29 29 39
+36_Other_pregnancy | 0 0 0 27 0 2 0 0 0 0 0 0 0 1 0 25 0 3 0 0 0 29 29 27
+37_Skin_bone | 4 4 10 10 3 3 2 6 1 0 1 0 0 2 2 2 7 3 2 6 17 17 34 45
+38_Congenital | 50 42 254 202 22 20 297 250 21 14 7 0 1 0 0 0 0 0 0 0 326 264 590 511
+39_Senility | 28 33 55 53 3 10 0 0 0 0 0 0 0 0 0 0 2 1 85 95 87 96 183 151
+40_Suicide | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+41_Homicide | 1 0 1 0 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 2 0 2 0
+42_Violent_accidental | 16 8 75 23 1 0 1 3 1 0 9 3 16 2 24 5 21 8 20 9 92 31 123 107
+43_Undetermined | 48 23 234 103 6 6 23 10 5 9 16 23 28 15 88 30 78 28 50 17 288 132 420 478
+Totaux | 808 666 2962 1996 242 230 1090 946 285 247 215 180 210 143 665 355 704 333 843 688 4012 2892 6904 6632
+
+@tunis_deaths_by_cause_1941_1947 view=37 page=60 years=1941-1947
+img: all
+cols: y1941 y1942 y1943 y1944 y1945 y1946 y1947 pct_1941_44 pct_1945_47 rate_10k_1945_47
+Typhoid_paratyphoid | 102 134 169 90 105 81 99 1.4 1.3 2.4
+Typhus | 141 618 242 35 5 4 8 2.9 0.1 0.1
+Measles | 124 29 0 405 44 196 17 1.6 1.2 2.1
+Respiratory_TB | 796 830 977 980 965 780 878 10.1 12.3 21.7
+Other_TB | 179 178 202 194 162 154 140 2.1 2.1 3.8
+Other_infectious | 210 209 185 362 336 190 208 2.7 3.5 6.1
+Infectious_total | 1552 1998 1775 2066 1617 1405 1350 20.8 20.5 36.2
+Cancer_tumors | 220 239 225 237 214 201 208 2.6 2.9 5.2
+General_poisonings | 295 212 246 313 341 175 135 3.0 3.1 5.4
+Nervous_system | 447 528 476 527 464 389 372 5.6 5.8 10.2
+Heart_diseases | 581 672 706 620 557 539 570 7.1 7.8 13.8
+Other_circulatory | 36 31 54 68 60 36 48 0.5 0.7 1.2
+Pneumonia | 715 702 706 889 626 573 475 8.5 7.9 13.9
+Other_respiratory | 325 344 355 382 301 278 308 4.0 4.2 7.4
+Diarrhea_enteritis | 1044 1209 1599 1377 1152 1071 1421 14.7 17.1 30.2
+Other_digestive | 211 218 257 253 238 204 224 2.7 3.1 5.5
+Genito_urinary | 448 738 808 640 535 403 383 7.4 6.2 11.0
+Pregnancy_puerperal | 48 70 51 77 65 66 58 0.7 0.9 1.6
+Skin_bone | 143 82 73 59 58 45 34 1.0 0.6 1.1
+Congenital | 476 586 546 654 676 511 590 6.4 8.3 14.7
+Senility | 239 253 341 222 221 151 183 3.0 2.6 4.6
+Violent_accidental | 51 547 1940 213 126 107 125 7.8 1.7 3.0
+Undetermined | 250 324 355 576 520 478 420 4.2 6.6 11.8
+Total_deaths | 7081 8753 10454 9173 7771 6632 6904 100 100 177
+
+@hospitals_general_1947 view=38 page=62 year=1947
+img: all
+cols: beds patients_treated bed_days_k avg_daily avg_stay_days occ_pct consults_k
+Tunis:Hôpital_Charles_Nicolle | 738 8347 198 542 24 73 196
+Tunis:Hôpital_Sadiki | 356 7594 116 318 15 89 371
+Tunis:Hôpital_de_la_Libération | 243 4418 71 196 16 81 10
+Tunis:Hôpital_Ernest_Conseil | 360 4727 135 370 29 100 -
+Tunis_total | 1697 25086 520 1426 21 84 577
+Regional:Sousse | 262 4219 51 140 12 53 15
+Regional:Sfax | 232 4084 80 218 20 73 39
+Regional_total | 494 8303 131 358 16 65 54
+Infirmeries_Dispensaires | 614 9052 136 372 15 61 308
+Ensemble | 2805 42441 787 2156 19 77 934
+La_Manouba_mental | 350 623 123 337 197 96 -
+
+@hospitals_movement_1947 view=38 page=63 year=1947
+img: all
+cols: present_jan1 admitted treated exit_deaths exit_other exit_total present_dec31 bed_days_k
+check: treated = present_jan1 + admitted
+check: exit_total = exit_deaths + exit_other
+Tunis:Charles_Nicolle | 475 7872 8347 491 7328 7819 528 198
+Tunis:Sadiki_H | 126 3185 3311 218 2925 3143 168 54.1
+Tunis:Sadiki_F | 86 2510 2596 148 2328 2476 120 43.0
+Tunis:Sadiki_E | 60 1627 1687 112 1541 1653 34 18.9
+Tunis:Sadiki_tot | 272 7322 7594 478 6794 7272 322 116
+Tunis:Libération_H | 52 1002 1054 75 920 995 59 22.6
+Tunis:Libération_F | 55 1867 1922 46 1804 1850 72 28.9
+Tunis:Libération_E | 45 1397 1442 99 1280 1379 63 20.0
+Tunis:Libération_tot | 152 4266 4418 220 4004 4224 194 71
+Tunis:Ernest_Conseil_H | 198 2887 3085 363 2457 2820 265 87.4
+Tunis:Ernest_Conseil_F | 43 763 806 57 681 738 68 22.1
+Tunis:Ernest_Conseil_E | 51 785 836 66 710 776 60 25.6
+Tunis:Ernest_Conseil_tot | 292 4435 4727 486 3848 4334 393 135
+Regional:Sousse | 143 4076 4219 238 3775 4013 206 51.2
+Regional:Sfax_Eur_H | 5 341 346 22 304 326 20 -
+Regional:Sfax_Eur_F | 2 164 166 7 156 163 3 -
+Regional:Sfax_Eur_E | 1 77 78 3 72 75 3 -
+Regional:Sfax_Tun_H | 101 1641 1742 155 1489 1644 98 -
+Regional:Sfax_Tun_F | 40 1036 1076 77 972 1049 27 -
+Regional:Sfax_Tun_E | 38 638 676 46 568 614 62 -
+Regional:Sfax_tot | 187 3897 4084 310 3561 3871 213 79.6
+Recap:Tunis_tot | 1191 23895 25086 1675 21974 23649 1437 520
+Recap:Regional_tot | 330 7973 8303 548 7336 7884 419 131
+Recap:Ensemble | 1521 31868 33389 2223 29310 31533 1856 651
+
+@interior_infirmeries_movement_1947 view=40 page=67 year=1947
+img: all
+cols: beds present_jan1 admitted treated exit_deaths exit_other exit_total present_dec31 bed_days consults
+check: treated = present_jan1 + admitted
+check: exit_total = exit_deaths + exit_other
+Béja | 26 17 584 601 31 549 580 21 7291 51936
+Ben_Gardane | 2 - - - - - - - - 1544
+Bizerte | 60 18 534 552 37 492 529 23 8250 4296
+Djerba | 12 7 203 210 3 204 207 3 2598 4979
+Enfidaville | 10 - 53 53 1 52 53 - 497 4685
+Ferryville | 14 7 117 124 9 113 122 2 1958 22649
+Gabès | 34 19 625 644 26 594 620 24 9660 9568
+Gafsa | 19 10 267 277 13 256 269 8 4816 13420
+Grombalia | - - - - - - - - - 8785
+Kairouan | 50 21 558 579 53 481 534 45 13433 5754
+Kebili | 6 7 66 73 4 62 66 7 1239 9000
+Mahdia | 45 22 656 678 25 613 638 40 11799 19603
+Maktar | 10 1 64 65 4 57 61 4 1097 7227
+Mateur | 36 18 478 496 46 430 476 20 5669 5348
+Matmata | - - - - - - - - - 4300
+Medenine | 16 5 192 197 11 178 189 8 2898 2447
+Medjez_El_Bab | 4 - 8 8 - 8 8 - 61 17422
+Nabeul | 20 7 247 254 20 219 239 15 3532 33763
+Sidi_Bou_Zid | - - - - - - - - - 6164
+Souk_El_Khemis | 78 56 2174 2230 69 2105 2174 56 19605 13220
+Tabarka | - - - - - - - - - 10783
+Tatahouine | 24 4 84 88 7 79 86 2 1244 1125
+Tébourba | 4 - 16 16 1 15 16 - 39 18333
+Thala | 11 3 41 44 5 39 44 - 1022 4652
+Tozeur | 23 9 428 437 22 400 422 15 4699 7399
+Zaghouan | 10 - 58 58 3 54 57 1 552 9397
+Le_Kef | 100 75 1293 1368 127 1151 1278 90 33664 10723
+Totaux_1947 | 614 306 8746 9052 517 8151 8668 384 135623 308422
+Totaux_1946 | 598 249 7389 7638 544 6788 7332 306 112042 247580
