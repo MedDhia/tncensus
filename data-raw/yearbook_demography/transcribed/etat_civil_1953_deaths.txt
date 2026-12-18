@@ -1,0 +1,108 @@
+# Etat civil 1953 — Deaths by Commune/Locality & Caïdat (etat_civil_1953_bc6p06xv9sv.pdf, views 35, 82-83)
+# img: all
+
+@vital_deaths_commune view=35 year=1953
+# Décès par commune ou localité de résidence et nationalité.
+# Note: blank cells (no Tunisian etat-civil bureau or uncollected) recorded as NA; printed '-' or '"' as 0.
+# Footnotes: (1) Possède un bureau d'état-civil pour les Tunisiens; (2) Bulletins des Tunisiens Musulmans non relevés.
+cols: eur fma_et mus_tun isr_tun
+AIN DRAHAM | 3 NA NA NA
+AIN MOULARES | 1 61 NA NA
+EL ARIANA | 15 2 74 44
+LE BARDO | 35 5 107 0
+BEJA | 22 NA NA NA
+BIR HALIMA | 7 NA NA NA
+BIZERTE | 93 11 9 5
+BOU ARKOUB | 4 1 NA NA
+CARTHAGE | 23 4 58 NA
+DJEBEL M'DILLA | 5 10 NA NA
+DJEDEIDA | 8 NA NA NA
+FERRYVILLE | 73 9 NA NA
+FONDOUK DJEDID | 8 NA NA NA
+FOCHVILLE BEN AROUS | 28 3 15 NA
+GABES | 13 2 NA NA
+GAFSA | 8 1 NA NA
+GHARDIMAOU | 6 4 NA NA
+LA GOULETTE | 91 7 73 34
+GROMBALIA | 5 3 47 NA
+HAMMAM LIF | 40 24 195 5
+HOUMT SOUK | 6 NA NA NA
+KAIROUAN | 9 6 NA NA
+KALAA DJERDA | 4 11 NA NA
+KALAA ES SENAM | 0 10 NA NA
+LE KEF | 20 5 NA NA
+KSOUR ESSAF | NA NA 25 NA
+LA MANOUBA | 30 4 NA NA
+LA MARSA | 15 3 41 2
+MATEUR | 21 5 6 2
+MEGRINE | 19 0 30 NA
+MENZEL BOU ZELFA | NA NA 9 NA
+METLAOUI | 7 19 NA NA
+MONASTIR | 9 2 11 NA
+M'SAKEN | NA 1 79 NA
+NABEUL | 8 1 NA NA
+OUED ELLIL | 4 1 NA NA
+OUED GHERIANA | 5 NA NA NA
+PONT DU FAHS | 10 NA NA NA
+MAXULA RADES | 26 9 140 NA
+REDEYEF | 2 134 NA NA
+SAIDA | 3 NA NA NA
+Saint GERMAIN | 11 NA 22 NA
+SAKIET SIDI YOUSSEF | NA 10 NA NA
+SBEITLA | 3 3 NA NA
+SFAX | 102 14 402 30
+SOUK-EL-ARBA | 13 3 NA NA
+SOUK-EL-KHEMIS | 3 1 NA NA
+SOUSSE | 87 19 487 38
+TABARKA | 10 1 NA NA
+TATAHOUINE | 5 NA NA NA
+THALA | NA 4 10 NA
+TUNIS | 1046 481 NA 371
+ZAGHOUAN | 7 NA NA NA
+ZARZIS | 4 NA NA NA
+
+@vital_deaths_muslim_caidat view=82-83 years=1952,1953 population=tunisian_muslim
+# Décès enregistrés à l'état-civil en 1953 (Population Tunisienne Musulmane), par contrôle civil et caïdat.
+# Note: Sfax-Ville + Sfax Caïdat share a bracketed 1952 rate (120); placed on Sfax-Ville (0 on Sfax Caïdat).
+cols: pop1946_k deaths_1952 deaths_1953 rate_1952 rate_1953
+TUNIS : Tunis-Ville | 189 4762 4509 253 238
+TUNIS : Tunis-banlieue | 182 1398 1403 77 77
+ZAGHOUAN : Zaghouan | 56 349 456 62 82
+CAP-BON : Nabeul | 137 1331 1283 97 94
+CAP-BON : Soliman | 59 610 553 103 94
+MEDJEZ-EL-BAB : Medjez | 61 374 350 61 57
+BIZERTE : Bizerte | 119 1505 1419 127 119
+BIZERTE : Mateur | 85 445 393 52 46
+BEJA : Béjà | 98 646 740 66 76
+SOUK-EL-ARBA : Souk-El-Arba | 72 286 328 40 46
+SOUK-EL-ARBA : Souk-El-Khémis | 37 196 195 53 53
+TABARKA : Aïn Draham | 46 217 270 47 59
+LE KEF : Le Kef | 92 405 478 44 52
+LE KEF : Tadjérouine | 58 316 342 54 59
+TEBOURSOUK : Téboursouk | 51 184 213 36 42
+MAKTAR : Ouled Ayar | 35 184 249 53 71
+MAKTAR : Ouled Ayoun | 40 131 126 33 32
+SOUSSE : Sousse-Ville | 25 544 496 218 198
+SOUSSE : Sousse Caïdat | 99 1033 845 104 85
+SOUSSE : Monastir | 61 465 639 76 105
+SOUSSE : Djemmal | 33 328 302 100 91
+SOUSSE : Souassi | 32 243 185 76 58
+MAHDIA : Mahdia | 77 761 955 99 124
+KAIROUAN : Kairouan | 112 1387 1293 124 116
+KAIROUAN : Zlass | 67 415 497 62 74
+KASSERINE : Sbeïtla | 83 280 297 34 36
+KASSERINE : Thala | 34 221 253 65 74
+SFAX : Sfax-Ville | 55 0 479 120 87
+SFAX : Sfax Caïdat | 119 2076 1335 0 112
+SFAX : Djebeniana | 53 257 257 49 48
+SFAX : Skira | 40 265 316 66 79
+GABES : Gabès | 86 778 1073 91 125
+GAFSA : Gafsa | 66 832 852 126 129
+GAFSA : Hammama | 74 181 151 25 20
+TOZEUR : Tozeur | 41 508 501 124 122
+DJERBA : Djerba | 54 656 746 122 138
+TERRITOIRES DU SUD : Ouerghemma | 96 744 1074 78 112
+TERRITOIRES DU SUD : Nefzaoua | 40 541 601 135 150
+TERRITOIRES DU SUD : Matmata | 22 303 388 138 176
+TERRITOIRES DU SUD : Tatahouine | 48 524 539 110 112
+TOTAUX | 2833 26681 27381 95 97

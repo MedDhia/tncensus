@@ -1,0 +1,249 @@
+# Etat civil 1953 — Births by Commune/Locality & Contrôle Civil (etat_civil_1953_bc6p06xv9sv.pdf, views 85-86, 89-93)
+# img: all
+
+@vital_births_commune view=85-86 year=1953
+# Naissances par commune ou localité de résidence et nationalité.
+# Note: blank cells (no Tunisian etat-civil bureau or uncollected) recorded as NA; printed '-' as 0.
+# Footnotes: (1) enregistré à Tébourba; (2) ont ouvert un bureau pour l'Etat-Civil Tunisien; (3) bulletins des musulmans tunisiens non relevés.
+cols: eur fma_et mus_tun isr_tun
+Hors Tunisie | 26 4 NA NA
+Aïn Draham | 6 NA NA NA
+Aïn El Asker | 10 NA NA NA
+Aïn Moulares | 5 131 12 NA
+Ariana | 58 20 268 96
+Le Bardo | 137 24 339 0
+Béjà | 60 4 3 5
+Ben Métir | 10 3 NA NA
+Bir Halima | 4 NA NA NA
+Bizerte | 376 84 45 32
+Bordj Toum | 2 0 15 NA
+Bou Arada | 16 9 NA NA
+Bou Arkoub | 18 1 NA NA
+Carthage | 82 14 206 1
+Cébala du Mornag | 9 NA NA NA
+Chaouat | 5 1 NA NA
+Chebbaou | 5 NA NA NA
+Crèteville | 5 NA NA NA
+Djebel M'Dilla | 13 25 NA NA
+Djédéïda | 14 0 25 NA
+Djérissa | 23 5 NA NA
+Ebba Ksour | 7 14 49 2
+El Aouina | 30 NA NA NA
+El Bathan | 4 0 38 NA
+Ferryville | 250 40 NA NA
+Fondouk Choucha | 6 1 NA NA
+Fondouk Djedid | 9 NA NA NA
+Fouchana | 8 NA NA NA
+Fochville Ben Arous | 108 8 66 NA
+Gabès | 53 6 NA NA
+Gafour | 20 6 NA NA
+Gafsa | 45 8 NA NA
+Ghardimaou | 16 10 NA NA
+La Goulette | 241 28 215 121
+Grombalia | 30 7 165 NA
+Hammamet | 10 NA NA NA
+Hammam-Lif | 120 54 462 14
+Houmt Souk | 21 3 NA NA
+Joffreville | 6 15 NA NA
+Kairouan | 21 17 NA NA
+Kalaa Djerda | 19 38 NA NA
+Kalaat Es Senam | 1 59 NA NA
+Khanguet | 6 1 NA NA
+Kasserine | 9 5 0 1
+Le Kef | 46 7 8 3
+Kélibia | 8 2 NA NA
+Kouba Kébira | 5 NA NA NA
+Le Krib | 6 18 NA NA
+Ksour Essaf | NA 1 295 NA
+La Laverie | 6 NA NA NA
+Mahdia | 15 3 NA NA
+Maknassy | 5 NA NA NA
+Maktar | 7 1 NA NA
+Manouba | 35 10 NA NA
+Marsa | 36 25 121 9
+Massicault | 12 4 NA NA
+Mateur | 43 23 61 5
+Médenine | 13 NA NA NA
+Medjez El Bab | 21 3 NA NA
+Mégrine | 53 4 91 NA
+Mellègue Barrage | 12 1 NA NA
+Menzel Bou Zelfa | 2 4 58 1
+Menzel Djemil | 7 1 NA NA
+Menzel Témime | 8 3 NA NA
+Metlaoui | 21 48 NA NA
+Monastir | 26 1 33 2
+La Mornaghia | 7 2 NA NA
+M'Rira | 7 NA NA NA
+M'Saken | 1 NA 268 NA
+Nabeul | 7 6 NA NA
+Nefta | 1 14 NA NA
+Oued Ellil | 11 1 NA NA
+Oued Ghériana | 10 9 NA NA
+Oued Zarga | 5 1 NA NA
+Philippe Thomas | 8 2 NA NA
+Pont du Fahs | 13 1 NA NA
+Porto Farina | 9 NA NA NA
+Radès | 55 26 391 1
+Redeyef | 23 378 NA NA
+Saïda | 10 NA NA NA
+Saint Germain | 52 2 65 1
+Sakiet Sidi Youssef | 6 48 NA NA
+Sbeïtla | 4 19 NA NA
+Schuiggui | 6 NA NA NA
+Sfax | 276 34 1102 110
+Sedjoumi | 5 NA NA NA
+Siliana | 5 NA NA NA
+Soliman | 4 1 NA NA
+Souk-El-Arba | 42 21 14 2
+Souk-El-Khémis | 15 3 NA NA
+La Soukra | 8 1 NA NA
+Sousse | 241 35 985 93
+Tabarka | 12 NA NA NA
+Tadjérouine | 6 1 NA NA
+Tébourba | 7 4 160 NA
+Téboursouk | 10 21 NA NA
+Testour | 6 NA NA NA
+Thala | 3 26 79 NA
+Touireuf | 7 1 NA NA
+Tozeur | 3 40 NA NA
+Tunis-Ville | 2531 994 NA 983
+Zaghouan | 20 4 NA NA
+Zarzis | 9 NA NA NA
+
+@vital_births_eur_cc_birth view=89 year=1953 population=european basis=place_of_birth
+# Naissance d'après le sexe et la nationalité par contrôle civil de naissance (Population Européenne).
+cols: fr_pf_m fr_pf_f fr_pi_m fr_pi_f fr_pa_m fr_pa_f fr_tot_m fr_tot_f it_m it_f aut_m aut_f tot_m tot_f
+BEJA | 32 29 11 10 3 1 46 40 0 0 0 0 46 40
+BIZERTE | 316 283 53 43 5 5 374 331 2 8 0 1 376 340
+DJERBA | 6 9 0 0 2 6 8 15 0 0 0 0 8 15
+GABES | 25 35 0 1 2 1 27 37 0 0 0 0 27 37
+GAFSA | 47 43 8 13 0 1 55 57 0 0 0 0 55 57
+GROMBALIA | 27 20 21 22 0 0 48 42 2 1 0 0 50 43
+KAIROUAN | 10 5 1 1 0 0 11 6 0 0 1 0 12 6
+KASSERINE | 3 3 4 0 0 0 7 3 0 0 0 0 7 3
+LA KEF | 42 25 20 17 5 1 67 43 1 0 0 3 68 46
+MAKTAR | 3 1 0 1 0 0 3 2 0 0 0 0 3 2
+MAHDIA | 6 3 4 2 0 0 10 5 0 0 0 0 10 5
+MEDJEZ-EL-BAB | 4 6 1 4 1 1 6 11 0 0 0 0 6 11
+SFAX | 119 113 25 23 7 10 151 146 0 1 2 4 153 151
+SOUK-EL-ARBA | 32 37 9 12 1 2 42 51 0 0 0 0 42 51
+SOUSSE | 128 108 32 30 6 4 166 142 1 3 2 2 169 147
+TABARKA | 6 8 0 2 0 0 6 10 0 0 0 0 6 10
+TEBOURSOUK | 12 10 2 2 0 0 14 12 1 0 0 0 15 12
+TOZEUR | 1 1 0 0 0 0 1 1 0 0 0 0 1 1
+TUNIS-BANLIEUE | 190 192 119 108 18 12 327 312 10 4 1 1 338 317
+TUNIS-VILLE | 1009 939 585 536 68 85 1662 1560 42 32 14 11 1718 1603
+ZAGHOUAN | 15 11 4 6 1 1 20 18 2 0 0 0 22 18
+TERRITOIRES DU SUD | 6 7 1 0 1 2 8 9 0 0 0 0 8 9
+TOTAUX | 2039 1888 900 833 120 132 3059 2853 61 49 20 22 3140 2924
+
+@vital_births_fma_cc_birth view=90 year=1953 population=fma basis=place_of_birth
+# Naissances d'après le sexe, la nationalité, par contrôle civil de naissance (F.M.A.).
+cols: fma_m fma_f mar_m mar_f aut_m aut_f tot_m tot_f
+BEJA | 3 1 0 0 0 0 3 1
+BIZERTE | 89 80 2 3 0 0 91 83
+DJERBA | 4 0 0 0 0 0 4 0
+GABES | 4 2 0 0 0 0 4 2
+GAFSA | 213 232 11 9 74 53 298 294
+GROMBALIA | 12 12 2 2 1 1 15 15
+KAIROUAN | 9 11 0 0 0 0 9 11
+KASSERINE | 31 31 1 0 0 0 32 31
+LE KEF | 112 78 2 0 0 0 114 78
+MAHDIA | 2 4 0 0 0 0 2 4
+MAKTAR | 0 0 0 0 0 0 0 0
+MEDJEZ-EL-BAB | 6 9 0 0 0 0 6 9
+SFAX | 15 13 2 0 5 4 22 17
+SOUK-EL-ARBA | 16 21 0 0 0 0 16 21
+SOUSSE | 22 13 3 6 2 0 27 19
+TABARKA | 1 2 0 1 0 0 1 3
+TEBOURSOUK | 45 30 0 0 0 0 45 30
+TOZEUR | 31 25 0 0 0 0 31 25
+TUNIS-BANLIEUE | 103 84 4 3 11 16 118 103
+TUNIS-VILLE | 480 478 28 31 19 14 527 523
+ZAGHOUAN | 3 3 0 0 0 0 3 3
+TERRITOIRES DU SUD | 1 2 0 0 0 0 1 2
+TOTAUX | 1202 1131 55 55 112 88 1369 1274
+
+@vital_births_eur_cc_res view=91 year=1953 population=european basis=residence
+# Naissance d'après le sexe, la nationalité, par contrôle civil de résidence (Population Européenne).
+cols: fr_pf_m fr_pf_f fr_pi_m fr_pi_f fr_pa_m fr_pa_f fr_tot_m fr_tot_f it_m it_f aut_m aut_f tot_m tot_f
+HORS TUNISIE | 15 7 0 1 0 1 15 9 0 0 1 1 16 10
+BEJA | 22 28 11 9 2 0 35 37 0 0 0 0 35 37
+BIZERTE | 311 288 55 51 6 6 372 345 2 8 0 2 374 355
+DJERBA | 6 9 0 0 2 6 8 15 0 0 0 0 8 15
+GABES | 21 31 0 1 1 2 22 34 0 0 0 0 22 34
+GAFSA | 51 54 9 15 0 0 60 69 0 0 0 0 60 69
+GROMBALIA | 38 41 30 32 0 1 68 74 3 2 0 1 71 77
+KAIROUAN | 16 10 1 1 0 0 17 11 0 0 1 0 18 11
+KASSERINE | 9 3 4 2 0 1 13 6 0 0 0 0 13 6
+KEF (le) | 51 34 25 22 6 2 82 58 1 0 0 3 83 61
+MAHDIA | 8 4 4 2 0 0 12 6 0 1 0 0 12 7
+MAKTAR | 6 9 0 1 1 0 7 10 0 0 0 0 7 10
+MEDJEZ-EL-BAB | 25 23 5 6 1 0 31 30 0 0 0 0 31 30
+SFAX | 115 102 26 22 7 8 148 132 0 1 2 4 150 137
+SOUK-EL-ARBA | 30 32 5 7 1 2 36 41 0 0 0 0 36 41
+SOUSSE | 107 100 30 30 5 5 142 135 1 2 2 2 145 139
+TABARKA | 15 12 0 4 0 1 15 17 0 0 0 0 15 17
+TEBOURSOUK | 16 18 2 4 1 2 19 24 0 0 0 0 19 24
+TOZEUR | 3 1 0 0 0 0 3 1 0 0 0 0 3 1
+TUNIS-BANLIEUE | 385 383 211 182 25 23 621 588 14 6 2 5 637 599
+TUNIS-VILLE | 752 660 476 434 59 68 1287 1162 38 28 12 4 1337 1194
+ZAGHOUAN | 25 20 5 7 1 1 31 28 2 1 0 0 33 29
+TERRITOIRES DU SUD | 12 19 1 0 2 2 15 21 0 0 0 0 15 21
+TOTAUX | 2039 1888 900 833 120 132 3059 2853 61 49 20 22 3140 2924
+
+@vital_births_fma_cc_res view=92 year=1953 population=fma basis=residence
+# Naissance d'après le sexe, la nationalité, par contrôle civil de résidence (F.M.A.).
+cols: fma_m fma_f mar_m mar_f aut_m aut_f tot_m tot_f
+HORS TUNISIE | 1 3 0 0 0 0 1 3
+BEJA | 3 1 0 0 0 0 3 1
+BIZERTE | 90 80 2 3 0 0 92 83
+DJERBA | 4 0 0 0 0 0 4 0
+GABES | 4 2 0 0 0 0 4 2
+GAFSA | 213 232 11 9 74 53 298 294
+GROMBALIA | 16 13 3 2 1 2 20 17
+KAIROUAN | 10 11 0 0 0 0 10 11
+KASSERINE | 30 31 1 0 0 0 31 31
+LE KEF | 112 77 2 0 0 0 114 77
+MAHDIA | 3 4 0 0 0 0 3 4
+MAKTAR | 1 0 0 0 0 0 1 0
+MEDJEZ-EL-BAB | 6 9 0 0 0 0 6 9
+SFAX | 16 13 2 0 5 4 23 17
+SOUK-EL-ARBA | 15 20 0 0 0 0 15 20
+SOUSSE | 20 13 3 6 2 0 25 19
+TABARKA | 1 2 0 1 0 0 1 3
+TEBOURSOUK | 46 30 0 0 0 0 46 30
+TOZEUR | 31 26 0 0 0 0 31 26
+TUNIS-BANLIEUE | 118 101 5 3 13 18 136 122
+TUNIS-VILLE | 457 455 26 31 14 11 497 497
+ZAGHOUAN | 3 3 0 0 0 0 3 3
+TERRITOIRES DU SUD | 1 2 0 0 0 0 1 2
+NON DECLARE | 1 3 0 0 3 0 4 3
+TOTAUX | 1202 1131 55 55 112 88 1369 1274
+
+@vital_births_tunisian_caidats_cc view=93 year=1953 population=tunisian
+# Naissances enregistrées par les officiers d'état-civil dans les caïdats, par contrôle civil (Population Tunisienne).
+cols: mus_m mus_f mus_tot isr_m isr_f isr_tot
+Ville de Tunis | 5369 4816 10185 531 511 1042
+Tunis Banlieue | 3126 2554 5680 110 97 207
+Zaghouan | 1207 867 2074 0 0 0
+Cap Bon | 3802 2850 6652 33 19 52
+Medjez el Bab | 1323 1010 2333 4 2 6
+Bizerte | 3648 3059 6707 24 17 41
+Béjà | 1432 1154 2586 9 10 19
+Souk-El-Arba | 2112 1552 3664 3 2 5
+Tabarka | 832 660 1492 0 0 0
+Le Kef | 3188 2308 5496 10 6 16
+Téboursouk | 864 601 1465 1 1 2
+Maktar | 1485 906 2391 2 0 2
+Sousse | 5885 4408 10293 44 65 109
+Mahdia | 1609 1296 2905 6 2 8
+Kairouan | 3535 2608 6143 1 4 5
+Kasserine | 2380 1579 3959 3 6 9
+Sfax | 5809 4557 10366 61 57 118
+Gabès | 1874 1500 3374 59 47 106
+Gafsa | 3159 1971 5130 14 13 27
+Tozeur | 958 800 1758 0 1 1
+Djerba | 1316 1165 2481 74 78 152
+Territoires du Sud | 5149 3608 8757 67 46 113
+TOTAL | 60062 45829 105891 1056 984 2040

@@ -1,0 +1,29 @@
+# Etat civil 1952 — Marriages by Contrôle Civil (etat_civil_1952_bc6p06xv9m4.pdf, views 3-25)
+# img: all
+
+@vital_marriages_by_controle view=4-25 year=1952
+# Relevé par nationalité des mariages par contrôle civil (totaux époux et épouses par contrôle civil).
+cols: gr_fr gr_it gr_uk gr_aut gr_fma gr_mus gr_isr gr_apa br_fr br_it br_uk br_aut br_fma br_mus br_isr tot
+BEJA | 8 10 0 1 0 0 2 0 11 10 0 0 0 0 0 21
+BIZERTE | 204 35 0 4 0 1 3 0 187 54 0 3 0 0 3 247
+DJERBA | 6 0 2 0 1 0 0 0 8 0 0 0 0 1 0 9
+GABES | 9 0 0 0 0 1 1 0 10 1 0 0 0 0 0 11
+GAFSA | 15 5 0 1 0 0 0 0 17 4 0 0 0 0 0 21
+GROMBALIA | 16 12 0 1 0 0 2 0 12 19 0 0 0 0 0 31
+KAIROUAN | 7 0 0 1 0 1 1 0 7 0 0 1 0 0 2 10
+KASSERINE | 3 0 0 0 0 0 0 0 1 1 1 0 0 0 0 3
+LE KEF | 16 8 0 4 0 0 0 0 16 10 1 0 0 0 1 28
+MAHDIA | 3 0 0 0 0 0 1 0 4 0 0 0 0 0 0 4
+MAKTAR | 3 0 0 1 0 0 0 0 4 0 0 0 0 0 0 4
+MEDJEZ-EL-BAB | 10 2 0 0 0 0 0 0 8 3 1 0 0 0 0 12
+SFAX | 62 6 1 2 0 0 6 0 61 12 2 0 0 0 2 77
+SOUK-EL-ARBA | 13 0 0 1 0 2 0 0 13 3 0 0 0 0 0 16
+SOUSSE | 85 22 0 1 2 4 14 0 83 28 0 1 1 1 14 128
+TABARKA | 9 1 1 0 1 0 0 0 7 3 0 0 2 0 0 12
+TEBOURSOUK | 6 1 0 1 0 0 0 0 7 1 0 0 0 0 0 8
+TOZEUR | 1 0 0 0 0 2 0 0 3 0 0 0 0 0 0 3
+TUNIS BANLIEUE | 177 77 2 5 1 4 6 0 173 82 5 4 0 0 8 272
+TUNIS VILLE | 768 479 27 25 7 7 69 2 726 561 12 7 1 2 75 1384
+ZAGHOUAN | 11 3 0 0 0 0 0 0 12 2 0 0 0 0 0 14
+TERRITOIRES DU SUD | 4 0 0 0 0 0 0 0 3 0 0 0 0 0 1 4
+TOTAUX | 1436 661 32 49 12 22 105 2 1373 794 17 21 4 4 106 2319

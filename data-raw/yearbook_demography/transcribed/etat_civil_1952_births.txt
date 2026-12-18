@@ -1,0 +1,156 @@
+# Etat civil 1952 — Births by Commune & Contrôle Civil (etat_civil_1952_bc6p06xv9m4.pdf, views 81, 84-88)
+# img: all
+
+@vital_births_commune view=81 year=1952
+# Naissances par communes et nationalité (11 communes).
+cols: eur fma_et mus_tun isr_tun tot
+Tunis | 3369 915 9418 1186 14888
+Sousse | 297 29 1023 98 1447
+Hammam-Lif | 93 61 494 19 667
+Le Bardo | 67 18 308 0 393
+Mégrine | 29 1 83 0 113
+Carthage | 53 6 168 0 227
+La Marsa | 19 19 121 3 162
+L'Ariana | 32 14 217 93 356
+Saint-Germain | 32 1 58 0 91
+Fochville | 68 10 42 0 120
+Radès | 33 14 383 1 431
+
+@vital_births_eur_cc_birth view=84 year=1952 population=european basis=place_of_birth
+# Naissances d'après le sexe et la nationalité par contrôle civil de naissance (Population Européenne).
+cols: fr_pf_m fr_pf_f fr_pi_m fr_pi_f fr_pa_m fr_pa_f fr_tot_m fr_tot_f it_m it_f aut_m aut_f tot_m tot_f
+BEJA | 22 27 10 10 0 2 32 39 1 1 1 0 34 40
+BIZERTE | 305 281 54 54 9 12 368 347 7 6 3 1 378 354
+DJERBA | 5 3 0 0 3 2 8 5 0 0 1 0 9 5
+GABES | 38 26 1 4 3 1 42 31 0 0 0 0 42 31
+GAFSA | 43 59 2 10 1 0 46 69 0 0 0 0 46 69
+GROMBALIA | 23 25 20 21 1 1 44 47 3 3 0 0 47 50
+KAIROUAN | 15 7 1 1 0 1 16 9 0 0 0 1 16 10
+KASSERINE | 3 5 0 1 0 1 3 7 0 0 0 1 3 8
+LE KEF | 40 23 14 19 0 7 54 49 1 1 2 0 57 50
+MAHDIA | 2 9 4 3 0 0 6 12 1 1 0 0 7 13
+MAKTAR | 0 2 0 0 0 0 0 2 0 0 0 0 0 2
+MEDJEZ-EL-BAB | 9 7 2 4 0 2 11 13 0 0 0 0 11 13
+SFAX | 140 112 21 25 9 10 170 147 1 1 0 2 171 150
+SOUK-EL-ARBA | 34 30 9 6 1 0 44 36 2 0 0 1 46 37
+SOUSSE | 129 102 36 30 6 10 171 142 2 3 6 3 179 148
+TABARKA | 9 5 2 0 1 1 12 6 0 0 0 0 12 6
+TEBOURSOUK | 11 10 2 4 0 0 13 14 0 0 0 1 13 15
+TOZEUR | 0 0 0 0 1 0 1 0 0 0 0 0 1 0
+TUNIS-BANLIEUE | 209 203 141 134 16 18 366 355 10 8 2 0 378 363
+TUNIS-VILLE | 1022 952 532 522 120 122 1674 1596 29 31 12 12 1715 1639
+ZAGHOUAN | 4 11 15 3 1 0 20 14 0 1 0 0 20 15
+TERRITOIRES DU SUD | 10 2 0 1 1 0 11 3 0 0 0 0 11 3
+TOTAUX | 2073 1901 866 852 173 190 3112 2943 57 56 27 22 3196 3021
+
+@vital_births_fma_cc_birth view=85 year=1952 population=fma basis=place_of_birth
+# Naissance d'après le sexe, la nationalité, par contrôle civil de naissance (F.M.A.).
+cols: fma_m fma_f mar_m mar_f aut_m aut_f tot_m tot_f
+BEJA | 5 1 0 0 0 0 5 1
+BIZERTE | 78 74 6 2 5 2 89 78
+DJERBA | 1 1 0 0 0 0 1 1
+GABES | 2 6 0 0 0 0 2 6
+GAFSA | 245 214 10 10 77 45 332 269
+GROMBALIA | 8 11 0 1 1 0 9 12
+KAIROUAN | 8 13 0 1 0 0 8 14
+KASSERINE | 11 8 1 2 2 0 14 10
+LE KEF | 87 70 1 1 0 0 88 71
+MAHDIA | 4 6 0 0 0 0 4 6
+MAKTAR | 0 0 0 0 0 0 0 0
+MEDJEZ-EL-BAB | 11 12 0 0 0 0 11 12
+SFAX | 18 19 0 0 0 0 18 19
+SOUK-EL-ARBA | 21 24 0 0 0 0 21 24
+SOUSSE | 13 9 4 6 0 0 17 15
+TABARKA | 5 3 0 0 0 0 5 3
+TEBOURSOUK | 31 22 0 0 0 0 31 22
+TOZEUR | 29 30 0 0 0 0 29 30
+TUNIS-BANLIEUE | 98 93 3 5 13 12 114 110
+TUNIS-VILLE | 429 424 15 26 10 11 454 461
+ZAGHOUAN | 3 0 0 0 0 0 3 0
+TERRITOIRES DU SUD | 1 0 0 0 0 0 1 0
+TOTAUX | 1108 1040 40 54 108 70 1256 1164
+
+@vital_births_eur_cc_res view=86 year=1952 population=european basis=residence
+# Naissances d'après le sexe, la nationalité, par contrôle civil de résidence (Population Européenne).
+cols: fr_pf_m fr_pf_f fr_pi_m fr_pi_f fr_pa_m fr_pa_f fr_tot_m fr_tot_f it_m it_f aut_m aut_f tot_m tot_f
+HORS TUNISIE | 15 10 1 1 1 1 17 12 0 1 0 0 17 13
+BEJA | 12 19 7 8 0 1 19 28 1 1 0 0 20 29
+BIZERTE | 313 293 56 61 11 11 380 365 7 6 4 1 391 372
+DJERBA | 3 4 0 0 3 2 6 6 0 0 1 0 7 6
+GABES | 32 23 1 4 3 1 36 28 0 0 0 0 36 28
+GAFSA | 46 60 3 10 1 0 50 70 0 0 0 0 50 70
+GROMBALIA | 57 50 24 31 3 5 84 86 3 3 0 0 87 89
+KAIROUAN | 19 11 1 1 1 1 21 13 0 0 0 1 21 14
+KASSERINE | 6 8 1 2 0 1 7 11 0 0 0 1 7 12
+LE KEF | 52 34 15 22 0 7 67 63 1 1 2 1 70 65
+MAHDIA | 2 9 5 3 0 0 7 12 1 1 0 0 8 13
+MAKTAR | 2 4 0 0 0 0 2 4 0 0 0 0 2 4
+MEDJEZ-EL-BAB | 22 27 4 4 1 2 27 33 0 0 0 0 27 33
+SFAX | 135 106 22 25 9 9 166 140 1 0 0 2 167 142
+SOUK-EL-ARBA | 34 19 7 5 1 0 42 24 1 0 0 0 43 24
+SOUSSE | 116 101 37 31 5 10 158 142 2 3 6 3 166 148
+TABARKA | 14 12 5 0 1 1 20 13 1 0 0 0 21 13
+TEBOURSOUK | 20 17 4 4 0 0 24 21 0 0 0 1 24 22
+TOZEUR | 0 2 0 0 1 1 1 3 0 0 0 0 1 3
+TUNIS BANLIEUE | 405 372 205 196 28 32 638 600 13 12 3 1 654 613
+TUNIS VILLE | 725 694 450 438 102 105 1277 1237 26 27 10 11 1313 1275
+ZAGHOUAN | 18 18 18 5 1 0 37 23 0 1 1 0 38 24
+TERRITOIRES DU SUD | 25 8 0 1 1 0 26 9 0 0 0 0 26 9
+NON DECLARE | 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+TOTAUX | 2073 1901 866 852 173 190 3112 2943 57 56 27 22 3196 3021
+
+@vital_births_fma_cc_res view=87 year=1952 population=fma basis=residence
+# Naissances d'après le sexe, la nationalité, par contrôle civil de résidence (F.M.A.).
+cols: fma_m fma_f mar_m mar_f aut_m aut_f tot_m tot_f
+HORS TUNISIE | 2 1 0 0 0 0 2 1
+BEJA | 5 1 0 0 0 0 5 1
+BIZERTE | 78 74 6 2 5 2 89 78
+DJERBA | 1 0 0 0 0 0 1 0
+GABES | 2 6 0 0 0 0 2 6
+GAFSA | 245 214 10 10 77 45 332 269
+GROMBALIA | 9 12 0 1 1 0 10 13
+KAIROUAN | 8 14 0 1 0 0 8 15
+KASSERINE | 11 8 1 2 2 0 14 10
+LE KEF | 87 70 1 1 0 0 88 71
+MAHDIA | 4 6 0 0 0 0 4 6
+MAKTAR | 0 0 0 0 0 0 0 0
+MEDJEZ-EL-BAB | 10 10 0 0 0 0 10 10
+SFAX | 18 20 0 0 0 0 18 20
+SOUK-EL-ARBA | 20 24 0 0 0 0 20 24
+SOUSSE | 13 9 4 6 0 0 17 15
+TABARKA | 5 3 0 0 0 0 5 3
+TEBOURSOUK | 31 22 0 0 0 0 31 22
+TOZEUR | 29 30 0 0 0 0 29 30
+TUNIS-BANLIEUE | 104 104 3 5 13 12 120 121
+TUNIS-VILLE | 422 412 15 26 10 11 447 449
+ZAGHOUAN | 3 0 0 0 0 0 3 0
+TERRITOIRES DU SUD | 1 0 0 0 0 0 1 0
+NON DECLARE | 0 0 0 0 0 0 0 0
+TOTAUX | 1108 1040 40 54 108 70 1256 1164
+
+@vital_births_tunisian_caidats_cc view=88 year=1952 population=tunisian
+# Naissances enregistrées vers les officiers d'état-civil dans les caïdats, par contrôle civil (Population Tunisienne).
+cols: mus_m mus_f mus_tot isr_m isr_f isr_tot
+VILLE DE TUNIS | 4927 4491 9418 582 604 1186
+TUNIS BANLIEUE | 2753 2355 5108 146 119 265
+ZAGHOUAN | 849 600 1449 0 1 1
+CAP BON | 3484 2593 6077 35 36 71
+MEDJEZ EL BAB | 1079 841 1920 2 4 6
+BIZERTE | 3266 2681 5947 28 25 53
+BEJA | 1387 984 2371 11 14 25
+SOUK EL ARBA | 1943 1388 3331 8 1 9
+TABARKA | 794 630 1424 0 0 0
+LE KEF | 2526 1950 4476 8 8 16
+TEBOURSOUK | 658 543 1201 1 0 1
+MAKTAR | 1150 701 1851 2 0 2
+SOUSSE | 5241 3979 9220 83 43 126
+MAHDIA | 1659 1183 2842 3 0 3
+KAIROUAN | 3108 2296 5404 4 2 6
+KASSERINE | 1949 1301 3250 8 5 13
+SFAX | 5358 4311 9669 67 52 119
+GABES | 1809 1437 3246 75 55 130
+GAFSA | 2909 1930 4839 9 10 19
+TOZEUR | 943 874 1817 2 0 2
+DJERBA | 1258 962 2220 78 70 148
+TERRITOIRES DU SUD | 4438 3020 7458 77 54 131
+TOTAL | 53488 41050 94538 1229 1103 2332

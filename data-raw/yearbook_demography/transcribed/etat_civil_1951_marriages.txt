@@ -1,0 +1,27 @@
+# Etat civil 1951 — Marriages by Contrôle Civil (etat_civil_1951_bc6p06xv9jf.pdf, views 3-23)
+# img: all
+
+@vital_marriages_by_controle view=4-23 year=1951
+# Relevé par nationalité des mariages par contrôle civil (totaux époux et épouses par contrôle civil).
+cols: gr_fr gr_it gr_uk gr_aut gr_fma gr_mus gr_isr gr_apa br_fr br_it br_uk br_aut br_fma br_mus br_isr tot
+BEJA | 5 11 0 0 0 0 0 0 2 14 0 0 0 0 0 16
+BIZERTE | 199 39 1 3 0 1 3 1 182 50 1 4 0 0 10 247
+DJERBA | 5 0 1 1 0 0 0 0 7 0 0 0 0 0 0 7
+GABES | 10 1 0 0 0 0 1 0 12 0 0 0 0 0 0 12
+GAFSA | 20 5 0 0 0 0 0 0 17 6 0 0 1 0 1 25
+GROMBALIA | 24 16 0 2 0 0 3 0 25 18 0 0 0 1 1 45
+KAIROUAN | 4 1 1 0 0 0 0 0 4 0 0 0 0 0 2 6
+KASSERINE | 1 2 0 2 0 0 0 0 1 3 0 1 0 0 0 5
+LE KEF | 6 11 0 2 1 0 0 1 12 9 0 0 0 0 0 21
+MAHDIA | 2 1 0 0 2 1 0 0 1 2 0 1 1 1 0 6
+MEDJEZ-EL-BAB | 10 1 0 1 0 0 0 0 11 1 0 0 0 0 0 12
+SFAX | 61 13 2 1 0 1 5 0 57 15 1 2 1 0 7 83
+SOUK-EL-ARBA | 15 4 0 0 0 0 0 0 12 7 0 0 0 0 0 19
+SOUSSE | 80 22 2 4 1 4 11 0 82 30 2 1 3 0 6 124
+TABARKA | 17 0 0 2 0 0 0 1 18 2 0 0 0 0 0 20
+TEBOURSOUK | 7 3 0 0 0 0 0 0 6 4 0 0 0 0 0 10
+TUNIS-BANLIEUE | 178 66 1 7 2 6 11 0 162 88 3 2 0 0 16 271
+TUNIS-VILLE | 775 426 21 24 5 18 75 0 724 526 13 12 2 0 67 1344
+ZAGHOUAN | 10 1 0 1 0 0 0 0 10 2 0 0 0 0 0 12
+TERRITOIRES DU SUD | 3 1 0 0 0 0 0 0 4 0 0 0 0 0 0 4
+TOTAUX | 1428 623 29 50 12 31 109 3 1349 772 20 23 7 4 110 2285

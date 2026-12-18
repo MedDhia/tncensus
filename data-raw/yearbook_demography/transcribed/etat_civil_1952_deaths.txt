@@ -1,0 +1,112 @@
+# Etat civil 1952 — Deaths by Commune, Contrôle Civil, Caïdat & Age (etat_civil_1952_bc6p06xv9m4.pdf, views 33-34, 78-79)
+# img: all
+
+@vital_deaths_commune view=33 year=1952
+# Décès par commune et nationalité (11 communes).
+cols: eur fma_et mus_tun isr_tun tot
+TUNIS | 1205 527 4762 393 6887
+SOUSSE | 111 12 499 42 664
+HAMMAM-LIF | 30 23 192 6 251
+LE BARDO | 35 8 94 0 137
+MEGRINE | 14 0 21 1 36
+CARTHAGE | 31 1 48 1 81
+LA MARSA | 11 5 17 0 33
+L'ARIANA | 9 2 74 37 122
+SAINT-GERMAIN | 17 0 18 0 35
+FOCHVILLE | 20 1 11 0 32
+RADES | 29 6 156 0 191
+
+@vital_deaths_tunisian_caidats_cc view=78 year=1952 population=tunisian
+# Décès enregistrés vers les officiers d'état civil dans les caïdats et par contrôle civil (Population Tunisienne).
+cols: mus_m mus_f mus_tot isr_m isr_f isr_tot
+Ville de Tunis | 2620 2142 4762 196 197 393
+Tunis-Banlieue | 771 627 1398 41 38 79
+Zaghouan | 212 137 349 0 0 0
+Cap Bon | 1137 804 1941 13 13 26
+Medjez el Bab | 217 157 374 0 0 0
+Bizerte | 1070 880 1950 6 3 9
+Béjà | 385 261 646 4 2 6
+Souk-el-Arba | 297 185 482 0 1 1
+Tabarka | 133 84 217 0 0 0
+Le Kef | 423 298 721 0 0 0
+Téboursouk | 117 67 184 0 1 1
+Maktar | 180 135 315 0 1 1
+Sousse | 1482 1131 2613 23 22 45
+Mahdia | 455 306 761 1 1 2
+Kairouan | 950 852 1802 0 0 0
+Kasserine | 309 192 501 0 0 0
+Sfax | 1444 1154 2598 19 21 40
+Gabès | 460 318 778 8 8 16
+Gafsa | 550 463 1013 3 2 5
+Tozeur | 288 220 508 1 0 1
+Djerba | 354 302 656 25 23 48
+Territoires du Sud | 1222 890 2112 10 25 35
+Total | 15076 11605 26681 350 358 708
+
+@vital_deaths_muslim_caidat view=79 years=1951,1952 population=tunisian_muslim
+# Décès enregistrés à l'état civil en 1951 et 1952 (Population Tunisienne Musulmane), par contrôle civil et caïdat.
+# Note: Sousse-ville + Sousse caïdat share a bracketed 1951 death count (1588) and 1951 rate (128); placed on Sousse-ville (0 on Sousse caïdat).
+cols: pop1946_k deaths_1951 deaths_1952 rate_1951 rate_1952
+TUNIS : Tunis-ville | 189 4594 4762 243 253
+TUNIS : Tunis-Banlieue | 182 1569 1398 86 77
+ZAGHOUAN : Zaghouan | 56 422 349 75 62
+CAP-BON : Nabeul | 137 1443 1331 106 97
+CAP-BON : Soliman | 59 698 610 119 103
+MEDJEZ-EL-BAB : Medjez | 61 506 374 83 61
+BIZERTE : Bizerte | 119 1481 1505 124 127
+BIZERTE : Mateur | 85 546 445 64 52
+BEJA : Béjà | 98 746 646 76 66
+SOUK-EL-ARBA : Souk-El-Arba | 72 370 286 51 40
+SOUK-EL-ARBA : Souk-El-Khémis | 37 201 196 54 53
+TABARKA : Aïn-Draham | 46 320 217 70 47
+LE KEF : Le Kef | 92 541 405 59 44
+LE KEF : Tadjérouine | 58 495 316 85 54
+TEBOURSOUK : Téboursouk | 51 261 184 51 36
+MAKTAR : Ouled Ayar | 35 160 184 46 53
+MAKTAR : Ouled Ayoun | 40 280 131 70 33
+SOUSSE : Sousse-ville | 25 1588 544 128 218
+SOUSSE : Sousse caïdat | 99 0 1033 0 104
+SOUSSE : Monastir | 61 649 465 107 76
+SOUSSE : Djemmal | 33 329 328 100 100
+SOUSSE : Souassi | 32 281 243 88 76
+MAHDIA : Mahdia | 77 812 761 106 99
+KAIROUAN : Kairouan | 112 1650 1387 147 124
+KAIROUAN : Zlass | 67 639 415 96 62
+KASSERINE : Sbeïtla | 83 390 280 47 34
+KASSERINE : Thala | 34 346 221 102 65
+SFAX : Sfax | 174 1902 2076 109 120
+SFAX : Djebeniana | 53 268 257 51 49
+SFAX : Skira | 40 334 265 83 66
+GABES : Gabès | 86 850 778 99 91
+GAFSA : Gafsa | 66 822 832 124 126
+GAFSA : Hammama | 74 196 181 26 25
+TOZEUR : Tozeur | 41 627 508 155 124
+DJERBA : Djerba | 54 714 656 132 122
+TERRITOIRES DU SUD : Ouerghemma | 96 1089 744 113 78
+TERRITOIRES DU SUD : Nefzaoua | 40 538 541 134 135
+TERRITOIRES DU SUD : Matmata | 22 389 303 177 138
+TERRITOIRES DU SUD : Tatahouine | 48 850 524 177 110
+TOTAUX | 2833 29896 26681 106 95
+
+@vital_deaths_eur_age view=34 year=1952 population=european
+# Décès d'après le sexe, l'âge et la nationalité (Tunisie entière, Population Européenne).
+cols: fr_m fr_f fr_tot it_m it_f it_tot aut_m aut_f aut_tot ens_m ens_f ens_tot
+0 à 1 an | 171 132 303 16 17 33 6 2 8 193 151 344
+1 à 4 ans | 49 26 75 4 5 9 1 1 2 54 32 86
+5 à 9 ans | 12 6 18 1 0 1 0 0 0 13 6 19
+10 à 14 ans | 9 1 10 1 0 1 1 0 1 10 1 11
+15 à 19 ans | 12 2 14 4 1 5 1 0 1 17 3 20
+20 à 24 ans | 46 0 46 3 7 10 5 0 5 54 7 61
+25 à 29 ans | 16 14 30 5 7 12 5 0 5 26 21 47
+30 à 34 ans | 23 11 34 4 5 9 4 0 4 31 16 47
+35 à 39 ans | 17 14 31 4 5 9 2 0 2 23 19 42
+40 à 44 ans | 41 10 51 9 10 19 6 2 8 56 22 78
+45 à 49 ans | 37 19 56 19 14 33 2 2 4 58 35 93
+50 à 54 ans | 42 27 69 21 22 43 1 1 2 64 50 114
+55 à 59 ans | 51 40 91 23 17 40 4 5 9 78 62 140
+60 à 64 ans | 51 45 96 29 24 53 7 4 11 87 73 160
+65 à 69 ans | 75 42 117 27 25 52 5 6 11 107 73 180
+70 à 79 ans | 128 107 235 129 114 243 13 15 28 270 236 506
+80 et plus | 53 82 135 79 105 184 9 14 23 141 201 342
+non déclarés | 0 1 1 1 2 3 0 0 0 1 3 4
+TOTAUX | 833 579 1412 379 380 759 71 52 123 1283 1011 2294

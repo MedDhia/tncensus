@@ -1,0 +1,66 @@
+# Etat civil 1951 — Deaths by Commune, Contrôle Civil & Age (etat_civil_1951_bc6p06xv9jf.pdf, views 30-31, 76)
+# img: all
+
+@vital_deaths_commune view=30 year=1951
+# Décès par commune et nationalité (10 communes).
+cols: eur fma_et mus_tun isr_tun tot
+TUNIS | 1267 531 4594 376 6758
+SOUSSE | 92 18 560 49 719
+HAMMAM-LIF | 30 22 190 4 246
+LE BARDO | 30 4 128 1 163
+MEGRINE | 27 0 10 0 37
+CARTHAGE | 21 1 80 1 103
+LA MARSA | 8 10 58 1 77
+L'ARIANA | 8 4 85 31 128
+SAINT GERMAIN | 18 0 19 0 37
+FOCHVILLE | 20 2 20 0 42
+
+@vital_deaths_tunisian_caidats_cc view=76 year=1951 population=tunisian
+# Décès enregistrés vers les officiers d'état civil dans les caïdats, par contrôle civil (Population Tunisienne).
+cols: mus_m mus_f mus_tot isr_m isr_f isr_tot
+VILLE DE TUNIS | 2502 2092 4594 197 179 376
+TUNIS BANLIEUE | 866 703 1569 43 34 77
+ZAGHOUAN | 255 167 422 0 0 0
+CAP BON | 1190 951 2141 9 7 16
+MEDJEZ-EL-BAB | 318 188 506 0 0 0
+BIZERTE | 1159 868 2027 5 6 11
+BEJA | 408 338 746 5 2 7
+SOUK-EL-ARBA | 347 224 571 1 1 2
+TABARKA | 197 123 320 1 0 1
+LE KEF | 607 429 1036 2 0 2
+TEBOURSOUK | 143 118 261 0 0 0
+MAKTAR | 252 188 440 0 0 0
+SOUSSE | 1642 1205 2847 29 30 59
+MAHDIA | 472 340 812 1 0 1
+KAIROUAN | 1208 1081 2289 1 0 1
+KASSERINE | 427 309 736 0 0 0
+SFAX | 1406 1098 2503 24 15 39
+GABES | 515 335 850 16 8 24
+GAFSA | 584 434 1018 5 3 8
+TOZEUR | 333 294 627 0 1 1
+DJERBA | 390 324 714 22 23 45
+TERRITOIRES DU SUD | 1560 1306 2866 16 27 43
+TOTAUX | 16781 13115 29896 377 336 713
+
+@vital_deaths_eur_age view=31 year=1951 population=european
+# Décès d'après le sexe, l'âge et la nationalité (Tunisie entière, Population Européenne).
+cols: fr_m fr_f fr_tot it_m it_f it_tot aut_m aut_f aut_tot ens_m ens_f ens_tot
+0 à 1 an | 160 119 279 14 18 32 5 7 12 179 144 323
+1 à 4 ans | 40 43 83 4 1 5 3 1 4 47 45 92
+5 à 9 ans | 8 7 15 1 0 1 1 1 2 10 8 18
+10 à 14 ans | 6 4 10 2 4 6 0 1 1 8 9 17
+15 à 19 ans | 7 9 16 7 0 7 0 1 1 14 10 24
+20 à 24 ans | 29 5 34 13 5 18 0 0 0 42 10 52
+25 à 29 ans | 18 4 22 7 3 10 0 1 1 25 8 33
+30 à 34 ans | 12 13 25 5 10 15 0 0 0 17 23 40
+35 à 39 ans | 20 11 31 8 6 14 3 0 3 31 17 48
+40 à 44 ans | 25 17 42 15 14 29 0 0 0 40 31 71
+45 à 49 ans | 32 24 56 15 16 31 8 4 12 55 44 99
+50 à 54 ans | 42 30 72 25 13 38 8 2 10 75 45 120
+55 à 59 ans | 57 32 89 32 16 48 10 5 15 99 53 152
+60 à 64 ans | 59 45 104 34 28 62 4 6 10 97 79 176
+65 à 69 ans | 68 47 115 42 42 64 8 5 13 118 94 212
+70 à 79 ans | 121 85 206 115 117 132 15 19 34 251 221 472
+80 ans et plus | 52 84 136 96 113 209 8 19 27 156 216 372
+non déclarés | 2 0 2 1 0 1 0 0 0 3 0 3
+TOTAUX | 758 579 1337 436 406 842 73 72 144 1267 1057 2324
