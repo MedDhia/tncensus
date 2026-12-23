@@ -1,0 +1,142 @@
+# Wages in Tunisia: sectoral wage grids and minimum wages
+
+This folder builds the wage tables behind `wage_tables()`, `load_wages()` and
+`wage_grid()`. They are stored in `inst/extdata/wages/`.
+
+## What is in it
+
+Wages in the Tunisian private sector are set at three levels:
+
+1. **The statutory minimum wages** set by decree: the SMIG (non-agricultural sectors,
+   48-hour and 40-hour weekly regimes, monthly or hourly) and the SMAG (agriculture, daily).
+2. **Sectoral collective agreements** (*conventions collectives sectorielles*), about
+   fifty of them, negotiated between UTICA and UGTT and approved by an arrêté of the
+   Minister of Social Affairs. Each annexes **wage grids**: a minimum base wage for every
+   professional category (rows) and seniority echelon (columns), hourly for workers and
+   monthly for employees, supervisors and managers. The grids are revised by numbered
+   amendments (*avenants*), usually every three years, each printing one grid per year
+   for the next three years.
+3. **General increases** decreed for sectors covered by an agreement (decree 2026-68:
+   +5 % a year on every grid in 2026, 2027 and 2028) and for those that are not
+   (decree 2026-69: fixed amounts by staff group).
+
+The public sector is paid on separate scales; the civil-service base-salary grid of
+decree 97-1832 is included as the sector `civil_service`.
+
+## Sources
+
+- The sector pages of [paie-tunisie.com](https://paie-tunisie.com/248/fr/conventions-collectives-sectorielles)
+  (a payroll-software publisher). Each page summarises one agreement (allowances,
+  history of the avenants) and links a PDF: the pages of the *Journal officiel de la
+  République tunisienne* (JORT) that publish the sector's latest avenant with its
+  grids. `sources.csv` records every page and PDF with its size, page count and SHA-256.
+- The wage grids are read from those JORT PDFs, which are the primary legal source.
+  The site's own summaries (allowances, avenant history) are a secondary source and are
+  kept in separate tables marked `source = "paie-tunisie.com"`.
+- The minimum wages and general increases come from the text layer of JORT n° 44 of
+  30 April 2026 (French edition), decrees 2026-66 to 2026-69. The 2024-2025 SMIG and
+  SMAG values are from the site's SMIG page.
+
+The grids are those of the **latest avenant linked by each sector page**. Their
+dates differ by sector, from 2016-2019 for some sectors to 2024-2026 for others; the
+`sectors` table gives each sector's first and last effective date. For a date after
+a sector's last grid, decree 2026-68 applies +5 % a year from 1 January 2026 (see
+`minimum_wages`, `measure == "sectoral_grid_increase_pct"`); the package does not
+store projected grids.
+
+## Pipeline
+
+```bash
+python3 -I data-raw/wages/fetch.py                   # download pages and PDFs into cache/ (git-ignored); write sources.csv
+python3 -I data-raw/wages/extract_wages.py check     # parse and check every transcribed grid
+python3 -I data-raw/wages/build.py                   # run the three extractors and write inst/extdata/wages/*.parquet
+```
+
+| File | Role |
+|---|---|
+| `fetch.py` | Downloads the sector pages and their PDFs; writes `sources.csv` |
+| `render.py` | Renders, rotates and crops a PDF page for reading |
+| `TRANSCRIBING.md` | How a sector's grids are typed, the rules and the report |
+| `transcribed/<sector>.txt` | The transcriptions, one file per sector, with comments on every doubt |
+| `extract_wages.py` | Parser and checks (C1-C4); writes `csv/wage_grids.csv` (16 MB, git-ignored: rebuilt from the transcriptions), `csv/jort_agreements.csv` and `csv/wage_grids_checks.txt` |
+| `extract_minimum_wages.py` | SMIG, SMAG and the 2026 decrees, parsed from the JORT text; `csv/minimum_wages.csv` |
+| `extract_site_tables.py` | Avenant history and allowances from the sector pages; `csv/agreement_history.csv`, `csv/allowances.csv` |
+| `build.py` | Writes the five Parquet files |
+
+## How the grids are checked
+
+Every cell is typed from the scan (or, for a few digital PDFs, the text layer, compared
+with the image). The grids of successive years in one avenant are printed independently
+but are derived from one another by a common percentage, so they check each other:
+
+- **C1** every row has one value per printed echelon;
+- **C2** within a row, the wage does not fall from one echelon to the next;
+- **C3** each cell of a year's grid equals the matching cell of the previous year's grid
+  times one common factor (or plus a common amount for the row), to the millime. A single
+  misread digit in either grid shows up as a failure in both comparisons;
+- **C4** (warning only) a category is not paid less than the one printed above it.
+
+Failures were re-read on the scans and corrected. A printed value that still fails is
+kept as printed, marked `*` in the transcription and flagged `misprint_confirmed`, with
+the evidence in a comment. `csv/wage_grids_checks.txt` lists what remains.
+
+## Verification
+
+Every cell flagged `misprint_confirmed` or `illegible` was re-read **blind** by a second
+reader, who was given only its location (PDF, page, table, row, echelon), not the value.
+The outcomes:
+
+- Where both readings agree on a printed misprint, the flag stands.
+- Where the second reading differed from the first, the scan was examined again. Two
+  "misprints" turned out to be misreadings and were corrected.
+- Where neither reader could settle a digit (a half-erased or blurred glyph) and only one
+  of the candidate digits is consistent with the same cell in the other years' grids, the
+  cell holds that value, is marked `~` in the transcription and is flagged
+  `resolved_by_check`. These cells are excluded from check C3, since they cannot confirm
+  it, and can be dropped by anyone who wants only values read unaided.
+- Where a reading was not legible and no other year can confirm it, the cell stays `NA`
+  (`illegible`), with the second reader's best guess in a comment.
+
+## Output tables
+
+`load_wages("wage_grids")` has one row per printed cell:
+
+| Column | Meaning |
+|---|---|
+| `sector`, `page_id` | Sector code and paie-tunisie page id (join to `sectors`) |
+| `instrument`, `avenant`, `signed`, `approved`, `jort_no`, `jort_date`, `lang` | The legal instrument the grid belongs to |
+| `table_no`, `table_title` | Printed table number (with an `h`/`m` suffix where one printed table mixing hourly and monthly rows was split in two) and heading |
+| `effective_date` | Date the grid applies from (NA for the cafés-restaurants grids, which print no year) |
+| `pay_basis`, `unit` | `hourly` (TND/hour), `monthly` (TND/month) or `daily` (TND/day) |
+| `regime_hours` | 48 or 40 where the table states the weekly regime |
+| `staff_group` | Where a table is printed for one group: `execution`, `maitrise`, `cadres`, or a sector-specific code (staff body, product line, enterprise size) |
+| `category`, `subcategory`, `row_order` | Row as printed (e.g. `III`, `2`) and its position |
+| `echelon`, `seniority_printed`, `seniority_years` | Column: echelon as printed, and the cumulative seniority (الأقدمية) printed under it (a number or a range) |
+| `years_in_echelon_printed` | Years to spend in the echelon (مدة البقاء بالدرجة), where the table prints it |
+| `value` | Base wage in Tunisian dinars (3 decimals) |
+| `flag` | `not_printed`, `illegible`, `misprint_confirmed` or `resolved_by_check` (see Verification) |
+| `read_from` | `image` or `text_layer` |
+| `pdf_file`, `pdf_page`, `jort_page` | Where the cell is printed |
+
+Wages in the grids generally include the *indemnité complémentaire provisoire*
+(decrees 81-437 and 82-501), as the tables' footnotes say; allowances (transport,
+attendance, bonuses) are paid on top and are not included.
+
+## Caveats
+
+- One avenant per sector: the grids give the latest negotiated minima, not a history.
+  The site's avenant lists (`agreements`, source `paie-tunisie.com`) go back to the
+  1970s but mostly stop in 2009-2011, and the older JORT files it links are gone.
+- Grid minima are floors by category and seniority, not actual earnings.
+- Category labels are typed as printed (Roman or Arabic numerals, Arabic job titles), so
+  they are comparable within a sector, not across sectors.
+- Where a table does not say whether it is hourly or monthly, the basis was inferred
+  from the amounts; the sector file's header comment says so.
+- Some PDFs are not the expected document: the private-clinics and dialysis-clinics pages
+  link health-insurance (CNAM) conventions and the agriculture page links the 2015
+  framework agreement, none with a grid; the cafés-restaurants page links an undated
+  French compilation; the lawyers' clerks grid is the 2014 convention itself.
+- The pages for the *Convention collective cadre*, the *grandes surfaces*,
+  *distributeurs de médicaments* and the bank-wage increase link no PDF with a grid.
+- The allowance amounts are parsed from the site's free text, which has typos; use
+  the `text` column to check any amount you rely on.

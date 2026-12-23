@@ -1,0 +1,61 @@
+skip_if_not_installed("arrow")
+
+test_that("wage_tables lists the five shipped tables", {
+  wt <- wage_tables()
+  expect_equal(wt$table, c("sectors", "wage_grids", "minimum_wages", "agreements", "allowances"))
+  expect_true(all(wt$n_rows > 0L))
+  files <- sub("\\.parquet$", "", list.files(system.file("extdata", "wages", package = "tncensus"),
+                                              pattern = "\\.parquet$"))
+  expect_setequal(files, wt$table)
+})
+
+test_that("wage_grids cells are well formed and traceable to their scan", {
+  g <- load_wages("wage_grids")
+  expect_true(all(c("sector", "effective_date", "pay_basis", "category", "echelon", "value",
+                    "flag", "pdf_file", "pdf_page") %in% names(g)))
+  expect_true(all(g$pay_basis %in% c("hourly", "monthly", "daily")))
+  expect_true(all(is.na(g$flag) | g$flag %in% c("not_printed", "illegible", "misprint_confirmed", "resolved_by_check")))
+  expect_true(all(is.na(g$value) == g$flag %in% c("not_printed", "illegible")))
+  expect_true(all(g$value > 0, na.rm = TRUE))
+  expect_true(all(is.na(g$effective_date) | grepl("^\\d{4}-\\d{2}-\\d{2}$", g$effective_date)))
+  expect_false(anyNA(g$pdf_page))
+  expect_true(all(g$read_from %in% c("image", "text_layer")))
+  s <- load_wages("sectors")
+  expect_true(all(g$sector %in% s$sector))
+  expect_equal(sum(s$n_cells, na.rm = TRUE), nrow(g))
+})
+
+test_that("textile grids match the printed JORT values", {
+  tex <- load_wages("wage_grids", sector = "textile")
+  v <- function(date, basis, cat, ech) {
+    tex$value[tex$effective_date == date & tex$pay_basis == basis &
+                paste(tex$category, ifelse(is.na(tex$subcategory), "", tex$subcategory), sep = ";") == cat & tex$echelon == ech]
+  }
+  expect_equal(v("2024-01-01", "hourly", "I;", "0"), 2.850)
+  expect_equal(v("2025-01-01", "hourly", "IV;2", "20"), 4.633)
+  expect_equal(v("2026-01-01", "hourly", "III;3", "12"), 4.363)
+  w <- wage_grid("textile", effective_date = "2025-06-30", pay_basis = "hourly")
+  expect_equal(attr(w, "effective_date"), "2025-01-01")
+  expect_equal(nrow(w), 7L)
+  expect_equal(w$e0[1], 3.035)
+})
+
+test_that("minimum wages reproduce decree 2026-67 and 2026-66", {
+  mw <- load_wages("minimum_wages")
+  smig <- function(date, regime, basis) {
+    mw$value[mw$measure == "smig" & mw$effective_date == date & mw$regime_hours == regime &
+               mw$pay_basis == basis]
+  }
+  expect_equal(smig("2026-01-01", "48", "monthly"), 554.736)
+  expect_equal(smig("2028-01-01", "40", "hourly"), 2.986)
+  for (d in c("2026-01-01", "2027-01-01", "2028-01-01")) {
+    expect_equal(smig(d, "48", "monthly") / smig(d, "48", "hourly"), 208, tolerance = 1e-3)
+  }
+  expect_equal(mw$value[mw$measure == "smag" & mw$effective_date == "2027-01-01"], 22.400)
+})
+
+test_that("loaders reject bad arguments", {
+  expect_error(load_wages("nope"), "must be one of")
+  expect_error(load_wages("wage_grids", sector = "no_such_sector"), "Unknown sector")
+  expect_error(wage_grid("textile", effective_date = "1990-01-01", pay_basis = "hourly"), "No grid in force")
+})

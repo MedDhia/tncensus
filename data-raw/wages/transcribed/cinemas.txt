@@ -1,0 +1,30 @@
+# Coordinator: the rows below printed as مدة البقاء بالدرجة (years to spend in each echelon) are on stay: lines.
+# Salles de projection cinématographique (Salle de projection cinématographique) — paie-tunisie page 50
+# Source: arrêté du ministre des affaires sociales du 21 mars 2012 portant approbation de l'avenant n° 10
+# à la convention collective sectorielle des salles de projection cinématographique (لقاعات العرض السينمائي),
+# avenant signed 21 février 2012 (art. 1 of the arrêté; the avenant text itself ends "تونس في 21 مارس 2012");
+# JORT n° 23 du 23 mars 2012, pp. 810-812 (Arabic edition, digital text layer).
+# One wage table, from 1 May 2011 (art. 2 of the avenant). The table does not state the pay basis; the
+# amounts (301-453 D) are monthly wages, so basis=monthly. The seniority row prints "2" under every echelon
+# (years per echelon step). Numbers copied from the text layer and compared cell by cell with the page image.
+@agreement sector=cinemas page_id=50 pdf=50__salle-de-projection-cenim-48.pdf avenant=10 signed=2012-02-21 approved=2012-03-21 jort_no=23 jort_date=2012-03-23 lang=ar
+
+@grid table=1 pdf_page=3 jort_page=812 basis=monthly effective=2011-05-01
+title: جدول الأجور — يقع العمل به بداية من 1 ماي 2011
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982.
+text: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12 13
+stay: 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2
+I;شغال | 301.587 303.522 305.457 307.392 309.327 311.262 313.197 315.132 317.067 319.002 320.937 322.872 324.807
+I;حارس | 302.289 304.491 306.693 308.895 311.097 313.299 315.501 317.703 319.905 322.107 324.309 326.511 328.713
+I;عاملة | 302.990 305.192 307.395 309.597 311.799 314.001 316.203 318.405 320.607 322.808 325.010 327.213 329.415
+II;منظف | 319.000 321.270 323.540 325.810 328.080 330.350 332.620 334.890 337.160 339.430 341.700 343.970 346.240
+II;منظف رئيس | 322.972 325.243 327.514 329.785 332.056 334.327 336.598 338.869 341.140 343.411 345.682 347.953 350.224
+II;عون استقبال | 325.872 328.150 330.428 332.706 334.984 337.262 339.540 341.818 344.096 346.374 348.652 350.930 353.208
+II;مراقب | 329.844 332.122 334.400 336.678 338.956 341.234 343.512 345.790 348.068 350.346 352.624 354.902 357.180
+III;مراقب رئيس | 338.648 341.226 343.804 346.382 348.960 351.538 354.116 356.694 359.272 361.850 364.428 367.006 369.584
+III;قابض | 341.745 344.493 347.241 349.989 352.737 355.485 358.233 360.981 363.729 366.477 369.225 371.973 374.721
+III;مساعد عون بث أو عرض | 344.677 347.537 350.397 353.257 356.117 358.977 361.837 364.697 367.557 370.417 373.277 376.137 378.997
+III;عون بث أو عرض | 363.903 367.757 371.611 375.465 379.319 383.173 387.027 390.881 394.735 398.589 402.443 406.297 410.151
+III;رئيس مركز | 383.129 386.983 390.837 394.691 398.545 402.399 406.253 410.107 413.961 417.815 421.669 425.523 429.377
+III;مدير | 391.210 396.349 401.488 406.627 411.766 416.905 422.044 427.183 432.322 437.461 442.600 447.739 452.878

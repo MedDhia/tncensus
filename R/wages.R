@@ -1,0 +1,189 @@
+# Loaders for the Tunisian wage tables stored in inst/extdata/wages/:
+# the wage grids of the sectoral collective agreements (conventions collectives
+# sectorielles), statutory minimum wages, and companion tables.
+
+.wages_dir <- function() {
+  d <- system.file("extdata", "wages", package = "tncensus")
+  if (!nzchar(d) || !dir.exists(d)) {
+    stop("Wage Parquet directory not found in package installation.", call. = FALSE)
+  }
+  d
+}
+
+.wage_table_names <- c("sectors", "wage_grids", "minimum_wages", "agreements", "allowances")
+
+#' List the Wage Tables (Sectoral Collective Agreements and Minimum Wages)
+#'
+#' Describes the five wage tables shipped with the package. The core table,
+#' \code{wage_grids}, holds the base wage grids (salaire de base by category and
+#' echelon) annexed to the sectoral collective agreements of the private sector,
+#' transcribed cell by cell from the scans of the \emph{Journal officiel de la
+#' République tunisienne} (JORT) that approve each sector's latest amendment
+#' (avenant), plus the civil-service grid of decree 97-1832. Each cell keeps the
+#' PDF, the PDF page and the JORT page it was read from.
+#'
+#' @return A \code{data.frame} with columns \code{table}, \code{n_rows},
+#'   \code{source} and \code{description}.
+#'
+#' @seealso \code{\link{load_wages}}, \code{\link{wage_grid}}
+#' @export
+#' @examples
+#' if (requireNamespace("arrow", quietly = TRUE)) {
+#'   wage_tables()
+#' }
+wage_tables <- function() {
+  if (!requireNamespace("arrow", quietly = TRUE)) {
+    stop("Package 'arrow' is required to read the wage Parquet files.", call. = FALSE)
+  }
+  desc <- c(
+    sectors = "One row per sector page: sector code, French title, source PDF (URL, SHA-256) and transcription coverage.",
+    wage_grids = "Base wage by sector, table, effective date, pay basis, category and echelon, one row per printed cell.",
+    minimum_wages = "SMIG (48 h and 40 h, monthly and hourly), SMAG and technicity bonus, and the 2026-2028 general increases.",
+    agreements = "Legal instruments: avenants read from the JORT PDFs, and the sector pages' convention/avenant history lists.",
+    allowances = "Allowance texts (transport, attendance, bonuses...) from the sector pages; amount and start date parsed where unambiguous."
+  )
+  src <- c(
+    sectors = "paie-tunisie.com", wage_grids = "JORT scans",
+    minimum_wages = "JORT n. 44 of 30 April 2026 (2024-2025: paie-tunisie.com)",
+    agreements = "JORT; paie-tunisie.com", allowances = "paie-tunisie.com"
+  )
+  n <- vapply(.wage_table_names, function(t) {
+    nrow(arrow::read_parquet(file.path(.wages_dir(), paste0(t, ".parquet")), as_data_frame = FALSE))
+  }, integer(1))
+  data.frame(table = .wage_table_names, n_rows = unname(n), source = unname(src[.wage_table_names]),
+             description = unname(desc[.wage_table_names]), stringsAsFactors = FALSE)
+}
+
+#' Load a Wage Table
+#'
+#' Reads one of the wage tables listed by \code{\link{wage_tables}}.
+#'
+#' The \code{wage_grids} table has one row per printed cell, with columns
+#' \code{sector} (English code), \code{page_id}, \code{instrument},
+#' \code{avenant}, \code{signed}, \code{approved}, \code{jort_no},
+#' \code{jort_date}, \code{lang}, \code{table_no} (as printed, with a suffix
+#' where one printed table was split by pay basis), \code{effective_date}
+#' (\code{NA} where no year is printed),
+#' \code{pay_basis} (\code{"hourly"}, \code{"monthly"} or \code{"daily"}),
+#' \code{regime_hours} (48 or 40 where the table says so), \code{staff_group}
+#' (the staff group, staff body or enterprise size a table is printed for),
+#' \code{category} and \code{subcategory} (as printed), \code{row_order},
+#' \code{echelon} (as printed; some tables head their columns with seniority
+#' ranges or a single rate), \code{seniority_printed} and \code{seniority_years} (cumulative seniority
+#' printed under the echelon), \code{years_in_echelon_printed} (years to spend
+#' in the echelon, where printed),
+#' \code{value} (Tunisian dinars), \code{unit}, \code{flag}
+#' (\code{"not_printed"}, \code{"illegible"}, \code{"misprint_confirmed"}:
+#' printed value that breaks the grid's pattern, kept as printed; or
+#' \code{"resolved_by_check"}: a digit the scan cannot settle, set to the only
+#' value consistent with the other years' grids),
+#' \code{read_from} (\code{"image"} or \code{"text_layer"}), \code{pdf_file},
+#' \code{pdf_page}, \code{jort_page} and \code{table_title}.
+#'
+#' @param table One of \code{"sectors"}, \code{"wage_grids"},
+#'   \code{"minimum_wages"}, \code{"agreements"}, \code{"allowances"}.
+#' @param sector Optional character vector of sector codes (see
+#'   \code{load_wages("sectors")}) to keep.
+#'
+#' @return A \code{data.frame}.
+#' @seealso \code{\link{wage_tables}}, \code{\link{wage_grid}}
+#' @export
+#' @examples
+#' if (requireNamespace("arrow", quietly = TRUE)) {
+#'   smig <- load_wages("minimum_wages")
+#'   subset(smig, measure == "smig" & pay_basis == "monthly")
+#'   tex <- load_wages("wage_grids", sector = "textile")
+#'   head(tex)
+#' }
+load_wages <- function(table, sector = NULL) {
+  if (!requireNamespace("arrow", quietly = TRUE)) {
+    stop("Package 'arrow' is required to read the wage Parquet files.", call. = FALSE)
+  }
+  if (!is.character(table) || length(table) != 1L || !(table %in% .wage_table_names)) {
+    stop(sprintf("'table' must be one of: %s", paste(.wage_table_names, collapse = ", ")), call. = FALSE)
+  }
+  df <- as.data.frame(arrow::read_parquet(file.path(.wages_dir(), paste0(table, ".parquet"))),
+                      stringsAsFactors = FALSE)
+  if (!is.null(sector)) {
+    if (!"sector" %in% names(df)) {
+      stop(sprintf("Table '%s' has no 'sector' column.", table), call. = FALSE)
+    }
+    unknown <- setdiff(sector, df$sector)
+    if (length(unknown) > 0L) {
+      stop(sprintf("Unknown sector code(s): %s", paste(unknown, collapse = ", ")), call. = FALSE)
+    }
+    df <- df[df$sector %in% sector, , drop = FALSE]
+  }
+  rownames(df) <- NULL
+  df
+}
+
+#' Wage Grid of a Sector in Wide Form
+#'
+#' Returns one printed wage grid as a category-by-echelon matrix-like data
+#' frame, as it appears in the official gazette.
+#'
+#' @param sector A sector code (see \code{load_wages("sectors")}).
+#' @param effective_date Optional date (or \code{"YYYY-MM-DD"} string): the grid
+#'   in force on that date, i.e. the latest grid with an effective date on or
+#'   before it. Defaults to the latest grid (or the undated grids, for a
+#'   sector whose grids print no year).
+#' @param pay_basis \code{"monthly"}, \code{"hourly"} or \code{"daily"}.
+#'   Defaults to the first basis available for the sector, in that order.
+#' @param table_no Optional printed table number, to pick one grid when several
+#'   share a date and basis (e.g. one per staff group).
+#'
+#' @return A \code{data.frame} with columns \code{category},
+#'   \code{subcategory} and one column per echelon (\code{e0}, \code{e1}, ...),
+#'   with attributes \code{effective_date}, \code{pay_basis},
+#'   \code{table_no} and \code{source}.
+#' @seealso \code{\link{load_wages}}
+#' @export
+#' @examples
+#' if (requireNamespace("arrow", quietly = TRUE)) {
+#'   wage_grid("textile", effective_date = "2025-06-30", pay_basis = "hourly")
+#' }
+wage_grid <- function(sector, effective_date = NULL, pay_basis = NULL, table_no = NULL) {
+  g <- load_wages("wage_grids", sector = sector)
+  if (is.null(pay_basis)) {
+    pay_basis <- intersect(c("monthly", "hourly", "daily"), g$pay_basis)[1]
+  }
+  g <- g[g$pay_basis == pay_basis, , drop = FALSE]
+  if (nrow(g) == 0L) {
+    stop(sprintf("No %s grid for sector '%s'.", pay_basis, sector), call. = FALSE)
+  }
+  if (!is.null(effective_date)) {
+    on <- as.Date(effective_date)
+    dates <- sort(unique(as.Date(g$effective_date[!is.na(g$effective_date)])))
+    dates <- dates[dates <= on]
+    if (length(dates) == 0L) {
+      stop(sprintf("No grid in force on %s for sector '%s'.", format(on), sector), call. = FALSE)
+    }
+    g <- g[!is.na(g$effective_date) & as.Date(g$effective_date) == max(dates), , drop = FALSE]
+  } else if (any(!is.na(g$effective_date))) {
+    g <- g[!is.na(g$effective_date) & g$effective_date == max(g$effective_date, na.rm = TRUE), , drop = FALSE]
+  }
+  if (!is.null(table_no)) {
+    g <- g[g$table_no %in% table_no, , drop = FALSE]
+  }
+  tabs <- unique(g$table_no)
+  if (length(tabs) > 1L) {
+    stop(sprintf("Several tables match (%s); choose one with 'table_no'.", paste(tabs, collapse = ", ")),
+         call. = FALSE)
+  }
+  g <- g[order(g$row_order), , drop = FALSE]
+  ech <- unique(g$echelon)
+  rows <- unique(g[, c("row_order", "category", "subcategory")])
+  out <- rows[, c("category", "subcategory")]
+  for (e in ech) {
+    sub <- g[g$echelon == e, , drop = FALSE]
+    out[[paste0("e", e)]] <- sub$value[match(rows$row_order, sub$row_order)]
+  }
+  rownames(out) <- NULL
+  attr(out, "effective_date") <- g$effective_date[1]
+  attr(out, "pay_basis") <- pay_basis
+  attr(out, "table_no") <- tabs
+  attr(out, "source") <- sprintf("%s, page %s (JORT n. %s, %s, p. %s)", g$pdf_file[1], g$pdf_page[1],
+                                 g$jort_no[1], g$jort_date[1], g$jort_page[1])
+  out
+}

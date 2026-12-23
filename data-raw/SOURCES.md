@@ -156,3 +156,12 @@ No volume was found for 1908, 1941–1943, 1947 and 1948.
 |---|---|---|
 | Dénombrement de la population européenne civile en Tunisie au 16 décembre 1906 | [bd6t53563851](https://gallica.bnf.fr/ark:/12148/bd6t53563851) | Used (eur1906) |
 | Dénombrement de la population civile indigène (musulmane et israélite) en Tunisie au 22 mars 1931 | [bpt6k994559s](https://gallica.bnf.fr/ark:/12148/bpt6k994559s) | Used (ind1931) |
+
+## Wages: sectoral collective agreements and minimum wages (used)
+
+| Source | Link | What | Status |
+|---|---|---|---|
+| paie-tunisie.com sector pages | [conventions collectives sectorielles](https://paie-tunisie.com/248/fr/conventions-collectives-sectorielles) | 61 sector pages: allowance summaries, avenant history, link to the latest avenant's JORT pages | Used (`allowances`, `agreements`); every page and PDF listed in `data-raw/wages/sources.csv` with its SHA-256 |
+| JORT pages of each sector's latest avenant (PDF, mostly scans) | linked from each sector page | Wage grids by category and echelon | Used (`wage_grids`; see `data-raw/wages/README.md`) |
+| JORT n° 44 of 30 April 2026, French edition | [jo0442026-58.pdf](https://paie-tunisie.com/docs/relatedInfo/jo0442026-58.pdf) | Decrees 2026-66 (SMAG), 2026-67 (SMIG), 2026-68 and 2026-69 (general increases 2026-2028) | Used (`minimum_wages`) |
+| Older JORT issues linked from the "Références historiques" page (`/Bibli/CCN/ja*.pdf`) | paie-tunisie.com | Earlier avenants (2006-2009) | Not used: the links return 404 (checked 2026-12-23) |
