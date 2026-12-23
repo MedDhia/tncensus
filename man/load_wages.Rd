@@ -39,9 +39,21 @@ in the echelon, where printed),
 printed value that breaks the grid's pattern, kept as printed; or
 \code{"resolved_by_check"}: a digit the scan cannot settle, set to the only
 value consistent with the other years' grids),
-\code{read_from} (\code{"image"} or \code{"text_layer"}), \code{pdf_file},
+\code{read_from} (\code{"image"} or \code{"text_layer"}),
+\code{supplement_1981} (\code{"included"} or \code{"excluded"}: whether the
+printed wages contain the supplement described below, as the table's footnote says;
+\code{NA} if it says nothing), \code{pdf_file},
 \code{pdf_page}, \code{jort_page} and \code{table_title}.
 }
+\section{Comparing wages before and after May 1994}{
+
+Decrees 81-437 and 82-501 created a wage supplement (indemnité complémentaire
+provisoire) that grids printed before May 1994 leave out and later ones
+include. A series that ignores \code{supplement_1981} shows a false jump of
+146 to 168 millimes an hour in 1994. Textile has both versions of the May 1994
+and May 1995 grids (avenants 4 and 5), which measures it cell by cell.
+}
+
 \examples{
 if (requireNamespace("arrow", quietly = TRUE)) {
   smig <- load_wages("minimum_wages")

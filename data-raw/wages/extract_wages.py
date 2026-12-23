@@ -3,13 +3,16 @@
     python3 -I data-raw/wages/extract_wages.py check [sector ...]   # parse + checks, write nothing
     python3 -I data-raw/wages/extract_wages.py build                # also write csv/wage_grids.csv
 
-Transcription format (one file per sector, transcribed/<sector>.txt)
+Transcription format (one file per sector: transcribed/<sector>.txt for the latest avenant,
+transcribed/history/<sector>.txt for the convention and the earlier ones)
 --------------------------------------------------------------------
     # comment                         kept in the file; explain doubts and failed checks here
     @agreement sector=<slug> page_id=<n> pdf=<file in sources.csv> avenant=<n> signed=YYYY-MM-DD
                approved=YYYY-MM-DD jort_no=<n> jort_date=YYYY-MM-DD lang=ar|fr   (one line)
     @grid table=<n> pdf_page=<n> jort_page=<n> basis=hourly|monthly|daily effective=YYYY-MM-DD|undated
           [regime=<weekly hours, e.g. 48|40|42>] [group=<staff group code>] [rot=<deg>] [part=<a,b..>]
+          [printed=millimes]  the table prints whole millimes; values are divided by 1000
+          [link=none]         the rise from the previous grid follows no common factor or amount: C3 is skipped
     title: <table heading as printed>
     note: <printed footnote>            (optional, repeatable)
     img: all                            every cell read on the scan, or
@@ -60,7 +63,7 @@ OUT = os.path.join(HERE, "csv")
 AGREEMENT_KEYS = {"sector", "page_id", "pdf", "avenant", "signed", "approved", "jort_no", "jort_date", "lang",
                   "instrument"}
 GRID_REQUIRED = {"table", "pdf_page", "basis", "effective"}
-GRID_KEYS = GRID_REQUIRED | {"jort_page", "regime", "group", "rot", "part", "unit"}
+GRID_KEYS = GRID_REQUIRED | {"jort_page", "regime", "group", "rot", "part", "unit", "printed", "link"}
 BASES = {"hourly", "monthly", "daily"}
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 NUM = re.compile(r"^\d+(\.\d{1,3})?[*~]?$")
@@ -78,6 +81,17 @@ def kv(s, where):
     if rest:
         raise ParseError(f"{where}: cannot parse '{rest}'")
     return out
+
+
+def supplement(notes):
+    """Whether the printed wages include the 1981-82 supplement (indemnité complémentaire provisoire,
+    decrees 81-437 and 82-501), as the table's own footnote says; '' if it says nothing."""
+    t = " ".join(notes)
+    if "437" not in t:
+        return ""
+    if re.search(r"non comprise", t, re.I):
+        return "excluded"
+    return "included" if re.search(r"comprennent|تتضمن", t) else ""
 
 
 def parse_cell(tok, where):
@@ -136,7 +150,7 @@ def parse_file(path):
             if "regime" in g and not re.fullmatch(r"\d{2}", g["regime"]):
                 raise ParseError(f"{where}: regime must be the weekly hours, e.g. 48 or 40")
             grid = dict(attrs=g, agreement=agr, title="", notes=[], img=False, cols=None, seniority=None, stay=None,
-                        rows=OrderedDict(), line=ln, file=os.path.basename(path))
+                        rows=OrderedDict(), line=ln, file=os.path.relpath(path, TR))
             grids.append(grid)
             continue
         if grid is None:
@@ -165,6 +179,10 @@ def parse_file(path):
             if label in grid["rows"]:
                 raise ParseError(f"{where}: duplicate row label '{label}'")
             cells = [parse_cell(t, where) for t in toks]
+            if grid["attrs"].get("printed") == "millimes":
+                if any("." in t for t in toks):
+                    raise ParseError(f"{where}: decimal point in a table printed in millimes")
+                cells = [(None if v is None else round(v / 1000, 3), f) for v, f in cells]
             grid["rows"][label] = dict(cells=cells, line=ln)
         else:
             raise ParseError(f"{where}: cannot parse line: {s[:60]}")
@@ -242,11 +260,11 @@ def check(grids, verbose=True):
                         warns.append(f"C4 {where} row '{lab}' below row '{prev[0]}' at echelon {g['cols'][i]}")
                         break
             prev = (lab, vals, mis)
-    # C3: successive grids with the same layout
+    # C3: successive grids with the same rows (echelons added at the end by an avenant are ignored)
     fam = defaultdict(list)
     for g in grids:
         a = g["attrs"]
-        key = (g["file"], a["basis"], a.get("regime", ""), a.get("group", ""), tuple(g["cols"]), tuple(g["rows"]))
+        key = (g["file"], a["basis"], a.get("regime", ""), a.get("group", ""), supplement(g["notes"]), tuple(g["rows"]))
         fam[key].append(g)
     n_c3 = 0
     for key, gs in fam.items():
@@ -254,7 +272,10 @@ def check(grids, verbose=True):
         for g1, g2 in zip(gs, gs[1:]):
             if g1["attrs"]["effective"] == g2["attrs"]["effective"] or "undated" in (g1["attrs"]["effective"], g2["attrs"]["effective"]):
                 continue
-            where = f"{g2['file']} table {g1['attrs']['table']}->{g2['attrs']['table']}"
+            n = min(len(g1["cols"]), len(g2["cols"]))
+            if g2["attrs"].get("link") == "none" or g1["cols"][:n] != g2["cols"][:n]:
+                continue
+            where = f"{g2['file']} {g1['attrs']['effective']} table {g1['attrs']['table']}->{g2['attrs']['effective']} table {g2['attrs']['table']}"
             pairs = [(lab, i, c1[0], c2[0]) for lab in g1["rows"]
                      for i, (c1, c2) in enumerate(zip(g1["rows"][lab]["cells"], g2["rows"][lab]["cells"]))
                      if c1[0] and c2[0]]
@@ -314,13 +335,14 @@ def records(grids):
                     seniority_years=seniority_years(sen) if sen else None,
                     years_in_echelon_printed="" if stay == "-" else stay,
                     value=f"{v:.3f}" if v is not None else "", unit=unit, flag=flag, read_from=g["img"],
+                    supplement_1981=supplement(g["notes"]),
                     pdf_file=ag["pdf"], pdf_page=(r.get("pages") or [a["pdf_page"]] * len(r["cells"]))[i],
                     jort_page=a.get("jort_page", ""), table_title=g["title"],
                 )
 
 
 def load(sectors=None):
-    files = sorted(glob.glob(os.path.join(TR, "*.txt")))
+    files = sorted(glob.glob(os.path.join(TR, "*.txt"))) + sorted(glob.glob(os.path.join(TR, "history", "*.txt")))
     if sectors:
         files = [f for f in files if os.path.splitext(os.path.basename(f))[0] in sectors]
     allg, alla = [], []

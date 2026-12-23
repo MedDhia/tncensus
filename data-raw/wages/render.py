@@ -3,7 +3,8 @@
     python3 -I data-raw/wages/render.py <pdf_file> <page> [--rot 90] [--box x0 y0 x1 y1]
                                          [--dpi 300] [--width 1600] [--out path.png]
 
-<pdf_file> is a name from sources.csv (looked up in cache/pdf/). --rot turns the
+<pdf_file> is a name from sources.csv (looked up in cache/pdf/)
+or a historical issue downloaded by fetch_jort.py (cache/jort/, e.g. fr_1983_057.pdf). --rot turns the
 page counter-clockwise by that many degrees (90 or 270 for landscape tables).
 --box crops the rotated page with fractions of its width and height (0-1).
 --width rescales the crop to that width (default 1600 px, enough to read 3-decimal
@@ -25,9 +26,12 @@ def page_image(pdf_file, page, dpi):
     os.makedirs(out_dir, exist_ok=True)
     stem = os.path.join(out_dir, f"{os.path.splitext(pdf_file)[0]}_p{page:02d}_{dpi}")
     if not os.path.exists(stem + ".png"):
+        src = next((p for d in ("pdf", "jort") for p in [os.path.join(CACHE, d, pdf_file)] if os.path.exists(p)), None)
+        if src is None:
+            raise SystemExit(f"{pdf_file} is in neither cache/pdf/ nor cache/jort/")
         with tempfile.TemporaryDirectory() as td:
             subprocess.run(["pdftoppm", "-r", str(dpi), "-f", str(page), "-l", str(page), "-png",
-                            "-singlefile", os.path.join(CACHE, "pdf", pdf_file), os.path.join(td, "p")], check=True)
+                            "-singlefile", src, os.path.join(td, "p")], check=True)
             os.replace(os.path.join(td, "p.png"), stem + ".png")
     return stem + ".png"
 

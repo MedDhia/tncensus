@@ -19,7 +19,8 @@
 #' echelon) annexed to the sectoral collective agreements of the private sector,
 #' transcribed cell by cell from the scans of the \emph{Journal officiel de la
 #' République tunisienne} (JORT) that approve each sector's latest amendment
-#' (avenant), plus the civil-service grid of decree 97-1832. Each cell keeps the
+#' (avenant), plus the civil-service grid of decree 97-1832. For textile, the
+#' hourly grids go back to the convention of 1974. Each cell keeps the
 #' PDF, the PDF page and the JORT page it was read from.
 #'
 #' @return A \code{data.frame} with columns \code{table}, \code{n_rows},
@@ -77,8 +78,18 @@ wage_tables <- function() {
 #' printed value that breaks the grid's pattern, kept as printed; or
 #' \code{"resolved_by_check"}: a digit the scan cannot settle, set to the only
 #' value consistent with the other years' grids),
-#' \code{read_from} (\code{"image"} or \code{"text_layer"}), \code{pdf_file},
+#' \code{read_from} (\code{"image"} or \code{"text_layer"}),
+#' \code{supplement_1981} (\code{"included"} or \code{"excluded"}: whether the
+#' printed wages contain the supplement described below, as the table's footnote says;
+#' \code{NA} if it says nothing), \code{pdf_file},
 #' \code{pdf_page}, \code{jort_page} and \code{table_title}.
+#'
+#' @section Comparing wages before and after May 1994:
+#' Decrees 81-437 and 82-501 created a wage supplement (indemnité complémentaire
+#' provisoire) that grids printed before May 1994 leave out and later ones
+#' include. A series that ignores \code{supplement_1981} shows a false jump of
+#' 146 to 168 millimes an hour in 1994. Textile has both versions of the May 1994
+#' and May 1995 grids (avenants 4 and 5), which measures it cell by cell.
 #'
 #' @param table One of \code{"sectors"}, \code{"wage_grids"},
 #'   \code{"minimum_wages"}, \code{"agreements"}, \code{"allowances"}.
@@ -125,8 +136,10 @@ load_wages <- function(table, sector = NULL) {
 #'
 #' @param sector A sector code (see \code{load_wages("sectors")}).
 #' @param effective_date Optional date (or \code{"YYYY-MM-DD"} string): the grid
-#'   in force on that date, i.e. the latest grid with an effective date on or
-#'   before it. Defaults to the latest grid (or the undated grids, for a
+#'   in force on that date, i.e. the latest transcribed grid with an effective
+#'   date on or before it. Where avenants have not been transcribed (textile
+#'   2011-2023), that grid can be out of date: a warning says so when it is more
+#'   than three years older than the date and a later grid exists. Defaults to the latest grid (or the undated grids, for a
 #'   sector whose grids print no year).
 #' @param pay_basis \code{"monthly"}, \code{"hourly"} or \code{"daily"}.
 #'   Defaults to the first basis available for the sector, in that order.
@@ -159,12 +172,22 @@ wage_grid <- function(sector, effective_date = NULL, pay_basis = NULL, table_no 
     if (length(dates) == 0L) {
       stop(sprintf("No grid in force on %s for sector '%s'.", format(on), sector), call. = FALSE)
     }
+    later <- any(as.Date(g$effective_date) > on, na.rm = TRUE)
+    if (later && as.numeric(on - max(dates)) > 3 * 365.25) {
+      warning(sprintf("The latest transcribed grid before %s dates from %s; avenants in between may be missing.",
+                      format(on), format(max(dates))), call. = FALSE)
+    }
     g <- g[!is.na(g$effective_date) & as.Date(g$effective_date) == max(dates), , drop = FALSE]
   } else if (any(!is.na(g$effective_date))) {
     g <- g[!is.na(g$effective_date) & g$effective_date == max(g$effective_date, na.rm = TRUE), , drop = FALSE]
   }
   if (!is.null(table_no)) {
     g <- g[g$table_no %in% table_no, , drop = FALSE]
+  }
+  # a grid replaced by a later avenant for the same date (textile 1994, 1995): keep the later one
+  if (!anyNA(g$approved)) {
+    last <- stats::ave(as.numeric(as.Date(g$approved)), g$table_no, FUN = max)
+    g <- g[as.numeric(as.Date(g$approved)) == last, , drop = FALSE]
   }
   tabs <- unique(g$table_no)
   if (length(tabs) > 1L) {

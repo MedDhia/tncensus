@@ -57,7 +57,8 @@ python3 -I data-raw/wages/build.py                   # run the three extractors 
 | `fetch.py` | Downloads the sector pages and their PDFs; writes `sources.csv` |
 | `render.py` | Renders, rotates and crops a PDF page for reading |
 | `TRANSCRIBING.md` | How a sector's grids are typed, the rules and the report |
-| `transcribed/<sector>.txt` | The transcriptions, one file per sector, with comments on every doubt |
+| `transcribed/<sector>.txt` | The transcriptions of each sector's latest avenant, with comments on every doubt |
+| `transcribed/history/<sector>.txt` | The convention and the earlier avenants (so far: textile, hourly) |
 | `extract_wages.py` | Parser and checks (C1-C4); writes `csv/wage_grids.csv` (16 MB, git-ignored: rebuilt from the transcriptions), `csv/jort_agreements.csv` and `csv/wage_grids_checks.txt` |
 | `extract_minimum_wages.py` | SMIG, SMAG and the 2026 decrees, parsed from the JORT text; `csv/minimum_wages.csv` |
 | `extract_site_tables.py` | Avenant history and allowances from the sector pages; `csv/agreement_history.csv`, `csv/allowances.csv` |
@@ -97,6 +98,25 @@ The outcomes:
 - Where a reading was not legible and no other year can confirm it, the cell stays `NA`
   (`illegible`), with the second reader's best guess in a comment.
 
+## Historical grids
+
+`transcribed/history/textile.txt` holds the 27 hourly textile grids from the 1974
+convention to avenant 10 (2008-2010), read from JORT issues fetched by `fetch_jort.py`.
+
+- **The supplement breaks the series in May 1994.** Avenant 4 (1993) printed the May 1994
+  and May 1995 grids without the 1981-82 supplement; avenant 5 (1994) replaced them with
+  grids that include it. Their difference is the supplement: 156 millimes an hour in most
+  cells, 168 in the highest and 146 in the lowest, the same in both years. Both
+  versions are kept; `wage_grid()` returns the later one. What the supplement was worth
+  before 1994 has not been checked against its decrees.
+- **Checks.** Between most dates each category rises by a fixed amount, so C3 applies, and
+  avenants 4 and 5 check each other. The 1974 grid follows its own formula (article 45:
+  +60 % over 16 echelons) in all cells but one. The 1983, June 1988 and 2010 grids have no
+  link to a neighbour (`link=none`) and were re-read blind.
+- **Dates and issues.** Textile avenant 3 is in JORT 54 of 21-24 August 1990 (the sector
+  page says 55), and avenant 8 was signed on 14 November 2002 (the page says 2005).
+- **Missing.** The avenants of 2011-2023, the monthly grids, and every other sector.
+
 ## Output tables
 
 `load_wages("wage_grids")` has one row per printed cell:
@@ -117,9 +137,10 @@ The outcomes:
 | `flag` | `not_printed`, `illegible`, `misprint_confirmed` or `resolved_by_check` (see Verification) |
 | `read_from` | `image` or `text_layer` |
 | `pdf_file`, `pdf_page`, `jort_page` | Where the cell is printed |
+| `supplement_1981` | `included` / `excluded`: whether the wages contain the 1981-82 supplement, from the table's footnote |
 
-Wages in the grids generally include the *indemnité complémentaire provisoire*
-(decrees 81-437 and 82-501), as the tables' footnotes say; allowances (transport,
+Wages in the recent grids generally include the *indemnité complémentaire provisoire*
+(decrees 81-437 and 82-501), as the tables' footnotes say, and grids before May 1994 do not (see below); allowances (transport,
 attendance, bonuses) are paid on top and are not included.
 
 ## Caveats

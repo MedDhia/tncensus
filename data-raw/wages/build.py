@@ -69,11 +69,13 @@ def main():
     agreements["sector_fr"] = agreements["page_id"].map(src.set_index("page_id")["title_fr"])
 
     # sectors registry
+    grids["_grid"] = grids["pdf_file"] + "|" + grids["table_no"]
     g = grids.groupby(["page_id", "sector"]).agg(
-        n_grids=("table_no", lambda s: s.nunique()), n_cells=("value", "size"),
+        n_grids=("_grid", lambda s: s.nunique()), n_cells=("value", "size"),
         n_values=("value", lambda s: s.notna().sum()),
         first_effective=("effective_date", "min"), last_effective=("effective_date", "max"),
         pay_bases=("pay_basis", lambda s: ",".join(sorted(set(s))))).reset_index()
+    grids = grids.drop(columns="_grid")
     sectors = src.merge(g, on="page_id", how="left")
     sectors["sector"] = sectors["sector"].fillna(sectors["page_id"].map(code))
     sectors = sectors.rename(columns={"slug": "page_slug"})

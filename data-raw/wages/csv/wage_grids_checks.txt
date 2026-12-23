@@ -1,4 +1,4 @@
-grids 280 cells 47854 failures 0 warnings 154
+grids 307 cells 51403 failures 0 warnings 154
 warn C4 banks.txt table 1 row 'كاتب;3' below row 'عون مكتب;1' at echelon التربص
 warn C4 banks.txt table 2 row 'كاتب;3' below row 'عون مكتب;1' at echelon التربص
 warn C4 cafes_restaurants.txt table 7 row '2' below row '1' at echelon Recrutement

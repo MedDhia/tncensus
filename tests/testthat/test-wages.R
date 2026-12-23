@@ -40,6 +40,23 @@ test_that("textile grids match the printed JORT values", {
   expect_equal(w$e0[1], 3.035)
 })
 
+test_that("historical textile grids are linked and the 1981-82 supplement is flagged", {
+  w74 <- wage_grid("textile", "1975-01-01", "hourly")
+  expect_equal(attr(w74, "effective_date"), "1974-06-01")
+  expect_equal(w74$e0, c(0.130, 0.145, 0.160, 0.170, 0.180, 0.220, 0.250))
+  # the convention's scale: +60 % over 16 echelons in every category
+  expect_equal(w74$e16 / w74$e0, rep(1.6, 7), tolerance = 1e-3)
+  # avenant 5 replaced avenant 4's grid of the same date, adding the supplement
+  w94 <- wage_grid("textile", "1994-05-01", "hourly")
+  expect_equal(w94$e0[1], 0.749)
+  g <- load_wages("wage_grids", sector = "textile")
+  g <- g[g$effective_date == "1994-05-01", ]
+  a4 <- g[g$avenant == "4", ]; a5 <- g[g$avenant == "5", ]
+  expect_true(all(a4$supplement_1981 == "excluded") && all(a5$supplement_1981 == "included"))
+  expect_setequal(round(1000 * (a5$value - a4$value)), c(146, 156, 168))
+  expect_warning(wage_grid("textile", "2018-01-01", "hourly"), "may be missing")
+})
+
 test_that("minimum wages reproduce decree 2026-67 and 2026-66", {
   mw <- load_wages("minimum_wages")
   smig <- function(date, regime, basis) {
@@ -57,5 +74,5 @@ test_that("minimum wages reproduce decree 2026-67 and 2026-66", {
 test_that("loaders reject bad arguments", {
   expect_error(load_wages("nope"), "must be one of")
   expect_error(load_wages("wage_grids", sector = "no_such_sector"), "Unknown sector")
-  expect_error(wage_grid("textile", effective_date = "1990-01-01", pay_basis = "hourly"), "No grid in force")
+  expect_error(wage_grid("textile", effective_date = "1970-01-01", pay_basis = "hourly"), "No grid in force")
 })
