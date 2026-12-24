@@ -104,9 +104,9 @@ All were read from JORT issues fetched by `fetch_jort.py`.
 
 | File | Grids | Period |
 |---|---|---|
-| `transcribed/history/textile.txt` | 30 hourly, 3 monthly | convention of 1974 to avenant 10 (2008-2010), avenants 11, 12, 14 (2011, 2012, 2015); monthly from 2011 |
-| `transcribed/history/construction.txt` | 29 hourly (casual workers), 29 monthly (staff) | convention of 1975 (in force June 1974) to avenant 14 (2017), except avenant 12 |
-| `transcribed/history/banks.txt` | 23 monthly | conventions of 1975 and 1983 to avenant 7 (2005-2007); revised convention of 2013 (from May 2012) to its avenant 4 (2018-2019), except avenant 2 |
+| `transcribed/history/textile.txt` | 32 hourly, 5 monthly | convention of 1974 to avenant 10 (2008-2010), avenants 11, 12, 14, 17 (2011, 2012, 2015, 2021-2022); monthly from 2011 |
+| `transcribed/history/construction.txt` | 32 hourly (casual workers), 32 monthly (staff) | convention of 1975 (in force June 1974) to avenant 15 (2018-2019) |
+| `transcribed/history/banks.txt` | 24 monthly | conventions of 1975 and 1983 to avenant 7 (2005-2007); revised convention of 2013 (from May 2012) to its avenant 4 (2018-2019) |
 
 ### Textile
 
@@ -152,12 +152,18 @@ All were read from JORT issues fetched by `fetch_jort.py`.
   differences, both in damaged cells of the 1989 construction table (`resolved_by_check`). The irregular cells
   marked `*` in the other banks grids were re-read once at high zoom, not blind.
 
-### 2011-2019
+### 2011-2022
 
 - **Reading.** The issues of 2011-2015 are digital: digits were taken from the PDF text layer with
   `read_text_layer.py` (labels typed from the page) and compared with the page image in part only. From 2016 the
   tables are clear scans, typed by eye. C3 covers every one of these grids except the hourly
   construction ones; there, all ten categories rise by the same percentage at each date after 2011.
+- **Incomplete downloads.** The site cuts connections after about 7 minutes, too soon for files over about 20 MB. The grids of
+  construction avenants 12 and 15, banks avenant 2 and textile avenant 17 were read in incomplete copies of their issues, rebuilt
+  with `recover_partial.py`; every table used is complete. These four issues are therefore not in `jort_issues.csv`.
+- **Textile, September 2021.** The raises of 2016-2019 are missing in between, so C3 is off for these two grids. All their
+  cells equal 1.065 x (cell of September 2015 + one amount per row) to rounding, and the grids of May 2022 and January 2024 are
+  1.07 and 1.065 times the previous one.
 - **Banks misprints carried forward.** Three cells of the May 2014 grid are wrong as printed (`misprint_confirmed`)
   and are raised by the same amounts in every later grid up to 2021: `عون خدمات;رئيسي` and `عون تتبع;3` at echelon 6
   (93 dinars too low) and `كاتب رئيسي;1` at echelon 12 (21 dinars too high).
@@ -165,14 +171,14 @@ All were read from JORT issues fetched by `fetch_jort.py`.
 ### Missing
 
 The textile monthly grids before 2011 and every other sector. No banks grid was found for May 2008 to April 2012;
-neither the revised convention nor its avenants cite one. These issues are known but not yet downloaded
-(the site drops the connection on large files; whether each prints a grid is not checked):
+neither the revised convention nor its avenants cite one. Three textile avenants are known but not read, because the
+download is cut before their pages (`fetch_jort.py` keeps the longest piece):
 
-| Sector | Avenant: JORT issue (date) |
-|---|---|
-| Textile | 13: 90 (7 Nov 2014); 15: 66 (18 Aug 2017); 16: 11 (5 Feb 2019); 17: 71 (24 Jun 2022) |
-| Construction | 12: 90 (7 Nov 2014); 15: 4 (11 Jan 2019) |
-| Banks | 2: 29 (8 Apr 2016) |
+| Textile avenant | JORT issue (date) | Size | Printed from page |
+|---|---|---|---|
+| 13 | 90 (7 Nov 2014) | 34 MB | before 3117 |
+| 15 | 66 (18 Aug 2017) | 31 MB | 2678 |
+| 16 | 11 (5 Feb 2019) | 44 MB | 384 |
 
 ## Output tables
 

@@ -68,6 +68,20 @@ test_that("grids of 2011-2017 match the printed JORT values", {
   expect_equal(sum(b$flag %in% "misprint_confirmed"), 3L)
 })
 
+test_that("grids recovered from incomplete downloads match the printed JORT values", {
+  expect_equal(wage_grid("construction", "2014-05-01", "hourly")[[3]],
+               c(1.784, 1.860, 1.967, 2.058, 2.157, 2.280, 2.444, 2.618, 2.784, 3.017))
+  expect_equal(range(wage_grid("construction", "2018-05-01", "monthly")$e1), c(461.694, 1538.164))
+  expect_equal(range(wage_grid("construction", "2019-05-01", "monthly")$e11), c(503.067, 1734.777))
+  expect_equal(wage_grid("textile", "2021-09-01", "hourly")$e0, c(2.501, 2.644, 3.054, 3.117, 3.245, 3.468, 3.576))
+  a <- wage_grid("textile", "2021-09-01", "monthly")
+  b <- wage_grid("textile", "2022-05-01", "monthly")
+  expect_equal(b$e20 / a$e20, rep(1.07, 18), tolerance = 1e-5)
+  k <- load_wages("wage_grids", sector = "banks")
+  k <- k[k$effective_date == "2015-05-01", ]
+  expect_equal(range(k$value[k$echelon == k$echelon[1]]), c(927.106, 2050.526))
+})
+
 test_that("historical construction and banks grids match the printed JORT values", {
   h <- wage_grid("construction", "1990-06-01", "hourly")
   expect_equal(h[[ncol(h)]], c(0.441, 0.469, 0.481, 0.500, 0.527, 0.568, 0.628, 0.641, 0.661))

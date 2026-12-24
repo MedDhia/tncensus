@@ -52,8 +52,13 @@ class Session:
         self._read(BASE + "/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT")
 
     def _read(self, req):
+        self.raw = b""
         with self.o.open(req, timeout=240) as r:
-            self.raw = r.read()
+            while chunk := r.read1(65536):
+                self.raw += chunk
+            size = int(r.headers.get("Content-Length") or 0)
+        if len(self.raw) < size:
+            raise RuntimeError(f"cut off at {len(self.raw)} of {size} bytes")
         self.t = "" if self.raw[:4] == b"%PDF" else self.raw.decode("utf-8", "replace")
 
     def click(self, button, **values):
@@ -89,7 +94,16 @@ def fetch(lang, year, no):
     date = re.search(r"(\d\d)/(\d\d)/(\d{4})", label)
     if not re.search(rf"\b0*{no}\b", label) or int(date[3]) not in (year, year + 1):
         raise RuntimeError(f"wrong issue returned: {label}")
-    s.click("A15", A3="1")
+    try:
+        s.click("A15", A3="1")
+    except Exception:
+        # connections are cut after about 7 minutes; keep the longest piece for recover_partial.py
+        part = path + ".partial"
+        if s.raw[:4] == b"%PDF" and len(s.raw) > (os.path.getsize(part) if os.path.exists(part) else 0):
+            os.makedirs(CACHE, exist_ok=True)
+            with open(part, "wb") as f:
+                f.write(s.raw)
+        raise
     if s.raw[:4] != b"%PDF":
         raise RuntimeError("listed, but no PDF returned")
     os.makedirs(CACHE, exist_ok=True)
