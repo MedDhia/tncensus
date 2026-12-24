@@ -19,8 +19,9 @@
 #' echelon) annexed to the sectoral collective agreements of the private sector,
 #' transcribed cell by cell from the scans of the \emph{Journal officiel de la
 #' République tunisienne} (JORT) that approve each sector's latest amendment
-#' (avenant), plus the civil-service grid of decree 97-1832. For textile, the
-#' hourly grids go back to the convention of 1974. Each cell keeps the
+#' (avenant), plus the civil-service grid of decree 97-1832. For three
+#' sectors the grids of earlier agreements are included too: textile (hourly) from
+#' 1974, construction from 1983 and banks from 1983. Each cell keeps the
 #' PDF, the PDF page and the JORT page it was read from.
 #'
 #' @return A \code{data.frame} with columns \code{table}, \code{n_rows},
@@ -84,11 +85,13 @@ wage_tables <- function() {
 #' \code{NA} if it says nothing), \code{pdf_file},
 #' \code{pdf_page}, \code{jort_page} and \code{table_title}.
 #'
-#' @section Comparing wages before and after May 1994:
+#' @section Comparing wages before and after 1993-1994:
 #' Decrees 81-437 and 82-501 created a wage supplement (indemnité complémentaire
-#' provisoire) that grids printed before May 1994 leave out and later ones
-#' include. A series that ignores \code{supplement_1981} shows a false jump of
-#' 146 to 168 millimes an hour in 1994. Textile has both versions of the May 1994
+#' provisoire) that the older grids leave out and the later ones include: from May
+#' 1993 in construction and banks, from May 1994 in textile. A series that ignores
+#' \code{supplement_1981} shows a false jump of 146 to 168 millimes an hour. The
+#' 1983 banks grid does not say whether it is included. The banks grids also absorb,
+#' from May 1996, the allowance created in 1991 (57 to 150 dinars a month). Textile has both versions of the May 1994
 #' and May 1995 grids (avenants 4 and 5), which measures it cell by cell.
 #'
 #' @param table One of \code{"sectors"}, \code{"wage_grids"},
@@ -138,7 +141,7 @@ load_wages <- function(table, sector = NULL) {
 #' @param effective_date Optional date (or \code{"YYYY-MM-DD"} string): the grid
 #'   in force on that date, i.e. the latest transcribed grid with an effective
 #'   date on or before it. Where avenants have not been transcribed (textile
-#'   2011-2023), that grid can be out of date: a warning says so when it is more
+#'   and construction after 2010, banks after 2007), that grid can be out of date: a warning says so when it is more
 #'   than three years older than the date and a later grid exists. Defaults to the latest grid (or the undated grids, for a
 #'   sector whose grids print no year).
 #' @param pay_basis \code{"monthly"}, \code{"hourly"} or \code{"daily"}.

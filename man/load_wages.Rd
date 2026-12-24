@@ -45,12 +45,14 @@ printed wages contain the supplement described below, as the table's footnote sa
 \code{NA} if it says nothing), \code{pdf_file},
 \code{pdf_page}, \code{jort_page} and \code{table_title}.
 }
-\section{Comparing wages before and after May 1994}{
+\section{Comparing wages before and after 1993-1994}{
 
 Decrees 81-437 and 82-501 created a wage supplement (indemnité complémentaire
-provisoire) that grids printed before May 1994 leave out and later ones
-include. A series that ignores \code{supplement_1981} shows a false jump of
-146 to 168 millimes an hour in 1994. Textile has both versions of the May 1994
+provisoire) that the older grids leave out and the later ones include: from May
+1993 in construction and banks, from May 1994 in textile. A series that ignores
+\code{supplement_1981} shows a false jump of 146 to 168 millimes an hour. The
+1983 banks grid does not say whether it is included. The banks grids also absorb,
+from May 1996, the allowance created in 1991 (57 to 150 dinars a month). Textile has both versions of the May 1994
 and May 1995 grids (avenants 4 and 5), which measures it cell by cell.
 }
 

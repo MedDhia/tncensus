@@ -57,6 +57,22 @@ test_that("historical textile grids are linked and the 1981-82 supplement is fla
   expect_warning(wage_grid("textile", "2018-01-01", "hourly"), "may be missing")
 })
 
+test_that("historical construction and banks grids match the printed JORT values", {
+  h <- wage_grid("construction", "1990-06-01", "hourly")
+  expect_equal(h[[ncol(h)]], c(0.441, 0.469, 0.481, 0.500, 0.527, 0.568, 0.628, 0.641, 0.661))
+  m <- wage_grid("construction", "2007-05-01", "monthly")
+  expect_equal(dim(m)[1], 19L)
+  expect_equal(range(m$e1), c(265.108, 780.418))
+  b <- load_wages("wage_grids", sector = "banks")
+  lowest <- function(d) min(b$value[b$effective_date == d], na.rm = TRUE)
+  expect_equal(lowest("1983-01-01"), 81.106)
+  # May 1996: the 17.500 raise plus the 57.000 allowance of 1991, now inside the grid
+  expect_equal(lowest("1996-05-01") - lowest("1995-05-01"), 74.5)
+  expect_true(all(is.na(b$supplement_1981[b$effective_date == "1983-01-01"])))
+  co <- load_wages("wage_grids", sector = "construction")
+  expect_equal(unique(co$supplement_1981[co$effective_date < "1993-05-01"]), "excluded")
+})
+
 test_that("minimum wages reproduce decree 2026-67 and 2026-66", {
   mw <- load_wages("minimum_wages")
   smig <- function(date, regime, basis) {

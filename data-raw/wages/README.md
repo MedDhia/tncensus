@@ -58,7 +58,7 @@ python3 -I data-raw/wages/build.py                   # run the three extractors 
 | `render.py` | Renders, rotates and crops a PDF page for reading |
 | `TRANSCRIBING.md` | How a sector's grids are typed, the rules and the report |
 | `transcribed/<sector>.txt` | The transcriptions of each sector's latest avenant, with comments on every doubt |
-| `transcribed/history/<sector>.txt` | The convention and the earlier avenants (so far: textile, hourly) |
+| `transcribed/history/<sector>.txt` | The convention and the earlier avenants (so far: textile hourly, construction, banks) |
 | `extract_wages.py` | Parser and checks (C1-C4); writes `csv/wage_grids.csv` (16 MB, git-ignored: rebuilt from the transcriptions), `csv/jort_agreements.csv` and `csv/wage_grids_checks.txt` |
 | `extract_minimum_wages.py` | SMIG, SMAG and the 2026 decrees, parsed from the JORT text; `csv/minimum_wages.csv` |
 | `extract_site_tables.py` | Avenant history and allowances from the sector pages; `csv/agreement_history.csv`, `csv/allowances.csv` |
@@ -100,8 +100,15 @@ The outcomes:
 
 ## Historical grids
 
-`transcribed/history/textile.txt` holds the 27 hourly textile grids from the 1974
-convention to avenant 10 (2008-2010), read from JORT issues fetched by `fetch_jort.py`.
+All were read from JORT issues fetched by `fetch_jort.py`.
+
+| File | Grids | Period |
+|---|---|---|
+| `transcribed/history/textile.txt` | 27 hourly | convention of 1974 to avenant 10 (2008-2010) |
+| `transcribed/history/construction.txt` | 23 hourly (casual workers), 23 monthly (staff) | avenants 1 (1983) to 9 (2008-2010) |
+| `transcribed/history/banks.txt` | 16 monthly | convention of 1983 to avenant 7 (2005-2007) |
+
+### Textile
 
 - **The supplement breaks the series in May 1994.** Avenant 4 (1993) printed the May 1994
   and May 1995 grids without the 1981-82 supplement; avenant 5 (1994) replaced them with
@@ -115,7 +122,31 @@ convention to avenant 10 (2008-2010), read from JORT issues fetched by `fetch_jo
   link to a neighbour (`link=none`) and were re-read blind.
 - **Dates and issues.** Textile avenant 3 is in JORT 54 of 21-24 August 1990 (the sector
   page says 55), and avenant 8 was signed on 14 November 2002 (the page says 2005).
-- **Missing.** The avenants of 2011-2023, the monthly grids, and every other sector.
+
+### Construction and banks
+
+- **The supplement** is excluded from the construction grids of 1983-1992 and included from
+  May 1993; it is included in the banks grids from May 1993. The 1983 banks grid says
+  nothing about it (`supplement_1981` is NA).
+- **Banks, May 1996.** From avenant 4 the banks grids also contain the allowance that avenant 2
+  created in 1991 (57 to 150 dinars a month by grade), so the rise from May 1995 is larger
+  than the raise: the lowest grade goes from 161.606 to 236.106 = 17.500 + 57.000.
+- **Avenants without a grid.** Banks avenants 1 (1989) and 2 (1991) only add allowances. The
+  sector page leaves out avenant 4 (1996, JORT 60) and numbers the later ones one lower.
+- **Damaged page.** JORT 60 of 1999, p. 1461 (banks, May 1999) is faint: 21 cells are `illegible`
+  and 82 are `resolved_by_check`, i.e. not independent readings.
+- **Checks.** C3 applies between most dates (constant amount per row). It cannot test the
+  one-column hourly construction tables; these, the unlinked grids (construction 1983, 1989,
+  May 1993; banks 1983) and part of banks May 1993 were re-read blind: 1,589 cells, 2
+  differences, both in damaged cells of the 1989 construction table (`resolved_by_check`). The irregular cells
+  marked `*` in the other banks grids were re-read once at high zoom, not blind.
+
+### Missing
+
+The avenants after 2010 (banks: after 2007) and before the latest one; the first grids of
+construction (convention of 1975; JORT 18 of 1975 prints only the approval, and later avenants
+cite JORT 20 of 25 March 1975) and of banks (convention of 24 July 1975, JORT 6 of 27 January
+1976); the textile monthly grids; every other sector.
 
 ## Output tables
 
@@ -140,12 +171,12 @@ convention to avenant 10 (2008-2010), read from JORT issues fetched by `fetch_jo
 | `supplement_1981` | `included` / `excluded`: whether the wages contain the 1981-82 supplement, from the table's footnote |
 
 Wages in the recent grids generally include the *indemnité complémentaire provisoire*
-(decrees 81-437 and 82-501), as the tables' footnotes say, and grids before May 1994 do not (see below); allowances (transport,
+(decrees 81-437 and 82-501), as the tables' footnotes say, and grids before 1993-1994 do not (see above); allowances (transport,
 attendance, bonuses) are paid on top and are not included.
 
 ## Caveats
 
-- One avenant per sector: the grids give the latest negotiated minima, not a history.
+- One avenant per sector, except textile, construction and banks: the grids give the latest negotiated minima, not a history.
   The site's avenant lists (`agreements`, source `paie-tunisie.com`) go back to the
   1970s but mostly stop in 2009-2011, and the older JORT files it links are gone.
 - Grid minima are floors by category and seniority, not actual earnings.
