@@ -110,9 +110,8 @@ def job(spec):
             return spec, "ok", fetch(lang, int(year), int(no))
         except Exception as e:  # noqa: BLE001
             err = e
-            if "not found" in str(e) or "not offered" in str(e) or "no PDF" in str(e):
-                break
-            time.sleep(20 * 2 ** k)  # the site has outages of several minutes
+            print(spec, f"try {k + 1}: {e}", file=sys.stderr, flush=True)
+            time.sleep(20 * 2 ** k)  # outages last minutes, and then even listed issues come back as "not found"
     return spec, f"FAILED {err}", None
 
 
