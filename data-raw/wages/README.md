@@ -58,7 +58,7 @@ python3 -I data-raw/wages/build.py                   # run the three extractors 
 | `render.py` | Renders, rotates and crops a PDF page for reading |
 | `TRANSCRIBING.md` | How a sector's grids are typed, the rules and the report |
 | `transcribed/<sector>.txt` | The transcriptions of each sector's latest avenant, with comments on every doubt |
-| `transcribed/history/<sector>.txt` | The convention and the earlier avenants (so far: textile hourly, construction, banks) |
+| `transcribed/history/<sector>.txt` | The convention and the earlier avenants (so far: textile, construction, banks) |
 | `extract_wages.py` | Parser and checks (C1-C4); writes `csv/wage_grids.csv` (16 MB, git-ignored: rebuilt from the transcriptions), `csv/jort_agreements.csv` and `csv/wage_grids_checks.txt` |
 | `extract_minimum_wages.py` | SMIG, SMAG and the 2026 decrees, parsed from the JORT text; `csv/minimum_wages.csv` |
 | `extract_site_tables.py` | Avenant history and allowances from the sector pages; `csv/agreement_history.csv`, `csv/allowances.csv` |
@@ -104,9 +104,9 @@ All were read from JORT issues fetched by `fetch_jort.py`.
 
 | File | Grids | Period |
 |---|---|---|
-| `transcribed/history/textile.txt` | 27 hourly | convention of 1974 to avenant 10 (2008-2010) |
-| `transcribed/history/construction.txt` | 24 hourly (casual workers), 24 monthly (staff) | convention of 1975 (in force June 1974) to avenant 9 (2008-2010) |
-| `transcribed/history/banks.txt` | 17 monthly | conventions of 1975 and 1983 to avenant 7 (2005-2007) |
+| `transcribed/history/textile.txt` | 30 hourly, 3 monthly | convention of 1974 to avenant 10 (2008-2010), avenants 11, 12, 14 (2011, 2012, 2015); monthly from 2011 |
+| `transcribed/history/construction.txt` | 29 hourly (casual workers), 29 monthly (staff) | convention of 1975 (in force June 1974) to avenant 14 (2017), except avenant 12 |
+| `transcribed/history/banks.txt` | 23 monthly | conventions of 1975 and 1983 to avenant 7 (2005-2007); revised convention of 2013 (from May 2012) to its avenant 4 (2018-2019), except avenant 2 |
 
 ### Textile
 
@@ -152,18 +152,27 @@ All were read from JORT issues fetched by `fetch_jort.py`.
   differences, both in damaged cells of the 1989 construction table (`resolved_by_check`). The irregular cells
   marked `*` in the other banks grids were re-read once at high zoom, not blind.
 
+### 2011-2019
+
+- **Reading.** The issues of 2011-2015 are digital: digits were taken from the PDF text layer with
+  `read_text_layer.py` (labels typed from the page) and compared with the page image in part only. From 2016 the
+  tables are clear scans, typed by eye. C3 covers every one of these grids except the hourly
+  construction ones; there, all ten categories rise by the same percentage at each date after 2011.
+- **Banks misprints carried forward.** Three cells of the May 2014 grid are wrong as printed (`misprint_confirmed`)
+  and are raised by the same amounts in every later grid up to 2021: `عون خدمات;رئيسي` and `عون تتبع;3` at echelon 6
+  (93 dinars too low) and `كاتب رئيسي;1` at echelon 12 (21 dinars too high).
+
 ### Missing
 
-The avenants after 2010 (banks: after 2007) and before the latest one; the textile monthly grids; every other sector.
-
-The latest avenant of each sector cites the JORT issue of every earlier one, so the missing issues are known (not yet
-downloaded; whether each prints a grid is not checked):
+The textile monthly grids before 2011 and every other sector. No banks grid was found for May 2008 to April 2012;
+neither the revised convention nor its avenants cite one. These issues are known but not yet downloaded
+(the site drops the connection on large files; whether each prints a grid is not checked):
 
 | Sector | Avenant: JORT issue (date) |
 |---|---|
-| Textile | 11: 78 (14 Oct 2011); 12: 16 (22 Feb 2013); 13: 90 (7 Nov 2014); 14: 30 (12 Apr 2016); 15: 66 (18 Aug 2017); 16: 11 (5 Feb 2019); 17: 71 (24 Jun 2022) |
-| Construction | 10: 81 (25 Oct 2011); 11: 22 (15 Mar 2013); 12: 90 (7 Nov 2014); 13: 37 (6 May 2016); 14: 72 (8 Sep 2017); 15: 4 (11 Jan 2019) |
-| Banks | revised convention: 23 (21 Mar 2014); 1: 2 (6 Jan 2015); 2: 29 (8 Apr 2016); 3: 50 (23 Jun 2017); 4: approved 18 Feb 2019, issue not cited |
+| Textile | 13: 90 (7 Nov 2014); 15: 66 (18 Aug 2017); 16: 11 (5 Feb 2019); 17: 71 (24 Jun 2022) |
+| Construction | 12: 90 (7 Nov 2014); 15: 4 (11 Jan 2019) |
+| Banks | 2: 29 (8 Apr 2016) |
 
 ## Output tables
 

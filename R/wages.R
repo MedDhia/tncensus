@@ -140,9 +140,9 @@ load_wages <- function(table, sector = NULL) {
 #' @param sector A sector code (see \code{load_wages("sectors")}).
 #' @param effective_date Optional date (or \code{"YYYY-MM-DD"} string): the grid
 #'   in force on that date, i.e. the latest transcribed grid with an effective
-#'   date on or before it. Where avenants have not been transcribed (textile
-#'   and construction after 2010, banks after 2007), that grid can be out of date: a warning says so when it is more
-#'   than three years older than the date and a later grid exists. Defaults to the latest grid (or the undated grids, for a
+#'   date on or before it. Where avenants have not been transcribed (some
+#'   of 2014-2022 in textile and construction, 2008-2011 in banks), that grid can be out of date: a warning says so when
+#'   it is more than three years older than the date and a later grid exists. Defaults to the latest grid (or the undated grids, for a
 #'   sector whose grids print no year).
 #' @param pay_basis \code{"monthly"}, \code{"hourly"} or \code{"daily"}.
 #'   Defaults to the first basis available for the sector, in that order.
