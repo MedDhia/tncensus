@@ -136,8 +136,9 @@ All were read from JORT issues fetched by `fetch_jort.py`.
   sector page leaves out avenant 4 (1996, JORT 60) and numbers the later ones one lower.
 - **First grids.** The construction convention is approved in JORT 18 of 1975 but printed in JORT 20.
   Its monthly grid rises 5 % of the starting wage per echelon in all but 5 of 209 cells, which are
-  kept as printed. The banks page of JORT 6 of 1976 has lost scan lines: its 544 cells follow a
-  constant step per row and are flagged `resolved_by_check`, except two visible misprints.
+  kept as printed. The banks grid of 1975 is
+  typed blind from the Arabic edition (JORT 6 of 1976, p. 282), because the French page has lost scan
+  lines and misprints two wages by 20 and 100 dinars. 13 of its 544 cells are `resolved_by_check`.
 - **Damaged page.** JORT 60 of 1999, p. 1461 (banks, May 1999) is faint: 21 cells are `illegible`
   and 82 are `resolved_by_check`, i.e. not independent readings. There is no second edition to
   read: the French issue says these texts were published in Arabic only.

@@ -153,8 +153,8 @@ warn C4 wholesale_retail_trade.txt table 6 row '17;ب' below row '17;أ' at eche
 warn C4 wholesale_retail_trade.txt table 6 row '17;ج' below row '17;ب' at echelon 1
 warn C4 wholesale_retail_trade.txt table 6 row '17;د' below row '17;ج' at echelon 1
 warn C4 wholesale_retail_trade.txt table 6 row '17;هـ' below row '17;د' at echelon 1
-warn C4 history/banks.txt table 1 row 'Agent de bureau' below row 'Huissiers;Ppal' at echelon Stage
-warn C4 history/banks.txt table 1 row 'Secrétaires;3' below row 'Agent de bureau;1' at echelon Stage
+warn C4 history/banks.txt table 1 row 'اعوان المكاتب;4' below row 'المنفذون;رئيسي' at echelon التربص
+warn C4 history/banks.txt table 1 row 'الكتبة;3' below row 'اعوان المكاتب;1' at echelon التربص
 warn C4 history/banks.txt table 1 row 'Agent de Bureau;4' below row 'Huissier;Ppl' at echelon Stage
 warn C4 history/banks.txt table 1 row 'Secrétaire;3' below row 'Agent de Bureau;1' at echelon Stage
 warn C4 history/banks.txt table 1 row 'Agent de Bureau;4' below row 'Huissier;Principal' at echelon Stage
