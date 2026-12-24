@@ -105,14 +105,14 @@ def job(spec):
     if os.path.exists(os.path.join(CACHE, f"{lang}_{year}_{int(no):03d}.pdf")):
         return spec, "cached", None
     err = None
-    for k in range(3):
+    for k in range(6):
         try:
             return spec, "ok", fetch(lang, int(year), int(no))
         except Exception as e:  # noqa: BLE001
             err = e
             if "not found" in str(e) or "not offered" in str(e) or "no PDF" in str(e):
                 break
-            time.sleep(2 ** k)
+            time.sleep(20 * 2 ** k)  # the site has outages of several minutes
     return spec, f"FAILED {err}", None
 
 
