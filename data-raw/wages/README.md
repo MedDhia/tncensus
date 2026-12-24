@@ -126,8 +126,9 @@ All were read from JORT issues fetched by `fetch_jort.py`.
 ### Construction and banks
 
 - **The supplement** is excluded from the construction grids of 1983-1992 and included from
-  May 1993; it is included in the banks grids from May 1993. The 1983 banks grid says
-  nothing about it (`supplement_1981` is NA).
+  May 1993. In banks it is excluded from the 1983 grid and included from May 1993. The French
+  edition of the 1983 grid says nothing about it; the Arabic edition of the same issue
+  (JORT 71 of 1983, p. 3038) prints the footnote.
 - **Banks, May 1996.** From avenant 4 the banks grids also contain the allowance that avenant 2
   created in 1991 (57 to 150 dinars a month by grade), so the rise from May 1995 is larger
   than the raise: the lowest grade goes from 161.606 to 236.106 = 17.500 + 57.000.
@@ -138,7 +139,12 @@ All were read from JORT issues fetched by `fetch_jort.py`.
   kept as printed. The banks page of JORT 6 of 1976 has lost scan lines: its 544 cells follow a
   constant step per row and are flagged `resolved_by_check`, except two visible misprints.
 - **Damaged page.** JORT 60 of 1999, p. 1461 (banks, May 1999) is faint: 21 cells are `illegible`
-  and 82 are `resolved_by_check`, i.e. not independent readings.
+  and 82 are `resolved_by_check`, i.e. not independent readings. There is no second edition to
+  read: the French issue says these texts were published in Arabic only.
+- **Second language.** The French and Arabic editions are typeset separately, so each can check the
+  other. For 1983 (banks) the Arabic edition repeats six of the seven irregular values, which are
+  therefore errors of the published text, and corrects the seventh. For 1989 (construction, monthly)
+  it settles two of four damaged cells (4;11, 14;3) and misprints the other two (4;10, 9;8).
 - **Checks.** C3 applies between most dates (constant amount per row). It cannot test the
   one-column hourly construction tables; these, the unlinked grids (construction 1983, 1989,
   May 1993; banks 1983) and part of banks May 1993 were re-read blind: 1,589 cells, 2
@@ -148,6 +154,15 @@ All were read from JORT issues fetched by `fetch_jort.py`.
 ### Missing
 
 The avenants after 2010 (banks: after 2007) and before the latest one; the textile monthly grids; every other sector.
+
+The latest avenant of each sector cites the JORT issue of every earlier one, so the missing issues are known (not yet
+downloaded; whether each prints a grid is not checked):
+
+| Sector | Avenant: JORT issue (date) |
+|---|---|
+| Textile | 11: 78 (14 Oct 2011); 12: 16 (22 Feb 2013); 13: 90 (7 Nov 2014); 14: 30 (12 Apr 2016); 15: 66 (18 Aug 2017); 16: 11 (5 Feb 2019); 17: 71 (24 Jun 2022) |
+| Construction | 10: 81 (25 Oct 2011); 11: 22 (15 Mar 2013); 12: 90 (7 Nov 2014); 13: 37 (6 May 2016); 14: 72 (8 Sep 2017); 15: 4 (11 Jan 2019) |
+| Banks | revised convention: 23 (21 Mar 2014); 1: 2 (6 Jan 2015); 2: 29 (8 Apr 2016); 3: 50 (23 Jun 2017); 4: approved 18 Feb 2019, issue not cited |
 
 ## Output tables
 

@@ -72,7 +72,8 @@ test_that("historical construction and banks grids match the printed JORT values
   expect_equal(lowest("1983-01-01"), 81.106)
   # May 1996: the 17.500 raise plus the 57.000 allowance of 1991, now inside the grid
   expect_equal(lowest("1996-05-01") - lowest("1995-05-01"), 74.5)
-  expect_true(all(is.na(b$supplement_1981[b$effective_date == "1983-01-01"])))
+  # stated only in the Arabic edition of the 1983 issue
+  expect_equal(unique(b$supplement_1981[b$effective_date == "1983-01-01"]), "excluded")
   co <- load_wages("wage_grids", sector = "construction")
   old <- co$effective_date > "1975-01-01" & co$effective_date < "1993-05-01"
   expect_equal(unique(co$supplement_1981[old]), "excluded")

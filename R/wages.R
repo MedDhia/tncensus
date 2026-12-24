@@ -78,7 +78,7 @@ wage_tables <- function() {
 #' (\code{"not_printed"}, \code{"illegible"}, \code{"misprint_confirmed"}:
 #' printed value that breaks the grid's pattern, kept as printed; or
 #' \code{"resolved_by_check"}: a digit the scan cannot settle, set to the only
-#' value consistent with the other years' grids),
+#' value consistent with the other years' grids or with the other language edition),
 #' \code{read_from} (\code{"image"} or \code{"text_layer"}),
 #' \code{supplement_1981} (\code{"included"} or \code{"excluded"}: whether the
 #' printed wages contain the supplement described below, as the table's footnote says;
@@ -89,8 +89,8 @@ wage_tables <- function() {
 #' Decrees 81-437 and 82-501 created a wage supplement (indemnité complémentaire
 #' provisoire) that the older grids leave out and the later ones include: from May
 #' 1993 in construction and banks, from May 1994 in textile. A series that ignores
-#' \code{supplement_1981} shows a false jump of 146 to 168 millimes an hour. The
-#' 1983 banks grid does not say whether it is included. The banks grids also absorb,
+#' \code{supplement_1981} shows a false jump of 146 to 168 millimes an hour.
+#' The banks grids also absorb,
 #' from May 1996, the allowance created in 1991 (57 to 150 dinars a month). Textile has both versions of the May 1994
 #' and May 1995 grids (avenants 4 and 5), which measures it cell by cell.
 #'

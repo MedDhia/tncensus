@@ -127,10 +127,11 @@ cols: Salaire_horaire
 7;Chef d'équipe 3ème échelon | 0.579
 
 # Dense dot-matrix type with touching digits; every row was read again at high zoom. Table not numbered (second of the two grids).
-# Four cells have broken glyphs (~): 4;10 (104888) and 4;11 (106997), ink washed out in the last digits; 9;8, whose last digit looks like a 3
-# or an 8 with a broken left side (159283 or 159288); 14;3, whose last digit looks like a 9 or an 8 with a broken base (169749 or 169748).
-# In the last two the value kept is the one the 1990 grid admits (+17000 on the whole row).
-# A blind second reader typed 159283 (uncertain) and 169749 for them; the difference is 5 and 1 millimes a month.
+# Four cells have broken glyphs. The Arabic edition of the same issue (ar_1989_058.pdf, pdf page 38), a separate and clearly printed
+# typesetting, settles two of them: 4;11 (106997) and 14;3 (169748). The other two stay marked ~, because the Arabic edition misprints
+# them: 4;10 (104888; Arabic 104000) and 9;8 (159288, or 159283 as a blind second reader typed; Arabic 153200). Both values kept are the
+# ones the 1990 grid admits (+17000 on the whole row). The Arabic edition has other slips (3;6 80007, 4;7 90561, 6;8 110911, 13;1 152402
+# ...), so the French one is the source here.
 # Uneven steps inside rows (6;3, 8;1, 14;6, ...) are printed that way here and again in all the later grids.
 @grid table=2 pdf_page=39 jort_page=1313 rot=0 basis=monthly effective=1989-01-01 printed=millimes link=none
 title: Convention Collective Nationale du Bâtiment et des Travaux Publics — Grille des Salaires du Personnel Administratif et Technique payé au mois (sur la base de 48 H / Semaine)
@@ -141,7 +142,7 @@ seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 
 1 | 79664 84987 85419 85851 86284 86716 87149 87581 88013 88446 88895
 2 | 85046 85512 85977 86443 86909 87374 87840 88305 88771 89237 90853
 3 | 87324 87866 88409 88951 89494 90037 91797 93658 95519 97380 99240
-4 | 89357 89974 90591 92234 94343 96452 98561 100670 102779 104888~ 106997~
+4 | 89357 89974 90591 92234 94343 96452 98561 100670 102779 104888~ 106997
 5 | 92449 94812 97174 99536 101898 104260 106622 108985 111329 113476 115623
 6 | 101624 104094 106532 109033 111502 113972 116441 118911 121380 123850 126319
 7 | 120279 123500 126721 129942 133164 136385 139606 142827 146048 149269 152490
@@ -151,7 +152,7 @@ seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 
 11 | 141805 146107 150408 154710 159011 163313 167614 171916 176218 180519 184821
 12 | 146040 150550 155059 159569 164078 168588 173097 177607 182117 186626 191136
 13 | 152482 157314 162146 166977 171809 176641 181472 186304 191136 195967 200799
-14 | 159441 164595 169748~ 174902 180056 185220 190363 195517 200671 205825 210978
+14 | 159441 164595 169748 174902 180056 185220 190363 195517 200671 205825 210978
 15 | 173344 179035 184725 190416 196106 201797 207488 213178 218869 224559 230250
 16 | 185188 191416 197643 203871 210098 216326 222553 228780 235008 241235 247463
 17 | 196958 203722 210486 217251 224015 230779 237543 244308 251072 257836 264601

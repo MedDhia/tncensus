@@ -89,7 +89,7 @@ def supplement(notes):
     t = " ".join(notes)
     if "437" not in t:
         return ""
-    if re.search(r"non comprise", t, re.I):
+    if re.search(r"non comprise|غير داخلة", t, re.I):
         return "excluded"
     return "included" if re.search(r"comprennent|تتضمن", t) else ""
 

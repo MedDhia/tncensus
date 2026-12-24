@@ -98,7 +98,7 @@ Directeurs;1 | 267.500~ 272.850~ 278.200~ 283.550~ 288.900~ 294.250~ 299.600~ 30
 
 @agreement sector=banks page_id=67 pdf=fr_1983_071.pdf instrument=convention signed=1983-04-13 approved=1983-08-23 jort_no=71 jort_date=1983-11-04 lang=fr
 
-# One grid printed across two facing pages: stage to 8 on pdf page 20 (p. 2844), 9 to 19 on pdf page 21 (p. 2845). Table not numbered, no footnote.
+# One grid printed across two facing pages: stage to 8 on pdf page 20 (p. 2844), 9 to 19 on pdf page 21 (p. 2845). Table not numbered, no footnote in the French edition.
 # The second page repeats no row labels; its rows were joined by their order inside the six ruled blocks (4, 4, 4, 3, 5 and 14 rows on both
 # pages). In column 8 the last rows are printed lower and lower than the rest of their line; they were joined by order (14 values, 14 rows).
 # Effective date: article 56 (aspects financiers: 1er janvier 1983), protocole additif point 1, and protocole of 1er avril 1983 (pdf page 19),
@@ -107,18 +107,22 @@ Directeurs;1 | 267.500~ 272.850~ 278.200~ 283.550~ 288.900~ 294.250~ 299.600~ 30
 # secrétaires principaux 1983-01-01; chefs de section 1983-03-01; rédacteurs and rédacteurs principaux 1983-05-01; sous-chefs de service
 # 1983-06-01; chefs de service to directeurs 1983-07-01.
 # Point 3 of the same protocol: the grid "comporte une majoration générale de 11,900 pour l'ensemble des positions".
-# Neither the grid nor the texts read around it (articles 17, 18, 56, the two protocols) mention decrees 81-437 / 82-501.
+# The supplement: this French page is silent, but the ARABIC edition of the same issue (ar_1983_071.pdf, pdf page 20, p. 3038) prints a
+# footnote under the grid: the increases of decrees 81-437 and 82-501 are NOT included. The note: below is that Arabic footnote.
 # Durée dans l'échelon: (stage: blank) 1 1 1 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2.
 # The page prints "Secrétaire ppl. / Chef de Section" beside one block of five rows with classes 3, 2, 1, dash, H.C.: the first three are typed
 # as Secrétaire ppl., the dash as Chef de Section and H.C. as Chef de Section;H.C. (article 8 lists the grades that way). The second Sous-Chef
 # de Service row has a dash where article 8 has 1ère classe.
 # Departures from the row's constant step, kept as printed: Agent de Service;3 echelon 9 178,786 (between 114,076 and 123,496; 118,786 would fit);
-# Agent de Service;2 echelon 10 127,705 (127,706); Agent de Bureau;3 echelon 7 140,406 (140,906);
+# Agent de Service;2 echelon 10 127,705 (127,706);
 # Secrétaire ppl.;1 echelon 6 186,396 (186,996); Secrétaire ppl.;3 echelon 16 242,726 (242,796);
-# Rédacteur;3 echelon 5 198,128 (198,126); Rédacteur;Ppl echelon 18 300,226 (306,226). All but Agent de Service;3 and Agent de Bureau;3 reappear,
-# shifted, in the 1993 grids.
+# Rédacteur;3 echelon 5 198,128 (198,126); Rédacteur;Ppl echelon 18 300,226 (306,226). All but Agent de Service;3 reappear,
+# shifted, in the 1993 grids. The Arabic edition (pp. 3038-3039) prints the same irregular value in all six cells, so they belong to the
+# published text and are not faults of one printing. Agent de Bureau;3 echelon 7 is 140,406 here but 140,906 in the Arabic edition, which
+# fits the step: the Arabic value is used (~). The Arabic edition has misprints of its own (Secrétaire echelon 2, much of echelon 15).
 @grid table=1 pdf_page=20 jort_page=2844 rot=0 basis=monthly effective=1983-01-01 link=none
 title: Association professionnelle des banques de Tunisie — Grille des salaires du personnel des banques
+note: غير داخلة في الاجور المضبوطة بهذا السلم الزيادات في الاجور المنصوص عليها بالامرين عدد 437 سنة 1981 المؤرخ في 7 أفريل 1981 وعدد 501 المؤرخ في 16 مارس 1982
 img: all
 cols: Stage 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19
 seniority: 1 | 2 | 3 | 4 | 5 | 7 | 9 | 11 | 13 | 15 | 17 | 19 | 21 | 23 | 25 | 27 | 29 | 31 | 33
@@ -131,7 +135,7 @@ Huissier;2 | 96.876 101.586 106.296 111.006 115.716 120.426 125.136 129.846 134.
 Huissier;1 | 101.086 105.796 110.506 115.216 119.926 124.636 129.346 134.056 138.766 143.476 148.186 152.896 157.606 162.316 167.026 171.736 176.446 181.156 185.866
 Huissier;Ppl | 105.296 110.006 114.716 119.426 124.136 128.846 133.556 138.266 142.976 147.686 152.396 157.106 161.816 166.526 171.236 175.946 180.656 185.366 190.076
 Agent de Bureau;4 | 100.946 106.726 112.506 118.286 124.066 129.846 135.626 141.406 147.186 152.966 158.746 164.526 170.306 176.086 181.866 187.646 193.426 199.206 204.986
-Agent de Bureau;3 | 106.226 112.006 117.786 123.566 129.346 135.126 140.406* 146.686 152.466 158.246 164.026 169.806 175.586 181.366 187.146 192.926 198.706 204.486 210.266
+Agent de Bureau;3 | 106.226 112.006 117.786 123.566 129.346 135.126 140.906~ 146.686 152.466 158.246 164.026 169.806 175.586 181.366 187.146 192.926 198.706 204.486 210.266
 Agent de Bureau;2 | 111.506 117.286 123.066 128.846 134.626 140.406 146.186 151.966 157.746 163.526 169.306 175.086 180.866 186.646 192.426 198.206 203.986 209.766 215.546
 Agent de Bureau;1 | 116.786 122.566 128.346 134.126 139.906 145.686 151.466 157.246 163.026 168.806 174.586 180.366 186.146 191.926 197.706 203.486 209.266 215.046 220.826
 Secrétaire;3 | 115.646 122.496 129.346 136.196 143.046 149.896 156.746 163.596 170.446 177.296 184.146 190.996 197.846 204.696 211.546 218.396 225.246 232.096 238.946
