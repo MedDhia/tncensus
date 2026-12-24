@@ -54,7 +54,18 @@ test_that("historical textile grids are linked and the 1981-82 supplement is fla
   a4 <- g[g$avenant == "4", ]; a5 <- g[g$avenant == "5", ]
   expect_true(all(a4$supplement_1981 == "excluded") && all(a5$supplement_1981 == "included"))
   expect_setequal(round(1000 * (a5$value - a4$value)), c(146, 156, 168))
-  expect_warning(wage_grid("textile", "2018-01-01", "hourly"), "may be missing")
+  # no banks grid is known between May 2007 and May 2012
+  expect_warning(wage_grid("banks", "2011-06-01"), "may be missing")
+})
+
+test_that("grids of 2011-2017 match the printed JORT values", {
+  expect_equal(wage_grid("textile", "2012-06-01", "hourly")$e0, c(1.625, 1.718, 1.984, 2.025, 2.108, 2.253, 2.323))
+  expect_equal(range(wage_grid("construction", "2017-05-01", "monthly")$e1), c(433.515, 1444.285))
+  b <- load_wages("wage_grids", sector = "banks")
+  b <- b[b$effective_date == "2016-05-01", ]
+  expect_equal(range(b$value[b$echelon == unique(b$echelon)[1]]), c(1032.106, 2231.526))
+  # misprints carried from table to table since 2014 are kept and flagged
+  expect_equal(sum(b$flag %in% "misprint_confirmed"), 3L)
 })
 
 test_that("historical construction and banks grids match the printed JORT values", {

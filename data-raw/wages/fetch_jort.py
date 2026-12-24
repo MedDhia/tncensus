@@ -18,7 +18,7 @@ import sys
 import time
 import urllib.parse
 import urllib.request
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(HERE, "cache", "jort")
@@ -122,7 +122,8 @@ def main():
         w = csv.DictWriter(f, fieldnames=FIELDS)
         if new:
             w.writeheader()
-        for spec, status, row in ex.map(job, sys.argv[1:]):
+        for done in as_completed([ex.submit(job, x) for x in sys.argv[1:]]):
+            spec, status, row = done.result()
             if row:
                 w.writerow(row)
                 f.flush()
