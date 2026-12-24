@@ -1,6 +1,5 @@
-# Construction and public works: wage grids of amendments (avenants) 1 to 9, 1983-2010, typed from the JORT issues downloaded by
-# fetch_jort.py (cache/jort/). The latest avenant is in ../construction.txt. The first grids (convention of 16 January 1975) are
-# missing: JORT 18 of 14 March 1975 prints only the approval; later avenants cite JORT 20 of 25 March 1975 for the text.
+# Construction and public works: wage grids of the convention of 1975 and its avenants 1 to 9, 1974-2010, typed from the JORT issues downloaded by
+# fetch_jort.py (cache/jort/). The latest avenant is in ../construction.txt. The first grids are those of the convention of 1975.
 # Odd tables: casual workers, hourly, one rate per category. Even tables: administrative and technical staff, monthly, on a
 # 48-hour week (printed in the headings up to 1995), 19 categories x 11 echelons; row labels are the category numbers.
 # In avenants 1 and 2 the tables are not numbered; they are numbered here in page order.
@@ -12,6 +11,53 @@
 # Monthly tables, avenants 6-9: the bands of years are printed reversed (2-0, 4-2) up to 2005; typed ascending.
 # Uneven steps along a row (e.g. category 14 echelon 6, category 6 echelons 2-4) are printed alike in all grids from 1989.
 # Damaged but readable on the scan (category/echelon): 2000: 4/4, 12/5, 13/4, 13/5; 2002-2004: 9/5; 2002: 9/4; 2004: 18/4.
+
+@agreement sector=construction page_id=55 pdf=fr_1975_020.pdf instrument=convention signed=1975-01-16 approved=1975-03-12 jort_no=20 jort_date=1975-03-25 lang=fr
+
+# Approved in JORT 18 of 14 March 1975; the text and the grids are in JORT 20. Effective date: article 58 (1er juin 1974).
+# Annexe III (hourly) and Annexe IV (monthly), numbered 1 and 2 here. Annexe V (drivers) is not a grid and is not transcribed.
+@grid table=1 pdf_page=20 jort_page=570 rot=0 basis=hourly effective=1974-06-01
+title: Annexe III — Grille cadre des salaires du personnel occasionnel
+note: N.B. En cas de permanisation d'un travailleur occasionnel ce dernier sera classé dans la grille des salaires prévue à l'annexe IV et évoluera horizontalement dans les mêmes conditions.
+img: all
+cols: Salaire_horaire
+I;Manœuvre ordinaire | 0.140
+II;Manœuvre spécialisé | 0.155
+III;Aide ouvrier | 0.175
+IV;Ouvrier qualifié 1ère catégorie | 0.205
+V;Ouvrier qualifié 2ème catégorie | 0.220
+VI;Ouvrier hautement qualifié | 0.255
+VII;Chef d'équipe 1er échelon | 0.285
+VII;Chef d'équipe 2ème échelon | 0.295
+VII;Chef d'équipe 3ème échelon | 0.315
+
+# Every row is the starting wage x (1 + 0.05 x (echelon - 1)) to the millime, except the cells marked *, clear on the scan and kept as
+# printed (category;echelon): 1;2 28.393 (rule: 28.392), 8;1 68.440 (rule: 68.640), 8;5 82.362 (rule: 82.368), 11;7 113.568 (rule: 108.160), 18;9 218.406 (rule: 218.400).
+@grid table=2 pdf_page=20 jort_page=570 rot=0 basis=monthly effective=1974-06-01
+title: Annexe IV — Grille des salaires du personnel administratif et technique à traitement mensuel — Base : 48 heures/semaine
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | +24
+1 | 27.040 28.393* 29.744 31.096 32.448 33.800 35.152 36.504 37.856 39.208 40.560
+2 | 29.120 30.576 32.032 33.488 34.944 36.400 37.856 39.312 40.768 42.224 43.680
+3 | 33.280 34.944 36.608 38.272 39.936 41.600 43.264 44.928 46.592 48.256 49.920
+4 | 37.440 39.312 41.184 43.056 44.928 46.800 48.672 50.544 52.416 54.288 56.160
+5 | 41.600 43.680 45.760 47.840 49.920 52.000 54.080 56.160 58.240 60.320 62.400
+6 | 47.840 50.232 52.624 55.016 57.408 59.800 62.192 64.584 66.976 69.368 71.760
+7 | 62.400 65.520 68.640 71.760 74.880 78.000 81.120 84.240 87.360 90.480 93.600
+8 | 68.440* 72.072 75.504 78.936 82.362* 85.800 89.232 92.664 96.096 99.528 102.960
+9 | 74.880 78.624 82.368 86.112 89.856 93.600 97.344 101.088 104.832 108.576 112.320
+10 | 79.040 82.992 86.944 90.896 94.848 98.800 102.752 106.704 110.656 114.608 118.560
+11 | 83.200 87.360 91.520 95.680 99.840 104.000 113.568* 112.320 116.480 120.640 124.800
+12 | 87.360 91.728 96.096 100.464 104.832 109.200 113.568 117.936 122.304 126.672 131.040
+13 | 93.600 98.280 102.960 107.640 112.320 117.000 121.680 126.360 131.040 135.720 140.400
+14 | 99.840 104.832 109.824 114.816 119.808 124.800 129.792 134.784 139.776 144.768 149.760
+15 | 110.240 115.752 121.264 126.776 132.288 137.800 143.312 148.824 154.336 159.848 165.360
+16 | 120.640 126.672 132.704 138.736 144.768 150.800 156.832 162.864 168.896 174.928 180.960
+17 | 131.040 137.592 144.144 150.696 157.248 163.800 170.352 176.904 183.456 190.008 196.560
+18 | 156.000 163.800 171.600 179.400 187.200 195.000 202.800 210.600 218.406* 226.200 234.000
+19 | 187.200 196.560 205.920 215.280 224.640 234.000 243.360 252.720 262.080 271.440 280.800
+
 
 @agreement sector=construction page_id=55 pdf=fr_1983_038.pdf instrument=avenant avenant=1 signed=1983-03-08 approved=1983-04-14 jort_no=38 jort_date=1983-05-20 lang=fr
 

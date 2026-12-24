@@ -17,8 +17,8 @@ echelon) annexed to the sectoral collective agreements of the private sector,
 transcribed cell by cell from the scans of the \emph{Journal officiel de la
 République tunisienne} (JORT) that approve each sector's latest amendment
 (avenant), plus the civil-service grid of decree 97-1832. For three
-sectors the grids of earlier agreements are included too: textile (hourly) from
-1974, construction from 1983 and banks from 1983. Each cell keeps the
+sectors the grids of earlier agreements are included too: textile (hourly) and
+construction from 1974, banks from 1975. Each cell keeps the
 PDF, the PDF page and the JORT page it was read from.
 }
 \examples{

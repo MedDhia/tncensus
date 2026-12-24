@@ -105,8 +105,8 @@ All were read from JORT issues fetched by `fetch_jort.py`.
 | File | Grids | Period |
 |---|---|---|
 | `transcribed/history/textile.txt` | 27 hourly | convention of 1974 to avenant 10 (2008-2010) |
-| `transcribed/history/construction.txt` | 23 hourly (casual workers), 23 monthly (staff) | avenants 1 (1983) to 9 (2008-2010) |
-| `transcribed/history/banks.txt` | 16 monthly | convention of 1983 to avenant 7 (2005-2007) |
+| `transcribed/history/construction.txt` | 24 hourly (casual workers), 24 monthly (staff) | convention of 1975 (in force June 1974) to avenant 9 (2008-2010) |
+| `transcribed/history/banks.txt` | 17 monthly | conventions of 1975 and 1983 to avenant 7 (2005-2007) |
 
 ### Textile
 
@@ -133,6 +133,10 @@ All were read from JORT issues fetched by `fetch_jort.py`.
   than the raise: the lowest grade goes from 161.606 to 236.106 = 17.500 + 57.000.
 - **Avenants without a grid.** Banks avenants 1 (1989) and 2 (1991) only add allowances. The
   sector page leaves out avenant 4 (1996, JORT 60) and numbers the later ones one lower.
+- **First grids.** The construction convention is approved in JORT 18 of 1975 but printed in JORT 20.
+  Its monthly grid rises 5 % of the starting wage per echelon in all but 5 of 209 cells, which are
+  kept as printed. The banks page of JORT 6 of 1976 has lost scan lines: its 544 cells follow a
+  constant step per row and are flagged `resolved_by_check`, except two visible misprints.
 - **Damaged page.** JORT 60 of 1999, p. 1461 (banks, May 1999) is faint: 21 cells are `illegible`
   and 82 are `resolved_by_check`, i.e. not independent readings.
 - **Checks.** C3 applies between most dates (constant amount per row). It cannot test the
@@ -143,10 +147,7 @@ All were read from JORT issues fetched by `fetch_jort.py`.
 
 ### Missing
 
-The avenants after 2010 (banks: after 2007) and before the latest one; the first grids of
-construction (convention of 1975; JORT 18 of 1975 prints only the approval, and later avenants
-cite JORT 20 of 25 March 1975) and of banks (convention of 24 July 1975, JORT 6 of 27 January
-1976); the textile monthly grids; every other sector.
+The avenants after 2010 (banks: after 2007) and before the latest one; the textile monthly grids; every other sector.
 
 ## Output tables
 

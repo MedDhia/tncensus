@@ -10,6 +10,7 @@ The site is slow: at most two issues are fetched at a time.
 import csv
 import hashlib
 import html
+import http.client
 import http.cookiejar
 import os
 import re
@@ -26,11 +27,27 @@ BASE = "http://www.iort.gov.tn"
 FIELDS = ["lang", "year", "issue", "date", "bytes", "sha256", "file"]
 
 
+class TunnelHTTP(urllib.request.HTTPHandler):
+    """The site is HTTP only. Where HTTPS_PROXY is set and serves only CONNECT, tunnel to port 80 through it."""
+
+    def http_open(self, req):
+        proxy = urllib.parse.urlsplit(os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy") or "")
+        if not proxy.hostname:
+            return super().http_open(req)
+
+        def connect(host, timeout=240, **kw):
+            c = http.client.HTTPConnection(proxy.hostname, proxy.port, timeout=timeout)
+            c.set_tunnel(host.split(":")[0], 80)
+            return c
+        return self.do_open(connect, req)
+
+
 class Session:
     """One WebDev session: pages are reached by posting the current form with a button name."""
 
     def __init__(self):
-        self.o = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+        self.o = urllib.request.build_opener(
+            TunnelHTTP(), urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
         self.o.addheaders = [("User-Agent", "Mozilla/5.0 (academic research)")]
         self._read(BASE + "/WD120AWP/WD120Awp.exe/CONNECT/SITEIORT")
 
