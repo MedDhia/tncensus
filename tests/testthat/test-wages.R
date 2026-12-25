@@ -190,6 +190,13 @@ test_that("machine-read grids of earlier agreements match the printed JORT value
   expect_true(all(c("drug_wholesale", "private_clinics") %in% g$sector))
   start <- tapply(g$effective_date, g$sector, min)
   expect_gte(sum(start < "1997-01-01"), 48L)
+  expect_gte(sum(start < "1994-01-01"), 40L)
+  # agreements of 1993-1994, read in the French whole issues
+  expect_equal(one("leather", "1994-05-01", "monthly", "1", NA, c("1", "29")), c(150.095, 171.964))
+  expect_equal(one("soft_drinks", "1993-05-01", "hourly", "5", NA, c("1", "13")), c(0.985, 1.101))
+  expect_equal(one("wholesale_retail_trade", "1995-05-01", "monthly", "17", "أ", "13"), 372.793)
+  expect_equal(unique(g$supplement_1981[g$pdf_file == "fr_1993_070.pdf" & g$sector == "knitwear_clothing"]), "excluded")
+  expect_false(any(g$sector == "vehicle_rental" & g$effective_date == "1995-05-01"))
   # earlier agreements for every sector but three
   first <- tapply(g$effective_date, g$sector, function(d) length(unique(d)))
   hist <- unique(g$sector[g$pdf_file %in% g$pdf_file[g$read_from == "ocr"]])

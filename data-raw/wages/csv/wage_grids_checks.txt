@@ -1,4 +1,4 @@
-grids 2354 cells 378938 failures 0 warnings 1576
+grids 2572 cells 409785 failures 0 warnings 1681
 warn C4 banks.txt table 1 row 'كاتب;3' below row 'عون مكتب;1' at echelon التربص
 warn C4 banks.txt table 2 row 'كاتب;3' below row 'عون مكتب;1' at echelon التربص
 warn C4 cafes_restaurants.txt table 1 row '2' below row '1' at echelon الانتداب
@@ -195,12 +195,19 @@ warn C4 wholesale_retail_trade.txt table 6 row '17;ب' below row '17;أ' at eche
 warn C4 wholesale_retail_trade.txt table 6 row '17;ج' below row '17;ب' at echelon 1
 warn C4 wholesale_retail_trade.txt table 6 row '17;د' below row '17;ج' at echelon 1
 warn C4 wholesale_retail_trade.txt table 6 row '17;هـ' below row '17;د' at echelon 1
+warn C4 history/agricultural_equipment_dealers.txt table 1 row '2' below row '1' at echelon 3
+warn C4 history/agricultural_equipment_dealers.txt table 2 row '2' below row '1' at echelon 3
+warn C4 history/alcoholic_beverages.txt table 2 row 'II' below row 'I' at echelon 10
+warn C4 history/alcoholic_beverages.txt table 4 row 'II' below row 'I' at echelon 10
+warn C4 history/alcoholic_beverages.txt table 6 row 'II' below row 'I' at echelon 10
 warn C4 history/alcoholic_beverages.txt table 2 row 'II' below row 'I' at echelon 10
 warn C4 history/alcoholic_beverages.txt table 4 row 'II' below row 'I' at echelon 10
 warn C4 history/alcoholic_beverages.txt table 6 row 'II' below row 'I' at echelon 10
 warn C4 history/alcoholic_beverages.txt table 1 row 'II' below row 'I' at echelon 10
 warn C4 history/alcoholic_beverages.txt table 3 row 'II' below row 'I' at echelon 10
 warn C4 history/alcoholic_beverages.txt table 5 row 'II' below row 'I' at echelon 10
+warn C4 history/bakeries.txt table 7 row '2' below row '1' at echelon 7
+warn C4 history/bakeries.txt table 14 row '2' below row '1' at echelon 7
 warn C4 history/banks.txt table 1 row 'اعوان المكاتب;4' below row 'المنفذون;رئيسي' at echelon التربص
 warn C4 history/banks.txt table 1 row 'الكتبة;3' below row 'اعوان المكاتب;1' at echelon التربص
 warn C4 history/banks.txt table 1 row 'Agent de Bureau;4' below row 'Huissier;Ppl' at echelon Stage
@@ -311,6 +318,33 @@ warn C4 history/cafes_restaurants.txt table 3 row '5' below row '4' at echelon �
 warn C4 history/cafes_restaurants.txt table 3 row '6' below row '5' at echelon الانتداب
 warn C4 history/cafes_restaurants.txt table 3 row '7' below row '6' at echelon الانتداب
 warn C4 history/cafes_restaurants.txt table 3 row '8' below row '7' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 1 row '2' below row '1' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 1 row '3' below row '2' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 1 row '4' below row '3' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 1 row '5' below row '4' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 1 row '6' below row '5' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 1 row '7' below row '6' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 1 row '8' below row '7' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 2 row '2' below row '1' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 2 row '3' below row '2' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 2 row '4' below row '3' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 2 row '5' below row '4' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 2 row '6' below row '5' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 2 row '7' below row '6' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 2 row '8' below row '7' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 3 row '2' below row '1' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 3 row '3' below row '2' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 3 row '4' below row '3' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 3 row '5' below row '4' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 3 row '6' below row '5' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 3 row '7' below row '6' at echelon الانتداب
+warn C4 history/cafes_restaurants.txt table 3 row '8' below row '7' at echelon الانتداب
+warn C4 history/cinemas.txt table 1 row 'II;عون استقبال' below row 'II;منظف رئيس' at echelon 1
+warn C4 history/cinemas.txt table 1 row 'II;مراقب' below row 'II;عون استقبال' at echelon 3
+warn C4 history/cinemas.txt table 2 row 'II;عون استقبال' below row 'II;منظف رئيس' at echelon 1
+warn C4 history/cinemas.txt table 2 row 'II;مراقب' below row 'II;عون استقبال' at echelon 3
+warn C4 history/cinemas.txt table 3 row 'II;عون استقبال' below row 'II;منظف رئيس' at echelon 1
+warn C4 history/cinemas.txt table 3 row 'II;مراقب' below row 'II;عون استقبال' at echelon 3
 warn C4 history/cinemas.txt table 1 row 'II;عون استقبال' below row 'II;منظف رئيس' at echelon 1
 warn C4 history/cinemas.txt table 2 row 'II;عون استقبال' below row 'II;منظف رئيس' at echelon 1
 warn C4 history/cinemas.txt table 3 row 'II;عون استقبال' below row 'II;منظف رئيس' at echelon 1
@@ -332,6 +366,7 @@ warn C4 history/cinemas.txt table 2 row 'I;عاملة' below row 'I;حارس' at
 warn C4 history/cinemas.txt table 2 row 'II;عون استقبال' below row 'II;منظف رئيس' at echelon 1
 warn C4 history/cinemas.txt table 3 row 'I;عاملة' below row 'I;حارس' at echelon 1
 warn C4 history/cinemas.txt table 3 row 'II;عون استقبال' below row 'II;منظف رئيس' at echelon 1
+warn C4 history/dairy.txt table 1 row 'III;أ' below row 'II;ج' at echelon 6
 warn C4 history/electrical_electronics.txt table 2 row 'إطار 1' below row 'تسيير 6' at echelon 1
 warn C4 history/electrical_electronics.txt table 3 row 'تنفيذ 2' below row 'تنفيذ 1' at echelon 2
 warn C4 history/electrical_electronics.txt table 2 row 'إطار 1' below row 'تسيير 6' at echelon 1
@@ -371,6 +406,33 @@ warn C4 history/electrical_electronics.txt table 8 row 'إطار 1' below row '�
 warn C4 history/explosives.txt table 1 row 'المستخدمون;1' below row 'العملة;6' at echelon 1
 warn C4 history/explosives.txt table 2 row 'المستخدمون;1' below row 'العملة;6' at echelon 1
 warn C4 history/explosives.txt table 3 row 'المستخدمون;1' below row 'العملة;6' at echelon 1
+warn C4 history/hotels.txt table 1 row 'الإدارة;2' below row 'الإدارة;1' at echelon 1
+warn C4 history/hotels.txt table 1 row 'أعلى;1' below row 'الإدارة;2' at echelon 1
+warn C4 history/hotels.txt table 1 row 'أعلى;2' below row 'أعلى;1' at echelon 1
+warn C4 history/hotels.txt table 1 row 'أول;1' below row 'أعلى;2' at echelon 1
+warn C4 history/hotels.txt table 1 row 'أول;2' below row 'أول;1' at echelon 1
+warn C4 history/hotels.txt table 1 row 'تنفيذ;1' below row 'أول;2' at echelon 1
+warn C4 history/hotels.txt table 1 row 'تنفيذ;2' below row 'تنفيذ;1' at echelon 1
+warn C4 history/hotels.txt table 1 row 'تنفيذ;3' below row 'تنفيذ;2' at echelon 1
+warn C4 history/hotels.txt table 1 row 'خدمات' below row 'تنفيذ;3' at echelon 1
+warn C4 history/hotels.txt table 2 row 'الإدارة;2' below row 'الإدارة;1' at echelon 1
+warn C4 history/hotels.txt table 2 row 'أعلى;1' below row 'الإدارة;2' at echelon 1
+warn C4 history/hotels.txt table 2 row 'أعلى;2' below row 'أعلى;1' at echelon 1
+warn C4 history/hotels.txt table 2 row 'أول;1' below row 'أعلى;2' at echelon 1
+warn C4 history/hotels.txt table 2 row 'أول;2' below row 'أول;1' at echelon 1
+warn C4 history/hotels.txt table 2 row 'تنفيذ;1' below row 'أول;2' at echelon 1
+warn C4 history/hotels.txt table 2 row 'تنفيذ;2' below row 'تنفيذ;1' at echelon 1
+warn C4 history/hotels.txt table 2 row 'تنفيذ;3' below row 'تنفيذ;2' at echelon 1
+warn C4 history/hotels.txt table 2 row 'خدمات' below row 'تنفيذ;3' at echelon 1
+warn C4 history/hotels.txt table 3 row 'الإدارة;2' below row 'الإدارة;1' at echelon 1
+warn C4 history/hotels.txt table 3 row 'أعلى;1' below row 'الإدارة;2' at echelon 1
+warn C4 history/hotels.txt table 3 row 'أعلى;2' below row 'أعلى;1' at echelon 1
+warn C4 history/hotels.txt table 3 row 'أول;1' below row 'أعلى;2' at echelon 1
+warn C4 history/hotels.txt table 3 row 'أول;2' below row 'أول;1' at echelon 1
+warn C4 history/hotels.txt table 3 row 'تنفيذ;1' below row 'أول;2' at echelon 1
+warn C4 history/hotels.txt table 3 row 'تنفيذ;2' below row 'تنفيذ;1' at echelon 1
+warn C4 history/hotels.txt table 3 row 'تنفيذ;3' below row 'تنفيذ;2' at echelon 1
+warn C4 history/hotels.txt table 3 row 'خدمات' below row 'تنفيذ;3' at echelon 1
 warn C4 history/hotels.txt table 1 row 'الإدارة;2' below row 'الإدارة;1' at echelon 1
 warn C4 history/hotels.txt table 1 row 'أعلى;1' below row 'الإدارة;2' at echelon 1
 warn C4 history/hotels.txt table 1 row 'أعلى;2' below row 'أعلى;1' at echelon 1
@@ -1155,6 +1217,19 @@ warn C4 history/mechanics_fuel_stations.txt table 6 row 'تسيير;3' below row
 warn C4 history/mechanics_fuel_stations.txt table 6 row 'تسيير;2' below row 'تسيير;3' at echelon 1
 warn C4 history/mechanics_fuel_stations.txt table 6 row 'تسيير;1' below row 'تسيير;2' at echelon 1
 warn C4 history/paint.txt table 3 row 'عون مكتب- عون مخزن' below row 'حارس' at echelon 1
+warn C4 history/paint.txt table 3 row 'الراقن المعد للفاتورات من الدرجة الأولى' below row 'مستكتب من الدرجة الثانية' at echelon 2
+warn C4 history/paint.txt table 3 row 'سائق عربات سياحية' below row 'مساعد ميكانيكي' at echelon 1
+warn C4 history/paint.txt table 3 row 'مصور-عون مختص مساعد' below row 'سائق مزود' at echelon 1
+warn C4 history/paint.txt table 3 row 'محتسب مساعد من الدرجة الأولى' below row 'مصور-عون مختص مساعد' at echelon 1
+warn C4 history/paint.txt table 6 row 'عون مكتب- عون مخزن' below row 'حارس' at echelon 1
+warn C4 history/paint.txt table 6 row 'سائق عربات سياحية' below row 'مساعد ميكانيكي' at echelon 1
+warn C4 history/paint.txt table 6 row 'مصور-عون مختص مساعد' below row 'سائق مزود' at echelon 1
+warn C4 history/paint.txt table 6 row 'محتسب مساعد من الدرجة الأولى' below row 'مصور-عون مختص مساعد' at echelon 1
+warn C4 history/paint.txt table 9 row 'عون مكتب- عون مخزن' below row 'حارس' at echelon 1
+warn C4 history/paint.txt table 9 row 'سائق عربات سياحية' below row 'مساعد ميكانيكي' at echelon 1
+warn C4 history/paint.txt table 9 row 'مصور-عون مختص مساعد' below row 'سائق مزود' at echelon 1
+warn C4 history/paint.txt table 9 row 'محتسب مساعد من الدرجة الأولى' below row 'مصور-عون مختص مساعد' at echelon 1
+warn C4 history/paint.txt table 3 row 'عون مكتب- عون مخزن' below row 'حارس' at echelon 1
 warn C4 history/paint.txt table 3 row 'سائق عربات سياحية' below row 'مساعد ميكانيكي' at echelon 1
 warn C4 history/paint.txt table 3 row 'مصور-عون مختص مساعد' below row 'سائق مزود' at echelon 1
 warn C4 history/paint.txt table 3 row 'محتسب مساعد من الدرجة الأولى' below row 'مصور-عون مختص مساعد' at echelon 1
@@ -1225,6 +1300,9 @@ warn C4 history/paint.txt table 3 row 'محتسب مساعد من الدرجة �
 warn C4 history/paint.txt table 6 row 'عون مكتب- عون مخزن' below row 'حارس' at echelon 1
 warn C4 history/paint.txt table 6 row 'سائق عربات سياحية' below row 'مساعد ميكانيكي' at echelon 1
 warn C4 history/paint.txt table 6 row 'محتسب مساعد من الدرجة الأولى' below row 'مصور-عون مختص مساعد' at echelon 1
+warn C4 history/pasta_couscous.txt table 1 row 'IV;I' below row 'III;ج' at echelon 1
+warn C4 history/pasta_couscous.txt table 3 row 'IV;I' below row 'III;ج' at echelon 1
+warn C4 history/pasta_couscous.txt table 5 row 'IV;I' below row 'III;ج' at echelon 1
 warn C4 history/pasta_couscous.txt table 2 row 'IV;I' below row 'III;ج' at echelon 1
 warn C4 history/pasta_couscous.txt table 4 row 'IV;I' below row 'III;ج' at echelon 1
 warn C4 history/pasta_couscous.txt table 6 row 'IV;I' below row 'III;ج' at echelon 1
@@ -1236,6 +1314,7 @@ warn C4 history/pasta_couscous.txt table 4 row 'IV;I' below row 'III;ج' at eche
 warn C4 history/pasta_couscous.txt table 6 row 'IV;I' below row 'III;ج' at echelon 1
 warn C4 history/pasta_couscous.txt table 2 row 'IV;I' below row 'III;ج' at echelon 5
 warn C4 history/pasta_couscous.txt table 4 row 'IV;I' below row 'III;ج' at echelon 11
+warn C4 history/petroleum_distribution.txt table 1 row '3;مستخدم' below row '2;عامل ذو كفاءة عالية' at echelon 0
 warn C4 history/private_education.txt table 3 row 'عون رعاية وتربية رتبة ثانية' below row 'عون رعاية وتربية رتبة أولى' at echelon 1
 warn C4 history/private_education.txt table 3 row 'مساعد عون رعاية وتربية رتبة أولى' below row 'عون رعاية وتربية رتبة ثانية' at echelon 1
 warn C4 history/private_education.txt table 3 row 'مساعد عون رعاية وتربية رتبة ثانية' below row 'مساعد عون رعاية وتربية رتبة أولى' at echelon 1
@@ -1367,6 +1446,8 @@ warn C4 history/private_education.txt table 4 row 'مكون من الرتبة ا
 warn C4 history/private_education.txt table 5 row 'أستاذ مدرسة ابتدائية رتبة ثانية' below row 'أستاذ مدرسة ابتدائية رتبة أولى' at echelon 1
 warn C4 history/salt_works.txt table 1 row 'رئيس فريق;8' below row 'عامل خارج الرتبة;7هـ' at echelon 1
 warn C4 history/salt_works.txt table 2 row 'رئيس فريق;8' below row 'عامل خارج الرتبة;7هـ' at echelon 1
+warn C4 history/salt_works.txt table 1 row 'رئيس فريق;8' below row 'عامل خارج الرتبة;7هـ' at echelon 1
+warn C4 history/salt_works.txt table 2 row 'رئيس فريق;8' below row 'عامل خارج الرتبة;7هـ' at echelon 1
 warn C4 history/salt_works.txt table 9 row 'رئيس فريق;8' below row 'عامل خارج الرتبة;7هـ' at echelon 1
 warn C4 history/salt_works.txt table 10 row 'رئيس فريق;8' below row 'عامل خارج الرتبة;7هـ' at echelon 1
 warn C4 history/salt_works.txt table 1 row 'رئيس فريق;8' below row 'عامل خارج الرتبة;7هـ' at echelon 1
@@ -1391,6 +1472,30 @@ warn C4 history/waste_treatment.txt table 1 row '9' below row '8' at echelon 3
 warn C4 history/waste_treatment.txt table 2 row '9' below row '8' at echelon 3
 warn C4 history/waste_treatment.txt table 3 row '9' below row '8' at echelon 3
 warn C4 history/waste_treatment.txt table 4 row '9' below row '8' at echelon 3
+warn C4 history/wholesale_retail_trade.txt table 2 row '16;ب' below row '16;أ' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 2 row '16;ج' below row '16;ب' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 2 row '16;د' below row '16;ج' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 2 row '16;هـ' below row '16;د' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 2 row '17;ب' below row '17;أ' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 2 row '17;ج' below row '17;ب' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 2 row '17;د' below row '17;ج' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 2 row '17;هـ' below row '17;د' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 4 row '16;ب' below row '16;أ' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 4 row '16;ج' below row '16;ب' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 4 row '16;د' below row '16;ج' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 4 row '16;هـ' below row '16;د' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 4 row '17;ب' below row '17;أ' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 4 row '17;ج' below row '17;ب' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 4 row '17;د' below row '17;ج' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 4 row '17;هـ' below row '17;د' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 6 row '16;ب' below row '16;أ' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 6 row '16;ج' below row '16;ب' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 6 row '16;د' below row '16;ج' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 6 row '16;هـ' below row '16;د' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 6 row '17;ب' below row '17;أ' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 6 row '17;ج' below row '17;ب' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 6 row '17;د' below row '17;ج' at echelon 1
+warn C4 history/wholesale_retail_trade.txt table 6 row '17;هـ' below row '17;د' at echelon 1
 warn C4 history/wholesale_retail_trade.txt table 2 row '16;ب' below row '16;أ' at echelon 1
 warn C4 history/wholesale_retail_trade.txt table 2 row '16;ج' below row '16;ب' at echelon 1
 warn C4 history/wholesale_retail_trade.txt table 2 row '16;د' below row '16;ج' at echelon 1

@@ -1,4 +1,4 @@
-# Machine reading of the earlier agreements (1996-2025)
+# Machine reading of the earlier agreements (1993-2025)
 
 These scripts read the wage tables of the single texts that the gazette's search page serves as PDFs
 (`index_jort_texts.py`, listed with size and SHA-256 in `../jort_texts.csv`) and write
@@ -43,7 +43,7 @@ digits may have been replaced by the regular value.
 - **Not re-typed.** Row labels, echelon numbers, staff group and seniority come from the typed grid with the same structure. Seniority is filled
   only where the printed row was recognised in a grid of the same table of that date or earlier.
 
-## Agreements read in whole issues (1996-1999)
+## Agreements read in whole issues (1993-1999)
 
 `whole_issues/` holds the scripts as they were run for the agreements that exist only inside a whole issue of the gazette (`../jort_issues.csv`), and what was decided by eye.
 Same steps, with these additions:
@@ -53,4 +53,6 @@ Same steps, with these additions:
 - `fixpage.py`: pages whose rows or columns were cut again by hand.
 - `faded.py`, `faded2.py` (`faded.json`): for faded tables, the raise of each row is voted by its legible cells, and the unreadable cells take it (`resolved.json`, flagged `resolved_by_check`).
 - `ones.py`, `exp.py`, `unseen.py`: cells that miss the regular raise of their row by 1 to 3 millimes in both directions, looked at one by one.
+- `french/`: the round of 1993-1994, French edition; its versions of the scripts that changed, and its own `decisions/`. `acut.py` cuts a table again inside a band of the page (levels the lines, fits evenly spaced
+  columns between given ends; `cuts.txt`), `pred.py` foretells a cell from the same row at the other dates, `zoom.py` shows cells enlarged.
 - `gen2.py`: adds the agreements to `../transcribed/history/`.
