@@ -1,4 +1,4 @@
-# Machine reading of the earlier agreements (1993-2025)
+# Machine reading of the earlier agreements (1988-2025)
 
 These scripts read the wage tables of the single texts that the gazette's search page serves as PDFs
 (`index_jort_texts.py`, listed with size and SHA-256 in `../jort_texts.csv`) and write
@@ -43,7 +43,7 @@ digits may have been replaced by the regular value.
 - **Not re-typed.** Row labels, echelon numbers, staff group and seniority come from the typed grid with the same structure. Seniority is filled
   only where the printed row was recognised in a grid of the same table of that date or earlier.
 
-## Agreements read in whole issues (1993-1999)
+## Agreements read in whole issues (1989-1999)
 
 `whole_issues/` holds the scripts as they were run for the agreements that exist only inside a whole issue of the gazette (`../jort_issues.csv`), and what was decided by eye.
 Same steps, with these additions:
@@ -55,6 +55,8 @@ Same steps, with these additions:
 - `ones.py`, `exp.py`, `unseen.py`: cells that miss the regular raise of their row by 1 to 3 millimes in both directions, looked at one by one.
 - `french/`: the round of 1993-1994, French edition; its versions of the scripts that changed, and its own `decisions/`. `acut.py` cuts a table again inside a band of the page (levels the lines, fits evenly spaced
   columns between given ends; `cuts.txt`), `pred.py` foretells a cell from the same row at the other dates, `zoom.py` shows cells enlarged.
-- `french/todo_1989_1991/`: index of the 82 agreements of 1989-1991 not yet in the data: start page, avenant number, approval, signature and effective dates read from the text (not yet
-  checked against the tables), the tables found per page, and the log of all French issues downloaded (1974-1994).
+- `french/r1989_1991/`: the round of 1989-1991; the scripts that are new or changed, and its own `decisions/`. `dcut.py` (`dcuts.txt`) cuts the tables, `two.py`, `mk.py`, `pairs.py` and `ft.py` build
+  training cells from pages already settled and train the digit reader further, `reread.py` reads all pages again, `dts.py` dates tables by rank of wage level, `settle.py` weighs all readings of the
+  same wage at the other dates (only where the readers differ), `steps.py` lists cells that break an even row, `eyewrite.py` and `eyerows.py` record what was read by eye, `flagmove.py` puts a misprint mark on
+  the cell that is out of line rather than on the lower one after it. Order: `run.sh`, `settle.py`, `run2.sh`, then `gen2.py` and `c3x.py`.
 - `gen2.py`: adds the agreements to `../transcribed/history/`.

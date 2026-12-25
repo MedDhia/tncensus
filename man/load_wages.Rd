@@ -48,8 +48,8 @@ printed wages contain the supplement described below, as the table's footnote sa
 }
 \section{Earlier agreements read by machine}{
 
-The earlier agreements of 49 sectors (1993-2025) were read by two OCR engines
-and checked against the neighbouring grids; one wrong cell was found in 888
+The earlier agreements of 49 sectors (1989-2025) were read by two OCR engines
+and checked against the neighbouring grids; one wrong cell was found in 1,184
 compared with the scan. In the faded issues of July 1999, 1,750 cells were
 set to the regular raise of their row (\code{"resolved_by_check"}). Tables that could not be identified are left out, so an
 agreement can have fewer grids than it prints: compare years within the same
@@ -62,7 +62,7 @@ rental, 2016): compare \code{approved}.
 
 Decrees 81-437 and 82-501 created a wage supplement (indemnité complémentaire
 provisoire) that the older grids leave out and the later ones include: from May
-1993 in construction and banks, from May 1994 in textile and knitwear. A series that ignores
+1993 in construction, banks and most other sectors, from May 1994 in textile and knitwear. A series that ignores
 \code{supplement_1981} shows a false jump of 146 to 168 millimes an hour.
 The banks grids also absorb,
 from May 1996, the allowance created in 1991 (57 to 150 dinars a month). Textile has both versions of the May 1994

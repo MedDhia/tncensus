@@ -71,7 +71,7 @@ GRID_REQUIRED = {"table", "pdf_page", "basis", "effective"}
 GRID_KEYS = GRID_REQUIRED | {"jort_page", "regime", "group", "rot", "part", "unit", "printed", "link", "supplement"}
 BASES = {"hourly", "monthly", "daily"}
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-NUM = re.compile(r"^\d+(\.\d{1,3})?[*~]?$")
+NUM = re.compile(r"^\d+(\.(\d{1,3}|\d{3}5))?[*~]?$")   # a few hourly wages are printed to half a millime: 0,6575
 
 
 class ParseError(Exception):
@@ -345,7 +345,7 @@ def records(grids):
                     echelon=g["cols"][i], seniority_printed="" if sen == "-" else sen,
                     seniority_years=seniority_years(sen) if sen else None,
                     years_in_echelon_printed="" if stay == "-" else stay,
-                    value=f"{v:.3f}" if v is not None else "", unit=unit, flag=flag, read_from=g["img"],
+                    value=(f"{v:.3f}" if abs(v * 1000 - round(v * 1000)) < .2 else f"{v:.4f}") if v is not None else "", unit=unit, flag=flag, read_from=g["img"],
                     supplement_1981=grid_supplement(g),
                     pdf_file=ag["pdf"], pdf_page=(r.get("pages") or [a["pdf_page"]] * len(r["cells"]))[i],
                     jort_page=a.get("jort_page", ""), table_title=g["title"],

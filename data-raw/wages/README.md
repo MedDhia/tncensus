@@ -58,7 +58,7 @@ python3 -I data-raw/wages/build.py                   # run the extractors and wr
 | `render.py` | Renders, rotates and crops a PDF page for reading |
 | `TRANSCRIBING.md` | How a sector's grids are typed, the rules and the report |
 | `transcribed/<sector>.txt` | The transcriptions of each sector's latest avenant, with comments on every doubt |
-| `transcribed/history/<sector>.txt` | The convention and the earlier avenants: textile, construction and banks typed from 1974-75 on, 49 other sectors machine-read, most from 1993 on |
+| `transcribed/history/<sector>.txt` | The convention and the earlier avenants: textile, construction and banks typed from 1974-75 on, 49 other sectors machine-read, most from 1988-1990 on |
 | `index_jort_texts.py`, `jort_titles.py`, `csv/jort_text_index.csv` | Index of the agreement texts in the gazette's own search page, 1973-2026, and their download |
 | `jort_texts.csv` | The single texts downloaded, with size and SHA-256; `used` says which supply grids |
 | `ocr/` | The machine reading of these texts, with every decision taken by eye; see `ocr/README.md` |
@@ -105,12 +105,13 @@ The outcomes:
 
 ## Historical grids
 
-### Machine-read: 49 sectors, 1993-2025
+### Machine-read: 49 sectors, 1988-2025
 
-489 agreements were read by machine. 389 (1,549 grids, 242,414 cells, 1999-2025) come from the gazette's own PDFs of each text; 38,110 of their cells
+570 agreements were read by machine. 389 (1,549 grids, 242,414 cells, 1999-2025) come from the gazette's own PDFs of each text; 38,110 of their cells
 were copied from the text layer of the digital issues of 2011-2015. Another 62 (378 grids, 1996-2001) were read in whole issues of the gazette, Arabic edition: JORT 60, 86
 and 93 of 1996, 14, 15 and 41 of 1997, and 48, 59 and 60 of 1999 (`pdf_file` is then `ar_<year>_<issue>.pdf`). The textile monthly grids of 1996-2001 come from the same issues.
-The last 38 (218 grids, 30,847 cells, 1993-1995) were read in the French edition: JORT 58 to 64, 69 to 71, 74, 90 and 93 of 1993, and 7 and 78 of 1994 (`fr_<year>_<issue>.pdf`).
+Another 38 (218 grids, 30,847 cells, 1993-1995) were read in the French edition: JORT 58 to 64, 69 to 71, 74, 90 and 93 of 1993, and 7 and 78 of 1994 (`fr_<year>_<issue>.pdf`).
+The last 81 (392 grids, 51,838 cells, 42 sectors, June 1988 to July 1992) come from the French edition too: JORT 19 to 23, 58 and 60 of 1989, 2, 12, 54 to 59, 66 to 68 and 74 of 1990, and 7, 20 and 55 of 1991.
 
 - **Two readers and the neighbouring grids.** Each scanned cell was read by two OCR engines. Where they differ, the same cell in the grids
   before and after decides, then the eye. All grids pass C1 and C2; C3 holds between all successive dates except those where the raise is neither a common factor nor a
@@ -126,6 +127,18 @@ The last 38 (218 grids, 30,847 cells, 1993-1995) were read in the French edition
   Knitwear avenant 4 (1993) leaves the 1981 supplement out (`supplement_1981 = "excluded"`); avenant 5 (1994) prints the May 1994 and May 1995 grids again with it, and both are kept.
   The bakery grids "modernes et traditionnelles ayant deux fours" are staff group `two_ovens`; from 1996 they are split by size of crew.
   The vehicle-rental grid of May 1995 was printed with 150.433 in nearly every cell, in both language editions: left out.
+- **Agreements of 1989-1991.** The hardest scans: the two readers disagreed on a quarter of the cells. The grids at other dates settled most of these; about 2,900 cells were read by eye.
+  Then every row was checked for uneven steps, every cell against the next and previous date, and all wages that fall or jump were looked at on the scan. A random sample of 296 cells
+  drawn at the end showed no clear difference; the last digit of one was too blurred to judge. 407 cells whose print is damaged or blurred (6 or 8, 5 or 6) hold the value the other dates give, flagged `resolved_by_check`;
+  238 are printed out of line and kept (`misprint_confirmed`), e.g. 147.301 for 117.301 in canning. C3 cannot be applied to 108 grids whose raise differs from echelon to echelon (`link=none`).
+  - All these grids leave the 1981-82 supplement out (`supplement_1981 = "excluded"`).
+  - Row labels come from later grids of the same table, or were typed from the scan (25 tables: private education, salt works, dairy, petroleum and others).
+    The 1990 kindergarten grids number the rows 1 to 8 only: names taken from the grid of 1989.
+  - Bakeries print some hourly wages to half a millime (0,6575): the only values with four decimals.
+  - Dates follow the article where a heading contradicts it (wholesale trade: grids 3 and 4 from January 1989; pasta: hourly grids of May 1991 and May 1992).
+  - Insurance has two grids from June 1990: one for firms that had applied avenant 1, one for those that had paid the public-sector raises.
+  - The petroleum grid applies to agents recruited from 1 October 1990.
+  - Left out: bakeries avenant 2 (JORT 12 of 1990), which prints raises only (5 to 14 dinars a month from January 1989) and no grid; and the single wage of category 1 in toiletries, printed outside the grids.
 - **Tables no later grid resembles.** 25 tables of 1996-1997 (bakeries by kind of bakery, nursery and primary-school staff, private clinics, medicine wholesalers, press, textile monthly and others)
   were given labels typed from the scan.
 - **Labels are carried over.** Row labels, echelons, staff group and seniority are those of the typed grid with the same structure, not re-read. `seniority_printed`
@@ -210,7 +223,7 @@ All were read from JORT issues fetched by `fetch_jort.py`, or from single texts 
 
 ### Missing
 
-The textile monthly grids before 1996 and of 2002-2010, and the agreements of the other sectors before 1993 (published in whole issues, in French). Eight sectors found in 1996 have no agreement of 1993-1994 in the issues read (explosives, insurance, fuel stations, private education, road freight, travel agencies, wood and furniture, private clinics). The agreements of dock workers (ports) of 1996 and 1999 print no grid. No banks grid was published for
+The textile monthly grids before 1996 and of 2002-2010, and the agreements of the other sectors before 1989 (published in whole issues, in French). Eight sectors found in 1996 have no agreement of 1993-1994 in the issues read (explosives, insurance, fuel stations, private education, road freight, travel agencies, wood and furniture, private clinics). The agreements of dock workers (ports) of 1996 and 1999 print no grid. No banks grid was published for
 May 2008 to April 2012 (see below).
 
 ### Banks, May 2008 to April 2012
@@ -262,7 +275,7 @@ date printed on the page for 72 of the 145. The other scanned amounts were read 
 | `category`, `subcategory`, `row_order` | Row as printed (e.g. `III`, `2`) and its position |
 | `echelon`, `seniority_printed`, `seniority_years` | Column: echelon as printed, and the cumulative seniority (الأقدمية) printed under it (a number or a range) |
 | `years_in_echelon_printed` | Years to spend in the echelon (مدة البقاء بالدرجة), where the table prints it |
-| `value` | Base wage in Tunisian dinars (3 decimals) |
+| `value` | Base wage in Tunisian dinars (3 decimals; 4 for a few bakery wages printed to half a millime) |
 | `flag` | `not_printed`, `illegible`, `misprint_confirmed` or `resolved_by_check` (see Verification) |
 | `read_from` | `image` (typed from the scan), `text_layer` (copied from a digital PDF) or `ocr` (machine-read from the scan) |
 | `pdf_file`, `pdf_page`, `jort_page` | Where the cell is printed |
@@ -274,7 +287,7 @@ attendance, bonuses) are paid on top; those with a printed amount are in the `al
 
 ## Caveats
 
-- The history starts in 1974-75 for textile, construction and banks in 1993 for 37 others and in 1996 for eight (electrical 1999, kindergartens 2002, two others 2013-14); three (civil service, lawyers' clerks, private clinics) have one agreement only, and medicine wholesalers stop in 2001. Allowances of the earlier agreements are typed for textile, construction and banks only.
+- The history starts in 1974-75 for textile, construction and banks in 1988-1990 for 42 others and in 1996 for two (road freight, travel agencies; electrical 1999, kindergartens 2002, two others 2013-14); three (civil service, lawyers' clerks, private clinics) have one agreement only, and medicine wholesalers stop in 2001. Allowances of the earlier agreements are typed for textile, construction and banks only.
 - Grid minima are floors by category and seniority, not actual earnings.
 - Category labels are typed as printed (Roman or Arabic numerals, Arabic job titles), so
   they are comparable within a sector, not across sectors.
@@ -286,5 +299,5 @@ attendance, bonuses) are paid on top; those with a printed amount are in the `al
   French reprint, replaced here by the JORT original (n° 93 of 20 November 2009, avenant 9); the lawyers' clerks grid is the 2014 convention itself.
 - The pages for the *Convention collective cadre*, the *grandes surfaces*,
   *distributeurs de médicaments* and the bank-wage increase link no PDF with a grid.
-- Cells flagged `resolved_by_check` (2,045) are damaged in the JORT and were settled from the other grids or the other language edition;
+- Cells flagged `resolved_by_check` (2,452) are damaged in the JORT and were settled from the other grids or the other language edition;
   drop them to keep only digits read directly.

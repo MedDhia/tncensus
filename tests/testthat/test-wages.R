@@ -191,6 +191,18 @@ test_that("machine-read grids of earlier agreements match the printed JORT value
   start <- tapply(g$effective_date, g$sector, min)
   expect_gte(sum(start < "1997-01-01"), 48L)
   expect_gte(sum(start < "1994-01-01"), 40L)
+  # agreements of 1989-1991, read in the French whole issues
+  expect_gte(sum(start < "1991-01-01"), 45L)
+  o <- g[g$jort_date >= "1989-01-01" & g$jort_date < "1992-01-01" & g$read_from == "ocr", ]
+  expect_equal(length(unique(paste(o$sector, o$avenant, o$jort_date))), 81L)
+  expect_equal(unique(o$supplement_1981), "excluded")
+  expect_equal(one("vehicle_rental", "1991-05-01", "monthly", "17", NA, c("1", "16")), c(428.862, 717.475))
+  expect_equal(one("press", "1989-01-01", "hourly", "7", "73", c("1", "14")), c(1.214, 1.711))
+  # printed 147301 for 117301: kept and flagged
+  fc <- g[g$sector == "food_canning" & g$effective_date == "1988-06-01" & g$pay_basis == "monthly" & g$category == "2", ]
+  expect_equal(fc$value[fc$flag %in% "misprint_confirmed"], 147.301)
+  # half a millime, as printed
+  expect_true(0.6575 %in% g$value[g$sector == "bakeries" & g$effective_date == "1990-10-01"])
   # agreements of 1993-1994, read in the French whole issues
   expect_equal(one("leather", "1994-05-01", "monthly", "1", NA, c("1", "29")), c(150.095, 171.964))
   expect_equal(one("soft_drinks", "1993-05-01", "hourly", "5", NA, c("1", "13")), c(0.985, 1.101))
