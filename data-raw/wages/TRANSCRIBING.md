@@ -17,7 +17,8 @@ Some PDFs are not that: a whole convention, a French version, a different docume
 (the salt-works page links a file named "marine-marchande"), or a document with no
 wage grid at all. Say so in the file's header comment and in your report; transcribe
 only wage grids (base wage by category and echelon / seniority). Allowances
-(primes, indemnités) in the avenant's text are **not** transcribed here.
+(primes, indemnités) in the avenant's text go into `transcribed/allowances/`, in the format given
+in the docstring of `extract_allowances.py`.
 
 ## Reading the pages
 

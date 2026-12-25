@@ -1,0 +1,207 @@
+# Allowances printed in the construction agreement of 1975 and its avenants 1-15,
+# typed from the JORT page images. Avenant 16 is in latest.txt.
+# Format: see the docstring of extract_allowances.py.
+
+@source sector=construction pdf=fr_1975_020.pdf
+@allowance type=shower article=45 page=13 unit=TND/week
+label: indemnité forfaitaire pour la douche et l'achat de savon
+note: Workers who cannot shower on site; according to days worked in the week.
+dates: 1974-06-01
+all: 0.250
+@allowance type=year_end_bonus_minimum article=48 page=14 unit=days_of_wage
+label: prime de rendement et gratification de fin d'année
+note: Permanent staff; working days; from a total of 1/12 of the category's wage bill, shared by a mark out of 20. This is the lower limit.
+dates: 1974-06-01
+all: 10
+@allowance type=year_end_bonus_maximum article=48 page=14 unit=months_of_wage
+label: prime de rendement et gratification de fin d'année
+note: As above. This is the upper limit.
+dates: 1974-06-01
+all: 1.5
+@allowance type=basket article=51 page=14 unit=TND/day
+label: indemnité de panier
+note: Also for employees working outside the municipality where they were hired.
+dates: 1974-06-01
+all: 0.200
+@allowance type=travel article=51 page=14 unit=TND/day
+label: indemnité de déplacement
+note: Site over 40 km from the place of hire and worker unable to go home in the evening; lodging paid by the employer; not combined with the transport allowance.
+dates: 1974-06-01
+all: 0.750
+@allowance type=transport article=52 page=14 unit=TND/month
+label: indemnité forfaitaire de transport
+note: Workers who actually bear transport costs; casual workers by days worked.
+dates: 1974-06-01
+all: 2.000
+
+@source sector=construction pdf=fr_1983_038.pdf
+@allowance type=basket article=51 page=18 unit=TND/day
+label: indemnité de panier
+note: Also for employees working outside the municipality where they were hired.
+dates: 1983-01-01
+all: 0.250
+@allowance type=travel article=51 page=18 unit=TND/day
+label: indemnité de déplacement
+note: Site 40 km or more from the place of hire and worker unable to go home in the evening; not combined with transport or basket. Printed in words (un dinar).
+dates: 1983-01-01
+all: 1
+@allowance type=transport article=52 page=18 unit=TND/month
+label: indemnité forfaitaire de transport
+note: Workers who actually bear transport costs; casual workers by days worked.
+dates: 1983-01-01
+all: 7
+
+@none sector=construction pdf=fr_1989_058.pdf
+reason: The avenant only replaces the wage grids.
+
+@source sector=construction pdf=fr_1990_054.pdf
+@allowance type=travel article=51 page=27 unit=TND/day
+label: indemnité de déplacement
+note: Site 40 km or more from the place of hire and worker unable to go home in the evening; not combined with transport or basket.
+dates: 1990-05-01 | 1991-05-01 | 1992-05-01
+all: 1.115 | 1.230 | 1.345
+@allowance type=basket article=51 page=27 unit=TND/day
+label: indemnité du panier
+note: Restated in the paragraph on travel (250 millimes).
+dates: 1990-05-01
+all: 0.250
+@allowance type=transport article=52 page=27 unit=TND/month
+label: indemnité forfaitaire de transport
+note: Workers who actually bear transport costs; temporary workers by days worked.
+dates: 1990-05-01 | 1991-05-01 | 1992-05-01
+all: 10.000 | 13.000 | 16.000
+
+@source sector=construction pdf=fr_1993_069.pdf
+@allowance type=shower article=45 page=22 unit=TND/week
+label: montant forfaitaire représentant le prix de la douche et du savon
+note: Workers without showers at the workplace, and travelling workers lodged without showers; according to days worked; printed as 250 millimes.
+dates: 1993-05-01
+all: 0.250
+
+@none sector=construction pdf=fr_1996_086.pdf
+reason: The avenant changes articles 6, 15 and 55 and the wage grids; no allowance.
+
+@source sector=construction pdf=ar_1999_048.pdf
+@allowance type=travel article=51 page=63 unit=TND/day
+label: منحة التنقل
+note: Site 40 km or more from the workplace and worker unable to go home in the evening; not combined with transport or basket.
+dates: 1999-05-01 | 2000-05-01 | 2001-05-01
+all: 1.600 | 1.800 | 2.000
+@allowance type=basket article=51 page=63 unit=TND/day
+label: منحة القفة
+note: Restated in the paragraph on travel (250 millimes).
+dates: 1999-05-01
+all: 0.250
+@allowance type=transport article=52 page=64 unit=TND/month
+label: المنحة الجملية للنقل
+note: Workers who actually bear transport costs; temporary workers by days worked.
+dates: 1999-05-01 | 2000-05-01 | 2001-05-01
+all: 17.000 | 18.500 | 20.000
+
+@source sector=construction pdf=ar_2002_098.pdf
+@allowance type=shower article=45 page=37 unit=TND/week
+label: منحة جملية تمثل ثمن الاغتسال بالدوش والصابون
+note: Workers without showers at the workplace, and travelling workers lodged without showers; according to days worked; printed as 600 millimes.
+dates: 2002-05-01
+all: 0.600
+@allowance type=basket article=51 page=37 unit=TND/day
+label: منحة القفة
+note: Also for workers attached to an outside site; printed as 400 millimes.
+dates: 2002-05-01
+all: 0.400
+
+@source sector=construction pdf=ar_2006_007.pdf
+@allowance type=transport article=52 page=80 unit=TND/month
+label: المنحة الجملية للنقل
+note: Workers who actually bear transport costs; temporary workers by days worked. The 2006 amount is printed "23".
+dates: 2005-05-01 | 2006-05-01 | 2007-05-01
+all: 21.500 | 23 | 24.500
+
+@source sector=construction pdf=ar_2009_016.pdf
+@allowance type=basket article=51 page=184 unit=TND/day
+label: منحة القفة
+note: At least seven hours' work, breaks of up to an hour included; printed as 700 millimes; the article restates 400 millimes until 31 December 2008.
+dates: 2009-01-01
+all: 0.700
+@allowance type=travel article=51 page=184 unit=TND/day
+label: منحة التنقل
+note: Site 40 km or more from the workplace and worker unable to go home in the evening; not combined with transport or basket. The article restates 2.000 until 30 April 2008 and prints nothing for May 2008 to April 2009.
+dates: 2009-05-01 | 2010-05-01
+all: 3.000 | 3.500
+@allowance type=asphalt article=51 page=185 unit=TND/day
+label: منحة العمل في الأسفلت
+note: Workers directly on the bitumen spreader; printed as 800 millimes.
+dates: 2009-01-01
+workers on the bitumen spreader: 0.800
+@allowance type=transport article=52 page=185 unit=TND/month
+label: المنحة الجملية للنقل
+note: Workers who actually bear transport costs; temporary workers by days worked.
+dates: 2008-05-01 | 2009-05-01 | 2010-05-01
+all: 25.500 | 26.500 | 27.500
+
+@source sector=construction pdf=ar_2011_081.pdf
+@allowance type=basket article=51 page=53 unit=TND/day
+label: منحة القفة
+note: At least seven hours' work; printed as 800 millimes from 1 January 2011. The paragraph does not print the period; earlier avenants set it per day.
+dates: 2011-01-01
+all: 0.800
+@allowance type=travel article=51 page=53 unit=TND/day
+label: منحة التنقل
+note: Site 40 km or more from the workplace and worker unable to go home in the evening; not combined with transport or basket.
+dates: 2011-05-01
+all: 4.000
+@allowance type=transport article=52 page=53 unit=TND/month
+label: المنحة الجملية للنقل
+note: Workers who actually bear transport costs; temporary workers by days worked.
+dates: 2011-05-01
+all: 28.500
+
+@source sector=construction pdf=ar_2013_022.pdf
+@allowance type=transport article=52 page=10 unit=TND/month
+label: المنحة الجملية للنقل
+note: Workers who actually bear transport costs; temporary workers by days worked.
+dates: 2012-05-01
+all: 38.500
+
+@source sector=construction pdf=ar_2014_090.pdf
+@allowance type=transport article=52 page=13 unit=TND/month
+label: المنحة الجملية للنقل
+note: Workers who actually bear transport costs; temporary workers by days worked.
+dates: 2014-05-01
+all: 48.500
+
+@source sector=construction pdf=ar_2016_037.pdf
+@allowance type=attendance article=51 page=6 unit=TND/month
+label: منحة الحضور
+note: Includes the half-day allowance of article 5 of the decree of 8 January 1948.
+dates: 2015-09-01
+all: 5.080
+@allowance type=transport article=52 page=6 unit=TND/month
+label: المنحة الجملية للنقل
+note: Workers who actually bear transport costs; temporary workers by days worked.
+dates: 2015-09-01
+all: 58.500
+
+@source sector=construction pdf=ar_2017_072.pdf
+@allowance type=attendance article=51 page=49 unit=TND/month
+label: منحة الحضور
+note: Includes the half-day allowance of article 5 of the decree of 8 January 1948.
+dates: 2016-08-01 | 2017-05-01
+all: 5.384 | 5.707
+@allowance type=transport article=52 page=49 unit=TND/month
+label: المنحة الجملية للنقل
+note: Workers who actually bear transport costs; temporary workers by days worked.
+dates: 2016-08-01 | 2017-05-01
+all: 62.010 | 65.730
+
+@source sector=construction pdf=ar_2019_004.pdf
+@allowance type=attendance article=51 page=31 unit=TND/month
+label: منحة الحضور
+note: Includes the half-day allowance of article 5 of the decree of 8 January 1948.
+dates: 2018-05-01 | 2019-05-01
+all: 6.078 | 6.473
+@allowance type=transport article=52 page=31 unit=TND/month
+label: المنحة الجملية للنقل
+note: Workers who actually bear transport costs; temporary workers by days worked.
+dates: 2018-05-01 | 2019-05-01
+all: 70.002 | 74.553

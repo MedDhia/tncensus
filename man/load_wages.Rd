@@ -8,7 +8,7 @@ load_wages(table, sector = NULL)
 }
 \arguments{
 \item{table}{One of \code{"sectors"}, \code{"wage_grids"},
-\code{"minimum_wages"}, \code{"agreements"}.}
+\code{"minimum_wages"}, \code{"allowances"}, \code{"agreements"}.}
 
 \item{sector}{Optional character vector of sector codes (see
 \code{load_wages("sectors")}) to keep.}
@@ -56,12 +56,32 @@ from May 1996, the allowance created in 1991 (57 to 150 dinars a month). Textile
 and May 1995 grids (avenants 4 and 5), which measures it cell by cell.
 }
 
+\section{Allowances}{
+
+The \code{allowances} table has one row per printed amount, for the same
+agreements as \code{wage_grids}: \code{allowance} (type, e.g.
+\code{"transport"}, \code{"attendance"}, \code{"basket"},
+\code{"retirement"}), \code{article}, \code{effective_date},
+\code{staff_group} (\code{"all"} or the group as the article defines it),
+\code{regime_hours}, \code{value}, \code{unit}, \code{flag}, \code{label}
+(the name as printed), \code{note} (conditions, and whether amounts set by
+decree are included), the page it was read from, and \code{in_text_layer}
+(\code{"yes"} where the PDF's own text confirms the amount). Mind the unit:
+most are \code{"TND/month"}, but some are per day or week, in months of wage, or
+percentages. Types ending in \code{_increase} are amounts
+added to an allowance, not its level, and types ending in \code{_maximum} are upper limits.
+An allowance missing from a sector means that the agreement read prints no amount for it,
+not that none is paid: an avenant only restates the articles it changes.
+}
+
 \examples{
 if (requireNamespace("arrow", quietly = TRUE)) {
   smig <- load_wages("minimum_wages")
   subset(smig, measure == "smig" & pay_basis == "monthly")
   tex <- load_wages("wage_grids", sector = "textile")
   head(tex)
+  al <- load_wages("allowances", sector = "textile")
+  subset(al, allowance == "transport", c(effective_date, staff_group, value, unit))
 }
 }
 \seealso{

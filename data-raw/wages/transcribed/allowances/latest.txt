@@ -1,0 +1,851 @@
+# Allowances (primes, indemnités / منح) printed in the text of the latest avenant
+# of each sector's collective agreement, typed from the JORT page images.
+# Format: see the docstring of extract_allowances.py.
+
+@source sector=agricultural_equipment_dealers pdf=23__equipement-agricole-21.pdf
+@allowance type=transport article=49 page=3 unit=TND/month
+label: منحة النقل
+note: Lump sum, paid according to days worked; includes the allowance created by decree 82-503.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+execution, maitrise: 89.600 | 95.648 | 102.104
+cadres: 96.364 | 102.869 | 109.812
+@allowance type=attendance article=51 page=3 unit=TND/month
+label: المنحة النصف يومية
+note: Half-day allowance, also called attendance or assiduity allowance; at most two half-days in 24 hours.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 6.894 | 7.359 | 7.856
+
+@source sector=alcoholic_beverages pdf=16__alcool-14.pdf
+@allowance type=attendance article=53 page=3 unit=TND/month
+label: منحة الحضور
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 14.657 | 15.647 | 16.703
+@allowance type=transport article=53 page=3 unit=TND/month
+label: منحة نقل
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+minimum wage level: 61.076 | 65.199 | 69.600
+execution: 62.433 | 66.647 | 71.146
+middle maitrise: 63.564 | 67.854 | 72.434
+senior maitrise: 64.695 | 69.062 | 73.724
+middle cadres: 66.957 | 71.476 | 76.301
+senior cadres: 69.219 | 73.891 | 78.879
+@allowance type=housing article=53bis page=3 unit=TND/month
+label: منحة سكن
+note: The article does not print the period; the amounts are listed beside monthly allowances.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+minimum wage level: 7.238 | 7.727 | 8.248
+execution: 9.954 | 10.625 | 11.343
+middle maitrise: 12.215 | 13.039 | 13.919
+senior maitrise: 14.476 | 15.453 | 16.496
+middle cadres: 19.001 | 20.284 | 21.653
+senior cadres: 23.525 | 25.113 | 26.808
+
+@source sector=bakeries pdf=19__arrete2019-1469arabe-17.pdf
+@allowance type=transport article=50 page=2 unit=TND/month
+label: منحة النقل
+note: Lump sum; includes the allowance created by decree 82-503. The 2019 amount is printed on PDF page 3.
+dates: 2018-05-01 | 2019-05-01
+all: 59.832 | 63.721
+@allowance type=attendance article=50bis page=3 unit=TND/month
+label: منحة الحضور
+dates: 2018-05-01 | 2019-05-01
+all: 11.368 | 12.107
+@allowance type=basket article=50bis page=3 unit=TND/day
+label: منحة القفة
+note: Printed in millimes (298, 318).
+dates: 2018-05-01 | 2019-05-01
+all: 0.298 | 0.318
+
+@source sector=banks pdf=67__arrete2022-3711arabe-1-10.pdf
+@allowance type=retirement article=54 page=2 unit=months_of_wage
+label: منحة الإحالة على التقاعد
+note: On normal or early retirement; based on the last month worked, monthly allowances included.
+dates: 2021-05-31
+all: 12
+
+@source sector=building_materials_industry pdf=38__materiaux-construction-36.pdf
+@allowance type=transport article=37 page=2 unit=TND/month
+label: منحة النقل والحضور
+note: Transport part of the joint transport and attendance allowance; not paid if the employer provides transport; includes the allowance created by decree 82-503.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+execution category 1: 79.399 | 84.758 | 90.479
+other staff: 71.256 | 76.066 | 81.200
+@allowance type=attendance article=37 page=2 unit=TND/month
+label: منحة النقل والحضور
+note: Attendance part of the joint transport and attendance allowance; reduced for unjustified absence.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 6.894 | 7.359 | 7.856
+
+@source sector=building_materials_trade pdf=22__arrete2019-0206arabe-20.pdf
+@allowance type=transport article=26 page=3 unit=TND/month
+label: منحة النقل
+note: Lump sum, reduced for each day of absence.
+dates: 2018-05-01 | 2019-05-01
+all: 61.029 | 64.996
+@allowance type=attendance article=26 page=3 unit=TND/month
+label: منحة الحضور
+note: Includes the half-day allowance of the decree of 8 January 1948.
+dates: 2018-05-01 | 2019-05-01
+all: 6.078 | 6.473
+
+@source sector=cinemas pdf=50__salle-de-projection-cenim-48.pdf
+@allowance type=incentive article=47bis page=2 unit=TND/month
+label: منحة تشجيع
+dates: 2011-05-01
+class A cinemas, category 1: 7.500
+class A cinemas, category 2: 8.500
+class A cinemas, category 3: 10.166
+class B cinemas, category 1: 5.000
+class B cinemas, category 2: 6.666
+class B cinemas, category 3: 7.000
+class C cinemas, category 1: 4.000
+class C cinemas, category 2: 5.000
+class C cinemas, category 3: 6.000
+
+@source sector=cleaning_products pdf=48__insecticide-46.pdf
+@allowance type=transport article=53 page=2 unit=TND/month
+label: منحة النقل
+note: Includes the allowance created by decree 82-503; reduced for absence.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 66.505 | 70.994 | 75.787
+@allowance type=attendance article=55 page=2 unit=TND/month
+label: منحة الحضور
+note: For workers meeting the conditions of article 5 of the decree of 8 January 1948.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 8.307 | 8.868 | 9.466
+@allowance type=housing article=57bis page=2 unit=TND/month
+label: منحة السكن
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 15.826 | 16.894 | 18.035
+
+@source sector=coffee_roasting pdf=53__torrefecation-cafe-51.pdf
+@allowance type=attendance article=49bis page=2 unit=TND/month
+label: منحة الحضور
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 9.364 | 9.996 | 10.671
+@allowance type=transport article=50 page=2 unit=TND/month
+label: منحة النقل
+note: Lump sum.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 56.777 | 60.610 | 64.701
+
+@source sector=confectionery pdf=26__patisserie-24.pdf
+@allowance type=attendance article=51 page=3 unit=TND/month
+label: منحة الحضور
+note: Lump sum.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 4.071 | 4.346 | 4.639
+@allowance type=transport article=52 page=3 unit=TND/month
+label: منحة النقل
+note: Lump sum paid at the end of the month.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 52.479 | 56.022 | 59.803
+
+@source sector=construction pdf=55__arrete2022-3802arabe-63.pdf
+@allowance type=attendance article=51 page=3 unit=TND/month
+label: منحة الحضور
+note: Includes the half-day allowance of the decree of 8 January 1948.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 6.894 | 7.359 | 7.856
+@allowance type=transport article=52 page=3 unit=TND/month
+label: المنحة الجملية للنقل
+note: Permanent, casual and temporary workers who actually bear transport costs; for temporary workers, by days worked. The article does not print the period, but refers to days worked in the month.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 79.399 | 84.758 | 90.479
+
+@source sector=dairy pdf=12__lait-10.pdf
+@allowance type=transport article=50 page=2 unit=TND/month
+label: منحة النقل
+note: Lump sum; includes the allowance created by decree 82-503.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+execution, maitrise: 72.385 | 77.271 | 82.487
+cadres: 79.171 | 84.516 | 90.220
+@allowance type=attendance article=50-10 page=2 unit=TND/month
+label: منحة الحضور
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 14.940 | 15.948 | 17.025
+
+@source sector=disability_associations pdf=177__handicape-57463.pdf
+@allowance type=transport article=42 page=1 unit=TND/month
+label: منحة النقل
+note: Does not include the amounts of decree 82-503 as amended by decree 86-691. The 2023 and 2024 amounts are printed on PDF page 2.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+execution, maitrise: 30.199 | 32.238 | 34.414
+cadres: 36.239 | 38.685 | 41.296
+@allowance type=attendance article=42 page=2 unit=TND/month
+label: منحة الحضور
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 6.281 | 6.705 | 7.158
+@allowance type=disability_care article=42 page=2 unit=TND/month
+label: منحة خاصة لرعاية المعوقين
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 54.358 | 58.027 | 61.944
+
+@source sector=dyeing_laundries pdf=52__arrete2018-5944arabe-50.pdf
+@allowance type=transport article=20 page=3 unit=TND/month
+label: منحة النقل
+note: Lump sum; includes the allowance created by decree 82-503; reduced for unauthorised absence.
+dates: 2018-07-01 | 2019-07-01
+execution, maitrise: 69.802 | 74.340
+cadres: 75.785 | 80.711
+@allowance type=attendance article=23 page=3 unit=TND/month
+label: منحة الحضور
+note: Includes the allowance of the decree of 8 January 1948.
+dates: 2018-07-01 | 2019-07-01
+all: 6.078 | 6.473
+
+@source sector=electrical_electronics pdf=31__electricite-electrnonique-29.pdf
+@allowance type=transport article=53 page=2 unit=TND/month
+label: منحة نقل
+note: Lump sum; includes the allowance of decree 82-503.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+execution, maitrise; regime=40: 66.505 | 70.994 | 75.786
+cadres; regime=40: 73.074 | 78.006 | 83.272
+execution, maitrise; regime=48: 69.763 | 74.472 | 79.499
+cadres; regime=48: 77.906 | 83.164 | 88.778
+@allowance type=transport_night article=53 page=2 unit=TND/month
+label: منحة نقل
+note: Added to the transport allowance for execution and maitrise staff working at night, 9 pm to 6 am; both weekly regimes.
+dates: 2021-12-01
+execution, maitrise: 5.300
+@allowance type=attendance article=54 page=2 unit=TND/month
+label: منحة حضور
+note: Includes the half-day allowance of the decree of 8 January 1948. The 48-hour amounts and the 2023 and 2024 amounts are printed on PDF page 3.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+execution, maitrise; regime=40: 12.324 | 13.155 | 14.043
+cadres; regime=40: 13.680 | 14.603 | 15.589
+execution, maitrise; regime=48: 13.974 | 14.917 | 15.924
+cadres; regime=48: 15.602 | 16.655 | 17.779
+
+@source sector=explosives pdf=33__arr-t-2017-2895arabe-31.pdf
+@allowance type=transport article=50bis page=2 unit=TND/month
+label: منحة النقل
+note: Includes the allowance created by decree 82-503; for staff who do not use the company bus. The 2017 amount is printed on PDF page 3.
+dates: 2016-08-01 | 2017-05-01
+all: 51.940 | 55.056
+@allowance type=attendance article=50bis page=3 unit=TND/month
+label: منحة الحضور
+dates: 2016-08-01 | 2017-05-01
+all: 32.860 | 34.831
+
+@source sector=flour_mills pdf=40__moulin-38.pdf
+@allowance type=attendance article=54 page=3 unit=TND/month
+label: منحة الحضور
+note: Includes the half-day allowance of the decree of 8 January 1948.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 6.894 | 7.359 | 7.856
+@allowance type=basket article=54 page=3 unit=TND/day
+label: منحة السلة
+note: Printed in millimes (339, 362, 387).
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 0.339 | 0.362 | 0.387
+@allowance type=transport article=55 page=3 unit=TND/month
+label: منحة النقل
+note: Lump sum.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 50.218 | 53.608 | 57.226
+@allowance type=housing article=56bis page=3 unit=TND/month
+label: منحة السكن
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 13.573 | 14.489 | 15.467
+
+@source sector=food_canning pdf=27__industries-des-conserves-et-semi-conserves-alimentaires-et-de-conditionnement-dhuile-1-98.pdf
+@allowance type=transport article=54 page=3 unit=TND/month
+label: منحة النقل
+note: Includes the amounts of decree 82-503.
+dates: 2018-06-01 | 2019-06-01
+categories 1-3: 69.404 | 73.915
+categories 4-5: 78.777 | 83.897
+@allowance type=attendance article=58 page=3 unit=TND/month
+label: منحة الحضور
+dates: 2018-06-01 | 2019-06-01
+all: 13.794 | 14.690
+
+@source sector=footwear pdf=20__chaussure-18.pdf
+@allowance type=transport article=48 page=3 unit=TND/month
+label: منحة النقل
+note: Lump sum paid at the end of the month; includes the allowance of decree 82-503; reduced for unjustified absence.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+execution, maitrise: 54.801 | 58.500 | 62.449
+cadres: 61.651 | 65.813 | 70.255
+@allowance type=attendance article=48 page=4 unit=TND/month
+label: المنحة المجمعة
+note: Half-day allowance and assiduity incentive merged into one; printed as about 75, 80 and 85 millimes an hour.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 15.535 | 16.584 | 17.703
+
+@source sector=foundry_mechanical pdf=34__construction-mecanique-32.pdf
+@allowance type=attendance article=50 page=2 unit=TND/month
+label: منحة الحضور
+note: Includes the half-day allowance of the decree of 8 January 1948.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 6.894 | 7.359 | 7.856
+@allowance type=transport article=52 page=2 unit=TND/month
+label: منحة النقل
+note: Lump sum; includes the allowance created by decree 82-503; reduced per day of absence beyond five days in the month.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+execution, maitrise: 81.435 | 86.932 | 92.800
+cadres: 88.221 | 94.176 | 100.533
+@allowance type=housing article=56bis page=2 unit=TND/month
+label: منحة السكن
+note: Same conditions as the transport allowance.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 20.359 | 21.733 | 23.200
+
+@source sector=glass_mirrors pdf=56__miroire-54.pdf
+@allowance type=transport article=45 page=3 unit=TND/month
+label: منحة النقل
+note: Includes the allowance created by decree 82-503.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 114.912 | 122.668 | 130.948
+@allowance type=transport_increase article=45 page=3 unit=TND/month
+label: زيادة في منحة النقل
+note: Increase (not a level) for workers already paid more than the transport allowance above.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+workers paid above the printed transport allowance: 7.013 | 7.757 | 8.280
+@allowance type=attendance article=49bis page=3 unit=TND/month
+label: منحة الحضور
+note: Includes the allowance of article 5 of the decree of 8 January 1948.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 6.894 | 7.359 | 7.856
+
+@source sector=hotels pdf=35__arrete2024-3398arabe-72.pdf
+@allowance type=transport article=51 page=8 unit=TND/month
+label: منحة النقل
+note: For staff not housed, unless the employer provides transport; includes the allowance created by decree 82-503.
+dates: 2024-05-01 | 2025-05-01
+categories Services to Superior 2: 94.261 | 102.274
+categories Superior 1, Cadre 1, Cadre 2: 100.753 | 109.317
+@allowance type=attendance article=51bis page=8 unit=TND/month
+label: منحة الحضور
+dates: 2024-05-01 | 2025-05-01
+all: 34.457 | 37.386
+
+@none sector=insurance pdf=14__arrete2022-3391arabe-1-39.pdf
+reason: The avenant only raises base wages.
+
+@source sector=kindergartens pdf=29__creches-27.pdf
+@allowance type=transport article=44 page=2 unit=TND/month
+label: منحة النقل
+note: Includes the allowance created by decree 82-503 as amended by decree 86-691. The table does not print the period; both decrees set monthly amounts.
+dates: 2011-07-01
+ordinary worker: 11.711
+semi-skilled worker: 15.212
+skilled worker: 18.160
+highly skilled worker: 24.664
+specialised worker: 35.613
+@allowance type=transport article=45 page=2 unit=TND/month
+label: منحة النقل
+note: Administrative staff; includes the allowance created by decree 82-503 as amended by decree 86-691. The table does not print the period.
+dates: 2011-07-01
+typist, clerk, assistant accountant: 27.500
+accountant: 39.000
+
+@source sector=knitwear_clothing pdf=25__arrete2024-1383arabe-35.pdf
+@allowance type=attendance article=49 page=4 unit=TND/month
+label: منحة الحضور
+note: Includes the half-day allowance of the decree of 8 January 1948.
+dates: 2024-01-01 | 2025-01-01 | 2026-01-01
+all: 7.930 | 8.445 | 9.036
+@allowance type=transport article=49 page=4 unit=TND/month
+label: منحة النقل
+note: Lump sum; includes the amounts of decree 82-503, printed as 5 dinars a month (execution, maitrise) and 10 dinars (cadres).
+dates: 2024-01-01 | 2025-01-01 | 2026-01-01
+execution, maitrise: 68.693 | 73.158 | 78.279
+cadres: 76.491 | 81.462 | 87.165
+@allowance type=assiduity article=49 page=4 unit=TND/month
+label: منحة التشجيع على المواظبة
+note: Includes the 6 dinars a month of the arbitration award of 27 June 1983; lost after more than one unjustified absence in the month.
+dates: 2024-01-01 | 2025-01-01 | 2026-01-01
+all: 14.050 | 14.964 | 16.011
+
+@source sector=leather pdf=30__cuir-28.pdf
+@allowance type=transport article=44 page=3 unit=TND/month
+label: منحة النقل
+note: Includes the allowance created by decree 82-503; reduced for absence.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 65.147 | 69.545 | 74.239
+@allowance type=attendance article=44bis page=3 unit=TND/month
+label: منحة حضور
+note: Includes the allowance of article 5 of the decree of 8 January 1948.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 6.894 | 7.359 | 7.856
+
+@source sector=mechanics_fuel_stations pdf=39__arrete2023-1305arabe-58.pdf
+@allowance type=transport article=51 page=3 unit=TND/month
+label: منحة النقل
+note: Lump sum; includes the allowance of decree 82-503.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+execution, maitrise: 57.004 | 60.852 | 64.960
+cadres: 63.791 | 68.096 | 72.693
+@allowance type=attendance article=52 page=3 unit=TND/month
+label: منحة الحضور
+note: Includes the half-day allowance of the decree of 8 January 1948. The article does not print the period; the same amounts are printed as monthly in the electrical and electronics agreement.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+execution, maitrise: 12.324 | 13.155 | 14.043
+cadres: 13.680 | 14.603 | 15.589
+
+@source sector=metal_construction pdf=28__construction-metalqieu-vf-26.pdf
+@allowance type=transport article=50 page=3 unit=TND/month
+label: منحة النقل
+note: Lump sum paid at the end of the month.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+execution, maitrise: 81.435 | 86.932 | 92.800
+cadres: 88.221 | 94.176 | 100.533
+@allowance type=attendance article=51 page=3 unit=TND/month
+label: منحة الحضور
+note: Includes the half-day amounts (the text prints the decree's date as 8 January 1945; other agreements print 1948).
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 6.894 | 7.359 | 7.856
+@allowance type=housing article=51 page=3 unit=TND/month
+label: منحة السكن
+note: Same conditions as the transport allowance.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 23.073 | 24.630 | 26.293
+@allowance type=housing_increase article=51 page=3 unit=TND/month
+label: زيادة في منحة السكن
+note: Increase (not a level) for workers already paid more than the housing allowance above.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+workers paid above the printed housing allowance: 1.408 | 1.557 | 1.663
+
+@source sector=paint pdf=42__arrete2022-2488arabe-50.pdf
+@allowance type=transport article=45 page=3 unit=TND/month
+label: منحة النقل
+note: Lump sum; includes the allowance created by decree 82-503.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+execution, maitrise: 96.364 | 102.868 | 109.812
+cadres: 103.151 | 110.114 | 117.546
+@allowance type=transport_increase article=45 page=3 unit=TND/month
+label: زيادة في منحة النقل
+note: Increase (not a level) for workers already paid more than the transport allowance above.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+execution, maitrise paid above the printed transport allowance: 5.881 | 6.505 | 6.944
+cadres paid above the printed transport allowance: 6.296 | 6.963 | 7.433
+@allowance type=attendance article=45-3 page=3 unit=TND/month
+label: منحة الحضور
+note: Includes the allowance of the decree of 8 January 1948.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 6.894 | 7.359 | 7.856
+@allowance type=housing article=47bis page=3 unit=TND/month
+label: منحة السكن
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 42.074 | 44.914 | 47.946
+
+@source sector=pasta_couscous pdf=41__arrete2017-2619-39.pdf
+@allowance type=attendance article=53-3 page=2 unit=TND/month
+label: منحة الحضور
+note: Includes the allowance of article 5 of the decree of 8 January 1948. The 2017 amount is printed on PDF page 3.
+dates: 2016-08-01 | 2017-05-01
+all: 5.384 | 5.707
+@allowance type=transport article=54 page=3 unit=TND/month
+label: منحة النقل
+note: Includes the allowance created by decree 82-503. The article does not print the period.
+dates: 2016-08-01 | 2017-05-01
+minimum wage level: 51.943 | 55.059
+category 1: 53.003 | 56.183
+category 2: 53.882 | 57.115
+category 3: 54.768 | 58.054
+category 4: 56.532 | 59.924
+category 5: 63.603 | 67.419
+@allowance type=housing article=54bis page=3 unit=TND/month
+label: منحة السكن
+note: The table does not print the period.
+dates: 2016-08-01 | 2017-05-01
+minimum wage level: 13.428 | 14.233
+category 1: 15.548 | 16.480
+category 2: 17.312 | 18.351
+category 3: 19.083 | 20.228
+category 4: 22.612 | 23.969
+category 5: 26.142 | 27.711
+
+@source sector=petroleum_distribution pdf=43__arrete2022-2487arabe-34.pdf
+@allowance type=transport article=43 page=3 unit=TND/month
+label: منحة النقل
+note: Includes the allowance created by decree 82-503.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 74.651 | 79.690 | 85.069
+@allowance type=attendance article=44 page=3 unit=TND/month
+label: منحة حضور
+note: Includes the allowance of article 5 of the decree of 8 January 1948.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 6.894 | 7.359 | 7.856
+
+@source sector=pharmacies pdf=44__eeefffff-33.pdf
+@allowance type=transport article=43 page=4 unit=TND/month
+label: منحة النقل
+note: Lump sum; includes the amount of decree 82-503; printed as the 2024 amount, retroactive to 1 July 2023.
+dates: 2023-07-01
+all: 66.350
+@allowance type=attendance article=43 page=4 unit=TND/month
+label: منحة الحضور
+note: Lump sum; includes the allowance of article 5 of the 1948 decree; printed as the 2024 amount, retroactive to 1 July 2023.
+dates: 2023-07-01
+all: 7.837
+
+@source sector=plastics pdf=45__plastique-43.pdf
+@allowance type=attendance article=48 page=3 unit=TND/month
+label: منحة الحضور
+note: Allowance of article 5 of the decree of 8 January 1948.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 9.608 | 10.257 | 10.949
+@allowance type=attendance_supplement article=48 page=3 unit=TND/month
+label: منحة الحضور
+note: Added to the attendance allowance for employees who get no basket allowance.
+dates: 2021-12-01
+employees without the basket allowance: 2.000
+@allowance type=transport article=48 page=3 unit=TND/month
+label: منحة النقل
+note: Lump sum; includes the allowance created by decree 82-503; reduced for unpaid absence.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+execution, maitrise: 84.829 | 90.555 | 96.667
+cadres: 91.615 | 97.799 | 104.400
+
+@source sector=press pdf=46__arrete2019-3444arabe-44.pdf
+@allowance type=attendance article=17bis page=3 unit=percent_increase
+label: منحة الحضور
+note: Increase over the amount paid the year before; the avenant prints no level.
+dates: 2018-05-01 | 2019-05-01
+all: 6.5 | 6.5
+@allowance type=transport article=47 page=3 unit=percent_increase
+label: منحة النقل
+note: Increase over the amount paid the year before, the allowance of decree 82-503 included; the avenant prints no level.
+dates: 2018-05-01 | 2019-05-01
+all: 6.5 | 6.5
+@allowance type=travel_and_special_cost article=55 page=3 unit=percent_increase
+label: منحة التنقل ومنحة التكلفة الخاصة
+note: Increase over the amount paid the year before; the avenant prints no level.
+dates: 2018-05-01 | 2019-05-01
+all: 6.5 | 6.5
+
+@source sector=printing_paper pdf=36__imprimerie-34.pdf
+@allowance type=transport article=47 page=3 unit=TND/month
+label: منحة النقل
+note: For 26 days actually worked; includes the amounts of decree 82-503.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 80.980 | 86.447 | 92.282
+@allowance type=attendance article=47-7 page=3 unit=TND/month
+label: منحة الحضور
+note: Half-day allowance; includes that of article 5 of the decree of 8 January 1948.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 6.894 | 7.359 | 7.856
+
+@source sector=private_education pdf=32__prive-30.pdf
+@allowance type=transport article=48 page=2 unit=TND/month
+label: منحة النقل
+note: Manual workers; includes the allowance created by decree 82-503. The table does not print the period.
+dates: 2015-09-01
+ordinary worker: 45.500
+semi-skilled worker: 48.000
+skilled worker: 50.000
+highly skilled worker: 54.000
+specialised worker: 62.500
+@allowance type=transport article=49 page=2 unit=TND/month
+label: منحة النقل
+note: Administrative staff; includes the allowance created by decree 82-503. The table does not print the period.
+dates: 2015-09-01
+typist: 57.166
+clerk: 57.166
+assistant accountant: 57.166
+secretary-typist: 62.666
+assistant bursar: 62.666
+accountant: 66.666
+administrative secretary: 66.666
+bursar, third grade: 66.666
+bursar, second grade: 72.666
+bursar, first grade: 78.166
+@allowance type=transport article=50 page=3 unit=TND/month
+label: منحة النقل
+note: Supervisors; includes the allowance created by decree 82-503. The table does not print the period.
+dates: 2015-09-01
+supervisor, second grade: 62.666
+supervisor, first grade: 66.666
+general supervisor: 81.166
+@allowance type=transport article=51 page=3 unit=TND/month
+label: منحة النقل
+note: Teachers in private primary schools; includes the allowance created by decree 82-503. The table does not print the period.
+dates: 2015-09-01
+primary school professor, first grade: 80.666
+primary school professor, second grade: 78.666
+application teacher: 80.666
+first teacher: 78.666
+teacher: 76.666
+@allowance type=transport article=54 page=3 unit=TND/month
+label: منحة النقل
+note: Teachers in private lower secondary, secondary and vocational schools; includes the allowance created by decree 82-503. The table does not print the period.
+dates: 2015-09-01
+senior secondary or vocational teacher: 79.166
+secondary or vocational teacher: 78.666
+first-cycle secondary or vocational teacher: 66.666
+trainers, first degree: 54.166
+trainers, second degree: 54.166
+@allowance type=attendance article=54-5 page=3 unit=TND/month
+label: منحة الحضور
+note: On top of the allowance of article 5 of the decree of 8 January 1948.
+dates: 2015-09-01
+all: 3.000
+
+@source sector=private_security pdf=63__arrete2023-4465arabe-1-95.pdf
+@allowance type=transport article=46 page=3 unit=TND/month
+label: منحة النقل
+note: Lump sum.
+dates: 2023-10-01
+all: 40
+@allowance type=basket article=46-4 page=3 unit=TND/month
+label: منحة السلة
+note: According to days actually worked.
+dates: 2024-01-01
+all: 20.000
+@allowance type=production article=47 page=3 unit=TND/month
+label: منحة الإنتاج
+note: Lost after any unjustified absence in the month.
+dates: 2024-01-01
+workers on 54 or 60 hours a week, and guards in desert areas: 20
+
+@source sector=road_freight pdf=54__arrete2018-0680arabe-52.pdf
+@allowance type=transport article=46 page=2 unit=TND/month
+label: منحة النقل
+note: Lump sum; includes the allowance of decree 82-503.
+dates: 2016-08-01 | 2017-05-01
+execution: 47.700 | 50.562
+maitrise: 53.000 | 56.180
+cadres: 58.300 | 61.798
+@allowance type=attendance article=48 page=3 unit=TND/month
+label: منحة الحضور
+dates: 2016-08-01 | 2017-05-01
+all: 8.480 | 8.988
+
+@source sector=salt_works pdf=49__marine-marchande-47.pdf
+@allowance type=transport article=56 page=2 unit=TND/day
+label: منحة النقل
+note: Per day actually worked; includes the allowance created by decree 82-503.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+execution, maitrise: 3.569 | 3.810 | 4.067
+cadres: 3.829 | 4.087 | 4.363
+@allowance type=basket article=59 page=2 unit=TND/day
+label: منحة السلة
+note: Permanent and temporary workers, per day actually worked.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 1.266 | 1.352 | 1.443
+@allowance type=attendance article=60 page=2 unit=TND/month
+label: منحة الحضور
+note: Includes the allowance of article 5 of the decree of 8 January 1948; also printed per day actually worked as 0.266, 0.284 and 0.303 dinars (the text says millimes).
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 6.910 | 7.376 | 7.874
+@allowance type=housing article=69bis page=2 unit=TND/month
+label: منحة السكن
+note: Permanent workers and those on fixed-term contracts under article 20, fourth paragraph.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 81.435 | 86.932 | 92.800
+
+@source sector=soap_oil_refining pdf=51__savon1-27.pdf
+@allowance type=transport article=32 page=3 unit=TND/month
+label: منحة النقل
+note: Lump sum paid monthly according to days worked; includes the allowance created by decree 82-503.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+execution, maitrise: 101.250 | 108.084 | 115.380
+cadres: 108.036 | 115.328 | 123.113
+@allowance type=attendance article=32bis page=3 unit=TND/month
+label: منحة الحضور
+note: Also called half-day allowance.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 10.917 | 11.654 | 12.441
+
+@source sector=soft_drinks pdf=17__boisson-gazeuse-15.pdf
+@allowance type=transport article=51 page=2 unit=TND/month
+label: منحة النقل
+note: Lump sum; includes the allowance created by decree 82-503.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+execution, maitrise: 68.313 | 72.924 | 77.847
+cadres: 75.101 | 80.170 | 85.581
+@allowance type=attendance article=51-8 page=2 unit=TND/month
+label: منحة الحضور
+note: Includes the allowance of article 5 of the decree of 8 January 1948.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 6.894 | 7.359 | 7.856
+
+@source sector=textile pdf=18__arrete2024-1382arabe-2-59.pdf
+@allowance type=attendance article=49 page=4 unit=TND/month
+label: منحة الحضور
+note: Includes the half-day allowance of the decree of 8 January 1948.
+dates: 2024-01-01 | 2025-01-01 | 2026-01-01
+all: 7.930 | 8.445 | 9.036
+@allowance type=transport article=49 page=4 unit=TND/month
+label: منحة النقل
+note: Lump sum; includes the amounts of decree 82-503, printed as 5 dinars a month (execution, maitrise) and 10 dinars (cadres).
+dates: 2024-01-01 | 2025-01-01 | 2026-01-01
+execution, maitrise: 68.693 | 73.158 | 78.279
+cadres: 76.491 | 81.462 | 87.165
+@allowance type=assiduity article=49 page=4 unit=TND/month
+label: منحة التشجيع على المواظبة
+note: Includes the 6 dinars a month of the arbitration award of 27 June 1983; lost after more than one unjustified absence in the month.
+dates: 2024-01-01 | 2025-01-01 | 2026-01-01
+all: 14.050 | 14.964 | 16.011
+
+@source sector=toiletries_perfumery pdf=47__parfumerie-45.pdf
+@allowance type=transport article=53 page=2 unit=TND/month
+label: منحة النقل
+note: Lump sum; includes the allowance created by decree 82-503; reduced for absence.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+execution, maitrise: 80.981 | 86.448 | 92.283
+cadres: 87.767 | 93.692 | 100.016
+@allowance type=attendance article=55 page=2 unit=TND/month
+label: منحة الحضور
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 10.179 | 10.867 | 11.600
+
+@source sector=travel_agencies pdf=64__agence-22.pdf
+@allowance type=driver_overtime article=26 page=4 unit=TND/month
+label: منحة جملية بعنوان الساعات الإضافية
+note: Lump sum for drivers' overtime.
+dates: 2022-05-01 | 2023-05-01
+drivers, October to May: 42.600 | 45.369
+drivers, June to September: 106.500 | 113.423
+@allowance type=transport article=45 page=4 unit=TND/month
+label: منحة النقل
+dates: 2022-05-01 | 2023-05-01
+execution, maitrise: 75.089 | 79.970
+cadres: 81.186 | 86.463
+@allowance type=attendance article=46 page=4 unit=TND/day
+label: منحة الحضور
+note: Per day actually worked, paid monthly, on top of the fixed monthly amount in the next row; printed in millimes (452, 481).
+dates: 2022-05-01 | 2023-05-01
+all: 0.452 | 0.481
+@allowance type=attendance_supplement article=46 page=4 unit=TND/month
+label: منحة الحضور
+note: Fixed monthly amount added to the daily attendance allowance.
+dates: 2022-05-01 | 2023-05-01
+all: 3.387 | 3.607
+
+@source sector=vehicle_dealers pdf=24__concessionnnaire-22.pdf
+@allowance type=transport article=50 page=3 unit=TND/month
+label: منحة النقل
+note: Lump sum paid monthly according to days worked; includes the allowance of decree 82-503.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+execution, maitrise: 83.018 | 88.621 | 94.603
+cadres: 89.804 | 95.866 | 102.336
+@allowance type=housing article=51 page=3 unit=TND/month
+label: منحة السكن
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 24.431 | 26.080 | 27.841
+@allowance type=attendance article=53 page=3 unit=TND/half-day
+label: منحة نصف يومية
+note: Also called attendance or assiduity allowance; per half-day worked, at most two in 24 hours; printed in millimes (159, 170, 182).
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 0.159 | 0.170 | 0.182
+
+@source sector=vehicle_rental pdf=37__arrete2019-1885arabe-35.pdf
+@allowance type=transport article=55 page=3 unit=TND/month
+label: منحة النقل
+note: Lump sum; includes the allowance created by decree 82-503.
+dates: 2018-05-01 | 2019-05-01
+execution, maitrise: 47.865 | 50.977
+cadres: 53.850 | 57.350
+@allowance type=attendance article=56 page=3 unit=TND/month
+label: منحة الحضور
+note: The article does not print the period.
+dates: 2018-05-01 | 2019-05-01
+execution: 9.667 | 10.295
+maitrise: 10.865 | 11.571
+cadres: 12.061 | 12.845
+
+@source sector=waste_treatment pdf=125__arrete2019-0205arabe-6376.pdf
+@allowance type=attendance article=38 page=1 unit=TND/month
+label: منحة الحضور
+note: The 2019 amount is printed 15,636 (also in the PDF's text); the 6.5 % raise of the transport allowance would give 15.630.
+dates: 2018-06-01 | 2019-06-01
+all: 14.676 | 15.636*
+@allowance type=transport article=38 page=1 unit=TND/month
+label: منحة النقل
+note: Includes the allowance of decree 82-503 as amended by decree 86-691.
+dates: 2018-06-01 | 2019-06-01
+all: 45.156 | 48.091
+
+@source sector=wholesale_retail_trade pdf=21__arrete2023-714arabe-76.pdf
+@allowance type=transport article=48 page=3 unit=TND/month
+label: منحة النقل
+note: Lump sum; includes the allowance created by decree 82-503. The 2024 amounts are printed on PDF page 4.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+execution, maitrise: 65.826 | 70.269 | 75.012
+cadres: 72.612 | 77.514 | 82.746
+@allowance type=attendance article=48bis page=4 unit=TND/month
+label: منحة الحضور
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 12.400 | 13.237 | 14.130
+
+@source sector=wood_furniture pdf=15__arrete2022-2490arabe-34.pdf
+@allowance type=transport article=54 page=3 unit=TND/month
+label: منحة النقل
+note: The article does not print the period.
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 93.875 | 100.211 | 106.975
+@allowance type=attendance article=58 page=3 unit=TND/month
+label: منحة الحضور
+dates: 2021-12-01 | 2023-01-01 | 2024-01-01
+all: 17.643 | 18.834 | 20.106
+
+@source sector=lawyers_clerks pdf=175__clerc-avocat-47079.pdf
+@allowance type=work_clothing article=39 page=9 unit=TND/year
+label: منحة لغاية اقتناء لباس شغل
+note: Amount printed in words (seventy dinars).
+dates: 2014-05-01
+all: 70
+@allowance type=production article=41 page=10 unit=months_of_wage
+label: منحة الإنتاج
+note: Paid once a year on top of the wage; one month's salary times the percentage for the year-end mark: 20 gives 100%, 15 gives 75%, 10 gives 50%.
+dates: 2014-05-01
+mark 20: 1
+mark 15: 0.75
+mark 10: 0.5
+@allowance type=retirement article=41 page=10 unit=months_of_wage
+label: منحة الإحالة على التقاعد
+note: Printed as a minimum: may not be below three months' wage.
+dates: 2014-05-01
+all: 3
+@allowance type=transport article=41 page=10 unit=TND/month
+label: منحة النقل
+dates: 2014-05-01
+assistant clerk: 12.500
+clerk: 15.000
+first clerk: 18.000
+@allowance type=travel article=41 page=10 unit=TND/assignment
+label: منحة التنقل
+note: For assignments outside the area of the first-instance court; travel tickets are paid on top.
+dates: 2014-05-01
+50 to 100 km: 10
+over 100 km: 20
+@allowance type=meal article=41 page=10 unit=TND/meal
+label: وجبة طعام
+note: Two meals a day when the clerk must travel the day before the hearing; lodging is paid by the employer.
+dates: 2014-05-01
+all: 5.000
+@allowance type=death article=41 page=10 unit=months_of_wage
+label: منحة الوفاة
+note: Gross wage, paid to the widow or children; at least four years' seniority.
+dates: 2014-05-01
+all: 2
+@allowance type=loss_of_job article=44 page=11 unit=days_of_wage/month_of_service
+label: منحة تعويضية
+note: When the office closes because the employer retires, or moves to another region.
+dates: 2014-05-01
+all: 1
+
+@none sector=agriculture pdf=152__agricole-20835.pdf
+reason: Framework agreement; article 14 leaves allowances to sectoral or company agreements and prints no amount.
+
+@none sector=dialysis_clinics pdf=155__arrete2016-4760arabe-30428.pdf
+reason: Convention with the health insurance fund; no pay terms.
+
+@none sector=private_clinics pdf=13__arrete2022-2260arabe-1-11.pdf
+reason: Convention with the health insurance fund; no pay terms.
+
+@none sector=civil_service pdf=106__grille-de-la-fonction-publique-287.pdf
+reason: Decree fixing base pay only.
+
+@source sector=cafes_restaurants pdf=ar_2009_093.pdf
+@allowance type=transport article=50 page=8 unit=TND/month
+label: منحة النقل
+note: Per month actually worked, where the employer neither transports the workers nor houses them near the workplace; includes the amounts of decree 82-503 as amended by decree 86-691. Small establishments from 1 September 2008, medium and large ones from 1 July 2008.
+dates: 2008-07-01 | 2009-07-01 | 2010-07-01
+categories 1-3: 15.700 | 16.400 | 17.100
+categories 4-6: 13.200 | 13.900 | 14.600
+categories 7-8: 10.700 | 11.400 | 12.100

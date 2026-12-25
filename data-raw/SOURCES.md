@@ -162,8 +162,8 @@ No volume was found for 1908, 1941–1943, 1947 and 1948.
 | Source | Link | What | Status |
 |---|---|---|---|
 | paie-tunisie.com sector pages | [conventions collectives sectorielles](https://paie-tunisie.com/248/fr/conventions-collectives-sectorielles) | 61 sector pages: links to the latest avenant's JORT pages | Used only to find the JORT texts; no value is taken from the site. Every page and PDF listed in `data-raw/wages/sources.csv` with its SHA-256 |
-| JORT pages of each sector's latest avenant (PDF, mostly scans) | linked from each sector page | Wage grids by category and echelon | Used (`wage_grids`; see `data-raw/wages/README.md`) |
+| JORT pages of each sector's latest avenant (PDF, mostly scans) | linked from each sector page | Wage grids by category and echelon; allowances in the text | Used (`wage_grids`, `allowances`; see `data-raw/wages/README.md`) |
 | JORT n° 44 of 30 April 2026, French edition | [jo0442026-58.pdf](https://paie-tunisie.com/docs/relatedInfo/jo0442026-58.pdf) | Decrees 2026-66 (SMAG), 2026-67 (SMIG), 2026-68 and 2026-69 (general increases 2026-2028) | Used (`minimum_wages`) |
 | JORT n° 85 of 9 July 2024, French edition | www.iort.gov.tn | Decrees 2024-419 (SMIG) and 2024-420 (SMAG), 2024-2025 | Used (`minimum_wages`) |
-| JORT n° 93 of 20 November 2009, Arabic edition | www.iort.gov.tn | Avenant 9 of cafés, bars and restaurants: nine grids, 2008-2010 | Used (`wage_grids`) |
+| JORT n° 93 of 20 November 2009, Arabic edition | www.iort.gov.tn | Avenant 9 of cafés, bars and restaurants: nine grids and the transport allowance, 2008-2010 | Used (`wage_grids`, `allowances`) |
 | Older JORT issues linked from the "Références historiques" page (`/Bibli/CCN/ja*.pdf`) | paie-tunisie.com | Earlier avenants (2006-2009) | Not used: the links return 404 (checked 2026-12-23) |

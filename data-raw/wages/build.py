@@ -8,6 +8,7 @@ Runs the extractors in build mode, then writes Zstandard Parquet files:
                      PDF links, PDF SHA-256, and what was transcribed from it
   wage_grids         one row per printed cell of a wage grid (JORT scans)
   minimum_wages      SMIG, SMAG and the 2026 general increases (JORT text)
+  allowances         one row per allowance amount printed in the agreements' text (JORT)
   agreements         legal instruments: the conventions and avenants read from the JORT
 
 Only the official texts supply data; the sector pages only say where to find them.
@@ -45,7 +46,7 @@ def write(df, name):
 
 
 def main():
-    for s in ("extract_wages.py", "extract_minimum_wages.py"):
+    for s in ("extract_wages.py", "extract_allowances.py", "extract_minimum_wages.py"):
         run(s)
     src = pd.read_csv(os.path.join(HERE, "sources.csv"), dtype=str, keep_default_na=False)
     grids = read("wage_grids.csv")
@@ -59,9 +60,18 @@ def main():
 
     # agreements: JORT instruments read during transcription
     jort = read("jort_agreements.csv").rename(columns={"pdf": "pdf_file"}).assign(source="JORT")
+    # those without a wage grid (banks avenants 1 and 2), read for their allowances only
+    asrc = read("allowance_sources.csv").assign(source="JORT", n_grids="0")
+    grid_only = set(zip(jort["sector"], jort["pdf_file"]))
+    extra = asrc[[k not in grid_only for k in zip(asrc["sector"], asrc["pdf_file"])]]
+    jort = pd.concat([jort, extra[[c for c in extra.columns if c in jort.columns]]], ignore_index=True)
+    jort = jort.merge(asrc[["sector", "pdf_file", "n_amounts"]].rename(columns={"n_amounts": "n_allowance_amounts"}),
+                      on=["sector", "pdf_file"], how="left")
+    jort["n_allowance_amounts"] = pd.to_numeric(jort["n_allowance_amounts"]).astype("Int64")
+    jort = jort.sort_values(["sector", "approved"], kind="stable").reset_index(drop=True)
     code = jort.drop_duplicates("page_id").set_index("page_id")["sector"]
     cols = ["sector", "page_id", "sector_fr", "source", "instrument", "avenant", "signed",
-            "approved", "jort_no", "jort_date", "lang", "pdf_file", "n_grids"]
+            "approved", "jort_no", "jort_date", "lang", "pdf_file", "n_grids", "n_allowance_amounts"]
     agreements = jort.reindex(columns=cols)
     agreements["sector_fr"] = agreements["page_id"].map(src.set_index("page_id")["title_fr"])
 
@@ -86,9 +96,15 @@ def main():
     mw["value"] = pd.to_numeric(mw["value"])
     mw["jort_page"] = pd.to_numeric(mw["jort_page"].replace("", None)).astype("Int64")
 
+    allow = read("allowances.csv")
+    allow["value"] = pd.to_numeric(allow["value"])
+    for c in ("pdf_page", "jort_page"):
+        allow[c] = pd.to_numeric(allow[c]).astype("Int64")
+
     write(sectors, "sectors")
     write(grids, "wage_grids")
     write(mw, "minimum_wages")
+    write(allow, "allowances")
     write(agreements, "agreements")
 
 

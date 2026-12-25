@@ -58,9 +58,11 @@ python3 -I data-raw/wages/build.py                   # run the extractors and wr
 | `transcribed/<sector>.txt` | The transcriptions of each sector's latest avenant, with comments on every doubt |
 | `transcribed/history/<sector>.txt` | The convention and the earlier avenants (so far: textile, construction, banks) |
 | `extract_wages.py` | Parser and checks (C1-C4); writes `csv/wage_grids.csv` (16 MB, git-ignored: rebuilt from the transcriptions), `csv/jort_agreements.csv` and `csv/wage_grids_checks.txt` |
+| `transcribed/allowances/*.txt` | The allowances printed in the agreements' text: `latest.txt` for the latest avenant of every sector, then textile, construction and banks |
+| `extract_allowances.py` | Parser and checks (A1-A5); writes `csv/allowances.csv` and `csv/allowance_sources.csv` |
 | `extract_minimum_wages.py` | SMIG, SMAG and the 2024 and 2026 decrees, parsed from the JORT text; `csv/minimum_wages.csv` |
 | `extract_site_tables.py` | List of past avenants from the sector pages, to find JORT issues (not shipped); `csv/agreement_history.csv` |
-| `build.py` | Writes the four Parquet files |
+| `build.py` | Writes the five Parquet files |
 
 ## How the grids are checked
 
@@ -187,6 +189,29 @@ convention, and no avenant. JORT 40 of 2012, whose French edition announces unna
 hotels only. The grid of May 2007 is thus the last one published before that of May 2012. Raises were agreed in between without being
 published (the bank association's annual report for 2011, p. 32, mentions one), so it can understate the wages actually agreed.
 
+## Allowances
+
+`load_wages("allowances")` holds the allowances and bonuses (*primes*, *indemnités*) whose amount is printed in the text of
+the agreements that supply the grids, plus banks avenants 1 (1989) and 2 (1991), which have no grid: 682 amounts from 85
+instruments in 50 sectors. The other 15 instruments were read and print none; `csv/allowance_sources.csv` gives the reason for each.
+
+- **Not included:** severance pay, percentages for overtime, night work and holidays, raises of base wages (petroleum,
+  insurance, private security), insurance cover, and allowances that an agreement names without an amount or leaves to the firm or a decree.
+- **Absence is not zero.** An avenant restates only the articles it changes, so an allowance set by an older text that was
+  not read is missing. Only textile, construction and banks have the earlier texts (textile without avenants 13, 15 and 16).
+- **Decree amounts.** Some transport allowances include the amounts of decree 82-503 and others are paid on top of them.
+  `note` says which where the article does. In textile they are on top until 2015 and inside from 2021, so
+  the series jumps (39.000 to 60.281 for workers) partly for that reason.
+- **Units and types.** Most amounts are per month; check `unit`. Types ending in `_increase` are additions, not levels;
+  the instalments of banks avenant 2 add up. Banks bonuses printed as a percentage of the monthly wage are in months of wage, and `_maximum` types are ceilings.
+- **Labels and dates.** Where an article prints no date, `effective_date` is the instrument's entry into force.
+
+Checks: 270 amounts are confirmed by the PDF's own text layer (`in_text_layer`). 269 pairs of successive amounts from
+2011 on follow one common factor or amount per avenant, except one confirmed misprint (`flag`). The 145 amounts covered by neither were
+re-read blind on the page images: all 145 amounts agree. The second reader gave four of them (banks, 1975) to other
+grades, following the Arabic labels; the French edition of the same issue supports the grades kept here. The second reader found no
+date printed on the page for 72 of the 145. The other scanned amounts were read once and rest on the common-factor check.
+
 ## Output tables
 
 `load_wages("wage_grids")` has one row per printed cell:
@@ -211,11 +236,11 @@ published (the bank association's annual report for 2011, p. 32, mentions one), 
 
 Wages in the recent grids generally include the *indemnité complémentaire provisoire*
 (decrees 81-437 and 82-501), as the tables' footnotes say, and grids before 1993-1994 do not (see above); allowances (transport,
-attendance, bonuses) are paid on top and are not included.
+attendance, bonuses) are paid on top; those with a printed amount are in the `allowances` table.
 
 ## Caveats
 
-- One avenant per sector, except textile, construction and banks: the grids give the latest negotiated minima, not a history.
+- One avenant per sector, except textile, construction and banks: the grids and allowances give the latest negotiated minima, not a history.
 - Grid minima are floors by category and seniority, not actual earnings.
 - Category labels are typed as printed (Roman or Arabic numerals, Arabic job titles), so
   they are comparable within a sector, not across sectors.

@@ -1,8 +1,8 @@
 skip_if_not_installed("arrow")
 
-test_that("wage_tables lists the four shipped tables", {
+test_that("wage_tables lists the five shipped tables", {
   wt <- wage_tables()
-  expect_equal(wt$table, c("sectors", "wage_grids", "minimum_wages", "agreements"))
+  expect_equal(wt$table, c("sectors", "wage_grids", "minimum_wages", "allowances", "agreements"))
   expect_true(all(wt$n_rows > 0L))
   files <- sub("\\.parquet$", "", list.files(system.file("extdata", "wages", package = "tncensus"),
                                               pattern = "\\.parquet$"))
@@ -127,6 +127,8 @@ test_that("loaders reject bad arguments", {
 test_that("every wage, minimum wage and agreement comes from the official gazette", {
   g <- load_wages("wage_grids")
   expect_false(any(is.na(g$jort_no) | is.na(g$jort_date)))
+  al <- load_wages("allowances")
+  expect_false(any(is.na(al$jort_no) | is.na(al$jort_date) | is.na(al$jort_page)))
   for (t in c("minimum_wages", "agreements")) {
     x <- load_wages(t)
     expect_true(all(x$source == "JORT"))
@@ -146,4 +148,26 @@ test_that("minimum wages of decrees 2024-419 and 2024-420 and cafe grids match t
   expect_equal(cell("2008-09-01", "cafes_class_1", "8", "12"), 285.141)
   expect_equal(cell("2009-07-01", "medium_small", "1", "12"), 467.821)
   expect_equal(cell("2010-07-01", "large", "4", "2"), 393.040)
+})
+
+test_that("allowances are well formed and match the printed JORT values", {
+  al <- load_wages("allowances")
+  expect_true(all(al$sector %in% load_wages("sectors")$sector))
+  expect_true(all(al$value > 0))
+  expect_true(all(grepl("^\\d{4}-\\d{2}-\\d{2}$", al$effective_date)))
+  expect_false(any(duplicated(al[, c("sector", "pdf_file", "allowance", "article", "effective_date", "staff_group", "regime_hours")])))
+  ag <- load_wages("agreements")
+  expect_equal(sum(ag$n_allowance_amounts), nrow(al))
+  expect_false(anyNA(ag$n_allowance_amounts))
+  v <- function(s, type, date, group = "all") {
+    al$value[al$sector == s & al$allowance == type & al$effective_date == date & al$staff_group == group]
+  }
+  expect_equal(v("textile", "transport", "1974-06-01"), 2)
+  expect_equal(v("textile", "transport", "2026-01-01", "cadres"), 87.165)
+  expect_equal(v("construction", "transport", "2014-05-01"), 48.5)
+  expect_equal(v("banks", "transport", "2012-05-01", "directeur"), 130)
+  expect_equal(v("cafes_restaurants", "transport", "2009-07-01", "categories 4-6"), 13.9)
+  # the 1991 allowance of the lowest bank grades, inside the grid from May 1996 (see the grids' test)
+  b <- al[al$sector == "banks" & al$allowance == "complementary_increase" & al$staff_group == "agent de service, huissier", ]
+  expect_equal(sum(b$value), 57)
 })

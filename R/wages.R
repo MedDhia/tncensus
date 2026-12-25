@@ -10,11 +10,11 @@
   d
 }
 
-.wage_table_names <- c("sectors", "wage_grids", "minimum_wages", "agreements")
+.wage_table_names <- c("sectors", "wage_grids", "minimum_wages", "allowances", "agreements")
 
 #' List the Wage Tables (Sectoral Collective Agreements and Minimum Wages)
 #'
-#' Describes the four wage tables shipped with the package. The core table,
+#' Describes the five wage tables shipped with the package. The core table,
 #' \code{wage_grids}, holds the base wage grids (salaire de base by category and
 #' echelon) annexed to the sectoral collective agreements of the private sector,
 #' transcribed cell by cell from the scans of the \emph{Journal officiel de la
@@ -22,7 +22,9 @@
 #' (avenant), plus the civil-service grid of decree 97-1832. For three
 #' sectors the grids of earlier agreements are included too: textile (hourly) and
 #' construction from 1974, banks from 1975. Each cell keeps the
-#' PDF, the PDF page and the JORT page it was read from.
+#' PDF, the PDF page and the JORT page it was read from. The table
+#' \code{allowances} holds the allowances and bonuses paid on top of these wages,
+#' where the agreements print an amount.
 #'
 #' @return A \code{data.frame} with columns \code{table}, \code{n_rows},
 #'   \code{source} and \code{description}.
@@ -41,12 +43,13 @@ wage_tables <- function() {
     sectors = "One row per sector page: sector code, French title, source PDF (URL, SHA-256) and transcription coverage.",
     wage_grids = "Base wage by sector, table, effective date, pay basis, category and echelon, one row per printed cell.",
     minimum_wages = "SMIG (48 h and 40 h, monthly and hourly), SMAG and technicity bonus, and the 2026-2028 general increases.",
+    allowances = "Allowances and bonuses printed in the agreements' text (transport, attendance, basket, ...), one row per amount.",
     agreements = "Legal instruments: conventions and avenants read from the JORT, with their dates and issue."
   )
   src <- c(
     sectors = "Index of the documents read", wage_grids = "JORT scans",
     minimum_wages = "JORT n. 85 of 9 July 2024 and n. 44 of 30 April 2026",
-    agreements = "JORT"
+    allowances = "JORT", agreements = "JORT"
   )
   n <- vapply(.wage_table_names, function(t) {
     nrow(arrow::read_parquet(file.path(.wages_dir(), paste0(t, ".parquet")), as_data_frame = FALSE))
@@ -93,8 +96,24 @@ wage_tables <- function() {
 #' from May 1996, the allowance created in 1991 (57 to 150 dinars a month). Textile has both versions of the May 1994
 #' and May 1995 grids (avenants 4 and 5), which measures it cell by cell.
 #'
+#' @section Allowances:
+#' The \code{allowances} table has one row per printed amount, for the same
+#' agreements as \code{wage_grids}: \code{allowance} (type, e.g.
+#' \code{"transport"}, \code{"attendance"}, \code{"basket"},
+#' \code{"retirement"}), \code{article}, \code{effective_date},
+#' \code{staff_group} (\code{"all"} or the group as the article defines it),
+#' \code{regime_hours}, \code{value}, \code{unit}, \code{flag}, \code{label}
+#' (the name as printed), \code{note} (conditions, and whether amounts set by
+#' decree are included), the page it was read from, and \code{in_text_layer}
+#' (\code{"yes"} where the PDF's own text confirms the amount). Mind the unit:
+#' most are \code{"TND/month"}, but some are per day or week, in months of wage, or
+#' percentages. Types ending in \code{_increase} are amounts
+#' added to an allowance, not its level, and types ending in \code{_maximum} are upper limits.
+#' An allowance missing from a sector means that the agreement read prints no amount for it,
+#' not that none is paid: an avenant only restates the articles it changes.
+#'
 #' @param table One of \code{"sectors"}, \code{"wage_grids"},
-#'   \code{"minimum_wages"}, \code{"agreements"}.
+#'   \code{"minimum_wages"}, \code{"allowances"}, \code{"agreements"}.
 #' @param sector Optional character vector of sector codes (see
 #'   \code{load_wages("sectors")}) to keep.
 #'
@@ -107,6 +126,8 @@ wage_tables <- function() {
 #'   subset(smig, measure == "smig" & pay_basis == "monthly")
 #'   tex <- load_wages("wage_grids", sector = "textile")
 #'   head(tex)
+#'   al <- load_wages("allowances", sector = "textile")
+#'   subset(al, allowance == "transport", c(effective_date, staff_group, value, unit))
 #' }
 load_wages <- function(table, sector = NULL) {
   if (!requireNamespace("arrow", quietly = TRUE)) {

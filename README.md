@@ -22,7 +22,7 @@
 - **Built-in Administrative GeoJSON & Spatial Boundaries (`load_geojson()`):** Seamlessly load ready-to-map `sf` polygons for National (1), Regional (6), Governorate (24), and Delegation (264) tiers, enriched with Arabic (`_name_ar`), French (`_name`), and alternate romanizations (`_name_alt`).
 - **Deep Historical & Colonial Archives:** Digitized and harmonized from [Ben Salah et al. (2024)](https://doi.org/10.1016/j.jce.2024.09.002), including 1,276 historical geonames, 1984–2014 boundary transition matrices, and colonial population tables.
 - **Original Colonial Census and Statistical Publications (`load_colonial_census()`):** 337 tables (838,411 cells) transcribed from Gallica scans: the 1906 European and 1931 indigenous census volumes (down to 333 localities and 804 cheikhats), and the *Démographie* chapter of 12 *Statistique générale de la Tunisie* yearbooks, which reprint the 1921, 1926, 1931 and 1936 censuses and give yearly births, deaths, marriages, expulsions, naturalisations, foreigners' movements and recruitment (1902–1939), plus hospital activity, Tunis mortality by cause and nationality, the public-assistance budget, school enrolment by nationality and sex (with a pupil series from 1885), municipal finances, the courts, the prisons, land registration, the posts and telegraphs, public works and mines, the state budget, debt and taxes, colonisation lotissements, crops, mutual credit, labour, foreign trade, research institutions, and rainfall. Every table is checked against its printed totals and its reprints, and every cell keeps its page and Gallica view, so it can be checked against the scan.
-- **Wages (`load_wages()`, `wage_grid()`):** the base wage grids of 51 sectoral collective agreements and the civil-service scale — 411 grids, 77,041 cells by sector, category, echelon and effective date (textile and construction back to 1974, banks back to 1975), typed from the scans of the *Journal officiel* and cross-checked year against year — plus the SMIG and SMAG (2024–2028) and the 2026–2028 general increases.
+- **Wages (`load_wages()`, `wage_grid()`):** the base wage grids of 51 sectoral collective agreements and the civil-service scale — 411 grids, 77,041 cells by sector, category, echelon and effective date (textile and construction back to 1974, banks back to 1975), typed from the scans of the *Journal officiel* and cross-checked year against year — plus the allowances printed in the same agreements (transport, attendance, basket and others: 682 amounts, 50 sectors), the SMIG and SMAG (2024–2028) and the 2026–2028 general increases.
 - **Inequality Metrics:** Built-in functions for calculating Gini coefficients (`gini()`) and Generalized Entropy Theil inequality decompositions (`theil_decompose()`).
 
 ---
@@ -168,7 +168,8 @@ The *Démographie* chapter of 12 annual editions (1922–1930, 1935, 1936, 1939;
 |:---|:---:|:---|:---|
 | `wage_grids` | 77,041 | JORT scans | Minimum base wage by sector, printed table, effective date, pay basis (hourly / monthly), category and echelon, one row per printed cell, with the PDF page and JORT page it was read from. 286 grids from the latest avenant of 51 sectoral agreements (effective 2008–2026) and the civil-service grid of decree 97-1832, plus 125 historical grids: textile hourly (1974–2022) and monthly (2011–2022), construction (1974–2019) and banks (1975–2019), with the textile avenants of 2014, 2017 and 2019 still missing. |
 | `minimum_wages` | 86 | JORT n° 85 of 9 July 2024 and n° 44 of 30 April 2026 | SMIG (48 h and 40 h, monthly and hourly) and SMAG with the technicity bonus, 2024–2028; the +5 % a year applied to every sectoral grid in 2026–2028 (decree 2026-68) and the fixed increases where no agreement applies (decree 2026-69). |
-| `agreements` | 98 | JORT | Conventions and avenants the grids and texts were read from, with signature, approval and JORT dates. |
+| `allowances` | 682 | JORT scans | Allowances and bonuses paid on top of the grid wage, one row per amount printed in the same agreements' text: type (transport, attendance, basket, housing, retirement, …), effective date, staff group, amount and unit, conditions, and the page it was read from. |
+| `agreements` | 100 | JORT | Conventions and avenants the grids and texts were read from, with signature, approval and JORT dates. |
 | `sectors` | 63 | Index of the documents read | Sector codes, French titles, source pages and PDFs (with SHA-256) and transcription coverage. |
 
 How the grids were read and checked, and their caveats, are in [`data-raw/wages/README.md`](data-raw/wages/README.md).
@@ -451,9 +452,13 @@ sort(tapply(m$value, m$sector, min))
 # Against the minimum wage
 mw <- load_wages("minimum_wages")
 subset(mw, measure == "smig" & pay_basis == "monthly", c("effective_date", "regime_hours", "value"))
+
+# Transport allowance in each sector's agreements
+al <- load_wages("allowances")
+subset(al, allowance == "transport" & unit == "TND/month", c("sector", "effective_date", "staff_group", "value", "note"))
 ```
 
-Grid wages are minima by category and seniority, not earnings; for dates after a sector's last grid, decree 2026-68 adds 5 % a year from 1 January 2026.
+Grid wages are minima by category and seniority, not earnings; allowances come on top of them. An allowance absent from a sector means that the agreement read prints no amount for it, not that none is paid; for dates after a sector's last grid, decree 2026-68 adds 5 % a year from 1 January 2026.
 
 ---
 
@@ -508,7 +513,7 @@ The catalogue information used to find these documents comes from the BnF catalo
 
 ### Wage Grids and Minimum Wages
 
-The wage grids are transcriptions of the tables annexed to the sectoral collective agreements as published in the *Journal officiel de la République tunisienne*, from the PDFs linked by [paie-tunisie.com](https://paie-tunisie.com/248/fr/conventions-collectives-sectorielles); the café grids and the historical grids are from issues downloaded from www.iort.gov.tn. The PDFs are not redistributed; `data-raw/wages/sources.csv` lists each with its URL and SHA-256, and `data-raw/wages/fetch.py` downloads them.
+The wage grids and allowances are transcriptions of the tables annexed to the sectoral collective agreements and of their text, as published in the *Journal officiel de la République tunisienne*, from the PDFs linked by [paie-tunisie.com](https://paie-tunisie.com/248/fr/conventions-collectives-sectorielles); the café grids and the historical grids are from issues downloaded from www.iort.gov.tn. The PDFs are not redistributed; `data-raw/wages/sources.csv` lists each with its URL and SHA-256, and `data-raw/wages/fetch.py` downloads them.
 
 ### Citing the `tncensus` Package
 
