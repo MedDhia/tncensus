@@ -11,9 +11,10 @@ wage_grid(sector, effective_date = NULL, pay_basis = NULL, table_no = NULL)
 
 \item{effective_date}{Optional date (or \code{"YYYY-MM-DD"} string): the grid
 in force on that date, i.e. the latest transcribed grid with an effective
-date on or before it. Where avenants have not been transcribed (those
-of 2014, 2017 and 2019 in textile) or raises were never published (2008-2011 in banks), that grid can be out of date: a warning says so when
-it is more than three years older than the date and a later grid exists. Defaults to the latest grid (or the undated grids, for a
+date on or before it. Where raises were never
+published (2008-2011 in banks), that grid can be out of date: a warning says
+so when it is more than three years older than the date and a later grid
+exists. Defaults to the latest grid (or the undated grids, for a
 sector whose grids print no year).}
 
 \item{pay_basis}{\code{"monthly"}, \code{"hourly"} or \code{"daily"}.

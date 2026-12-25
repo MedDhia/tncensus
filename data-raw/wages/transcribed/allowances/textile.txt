@@ -1,6 +1,5 @@
 # Allowances printed in the textile convention of 1974, the arbitration award of 1983 and the
 # avenants, typed from the JORT page images. Avenant 18 is in latest.txt.
-# Avenants 13, 15 and 16 (2014, 2017, 2019) could not be downloaded and are missing.
 # Format: see the docstring of extract_allowances.py.
 
 @source sector=textile pdf=fr_1974_076.pdf
@@ -110,6 +109,13 @@ note: The amounts of decree 82-503 are added on top: 5 dinars a month (execution
 dates: 2012-05-01
 all: 19.000
 
+@source sector=textile pdf=ar_2014_090_textile.pdf
+@allowance type=transport article=49 page=4 unit=TND/month
+label: منحة النقل
+note: The amounts of decree 82-503 are added on top: 5 dinars a month (execution, maitrise) or 10 dinars (cadres).
+dates: 2014-05-01
+all: 29.000
+
 @source sector=textile pdf=ar_2016_030.pdf
 @allowance type=attendance article=49 page=46 unit=TND/month
 label: منحة الحضور
@@ -121,6 +127,42 @@ note: The amounts of decree 82-503 are added on top: 5 dinars a month (execution
 dates: 2015-09-01
 all: 39.000
 
+@source sector=textile pdf=ar_2017_066_textile.pdf
+@allowance type=attendance article=49 page=3 unit=TND/month
+label: منحة الحضور
+note: Includes the half-day allowance.
+dates: 2016-08-01 | 2018-01-01
+all: 5.384 | 5.707
+@allowance type=transport article=49 page=3 unit=TND/month
+label: منحة النقل
+note: Now includes the amounts of decree 82-503, which earlier avenants add on top.
+dates: 2016-08-01 | 2018-01-01
+execution, maitrise: 46.640 | 49.438
+cadres: 51.940 | 55.050*
+@allowance type=assiduity article=49 page=3 unit=TND/month
+label: منحة التشجيع على المواظبة
+note: Includes the 6 dinars of the arbitration award of 27 June 1983; lost after more than one unjustified absence in the month.
+dates: 2016-08-01 | 2018-01-01
+all: 9.540 | 10.112
+
+@source sector=textile pdf=ar_2019_011_textile.pdf
+@allowance type=attendance article=49 page=3 unit=TND/month
+label: منحة الحضور
+note: Includes the half-day allowance.
+dates: 2019-01-01 | 2020-01-01
+all: 6.106 | 6.534
+@allowance type=transport article=49 page=3 unit=TND/month
+label: منحة النقل
+note: Includes the amounts of decree 82-503.
+dates: 2019-01-01 | 2020-01-01
+execution, maitrise: 52.899 | 56.602
+cadres: 58.904 | 63.027
+@allowance type=assiduity article=49 page=3 unit=TND/month
+label: منحة التشجيع على المواظبة
+note: Includes the 6 dinars of the arbitration award of 27 June 1983; lost after more than one unjustified absence in the month.
+dates: 2019-01-01 | 2020-01-01
+all: 10.820 | 11.577
+
 @source sector=textile pdf=ar_2022_071.pdf
 @allowance type=attendance article=49 page=46 unit=TND/month
 label: منحة الحضور
@@ -128,7 +170,7 @@ dates: 2021-09-01 | 2022-05-01
 all: 6.959 | 7.446
 @allowance type=transport article=49 page=46 unit=TND/month
 label: منحة النقل
-note: Now includes the amounts of decree 82-503, which earlier avenants add on top.
+note: Includes the amounts of decree 82-503.
 dates: 2021-09-01 | 2022-05-01
 execution, maitrise: 60.281 | 64.500
 cadres: 67.123 | 71.822

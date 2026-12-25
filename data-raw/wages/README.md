@@ -53,6 +53,8 @@ python3 -I data-raw/wages/build.py                   # run the extractors and wr
 | File | Role |
 |---|---|
 | `fetch.py` | Downloads the sector pages and their PDFs; writes `sources.csv` |
+| `fetch_jort.py` | Downloads whole JORT issues; logs them in `jort_issues.csv` |
+| `fetch_jort_text.py` | Downloads one text of a JORT issue, found by the words of its title, for issues too large to download whole |
 | `render.py` | Renders, rotates and crops a PDF page for reading |
 | `TRANSCRIBING.md` | How a sector's grids are typed, the rules and the report |
 | `transcribed/<sector>.txt` | The transcriptions of each sector's latest avenant, with comments on every doubt |
@@ -100,11 +102,11 @@ The outcomes:
 
 ## Historical grids
 
-All were read from JORT issues fetched by `fetch_jort.py`.
+All were read from JORT issues fetched by `fetch_jort.py`, or from single texts fetched by `fetch_jort_text.py`.
 
 | File | Grids | Period |
 |---|---|---|
-| `transcribed/history/textile.txt` | 32 hourly, 5 monthly | convention of 1974 to avenant 10 (2008-2010), avenants 11, 12, 14, 17 (2011, 2012, 2015, 2021-2022); monthly from 2011 |
+| `transcribed/history/textile.txt` | 37 hourly, 10 monthly | convention of 1974 to avenant 17 (2021-2022); monthly from 2011 |
 | `transcribed/history/construction.txt` | 32 hourly (casual workers), 32 monthly (staff) | convention of 1975 (in force June 1974) to avenant 15 (2018-2019) |
 | `transcribed/history/banks.txt` | 24 monthly | conventions of 1975 and 1983 to avenant 7 (2005-2007); revised convention of 2013 (from May 2012) to its avenant 4 (2018-2019) |
 
@@ -161,24 +163,17 @@ All were read from JORT issues fetched by `fetch_jort.py`.
 - **Incomplete downloads.** The site cuts connections after about 7 minutes, too soon for files over about 20 MB. The grids of
   construction avenants 12 and 15, banks avenant 2 and textile avenant 17 were read in incomplete copies of their issues, rebuilt
   with `recover_partial.py`; every table used is complete. These four issues are therefore not in `jort_issues.csv`.
-- **Textile, September 2021.** The raises of 2016-2019 are missing in between, so C3 is off for these two grids. All their
-  cells equal 1.065 x (cell of September 2015 + one amount per row) to rounding, and the grids of May 2022 and January 2024 are
-  1.07 and 1.065 times the previous one.
+- **Single texts.** Textile avenants 13, 15 and 16 (JORT 90 of 2014, 66 of 2017, 11 of 2019) are in issues of 31 to 44 MB, too large
+  to download. They were read in the PDFs the gazette's search page gives for each text (`fetch_jort_text.py`), which keep the
+  gazette's pages. The French editions only announce them ("published in Arabic only").
 - **Banks misprints carried forward.** Three cells of the May 2014 grid are wrong as printed (`misprint_confirmed`)
   and are raised by the same amounts in every later grid up to 2021: `عون خدمات;رئيسي` and `عون تتبع;3` at echelon 6
   (93 dinars too low) and `كاتب رئيسي;1` at echelon 12 (21 dinars too high).
 
 ### Missing
 
-The textile monthly grids before 2011 and every other sector. No banks grid was published for
-May 2008 to April 2012 (see below). Three textile avenants are known but not read, because the
-download is cut before their pages (`fetch_jort.py` keeps the longest piece):
-
-| Textile avenant | JORT issue (date) | Size | Printed from page |
-|---|---|---|---|
-| 13 | 90 (7 Nov 2014) | 34 MB | before 3117 |
-| 15 | 66 (18 Aug 2017) | 31 MB | 2678 |
-| 16 | 11 (5 Feb 2019) | 44 MB | 384 |
+The textile monthly grids before 2011 and every other sector's earlier avenants. No banks grid was published for
+May 2008 to April 2012 (see below).
 
 ### Banks, May 2008 to April 2012
 
@@ -192,22 +187,22 @@ published (the bank association's annual report for 2011, p. 32, mentions one), 
 ## Allowances
 
 `load_wages("allowances")` holds the allowances and bonuses (*primes*, *indemnités*) whose amount is printed in the text of
-the agreements that supply the grids, plus banks avenants 1 (1989) and 2 (1991), which have no grid: 682 amounts from 85
+the agreements that supply the grids, plus banks avenants 1 (1989) and 2 (1991), which have no grid: 699 amounts from 88
 instruments in 50 sectors. The other 15 instruments were read and print none; `csv/allowance_sources.csv` gives the reason for each.
 
 - **Not included:** severance pay, percentages for overtime, night work and holidays, raises of base wages (petroleum,
   insurance, private security), insurance cover, and allowances that an agreement names without an amount or leaves to the firm or a decree.
 - **Absence is not zero.** An avenant restates only the articles it changes, so an allowance set by an older text that was
-  not read is missing. Only textile, construction and banks have the earlier texts (textile without avenants 13, 15 and 16).
+  not read is missing. Only textile, construction and banks have the earlier texts.
 - **Decree amounts.** Some transport allowances include the amounts of decree 82-503 and others are paid on top of them.
-  `note` says which where the article does. In textile they are on top until 2015 and inside from 2021, so
-  the series jumps (39.000 to 60.281 for workers) partly for that reason.
+  `note` says which where the article does. In textile they are on top until 2015 and inside from August 2016, so
+  part of the jump from 39.000 to 46.640 for workers is not a raise: 46.640 is 1.06 x (39 + 5).
 - **Units and types.** Most amounts are per month; check `unit`. Types ending in `_increase` are additions, not levels;
   the instalments of banks avenant 2 add up. Banks bonuses printed as a percentage of the monthly wage are in months of wage, and `_maximum` types are ceilings.
 - **Labels and dates.** Where an article prints no date, `effective_date` is the instrument's entry into force.
 
-Checks: 270 amounts are confirmed by the PDF's own text layer (`in_text_layer`). 269 pairs of successive amounts from
-2011 on follow one common factor or amount per avenant, except one confirmed misprint (`flag`). The 145 amounts covered by neither were
+Checks: 287 amounts are confirmed by the PDF's own text layer (`in_text_layer`). 276 pairs of successive amounts from
+2011 on follow one common factor or amount per avenant, except two amounts confirmed as printed (`flag`). The 145 amounts covered by neither were
 re-read blind on the page images: all 145 amounts agree. The second reader gave four of them (banks, 1975) to other
 grades, following the Arabic labels; the French edition of the same issue supports the grades kept here. The second reader found no
 date printed on the page for 72 of the 145. The other scanned amounts were read once and rest on the common-factor check.

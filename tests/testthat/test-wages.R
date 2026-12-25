@@ -82,6 +82,20 @@ test_that("grids recovered from incomplete downloads match the printed JORT valu
   expect_equal(range(k$value[k$echelon == k$echelon[1]]), c(927.106, 2050.526))
 })
 
+test_that("textile grids of 2014-2020 match the printed JORT values", {
+  e0 <- function(d) wage_grid("textile", d, "hourly")$e0
+  expect_equal(e0("2014-05-01"), c(1.722, 1.821, 2.103, 2.146, 2.235, 2.388, 2.462))
+  expect_equal(e0("2016-08-01"), c(1.935, 2.046, 2.363, 2.412, 2.511, 2.684, 2.767))
+  expect_equal(e0("2018-01-01"), c(2.051, 2.168, 2.505, 2.556, 2.661, 2.845, 2.933))
+  expect_equal(e0("2019-01-01"), c(2.195, 2.320, 2.680, 2.735, 2.848, 3.044, 3.138))
+  expect_equal(e0("2020-01-01"), c(2.348, 2.483, 2.868, 2.927, 3.047, 3.257, 3.358))
+  expect_equal(range(wage_grid("textile", "2019-01-01", "monthly")$e20), c(478.457, 1059.319))
+  # the September 2021 raise is 6.5 % of the January 2020 grid
+  a <- wage_grid("textile", "2020-01-01", "monthly")
+  b <- wage_grid("textile", "2021-09-01", "monthly")
+  expect_equal(b$e20 / a$e20, rep(1.065, 18), tolerance = 1e-5)
+})
+
 test_that("historical construction and banks grids match the printed JORT values", {
   h <- wage_grid("construction", "1990-06-01", "hourly")
   expect_equal(h[[ncol(h)]], c(0.441, 0.469, 0.481, 0.500, 0.527, 0.568, 0.628, 0.641, 0.661))
@@ -164,6 +178,10 @@ test_that("allowances are well formed and match the printed JORT values", {
   }
   expect_equal(v("textile", "transport", "1974-06-01"), 2)
   expect_equal(v("textile", "transport", "2026-01-01", "cadres"), 87.165)
+  # from 2016 the textile allowance includes the 5 dinars of decree 82-503: 1.06 x (39 + 5)
+  expect_equal(v("textile", "transport", "2015-09-01"), 39)
+  expect_equal(v("textile", "transport", "2016-08-01", "execution, maitrise"), 46.64)
+  expect_equal(v("textile", "transport", "2020-01-01", "cadres"), 63.027)
   expect_equal(v("construction", "transport", "2014-05-01"), 48.5)
   expect_equal(v("banks", "transport", "2012-05-01", "directeur"), 130)
   expect_equal(v("cafes_restaurants", "transport", "2009-07-01", "categories 4-6"), 13.9)
