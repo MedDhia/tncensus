@@ -209,6 +209,14 @@ test_that("machine-read grids of earlier agreements match the printed JORT value
   expect_equal(one("wholesale_retail_trade", "1995-05-01", "monthly", "17", "أ", "13"), 372.793)
   expect_equal(unique(g$supplement_1981[g$pdf_file == "fr_1993_070.pdf" & g$sector == "knitwear_clothing"]), "excluded")
   expect_false(any(g$sector == "vehicle_rental" & g$effective_date == "1995-05-01"))
+  # tables of 1999-2025 added in the second round
+  expect_equal(one("private_clinics", "2003-05-01", "monthly", "تنفيذ", "1", "1"), 213.200)
+  expect_equal(one("flour_mills", "2014-05-01", "hourly", "V", NA, c("0", "13")), c(3.229, 3.403))
+  expect_equal(one("private_education", "2005-07-01", "monthly", "أستاذ مدرسة ابتدائية رتبة أولى", NA, c("1", "16")), c(469.192, 578.662))
+  expect_equal(max(g$effective_date[g$sector == "drug_wholesale"]), "2010-05-01")
+  # fuel stations 2005: the official correction, not the first printing with columns out of order
+  mf <- g[g$sector == "mechanics_fuel_stations" & g$effective_date == "2005-05-01", ]
+  expect_false(any(mf$flag %in% "misprint_confirmed"))
   # earlier agreements for every sector but three
   first <- tapply(g$effective_date, g$sector, function(d) length(unique(d)))
   hist <- unique(g$sector[g$pdf_file %in% g$pdf_file[g$read_from == "ocr"]])
@@ -231,7 +239,8 @@ test_that("allowances are well formed and match the printed JORT values", {
   not_read <- key(ag[is.na(ag$n_allowance_amounts), ])
   expect_true(all(not_read %in% key(g[g$read_from != "image", ])))
   expect_false(any(not_read %in% key(al)))
-  expect_false(any(not_read %in% key(g[g$read_from == "image", ])))
+  # (private education avenant 7 has two grids typed from the scan among its machine-read ones)
+  expect_equal(intersect(not_read, key(g[g$read_from == "image", ])), "private_education ar-2006-0009.pdf")
   expect_true(all(key(g[g$read_from == "ocr" & g$sector != "textile", ]) %in% not_read))
   v <- function(s, type, date, group = "all") {
     al$value[al$sector == s & al$allowance == type & al$effective_date == date & al$staff_group == group]

@@ -60,3 +60,10 @@ Same steps, with these additions:
   same wage at the other dates (only where the readers differ), `steps.py` lists cells that break an even row, `eyewrite.py` and `eyerows.py` record what was read by eye, `flagmove.py` puts a misprint mark on
   the cell that is out of line rather than on the lower one after it. Order: `run.sh`, `settle.py`, `run2.sh`, then `gen2.py` and `c3x.py`.
 - `gen2.py`: adds the agreements to `../transcribed/history/`.
+
+## Gaps of 1999-2025
+
+`gaps_1999_2025/` holds the round that added the tables left out of the first one (run from the same working folder). `gcut2.py` cuts a table from its ruled lines, `man.py` from borders given by hand
+(`man_cuts.txt`: page, rotation, column ends, row positions), `shift.py` reads rows again with moved column borders. `plan.py` gives each table its date, pay basis and the known grid its labels come from; `settle.py` settles the cells
+from the grids at other dates; `odd.py` lists falls and uneven raises, looked at with `zoomc.py`; `eyerow.py` and `acc.py` write `eye.json` (values read by eye or accepted from the other dates).
+`gengap.py` inserts the tables in print order into `../transcribed/history/`; `flour.py` copies flour mills avenant 12 from the text layer of JORT 14 of 2015.

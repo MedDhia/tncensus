@@ -90,9 +90,9 @@ wage_tables <- function() {
 #'
 #' @section Earlier agreements read by machine:
 #' The earlier agreements of 49 sectors (1989-2025) were read by two OCR engines
-#' and checked against the neighbouring grids; one wrong cell was found in 1,184
+#' and checked against the neighbouring grids; one wrong cell was found in 1,244
 #' compared with the scan. In the faded issues of July 1999, 1,750 cells were
-#' set to the regular raise of their row (\code{"resolved_by_check"}). Tables that could not be identified are left out, so an
+#' set to the regular raise of their row (\code{"resolved_by_check"}). A few printed tables may be missing, so an
 #' agreement can have fewer grids than it prints: compare years within the same
 #' table, not a sector's lowest or mean wage. A later agreement
 #' can also replace a grid already published for the same or a later date (vehicle

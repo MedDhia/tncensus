@@ -58,6 +58,7 @@ FIELDS = ["sector"] + META + ["allowance", "article", "effective_date", "staff_g
 UNITS = {"TND/month", "TND/week", "TND/day", "TND/half-day", "TND/year", "TND/meal", "TND/assignment",
          "months_of_wage", "days_of_wage", "days_of_wage/month_of_service", "percent_increase",
          "percent_of_1987_wage_bill"}
+TYPED = {"textile", "construction", "banks"}   # sectors whose earlier agreements were typed, allowances included
 
 
 def attrs(line):
@@ -131,7 +132,8 @@ def main(mode):
         meta[r["sector"], r["pdf"]] = r
     offsets, ocr = defaultdict(set), set()
     for r in csv.DictReader(open(os.path.join(CSV, "wage_grids.csv"), encoding="utf-8")):
-        if r["read_from"] == "ocr":
+        whole = r["read_from"] == "text_layer" and r["pdf_file"][:3] in ("ar_", "fr_") and r["sector"] not in TYPED
+        if r["read_from"] == "ocr" or whole:   # whole: copied from the text layer of a whole issue
             ocr.add((r["sector"], r["pdf_file"]))
         if r["jort_page"]:
             offsets[r["pdf_file"]].add(int(r["jort_page"]) - int(r["pdf_page"]))

@@ -1,4 +1,4 @@
-grids 2964 cells 461623 failures 0 warnings 2013
+grids 3193 cells 515186 failures 0 warnings 2080
 warn C4 banks.txt table 1 row 'كاتب;3' below row 'عون مكتب;1' at echelon التربص
 warn C4 banks.txt table 2 row 'كاتب;3' below row 'عون مكتب;1' at echelon التربص
 warn C4 cafes_restaurants.txt table 1 row '2' below row '1' at echelon الانتداب
@@ -1230,6 +1230,27 @@ warn C4 history/insurance.txt table 1 row '5;ز;استثنائي' below row '4;�
 warn C4 history/insurance.txt table 1 row '5;ز;3' below row '5;ز;استثنائي' at echelon 1
 warn C4 history/insurance.txt table 1 row '5;ز;2' below row '5;ز;3' at echelon 1
 warn C4 history/insurance.txt table 1 row '5;ز;1' below row '5;ز;2' at echelon 1
+warn C4 history/insurance.txt table 1 row '1;أ;20' below row '1;أ;21' at echelon 1
+warn C4 history/insurance.txt table 1 row '1;أ;19' below row '1;أ;20' at echelon 1
+warn C4 history/insurance.txt table 1 row '1;ب;18' below row '1;أ;19' at echelon 1
+warn C4 history/insurance.txt table 1 row '1;ب;17' below row '1;ب;18' at echelon 1
+warn C4 history/insurance.txt table 1 row '1;ب;16' below row '1;ب;17' at echelon 1
+warn C4 history/insurance.txt table 1 row '2;ج;15' below row '1;ب;16' at echelon 1
+warn C4 history/insurance.txt table 1 row '2;ج;14' below row '2;ج;15' at echelon 1
+warn C4 history/insurance.txt table 1 row '2;ج;13' below row '2;ج;14' at echelon 1
+warn C4 history/insurance.txt table 1 row '3;د;12' below row '2;ج;13' at echelon 1
+warn C4 history/insurance.txt table 1 row '3;د;11' below row '3;د;12' at echelon 1
+warn C4 history/insurance.txt table 1 row '3;د;10' below row '3;د;11' at echelon 1
+warn C4 history/insurance.txt table 1 row '4;هـ;9' below row '3;د;10' at echelon 1
+warn C4 history/insurance.txt table 1 row '4;هـ;8' below row '4;هـ;9' at echelon 1
+warn C4 history/insurance.txt table 1 row '4;هـ;7' below row '4;هـ;8' at echelon 1
+warn C4 history/insurance.txt table 1 row '4;و;6' below row '4;هـ;7' at echelon 1
+warn C4 history/insurance.txt table 1 row '4;و;5' below row '4;و;6' at echelon 1
+warn C4 history/insurance.txt table 1 row '4;و;4' below row '4;و;5' at echelon 1
+warn C4 history/insurance.txt table 1 row '5;ز;استثنائي' below row '4;و;4' at echelon 1
+warn C4 history/insurance.txt table 1 row '5;ز;3' below row '5;ز;استثنائي' at echelon 1
+warn C4 history/insurance.txt table 1 row '5;ز;2' below row '5;ز;3' at echelon 1
+warn C4 history/insurance.txt table 1 row '5;ز;1' below row '5;ز;2' at echelon 1
 warn C4 history/insurance.txt table 2 row '1;أ;20' below row '1;أ;21' at echelon 1
 warn C4 history/insurance.txt table 2 row '1;أ;19' below row '1;أ;20' at echelon 1
 warn C4 history/insurance.txt table 2 row '1;ب;18' below row '1;أ;19' at echelon 1
@@ -1467,6 +1488,9 @@ warn C4 history/paint.txt table 3 row 'محتسب مساعد من الدرجة �
 warn C4 history/paint.txt table 6 row 'عون مكتب- عون مخزن' below row 'حارس' at echelon 1
 warn C4 history/paint.txt table 6 row 'سائق عربات سياحية' below row 'مساعد ميكانيكي' at echelon 1
 warn C4 history/paint.txt table 6 row 'محتسب مساعد من الدرجة الأولى' below row 'مصور-عون مختص مساعد' at echelon 1
+warn C4 history/paint.txt table 9 row 'عون مكتب- عون مخزن' below row 'حارس' at echelon 1
+warn C4 history/paint.txt table 9 row 'سائق عربات سياحية' below row 'مساعد ميكانيكي' at echelon 1
+warn C4 history/paint.txt table 9 row 'محتسب مساعد من الدرجة الأولى' below row 'مصور-عون مختص مساعد' at echelon 1
 warn C4 history/paint.txt table 3 row 'عون مكتب- عون مخزن' below row 'حارس' at echelon 1
 warn C4 history/paint.txt table 3 row 'سائق عربات سياحية' below row 'مساعد ميكانيكي' at echelon 1
 warn C4 history/paint.txt table 3 row 'محتسب مساعد من الدرجة الأولى' below row 'مصور-عون مختص مساعد' at echelon 1
@@ -1645,21 +1669,39 @@ warn C4 history/private_education.txt table 18 row 'أستاذ' below row 'أس�
 warn C4 history/private_education.txt table 18 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
 warn C4 history/private_education.txt table 18 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
 warn C4 history/private_education.txt table 18 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
-warn C4 history/private_education.txt table 3 row 'أستاذ مدرسة ابتدائية رتبة ثانية' below row 'أستاذ مدرسة ابتدائية رتبة أولى' at echelon 1
-warn C4 history/private_education.txt table 4 row 'أستاذ' below row 'أستاذ أول' at echelon 1
-warn C4 history/private_education.txt table 4 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
-warn C4 history/private_education.txt table 4 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
-warn C4 history/private_education.txt table 4 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
-warn C4 history/private_education.txt table 7 row 'أستاذ مدرسة ابتدائية رتبة ثانية' below row 'أستاذ مدرسة ابتدائية رتبة أولى' at echelon 1
-warn C4 history/private_education.txt table 8 row 'أستاذ' below row 'أستاذ أول' at echelon 1
-warn C4 history/private_education.txt table 8 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
-warn C4 history/private_education.txt table 8 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
-warn C4 history/private_education.txt table 8 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
+warn C4 history/private_education.txt table 3 row 'عون رعاية وتربية رتبة ثانية' below row 'عون رعاية وتربية رتبة أولى' at echelon 1
+warn C4 history/private_education.txt table 3 row 'مساعد عون رعاية وتربية رتبة أولى' below row 'عون رعاية وتربية رتبة ثانية' at echelon 1
+warn C4 history/private_education.txt table 3 row 'مساعد عون رعاية وتربية رتبة ثانية' below row 'مساعد عون رعاية وتربية رتبة أولى' at echelon 1
+warn C4 history/private_education.txt table 4 row 'منشط من الرتبة الأولى' below row 'منشط تطبيق' at echelon 1
+warn C4 history/private_education.txt table 4 row 'منشط من الرتبة الثانية' below row 'منشط من الرتبة الأولى' at echelon 1
+warn C4 history/private_education.txt table 4 row 'مروض أطفال من الرتبة الأولى' below row 'منشط من الرتبة الثانية' at echelon 1
+warn C4 history/private_education.txt table 5 row 'أستاذ مدرسة ابتدائية رتبة ثانية' below row 'أستاذ مدرسة ابتدائية رتبة أولى' at echelon 1
+warn C4 history/private_education.txt table 6 row 'أستاذ' below row 'أستاذ أول' at echelon 1
+warn C4 history/private_education.txt table 6 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
+warn C4 history/private_education.txt table 6 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
+warn C4 history/private_education.txt table 6 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
+warn C4 history/private_education.txt table 9 row 'عون رعاية وتربية رتبة ثانية' below row 'عون رعاية وتربية رتبة أولى' at echelon 1
+warn C4 history/private_education.txt table 9 row 'مساعد عون رعاية وتربية رتبة أولى' below row 'عون رعاية وتربية رتبة ثانية' at echelon 1
+warn C4 history/private_education.txt table 9 row 'مساعد عون رعاية وتربية رتبة ثانية' below row 'مساعد عون رعاية وتربية رتبة أولى' at echelon 1
+warn C4 history/private_education.txt table 10 row 'منشط من الرتبة الأولى' below row 'منشط تطبيق' at echelon 1
+warn C4 history/private_education.txt table 10 row 'منشط من الرتبة الثانية' below row 'منشط من الرتبة الأولى' at echelon 1
+warn C4 history/private_education.txt table 10 row 'مروض أطفال من الرتبة الأولى' below row 'منشط من الرتبة الثانية' at echelon 1
 warn C4 history/private_education.txt table 11 row 'أستاذ مدرسة ابتدائية رتبة ثانية' below row 'أستاذ مدرسة ابتدائية رتبة أولى' at echelon 1
 warn C4 history/private_education.txt table 12 row 'أستاذ' below row 'أستاذ أول' at echelon 1
 warn C4 history/private_education.txt table 12 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
 warn C4 history/private_education.txt table 12 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
 warn C4 history/private_education.txt table 12 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
+warn C4 history/private_education.txt table 15 row 'عون رعاية وتربية رتبة ثانية' below row 'عون رعاية وتربية رتبة أولى' at echelon 1
+warn C4 history/private_education.txt table 15 row 'مساعد عون رعاية وتربية رتبة أولى' below row 'عون رعاية وتربية رتبة ثانية' at echelon 1
+warn C4 history/private_education.txt table 15 row 'مساعد عون رعاية وتربية رتبة ثانية' below row 'مساعد عون رعاية وتربية رتبة أولى' at echelon 1
+warn C4 history/private_education.txt table 16 row 'منشط من الرتبة الأولى' below row 'منشط تطبيق' at echelon 1
+warn C4 history/private_education.txt table 16 row 'منشط من الرتبة الثانية' below row 'منشط من الرتبة الأولى' at echelon 1
+warn C4 history/private_education.txt table 16 row 'مروض أطفال من الرتبة الأولى' below row 'منشط من الرتبة الثانية' at echelon 1
+warn C4 history/private_education.txt table 17 row 'أستاذ مدرسة ابتدائية رتبة ثانية' below row 'أستاذ مدرسة ابتدائية رتبة أولى' at echelon 1
+warn C4 history/private_education.txt table 18 row 'أستاذ' below row 'أستاذ أول' at echelon 1
+warn C4 history/private_education.txt table 18 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
+warn C4 history/private_education.txt table 18 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
+warn C4 history/private_education.txt table 18 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
 warn C4 history/private_education.txt table 3 row 'معلم اول' below row 'معلم تطبيق' at echelon 1
 warn C4 history/private_education.txt table 3 row 'معلم' below row 'معلم اول' at echelon 1
 warn C4 history/private_education.txt table 4 row 'أستاذ' below row 'أستاذ أول' at echelon 1
@@ -1678,45 +1720,6 @@ warn C4 history/private_education.txt table 12 row 'أستاذ' below row 'أس�
 warn C4 history/private_education.txt table 12 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
 warn C4 history/private_education.txt table 12 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
 warn C4 history/private_education.txt table 12 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
-warn C4 history/private_education.txt table 3 row 'معلم اول' below row 'معلم تطبيق' at echelon 1
-warn C4 history/private_education.txt table 3 row 'معلم' below row 'معلم اول' at echelon 1
-warn C4 history/private_education.txt table 4 row 'أستاذ' below row 'أستاذ أول' at echelon 1
-warn C4 history/private_education.txt table 4 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
-warn C4 history/private_education.txt table 4 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
-warn C4 history/private_education.txt table 4 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
-warn C4 history/private_education.txt table 7 row 'معلم اول' below row 'معلم تطبيق' at echelon 1
-warn C4 history/private_education.txt table 7 row 'معلم' below row 'معلم اول' at echelon 1
-warn C4 history/private_education.txt table 8 row 'أستاذ' below row 'أستاذ أول' at echelon 1
-warn C4 history/private_education.txt table 8 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
-warn C4 history/private_education.txt table 8 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
-warn C4 history/private_education.txt table 8 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
-warn C4 history/private_education.txt table 11 row 'معلم اول' below row 'معلم تطبيق' at echelon 1
-warn C4 history/private_education.txt table 11 row 'معلم' below row 'معلم اول' at echelon 1
-warn C4 history/private_education.txt table 12 row 'أستاذ' below row 'أستاذ أول' at echelon 1
-warn C4 history/private_education.txt table 12 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
-warn C4 history/private_education.txt table 12 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
-warn C4 history/private_education.txt table 12 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
-warn C4 history/private_education.txt table 13 row 'أستاذ مدرسة ابتدائية رتبة ثانية' below row 'أستاذ مدرسة ابتدائية رتبة أولى' at echelon 1
-warn C4 history/private_education.txt table 3 row 'معلم اول' below row 'معلم تطبيق' at echelon 1
-warn C4 history/private_education.txt table 3 row 'معلم' below row 'معلم اول' at echelon 1
-warn C4 history/private_education.txt table 4 row 'أستاذ' below row 'أستاذ أول' at echelon 1
-warn C4 history/private_education.txt table 4 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
-warn C4 history/private_education.txt table 4 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
-warn C4 history/private_education.txt table 4 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
-warn C4 history/private_education.txt table 7 row 'معلم اول' below row 'معلم تطبيق' at echelon 1
-warn C4 history/private_education.txt table 7 row 'معلم' below row 'معلم اول' at echelon 1
-warn C4 history/private_education.txt table 8 row 'أستاذ' below row 'أستاذ أول' at echelon 1
-warn C4 history/private_education.txt table 8 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
-warn C4 history/private_education.txt table 8 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
-warn C4 history/private_education.txt table 8 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
-warn C4 history/private_education.txt table 9 row 'أستاذ مدرسة ابتدائية رتبة ثانية' below row 'أستاذ مدرسة ابتدائية رتبة أولى' at echelon 1
-warn C4 history/private_education.txt table 12 row 'معلم اول' below row 'معلم تطبيق' at echelon 1
-warn C4 history/private_education.txt table 12 row 'معلم' below row 'معلم اول' at echelon 1
-warn C4 history/private_education.txt table 13 row 'أستاذ' below row 'أستاذ أول' at echelon 1
-warn C4 history/private_education.txt table 13 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
-warn C4 history/private_education.txt table 13 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
-warn C4 history/private_education.txt table 13 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
-warn C4 history/private_education.txt table 14 row 'أستاذ مدرسة ابتدائية رتبة ثانية' below row 'أستاذ مدرسة ابتدائية رتبة أولى' at echelon 1
 warn C4 history/private_education.txt table 3 row 'معلم اول' below row 'معلم تطبيق' at echelon 1
 warn C4 history/private_education.txt table 3 row 'معلم' below row 'معلم اول' at echelon 1
 warn C4 history/private_education.txt table 4 row 'أستاذ' below row 'أستاذ أول' at echelon 1
@@ -1724,13 +1727,55 @@ warn C4 history/private_education.txt table 4 row 'أستاذ مرحلة أول�
 warn C4 history/private_education.txt table 4 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
 warn C4 history/private_education.txt table 4 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
 warn C4 history/private_education.txt table 5 row 'أستاذ مدرسة ابتدائية رتبة ثانية' below row 'أستاذ مدرسة ابتدائية رتبة أولى' at echelon 1
-warn C4 history/private_education.txt table 1 row 'معلم اول' below row 'معلم تطبيق' at echelon 1
-warn C4 history/private_education.txt table 1 row 'معلم' below row 'معلم اول' at echelon 1
-warn C4 history/private_education.txt table 2 row 'أستاذ' below row 'أستاذ أول' at echelon 1
-warn C4 history/private_education.txt table 2 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
-warn C4 history/private_education.txt table 2 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
-warn C4 history/private_education.txt table 2 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
-warn C4 history/private_education.txt table 3 row 'أستاذ مدرسة ابتدائية رتبة ثانية' below row 'أستاذ مدرسة ابتدائية رتبة أولى' at echelon 1
+warn C4 history/private_education.txt table 8 row 'معلم اول' below row 'معلم تطبيق' at echelon 1
+warn C4 history/private_education.txt table 8 row 'معلم' below row 'معلم اول' at echelon 1
+warn C4 history/private_education.txt table 9 row 'أستاذ' below row 'أستاذ أول' at echelon 1
+warn C4 history/private_education.txt table 9 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
+warn C4 history/private_education.txt table 9 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
+warn C4 history/private_education.txt table 9 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
+warn C4 history/private_education.txt table 10 row 'أستاذ مدرسة ابتدائية رتبة ثانية' below row 'أستاذ مدرسة ابتدائية رتبة أولى' at echelon 1
+warn C4 history/private_education.txt table 13 row 'معلم اول' below row 'معلم تطبيق' at echelon 1
+warn C4 history/private_education.txt table 13 row 'معلم' below row 'معلم اول' at echelon 1
+warn C4 history/private_education.txt table 14 row 'أستاذ' below row 'أستاذ أول' at echelon 1
+warn C4 history/private_education.txt table 14 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
+warn C4 history/private_education.txt table 14 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
+warn C4 history/private_education.txt table 14 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
+warn C4 history/private_education.txt table 15 row 'أستاذ مدرسة ابتدائية رتبة ثانية' below row 'أستاذ مدرسة ابتدائية رتبة أولى' at echelon 1
+warn C4 history/private_education.txt table 3 row 'معلم اول' below row 'معلم تطبيق' at echelon 1
+warn C4 history/private_education.txt table 3 row 'معلم' below row 'معلم اول' at echelon 1
+warn C4 history/private_education.txt table 4 row 'أستاذ' below row 'أستاذ أول' at echelon 1
+warn C4 history/private_education.txt table 4 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
+warn C4 history/private_education.txt table 4 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
+warn C4 history/private_education.txt table 4 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
+warn C4 history/private_education.txt table 5 row 'أستاذ مدرسة ابتدائية رتبة ثانية' below row 'أستاذ مدرسة ابتدائية رتبة أولى' at echelon 1
+warn C4 history/private_education.txt table 8 row 'معلم اول' below row 'معلم تطبيق' at echelon 1
+warn C4 history/private_education.txt table 8 row 'معلم' below row 'معلم اول' at echelon 1
+warn C4 history/private_education.txt table 9 row 'أستاذ' below row 'أستاذ أول' at echelon 1
+warn C4 history/private_education.txt table 9 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
+warn C4 history/private_education.txt table 9 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
+warn C4 history/private_education.txt table 9 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
+warn C4 history/private_education.txt table 10 row 'أستاذ مدرسة ابتدائية رتبة ثانية' below row 'أستاذ مدرسة ابتدائية رتبة أولى' at echelon 1
+warn C4 history/private_education.txt table 13 row 'معلم اول' below row 'معلم تطبيق' at echelon 1
+warn C4 history/private_education.txt table 13 row 'معلم' below row 'معلم اول' at echelon 1
+warn C4 history/private_education.txt table 14 row 'أستاذ' below row 'أستاذ أول' at echelon 1
+warn C4 history/private_education.txt table 14 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
+warn C4 history/private_education.txt table 14 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
+warn C4 history/private_education.txt table 14 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
+warn C4 history/private_education.txt table 15 row 'أستاذ مدرسة ابتدائية رتبة ثانية' below row 'أستاذ مدرسة ابتدائية رتبة أولى' at echelon 1
+warn C4 history/private_education.txt table 3 row 'معلم اول' below row 'معلم تطبيق' at echelon 1
+warn C4 history/private_education.txt table 3 row 'معلم' below row 'معلم اول' at echelon 1
+warn C4 history/private_education.txt table 4 row 'أستاذ' below row 'أستاذ أول' at echelon 1
+warn C4 history/private_education.txt table 4 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
+warn C4 history/private_education.txt table 4 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
+warn C4 history/private_education.txt table 4 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
+warn C4 history/private_education.txt table 5 row 'أستاذ مدرسة ابتدائية رتبة ثانية' below row 'أستاذ مدرسة ابتدائية رتبة أولى' at echelon 1
+warn C4 history/private_education.txt table 3 row 'معلم اول' below row 'معلم تطبيق' at echelon 1
+warn C4 history/private_education.txt table 3 row 'معلم' below row 'معلم اول' at echelon 1
+warn C4 history/private_education.txt table 4 row 'أستاذ' below row 'أستاذ أول' at echelon 1
+warn C4 history/private_education.txt table 4 row 'أستاذ مرحلة أولى' below row 'أستاذ' at echelon 1
+warn C4 history/private_education.txt table 4 row 'مكون من الرتبة الأولى' below row 'أستاذ مرحلة أولى' at echelon 1
+warn C4 history/private_education.txt table 4 row 'مكون من الرتبة الثانية' below row 'مكون من الرتبة الأولى' at echelon 1
+warn C4 history/private_education.txt table 5 row 'أستاذ مدرسة ابتدائية رتبة ثانية' below row 'أستاذ مدرسة ابتدائية رتبة أولى' at echelon 1
 warn C4 history/private_education.txt table 3 row 'معلم اول' below row 'معلم تطبيق' at echelon 1
 warn C4 history/private_education.txt table 3 row 'معلم' below row 'معلم اول' at echelon 1
 warn C4 history/private_education.txt table 4 row 'أستاذ' below row 'أستاذ أول' at echelon 1
@@ -1752,14 +1797,36 @@ warn C4 history/salt_works.txt table 9 row 'رئيس فريق;8' below row 'عا
 warn C4 history/salt_works.txt table 10 row 'رئيس فريق;8' below row 'عامل خارج الرتبة;7هـ' at echelon 1
 warn C4 history/salt_works.txt table 17 row 'رئيس فريق;8' below row 'عامل خارج الرتبة;7هـ' at echelon 1
 warn C4 history/salt_works.txt table 18 row 'رئيس فريق;8' below row 'عامل خارج الرتبة;7هـ' at echelon 1
-warn C4 history/salt_works.txt table 5 row '8' below row '7;هـ' at echelon 1
-warn C4 history/salt_works.txt table 6 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 1 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 2 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 9 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 10 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 17 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 18 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 1 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 2 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 9 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 10 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 17 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 18 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 1 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 2 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 9 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 10 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 17 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 18 row '8' below row '7;هـ' at echelon 1
 warn C4 history/salt_works.txt table 1 row '8' below row '7;هـ' at echelon 1
 warn C4 history/salt_works.txt table 2 row '8' below row '7;هـ' at echelon 1
 warn C4 history/salt_works.txt table 1 row '8' below row '7;هـ' at echelon 1
 warn C4 history/salt_works.txt table 2 row '8' below row '7;هـ' at echelon 1
-warn C4 history/salt_works.txt table 7 row '8' below row '7;هـ' at echelon 1
-warn C4 history/salt_works.txt table 8 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 1 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 2 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 1 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 2 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 1 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 2 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 9 row '8' below row '7;هـ' at echelon 1
+warn C4 history/salt_works.txt table 10 row '8' below row '7;هـ' at echelon 1
 warn C4 history/salt_works.txt table 1 row '8' below row '7;هـ' at echelon 1
 warn C4 history/salt_works.txt table 2 row '8' below row '7;هـ' at echelon 1
 warn C4 history/salt_works.txt table 9 row '8' below row '7;هـ' at echelon 1
