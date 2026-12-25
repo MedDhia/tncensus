@@ -55,4 +55,6 @@ Same steps, with these additions:
 - `ones.py`, `exp.py`, `unseen.py`: cells that miss the regular raise of their row by 1 to 3 millimes in both directions, looked at one by one.
 - `french/`: the round of 1993-1994, French edition; its versions of the scripts that changed, and its own `decisions/`. `acut.py` cuts a table again inside a band of the page (levels the lines, fits evenly spaced
   columns between given ends; `cuts.txt`), `pred.py` foretells a cell from the same row at the other dates, `zoom.py` shows cells enlarged.
+- `french/todo_1989_1991/`: index of the 82 agreements of 1989-1991 not yet in the data: start page, avenant number, approval, signature and effective dates read from the text (not yet
+  checked against the tables), the tables found per page, and the log of all French issues downloaded (1974-1994).
 - `gen2.py`: adds the agreements to `../transcribed/history/`.
