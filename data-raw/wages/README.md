@@ -182,30 +182,12 @@ download is cut before their pages (`fetch_jort.py` keeps the longest piece):
 
 ### Banks, May 2008 to April 2012
 
-Raises were agreed in these years, but no grid was printed in the JORT:
-
-- The gazette's own index (www.iort.gov.tn, advanced search, words `لأعوان البنوك`, titles and full text) lists no approval
-  order between avenant 7 (17 January 2006) and the revised convention (17 February 2014). That order cites minutes of
-  31 July 2008 on revising the convention, and no avenant. JORT 40 of 2012, whose French edition announces unnamed
-  avenants, holds travel agencies and tourist hotels only.
-- The bank association's annual report for 2011 (APTBEF, p. 32) says the 2011 negotiations gave "une augmentation salariale globale de
-  6,2%". The union's statement of November 2012 (tixup.com) puts the May 2012 raise at 6.25% of "la grille des salaires de
-  2011", 82 to 145 dinars. Neither prints a table.
-- Ali and Tran (2025, section 2.2.2) use a scale between those of May 2007 and May 2012: they give the raise from it to the table of the
-  revised convention by staff group. Our two grids differ by one flat amount in each of the same five groups, which gives the scale by
-  subtraction:
-
-| Staff group | May 2007 to May 2012 (our grids) | Of which last raise (Ali and Tran) | So before it | Lowest wage of the group, 2007 / inferred / 2012 |
-|---|---|---|---|---|
-| Service (`عون خدمات`, `عون تتبع`) | 254 | 192 | 62 | 485.106 / 547.106 / 739.106 |
-| Operations 1 (`عون مكتب`, `كاتب`, `كاتب رئيسي`) | 303 | 228 | 75 | 624.446 / 699.446 / 927.446 |
-| Operations 2 (`رئيس قسم`, `محرر`) | 381 | 287 | 94 | 830.096 / 924.096 / 1211.096 |
-| Supervisory (`محرر رئيسي` to `رئيس مصلحة رئيسي`) | 446 | 336 | 110 | 952.776 / 1062.776 / 1398.776 |
-| Management (`مفوض سلطة` to `مدير`) | 504 | 379 | 125 | 1136.626 / 1261.626 / 1640.626 |
-
-This scale is an inference and is **not in the data**: its source and its date are unknown (their Figure 1 puts it in 2012, and it is
-lower than the 2011 scale implied by the union's figures, 739.106 - 82 = 657.106 for the lowest wage). Between May 2008 and April 2012 the
-grid of May 2007 is the last one published, not the wage actually agreed.
+No grid was printed in the JORT for these years, so the data have none; grids are taken from the JORT only. The gazette's own index
+(www.iort.gov.tn, advanced search, words `لأعوان البنوك`, titles and full text) lists no approval order between avenant 7
+(17 January 2006) and the revised convention (17 February 2014). That order cites minutes of 31 July 2008 on revising the
+convention, and no avenant. JORT 40 of 2012, whose French edition announces unnamed avenants, holds travel agencies and tourist
+hotels only. The grid of May 2007 is thus the last one published before that of May 2012. Raises were agreed in between without being
+published (the bank association's annual report for 2011, p. 32, mentions one), so it can understate the wages actually agreed.
 
 ## Output tables
 
