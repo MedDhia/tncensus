@@ -4,7 +4,7 @@
     python3 -I data-raw/wages/index_jort_texts.py fetch <file of keys>  PDFs of the listed keys (one per line) -> cache/jort/texts/
 
 A key is lang-year-rank (rank = position in the search result, e.g. fr-1990-001). Both commands skip what is
-already there, so they can be resumed. Two connections at a time. jort_texts.csv logs each PDF: key, size, SHA-256, title.
+already there, so they can be resumed. Two connections at a time. cache/jort/texts/log.csv logs each PDF: key, size, SHA-256, title.
 """
 import csv
 import hashlib
@@ -25,8 +25,8 @@ import fetch_jort as F  # noqa: E402
 import fetch_jort_text as T  # noqa: E402
 
 INDEX = os.path.join(HERE, "csv", "jort_text_index.csv")
-LOG = os.path.join(HERE, "jort_texts.csv")
 OUT = os.path.join(F.CACHE, "texts")
+LOG = os.path.join(OUT, "log.csv")
 # the titles vary: "convention collective [nationale|sectorielle]", "الاتفاقية المشتركة [القطاعية|القومية]"
 WORDS = {"fr": ["convention collective"], "ar": ["المشتركة القطاعية", "المشتركة القومية"]}
 YEARS = range(1973, 2027)
