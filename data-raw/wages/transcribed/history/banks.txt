@@ -824,7 +824,7 @@ stay: - | 1 | 1 | 1 | 1 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2
 
 
 # Revised convention of banks and financial institutions; it replaces that of 1983 and all its avenants (article 57: in force from 1 May 2012).
-# Table not numbered. No grid was found for May 2008 to April 2012: neither this convention nor its avenants cite one.
+# Table not numbered. No grid was published for May 2008 to April 2012: see ../../README.md.
 @grid table=1 pdf_page=28 jort_page=716 basis=monthly effective=2012-05-01
 title: الاتفاقية المشتركة القطاعية لأعوان البنوك والمؤسسات المالية — جدول الأجور — يقع العمل به بداية من 1 ماي 2012
 note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982 وكذلك الزيادة في هذه المنحة (15 دينارا) المنصوص عليها بالملحق التعديلي عدد 1 للاتفاقية المشتركة القومية للبنوك الممضى بتاريخ 9 مارس 1989
