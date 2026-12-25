@@ -166,4 +166,5 @@ No volume was found for 1908, 1941–1943, 1947 and 1948.
 | JORT n° 44 of 30 April 2026, French edition | [jo0442026-58.pdf](https://paie-tunisie.com/docs/relatedInfo/jo0442026-58.pdf) | Decrees 2026-66 (SMAG), 2026-67 (SMIG), 2026-68 and 2026-69 (general increases 2026-2028) | Used (`minimum_wages`) |
 | JORT n° 85 of 9 July 2024, French edition | www.iort.gov.tn | Decrees 2024-419 (SMIG) and 2024-420 (SMAG), 2024-2025 | Used (`minimum_wages`) |
 | JORT n° 93 of 20 November 2009, Arabic edition | www.iort.gov.tn | Avenant 9 of cafés, bars and restaurants: nine grids and the transport allowance, 2008-2010 | Used (`wage_grids`, `allowances`) |
+| 466 single texts approving avenants of sectoral agreements, 1996-2025, mostly the Arabic edition | www.iort.gov.tn | Earlier wage grids of 47 sectors | 389 used (`wage_grids`, `agreements`); listed in `data-raw/wages/jort_texts.csv` with SHA-256 |
 | Older JORT issues linked from the "Références historiques" page (`/Bibli/CCN/ja*.pdf`) | paie-tunisie.com | Earlier avenants (2006-2009) | Not used: the links return 404 (checked 2026-12-23) |

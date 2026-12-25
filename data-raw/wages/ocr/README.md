@@ -1,0 +1,44 @@
+# Machine reading of the earlier agreements (1999-2025)
+
+These scripts read the wage tables of the single texts that the gazette's search page serves as PDFs
+(`index_jort_texts.py`, listed with size and SHA-256 in `../jort_texts.csv`) and write
+`../transcribed/history/<sector>.txt` with the marker `ocr: all` (`text: all` for the digital issues of
+2011-2015, copied from the PDF's text layer). They are kept as a record of what was done: they were run in the order
+below from a working folder outside the repository, which holds the page images and intermediate files, and
+use the PDFs in `../cache/`.
+
+| Step | Scripts | What it does |
+|---|---|---|
+| 1 | `harvest.py`, `train.py` | Train a small digit reader on cells of the grids typed by hand, whose values are known |
+| 2 | `pages.py`, `grid.py`, `ocr.py`, `tl.py`, `heads.py`, `meta.py` | Find the table on each page, cut its cells, read each cell twice: PP-OCR and the reader of step 1; read the headings |
+| 3 | `match.py`, `asm2.py`, `relat.py` | Recognise each table: it must be a common factor, or a common amount per row, away from a grid of the same sector already known. That gives its row labels, pay basis and staff group |
+| 4 | `dates.py`, `final.py` | Effective dates from the headings, put in order of the wage level; doubtful ones confirmed on the page |
+| 5 | `cellfix.py`, `doubt.py`, `apply.py`, `odd.py`, `odd2.py`, `tight.py` | Settle the cells: see below |
+| 6 | `docmeta.py`, `chain.py`, `jort2.py`, `meta3.py` | Signature and approval dates; issue number and date from the footer of the pages |
+| 7 | `sen.py`, `gen.py`, `c3x.py` | Write the transcription files; mark printed misprints and uneven raises |
+
+`decisions/` holds everything settled by eye or by rule: `eye.json` (values read on the scan, key
+`page:first row|row|column`), `auto.json` (readings completed from the neighbouring grids), `resolved.json` (cells
+the scan cannot settle), `fix*.json` (dates and tables), `jd.json` (issue dates).
+
+## How a cell is settled
+
+Every cell is compared with the same cell in up to five grids before and after it.
+
+1. Both readers agree: the reading is kept. If no neighbour supports it, it is looked at on the scan when it stands out from its row.
+2. They differ: the reading that the neighbours support wins; without support, the cell was read by eye.
+3. A few long numbers were cut by the cell border or merged with the next cell: the value expected from the neighbours is kept only if
+   the digits read are part of it, and the cell is flagged `resolved_by_check`.
+
+So a misprint in a clean scan is kept as printed (both readers see it), but in a faint cell a misprint of one or two
+digits may have been replaced by the regular value.
+
+## How good it is
+
+- **Against the typed grids.** Ten of the texts had already been typed by hand: 13,486 cells, 29 differences, all in one faint scan
+  (salt works, avenant 16). Of the ten, only the typed version is in the data. The typed grids were also among the neighbours used in rule 2, so
+  the test is fully independent only for the cells of rule 1.
+- **By eye.** 296 cells drawn at random from the scanned tables were compared with the scan: one was wrong, by 0.002 dinar. Its cause (a
+  tolerance of 0.002 in rule 2) was removed and the 48 cells it could have affected were looked at: 12 were corrected.
+- **Not re-typed.** Row labels, echelon numbers, staff group and seniority come from the typed grid with the same structure. Seniority is filled
+  only where the printed row was recognised in a grid of the same table of that date or earlier.

@@ -12,12 +12,17 @@ transcribed/history/<sector>.txt for the convention and the earlier ones)
     @grid table=<n> pdf_page=<n> jort_page=<n> basis=hourly|monthly|daily effective=YYYY-MM-DD|undated
           [regime=<weekly hours, e.g. 48|40|42>] [group=<staff group code>] [rot=<deg>] [part=<a,b..>]
           [printed=millimes]  the table prints whole millimes; values are divided by 1000
+          [supplement=included|excluded]  what the footnote says on the 1981-82 supplement, when the note
+                              itself is not typed (ocr grids)
           [link=none]         the rise from the previous grid follows no common factor or amount: C3 is skipped
     title: <table heading as printed>
     note: <printed footnote>            (optional, repeatable)
     img: all                            every cell read on the scan, or
     text: all                           every cell copied from the PDF's own text layer (digital JORT),
-                                        then compared with the page image (one of the two is required)
+                                        then compared with the page image, or
+    ocr: all                            every cell read by two independent OCR readers and settled by the same
+                                        cell in the agreements before and after (ocr/README.md); one of the three
+                                        is required
     cols: 0 1 2 ...                     echelon (درجة) numbers as printed
     seniority: t0 | t1 | ...            optional; cumulative seniority (الأقدمية) printed under each echelon,
                                         '|'-separated
@@ -63,7 +68,7 @@ OUT = os.path.join(HERE, "csv")
 AGREEMENT_KEYS = {"sector", "page_id", "pdf", "avenant", "signed", "approved", "jort_no", "jort_date", "lang",
                   "instrument"}
 GRID_REQUIRED = {"table", "pdf_page", "basis", "effective"}
-GRID_KEYS = GRID_REQUIRED | {"jort_page", "regime", "group", "rot", "part", "unit", "printed", "link"}
+GRID_KEYS = GRID_REQUIRED | {"jort_page", "regime", "group", "rot", "part", "unit", "printed", "link", "supplement"}
 BASES = {"hourly", "monthly", "daily"}
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 NUM = re.compile(r"^\d+(\.\d{1,3})?[*~]?$")
@@ -81,6 +86,10 @@ def kv(s, where):
     if rest:
         raise ParseError(f"{where}: cannot parse '{rest}'")
     return out
+
+
+def grid_supplement(g):
+    return g["attrs"].get("supplement") or supplement(g["notes"])
 
 
 def supplement(notes):
@@ -159,11 +168,11 @@ def parse_file(path):
             grid["title"] = s[6:].strip()
         elif s.startswith("note:"):
             grid["notes"].append(s[5:].strip())
-        elif s.startswith("img:") or s.startswith("text:"):
+        elif s.startswith(("img:", "text:", "ocr:")):
             mode, _, rest = s.partition(":")
             if rest.strip() != "all":
                 raise ParseError(f"{where}: only '{mode}: all' is accepted")
-            grid["img"] = "image" if mode == "img" else "text_layer"
+            grid["img"] = {"img": "image", "text": "text_layer", "ocr": "ocr"}[mode]
         elif s.startswith("cols:"):
             grid["cols"] = s[5:].split()
         elif s.startswith("seniority:"):
@@ -189,7 +198,7 @@ def parse_file(path):
     for g in grids:
         where = f"{g['file']}:{g['line']}"
         if not g["img"]:
-            raise ParseError(f"{where}: grid lacks 'img: all' or 'text: all'")
+            raise ParseError(f"{where}: grid lacks 'img: all', 'text: all' or 'ocr: all'")
         if not g["rows"]:
             raise ParseError(f"{where}: grid has no rows")
         for key in ("seniority", "stay"):
@@ -264,7 +273,7 @@ def check(grids, verbose=True):
     fam = defaultdict(list)
     for g in grids:
         a = g["attrs"]
-        key = (g["file"], a["basis"], a.get("regime", ""), a.get("group", ""), supplement(g["notes"]), tuple(g["rows"]))
+        key = (g["file"], a["basis"], a.get("regime", ""), a.get("group", ""), grid_supplement(g) or ("included" if g["img"] == "ocr" else ""), tuple(g["rows"]))
         fam[key].append(g)
     n_c3 = 0
     for key, gs in fam.items():
@@ -286,16 +295,18 @@ def check(grids, verbose=True):
             # refine the common factor on the largest values (least rounding noise)
             big = sorted(pairs, key=lambda p: -p[2])[: max(5, len(pairs) // 4)]
             r = statistics.median(b / a for _, _, a, b in big)
+            # the factor itself is only known to the rounding: machine-read tables get half a millime more
+            tol = 0.0016 if "ocr" in (g1["img"], g2["img"]) else 0.0011
             bad_rows = defaultdict(list)
             for lab, i, a, b in pairs:
                 n_c3 += 1
-                if abs(b - a * r) > 0.0011 + 2e-6 * b:
+                if abs(b - a * r) > tol + 2e-6 * b:
                     bad_rows[lab].append((i, a, b))
             for lab, bad in bad_rows.items():
                 cells = g2["rows"][lab]["cells"]
                 diffs = [round(c2[0] - c1[0], 3) for c1, c2 in zip(g1["rows"][lab]["cells"], cells)
                          if c1[0] and c2[0] and not {c1[1], c2[1]} & {"misprint_confirmed", "resolved_by_check"}]
-                if diffs and max(diffs) - min(diffs) <= 0.0011:
+                if diffs and max(abs(d - statistics.median(diffs)) for d in diffs) <= 0.0011 + 1e-9:
                     continue  # constant amount added to the row
                 for i, a, b in bad:
                     if {cells[i][1], g1["rows"][lab]["cells"][i][1]} & {"misprint_confirmed", "resolved_by_check"}:
@@ -335,7 +346,7 @@ def records(grids):
                     seniority_years=seniority_years(sen) if sen else None,
                     years_in_echelon_printed="" if stay == "-" else stay,
                     value=f"{v:.3f}" if v is not None else "", unit=unit, flag=flag, read_from=g["img"],
-                    supplement_1981=supplement(g["notes"]),
+                    supplement_1981=grid_supplement(g),
                     pdf_file=ag["pdf"], pdf_page=(r.get("pages") or [a["pdf_page"]] * len(r["cells"]))[i],
                     jort_page=a.get("jort_page", ""), table_title=g["title"],
                 )

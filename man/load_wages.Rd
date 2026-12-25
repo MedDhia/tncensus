@@ -39,12 +39,24 @@ in the echelon, where printed),
 printed value that breaks the grid's pattern, kept as printed; or
 \code{"resolved_by_check"}: a digit the scan cannot settle, set to the only
 value consistent with the other years' grids or with the other language edition),
-\code{read_from} (\code{"image"} or \code{"text_layer"}),
+\code{read_from} (\code{"image"}: typed from the scan; \code{"text_layer"}:
+copied from a digital PDF; \code{"ocr"}: machine-read from the scan),
 \code{supplement_1981} (\code{"included"} or \code{"excluded"}: whether the
 printed wages contain the supplement described below, as the table's footnote says;
 \code{NA} if it says nothing), \code{pdf_file},
 \code{pdf_page}, \code{jort_page} and \code{table_title}.
 }
+\section{Earlier agreements read by machine}{
+
+The earlier agreements of 47 sectors (1999-2025) were read by two OCR engines
+and checked against the neighbouring grids; one wrong cell was found in 296
+compared with the scan. Tables that could not be identified are left out, so an
+agreement can have fewer grids than it prints: compare years within the same
+table, not a sector's lowest or mean wage. A later agreement
+can also replace a grid already published for the same or a later date (vehicle
+rental, 2016): compare \code{approved}.
+}
+
 \section{Comparing wages before and after 1993-1994}{
 
 Decrees 81-437 and 82-501 created a wage supplement (indemnité complémentaire
@@ -58,8 +70,9 @@ and May 1995 grids (avenants 4 and 5), which measures it cell by cell.
 
 \section{Allowances}{
 
-The \code{allowances} table has one row per printed amount, for the same
-agreements as \code{wage_grids}: \code{allowance} (type, e.g.
+The \code{allowances} table has one row per printed amount, for the latest
+agreement of each sector and the earlier ones of textile, construction and banks
+(elsewhere \code{n_allowance_amounts} is \code{NA} in \code{agreements}): \code{allowance} (type, e.g.
 \code{"transport"}, \code{"attendance"}, \code{"basket"},
 \code{"retirement"}), \code{article}, \code{effective_date},
 \code{staff_group} (\code{"all"} or the group as the article defines it),

@@ -29,7 +29,9 @@ Transcription format
 
 Checks
 ------
-A1  every instrument in jort_agreements.csv has a @source or a @none, and nothing else does
+A1  every instrument in jort_agreements.csv has a @source or a @none, and nothing else does. The single
+    texts of ocr/ (jort_texts.csv), whose grids were machine-read, may have neither: their allowances have
+    not been read yet, and they are counted
 A2  dates ascend, each row has one amount per date, no row is typed twice
 A3  amounts do not fall over time within an instrument (types ending in _increase excepted)
 A4  within an instrument, the amounts of one date are those of the previous date times one common
@@ -137,7 +139,9 @@ def main(mode):
 
     keys = [(s["sector"], s["pdf"]) for s in sources]
     fails += [f"A1 {k}: listed twice" for k, n in Counter(keys).items() if n > 1]
-    fails += [f"A1 {k}: neither @source nor @none" for k in meta if k not in keys]
+    texts = {r["key"] + ".pdf" for r in csv.DictReader(open(os.path.join(HERE, "jort_texts.csv"), encoding="utf-8"))}
+    unread = [k for k in meta if k not in keys and k[1] in texts]
+    fails += [f"A1 {k}: neither @source nor @none" for k in meta if k not in keys and k[1] not in texts]
     for s in sources:
         k = (s["sector"], s["pdf"])
         m = {c: s[c] if c in s else meta.get(k, {}).get(c) for c in META}
@@ -191,7 +195,8 @@ def main(mode):
                             n_amounts=sum(len(r["values"]) for r in s["rows"]), reason=s.get("reason", "")))
 
     n = sum(1 for s in sources if not s["none"])
-    print(f"{len(out)} amounts from {n} instruments; {len(sources) - n} instruments print none; {len(fails)} failures")
+    print(f"{len(out)} amounts from {n} instruments; {len(sources) - n} instruments print none; "
+          f"{len(unread)} not read yet; {len(fails)} failures")
     for f in fails:
         print("  " + f)
     print(f"A4 compared {factors} successive pairs; A5: {text['yes']} amounts found in a text layer, "

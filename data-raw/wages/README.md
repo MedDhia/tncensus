@@ -35,8 +35,8 @@ decree 97-1832 is included as the sector `civil_service`.
 - The minimum wages and general increases come from the text layer of the JORT (French edition): n° 85 of
   9 July 2024, decrees 2024-419 and 2024-420, and n° 44 of 30 April 2026, decrees 2026-66 to 2026-69.
 
-The grids are those of the **latest avenant linked by each sector page**. Their
-dates differ by sector, from 2016-2019 for some sectors to 2024-2026 for others; the
+The grids are those of the **latest avenant linked by each sector page**, and those of the earlier agreements
+of 50 sectors (see *Historical grids*). The last dates differ by sector, from 2016-2019 for some to 2024-2026 for others; the
 `sectors` table gives each sector's first and last effective date. For a date after
 a sector's last grid, decree 2026-68 applies +5 % a year from 1 January 2026 (see
 `minimum_wages`, `measure == "sectoral_grid_increase_pct"`); the package does not
@@ -58,8 +58,11 @@ python3 -I data-raw/wages/build.py                   # run the extractors and wr
 | `render.py` | Renders, rotates and crops a PDF page for reading |
 | `TRANSCRIBING.md` | How a sector's grids are typed, the rules and the report |
 | `transcribed/<sector>.txt` | The transcriptions of each sector's latest avenant, with comments on every doubt |
-| `transcribed/history/<sector>.txt` | The convention and the earlier avenants (so far: textile, construction, banks) |
-| `extract_wages.py` | Parser and checks (C1-C4); writes `csv/wage_grids.csv` (16 MB, git-ignored: rebuilt from the transcriptions), `csv/jort_agreements.csv` and `csv/wage_grids_checks.txt` |
+| `transcribed/history/<sector>.txt` | The convention and the earlier avenants: textile, construction and banks typed from 1974-75 on, 47 other sectors machine-read, most from 1999-2002 on |
+| `index_jort_texts.py`, `jort_titles.py`, `csv/jort_text_index.csv` | Index of the agreement texts in the gazette's own search page, 1973-2026, and their download |
+| `jort_texts.csv` | The single texts downloaded, with size and SHA-256; `used` says which supply grids |
+| `ocr/` | The machine reading of these texts, with every decision taken by eye; see `ocr/README.md` |
+| `extract_wages.py` | Parser and checks (C1-C4); writes `csv/wage_grids.csv` (67 MB, git-ignored: rebuilt from the transcriptions), `csv/jort_agreements.csv` and `csv/wage_grids_checks.txt` |
 | `transcribed/allowances/*.txt` | The allowances printed in the agreements' text: `latest.txt` for the latest avenant of every sector, then textile, construction and banks |
 | `extract_allowances.py` | Parser and checks (A1-A5); writes `csv/allowances.csv` and `csv/allowance_sources.csv` |
 | `extract_minimum_wages.py` | SMIG, SMAG and the 2024 and 2026 decrees, parsed from the JORT text; `csv/minimum_wages.csv` |
@@ -68,8 +71,8 @@ python3 -I data-raw/wages/build.py                   # run the extractors and wr
 
 ## How the grids are checked
 
-Every cell is typed from the scan (or, for a few digital PDFs, the text layer, compared
-with the image). The grids of successive years in one avenant are printed independently
+Every cell of the latest avenants and of textile, construction and banks is typed from the scan (or, for a few digital PDFs, the text layer, compared
+with the image); the earlier agreements of the other sectors are machine-read (next section but one). The grids of successive years in one avenant are printed independently
 but are derived from one another by a common percentage, so they check each other:
 
 - **C1** every row has one value per printed echelon;
@@ -101,6 +104,26 @@ The outcomes:
   (`illegible`), with the second reader's best guess in a comment.
 
 ## Historical grids
+
+### Machine-read: 47 sectors, 1999-2025
+
+389 agreements (1,549 grids, 242,414 cells) were read from the gazette's own PDFs of each text: 204,304 cells by OCR (`read_from = "ocr"`)
+and 38,110 copied from the text layer of the digital issues of 2011-2015.
+
+- **Two readers and the neighbouring grids.** Each scanned cell was read by two OCR engines. Where they differ, the same cell in the grids
+  before and after decides, then the eye. All grids pass C1 and C2; C3 holds between all successive dates except 47 where the raise is neither a common factor nor a
+  common amount per row (`link=none`: mostly hotels, explosives, travel agencies, salt works, knitwear).
+- **Accuracy.** 296 cells drawn at random were compared with the scan: one was wrong, by 0.002 dinar; its cause was removed. Ten texts
+  that had also been typed by hand differ in 29 of 13,486 cells, all in one faint scan. In faint cells a misprint of a digit or two may have been read as the regular value.
+- **Labels are carried over.** Row labels, echelons, staff group and seniority are those of the typed grid with the same structure, not re-read. `seniority_printed`
+  is filled only where the row was recognised; `table_title` is empty, `table_no` is the print order, and `jort_page` is missing where the page number was not read.
+- **Some grids replace others.** Vehicle rental avenant 11 (2018) goes back to August 2016 with higher wages than avenant 10 (2017) set for December 2016. Both
+  are kept; compare `approved`.
+- **Not complete.** Tables that could not be matched to a known grid are left out, so an agreement can have fewer grids than it prints
+  (e.g. salt works 2009 and 2015-2017, private education, press monthly before 2012, electrical 1999, paint 2004). A comparison over time must hold the table fixed:
+  the lowest wage of a sector can change because a table is missing.
+
+### Typed by hand: textile, construction, banks
 
 All were read from JORT issues fetched by `fetch_jort.py`, or from single texts fetched by `fetch_jort_text.py`.
 
@@ -172,7 +195,7 @@ All were read from JORT issues fetched by `fetch_jort.py`, or from single texts 
 
 ### Missing
 
-The textile monthly grids before 2011 and every other sector's earlier avenants. No banks grid was published for
+The textile monthly grids before 2011, and the agreements of the other 47 sectors before 1999 (many were published whole-issue only, up to 1993 in French). No banks grid was published for
 May 2008 to April 2012 (see below).
 
 ### Banks, May 2008 to April 2012
@@ -193,7 +216,8 @@ instruments in 50 sectors. The other 15 instruments were read and print none; `c
 - **Not included:** severance pay, percentages for overtime, night work and holidays, raises of base wages (petroleum,
   insurance, private security), insurance cover, and allowances that an agreement names without an amount or leaves to the firm or a decree.
 - **Absence is not zero.** An avenant restates only the articles it changes, so an allowance set by an older text that was
-  not read is missing. Only textile, construction and banks have the earlier texts.
+  not read is missing. Only textile, construction and banks have the earlier texts: the allowances of the 389 machine-read agreements
+  have not been read yet (`n_allowance_amounts` is `NA` in `agreements`).
 - **Decree amounts.** Some transport allowances include the amounts of decree 82-503 and others are paid on top of them.
   `note` says which where the article does. In textile they are on top until 2015 and inside from August 2016, so
   part of the jump from 39.000 to 46.640 for workers is not a raise: 46.640 is 1.06 x (39 + 5).
@@ -225,7 +249,7 @@ date printed on the page for 72 of the 145. The other scanned amounts were read 
 | `years_in_echelon_printed` | Years to spend in the echelon (مدة البقاء بالدرجة), where the table prints it |
 | `value` | Base wage in Tunisian dinars (3 decimals) |
 | `flag` | `not_printed`, `illegible`, `misprint_confirmed` or `resolved_by_check` (see Verification) |
-| `read_from` | `image` or `text_layer` |
+| `read_from` | `image` (typed from the scan), `text_layer` (copied from a digital PDF) or `ocr` (machine-read from the scan) |
 | `pdf_file`, `pdf_page`, `jort_page` | Where the cell is printed |
 | `supplement_1981` | `included` / `excluded`: whether the wages contain the 1981-82 supplement, from the table's footnote |
 
@@ -235,7 +259,7 @@ attendance, bonuses) are paid on top; those with a printed amount are in the `al
 
 ## Caveats
 
-- One avenant per sector, except textile, construction and banks: the grids and allowances give the latest negotiated minima, not a history.
+- The history starts in 1974-75 for textile, construction and banks and between 1999 and 2014 for the other sectors; two (civil service, lawyers' clerks) have the latest agreement only. Allowances of the earlier agreements are typed for textile, construction and banks only.
 - Grid minima are floors by category and seniority, not actual earnings.
 - Category labels are typed as printed (Roman or Arabic numerals, Arabic job titles), so
   they are comparable within a sector, not across sectors.
@@ -247,5 +271,5 @@ attendance, bonuses) are paid on top; those with a printed amount are in the `al
   French reprint, replaced here by the JORT original (n° 93 of 20 November 2009, avenant 9); the lawyers' clerks grid is the 2014 convention itself.
 - The pages for the *Convention collective cadre*, the *grandes surfaces*,
   *distributeurs de médicaments* and the bank-wage increase link no PDF with a grid.
-- Cells flagged `resolved_by_check` (187) are damaged in the JORT and were settled from the other grids or the other language edition;
+- Cells flagged `resolved_by_check` (233) are damaged in the JORT and were settled from the other grids or the other language edition;
   drop them to keep only digits read directly.
