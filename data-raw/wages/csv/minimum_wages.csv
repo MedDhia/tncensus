@@ -1,10 +1,18 @@
 measure,instrument,instrument_date,effective_date,regime_hours,pay_basis,staff_group,bound,value,unit,jort_no,jort_date,jort_page,source,pdf_file,note
-smig,Décret gouvernemental du 9 juillet 2024,,2025-01-01,48,monthly,,,528.320,TND/month,,,,paie-tunisie.com,,total SMIG = salaire de base + indemnité complémentaire provisoire
-smig,Décret gouvernemental du 9 juillet 2024,,2025-01-01,40,monthly,,,448.238,TND/month,,,,paie-tunisie.com,,total SMIG = salaire de base + indemnité complémentaire provisoire
-smig,Décret gouvernemental du 9 juillet 2024,,2025-01-01,48,hourly,,,2.540,TND/hour,,,,paie-tunisie.com,,total SMIG = salaire de base + indemnité complémentaire provisoire
-smig,Décret gouvernemental du 9 juillet 2024,,2025-01-01,40,hourly,,,2.586,TND/hour,,,,paie-tunisie.com,,total SMIG = salaire de base + indemnité complémentaire provisoire
-smag,,,2024-05-01,,daily,,,18.904,TND/day,,,,paie-tunisie.com,,"en hausse de 17,664 dinars"
-smag,,,2025-01-01,,daily,,,20.320,TND/day,,,,paie-tunisie.com,,"en hausse de 18,904 dinars"
+smig,Décret n° 2024-419,2024-07-09,2024-05-01,48,monthly,,,491.504,TND/month,85,2024-07-09,1802,JORT,fr_2024_085.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2024-419,2024-07-09,2024-05-01,40,monthly,,,417.558,TND/month,85,2024-07-09,1802,JORT,fr_2024_085.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2024-419,2024-07-09,2024-05-01,48,hourly,,,2.363,TND/hour,85,2024-07-09,1802,JORT,fr_2024_085.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2024-419,2024-07-09,2024-05-01,40,hourly,,,2.409,TND/hour,85,2024-07-09,1802,JORT,fr_2024_085.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2024-419,2024-07-09,2025-01-01,48,monthly,,,528.320,TND/month,85,2024-07-09,1802,JORT,fr_2024_085.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2024-419,2024-07-09,2025-01-01,40,monthly,,,448.238,TND/month,85,2024-07-09,1802,JORT,fr_2024_085.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2024-419,2024-07-09,2025-01-01,48,hourly,,,2.540,TND/hour,85,2024-07-09,1802,JORT,fr_2024_085.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2024-419,2024-07-09,2025-01-01,40,hourly,,,2.586,TND/hour,85,2024-07-09,1802,JORT,fr_2024_085.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smag,Décret n° 2024-420,2024-07-09,2024-05-01,,daily,,,18.904,TND/day,85,2024-07-09,1803,JORT,fr_2024_085.pdf,travailleurs âgés de 18 ans au moins
+smag,Décret n° 2024-420,2024-07-09,2025-01-01,,daily,,,20.320,TND/day,85,2024-07-09,1803,JORT,fr_2024_085.pdf,travailleurs âgés de 18 ans au moins
+smag_technicity_bonus_specialised,Décret n° 2024-420,2024-07-09,2024-05-01,,daily,,,1.008,TND/day,85,2024-07-09,1803,JORT,fr_2024_085.pdf,"prime de technicité, s'ajoute au SMAG"
+smag_technicity_bonus_specialised,Décret n° 2024-420,2024-07-09,2025-01-01,,daily,,,1.084,TND/day,85,2024-07-09,1803,JORT,fr_2024_085.pdf,"prime de technicité, s'ajoute au SMAG"
+smag_technicity_bonus_qualified,Décret n° 2024-420,2024-07-09,2024-05-01,,daily,,,1.896,TND/day,85,2024-07-09,1803,JORT,fr_2024_085.pdf,"prime de technicité, s'ajoute au SMAG"
+smag_technicity_bonus_qualified,Décret n° 2024-420,2024-07-09,2025-01-01,,daily,,,2.038,TND/day,85,2024-07-09,1803,JORT,fr_2024_085.pdf,"prime de technicité, s'ajoute au SMAG"
 smag,Décret n° 2026-66,2026-04-30,2026-01-01,,daily,,,21.336,TND/day,44,2026-04-30,836,JORT,smig__jo0442026-58.pdf,travailleurs âgés de 18 ans au moins
 smag,Décret n° 2026-66,2026-04-30,2027-01-01,,daily,,,22.400,TND/day,44,2026-04-30,836,JORT,smig__jo0442026-58.pdf,travailleurs âgés de 18 ans au moins
 smag,Décret n° 2026-66,2026-04-30,2028-01-01,,daily,,,23.520,TND/day,44,2026-04-30,836,JORT,smig__jo0442026-58.pdf,travailleurs âgés de 18 ans au moins

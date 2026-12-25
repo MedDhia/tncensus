@@ -1,8 +1,8 @@
 skip_if_not_installed("arrow")
 
-test_that("wage_tables lists the five shipped tables", {
+test_that("wage_tables lists the four shipped tables", {
   wt <- wage_tables()
-  expect_equal(wt$table, c("sectors", "wage_grids", "minimum_wages", "agreements", "allowances"))
+  expect_equal(wt$table, c("sectors", "wage_grids", "minimum_wages", "agreements"))
   expect_true(all(wt$n_rows > 0L))
   files <- sub("\\.parquet$", "", list.files(system.file("extdata", "wages", package = "tncensus"),
                                               pattern = "\\.parquet$"))
@@ -122,4 +122,28 @@ test_that("loaders reject bad arguments", {
   expect_error(load_wages("nope"), "must be one of")
   expect_error(load_wages("wage_grids", sector = "no_such_sector"), "Unknown sector")
   expect_error(wage_grid("textile", effective_date = "1970-01-01", pay_basis = "hourly"), "No grid in force")
+})
+
+test_that("every wage, minimum wage and agreement comes from the official gazette", {
+  g <- load_wages("wage_grids")
+  expect_false(any(is.na(g$jort_no) | is.na(g$jort_date)))
+  for (t in c("minimum_wages", "agreements")) {
+    x <- load_wages(t)
+    expect_true(all(x$source == "JORT"))
+    expect_false(any(is.na(x$jort_no) | is.na(x$jort_date)))
+  }
+})
+
+test_that("minimum wages of decrees 2024-419 and 2024-420 and cafe grids match the printed JORT values", {
+  mw <- load_wages("minimum_wages")
+  v <- function(m, d, b, r = NA) mw$value[mw$measure == m & mw$effective_date == d & mw$pay_basis == b & mw$regime_hours %in% r]
+  expect_equal(v("smig", "2024-05-01", "monthly", "48"), 491.504)
+  expect_equal(v("smig", "2024-05-01", "hourly", "40"), 2.409)
+  expect_equal(v("smag", "2025-01-01", "daily"), 20.320)
+  g <- load_wages("wage_grids", sector = "cafes_restaurants")
+  expect_equal(nrow(g), 936L)
+  cell <- function(d, s, cat, e) g$value[g$effective_date == d & g$staff_group == s & g$category == cat & g$echelon == e]
+  expect_equal(cell("2008-09-01", "cafes_class_1", "8", "12"), 285.141)
+  expect_equal(cell("2009-07-01", "medium_small", "1", "12"), 467.821)
+  expect_equal(cell("2010-07-01", "large", "4", "2"), 393.040)
 })

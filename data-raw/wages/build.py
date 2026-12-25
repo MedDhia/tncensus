@@ -2,15 +2,15 @@
 
     python3 -I data-raw/wages/build.py
 
-Runs the three extractors in build mode, then writes Zstandard Parquet files:
+Runs the extractors in build mode, then writes Zstandard Parquet files:
 
   sectors            one row per paie-tunisie sector page: sector code, French title, page and
                      PDF links, PDF SHA-256, and what was transcribed from it
   wage_grids         one row per printed cell of a wage grid (JORT scans)
-  minimum_wages      SMIG, SMAG and the 2026 general increases (JORT text; 2024-2025 from the site)
-  agreements         legal instruments: the avenants read from the JORT PDFs (source "JORT") and
-                     the history lists of the sector pages (source "paie-tunisie.com")
-  allowances         allowance texts of the sector pages, amounts parsed where unambiguous
+  minimum_wages      SMIG, SMAG and the 2026 general increases (JORT text)
+  agreements         legal instruments: the conventions and avenants read from the JORT
+
+Only the official texts supply data; the sector pages only say where to find them.
 """
 import csv
 import os
@@ -45,7 +45,7 @@ def write(df, name):
 
 
 def main():
-    for s in ("extract_wages.py", "extract_minimum_wages.py", "extract_site_tables.py"):
+    for s in ("extract_wages.py", "extract_minimum_wages.py"):
         run(s)
     src = pd.read_csv(os.path.join(HERE, "sources.csv"), dtype=str, keep_default_na=False)
     grids = read("wage_grids.csv")
@@ -57,15 +57,12 @@ def main():
     grids["pdf_page"] = pd.to_numeric(grids["pdf_page"]).astype("Int64")
     grids["jort_page"] = pd.to_numeric(grids["jort_page"].replace("", None)).astype("Int64")
 
-    # agreements: JORT instruments read during transcription + the site's history lists
+    # agreements: JORT instruments read during transcription
     jort = read("jort_agreements.csv").rename(columns={"pdf": "pdf_file"}).assign(source="JORT")
-    hist = read("agreement_history.csv")
     code = jort.drop_duplicates("page_id").set_index("page_id")["sector"]
-    hist.insert(1, "sector", hist["page_id"].map(code).fillna(""))
-    agreements = pd.concat([jort, hist], ignore_index=True, sort=False)
-    cols = ["sector", "page_id", "sector_fr", "source", "instrument", "instrument_label", "avenant", "signed",
-            "approved", "jort_no", "jort_date", "jort_text", "lang", "pdf_file", "n_grids"]
-    agreements = agreements.reindex(columns=cols)
+    cols = ["sector", "page_id", "sector_fr", "source", "instrument", "avenant", "signed",
+            "approved", "jort_no", "jort_date", "lang", "pdf_file", "n_grids"]
+    agreements = jort.reindex(columns=cols)
     agreements["sector_fr"] = agreements["page_id"].map(src.set_index("page_id")["title_fr"])
 
     # sectors registry
@@ -88,15 +85,11 @@ def main():
     mw = read("minimum_wages.csv")
     mw["value"] = pd.to_numeric(mw["value"])
     mw["jort_page"] = pd.to_numeric(mw["jort_page"].replace("", None)).astype("Int64")
-    alw = read("allowances.csv")
-    alw["amount"] = pd.to_numeric(alw["amount"].replace("", None))
-    alw.insert(1, "sector", alw["page_id"].map(code).fillna(""))
 
     write(sectors, "sectors")
     write(grids, "wage_grids")
     write(mw, "minimum_wages")
     write(agreements, "agreements")
-    write(alw, "allowances")
 
 
 if __name__ == "__main__":

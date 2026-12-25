@@ -1,6 +1,6 @@
 """Statutory minimum wages and general increases, from the text layer of JORT n° 44
-of 30 April 2026 (French edition), decrees n° 2026-66 to 2026-69, plus the 2024-2025
-values quoted on paie-tunisie.com's SMIG/SMAG page (secondary source, marked as such).
+of 30 April 2026 (decrees 2026-66 to 2026-69) and n° 85 of 9 July 2024 (decrees 2024-419
+and 2024-420), French editions.
 
     python3 -I data-raw/wages/extract_minimum_wages.py check|build
 
@@ -8,7 +8,6 @@ Writes csv/minimum_wages.csv: one row per amount, with the decree, the effective
 the regime (48/40 hours a week), the pay basis and the unit.
 """
 import csv
-import html
 import os
 import re
 import subprocess
@@ -16,7 +15,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PDF = os.path.join(HERE, "cache", "pdf", "smig__jo0442026-58.pdf")
-HTML = os.path.join(HERE, "cache", "html", "smig.html")
+PDF2024 = os.path.join(HERE, "cache", "jort", "fr_2024_085.pdf")
 OUT = os.path.join(HERE, "csv", "minimum_wages.csv")
 JORT = dict(jort_no="44", jort_date="2026-04-30", source="JORT", pdf_file="smig__jo0442026-58.pdf")
 MONTHS = {"janvier": 1, "mai": 5}
@@ -114,33 +113,41 @@ def rows_from_jort():
     return out
 
 
-def rows_from_site():
-    """2024-2025 values quoted by paie-tunisie.com (no JORT copy at hand): marked source=paie-tunisie."""
-    s = html.unescape(re.sub(r"<[^>]+>", " ", open(HTML, encoding="utf-8").read()))
-    s = re.sub(r"\s+", " ", s)
+def rows_from_2024():
+    """Decrees 2024-419 (SMIG) and 2024-420 (SMAG) of 9 July 2024, JORT n° 85 of the same day, pages 1801-1803."""
+    s = subprocess.run(["pdftotext", "-f", "8", "-l", "10", PDF2024, "-"], capture_output=True, text=True, check=True).stdout
+    s = re.sub(r"\s+", " ", s).replace("er 1 janvier 2025", "1er janvier 2025")  # the superscript "er" is set apart once
+    dates = {"1er mai 2024": "2024-05-01", "1er janvier 2025": "2025-01-01"}
     out = []
-    m = re.search(r"Total SMIG ([\d,]+) ([\d,]+) ([\d,]+) ([\d,]+)", s)
-    assert m, "SMIG 2025 table not found"
-    for (r, basis), v in zip([("48", "monthly"), ("40", "monthly"), ("48", "hourly"), ("40", "hourly")], m.groups()):
-        out.append(dict(measure="smig", instrument="Décret gouvernemental du 9 juillet 2024", effective_date="2025-01-01",
-                        regime_hours=r, pay_basis=basis, value=v.replace(",", "."),
-                        unit="TND/month" if basis == "monthly" else "TND/hour",
-                        note="total SMIG = salaire de base + indemnité complémentaire provisoire"))
-    for frm, to, date in re.findall(r"SMAG\) est passé de ([\d,]+) dinars à ([\d,]+) dinars à partir du (\d+ \w+ \d{4})",
-                                    s):
-        d, mo, y = date.split()
-        out.append(dict(measure="smag", instrument="", effective_date=f"{y}-{MONTHS[mo.lower()]:02d}-{int(d):02d}",
-                        pay_basis="daily", value=to.replace(",", "."), unit="TND/day",
-                        note=f"en hausse de {frm} dinars"))
-    assert len(out) == 6, out
+    a = s.index("1) A compter du 1er mai 2024 :")
+    b = s.index("Le salaire minimum interprofessionnel garanti dans les secteurs non agricoles tel que fixé", a)
+    blocks = re.split(r"\d\) A compter du (1er mai 2024|1er janvier 2025) :", s[a:b])
+    assert blocks[1::2] == list(dates), blocks[1::2]
+    for when, part in zip(blocks[1::2], blocks[2::2]):
+        vals = re.findall(r"Régime de (\d\d) heures par semaine : ([\d.]+\d) dinars", part)
+        assert [r for r, _ in vals] == ["48", "40", "48", "40"], vals
+        for (r, v), basis in zip(vals, ("monthly", "monthly", "hourly", "hourly")):
+            out.append(dict(measure="smig", instrument="Décret n° 2024-419", effective_date=dates[when], regime_hours=r,
+                            pay_basis=basis, value=v, unit="TND/month" if basis == "monthly" else "TND/hour", jort_page="1802",
+                            note="y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins"))
+    smag = re.findall(r"([\d.]+) dinars par journée de travail effectif à compter du (1er mai 2024|1er janvier 2025)", s)
+    tech = re.findall(r"([\d.]+) dinars par journée à compter du (1er mai 2024|1er janvier 2025)", s)
+    assert [d for _, d in smag] == list(dates) and [d for _, d in tech] == list(dates) * 2, (smag, tech)
+    for v, d in smag:
+        out.append(dict(measure="smag", instrument="Décret n° 2024-420", effective_date=dates[d], pay_basis="daily", value=v,
+                        unit="TND/day", jort_page="1803", note="travailleurs âgés de 18 ans au moins"))
+    for k, (v, d) in enumerate(tech):
+        out.append(dict(measure="smag_technicity_bonus_" + ("specialised" if k < 2 else "qualified"),
+                        instrument="Décret n° 2024-420", effective_date=dates[d], pay_basis="daily", value=v, unit="TND/day",
+                        jort_page="1803", note="prime de technicité, s'ajoute au SMAG"))
     for r in out:
-        r.update(source="paie-tunisie.com", pdf_file="", jort_no="", jort_date="")
+        r.update(jort_no="85", jort_date="2024-07-09", source="JORT", pdf_file="fr_2024_085.pdf", instrument_date="2024-07-09")
     return out
 
 
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "check"
-    rows = rows_from_site() + rows_from_jort()
+    rows = rows_from_2024() + rows_from_jort()
     # check: SMIG monthly 48h = hourly 48h x 208 to the dinar; 40h = hourly x 173.33
     for r in rows:
         if r["measure"] == "smig" and r["pay_basis"] == "monthly":

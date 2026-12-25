@@ -26,16 +26,14 @@ decree 97-1832 is included as the sector `civil_service`.
 ## Sources
 
 - The sector pages of [paie-tunisie.com](https://paie-tunisie.com/248/fr/conventions-collectives-sectorielles)
-  (a payroll-software publisher). Each page summarises one agreement (allowances,
-  history of the avenants) and links a PDF: the pages of the *Journal officiel de la
+  (a payroll-software publisher). Each page links a PDF: the pages of the *Journal officiel de la
   République tunisienne* (JORT) that publish the sector's latest avenant with its
   grids. `sources.csv` records every page and PDF with its size, page count and SHA-256.
 - The wage grids are read from those JORT PDFs, which are the primary legal source.
-  The site's own summaries (allowances, avenant history) are a secondary source and are
-  kept in separate tables marked `source = "paie-tunisie.com"`.
-- The minimum wages and general increases come from the text layer of JORT n° 44 of
-  30 April 2026 (French edition), decrees 2026-66 to 2026-69. The 2024-2025 SMIG and
-  SMAG values are from the site's SMIG page.
+  The site's own summaries are a secondary source with errors: **no value in the package comes from
+  them**. Its avenant lists (`csv/agreement_history.csv`, not shipped) only show which JORT issues to read.
+- The minimum wages and general increases come from the text layer of the JORT (French edition): n° 85 of
+  9 July 2024, decrees 2024-419 and 2024-420, and n° 44 of 30 April 2026, decrees 2026-66 to 2026-69.
 
 The grids are those of the **latest avenant linked by each sector page**. Their
 dates differ by sector, from 2016-2019 for some sectors to 2024-2026 for others; the
@@ -49,7 +47,7 @@ store projected grids.
 ```bash
 python3 -I data-raw/wages/fetch.py                   # download pages and PDFs into cache/ (git-ignored); write sources.csv
 python3 -I data-raw/wages/extract_wages.py check     # parse and check every transcribed grid
-python3 -I data-raw/wages/build.py                   # run the three extractors and write inst/extdata/wages/*.parquet
+python3 -I data-raw/wages/build.py                   # run the extractors and write inst/extdata/wages/*.parquet
 ```
 
 | File | Role |
@@ -60,9 +58,9 @@ python3 -I data-raw/wages/build.py                   # run the three extractors 
 | `transcribed/<sector>.txt` | The transcriptions of each sector's latest avenant, with comments on every doubt |
 | `transcribed/history/<sector>.txt` | The convention and the earlier avenants (so far: textile, construction, banks) |
 | `extract_wages.py` | Parser and checks (C1-C4); writes `csv/wage_grids.csv` (16 MB, git-ignored: rebuilt from the transcriptions), `csv/jort_agreements.csv` and `csv/wage_grids_checks.txt` |
-| `extract_minimum_wages.py` | SMIG, SMAG and the 2026 decrees, parsed from the JORT text; `csv/minimum_wages.csv` |
-| `extract_site_tables.py` | Avenant history and allowances from the sector pages; `csv/agreement_history.csv`, `csv/allowances.csv` |
-| `build.py` | Writes the five Parquet files |
+| `extract_minimum_wages.py` | SMIG, SMAG and the 2024 and 2026 decrees, parsed from the JORT text; `csv/minimum_wages.csv` |
+| `extract_site_tables.py` | List of past avenants from the sector pages, to find JORT issues (not shipped); `csv/agreement_history.csv` |
+| `build.py` | Writes the four Parquet files |
 
 ## How the grids are checked
 
@@ -198,7 +196,7 @@ published (the bank association's annual report for 2011, p. 32, mentions one), 
 | `sector`, `page_id` | Sector code and paie-tunisie page id (join to `sectors`) |
 | `instrument`, `avenant`, `signed`, `approved`, `jort_no`, `jort_date`, `lang` | The legal instrument the grid belongs to |
 | `table_no`, `table_title` | Printed table number (with an `h`/`m` suffix where one printed table mixing hourly and monthly rows was split in two) and heading |
-| `effective_date` | Date the grid applies from (NA for the cafés-restaurants grids, which print no year) |
+| `effective_date` | Date the grid applies from |
 | `pay_basis`, `unit` | `hourly` (TND/hour), `monthly` (TND/month) or `daily` (TND/day) |
 | `regime_hours` | 48 or 40 where the table states the weekly regime |
 | `staff_group` | Where a table is printed for one group: `execution`, `maitrise`, `cadres`, or a sector-specific code (staff body, product line, enterprise size) |
@@ -218,8 +216,6 @@ attendance, bonuses) are paid on top and are not included.
 ## Caveats
 
 - One avenant per sector, except textile, construction and banks: the grids give the latest negotiated minima, not a history.
-  The site's avenant lists (`agreements`, source `paie-tunisie.com`) go back to the
-  1970s but mostly stop in 2009-2011, and the older JORT files it links are gone.
 - Grid minima are floors by category and seniority, not actual earnings.
 - Category labels are typed as printed (Roman or Arabic numerals, Arabic job titles), so
   they are comparable within a sector, not across sectors.
@@ -228,8 +224,8 @@ attendance, bonuses) are paid on top and are not included.
 - Some PDFs are not the expected document: the private-clinics and dialysis-clinics pages
   link health-insurance (CNAM) conventions and the agriculture page links the 2015
   framework agreement, none with a grid; the cafés-restaurants page links an undated
-  French compilation; the lawyers' clerks grid is the 2014 convention itself.
+  French reprint, replaced here by the JORT original (n° 93 of 20 November 2009, avenant 9); the lawyers' clerks grid is the 2014 convention itself.
 - The pages for the *Convention collective cadre*, the *grandes surfaces*,
   *distributeurs de médicaments* and the bank-wage increase link no PDF with a grid.
-- The allowance amounts are parsed from the site's free text, which has typos; use
-  the `text` column to check any amount you rely on.
+- Cells flagged `resolved_by_check` (187) are damaged in the JORT and were settled from the other grids or the other language edition;
+  drop them to keep only digits read directly.

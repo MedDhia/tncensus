@@ -10,11 +10,11 @@
   d
 }
 
-.wage_table_names <- c("sectors", "wage_grids", "minimum_wages", "agreements", "allowances")
+.wage_table_names <- c("sectors", "wage_grids", "minimum_wages", "agreements")
 
 #' List the Wage Tables (Sectoral Collective Agreements and Minimum Wages)
 #'
-#' Describes the five wage tables shipped with the package. The core table,
+#' Describes the four wage tables shipped with the package. The core table,
 #' \code{wage_grids}, holds the base wage grids (salaire de base by category and
 #' echelon) annexed to the sectoral collective agreements of the private sector,
 #' transcribed cell by cell from the scans of the \emph{Journal officiel de la
@@ -41,13 +41,12 @@ wage_tables <- function() {
     sectors = "One row per sector page: sector code, French title, source PDF (URL, SHA-256) and transcription coverage.",
     wage_grids = "Base wage by sector, table, effective date, pay basis, category and echelon, one row per printed cell.",
     minimum_wages = "SMIG (48 h and 40 h, monthly and hourly), SMAG and technicity bonus, and the 2026-2028 general increases.",
-    agreements = "Legal instruments: avenants read from the JORT PDFs, and the sector pages' convention/avenant history lists.",
-    allowances = "Allowance texts (transport, attendance, bonuses...) from the sector pages; amount and start date parsed where unambiguous."
+    agreements = "Legal instruments: conventions and avenants read from the JORT, with their dates and issue."
   )
   src <- c(
-    sectors = "paie-tunisie.com", wage_grids = "JORT scans",
-    minimum_wages = "JORT n. 44 of 30 April 2026 (2024-2025: paie-tunisie.com)",
-    agreements = "JORT; paie-tunisie.com", allowances = "paie-tunisie.com"
+    sectors = "Index of the documents read", wage_grids = "JORT scans",
+    minimum_wages = "JORT n. 85 of 9 July 2024 and n. 44 of 30 April 2026",
+    agreements = "JORT"
   )
   n <- vapply(.wage_table_names, function(t) {
     nrow(arrow::read_parquet(file.path(.wages_dir(), paste0(t, ".parquet")), as_data_frame = FALSE))
@@ -95,7 +94,7 @@ wage_tables <- function() {
 #' and May 1995 grids (avenants 4 and 5), which measures it cell by cell.
 #'
 #' @param table One of \code{"sectors"}, \code{"wage_grids"},
-#'   \code{"minimum_wages"}, \code{"agreements"}, \code{"allowances"}.
+#'   \code{"minimum_wages"}, \code{"agreements"}.
 #' @param sector Optional character vector of sector codes (see
 #'   \code{load_wages("sectors")}) to keep.
 #'

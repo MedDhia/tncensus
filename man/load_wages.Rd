@@ -8,7 +8,7 @@ load_wages(table, sector = NULL)
 }
 \arguments{
 \item{table}{One of \code{"sectors"}, \code{"wage_grids"},
-\code{"minimum_wages"}, \code{"agreements"}, \code{"allowances"}.}
+\code{"minimum_wages"}, \code{"agreements"}.}
 
 \item{sector}{Optional character vector of sector codes (see
 \code{load_wages("sectors")}) to keep.}

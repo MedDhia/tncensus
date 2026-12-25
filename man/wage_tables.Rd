@@ -11,7 +11,7 @@ A \code{data.frame} with columns \code{table}, \code{n_rows},
   \code{source} and \code{description}.
 }
 \description{
-Describes the five wage tables shipped with the package. The core table,
+Describes the four wage tables shipped with the package. The core table,
 \code{wage_grids}, holds the base wage grids (salaire de base by category and
 echelon) annexed to the sectoral collective agreements of the private sector,
 transcribed cell by cell from the scans of the \emph{Journal officiel de la
