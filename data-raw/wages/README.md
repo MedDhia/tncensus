@@ -127,7 +127,7 @@ The last 81 (392 grids, 51,838 cells, 42 sectors, June 1988 to July 1992) come f
   Knitwear avenant 4 (1993) leaves the 1981 supplement out (`supplement_1981 = "excluded"`); avenant 5 (1994) prints the May 1994 and May 1995 grids again with it, and both are kept.
   The bakery grids "modernes et traditionnelles ayant deux fours" are staff group `two_ovens`; from 1996 they are split by size of crew.
   The vehicle-rental grid of May 1995 was printed with 150.433 in nearly every cell, in both language editions: left out.
-- **Agreements of 1989-1991.** The hardest scans: the two readers disagreed on a quarter of the cells. The grids at other dates settled most of these; about 2,900 cells were read by eye.
+- **Agreements of 1989-1991.** The hardest scans: the two readers disagreed on a quarter of the cells. The grids at other dates settled most of these; about 2,700 cells were read by eye.
   Then every row was checked for uneven steps, every cell against the next and previous date, and all wages that fall or jump were looked at on the scan. A random sample of 296 cells
   drawn at the end showed no clear difference; the last digit of one was too blurred to judge. 407 cells whose print is damaged or blurred (6 or 8, 5 or 6) hold the value the other dates give, flagged `resolved_by_check`;
   238 are printed out of line and kept (`misprint_confirmed`), e.g. 147.301 for 117.301 in canning. C3 cannot be applied to 108 grids whose raise differs from echelon to echelon (`link=none`).
