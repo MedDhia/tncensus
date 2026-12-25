@@ -28,7 +28,7 @@ where one printed table was split by pay basis), \code{effective_date}
 (\code{NA} where no year is printed),
 \code{pay_basis} (\code{"hourly"}, \code{"monthly"} or \code{"daily"}),
 \code{regime_hours} (48 or 40 where the table says so), \code{staff_group}
-(the staff group, staff body or enterprise size a table is printed for),
+(the staff group, staff body, kind of establishment or enterprise size a table is printed for),
 \code{category} and \code{subcategory} (as printed), \code{row_order},
 \code{echelon} (as printed; some tables head their columns with seniority
 ranges or a single rate), \code{seniority_printed} and \code{seniority_years} (cumulative seniority
@@ -48,9 +48,10 @@ printed wages contain the supplement described below, as the table's footnote sa
 }
 \section{Earlier agreements read by machine}{
 
-The earlier agreements of 47 sectors (1999-2025) were read by two OCR engines
-and checked against the neighbouring grids; one wrong cell was found in 296
-compared with the scan. Tables that could not be identified are left out, so an
+The earlier agreements of 49 sectors (1996-2025) were read by two OCR engines
+and checked against the neighbouring grids; one wrong cell was found in 592
+compared with the scan. In the faded issues of July 1999, 1,750 cells were
+set to the regular raise of their row (\code{"resolved_by_check"}). Tables that could not be identified are left out, so an
 agreement can have fewer grids than it prints: compare years within the same
 table, not a sector's lowest or mean wage. A later agreement
 can also replace a grid already published for the same or a later date (vehicle

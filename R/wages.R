@@ -21,7 +21,7 @@
 #' issues that approve each sector's latest amendment (avenant), plus the
 #' civil-service grid of decree 97-1832. The grids of earlier agreements are
 #' included too: textile (hourly) and construction from 1974, banks from 1975, and
-#' 47 other sectors, most of them from 1999-2002. Each cell keeps the
+#' 49 other sectors, most of them from 1996. Each cell keeps the
 #' PDF, the PDF page and the JORT page it was read from. The table
 #' \code{allowances} holds the allowances and bonuses paid on top of these wages,
 #' where the agreements print an amount.
@@ -70,7 +70,7 @@ wage_tables <- function() {
 #' (\code{NA} where no year is printed),
 #' \code{pay_basis} (\code{"hourly"}, \code{"monthly"} or \code{"daily"}),
 #' \code{regime_hours} (48 or 40 where the table says so), \code{staff_group}
-#' (the staff group, staff body or enterprise size a table is printed for),
+#' (the staff group, staff body, kind of establishment or enterprise size a table is printed for),
 #' \code{category} and \code{subcategory} (as printed), \code{row_order},
 #' \code{echelon} (as printed; some tables head their columns with seniority
 #' ranges or a single rate), \code{seniority_printed} and \code{seniority_years} (cumulative seniority
@@ -89,9 +89,10 @@ wage_tables <- function() {
 #' \code{pdf_page}, \code{jort_page} and \code{table_title}.
 #'
 #' @section Earlier agreements read by machine:
-#' The earlier agreements of 47 sectors (1999-2025) were read by two OCR engines
-#' and checked against the neighbouring grids; one wrong cell was found in 296
-#' compared with the scan. Tables that could not be identified are left out, so an
+#' The earlier agreements of 49 sectors (1996-2025) were read by two OCR engines
+#' and checked against the neighbouring grids; one wrong cell was found in 592
+#' compared with the scan. In the faded issues of July 1999, 1,750 cells were
+#' set to the regular raise of their row (\code{"resolved_by_check"}). Tables that could not be identified are left out, so an
 #' agreement can have fewer grids than it prints: compare years within the same
 #' table, not a sector's lowest or mean wage. A later agreement
 #' can also replace a grid already published for the same or a later date (vehicle

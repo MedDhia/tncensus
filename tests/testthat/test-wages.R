@@ -157,7 +157,8 @@ test_that("minimum wages of decrees 2024-419 and 2024-420 and cafe grids match t
   expect_equal(v("smig", "2024-05-01", "hourly", "40"), 2.409)
   expect_equal(v("smag", "2025-01-01", "daily"), 20.320)
   g <- load_wages("wage_grids", sector = "cafes_restaurants")
-  expect_equal(nrow(g), 1872L)
+  expect_equal(sum(g$effective_date >= "1999-01-01"), 1872L)
+  expect_equal(sum(g$pdf_file == "ar_1996_086.pdf"), 312L)
   cell <- function(d, s, cat, e) g$value[g$effective_date == d & g$staff_group == s & g$category == cat & g$echelon == e]
   expect_equal(cell("2008-09-01", "cafes_class_1", "8", "12"), 285.141)
   expect_equal(cell("2009-07-01", "medium_small", "1", "12"), 467.821)
@@ -178,11 +179,22 @@ test_that("machine-read grids of earlier agreements match the printed JORT value
   expect_equal(cell("ar-1999-1045.pdf", "4", "15", "11"), 474.364)
   expect_equal(cell("ar-2002-1013.pdf", "2", "15", "12"), 466.007)
   expect_equal(cell("ar-2017-0041.pdf", "1", "17", "16"), 1414.456)
-  # earlier agreements for every sector but two
+  # agreements of 1996-1999, read in whole issues (one pdf holds many sectors)
+  one <- function(s, d, b, cat, sub, ech) {
+    g$value[g$sector == s & g$effective_date == d & g$pay_basis == b & g$category == cat &
+              (g$subcategory %in% sub) & g$echelon %in% ech]
+  }
+  expect_equal(one("printing_paper", "1998-05-01", "hourly", "I", "1", c("1", "2", "15")), c(1.030, 0.917, 0.986))
+  expect_equal(one("printing_paper", "1998-05-01", "hourly", "I", "3", c("1", "2", "15")), c(1.141, 1.145, 1.305))
+  expect_equal(one("press", "2000-05-01", "hourly", "2", "22", "8"), 1.932)
+  expect_true(all(c("drug_wholesale", "private_clinics") %in% g$sector))
+  start <- tapply(g$effective_date, g$sector, min)
+  expect_gte(sum(start < "1997-01-01"), 48L)
+  # earlier agreements for every sector but three
   first <- tapply(g$effective_date, g$sector, function(d) length(unique(d)))
   hist <- unique(g$sector[g$pdf_file %in% g$pdf_file[g$read_from == "ocr"]])
   expect_gte(length(hist), 40L)
-  expect_true(all(first[hist] > 1L))
+  expect_true(all(first[setdiff(hist, "private_clinics")] > 1L))
 })
 
 test_that("allowances are well formed and match the printed JORT values", {
@@ -195,10 +207,13 @@ test_that("allowances are well formed and match the printed JORT values", {
   expect_equal(sum(ag$n_allowance_amounts, na.rm = TRUE), nrow(al))
   # not read yet for the machine-read agreements, and only for them
   g <- load_wages("wage_grids")
-  not_read <- ag$pdf_file[is.na(ag$n_allowance_amounts)]
-  expect_true(all(grepl("^ar-\\d{4}-\\d+\\.pdf$", not_read)))
-  expect_false(any(not_read %in% al$pdf_file))
-  expect_true(all(g$pdf_file[g$read_from == "ocr"] %in% not_read))
+  # (one whole issue holds many agreements, so the key is sector and pdf; textile adds machine-read monthly grids to typed agreements)
+  key <- function(d) paste(d$sector, d$pdf_file)
+  not_read <- key(ag[is.na(ag$n_allowance_amounts), ])
+  expect_true(all(not_read %in% key(g[g$read_from != "image", ])))
+  expect_false(any(not_read %in% key(al)))
+  expect_false(any(not_read %in% key(g[g$read_from == "image", ])))
+  expect_true(all(key(g[g$read_from == "ocr" & g$sector != "textile", ]) %in% not_read))
   v <- function(s, type, date, group = "all") {
     al$value[al$sector == s & al$allowance == type & al$effective_date == date & al$staff_group == group]
   }

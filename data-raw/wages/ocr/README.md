@@ -1,4 +1,4 @@
-# Machine reading of the earlier agreements (1999-2025)
+# Machine reading of the earlier agreements (1996-2025)
 
 These scripts read the wage tables of the single texts that the gazette's search page serves as PDFs
 (`index_jort_texts.py`, listed with size and SHA-256 in `../jort_texts.csv`) and write
@@ -42,3 +42,15 @@ digits may have been replaced by the regular value.
   tolerance of 0.002 in rule 2) was removed and the 48 cells it could have affected were looked at: 12 were corrected.
 - **Not re-typed.** Row labels, echelon numbers, staff group and seniority come from the typed grid with the same structure. Seniority is filled
   only where the printed row was recognised in a grid of the same table of that date or earlier.
+
+## Agreements read in whole issues (1996-1999)
+
+`whole_issues/` holds the scripts as they were run for the agreements that exist only inside a whole issue of the gazette (`../jort_issues.csv`), and what was decided by eye.
+Same steps, with these additions:
+
+- `vdocs.py`, `segs.py`: one virtual document per agreement of an issue (`decisions/vdocs.json`; `signed.json`, `pageoff.json`: signature dates and page numbers, checked by `vmeta.py`).
+- `extras.py` (`extra.json`), `force.json`: tables with a structure no later grid has; labels typed from the scan.
+- `fixpage.py`: pages whose rows or columns were cut again by hand.
+- `faded.py`, `faded2.py` (`faded.json`): for faded tables, the raise of each row is voted by its legible cells, and the unreadable cells take it (`resolved.json`, flagged `resolved_by_check`).
+- `ones.py`, `exp.py`, `unseen.py`: cells that miss the regular raise of their row by 1 to 3 millimes in both directions, looked at one by one.
+- `gen2.py`: adds the agreements to `../transcribed/history/`.

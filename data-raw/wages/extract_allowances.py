@@ -29,8 +29,8 @@ Transcription format
 
 Checks
 ------
-A1  every instrument in jort_agreements.csv has a @source or a @none, and nothing else does. The single
-    texts of ocr/ (jort_texts.csv), whose grids were machine-read, may have neither: their allowances have
+A1  every instrument in jort_agreements.csv has a @source or a @none, and nothing else does. The
+    agreements whose grids were machine-read (ocr/) may have neither: their allowances have
     not been read yet, and they are counted
 A2  dates ascend, each row has one amount per date, no row is typed twice
 A3  amounts do not fall over time within an instrument (types ending in _increase excepted)
@@ -129,8 +129,10 @@ def main(mode):
     meta = {}
     for r in csv.DictReader(open(os.path.join(CSV, "jort_agreements.csv"), encoding="utf-8")):
         meta[r["sector"], r["pdf"]] = r
-    offsets = defaultdict(set)
+    offsets, ocr = defaultdict(set), set()
     for r in csv.DictReader(open(os.path.join(CSV, "wage_grids.csv"), encoding="utf-8")):
+        if r["read_from"] == "ocr":
+            ocr.add((r["sector"], r["pdf_file"]))
         if r["jort_page"]:
             offsets[r["pdf_file"]].add(int(r["jort_page"]) - int(r["pdf_page"]))
     sources = [s for p in sorted(glob.glob(os.path.join(TR, "*.txt"))) for s in parse(p)]
@@ -140,8 +142,10 @@ def main(mode):
     keys = [(s["sector"], s["pdf"]) for s in sources]
     fails += [f"A1 {k}: listed twice" for k, n in Counter(keys).items() if n > 1]
     texts = {r["key"] + ".pdf" for r in csv.DictReader(open(os.path.join(HERE, "jort_texts.csv"), encoding="utf-8"))}
-    unread = [k for k in meta if k not in keys and k[1] in texts]
-    fails += [f"A1 {k}: neither @source nor @none" for k in meta if k not in keys and k[1] not in texts]
+    # agreements whose grids were machine-read, from a single text or from a whole issue: allowances not typed yet
+    machine = {k for k in meta if k[1] in texts or k in ocr}
+    unread = [k for k in meta if k not in keys and k in machine]
+    fails += [f"A1 {k}: neither @source nor @none" for k in meta if k not in keys and k not in machine]
     for s in sources:
         k = (s["sector"], s["pdf"])
         m = {c: s[c] if c in s else meta.get(k, {}).get(c) for c in META}
