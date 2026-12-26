@@ -248,20 +248,14 @@ test_that("allowances are well formed and match the printed JORT values", {
   expect_false(any(duplicated(al[, c("sector", "pdf_file", "allowance", "article", "effective_date", "staff_group", "regime_hours", "unit")])))
   ag <- load_wages("agreements")
   expect_equal(sum(ag$n_allowance_amounts, na.rm = TRUE), nrow(al))
-  # not read yet for the machine-read agreements, and only for them
-  g <- load_wages("wage_grids")
-  # (one whole issue holds many agreements, so the key is sector and pdf; textile adds machine-read monthly grids to typed agreements)
-  key <- function(d) paste(d$sector, d$pdf_file)
-  # the agreements of 1974-1987 were read in every sector, machine-read grids or not
-  old <- ag$jort_date < "1988-01-01"
-  expect_false(any(is.na(ag$n_allowance_amounts[old])))
-  expect_true(all(key(ag[old & ag$n_allowance_amounts > 0, ]) %in% key(al)))
-  not_read <- key(ag[is.na(ag$n_allowance_amounts), ])
-  expect_true(all(not_read %in% key(g[g$read_from != "image", ])))
-  expect_false(any(not_read %in% key(al)))
-  # (private education avenant 7 has two grids typed from the scan among its machine-read ones)
-  expect_equal(intersect(not_read, key(g[g$read_from == "image", ])), "private_education ar-2006-0009.pdf")
-  expect_true(all(key(g[g$read_from == "ocr" & g$sector != "textile", ]) %in% c(not_read, key(ag[old, ]))))
+  # every agreement was read for its allowances; those that print none have 0
+  # (one pdf can hold two avenants of a sector, so the key includes the avenant)
+  key <- function(d) paste(d$sector, d$pdf_file, d$avenant)
+  expect_false(anyNA(ag$n_allowance_amounts))
+  expect_false(any(duplicated(key(ag))))
+  expect_setequal(key(ag[ag$n_allowance_amounts > 0, ]), key(al))
+  n <- table(key(al))
+  expect_equal(as.integer(n[key(ag[ag$n_allowance_amounts > 0, ])]), as.integer(ag$n_allowance_amounts[ag$n_allowance_amounts > 0]))
   v <- function(s, type, date, group = "all") {
     al$value[al$sector == s & al$allowance == type & al$effective_date == date & al$staff_group == group]
   }
@@ -288,6 +282,15 @@ test_that("allowances are well formed and match the printed JORT values", {
   expect_equal(v("foundry_mechanical", "death", "1975-01-01"), 30)
   # an agreement with allowances and no wage grid
   expect_equal(v("wood_furniture", "transport", "1976-05-01"), 2)
+  # agreements between 1988 and the latest one
+  expect_equal(v("hotels", "transport", "2003-05-01"), 15)
+  expect_equal(v("hotels", "transport", "1999-05-01"), 11.5)
+  expect_equal(v("paint", "travel", "2004-05-01", "overnight"), 8)
+  expect_equal(v("private_education", "pedagogical", "2004-07-01", "application teacher"), 43)
+  expect_equal(v("private_education", "transport", "2005-07-01", "bursar, third grade"), 39.5)
+  # one pdf, two avenants
+  pc <- al[al$pdf_file == "ar-2015-0007.pdf" & al$sector == "private_clinics", ]
+  expect_equal(pc$avenant, rep(c("5", "6"), each = 3))
   # private education: the parts add up to the totals printed beside them
   p <- al[al$sector == "private_education" & al$jort_date == "1987-08-21" & al$unit == "TND/month", ]
   tot <- function(group, date) sum(p$value[p$staff_group == group & p$effective_date == date])

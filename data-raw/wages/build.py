@@ -65,8 +65,8 @@ def main():
     grid_only = set(zip(jort["sector"], jort["pdf_file"]))
     extra = asrc[[k not in grid_only for k in zip(asrc["sector"], asrc["pdf_file"])]]
     jort = pd.concat([jort, extra[[c for c in extra.columns if c in jort.columns]]], ignore_index=True)
-    jort = jort.merge(asrc[["sector", "pdf_file", "n_amounts"]].rename(columns={"n_amounts": "n_allowance_amounts"}),
-                      on=["sector", "pdf_file"], how="left")
+    jort = jort.merge(asrc[["sector", "pdf_file", "avenant", "n_amounts"]].rename(columns={"n_amounts": "n_allowance_amounts"}),
+                      on=["sector", "pdf_file", "avenant"], how="left", validate="one_to_one")
     jort["n_allowance_amounts"] = pd.to_numeric(jort["n_allowance_amounts"]).astype("Int64")
     jort = jort.sort_values(["sector", "approved"], kind="stable").reset_index(drop=True)
     code = jort.drop_duplicates("page_id").set_index("page_id")["sector"]

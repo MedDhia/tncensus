@@ -1,7 +1,8 @@
 # Allowances printed in the agreements of 1974-1987 (textile, construction and banks are in their own files),
 # typed from the page images of the French edition of the JORT. Format: see the docstring of extract_allowances.py.
 # A yearly bonus that depends on a mark is typed as its lower and upper limits; the scale is in the note.
-# Not typed: benefits in kind, and the piece rates of the salt works (interest per tonne, bagging, harvest and ship loading).
+# Not typed: benefits in kind, and the piece rates of the salt works (interest per tonne, bagging, harvest and ship loading;
+# the interest per tonne is typed from 1988 on, in middle.txt).
 
 @source sector=printing_paper pdf=fr_1974_069.pdf
 @allowance type=year_end_bonus_minimum article=46 page=16 unit=months_of_wage

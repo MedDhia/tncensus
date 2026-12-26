@@ -72,9 +72,9 @@ and May 1995 grids (avenants 4 and 5), which measures it cell by cell.
 
 \section{Allowances}{
 
-The \code{allowances} table has one row per printed amount, for the latest
-agreement of each sector, the agreements of 1974-1987, and those in between for textile, construction and banks
-(elsewhere \code{n_allowance_amounts} is \code{NA} in \code{agreements}): \code{allowance} (type, e.g.
+The \code{allowances} table has one row per amount printed in the
+text of the agreements, from 1974 to the latest one of each sector
+(\code{n_allowance_amounts} in \code{agreements} is 0 where an agreement prints none): \code{allowance} (type, e.g.
 \code{"transport"}, \code{"attendance"}, \code{"basket"},
 \code{"retirement"}), \code{article}, \code{effective_date},
 \code{staff_group} (\code{"all"} or the group as the article defines it),
@@ -85,8 +85,9 @@ decree are included), the page it was read from, and \code{in_text_layer}
 most are \code{"TND/month"}, but some are per day or week, in months of wage, or
 percentages; \code{"TND"} alone is paid once. Types ending in \code{_increase} are amounts
 added to an allowance, not its level, and types ending in \code{_minimum} and \code{_maximum} are lower and upper limits.
-An allowance missing from a sector means that the agreement read prints no amount for it,
-not that none is paid: an avenant only restates the articles it changes.
+An allowance missing from an agreement is not zero: an avenant only restates the articles it
+changes, so the amount of an earlier agreement usually still holds. The wording of
+\code{staff_group} follows each agreement and can change from one to the next.
 }
 
 \examples{

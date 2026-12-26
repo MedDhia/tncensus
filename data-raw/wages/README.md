@@ -63,7 +63,8 @@ python3 -I data-raw/wages/build.py                   # run the extractors and wr
 | `jort_texts.csv` | The single texts downloaded, with size and SHA-256; `used` says which supply grids |
 | `ocr/` | The machine reading of these texts, with every decision taken by eye; see `ocr/README.md` |
 | `extract_wages.py` | Parser and checks (C1-C4); writes `csv/wage_grids.csv` (67 MB, git-ignored: rebuilt from the transcriptions), `csv/jort_agreements.csv` and `csv/wage_grids_checks.txt` |
-| `transcribed/allowances/*.txt` | The allowances printed in the agreements' text: `latest.txt` for the latest avenant of every sector, `early.txt` for the agreements of 1974-1987, then textile, construction and banks |
+| `transcribed/allowances/*.txt` | The allowances printed in the agreements' text: `early.txt` for the agreements of 1974-1987, `middle.txt` for those from 1988 to the one before the latest, `latest.txt` for the latest avenant of every sector; textile, construction and banks have their own files |
+| `jort_page_offsets.csv` | For 191 single texts, the JORT page minus the PDF page, read from the page footers (`pages_agreeing`: footers that give the same offset) |
 | `extract_allowances.py` | Parser and checks (A1-A5); writes `csv/allowances.csv` and `csv/allowance_sources.csv` |
 | `extract_minimum_wages.py` | SMIG, SMAG and the 2024 and 2026 decrees, parsed from the JORT text; `csv/minimum_wages.csv` |
 | `extract_site_tables.py` | List of past avenants from the sector pages, to find JORT issues (not shipped); `csv/agreement_history.csv` |
@@ -261,27 +262,35 @@ published (the bank association's annual report for 2011, p. 32, mentions one), 
 
 `load_wages("allowances")` holds the allowances and bonuses (*primes*, *indemnités*) whose amount is printed in the text of
 the agreements that supply the grids, plus five instruments without a grid (banks avenants 1 of 1989 and 2 of 1991, the wood
-convention of 1977, press avenant 1 of 1983 and hotels avenant 2 of 1985): 1,416 amounts from 163 instruments in 52 sectors.
-Another 16 instruments were read and print none; `csv/allowance_sources.csv` gives the reason for each.
+convention of 1977, press avenant 1 of 1983 and hotels avenant 2 of 1985): 5,256 amounts from 661 instruments in 53 sectors.
+The other 116 instruments were read and print none; `csv/allowance_sources.csv` gives the reason for each.
 
 | Agreements | Sectors read | Amounts |
 |---|---|---|
 | 1974-1987 | all 44 that had an agreement | 761 |
-| 1988 to the one before the latest | textile, construction and banks only | 146 |
+| 1988 to the one before the latest | all | 3,986 |
 | the latest of each sector | all | 509 |
 
 The amounts of 1974-1987 were typed from the page images, then each was searched for in the machine-read text of its page; the
 59 not found there were read a second time on the scan. Two figures blurred in the French edition were settled with the Arabic one.
 
+The amounts between 1988 and the latest agreement (3,840 in `middle.txt`, 598 agreements, 100 of which print none) were typed from the
+text layer or the page images. Those on pages with a text layer were searched for in it; the ones it does not hold (printed
+in words, or digits damaged) were confirmed on the page. The 1,999 amounts on scanned pages were compared with two OCR
+readings: 1,887 are found there, and the other 112 were looked at again on the scan and all match. The OCR comparison shows that an
+amount is printed on the page, not that it was given to the right group or date. Article headings that name an allowance were
+searched for as well, to find articles left out. These checks led to two corrections (hotels, transport 2003; agricultural equipment
+dealers, cash handling 1990). This part had no independent blind re-reading.
+
 - **Not included:** severance pay, percentages for overtime, night work and holidays, raises of base wages (petroleum,
   insurance, private security), insurance cover, and allowances that an agreement names without an amount or leaves to the firm or a decree.
-- **Absence is not zero.** An avenant restates only the articles it changes, so an allowance set by an older text that was
-  not read is missing. The gap is between 1988 and the latest agreement: outside textile, construction and banks, the allowances of
-  those 597 machine-read agreements have not been read yet (`n_allowance_amounts` is `NA` in `agreements`).
+- **Absence is not zero.** An avenant restates only the articles it changes, so an allowance that it does not mention usually stays
+  at the amount of an earlier one: carry the last amount forward. `n_allowance_amounts` in `agreements` is 0 where an agreement prints none.
 - **Yearly bonuses set by a mark.** Many agreements of 1974-1987 pay a bonus that depends on a mark out of 20. Its lower and upper
   limits are typed (`year_end_bonus_minimum`, `year_end_bonus_maximum`) and the scale is in `note`. A bonus of a fixed size has a
   maximum only, and the note says so. "One month and one week" (paint) is typed in working days: 26 for a month, 6 for a week.
-- **Piece rates.** The salt works' interest per tonne, bagging, harvest and ship-loading rates are not typed.
+- **Piece rates.** The salt works' bagging, harvest and ship-loading rates are not typed. Their interest per tonne is typed from 1988 on
+  (`incentive`, `TND/tonne`), not for 1974-1987.
 - **Decree amounts.** Some transport allowances include the amounts of decree 82-503 and others are paid on top of them.
   `note` says which where the article does. In textile they are on top until 2015 and inside from August 2016, so
   part of the jump from 39.000 to 46.640 for workers is not a raise: 46.640 is 1.06 x (39 + 5).
@@ -290,11 +299,19 @@ The amounts of 1974-1987 were typed from the page images, then each was searched
   the instalments of banks avenant 2 add up. Banks bonuses printed as a percentage of the monthly wage are in months of wage, and `_maximum` types are ceilings.
 - **Labels and dates.** Where an article prints no date, `effective_date` is the instrument's entry into force.
 
-Checks: 287 amounts are confirmed by the PDF's own text layer (`in_text_layer`). 276 pairs of successive amounts from
-2011 on follow one common factor or amount per avenant, except two amounts confirmed as printed (`flag`). The 145 amounts covered by neither were
+- **Misprints.** 17 amounts that fall over time or miss the common raise of their avenant are printed so; they are kept with
+  `flag = "misprint_confirmed"`. `note` gives the likely amount where it is clear (private education 2005, 39.500 for 29.500).
+- **One group, several names.** `staff_group` follows the article's wording, which changes between avenants; match groups before
+  building a series.
+
+Checks, all periods: 2,071 amounts are confirmed by the PDF's own text layer (`in_text_layer` is `yes`); 57 are not in it and were confirmed on the page
+(`no`). 588 pairs of successive amounts from 2011 on follow one common factor or amount per avenant; the raises flagged in `flag`
+and those of explosives (2025) and hotels (2018) do not, and are printed so.
+
+In the latest agreements, textile, construction and banks, the 145 amounts covered by neither check were
 re-read blind on the page images: all 145 amounts agree. The second reader gave four of them (banks, 1975) to other
 grades, following the Arabic labels; the French edition of the same issue supports the grades kept here. The second reader found no
-date printed on the page for 72 of the 145. The other scanned amounts were read once and rest on the common-factor check.
+date printed on the page for 72 of the 145. The other scanned amounts of these files were read once and rest on the common-factor check.
 
 ## Output tables
 
@@ -324,7 +341,7 @@ attendance, bonuses) are paid on top; those with a printed amount are in the `al
 
 ## Caveats
 
-- The history starts in 1974-1977 for 36 sectors, in 1983-1987 for 8 (alcoholic beverages, wood, vehicle dealers, vehicle rental, glass, medicine wholesalers, private education, agricultural equipment), in 1989 for private security, in 1996 for road freight and travel agencies, in 1999 for electrical, in 2002 for kindergartens and in 2013-14 for two others; two (civil service, lawyers' clerks) have one agreement only, private clinics start in 1996 and stop in 2019, and medicine wholesalers stop in 2010. Allowances are typed for the agreements of 1974-1987 and the latest one of each sector; in between, for textile, construction and banks only; those of 1974-1987 in the other sectors were not read.
+- The history starts in 1974-1977 for 36 sectors, in 1983-1987 for 8 (alcoholic beverages, wood, vehicle dealers, vehicle rental, glass, medicine wholesalers, private education, agricultural equipment), in 1989 for private security, in 1996 for road freight and travel agencies, in 1999 for electrical, in 2002 for kindergartens and in 2013-14 for two others; two (civil service, lawyers' clerks) have one agreement only, private clinics start in 1996 and stop in 2019, and medicine wholesalers stop in 2010. Allowances are typed for every agreement read.
 - Grid minima are floors by category and seniority, not actual earnings.
 - Category labels are typed as printed (Roman or Arabic numerals, Arabic job titles), so
   they are comparable within a sector, not across sectors.

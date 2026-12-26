@@ -5,38 +5,42 @@
                                                             # csv/allowance_sources.csv
 
 Run extract_wages.py build first: it writes csv/jort_agreements.csv (the reference of each
-instrument) and csv/wage_grids.csv (which gives the JORT page of each PDF page).
+instrument) and csv/wage_grids.csv (which gives the JORT page of each PDF page; for the single texts where it
+does not, jort_page_offsets.csv holds the JORT page minus the PDF page, read from the page footers).
 
 What is typed: the allowances and bonuses (primes, indemnités / منح) whose amount is printed in
 the text of an agreement. Not typed: severance pay, percentages for overtime, night work and
-public holidays, raises of base wages, insurance cover, and allowances named without an amount.
+public holidays, raises of base wages, insurance cover, benefits in kind, the piece rates by pace of
+work of the salt works (bagging, harvest, ship loading), and allowances named without an amount.
 
 Transcription format
 --------------------
     @source sector=<slug> pdf=<file>
             [page_id= instrument= avenant= signed= approved= jort_no= jort_date= lang= jort_offset=]
             the bracketed keys only for an instrument without wage grid, absent from
-            jort_agreements.csv (- if not printed); jort_offset is the JORT page minus the PDF page
+            jort_agreements.csv (- if not printed); jort_offset is the JORT page minus the PDF page.
+            avenant= alone says which avenant, when one pdf holds two of the same sector
     @allowance type=<code> article=<as printed, - if none> page=<PDF page> unit=<unit>
     label: <name as printed>
     note: <conditions, in English>      (optional; "amount(s) are printed on PDF page <n>" says that
                                         some amounts are on a later page than the others)
     dates: YYYY-MM-DD | YYYY-MM-DD ...  dates each amount applies from
     <group>[; regime=<weekly hours>]: v1 | v2 ...     one amount per date; "all" = every employee;
-                                        "15.636*": printed amount that fails A4, confirmed on the page
+                                        "15.636*": printed amount that fails A3 or A4, confirmed on the page
+                                        "40.000w": printed in words, or its digits are damaged in the text
+                                        layer; confirmed on the page
     @none sector=<slug> pdf=<file>      an instrument that was read and prints no amount
     reason: <text>
 
 Checks
 ------
-A1  every instrument in jort_agreements.csv has a @source or a @none, and nothing else does. The
-    agreements since 1988 whose grids were machine-read (ocr/) may have neither: their
-    allowances have not been read yet, and they are counted
+A1  every instrument in jort_agreements.csv has a @source or a @none, and nothing else does
 A2  dates ascend, each row has one amount per date, no row is typed twice
 A3  amounts do not fall over time within an instrument (types ending in _increase excepted)
 A4  within an instrument, the amounts of one date are those of the previous date times one common
     factor, or plus one common amount, to the millime (types ending in _increase excepted). Only
-    from 2011 on: earlier raises are round amounts set separately for each allowance
+    from 2011 on: earlier raises are round amounts set separately for each allowance. The few raises that
+    follow another rule are listed in A4_OTHER, each confirmed on the page
 A5  on pages with a text layer, every amount in dinars is found in the page's text (needs pdftotext and the
     PDFs in cache/; pages without a usable text layer are counted, not checked)
 """
@@ -55,12 +59,13 @@ CSV = os.path.join(HERE, "csv")
 META = ["page_id", "instrument", "avenant", "signed", "approved", "jort_no", "jort_date", "lang"]
 FIELDS = ["sector"] + META + ["allowance", "article", "effective_date", "staff_group", "regime_hours", "value", "unit",
                               "flag", "label", "note", "pdf_file", "pdf_page", "jort_page", "in_text_layer"]
-UNITS = {"TND/hour", "TND/half-day", "TND/day", "TND/night", "TND/week", "TND/month", "TND/half-year", "TND/year",
-         "TND/meal", "TND/assignment", "TND/child/year", "TND/tonne", "TND",   # TND alone: paid once
+UNITS = {"TND/hour", "TND/half-day", "TND/day", "TND/night", "TND/week", "TND/month", "TND/half-year", "TND/year", "TND/quarter",
+         "TND/meal", "TND/assignment", "TND/child/year", "TND/tonne", "TND/km", "TND",   # TND alone: paid once
          "months_of_wage", "months_of_wage_per_10_years", "days_of_wage", "days_of_wage/month_of_service",
          "percent_of_wage", "percent_of_monthly_wage", "percent_increase",
          "percent_of_1987_wage_bill"}
-TYPED = {"textile", "construction", "banks"}   # sectors whose earlier agreements were typed, allowances included
+# instruments since 2011 whose raises are round amounts set separately for each allowance (read on the page)
+A4_OTHER = {("explosives", "ar-2025-0002.pdf"), ("hotels", "ar-2018-0019.pdf")}
 
 
 def attrs(line):
@@ -95,11 +100,11 @@ def parse(path):
                     block["dates"] != sorted(set(block["dates"])):
                 sys.exit(f"{where}: A2 dates malformed or not ascending")
         else:
-            m = re.fullmatch(r"([^:;|]+?)(?:;\s*regime=(\d+))?\s*:\s*([\d.|* ]+)", line)
+            m = re.fullmatch(r"([^:;|]+?)(?:;\s*regime=(\d+))?\s*:\s*([\d.|*w ]+)", line)
             if not m or not block or "dates" not in block:
                 sys.exit(f"{where}: cannot parse: {line}")
             vals = [v.strip() for v in m[3].split("|")]
-            if len(vals) != len(block["dates"]) or not all(re.fullmatch(r"\d+(\.\d+)?\*?", v) for v in vals):
+            if len(vals) != len(block["dates"]) or not all(re.fullmatch(r"\d+(\.\d+)?[*w]?", v) for v in vals):
                 sys.exit(f"{where}: A2 {len(vals)} amounts for {len(block['dates'])} dates")
             out[-1]["rows"].append(dict(block, group=m[1], regime=m[2] or "", values=vals, where=where))
     return out
@@ -107,7 +112,7 @@ def parse(path):
 
 def page_text(cache, pdf, page):
     if (pdf, page) not in cache:
-        path = next((p for d in ("pdf", "jort") for p in [os.path.join(HERE, "cache", d, pdf)] if os.path.exists(p)), None)
+        path = next((p for d in ("pdf", "jort", "jort/texts") for p in [os.path.join(HERE, "cache", d, pdf)] if os.path.exists(p)), None)
         t = ""
         if path:
             t = subprocess.run(["pdftotext", "-layout", "-f", page, "-l", page, path, "-"],
@@ -119,39 +124,46 @@ def page_text(cache, pdf, page):
 def in_text(t, v, unit):
     """True if the amount is printed in the text: 57.800 may be 57,800, 57.8, 57 or 57800 (millimes)."""
     whole, _, dec = v.partition(".")
-    forms = {f"{whole}[.,]{dec}", f"{dec}[.,]{whole}"} if dec else {whole}
+    sep = r"(?:\s?[.,]\s?| )"          # 57,800 is also printed 57 800 or 57. 800
+    forms = {f"{whole}{sep}{dec}", f"{dec}{sep}{whole}"} if dec else {whole}
     if dec:
         short = dec.rstrip("0")
-        forms |= {f"{whole}[.,]{short}"} if short else {whole}
+        forms |= {f"{whole}{sep}{short}", f"{short}{sep}{whole}"} if short else {whole}
         if unit.startswith("TND"):
-            forms.add(str(round(float(v) * 1000)))
+            mil = f"{float(v) * 1000:.3f}".rstrip("0").rstrip(".")
+            forms |= {mil, mil.replace(".", "[.,]"), str(round(float(v) * 1000))}
     return any(re.search(rf"(?<![\d.,]){f}(?![\d]|[.,]\d)", t) for f in forms)
 
 
 def main(mode):
     meta = {}
     for r in csv.DictReader(open(os.path.join(CSV, "jort_agreements.csv"), encoding="utf-8")):
-        meta[r["sector"], r["pdf"]] = r
-    offsets, ocr = defaultdict(set), set()
+        meta[r["sector"], r["pdf"], r["avenant"]] = r
+    by_pdf = defaultdict(list)
+    for k in meta:
+        by_pdf[k[:2]].append(k)
+    offsets = defaultdict(set)
     for r in csv.DictReader(open(os.path.join(CSV, "wage_grids.csv"), encoding="utf-8")):
-        whole = r["read_from"] == "text_layer" and r["pdf_file"][:3] in ("ar_", "fr_") and r["sector"] not in TYPED
-        if (r["read_from"] == "ocr" and r["jort_date"] >= "1988") or whole:   # whole: text layer of a whole issue
-            ocr.add((r["sector"], r["pdf_file"]))
         if r["jort_page"]:
             offsets[r["pdf_file"]].add(int(r["jort_page"]) - int(r["pdf_page"]))
+    # single texts whose grids have no JORT page: read from the page footers
+    for r in csv.DictReader(open(os.path.join(HERE, "jort_page_offsets.csv"), encoding="utf-8")):
+        offsets[r["pdf_file"]].add(int(r["jort_offset"]))
     sources = [s for p in sorted(glob.glob(os.path.join(TR, "*.txt"))) for s in parse(p)]
     fails, cache, out, summary, seen, factors = [], {}, [], [], set(), 0
     text = Counter()
 
-    keys = [(s["sector"], s["pdf"]) for s in sources]
+    # a pdf may hold two avenants of one sector: @source then names the avenant
+    def full(s):
+        ks = [k for k in by_pdf[s["sector"], s["pdf"]] if s.get("avenant", k[2]) == k[2]]
+        if len(ks) > 1:
+            fails.append(f"A1 {s['where']}: {s['pdf']} holds several avenants, name one")
+        return ks[0] if len(ks) == 1 else (s["sector"], s["pdf"], s.get("avenant", ""))
+
+    keys = [full(s) for s in sources]
     fails += [f"A1 {k}: listed twice" for k, n in Counter(keys).items() if n > 1]
-    texts = {r["key"] + ".pdf" for r in csv.DictReader(open(os.path.join(HERE, "jort_texts.csv"), encoding="utf-8"))}
-    # agreements of which only the wage grids were read, from a single text or from a whole issue: allowances not typed yet
-    machine = {k for k in meta if k[1] in texts or k in ocr}
-    unread = [k for k in meta if k not in keys and k in machine]
-    fails += [f"A1 {k}: neither @source nor @none" for k in meta if k not in keys and k not in machine]
-    for s in sources:
-        k = (s["sector"], s["pdf"])
+    fails += [f"A1 {k}: neither @source nor @none" for k in meta if k not in keys]
+    for s, k in zip(sources, keys):
         m = {c: s[c] if c in s else meta.get(k, {}).get(c) for c in META}
         if k not in meta and not all(c in s for c in META):
             fails.append(f"A1 {k} ({s['where']}): not in jort_agreements.csv")
@@ -161,19 +173,19 @@ def main(mode):
         off = {int(s["jort_offset"])} if "jort_offset" in s else offsets[s["pdf"]]
         pairs = defaultdict(list)
         for r in s["rows"]:
-            nums = [float(v.rstrip("*")) for v in r["values"]]
+            nums = [float(v.rstrip("*w")) for v in r["values"]]
             later = re.search(r"printed on PDF page (\d+)", r.get("note", ""))
             inc = r["type"].endswith("_increase")
-            if not inc and nums != sorted(nums):
+            if not inc and "*" not in "".join(r["values"]) and nums != sorted(nums):
                 fails.append(f"A3 {r['where']}: amounts fall")
-            if not inc and r["unit"].startswith("TND"):
+            if not inc and r["unit"].startswith("TND") and k[:2] not in A4_OTHER:
                 for i in range(1, len(nums)):
                     if r["dates"][i] < "2011" or any(v.endswith("*") for v in r["values"][i - 1:i + 1]):
                         continue
                     pairs[r["dates"][i - 1], r["dates"][i]].append((nums[i - 1], nums[i], r["where"]))
             for d, v in zip(r["dates"], r["values"]):
-                flag = "misprint_confirmed" if v.endswith("*") else ""
-                v, page = v.rstrip("*"), r["page"]
+                flag, words = "misprint_confirmed" if v.endswith("*") else "", v.endswith("w")
+                v, page = v.rstrip("*w"), r["page"]
                 key = (k, r["type"], r["article"], d, r["group"], r["regime"], r["unit"])
                 if key in seen:
                     fails.append(f"A2 {r['where']}: typed twice")
@@ -184,7 +196,7 @@ def main(mode):
                     t = page_text(cache, s["pdf"], page)
                 found = "" if not t else ("yes" if in_text(t, v, r["unit"]) else "no")
                 text[found] += 1
-                if found == "no":
+                if found == "no" and not words:
                     fails.append(f"A5 {r['where']}: {v} not in the text of {s['pdf']} p. {page}")
                 out.append(dict(m, sector=s["sector"], allowance=r["type"], article=r["article"].replace("-", "", 1)
                                 if r["article"] == "-" else r["article"], effective_date=d, staff_group=r["group"],
@@ -204,7 +216,7 @@ def main(mode):
 
     n = sum(1 for s in sources if not s["none"])
     print(f"{len(out)} amounts from {n} instruments; {len(sources) - n} instruments print none; "
-          f"{len(unread)} not read yet; {len(fails)} failures")
+          f"{len(fails)} failures")
     for f in fails:
         print("  " + f)
     print(f"A4 compared {factors} successive pairs; A5: {text['yes']} amounts found in a text layer, "
