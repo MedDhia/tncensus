@@ -156,3 +156,23 @@ No volume was found for 1908, 1941–1943, 1947 and 1948.
 |---|---|---|
 | Dénombrement de la population européenne civile en Tunisie au 16 décembre 1906 | [bd6t53563851](https://gallica.bnf.fr/ark:/12148/bd6t53563851) | Used (eur1906) |
 | Dénombrement de la population civile indigène (musulmane et israélite) en Tunisie au 22 mars 1931 | [bpt6k994559s](https://gallica.bnf.fr/ark:/12148/bpt6k994559s) | Used (ind1931) |
+
+## Wages: sectoral collective agreements and minimum wages (used)
+
+| Source | Link | What | Status |
+|---|---|---|---|
+| paie-tunisie.com sector pages | [conventions collectives sectorielles](https://paie-tunisie.com/248/fr/conventions-collectives-sectorielles) | 61 sector pages: links to the latest avenant's JORT pages | Used only to find the JORT texts; no value is taken from the site. Every page and PDF listed in `data-raw/wages/sources.csv` with its SHA-256 |
+| JORT pages of each sector's latest avenant (PDF, mostly scans) | linked from each sector page | Wage grids by category and echelon; allowances in the text | Used (`wage_grids`, `allowances`; see `data-raw/wages/README.md`) |
+| JORT n° 44 of 30 April 2026, French edition | [jo0442026-58.pdf](https://paie-tunisie.com/docs/relatedInfo/jo0442026-58.pdf) | Decrees 2026-66 (SMAG), 2026-67 (SMIG), 2026-68 and 2026-69 (general increases 2026-2028) | Used (`minimum_wages`) |
+| JORT n° 85 of 9 July 2024, French edition | www.iort.gov.tn | Decrees 2024-419 (SMIG) and 2024-420 (SMAG), 2024-2025 | Used (`minimum_wages`) |
+| JORT n° 93 of 20 November 2009, Arabic edition | www.iort.gov.tn | Avenant 9 of cafés, bars and restaurants: nine grids and the transport allowance, 2008-2010 | Used (`wage_grids`, `allowances`) |
+| 466 single texts approving avenants of sectoral agreements, 1996-2025, mostly the Arabic edition | www.iort.gov.tn | Earlier wage grids and allowances of 47 sectors | 413 used (`wage_grids`, `allowances`, `agreements`); listed in `data-raw/wages/jort_texts.csv` with SHA-256 |
+| JORT 60, 86 and 93 of 1996; 14, 15 and 41 of 1997; 48, 59 and 60 of 1999, Arabic edition (whole issues) | www.iort.gov.tn | Wage grids and allowances of 62 agreements of 1996-1999, and the textile monthly grids of 1996-2001 | Used (`wage_grids`, `allowances`, `agreements`); listed in `data-raw/wages/jort_issues.csv` with SHA-256 |
+| JORT 7 of 2006, 16 of 2009 and 14 of 2015, Arabic edition (whole issues) | www.iort.gov.tn | Wage grids and allowances of salt works avenant 8, soft drinks avenant 9 and flour mills avenant 12 | Used (`wage_grids`, `allowances`, `agreements`); same list |
+| JORT 58-64, 69-71, 74, 90 and 93 of 1993; 7 and 78 of 1994, French edition (whole issues) | www.iort.gov.tn | Wage grids and allowances of 38 agreements of 1993-1994 | Used (`wage_grids`, `allowances`, `agreements`); listed in `data-raw/wages/jort_issues.csv` with SHA-256 |
+| JORT 19-23, 58 and 60 of 1989; 2, 12, 54-59, 66-68 and 74 of 1990; 7, 20 and 55 of 1991, French edition (whole issues) | www.iort.gov.tn | Wage grids and allowances of 81 agreements of 1989-1991, effective June 1988 to July 1992 | Used (`wage_grids`, `allowances`, `agreements`); listed in `data-raw/wages/jort_issues.csv` with SHA-256 |
+| JORT 69 and 72 of 1974; 2, 21, 24, 25, 29, 33, 47, 51, 55, 56, 58, 59, 62, 78, 82, 84 and 86 of 1975; 4, 5, 7, 47, 49, 59, 60, 80 and 81 of 1976; 40, 43, 62 and 63 of 1977, French edition (whole issues) | www.iort.gov.tn | Wage grids and allowances of 33 conventions of 1974-1977 | Used (`wage_grids`, `allowances`, `agreements`); listed in `data-raw/wages/jort_issues.csv` with SHA-256 |
+| JORT 32 to 44, 57 to 59 and 74 of 1983; 8 and 14 of 1984; 22, 34 and 69 of 1985; 57 and 62 of 1987, French edition (whole issues) | www.iort.gov.tn | Wage grids and allowances of 39 agreements of 1983-1987, the textile monthly grid of 1983, and avenant 1 of the press (allowances only) | Used (`wage_grids`, `allowances`, `agreements`); same list |
+| JORT 65 of 1977 and 35 of 1985, French edition (whole issues) | www.iort.gov.tn | Allowances of the wood convention of 1977 and of avenant 2 of the hotels, which print no grid | Used (`allowances`); same list |
+| JORT 5 of 1976 and 38 of 1983, Arabic edition (whole issues) | www.iort.gov.tn | Two amounts that are blurred in the French edition (foundry, toiletries) | Used to check `allowances`; same list |
+| Older JORT issues linked from the "Références historiques" page (`/Bibli/CCN/ja*.pdf`) | paie-tunisie.com | Earlier avenants (2006-2009) | Not used: the links return 404 (checked 2026-12-23) |

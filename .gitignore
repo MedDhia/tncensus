@@ -8,3 +8,5 @@ Rplots.pdf
 *.Rcheck/
 data-raw/bnf_gallica/
 __pycache__/
+data-raw/wages/cache/
+data-raw/wages/csv/wage_grids.csv

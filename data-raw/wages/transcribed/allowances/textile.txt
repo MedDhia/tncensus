@@ -1,0 +1,181 @@
+# Allowances printed in the textile convention of 1974, the arbitration award of 1983 and the
+# avenants, typed from the JORT page images. Avenant 18 is in latest.txt.
+# Format: see the docstring of extract_allowances.py.
+
+@source sector=textile pdf=fr_1974_076.pdf
+@allowance type=transport article=49 page=28 unit=TND/month
+label: indemnité forfaitaire de transport
+note: Paid by the employer in arrears. The basket allowance (article 50) follows the regulations and has no printed amount.
+dates: 1974-06-01
+all: 2.000
+@allowance type=year_end_bonus_maximum article=46 page=28 unit=months_of_wage
+label: prime de rendement et de fin d'année
+note: Paid with the December wage in proportion to the months worked; a mark out of 20 gives a third (10 or less), half (11-14), three quarters (15-17) or all (18-20) of it.
+dates: 1974-06-01
+all: 1
+
+@source sector=textile pdf=fr_1983_057.pdf
+@allowance type=assiduity article=- page=23 unit=TND/month
+label: prime d'encouragement à l'assiduité
+dates: 1983-01-01
+all: 6.000
+@allowance type=basket article=- page=23 unit=TND/day
+label: prime de panier
+note: Raised from 0.103. The award does not print the period; avenant 8 (2002) prints the same amount per day.
+dates: 1983-07-01
+all: 0.250
+
+@none sector=textile pdf=fr_1989_021.pdf
+reason: Avenant 2 only prints wage grids.
+
+@source sector=textile pdf=fr_1990_054.pdf
+@allowance type=assiduity_increase article=2 page=35 unit=TND/month
+label: prime d'encouragement à l'assiduité
+note: Three successive increases, 3.000 in all, on top of the 6.000 of 1983; lost after more than one unjustified absence in the month.
+dates: 1990-05-01 | 1991-05-01 | 1992-05-01
+all: 1.000 | 1.000 | 1.000
+
+@none sector=textile pdf=fr_1993_070.pdf
+reason: Avenant 4 leaves the productivity bonus to each firm and prints no allowance amount.
+@none sector=textile pdf=fr_1994_078.pdf
+reason: Avenant 5 replaces two wage grids and prints no allowance amount.
+@none sector=textile pdf=ar_1996_060.pdf
+reason: Avenant 6 prints no allowance amount.
+
+@source sector=textile pdf=ar_1999_048.pdf
+@allowance type=transport article=49 page=17 unit=TND/month
+label: منحة النقل
+note: Printed in words; paid at the end of each month to all categories.
+dates: 1999-05-01 | 2000-05-01 | 2001-05-01
+all: 3.000 | 4.000 | 5.000
+
+@source sector=textile pdf=ar_2002_097.pdf
+@allowance type=attendance article=49 page=19 unit=TND/month
+label: المنحة النصف يومية
+note: Half-day allowance, printed as 2 080 millimes.
+dates: 2002-05-01
+all: 2.080
+@allowance type=transport article=49 page=19 unit=TND/month
+label: منحة النقل
+note: The amounts of decree 82-503 are added on top: 5 dinars a month (execution, maitrise) or 10 dinars (cadres).
+dates: 2002-05-01
+all: 5.000
+@allowance type=basket article=49 page=19 unit=TND/day
+label: منحة القفة
+note: For seven hours of continuous work.
+dates: 2002-05-01
+all: 0.250
+@allowance type=assiduity article=49 page=19 unit=TND/month
+label: منحة التشجيع على المواظبة
+note: Arbitration award of 1983.
+dates: 2002-05-01
+all: 6.000
+@allowance type=assiduity_increase article=49 page=19 unit=TND/month
+label: منحة التشجيع على المواظبة
+note: Added to the 6.000; lost after more than one unjustified absence in the month.
+dates: 2002-05-01
+all: 3.000
+@allowance type=retirement article=50 page=19 unit=months_of_wage
+label: منحة التقاعد
+note: Paragraph 4; for at least 20 years of service.
+dates: 2002-05-01
+all: 1
+
+@source sector=textile pdf=ar_2006_007.pdf
+@allowance type=death article=50 page=102 unit=months_of_wage
+label: منحة الوفاة
+note: Paragraph 5; paid to the family. The date is the avenant's entry into force.
+dates: 2005-05-01
+all: 1
+
+@source sector=textile pdf=ar_2009_016.pdf
+@allowance type=transport article=49 page=272 unit=TND/month
+label: منحة النقل
+note: The amounts of decree 82-503 are added on top: 5 dinars a month (execution, maitrise) or 10 dinars (cadres).
+dates: 2008-05-01 | 2009-05-01 | 2010-05-01
+all: 6.000 | 7.000 | 8.000
+
+@source sector=textile pdf=ar_2011_078.pdf
+@allowance type=transport article=49 page=13 unit=TND/month
+label: منحة النقل
+note: The amounts of decree 82-503 are added on top: 5 dinars a month (execution, maitrise) or 10 dinars (cadres).
+dates: 2011-05-01
+all: 9.000
+
+@source sector=textile pdf=ar_2013_016.pdf
+@allowance type=transport article=49 page=68 unit=TND/month
+label: منحة النقل
+note: The amounts of decree 82-503 are added on top: 5 dinars a month (execution, maitrise) or 10 dinars (cadres).
+dates: 2012-05-01
+all: 19.000
+
+@source sector=textile pdf=ar_2014_090_textile.pdf
+@allowance type=transport article=49 page=4 unit=TND/month
+label: منحة النقل
+note: The amounts of decree 82-503 are added on top: 5 dinars a month (execution, maitrise) or 10 dinars (cadres).
+dates: 2014-05-01
+all: 29.000
+
+@source sector=textile pdf=ar_2016_030.pdf
+@allowance type=attendance article=49 page=46 unit=TND/month
+label: منحة الحضور
+dates: 2015-09-01
+all: 5.080
+@allowance type=transport article=49 page=47 unit=TND/month
+label: منحة النقل
+note: The amounts of decree 82-503 are added on top: 5 dinars a month (execution, maitrise) or 10 dinars (cadres).
+dates: 2015-09-01
+all: 39.000
+
+@source sector=textile pdf=ar_2017_066_textile.pdf
+@allowance type=attendance article=49 page=3 unit=TND/month
+label: منحة الحضور
+note: Includes the half-day allowance.
+dates: 2016-08-01 | 2018-01-01
+all: 5.384 | 5.707
+@allowance type=transport article=49 page=3 unit=TND/month
+label: منحة النقل
+note: Now includes the amounts of decree 82-503, which earlier avenants add on top.
+dates: 2016-08-01 | 2018-01-01
+execution, maitrise: 46.640 | 49.438
+cadres: 51.940 | 55.050*
+@allowance type=assiduity article=49 page=3 unit=TND/month
+label: منحة التشجيع على المواظبة
+note: Includes the 6 dinars of the arbitration award of 27 June 1983; lost after more than one unjustified absence in the month.
+dates: 2016-08-01 | 2018-01-01
+all: 9.540 | 10.112
+
+@source sector=textile pdf=ar_2019_011_textile.pdf
+@allowance type=attendance article=49 page=3 unit=TND/month
+label: منحة الحضور
+note: Includes the half-day allowance.
+dates: 2019-01-01 | 2020-01-01
+all: 6.106 | 6.534
+@allowance type=transport article=49 page=3 unit=TND/month
+label: منحة النقل
+note: Includes the amounts of decree 82-503.
+dates: 2019-01-01 | 2020-01-01
+execution, maitrise: 52.899 | 56.602
+cadres: 58.904 | 63.027
+@allowance type=assiduity article=49 page=3 unit=TND/month
+label: منحة التشجيع على المواظبة
+note: Includes the 6 dinars of the arbitration award of 27 June 1983; lost after more than one unjustified absence in the month.
+dates: 2019-01-01 | 2020-01-01
+all: 10.820 | 11.577
+
+@source sector=textile pdf=ar_2022_071.pdf
+@allowance type=attendance article=49 page=46 unit=TND/month
+label: منحة الحضور
+dates: 2021-09-01 | 2022-05-01
+all: 6.959 | 7.446
+@allowance type=transport article=49 page=46 unit=TND/month
+label: منحة النقل
+note: Includes the amounts of decree 82-503.
+dates: 2021-09-01 | 2022-05-01
+execution, maitrise: 60.281 | 64.500
+cadres: 67.123 | 71.822
+@allowance type=assiduity article=49 page=46 unit=TND/month
+label: منحة التشجيع على المواظبة
+note: The second amount is printed as applying from 1 May 2021, evidently a misprint for 1 May 2022.
+dates: 2021-09-01 | 2022-05-01
+all: 12.330 | 13.193

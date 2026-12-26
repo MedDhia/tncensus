@@ -1,0 +1,2487 @@
+# Allowances printed in the agreements of 1974-1987 (textile, construction and banks are in their own files),
+# typed from the page images of the French edition of the JORT. Format: see the docstring of extract_allowances.py.
+# A yearly bonus that depends on a mark is typed as its lower and upper limits; the scale is in the note.
+# Not typed: benefits in kind, and the piece rates of the salt works (interest per tonne, bagging, harvest and ship loading;
+# the interest per tonne is typed from 1988 on, in middle.txt).
+
+@source sector=printing_paper pdf=fr_1974_069.pdf
+@allowance type=year_end_bonus_minimum article=46 page=16 unit=months_of_wage
+label: prime de rendement et de fin d'année
+note: By a mark out of 20: 10-12 15 days, 13-15 21 days, 16-18 one month, 19-20 one and a half months; workers have 2, 3, 4 and 6 weeks. This is the lower limit.
+dates: 1974-06-01
+office staff: 0.5
+@allowance type=year_end_bonus_maximum article=46 page=16 unit=months_of_wage
+label: prime de rendement et de fin d'année
+note: As above. This is the upper limit.
+dates: 1974-06-01
+office staff: 1.5
+@allowance type=transport article=47 page=16 unit=TND/month
+label: frais de transport
+dates: 1974-06-01
+all: 2.000
+
+@source sector=metal_construction pdf=fr_1974_072.pdf
+@allowance type=year_end_bonus_minimum article=48 page=23 unit=days_of_wage
+label: prime de rendement et gratification de fin d'année
+note: Working days; by a yearly mark. This is the lower limit.
+dates: 1974-05-01
+all: 10
+@allowance type=year_end_bonus_maximum article=48 page=23 unit=days_of_wage
+label: prime de rendement et gratification de fin d'année
+note: As above. This is the upper limit.
+dates: 1974-05-01
+all: 30
+@allowance type=transport article=50 page=23 unit=TND/month
+label: frais de transport
+dates: 1974-05-01
+all: 2.000
+@allowance type=basket article=51 page=24 unit=TND/day
+label: indemnité de panier
+note: Also paid to workers sent for the day to an outside site.
+dates: 1974-05-01
+all: 0.160
+@allowance type=travel article=51 page=24 unit=TND/day
+label: indemnité de déplacement
+note: Sites more than 40 km away from which the worker cannot return in the evening; lodging is provided by the employer. Half of it for a journey of more than 4 hours to or from family leave (article 54).
+dates: 1974-05-01
+all: 0.750
+@allowance type=water_work article=51 page=24 unit=TND/hour
+label: prime de travail dans l'eau
+note: More than 30 cm of water; every hour begun is due.
+dates: 1974-05-01
+all: 0.010
+@allowance type=height_work article=51 page=24 unit=TND/hour
+label: prime pour travail en hauteur
+note: Height of 4 m or more; every hour begun is due.
+dates: 1974-05-01
+categories I and II: 0.015
+
+@source sector=mechanics_fuel_stations pdf=fr_1975_002.pdf
+@allowance type=year_end_bonus_minimum article=53 page=12 unit=months_of_wage
+label: prime de rendement
+note: Gross base wage; by a yearly mark. This is the lower limit.
+dates: 1974-06-01
+all: 0.5
+@allowance type=year_end_bonus_maximum article=53 page=12 unit=months_of_wage
+label: prime de rendement
+note: As above. This is the upper limit.
+dates: 1974-06-01
+all: 1.5
+@allowance type=representation article=55 page=12 unit=TND/month
+label: indemnité de fonctions
+dates: 1974-06-01
+deputy managing director: 50.000
+secretary general, director: 40.000
+assistant director: 35.000
+head of department: 25.000
+@allowance type=transport article=56 page=12 unit=TND/month
+label: indemnité de transport
+dates: 1974-06-01
+all: 2.000
+
+@source sector=petroleum_distribution pdf=fr_1975_021.pdf
+@allowance type=relocation article=38 page=10 unit=months_of_wage
+label: prime de réinstallation
+note: Base wage, paid once to a transferred employee; moving costs are paid separately.
+dates: 1974-06-01
+all: 1
+@allowance type=transport article=43 page=11 unit=TND/month
+label: frais de transport
+dates: 1974-06-01
+all: 2.000
+@allowance type=thirteenth_month article=44 page=11 unit=months_of_wage
+label: treizième mois
+dates: 1974-06-01
+all: 1
+@allowance type=cash_handling article=44 page=11 unit=TND/month
+label: indemnité de caisse
+dates: 1974-06-01
+driver-collectors: 1.500
+@allowance type=death article=44 page=11 unit=months_of_wage
+label: secours décès
+note: Base wage.
+dates: 1974-06-01
+all: 2
+
+@source sector=pasta_couscous pdf=fr_1975_024.pdf
+@allowance type=retirement article=48 page=19 unit=months_of_wage
+label: régime de retraite
+dates: 1974-06-01
+all: 2.5
+@allowance type=year_end_bonus_minimum article=51 page=20 unit=days_of_wage
+label: prime de rendement et de fin d'année
+note: By a mark out of 20: 1-7 10 days, 8-13 14 days, 14-17 one month, 18-20 one and a half months. This is the lower limit.
+dates: 1974-06-01
+all: 10
+@allowance type=year_end_bonus_maximum article=51 page=20 unit=months_of_wage
+label: prime de rendement et de fin d'année
+note: As above. This is the upper limit.
+dates: 1974-06-01
+all: 1.5
+@allowance type=delivery_commission article=52 page=20 unit=TND/tonne
+label: commission
+note: Per tonne delivered; the annex of the agreement says per quintal.
+dates: 1974-06-01
+delivery drivers: 0.150
+@allowance type=travel article=53 page=20 unit=TND/day
+label: prime de déplacement
+note: Drivers, delivery men, salesmen and their assistants.
+dates: 1974-06-01
+one meal: 0.400
+two meals: 0.800
+lodging: 0.800
+@allowance type=transport article=54 page=20 unit=TND/month
+label: indemnité de transport
+dates: 1974-06-01
+all: 2.000
+
+@source sector=coffee_roasting pdf=fr_1975_025.pdf
+@allowance type=retirement article=48 page=15 unit=months_of_wage
+label: prime spéciale
+dates: 1974-06-01
+all: 2
+@allowance type=year_end_bonus_minimum article=49 page=15 unit=percent_of_wage
+label: prime de rendement
+note: Paid every six months, on the gross base wage of the period; by a mark out of 20: up to 10 3 %, 11-14 5 %, 15-17 6 %, 18-20 7 %. This is the lower limit.
+dates: 1974-06-01
+all: 3
+@allowance type=year_end_bonus_maximum article=49 page=15 unit=percent_of_wage
+label: prime de rendement
+note: As above. This is the upper limit.
+dates: 1974-06-01
+all: 7
+@allowance type=transport article=50 page=15 unit=TND/month
+label: indemnité de transport
+dates: 1974-06-01
+all: 2.000
+
+@source sector=soft_drinks pdf=fr_1975_029.pdf
+@allowance type=production article=45 page=25 unit=percent_of_wage
+label: prime de rendement et de fin d'année
+note: Gross wage.
+dates: 1974-06-01
+all: 8
+@allowance type=retirement article=49 page=26 unit=months_of_wage
+label: régime de retraite
+dates: 1974-06-01
+all: 1
+@allowance type=transport article=51 page=26 unit=TND/month
+label: prime de transport
+dates: 1974-06-01
+all: 2.000
+
+@source sector=leather pdf=fr_1975_033.pdf
+@allowance type=transport article=44 page=19 unit=TND/month
+label: frais de transport
+dates: 1974-06-01
+all: 2.000
+@allowance type=year_end_bonus_maximum article=50 page=20 unit=months_of_wage
+label: prime de rendement et de fin d'année
+note: A mark out of 20 gives a third (10 or less), half (11-14), three quarters (15-17) or all (18-20) of it.
+dates: 1974-06-01
+all: 1
+
+@source sector=confectionery pdf=fr_1975_047.pdf
+@allowance type=retirement article=48 page=18 unit=months_of_wage
+label: régime de retraite
+dates: 1974-06-01
+all: 2
+@allowance type=year_end_bonus_maximum article=49 page=19 unit=percent_of_wage
+label: primes
+note: Gross yearly base wage; by a mark out of 20: 6-8 3 %, 9-10 4 %, 11-14 5 %, 15-17 7 %, 18-20 9 %.
+dates: 1974-06-01
+all: 9
+@allowance type=attendance article=51 page=19 unit=TND/day
+label: prime de présence
+dates: 1974-06-01
+all: 0.090
+@allowance type=basket article=51 page=19 unit=TND/day
+label: prime de panier
+dates: 1974-06-01
+all: 0.130
+@allowance type=travel article=51 page=19 unit=TND/day
+label: indemnité de déplacement
+dates: 1974-06-01
+more than 12 hours: 0.500
+more than 18 hours: 1.500
+@allowance type=cash_handling article=51 page=19 unit=TND/month
+label: prime de caisse
+dates: 1974-06-01
+all: 2.500
+@allowance type=transport article=52 page=19 unit=TND/month
+label: indemnité de transport
+dates: 1974-06-01
+all: 2.000
+
+@source sector=knitwear_clothing pdf=fr_1975_051.pdf
+@allowance type=year_end_bonus_maximum article=46 page=13 unit=months_of_wage
+label: prime de rendement et de fin d'année
+note: A mark out of 20 gives a third (10 or less), half (11-14), three quarters (15-17) or all (18-20) of it.
+dates: 1974-06-01
+all: 1
+@allowance type=transport article=49 page=13 unit=TND/month
+label: frais de transport
+note: The basket allowance follows the regulations and has no printed amount.
+dates: 1974-06-01
+all: 2.000
+
+@source sector=dairy pdf=fr_1975_055.pdf
+@allowance type=retirement article=47 page=27 unit=months_of_wage
+label: prime de fin de carrière
+note: With one month of additional leave.
+dates: 1974-06-01
+all: 1
+@allowance type=year_end_bonus_minimum article=48 page=27 unit=days_of_wage
+label: prime de bilan
+note: Working days; by a yearly mark. This is the lower limit.
+dates: 1974-06-01
+all: 10
+@allowance type=year_end_bonus_maximum article=48 page=28 unit=days_of_wage
+label: prime de bilan
+note: As above. This is the upper limit.
+dates: 1974-06-01
+all: 30
+@allowance type=thirteenth_month article=48 page=28 unit=months_of_wage
+label: 13ème mois
+note: In proportion to the months worked.
+dates: 1974-06-01
+all: 1
+@allowance type=transport article=50 page=28 unit=TND/month
+label: indemnité de transport
+dates: 1974-06-01
+all: 2.000
+@allowance type=travel article=50 page=28 unit=TND/assignment
+label: indemnité de déplacement
+note: Missions outside the governorate.
+dates: 1974-06-01
+more than 12 hours: 0.700
+more than 18 hours: 1.500
+
+@source sector=hotels pdf=fr_1975_056.pdf
+@allowance type=retirement article=49 page=14 unit=months_of_wage
+label: régime de retraite
+dates: 1974-06-01
+all: 2
+@allowance type=year_end_bonus_maximum article=50 page=14 unit=months_of_wage
+label: prime de rendement et de fin d'année
+note: By a mark out of 20: 6-10 50 %, 11-15 75 %, 16-17 90 %, 18-20 100 % of it.
+dates: 1974-06-01
+all: 1.5
+@allowance type=transport article=51 page=14 unit=TND/month
+label: frais de transport
+dates: 1974-06-01
+all: 2.000
+@allowance type=cash_handling article=53 page=14 unit=TND/month
+label: indemnité de caisse
+dates: 1974-06-01
+head cashiers: 4.000
+cashiers: 2.000
+@allowance type=attendance article=- page=15 unit=TND/month
+label: indemnité de présence
+note: Printed in a note to the wage grid.
+dates: 1974-06-01
+all: 2.080
+
+@source sector=building_materials_industry pdf=fr_1975_058.pdf
+@allowance type=night_shift article=25 page=14 unit=TND/hour
+label: indemnité additionnelle
+note: Printed in words. Three-shift staff, on night hours; other staff have a 50 % premium instead.
+dates: 1974-06-01
+staff on three shifts: 0.015
+@allowance type=dust article=37B page=15 unit=TND/hour
+label: prime de poussière
+note: Cement and lime bagging, dry mixing, stone crushing, cement tile works and quarries.
+dates: 1974-06-01
+all: 0.008
+@allowance type=basket article=37C page=15 unit=TND/day
+label: prime de panier
+dates: 1974-06-01
+all: 0.130
+@allowance type=transport article=37D page=15 unit=TND/month
+label: indemnité de transport
+note: Not due when the employer provides the transport.
+dates: 1974-06-01
+all: 2.000
+@allowance type=representation article=37E page=15 unit=TND/month
+label: indemnité de fonction
+note: Unless already part of the wage.
+dates: 1974-06-01
+assistant head of department: 20.000
+head of department: 30.000
+assistant director: 40.000
+director: 50.000
+@allowance type=housing article=37F page=15 unit=TND/month
+label: indemnité de logement
+dates: 1974-06-01
+branch managers: 20.000
+engineers, assistant directors: 30.000
+directors: 40.000
+@allowance type=year_end_bonus_minimum article=37G page=15 unit=days_of_wage
+label: prime de rendement
+note: Working days; by a yearly mark. This is the lower limit.
+dates: 1974-06-01
+all: 10
+@allowance type=year_end_bonus_maximum article=37G page=15 unit=days_of_wage
+label: prime de rendement
+note: As above. This is the upper limit.
+dates: 1974-06-01
+all: 30
+@allowance type=year_end_bonus_minimum article=37H page=15 unit=days_of_wage
+label: prime de bilan
+note: Working days; when the accounts show a profit. This is the lower limit.
+dates: 1974-06-01
+all: 7
+@allowance type=year_end_bonus_maximum article=37H page=15 unit=days_of_wage
+label: prime de bilan
+note: As above. This is the upper limit.
+dates: 1974-06-01
+all: 21
+
+@source sector=soap_oil_refining pdf=fr_1975_058.pdf
+@allowance type=transport article=32 page=25 unit=TND/month
+label: prime de transport
+dates: 1974-06-01
+all: 2.000
+@allowance type=year_end_bonus_minimum article=34 page=25 unit=months_of_wage
+label: prime de rendement et de fin d'année
+note: By a mark out of 20: 10-12 15 days, 13-15 21 days, 16-18 one month, 19-20 one and a half months; workers have 2 to 6 weeks. This is the lower limit.
+dates: 1974-06-01
+office staff: 0.5
+@allowance type=year_end_bonus_maximum article=34 page=25 unit=months_of_wage
+label: prime de rendement et de fin d'année
+note: As above. This is the upper limit.
+dates: 1974-06-01
+office staff: 1.5
+@allowance type=dirt article=35 page=25 unit=TND/hour
+label: prime de salissure
+dates: 1974-06-01
+all: 0.014
+@allowance type=risk article=38 page=25 unit=TND/month
+label: prime de risque
+dates: 1974-06-01
+all: 5.000
+
+@source sector=food_canning pdf=fr_1975_059.pdf
+@allowance type=production article=46 page=14 unit=percent_of_wage
+label: prime de rendement
+note: Monthly, on the gross wage.
+dates: 1974-06-01
+all: 8
+@allowance type=retirement article=52 page=15 unit=months_of_wage
+label: allocation départ à la retraite
+note: For 30 years of service; in proportion below. Article 50 prints the same amount.
+dates: 1974-06-01
+all: 6
+@allowance type=thirteenth_month article=51 page=15 unit=months_of_wage
+label: 13ème mois
+note: At least six months' presence.
+dates: 1974-06-01
+office staff: 1
+@allowance type=transport article=54 page=15 unit=TND/month
+label: prime de transport
+dates: 1974-06-01
+all: 2.000
+@allowance type=school article=55 page=15 unit=TND/child/year
+label: prime de scolarité
+note: Permanent staff; at most 4 children. The article does not print the period.
+dates: 1974-06-01
+all: 2.000
+@allowance type=basket article=57 page=15 unit=TND/day
+label: prime de panier
+note: Printed as 115 millimes, without the period.
+dates: 1974-06-01
+all: 0.115
+@allowance type=attendance article=58 page=15 unit=TND/day
+label: prime de présence
+dates: 1974-06-01
+all: 0.100
+
+@source sector=footwear pdf=fr_1975_062.pdf
+@allowance type=attendance article=48 page=21 unit=TND/half-day
+label: indemnité demi-journalière
+dates: 1974-06-01
+all: 0.045
+@allowance type=transport article=48 page=21 unit=TND/month
+label: indemnité de transport
+dates: 1974-06-01
+all: 2.000
+@allowance type=basket article=48 page=21 unit=TND/day
+label: prime de panier
+dates: 1974-06-01
+all: 0.120
+@allowance type=year_end_bonus_maximum article=48 page=21 unit=months_of_wage
+label: prime de fin d'année
+note: By a formula from a yearly mark.
+dates: 1974-06-01
+all: 1
+
+@source sector=press pdf=fr_1975_078.pdf
+@allowance type=thirteenth_month article=45 page=24 unit=months_of_wage
+label: prime de fin d'année
+dates: 1975-01-01
+all: 1
+@allowance type=year_end_bonus_maximum article=46 page=24 unit=months_of_wage
+label: prime de rendement
+note: By a formula from a mark out of 20.
+dates: 1975-01-01
+all: 1.5
+@allowance type=transport article=47 page=24 unit=TND/month
+label: frais de transport
+dates: 1975-01-01
+all: 2.000
+@allowance type=representation article=- page=34 unit=TND/month
+label: définition des fonctions et indemnités correspondantes
+note: Annex VI.
+dates: 1975-01-01
+technical, head of section: 15.000
+technical, foreman: 20.000
+technical, director: 40.000
+administrative, head of office: 15.000
+administrative, head of department: 20.000
+administrative, director: 40.000
+journalists, head of section: 15.000
+journalists, head of department: 20.000
+journalists, managing editor: 40.000
+
+@source sector=flour_mills pdf=fr_1975_082.pdf
+@allowance type=retirement article=50 page=28 unit=months_of_wage
+label: prime spéciale
+dates: 1975-01-01
+all: 2.5
+@allowance type=year_end_bonus_maximum article=52 page=28 unit=days_of_wage
+label: prime de fin d'année
+dates: 1975-01-01
+all: 15
+@allowance type=production article=53 page=28 unit=TND/month
+label: prime de rendement
+dates: 1975-01-01
+all: 2.300
+@allowance type=transport article=55 page=28 unit=TND/month
+label: indemnité de transport
+dates: 1975-01-01
+all: 2.000
+
+@source sector=paint pdf=fr_1975_084.pdf
+@allowance type=dirt article=44 page=15 unit=TND/month
+label: prime de poussière, de salissure et de savon
+dates: 1975-01-01
+workers: 2.500
+@allowance type=transport article=45 page=15 unit=TND/month
+label: prime de transport
+dates: 1975-01-01
+all: 2.000
+@allowance type=death article=46 page=15 unit=TND
+label: secours en cas de décès
+note: Funeral costs, paid once to the head of the family.
+dates: 1975-01-01
+all: 50.000
+@allowance type=year_end_bonus_minimum article=47 page=15 unit=days_of_wage
+label: prime de rendement et gratification de fin d'année
+note: One month and one week for marks below 10, plus 6 working days (11-14), 8 (15-17) or 12 (18-20). Typed on a month of 26 working days and a week of 6. This is the lower limit.
+dates: 1975-01-01
+all: 32
+@allowance type=year_end_bonus_maximum article=47 page=15 unit=days_of_wage
+label: prime de rendement et gratification de fin d'année
+note: As above; printed as one month and three weeks. This is the upper limit.
+dates: 1975-01-01
+all: 44
+@allowance type=cash_handling article=49 page=15 unit=TND/month
+label: prime de caisse
+dates: 1975-01-01
+cashiers, delivery drivers: 3.000
+@allowance type=retirement article=50 page=15 unit=months_of_wage
+label: allocation départ
+note: Last wage.
+dates: 1975-01-01
+all: 1
+@allowance type=school article=51 page=15 unit=TND/child/year
+label: prime de scolarité
+note: At most 4 children.
+dates: 1975-01-01
+all: 2.500
+
+@source sector=explosives pdf=fr_1975_086.pdf
+@allowance type=year_end_bonus_maximum article=49 page=16 unit=months_of_wage
+label: prime de productivité
+note: Fixed at one month; the protocol sets its start at 1 January 1975.
+dates: 1975-01-01
+all: 1
+@allowance type=thirteenth_month article=50 page=16 unit=months_of_wage
+label: gratification ou 13° mois
+dates: 1975-07-01
+all: 1
+@allowance type=retirement article=54 page=16 unit=months_of_wage
+label: prime de départ à la retraite
+note: Gross wage.
+dates: 1975-07-01
+all: 3
+@allowance type=dust article=- page=19 unit=TND/day
+label: prime de poussière
+note: Annex II.
+dates: 1975-07-01
+all: 0.105
+@allowance type=odour article=- page=19 unit=TND/day
+label: prime d'odeur
+note: Annex II.
+dates: 1975-07-01
+all: 0.150
+@allowance type=attendance article=- page=19 unit=TND/day
+label: prime de présence
+note: Annex II.
+dates: 1975-07-01
+all: 0.084
+@allowance type=basket article=- page=19 unit=TND/day
+label: prime de panier
+note: Annex II; at least 7 hours without interruption.
+dates: 1975-07-01
+all: 0.156
+@allowance type=transport article=- page=19 unit=TND/month
+label: prime de transport
+note: Annex II.
+dates: 1975-07-01
+all: 2.000
+@allowance type=risk article=- page=19 unit=TND/month
+label: prime spéciale et de risque
+note: Annex II.
+dates: 1975-07-01
+all: 5.000
+@allowance type=school article=- page=19 unit=TND/child/year
+label: prime scolaire
+note: Annex II; at most 10 dinars a year.
+dates: 1975-07-01
+all: 2.500
+@allowance type=milk article=- page=19 unit=TND/day
+label: indemnité de lait
+note: Annex II.
+dates: 1975-07-01
+all: 0.084
+@allowance type=death article=- page=19 unit=TND
+label: indemnité de décès
+note: Annex II; paid once.
+dates: 1975-07-01
+worker: 50.000
+spouse: 25.000
+child: 10.000
+@allowance type=lump_sum article=- page=16 unit=TND
+label: prime forfaitaire et globale
+note: Protocol; paid once instead of back pay. The second amount is printed on PDF page 17.
+dates: 1975-07-01
+less than 15 years of service: 120.000
+more than 15 years of service: 130.000
+
+@source sector=building_materials_trade pdf=fr_1976_004.pdf
+@allowance type=transport article=26A page=27 unit=TND/month
+label: indemnité de transport
+note: Less 80 millimes for each day of absence.
+dates: 1975-01-01
+all: 2.000
+@allowance type=travel article=26B page=27 unit=TND/meal
+label: indemnité de déplacement
+dates: 1975-01-01
+all: 0.750
+@allowance type=travel article=26B page=27 unit=TND/night
+label: indemnité de déplacement
+note: Lodging and breakfast.
+dates: 1975-01-01
+all: 1.500
+@allowance type=basket article=26C page=27 unit=TND/day
+label: indemnité de panier
+dates: 1975-01-01
+all: 0.160
+@allowance type=representation article=27 page=27 unit=TND/month
+label: indemnités de représentation ou de fonctions
+note: The table is headed yearly rate; corrected to monthly rate in JORT 80 of 1976.
+dates: 1975-01-01
+director: 50.000
+assistant director: 40.000
+head of department: 30.000
+assistant head of department: 20.000
+@allowance type=thirteenth_month article=51 page=31 unit=months_of_wage
+label: treizième mois ou gratification
+dates: 1975-01-01
+all: 1
+@allowance type=year_end_bonus_minimum article=51 page=32 unit=days_of_wage
+label: prime de bilan ou de rendement
+note: Working days; by a mark out of 20: 9-10 7 days, 11-13 15 days, 14-16 21 days, 17-18 one month, 19-20 one and a half months; none below 9. This is the lower limit.
+dates: 1975-01-01
+all: 7
+@allowance type=year_end_bonus_maximum article=51 page=32 unit=months_of_wage
+label: prime de bilan ou de rendement
+note: As above; may be exceeded if the social fund allows. This is the upper limit.
+dates: 1975-01-01
+all: 1.5
+@allowance type=death article=52 page=32 unit=months_of_wage
+label: indemnité de décès
+note: Upper limit.
+dates: 1975-01-01
+all: 2
+
+@source sector=foundry_mechanical pdf=fr_1976_005.pdf
+@allowance type=year_end_bonus_maximum article=49 page=37 unit=months_of_wage
+label: gratification de fin d'année
+note: Fixed at one month of base wage, less 5 % for each day of unjustified absence beyond 7 a year.
+dates: 1975-01-01
+all: 1
+@allowance type=basket article=51 page=37 unit=TND/day
+label: prime de panier
+note: Raised from 0.103.
+dates: 1975-01-01
+all: 0.160
+@allowance type=transport article=52 page=37 unit=TND/month
+label: prime de transport
+note: Less 80 millimes for each day of absence beyond 5 a month.
+dates: 1975-01-01
+all: 2.000
+@allowance type=death article=54bis page=37 unit=TND
+label: indemnité de frais funéraires
+note: Paid once. The figure is blurred in the French edition; the Arabic edition of the same issue (PDF page 45, article 55) prints 30.
+dates: 1975-01-01
+all: 30.000
+
+@source sector=insurance pdf=fr_1976_007.pdf
+@allowance type=thirteenth_month article=31 page=8 unit=months_of_wage
+label: treizième et quatorzième mois
+note: Two additional months.
+dates: 1975-01-01
+all: 2
+@allowance type=year_end_bonus_maximum article=32 page=8 unit=percent_of_monthly_wage
+label: prime de rendement
+note: By a mark out of 20: 10 30 %, 11 46 %, 12 60 %, 13 76 %, 14 90 %, 15 106 %, 16 120 %, 17 134 %, 18 and over 150 % of one month.
+dates: 1975-01-01
+all: 150
+
+@source sector=bakeries pdf=fr_1976_047.pdf
+@allowance type=year_end_bonus_minimum article=49 page=36 unit=days_of_wage
+label: prime de rendement et de gratification de fin d'année
+note: Working days. This is the lower limit.
+dates: 1976-01-01
+all: 5
+@allowance type=year_end_bonus_maximum article=49 page=36 unit=days_of_wage
+label: prime de rendement et de gratification de fin d'année
+note: As above. This is the upper limit.
+dates: 1976-01-01
+all: 20
+@allowance type=transport article=50 page=36 unit=TND/month
+label: indemnité de transport
+dates: 1976-01-01
+all: 2.000
+
+@source sector=wholesale_retail_trade pdf=fr_1976_049.pdf
+@allowance type=cash_handling article=47 page=32 unit=TND/month
+label: prime de caisse
+dates: 1975-10-01
+all: 3.000
+@allowance type=transport article=48 page=32 unit=TND/month
+label: indemnité de transport
+dates: 1975-10-01
+all: 2.000
+@allowance type=year_end_bonus_maximum article=49 page=32 unit=months_of_wage
+label: prime de productivité et de fin d'année
+note: By a yearly mark: 100, 90, 75, 60 or 50 % of it.
+dates: 1975-10-01
+all: 1
+
+@source sector=salt_works pdf=fr_1976_059.pdf
+@allowance type=year_end_bonus_maximum article=53 page=23 unit=months_of_wage
+label: prime de productivité
+note: Fixed at 20/25 of the monthly base wage, paid on 1 September.
+dates: 1975-06-01
+all: 0.8
+@allowance type=thirteenth_month article=54 page=23 unit=months_of_wage
+label: prime de fin d'année
+note: 26 days of 8 hours for hourly and daily staff.
+dates: 1975-06-01
+all: 1
+@allowance type=retirement article=55 page=23 unit=months_of_wage
+label: allocation de départ à la retraite
+dates: 1975-06-01
+all: 3
+@allowance type=transport article=56 page=23 unit=TND/month
+label: prime de transport
+dates: 1975-06-01
+all: 2.000
+@allowance type=transport article=56 page=23 unit=TND/day
+label: prime de transport
+note: Instead of the monthly allowance.
+dates: 1975-06-01
+staff living more than 4 km away: 0.130
+@allowance type=dust article=63 page=23 unit=TND/hour
+label: prime de poussière
+note: Printed "0,0067 millimes" an hour, read as dinars.
+dates: 1975-06-01
+dryer operator: 0.0067
+@allowance type=travel article=64 page=23 unit=TND/meal
+label: indemnité de déplacement
+dates: 1975-06-01
+workers, Tunis: 1.200
+workers, provinces: 1.000
+employees and team heads, Tunis: 1.500
+employees and team heads, provinces: 1.300
+@allowance type=travel article=64 page=23 unit=TND/night
+label: indemnité de déplacement
+dates: 1975-06-01
+workers, Tunis: 1.600
+workers, provinces: 1.500
+employees and team heads, Tunis: 2.000
+employees and team heads, provinces: 1.900
+@allowance type=death article=68 page=24 unit=months_of_wage
+label: capital décès
+note: Printed as the wage of the last year; raised by 25 % for each child, up to four.
+dates: 1975-06-01
+all: 12
+@allowance type=surveillance article=71 page=25 unit=TND/month
+label: indemnité de poste fixe
+dates: 1975-06-01
+guards: 6.600
+@allowance type=market article=71 page=25 unit=TND/day
+label: indemnité de marché
+dates: 1975-06-01
+guards: 0.128
+@allowance type=oath article=71 page=25 unit=TND/month
+label: prime d'assermentation
+dates: 1975-06-01
+sworn guards: 1.159
+@allowance type=weapon article=71 page=25 unit=TND/month
+label: prime de port d'arme
+dates: 1975-06-01
+armed guards: 1.250
+
+@source sector=pharmacies pdf=fr_1976_060.pdf
+@allowance type=cash_handling article=43a page=15 unit=TND/month
+label: prime de caisse
+dates: 1975-10-01
+cashiers: 2.000
+confirmed cashiers: 4.000
+@allowance type=year_end_bonus_maximum article=43b page=16 unit=months_of_wage
+label: prime de productivité
+note: By a yearly mark: 100, 75 or 50 % of it.
+dates: 1975-10-01
+all: 1.5
+@allowance type=transport article=43c page=16 unit=TND/month
+label: prime de transport
+dates: 1975-10-01
+staff living outside the commune: 2.000
+
+@source sector=plastics pdf=fr_1976_080.pdf
+@allowance type=attendance article=48 page=16 unit=TND/half-day
+label: indemnité demi-journalière
+dates: 1976-07-01
+all: 0.040
+@allowance type=basket article=48 page=16 unit=TND/day
+label: prime de panier
+dates: 1976-07-01
+all: 0.130
+@allowance type=cash_handling article=48 page=16 unit=TND/month
+label: prime de caisse
+dates: 1976-07-01
+all: 6.000
+@allowance type=transport article=48 page=16 unit=TND/month
+label: indemnité de transport
+dates: 1976-07-01
+all: 2.000
+@allowance type=travel article=48 page=16 unit=TND/meal
+label: indemnité de déplacement
+dates: 1976-07-01
+lunch: 0.400
+dinner: 0.600
+@allowance type=travel article=48 page=16 unit=TND/night
+label: indemnité de déplacement
+dates: 1976-07-01
+all: 0.800
+@allowance type=year_end_bonus_minimum article=49 page=16 unit=days_of_wage
+label: prime de rendement et de fin d'année
+note: Working days; by a yearly mark. This is the lower limit.
+dates: 1976-07-01
+all: 15
+@allowance type=year_end_bonus_maximum article=49 page=16 unit=days_of_wage
+label: prime de rendement et de fin d'année
+note: As above. This is the upper limit.
+dates: 1976-07-01
+all: 30
+@allowance type=retirement article=51 page=17 unit=months_of_wage
+label: indemnité de départ à la retraite
+note: Four weeks for hourly staff.
+dates: 1976-07-01
+all: 1
+
+@source sector=dyeing_laundries pdf=fr_1976_081.pdf
+@allowance type=transport article=20 page=10 unit=TND/month
+label: indemnité de transport
+dates: 1975-07-01
+all: 2.000
+@allowance type=basket article=21 page=10 unit=TND/day
+label: indemnité de panier
+note: Printed as 150 millimes, without the period.
+dates: 1975-07-01
+all: 0.150
+@allowance type=cash_handling article=22 page=10 unit=TND/month
+label: indemnité de caisse
+dates: 1975-07-01
+all: 5.000
+@allowance type=attendance article=23 page=10 unit=TND/half-day
+label: indemnité demi-journalière
+dates: 1975-07-01
+all: 0.040
+@allowance type=school article=24 page=10 unit=TND/child/year
+label: prime de scolarité
+note: At most 4 dinars whatever the number of children.
+dates: 1975-07-01
+all: 1.000
+@allowance type=assiduity article=25 page=10 unit=days_of_wage
+label: prime d'assiduité
+note: Base wage, for six consecutive months of full attendance.
+dates: 1975-07-01
+all: 3
+@allowance type=year_end_bonus_maximum article=26 page=10 unit=months_of_wage
+label: prime de rendement et de fin d'année
+note: One and a half months x mark / 20 (6 weeks for hourly staff); none below 5.
+dates: 1975-07-01
+all: 1.5
+@allowance type=retirement article=28 page=10 unit=months_of_wage
+label: indemnité de départ à l'âge de la retraite
+note: Six weeks for hourly staff.
+dates: 1975-07-01
+all: 1.5
+
+@source sector=cleaning_products pdf=fr_1977_040.pdf
+@allowance type=transport article=53 page=16 unit=TND/month
+label: indemnité de transport
+dates: 1976-05-01
+all: 2.000
+@allowance type=basket article=54 page=16 unit=TND/day
+label: indemnité de panier
+dates: 1976-05-01
+all: 0.150
+@allowance type=attendance article=55 page=16 unit=TND/half-day
+label: indemnité demi-journalière
+dates: 1976-05-01
+all: 0.040
+@allowance type=cash_handling article=56 page=16 unit=TND/month
+label: prime de caisse
+dates: 1976-05-01
+cashiers, collecting salesmen and delivery men: 3.000
+head cashier, head of sales: 5.000
+@allowance type=year_end_bonus_minimum article=57 page=16 unit=months_of_wage
+label: prime de rendement et de fin d'année
+note: Half a month x (1 + mark / 10). This is the fixed part.
+dates: 1976-05-01
+all: 0.5
+@allowance type=year_end_bonus_maximum article=57 page=16 unit=months_of_wage
+label: prime de rendement et de fin d'année
+note: As above. This is the amount for a mark of 20.
+dates: 1976-05-01
+all: 1.5
+@allowance type=death article=58 page=16 unit=months_of_wage
+label: assistance décès
+dates: 1976-05-01
+less than 2 years of service: 0.5
+2 to 5 years: 1
+5 to 10 years: 1.5
+more than 10 years: 2
+@allowance type=retirement article=59 page=16 unit=months_of_wage
+label: indemnité de départ à l'âge de la retraite
+dates: 1976-05-01
+2 to 5 years of service: 0.5
+5 to 10 years: 1
+10 to 15 years: 2
+more than 15 years: 3
+
+@source sector=toiletries_perfumery pdf=fr_1977_043.pdf
+@allowance type=transport article=53 page=21 unit=TND/month
+label: indemnité de transport
+dates: 1976-05-01
+all: 2.000
+@allowance type=basket article=54 page=22 unit=TND/day
+label: indemnité de panier
+dates: 1976-05-01
+all: 0.175
+@allowance type=attendance article=55 page=22 unit=TND/half-day
+label: indemnité demi-journalière
+dates: 1976-05-01
+all: 0.040
+@allowance type=cash_handling article=56 page=22 unit=TND/month
+label: prime de caisse
+dates: 1976-05-01
+cashiers: 5.000
+assistant cashiers: 3.000
+@allowance type=year_end_bonus_minimum article=57 page=22 unit=months_of_wage
+label: prime de rendement et de fin d'année
+note: By a mark out of 20: below 7 three quarters of a month, 7-14 one month, 14-18 one and a quarter, 18 and over one and a half. This is the lower limit.
+dates: 1976-05-01
+all: 0.75
+@allowance type=year_end_bonus_maximum article=57 page=22 unit=months_of_wage
+label: prime de rendement et de fin d'année
+note: As above. This is the upper limit.
+dates: 1976-05-01
+all: 1.5
+@allowance type=death article=58 page=22 unit=months_of_wage
+label: assistance décès
+dates: 1976-05-01
+less than 2 years of service: 0.5
+2 to 5 years: 1
+5 to 10 years: 1.5
+more than 10 years: 2
+@allowance type=retirement article=59 page=22 unit=months_of_wage
+label: indemnité de départ à l'âge de la retraite
+dates: 1976-05-01
+2 to 5 years of service: 0.5
+5 to 10 years: 1
+10 to 15 years: 2
+more than 15 years: 3
+
+@source sector=cinemas pdf=fr_1977_062.pdf
+@allowance type=year_end_bonus_minimum article=44 page=16 unit=days_of_wage
+label: prime de rendement et de fin d'année
+note: By a mark out of 20: 15 25 days, 16-17 30, 18-19 40, 20 45. This is the lower limit.
+dates: 1977-01-01
+all: 15
+@allowance type=year_end_bonus_maximum article=44 page=16 unit=days_of_wage
+label: prime de rendement et de fin d'année
+note: As above. This is the upper limit.
+dates: 1977-01-01
+all: 45
+@allowance type=cash_handling article=45 page=16 unit=TND/month
+label: prime de caisse
+dates: 1977-01-01
+all: 4.000
+@allowance type=transport article=46 page=16 unit=TND/month
+label: indemnité de transport
+dates: 1977-01-01
+all: 2.000
+@allowance type=dirt article=47 page=17 unit=TND/month
+label: prime de lait et de salissure
+dates: 1977-01-01
+projection cabin staff: 4.500
+@allowance type=meal article=48 page=17 unit=TND/meal
+label: frais de repas
+note: Evening meal of projectionists who work the whole day.
+dates: 1977-01-01
+all: 1.500
+
+@source sector=cafes_restaurants pdf=fr_1977_063.pdf
+@allowance type=retirement article=48 page=27 unit=months_of_wage
+label: régime de retraite
+dates: 1976-10-01
+more than 5 years of service: 1
+more than 10 years: 2
+@allowance type=year_end_bonus_minimum article=49 page=27 unit=days_of_wage
+label: prime de rendement et de fin d'année
+note: Working days, whatever the mark. This is the lower limit.
+dates: 1976-10-01
+all: 12
+@allowance type=year_end_bonus_maximum article=49 page=27 unit=days_of_wage
+label: prime de rendement et de fin d'année
+note: Working days; by a mark out of 20: 6-10 50 %, 11-15 75 %, 16-18 90 %, 19-20 100 % of it.
+dates: 1976-10-01
+all: 30
+@allowance type=transport article=50 page=27 unit=TND/month
+label: frais de transport
+note: When the employer does not provide the transport; staff who are not lodged.
+dates: 1976-10-01
+all: 2.000
+@allowance type=cash_handling article=52 page=27 unit=TND/month
+label: indemnité de caisse
+dates: 1976-10-01
+all: 4.000
+
+@source sector=wood_furniture pdf=fr_1977_065.pdf page_id=15 instrument=convention avenant=- signed=1977-07-13 approved=1977-09-07 jort_no=65 jort_date=1977-10-07 lang=fr jort_offset=2676
+@allowance type=transport article=54 page=25 unit=TND/month
+label: indemnité de transport
+dates: 1976-05-01
+all: 2.000
+@allowance type=basket article=55 page=25 unit=TND/day
+label: indemnité de panier
+dates: 1976-05-01
+all: 0.160
+@allowance type=travel article=57 page=25 unit=TND/day
+label: indemnité de déplacement
+note: Outside the suburbs also covers a journey of more than 4 hours for leave.
+dates: 1976-05-01
+around the town: 0.500
+outside the suburbs, less than 40 km: 0.500
+outside the suburbs, 40 km or more: 1.000
+@allowance type=travel article=57 page=25 unit=TND/night
+label: indemnité de déplacement
+dates: 1976-05-01
+all: 1.000
+@allowance type=attendance article=58 page=26 unit=TND/half-day
+label: indemnité demi-journalière
+dates: 1976-05-01
+all: 0.040
+@allowance type=cash_handling article=59 page=26 unit=TND/month
+label: indemnité de caisse
+dates: 1976-05-01
+cashiers, first grade: 3.000
+cashiers, second grade: 5.000
+@allowance type=year_end_bonus_minimum article=60 page=26 unit=months_of_wage
+label: prime de rendement et de fin d'année
+note: Gross base wage x (mark / 20 + 1/2). This is the fixed part.
+dates: 1976-05-01
+all: 0.5
+@allowance type=year_end_bonus_maximum article=60 page=26 unit=months_of_wage
+label: prime de rendement et de fin d'année
+note: As above. This is the amount for a mark of 20.
+dates: 1976-05-01
+all: 1.5
+@allowance type=death article=61 page=26 unit=TND
+label: assistance décès
+note: Paid once, unless an insurance covers at least as much.
+dates: 1976-05-01
+all: 50.000
+@allowance type=retirement article=62 page=26 unit=months_of_wage
+label: indemnité de départ à l'âge de la retraite
+note: Base wage.
+dates: 1976-05-01
+less than 15 years of service: 1
+more than 15 years: 2
+
+@source sector=pharmacies pdf=fr_1983_032.pdf
+@allowance type=transport article=43c page=10 unit=TND/month
+label: prime de transport
+dates: 1983-01-01
+staff living outside the commune: 4.000
+
+@source sector=petroleum_distribution pdf=fr_1983_033.pdf
+@allowance type=relocation article=38 page=8 unit=months_of_wage
+label: prime de réinstallation
+note: Base wage, paid once to a transferred employee.
+dates: 1983-01-01
+all: 2
+@allowance type=transport article=43 page=8 unit=TND/month
+label: indemnité de transport
+dates: 1983-01-01
+all: 5.000
+@allowance type=thirteenth_month article=44 page=8 unit=months_of_wage
+label: indemnité de treizième mois
+note: With the transport and presence allowances.
+dates: 1983-01-01
+all: 1
+@allowance type=cash_handling article=44 page=9 unit=TND/month
+label: indemnité de caisse
+dates: 1983-01-01
+drivers: 5.000
+cashiers: 10.000
+@allowance type=death article=44 page=9 unit=months_of_wage
+label: secours-décès
+note: Plus half a month for each child, up to 4.
+dates: 1983-01-01
+all: 2
+@allowance type=representation article=44 page=9 unit=TND/month
+label: indemnité de responsabilité
+dates: 1983-01-01
+head of department: 50.000
+assistant director: 80.000
+director: 125.000
+@allowance type=school article=44 page=9 unit=TND/child/year
+label: indemnité de scolarité
+dates: 1983-01-01
+all: 10.000
+@allowance type=retirement article=44 page=9 unit=months_of_wage
+label: indemnité de départ à la retraite
+dates: 1983-01-01
+all: 3
+@allowance type=year_end_bonus_maximum article=44 page=9 unit=months_of_wage
+label: prime de rendement
+note: From 0; by a yearly mark.
+dates: 1983-01-01
+all: 1.25
+
+@source sector=dairy pdf=fr_1983_033.pdf
+@allowance type=retirement article=47 page=11 unit=months_of_wage
+label: régime de retraite
+dates: 1983-01-01
+all: 3
+@allowance type=thirteenth_month article=48 page=11 unit=months_of_wage
+label: prime de fin d'année et 13ème mois
+dates: 1983-01-01
+all: 1
+@allowance type=transport article=50 page=11 unit=TND/month
+label: indemnité de transport
+note: On top of the amount set by decree 82-503.
+dates: 1983-01-01
+all: 3.500
+@allowance type=travel article=50 page=12 unit=TND/assignment
+label: indemnité de déplacement
+dates: 1983-01-01
+8 to 10 hours: 1.000
+10 to 12 hours: 2.000
+12 hours or more: 5.000
+@allowance type=basket article=50bis page=12 unit=TND/day
+label: indemnité de panier
+dates: 1983-01-01
+all: 0.250
+@allowance type=dust article=50ter page=12 unit=TND/month
+label: prime de poussière
+dates: 1983-01-01
+milk powder section: 5.000
+@allowance type=heat article=50quater page=12 unit=TND/month
+label: prime de chaleur
+dates: 1983-01-01
+all: 5.000
+@allowance type=cold article=50quinquies page=12 unit=TND/month
+label: prime de froid
+dates: 1983-01-01
+all: 5.000
+
+@source sector=building_materials_trade pdf=fr_1983_033.pdf
+@allowance type=transport article=26A page=16 unit=TND/month
+label: indemnité de transport
+note: Less 250 millimes for each day of absence.
+dates: 1983-01-01
+all: 5.500
+@allowance type=travel article=26B page=16 unit=TND/meal
+label: indemnité de déplacement
+dates: 1983-01-01
+all: 1.000
+@allowance type=travel article=26B page=16 unit=TND/night
+label: indemnité de déplacement
+dates: 1983-01-01
+all: 2.000
+@allowance type=basket article=26C page=16 unit=TND/day
+label: indemnité de panier
+dates: 1983-01-01
+all: 0.250
+@allowance type=year_end_bonus_minimum article=51 page=17 unit=days_of_wage
+label: prime de bilan de fin d'année
+note: Working days; by a mark out of 20: 9-10 12 days, 11-13 18 days, 14-16 25 days, 17-18 one month, 19-20 one and a half months; none below 9. This is the lower limit.
+dates: 1983-01-01
+all: 12
+@allowance type=year_end_bonus_maximum article=51 page=17 unit=months_of_wage
+label: prime de bilan de fin d'année
+note: As above; may be exceeded if the social fund allows. This is the upper limit.
+dates: 1983-01-01
+all: 1.5
+@allowance type=retirement article=52bis page=17 unit=months_of_wage
+label: indemnité de départ à la retraite
+dates: 1983-01-01
+all: 1
+
+@source sector=mechanics_fuel_stations pdf=fr_1983_034.pdf
+@allowance type=transport article=56 page=6 unit=TND/month
+label: indemnité de transport
+dates: 1983-01-01
+execution: 5.000
+maitrise: 6.000
+cadres: 7.000
+@allowance type=attendance article=56bis page=6 unit=TND/month
+label: indemnité de présence
+dates: 1983-01-01
+execution: 5.080
+maitrise: 6.080
+cadres: 7.080
+
+@source sector=cleaning_products pdf=fr_1983_035.pdf
+@allowance type=basket article=54 page=11 unit=TND/day
+label: indemnité de panier
+dates: 1983-01-01
+all: 0.350
+@allowance type=attendance article=55 page=11 unit=TND/half-day
+label: indemnité demi-journalière
+dates: 1983-01-01
+all: 0.080
+@allowance type=cash_handling article=56 page=11 unit=TND/month
+label: prime de caisse
+dates: 1983-01-01
+cashiers, collecting salesmen and delivery men: 6.000
+head cashier, head of sales: 8.000
+@allowance type=year_end_bonus_minimum article=57 page=12 unit=months_of_wage
+label: prime de rendement et de fin d'année
+note: The fixed part; the printed formula for the total is half a month x (1 + mark) / 10.
+dates: 1983-01-01
+all: 1
+@allowance type=death article=58 page=12 unit=months_of_wage
+label: assistance décès
+note: Half a month for the death of a spouse or child.
+dates: 1983-01-01
+less than 2 years of service: 1
+2 to 5 years: 1.5
+5 to 10 years: 2
+10 to 15 years: 2.5
+more than 15 years: 3
+@allowance type=school article=56bis page=12 unit=TND/child/year
+label: prime de rentrée scolaire
+note: At most 4 children.
+dates: 1983-01-01
+all: 5.000
+@allowance type=housing article=57bis page=12 unit=TND/month
+label: prime de logement
+dates: 1983-01-01
+all: 2.000
+
+@source sector=cinemas pdf=fr_1983_035.pdf
+@allowance type=incentive article=47bis page=14 unit=TND/month
+label: prime d'encouragement
+note: By class of cinema.
+dates: 1983-01-01
+class A, category I: 6.000
+class A, category II: 7.000
+class A, category III: 8.000
+class B, category I: 5.000
+class B, category II: 6.000
+class B, category III: 7.000
+class C, category I: 4.000
+class C, category II: 5.000
+class C, category III: 6.000
+
+@source sector=soap_oil_refining pdf=fr_1983_036.pdf
+@allowance type=transport article=32 page=9 unit=TND/month
+label: prime de transport
+note: On top of the amount set by decree 82-503.
+dates: 1983-01-01
+all: 4.000
+@allowance type=dirt article=35 page=9 unit=TND/hour
+label: prime de salissure
+dates: 1983-01-01
+all: 0.022
+@allowance type=risk article=38 page=9 unit=TND/month
+label: prime de risque
+dates: 1983-01-01
+all: 10.000
+@allowance type=cash_handling article=35bis page=10 unit=TND/month
+label: prime de caisse
+dates: 1983-01-01
+all: 15.000
+@allowance type=retirement article=39 page=10 unit=months_of_wage
+label: indemnité de départ à la retraite
+note: Paid by the employer; the social fund adds as much.
+dates: 1983-01-01
+15 to 25 years of service: 1.5
+more than 25 years: 2
+@allowance type=death article=39 page=10 unit=months_of_wage
+label: aide en cas de décès du travailleur
+dates: 1983-01-01
+less than 20 years of service: 1
+20 years or more: 2
+@allowance type=school article=39 page=10 unit=TND/child/year
+label: aide scolaire
+dates: 1983-01-01
+all: 5.000
+@allowance type=religious_holiday article=39 page=10 unit=TND/year
+label: aide à l'occasion des fêtes religieuses
+dates: 1983-01-01
+Aid el-Idha: 20.000
+Aid el-Fitr: 10.000
+@allowance type=attendance article=32bis page=10 unit=TND/half-day
+label: prime de présence ou indemnité demi-journalière
+dates: 1983-01-01
+all: 0.040
+
+@source sector=wood_furniture pdf=fr_1983_036.pdf
+@allowance type=work_clothing article=44 page=15 unit=TND/year
+label: tenue de travail
+note: Price of the work outfit, raised by 10 % a year.
+dates: 1983-01-01
+all: 25.000
+@allowance type=transport article=54 page=15 unit=TND/month
+label: prime de transport
+dates: 1983-01-01
+all: 5.000
+@allowance type=basket article=55 page=15 unit=TND/day
+label: indemnité de panier
+dates: 1983-01-01
+all: 0.270
+@allowance type=travel article=57 page=15 unit=TND/day
+label: indemnité de déplacement
+dates: 1983-01-01
+around the town: 0.875
+outside the suburbs, less than 40 km: 0.875
+outside the suburbs, 40 km or more: 1.750
+@allowance type=travel article=57 page=15 unit=TND/night
+label: indemnité de déplacement
+dates: 1983-01-01
+all: 2.000
+@allowance type=travel article=57 page=16 unit=TND/meal
+label: allocation de déjeuner, allocation de dîner
+note: Drivers and assistants who do not work on the sites; lodging 2.000.
+dates: 1983-01-01
+lunch: 0.500
+dinner: 1.750
+@allowance type=attendance article=58 page=16 unit=TND/month
+label: prime de présence
+dates: 1983-01-01
+all: 4.160
+@allowance type=death article=61 page=16 unit=TND
+label: assistance décès
+note: Paid once, unless an insurance covers at least as much.
+dates: 1983-01-01
+all: 120.000
+@allowance type=retirement article=62 page=16 unit=months_of_wage
+label: indemnité de départ à l'âge de la retraite
+dates: 1983-01-01
+less than 10 years of service: 1.5
+more than 10 years: 3
+@allowance type=risk article=61bis page=16 unit=TND/month
+label: prime de risque
+dates: 1983-01-01
+production staff in the workshops: 3.500
+
+@source sector=confectionery pdf=fr_1983_037.pdf
+@allowance type=retirement article=48 page=7 unit=months_of_wage
+label: régime de retraite
+note: One more month if the pension has not started after two months.
+dates: 1983-01-01
+all: 2
+@allowance type=year_end_bonus_minimum article=49 page=7 unit=percent_of_wage
+label: prime de rendement et de fin d'année
+note: Gross yearly base wage; by a mark out of 20: 6-8 4 %, 9-10 5 %, 11-14 6 %, 15-17 8 %, 18-20 10 %. This is the lower limit.
+dates: 1983-01-01
+all: 4
+@allowance type=year_end_bonus_maximum article=49 page=7 unit=percent_of_wage
+label: prime de rendement et de fin d'année
+note: As above. This is the upper limit.
+dates: 1983-01-01
+all: 10
+@allowance type=attendance article=51 page=7 unit=TND/day
+label: prime de présence
+dates: 1983-01-01
+all: 0.100
+@allowance type=basket article=51 page=7 unit=TND/day
+label: prime de panier
+dates: 1983-01-01
+all: 0.200
+@allowance type=travel article=51 page=7 unit=TND/assignment
+label: indemnité de déplacement
+dates: 1983-01-01
+more than 12 hours: 0.800
+more than 18 hours: 2.000
+@allowance type=cash_handling article=51 page=7 unit=TND/month
+label: prime de caisse
+dates: 1983-01-01
+all: 6.000
+
+@source sector=pasta_couscous pdf=fr_1983_037.pdf
+@allowance type=transport article=54 page=9 unit=TND/month
+label: indemnité de transport
+dates: 1983-01-01
+minimum wage level: 2.670
+category I: 3.670
+category II: 4.500
+category III: 5.335
+category IV: 7.000
+category V: 8.670
+@allowance type=basket article=53bis page=9 unit=TND/day
+label: prime de panier
+dates: 1983-01-01
+all: 0.190
+@allowance type=housing article=54bis page=9 unit=TND/month
+label: prime de logement
+dates: 1983-01-01
+minimum wage level: 1.335
+category I: 3.335
+category II: 5.000
+category III: 6.670
+category IV: 10.000
+category V: 13.330
+
+@source sector=food_canning pdf=fr_1983_037.pdf
+@allowance type=production article=46 page=11 unit=percent_of_wage
+label: prime de rendement
+note: Monthly, on the gross wage.
+dates: 1983-01-01
+all: 9
+@allowance type=school article=55 page=11 unit=TND/child/year
+label: prime de scolarité
+note: Permanent staff; at most 4 children. The article does not print the period.
+dates: 1983-01-01
+all: 5.000
+@allowance type=basket article=57 page=11 unit=TND/day
+label: prime de panier
+dates: 1983-01-01
+all: 0.225
+
+@source sector=paint pdf=fr_1983_038.pdf
+@allowance type=dirt article=44 page=20 unit=TND/month
+label: prime de poussière, de salissure et de savon
+dates: 1983-01-01
+workers: 5.000
+@allowance type=basket article=44bis page=21 unit=TND/day
+label: prime de panier
+dates: 1983-01-01
+all but guards: 0.300
+@allowance type=travel article=45bis page=21 unit=TND/day
+label: indemnité de déplacement
+dates: 1983-01-01
+overnight: 4.500
+same day: 1.500
+@allowance type=death article=46 page=21 unit=TND
+label: assistance décès
+note: Funeral costs, paid once to the head of the family.
+dates: 1983-01-01
+worker: 150.000
+spouse: 100.000
+@allowance type=year_end_bonus_minimum article=47 page=21 unit=days_of_wage
+label: prime de rendement et de fin d'année
+note: One month and one week for marks below 10; one month and 12 working days (11-14), 18 (15-17) or 25 (18-20). Typed on a month of 26 working days and a week of 6. This is the lower limit.
+dates: 1983-01-01
+all: 32
+@allowance type=year_end_bonus_maximum article=47 page=21 unit=days_of_wage
+label: prime de rendement et de fin d'année
+note: As above. This is the upper limit.
+dates: 1983-01-01
+all: 51
+@allowance type=housing article=47bis page=21 unit=TND/month
+label: prime de logement
+dates: 1983-01-01
+all: 6.000
+@allowance type=cash_handling article=49 page=21 unit=TND/month
+label: prime de caisse
+dates: 1983-01-01
+all: 10.000
+@allowance type=retirement article=50 page=21 unit=months_of_wage
+label: indemnité de départ à la retraite
+dates: 1983-01-01
+all: 3
+@allowance type=school article=51 page=21 unit=TND/child/year
+label: prime de scolarité
+note: At most 4 children.
+dates: 1983-01-01
+all: 6.000
+
+@source sector=printing_paper pdf=fr_1983_038.pdf
+@allowance type=dirt article=35 page=25 unit=TND/month
+label: prime de salissure
+note: Or its value in detergent (0.040 a day).
+dates: 1983-01-01
+all: 1.000
+@allowance type=year_end_bonus_minimum article=46 page=26 unit=days_of_wage
+label: prime de rendement
+note: Days of actual work, by a mark out of 20, from 8 (15 days) to 20 (45 days); hourly staff have 120 to 300 hours at 48 hours a week (105 for a mark of 7) and 100 to 250 at 40. This is the lower limit.
+dates: 1983-01-01
+monthly staff: 15
+@allowance type=year_end_bonus_maximum article=46 page=26 unit=days_of_wage
+label: prime de rendement
+note: As above. This is the upper limit.
+dates: 1983-01-01
+monthly staff: 45
+@allowance type=transport article=47 page=26 unit=TND/month
+label: indemnité de déplacement
+note: For 26 days of actual work.
+dates: 1983-01-01
+all: 5.400
+@allowance type=religious_holiday article=47bis page=26 unit=TND/year
+label: prime des fêtes religieuses
+dates: 1983-01-01
+Aid el-Fitr: 10.000
+Aid el-Idha: 30.000
+@allowance type=basket article=47ter page=26 unit=TND/day
+label: prime de panier
+note: Also for every day worked outside the commune.
+dates: 1983-01-01
+all: 0.250
+@allowance type=death article=47quater page=26 unit=TND
+label: assistance décès
+note: Paid once to the worker for the death of a spouse, child or parent.
+dates: 1983-01-01
+death of a relative: 100.000
+
+@source sector=toiletries_perfumery pdf=fr_1983_038.pdf
+@allowance type=provident article=- page=29 unit=TND/month
+label: indemnité provisoire
+note: Until the complementary provident scheme is set up.
+dates: 1983-01-01
+all: 2.500
+@allowance type=travel article=54 page=29 unit=TND/assignment
+label: indemnité de panier et de déplacement
+dates: 1983-01-01
+drivers and assistants, return by 8 p.m.: 2.000
+drivers and assistants, overnight: 7.000
+@allowance type=attendance article=55 page=29 unit=TND/month
+label: indemnité demi-journalière
+dates: 1983-01-01
+all: 4.500
+@allowance type=cash_handling article=56 page=29 unit=TND/month
+label: prime de caisse
+dates: 1983-01-01
+cashiers: 10.000
+assistant cashiers: 5.000
+@allowance type=year_end_bonus_maximum article=57 page=29 unit=months_of_wage
+label: prime de rendement et de fin d'année
+note: By a mark out of 20: 7-14 one and a quarter months, 14-18 one and three quarters, 18-20 two.
+dates: 1983-01-01
+all: 2
+@allowance type=retirement article=59 page=30 unit=months_of_wage
+label: indemnité de départ à l'âge de la retraite
+dates: 1983-01-01
+2 to 5 years of service: 1
+5 to 10 years: 2
+10 to 15 years: 3
+more than 15 years: 4
+@allowance type=school article=54bis page=30 unit=TND/child/year
+label: prime de scolarité
+note: Primary or secondary school.
+dates: 1983-01-01
+all: 6.000
+@allowance type=risk article=54ter page=30 unit=TND/month
+label: prime de risque
+note: Staff handling potash, caustic soda or gas atomisers. The figure is blurred in the French edition; the Arabic edition of the same issue (PDF page 33) prints three dinars in words.
+dates: 1983-01-01
+all: 3.000
+@allowance type=dirt article=54-4 page=30 unit=TND/month
+label: indemnité de salissure
+dates: 1983-01-01
+production staff: 2.500
+
+@source sector=salt_works pdf=fr_1983_039.pdf
+@allowance type=retirement article=55 page=12 unit=months_of_wage
+label: allocation de départ à la retraite
+dates: 1983-01-01
+all: 4
+@allowance type=basket article=59 page=12 unit=TND/day
+label: prime de panier
+dates: 1983-01-01
+all: 0.180
+@allowance type=travel article=64 page=12 unit=TND/meal
+label: indemnité de déplacement
+note: Lump sum; up to 2.200 (workers) and 2.500 (employees) in Tunis, 2.000 and 2.400 in the provinces, on presentation of an invoice.
+dates: 1983-01-01
+workers, Tunis: 1.600
+workers, provinces: 1.200
+employees and team heads, Tunis: 2.000
+employees and team heads, provinces: 1.600
+@allowance type=travel article=64 page=12 unit=TND/night
+label: indemnité de déplacement
+note: Lump sum; up to 4.500 (workers) and 5.000 (employees) in Tunis, 4.000 and 4.500 in the provinces, on presentation of an invoice.
+dates: 1983-01-01
+workers, Tunis: 2.300
+workers, provinces: 1.700
+employees and team heads, Tunis: 2.800
+employees and team heads, provinces: 2.000
+@allowance type=birth article=68bis page=13 unit=TND
+label: prime de naissance
+note: Paid once.
+dates: 1983-01-01
+all: 15.000
+@allowance type=housing article=69bis page=13 unit=TND/month
+label: indemnité de logement
+dates: 1983-01-01
+all: 3.000
+@allowance type=religious_holiday article=70bis page=13 unit=TND/year
+label: indemnité de l'Aïd el-Fitr
+note: Plus 5 dinars for each of the first four children under 11.
+dates: 1983-01-01
+Aid el-Fitr: 10.000
+@allowance type=cash_handling_increase article=71bis page=13 unit=TND/month
+label: indemnité de caisse
+dates: 1983-01-01
+all: 6.000
+@allowance type=administration article=72bis page=13 unit=TND/month
+label: indemnité d'administration
+dates: 1983-01-01
+all: 1.000
+
+@source sector=coffee_roasting pdf=fr_1983_039.pdf
+@allowance type=retirement article=48 page=16 unit=months_of_wage
+label: indemnité de départ à la retraite
+dates: 1983-01-01
+all: 2.5
+@allowance type=year_end_bonus_minimum article=49 page=16 unit=percent_of_wage
+label: prime de rendement et de fin d'année
+note: As below. This is the lower limit.
+dates: 1983-01-01
+all: 3
+@allowance type=year_end_bonus_maximum article=49 page=16 unit=percent_of_wage
+label: prime de rendement et de fin d'année
+note: Paid every six months, on the wage of the period; by a mark out of 20: up to 10 3 %, 11-14 6 %, 14-18 7.2 %, 18-20 8.4 %. This is the upper limit.
+dates: 1983-01-01
+all: 8.4
+@allowance type=transport article=50 page=16 unit=TND/month
+label: indemnité de transport
+dates: 1983-01-01
+all: 3.000
+@allowance type=attendance article=49bis page=17 unit=TND/month
+label: prime de présence
+dates: 1983-01-01
+all: 2.600
+@allowance type=basket article=50bis page=17 unit=TND/day
+label: prime de panier
+dates: 1983-01-01
+all: 0.200
+@allowance type=heat article=51bis page=17 unit=TND/month
+label: prime unique de chaleur, de salissure et de poussière
+dates: 1983-01-01
+roasters and moulders: 3.000
+assistants: 2.000
+
+@source sector=explosives pdf=fr_1983_040.pdf
+@allowance type=year_end_bonus_maximum article=49 page=17 unit=months_of_wage
+label: prime de productivité
+note: Fixed at one month.
+dates: 1983-01-01
+all: 1
+@allowance type=thirteenth_month article=50 page=17 unit=months_of_wage
+label: prime du 13ème mois
+note: With all allowances except overtime.
+dates: 1983-01-01
+all: 1
+@allowance type=retirement article=54 page=17 unit=months_of_wage
+label: indemnité de départ à la retraite
+note: With all allowances except overtime.
+dates: 1983-01-01
+all: 4
+
+@source sector=alcoholic_beverages pdf=fr_1983_040.pdf
+@allowance type=retirement article=49 page=19 unit=months_of_wage
+label: régime de retraite
+dates: 1983-01-01
+10 to 15 years of service: 1.5
+15 to 20 years: 2.5
+more than 20 years: 4
+@allowance type=year_end_bonus_minimum article=50 page=19 unit=percent_of_monthly_wage
+label: prime de rendement et de fin d'année
+note: Monthly base wage; by a mark out of 20: 10-15 100 %, 16-18 125 %, 19-20 150 %. This is the lower limit.
+dates: 1983-01-01
+all: 100
+@allowance type=year_end_bonus_maximum article=50 page=19 unit=percent_of_monthly_wage
+label: prime de rendement et de fin d'année
+note: As above. This is the upper limit.
+dates: 1983-01-01
+all: 150
+@allowance type=attendance article=53 page=19 unit=TND/half-day
+label: indemnité demi-journalière
+dates: 1983-01-01
+all: 0.100
+@allowance type=transport article=53 page=19 unit=TND/month
+label: indemnité de transport
+dates: 1983-01-01
+minimum wage level: 2.667
+execution: 3.667
+middle maitrise: 4.500
+senior maitrise: 5.334
+middle cadres: 7.000
+senior cadres: 8.667
+@allowance type=basket article=53 page=19 unit=TND/day
+label: prime de panier
+dates: 1983-01-01
+all: 0.250
+@allowance type=housing article=53bis page=19 unit=TND/month
+label: prime de logement
+dates: 1983-01-01
+minimum wage level: 1.333
+execution: 3.333
+middle maitrise: 5.000
+senior maitrise: 6.666
+middle cadres: 10.000
+senior cadres: 13.333
+
+@source sector=building_materials_industry pdf=fr_1983_040.pdf
+@allowance type=year_end_bonus_minimum article=37G page=22 unit=days_of_wage
+label: prime de rendement
+note: Working days; by a yearly mark. This is the lower limit.
+dates: 1983-01-01
+all: 13
+@allowance type=year_end_bonus_maximum article=37G page=22 unit=days_of_wage
+label: prime de rendement
+note: As above. This is the upper limit.
+dates: 1983-01-01
+all: 30
+
+@source sector=dyeing_laundries pdf=fr_1983_041.pdf
+@allowance type=basket article=21 page=42 unit=TND/day
+label: indemnité de panier
+dates: 1983-01-01
+all: 0.300
+@allowance type=school article=24 page=42 unit=TND/child/year
+label: prime de scolarité
+note: At most 16 dinars.
+dates: 1983-01-01
+all: 4.000
+@allowance type=assiduity article=25 page=42 unit=days_of_wage
+label: prime d'assiduité
+note: Base wage, for three consecutive months of full attendance.
+dates: 1983-01-01
+all: 3
+@allowance type=year_end_bonus_maximum article=26 page=42 unit=months_of_wage
+label: prime de rendement et de fin d'année
+note: Two months x mark / 20.
+dates: 1983-01-01
+all: 2
+@allowance type=retirement article=28 page=42 unit=months_of_wage
+label: indemnité de départ à l'âge de la retraite
+dates: 1983-01-01
+all: 2
+@allowance type=travel article=20bis page=43 unit=TND/assignment
+label: indemnité de déplacement
+dates: 1983-01-01
+all: 5.000
+
+@source sector=leather pdf=fr_1983_041.pdf
+@allowance type=transport article=44 page=45 unit=TND/month
+label: frais de transport
+dates: 1983-01-01
+all: 6.000
+@allowance type=year_end_bonus_maximum article=50 page=45 unit=months_of_wage
+label: prime de rendement et de fin d'année
+note: A mark out of 20 gives half (10 or less), two thirds (11-14), three quarters (15-17) or all (17-20) of it.
+dates: 1983-01-01
+all: 1.25
+
+@source sector=foundry_mechanical pdf=fr_1983_042.pdf
+@allowance type=transport article=52 page=9 unit=TND/month
+label: prime de transport
+note: On top of the amount set by decree 82-503. Less 240 millimes for each day of absence beyond 5 a month.
+dates: 1983-01-01
+all: 6.000
+@allowance type=housing article=56bis page=9 unit=TND/month
+label: indemnité de logement
+dates: 1983-01-01
+all: 5.000
+@allowance type=hardship article=56ter page=9 unit=TND/hour
+label: indemnité de chaleur, de fumée, de salissure et de risque
+dates: 1983-01-01
+all: 0.015
+
+@source sector=metal_construction pdf=fr_1983_042.pdf
+@allowance type=transport article=50 page=12 unit=TND/month
+label: frais de transport
+note: On top of the amount set by decree 82-503.
+dates: 1983-01-01
+all: 7.000
+@allowance type=housing article=51f page=12 unit=TND/month
+label: indemnité de logement
+dates: 1983-01-01
+all: 5.000
+
+@source sector=soft_drinks pdf=fr_1983_043.pdf
+@allowance type=production article=45 page=16 unit=percent_of_wage
+label: prime de rendement
+note: Monthly.
+dates: 1983-01-01
+all: 10
+@allowance type=transport article=51 page=16 unit=TND/month
+label: prime de transport
+dates: 1983-01-01
+all: 4.000
+@allowance type=basket article=51bis page=16 unit=TND/day
+label: prime de panier
+dates: 1983-01-01
+all: 0.300
+@allowance type=risk article=51-2 page=16 unit=percent_of_wage
+label: prime de risque
+note: Gross wage.
+dates: 1983-01-01
+all: 5
+@allowance type=cold article=51-3 page=16 unit=TND/week
+label: prime de froid
+note: At most 8 dinars a month.
+dates: 1983-01-01
+all: 2.000
+@allowance type=year_end_bonus_maximum article=51-6 page=16 unit=percent_of_wage
+label: prime de fin d'année
+note: Base wage; fixed.
+dates: 1983-01-01
+all: 3
+
+@source sector=cafes_restaurants pdf=fr_1983_043.pdf
+@allowance type=retirement article=48 page=20 unit=months_of_wage
+label: indemnité de retraite
+note: Base wage.
+dates: 1983-01-01
+more than 6 years of service: 1
+more than 12 years: 2
+more than 18 years: 3
+@allowance type=year_end_bonus_maximum article=49 page=21 unit=days_of_wage
+label: prime de productivité et de fin d'année
+note: Working days; by a mark out of 20 and the size of the firm.
+dates: 1983-01-01
+small firms: 18
+medium firms: 30
+large firms: 40
+@allowance type=transport article=50 page=21 unit=TND/month
+label: frais de transport
+note: When the employer does not provide the transport; includes the allowance created by decree 82-503.
+dates: 1983-01-01
+category 8, first echelon: 3.000
+from category 8, second echelon: 7.000
+category 1: 8.000
+category 1, holders of a university degree: 12.000
+@allowance type=cash_handling article=52 page=21 unit=TND/month
+label: indemnité de caisse
+dates: 1983-01-01
+medium firms: 4.000
+large firms: 6.000
+small firms with a cashier: 4.000
+
+@source sector=wholesale_retail_trade pdf=fr_1983_044.pdf
+@allowance type=transport article=48 page=18 unit=TND/month
+label: indemnité de transport
+note: On top of the amount set by decree 82-503.
+dates: 1983-01-01
+all: 3.000
+@allowance type=year_end_bonus_maximum article=49 page=18 unit=months_of_wage
+label: prime de productivité
+dates: 1983-01-01
+all: 1
+@allowance type=thirteenth_month article=49bis page=18 unit=months_of_wage
+label: prime de fin d'année
+dates: 1983-01-01
+all: 0.5
+
+@source sector=knitwear_clothing pdf=fr_1983_057.pdf
+@allowance type=assiduity article=- page=23 unit=TND/month
+label: prime d'encouragement à l'assiduité
+note: Award common to textile, knitwear and footwear.
+dates: 1983-01-01
+all: 6.000
+@allowance type=basket article=- page=23 unit=TND/day
+label: prime de panier
+note: Raised from 0.103. The award does not print the period.
+dates: 1983-07-01
+all: 0.250
+
+@source sector=footwear pdf=fr_1983_057.pdf
+@allowance type=assiduity article=- page=23 unit=TND/month
+label: prime d'encouragement à l'assiduité
+note: Award common to textile, knitwear and footwear.
+dates: 1983-01-01
+all: 6.000
+@allowance type=basket article=- page=23 unit=TND/day
+label: prime de panier
+note: Raised from 0.103. The award does not print the period.
+dates: 1983-07-01
+all: 0.250
+
+@source sector=hotels pdf=fr_1983_058.pdf
+@allowance type=transport_increase article=1 page=22 unit=TND/month
+label: majoration des indemnités
+note: Increase of the allowances, added to the transport allowance.
+dates: 1983-01-01
+all: 6.000
+
+@source sector=press pdf=fr_1983_058.pdf page_id=46 instrument=avenant avenant=1 signed=- approved=1983-08-23 jort_no=58 jort_date=1983-09-09 lang=fr jort_offset=2276
+@allowance type=transport_increase article=55 page=30 unit=TND/month
+label: indemnité de déplacement
+note: Printed with a raise of 10 dinars of every wage of the grid.
+dates: 1983-01-01
+all: 10.000
+@allowance type=special_duty article=55 page=30 unit=TND/month
+label: indemnité de sujétion spéciale
+note: New allowance.
+dates: 1983-01-01
+execution: 10.000
+maitrise: 15.000
+cadres: 20.000
+
+@source sector=plastics pdf=fr_1983_059.pdf
+@allowance type=attendance article=48 page=29 unit=TND/month
+label: indemnité demi-journalière
+note: 0.080 for each half-day. Two dinars a month more for staff without the basket allowance.
+dates: 1983-01-01
+all: 4.080
+@allowance type=basket article=48 page=29 unit=TND/month
+label: prime de panier
+dates: 1983-01-01
+all: 5.380
+@allowance type=transport article=48 page=29 unit=TND/month
+label: indemnité de transport
+note: On top of the amount set by decree 82-503.
+dates: 1983-01-01
+all: 7.000
+@allowance type=year_end_bonus_minimum article=49 page=29 unit=days_of_wage
+label: prime de rendement et de fin d'année
+note: Working days. This is the lower limit.
+dates: 1983-01-01
+all: 17
+
+@source sector=insurance pdf=fr_1983_074.pdf
+@allowance type=thirteenth_month article=20 page=25 unit=months_of_wage
+label: treizième mois
+note: Two additional months.
+dates: 1983-01-01
+all: 2
+@allowance type=year_end_bonus_maximum article=20 page=25 unit=percent_of_monthly_wage
+label: prime de rendement
+note: By a mark out of 20: 10 50 %, 11 60 %, 12 70 %, 13 80 %, 14 100 %, 15 110 %, 16 130 %, 17 and over 150 % of one month.
+dates: 1983-01-01
+all: 150
+@allowance type=transport article=20 page=25 unit=TND/month
+label: indemnité de transport
+note: Includes the allowance created by decree 82-503.
+dates: 1983-01-01
+all: 15.000
+
+@none sector=bakeries pdf=fr_1984_008.pdf page_id=19 instrument=avenant avenant=1 signed=1983-12-02 approved=1983-12-21 jort_no=8 jort_date=1984-02-03 lang=fr jort_offset=192
+reason: Avenant 1 pays all its raises, those of the night, basket, performance and transport allowances included, as one lump sum of 26.199 dinars a month and prints no amount for any single allowance.
+
+@source sector=flour_mills pdf=fr_1984_008.pdf
+@allowance type=production article=49 page=18 unit=TND/half-year
+label: prime de productivité
+note: 16 dinars a year.
+dates: 1983-01-01
+all: 8.000
+@allowance type=retirement article=50 page=18 unit=months_of_wage
+label: prime spéciale
+dates: 1983-01-01
+all: 2.5
+@allowance type=death article=50 page=18 unit=months_of_wage
+label: prime spéciale
+note: Paid to the spouse and children.
+dates: 1983-01-01
+all: 1.5
+@allowance type=year_end_bonus_maximum article=52 page=18 unit=days_of_wage
+label: prime de fin d'année
+note: Working days; by a yearly mark.
+dates: 1983-01-01
+all: 22
+@allowance type=production article=53 page=18 unit=TND/month
+label: prime de rendement
+dates: 1983-01-01
+all: 3.000
+@allowance type=basket article=54 page=18 unit=TND/day
+label: prime de panier
+dates: 1983-01-01
+all: 0.250
+@allowance type=housing article=56 page=18 unit=TND/month
+label: prime de logement
+dates: 1983-01-01
+all: 3.000
+
+@source sector=vehicle_dealers pdf=fr_1984_014.pdf
+@allowance type=transport article=50 page=20 unit=TND/month
+label: prime de transport
+note: On top of the amount set by decree 82-503. Staff who had more than 2 dinars before 1983 have a raise of 3 dinars instead.
+dates: 1983-01-01
+all: 5.000
+@allowance type=housing article=51 page=21 unit=TND/month
+label: prime de logement
+dates: 1983-01-01
+all: 10.000
+@allowance type=representation article=52 page=21 unit=TND/month
+label: indemnité de fonction
+dates: 1983-01-01
+director: 60.000
+assistant director: 50.000
+head of department: 40.000
+head of workshop, shop or new-vehicle park: 40.000
+@allowance type=attendance article=53 page=21 unit=TND/half-day
+label: indemnité demi-journalière
+dates: 1983-01-01
+all: 0.040
+@allowance type=basket article=54 page=21 unit=TND/day
+label: indemnité de panier
+dates: 1983-01-01
+all: 0.250
+@allowance type=cash_handling article=55 page=21 unit=TND/month
+label: prime de caisse
+dates: 1983-01-01
+head cashier, cashier-accountant: 15.000
+assistant or second cashier: 10.000
+@allowance type=hardship article=56 page=21 unit=TND/hour
+label: indemnité d'incommodité de poste
+note: Sheet metal, painting and welding.
+dates: 1983-01-01
+all: 0.015
+@allowance type=safe_driving article=57 page=21 unit=TND/year
+label: prime de conduite sans accidents
+dates: 1983-01-01
+drivers: 30.000
+@allowance type=religious_holiday article=58 page=21 unit=TND/year
+label: allocation de l'Aïd el-Idha
+dates: 1983-01-01
+Aid el-Idha, married: 20.000
+Aid el-Idha, single: 15.000
+@allowance type=school article=59 page=21 unit=TND/child/year
+label: allocations scolaires
+note: At most 4 children.
+dates: 1983-01-01
+all: 10.000
+@allowance type=retirement article=60 page=21 unit=months_of_wage_per_10_years
+label: indemnité de départ à la retraite
+note: Base wage, for each 10 years of service; at most 3 months.
+dates: 1983-01-01
+all: 1
+@allowance type=death article=61 page=21 unit=TND
+label: aide en cas de décès
+note: Paid once.
+dates: 1983-01-01
+all: 50.000
+@allowance type=thirteenth_month article=62 page=21 unit=months_of_wage
+label: gratification de fin d'année
+note: December base wage.
+dates: 1983-01-01
+all: 1
+@allowance type=year_end_bonus_maximum article=63 page=22 unit=months_of_wage
+label: prime de rendement
+note: One and a half months x mark / 20; none below 8.
+dates: 1983-01-01
+all: 1.5
+
+@source sector=vehicle_rental pdf=fr_1985_022.pdf
+@allowance type=retirement article=51 page=17 unit=months_of_wage
+label: départ à la retraite
+dates: 1984-01-01
+all: 2
+@allowance type=year_end_bonus_minimum article=52 page=17 unit=months_of_wage
+label: prime de rendement ou de bilan
+note: By a formula from a yearly mark; none below 8. This is the lower limit.
+dates: 1984-01-01
+all: 0.5
+@allowance type=year_end_bonus_maximum article=52 page=17 unit=months_of_wage
+label: prime de rendement ou de bilan
+note: As above. This is the upper limit.
+dates: 1984-01-01
+all: 1.5
+@allowance type=representation article=54 page=18 unit=TND/month
+label: indemnité de fonction
+dates: 1984-01-01
+managing director: 100.000
+director: 80.000
+principal head of department: 60.000
+head of department: 50.000
+@allowance type=attendance article=56 page=18 unit=TND/month
+label: indemnité de présence
+dates: 1984-01-01
+execution: 5.000
+maitrise: 6.080
+cadres: 7.080
+@allowance type=thirteenth_month article=57 page=18 unit=months_of_wage
+label: treizième mois - gratification
+dates: 1984-01-01
+all: 1
+@allowance type=death article=58 page=18 unit=months_of_wage
+label: aide en cas de décès du travailleur
+note: Gross wage.
+dates: 1984-01-01
+less than 15 years of service: 1
+15 years or more: 2
+@allowance type=religious_holiday article=58 page=18 unit=TND/year
+label: aide à l'occasion des fêtes religieuses
+dates: 1984-01-01
+Aid el-Idha: 30.000
+@allowance type=compensation article=63 page=18 unit=TND/month
+label: prime mensuelle
+note: Equal to the 1983 raise of the minimum wage at 40 hours.
+dates: 1984-01-01
+staff without a raise in 1983: 8.320
+@allowance type=school article=58 page=18 unit=TND/child/year
+label: aide scolaire
+dates: 1984-01-01
+nursery school: 10.000
+primary school: 15.000
+secondary school: 20.000
+@allowance type=transport article=55 page=18 unit=TND/month
+label: indemnité de transport
+note: Includes the allowance created by decree 82-503.
+dates: 1984-05-01
+execution: 10.000
+maitrise: 10.000
+cadres: 15.000
+
+@source sector=drug_wholesale pdf=fr_1985_034.pdf
+@allowance type=transport article=47 page=17 unit=TND/month
+label: prime de transport
+note: On top of the amount set by decree 82-503.
+dates: 1983-01-01
+all: 3.000
+@allowance type=attendance article=47 page=17 unit=TND/day
+label: prime de présence
+note: Printed as 115 millimes for each day worked.
+dates: 1983-01-01
+all: 0.115
+@allowance type=year_end_bonus_minimum article=48 page=17 unit=months_of_wage
+label: prime de rendement et de bilan
+note: Base wage; paid whatever the mark. This is the fixed part.
+dates: 1984-11-15
+all: 0.25
+@allowance type=year_end_bonus_maximum article=48 page=17 unit=months_of_wage
+label: prime de rendement et de bilan
+note: As above. This is the upper limit.
+dates: 1984-11-15
+all: 1.5
+@allowance type=thirteenth_month article=48 page=17 unit=months_of_wage
+label: prime de fin d'année ou treizième mois
+dates: 1984-11-15
+all: 1
+
+@source sector=hotels pdf=fr_1985_035.pdf page_id=35 instrument=avenant avenant=2 signed=- approved=1985-03-18 jort_no=35 jort_date=1985-05-03 lang=fr jort_offset=664
+@allowance type=retirement article=49 page=8 unit=months_of_wage
+label: régime de retraite
+note: Until the mutual fund of article 48 is set up.
+dates: 1984-08-20
+up to 5 years of service: 2
+5 to 10 years: 3
+more than 10 years: 4
+@allowance type=year_end_bonus_minimum article=50 page=8 unit=days_of_wage
+label: prime de rendement et de fin d'année
+note: By a mark out of 20: 6-7 26 days, 8-9 28, 10 30, 11 37, 12 38, 13 39, 14 40, 15 42, 16 45, 17 49, 18 52, 19 55, 20 60; none below 6. Applies from the second half of 1984. This is the lower limit.
+dates: 1984-07-01
+all: 26
+@allowance type=year_end_bonus_maximum article=50 page=8 unit=days_of_wage
+label: prime de rendement et de fin d'année
+note: As above. This is the upper limit.
+dates: 1984-07-01
+all: 60
+
+@source sector=glass_mirrors pdf=fr_1985_069.pdf
+@allowance type=death article=40 page=24 unit=TND
+label: indemnité de décès
+note: Paid once.
+dates: 1984-01-01
+all: 150.000
+@allowance type=retirement article=42 page=24 unit=months_of_wage
+label: âge de retraite
+dates: 1984-01-01
+all: 2
+@allowance type=year_end_bonus_minimum article=43 page=25 unit=days_of_wage
+label: prime de rendement
+note: Days of actual work, by a mark out of 20, from 9 (7 days) to 20 (45 days). This is the lower limit.
+dates: 1984-01-01
+all: 7
+@allowance type=year_end_bonus_maximum article=43 page=25 unit=days_of_wage
+label: prime de rendement
+note: As above. This is the upper limit.
+dates: 1984-01-01
+all: 45
+@allowance type=travel article=44 page=25 unit=TND/meal
+label: prime de déplacement
+note: More than 60 km from the workplace.
+dates: 1984-01-01
+all: 2.000
+@allowance type=travel article=44 page=25 unit=TND/night
+label: prime de déplacement
+note: Overall amount when the employer does not provide lodging.
+dates: 1984-01-01
+all: 10.000
+@allowance type=transport article=45 page=25 unit=TND/month
+label: prime de transport
+note: Includes the allowance fixed in 1982.
+dates: 1984-01-01
+all: 10.000
+@allowance type=cash_handling article=46 page=25 unit=TND/month
+label: prime de caisse
+dates: 1984-01-01
+all: 10.000
+@allowance type=shower article=47 page=25 unit=TND/month
+label: installation de douches
+note: Until showers are installed.
+dates: 1984-01-01
+all: 3.000
+@allowance type=religious_holiday article=48 page=25 unit=TND/year
+label: prime pour fêtes religieuses
+dates: 1984-01-01
+Aid el-Fitr: 20.000
+Aid el-Idha: 40.000
+@allowance type=basket article=49 page=25 unit=TND/day
+label: prime de panier
+dates: 1984-01-01
+all: 0.300
+@allowance type=risk article=50 page=25 unit=TND/month
+label: prime de risque
+dates: 1984-01-01
+all but office staff: 2.000
+@allowance type=heat article=51 page=25 unit=TND/month
+label: prime de lait
+note: On top of the risk allowance.
+dates: 1984-01-01
+oven workers: 4.000
+@allowance type=lump_sum article=52 page=25 unit=TND
+label: prime globale provisoire
+note: Paid once to staff without a wage raise for 1983.
+dates: 1984-01-01
+all: 120.000
+
+@source sector=private_education pdf=fr_1987_057.pdf
+@allowance type=attendance article=48 page=18 unit=TND/month
+label: prime de présence
+dates: 1985-01-01
+workers: 2.080
+@allowance type=transport article=48 page=18 unit=TND/month
+label: indemnité de transport
+note: Includes the allowance created by decree 82-503.
+dates: 1985-01-01
+ordinary labourer: 5.000
+semi-skilled worker: 7.000
+skilled worker: 9.000
+highly skilled worker: 12.000
+specialised worker: 20.000
+@allowance type=complementary article=48 page=18 unit=TND/month
+label: indemnité complémentaire provisoire
+dates: 1985-01-01
+ordinary labourer: 32.500
+semi-skilled worker: 32.500
+skilled worker: 32.500
+highly skilled worker: 32.500
+specialised worker: 35.000
+@allowance type=year_end_bonus_maximum article=48 page=18 unit=months_of_wage
+label: prime de rendement
+note: 80 % paid monthly, the rest by a mark out of 20.
+dates: 1985-01-01
+workers: 1
+@allowance type=complementary article=49 page=19 unit=TND/month
+label: indemnité complémentaire provisoire
+dates: 1985-01-01
+typist: 32.500
+clerk: 32.500
+assistant accountant: 32.500
+secretary-typist: 35.000
+assistant bursar: 35.000
+accountant: 35.000
+administrative secretary: 35.000
+bursar, third grade: 35.000
+bursar, second grade: 37.000
+bursar, first grade: 37.000
+@allowance type=transport article=49 page=19 unit=TND/month
+label: indemnité de transport
+note: Includes the allowance created by decree 82-503.
+dates: 1985-01-01
+typist: 10.000
+clerk: 10.000
+assistant accountant: 10.000
+secretary-typist: 15.000
+assistant bursar: 15.000
+accountant: 15.000
+administrative secretary: 18.000
+bursar, third grade: 18.000
+bursar, second grade: 23.000
+bursar, first grade: 28.000
+@allowance type=specific article=49 page=19 unit=TND/month
+label: indemnité spécifique
+dates: 1985-01-01
+accountant: 8.000
+bursar, third grade: 10.000
+bursar, second grade: 15.000
+bursar, first grade: 20.000
+@allowance type=complementary article=50 page=19 unit=TND/month
+label: indemnité complémentaire provisoire
+dates: 1985-01-01
+supervisor, third grade: 32.500
+supervisor, second grade: 35.000
+supervisor, first grade: 35.000
+general supervisor: 37.000
+@allowance type=transport article=50 page=19 unit=TND/month
+label: indemnité de transport
+note: Includes the allowance created by decree 82-503.
+dates: 1985-01-01
+supervisor, third grade: 10.000
+supervisor, second grade: 15.000
+supervisor, first grade: 18.000
+general supervisor: 28.000
+@allowance type=specific article=50 page=19 unit=TND/month
+label: indemnité spécifique
+dates: 1985-01-01
+supervisor, third grade: 6.000
+supervisor, second grade: 8.000
+supervisor, first grade: 10.000
+general supervisor: 20.000
+@allowance type=year_end_bonus_maximum article=50 page=19 unit=months_of_wage
+label: prime de rendement
+note: One twelfth of a month's base wage paid monthly, the rest by a mark out of 20.
+dates: 1985-01-01
+administrative staff, supervisors: 1.5
+@allowance type=complementary article=51 page=19 unit=TND/month
+label: indemnité complémentaire provisoire
+note: Table for 1985.
+dates: 1985-01-01
+primary, category 1: 35.000
+primary, category 2: 32.500
+primary, category 3: 32.500
+primary, category 4: 32.500
+@allowance type=production article=51 page=19 unit=TND/month
+label: prime de rendement
+note: Table for 1985.
+dates: 1985-01-01
+primary, category 1: 20.000
+primary, category 2: 20.000
+primary, category 3: 20.000
+primary, category 4: 20.000
+@allowance type=pedagogical article=51 page=19 unit=TND/month
+label: indemnité pédagogique
+note: Table for 1985.
+dates: 1985-01-01
+primary, category 1: 15.000
+primary, category 2: 12.500
+primary, category 3: 12.500
+primary, category 4: 12.500
+@allowance type=transport article=51 page=19 unit=TND/month
+label: indemnité de transport
+note: Table for 1985. Includes the allowance created by decree 82-503.
+dates: 1985-01-01
+primary, category 1: 20.000
+primary, category 2: 20.000
+primary, category 3: 17.000
+primary, category 4: 15.000
+@allowance type=complementary article=51 page=20 unit=TND/month
+label: indemnité complémentaire provisoire
+note: Table for 1986.
+dates: 1986-01-01
+primary, category 1: 35.000
+primary, category 2: 32.500
+primary, category 3: 32.500
+primary, category 4: 32.500
+@allowance type=production article=51 page=20 unit=TND/month
+label: prime de rendement
+note: Table for 1986.
+dates: 1986-01-01
+primary, category 1: 20.000
+primary, category 2: 20.000
+primary, category 3: 20.000
+primary, category 4: 20.000
+@allowance type=pedagogical article=51 page=20 unit=TND/month
+label: indemnité pédagogique
+note: Table for 1986.
+dates: 1986-01-01
+primary, category 1: 19.000
+primary, category 2: 16.500
+primary, category 3: 14.500
+primary, category 4: 14.500
+@allowance type=transport article=51 page=20 unit=TND/month
+label: indemnité de transport
+note: Table for 1986. Includes the allowance created by decree 82-503.
+dates: 1986-01-01
+primary, category 1: 30.000
+primary, category 2: 28.000
+primary, category 3: 26.000
+primary, category 4: 23.000
+@allowance type=complementary article=52 page=20 unit=TND/month
+label: indemnité complémentaire provisoire
+dates: 1985-01-01
+kindergarten, demonstration animator: 35.000
+kindergarten, animator, first grade: 32.500
+kindergarten, animator, second grade: 32.500
+kindergarten, teacher, first grade: 32.500
+kindergarten, teacher, second grade: 32.500
+kindergarten, teacher, third grade: 32.500
+@allowance type=production article=52 page=20 unit=TND/month
+label: prime de rendement
+dates: 1985-01-01
+kindergarten, demonstration animator: 20.000
+kindergarten, animator, first grade: 20.000
+kindergarten, animator, second grade: 20.000
+kindergarten, teacher, first grade: 20.000
+kindergarten, teacher, second grade: 20.000
+kindergarten, teacher, third grade: 20.000
+@allowance type=transport article=52 page=20 unit=TND/month
+label: indemnité de transport
+note: Includes the allowance created by decree 82-503.
+dates: 1985-01-01
+kindergarten, demonstration animator: 18.000
+kindergarten, animator, first grade: 17.500
+kindergarten, animator, second grade: 15.000
+kindergarten, teacher, first grade: 12.000
+kindergarten, teacher, second grade: 10.000
+kindergarten, teacher, third grade: 7.500
+@allowance type=complementary article=53 page=20 unit=TND/month
+label: indemnité complémentaire provisoire
+dates: 1985-01-01
+nursery, carer, first grade: 35.000
+nursery, carer, second grade: 35.000
+nursery, assistant carer, first grade: 32.500
+nursery, assistant carer, second grade: 32.500
+@allowance type=production article=53 page=20 unit=TND/month
+label: prime de rendement
+dates: 1985-01-01
+nursery, carer, first grade: 20.000
+nursery, carer, second grade: 20.000
+nursery, assistant carer, first grade: 20.000
+nursery, assistant carer, second grade: 20.000
+@allowance type=transport article=53 page=20 unit=TND/month
+label: indemnité de transport
+note: Includes the allowance created by decree 82-503.
+dates: 1985-01-01
+nursery, carer, first grade: 30.000
+nursery, carer, second grade: 18.000
+nursery, assistant carer, first grade: 15.000
+nursery, assistant carer, second grade: 10.000
+@allowance type=complementary article=54 page=20 unit=TND/month
+label: indemnité complémentaire provisoire
+dates: 1985-01-01
+secondary, principal teacher: 40.000
+secondary, teacher: 37.500
+lower secondary, teacher: 35.000
+vocational trainer, first grade: 32.500
+vocational trainer, second grade: 32.500
+assistant vocational trainer: 32.500
+@allowance type=pedagogical article=54 page=20 unit=TND/month
+label: indemnité pédagogique
+dates: 1985-01-01
+secondary, principal teacher: 51.000
+secondary, teacher: 50.000
+lower secondary, teacher: 33.000
+vocational trainer, first grade: 12.000
+vocational trainer, second grade: 11.000
+assistant vocational trainer: 9.000
+@allowance type=production article=54 page=20 unit=TND/month
+label: prime de rendement
+dates: 1985-01-01
+secondary, principal teacher: 35.000
+secondary, teacher: 30.000
+lower secondary, teacher: 20.000
+vocational trainer, first grade: 15.000
+vocational trainer, second grade: 12.000
+assistant vocational trainer: 10.000
+@allowance type=transport article=54 page=20 unit=TND/month
+label: indemnité de transport
+dates: 1985-01-01
+secondary, principal teacher: 30.000
+secondary, teacher: 30.000
+lower secondary, teacher: 20.000
+vocational trainer, first grade: 7.500
+vocational trainer, second grade: 7.500
+assistant vocational trainer: 7.500
+
+@source sector=agricultural_equipment_dealers pdf=fr_1987_062.pdf
+@allowance type=transport article=49 page=17 unit=TND/month
+label: prime de transport
+note: On top of the amount set by decree 82-503.
+dates: 1987-04-30
+all: 4.000
+@allowance type=representation article=50 page=17 unit=TND/month
+label: indemnité de fonction
+dates: 1987-04-30
+director: 60.000
+assistant director: 50.000
+head of department: 45.000
+@allowance type=attendance article=51 page=17 unit=TND/half-day
+label: indemnité demi-journalière
+dates: 1987-04-30
+all: 0.040
+@allowance type=basket article=52 page=17 unit=TND/day
+label: indemnité de panier
+dates: 1987-04-30
+all but guards: 1.000
+@allowance type=cash_handling article=53 page=17 unit=TND/month
+label: prime de caisse
+dates: 1987-04-30
+head cashier: 15.000
+cashier: 10.000
+@allowance type=travel article=55 page=17 unit=TND/meal
+label: indemnité de déplacement
+dates: 1987-04-30
+lunch: 3.000
+@allowance type=travel article=55 page=17 unit=TND/night
+label: indemnité de déplacement
+dates: 1987-04-30
+all: 7.000
+@allowance type=religious_holiday article=56 page=17 unit=TND/year
+label: allocation de l'Aïd el-Idha
+dates: 1987-04-30
+Aid el-Idha: 30.000
+@allowance type=school article=57 page=18 unit=TND/child/year
+label: allocations scolaires
+note: At most 4 children.
+dates: 1987-04-30
+all: 10.000
+@allowance type=retirement article=58 page=18 unit=months_of_wage_per_10_years
+label: indemnité de départ à la retraite
+note: For each 10 years of service; at most 3 months.
+dates: 1987-04-30
+all: 1
+@allowance type=death article=59 page=18 unit=TND
+label: aide en cas de décès
+note: Paid once.
+dates: 1987-04-30
+all: 50.000
+@allowance type=thirteenth_month article=60 page=18 unit=months_of_wage
+label: treizième mois
+note: Gross wage.
+dates: 1987-04-30
+all: 1
+@allowance type=year_end_bonus_minimum article=61 page=18 unit=months_of_wage
+label: prime de rendement
+note: By a formula from a yearly mark. This is the lower limit.
+dates: 1987-04-30
+all: 0.5
+@allowance type=year_end_bonus_maximum article=61 page=18 unit=months_of_wage
+label: prime de rendement
+note: As above. This is the upper limit.
+dates: 1987-04-30
+all: 1.5
