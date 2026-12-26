@@ -7961,14 +7961,14 @@ dates: 1990-05-01 | 1992-05-01
 all: 0.020 | 0.040
 @allowance type=risk article=63bis page=15 unit=TND/month
 label: prime de risque et d'humidité
-note: Permanent staff of the salt works. New article.
+note: Permanent staff of the salt works. New article. No period is printed; monthly follows from the 1993 amendment, which adds 108 millimes to reach 300 a day: 192 a day is 5 dinars over 26 days.
 dates: 1991-05-01 | 1992-05-01
 all: 2.500 | 5.000
 @allowance type=dirt article=63ter page=15 unit=TND/month
 label: prime de salissure
-note: Permanent staff but administration and guards. New article.
+note: Permanent staff. New article. No period is printed; monthly as for the risk allowance.
 dates: 1992-05-01
-all: 5.000
+all but administration and guards: 5.000
 @allowance type=housing article=69 page=13 unit=TND/month
 label: indemnité de logement
 note: Permanent staff.
@@ -7992,6 +7992,7 @@ administrative staff: 1.000 | 5.000
 @source sector=salt_works pdf=fr_1993_063.pdf
 @allowance type=risk article=63bis page=8 unit=TND/day
 label: prime de risque et d'humidité
+note: Permanent staff of the branches (workers, administration, supervision and guards). Raised by 108 millimes.
 dates: 1995-05-01
 all: 0.300
 @allowance type=dirt article=63ter page=8 unit=TND/day
@@ -8258,6 +8259,7 @@ dates: 2008-05-01
 dryer operator: 0.020
 @allowance type=risk article=63bis page=4 unit=TND/day
 label: منحة الخطر والرطوبة
+note: Permanent staff of the branches (workers, administration, supervision and guards).
 dates: 2008-05-01
 all: 0.500
 @allowance type=dirt article=63ter page=4 unit=TND/day
@@ -8319,6 +8321,7 @@ dates: 2011-05-01
 dryer operator: 0.0204w
 @allowance type=risk article=63bis page=2 unit=TND/day
 label: منحة الخطر والرطوبة
+note: Permanent staff of the branches (workers, administration, supervision and guards).
 dates: 2011-05-01
 all: 0.513
 @allowance type=dirt article=63ter page=2 unit=TND/day

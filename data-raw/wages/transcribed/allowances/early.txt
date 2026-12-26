@@ -354,12 +354,14 @@ dates: 1974-06-01
 office staff: 1.5
 @allowance type=dirt article=35 page=25 unit=TND/hour
 label: prime de salissure
+note: Hourly and daily paid only, not piece work. Posts: tank, paste and basin cleaners, boiler firing, scaling and driving, greasing, drying, extraction and crusher loading, or posts named by the labour doctor-inspector.
 dates: 1974-06-01
-all: 0.014
+workers in listed dirty posts: 0.014
 @allowance type=risk article=38 page=25 unit=TND/month
 label: prime de risque
+note: On the advice of the joint commission.
 dates: 1974-06-01
-all: 5.000
+workers doing exceptional dangerous work: 5.000
 
 @source sector=food_canning pdf=fr_1975_059.pdf
 @allowance type=production article=46 page=14 unit=percent_of_wage
@@ -1116,12 +1118,13 @@ dates: 1983-01-01
 milk powder section: 5.000
 @allowance type=heat article=50quater page=12 unit=TND/month
 label: prime de chaleur
+note: Incubation room.
 dates: 1983-01-01
-all: 5.000
+yoghurt pasteurisation section: 5.000
 @allowance type=cold article=50quinquies page=12 unit=TND/month
 label: prime de froid
 dates: 1983-01-01
-all: 5.000
+cold-storage section: 5.000
 
 @source sector=building_materials_trade pdf=fr_1983_033.pdf
 @allowance type=transport article=26A page=16 unit=TND/month
@@ -1231,12 +1234,14 @@ dates: 1983-01-01
 all: 4.000
 @allowance type=dirt article=35 page=9 unit=TND/hour
 label: prime de salissure
+note: Same kind of list as in 1975, without the extraction supervisor.
 dates: 1983-01-01
-all: 0.022
+workers in listed dirty posts: 0.022
 @allowance type=risk article=38 page=9 unit=TND/month
 label: prime de risque
+note: Posts: pomace boiler room, entering extractors after emptying, soap cooking in cauldrons, moulding machine, detergent packing.
 dates: 1983-01-01
-all: 10.000
+workers in listed dangerous posts: 10.000
 @allowance type=cash_handling article=35bis page=10 unit=TND/month
 label: prime de caisse
 dates: 1983-01-01
@@ -1727,8 +1732,9 @@ dates: 1983-01-01
 all: 5.000
 @allowance type=hardship article=56ter page=9 unit=TND/hour
 label: indemnité de chaleur, de fumée, de salissure et de risque
+note: Posts fixed by the firm's joint commission. Added to any such bonus already paid.
 dates: 1983-01-01
-all: 0.015
+workers in hot, smoky, dirty or dangerous posts: 0.015
 
 @source sector=metal_construction pdf=fr_1983_042.pdf
 @allowance type=transport article=50 page=12 unit=TND/month

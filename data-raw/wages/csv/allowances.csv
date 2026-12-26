@@ -220,8 +220,8 @@ building_materials_industry,38,convention,,1975-04-29,1975-06-19,58,1975-09-02,f
 soap_oil_refining,51,convention,,1975-04-29,1975-08-04,58,1975-09-02,fr,transport,32,1974-06-01,all,,2.000,TND/month,,prime de transport,,fr_1975_058.pdf,25,1867,
 soap_oil_refining,51,convention,,1975-04-29,1975-08-04,58,1975-09-02,fr,year_end_bonus_minimum,34,1974-06-01,office staff,,0.5,months_of_wage,,prime de rendement et de fin d'année,"By a mark out of 20: 10-12 15 days, 13-15 21 days, 16-18 one month, 19-20 one and a half months; workers have 2 to 6 weeks. This is the lower limit.",fr_1975_058.pdf,25,1867,
 soap_oil_refining,51,convention,,1975-04-29,1975-08-04,58,1975-09-02,fr,year_end_bonus_maximum,34,1974-06-01,office staff,,1.5,months_of_wage,,prime de rendement et de fin d'année,As above. This is the upper limit.,fr_1975_058.pdf,25,1867,
-soap_oil_refining,51,convention,,1975-04-29,1975-08-04,58,1975-09-02,fr,dirt,35,1974-06-01,all,,0.014,TND/hour,,prime de salissure,,fr_1975_058.pdf,25,1867,
-soap_oil_refining,51,convention,,1975-04-29,1975-08-04,58,1975-09-02,fr,risk,38,1974-06-01,all,,5.000,TND/month,,prime de risque,,fr_1975_058.pdf,25,1867,
+soap_oil_refining,51,convention,,1975-04-29,1975-08-04,58,1975-09-02,fr,dirt,35,1974-06-01,workers in listed dirty posts,,0.014,TND/hour,,prime de salissure,"Hourly and daily paid only, not piece work. Posts: tank, paste and basin cleaners, boiler firing, scaling and driving, greasing, drying, extraction and crusher loading, or posts named by the labour doctor-inspector.",fr_1975_058.pdf,25,1867,
+soap_oil_refining,51,convention,,1975-04-29,1975-08-04,58,1975-09-02,fr,risk,38,1974-06-01,workers doing exceptional dangerous work,,5.000,TND/month,,prime de risque,On the advice of the joint commission.,fr_1975_058.pdf,25,1867,
 food_canning,27,convention,,1975-04-29,1975-07-17,59,1975-09-05,fr,production,46,1974-06-01,all,,8,percent_of_wage,,prime de rendement,"Monthly, on the gross wage.",fr_1975_059.pdf,14,1900,
 food_canning,27,convention,,1975-04-29,1975-07-17,59,1975-09-05,fr,retirement,52,1974-06-01,all,,6,months_of_wage,,allocation départ à la retraite,For 30 years of service; in proportion below. Article 50 prints the same amount.,fr_1975_059.pdf,15,1901,
 food_canning,27,convention,,1975-04-29,1975-07-17,59,1975-09-05,fr,thirteenth_month,51,1974-06-01,office staff,,1,months_of_wage,,13ème mois,At least six months' presence.,fr_1975_059.pdf,15,1901,
@@ -415,8 +415,8 @@ dairy,12,avenant,1,1983-03-08,1983-04-14,33,1983-04-29,fr,travel,50,1983-01-01,1
 dairy,12,avenant,1,1983-03-08,1983-04-14,33,1983-04-29,fr,travel,50,1983-01-01,12 hours or more,,5.000,TND/assignment,,indemnité de déplacement,,fr_1983_033.pdf,12,1164,
 dairy,12,avenant,1,1983-03-08,1983-04-14,33,1983-04-29,fr,basket,50bis,1983-01-01,all,,0.250,TND/day,,indemnité de panier,,fr_1983_033.pdf,12,1164,
 dairy,12,avenant,1,1983-03-08,1983-04-14,33,1983-04-29,fr,dust,50ter,1983-01-01,milk powder section,,5.000,TND/month,,prime de poussière,,fr_1983_033.pdf,12,1164,
-dairy,12,avenant,1,1983-03-08,1983-04-14,33,1983-04-29,fr,heat,50quater,1983-01-01,all,,5.000,TND/month,,prime de chaleur,,fr_1983_033.pdf,12,1164,
-dairy,12,avenant,1,1983-03-08,1983-04-14,33,1983-04-29,fr,cold,50quinquies,1983-01-01,all,,5.000,TND/month,,prime de froid,,fr_1983_033.pdf,12,1164,
+dairy,12,avenant,1,1983-03-08,1983-04-14,33,1983-04-29,fr,heat,50quater,1983-01-01,yoghurt pasteurisation section,,5.000,TND/month,,prime de chaleur,Incubation room.,fr_1983_033.pdf,12,1164,
+dairy,12,avenant,1,1983-03-08,1983-04-14,33,1983-04-29,fr,cold,50quinquies,1983-01-01,cold-storage section,,5.000,TND/month,,prime de froid,,fr_1983_033.pdf,12,1164,
 building_materials_trade,22,avenant,1,1983-03-16,1983-04-14,33,1983-04-29,fr,transport,26A,1983-01-01,all,,5.500,TND/month,,indemnité de transport,Less 250 millimes for each day of absence.,fr_1983_033.pdf,16,1168,
 building_materials_trade,22,avenant,1,1983-03-16,1983-04-14,33,1983-04-29,fr,travel,26B,1983-01-01,all,,1.000,TND/meal,,indemnité de déplacement,,fr_1983_033.pdf,16,1168,
 building_materials_trade,22,avenant,1,1983-03-16,1983-04-14,33,1983-04-29,fr,travel,26B,1983-01-01,all,,2.000,TND/night,,indemnité de déplacement,,fr_1983_033.pdf,16,1168,
@@ -452,8 +452,8 @@ cinemas,50,avenant,1,1983-03-08,1983-04-14,35,1983-05-06,fr,incentive,47bis,1983
 cinemas,50,avenant,1,1983-03-08,1983-04-14,35,1983-05-06,fr,incentive,47bis,1983-01-01,"class C, category II",,5.000,TND/month,,prime d'encouragement,By class of cinema.,fr_1983_035.pdf,14,1226,
 cinemas,50,avenant,1,1983-03-08,1983-04-14,35,1983-05-06,fr,incentive,47bis,1983-01-01,"class C, category III",,6.000,TND/month,,prime d'encouragement,By class of cinema.,fr_1983_035.pdf,14,1226,
 soap_oil_refining,51,avenant,1,1983-03-08,1983-04-14,36,1983-05-13,fr,transport,32,1983-01-01,all,,4.000,TND/month,,prime de transport,On top of the amount set by decree 82-503.,fr_1983_036.pdf,9,1253,
-soap_oil_refining,51,avenant,1,1983-03-08,1983-04-14,36,1983-05-13,fr,dirt,35,1983-01-01,all,,0.022,TND/hour,,prime de salissure,,fr_1983_036.pdf,9,1253,
-soap_oil_refining,51,avenant,1,1983-03-08,1983-04-14,36,1983-05-13,fr,risk,38,1983-01-01,all,,10.000,TND/month,,prime de risque,,fr_1983_036.pdf,9,1253,
+soap_oil_refining,51,avenant,1,1983-03-08,1983-04-14,36,1983-05-13,fr,dirt,35,1983-01-01,workers in listed dirty posts,,0.022,TND/hour,,prime de salissure,"Same kind of list as in 1975, without the extraction supervisor.",fr_1983_036.pdf,9,1253,
+soap_oil_refining,51,avenant,1,1983-03-08,1983-04-14,36,1983-05-13,fr,risk,38,1983-01-01,workers in listed dangerous posts,,10.000,TND/month,,prime de risque,"Posts: pomace boiler room, entering extractors after emptying, soap cooking in cauldrons, moulding machine, detergent packing.",fr_1983_036.pdf,9,1253,
 soap_oil_refining,51,avenant,1,1983-03-08,1983-04-14,36,1983-05-13,fr,cash_handling,35bis,1983-01-01,all,,15.000,TND/month,,prime de caisse,,fr_1983_036.pdf,10,1254,
 soap_oil_refining,51,avenant,1,1983-03-08,1983-04-14,36,1983-05-13,fr,retirement,39,1983-01-01,15 to 25 years of service,,1.5,months_of_wage,,indemnité de départ à la retraite,Paid by the employer; the social fund adds as much.,fr_1983_036.pdf,10,1254,
 soap_oil_refining,51,avenant,1,1983-03-08,1983-04-14,36,1983-05-13,fr,retirement,39,1983-01-01,more than 25 years,,2,months_of_wage,,indemnité de départ à la retraite,Paid by the employer; the social fund adds as much.,fr_1983_036.pdf,10,1254,
@@ -592,7 +592,7 @@ leather,30,avenant,1,1983-03-16,1983-04-28,41,1983-06-03,fr,transport,44,1983-01
 leather,30,avenant,1,1983-03-16,1983-04-28,41,1983-06-03,fr,year_end_bonus_maximum,50,1983-01-01,all,,1.25,months_of_wage,,prime de rendement et de fin d'année,"A mark out of 20 gives half (10 or less), two thirds (11-14), three quarters (15-17) or all (17-20) of it.",fr_1983_041.pdf,45,1509,
 foundry_mechanical,34,avenant,1,1983-04-13,1983-04-28,42,1983-06-07,fr,transport,52,1983-01-01,all,,6.000,TND/month,,prime de transport,On top of the amount set by decree 82-503. Less 240 millimes for each day of absence beyond 5 a month.,fr_1983_042.pdf,9,1545,
 foundry_mechanical,34,avenant,1,1983-04-13,1983-04-28,42,1983-06-07,fr,housing,56bis,1983-01-01,all,,5.000,TND/month,,indemnité de logement,,fr_1983_042.pdf,9,1545,
-foundry_mechanical,34,avenant,1,1983-04-13,1983-04-28,42,1983-06-07,fr,hardship,56ter,1983-01-01,all,,0.015,TND/hour,,"indemnité de chaleur, de fumée, de salissure et de risque",,fr_1983_042.pdf,9,1545,
+foundry_mechanical,34,avenant,1,1983-04-13,1983-04-28,42,1983-06-07,fr,hardship,56ter,1983-01-01,"workers in hot, smoky, dirty or dangerous posts",,0.015,TND/hour,,"indemnité de chaleur, de fumée, de salissure et de risque",Posts fixed by the firm's joint commission. Added to any such bonus already paid.,fr_1983_042.pdf,9,1545,
 metal_construction,28,avenant,1,1983-04-13,1983-04-28,42,1983-06-07,fr,transport,50,1983-01-01,all,,7.000,TND/month,,frais de transport,On top of the amount set by decree 82-503.,fr_1983_042.pdf,12,1548,
 metal_construction,28,avenant,1,1983-04-13,1983-04-28,42,1983-06-07,fr,housing,51f,1983-01-01,all,,5.000,TND/month,,indemnité de logement,,fr_1983_042.pdf,12,1548,
 soft_drinks,17,avenant,1,1983-03-08,1983-04-28,43,1983-06-10,fr,production,45,1983-01-01,all,,10,percent_of_wage,,prime de rendement,Monthly.,fr_1983_043.pdf,16,1584,
@@ -4503,9 +4503,9 @@ salt_works,49,avenant,3,1990-07-14,1990-08-31,59,1990-09-18,fr,basket,59,1990-05
 salt_works,49,avenant,3,1990-07-14,1990-08-31,59,1990-09-18,fr,basket,59,1992-05-01,all,,0.300,TND/day,,prime de panier,,fr_1990_059.pdf,12,1300,
 salt_works,49,avenant,3,1990-07-14,1990-08-31,59,1990-09-18,fr,incentive,61,1990-05-01,all,,0.020,TND/tonne,,prime d'intéressement,"Per tonne sold in the year, shared equally among the permanent staff.",fr_1990_059.pdf,12,1300,
 salt_works,49,avenant,3,1990-07-14,1990-08-31,59,1990-09-18,fr,incentive,61,1992-05-01,all,,0.040,TND/tonne,,prime d'intéressement,"Per tonne sold in the year, shared equally among the permanent staff.",fr_1990_059.pdf,12,1300,
-salt_works,49,avenant,3,1990-07-14,1990-08-31,59,1990-09-18,fr,risk,63bis,1991-05-01,all,,2.500,TND/month,,prime de risque et d'humidité,Permanent staff of the salt works. New article.,fr_1990_059.pdf,15,1303,
-salt_works,49,avenant,3,1990-07-14,1990-08-31,59,1990-09-18,fr,risk,63bis,1992-05-01,all,,5.000,TND/month,,prime de risque et d'humidité,Permanent staff of the salt works. New article.,fr_1990_059.pdf,15,1303,
-salt_works,49,avenant,3,1990-07-14,1990-08-31,59,1990-09-18,fr,dirt,63ter,1992-05-01,all,,5.000,TND/month,,prime de salissure,Permanent staff but administration and guards. New article.,fr_1990_059.pdf,15,1303,
+salt_works,49,avenant,3,1990-07-14,1990-08-31,59,1990-09-18,fr,risk,63bis,1991-05-01,all,,2.500,TND/month,,prime de risque et d'humidité,"Permanent staff of the salt works. New article. No period is printed; monthly follows from the 1993 amendment, which adds 108 millimes to reach 300 a day: 192 a day is 5 dinars over 26 days.",fr_1990_059.pdf,15,1303,
+salt_works,49,avenant,3,1990-07-14,1990-08-31,59,1990-09-18,fr,risk,63bis,1992-05-01,all,,5.000,TND/month,,prime de risque et d'humidité,"Permanent staff of the salt works. New article. No period is printed; monthly follows from the 1993 amendment, which adds 108 millimes to reach 300 a day: 192 a day is 5 dinars over 26 days.",fr_1990_059.pdf,15,1303,
+salt_works,49,avenant,3,1990-07-14,1990-08-31,59,1990-09-18,fr,dirt,63ter,1992-05-01,all but administration and guards,,5.000,TND/month,,prime de salissure,Permanent staff. New article. No period is printed; monthly as for the risk allowance.,fr_1990_059.pdf,15,1303,
 salt_works,49,avenant,3,1990-07-14,1990-08-31,59,1990-09-18,fr,housing,69,1990-05-01,all,,3.000,TND/month,,indemnité de logement,Permanent staff.,fr_1990_059.pdf,13,1301,
 salt_works,49,avenant,3,1990-07-14,1990-08-31,59,1990-09-18,fr,housing,69,1991-05-01,all,,16.000,TND/month,,indemnité de logement,Permanent staff.,fr_1990_059.pdf,13,1301,
 salt_works,49,avenant,3,1990-07-14,1990-08-31,59,1990-09-18,fr,housing,69,1992-05-01,all,,24.000,TND/month,,indemnité de logement,Permanent staff.,fr_1990_059.pdf,13,1301,
@@ -4514,7 +4514,7 @@ salt_works,49,avenant,3,1990-07-14,1990-08-31,59,1990-09-18,fr,religious_holiday
 salt_works,49,avenant,3,1990-07-14,1990-08-31,59,1990-09-18,fr,religious_holiday,70ter,1992-05-01,Aid el-Idha,,30.000,TND/year,,indemnité de l'Aïd el-Idha,New article.,fr_1990_059.pdf,15,1303,
 salt_works,49,avenant,3,1990-07-14,1990-08-31,59,1990-09-18,fr,administration,72,1990-05-01,administrative staff,,1.000,TND/month,,indemnité d'administration,,fr_1990_059.pdf,15,1303,
 salt_works,49,avenant,3,1990-07-14,1990-08-31,59,1990-09-18,fr,administration,72,1991-05-01,administrative staff,,5.000,TND/month,,indemnité d'administration,,fr_1990_059.pdf,15,1303,
-salt_works,49,avenant,4,1993-06-11,1993-08-02,63,1993-08-24,fr,risk,63bis,1995-05-01,all,,0.300,TND/day,,prime de risque et d'humidité,,fr_1993_063.pdf,8,1328,
+salt_works,49,avenant,4,1993-06-11,1993-08-02,63,1993-08-24,fr,risk,63bis,1995-05-01,all,,0.300,TND/day,,prime de risque et d'humidité,"Permanent staff of the branches (workers, administration, supervision and guards). Raised by 108 millimes.",fr_1993_063.pdf,8,1328,
 salt_works,49,avenant,4,1993-06-11,1993-08-02,63,1993-08-24,fr,dirt,63ter,1994-05-01,all but guards,,0.380,TND/day,,prime de salissure,,fr_1993_063.pdf,8,1328,
 salt_works,49,avenant,4,1993-06-11,1993-08-02,63,1993-08-24,fr,housing,69bis,1994-05-01,all,,34.000,TND/month,,indemnité de logement,,fr_1993_063.pdf,9,1329,
 salt_works,49,avenant,4,1993-06-11,1993-08-02,63,1993-08-24,fr,housing,69bis,1995-05-01,all,,45.000,TND/month,,indemnité de logement,,fr_1993_063.pdf,9,1329,
@@ -4621,7 +4621,7 @@ salt_works,49,avenant,9,2009-01-28,2009-02-17,16,2009-02-24,ar,basket,59,2008-05
 salt_works,49,avenant,9,2009-01-28,2009-02-17,16,2009-02-24,ar,basket,59,2009-05-01,all,,0.800,TND/day,,منحة السلة,,ar-2009-0034.pdf,4,849,yes
 salt_works,49,avenant,9,2009-01-28,2009-02-17,16,2009-02-24,ar,basket,59,2010-05-01,all,,0.850,TND/day,,منحة السلة,,ar-2009-0034.pdf,4,849,yes
 salt_works,49,avenant,9,2009-01-28,2009-02-17,16,2009-02-24,ar,dust,63,2008-05-01,dryer operator,,0.020,TND/hour,,منحة الغبار,,ar-2009-0034.pdf,4,849,yes
-salt_works,49,avenant,9,2009-01-28,2009-02-17,16,2009-02-24,ar,risk,63bis,2008-05-01,all,,0.500,TND/day,,منحة الخطر والرطوبة,,ar-2009-0034.pdf,4,849,yes
+salt_works,49,avenant,9,2009-01-28,2009-02-17,16,2009-02-24,ar,risk,63bis,2008-05-01,all,,0.500,TND/day,,منحة الخطر والرطوبة,"Permanent staff of the branches (workers, administration, supervision and guards).",ar-2009-0034.pdf,4,849,yes
 salt_works,49,avenant,9,2009-01-28,2009-02-17,16,2009-02-24,ar,dirt,63ter,2008-05-01,all but administration and guards,,0.380,TND/day,,منحة الوسخ,,ar-2009-0034.pdf,4,849,yes
 salt_works,49,avenant,9,2009-01-28,2009-02-17,16,2009-02-24,ar,dirt,63ter,2010-05-01,all but administration and guards,,0.430,TND/day,,منحة الوسخ,,ar-2009-0034.pdf,4,849,yes
 salt_works,49,avenant,9,2009-01-28,2009-02-17,16,2009-02-24,ar,travel,64,2008-05-01,"workers, transport service, Tunis",,2.250,TND/meal,,منحة التنقل,Lump sum; the employer pays the cost on receipt otherwise.,ar-2009-0034.pdf,5,850,yes
@@ -4679,7 +4679,7 @@ salt_works,49,avenant,9,2009-01-28,2009-02-17,16,2009-02-24,ar,administration,72
 salt_works,49,avenant,10,2012-01-10,2012-03-21,23,2012-03-23,ar,transport,56,2011-05-01,all,,1.283,TND/day,,منحة النقل,On top of the amount set by decree 82-503.,ar-2012-0005.pdf,2,817,yes
 salt_works,49,avenant,10,2012-01-10,2012-03-21,23,2012-03-23,ar,basket,59,2011-05-01,all,,0.933,TND/day,,منحة السلة,,ar-2012-0005.pdf,2,817,yes
 salt_works,49,avenant,10,2012-01-10,2012-03-21,23,2012-03-23,ar,dust,63,2011-05-01,dryer operator,,0.0204,TND/hour,,منحة الغبار,,ar-2012-0005.pdf,2,817,no
-salt_works,49,avenant,10,2012-01-10,2012-03-21,23,2012-03-23,ar,risk,63bis,2011-05-01,all,,0.513,TND/day,,منحة الخطر والرطوبة,,ar-2012-0005.pdf,2,817,yes
+salt_works,49,avenant,10,2012-01-10,2012-03-21,23,2012-03-23,ar,risk,63bis,2011-05-01,all,,0.513,TND/day,,منحة الخطر والرطوبة,"Permanent staff of the branches (workers, administration, supervision and guards).",ar-2012-0005.pdf,2,817,yes
 salt_works,49,avenant,10,2012-01-10,2012-03-21,23,2012-03-23,ar,dirt,63ter,2011-05-01,all but administration and guards,,0.446,TND/day,,منحة الوسخ,,ar-2012-0005.pdf,2,817,yes
 salt_works,49,avenant,10,2012-01-10,2012-03-21,23,2012-03-23,ar,travel,64,2011-05-01,"workers, transport service, Tunis",,2.333,TND/meal,,منحة التنقل,Lump sum; the employer pays the cost on receipt otherwise.,ar-2012-0005.pdf,3,818,yes
 salt_works,49,avenant,10,2012-01-10,2012-03-21,23,2012-03-23,ar,travel,64,2011-05-01,"workers, transport service, provinces",,1.883,TND/meal,,منحة التنقل,Lump sum; the employer pays the cost on receipt otherwise.,ar-2012-0005.pdf,3,818,yes

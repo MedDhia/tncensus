@@ -290,6 +290,26 @@ scales, ceilings). Where the article prints no date, the readers could not alway
 sampled amounts concerned, `effective_date` is also a date of the same agreement's wage grids. The sample does not test whether whole
 articles were left out.
 
+A second check used four different readers, each on its own random sample of all 5,256 amounts:
+
+| Reader | Amounts | Read as typed | Settled on the page | Wrong amounts |
+|---|---|---|---|---|
+| Vision model A | 120 | 117 | 3 | 0 |
+| Vision model B | 120 | 115 | 5 | 0 |
+| Vision model C | 120 | 114 | 6 | 0 |
+| OCR engine (digits and Latin letters only) | 300 | 254 | 46 | 0 |
+
+The amounts settled on the page were mostly on the next page, printed in words, or misread by the reader. The three vision models come from one
+developer, so they may share weaknesses. The OCR engine shows only that a figure is on the page, not that it belongs to the right group or date.
+
+Each vision model also listed every allowance in 15 whole agreements of the 1988 to second-latest batch, to test for skipped articles:
+none was missing in the 45. The 1974-1987 and latest agreements were not tested in this way.
+
+The check found one kind of error, in the staff group and not in the amounts. Seven allowances of 1974-1983 were typed as `all` though the
+article limits them to certain posts: dirt and risk in soap and oil refining (1975 and 1983), heat and cold in dairies (1983), and hardship in
+foundries (1983). They are corrected. After the first case, the other risk, dirt, heat, cold and similar allowances typed as `all` were
+read again. For cash handling, `all` means everyone who holds a cash box.
+
 - **Not included:** severance pay, percentages for overtime, night work and holidays, raises of base wages (petroleum,
   insurance, private security), insurance cover, and allowances that an agreement names without an amount or leaves to the firm or a decree.
 - **Absence is not zero.** An avenant restates only the articles it changes, so an allowance that it does not mention usually stays
@@ -297,6 +317,7 @@ articles were left out.
 - **Yearly bonuses set by a mark.** Many agreements of 1974-1987 pay a bonus that depends on a mark out of 20. Its lower and upper
   limits are typed (`year_end_bonus_minimum`, `year_end_bonus_maximum`) and the scale is in `note`. A bonus of a fixed size has a
   maximum only, and the note says so. "One month and one week" (paint) is typed in working days: 26 for a month, 6 for a week.
+  "One month and 12 days" (travel agencies) is typed on a month of 30 days, because that sector's 1997 agreement equates a month and a half with 45 days.
 - **Piece rates.** The salt works' bagging, harvest and ship-loading rates are not typed. Their interest per tonne is typed from 1988 on
   (`incentive`, `TND/tonne`), not for 1974-1987.
 - **Decree amounts.** Some transport allowances include the amounts of decree 82-503 and others are paid on top of them.
