@@ -110,7 +110,7 @@ wage_tables <- function() {
 #'
 #' @section Allowances:
 #' The \code{allowances} table has one row per printed amount, for the latest
-#' agreement of each sector and the earlier ones of textile, construction and banks
+#' agreement of each sector, the agreements of 1974-1987, and those in between for textile, construction and banks
 #' (elsewhere \code{n_allowance_amounts} is \code{NA} in \code{agreements}): \code{allowance} (type, e.g.
 #' \code{"transport"}, \code{"attendance"}, \code{"basket"},
 #' \code{"retirement"}), \code{article}, \code{effective_date},
@@ -120,8 +120,8 @@ wage_tables <- function() {
 #' decree are included), the page it was read from, and \code{in_text_layer}
 #' (\code{"yes"} where the PDF's own text confirms the amount). Mind the unit:
 #' most are \code{"TND/month"}, but some are per day or week, in months of wage, or
-#' percentages. Types ending in \code{_increase} are amounts
-#' added to an allowance, not its level, and types ending in \code{_maximum} are upper limits.
+#' percentages; \code{"TND"} alone is paid once. Types ending in \code{_increase} are amounts
+#' added to an allowance, not its level, and types ending in \code{_minimum} and \code{_maximum} are lower and upper limits.
 #' An allowance missing from a sector means that the agreement read prints no amount for it,
 #' not that none is paid: an avenant only restates the articles it changes.
 #'

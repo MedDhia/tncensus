@@ -16,7 +16,7 @@ Transcription format
     @source sector=<slug> pdf=<file>
             [page_id= instrument= avenant= signed= approved= jort_no= jort_date= lang= jort_offset=]
             the bracketed keys only for an instrument without wage grid, absent from
-            jort_agreements.csv; jort_offset is the JORT page minus the PDF page
+            jort_agreements.csv (- if not printed); jort_offset is the JORT page minus the PDF page
     @allowance type=<code> article=<as printed, - if none> page=<PDF page> unit=<unit>
     label: <name as printed>
     note: <conditions, in English>      (optional; "amount(s) are printed on PDF page <n>" says that
@@ -30,8 +30,8 @@ Transcription format
 Checks
 ------
 A1  every instrument in jort_agreements.csv has a @source or a @none, and nothing else does. The
-    agreements whose grids were machine-read (ocr/) may have neither: their allowances have
-    not been read yet, and they are counted
+    agreements since 1988 whose grids were machine-read (ocr/) may have neither: their
+    allowances have not been read yet, and they are counted
 A2  dates ascend, each row has one amount per date, no row is typed twice
 A3  amounts do not fall over time within an instrument (types ending in _increase excepted)
 A4  within an instrument, the amounts of one date are those of the previous date times one common
@@ -55,14 +55,16 @@ CSV = os.path.join(HERE, "csv")
 META = ["page_id", "instrument", "avenant", "signed", "approved", "jort_no", "jort_date", "lang"]
 FIELDS = ["sector"] + META + ["allowance", "article", "effective_date", "staff_group", "regime_hours", "value", "unit",
                               "flag", "label", "note", "pdf_file", "pdf_page", "jort_page", "in_text_layer"]
-UNITS = {"TND/month", "TND/week", "TND/day", "TND/half-day", "TND/year", "TND/meal", "TND/assignment",
-         "months_of_wage", "days_of_wage", "days_of_wage/month_of_service", "percent_increase",
+UNITS = {"TND/hour", "TND/half-day", "TND/day", "TND/night", "TND/week", "TND/month", "TND/half-year", "TND/year",
+         "TND/meal", "TND/assignment", "TND/child/year", "TND/tonne", "TND",   # TND alone: paid once
+         "months_of_wage", "months_of_wage_per_10_years", "days_of_wage", "days_of_wage/month_of_service",
+         "percent_of_wage", "percent_of_monthly_wage", "percent_increase",
          "percent_of_1987_wage_bill"}
 TYPED = {"textile", "construction", "banks"}   # sectors whose earlier agreements were typed, allowances included
 
 
 def attrs(line):
-    return dict(re.findall(r"(\w+)=(\S+)", line))
+    return {k: "" if v == "-" and k in META else v for k, v in re.findall(r"(\w+)=(\S+)", line)}
 
 
 def parse(path):
@@ -133,8 +135,7 @@ def main(mode):
     offsets, ocr = defaultdict(set), set()
     for r in csv.DictReader(open(os.path.join(CSV, "wage_grids.csv"), encoding="utf-8")):
         whole = r["read_from"] == "text_layer" and r["pdf_file"][:3] in ("ar_", "fr_") and r["sector"] not in TYPED
-        early = r["jort_date"] < "1988" and r["sector"] not in TYPED   # 1974-87: only the wage grids were read
-        if r["read_from"] == "ocr" or whole or early:   # whole: copied from the text layer of a whole issue
+        if (r["read_from"] == "ocr" and r["jort_date"] >= "1988") or whole:   # whole: text layer of a whole issue
             ocr.add((r["sector"], r["pdf_file"]))
         if r["jort_page"]:
             offsets[r["pdf_file"]].add(int(r["jort_page"]) - int(r["pdf_page"]))
@@ -173,7 +174,7 @@ def main(mode):
             for d, v in zip(r["dates"], r["values"]):
                 flag = "misprint_confirmed" if v.endswith("*") else ""
                 v, page = v.rstrip("*"), r["page"]
-                key = (k, r["type"], r["article"], d, r["group"], r["regime"])
+                key = (k, r["type"], r["article"], d, r["group"], r["regime"], r["unit"])
                 if key in seen:
                     fails.append(f"A2 {r['where']}: typed twice")
                 seen.add(key)

@@ -226,6 +226,7 @@ def merge_parts(grids):
         base = dict(parts[0])
         base["attrs"] = dict(parts[0]["attrs"])
         base["pdf_pages"] = [p["attrs"]["pdf_page"] for p in parts]
+        base["jort_pages"] = {p["attrs"]["pdf_page"]: p["attrs"].get("jort_page", "") for p in parts}
         cols, sen, stay, rows = [], [], [], OrderedDict()
         for p in parts:
             for key in ("basis", "effective", "regime", "group"):
@@ -361,8 +362,8 @@ def records(grids):
                     years_in_echelon_printed="" if stay == "-" else stay,
                     value=wage_text(v), unit=unit, flag=flag, read_from=g["img"],
                     supplement_1981=grid_supplement(g),
-                    pdf_file=ag["pdf"], pdf_page=(r.get("pages") or [a["pdf_page"]] * len(r["cells"]))[i],
-                    jort_page=a.get("jort_page", ""), table_title=g["title"],
+                    pdf_file=ag["pdf"], pdf_page=(page := (r.get("pages") or [a["pdf_page"]] * len(r["cells"]))[i]),
+                    jort_page=g["jort_pages"][page] if "jort_pages" in g else a.get("jort_page", ""), table_title=g["title"],
                 )
 
 

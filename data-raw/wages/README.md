@@ -63,7 +63,7 @@ python3 -I data-raw/wages/build.py                   # run the extractors and wr
 | `jort_texts.csv` | The single texts downloaded, with size and SHA-256; `used` says which supply grids |
 | `ocr/` | The machine reading of these texts, with every decision taken by eye; see `ocr/README.md` |
 | `extract_wages.py` | Parser and checks (C1-C4); writes `csv/wage_grids.csv` (67 MB, git-ignored: rebuilt from the transcriptions), `csv/jort_agreements.csv` and `csv/wage_grids_checks.txt` |
-| `transcribed/allowances/*.txt` | The allowances printed in the agreements' text: `latest.txt` for the latest avenant of every sector, then textile, construction and banks |
+| `transcribed/allowances/*.txt` | The allowances printed in the agreements' text: `latest.txt` for the latest avenant of every sector, `early.txt` for the agreements of 1974-1987, then textile, construction and banks |
 | `extract_allowances.py` | Parser and checks (A1-A5); writes `csv/allowances.csv` and `csv/allowance_sources.csv` |
 | `extract_minimum_wages.py` | SMIG, SMAG and the 2024 and 2026 decrees, parsed from the JORT text; `csv/minimum_wages.csv` |
 | `extract_site_tables.py` | List of past avenants from the sector pages, to find JORT issues (not shipped); `csv/agreement_history.csv` |
@@ -260,18 +260,33 @@ published (the bank association's annual report for 2011, p. 32, mentions one), 
 ## Allowances
 
 `load_wages("allowances")` holds the allowances and bonuses (*primes*, *indemnités*) whose amount is printed in the text of
-the agreements that supply the grids, plus banks avenants 1 (1989) and 2 (1991), which have no grid: 699 amounts from 88
-instruments in 50 sectors. The other 15 instruments were read and print none; `csv/allowance_sources.csv` gives the reason for each.
+the agreements that supply the grids, plus five instruments without a grid (banks avenants 1 of 1989 and 2 of 1991, the wood
+convention of 1977, press avenant 1 of 1983 and hotels avenant 2 of 1985): 1,416 amounts from 163 instruments in 52 sectors.
+Another 16 instruments were read and print none; `csv/allowance_sources.csv` gives the reason for each.
+
+| Agreements | Sectors read | Amounts |
+|---|---|---|
+| 1974-1987 | all 44 that had an agreement | 761 |
+| 1988 to the one before the latest | textile, construction and banks only | 146 |
+| the latest of each sector | all | 509 |
+
+The amounts of 1974-1987 were typed from the page images, then each was searched for in the machine-read text of its page; the
+59 not found there were read a second time on the scan. Two figures blurred in the French edition were settled with the Arabic one.
 
 - **Not included:** severance pay, percentages for overtime, night work and holidays, raises of base wages (petroleum,
   insurance, private security), insurance cover, and allowances that an agreement names without an amount or leaves to the firm or a decree.
 - **Absence is not zero.** An avenant restates only the articles it changes, so an allowance set by an older text that was
-  not read is missing. Only textile, construction and banks have the earlier texts: the allowances of the machine-read agreements and of the 1974-1977 conventions
-  have not been read yet (`n_allowance_amounts` is `NA` in `agreements`).
+  not read is missing. The gap is between 1988 and the latest agreement: outside textile, construction and banks, the allowances of
+  those 597 machine-read agreements have not been read yet (`n_allowance_amounts` is `NA` in `agreements`).
+- **Yearly bonuses set by a mark.** Many agreements of 1974-1987 pay a bonus that depends on a mark out of 20. Its lower and upper
+  limits are typed (`year_end_bonus_minimum`, `year_end_bonus_maximum`) and the scale is in `note`. A bonus of a fixed size has a
+  maximum only, and the note says so. "One month and one week" (paint) is typed in working days: 26 for a month, 6 for a week.
+- **Piece rates.** The salt works' interest per tonne, bagging, harvest and ship-loading rates are not typed.
 - **Decree amounts.** Some transport allowances include the amounts of decree 82-503 and others are paid on top of them.
   `note` says which where the article does. In textile they are on top until 2015 and inside from August 2016, so
   part of the jump from 39.000 to 46.640 for workers is not a raise: 46.640 is 1.06 x (39 + 5).
-- **Units and types.** Most amounts are per month; check `unit`. Types ending in `_increase` are additions, not levels;
+- **Units and types.** Most amounts are per month; check `unit`. `TND` alone is an amount paid once, `TND/child/year` a school
+  allowance per child, `percent_of_wage` a share of the wage of the period, `percent_of_monthly_wage` a share of one month's wage. Types ending in `_increase` are additions, not levels;
   the instalments of banks avenant 2 add up. Banks bonuses printed as a percentage of the monthly wage are in months of wage, and `_maximum` types are ceilings.
 - **Labels and dates.** Where an article prints no date, `effective_date` is the instrument's entry into force.
 
@@ -309,7 +324,7 @@ attendance, bonuses) are paid on top; those with a printed amount are in the `al
 
 ## Caveats
 
-- The history starts in 1974-1977 for 36 sectors, in 1983-1987 for 8 (alcoholic beverages, wood, vehicle dealers, vehicle rental, glass, medicine wholesalers, private education, agricultural equipment), in 1989 for private security, in 1996 for road freight and travel agencies, in 1999 for electrical, in 2002 for kindergartens and in 2013-14 for two others; two (civil service, lawyers' clerks) have one agreement only, private clinics start in 1996 and stop in 2019, and medicine wholesalers stop in 2010. Allowances of the earlier agreements are typed for textile, construction and banks only; those of 1974-1987 in the other sectors were not read.
+- The history starts in 1974-1977 for 36 sectors, in 1983-1987 for 8 (alcoholic beverages, wood, vehicle dealers, vehicle rental, glass, medicine wholesalers, private education, agricultural equipment), in 1989 for private security, in 1996 for road freight and travel agencies, in 1999 for electrical, in 2002 for kindergartens and in 2013-14 for two others; two (civil service, lawyers' clerks) have one agreement only, private clinics start in 1996 and stop in 2019, and medicine wholesalers stop in 2010. Allowances are typed for the agreements of 1974-1987 and the latest one of each sector; in between, for textile, construction and banks only; those of 1974-1987 in the other sectors were not read.
 - Grid minima are floors by category and seniority, not actual earnings.
 - Category labels are typed as printed (Roman or Arabic numerals, Arabic job titles), so
   they are comparable within a sector, not across sectors.

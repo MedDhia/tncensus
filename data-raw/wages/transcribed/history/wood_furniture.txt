@@ -10,7 +10,7 @@
 
 @agreement sector=wood_furniture page_id=15 pdf=fr_1983_036.pdf instrument=avenant avenant=1 signed=1983-03-08 approved=1983-04-14 jort_no=36 jort_date=1983-05-13 lang=fr
 
-# The convention of 1977 (JORT 65 of 17 October 1977) prints no grid, so the series starts here.
+# The convention of 1977 (JORT 65 of 7 October 1977) prints no grid, so the series starts here.
 @grid table=1 pdf_page=17 jort_page=1261 basis=monthly effective=1983-01-01 regime=40 supplement=excluded
 ocr: all
 cols: 1 2 3 4 5 6 7 8 9 10 11 12 13

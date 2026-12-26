@@ -245,18 +245,18 @@ test_that("allowances are well formed and match the printed JORT values", {
   expect_true(all(al$sector %in% load_wages("sectors")$sector))
   expect_true(all(al$value > 0))
   expect_true(all(grepl("^\\d{4}-\\d{2}-\\d{2}$", al$effective_date)))
-  expect_false(any(duplicated(al[, c("sector", "pdf_file", "allowance", "article", "effective_date", "staff_group", "regime_hours")])))
+  expect_false(any(duplicated(al[, c("sector", "pdf_file", "allowance", "article", "effective_date", "staff_group", "regime_hours", "unit")])))
   ag <- load_wages("agreements")
   expect_equal(sum(ag$n_allowance_amounts, na.rm = TRUE), nrow(al))
   # not read yet for the machine-read agreements, and only for them
   g <- load_wages("wage_grids")
   # (one whole issue holds many agreements, so the key is sector and pdf; textile adds machine-read monthly grids to typed agreements)
   key <- function(d) paste(d$sector, d$pdf_file)
-  # (nor for the agreements before 1988 outside textile, construction and banks, some of them typed from the scan)
-  old <- ag$jort_date < "1988-01-01" & !ag$sector %in% c("textile", "construction", "banks")
-  expect_true(all(is.na(ag$n_allowance_amounts[old])))
-  expect_false(any(key(ag[old, ]) %in% key(al)))
-  not_read <- key(ag[is.na(ag$n_allowance_amounts) & !old, ])
+  # the agreements of 1974-1987 were read in every sector, machine-read grids or not
+  old <- ag$jort_date < "1988-01-01"
+  expect_false(any(is.na(ag$n_allowance_amounts[old])))
+  expect_true(all(key(ag[old & ag$n_allowance_amounts > 0, ]) %in% key(al)))
+  not_read <- key(ag[is.na(ag$n_allowance_amounts), ])
   expect_true(all(not_read %in% key(g[g$read_from != "image", ])))
   expect_false(any(not_read %in% key(al)))
   # (private education avenant 7 has two grids typed from the scan among its machine-read ones)
@@ -277,4 +277,22 @@ test_that("allowances are well formed and match the printed JORT values", {
   # the 1991 allowance of the lowest bank grades, inside the grid from May 1996 (see the grids' test)
   b <- al[al$sector == "banks" & al$allowance == "complementary_increase" & al$staff_group == "agent de service, huissier", ]
   expect_equal(sum(b$value), 57)
+  # 1974-1977: transport was 2 dinars a month in every convention but that of the banks
+  tr <- al[al$allowance == "transport" & al$unit == "TND/month" & al$jort_date < "1978-01-01" & al$sector != "banks", ]
+  expect_gt(length(unique(tr$sector)), 30L)
+  expect_true(all(tr$value == 2))
+  expect_equal(v("dairy", "transport", "1983-01-01"), 3.5)
+  expect_equal(v("flour_mills", "basket", "1983-01-01"), 0.25)
+  expect_equal(v("alcoholic_beverages", "transport", "1983-01-01", "senior cadres"), 8.667)
+  expect_equal(v("salt_works", "dust", "1975-06-01", "dryer operator"), 0.0067)
+  expect_equal(v("foundry_mechanical", "death", "1975-01-01"), 30)
+  # an agreement with allowances and no wage grid
+  expect_equal(v("wood_furniture", "transport", "1976-05-01"), 2)
+  # private education: the parts add up to the totals printed beside them
+  p <- al[al$sector == "private_education" & al$jort_date == "1987-08-21" & al$unit == "TND/month", ]
+  tot <- function(group, date) sum(p$value[p$staff_group == group & p$effective_date == date])
+  expect_equal(sapply(paste("primary, category", 1:4), tot, "1985-01-01", USE.NAMES = FALSE), c(90, 85, 82, 80))
+  expect_equal(sapply(paste("primary, category", 1:4), tot, "1986-01-01", USE.NAMES = FALSE), c(104, 97, 93, 90))
+  expect_equal(tot("secondary, principal teacher", "1985-01-01"), 156)
+  expect_equal(tot("nursery, carer, first grade", "1985-01-01"), 85)
 })
