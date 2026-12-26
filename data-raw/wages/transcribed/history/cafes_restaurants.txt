@@ -4,10 +4,45 @@
 # seniority is given only where the printed row was recognised. Tables are numbered in print order. See ocr/README.md.
 # Agreements whose pdf= is a whole issue (ar_/fr_<year>_<issue>.pdf) were read in the whole issues of the gazette, the same way; tables whose structure
 # no later grid has were given labels typed from the scan.
+# Agreements of 1974-1987 (French whole issues). The conventions of 1974-1977 (img: all) were typed by eye and compared with the machine reading;
+# those of 1983-1987 (ocr: all) were machine-read, and the cells where the readers differed or a row was uneven were read by eye.
+# Row labels are those of the later grids where the rows are the same.
+
+@agreement sector=cafes_restaurants page_id=65 pdf=fr_1977_063.pdf instrument=convention signed=1977-05-25 approved=1977-07-27 jort_no=63 jort_date=1977-09-30 lang=fr
+
+# A flat rise of 10 dinars a month (decree 77-115 of 2 February 1977) comes on top of these wages. The headings of the years in the echelon and of the
+# cumulative years are exchanged in the print.
+@grid table=1 pdf_page=39 jort_page=2567 basis=monthly effective=1976-10-01
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12
+seniority: 2 | 3 | 4 | 6 | 8 | 10 | 12 | 14 | 17 | 20 | 23 | -
+stay: 2 | 1 | 1 | 2 | 2 | 2 | 2 | 2 | 3 | 3 | 3 | -
+1 | 61.828 64.919 68.010 71.101 74.192 77.283 80.374 83.465 86.556 89.647 92.738 95.829
+2 | 57.304 60.169 63.034 65.899 68.764 71.629 74.494 77.359 80.224 83.089 85.954 88.819
+3 | 52.780 55.419 58.058 60.697 63.336 65.975 68.614 71.253 73.892 76.531 79.170 81.809
+4 | 48.256 50.669 53.082 55.495 57.908 60.321 62.734 65.147 67.560 69.973 72.386 74.799
+5 | 43.732 45.918 48.104 50.290 52.476 54.662 56.848 59.034 61.220 63.406 65.592 67.778
+6 | 39.208 41.168 43.128 45.088 47.048 49.008 50.968 52.928 54.888 56.848 58.808 60.768
+7 | 34.684 36.598 38.332 40.066 41.800 43.534 45.268 47.002 48.736 50.470 52.204 53.938
+8 | 30.160 31.668 33.176 34.684 36.192 37.700 39.208 40.716 42.224 43.732 45.240 46.748
+
+@agreement sector=cafes_restaurants page_id=65 pdf=fr_1983_043.pdf instrument=avenant avenant=1 signed=1983-03-16 approved=1983-04-28 jort_no=43 jort_date=1983-06-10 lang=fr
+
+@grid table=1 pdf_page=22 jort_page=1590 basis=monthly effective=1983-01-01 supplement=excluded
+ocr: all
+cols: الانتداب 1 2 3 4 5 6 7 8 9 10 11 12
+1 | 96.370~ 99.465 102.555 105.645 108.735 111.825 114.920~ 118.010 121.100 124.190 127.280 130.375~ 133.465~
+2 | 91.850 94.715 97.580 100.445~ 103.310 106.175~ 109.040 111.905 114.770 117.635 120.500 123.365~ 126.230
+3 | 87.325 89.965 92.600~ 95.240~ 97.880 100.520 103.160~ 105.795 108.435 111.075~ 113.715~ 116.355~ 118.990
+4 | 82.800 85.210 87.625 90.035~ 92.450~ 94.860 97.270 99.685 102.095 104.510 106.920 109.330~ 111.745
+5 | 78.275 80.460~ 82.650~ 84.835 87.020 89.205 91.390~ 93.580 95.765 97.950 100.135~ 102.320~ 104.510
+6 | 73.750 75.710 77.670 79.630~ 81.590~ 83.550 85.510 87.470 89.430 91.390~ 93.350 95.310 97.270
+7 | 69.230~ 70.960 72.695 74.430 76.165 77.900~ 79.630~ 81.365 83.100 84.835 86.570 88.300~ 90.035
+8 | 64.704 66.210~ 67.720 69.230 ? 72.245 73.750~ 75.260~ 76.770~ 78.275 79.786 81.290 82.800
 
 @agreement sector=cafes_restaurants page_id=65 pdf=fr_1989_020.pdf instrument=avenant avenant=2 signed=1989-02-22 approved=1989-03-18 jort_no=20 jort_date=1989-03-21 lang=fr
 
-@grid table=1 pdf_page=41 jort_page=489 basis=monthly effective=1988-06-01 supplement=excluded
+@grid table=1 pdf_page=41 jort_page=489 basis=monthly effective=1988-06-01 supplement=excluded link=none
 ocr: all
 cols: الانتداب 1 2 3 4 5 6 7 8 9 10 11 12
 1 | 100.725 103.918 107.106 110.295 113.483 116.671 119.864 123.053 126.241 129.429 132.618 135.811 138.999

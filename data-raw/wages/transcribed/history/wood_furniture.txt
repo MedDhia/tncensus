@@ -4,10 +4,45 @@
 # seniority is given only where the printed row was recognised. Tables are numbered in print order. See ocr/README.md.
 # Agreements whose pdf= is a whole issue (ar_/fr_<year>_<issue>.pdf) were read in the whole issues of the gazette, the same way; tables whose structure
 # no later grid has were given labels typed from the scan.
+# Agreements of 1974-1987 (French whole issues). The conventions of 1974-1977 (img: all) were typed by eye and compared with the machine reading;
+# those of 1983-1987 (ocr: all) were machine-read, and the cells where the readers differed or a row was uneven were read by eye.
+# Row labels are those of the later grids where the rows are the same.
+
+@agreement sector=wood_furniture page_id=15 pdf=fr_1983_036.pdf instrument=avenant avenant=1 signed=1983-03-08 approved=1983-04-14 jort_no=36 jort_date=1983-05-13 lang=fr
+
+# The convention of 1977 (JORT 65 of 17 October 1977) prints no grid, so the series starts here.
+@grid table=1 pdf_page=17 jort_page=1261 basis=monthly effective=1983-01-01 regime=40 supplement=excluded
+ocr: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12 13
+1 | 62.446 64.366 66.286 68.206 70.126 72.046 73.966 75.886 77.806 79.726 81.646 83.566 85.486
+2 | 69.021 71.241 73.461 75.681 77.901 80.121 82.341 84.561 86.781 89.001 91.621* 93.441 95.661
+3 | 73.511 75.971 78.431 80.891 83.351 85.811 88.271 90.731 93.191 95.651 98.111 100.571 103.031
+4 | 81.593 84.473 87.353 90.233 93.113 95.993 98.873 101.753 104.633 107.513 110.393 113.273 116.153
+5 | 89.454 92.754 96.054 99.354 102.654 105.954 109.254 112.554 115.526* 119.154 122.454 125.754 129.726*
+6 | 100.716 104.616 108.516 112.416 116.726* 120.216 124.116 128.016 131.916 135.816 139.716 143.616 147.516
+7 | 113.074 117.694 122.314 126.934 131.554 136.174 140.794 145.414 150.034 154.654 159.274 163.894 168.514
+8 | 133.232 138.932 144.632 150.332 156.032 161.732 167.432 173.132 178.832 184.532 190.232 195.932 201.632
+9 | 155.408 162.308 169.208 176.108 183.008 189.908 196.808 203.708 210.608 217.508 224.408 231.308 238.208
+10 | 172.040 179.840 187.640 195.440 203.240 211.040 218.840 226.640 234.440 242.240 250.040 257.840 265.640
+11 | 188.672 197.372 206.072 214.772 223.472 232.172 240.812* 249.572 258.272 266.972 275.672 284.372 293.072
+12 | 205.304 216.904* 224.504 234.104 243.704 253.304 262.904 272.504 282.104 291.704 301.304 310.904 320.504
+13 | 227.480 238.280 249.080 259.880 270.680 281.480 292.280 303.080 313.880 324.680 335.480 346.280 357.080
+14 | 249.656 261.656 273.656 285.656 297.656 309.656 321.656 333.656 345.656 357.656 369.656 381.656 393.656
+
+@grid table=2 pdf_page=18 jort_page=1262 basis=hourly effective=1983-01-01 regime=40 supplement=excluded
+ocr: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12 13
+شغال عادي | 0.311 0.320 0.329 0.338 0.347 0.356 0.365 0.374 0.383 0.392 0.401 0.410 0.419
+شغال مختص | 0.333 0.343 0.353 0.363 0.373~ 0.383 0.393 0.403 0.413 0.423 0.433 0.443 ?
+عامل درجة أولى | 0.356 0.367 0.378 0.389 0.400 0.411 0.422 0.433 0.444 0.455 0.466 0.477 0.488
+عامل درجة ثانية | 0.378 0.390 0.402 0.414 0.426 0.438 0.450 0.462 0.474 0.486 0.498 0.510 0.522
+عامل مختص | 0.395 0.408 0.421 0.434 0.447 0.460 0.471* 0.487 0.500 0.513 0.526 0.539 0.553
+عامل ذو كفاءة | 0.423 0.438 0.452 0.467 0.481 0.496 0.510 0.525 0.539 0.554 0.568 0.583 0.598
+عامل ذو كفاءة عالية | 0.458 0.475 0.491 0.508 0.524 0.541 0.557 0.574 0.590 0.607 0.623 0.640 0.656
 
 @agreement sector=wood_furniture page_id=15 pdf=fr_1989_020.pdf instrument=avenant avenant=2 signed=1989-02-22 approved=1989-03-18 jort_no=20 jort_date=1989-03-21 lang=fr
 
-@grid table=1 pdf_page=44 jort_page=492 basis=hourly effective=1988-06-01 regime=40 supplement=excluded
+@grid table=1 pdf_page=44 jort_page=492 basis=hourly effective=1988-06-01 regime=40 supplement=excluded link=none
 ocr: all
 cols: 1 2 3 4 5 6 7 8 9 10 11 12 13
 شغال عادي | 0.383 0.385 0.387 0.390 0.392 0.394 0.396 0.399 0.401 0.412 0.422 0.431 0.440
@@ -18,7 +53,7 @@ cols: 1 2 3 4 5 6 7 8 9 10 11 12 13
 عامل ذو كفاءة | 0.445 0.460 0.475 0.490 0.505 0.520 0.535 0.550 0.565 0.580 0.594 0.610 0.625
 عامل ذو كفاءة عالية | 0.481 0.498 0.515 0.533 0.549 0.567 0.583 0.601 0.617 0.635 0.651 0.669 0.685
 
-@grid table=2 pdf_page=45 jort_page=493 basis=monthly effective=1988-06-01 regime=40 supplement=excluded
+@grid table=2 pdf_page=45 jort_page=493 basis=monthly effective=1988-06-01 regime=40 supplement=excluded link=none
 ocr: all
 cols: 1 2 3 4 5 6 7 8 9 10 11 12 13
 1 | 68.439 68.933 69.427 71.741 73.723 75.705 77.687 79.670 81.652 83.634 85.616 87.598 89.581

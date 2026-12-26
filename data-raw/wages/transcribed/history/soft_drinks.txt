@@ -4,10 +4,57 @@
 # seniority is given only where the printed row was recognised. Tables are numbered in print order. See ocr/README.md.
 # Agreements whose pdf= is a whole issue (ar_/fr_<year>_<issue>.pdf) were read in the whole issues of the gazette, the same way; tables whose structure
 # no later grid has were given labels typed from the scan.
+# Agreements of 1974-1987 (French whole issues). The conventions of 1974-1977 (img: all) were typed by eye and compared with the machine reading;
+# those of 1983-1987 (ocr: all) were machine-read, and the cells where the readers differed or a row was uneven were read by eye.
+# Row labels are those of the later grids where the rows are the same.
+
+@agreement sector=soft_drinks page_id=17 pdf=fr_1975_029.pdf instrument=convention signed=1975-01-16 approved=1975-03-12 jort_no=29 jort_date=1975-04-29 lang=fr
+
+@grid table=1 pdf_page=26 jort_page=868 basis=hourly effective=1974-06-01 printed=millimes
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+stay: 1 | 2 | 2 | 2 | 2 | 2 | 3 | 3 | 3 | 3 | 3
+1 | 130 136 142 148 154 160 166 172 178 184 190
+2 | 140 146 152 158 164 170 176 182 188 194 200
+3 | 155 162 169 176 183 190 197 204 211 218 225
+4 | 170 177 184 191 198 205 212 219 226 233 240
+5 | 195 203 211 219 227 235 243 251 259 267 275
+
+@grid table=2 pdf_page=27 jort_page=869 basis=monthly effective=1974-06-01
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+stay: 1 | 2 | 2 | 2 | 2 | 2 | 3 | 3 | 3 | 3 | 3
+1 | 31.000 32.240 33.480 34.720 35.960 37.200 38.440 39.680 40.920 42.160 43.400
+2 | 36.000 37.440 38.880 40.320 41.760 43.200 44.640 46.080 47.520 48.960 50.400
+3 | 41.000 42.640 44.280 45.920 47.560 49.200 50.840 52.480 54.120 55.760 57.400
+4 | 80.000 83.200 86.400 89.600 92.800 96.000 99.200 102.400 105.600 108.800 112.000
+5 | 100.000 104.000 108.000 112.000 116.000 120.000 124.000 128.000 132.000 136.000 140.000
+6 | 200.000 208.000 216.000 224.000 232.000 240.000 248.000 256.000 264.000 272.000 280.000
+
+@agreement sector=soft_drinks page_id=17 pdf=fr_1983_043.pdf instrument=avenant avenant=1 signed=1983-03-08 approved=1983-04-28 jort_no=43 jort_date=1983-06-10 lang=fr
+
+@grid table=1 pdf_page=17 jort_page=1585 basis=hourly effective=1983-01-01 supplement=excluded
+ocr: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+1 | 0.311 0.317 0.323 0.329 0.335 0.341 0.347 0.353 0.359 0.365 0.371
+2 | 0.318 0.324 0.330 0.336 0.342 0.348 0.354 0.360 0.366 0.372 0.378
+3 | 0.338 0.345 0.352 0.359 0.366 0.373 0.380 0.387 0.394 0.401 0.408
+4 | 0.353 0.360 0.367 0.374 0.381 0.388 0.395 0.402 0.409 0.416 0.423
+5 | 0.383 0.391 0.399 0.407 0.415 0.423 0.431 0.439 0.447 0.455 0.463
+
+@grid table=2 pdf_page=17 jort_page=1585 basis=monthly effective=1983-01-01 supplement=excluded
+ocr: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+1 | 67.671 68.911 70.151 71.391 72.631 73.871 75.111 76.351 77.591 78.831 80.071
+2 | 72.131 73.571 75.011 76.451 77.891 79.331 80.771 82.211 83.651 85.091 86.531
+3 | 78.131 79.771 81.411 83.051 84.691 86.331 87.971 89.611 91.251 92.891 94.531
+4 | 118.131 121.331 124.531 127.731 130.931 134.131 137.331 140.532 143.731 146.931 150.131
+5 | 137.051 141.051 145.051 149.051 153.051 157.051 161.051 165.051 169.051 173.051 177.051
+6 | 238.051 246.051 254.051 262.051 270.051 278.051 286.051 294.051 302.051 310.051 318.051
 
 @agreement sector=soft_drinks page_id=17 pdf=fr_1989_023.pdf instrument=avenant avenant=2 signed=1989-03-25 approved=1989-03-29 jort_no=23 jort_date=1989-03-31 lang=fr
 
-@grid table=1 pdf_page=27 jort_page=651 basis=hourly effective=1988-06-01 supplement=excluded
+@grid table=1 pdf_page=27 jort_page=651 basis=hourly effective=1988-06-01 supplement=excluded link=none
 ocr: all
 cols: 1 2 3 4 5 6 7 8 9 10 11
 stay: 1 | 1 | 2 | 2 | 2 | 2 | 3 | 3 | 3 | 3 | 3
@@ -17,7 +64,7 @@ stay: 1 | 1 | 2 | 2 | 2 | 2 | 3 | 3 | 3 | 3 | 3
 4 | 0.394 0.396 0.397 0.399 0.400 0.407 0.414 0.421 0.429 0.436 0.443
 5 | 0.402 0.410 0.418 0.427 0.435 0.443 0.451 0.460 0.468 0.476 0.485
 
-@grid table=2 pdf_page=28 jort_page=652 basis=monthly effective=1988-06-01 supplement=excluded
+@grid table=2 pdf_page=28 jort_page=652 basis=monthly effective=1988-06-01 supplement=excluded link=none
 ocr: all
 cols: 1 2 3 4 5 6 7 8 9 10 11
 stay: 1 | 1 | 2 | 2 | 2 | 2 | 3 | 3 | 3 | 3 | 3

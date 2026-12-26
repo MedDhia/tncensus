@@ -1,4 +1,4 @@
-# Machine reading of the earlier agreements (1988-2025)
+# Machine reading of the earlier agreements (1974-2025)
 
 These scripts read the wage tables of the single texts that the gazette's search page serves as PDFs
 (`index_jort_texts.py`, listed with size and SHA-256 in `../jort_texts.csv`) and write
@@ -60,6 +60,14 @@ Same steps, with these additions:
   same wage at the other dates (only where the readers differ), `steps.py` lists cells that break an even row, `eyewrite.py` and `eyerows.py` record what was read by eye, `flagmove.py` puts a misprint mark on
   the cell that is out of line rather than on the lower one after it. Order: `run.sh`, `settle.py`, `run2.sh`, then `gen2.py` and `c3x.py`.
 - `gen2.py`: adds the agreements to `../transcribed/history/`.
+
+## Conventions of 1974-1977 and agreements of 1983-1987
+
+`conventions_1974_1987/` holds the round on the French whole issues of 1974-1987 (`pages.txt`: the pages and tables; same working folder, helpers of `french/r1989_1991/`).
+`tok2.py` reads the cells with both readers, `res.py` settles a row from its even step, `strip.py`, `strip2.py`, `seen.py`, `tight.py` and `zoom.py` show the doubtful rows, `ov.py` holds the values read by eye and
+`fix2.py` puts them together. `typed.py` holds the conventions of 1974-1977 typed by eye and `cmp.py` compares them with the machine reading. `gen74.py` writes `../transcribed/history/` (it starts from the files as they were
+before this round, so it cannot be run again on the present ones); `nolink.txt` lists the grids of 1988-1989 whose raise since 1983 is uneven. `smooth.py` compares each table with its other dates, `blind.py` draws the sample
+for the blind check, `fam.py` lists the tables that share labels.
 
 ## Gaps of 1999-2025
 

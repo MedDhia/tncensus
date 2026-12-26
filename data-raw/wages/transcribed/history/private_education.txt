@@ -4,10 +4,68 @@
 # seniority is given only where the printed row was recognised. Tables are numbered in print order. See ocr/README.md.
 # Agreements whose pdf= is a whole issue (ar_/fr_<year>_<issue>.pdf) were read in the whole issues of the gazette, the same way; tables whose structure
 # no later grid has were given labels typed from the scan.
+# Agreements of 1974-1987 (French whole issues). The conventions of 1974-1977 (img: all) were typed by eye and compared with the machine reading;
+# those of 1983-1987 (ocr: all) were machine-read, and the cells where the readers differed or a row was uneven were read by eye.
+# Row labels are those of the later grids where the rows are the same.
+
+@agreement sector=private_education page_id=32 pdf=fr_1987_057.pdf instrument=convention signed=1987-03-25 approved=1987-05-05 jort_no=57 jort_date=1987-08-21 lang=fr
+
+@grid table=1 pdf_page=27 jort_page=999 basis=monthly effective=1985-01-01 supplement=excluded
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 2 | 4 | 6 | 8 | 10 | 13 | 16 | 19 | 22 | 25 | 28
+stay: 2 | 2 | 2 | 2 | 2 | 3 | 3 | 3 | 3 | 3 | 3
+عامل عادي | 65.000 68.250 71.500 74.750 78.000 81.250 84.500 87.750 91.000 94.250 97.500
+عامل له بعض الكفاءة | 68.000 71.400 74.800 78.200 81.600 85.000 88.400 91.800 95.200 98.600 102.000
+عامل ذو كفاءة | 71.000 74.550 78.100 81.650 85.200 88.750 92.300 95.850 99.400 102.950 106.500
+عامل ذو كفاءة عالية | 74.000 77.700 81.400 85.100 88.800 92.500 96.200 99.900 103.600 107.300 111.000
+عامل مختص | 92.000 96.600 101.200 105.800 110.400 115.000 119.600 124.200 128.800 133.400 138.000
+
+@grid table=2 pdf_page=27 jort_page=999 basis=monthly effective=1985-01-01 supplement=excluded
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 2 | 4 | 6 | 8 | 10 | 13 | 16 | 19 | 22 | 25 | 28
+stay: 2 | 2 | 2 | 2 | 2 | 3 | 3 | 3 | 3 | 3 | 3
+Personnel administratif et de surveillance;I | 76.000 79.800 83.600 87.400 91.200 95.000 98.800 102.600 106.400 110.200 114.000
+Personnel administratif et de surveillance;II | 86.000 90.300 94.600 98.900 103.200 107.500 111.800 116.100 120.400 124.700 129.000
+Personnel administratif et de surveillance;III | 93.000 97.650 102.300 106.950 111.600 116.250 120.900 125.550 130.200 134.850 139.500
+Personnel administratif et de surveillance;IV | 118.000 123.900 129.800 135.700 141.600 147.500 153.400 159.300 165.200 171.100 177.000
+Personnel administratif et de surveillance;V | 135.000 141.750 148.500 155.250 162.000 168.750 175.500 182.250 189.000 195.750 202.500
+
+@grid table=3 pdf_page=28 jort_page=1000 basis=monthly effective=1985-01-01 group=kindergartens supplement=excluded
+ocr: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+عون رعاية وتربية رتبة أولى | 117.000 122.850 128.700 134.500* 140.400 146.250 152.100 157.950 163.800 169.650 175.500
+منشط تطبيق - عون رعاية وتربية رتبة ثانية | 98.000 102.900 107.800 112.700 117.600 122.500 127.400 132.300 137.200 142.100 147.000
+مساعد عون رعاية وتربية رتبة أولى | 95.000 99.750 104.500 109.250 114.000 118.750 123.500 128.250 133.000 137.750 142.500
+منشط من الرتبة الأولى | 93.000 97.650 102.000~ 106.350~ 111.600 116.250 120.900 125.550 130.200 134.850 139.500
+منشط من الرتبة الثانية | 86.000 90.300 94.500~ 98.900 103.200 107.500 111.800 116.100 120.400 124.700 129.000
+مروض أطفال من الرتبة الأولى | 81.000 85.050 89.100 93.150 97.200 101.250 105.300 109.350 113.400 117.450 121.500
+مروض أطفال من الرتبة الثانية - مساعد عون رعاية وتربية رتبة ثانية | 76.000 79.800 83.600 87.400 91.200 95.000 98.800 102.600 106.400 110.200 114.000
+مروض أطفال من الرتبة الثالثة | 70.000 73.500 77.000 80.500 84.000 87.500 93.000* 94.500* 98.000 101.500 105.000
+
+@grid table=4 pdf_page=28 jort_page=1000 basis=monthly effective=1985-01-01 group=primary_teachers supplement=excluded
+ocr: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+معلم تطبيق | 117.000 122.850 128.700 134.550 140.400 146.250 152.100 157.950 163.800 169.650 175.500
+معلم | 98.000 102.900 107.800 112.700 117.600 122.500 127.400 132.300 137.200 142.100 147.000
+معلم من الرتبة الأولى | 93.000 97.650 102.300 106.950 111.600 116.250 120.900 125.550 130.200 134.850 139.500
+معلم من الرتبة الثانية | 86.000 90.300 94.600 98.900 103.200 107.500 111.800 116.100 120.400 124.700 129.000
+معلم من الرتبة الثالثة | 81.000 85.050 89.100 93.150 97.200 101.250 105.300 109.350 113.400 117.450 121.500
+
+@grid table=5 pdf_page=29 jort_page=1001 basis=monthly effective=1985-01-01 supplement=excluded
+ocr: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+أستاذ أول | 152.000 159.600 167.200 174.800 182.400 190.000 197.600 205.200 212.800 220.400 228.000
+أستاذ | 135.000 141.750~ 148.500 155.250~ 162.000 168.750 175.500 182.250~ 189.000 195.750 202.500
+أستاذ مرحلة أولى | 110.000 115.500 121.000 126.500 132.000 137.500 143.000 148.500 154.000 159.500 165.000
+مكون من الرتبة الأولى | 84.000 88.200 92.400 96.600 100.800 105.000 109.200 113.400 117.600 121.800 126.000
+مكون من الرتبة الثانية | 80.000 84.000 88.000 92.000 96.000 100.000 104.000 108.000 112.000 116.000 120.000
+مكون مساعد | 75.000 78.750 82.500 86.250 90.000 93.750 97.500 101.250~ 105.000 108.750 112.500
 
 @agreement sector=private_education page_id=32 pdf=fr_1989_060.pdf instrument=avenant avenant=1 signed=1989-07-12 approved=1989-08-10 jort_no=60 jort_date=1989-09-05 lang=fr
 
-@grid table=1 pdf_page=37 jort_page=1371 basis=monthly effective=1988-06-01 supplement=excluded
+@grid table=1 pdf_page=37 jort_page=1371 basis=monthly effective=1988-06-01 supplement=excluded link=none
 ocr: all
 cols: 1 2 3 4 5 6 7 8 9 10 11
 seniority: 2 | 4 | 6 | 8 | 10 | 13 | 16 | 19 | 22 | 25 | 28
@@ -38,7 +96,7 @@ stay: 2 | 2 | 2 | 2 | 2 | 3 | 3 | 3 | 3 | 3 | 3
 مقتصد من الرتبة الأولى | 124.586 130.687 136.789 142.891 148.993 155.095 161.196 167.298 173.400 179.502 185.603
 قيم عام | 142.167 149.148 156.129 163.110 170.090 177.071 184.052 191.033 198.014 204.995 211.976
 
-@grid table=3 pdf_page=39 jort_page=1373 basis=monthly effective=1988-06-01 group=kindergartens supplement=excluded
+@grid table=3 pdf_page=39 jort_page=1373 basis=monthly effective=1988-06-01 group=kindergartens supplement=excluded link=none
 ocr: all
 cols: 1 2 3 4 5 6 7 8 9 10 11
 seniority: 2 | 4 | 6 | 8 | 10 | 13 | 16 | 19 | 22 | 25 | 28
@@ -52,7 +110,7 @@ stay: 2 | 2 | 2 | 2 | 2 | 3 | 3 | 3 | 3 | 3 | 3
 مروض أطفال من الرتبة الثانية - مساعد عون رعاية وتربية رتبة ثانية | 80.155 84.069 87.983 91.897 95.811 99.725 103.639 107.553 111.467 115.381 119.295
 مروض أطفال من الرتبة الثالثة | 73.900 77.505 81.110 84.715 88.320 91.925 97.590 99.135 102.740 106.345 109.950
 
-@grid table=4 pdf_page=40 jort_page=1374 basis=monthly effective=1988-06-01 group=primary_teachers supplement=excluded
+@grid table=4 pdf_page=40 jort_page=1374 basis=monthly effective=1988-06-01 group=primary_teachers supplement=excluded link=none
 ocr: all
 cols: 1 2 3 4 5 6 7 8 9 10 11
 seniority: 2 | 4 | 6 | 8 | 10 | 13 | 16 | 19 | 22 | 25 | 28
@@ -63,7 +121,7 @@ stay: 2 | 2 | 2 | 2 | 2 | 3 | 3 | 3 | 3 | 3 | 3
 معلم من الرتبة الثانية | 91.370 95.799 100.228 104.657 109.086 113.515 117.944 122.373 126.802 131.231 135.660
 معلم من الرتبة الثالثة | 86.130 90.302 94.473 98.645 102.816 106.988 111.159 115.331 119.502 123.674 127.845
 
-@grid table=5 pdf_page=40 jort_page=1374 basis=monthly effective=1988-06-01 supplement=excluded
+@grid table=5 pdf_page=40 jort_page=1374 basis=monthly effective=1988-06-01 supplement=excluded link=none
 ocr: all
 cols: 1 2 3 4 5 6 7 8 9 10 11
 seniority: 2 | 4 | 6 | 8 | 10 | 13 | 16 | 19 | 22 | 25 | 28

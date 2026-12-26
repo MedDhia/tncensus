@@ -12,6 +12,7 @@ transcribed/history/<sector>.txt for the convention and the earlier ones)
     @grid table=<n> pdf_page=<n> jort_page=<n> basis=hourly|monthly|daily effective=YYYY-MM-DD|undated
           [regime=<weekly hours, e.g. 48|40|42>] [group=<staff group code>] [rot=<deg>] [part=<a,b..>]
           [printed=millimes]  the table prints whole millimes; values are divided by 1000
+          [printed=millimes_decimals]  the table prints millimes and fractions of a millime (152.25)
           [supplement=included|excluded]  what the footnote says on the 1981-82 supplement, when the note
                               itself is not typed (ocr grids)
           [link=none]         the rise from the previous grid follows no common factor or amount: C3 is skipped
@@ -72,6 +73,7 @@ GRID_KEYS = GRID_REQUIRED | {"jort_page", "regime", "group", "rot", "part", "uni
 BASES = {"hourly", "monthly", "daily"}
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 NUM = re.compile(r"^\d+(\.(\d{1,3}|\d{3}5))?[*~]?$")   # a few hourly wages are printed to half a millime: 0,6575
+NUM_MILLIMES = re.compile(r"^\d+(\.\d{1,2})?[*~]?$")     # printed=millimes_decimals
 
 
 class ParseError(Exception):
@@ -103,10 +105,10 @@ def supplement(notes):
     return "included" if re.search(r"comprennent|تتضمن", t) else ""
 
 
-def parse_cell(tok, where):
+def parse_cell(tok, where, num=NUM):
     if tok in ("-", "?"):
         return None, {"-": "not_printed", "?": "illegible"}[tok]
-    if not NUM.match(tok):
+    if not num.match(tok):
         raise ParseError(f"{where}: bad cell '{tok}'")
     if tok.endswith("*"):
         return float(tok[:-1]), "misprint_confirmed"
@@ -187,8 +189,11 @@ def parse_file(path):
             toks = vals.split()
             if label in grid["rows"]:
                 raise ParseError(f"{where}: duplicate row label '{label}'")
-            cells = [parse_cell(t, where) for t in toks]
-            if grid["attrs"].get("printed") == "millimes":
+            printed = grid["attrs"].get("printed")
+            cells = [parse_cell(t, where, NUM_MILLIMES if printed == "millimes_decimals" else NUM) for t in toks]
+            if printed == "millimes_decimals":
+                cells = [(None if v is None else round(v / 1000, 5), f) for v, f in cells]
+            if printed == "millimes":
                 if any("." in t for t in toks):
                     raise ParseError(f"{where}: decimal point in a table printed in millimes")
                 cells = [(None if v is None else round(v / 1000, 3), f) for v, f in cells]
@@ -273,7 +278,9 @@ def check(grids, verbose=True):
     fam = defaultdict(list)
     for g in grids:
         a = g["attrs"]
-        key = (g["file"], a["basis"], a.get("regime", ""), a.get("group", ""), grid_supplement(g) or ("included" if g["img"] == "ocr" else ""), tuple(g["rows"]))
+        # the supplement dates from 1981: earlier grids are a family of their own
+        sup = "before" if a["effective"] < "1981" else grid_supplement(g) or ("included" if g["img"] == "ocr" else "")
+        key = (g["file"], a["basis"], a.get("regime", ""), a.get("group", ""), sup, tuple(g["rows"]))
         fam[key].append(g)
     n_c3 = 0
     for key, gs in fam.items():
@@ -326,6 +333,13 @@ def seniority_years(tok):
     return int(tok) if tok and re.fullmatch(r"\d+", tok) else None
 
 
+def wage_text(v):
+    """Three decimals (whole millimes), more only where the table prints fractions of a millime."""
+    if v is None:
+        return ""
+    return next(f"{v:.{n}f}" for n in (3, 4, 5) if n == 5 or abs(round(v, n) - v) < 1e-7)
+
+
 def records(grids):
     for g in grids:
         a, ag = g["attrs"], g["agreement"]
@@ -345,7 +359,7 @@ def records(grids):
                     echelon=g["cols"][i], seniority_printed="" if sen == "-" else sen,
                     seniority_years=seniority_years(sen) if sen else None,
                     years_in_echelon_printed="" if stay == "-" else stay,
-                    value=(f"{v:.3f}" if abs(v * 1000 - round(v * 1000)) < .2 else f"{v:.4f}") if v is not None else "", unit=unit, flag=flag, read_from=g["img"],
+                    value=wage_text(v), unit=unit, flag=flag, read_from=g["img"],
                     supplement_1981=grid_supplement(g),
                     pdf_file=ag["pdf"], pdf_page=(r.get("pages") or [a["pdf_page"]] * len(r["cells"]))[i],
                     jort_page=a.get("jort_page", ""), table_title=g["title"],

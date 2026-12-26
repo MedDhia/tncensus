@@ -133,7 +133,8 @@ def main(mode):
     offsets, ocr = defaultdict(set), set()
     for r in csv.DictReader(open(os.path.join(CSV, "wage_grids.csv"), encoding="utf-8")):
         whole = r["read_from"] == "text_layer" and r["pdf_file"][:3] in ("ar_", "fr_") and r["sector"] not in TYPED
-        if r["read_from"] == "ocr" or whole:   # whole: copied from the text layer of a whole issue
+        early = r["jort_date"] < "1988" and r["sector"] not in TYPED   # 1974-87: only the wage grids were read
+        if r["read_from"] == "ocr" or whole or early:   # whole: copied from the text layer of a whole issue
             ocr.add((r["sector"], r["pdf_file"]))
         if r["jort_page"]:
             offsets[r["pdf_file"]].add(int(r["jort_page"]) - int(r["pdf_page"]))
@@ -144,7 +145,7 @@ def main(mode):
     keys = [(s["sector"], s["pdf"]) for s in sources]
     fails += [f"A1 {k}: listed twice" for k, n in Counter(keys).items() if n > 1]
     texts = {r["key"] + ".pdf" for r in csv.DictReader(open(os.path.join(HERE, "jort_texts.csv"), encoding="utf-8"))}
-    # agreements whose grids were machine-read, from a single text or from a whole issue: allowances not typed yet
+    # agreements of which only the wage grids were read, from a single text or from a whole issue: allowances not typed yet
     machine = {k for k in meta if k[1] in texts or k in ocr}
     unread = [k for k in meta if k not in keys and k in machine]
     fails += [f"A1 {k}: neither @source nor @none" for k in meta if k not in keys and k not in machine]

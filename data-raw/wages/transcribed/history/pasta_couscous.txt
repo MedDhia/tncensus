@@ -4,10 +4,61 @@
 # seniority is given only where the printed row was recognised. Tables are numbered in print order. See ocr/README.md.
 # Agreements whose pdf= is a whole issue (ar_/fr_<year>_<issue>.pdf) were read in the whole issues of the gazette, the same way; tables whose structure
 # no later grid has were given labels typed from the scan.
+# Agreements of 1974-1987 (French whole issues). The conventions of 1974-1977 (img: all) were typed by eye and compared with the machine reading;
+# those of 1983-1987 (ocr: all) were machine-read, and the cells where the readers differed or a row was uneven were read by eye.
+# Row labels are those of the later grids where the rows are the same.
+
+@agreement sector=pasta_couscous page_id=41 pdf=fr_1975_024.pdf instrument=convention signed=1975-01-16 approved=1975-03-12 jort_no=24 jort_date=1975-04-11 lang=fr
+
+@grid table=1 pdf_page=21 jort_page=691 basis=hourly effective=1974-06-01 printed=millimes
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12
+I;1 | 130 136 141 146 151 156 162 167 172 177 182 188
+I;2 | 135 141 146 152 157 162 168 173 179 184 189 195
+II;1 | 140 146 152 157 163 168 174 180 185 191 196 202
+II;2 | 145 151 157 163 169 174 180 186 192 198 203 209
+III;1 | 150 156 162 168 174 180 186 192 198 204 210 216
+III;2 | 160 167 173 180 186 192 199 205 212 218 224 231
+
+@grid table=2 pdf_page=21 jort_page=691 basis=monthly effective=1974-06-01
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12
+III;أ | 30.000 31.200 32.400 33.600 34.800 36.000 37.200 38.400 39.600 40.800 42.000 43.200
+III;ب | 35.000 36.400 37.800 39.200 40.600 42.000 43.400 44.800 46.200 47.600 49.000 50.400
+III;ج | 37.000 38.480 39.960 41.440 42.920 44.400 45.880 47.360 48.840 50.320 51.800 53.280
+IV;I | 35.000 36.400 37.800 39.200 40.600 42.000 43.400 44.800 46.200 47.600 49.000 50.400
+IV;II | 45.000 46.800 48.600 50.400 52.200 54.000 55.800 57.600 59.400 61.200 63.000 64.800
+V;I | 60.000 62.400 64.800 67.200 69.600 72.000 74.400 76.800 79.200 81.600 84.000 86.400
+V;II | 80.000 83.200 86.400 89.600 92.800 96.000 99.200 102.400 105.600 108.800 112.000 115.200
+V;III | 90.000 93.600 97.200 100.800 104.400 108.000 111.600 115.200 118.800 122.400 126.000 129.600
+
+@agreement sector=pasta_couscous page_id=41 pdf=fr_1983_037.pdf instrument=avenant avenant=1 signed=1983-03-08 approved=1983-04-14 jort_no=37 jort_date=1983-05-17 lang=fr
+
+@grid table=1 pdf_page=10 jort_page=1298 basis=hourly effective=1983-01-01 supplement=excluded
+ocr: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12
+I;1 | 0.311 0.317 0.322 0.327 0.332~ 0.338~ 0.345 0.351 0.357 0.363 0.369 0.376~
+I;2 | 0.311 0.317 0.322 0.328 0.333~ 0.339~ 0.346 0.352 0.359 0.365 0.371 0.378~
+II;1 | 0.316 0.322 0.328 0.333~ 0.340 0.346~ 0.353 0.360 0.366 0.373 0.379 0.386
+II;2 | 0.321 0.327 0.335 0.340 0.347 0.353 0.360 0.367 0.374 0.381 0.387 0.394
+III;1 | 0.326 0.332 0.339 0.346 0.353 0.360 0.367 0.374 0.381 0.388 0.395 0.402
+III;2 | 0.336 0.345 0.352 0.360 0.367 0.374 0.383 0.390 0.398 0.405 0.412 0.420
+
+@grid table=2 pdf_page=10 jort_page=1298 basis=monthly effective=1983-01-01 supplement=excluded
+ocr: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12
+III;أ | 64.726~ 65.926~ 67.126~ 68.326~ 69.645 71.049 72.453 73.857 75.261 76.665 78.069 79.473
+III;ب | 68.865 70.503 72.141 73.779 75.417 77.055 78.693 80.331 81.969 83.607 85.245 86.883
+III;ج | 71.205 72.937 74.668 76.400 78.131 79.863 81.595 83.326 85.058 86.789 88.521 90.252
+IV;I | 68.865 70.503 72.141 73.779 75.417 77.055 78.693 80.331 81.969 83.607 85.245 86.883
+IV;II | 80.565 82.671 84.777 86.883 88.989 91.095 93.201 95.307 97.199~ 98.999~ 100.799~ 102.599~
+V;I | 97.799 100.199 102.599 104.999 107.478 110.219 112.619 115.019 117.419 119.819 122.219 124.619
+V;II | 116.486 119.686 122.886 126.250 129.866 133.482 137.098 140.526 143.726 146.926 150.126 153.326
+V;III | 126.702~ 130.770~ 134.838~ 138.906~ 142.526 146.126 149.726 153.326 156.926 160.526 164.126 167.726
 
 @agreement sector=pasta_couscous page_id=41 pdf=fr_1990_002.pdf instrument=avenant avenant=2 signed=1989-10-30 approved=1989-12-23 jort_no=2 jort_date=1990-01-09 lang=fr
 
-@grid table=1 pdf_page=13 jort_page=45 basis=hourly effective=1989-01-01 supplement=excluded
+@grid table=1 pdf_page=13 jort_page=45 basis=hourly effective=1989-01-01 supplement=excluded link=none
 ocr: all
 cols: 1 2 3 4 5 6 7 8 9 10 11 12
 I;1 | 0.383 0.419 0.421 0.423 0.425 0.427 0.429 0.431 0.433 0.435 0.437 0.440
@@ -17,7 +68,7 @@ II;2 | 0.433 0.435 0.437 0.440 0.442 0.445 0.447 0.449 0.451 0.453 0.456 0.458
 III;1 | 0.436 0.438 0.440 0.442 0.444 0.446 0.448 0.450 0.453 0.455 0.459 0.461
 III;2 | 0.449 0.451 0.453 0.455 0.457 0.459 0.461 0.463 0.465 0.467 0.469 0.479
 
-@grid table=2 pdf_page=13 jort_page=45 basis=monthly effective=1989-01-01 supplement=excluded
+@grid table=2 pdf_page=13 jort_page=45 basis=monthly effective=1989-01-01 supplement=excluded link=none
 ocr: all
 cols: 1 2 3 4 5 6 7 8 9 10 11 12
 III;أ | 74.226 75.426 76.626 77.826 79.145 80.549 81.953 83.357 84.761 86.165 87.569 88.973

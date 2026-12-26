@@ -201,6 +201,22 @@ test_that("machine-read grids of earlier agreements match the printed JORT value
   # printed 147301 for 117301: kept and flagged
   fc <- g[g$sector == "food_canning" & g$effective_date == "1988-06-01" & g$pay_basis == "monthly" & g$category == "2", ]
   expect_equal(fc$value[fc$flag %in% "misprint_confirmed"], 147.301)
+  # conventions of 1974-1977 and agreements of 1983-1987, read in the French whole issues
+  expect_equal(sum(start < "1978-01-01"), 36L)
+  expect_equal(sum(start < "1988-01-01"), 44L)
+  early <- g[g$effective_date < "1981-01-01", ]
+  expect_true(all(is.na(early$supplement_1981)))
+  expect_true(all(early$read_from == "image"))
+  row1 <- function(sector, date, basis) {
+    x <- g[g$sector == sector & g$effective_date == date & g$pay_basis == basis, ]
+    x$value[x$row_order == 1L]
+  }
+  expect_equal(range(row1("metal_construction", "1974-05-01", "hourly"), na.rm = TRUE), c(0.130, 0.195))
+  # fractions of a millime, as printed
+  expect_equal(row1("leather", "1974-06-01", "hourly")[1:3], c(0.130, 0.1326, 0.1352))
+  expect_equal(row1("petroleum_distribution", "1983-01-01", "monthly")[1], 70.000)
+  expect_equal(row1("insurance", "1975-01-01", "monthly")[1], 207.900)
+  expect_equal(row1("hotels", "1983-01-01", "monthly")[1], 140.551)
   # half a millime, as printed
   expect_true(0.6575 %in% g$value[g$sector == "bakeries" & g$effective_date == "1990-10-01"])
   # agreements of 1993-1994, read in the French whole issues
@@ -236,12 +252,16 @@ test_that("allowances are well formed and match the printed JORT values", {
   g <- load_wages("wage_grids")
   # (one whole issue holds many agreements, so the key is sector and pdf; textile adds machine-read monthly grids to typed agreements)
   key <- function(d) paste(d$sector, d$pdf_file)
-  not_read <- key(ag[is.na(ag$n_allowance_amounts), ])
+  # (nor for the agreements before 1988 outside textile, construction and banks, some of them typed from the scan)
+  old <- ag$jort_date < "1988-01-01" & !ag$sector %in% c("textile", "construction", "banks")
+  expect_true(all(is.na(ag$n_allowance_amounts[old])))
+  expect_false(any(key(ag[old, ]) %in% key(al)))
+  not_read <- key(ag[is.na(ag$n_allowance_amounts) & !old, ])
   expect_true(all(not_read %in% key(g[g$read_from != "image", ])))
   expect_false(any(not_read %in% key(al)))
   # (private education avenant 7 has two grids typed from the scan among its machine-read ones)
   expect_equal(intersect(not_read, key(g[g$read_from == "image", ])), "private_education ar-2006-0009.pdf")
-  expect_true(all(key(g[g$read_from == "ocr" & g$sector != "textile", ]) %in% not_read))
+  expect_true(all(key(g[g$read_from == "ocr" & g$sector != "textile", ]) %in% c(not_read, key(ag[old, ]))))
   v <- function(s, type, date, group = "all") {
     al$value[al$sector == s & al$allowance == type & al$effective_date == date & al$staff_group == group]
   }

@@ -4,6 +4,43 @@
 # seniority is given only where the printed row was recognised. Tables are numbered in print order. See ocr/README.md.
 # Agreements whose pdf= is a whole issue (ar_/fr_<year>_<issue>.pdf) were read in the whole issues of the gazette, the same way; tables whose structure
 # no later grid has were given labels typed from the scan.
+# Agreements of 1974-1987 (French whole issues). The conventions of 1974-1977 (img: all) were typed by eye and compared with the machine reading;
+# those of 1983-1987 (ocr: all) were machine-read, and the cells where the readers differed or a row was uneven were read by eye.
+# Row labels are those of the later grids where the rows are the same.
+
+@agreement sector=hotels page_id=35 pdf=fr_1975_056.pdf instrument=convention signed=1975-04-29 approved=1975-07-17 jort_no=56 jort_date=1975-08-22 lang=fr
+
+# The wages do not include the attendance allowance (indemnité de présence) of 2.080 dinars a month.
+@grid table=1 pdf_page=15 jort_page=1769 basis=monthly effective=1974-06-01
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12 —
+seniority: 1 | 3 | 5 | 7 | 9 | 11 | 13 | 15 | 18 | 21 | 24 | 27 | -
+stay: 1 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 3 | 3 | 3 | 3 | -
+الإدارة | 100.000 105.000 110.000 115.000 120.000 125.000 130.000 135.000 140.000 145.000 150.000 155.000 160.000
+أعلى;1 | 80.000 84.000 88.000 92.000 96.000 100.000 104.000 108.000 112.000 116.000 120.000 124.000 128.000
+أعلى;2 | 65.000 68.250 71.500 74.750 78.000 81.250 84.500 87.750 91.000 94.250 97.500 100.750 104.000
+أول;1 | 53.000 55.650 58.300 60.950 63.600 66.250 68.900 71.550 74.200 76.850 79.500 82.150 84.800
+أول;2 | 48.000 50.400 52.800 55.200 57.600 60.000 62.400 64.800 67.200 69.600 72.000 74.400 76.800
+تنفيذ;1 | 38.000 39.900 41.800 43.700 45.600 47.500 49.400 51.300 53.200 55.100 57.000 58.900 60.800
+تنفيذ;2 | 34.000 35.700 37.400 39.100 40.800 42.500 44.200 45.900 47.600 49.300 51.000 52.700 54.400
+تنفيذ;3 | 29.000 30.450 31.900 33.350 34.800 36.250 37.700 39.150 40.600 42.050 43.500 44.950 46.400
+خدمات | 27.040 28.400 29.760 31.120 32.480 33.840 35.200 36.560 37.920 39.280 40.640 42.000 43.360
+
+@agreement sector=hotels page_id=35 pdf=fr_1983_058.pdf instrument=avenant avenant=1 signed=1983-04-13 approved=1983-08-12 jort_no=58 jort_date=1983-09-09 lang=fr
+
+# Avenant 2 (JORT 35 of 1985) changes no wage.
+@grid table=1 pdf_page=23 jort_page=2299 basis=monthly effective=1983-01-01 supplement=excluded
+ocr: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12 13
+الإدارة | 140.551 145.551 150.551 155.551 160.551 165.551 170.551 175.551 180.551 185.551 190.551 195.551 200.551
+أعلى;1 | 119.551 123.551 127.551 131.551 135.551 139.551 143.551 147.551 151.551 155.551 159.551 163.551 167.551
+أعلى;2 | 103.551 106.801 110.051 113.301 116.551 119.801 123.051 126.301 129.551 132.801 136.051 139.301 142.551
+أول;1 | 90.551 93.201 95.851 98.501 101.151 103.801 106.451 109.101 111.751 114.401 107.051* 119.701 122.351
+أول;2 | 84.551 86.951 89.351 91.751 94.151 96.551 98.951 101.751~ 103.551~ 106.151 108.551 110.951 113.351
+تنفيذ;1 | 75.631 77.531 79.431 81.331 83.231 85.131 87.031 88.931 90.831 92.731 94.631 96.531 98.431
+تنفيذ;2 | 70.631 72.331 74.031 75.731 77.431 79.131 80.831 82.531 84.231 85.931 87.631 89.331 91.031
+تنفيذ;3 | 65.631 67.081 68.531 69.981 71.431~ 72.881 74.331 76.281* 77.231 78.681 80.131 81.581 83.031
+خدمات | 64.711 66.071 67.431 68.791 70.151 71.511 72.871 74.231 75.591 76.951 78.311 79.671 81.031
 
 @agreement sector=hotels page_id=35 pdf=fr_1989_021.pdf instrument=avenant avenant=3 signed=1989-02-22 approved=1989-03-22 jort_no=21 jort_date=1989-03-24 lang=fr
 

@@ -48,8 +48,9 @@ printed wages contain the supplement described below, as the table's footnote sa
 }
 \section{Earlier agreements read by machine}{
 
-The earlier agreements of 49 sectors (1989-2025) were read by two OCR engines
-and checked against the neighbouring grids; one wrong cell was found in 1,244
+The first agreements (1974-1977) were typed from the scan. The later ones of
+49 sectors (1983-2025) were read by two OCR engines
+and checked against the neighbouring grids; one wrong cell was found in 1,344
 compared with the scan. In the faded issues of July 1999, 1,750 cells were
 set to the regular raise of their row (\code{"resolved_by_check"}). A few printed tables may be missing, so an
 agreement can have fewer grids than it prints: compare years within the same

@@ -4,10 +4,70 @@
 # seniority is given only where the printed row was recognised. Tables are numbered in print order. See ocr/README.md.
 # Agreements whose pdf= is a whole issue (ar_/fr_<year>_<issue>.pdf) were read in the whole issues of the gazette, the same way; tables whose structure
 # no later grid has were given labels typed from the scan.
+# Agreements of 1974-1987 (French whole issues). The conventions of 1974-1977 (img: all) were typed by eye and compared with the machine reading;
+# those of 1983-1987 (ocr: all) were machine-read, and the cells where the readers differed or a row was uneven were read by eye.
+# Row labels are those of the later grids where the rows are the same.
+
+@agreement sector=cleaning_products page_id=48 pdf=fr_1977_040.pdf instrument=convention signed=1977-02-18 approved=1977-06-06 jort_no=40 jort_date=1977-06-10 lang=fr
+
+# The monthly wages are for a week of 40 hours.
+@grid table=1 pdf_page=20 jort_page=1522 basis=hourly effective=1976-05-01 printed=millimes
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-1 | 1-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-14 | 14-17 | 17-20 | 20+
+stay: 1 | 1 | 2 | 2 | 2 | 2 | 2 | 2 | 3 | 3 | -
+الشغال | 145 154 162 171 180 188 197 206 215 223 232
+الشغال المختص | 155 164 174 183 192 202 211 220 229 239 248
+العامل المختص | 175 186 196 206 217 228 238 249 259 270 280
+العامل المهني | 200 212 224 236 248 260 272 284 296 308 320
+عامل ذو كفاءة | 230 244 258 271 285 299 313 327 340 354 368
+عامل ذو كفاءة عالية | 260 276 291 307 322 338 354 369 385 400 416
+
+@grid table=2 pdf_page=20 jort_page=1522 basis=monthly effective=1976-05-01
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-1 | 1-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-14 | 14-17 | 17-20 | 20+
+stay: 1 | 1 | 2 | 2 | 2 | 2 | 2 | 2 | 3 | 3 | -
+1 | 28.000 29.680 31.360 33.040 34.720 36.400 38.080 39.760 41.440 43.120 44.800
+2 | 32.000 33.920 35.840 37.760 39.680 41.600 43.520 45.440 47.360 49.280 51.200
+3 | 38.000 40.280 42.560 44.840 47.120 49.400 51.680 53.960 56.240 58.520 60.800
+4 | 43.000 45.580 48.160 50.740 53.320 55.900 58.480 61.060 63.640 66.220 68.800
+5 | 53.000 56.180 59.360 62.540 65.720 68.900 72.080 75.260 78.440 81.620 84.800
+6 | 60.000 63.600 67.200 70.800 74.400 78.000 81.600 85.200 88.800 92.400 96.000
+7 | 80.000 84.800 89.600 94.400 99.200 104.000 108.800 113.600 118.400 123.200 128.000
+8 | 100.000 106.000 112.000 118.000 124.000 130.000 136.000 142.000 148.000 154.000 160.000
+9 | 125.000 132.500 140.000 147.500 155.000 162.500 170.000 177.500 185.000 192.500 200.000
+10 | 150.000 159.000 168.000 177.000 186.000 195.000 204.000 213.000 222.000 231.000 240.000
+
+@agreement sector=cleaning_products page_id=48 pdf=fr_1983_035.pdf instrument=avenant avenant=1 signed=1983-03-08 approved=1983-04-14 jort_no=35 jort_date=1983-05-06 lang=fr
+
+@grid table=1 pdf_page=13 jort_page=1225 basis=hourly effective=1983-01-01 supplement=excluded
+ocr: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+الشغال | 0.312 0.321 0.329 0.338 0.347 0.355 0.364 0.373 0.382 0.390 0.399
+الشغال المختص | 0.331 0.340 0.350 0.359 0.368 0.378 0.387 0.396 0.405 0.415 0.424
+العامل المختص | 0.351 0.362 0.372 0.382 0.393 0.404 0.414 0.425 0.435 0.446 0.456
+العامل المهني | 0.387 0.399 0.411 0.423 0.435 0.447 0.459 0.471 0.483 0.495 0.507
+عامل ذو كفاءة | 0.417 0.431 0.445 0.458 0.472 0.486 0.500 0.514 0.527 0.541 0.555
+عامل ذو كفاءة عالية | 0.457 0.473 0.488 0.504 0.519 0.535 0.551 0.566 0.582 0.597 0.613
+
+@grid table=2 pdf_page=13 jort_page=1225 basis=monthly effective=1983-01-01 supplement=excluded
+ocr: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+1 | 58.626 60.306 61.986 63.666 65.346 67.026 68.706 70.386 72.066 73.746 75.426
+2 | 64.126 66.046 67.966 69.886 71.806 73.726 75.646 77.566 79.486 81.406 83.326
+3 | 70.126 72.406 74.686 76.966 79.246 81.526 83.806 86.086 88.366 90.646 92.926
+4 | 77.126 79.706 82.286 84.866 87.448 90.026 92.606 95.186 97.766 100.346 102.926
+5 | 87.126 90.306 93.486 96.466* 99.846 103.026 106.206 109.386 112.566 115.746 118.926
+6 | 95.626 99.226 102.826 106.428 110.026 113.626 117.226 120.826 124.426 128.026 131.626
+7 | 115.626 120.426 125.226 130.026 134.826 139.626 144.426 149.226 154.026 158.826 163.626
+8 | 137.126 143.126 149.128 155.126 161.126 167.126 173.126 179.126 185.126 191.126 197.126
+9 | 162.126 169.626 177.126 184.626 192.126 199.626 207.126 214.626 222.126 229.626 237.126
+10 | 189.126 198.126 207.126 216.126 225.126 234.126 243.126 252.126 261.126 270.126 279.126
 
 @agreement sector=cleaning_products page_id=48 pdf=fr_1989_020.pdf instrument=avenant avenant=2 signed=1989-02-22 approved=1989-03-18 jort_no=20 jort_date=1989-03-21 lang=fr
 
-@grid table=1 pdf_page=54 jort_page=502 basis=hourly effective=1988-06-01 supplement=excluded
+@grid table=1 pdf_page=54 jort_page=502 basis=hourly effective=1988-06-01 supplement=excluded link=none
 ocr: all
 cols: 1 2 3 4 5 6 7 8 9 10 11
 الشغال | 0.383 0.385 0.387 0.390 0.392 0.394 0.396 0.399 0.401 0.410 0.419
@@ -17,7 +77,7 @@ cols: 1 2 3 4 5 6 7 8 9 10 11
 عامل ذو كفاءة | 0.438 0.453 0.467 0.481 0.495 0.510 0.524 0.539 0.552 0.566 0.581
 عامل ذو كفاءة عالية | 0.480 0.496 0.512 0.528 0.544 0.560 0.577 0.592 0.609 0.624 0.641
 
-@grid table=2 pdf_page=55 jort_page=503 basis=monthly effective=1988-06-01 supplement=excluded
+@grid table=2 pdf_page=55 jort_page=503 basis=monthly effective=1988-06-01 supplement=excluded link=none
 ocr: all
 cols: 1 2 3 4 5 6 7 8 9 10 11
 1 | 67.451 67.938 68.408 68.896 69.383 70.492 72.226 73.961 75.696 77.430 79.164

@@ -4,10 +4,36 @@
 # seniority is given only where the printed row was recognised. Tables are numbered in print order. See ocr/README.md.
 # Agreements whose pdf= is a whole issue (ar_/fr_<year>_<issue>.pdf) were read in the whole issues of the gazette, the same way; tables whose structure
 # no later grid has were given labels typed from the scan.
+# Agreements of 1974-1987 (French whole issues). The conventions of 1974-1977 (img: all) were typed by eye and compared with the machine reading;
+# those of 1983-1987 (ocr: all) were machine-read, and the cells where the readers differed or a row was uneven were read by eye.
+# Row labels are those of the later grids where the rows are the same.
+
+@agreement sector=coffee_roasting page_id=53 pdf=fr_1975_025.pdf instrument=convention signed=1975-01-16 approved=1975-03-12 jort_no=25 jort_date=1975-04-15 lang=fr
+
+@grid table=1 pdf_page=17 jort_page=735 basis=hourly effective=1974-06-01 printed=millimes
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12 13
+stay: 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2
+1 | 130 137 144 151 158 165 172 179 186 193 200 207 214
+2 | 145 153 161 169 177 185 193 201 209 217 225 233 241
+3 | 156 164 172 180 188 196 204 212 220 228 236 244 252
+4 | 170 179 188 197 206 215 224 233 242 251 260 269 278
+5 | 200 210 220 230 240 250 260 270 280 290 300 310 320
+
+@agreement sector=coffee_roasting page_id=53 pdf=fr_1983_039.pdf instrument=avenant avenant=1 signed=1983-03-08 approved=1983-04-14 jort_no=39 jort_date=1983-05-24 lang=fr
+
+@grid table=1 pdf_page=19 jort_page=1399 basis=hourly effective=1983-01-01 supplement=excluded
+ocr: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12 13
+1 | 0.311~ 0.324 0.332 0.340 0.348 0.355 0.363 0.371 0.379 0.387 0.394 0.402 0.410
+2 | 0.326 0.335 0.344 0.352 0.361 0.370 0.378 0.387 0.396 0.405 0.413 0.422 0.431
+3 | 0.342 0.352 0.361 0.370 0.380 0.389 0.399 0.408 0.417 0.427 0.436 0.445 0.455
+4 | 0.361 0.372 0.382 0.392 0.402 0.412 0.423 0.433 0.443 0.453 0.463 0.474 0.484
+5 | 0.391 0.403 0.415 0.427 0.439 0.451 0.463 0.475 0.487 0.499 0.511 0.523 0.536
 
 @agreement sector=coffee_roasting page_id=53 pdf=fr_1989_019.pdf instrument=avenant avenant=2 signed=1989-02-22 approved=1989-03-17 jort_no=19 jort_date=1989-03-17 lang=fr
 
-@grid table=1 pdf_page=28 jort_page=444 basis=hourly effective=1988-06-01 supplement=excluded
+@grid table=1 pdf_page=28 jort_page=444 basis=hourly effective=1988-06-01 supplement=excluded link=none
 ocr: all
 cols: 1 2 3 4 5 6 7 8 9 10 11 12 13
 1 | 0.383 0.386 0.387 0.389 0.391 0.392 0.395 0.397 0.399 0.405 0.413 0.421 0.429

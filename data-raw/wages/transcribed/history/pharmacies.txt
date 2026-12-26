@@ -4,10 +4,35 @@
 # seniority is given only where the printed row was recognised. Tables are numbered in print order. See ocr/README.md.
 # Agreements whose pdf= is a whole issue (ar_/fr_<year>_<issue>.pdf) were read in the whole issues of the gazette, the same way; tables whose structure
 # no later grid has were given labels typed from the scan.
+# Agreements of 1974-1987 (French whole issues). The conventions of 1974-1977 (img: all) were typed by eye and compared with the machine reading;
+# those of 1983-1987 (ocr: all) were machine-read, and the cells where the readers differed or a row was uneven were read by eye.
+# Row labels are those of the later grids where the rows are the same.
+
+@agreement sector=pharmacies page_id=44 pdf=fr_1976_060.pdf instrument=convention signed=1976-04-12 approved=1976-09-29 jort_no=60 jort_date=1976-10-12 lang=fr
+
+@grid table=1 pdf_page=17 jort_page=2393 basis=monthly effective=1975-10-01
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10
+seniority: 1 | 3 | 5 | 7 | 10 | 13 | 16 | 19 | 22 | 25
+I | 33.000 34.100 36.300 38.500 40.200* 44.000 47.300 50.600 53.900 57.200
+II | 44.000 45.650 48.950 52.250 55.550 60.500 65.450 70.400 75.350 80.300
+III | 55.000 57.200 61.600 66.000 70.400 77.000 83.600 90.200 96.800 103.400
+IV | 71.500 74.250 79.750 85.250 90.750 99.000 107.250 115.500 123.750 132.000
+
+@agreement sector=pharmacies page_id=44 pdf=fr_1983_032.pdf instrument=avenant avenant=1 signed=1983-03-08 approved=1983-04-14 jort_no=32 jort_date=1983-04-26 lang=fr
+
+@grid table=1 pdf_page=12 jort_page=1136 basis=monthly effective=1983-01-01 supplement=excluded
+ocr: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12
+I | 64.500 65.785 68.360 70.935 72.925 77.370 81.230 85.090 88.950 92.815 95.020 100.715
+II | 77.370 79.300 83.160 87.020 90.885 95.020 100.715 106.405 110.150 115.745 119.470 126.930
+III | 90.240 92.815 96.285 101.345 106.405 112.015 119.470 126.930 134.390 142.030 145.880 154.130
+IV | 107.670 108.905 115.120 121.335 127.550 136.875 145.880 154.130 162.880 171.130 176.755 186.005
+V | 125.575 133.910 140.505 146.005 151.505 160.255 168.505 176.755 186.005 194.255 202.505 210.755
 
 @agreement sector=pharmacies page_id=44 pdf=fr_1989_020.pdf instrument=avenant avenant=2 signed=1989-02-22 approved=1989-03-18 jort_no=20 jort_date=1989-03-21 lang=fr
 
-@grid table=1 pdf_page=25 jort_page=473 basis=monthly effective=1988-06-01 supplement=excluded
+@grid table=1 pdf_page=25 jort_page=473 basis=monthly effective=1988-06-01 supplement=excluded link=none
 ocr: all
 cols: 1 2 3 4 5 6 7 8 9 10 11 12
 I | 68.076 68.568 71.819 74.478 76.332 81.121 85.106 89.091 93.076 97.067 99.343 105.223

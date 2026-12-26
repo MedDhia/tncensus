@@ -4,10 +4,61 @@
 # seniority is given only where the printed row was recognised. Tables are numbered in print order. See ocr/README.md.
 # Agreements whose pdf= is a whole issue (ar_/fr_<year>_<issue>.pdf) were read in the whole issues of the gazette, the same way; tables whose structure
 # no later grid has were given labels typed from the scan.
+# Agreements of 1974-1987 (French whole issues). The conventions of 1974-1977 (img: all) were typed by eye and compared with the machine reading;
+# those of 1983-1987 (ocr: all) were machine-read, and the cells where the readers differed or a row was uneven were read by eye.
+# Row labels are those of the later grids where the rows are the same.
+
+@agreement sector=soap_oil_refining page_id=51 pdf=fr_1975_058.pdf instrument=convention signed=1975-04-29 approved=1975-08-04 jort_no=58 jort_date=1975-09-02 lang=fr
+
+@grid table=1 pdf_page=26 jort_page=1868 basis=hourly effective=1974-06-01 printed=millimes
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12
+seniority: 1 | 2 | 3 | 5 | 7 | 9 | 11 | 13 | 15 | 17 | 19 | 21
+I | 130 137 143 150 156 163 169 176 182 189 195 202
+II | 143 150 157 164 171 178 186 193 200 207 214 222
+III | 156 164 172 180 187 195 203 211 218 226 234 242
+IV | 176 185 194 202 211 220 229 238 246 255 264 273
+V | 196 206 216 225 235 245 255 265 274 284 294 304
+
+# Printed as given and marked *; the even steps of the row would give: XI (10) 261.000.
+@grid table=2 pdf_page=26 jort_page=1868 basis=monthly effective=1974-06-01
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12
+seniority: 1 | 2 | 3 | 5 | 7 | 9 | 11 | 13 | 15 | 17 | 19 | 21
+VI | 50.000 52.500 55.000 57.500 60.000 62.500 65.000 67.500 70.000 72.500 75.000 77.500
+VII | 60.000 63.000 66.000 69.000 72.000 75.000 78.000 81.000 84.000 87.000 90.000 93.000
+VIII | 65.000 68.250 71.500 74.750 78.000 81.250 84.500 87.750 91.000 94.250 97.500 100.750
+IX | 90.000 94.500 99.000 103.500 108.000 112.500 117.000 121.500 126.000 130.500 135.000 139.500
+X | 140.000 147.000 154.000 161.000 168.000 175.000 182.000 189.000 196.000 203.000 210.000 217.000
+XI | 180.000 189.000 198.000 207.000 216.000 225.000 234.000 243.000 252.000 262.000* 270.000 279.000
+XII | 240.000 252.000 264.000 276.000 288.000 300.000 312.000 324.000 336.000 348.000 360.000 372.000
+
+@agreement sector=soap_oil_refining page_id=51 pdf=fr_1983_036.pdf instrument=avenant avenant=1 signed=1983-03-08 approved=1983-04-14 jort_no=36 jort_date=1983-05-13 lang=fr
+
+@grid table=1 pdf_page=13 jort_page=1257 basis=hourly effective=1983-01-01 supplement=excluded
+ocr: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12
+I | 0.311 0.326 0.341 0.356 0.371 0.386 0.401 0.416 0.431 0.446 0.461 0.476
+II | 0.320 0.336 0.352 0.368 0.384 0.400 0.416 0.432 0.448 0.464 0.480 0.496
+III | 0.335 0.351 0.368 0.384 0.401 0.417 0.434 0.450 0.467 0.483 0.500 0.516
+IV | 0.359 0.377 0.395 0.413 0.431 0.449 0.467 0.485 0.503 0.521 0.539 0.557
+V | 0.383 0.402 0.421 0.440 0.459 0.478 0.497 0.516 0.535 0.554 0.573 0.592
+V مكرر | 0.405 0.425 0.445 0.465 0.485 0.505 0.525 0.545 0.565 0.585 0.605 0.625
+
+@grid table=2 pdf_page=13 jort_page=1257 basis=monthly effective=1983-01-01 supplement=excluded
+ocr: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12
+VI | 85.000 89.250 93.500 97.750 102.000 106.250 110.500 114.750 119.000 123.250 127.500 131.750
+VII | 96.000 100.800 105.600 110.400 115.200 120.000 124.800 129.600 134.400 139.200 144.000 148.800
+VIII | 102.000 107.100 112.200 117.300 122.400 127.500 132.600 137.700 142.800 147.900 153.000 158.100
+IX | 128.000 134.400 140.800 147.200 153.600 160.000 166.400 172.800 179.200 185.600 192.000 198.400
+X | 180.000 189.000 198.000 207.000 216.000 225.000 234.000 243.000 252.000 261.000 270.000 273.000*
+XI | 222.000 233.100 244.200 255.300 266.400 277.500 288.600 299.700 310.800 321.900 333.000 344.100
+XII | 282.000 296.100 310.200 324.300 338.400 352.500 366.600 380.700 394.800 408.900 423.000 437.100
 
 @agreement sector=soap_oil_refining page_id=51 pdf=fr_1989_020.pdf instrument=avenant avenant=2 signed=1989-02-22 approved=1989-03-18 jort_no=20 jort_date=1989-03-21 lang=fr
 
-@grid table=1 pdf_page=22 jort_page=470 basis=hourly effective=1988-06-01 supplement=excluded
+@grid table=1 pdf_page=22 jort_page=470 basis=hourly effective=1988-06-01 supplement=excluded link=none
 ocr: all
 cols: 1 2 3 4 5 6 7 8 9 10 11 12
 I | 0.383 0.387 0.391 0.395 0.399 0.406 0.421 0.437 0.452 0.467 0.483 0.499
@@ -17,7 +68,7 @@ IV | 0.394 0.399 0.415 0.433 0.452 0.471 0.489 0.508 0.526 0.545 0.564 0.582
 V | 0.399 0.423 0.442 0.462 0.481 0.501 0.521 0.540 0.560 0.579 0.599 0.619
 V مكرر | 0.426 0.446 0.467 0.488 0.509~ 0.529 0.550 0.570 0.591 0.511* 0.632 0.653
 
-@grid table=2 pdf_page=22 jort_page=470 basis=monthly effective=1988-06-01 supplement=excluded
+@grid table=2 pdf_page=22 jort_page=470 basis=monthly effective=1988-06-01 supplement=excluded link=none
 ocr: all
 cols: 1 2 3 4 5 6 7 8 9 10 11 12
 VI | 89.061 93.449 97.836 102.224 106.612 110.999 115.387 119.775 124.163 128.550 132.938 137.326

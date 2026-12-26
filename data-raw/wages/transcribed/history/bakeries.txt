@@ -4,6 +4,39 @@
 # seniority is given only where the printed row was recognised. Tables are numbered in print order. See ocr/README.md.
 # Agreements whose pdf= is a whole issue (ar_/fr_<year>_<issue>.pdf) were read in the whole issues of the gazette, the same way; tables whose structure
 # no later grid has were given labels typed from the scan.
+# Agreements of 1974-1987 (French whole issues). The conventions of 1974-1977 (img: all) were typed by eye and compared with the machine reading;
+# those of 1983-1987 (ocr: all) were machine-read, and the cells where the readers differed or a row was uneven were read by eye.
+# Row labels are those of the later grids where the rows are the same.
+# Avenant 1 (2 December 1983, JORT 8 of 31 January - 3 February 1984) prints no grid: it gives a flat 26.199 dinars a month.
+
+@agreement sector=bakeries page_id=19 pdf=fr_1976_047.pdf instrument=convention signed=1976-05-11 approved=1976-07-12 jort_no=47 jort_date=1976-07-20 lang=fr
+
+# The rows of both tables are printed without labels: the first takes the category numbers of the later grids, the second the order of printing.
+# Printed as given and marked *; the even steps of the row would give: 4 (9) 50.160.
+@grid table=1 pdf_page=38 jort_page=1748 basis=monthly effective=1976-01-01
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12 13
+stay: 1 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2
+1 | 30.160 31.366 32.572 33.778 34.984 36.190 37.396 38.602 39.808 41.014 42.220 43.426 44.632
+2 | 32.080 33.363 34.646 35.929 37.212 38.495 39.778 41.061 42.344 43.627 44.910 46.193 47.476
+3 | 37.080 38.563 40.046 41.529 43.012 44.495 45.978 47.461 48.944 50.427 51.910 53.393 54.876
+4 | 38.000 39.520 41.040 42.560 44.080 45.600 47.120 48.640 50.260* 51.680 53.200 54.720 56.240
+5 | 40.000 41.600 43.200 44.800 46.400 48.000 49.600 51.200 52.800 54.400 56.000 57.600 59.200
+6 | 53.000 55.120 57.240 59.360 61.480 63.600 65.720 67.840 69.960 72.080 74.200 76.320 78.440
+7 | 73.000 75.920 78.840 81.760 84.680 87.600 90.520 93.440 96.360 99.280 102.200 105.120 108.040
+8 | 105.000 109.200 113.400 117.600 121.800 126.000 130.200 134.400 138.600 142.800 147.000 151.200 155.400
+
+@grid table=2 pdf_page=38 jort_page=1748 basis=hourly effective=1976-01-01 printed=millimes
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12 13
+stay: 1 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2
+Personnel technique;ligne 1 | 290 302 314 326 338 350 362 374 386 398 410 422 434
+Personnel technique;ligne 2 | 330 343 356 369 382 395 408 421 434 447 460 473 486
+Personnel technique;ligne 3 | 460 478 496 514 532 550 568 586 604 622 640 658 676
+Personnel technique;ligne 4 | 370 385 400 415 430 445 460 475 490 505 520 535 550
+Personnel technique;ligne 5 | 520 541 562 583 604 625 646 667 688 709 730 751 772
+Personnel technique;ligne 6 | 400 416 432 448 464 480 496 512 528 544 560 576 592
+Personnel technique;ligne 7 | 560 582 604 626 648 670 692 714 736 758 780 802 824
 
 @agreement sector=bakeries page_id=19 pdf=fr_1991_020.pdf instrument=avenant avenant=3 signed=1991-02-12 approved=1991-03-11 jort_no=20 jort_date=1991-03-19 lang=fr
 

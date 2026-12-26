@@ -4,10 +4,67 @@
 # seniority is given only where the printed row was recognised. Tables are numbered in print order. See ocr/README.md.
 # Agreements whose pdf= is a whole issue (ar_/fr_<year>_<issue>.pdf) were read in the whole issues of the gazette, the same way; tables whose structure
 # no later grid has were given labels typed from the scan.
+# Agreements of 1974-1987 (French whole issues). The conventions of 1974-1977 (img: all) were typed by eye and compared with the machine reading;
+# those of 1983-1987 (ocr: all) were machine-read, and the cells where the readers differed or a row was uneven were read by eye.
+# Row labels are those of the later grids where the rows are the same.
+
+@agreement sector=toiletries_perfumery page_id=47 pdf=fr_1977_043.pdf instrument=convention signed=1977-02-08 approved=1977-06-15 jort_no=43 jort_date=1977-06-21 lang=fr
+
+# The wages are for a week of 40 hours. Category 1 of the production staff has a single echelon, 27.000 dinars a month, not entered in the grid.
+@grid table=1 pdf_page=26 jort_page=1670 basis=monthly effective=1976-05-01
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12
+seniority: 0-1 | 1-3 | 3-5 | 5-7 | 7-9 | 9-11 | 11-14 | 14-17 | 17-20 | 20-23 | 23-26 | 26+
+stay: 1 | 2 | 2 | 2 | 2 | 2 | 3 | 3 | 3 | 3 | 3 | -
+2 | 30.000 31.650 33.300 34.950 36.600 38.250 39.900 41.550 43.200 44.850 46.500 48.150
+3 | 35.000 36.925 38.850 40.775 42.700 44.625 46.550 48.475 50.400 52.325 54.250 56.175
+4 | 40.000 42.200 44.400 46.600 48.800 51.000 53.200 55.400 57.600 59.800 62.000 64.200
+5 | 48.000 50.640 53.280 55.920 58.560 61.200 63.840 66.480 69.120 71.760 74.400 77.040
+6 | 60.000 63.300 66.600 69.900 73.200 76.500 79.800 83.100 86.400 89.700 93.000 96.300
+
+@grid table=2 pdf_page=26 jort_page=1670 basis=monthly effective=1976-05-01
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12
+seniority: 0-1 | 1-3 | 3-5 | 5-7 | 7-9 | 9-11 | 11-14 | 14-17 | 17-20 | 20-23 | 23-26 | 26+
+stay: 1 | 2 | 2 | 2 | 2 | 2 | 3 | 3 | 3 | 3 | 3 | -
+1 | 30.000 31.650 33.300 34.950 36.600 38.250 39.900 41.550 43.200 44.850 46.500 48.150
+2 | 35.000 36.925 38.850 40.775 42.700 44.625 46.550 48.475 50.400 52.325 54.250 56.175
+3 | 45.000 47.475 49.950 52.425 54.900 57.375 59.850 62.325 64.800 67.275 69.750 72.225
+4 | 50.000 52.750 55.500 58.250 61.000 63.750 66.500 69.250 72.000 74.750 77.500 80.250
+5 | 60.000 63.300 66.600 69.900 73.200 76.500 79.800 83.100 86.400 89.700 93.000 96.300
+6 | 70.000 73.850 77.700 81.550 85.400 89.250 93.100 96.950 100.800 104.650 108.500 112.350
+7 | 90.000 94.950 99.900 104.850 109.800 114.750 119.700 124.650 129.600 134.550 139.500 144.450
+8 | 120.000 126.600 133.200 139.800 146.400 153.000 159.600 166.200 172.800 179.400 186.000 192.600
+9 | 150.000 158.250 166.500 174.750 183.000 191.250 199.500 207.750 216.000 224.250 232.500 240.750
+
+@agreement sector=toiletries_perfumery page_id=47 pdf=fr_1983_038.pdf instrument=avenant avenant=1 signed=1983-03-16 approved=1983-04-14 jort_no=38 jort_date=1983-05-20 lang=fr
+
+# Category 1 of the production staff has a single echelon, 58.091 dinars a month, not entered in the grid.
+@grid table=1 pdf_page=31 jort_page=1355 basis=monthly effective=1983-01-01 supplement=excluded
+ocr: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12
+2 | 61.638 63.590 65.426 67.076 68.726 70.639 72.570 74.500 76.431 78.361 80.292 82.222
+3 | 67.126~ 69.089 71.341 73.594 75.846 78.098 80.350 82.603 84.855 87.107 89.359 91.612
+4 | 72.687 75.261 77.835 80.409 82.983 85.557 88.131 90.705 93.279 95.858~ 98.066~ 100.266~
+5 | 82.047 85.136 88.225 91.314 94.403 97.266 99.906 102.546 105.186 107.970 110.885 113.526
+6 | 96.066 99.366 102.666 105.966 109.625 112.986 116.286 119.586 122.886 126.363 130.092 133.821
+
+@grid table=2 pdf_page=32 jort_page=1356 basis=monthly effective=1983-01-01 supplement=excluded
+ocr: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12
+1 | 61.638 63.590 65.426 67.076 68.726 70.639 72.570 74.500 76.431 78.361 80.292 82.222
+2 | 67.126~ 69.089 71.341 73.594 75.846 78.098 80.350 82.603 84.855 87.107 89.359 94.612~
+3 | 78.537 81.433 84.328 87.224 90.120 93.016 95.922 98.391 100.866 103.341 105.816 108.503
+4 | 84.387 87.605 90.822 94.040 97.316 99.816 102.566 105.316 108.245 111.416 113.986 116.736
+5 | 96.066 99.366 102.666 105.966 109.624 112.986 116.286 119.586 122.886 126.363 130.093 133.821
+6 | 106.066 110.336 114.186 118.036 121.886 125.855 130.205 134.556 138.906 142.776 146.626 150.476
+7 | 126.702 132.296 137.883 142.976 147.926 152.876 157.826 162.776 167.726 172.676 177.789 183.234
+8 | 158.126 164.726 171.320 178.119 185.379 192.639 199.899 207.159 214.419 221.526 228.126 234.726
+9 | 189.339~ 198.414~ 207.489~ 216.564~ 225.126 233.376 241.626 249.876 258.126 266.376 274.626 282.876
 
 @agreement sector=toiletries_perfumery page_id=47 pdf=fr_1989_019.pdf instrument=avenant avenant=2 signed=1989-02-22 approved=1989-03-17 jort_no=19 jort_date=1989-03-17 lang=fr
 
-@grid table=1 pdf_page=20 jort_page=436 basis=monthly effective=1988-06-01 supplement=excluded
+@grid table=1 pdf_page=20 jort_page=436 basis=monthly effective=1988-06-01 supplement=excluded link=none
 ocr: all
 cols: 1 2 3 4 5 6 7 8 9 10 11 12
 2 | 68.401 68.926 69.231 70.536 72.286 74.219 76.210 78.200 80.201 82.191 84.187 86.182
@@ -16,7 +73,7 @@ cols: 1 2 3 4 5 6 7 8 9 10 11 12
 5 | 86.077 89.266 92.455 95.649 98.838 101.796 104.526 107.251 109.976 112.855 115.865 118.596
 6 | 100.556 103.966 107.376 110.786 114.565 118.036 121.446 124.851 128.261 131.853 135.707 139.556
 
-@grid table=2 pdf_page=21 jort_page=437 basis=monthly effective=1988-06-01 supplement=excluded
+@grid table=2 pdf_page=21 jort_page=437 basis=monthly effective=1988-06-01 supplement=excluded link=none
 ocr: all
 cols: 1 2 3 4 5 6 7 8 9 10 11 12
 1 | 68.401 68.926 69.231 70.536 72.286 74.219 76.210 78.200 80.201 82.191 84.187 86.182

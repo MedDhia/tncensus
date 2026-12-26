@@ -1,10 +1,30 @@
 # drug_wholesale: wage grids of the earlier agreements, machine-read (ocr: all) from the JORT. See ocr/README.md.
 # Agreements whose pdf= is a whole issue (ar_/fr_<year>_<issue>.pdf) were read in the whole issues of the gazette, the same way; tables whose structure
 # no later grid has were given labels typed from the scan.
+# Agreements of 1974-1987 (French whole issues). The conventions of 1974-1977 (img: all) were typed by eye and compared with the machine reading;
+# those of 1983-1987 (ocr: all) were machine-read, and the cells where the readers differed or a row was uneven were read by eye.
+# Row labels are those of the later grids where the rows are the same.
+
+@agreement sector=drug_wholesale page_id=127 pdf=fr_1985_034.pdf instrument=convention signed=1984-11-15 approved=1985-02-05 jort_no=34 jort_date=1985-04-30 lang=fr
+
+@grid table=1 pdf_page=21 jort_page=661 basis=monthly effective=1983-01-01 supplement=excluded
+ocr: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+I;أ | 63.906 66.462 69.121 71.886 74.761 77.751 80.862 84.094 87.460 90.959 94.596 98.381 102.316 106.409 110.665
+I;ب | 66.462 69.121 71.886 74.761 77.751 80.862 84.094 87.460 90.959 94.596 98.381 102.316 106.409 110.665 115.092
+II;أ | 75.409 78.426 81.562 84.825 88.218 91.747 95.417 99.234 103.203 107.331 111.624 116.089 120.733 125.562 130.585
+II;ب | 78.426 81.562 84.825 88.218 91.747 95.417 99.234 103.203 107.331 111.624 116.089 120.733 125.562 130.585 135.808
+III;أ | 87.474 90.974 94.613 98.397 102.332 106.425 110.682 115.110 119.715 124.503 129.483 134.662 140.049 145.651 151.477
+III;ب | 90.974 94.613 98.397 102.332 106.425 110.682 115.110 119.715 124.503 129.483 134.662 140.049 145.651 151.477 157.536
+IV;أ | 99.721 103.710 107.858 112.173 116.659 121.326 126.179 131.226 136.475 141.934 147.611 153.516 159.656 166.043 172.684
+IV;ب | 103.710 107.858~ 112.173 116.659 121.326 126.179 131.226 136.475 141.934 147.611 153.516 159.656 166.043 172.684 179.591
+V;أ | 111.687 116.154 120.801 125.633 130.658 135.884 141.320 146.972 152.851 158.965 165.324 171.934 178.814 185.967 193.406
+V;ب | 116.154 120.801 125.633 130.658 135.884~ 141.320~ 146.972 152.851 158.965 165.324 171.934 178.814 185.967 193.406 201.142
+VI | 122.856 127.770 132.881 138.196 143.724 149.473 155.452 161.670 168.137 174.862 181.857 189.131 196.696 204.564 212.747
 
 @agreement sector=drug_wholesale page_id=127 pdf=fr_1989_020.pdf instrument=avenant avenant=1 signed=1989-02-22 approved=1989-03-18 jort_no=20 jort_date=1989-03-21 lang=fr
 
-@grid table=1 pdf_page=64 jort_page=512 basis=monthly effective=1988-06-01 supplement=excluded
+@grid table=1 pdf_page=64 jort_page=512 basis=monthly effective=1988-06-01 supplement=excluded link=none
 ocr: all
 cols: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
 I;أ | 69.514 72.483 72.756 75.618 78.593 81.687 84.906 88.250 91.734 95.354 99.118 103.552 107.107 111.342 115.746

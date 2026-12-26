@@ -20,8 +20,8 @@
 #' read from the \emph{Journal officiel de la République tunisienne} (JORT)
 #' issues that approve each sector's latest amendment (avenant), plus the
 #' civil-service grid of decree 97-1832. The grids of earlier agreements are
-#' included too: textile (hourly) and construction from 1974, banks from 1975, and
-#' 49 other sectors, most of them from 1988-1990. Each cell keeps the
+#' included too: 36 sectors go back to their first collective agreement of
+#' 1974-1977, and 8 more to 1983-1987. Each cell keeps the
 #' PDF, the PDF page and the JORT page it was read from. The table
 #' \code{allowances} holds the allowances and bonuses paid on top of these wages,
 #' where the agreements print an amount.
@@ -89,8 +89,9 @@ wage_tables <- function() {
 #' \code{pdf_page}, \code{jort_page} and \code{table_title}.
 #'
 #' @section Earlier agreements read by machine:
-#' The earlier agreements of 49 sectors (1989-2025) were read by two OCR engines
-#' and checked against the neighbouring grids; one wrong cell was found in 1,244
+#' The first agreements (1974-1977) were typed from the scan. The later ones of
+#' 49 sectors (1983-2025) were read by two OCR engines
+#' and checked against the neighbouring grids; one wrong cell was found in 1,344
 #' compared with the scan. In the faded issues of July 1999, 1,750 cells were
 #' set to the regular raise of their row (\code{"resolved_by_check"}). A few printed tables may be missing, so an
 #' agreement can have fewer grids than it prints: compare years within the same
