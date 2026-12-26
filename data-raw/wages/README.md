@@ -290,7 +290,7 @@ scales, ceilings). Where the article prints no date, the readers could not alway
 sampled amounts concerned, `effective_date` is also a date of the same agreement's wage grids. The sample does not test whether whole
 articles were left out.
 
-A second check used four different readers, each on its own random sample of all 5,256 amounts:
+A second check used seven different readers, each on its own random sample of all 5,256 amounts:
 
 | Reader | Amounts | Read as typed | Settled on the page | Wrong amounts |
 |---|---|---|---|---|
@@ -298,9 +298,14 @@ A second check used four different readers, each on its own random sample of all
 | Vision model B | 120 | 115 | 5 | 0 |
 | Vision model C | 120 | 114 | 6 | 0 |
 | OCR engine (digits and Latin letters only) | 300 | 254 | 46 | 0 |
+| Tesseract, `tessdata_best` models (Arabic and French) | 300 | 261 | 39 | 0 |
+| PaddleOCR v5 (Arabic and Latin models) | 150 | 89 | 61 | 0 |
+| EasyOCR (Arabic and Latin models) | 100 | 88 | 12 | 0 |
 
 The amounts settled on the page were mostly on the next page, printed in words, or misread by the reader. The three vision models come from one
-developer, so they may share weaknesses. The OCR engine shows only that a figure is on the page, not that it belongs to the right group or date.
+developer, so they may share weaknesses. The four OCR engines show only that a figure is on the page, not that it belongs to the right group or date. That is a weaker test: for the
+last three, an amount taken from another record was also found on the page in about 3 cases of 10. PaddleOCR's Arabic
+model drops most digits, so its Latin model read the Arabic lines too; many of its amounts still had to be settled on the page.
 
 Each vision model also listed every allowance in 15 whole agreements of the 1988 to second-latest batch, to test for skipped articles:
 none was missing in the 45. The 1974-1987 and latest agreements were not tested in this way.
