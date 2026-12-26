@@ -280,7 +280,15 @@ in words, or digits damaged) were confirmed on the page. The 1,999 amounts on sc
 readings: 1,887 are found there, and the other 112 were looked at again on the scan and all match. The OCR comparison shows that an
 amount is printed on the page, not that it was given to the right group or date. Article headings that name an allowance were
 searched for as well, to find articles left out. These checks led to two corrections (hotels, transport 2003; agricultural equipment
-dealers, cash handling 1990). This part had no independent blind re-reading.
+dealers, cash handling 1990).
+
+A random sample of 300 of these 3,840 amounts (249 allowances) was then read blind on the page images by visual agents given only
+the page, sector, article number and allowance name. They wrote down every group, date and amount of each allowance. All 300
+amounts agree in value, staff group and printed date (no error in 300: the error rate is likely below about 1 %), and no missing
+amount was found in the 249 allowances. Differences in layout were settled on the page or in `note` (totals printed beside their parts, full mark
+scales, ceilings). Where the article prints no date, the readers could not always see the entry into force; for the
+sampled amounts concerned, `effective_date` is also a date of the same agreement's wage grids. The sample does not test whether whole
+articles were left out.
 
 - **Not included:** severance pay, percentages for overtime, night work and holidays, raises of base wages (petroleum,
   insurance, private security), insurance cover, and allowances that an agreement names without an amount or leaves to the firm or a decree.

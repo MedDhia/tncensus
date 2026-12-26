@@ -6800,7 +6800,7 @@ all: 2
 @source sector=printing_paper pdf=fr_1993_058.pdf
 @allowance type=dirt article=35 page=45 unit=TND/month
 label: prime de salissure
-note: Or its value in detergent.
+note: Or 60 millimes a day, or its value in detergent.
 dates: 1993-05-01
 all: 1.560
 @allowance type=travel article=47-6 page=46 unit=TND/meal
