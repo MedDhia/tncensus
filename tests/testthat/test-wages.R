@@ -1,9 +1,9 @@
 skip_if_not_installed("arrow")
 
-test_that("wage_tables lists the seven shipped tables", {
+test_that("wage_tables lists the eight shipped tables", {
   wt <- wage_tables()
   expect_equal(wt$table, c("sectors", "wage_grids", "minimum_wages", "allowances", "agreements",
-                           "wage_panel", "yearly_reference"))
+                           "wage_panel", "yearly_reference", "early_wages"))
   expect_true(all(wt$n_rows > 0L))
   files <- sub("\\.parquet$", "", list.files(system.file("extdata", "wages", package = "tncensus"),
                                               pattern = "\\.parquet$"))
@@ -334,4 +334,28 @@ test_that("minimum wages since 1974 match the decrees", {
   expect_equal(v("1990-01-01", "monthly", "48"), 120.016)
   expect_equal(v("2016-08-01", "monthly", "40"), 305.586)
   expect_equal(v("2025-01-01", "monthly", "48"), 528.320)
+})
+
+test_that("early_wages holds the printed amounts and keeps their rate base apart", {
+  e <- load_wages("early_wages")
+  expect_false(anyNA(e$value)); expect_true(all(e$value > 0))
+  expect_false(anyNA(e[, c("series", "sector", "measure", "unit", "instrument", "instrument_date", "jort_no", "jort_page", "pdf_file")]))
+  expect_true(all(grepl("^\\d{4}-\\d{2}-\\d{2}$", e$jort_date)))
+  # an order is never printed before it is signed
+  expect_true(all(e$jort_date >= e$instrument_date))
+  r <- e[e$series == "wage_regulation", ]
+  expect_true(all(r$rate_base %in% c("1944", "current", "not stated")))
+  expect_true(all(!is.na(r$job_fr)))
+  k <- c("series", "sector", "region", "job", "staff_group", "measure", "pay_basis", "effective_date", "jort_date", "note")
+  expect_false(any(duplicated(e[, k])))
+  # farm floor, francs of 1956 to millimes of 1971
+  m <- e[e$series == "minimum_wage" & e$sector == "agriculture", ]
+  expect_equal(max(m$value[m$jort_date == "1956-05-01"]), 0.350)
+  expect_equal(m$value[m$jort_date == "1971-05-04"], 0.600)
+  # shoe factories 1959: a skilled worker, both zones
+  s <- r[r$sector == "shoe factories and shoe repair" & r$job == "skilled worker", ]
+  expect_equal(s$value[order(s$region)], c(1.219, 1.164))
+  # zone II is never paid more than zone I
+  z <- merge(r[r$region == "zone I", ], r[r$region == "zone II", ], by = c("sector", "job", "pay_basis", "jort_date"))
+  expect_true(nrow(z) > 50L && all(z$value.y <= z$value.x))
 })

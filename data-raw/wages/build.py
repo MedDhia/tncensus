@@ -140,6 +140,12 @@ def main():
     write(panel, "wage_panel")
     write(read("yearly_reference.csv").apply(lambda c: pd.to_numeric(c.replace("", None))), "yearly_reference")
 
+    early = read("../early_wages.csv").replace("", None)
+    early["value"] = pd.to_numeric(early["value"])
+    for c in ("jort_no", "jort_page"):
+        early[c] = pd.to_numeric(early[c]).astype("Int64")
+    write(early, "early_wages")
+
 
 if __name__ == "__main__":
     main()

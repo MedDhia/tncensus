@@ -11,11 +11,11 @@
 }
 
 .wage_table_names <- c("sectors", "wage_grids", "minimum_wages", "allowances", "agreements",
-                       "wage_panel", "yearly_reference")
+                       "wage_panel", "yearly_reference", "early_wages")
 
 #' List the Wage Tables (Sectoral Collective Agreements and Minimum Wages)
 #'
-#' Describes the seven wage tables shipped with the package. The core table,
+#' Describes the eight wage tables shipped with the package. The core table,
 #' \code{wage_grids}, holds the base wage grids (salaire de base by category and
 #' echelon) annexed to the sectoral collective agreements of the private sector,
 #' read from the \emph{Journal officiel de la République tunisienne} (JORT)
@@ -26,7 +26,9 @@
 #' PDF, the PDF page and the JORT page it was read from. The table
 #' \code{allowances} holds the allowances and bonuses paid on top of these wages,
 #' where the agreements print an amount. The table \code{wage_panel} follows each
-#' job from year to year, in current and in 2025 prices.
+#' job from year to year, in current and in 2025 prices. The table
+#' \code{early_wages} holds the wages the state set before the collective
+#' agreements (1955-1971).
 #'
 #' @return A \code{data.frame} with columns \code{table}, \code{n_rows},
 #'   \code{source} and \code{description}.
@@ -48,13 +50,15 @@ wage_tables <- function() {
     allowances = "Allowances and bonuses printed in the agreements' text (transport, attendance, basket, ...), one row per amount.",
     agreements = "Legal instruments: conventions and avenants read from the JORT, with their dates and issue.",
     wage_panel = "One row per job (grade of a sector's wage scale) and year: monthly wage at entry, step 10 and last step, nominal and real.",
-    yearly_reference = "Minimum wage (SMIG, 48 h and 40 h) and consumer prices (2025 = 100), 1974-2026."
+    yearly_reference = "Minimum wage (SMIG, 48 h and 40 h) and consumer prices (2025 = 100), 1974-2026.",
+    early_wages = "Wages set by the state before the collective agreements: minimum wages, farm and fishing wages, wage regulations by trade, 1955-1971."
   )
   src <- c(
     sectors = "Index of the documents read", wage_grids = "JORT scans",
     minimum_wages = "JORT, decrees of 1974 to 2026",
     allowances = "JORT", agreements = "JORT", wage_panel = "Computed from wage_grids and minimum_wages",
-    yearly_reference = "JORT; INS and World Bank for prices"
+    yearly_reference = "JORT; INS and World Bank for prices",
+    early_wages = "JORT, orders and decrees of 1956 to 1971"
   )
   n <- vapply(.wage_table_names, function(t) {
     nrow(arrow::read_parquet(file.path(.wages_dir(), paste0(t, ".parquet")), as_data_frame = FALSE))
@@ -153,9 +157,25 @@ wage_tables <- function() {
 #' which case the minimum wage is what is due. These are legal minimums, not
 #' earnings, and allowances are not included.
 #'
+#' @section Wages before the collective agreements:
+#' \code{early_wages} has one row per amount printed in the orders and decrees of
+#' 1956-1971. \code{series} says what it is: \code{"minimum_wage"} (lowest legal pay, by
+#' zone), \code{"general_raise"} (a raise given to every wage), \code{"farm_premium"} and
+#' \code{"farm_relative_minimum"} (percentages of the farm minimum), \code{"farm_occupation"}
+#' and \code{"fishing_occupation"} (minimum and average wages by job, used to compute
+#' accident benefits), \code{"wage_regulation"} and \code{"regulation_allowance"} (minimum wages
+#' and allowances by job in one trade and region), and \code{"wage_scale"} (the index
+#' scale of road transport). Amounts are in dinars; those printed in francs before
+#' November 1958 are divided by 1,000. Mind \code{rate_base}: \code{"1944"} means a rate to
+#' which the raises decreed from 1946 to 1955 must be added, so it is \strong{not} the
+#' wage paid and cannot be compared with \code{"current"} rates. \code{"wage_regulation"}
+#' covers the trades whose text was published in these years; an addition
+#' (\code{instrument} "Additif...") prints only the jobs it changes. \code{job_fr} gives
+#' the French wording.
+#'
 #' @param table One of \code{"sectors"}, \code{"wage_grids"},
 #'   \code{"minimum_wages"}, \code{"allowances"}, \code{"agreements"},
-#'   \code{"wage_panel"}, \code{"yearly_reference"}.
+#'   \code{"wage_panel"}, \code{"yearly_reference"}, \code{"early_wages"}.
 #' @param sector Optional character vector of sector codes (see
 #'   \code{load_wages("sectors")}) to keep.
 #'

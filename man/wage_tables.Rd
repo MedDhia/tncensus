@@ -11,7 +11,7 @@ A \code{data.frame} with columns \code{table}, \code{n_rows},
   \code{source} and \code{description}.
 }
 \description{
-Describes the seven wage tables shipped with the package. The core table,
+Describes the eight wage tables shipped with the package. The core table,
 \code{wage_grids}, holds the base wage grids (salaire de base by category and
 echelon) annexed to the sectoral collective agreements of the private sector,
 read from the \emph{Journal officiel de la République tunisienne} (JORT)
@@ -22,7 +22,9 @@ included too: 36 sectors go back to their first collective agreement of
 PDF, the PDF page and the JORT page it was read from. The table
 \code{allowances} holds the allowances and bonuses paid on top of these wages,
 where the agreements print an amount. The table \code{wage_panel} follows each
-job from year to year, in current and in 2025 prices.
+job from year to year, in current and in 2025 prices. The table
+\code{early_wages} holds the wages the state set before the collective
+agreements (1955-1971).
 }
 \examples{
 if (requireNamespace("arrow", quietly = TRUE)) {

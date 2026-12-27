@@ -9,7 +9,7 @@ load_wages(table, sector = NULL)
 \arguments{
 \item{table}{One of \code{"sectors"}, \code{"wage_grids"},
 \code{"minimum_wages"}, \code{"allowances"}, \code{"agreements"},
-\code{"wage_panel"}, \code{"yearly_reference"}.}
+\code{"wage_panel"}, \code{"yearly_reference"}, \code{"early_wages"}.}
 
 \item{sector}{Optional character vector of sector codes (see
 \code{load_wages("sectors")}) to keep.}
@@ -113,6 +113,24 @@ minimum wage for the same working week and \code{entry_to_smig} the ratio to
 it; \code{below_smig} is 1 where the printed wage of December is under it, in
 which case the minimum wage is what is due. These are legal minimums, not
 earnings, and allowances are not included.
+}
+
+\section{Wages before the collective agreements}{
+
+\code{early_wages} has one row per amount printed in the orders and decrees of
+1956-1971. \code{series} says what it is: \code{"minimum_wage"} (lowest legal pay, by
+zone), \code{"general_raise"} (a raise given to every wage), \code{"farm_premium"} and
+\code{"farm_relative_minimum"} (percentages of the farm minimum), \code{"farm_occupation"}
+and \code{"fishing_occupation"} (minimum and average wages by job, used to compute
+accident benefits), \code{"wage_regulation"} and \code{"regulation_allowance"} (minimum wages
+and allowances by job in one trade and region), and \code{"wage_scale"} (the index
+scale of road transport). Amounts are in dinars; those printed in francs before
+November 1958 are divided by 1,000. Mind \code{rate_base}: \code{"1944"} means a rate to
+which the raises decreed from 1946 to 1955 must be added, so it is \strong{not} the
+wage paid and cannot be compared with \code{"current"} rates. \code{"wage_regulation"}
+covers the trades whose text was published in these years; an addition
+(\code{instrument} "Additif...") prints only the jobs it changes. \code{job_fr} gives
+the French wording.
 }
 
 \examples{
