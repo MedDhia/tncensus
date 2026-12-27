@@ -69,7 +69,8 @@ python3 -I data-raw/wages/build.py                   # run the extractors and wr
 | `extract_minimum_wages.py` | SMIG, SMAG and the 2024 and 2026 decrees, parsed from the JORT text; `csv/minimum_wages.csv` |
 | `extract_site_tables.py` | List of past avenants from the sector pages, to find JORT issues (not shipped); `csv/agreement_history.csv` |
 | `build_panel.py` | Yearly panel of jobs, from the grids, `panel_links.csv`, `smig_history.csv` and `cpi.csv`; `csv/wage_panel.csv` (not committed), `csv/yearly_reference.csv` |
-| `build.py` | Writes the seven Parquet files |
+| `early_wages.py` | Wages set by the state before the agreements, 1955-1971: typed amounts and checks; writes `early_wages.csv` |
+| `build.py` | Writes the eight Parquet files |
 
 ## How the grids are checked
 
@@ -347,6 +348,50 @@ In the latest agreements, textile, construction and banks, the 145 amounts cover
 re-read blind on the page images: all 145 amounts agree. The second reader gave four of them (banks, 1975) to other
 grades, following the Arabic labels; the French edition of the same issue supports the grades kept here. The second reader found no
 date printed on the page for 72 of the 145. The other scanned amounts of these files were read once and rest on the common-factor check.
+
+## Wages before the collective agreements
+
+From the decree of 4 September 1943 until the agreements of 1974-1977, the state set wages, trade by trade, in *règlements de salaires*
+made binding by order and published in the JORT. `load_wages("early_wages")` holds what these texts, and the decrees and
+orders on minimum, farm and fishing wages, print from 1956 to 1971: 1,038 amounts, typed by hand in `early_wages.py`.
+
+| `series` | Amounts | What it is |
+|---|---|---|
+| `minimum_wage` | 13 | Lowest legal pay, outside farming (decrees 61-145, 65-561, 68-97) and in farming (1956-1971), by zone |
+| `general_raise` | 7 | Raises decreed for every wage (1961, 1965, 1971) |
+| `farm_premium`, `farm_relative_minimum` | 13, 3 | Percentages of the farm minimum, by skill, sex and age |
+| `farm_occupation` | 424 | Minimum and average farm wages by job and region, orders of 1956, 1957, 1959 and 1960 (used to compute accident benefits) |
+| `fishing_occupation` | 20 | The same for fishing, order of 17 January 1959 |
+| `wage_regulation` | 366 | Minimum wages by job, in one trade and region: 29 texts of 1956-1961 |
+| `regulation_allowance` | 75 | Allowances printed in the same texts |
+| `wage_scale` | 117 | Road transport, 1956: 13 scales by 9 seniority steps, an index and not an amount |
+
+**Mind `rate_base`.** Regulations of 1956-57 (and a few additions of 1958) print rates on a "1944 base", to which the raises decreed from
+14 March 1946 to 15 September 1955 must be added. They are not the wages paid. Regulations printed "à leur taux actuel" (porters in
+1956, and the full regulations from 1958 on) give the wage in force. The two cannot be put in one series. Where a text says neither, the column reads `not stated`.
+
+- 1 dinar = 1,000 francs (1958): amounts printed in francs are divided by 1,000.
+- An addition (*additif*) prints only the jobs it adds or changes; the rest of the trade's scale is in older issues (1944-1955), not read here.
+- In the shoe regulation of 1959 the text does not explain the employee columns "C" and "D"; they are kept as printed.
+- Zones I and II: lower rates applied outside the main towns until 1968.
+- Digits were checked on the page image for most tables; cement tiles, pharmacies, oil companies, distillers and the Sousse salt works were read
+  in the machine-read text only, where it was clear. Misprints corrected by a later issue carry a note.
+- The site files the issues of January-July 1957 (nos 1 to 46) under 101 and up: `pdf_file` has the site's number, `jort_no` the printed one.
+
+Not typed: the piece rates of the 1961 handling regulation (JORT 2 of 1961, pp. 104-107); category 18 of the gas and electricity scale
+(index points, JORT 40 of 17 May 1957, p. 584); the staff statutes of public offices (tourism, fisheries, Enfida, Souassi, electricity and gas); and
+these texts, which only extend a regulation to another region or add a minor item:
+
+| JORT | Text |
+|---|---|
+| 10, 31, 58, 69, 76, 90 of 1956 | Electrical fitting to Sfax, cinemas to Gabès; building in Gabès (travel, seniority); shoes to Gabès and cement tiles to Sfax; medical professions to Sfax, Gabès, Gafsa, Tozeur and Médenine; cinemas to Sfax; pharmacies to Sousse, Kairouan and Sbeïtla |
+| 56, 78 of 1956 | Tailors to Sfax; bakeries, meal allowance of 20 francs, extended to the south; pharmacies to Sfax |
+| 94, 100 of 1956; 3 of January 1957 | Cement and lime works, dust premium; building in Bizerte |
+| 5, 7 of January 1957 | Cinemas to Bizerte, Béja and Souk-el-Arba; hotels, restaurants, cafés and bars of Sfax to Gabès and Médenine, 20 % lower outside the town of Gabès |
+| 31, 33, 44 of August-December 1957 | Pastry makers, meal allowance of 20 francs; cinemas to Le Kef; soap works in Sfax, dirty-work premium and a ration of 1 kg of soap a month |
+| 13, 56 of 1959 | Salt works and stevedoring to Sfax |
+
+Coverage: the contents pages of the 1956-1965 issues were searched for wage texts, those of 1966-1973 are being read. The site returns no file for some issues of 1957 and 1958, so a text may be missing there. No wage text was found between 1962 and 1965 other than those above.
 
 ## Yearly panel
 

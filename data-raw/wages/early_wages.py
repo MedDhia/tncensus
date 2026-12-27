@@ -281,6 +281,22 @@ boatswain|maître d'équipage|workers|26 h
 mechanic, 1st class|mécanicien de 1re classe|workers|33.4 h
 tug master|patron de remorqueur|workers|40.55 h
 floating-crane operator|conducteur de ponton nature|workers|40.55 h
+#R|1957-01-28|1957-02-01|110|1957-02-01|139|racehorse training stables|governorate of Tunis|1944|regulation
+head lad|premier garçon ou caporal|workers|4100 m
+lad (rides at gallop if light enough, looks after the horses)|lad|workers|3400 m
+stable hand|garçon d'écurie|workers|2200 m
++horse escort, stables to racecourse and back|prime d'accompagnement, des écuries à l'hippodrome et retour|workers|60 p:trip
++horse escort, port or station to stables|prime d'accompagnement, du port ou de la gare aux écuries ou vice-versa|workers|125 p:trip
++horse escort, more than 15 km|prime d'accompagnement, des écuries à plus de 15 km ou vice-versa|workers|250 p:trip
++night care of a sick or injured horse|prime de soins de nuit|workers|150 p:night
++seniority, 5 to 10 years|prime d'ancienneté, de 5 à 10 ans|workers|125 m
++seniority, 10 to 15 years|prime d'ancienneté, de 10 à 15 ans|workers|250 m
++seniority, over 15 years|prime d'ancienneté, au-delà de 15 ans|workers|400 m
+#A|1957-03-28|1957-03-29|126|1957-03-29|356|olive-pomace oil plants|Tunis region|1944|addition
++meal allowance|prime de panier|workers|20 d
+#A|1957-05-08|1957-05-14|139|1957-05-14|570|early fruit and vegetable import, export and packing|governorates of Tunis and Nabeul|1944|addition
++meal allowance|prime de panier|workers|20 d
++night work, 10 pm to 5 am|travail de nuit, entre 22 heures et 5 heures|workers|5 h
 #A|1957-07-22|1957-07-30|2|1957-08-02|24|cork trade|Bizerte region|1944|addition
 ordinary labourer|manœuvre ordinaire|workers|8.15 h
 specialised labourer|manœuvre spécialisé : racleur, tireur en bande, tubeur, laveur de bouchons|workers|11 h
@@ -322,6 +338,9 @@ cleaning a tank over 10 tonnes|nettoyage des piles, unité de plus de 10 tonnes|
 direct transfer from tank to tank|transvidage direct de pile à pile|workers|200 p:tonne
 transfer from tank to tank by barrel, with weighing|transvidage de pile à pile au baril, avec pesage|workers|330 p:tonne
 transfer from tank to tank by barrel, without weighing|transvidage de pile à pile au baril, sans pesage|workers|250 p:tonne
+#A|1957-10-24|1957-11-05|30|1957-11-05|329|cinemas|Tunis region|1944|addition
++meal allowance|prime de panier|all|20 d
++risk allowance, occasional fireman|prime de risque, fonctions occasionnelles de sapeur-pompier|all|12 p:show
 #R|1958-04-08|1957-11-01|30|1958-04-15|415|olive-oil mills|Zarzis|current|regulation
 labourer ("bahri")|manœuvre dit « Bahri »|workers|71.3 u
 loader|chargeur|workers|69.3 u
@@ -336,6 +355,12 @@ temporary mechanic|mécanicien non permanent|workers|140.5 h
 +seniority, 5 to 10 seasons|prime d'ancienneté, de 5 à 10 campagnes|all|440 m
 +seniority, 10 to 15 seasons|prime d'ancienneté, de 10 à 15 campagnes|all|870 m
 +seniority, over 15 seasons|prime d'ancienneté, plus de 15 campagnes|all|1290 m
+#A|1958-05-02|1958-05-13|37|1958-05-13|523|garages and general engineering workshops|Tunis region|1944|addition
++cash-handling allowance (fuel sales)|prime de caisse|workers|230 m
++output bonus (greasers, washers and dryers in service stations)|prime de rendement|workers|115 m
+#A|1958-05-02|1958-05-13|37|1958-05-13|524|oil companies|whole country|1944|addition
++cash-handling allowance (fuel sales)|prime de caisse|workers|230 m
++output bonus (greasers, washers and dryers in service stations)|prime de rendement|workers|115 m
 #R|1958-08-30|1958-06-24|70|1958-09-02|867|threshing and pressing|Tunis, Bizerte, Béja, Souk-el-Arba, Le Kef, Sbeïtla, Kairouan, Sousse and Cap Bon|current|regulation
 mechanic|mécanicien|workers|172 h
 tractor driver|conducteur de tracteur|workers|80 h
@@ -451,6 +476,49 @@ head of the grape hopper, receiver|chef de conquet ou réceptionnaire|workers|77
 weigher|peseur|workers|103 h
 labourer without specialty|manœuvre sans spécialité|workers|57 h
 watchman (64 hours a week)|gardien|workers|2880 w
+#R|1960-02-20|1960-02-23|9|1960-02-23|245|municipal slaughterhouses|Tunis suburbs|current|regulation
+sheep and goats: skinner (the room head earns 1.5 times this)|ovins et caprins : dépouilleur (le chef de chambre perçoit une fois et demie ce salaire)|workers|75.5 p:head of livestock
+sheep and goats: unloader|ovins et caprins : déchargeur|workers|32.5 p:head of livestock
+sheep and goats: inflater|ovins et caprins : gonfleur|workers|20 p:head of livestock
+sheep and goats: market and intake hand|ovins et caprins : ouvrier chargé du marché et de la rentrée des bêtes|workers|10 p:head of livestock
+@246
+cattle and horses: skinner (the room head earns 1.5 times this)|bovins et chevaux : dépouilleur (le chef de chambre perçoit une fois et demie ce salaire)|workers|379 p:head of livestock
+cattle and horses: unloader|bovins et chevaux : déchargeur|workers|154 p:head of livestock
+cattle and horses: tripe washer|bovins et chevaux : laveur de tripes|workers|85 p:head of livestock
+cattle and horses: labourer|bovins et chevaux : manœuvre|workers|80 p:head of livestock
+#R|1960-03-31|1960-04-05|17|1960-04-05|448|salt works|whole country|current|regulation
+ordinary labourer|manœuvre ordinaire|workers|72 h
+specialised labourer and tradesman's helper|manœuvre spécialisé : d'atelier, convoyeur de camion, aide-monteur, aide-mécanicien, aide-menuisier, aide-forgeron, graisseur, aide-magasinier, aide-saunier|workers|76.1 h
+specialised worker|ouvrier spécialisé : mécanicien, forgeron, menuisier, électricien, sous-saunier, caporal, conducteur de pompe, conducteur de tracteur, pointeur|workers|84.4 h
+@449
+skilled worker|ouvrier qualifié : charpentier, maçon, conducteur d'engins mécaniques, chauffeur de camion, électricien, magasinier, forgeron, menuisier, conducteur de sableuse, tourneur-ajusteur|workers|108.5 h
+mechanic-welder|mécanicien-soudeur|workers|112.6 h
+drying plant: bagger|ensacheur|workers|84.5 h
+drying plant: fine-salt packer|empaqueteur de sel fin|workers|84.5 h
+drying plant: stapler|agrafeur|workers|92.9 h
+drying plant: centrifuge operator|conducteur d'essoreuses|workers|104.6 h
+drying plant: drier operator|conducteur de séchoir|workers|112.6 h
+driver, heavy dispatch lorry|chauffeur de camion (poids lourds d'expédition)|workers|112 h
+salt-works watchman (72 hours a week)|gardien de saline|employees|24390 m
+foreman or head salt maker|contremaître ou chef saunier|employees|29515 m
+office clerk|employé de bureau|employees|17445 m
+typist|dactylographe|employees|16595 m
+salt-lake watchman|gardien de sebkhat|employees|16650 m
+salt-monopoly inspector, 1st category|agent de surveillance de monopole de sel, 1re catégorie|employees|29300 m
+salt-monopoly inspector, 2nd category|agent de surveillance de monopole de sel, 2e catégorie|employees|30165 m
++seniority, 5 to 10 years|prime d'ancienneté, de 5 à 10 ans|all|440 m
++seniority, 10 to 15 years|prime d'ancienneté, de 10 à 15 ans|all|870 m
++seniority, over 15 years|prime d'ancienneté, plus de 15 ans|all|1290 m
++dust and dirt allowance (sand machine)|prime de poussière et de salissure|workers|11 h
++milk allowance (welders)|prime de lait|workers|30 d
++dust allowance (dried fine salt)|prime de poussière|workers|6.1 h
++meal allowance|prime de panier|all|88 d
++travel allowance, 1 meal|indemnité de déplacement, 1 repas|workers|194 d
++travel allowance, 2 meals|indemnité de déplacement, 2 repas|workers|388 d
++travel allowance, 2 meals and a night|indemnité de déplacement, 2 repas et une nuit|workers|709 d
++fixed-post allowance (salt-monopoly inspectors)|indemnité de poste fixe|employees|6000 m
++market allowance (salt-monopoly inspectors)|indemnité de marché|employees|2000 m
++sworn-agent allowance (salt-monopoly inspectors)|indemnité d'assermentation|employees|1000 m
 #R|1961-01-11|1961-01-20|2|1961-01-20|107|wholesale handling (grain, oil warehouses, railway goods yards)|zones|current|regulation
 handler paid by the day|manutentionnaire payé à la journée|workers|662/632 d; 331/316 s
 electric weighing (tarage)|ouvrier chargé du tarage électrique|workers|770/735 d
@@ -472,6 +540,7 @@ ZONES=('zone I','zone II')
 FIRST_NOTE={ # remarks on single amounts, by (issue, first words of the job, basis)
  ('1956_076','driver, under 4 tonnes','d'):'printed 168; two other regulations of 1956-57 pair the same monthly wage with 186',
  ('1959_054','junior hand (soap works)','h'):'zone II: 59 in the text, corrected to 69 in issue 64 of 1959',
+ ('1960_017','mechanic-welder','h'):'112.50 in the text, corrected to 112.60 in issue 27 of 1960',
  ('1958_030','labourer ("bahri")','u'):'no time unit printed; the heading says "for eight hours of work" but the level is that of an hourly rate',
 }
 FIRST_NOTE[('1958_030','loader','u')]=FIRST_NOTE[('1958_030','"kalfa" and "kaïel" (measurer)','u')]=FIRST_NOTE[('1958_030','labourer ("bahri")','u')]
