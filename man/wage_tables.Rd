@@ -24,7 +24,7 @@ PDF, the PDF page and the JORT page it was read from. The table
 where the agreements print an amount. The table \code{wage_panel} follows each
 job from year to year, in current and in 2025 prices. The table
 \code{early_wages} holds the wages the state set before the collective
-agreements (1955-1971).
+agreements (1955-1973).
 }
 \examples{
 if (requireNamespace("arrow", quietly = TRUE)) {

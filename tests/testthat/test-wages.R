@@ -357,6 +357,9 @@ test_that("early_wages holds the printed amounts and keeps their rate base apart
   expect_equal(s$value[order(s$region)], c(1.219, 1.164))
   # salt works 1960: the welder's rate as corrected in a later issue
   expect_equal(r$value[r$sector == "salt works" & r$job == "mechanic-welder"], 0.1126)
+  # state manual workers 1973: lowest and highest pay
+  p <- e[grepl("^manual workers of the state", e$sector), ]
+  expect_equal(nrow(p), 120L); expect_equal(range(p$value), c(25, 116.25))
   # zone II is never paid more than zone I
   z <- merge(r[r$region == "zone I", ], r[r$region == "zone II", ], by = c("sector", "job", "pay_basis", "jort_date"))
   expect_true(nrow(z) > 50L && all(z$value.y <= z$value.x))

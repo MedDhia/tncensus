@@ -597,6 +597,73 @@ for s,((j,fr),l) in enumerate(zip(SJ,SC.split('\n')),1):
     for e,x in enumerate(v,1):
         assert abs(float(x)-float(v[0])*[1,1.02,1.04,1.06,1.08,1.1,1.12,1.15,1.18][e-1])<.11,(s,e)
         add(t,series='wage_scale',sector='road transport',region='whole country',job=j,job_fr=fr,staff_group=f'scale {s}, step {e}',measure='index',pay_basis='hourly',value=float(x),unit='index (100 = 1.15 x minimum hourly wage of a building labourer in Tunis)',rate_base='index',note='one step every three years'+('; 107.2 in the text, corrected to 109.2 in issue 29 of 1956' if (s,e)==(2,3) else ''))
+# wholesale-market porters, 1967 and 1970 (the regulation of 1970 replaces the amounts by a share of the value sold)
+t=doc('Décret n° 67-424','1967-12-07','1967-12-15',51,'1967-12-08',1533)
+for j,fr,v,u in (('porter, per crate up to 15 kg','portefaix, par cageot, maximum 15 kg',22,'crate'),
+('porter, per box up to 35 kg','portefaix, par caisse ou casier, maximum 35 kg',35,'box'),
+('porter, per sack up to 50 kg','portefaix, par sac, maximum 50 kg',36,'sack'),
+('porter, per 100 kg in bulk','portefaix, par 100 kg, produits en vrac',72,'100 kg'),
+('porter, per small box (strawberries)','portefaix, par petite boîte (fraises)',4,'box'),
+('porter, per bunch of 1 kg (asparagus)','portefaix, par botte de 1 kg (asperges)',4,'bunch'),
+('porter, per kg of okra','portefaix, par kilogramme de gombo',4,'kg'),
+('porter, per dozen artichokes sold at up to 0.050 dinar',"portefaix, par douzaine d'artichauts, jusqu'à 50 millimes la douzaine",3,'dozen'),
+('porter, per dozen artichokes sold at 0.051 to 0.100 dinar',"portefaix, par douzaine d'artichauts, de 51 à 100 millimes",4,'dozen'),
+('porter, per dozen artichokes sold at 0.101 to 0.200 dinar',"portefaix, par douzaine d'artichauts, de 101 à 200 millimes",7,'dozen'),
+('porter, per dozen artichokes sold at 0.201 to 0.300 dinar',"portefaix, par douzaine d'artichauts, de 201 à 300 millimes",9,'dozen'),
+('porter, per dozen artichokes sold at 0.301 to 0.400 dinar',"portefaix, par douzaine d'artichauts, de 301 à 400 millimes",11,'dozen'),
+('porter, per dozen artichokes sold above 0.400 dinar',"portefaix, par douzaine d'artichauts, au-dessus de 400 millimes",13,'dozen')):
+    add(t,series='wage_regulation',sector='market porters',region='Tunis and Sousse',job=j,job_fr=fr,staff_group='workers',measure='minimum',pay_basis='piece',value=v/1000,unit='TND/'+u,rate_base='current',note='due by the seller and again by the buyer; includes social contributions, paid leave and work clothes; replaces the regulations of 19 and 26 November 1956')
+t=doc('Décret n° 70-573','1970-11-20','1970-12-01',53,'1970-11-24',1568)
+for j,fr,v in (('porter, vegetables and fruit','portefaix, légumes et fruits',2.5),('porter, fish, molluscs and crustaceans','portefaix, poissons, mollusques et crustacés',.5),('porter, poultry and eggs','portefaix, produits de basse-cour (volailles, œufs)',.25)):
+    add(t,series='wage_regulation',sector='market porters',region='Tunis and Sousse',job=j,job_fr=fr,staff_group='workers',measure='maximum',pay_basis='piece',value=v,unit='percent of the gross value sold',rate_base='current',note='due by the seller and again by the buyer; includes social contributions, paid leave and work clothes')
+# contract staff of the state broadcaster, dinars a year, from the last step down to the first; "after n months" splits the first step
+RTT='broadcasting (state radio and television)'
+def staff(d,rows):
+    for pg,j,fr,v in rows:
+        v=v.split(); m=[x for x in v if ':' in x]; v=[x for x in v if ':' not in x]; top=len(v)+bool(m)
+        steps=[(f'step {top-i}',x) for i,x in enumerate(v)]+[('step 1, '+(f'after {x[1:].split(":")[0]} months' if x[0]=='>' else f'under {x[1:].split(":")[0]} months'),x.split(':')[1]) for x in m]
+        for g,x in steps: add({**d,'jort_page':pg},series='public_sector_scale',sector=RTT,region='whole country',job=j,job_fr=fr,staff_group=g,measure='wage',pay_basis='yearly',value=float(x),unit='TND/year',rate_base='current',note='printed 1.180, perhaps for 1.080 as for the director' if (j,g)==('presenter','step 7') else '')
+staff(doc('Arrêté du 23 décembre 1958','1958-12-23','1959-01-01',102,'1958-12-26',1250),[
+(1250,'chief editor','rédacteur en chef','1560 1380 1200'),
+(1250,'editorial secretary','secrétaire de rédaction','1152 1056 960'),
+(1250,'journalist','journaliste','960 900 840 780 720 660 >24:600 >12:528 >6:492 <6:456'),
+(1250,'presenter','présentateur-animateur','1180 972 888 804 720 660 >18:600 >6:540 <6:480'),
+(1250,'director','réalisateur','1080 972 888 804 720 660 >18:600 >6:540 <6:480'),
+(1250,'announcer','speaker','1080 880 800 720 640 560 480'),
+(1250,'general stage manager','régisseur général','1080 1020 960 900 840 780 720'),
+(1251,'stage manager','régisseur','840 780 720 660 600 540 480'),
+(1251,'orchestra conductor',"chef d'orchestre",'1080 1020 960 900'),
+(1251,'choir master','chef de chœur','1080 1020 960 900'),
+(1251,'musician, 1st category','musicien de 1re catégorie','840 780'),
+(1251,'musician, 2nd category','musicien de 2e catégorie','720 660 600 540 480'),
+(1251,'chorister, 1st category','choriste de 1re catégorie','840 780'),
+(1251,'chorister, 2nd category','choriste de 2e catégorie','720 660 600 540 480'),
+(1251,'actor, 1st category','acteur de 1re catégorie','840 780'),
+(1251,'actor, 2nd category','acteur de 2e catégorie','720 660 600 540 480')])
+staff(doc('Décret n° 67-67','1967-02-27','1967-03-03',10,'1967-03-03',347),[
+(347,'deputy chief editor','rédacteur en chef adjoint','1356 1176 1080'),
+(347,'reporter','journaliste reporter','1274 1190 1106 1022 938 854 770'),
+(347,'production assistant','assistant de production','600 540 480 420 360'),
+(347,'musician, 3rd category','musicien de 3e catégorie','600 540 480 420 360')])
+# manual workers of the state, municipalities and administrative public bodies: 10 categories x 12 steps, dinars a month
+SW='''25 26.25 27.5 28.75 30 31.25 32.5 33.75 35 36.25 37.5 38.75
+30 31.5 33 34.5 36 37.5 39 40.5 42 43.5 45 46.5
+35 36.75 38.5 40.25 42 43.75 45.5 47.25 49 50.75 52.5 54.25
+42.5 44.625 46.75 48.775 50.9 53.025 55.15 57.275 59.4 61.525 63.65 65.775
+47.5 49.875 52.25 54.625 57 59.375 61.75 64.125 66.5 68.875 71.25 73.625
+52.5 55.125 57.75 60.375 63 65.625 68.25 70.875 73.5 76.125 78.75 81.375
+57.5 60.375 63.25 66.125 69 71.875 74.75 77.625 80.5 83.375 86.25 89.125
+65 68.25 71.5 74.75 78 81.25 84.5 87.75 91 94.25 97.5 100.75
+70 73.5 77 80.5 84 87.5 91 94.5 98 101.5 105 108.5
+75 78.75 82.5 86.25 90 93.75 97.5 101.25 105 108.75 112.5 116.25'''
+t=doc('Décret n° 73-385','1973-08-10','1973-07-01',31,'1973-08-24',1308)
+for i,l in enumerate(SW.split('\n')):
+    v=[float(x) for x in l.split()]; c='I II III IV V VI VII VIII IX X'.split()[i]; assert len(v)==12
+    for e,x in enumerate(v,1):
+        # step e pays 5 % of the first step more than step e-1; category IV is printed 0.100 lower from step 4 on, in the daily table too
+        off=.1 if c=='IV' and e>3 else 0
+        assert abs(x-v[0]*(1+.05*(e-1))+off)<1e-6,(c,e)
+        add(t,series='public_sector_scale',sector='manual workers of the state and public bodies',region='whole country',job=f'manual worker, category {c}',job_fr=f'personnel ouvrier, catégorie {c}',staff_group=f'step {e}',measure='wage',pay_basis='monthly',value=x,unit='TND/month',rate_base='current',note='printed 0.100 below 0.250 dinar x index' if off else '')
 print(len(R))
 if __name__=='__main__':
     w=csv.DictWriter(open(HERE+'/early_wages.csv','w',newline=''),F,lineterminator='\n');w.writeheader();w.writerows(R)

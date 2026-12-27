@@ -28,7 +28,7 @@
 #' where the agreements print an amount. The table \code{wage_panel} follows each
 #' job from year to year, in current and in 2025 prices. The table
 #' \code{early_wages} holds the wages the state set before the collective
-#' agreements (1955-1971).
+#' agreements (1955-1973).
 #'
 #' @return A \code{data.frame} with columns \code{table}, \code{n_rows},
 #'   \code{source} and \code{description}.
@@ -51,14 +51,14 @@ wage_tables <- function() {
     agreements = "Legal instruments: conventions and avenants read from the JORT, with their dates and issue.",
     wage_panel = "One row per job (grade of a sector's wage scale) and year: monthly wage at entry, step 10 and last step, nominal and real.",
     yearly_reference = "Minimum wage (SMIG, 48 h and 40 h) and consumer prices (2025 = 100), 1974-2026.",
-    early_wages = "Wages set by the state before the collective agreements: minimum wages, farm and fishing wages, wage regulations by trade, 1955-1971."
+    early_wages = "Wages set by the state before the collective agreements: minimum wages, farm and fishing wages, wage regulations by trade, public workers' scales, 1955-1973."
   )
   src <- c(
     sectors = "Index of the documents read", wage_grids = "JORT scans",
     minimum_wages = "JORT, decrees of 1974 to 2026",
     allowances = "JORT", agreements = "JORT", wage_panel = "Computed from wage_grids and minimum_wages",
     yearly_reference = "JORT; INS and World Bank for prices",
-    early_wages = "JORT, orders and decrees of 1956 to 1971"
+    early_wages = "JORT, orders and decrees of 1956 to 1973"
   )
   n <- vapply(.wage_table_names, function(t) {
     nrow(arrow::read_parquet(file.path(.wages_dir(), paste0(t, ".parquet")), as_data_frame = FALSE))
