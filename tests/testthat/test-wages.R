@@ -358,7 +358,7 @@ test_that("early_wages holds the printed amounts and keeps their rate base apart
   # salt works 1960: the welder's rate as corrected in a later issue
   expect_equal(r$value[r$sector == "salt works" & r$job == "mechanic-welder"], 0.1126)
   # practical-work instructors and substitute teachers
-  expect_equal(sort(e$value[e$sector == "University of Tunis"]), c(10, 20, 30))
+  expect_equal(sort(e$value[e$sector == "University of Tunis"]), c(10, 10, 20, 30))
   expect_equal(max(e$value[e$sector == "public primary schools"]), 2.133)
   # state manual workers 1973: lowest and highest pay
   p <- e[grepl("^manual workers of the state", e$sector), ]

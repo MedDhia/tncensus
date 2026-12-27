@@ -353,7 +353,7 @@ date printed on the page for 72 of the 145. The other scanned amounts of these f
 
 From the decree of 4 September 1943 until the agreements of 1974-1977, the state set wages, trade by trade, in *règlements de salaires*
 made binding by order and published in the JORT. `load_wages("early_wages")` holds what these texts, and the decrees and
-orders on minimum, farm and fishing wages, print from 1956 to 1973: 1,284 amounts, typed by hand in `early_wages.py`.
+orders on minimum, farm and fishing wages, print from 1956 to 1973: 1,285 amounts, typed by hand in `early_wages.py`.
 
 | `series` | Amounts | What it is |
 |---|---|---|
@@ -365,7 +365,7 @@ orders on minimum, farm and fishing wages, print from 1956 to 1973: 1,284 amount
 | `wage_regulation` | 382 | Minimum wages by job, in one trade and region: 29 texts of 1956-1961, and the market porters' texts of 1967 and 1970 (the latter in percent of the value sold) |
 | `regulation_allowance` | 75 | Allowances printed in the same texts |
 | `wage_scale` | 117 | Road transport, 1956: 13 scales by 9 seniority steps, an index and not an amount |
-| `public_sector_scale` | 230 | Contract staff of the state radio and television (order of 23 December 1958 and decree 67-67, dinars a year), and manual workers of the state and public bodies (decree 73-385, 10 categories by 12 steps, dinars a month); practical-work instructors of the University of Tunis (decree 67-21) and substitute primary teachers (decree 71-247) |
+| `public_sector_scale` | 231 | Contract staff of the state radio and television (order of 23 December 1958 and decree 67-67, dinars a year), and manual workers of the state and public bodies (decree 73-385, 10 categories by 12 steps, dinars a month); practical-work instructors of the University of Tunis (decrees 62-160 and 67-21) and substitute primary teachers (decree 71-247) |
 
 **Mind `rate_base`.** Regulations of 1956-57 (and a few additions of 1958) print rates on a "1944 base", to which the raises decreed from
 14 March 1946 to 15 September 1955 must be added. They are not the wages paid. Regulations printed "à leur taux actuel" (porters in
@@ -397,7 +397,9 @@ these texts, which only extend a regulation to another region or add a minor ite
 | 19 of 1970 | Decree 70-124: meal and dust premiums of brickworks, tile works and quarries, and the 1950 regulation of harbour works, from Tunis to Sousse; no amount printed |
 
 Coverage: the contents pages of the 1956-1965 issues were searched for wage texts, those of 1966 and 1972-1973 too. For 1967-1971 the cover page, where the contents start, was read as well
-(2026-12-27). The contents are machine-read, so an entry that was badly read can be missed. The site returns no file for some issues of 1957 and 1958, so a text may be missing there. No wage text was found between 1962 and 1965 other than those above.
+(2026-12-27). The contents are machine-read, so an entry that was badly read can be missed. The site returns
+no file for 30 numbers of 1957-1959: they are the second number of double issues (or, for no. 30 of 1959, a number no publication date is missing
+for), filed under one number, so no issue is missing. Between 1962 and 1965 the only wage texts found are those above.
 
 ## Yearly panel
 
