@@ -1,0 +1,361 @@
+series,sector,region,job,staff_group,measure,instrument,instrument_date,effective_date,pay_basis,value,unit,rate_base,jort_no,jort_date,jort_page,pdf_file,note
+minimum_wage,"industry, commerce and liberal professions","Tunis, Bizerte, Sousse, Sfax and suburbs",,,minimum,Décret n° 61-145,1961-03-30,1961-04-01,hourly,0.076,TND/hour,,12,1961-03-31,446,fr_1961_012.pdf,no worker covered by a wage regulation may be paid less
+minimum_wage,"industry, commerce and liberal professions",other localities,,,minimum,Décret n° 61-145,1961-03-30,1961-04-01,hourly,0.06,TND/hour,,12,1961-03-31,446,fr_1961_012.pdf,no worker covered by a wage regulation may be paid less
+general_raise,"industry, commerce and liberal professions",,,,raise,Décret n° 61-145,1961-03-30,1961-04-01,,5,percent,,12,1961-03-31,445,fr_1961_012.pdf,every minimum wage set by a wage regulation; accessory allowances too
+minimum_wage,"industry, commerce and liberal professions","Tunis, Bizerte, Sousse, Sfax and suburbs",,,minimum,Décret n° 65-561,1965-12-31,1966-01-01,hourly,0.084,TND/hour,,66,1965-12-31,1741,fr_1965_066.pdf,no worker covered by a wage regulation may be paid less
+minimum_wage,"industry, commerce and liberal professions",other localities,,,minimum,Décret n° 65-561,1965-12-31,1966-01-01,hourly,0.066,TND/hour,,66,1965-12-31,1741,fr_1965_066.pdf,no worker covered by a wage regulation may be paid less
+general_raise,"industry, commerce and liberal professions",,,workers,raise,Décret n° 65-561,1965-12-31,1966-01-01,,10,percent,,66,1965-12-31,1741,fr_1965_066.pdf,only workers whose legal wage is at most 0.132 dinar an hour or 1.050 dinar a day
+general_raise,"industry, commerce and liberal professions",,,employees,raise,Décret n° 65-561,1965-12-31,1966-01-01,monthly,4,TND/month,,66,1965-12-31,1741,fr_1965_066.pdf,only employees whose legal wage with allowances is at most 60 dinars a month
+general_raise,"industry, commerce and liberal professions",,,apprentices,raise,Décret n° 65-561,1965-12-31,1966-01-01,,10,percent,,66,1965-12-31,1741,fr_1965_066.pdf,
+minimum_wage,"industry, commerce and liberal professions",whole country,,,minimum,Décret n° 68-97,1968-04-15,1968-05-01,hourly,0.084,TND/hour,,16,1968-04-19,399,fr_1968_016.pdf,zone II is abolished: the minimum rates of zone I apply everywhere (amount of decree 65-561)
+general_raise,"industry, commerce and liberal professions",,,workers,raise,Décret n° 71-164,1971-05-03,1971-05-01,hourly,0.02,TND/hour,,20,1971-05-04,536,fr_1971_020.pdf,"cost-of-living allowance (indemnité de cherté de vie) on top of the minimum wage of the category, for every worker paid by the hour, day or week"
+general_raise,"industry, commerce and liberal professions",,,employees,raise,Décret n° 71-164,1971-05-03,1971-05-01,monthly,4,TND/month,,20,1971-05-04,536,fr_1971_020.pdf,"cost-of-living allowance, for every employee paid by the month"
+general_raise,"industry, commerce and liberal professions",,,apprentices,raise,Décret n° 71-164,1971-05-03,1971-05-01,hourly,0.01,TND/hour,,20,1971-05-04,536,fr_1971_020.pdf,cost-of-living allowance
+minimum_wage,agriculture,"zone I (Souk-el-Arba, Souk-el-Khemis, Bizerte, Mateur, Béja, Medjez-el-Bab, le Kef, Téboursouk, Tunis, Soliman, Nabeul, Sfax, Sousse)",ordinary farm worker,18 and over,minimum,Arrêté du 30 avril 1956,1956-04-30,1956-05-01,daily,0.35,TND/day,,35,1956-05-01,603,fr_1956_035.pdf,"printed as 350 francs (1 dinar = 1,000 francs)"
+minimum_wage,agriculture,"zone II (Ouled-Aoun, Djemal, Monastir, Skhira, Djebiniana, Ouled-Ayar, Mahdia, Tadjerouine)",ordinary farm worker,18 and over,minimum,Arrêté du 30 avril 1956,1956-04-30,1956-05-01,daily,0.325,TND/day,,35,1956-05-01,603,fr_1956_035.pdf,"printed as 325 francs (1 dinar = 1,000 francs)"
+minimum_wage,agriculture,zone III (other districts),ordinary farm worker,18 and over,minimum,Arrêté du 30 avril 1956,1956-04-30,1956-05-01,daily,0.3,TND/day,,35,1956-05-01,603,fr_1956_035.pdf,"printed as 300 francs (1 dinar = 1,000 francs)"
+farm_premium,agriculture,whole country,tractor driver,,premium,Arrêté du 30 avril 1956,1956-04-30,1956-05-01,,20,percent of the minimum daily wage,,35,1956-05-01,603,fr_1956_035.pdf,prime de technicité
+farm_premium,agriculture,whole country,"specialised worker (harvesters, reaper-binders)",,premium,Arrêté du 30 avril 1956,1956-04-30,1956-05-01,,15,percent of the minimum daily wage,,35,1956-05-01,603,fr_1956_035.pdf,prime de technicité
+farm_premium,agriculture,whole country,"qualified worker (grafters, poultry keepers, vine, olive and fruit-tree pruners, maintenance)",,premium,Arrêté du 30 avril 1956,1956-04-30,1956-05-01,,66,percent of the minimum daily wage,,35,1956-05-01,603,fr_1956_035.pdf,prime de technicité
+farm_premium,agriculture,whole country,any worker taking part in the harvest,,premium,Arrêté du 30 avril 1956,1956-04-30,1956-05-01,,10,percent of the minimum daily wage,,35,1956-05-01,603,fr_1956_035.pdf,"prime de campagne, on the wages of the harvest"
+farm_premium,agriculture,whole country,any,,premium,Arrêté du 30 avril 1956,1956-04-30,1956-05-01,,5,percent of the minimum daily wage,,35,1956-05-01,604,fr_1956_035.pdf,prime d'ancienneté: 3 to 6 years with the same employer
+farm_premium,agriculture,whole country,any,,premium,Arrêté du 30 avril 1956,1956-04-30,1956-05-01,,10,percent of the minimum daily wage,,35,1956-05-01,604,fr_1956_035.pdf,prime d'ancienneté: 6 to 9 years with the same employer
+farm_premium,agriculture,whole country,any,,premium,Arrêté du 30 avril 1956,1956-04-30,1956-05-01,,15,percent of the minimum daily wage,,35,1956-05-01,604,fr_1956_035.pdf,prime d'ancienneté: more than 9 years with the same employer
+farm_relative_minimum,agriculture,whole country,,women,minimum,Arrêté du 30 avril 1956,1956-04-30,1956-05-01,,85,percent of the minimum daily wage,,35,1956-05-01,604,fr_1956_035.pdf,"lowest legal pay relative to an ordinary worker over 18; first digit damaged in the French edition, read in the Arabic one (JORT 35 of 1956, page 805)"
+farm_relative_minimum,agriculture,whole country,,children aged 16 to 18,minimum,Arrêté du 30 avril 1956,1956-04-30,1956-05-01,,75,percent of the minimum daily wage,,35,1956-05-01,604,fr_1956_035.pdf,lowest legal pay relative to an ordinary worker over 18
+farm_relative_minimum,agriculture,whole country,,children under 16,minimum,Arrêté du 30 avril 1956,1956-04-30,1956-05-01,,33,percent of the minimum daily wage,,35,1956-05-01,604,fr_1956_035.pdf,lowest legal pay relative to an ordinary worker over 18
+minimum_wage,agriculture,whole country,ordinary farm worker,18 and over,minimum,Arrêté du 24 décembre 1963,1963-12-24,1964-01-01,daily,0.35,TND/day,,59,1963-12-27,1841,fr_1963_059.pdf,
+farm_premium,agriculture,whole country,tractor driver,,premium,Arrêté du 24 décembre 1963,1963-12-24,1964-01-01,,30,percent of the minimum daily wage,,59,1963-12-27,1841,fr_1963_059.pdf,prime de technicité
+farm_premium,agriculture,whole country,"specialised worker (harvesters, reaper-binders)",,premium,Arrêté du 24 décembre 1963,1963-12-24,1964-01-01,,25,percent of the minimum daily wage,,59,1963-12-27,1841,fr_1963_059.pdf,prime de technicité
+farm_premium,agriculture,whole country,"qualified worker (grafters, poultry keepers, vine, olive and fruit-tree pruners, maintenance)",,premium,Arrêté du 24 décembre 1963,1963-12-24,1964-01-01,,75,percent of the minimum daily wage,,59,1963-12-27,1841,fr_1963_059.pdf,prime de technicité
+farm_premium,agriculture,whole country,"qualified worker (grafters, poultry keepers, vine and fruit-tree pruners, maintenance)",,premium,Arrêté du 16 mars 1965,1965-03-16,1965-03-23,,75,percent of the minimum daily wage,,15,1965-03-23,323,fr_1965_015.pdf,"prime de technicité; no effective date printed, the date of the issue is given"
+farm_premium,agriculture,whole country,head olive pruner,,premium,Arrêté du 16 mars 1965,1965-03-16,1965-03-23,,75,percent of the minimum daily wage,,15,1965-03-23,323,fr_1965_015.pdf,"prime de technicité; no effective date printed, the date of the issue is given"
+farm_premium,agriculture,whole country,olive pruner under a head pruner,,premium,Arrêté du 16 mars 1965,1965-03-16,1965-03-23,,45,percent of the minimum daily wage,,15,1965-03-23,323,fr_1965_015.pdf,"prime de technicité; no effective date printed, the date of the issue is given"
+minimum_wage,agriculture,whole country,ordinary farm worker,18 and over,minimum,Arrêté du 31 décembre 1965,1965-12-31,1966-01-01,daily,0.385,TND/day,,66,1965-12-31,1742,fr_1965_066.pdf,
+minimum_wage,agriculture,whole country,ordinary farm worker,18 and over,minimum,Décret n° 68-113,1968-04-30,1968-05-01,daily,0.5,TND/day,,18,1968-05-03,458,fr_1968_018.pdf,the same rate and premiums for women and men
+minimum_wage,agriculture,whole country,ordinary farm worker,18 and over,minimum,Décret n° 69-344,1969-09-27,1969-10-01,daily,0.58,TND/day,,38,1969-10-03,1162,fr_1969_038.pdf,the same rate and premiums for women and men
+minimum_wage,agriculture,whole country,ordinary farm worker,18 and over,minimum,Décret n° 71-163,1971-05-03,1971-05-01,daily,0.6,TND/day,,20,1971-05-04,533,fr_1971_020.pdf,the same rate and premiums for women and men
+farm_occupation,agriculture,North,mechanics,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.8,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,mechanics,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,240.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,mechanics,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.95,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,mechanics,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,285.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,mechanics,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.65,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,mechanics,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,195.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,mechanics,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.8,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,mechanics,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,240.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,mechanics,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.65,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,mechanics,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,195.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,mechanics,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.8,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,mechanics,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,240.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,wheelwrights and blacksmiths,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.5,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,wheelwrights and blacksmiths,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,150.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,wheelwrights and blacksmiths,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.65,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,wheelwrights and blacksmiths,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,195.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,wheelwrights and blacksmiths,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.5,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,wheelwrights and blacksmiths,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,150.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,wheelwrights and blacksmiths,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.65,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,wheelwrights and blacksmiths,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,195.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,wheelwrights and blacksmiths,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.45,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,wheelwrights and blacksmiths,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,135.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,wheelwrights and blacksmiths,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.575,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,wheelwrights and blacksmiths,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,172.5,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,"drivers of tractors, threshers and farm machines",,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.325,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,"drivers of tractors, threshers and farm machines",,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,97.5,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,"drivers of tractors, threshers and farm machines",,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.4,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,"drivers of tractors, threshers and farm machines",,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,120.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,"drivers of tractors, threshers and farm machines",,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.325,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,"drivers of tractors, threshers and farm machines",,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,97.5,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,"drivers of tractors, threshers and farm machines",,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.4,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,"drivers of tractors, threshers and farm machines",,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,120.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,"drivers of tractors, threshers and farm machines",,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.325,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,"drivers of tractors, threshers and farm machines",,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,97.5,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,"drivers of tractors, threshers and farm machines",,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.375,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,"drivers of tractors, threshers and farm machines",,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,112.5,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,farm foremen,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.65,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,farm foremen,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,195.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,farm foremen,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.85,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,farm foremen,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,255.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,farm foremen,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.65,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,farm foremen,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,195.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,farm foremen,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.85,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,farm foremen,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,255.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,farm foremen,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.6,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,farm foremen,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,180.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,farm foremen,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.7,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,farm foremen,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,210.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,cellarmen,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.8,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,cellarmen,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,240.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,cellarmen,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.9,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,cellarmen,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,270.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,bookkeeping storekeepers,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.8,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,bookkeeping storekeepers,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,240.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,bookkeeping storekeepers,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.85,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,bookkeeping storekeepers,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,255.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,bookkeeping storekeepers,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.7,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,bookkeeping storekeepers,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,210.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,bookkeeping storekeepers,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.825,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,bookkeeping storekeepers,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,247.5,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,bookkeeping storekeepers,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.7,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,bookkeeping storekeepers,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,210.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,bookkeeping storekeepers,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.7,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,bookkeeping storekeepers,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,210.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,overseers,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.4,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,overseers,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,120.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,overseers,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.5,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,overseers,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,150.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,overseers,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.4,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,overseers,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,120.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,overseers,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.45,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,overseers,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,135.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,overseers,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.4,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,overseers,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,120.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,overseers,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.45,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,overseers,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,135.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,vine pruners,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.6,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs; seasonal work of about 100 days a year
+farm_occupation,agriculture,North,vine pruners,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,60.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs; seasonal work of about 100 days a year
+farm_occupation,agriculture,North,vine pruners,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.7,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs; seasonal work of about 100 days a year
+farm_occupation,agriculture,North,vine pruners,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,70.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs; seasonal work of about 100 days a year
+farm_occupation,agriculture,North,olive pruners,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.5,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs; seasonal work of about 100 days a year
+farm_occupation,agriculture,North,olive pruners,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,50.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs; seasonal work of about 100 days a year
+farm_occupation,agriculture,North,olive pruners,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.6,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs; seasonal work of about 100 days a year
+farm_occupation,agriculture,North,olive pruners,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,60.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs; seasonal work of about 100 days a year
+farm_occupation,agriculture,Centre,olive pruners,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.5,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs; seasonal work of about 100 days a year
+farm_occupation,agriculture,Centre,olive pruners,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,50.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs; seasonal work of about 100 days a year
+farm_occupation,agriculture,Centre,olive pruners,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.6,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs; seasonal work of about 100 days a year
+farm_occupation,agriculture,Centre,olive pruners,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,60.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs; seasonal work of about 100 days a year
+farm_occupation,agriculture,South,olive pruners,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.5,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs; seasonal work of about 100 days a year
+farm_occupation,agriculture,South,olive pruners,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,50.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs; seasonal work of about 100 days a year
+farm_occupation,agriculture,South,olive pruners,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.6,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs; seasonal work of about 100 days a year
+farm_occupation,agriculture,South,olive pruners,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,60.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs; seasonal work of about 100 days a year
+farm_occupation,agriculture,North,gardeners,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.35,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,gardeners,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,105.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,gardeners,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.4,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,gardeners,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,120.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,gardeners,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.3,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,gardeners,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,90.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,gardeners,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.4,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,gardeners,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,120.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,gardeners,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.3,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,gardeners,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,90.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,gardeners,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.35,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,gardeners,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,105.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,forest workers,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.3,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,forest workers,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,90.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,forest workers,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.35,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,forest workers,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,105.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,forest workers,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.3,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,forest workers,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,90.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,forest workers,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.35,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,forest workers,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,105.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,day labourers and others,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.3,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,day labourers and others,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,90.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,day labourers and others,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.35,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,day labourers and others,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,105.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,day labourers and others,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.28,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,day labourers and others,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,84.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,Centre,day labourers and others,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.35,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,"printed in francs; daily and yearly amounts do not agree (300 days), kept as printed"
+farm_occupation,agriculture,Centre,day labourers and others,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,90.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,"printed in francs; daily and yearly amounts do not agree (300 days), kept as printed"
+farm_occupation,agriculture,South,day labourers and others,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.26,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,day labourers and others,,minimum,Arrêté du 29 février 1956,1956-02-29,1955,yearly,78.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,day labourers and others,,average,Arrêté du 29 février 1956,1956-02-29,1955,daily,0.3,TND/day,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,South,day labourers and others,,average,Arrêté du 29 février 1956,1956-02-29,1955,yearly,90.0,TND/year,,19,1956-03-06,288,fr_1956_019.pdf,printed in francs
+farm_occupation,agriculture,North,mechanics,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.875,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,mechanics,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,262.5,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,mechanics,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,1.05,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,mechanics,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,315.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,mechanics,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.71,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,mechanics,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,213.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,mechanics,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.825,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,mechanics,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,247.5,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,mechanics,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.71,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,mechanics,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,213.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,mechanics,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.825,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,mechanics,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,247.5,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,wheelwrights and blacksmiths,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.65,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,wheelwrights and blacksmiths,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,195.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,wheelwrights and blacksmiths,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.775,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,wheelwrights and blacksmiths,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,232.5,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,wheelwrights and blacksmiths,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.575,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,wheelwrights and blacksmiths,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,172.5,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,wheelwrights and blacksmiths,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.7,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,wheelwrights and blacksmiths,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,210.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,wheelwrights and blacksmiths,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.525,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,wheelwrights and blacksmiths,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,157.5,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,wheelwrights and blacksmiths,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.662,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,wheelwrights and blacksmiths,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,198.6,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,"drivers of tractors, threshers and farm machines",,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.42,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,"drivers of tractors, threshers and farm machines",,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,126.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,"drivers of tractors, threshers and farm machines",,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.465,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,"drivers of tractors, threshers and farm machines",,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,139.5,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,"drivers of tractors, threshers and farm machines",,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.372,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,"drivers of tractors, threshers and farm machines",,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,111.6,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,"drivers of tractors, threshers and farm machines",,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.425,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,"drivers of tractors, threshers and farm machines",,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,127.5,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,"drivers of tractors, threshers and farm machines",,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.372,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,"drivers of tractors, threshers and farm machines",,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,111.6,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,"drivers of tractors, threshers and farm machines",,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.412,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,"drivers of tractors, threshers and farm machines",,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,123.6,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,farm foremen,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.775,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,farm foremen,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,232.5,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,farm foremen,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.95,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,farm foremen,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,285.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,farm foremen,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.675,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,farm foremen,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,202.5,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,farm foremen,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.85,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,farm foremen,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,255.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,farm foremen,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.65,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,farm foremen,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,195.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,farm foremen,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.75,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,farm foremen,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,225.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,cellarmen,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.825,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,cellarmen,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,247.5,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,cellarmen,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.95,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,cellarmen,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,285.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,bookkeeping storekeepers,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.85,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,bookkeeping storekeepers,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,255.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,bookkeeping storekeepers,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.95,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,bookkeeping storekeepers,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,285.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,bookkeeping storekeepers,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.725,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,bookkeeping storekeepers,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,217.5,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,bookkeeping storekeepers,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.838,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,bookkeeping storekeepers,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,251.4,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,bookkeeping storekeepers,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.7,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,bookkeeping storekeepers,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,210.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,bookkeeping storekeepers,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.75,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,bookkeeping storekeepers,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,225.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,overseers,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.45,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,overseers,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,135.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,overseers,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.57,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,overseers,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,171.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,overseers,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.425,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,overseers,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,127.5,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,overseers,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.5,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,overseers,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,150.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,overseers,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.412,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,overseers,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,123.6,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,overseers,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.475,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,overseers,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,142.5,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,vine pruners,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.6,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,North,vine pruners,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,60.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,North,vine pruners,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.7,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,North,vine pruners,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,70.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,North,olive pruners,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.57,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,North,olive pruners,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,57.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,North,olive pruners,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.625,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,North,olive pruners,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,62.5,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,Centre,olive pruners,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.54,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,Centre,olive pruners,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,54.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,Centre,olive pruners,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.6,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,Centre,olive pruners,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,60.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,South,olive pruners,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.54,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,South,olive pruners,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,54.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,South,olive pruners,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.6,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,South,olive pruners,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,60.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,North,gardeners,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.35,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,gardeners,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,105.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,gardeners,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.4,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,gardeners,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,120.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,gardeners,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.35,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,gardeners,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,105.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,gardeners,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.4,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,gardeners,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,120.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,gardeners,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.35,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,gardeners,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,105.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,gardeners,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.4,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,gardeners,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,120.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,forest workers,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.35,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,forest workers,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,105.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,forest workers,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.425,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,forest workers,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,127.5,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,day labourers and others,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.35,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,day labourers and others,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,105.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,day labourers and others,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.4,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,day labourers and others,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,120.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,day labourers and others,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.35,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,day labourers and others,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,105.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,day labourers and others,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.4,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,Centre,day labourers and others,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,120.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,day labourers and others,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.35,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,day labourers and others,,minimum,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,105.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,day labourers and others,,average,Arrêté du 7 mai 1959,1959-05-07,1957,daily,0.4,TND/day,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,South,day labourers and others,,average,Arrêté du 7 mai 1959,1959-05-07,1957,yearly,120.0,TND/year,,27,1959-05-15,481,fr_1959_027.pdf,
+farm_occupation,agriculture,North,mechanics,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.875,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,North,mechanics,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,262.5,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,Centre,mechanics,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.71,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,Centre,mechanics,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,213.0,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,South,mechanics,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.71,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,South,mechanics,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,213.0,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,North,wheelwrights and blacksmiths,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.65,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,North,wheelwrights and blacksmiths,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,195.0,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,Centre,wheelwrights and blacksmiths,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.575,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,Centre,wheelwrights and blacksmiths,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,172.5,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,South,wheelwrights and blacksmiths,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.525,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,South,wheelwrights and blacksmiths,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,157.5,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,North,"drivers of tractors, threshers and farm machines",,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.42,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,North,"drivers of tractors, threshers and farm machines",,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,126.0,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,Centre,"drivers of tractors, threshers and farm machines",,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.372,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,Centre,"drivers of tractors, threshers and farm machines",,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,111.6,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,South,"drivers of tractors, threshers and farm machines",,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.372,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,South,"drivers of tractors, threshers and farm machines",,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,111.6,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,North,farm foremen,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.775,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,North,farm foremen,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,232.5,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,Centre,farm foremen,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.675,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,Centre,farm foremen,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,202.5,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,South,farm foremen,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.65,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,South,farm foremen,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,195.0,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,North,cellarmen,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.825,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,North,cellarmen,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,247.5,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,North,bookkeeping storekeepers,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.85,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,North,bookkeeping storekeepers,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,255.0,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,Centre,bookkeeping storekeepers,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.725,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,Centre,bookkeeping storekeepers,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,217.5,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,South,bookkeeping storekeepers,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.7,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,South,bookkeeping storekeepers,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,210.0,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,North,overseers,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.45,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,North,overseers,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,135.0,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,Centre,overseers,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.425,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,Centre,overseers,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,127.5,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,South,overseers,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.412,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,South,overseers,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,123.6,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,North,vine pruners,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.6,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,North,vine pruners,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,60.0,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,North,olive pruners,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.57,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,North,olive pruners,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,57.0,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,Centre,olive pruners,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.54,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,Centre,olive pruners,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,54.0,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,South,olive pruners,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.54,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,South,olive pruners,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,54.0,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,seasonal work of about 100 days a year
+farm_occupation,agriculture,North,gardeners,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.35,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,North,gardeners,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,105.0,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,Centre,gardeners,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.35,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,Centre,gardeners,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,105.0,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,South,gardeners,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.35,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,South,gardeners,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,105.0,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,North,forest workers,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.35,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,North,forest workers,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,105.0,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,North,day labourers and others,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.35,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,North,day labourers and others,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,105.0,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,Centre,day labourers and others,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.35,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,Centre,day labourers and others,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,105.0,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,South,day labourers and others,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,daily,0.35,TND/day,,36,1960-08-02,1013,fr_1960_036.pdf,
+farm_occupation,agriculture,South,day labourers and others,,minimum,Arrêté du 21 juillet 1960,1960-07-21,,yearly,105.0,TND/year,,36,1960-08-02,1013,fr_1960_036.pdf,
+fishing_occupation,fishing,Tunis maritime region,trawling,,minimum,Arrêté du 17 janvier 1959,1959-01-17,,yearly,240.0,TND/year,,4,1959-01-20,53,fr_1959_004.pdf,
+fishing_occupation,fishing,Tunis maritime region,trawling,,average,Arrêté du 17 janvier 1959,1959-01-17,,yearly,300.0,TND/year,,4,1959-01-20,53,fr_1959_004.pdf,
+fishing_occupation,fishing,Sfax maritime region,trawling,,minimum,Arrêté du 17 janvier 1959,1959-01-17,,yearly,240.0,TND/year,,4,1959-01-20,53,fr_1959_004.pdf,
+fishing_occupation,fishing,Sfax maritime region,trawling,,average,Arrêté du 17 janvier 1959,1959-01-17,,yearly,360.0,TND/year,,4,1959-01-20,53,fr_1959_004.pdf,
+fishing_occupation,fishing,Tunis maritime region,lamp fishing (pêche au feu),,minimum,Arrêté du 17 janvier 1959,1959-01-17,,yearly,130.0,TND/year,,4,1959-01-20,53,fr_1959_004.pdf,
+fishing_occupation,fishing,Tunis maritime region,lamp fishing (pêche au feu),,average,Arrêté du 17 janvier 1959,1959-01-17,,yearly,240.0,TND/year,,4,1959-01-20,53,fr_1959_004.pdf,
+fishing_occupation,fishing,Sfax maritime region,lamp fishing (pêche au feu),,minimum,Arrêté du 17 janvier 1959,1959-01-17,,yearly,130.0,TND/year,,4,1959-01-20,53,fr_1959_004.pdf,
+fishing_occupation,fishing,Sfax maritime region,lamp fishing (pêche au feu),,average,Arrêté du 17 janvier 1959,1959-01-17,,yearly,180.0,TND/year,,4,1959-01-20,53,fr_1959_004.pdf,
+fishing_occupation,fishing,Sfax maritime region,"sponge dredging, motor boat (gangave)",,minimum,Arrêté du 17 janvier 1959,1959-01-17,,yearly,204.0,TND/year,,4,1959-01-20,53,fr_1959_004.pdf,
+fishing_occupation,fishing,Sfax maritime region,"sponge dredging, motor boat (gangave)",,average,Arrêté du 17 janvier 1959,1959-01-17,,yearly,300.0,TND/year,,4,1959-01-20,53,fr_1959_004.pdf,
+fishing_occupation,fishing,Sfax maritime region,sponge diving with suit (scaphandre),,minimum,Arrêté du 17 janvier 1959,1959-01-17,,yearly,360.0,TND/year,,4,1959-01-20,53,fr_1959_004.pdf,
+fishing_occupation,fishing,Sfax maritime region,sponge diving with suit (scaphandre),,average,Arrêté du 17 janvier 1959,1959-01-17,,yearly,480.0,TND/year,,4,1959-01-20,53,fr_1959_004.pdf,
+fishing_occupation,fishing,Sfax maritime region,"sponge dredging, sailing boat (gangave)",,minimum,Arrêté du 17 janvier 1959,1959-01-17,,yearly,130.0,TND/year,,4,1959-01-20,53,fr_1959_004.pdf,
+fishing_occupation,fishing,Sfax maritime region,"sponge dredging, sailing boat (gangave)",,average,Arrêté du 17 janvier 1959,1959-01-17,,yearly,130.0,TND/year,,4,1959-01-20,53,fr_1959_004.pdf,
+fishing_occupation,fishing,Sfax maritime region,sponge harpooning (kamakis),,minimum,Arrêté du 17 janvier 1959,1959-01-17,,yearly,180.0,TND/year,,4,1959-01-20,53,fr_1959_004.pdf,
+fishing_occupation,fishing,Sfax maritime region,sponge harpooning (kamakis),,average,Arrêté du 17 janvier 1959,1959-01-17,,yearly,240.0,TND/year,,4,1959-01-20,53,fr_1959_004.pdf,
+fishing_occupation,fishing,Tunis maritime region,inshore fishing,,minimum,Arrêté du 17 janvier 1959,1959-01-17,,yearly,130.0,TND/year,,4,1959-01-20,53,fr_1959_004.pdf,
+fishing_occupation,fishing,Tunis maritime region,inshore fishing,,average,Arrêté du 17 janvier 1959,1959-01-17,,yearly,180.0,TND/year,,4,1959-01-20,53,fr_1959_004.pdf,
+fishing_occupation,fishing,Tunis maritime region,shellfish,,minimum,Arrêté du 17 janvier 1959,1959-01-17,,yearly,360.0,TND/year,,4,1959-01-20,53,fr_1959_004.pdf,
+fishing_occupation,fishing,Tunis maritime region,shellfish,,average,Arrêté du 17 janvier 1959,1959-01-17,,yearly,480.0,TND/year,,4,1959-01-20,53,fr_1959_004.pdf,
