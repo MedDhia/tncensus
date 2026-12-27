@@ -664,6 +664,14 @@ for i,l in enumerate(SW.split('\n')):
         off=.1 if c=='IV' and e>3 else 0
         assert abs(x-v[0]*(1+.05*(e-1))+off)<1e-6,(c,e)
         add(t,series='public_sector_scale',sector='manual workers of the state and public bodies',region='whole country',job=f'manual worker, category {c}',job_fr=f'personnel ouvrier, catégorie {c}',staff_group=f'step {e}',measure='wage',pay_basis='monthly',value=x,unit='TND/month',rate_base='current',note='printed 0.100 below 0.250 dinar x index' if off else '')
+# practical-work instructors of the University of Tunis; decree 67-131 (JORT 19 of 1967, p. 572) makes the rates effective from 1 October 1966
+t=doc('Décret n° 67-21','1967-01-21','1966-10-01',5,'1967-01-31',102)
+for g,v,h in(('Faculty of Medicine, first two years',20,15),('Faculty of Medicine, after two years',30,15),('other faculties',10,10)):
+    add(t,series='public_sector_scale',sector='University of Tunis',region='whole country',job='practical-work instructor',job_fr='moniteur des travaux pratiques',staff_group=g,measure='wage',pay_basis='monthly',value=float(v),unit='TND/month',rate_base='current',note=f'part-time: {"at least " if h==15 else ""}{h} hours a week; paid from taking up the post to 30 June')
+# substitute teachers in primary schools
+t=doc('Décret n° 71-247','1971-06-18','1970-10-01',27,'1971-06-25',777)
+for j,fr,v in(('substitute primary teacher','instituteur suppléant',2.133),('substitute monitor, 1st category','moniteur de 1re catégorie, suppléant',1.850),('substitute monitor, 2nd category','moniteur de 2e catégorie, suppléant',1.602)):
+    add(t,series='public_sector_scale',sector='public primary schools',region='whole country',job=j,job_fr=fr,measure='wage',pay_basis='daily',value=v,unit='TND/day',rate_base='current',note='1/30 of the monthly pay of an interim teacher, provisional allowance included')
 print(len(R))
 if __name__=='__main__':
     w=csv.DictWriter(open(HERE+'/early_wages.csv','w',newline=''),F,lineterminator='\n');w.writeheader();w.writerows(R)
