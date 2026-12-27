@@ -10,11 +10,12 @@
   d
 }
 
-.wage_table_names <- c("sectors", "wage_grids", "minimum_wages", "allowances", "agreements")
+.wage_table_names <- c("sectors", "wage_grids", "minimum_wages", "allowances", "agreements",
+                       "wage_panel", "yearly_reference")
 
 #' List the Wage Tables (Sectoral Collective Agreements and Minimum Wages)
 #'
-#' Describes the five wage tables shipped with the package. The core table,
+#' Describes the seven wage tables shipped with the package. The core table,
 #' \code{wage_grids}, holds the base wage grids (salaire de base by category and
 #' echelon) annexed to the sectoral collective agreements of the private sector,
 #' read from the \emph{Journal officiel de la République tunisienne} (JORT)
@@ -24,7 +25,8 @@
 #' 1974-1977, and 8 more to 1983-1987. Each cell keeps the
 #' PDF, the PDF page and the JORT page it was read from. The table
 #' \code{allowances} holds the allowances and bonuses paid on top of these wages,
-#' where the agreements print an amount.
+#' where the agreements print an amount. The table \code{wage_panel} follows each
+#' job from year to year, in current and in 2025 prices.
 #'
 #' @return A \code{data.frame} with columns \code{table}, \code{n_rows},
 #'   \code{source} and \code{description}.
@@ -42,14 +44,17 @@ wage_tables <- function() {
   desc <- c(
     sectors = "One row per sector page: sector code, French title, source PDF (URL, SHA-256) and transcription coverage.",
     wage_grids = "Base wage by sector, table, effective date, pay basis, category and echelon, one row per printed cell.",
-    minimum_wages = "SMIG (48 h and 40 h, monthly and hourly), SMAG and technicity bonus, and the 2026-2028 general increases.",
+    minimum_wages = "SMIG since 1974 (48 h and 40 h, monthly and hourly), SMAG and technicity bonus since 2024, and general increases.",
     allowances = "Allowances and bonuses printed in the agreements' text (transport, attendance, basket, ...), one row per amount.",
-    agreements = "Legal instruments: conventions and avenants read from the JORT, with their dates and issue."
+    agreements = "Legal instruments: conventions and avenants read from the JORT, with their dates and issue.",
+    wage_panel = "One row per job (grade of a sector's wage scale) and year: monthly wage at entry, step 10 and last step, nominal and real.",
+    yearly_reference = "Minimum wage (SMIG, 48 h and 40 h) and consumer prices (2025 = 100), 1974-2026."
   )
   src <- c(
     sectors = "Index of the documents read", wage_grids = "JORT scans",
-    minimum_wages = "JORT n. 85 of 9 July 2024 and n. 44 of 30 April 2026",
-    allowances = "JORT", agreements = "JORT"
+    minimum_wages = "JORT, decrees of 1974 to 2026",
+    allowances = "JORT", agreements = "JORT", wage_panel = "Computed from wage_grids and minimum_wages",
+    yearly_reference = "JORT; INS and World Bank for prices"
   )
   n <- vapply(.wage_table_names, function(t) {
     nrow(arrow::read_parquet(file.path(.wages_dir(), paste0(t, ".parquet")), as_data_frame = FALSE))
@@ -126,8 +131,31 @@ wage_tables <- function() {
 #' changes, so the amount of an earlier agreement usually still holds. The wording of
 #' \code{staff_group} follows each agreement and can change from one to the next.
 #'
+#' @section Yearly panel:
+#' \code{wage_panel} has one row per job (\code{job_id}: a grade of a sector's wage
+#' scale) and calendar year. Wages are averages of the year by days, in dinars a
+#' month, whatever the pay basis: \code{wage_entry} (first step), \code{wage_step10}
+#' and \code{wage_top} (last step; new steps were added over time, see
+#' \code{n_steps}). They include the 1981-82 supplement in every year from 1981 on;
+#' \code{supplement_added} is the part added where the grid leaves it out.
+#' \code{real_entry}, \code{real_step10} and \code{real_top} are in 2025 prices.
+#' \code{status} says where the wage comes from: \code{"new"} (a grid takes effect
+#' that year), \code{"carried"} (the last grid still applies), \code{"decreed"}
+#' (1975-1982: the last grid plus the raises that decrees gave to every wage) or
+#' \code{"gap"} (unknown, wages are \code{NA}, reason in \code{gap_reason}).
+#' Hourly wages are converted at 208 hours a month (48 a week) or 173.33 (40);
+#' \code{hours_source} is \code{"inferred"} where the agreement does not state the
+#' week. \code{months_covered} is below 12 in the first year of a job and after a
+#' gap: the average covers those months only. \code{linked} is filled where a job
+#' was followed across a change of scale or wording. \code{smig_month} is the
+#' minimum wage for the same working week and \code{entry_to_smig} the ratio to
+#' it; \code{below_smig} is 1 where the printed wage of December is under it, in
+#' which case the minimum wage is what is due. These are legal minimums, not
+#' earnings, and allowances are not included.
+#'
 #' @param table One of \code{"sectors"}, \code{"wage_grids"},
-#'   \code{"minimum_wages"}, \code{"allowances"}, \code{"agreements"}.
+#'   \code{"minimum_wages"}, \code{"allowances"}, \code{"agreements"},
+#'   \code{"wage_panel"}, \code{"yearly_reference"}.
 #' @param sector Optional character vector of sector codes (see
 #'   \code{load_wages("sectors")}) to keep.
 #'
@@ -142,6 +170,8 @@ wage_tables <- function() {
 #'   head(tex)
 #'   al <- load_wages("allowances", sector = "textile")
 #'   subset(al, allowance == "transport", c(effective_date, staff_group, value, unit))
+#'   p <- load_wages("wage_panel", sector = "textile")
+#'   subset(p, job_id == "textile_001", c(year, status, wage_entry, real_entry))
 #' }
 load_wages <- function(table, sector = NULL) {
   if (!requireNamespace("arrow", quietly = TRUE)) {

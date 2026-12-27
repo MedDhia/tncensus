@@ -9,6 +9,8 @@ Runs the extractors in build mode, then writes Zstandard Parquet files:
   wage_grids         one row per printed cell of a wage grid (JORT scans)
   minimum_wages      SMIG, SMAG and the 2026 general increases (JORT text)
   allowances         one row per allowance amount printed in the agreements' text (JORT)
+  wage_panel         one row per job (grade of a sector's scale) and year (build_panel.py)
+  yearly_reference   minimum wage and consumer prices by year (build_panel.py)
   agreements         legal instruments: the conventions and avenants read from the JORT
 
 Only the official texts supply data; the sector pages only say where to find them.
@@ -45,9 +47,28 @@ def write(df, name):
     print(f"{name}: {len(df)} rows, {df.shape[1]} columns")
 
 
+def minimum_wage_history():
+    """The decrees of 1974-2022 (smig_history.csv), one row per amount as in minimum_wages.csv."""
+    out = []
+    for r in read(os.path.join("..", "smig_history.csv")).to_dict("records"):
+        base = {k: r[k] for k in ("instrument", "instrument_date", "effective_date", "jort_no", "jort_date", "jort_page", "note")}
+        amounts = [("smig", "monthly", h, r[f"smig_month_{h}h"]) for h in ("48", "40")]
+        amounts += [("smig", "hourly", h, r[f"smig_hour_{h}h"]) for h in ("48", "40")]
+        amounts += [("smig_special_allowance", "monthly", "", r["special_month"])]
+        amounts += [("smig_special_allowance", "hourly", h, r[f"special_hour_{h}h"]) for h in ("48", "40")]
+        amounts += [("general_raise", "monthly", h, r[f"raise_month_{h}h"]) for h in ("48", "40")]
+        amounts += [("general_raise", "hourly", "48", r["raise_hour"]), ("general_raise", "hourly", "40", r["raise_hour_40h"])]
+        for measure, basis, h, v in amounts:
+            if v:
+                out.append(dict(base, measure=measure, regime_hours=h, pay_basis=basis, value=v, source="JORT", staff_group="", bound="",
+                                pdf_file="", unit="TND/month" if basis == "monthly" else "TND/hour"))
+    return pd.DataFrame(out)
+
+
 def main():
     for s in ("extract_wages.py", "extract_allowances.py", "extract_minimum_wages.py"):
         run(s)
+    run("build_panel.py")
     src = pd.read_csv(os.path.join(HERE, "sources.csv"), dtype=str, keep_default_na=False)
     grids = read("wage_grids.csv")
     for c in ("value",):
@@ -93,6 +114,7 @@ def main():
         sectors[c] = pd.to_numeric(sectors[c].replace("", None)).astype("Int64")
 
     mw = read("minimum_wages.csv")
+    mw = pd.concat([minimum_wage_history()[mw.columns], mw], ignore_index=True)
     mw["value"] = pd.to_numeric(mw["value"])
     mw["jort_page"] = pd.to_numeric(mw["jort_page"].replace("", None)).astype("Int64")
 
@@ -106,6 +128,17 @@ def main():
     write(mw, "minimum_wages")
     write(allow, "allowances")
     write(agreements, "agreements")
+
+    panel = read("wage_panel.csv")
+    text = {"job_id", "sector", "staff_group", "category", "subcategory", "pay_basis", "hours_source", "status", "gap_reason",
+            "grid_date", "avenant", "linked"}
+    for c in panel.columns:
+        if c not in text:
+            panel[c] = pd.to_numeric(panel[c].replace("", None))
+    for c in ("year", "week_hours", "n_steps", "below_smig"):
+        panel[c] = panel[c].astype("Int64")
+    write(panel, "wage_panel")
+    write(read("yearly_reference.csv").apply(lambda c: pd.to_numeric(c.replace("", None))), "yearly_reference")
 
 
 if __name__ == "__main__":

@@ -68,7 +68,8 @@ python3 -I data-raw/wages/build.py                   # run the extractors and wr
 | `extract_allowances.py` | Parser and checks (A1-A5); writes `csv/allowances.csv` and `csv/allowance_sources.csv` |
 | `extract_minimum_wages.py` | SMIG, SMAG and the 2024 and 2026 decrees, parsed from the JORT text; `csv/minimum_wages.csv` |
 | `extract_site_tables.py` | List of past avenants from the sector pages, to find JORT issues (not shipped); `csv/agreement_history.csv` |
-| `build.py` | Writes the five Parquet files |
+| `build_panel.py` | Yearly panel of jobs, from the grids, `panel_links.csv`, `smig_history.csv` and `cpi.csv`; `csv/wage_panel.csv` (not committed), `csv/yearly_reference.csv` |
+| `build.py` | Writes the seven Parquet files |
 
 ## How the grids are checked
 
@@ -346,6 +347,49 @@ In the latest agreements, textile, construction and banks, the 145 amounts cover
 re-read blind on the page images: all 145 amounts agree. The second reader gave four of them (banks, 1975) to other
 grades, following the Arabic labels; the French edition of the same issue supports the grades kept here. The second reader found no
 date printed on the page for 72 of the 145. The other scanned amounts of these files were read once and rest on the common-factor check.
+
+## Yearly panel
+
+`build_panel.py` (run by `build.py`) turns the grids into `wage_panel`: one row per job and calendar year. A job is a row of a
+sector's wage scale. 1,163 jobs, 53 sectors, 44,467 job-years, 42,227 with a wage. The civil service is left out.
+
+**Following a job.** Rows are matched on their printed labels within a sector. Where a scale was reworded, split or merged, the row is
+followed by hand in `panel_links.csv` (314 links with their reason; the size of the raise is the evidence). Hourly tables that
+repeat a monthly one are used once. A grid replaced by a later agreement for the same date is dropped.
+
+**Wage of a year.** Average by days of the wages in force, in dinars a month. Hourly wages are multiplied by 208 (48 hours a week) or
+173.33 (40 hours), or by the hours the table states (metal construction goes from 48 to 42 hours between 2002 and 2004). Where the
+agreement does not state the week, it is inferred from the size of the 1981-82 supplement in the 1993 grids (`hours_source`).
+
+**The 1981-82 supplement.** Decree 81-437 gave 10 to 20 dinars a month from April 1981 according to the wage of March 1981, and
+decree 82-501 added 20 dinars from February 1982. Grids up to 1992-1994 leave it out; the panel adds it (`supplement_added`). The
+bracket comes from the January 1983 wage taken back to March 1981. Textile and knitwear print the 1994-1995 wages with and without
+the supplement: the method gives the printed amount in 882 of 910 cells, and is one bracket off (about 2.5 dinars) in the others.
+Where a job has no grid of 1983-1985 the bracket comes from a later wage and is less sure.
+
+**1975-1982.** No grid was printed between 1977 and 1983, but the minimum-wage decrees of 1977 to 1980 raised every wage by the
+same amount, and that of 1975 raised hourly wages. These raises are added to the last grid (`status = "decreed"`), with the minimum
+wage as a floor. Test: these wages plus the raise of January 1983 (10 dinars, or 48 millimes an hour) should give the 1983 grid. For
+sectors whose last grid dates from July to October 1976 entry wages do so exactly; over all 8,152 steps the median difference is
+2.7 % and 92 % are within 10 %. Agreements of 1974-1975 miss some raises given before 1977, so the panel is a little low in
+1976-1982 for them, and the jump of 1983 a little high. Steps further than 10 % off are left blank (`status = "gap"`).
+
+**Gaps.** Between two grids more than three years apart, the years are a `gap` if an agreement in between is missing. A year in which
+the last grid still applies is `carried`. The panel stops at each sector's last grid: 38 sectors have wages in 2024, 4 in 2025. The
+5 % raises of 2026-2028 (decree 2026-68) are not applied beyond the printed grids.
+
+**Minimum wage.** `smig_history.csv` holds every decree of 1974-2022, read in the gazette (`smig_texts.csv`, `jort_issues.csv`);
+the monthly and hourly amounts agree with each other in every decree. The INS yearbooks were not used: their series counts the special allowance of
+1989-1991 (24 millimes an hour) a second time from 1992 to 2008, and gives publication dates for some decrees that apply earlier.
+`below_smig` marks the 518 job-years whose printed December wage is under the minimum wage, mostly 1986-1990, before a sector's next
+raise; the minimum wage is then what is due.
+
+**Prices.** `cpi.csv`: INS index from the yearbooks and www.ins.tn for 1996-2026 (2026 is the mean of February to October), World
+Bank for 1983-1995 and its archived edition of April 1992 for 1970-1982. The series are joined where they overlap. The archived
+edition matches the INS table of linked bases for 1970-1977 (+44.9 % in both) and is 1 % lower for 1977-1983.
+
+**Checks.** No December wage falls from one year to the next. 3,000 December entry wages drawn at random, among those that
+need no supplement, all equal a printed cell of the grid in force. The lowest textile grade equals the minimum wage in every year from 1974 to 1985.
 
 ## Output tables
 

@@ -8,7 +8,8 @@ load_wages(table, sector = NULL)
 }
 \arguments{
 \item{table}{One of \code{"sectors"}, \code{"wage_grids"},
-\code{"minimum_wages"}, \code{"allowances"}, \code{"agreements"}.}
+\code{"minimum_wages"}, \code{"allowances"}, \code{"agreements"},
+\code{"wage_panel"}, \code{"yearly_reference"}.}
 
 \item{sector}{Optional character vector of sector codes (see
 \code{load_wages("sectors")}) to keep.}
@@ -90,6 +91,30 @@ changes, so the amount of an earlier agreement usually still holds. The wording 
 \code{staff_group} follows each agreement and can change from one to the next.
 }
 
+\section{Yearly panel}{
+
+\code{wage_panel} has one row per job (\code{job_id}: a grade of a sector's wage
+scale) and calendar year. Wages are averages of the year by days, in dinars a
+month, whatever the pay basis: \code{wage_entry} (first step), \code{wage_step10}
+and \code{wage_top} (last step; new steps were added over time, see
+\code{n_steps}). They include the 1981-82 supplement in every year from 1981 on;
+\code{supplement_added} is the part added where the grid leaves it out.
+\code{real_entry}, \code{real_step10} and \code{real_top} are in 2025 prices.
+\code{status} says where the wage comes from: \code{"new"} (a grid takes effect
+that year), \code{"carried"} (the last grid still applies), \code{"decreed"}
+(1975-1982: the last grid plus the raises that decrees gave to every wage) or
+\code{"gap"} (unknown, wages are \code{NA}, reason in \code{gap_reason}).
+Hourly wages are converted at 208 hours a month (48 a week) or 173.33 (40);
+\code{hours_source} is \code{"inferred"} where the agreement does not state the
+week. \code{months_covered} is below 12 in the first year of a job and after a
+gap: the average covers those months only. \code{linked} is filled where a job
+was followed across a change of scale or wording. \code{smig_month} is the
+minimum wage for the same working week and \code{entry_to_smig} the ratio to
+it; \code{below_smig} is 1 where the printed wage of December is under it, in
+which case the minimum wage is what is due. These are legal minimums, not
+earnings, and allowances are not included.
+}
+
 \examples{
 if (requireNamespace("arrow", quietly = TRUE)) {
   smig <- load_wages("minimum_wages")
@@ -98,6 +123,8 @@ if (requireNamespace("arrow", quietly = TRUE)) {
   head(tex)
   al <- load_wages("allowances", sector = "textile")
   subset(al, allowance == "transport", c(effective_date, staff_group, value, unit))
+  p <- load_wages("wage_panel", sector = "textile")
+  subset(p, job_id == "textile_001", c(year, status, wage_entry, real_entry))
 }
 }
 \seealso{

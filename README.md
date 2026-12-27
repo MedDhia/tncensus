@@ -167,9 +167,11 @@ The *Démographie* chapter of 12 annual editions (1922–1930, 1935, 1936, 1939;
 | Table (`load_wages()`) | Rows | Source | Description |
 |:---|:---:|:---|:---|
 | `wage_grids` | 533,618 | JORT scans | Minimum base wage by sector, printed table, effective date, pay basis (hourly / monthly), category and echelon, one row per printed cell, with the PDF page and JORT page it was read from. 286 grids from the latest avenant of 51 sectoral agreements (effective 2008–2026) and the civil-service grid of decree 97-1832, plus 135 historical grids: textile hourly (1974–2022) and monthly (1996–2001, 2011–2022), construction (1974–2019) and banks (1975–2019), and 2,766 grids of 598 earlier agreements of 49 other sectors (1988–2025), machine-read (`read_from` tells which; one wrong cell found in 1,344 checked by eye), and 139 grids of the 72 conventions and first avenants of 1974–1987 in 41 of those sectors, typed (1974–1977) or machine-read (1983–1987). A few printed tables of these earlier agreements may still be missing. |
-| `minimum_wages` | 86 | JORT n° 85 of 9 July 2024 and n° 44 of 30 April 2026 | SMIG (48 h and 40 h, monthly and hourly) and SMAG with the technicity bonus, 2024–2028; the +5 % a year applied to every sectoral grid in 2026–2028 (decree 2026-68) and the fixed increases where no agreement applies (decree 2026-69). |
+| `minimum_wages` | 319 | JORT, decrees of 1974 to 2026 | SMIG since 1974 (48 h and 40 h, monthly and hourly), with the raises some of these decrees gave to every wage; SMAG with the technicity bonus, 2024–2028; the +5 % a year applied to every sectoral grid in 2026–2028 (decree 2026-68) and the fixed increases where no agreement applies (decree 2026-69). |
 | `allowances` | 5,256 | JORT scans | Allowances and bonuses paid on top of the grid wage, one row per amount printed in the text of the 777 agreements read (1974-2025): type (transport, attendance, basket, housing, retirement, …), effective date, staff group, amount and unit, conditions, and the page it was read from. |
-| `agreements` | 773 | JORT | Conventions and avenants the grids and texts were read from, with signature, approval and JORT dates. |
+| `wage_panel` | 44,467 | Computed from the tables above | One row per job (1,163 grades in 53 sectors' wage scales) and year, 1974–2026: monthly wage at entry, step 10 and last step, in current and in 2025 dinars, ratio to the minimum wage, and where the wage comes from (`status`). 635 jobs start in 1974–1977; most sectors end in 2024, and only four have wages for 2025. |
+| `yearly_reference` | 53 | JORT; INS and World Bank for prices | Average minimum wage and consumer price index (2025 = 100) by year, 1974–2026. |
+| `agreements` | 777 | JORT | Conventions and avenants the grids and texts were read from, with signature, approval and JORT dates. |
 | `sectors` | 63 | Index of the documents read | Sector codes, French titles, source pages and PDFs (with SHA-256) and transcription coverage. |
 
 How the grids were read and checked, and their caveats, are in [`data-raw/wages/README.md`](data-raw/wages/README.md).
@@ -448,6 +450,10 @@ m <- subset(g, pay_basis == "monthly" & !is.na(value) & !is.na(effective_date))
 latest <- ave(m$effective_date, m$sector, FUN = max)
 m <- m[m$effective_date == latest, ]
 sort(tapply(m$value, m$sector, min))
+
+# One job over fifty years: lowest textile grade, in current and 2025 dinars
+p <- load_wages("wage_panel", sector = "textile")
+subset(p, job_id == "textile_001", c("year", "status", "wage_entry", "real_entry", "entry_to_smig"))
 
 # Against the minimum wage
 mw <- load_wages("minimum_wages")

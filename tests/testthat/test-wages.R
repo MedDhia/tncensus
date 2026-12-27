@@ -1,8 +1,9 @@
 skip_if_not_installed("arrow")
 
-test_that("wage_tables lists the five shipped tables", {
+test_that("wage_tables lists the seven shipped tables", {
   wt <- wage_tables()
-  expect_equal(wt$table, c("sectors", "wage_grids", "minimum_wages", "allowances", "agreements"))
+  expect_equal(wt$table, c("sectors", "wage_grids", "minimum_wages", "allowances", "agreements",
+                           "wage_panel", "yearly_reference"))
   expect_true(all(wt$n_rows > 0L))
   files <- sub("\\.parquet$", "", list.files(system.file("extdata", "wages", package = "tncensus"),
                                               pattern = "\\.parquet$"))
@@ -298,4 +299,39 @@ test_that("allowances are well formed and match the printed JORT values", {
   expect_equal(sapply(paste("primary, category", 1:4), tot, "1986-01-01", USE.NAMES = FALSE), c(104, 97, 93, 90))
   expect_equal(tot("secondary, principal teacher", "1985-01-01"), 156)
   expect_equal(tot("nursery, carer, first grade", "1985-01-01"), 85)
+})
+
+test_that("wage_panel follows jobs by year and agrees with the grids", {
+  p <- load_wages("wage_panel")
+  expect_false(anyDuplicated(p[c("job_id", "year")]) > 0)
+  expect_true(all(p$status %in% c("new", "carried", "decreed", "gap")))
+  expect_true(all(is.na(p$wage_entry[p$status == "gap"])))
+  expect_true(all(!is.na(p$gap_reason) == (p$status == "gap")))
+  # legal wages never fall from one year to the next
+  p <- p[order(p$job_id, p$year), ]
+  d <- diff(p$wage_entry_december)
+  same <- p$job_id[-1] == p$job_id[-nrow(p)]
+  expect_true(all(d[same] >= 0, na.rm = TRUE))
+  # the lowest textile grade earned the minimum wage from 1974 to 1985
+  x <- p[p$job_id == "textile_001" & p$year <= 1985, ]
+  expect_equal(x$year, 1974:1985)
+  expect_true(all(abs(x$entry_to_smig - 1) < 0.001))
+  # printed January 1983 wage (0.311) and supplement (0.146), 208 hours
+  expect_equal(x$wage_entry[x$year == 1983], (0.311 + 0.146) * 208, tolerance = 1e-6)
+  # hourly grid of 2025 (3.035 at entry)
+  x <- p[p$job_id == "textile_001" & p$year == 2025, ]
+  expect_equal(x$wage_entry_december, 3.035 * 208, tolerance = 1e-6)
+  r <- load_wages("yearly_reference")
+  expect_equal(r$cpi_2025[r$year == 2025], 100)
+  expect_true(all(diff(r$smig_month_48h) >= 0) && all(diff(r$cpi_2025) > 0))
+  expect_equal(p$real_entry, p$wage_entry * 100 / r$cpi_2025[match(p$year, r$year)], tolerance = 1e-4)
+})
+
+test_that("minimum wages since 1974 match the decrees", {
+  m <- load_wages("minimum_wages")
+  v <- function(date, basis, h) m$value[m$measure == "smig" & m$effective_date == date & m$pay_basis == basis & m$regime_hours == h]
+  expect_equal(v("1974-01-01", "hourly", "48"), 0.130)
+  expect_equal(v("1990-01-01", "monthly", "48"), 120.016)
+  expect_equal(v("2016-08-01", "monthly", "40"), 305.586)
+  expect_equal(v("2025-01-01", "monthly", "48"), 528.320)
 })
