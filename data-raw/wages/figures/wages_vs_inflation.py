@@ -49,12 +49,12 @@ a.set_xticks(range(2015, 2025))
 a.legend(loc="upper left", frameon=False, ncol=2, borderaxespad=0, handlelength=1.4)
 b.axhline(100, color="#a8a8a8", lw=1)
 for c, col, n, dy in (("labour_cost_real_2019_100", PU, "Labour cost per employee", 0), ("minimum_wage_real_2019_100", GR, "Legal minimum wage", 0),
-                      ("agreed_wage_real_2019_100", OR, "Agreed entry wage", -20)):
+                      ("agreed_wage_real_2019_100", OR, "Agreed entry wage", -26)):
     s = d[c].dropna()
     b.plot(s.index, s.values, color=col, lw=2.2)
     y = s.index[-1]
     b.plot(y, s[y], "o", ms=9, color=col, mec="white", mew=1.5, zorder=5)
-    b.annotate(f"{n}:\n{s[y]:.0f} in {y}", (y, s[y]), xytext=(-8 if dy else 11, dy), textcoords="offset points", va="center",
+    b.annotate(f"{n}:\n{s[y]:.0f} in {y}", (y, s[y]), xytext=(-26 if dy else 11, dy), textcoords="offset points", va="center",
                ha="right" if dy else "left", linespacing=1.3, bbox=dict(fc="white", ec="none", pad=1), zorder=3)
 b.set_xlim(2014.7, 2026.3)
 b.set_ylim(82, 112)
