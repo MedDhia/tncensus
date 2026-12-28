@@ -2,9 +2,9 @@
 of 30 April 2026 (decrees 2026-66 to 2026-69) and n° 85 of 9 July 2024 (decrees 2024-419
 and 2024-420), French editions.
 
-    python3 -I data-raw/wages/extract_minimum_wages.py check|build
+    python3 -I data-raw/wages/from_pdf/minimum_wages.py check|build
 
-Writes csv/minimum_wages.csv: one row per amount, with the decree, the effective date,
+Done once; not part of the build, which reads the stored result. Writes recent_minimum_wages.csv: one row per amount, with the decree, the effective date,
 the regime (48/40 hours a week), the pay basis and the unit.
 """
 import csv
@@ -13,10 +13,10 @@ import re
 import subprocess
 import sys
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+HERE = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 PDF = os.path.join(HERE, "cache", "pdf", "smig__jo0442026-58.pdf")
 PDF2024 = os.path.join(HERE, "cache", "jort", "fr_2024_085.pdf")
-OUT = os.path.join(HERE, "csv", "minimum_wages.csv")
+OUT = os.path.join(HERE, "recent_minimum_wages.csv")
 JORT = dict(jort_no="44", jort_date="2026-04-30", source="JORT", pdf_file="smig__jo0442026-58.pdf")
 MONTHS = {"janvier": 1, "mai": 5}
 
@@ -160,7 +160,7 @@ def main():
     if mode == "build":
         os.makedirs(os.path.dirname(OUT), exist_ok=True)
         with open(OUT, "w", newline="", encoding="utf-8") as f:
-            w = csv.DictWriter(f, fieldnames=FIELDS)
+            w = csv.DictWriter(f, fieldnames=FIELDS, lineterminator="\n")
             w.writeheader()
             for r in rows:
                 w.writerow({k: r.get(k, "") for k in FIELDS})

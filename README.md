@@ -177,6 +177,8 @@ The *Démographie* chapter of 12 annual editions (1922–1930, 1935, 1936, 1939;
 | `agreements` | 777 | JORT | Conventions and avenants the grids and texts were read from, with signature, approval and JORT dates. |
 | `sectors` | 63 | Index of the documents read | Sector codes, French titles, source pages and PDFs (with SHA-256) and transcription coverage. |
 
+No PDF is needed to use or rebuild these tables. They are also available as plain CSV in [`data-raw/wages/tables`](data-raw/wages/tables), with a codebook of every column (`wage_grids` is gzipped).
+
 How the grids were read and checked, and their caveats, are in [`data-raw/wages/README.md`](data-raw/wages/README.md).
 
 ---

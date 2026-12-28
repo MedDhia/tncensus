@@ -2,7 +2,7 @@
 
     python3 -I data-raw/wages/build_panel.py            write csv/wage_panel.csv, csv/yearly_reference.csv; print the checks
 
-Reads csv/wage_grids.csv, csv/jort_agreements.csv, csv/allowance_sources.csv, csv/minimum_wages.csv, panel_links.csv (rows followed
+Reads csv/wage_grids.csv, csv/jort_agreements.csv, csv/allowance_sources.csv, recent_minimum_wages.csv, panel_links.csv (rows followed
 across a change of scale or of wording), smig_history.csv (decrees on the minimum wage) and cpi.csv (consumer prices). See README.md, "Yearly panel".
 """
 import calendar
@@ -129,10 +129,10 @@ def hours(r):
 
 
 def load_smig():
-    """Minimum wage decrees of 1974-2028: smig_history.csv, then csv/minimum_wages.csv from May 2024."""
+    """Minimum wage decrees of 1974-2028: smig_history.csv, then recent_minimum_wages.csv from May 2024."""
     out = [r for r in csv.DictReader(open(os.path.join(HERE, "smig_history.csv"), encoding="utf-8"))]
     new = defaultdict(dict)
-    for r in csv.DictReader(open(os.path.join(CSV, "minimum_wages.csv"), encoding="utf-8")):
+    for r in csv.DictReader(open(os.path.join(HERE, "recent_minimum_wages.csv"), encoding="utf-8")):
         if r["measure"] == "smig" and r["effective_date"] > out[-1]["effective_date"]:
             k = ("smig_month_" if r["pay_basis"] == "monthly" else "smig_hour_") + r["regime_hours"] + "h"
             new[r["effective_date"]][k] = r["value"]

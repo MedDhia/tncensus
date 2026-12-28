@@ -2,7 +2,7 @@
 
     python3 -I data-raw/wages/productivity/build_productivity.py      # after build_panel.py
 
-Inputs, all in this folder: national_accounts.csv (extract_accounts.py), wdi_tunisia.csv, ilo_employment.csv,
+Inputs, all in this folder: national_accounts.csv, wdi_tunisia.csv, ilo_employment.csv,
 ilo_labour_share_tunisia.csv; and ../csv/wage_panel.csv, ../csv/yearly_reference.csv.
 """
 import os
@@ -32,6 +32,17 @@ GROUPS = {
     "hotels_restaurants": (["Hotels and restaurants"], "I55 I56", "hotels"),
     "finance": (["Finance and insurance"], "K64 K65 K66", "insurance"),
 }
+
+
+def check(acc):
+    """The parts add up to the totals of the accounts."""
+    a = acc[acc.table == "institutional"].pivot_table(index=["base", "year", "item"], columns="sector", values="value")
+    a = a.dropna()
+    assert len(a) and ((a.drop(columns="Total").sum(axis=1) - a.Total).abs() < .6).all()
+    s = acc[acc.table == "sector"].groupby(["year", "item"]).value.sum()
+    t = a.Total.xs("2015", level="base")
+    pay = s.xs("compensation", level="item") - t.xs("compensation", level="item")
+    assert len(pay) == 11 and (pay.abs() < 1.2).all()
 
 
 def national(acc, panel, ref):
@@ -95,6 +106,7 @@ def sectors(acc, panel):
 if __name__ == "__main__":
     acc = pd.read_csv(os.path.join(HERE, "national_accounts.csv"))
     acc["base"] = acc.base.astype(str)
+    check(acc)
     panel = pd.read_csv(os.path.join(CSV, "wage_panel.csv"), low_memory=False)
     panel = panel[panel.wage_entry.notna()]
     ref = pd.read_csv(os.path.join(CSV, "yearly_reference.csv")).set_index("year")

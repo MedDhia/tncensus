@@ -1,0 +1,180 @@
+﻿table,column,type,description,filled,rows,example
+agreements,sector,text,Sector code (see the table sectors),777,777,agricultural_equipment_dealers
+agreements,page_id,text,Number of the sector's page on paie-tunisie.com (join to sectors),777,777,23
+agreements,sector_fr,text,"Sector, in French",777,777,Concessionnaires du matériel agricole et génie civil
+agreements,source,text,Where the text was published,777,777,JORT
+agreements,instrument,text,"Kind of text: convention, avenant (amendment), decree, arbitration, cnam_convention (health insurance)",777,777,convention
+agreements,avenant,text,Number of the amendment,718,777,1
+agreements,signed,text,Date the agreement was signed,734,777,1987-04-30
+agreements,approved,text,Date of the ministerial order approving it,763,777,1987-05-05
+agreements,jort_no,text,Issue number of the Journal officiel,777,777,62
+agreements,jort_date,text,Date of that issue (the last one where several are printed),777,777,1987-09-08
+agreements,lang,text,Edition read: ar (Arabic) or fr (French),777,777,fr
+agreements,pdf_file,text,Name of the source document,777,777,fr_1987_062.pdf
+agreements,n_grids,text,Wage tables read from it,777,777,1
+agreements,n_allowance_amounts,number,Allowance amounts read from it,777,777,17
+allowances,sector,text,Sector code (see the table sectors),5256,5256,banks
+allowances,page_id,text,Number of the sector's page on paie-tunisie.com (join to sectors),5256,5256,67
+allowances,instrument,text,"Legal text: convention, avenant (amendment), decree, arbitration",5256,5256,convention
+allowances,avenant,text,Number of the amendment,4525,5256,1
+allowances,signed,text,Date the agreement was signed,4900,5256,1975-07-24
+allowances,approved,text,Date of the ministerial order approving it,5139,5256,1975-12-24
+allowances,jort_no,text,Issue number of the Journal officiel,5256,5256,6
+allowances,jort_date,text,Date of that issue (the last one where several are printed),5256,5256,1976-01-27
+allowances,lang,text,Edition read: ar (Arabic) or fr (French),5256,5256,ar
+allowances,allowance,text,"Type of allowance (transport, attendance, basket, ...)",5256,5256,thirteenth_month
+allowances,article,text,Article of the agreement,5226,5256,18
+allowances,effective_date,text,Date the amount applies from,5256,5256,1975-01-01
+allowances,staff_group,text,Staff group the amount is printed for,5256,5256,all
+allowances,regime_hours,text,"Hours of the working week, where stated",111,5256,40
+allowances,value,number,"Amount, in the unit given by unit",5256,5256,1.0
+allowances,unit,text,Unit of value (TND: Tunisian dinar),5256,5256,months_of_wage
+allowances,flag,text,misprint_confirmed: kept as printed although it breaks the pattern,17,5256,misprint_confirmed
+allowances,label,text,Name of the allowance as printed,5256,5256,منحة الشهر الثالث عشر
+allowances,note,text,Remarks and conditions,3899,5256,In proportion to the months worked in the year.
+allowances,pdf_file,text,Name of the source document,5256,5256,ar_1976_006.pdf
+allowances,pdf_page,number,Page in that document,5256,5256,9
+allowances,jort_page,number,Page of the Journal officiel,5256,5256,275
+allowances,in_text_layer,text,"yes/no: amount found in the document's own text; empty: not checked (scan, or not in dinars)",2128,5256,yes
+early_wages,series,text,"Kind of amount (minimum_wage, wage_regulation, farm_occupation, ...)",1285,1285,minimum_wage
+early_wages,sector,text,"Trade or sector, in English",1285,1285,"industry, commerce and liberal professions"
+early_wages,region,text,Area the rate applies to,1278,1285,"Tunis, Bizerte, Sousse, Sfax and suburbs"
+early_wages,job,text,"Job, in English",1270,1285,ordinary farm worker
+early_wages,job_fr,text,"Job as printed, in French",805,1285,vidage des sacs constituant la barrière
+early_wages,staff_group,text,Staff group the amount is printed for,818,1285,workers
+early_wages,measure,text,"What the amount is: wage, minimum, average, allowance, raise, ...",1285,1285,minimum
+early_wages,instrument,text,Legal text and its number,1285,1285,Décret n° 61-145
+early_wages,instrument_date,text,Date of the text,1285,1285,1961-03-30
+early_wages,effective_date,text,Date the amount applies from,1205,1285,1961-04-01
+early_wages,pay_basis,text,"Period the wage is paid for: hourly, daily, monthly, ...",1266,1285,hourly
+early_wages,value,number,"Amount, in the unit given by unit",1285,1285,0.076
+early_wages,unit,text,Unit of value (TND: Tunisian dinar),1285,1285,TND/hour
+early_wages,rate_base,text,"1944: later raises must be added, NOT the wage paid; current: wage in force",805,1285,1944
+early_wages,jort_no,number,Issue number of the Journal officiel,1285,1285,12
+early_wages,jort_date,text,Date of that issue (the last one where several are printed),1285,1285,1961-03-31
+early_wages,jort_page,number,Page of the Journal officiel,1285,1285,446
+early_wages,pdf_file,text,Name of the source document,1285,1285,fr_1961_012.pdf
+early_wages,note,text,Remarks and conditions,457,1285,no worker covered by a wage regulation may be paid less
+minimum_wages,measure,text,"smig, smag, bonus or general raise",319,319,smig
+minimum_wages,instrument,text,Decree,319,319,Décret n° 74-63
+minimum_wages,instrument_date,text,Date of the decree,319,319,1974-01-31
+minimum_wages,effective_date,text,Date the amount applies from,319,319,1974-01-01
+minimum_wages,regime_hours,text,"Hours of the working week, where stated",298,319,48
+minimum_wages,pay_basis,text,"Period the wage is paid for: hourly, daily, monthly, ...",316,319,hourly
+minimum_wages,staff_group,text,Staff group the amount is printed for,48,319,execution
+minimum_wages,bound,text,min or max of a printed range,24,319,min
+minimum_wages,value,number,"Amount, in the unit given by unit",319,319,0.13
+minimum_wages,unit,text,Unit of value (TND: Tunisian dinar),319,319,TND/hour
+minimum_wages,jort_no,text,Issue number of the Journal officiel,319,319,10
+minimum_wages,jort_date,text,Date of that issue (the last one where several are printed),319,319,1974-02-08
+minimum_wages,jort_page,number,Page of the Journal officiel,287,319,283
+minimum_wages,source,text,Where the text was published,319,319,JORT
+minimum_wages,pdf_file,text,Name of the source document,86,319,fr_2024_085.pdf
+minimum_wages,note,text,Remarks and conditions,177,319,raise of the hourly wages of execution staff only
+pay_productivity,year,number,Calendar year,35,35,1991
+pay_productivity,employed_thousand,number,"Employed people, thousands (ILO estimate)",35,35,2210.101
+pay_productivity,employees_pct,number,"Employees, % of employed people (ILO estimate)",35,35,66.68
+pay_productivity,gdp_real_mTND,number,"GDP, million 2015 dinars",35,35,35876.597
+pay_productivity,gdp_mTND,number,"GDP, million current dinars (World Bank)",35,35,12028.8
+pay_productivity,output_per_worker_real,number,"GDP per employed person and year, 2015 dinars",35,35,16233.014
+pay_productivity,accounts_base,number,"Base of the INS accounts: 1983, 1997 or 2015; do not read a trend across bases",25,35,1983
+pay_productivity,compensation_mTND,number,"Pay of employees, employers' contributions included, million dinars",25,35,10439.3
+pay_productivity,value_added_mTND,number,"Value added, million dinars (factor cost before 2006)",25,35,24835.4
+pay_productivity,labour_share_pct,number,"Pay / value added, %",25,35,42.034
+pay_productivity,labour_share_adjusted_pct,number,"The same, counting the self-employed at an employee's pay, %",25,35,60.124
+pay_productivity,corporate_labour_share_pct,number,"Pay / value added in non-financial companies, %",20,35,46.788
+pay_productivity,ilo_labour_income_share_pct,number,"Labour income share of GDP estimated by the ILO, %",22,35,42.218
+pay_productivity,labour_cost_per_employee_month,number,"Labour cost per employee, dinars a month",25,35,437.856
+pay_productivity,labour_cost_per_employee_month_real,number,The same in 2025 dinars (consumer prices),25,35,1417.882
+pay_productivity,agreed_entry_wage_real,number,"Median agreed entry wage of the 399 jobs seen every year 1976-2024, 2025 dinars a month",34,35,746.096
+pay_productivity,smig_real,number,"Minimum wage, 48 hours a week, 2025 dinars a month",35,35,586.875
+sector_productivity,sector,text,"Sector group (13 groups, broader than the other tables' codes)",143,143,agriculture
+sector_productivity,year,number,Calendar year,143,143,2015
+sector_productivity,value_added_mTND,number,"Value added, million dinars",143,143,8267.1
+sector_productivity,compensation_mTND,number,"Pay of employees, employers' contributions included, million dinars",143,143,1894.1
+sector_productivity,labour_share_pct,number,"Pay / value added, %",143,143,22.911
+sector_productivity,employed_thousand,number,"Employed people, thousands (surveys of 2019, 2022, 2023)",39,143,482.416
+sector_productivity,employees_pct_2019,number,"Employees, % of employed people, 2019",143,143,40.194
+sector_productivity,labour_share_adjusted_pct,number,"Labour share counting the self-employed at an employee's pay, %",143,143,57.002
+sector_productivity,output_per_worker_month,number,"Value added per employed person, dinars a month",39,143,2074.541
+sector_productivity,labour_cost_per_employee_month,number,"Labour cost per employee, dinars a month",39,143,918.987
+sector_productivity,agreed_entry_wage_index,number,"Agreed entry wage before inflation, 2019 = 100",99,143,77.057
+sectors,sector,text,Sector code (see the table sectors),56,63,dairy
+sectors,page_id,text,Number of the sector's page on paie-tunisie.com (join to sectors),63,63,12
+sectors,title_fr,text,"Sector, in French",63,63,Industrie laitière
+sectors,page_slug,text,Page name on paie-tunisie.com,63,63,industrie-laitiere
+sectors,page_url,text,Address of the page,63,63,https://paie-tunisie.com/387/fr/12/publications/industrie-la
+sectors,pdf_url,text,Address of the document it links,58,63,https://paie-tunisie.com/docs/relatedInfo/lait-10.pdf
+sectors,pdf_file,text,Name of the source document,58,63,12__lait-10.pdf
+sectors,pdf_pages,number,Pages of the document,58,63,11
+sectors,pdf_bytes,number,Size of the document,58,63,6522490
+sectors,pdf_sha256,text,SHA-256 of the document,58,63,ddb9e81e882f9990c97f089a1c9cca65b343c289a1212a631a200f7c9f0f
+sectors,n_grids,number,Wage tables of the sector,54,63,108
+sectors,n_cells,number,Cells in wage_grids,54,63,28938
+sectors,n_values,number,Cells with an amount,54,63,28938
+sectors,first_effective,text,First date covered,54,63,1974-06-01
+sectors,last_effective,text,Last date covered,54,63,2024-01-01
+sectors,pay_bases,text,Pay bases found,54,63,"hourly,monthly"
+wage_grids,sector,text,Sector code (see the table sectors),533618,533618,agricultural_equipment_dealers
+wage_grids,page_id,text,Number of the sector's page on paie-tunisie.com (join to sectors),533618,533618,23
+wage_grids,instrument,text,"Legal text: convention, avenant (amendment), decree, arbitration",533618,533618,avenant
+wage_grids,avenant,text,Number of the amendment,517680,533618,15
+wage_grids,signed,text,Date the agreement was signed,515648,533618,2022-04-15
+wage_grids,approved,text,Date of the ministerial order approving it,517717,533618,2022-04-29
+wage_grids,jort_no,text,Issue number of the Journal officiel,533618,533618,47
+wage_grids,jort_date,text,Date of that issue (the last one where several are printed),533618,533618,2022-04-29
+wage_grids,lang,text,Edition read: ar (Arabic) or fr (French),533618,533618,ar
+wage_grids,table_no,text,Number of the printed table,533618,533618,1
+wage_grids,effective_date,text,Date the amount applies from,533618,533618,2021-12-01
+wage_grids,pay_basis,text,"Period the wage is paid for: hourly, daily, monthly, ...",533618,533618,monthly
+wage_grids,regime_hours,text,"Hours of the working week, where stated",43655,533618,48
+wage_grids,staff_group,text,Staff group the amount is printed for,53743,533618,cafes_class_1
+wage_grids,category,text,Category as printed,533618,533618,1
+wage_grids,subcategory,text,Sub-category as printed,192506,533618,3
+wage_grids,row_order,number,Position of the row in the table,533618,533618,1
+wage_grids,echelon,text,Seniority step as printed,533618,533618,1
+wage_grids,seniority_printed,text,Seniority printed under the step,137387,533618,1
+wage_grids,seniority_years,number,"Seniority in years, where a single number",100947,533618,1
+wage_grids,years_in_echelon_printed,text,Years to spend in the step,30135,533618,1
+wage_grids,value,number,"Amount, in the unit given by unit",533518,533618,594.41
+wage_grids,unit,text,Unit of value (TND: Tunisian dinar),533618,533618,TND/month
+wage_grids,flag,text,"misprint_confirmed, resolved_by_check, illegible or not_printed; empty: ordinary cell",4939,533618,misprint_confirmed
+wage_grids,read_from,text,"image (typed), text_layer (copied) or ocr (machine-read)",533618,533618,image
+wage_grids,supplement_1981,text,Whether the wage includes the 1981-82 supplement,504404,533618,included
+wage_grids,pdf_file,text,Name of the source document,533618,533618,23__equipement-agricole-21.pdf
+wage_grids,pdf_page,number,Page in that document,533618,533618,4
+wage_grids,jort_page,number,Page of the Journal officiel,417134,533618,1359
+wage_grids,table_title,text,Title of the printed table,79666,533618,جدول الأجور عدد 1 — يقع العمل به بداية من 1 ديسمبر 2021
+wage_panel,job_id,text,Job: a grade of a sector's wage scale,44467,44467,agricultural_equipment_dealers_001
+wage_panel,sector,text,Sector code (see the table sectors),44467,44467,agricultural_equipment_dealers
+wage_panel,year,number,Calendar year,44467,44467,1987
+wage_panel,staff_group,text,Staff group the amount is printed for,7116,44467,office
+wage_panel,category,text,Category as printed,44467,44467,1
+wage_panel,subcategory,text,Sub-category as printed,15942,44467,ligne 1
+wage_panel,pay_basis,text,Basis the table is printed in; wages here are always monthly,44467,44467,monthly
+wage_panel,week_hours,number,Hours of the working week,44467,44467,48
+wage_panel,hours_source,text,"stated in the agreement, or inferred",44467,44467,inferred
+wage_panel,status,text,"new, carried, decreed or gap (wage unknown)",44467,44467,new
+wage_panel,gap_reason,text,Why the wage is unknown,2140,44467,raises were agreed between 1974 and 1983 that the grids do n
+wage_panel,grid_date,text,Date of the wage table in force,44467,44467,1987-04-30
+wage_panel,avenant,text,Amendment of that table,37577,44467,1
+wage_panel,months_covered,number,Months of the year covered by the average,44467,44467,8.1
+wage_panel,n_steps,number,Number of seniority steps,44467,44467,15
+wage_panel,linked,text,How the job was followed across a change of scale,4361,44467,printed without a staff group from 1999: raise of 13 to 16 d
+wage_panel,wage_entry,number,"Entry wage, average of the year, dinars a month",42227,44467,90.368
+wage_panel,supplement_added,number,Part added for the 1981-82 supplement,42227,44467,30.368
+wage_panel,wage_step10,number,"Wage at step 10, dinars a month",41540,44467,119.5
+wage_panel,wage_top,number,"Wage at the last step, dinars a month",41934,44467,137.0
+wage_panel,wage_entry_december,number,"Entry wage in December, dinars a month",42267,44467,90.368
+wage_panel,smig_month,number,"Minimum wage for the same week, dinars a month",44467,44467,100.882
+wage_panel,entry_to_smig,number,Entry wage / minimum wage,42227,44467,0.8958
+wage_panel,real_entry,number,"Entry wage, 2025 dinars",42227,44467,570.109
+wage_panel,real_step10,number,"Step 10, 2025 dinars",41540,44467,753.896
+wage_panel,real_top,number,"Last step, 2025 dinars",41934,44467,864.299
+wage_panel,below_smig,number,1 if the December wage is under the minimum wage,42267,44467,1
+yearly_reference,year,number,Calendar year,53,53,1974
+yearly_reference,smig_month_48h,number,"Minimum wage, 48 hours, average of the year, dinars a month",53,53,27.04
+yearly_reference,smig_month_40h,number,"The same, 40 hours",53,53,22.533
+yearly_reference,smig_month_48h_december,number,"Minimum wage, 48 hours, in December",53,53,27.04
+yearly_reference,smig_month_40h_december,number,"The same, 40 hours",53,53,22.533
+yearly_reference,cpi_2025,number,"Consumer prices, 2025 = 100",53,53,5.694

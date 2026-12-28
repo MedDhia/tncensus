@@ -7,14 +7,15 @@ Runs the extractors in build mode, then writes Zstandard Parquet files:
   sectors            one row per paie-tunisie sector page: sector code, French title, page and
                      PDF links, PDF SHA-256, and what was transcribed from it
   wage_grids         one row per printed cell of a wage grid (JORT scans)
-  minimum_wages      SMIG, SMAG and the 2026 general increases (JORT text)
+  minimum_wages      SMIG, SMAG and the 2026 general increases (JORT)
   allowances         one row per allowance amount printed in the agreements' text (JORT)
   wage_panel         one row per job (grade of a sector's scale) and year (build_panel.py)
   yearly_reference   minimum wage and consumer prices by year (build_panel.py)
   pay_productivity, sector_productivity   pay against output per worker (productivity/build_productivity.py)
   agreements         legal instruments: the conventions and avenants read from the JORT
 
-Only the official texts supply data; the sector pages only say where to find them.
+It reads text and CSV files only: no PDF is opened, and none is needed. export_tables.py then writes the same tables as
+plain CSV in tables/. Only the official texts supply data; the sector pages only say where to find them.
 """
 import csv
 import os
@@ -67,7 +68,7 @@ def minimum_wage_history():
 
 
 def main():
-    for s in ("extract_wages.py", "extract_allowances.py", "extract_minimum_wages.py"):
+    for s in ("extract_wages.py", "extract_allowances.py"):
         run(s)
     run("build_panel.py")
     run("productivity/build_productivity.py")
@@ -115,7 +116,7 @@ def main():
     for c in ("n_grids", "n_cells", "n_values", "pdf_pages", "pdf_bytes"):
         sectors[c] = pd.to_numeric(sectors[c].replace("", None)).astype("Int64")
 
-    mw = read("minimum_wages.csv")
+    mw = read("../recent_minimum_wages.csv")
     mw = pd.concat([minimum_wage_history()[mw.columns], mw], ignore_index=True)
     mw["value"] = pd.to_numeric(mw["value"])
     mw["jort_page"] = pd.to_numeric(mw["jort_page"].replace("", None)).astype("Int64")
@@ -155,6 +156,8 @@ def main():
     nat["accounts_base"] = nat["accounts_base"].astype("Int64")
     write(nat, "pay_productivity")
     write(sec, "sector_productivity")
+
+    run("export_tables.py")
 
 
 if __name__ == "__main__":

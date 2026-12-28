@@ -44,11 +44,16 @@ store projected grids.
 
 ## Pipeline
 
+**No PDF is needed, to use the data or to rebuild them.** Every value is stored in this folder as text or CSV, and `build.py` opens nothing else.
+To use the data, take `load_wages()` in R, or the CSV files in [`tables/`](tables).
+
 ```bash
-python3 -I data-raw/wages/fetch.py                   # download pages and PDFs into cache/ (git-ignored); write sources.csv
 python3 -I data-raw/wages/extract_wages.py check     # parse and check every transcribed grid
-python3 -I data-raw/wages/build.py                   # run the extractors and write inst/extdata/wages/*.parquet
+python3 -I data-raw/wages/build.py                   # write inst/extdata/wages/*.parquet and tables/*.csv
 ```
+
+The scripts that download, show or read the gazette's PDFs (`fetch*.py`, `render.py`, `read_text_layer.py`, `ocr/`, `from_pdf/`) document how the
+values were obtained; `pdf_file` and `pdf_page` in the tables say where each one is printed, for anyone who wants to check it.
 
 | File | Role |
 |---|---|
@@ -66,14 +71,17 @@ python3 -I data-raw/wages/build.py                   # run the extractors and wr
 | `transcribed/allowances/*.txt` | The allowances printed in the agreements' text: `early.txt` for the agreements of 1974-1987, `middle.txt` for those from 1988 to the one before the latest, `latest.txt` for the latest avenant of every sector; textile, construction and banks have their own files |
 | `jort_page_offsets.csv` | For 191 single texts, the JORT page minus the PDF page, read from the page footers (`pages_agreeing`: footers that give the same offset) |
 | `extract_allowances.py` | Parser and checks (A1-A5); writes `csv/allowances.csv` and `csv/allowance_sources.csv` |
-| `extract_minimum_wages.py` | SMIG, SMAG and the 2024 and 2026 decrees, parsed from the JORT text; `csv/minimum_wages.csv` |
+| `recent_minimum_wages.csv` | SMIG, SMAG and the raises of the 2024 and 2026 decrees |
 | `extract_site_tables.py` | List of past avenants from the sector pages, to find JORT issues (not shipped); `csv/agreement_history.csv` |
 | `build_panel.py` | Yearly panel of jobs, from the grids, `panel_links.csv`, `smig_history.csv` and `cpi.csv`; `csv/wage_panel.csv` (not committed), `csv/yearly_reference.csv` |
 | `early_wages.py` | Wages set by the state before the agreements, 1955-1973: typed amounts and checks; writes `early_wages.csv` |
-| `productivity/extract_accounts.py` | Reads value added and pay from nine INS volumes of national accounts (`productivity/accounts_sources.csv`), checks every total; writes `productivity/national_accounts.csv` |
+| `productivity/national_accounts.csv` | Value added and pay from nine INS volumes of national accounts (listed in `productivity/accounts_sources.csv`) |
 | `productivity/build_productivity.py` | Pay against output per worker; writes `csv/pay_productivity.csv` and `csv/sector_productivity.csv` |
 | `figures/*.py` | Figures on wage inequality, its breaks, and pay against productivity, with their PNG files |
-| `build.py` | Writes the ten Parquet files |
+| `build.py` | Writes the ten Parquet files, then the CSV files |
+| `export_tables.py`, `tables/` | The same ten tables as plain CSV, with `tables/codebook.csv`, which describes every column |
+| `allowance_text_check.csv` | For the amounts of digital PDFs: is the amount in the text of its page? |
+| `from_pdf/` | How the last three inputs were read from their PDFs, once. Not part of the build |
 
 ## How the grids are checked
 

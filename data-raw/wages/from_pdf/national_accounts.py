@@ -1,8 +1,8 @@
-"""Read the national accounts tables used by build_productivity.py from the INS volumes.
+"""Read the national accounts tables from the INS volumes, which are only published as PDF.
 
-    python3 -I extract_accounts.py DIR      # DIR holds the PDFs under the names of accounts_sources.csv
+    python3 -I data-raw/wages/from_pdf/national_accounts.py DIR      # DIR holds the PDFs under the names of accounts_sources.csv
 
-Writes national_accounts.csv: value added and compensation of employees by sector (base 2015), and the same by
+Done once; not part of the build, which reads the stored result. Writes productivity/national_accounts.csv: value added and compensation of employees by sector (base 2015), and the same by
 institutional sector with GDP (all bases). Each table is checked against its printed total. Needs pdftotext.
 """
 import csv
@@ -11,7 +11,7 @@ import re
 import subprocess
 import sys
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "productivity")
 SECTORS = [
     "Agriculture, forestry and fishing", "Oil and gas extraction", "Mining", "Food industries",
     "Textiles, clothing and leather", "Oil refining", "Chemicals", "Other non-metallic mineral products",

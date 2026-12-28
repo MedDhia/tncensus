@@ -41,15 +41,14 @@ A4  within an instrument, the amounts of one date are those of the previous date
     factor, or plus one common amount, to the millime (types ending in _increase excepted). Only
     from 2011 on: earlier raises are round amounts set separately for each allowance. The few raises that
     follow another rule are listed in A4_OTHER, each confirmed on the page
-A5  on pages with a text layer, every amount in dinars is found in the page's text (needs pdftotext and the
-    PDFs in cache/; pages without a usable text layer are counted, not checked)
+A5  on pages with a text layer, every amount in dinars is found in the page's text. The result is stored in
+    allowance_text_check.csv, made once by from_pdf/allowance_text_check.py; no PDF is opened here
 """
 import csv
 import glob
 import os
 import re
 import statistics
-import subprocess
 import sys
 from collections import Counter, defaultdict
 
@@ -110,29 +109,10 @@ def parse(path):
     return out
 
 
-def page_text(cache, pdf, page):
-    if (pdf, page) not in cache:
-        path = next((p for d in ("pdf", "jort", "jort/texts") for p in [os.path.join(HERE, "cache", d, pdf)] if os.path.exists(p)), None)
-        t = ""
-        if path:
-            t = subprocess.run(["pdftotext", "-layout", "-f", page, "-l", page, path, "-"],
-                               capture_output=True).stdout.decode("utf-8", "replace")
-        cache[pdf, page] = t if len(re.findall(r"\d", t)) >= 30 else ""
-    return cache[pdf, page]
-
-
-def in_text(t, v, unit):
-    """True if the amount is printed in the text: 57.800 may be 57,800, 57.8, 57 or 57800 (millimes)."""
-    whole, _, dec = v.partition(".")
-    sep = r"(?:\s?[.,]\s?| )"          # 57,800 is also printed 57 800 or 57. 800
-    forms = {f"{whole}{sep}{dec}", f"{dec}{sep}{whole}"} if dec else {whole}
-    if dec:
-        short = dec.rstrip("0")
-        forms |= {f"{whole}{sep}{short}", f"{short}{sep}{whole}"} if short else {whole}
-        if unit.startswith("TND"):
-            mil = f"{float(v) * 1000:.3f}".rstrip("0").rstrip(".")
-            forms |= {mil, mil.replace(".", "[.,]"), str(round(float(v) * 1000))}
-    return any(re.search(rf"(?<![\d.,]){f}(?![\d]|[.,]\d)", t) for f in forms)
+def text_check():
+    """(pdf_file, page, amount, unit) -> yes or no: is the amount in the text of the digital PDF (allowance_text_check.csv)."""
+    with open(os.path.join(HERE, "allowance_text_check.csv"), encoding="utf-8") as f:
+        return {(r["pdf_file"], r["pdf_page"], r["value"], r["unit"]): r["in_text_layer"] for r in csv.DictReader(f)}
 
 
 def main(mode):
@@ -150,7 +130,7 @@ def main(mode):
     for r in csv.DictReader(open(os.path.join(HERE, "jort_page_offsets.csv"), encoding="utf-8")):
         offsets[r["pdf_file"]].add(int(r["jort_offset"]))
     sources = [s for p in sorted(glob.glob(os.path.join(TR, "*.txt"))) for s in parse(p)]
-    fails, cache, out, summary, seen, factors = [], {}, [], [], set(), 0
+    fails, checked, out, summary, seen, factors = [], text_check(), [], [], set(), 0
     text = Counter()
 
     # a pdf may hold two avenants of one sector: @source then names the avenant
@@ -190,11 +170,10 @@ def main(mode):
                 if key in seen:
                     fails.append(f"A2 {r['where']}: typed twice")
                 seen.add(key)
-                t = page_text(cache, s["pdf"], page) if r["unit"].startswith("TND") else ""
-                if t and later and not in_text(t, v, r["unit"]):
+                found = checked.get((s["pdf"], page, v, r["unit"]), "")
+                if found == "no" and later:
                     page = later[1]
-                    t = page_text(cache, s["pdf"], page)
-                found = "" if not t else ("yes" if in_text(t, v, r["unit"]) else "no")
+                    found = checked.get((s["pdf"], page, v, r["unit"]), "")
                 text[found] += 1
                 if found == "no" and not words:
                     fails.append(f"A5 {r['where']}: {v} not in the text of {s['pdf']} p. {page}")
