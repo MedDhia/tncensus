@@ -1,9 +1,10 @@
 skip_if_not_installed("arrow")
 
-test_that("wage_tables lists the eight shipped tables", {
+test_that("wage_tables lists the ten shipped tables", {
   wt <- wage_tables()
   expect_equal(wt$table, c("sectors", "wage_grids", "minimum_wages", "allowances", "agreements",
-                           "wage_panel", "yearly_reference", "early_wages"))
+                           "wage_panel", "yearly_reference", "early_wages", "pay_productivity",
+                           "sector_productivity"))
   expect_true(all(wt$n_rows > 0L))
   files <- sub("\\.parquet$", "", list.files(system.file("extdata", "wages", package = "tncensus"),
                                               pattern = "\\.parquet$"))
@@ -366,4 +367,26 @@ test_that("early_wages holds the printed amounts and keeps their rate base apart
   # zone II is never paid more than zone I
   z <- merge(r[r$region == "zone I", ], r[r$region == "zone II", ], by = c("sector", "job", "pay_basis", "jort_date"))
   expect_true(nrow(z) > 50L && all(z$value.y <= z$value.x))
+})
+
+test_that("pay and productivity tables are consistent", {
+  skip_if_not_installed("arrow")
+  p <- load_wages("pay_productivity")
+  expect_equal(p$year, 1991:2025)
+  a <- p[!is.na(p$compensation_mTND), ]
+  expect_equal(a$year, 2001:2025)
+  expect_equal(a$labour_share_pct, a$compensation_mTND / a$value_added_mTND * 100, tolerance = 1e-4)
+  expect_true(all(a$value_added_mTND < a$gdp_mTND))
+  # accounts of 2023, as printed
+  expect_equal(p$compensation_mTND[p$year == 2023], 66060.3)
+  s <- load_wages("sector_productivity")
+  expect_equal(nrow(s), 13L * 11L)
+  expect_false(any(duplicated(s[, c("sector", "year")])))
+  expect_true(all(s$labour_share_pct > 10 & s$labour_share_pct < 75))
+  expect_setequal(unique(s$year[!is.na(s$employed_thousand)]), c(2019, 2022, 2023))
+  # sectors are part of the whole economy
+  tot <- tapply(s$compensation_mTND, s$year, sum)
+  expect_true(all(tot < p$compensation_mTND[match(names(tot), p$year)]))
+  # 2018: values printed on the wrong line are put back
+  expect_equal(s$compensation_mTND[s$sector == "mechanical_electrical" & s$year == 2018], 2189.4)
 })

@@ -70,7 +70,10 @@ python3 -I data-raw/wages/build.py                   # run the extractors and wr
 | `extract_site_tables.py` | List of past avenants from the sector pages, to find JORT issues (not shipped); `csv/agreement_history.csv` |
 | `build_panel.py` | Yearly panel of jobs, from the grids, `panel_links.csv`, `smig_history.csv` and `cpi.csv`; `csv/wage_panel.csv` (not committed), `csv/yearly_reference.csv` |
 | `early_wages.py` | Wages set by the state before the agreements, 1955-1973: typed amounts and checks; writes `early_wages.csv` |
-| `build.py` | Writes the eight Parquet files |
+| `productivity/extract_accounts.py` | Reads value added and pay from nine INS volumes of national accounts (`productivity/accounts_sources.csv`), checks every total; writes `productivity/national_accounts.csv` |
+| `productivity/build_productivity.py` | Pay against output per worker; writes `csv/pay_productivity.csv` and `csv/sector_productivity.csv` |
+| `figures/*.py` | Figures on wage inequality, its breaks, and pay against productivity, with their PNG files |
+| `build.py` | Writes the ten Parquet files |
 
 ## How the grids are checked
 
@@ -443,6 +446,37 @@ edition matches the INS table of linked bases for 1970-1977 (+44.9 % in both) an
 
 **Checks.** No December wage falls from one year to the next. 3,000 December entry wages drawn at random, among those that
 need no supplement, all equal a printed cell of the grid in force. The lowest textile grade equals the minimum wage in every year from 1974 to 1985.
+
+## Pay and productivity
+
+`productivity/build_productivity.py` (run by `build.py`) sets pay against output per worker: `pay_productivity` for the country, by year
+(1991-2025), and `sector_productivity` for 13 sectors (2015-2025).
+
+| Input | Source |
+|---|---|
+| `national_accounts.csv` | INS, *Les comptes de la nation*, nine volumes: value added, compensation of employees and GDP by institutional sector (2001-2025) and by sector (2015-2025). Each value has its PDF and page. Of the volumes that print a year, the latest downloaded one is used; 2015-2017 are kept in both bases |
+| `wdi_tunisia.csv` | World Bank, World Development Indicators, update of 16 December 2026: GDP, and the ILO estimates of the labour force, unemployment and the share of employees |
+| `ilo_employment.csv` | ILOSTAT (Tunisia's labour force surveys of 2019, 2022 and 2023): employed people, and employees in 2019, by two-digit ISIC division |
+| `ilo_labour_share_tunisia.csv`, `labour_share_countries_2022.csv` | ILOSTAT labour income share (SDG 10.4.1) and World Bank output per worker, 176 countries in 2022, to place Tunisia; `obs_status` I: imputed by the ILO, M: another method than the country's own data |
+
+**Labour share.** Compensation of employees (employers' social contributions included) ÷ value added. The adjusted share divides it by the
+share of employees in employment, that is, it counts the self-employed at an employee's pay. In agriculture, trade and transport 41 to 60 %
+of workers are self-employed and the adjusted share there says little.
+
+**What to be careful with**
+
+- Three accounting bases: 1983 (2001-2005, value added at factor cost), 1997 (2006-2014) and 2015. In 2015-2017 the 1997 base gives a labour
+  share within 2 % of the 2015 one, but in 2006 it gives one 10 % lower than the 1983 base.
+- By sector, only base 2015 is used: before it, the pay of most sectors rises by one same percentage each year, so INS seems to have shared
+  out a total by formula.
+- In the 2018 column of the pay table five manufacturing values are printed on the wrong line; they are put back (`note`).
+- Pay jumps in 2023 in hotels (+48 %) and trade (+27 %), and falls in transport (-7 %), which looks like a change of source or method.
+- The survey of 2021 on the ILO site is of another kind (5.4 million employed instead of 3.4) and is not used.
+- `agreed_entry_wage_index` follows jobs present in both 2019 and the year. Food, for example, has no agreed wage in tobacco; finance is insurance alone.
+- A labour share says how income is split, not whether workers are paid their marginal product: that needs data on firms.
+
+**Figures** (`figures/`): `sector_1` to `sector_4` and `pay_vs_productivity` (`pay_productivity.py`), `wage_inequality` and
+`structural_shifts`. They use the shipped Parquet tables. `structural_breaks.py` prints the dates of the breaks, with their tests.
 
 ## Output tables
 

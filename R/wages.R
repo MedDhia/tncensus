@@ -11,11 +11,12 @@
 }
 
 .wage_table_names <- c("sectors", "wage_grids", "minimum_wages", "allowances", "agreements",
-                       "wage_panel", "yearly_reference", "early_wages")
+                       "wage_panel", "yearly_reference", "early_wages",
+                       "pay_productivity", "sector_productivity")
 
 #' List the Wage Tables (Sectoral Collective Agreements and Minimum Wages)
 #'
-#' Describes the eight wage tables shipped with the package. The core table,
+#' Describes the ten wage tables shipped with the package. The core table,
 #' \code{wage_grids}, holds the base wage grids (salaire de base by category and
 #' echelon) annexed to the sectoral collective agreements of the private sector,
 #' read from the \emph{Journal officiel de la République tunisienne} (JORT)
@@ -28,7 +29,8 @@
 #' where the agreements print an amount. The table \code{wage_panel} follows each
 #' job from year to year, in current and in 2025 prices. The table
 #' \code{early_wages} holds the wages the state set before the collective
-#' agreements (1955-1973).
+#' agreements (1955-1973). The tables \code{pay_productivity} and \code{sector_productivity}
+#' compare pay with output per worker, for the country and for 13 sectors.
 #'
 #' @return A \code{data.frame} with columns \code{table}, \code{n_rows},
 #'   \code{source} and \code{description}.
@@ -51,14 +53,18 @@ wage_tables <- function() {
     agreements = "Legal instruments: conventions and avenants read from the JORT, with their dates and issue.",
     wage_panel = "One row per job (grade of a sector's wage scale) and year: monthly wage at entry, step 10 and last step, nominal and real.",
     yearly_reference = "Minimum wage (SMIG, 48 h and 40 h) and consumer prices (2025 = 100), 1974-2026.",
-    early_wages = "Wages set by the state before the collective agreements: minimum wages, farm and fishing wages, wage regulations by trade, public workers' scales, 1955-1973."
+    early_wages = "Wages set by the state before the collective agreements: minimum wages, farm and fishing wages, wage regulations by trade, public workers' scales, 1955-1973.",
+    pay_productivity = "Pay and output per worker by year, 1991-2025: labour share, labour cost per employee, agreed and minimum wages.",
+    sector_productivity = "Value added, total pay, labour share and (2019, 2022, 2023) output per worker of 13 sectors, 2015-2025."
   )
   src <- c(
     sectors = "Index of the documents read", wage_grids = "JORT scans",
     minimum_wages = "JORT, decrees of 1974 to 2026",
     allowances = "JORT", agreements = "JORT", wage_panel = "Computed from wage_grids and minimum_wages",
     yearly_reference = "JORT; INS and World Bank for prices",
-    early_wages = "JORT, orders and decrees of 1956 to 1973"
+    early_wages = "JORT, orders and decrees of 1956 to 1973",
+    pay_productivity = "INS national accounts; World Bank and ILO; wage_panel",
+    sector_productivity = "INS national accounts; labour force survey (ILO); wage_panel"
   )
   n <- vapply(.wage_table_names, function(t) {
     nrow(arrow::read_parquet(file.path(.wages_dir(), paste0(t, ".parquet")), as_data_frame = FALSE))
@@ -173,9 +179,35 @@ wage_tables <- function() {
 #' (\code{instrument} "Additif...") prints only the jobs it changes. \code{job_fr} gives
 #' the French wording.
 #'
+#' @section Pay and productivity:
+#' \code{pay_productivity} has one row per year. \code{output_per_worker_real} is GDP in
+#' 2015 dinars per employed person and year. \code{compensation_mTND} is the pay of
+#' employees in the national accounts, employers' social contributions included, and
+#' \code{labour_share_pct} its share of value added. \code{labour_share_adjusted_pct} counts the
+#' self-employed at an employee's pay; \code{corporate_labour_share_pct} is the share in
+#' non-financial companies, which that question does not affect.
+#' \code{labour_cost_per_employee_month} is in current dinars; the columns ending in
+#' \code{_real} other than output are in 2025 prices, by consumer prices.
+#' \code{agreed_entry_wage_real} is the median entry wage of the 399 jobs of \code{wage_panel}
+#' observed every year from 1976 to 2024. The accounts change base in 2006 and 2015
+#' (\code{accounts_base}): do not read a trend across these years. Before 2006 value added
+#' is at factor cost. The number of employees is an ILO estimate, and the last two years of the
+#' accounts are provisional.
+#'
+#' \code{sector_productivity} has one row per sector and year, 2015-2025, with its own sector codes,
+#' broader than those of the other tables. Employment comes from
+#' the labour force surveys of 2019, 2022 and 2023, so output per worker exists for these
+#' years only, in current dinars a month. \code{agreed_entry_wage_index} (2019 = 100) follows the jobs of the
+#' matching agreements (\code{finance}: insurance only, to 2021; \code{hotels_restaurants}: hotels only). In agriculture, trade and
+#' transport 41 to 60 percent of workers are self-employed, so the adjusted share there
+#' depends on what they are assumed to earn. Pay in hotels and restaurants
+#' jumps 48 percent in 2023 in the accounts. A low labour share does not
+#' by itself mean underpayment: capital and natural resources also earn a share.
+#'
 #' @param table One of \code{"sectors"}, \code{"wage_grids"},
 #'   \code{"minimum_wages"}, \code{"allowances"}, \code{"agreements"},
-#'   \code{"wage_panel"}, \code{"yearly_reference"}, \code{"early_wages"}.
+#'   \code{"wage_panel"}, \code{"yearly_reference"}, \code{"early_wages"},
+#'   \code{"pay_productivity"}, \code{"sector_productivity"}.
 #' @param sector Optional character vector of sector codes (see
 #'   \code{load_wages("sectors")}) to keep.
 #'

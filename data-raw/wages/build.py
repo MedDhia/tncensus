@@ -11,6 +11,7 @@ Runs the extractors in build mode, then writes Zstandard Parquet files:
   allowances         one row per allowance amount printed in the agreements' text (JORT)
   wage_panel         one row per job (grade of a sector's scale) and year (build_panel.py)
   yearly_reference   minimum wage and consumer prices by year (build_panel.py)
+  pay_productivity, sector_productivity   pay against output per worker (productivity/build_productivity.py)
   agreements         legal instruments: the conventions and avenants read from the JORT
 
 Only the official texts supply data; the sector pages only say where to find them.
@@ -69,6 +70,7 @@ def main():
     for s in ("extract_wages.py", "extract_allowances.py", "extract_minimum_wages.py"):
         run(s)
     run("build_panel.py")
+    run("productivity/build_productivity.py")
     src = pd.read_csv(os.path.join(HERE, "sources.csv"), dtype=str, keep_default_na=False)
     grids = read("wage_grids.csv")
     for c in ("value",):
@@ -145,6 +147,14 @@ def main():
     for c in ("jort_no", "jort_page"):
         early[c] = pd.to_numeric(early[c]).astype("Int64")
     write(early, "early_wages")
+
+    # pay against output per worker
+    nat, sec = read("pay_productivity.csv"), read("sector_productivity.csv")
+    nat = nat.apply(lambda c: pd.to_numeric(c.replace("", None)))
+    sec[sec.columns[1:]] = sec[sec.columns[1:]].apply(lambda c: pd.to_numeric(c.replace("", None)))
+    nat["accounts_base"] = nat["accounts_base"].astype("Int64")
+    write(nat, "pay_productivity")
+    write(sec, "sector_productivity")
 
 
 if __name__ == "__main__":
