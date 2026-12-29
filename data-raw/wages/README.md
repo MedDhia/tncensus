@@ -492,7 +492,7 @@ spending, and its 2015 value (32.8) neither INS figure for total spending (36.5)
 of the labour share against 65 countries from `labour_share_by_country.csv`), and `revolution_grids/` (eight on the same question inside the wage grids, by
 `revolution_grids.py`: rows and steps of one grid, last round before against first round after, placebo rounds, exposure to low pay) and
 `event_study/` (nine event-study plots of the same cells, with and without the earlier trend, by `event_study.py`), and `bargaining_table/` (two on
-who signs and on the central accords, by `bargaining_table.py`). They use the shipped Parquet tables. `structural_breaks.py` prints the dates of the breaks, with their tests.
+who signs and on the central accords, by `bargaining_table.py`, and two on the raise of 2011 as a copy of that of 2008, by `copy_of_2008.py`). They use the shipped Parquet tables. `structural_breaks.py` prints the dates of the breaks, with their tests.
 
 ## Output tables
 
