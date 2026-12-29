@@ -1,0 +1,315 @@
+sector,pay_basis,from,to,staff_group,category,subcategory,to_staff_group,to_category,to_subcategory,reason
+bakeries,monthly,1990-01-01,1998-12-31,industrial_bakeries,1,,technical,1,,printed without a staff group from 1999: raise of 13 to 16 dinars on every grade
+bakeries,monthly,1990-01-01,1998-12-31,industrial_bakeries,2,,technical,2,,printed without a staff group from 1999: raise of 13 to 16 dinars on every grade
+bakeries,monthly,1990-01-01,1998-12-31,industrial_bakeries,3,,technical,3,,printed without a staff group from 1999: raise of 13 to 16 dinars on every grade
+bakeries,monthly,1990-01-01,1998-12-31,industrial_bakeries,4,,technical,4,,printed without a staff group from 1999: raise of 13 to 16 dinars on every grade
+bakeries,monthly,1990-01-01,1998-12-31,industrial_bakeries,5,,technical,5,,printed without a staff group from 1999: raise of 13 to 16 dinars on every grade
+bakeries,monthly,1990-01-01,1998-12-31,two_ovens_crew_of_4,ممرر اللوحات,,technical,ممرر اللوحات,,printed without a staff group from 1999: raise of 15 to 16 dinars on every grade
+bakeries,monthly,1990-01-01,1998-12-31,two_ovens_crew_of_4,الوزان,,technical,الوزان,,printed without a staff group from 1999: raise of 15 to 16 dinars on every grade
+bakeries,monthly,1990-01-01,1998-12-31,two_ovens_crew_of_4,العجان,,technical,العجان,,printed without a staff group from 1999: raise of 15 to 16 dinars on every grade
+bakeries,monthly,1990-01-01,1998-12-31,two_ovens_crew_of_4,رئيس فرن,,technical,رئيس فرن,,printed without a staff group from 1999: raise of 15 to 16 dinars on every grade
+bakeries,monthly,1990-01-01,1998-12-31,two_ovens,ممرر اللوحات,,technical,ممرر اللوحات,,two-oven bakeries are split by size of crew in 1996: followed into the crew of four
+bakeries,monthly,1990-01-01,1998-12-31,two_ovens,الوزان,,technical,الوزان,,two-oven bakeries are split by size of crew in 1996: followed into the crew of four
+bakeries,monthly,1990-01-01,1998-12-31,two_ovens,العجان,,technical,العجان,,two-oven bakeries are split by size of crew in 1996: followed into the crew of four
+bakeries,monthly,1990-01-01,1998-12-31,two_ovens,رئيس فرن,,technical,رئيس فرن,,two-oven bakeries are split by size of crew in 1996: followed into the crew of four
+banks,monthly,1975-01-01,1975-01-01,,اعوان الخدمات,3,,عون خدمات,3,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,اعوان الخدمات,2,,عون خدمات,2,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,اعوان الخدمات,1,,عون خدمات,1,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,اعوان الخدمات,رئيسي,,عون خدمات,رئيسي,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,المنفذون,3,,عون تتبع,3,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,المنفذون,2,,عون تتبع,2,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,المنفذون,1,,عون تتبع,1,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,المنفذون,رئيسي,,عون تتبع,رئيسي,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,اعوان المكاتب,4,,عون مكتب,4,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,اعوان المكاتب,3,,عون مكتب,3,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,اعوان المكاتب,2,,عون مكتب,2,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,اعوان المكاتب,1,,عون مكتب,1,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,الكتبة,3,,كاتب,3,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,الكتبة,2,,كاتب,2,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,الكتبة,1,,كاتب,1,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,الكاتب الرئيسي,3,,كاتب رئيسي,3,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,الكاتب الرئيسي,2,,كاتب رئيسي,2,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,الكاتب الرئيسي,1,,كاتب رئيسي,1,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,رئيس قسم خارج الصنف,,,رئيس قسم خارج المرتبة,,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,المحررون,3,,محرر,3,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,المحررون,2,,محرر,2,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,المحررون,1,,محرر,1,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,المحررون,,,محرر رئيسي,,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,كواهي رؤساء المصالح,2,,كاهية رئيس مصلحة,2,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,كواهي رؤساء المصالح,1,,كاهية رئيس مصلحة,1,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,رؤساء مصالح,,,رئيس مصلحة,,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,مفوض السلطة,,,مفوض سلطة,,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,كاهية المدير,,,كاهية مدير,,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,المديرون المساعدون,,,مدير مساعد,,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,المديرون,3,,مدير,3,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,المديرون,2,,مدير,2,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1975-01-01,1975-01-01,,المديرون,1,,مدير,1,same 34 grades in the same order; Arabic titles changed
+banks,monthly,1983-01-01,1983-01-01,,Agent de Service,3,,عون خدمات,3,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Agent de Service,2,,عون خدمات,2,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Agent de Service,1,,عون خدمات,1,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Agent de Service,Ppl,,عون خدمات,رئيسي,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Huissier,3,,عون تتبع,3,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Huissier,2,,عون تتبع,2,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Huissier,1,,عون تتبع,1,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Huissier,Ppl,,عون تتبع,رئيسي,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Agent de Bureau,4,,عون مكتب,4,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Agent de Bureau,3,,عون مكتب,3,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Agent de Bureau,2,,عون مكتب,2,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Agent de Bureau,1,,عون مكتب,1,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Secrétaire,3,,كاتب,3,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Secrétaire,2,,كاتب,2,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Secrétaire,1,,كاتب,1,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Secrétaire ppl.,3,,كاتب رئيسي,3,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Secrétaire ppl.,2,,كاتب رئيسي,2,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Secrétaire ppl.,1,,كاتب رئيسي,1,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Chef de Section,,,رئيس قسم,,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Chef de Section,H.C.,,رئيس قسم خارج المرتبة,,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Rédacteur,3,,محرر,3,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Rédacteur,2,,محرر,2,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Rédacteur,1,,محرر,1,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Rédacteur,Ppl,,محرر رئيسي,,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Sous-Chef de Service,2,,كاهية رئيس مصلحة,2,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Sous-Chef de Service,,,كاهية رئيس مصلحة,1,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Chef de Service,,,رئيس مصلحة,,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Chef de Service ppl.,,,رئيس مصلحة رئيسي,,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Fondé de Pouvoir,,,مفوض سلطة,,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Sous-Directeur,,,كاهية مدير,,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Directeur-Adjoint,,,مدير مساعد,,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Directeur,3,,مدير,3,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Directeur,2,,مدير,2,same 34 grades in the same order; French titles
+banks,monthly,1983-01-01,1983-01-01,,Directeur,1,,مدير,1,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Agent de Service,3,,عون خدمات,3,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Agent de Service,2,,عون خدمات,2,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Agent de Service,1,,عون خدمات,1,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Agent de Service,Principal,,عون خدمات,رئيسي,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Huissier,3,,عون تتبع,3,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Huissier,2,,عون تتبع,2,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Huissier,1,,عون تتبع,1,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Huissier,Principal,,عون تتبع,رئيسي,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Agent de Bureau,4,,عون مكتب,4,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Agent de Bureau,3,,عون مكتب,3,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Agent de Bureau,2,,عون مكتب,2,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Agent de Bureau,1,,عون مكتب,1,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Secrétaire,3,,كاتب,3,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Secrétaire,2,,كاتب,2,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Secrétaire,1,,كاتب,1,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Secrétaire Principal,3,,كاتب رئيسي,3,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Secrétaire Principal,2,,كاتب رئيسي,2,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Secrétaire Principal,1,,كاتب رئيسي,1,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Chef de Section,,,رئيس قسم,,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Chef de Section Hors Classe,,,رئيس قسم خارج المرتبة,,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Rédacteur,3,,محرر,3,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Rédacteur,2,,محرر,2,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Rédacteur,1,,محرر,1,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Rédacteur,Principal,,محرر رئيسي,,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Sous-Chef de Service,2,,كاهية رئيس مصلحة,2,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Sous-Chef de Service,1,,كاهية رئيس مصلحة,1,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Chef de Service,,,رئيس مصلحة,,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Chef de Service Principal,,,رئيس مصلحة رئيسي,,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Fondé de Pouvoir,,,مفوض سلطة,,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Sous Directeur,,,كاهية مدير,,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Directeur Adjoint,,,مدير مساعد,,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Directeur,3,,مدير,3,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Directeur,2,,مدير,2,same 34 grades in the same order; French titles
+banks,monthly,1993-01-01,1995-05-01,,Directeur,1,,مدير,1,same 34 grades in the same order; French titles
+cafes_restaurants,monthly,1976-01-01,2007-07-01,,1,,medium_small,1,,"one scale until 2007, three from 2008: followed into the scale of medium and small restaurants"
+cafes_restaurants,monthly,1976-01-01,2007-07-01,,2,,medium_small,2,,"one scale until 2007, three from 2008: followed into the scale of medium and small restaurants"
+cafes_restaurants,monthly,1976-01-01,2007-07-01,,3,,medium_small,3,,"one scale until 2007, three from 2008: followed into the scale of medium and small restaurants"
+cafes_restaurants,monthly,1976-01-01,2007-07-01,,4,,medium_small,4,,"one scale until 2007, three from 2008: followed into the scale of medium and small restaurants"
+cafes_restaurants,monthly,1976-01-01,2007-07-01,,5,,medium_small,5,,"one scale until 2007, three from 2008: followed into the scale of medium and small restaurants"
+cafes_restaurants,monthly,1976-01-01,2007-07-01,,6,,medium_small,6,,"one scale until 2007, three from 2008: followed into the scale of medium and small restaurants"
+cafes_restaurants,monthly,1976-01-01,2007-07-01,,7,,medium_small,7,,"one scale until 2007, three from 2008: followed into the scale of medium and small restaurants"
+cafes_restaurants,monthly,1976-01-01,2007-07-01,,8,,medium_small,8,,"one scale until 2007, three from 2008: followed into the scale of medium and small restaurants"
+cleaning_products,hourly,1976-01-01,2004-05-01,,الشغال,,bleach,الشغال,,"one scale until 2004, two from 2005: followed into bleach, whose raise is the nearer to the raises before"
+cleaning_products,hourly,1976-01-01,2004-05-01,,الشغال المختص,,bleach,الشغال المختص,,"one scale until 2004, two from 2005: followed into bleach, whose raise is the nearer to the raises before"
+cleaning_products,hourly,1976-01-01,2004-05-01,,العامل المختص,,bleach,العامل المختص,,"one scale until 2004, two from 2005: followed into bleach, whose raise is the nearer to the raises before"
+cleaning_products,hourly,1976-01-01,2004-05-01,,العامل المهني,,bleach,العامل المهني,,"one scale until 2004, two from 2005: followed into bleach, whose raise is the nearer to the raises before"
+cleaning_products,hourly,1976-01-01,2004-05-01,,عامل ذو كفاءة,,bleach,عامل ذو كفاءة,,"one scale until 2004, two from 2005: followed into bleach, whose raise is the nearer to the raises before"
+cleaning_products,hourly,1976-01-01,2004-05-01,,عامل ذو كفاءة عالية,,bleach,عامل ذو كفاءة عالية,,"one scale until 2004, two from 2005: followed into bleach, whose raise is the nearer to the raises before"
+cleaning_products,monthly,1976-01-01,2004-05-01,,1,,bleach,1,,"one scale until 2004, two from 2005: followed into bleach, whose raise is the nearer to the raises before"
+cleaning_products,monthly,1976-01-01,2004-05-01,,2,,bleach,2,,"one scale until 2004, two from 2005: followed into bleach, whose raise is the nearer to the raises before"
+cleaning_products,monthly,1976-01-01,2004-05-01,,3,,bleach,3,,"one scale until 2004, two from 2005: followed into bleach, whose raise is the nearer to the raises before"
+cleaning_products,monthly,1976-01-01,2004-05-01,,4,,bleach,4,,"one scale until 2004, two from 2005: followed into bleach, whose raise is the nearer to the raises before"
+cleaning_products,monthly,1976-01-01,2004-05-01,,5,,bleach,5,,"one scale until 2004, two from 2005: followed into bleach, whose raise is the nearer to the raises before"
+cleaning_products,monthly,1976-01-01,2004-05-01,,6,,bleach,6,,"one scale until 2004, two from 2005: followed into bleach, whose raise is the nearer to the raises before"
+cleaning_products,monthly,1976-01-01,2004-05-01,,7,,bleach,7,,"one scale until 2004, two from 2005: followed into bleach, whose raise is the nearer to the raises before"
+cleaning_products,monthly,1976-01-01,2004-05-01,,8,,bleach,8,,"one scale until 2004, two from 2005: followed into bleach, whose raise is the nearer to the raises before"
+cleaning_products,monthly,1976-01-01,2004-05-01,,9,,bleach,9,,"one scale until 2004, two from 2005: followed into bleach, whose raise is the nearer to the raises before"
+cleaning_products,monthly,1976-01-01,2004-05-01,,10,,bleach,10,,"one scale until 2004, two from 2005: followed into bleach, whose raise is the nearer to the raises before"
+construction,hourly,1974-01-01,1974-06-01,,I,Manœuvre ordinaire,,1,عامل عادي,"same grades; titles in French until 1998, in Arabic from 1999"
+construction,hourly,1974-01-01,1974-06-01,,II,Manœuvre spécialisé,,2,عامل مختص,"same grades; titles in French until 1998, in Arabic from 1999"
+construction,hourly,1974-01-01,1974-06-01,,III,Aide ouvrier,,3,نصف عامل,"same grades; titles in French until 1998, in Arabic from 1999"
+construction,hourly,1974-01-01,1974-06-01,,IV,Ouvrier qualifié 1ère catégorie,,4,عامل ذو كفاءة من الصنف الأول,"same grades; titles in French until 1998, in Arabic from 1999"
+construction,hourly,1974-01-01,1974-06-01,,V,Ouvrier qualifié 2ème catégorie,,5,عامل ذو كفاءة من الصنف الثاني,"same grades; titles in French until 1998, in Arabic from 1999"
+construction,hourly,1974-01-01,1974-06-01,,VI,Ouvrier hautement qualifié,,6,عامل ذو كفاءة عالية I,"same grades; titles in French until 1998, in Arabic from 1999"
+construction,hourly,1974-01-01,1974-06-01,,VII,Chef d'équipe 1er échelon,,7,رئيس فريق درجة أولى,"same grades; titles in French until 1998, in Arabic from 1999"
+construction,hourly,1974-01-01,1974-06-01,,VII,Chef d'équipe 2ème échelon,,7,رئيس فريق درجة ثانية,"same grades; titles in French until 1998, in Arabic from 1999"
+construction,hourly,1974-01-01,1974-06-01,,VII,Chef d'équipe 3ème échelon,,7,رئيس فريق درجة ثالثة,"same grades; titles in French until 1998, in Arabic from 1999"
+construction,hourly,1983-01-01,1998-05-01,,1,Manœuvre ordinaire,,1,عامل عادي,"same grades; titles in French until 1998, in Arabic from 1999"
+construction,hourly,1983-01-01,1998-05-01,,2,Manœuvre spécialisé,,2,عامل مختص,"same grades; titles in French until 1998, in Arabic from 1999"
+construction,hourly,1983-01-01,1998-05-01,,3,Aide ouvrier,,3,نصف عامل,"same grades; titles in French until 1998, in Arabic from 1999"
+construction,hourly,1983-01-01,1998-05-01,,4,Ouvrier qualifié 1ère catégorie,,4,عامل ذو كفاءة من الصنف الأول,"same grades; titles in French until 1998, in Arabic from 1999"
+construction,hourly,1983-01-01,1998-05-01,,5,Ouvrier qualifié 2ème catégorie,,5,عامل ذو كفاءة من الصنف الثاني,"same grades; titles in French until 1998, in Arabic from 1999"
+construction,hourly,1983-01-01,1998-05-01,,6,Ouvrier hautement qualifié,,6,عامل ذو كفاءة عالية I,"same grades; titles in French until 1998, in Arabic from 1999"
+construction,hourly,1983-01-01,1998-05-01,,7,Chef d'équipe 1er échelon,,7,رئيس فريق درجة أولى,"same grades; titles in French until 1998, in Arabic from 1999"
+construction,hourly,1983-01-01,1998-05-01,,7,Chef d'équipe 2ème échelon,,7,رئيس فريق درجة ثانية,"same grades; titles in French until 1998, in Arabic from 1999"
+construction,hourly,1983-01-01,1998-05-01,,7,Chef d'équipe 3ème échelon,,7,رئيس فريق درجة ثالثة,"same grades; titles in French until 1998, in Arabic from 1999"
+construction,hourly,1999-01-01,2007-05-01,,6,عامل ذو كفاءة عالية,,6,عامل ذو كفاءة عالية I,highly qualified workers are split in two in 2008: followed into the first
+dairy,hourly,1974-01-01,1992-05-01,execution,I,,execution,I,أ,grades split into sub-grades in 1993: followed into the one that receives the regular raise
+dairy,hourly,1974-01-01,1992-05-01,execution,II,,execution,II,أ,grades split into sub-grades in 1993: followed into the one that receives the regular raise
+dairy,hourly,1974-01-01,1992-05-01,execution,III,,execution,III,أ,grades split into sub-grades in 1993: followed into the one that receives the regular raise
+dairy,hourly,1974-01-01,1992-05-01,execution,IV,,execution,IV,أ,grades split into sub-grades in 1993: followed into the one that receives the regular raise
+dairy,hourly,1974-01-01,1992-05-01,execution,V,,execution,V,أ,grades split into sub-grades in 1993: followed into the one that receives the regular raise
+dairy,hourly,1974-01-01,1992-05-01,execution,VI,,execution,VI,أ,grades split into sub-grades in 1993: followed into the one that receives the regular raise
+dairy,monthly,1974-01-01,1992-05-01,,II,,,II,أ,grades split into sub-grades in 1993: followed into the one that receives the regular raise
+dairy,monthly,1974-01-01,1992-05-01,,III,,,III,أ,grades split into sub-grades in 1993: followed into the one that receives the regular raise
+dairy,monthly,1974-01-01,1992-05-01,,IV,,,IV,أ,grades split into sub-grades in 1993: followed into the one that receives the regular raise
+dairy,monthly,1974-01-01,1992-05-01,,V,,,V,أ,grades split into sub-grades in 1993: followed into the one that receives the regular raise
+dairy,monthly,1974-01-01,1992-05-01,,VI,,,VI,أ,grades split into sub-grades in 1993: followed into the one that receives the regular raise
+dairy,monthly,1974-01-01,1992-05-01,,VII,,,VII,أ,grades split into sub-grades in 1993: followed into the one that receives the regular raise
+dairy,monthly,1974-01-01,1992-05-01,,VIII,,,VIII,أ,grades split into sub-grades in 1993: followed into the one that receives the regular raise
+dairy,monthly,1974-01-01,1992-05-01,,IX,,,IX,أ,grades split into sub-grades in 1993: followed into the one that receives the regular raise
+dairy,monthly,1974-01-01,1992-05-01,,X,,,X,أ,grades split into sub-grades in 1993: followed into the one that receives the regular raise
+dairy,monthly,1974-01-01,1992-05-01,maitrise,I,ب,maitrise,II,أ,"supervisors regraded in 1993: matched on the raise, which grows evenly from 47 to 64 dinars"
+dairy,monthly,1974-01-01,1992-05-01,maitrise,II,أ,maitrise,II,ب,"supervisors regraded in 1993: matched on the raise, which grows evenly from 47 to 64 dinars"
+dairy,monthly,1974-01-01,1992-05-01,maitrise,II,ب,maitrise,III,أ,"supervisors regraded in 1993: matched on the raise, which grows evenly from 47 to 64 dinars"
+dairy,monthly,1974-01-01,1992-05-01,maitrise,III,,maitrise,IV,أ,"supervisors regraded in 1993: matched on the raise, which grows evenly from 47 to 64 dinars"
+dairy,monthly,1974-01-01,1992-05-01,maitrise,IV,,maitrise,V,أ,"supervisors regraded in 1993: matched on the raise, which grows evenly from 47 to 64 dinars"
+dairy,monthly,1974-01-01,1992-05-01,maitrise,V,,maitrise,VI,أ,"supervisors regraded in 1993: matched on the raise, which grows evenly from 47 to 64 dinars"
+dairy,monthly,1974-01-01,1992-05-01,maitrise,VI,,maitrise,VII,أ,"supervisors regraded in 1993: matched on the raise, which grows evenly from 47 to 64 dinars"
+explosives,monthly,1974-01-01,1998-05-01,,العملة,1,,تنفيذ,1,"manual workers, employees and managers merged in one scale in 1999: matched on the raise, 11 to 19 dinars"
+explosives,monthly,1974-01-01,1998-05-01,,العملة,2,,تنفيذ,2,"manual workers, employees and managers merged in one scale in 1999: matched on the raise, 11 to 19 dinars"
+explosives,monthly,1974-01-01,1998-05-01,,العملة,3,,تنفيذ,3,"manual workers, employees and managers merged in one scale in 1999: matched on the raise, 11 to 19 dinars"
+explosives,monthly,1974-01-01,1998-05-01,,العملة,4,,تنفيذ,4,"manual workers, employees and managers merged in one scale in 1999: matched on the raise, 11 to 19 dinars"
+explosives,monthly,1974-01-01,1998-05-01,,العملة,5,,تنفيذ,5,"manual workers, employees and managers merged in one scale in 1999: matched on the raise, 11 to 19 dinars"
+explosives,monthly,1974-01-01,1998-05-01,,العملة,6,,تنفيذ,7,"manual workers, employees and managers merged in one scale in 1999: matched on the raise, 11 to 19 dinars"
+explosives,monthly,1974-01-01,1998-05-01,,المستخدمون,4,,تنفيذ,6,"manual workers, employees and managers merged in one scale in 1999: matched on the raise, 11 to 19 dinars"
+explosives,monthly,1974-01-01,1998-05-01,,المستخدمون,5,,تنفيذ,8,"manual workers, employees and managers merged in one scale in 1999: matched on the raise, 11 to 19 dinars"
+explosives,monthly,1974-01-01,1998-05-01,,المستخدمون,6,,تسيير,1,"manual workers, employees and managers merged in one scale in 1999: matched on the raise, 11 to 19 dinars"
+explosives,monthly,1974-01-01,1998-05-01,,المستخدمون,7,,تسيير,2,"manual workers, employees and managers merged in one scale in 1999: matched on the raise, 11 to 19 dinars"
+explosives,monthly,1974-01-01,1998-05-01,,المستخدمون,8,,تسيير,3,"manual workers, employees and managers merged in one scale in 1999: matched on the raise, 11 to 19 dinars"
+explosives,monthly,1974-01-01,1998-05-01,,المستخدمون,9,,تسيير,4,"manual workers, employees and managers merged in one scale in 1999: matched on the raise, 11 to 19 dinars"
+explosives,monthly,1974-01-01,1998-05-01,,الاطارات,1,,إطارات,1,"manual workers, employees and managers merged in one scale in 1999: matched on the raise, 11 to 19 dinars"
+explosives,monthly,1974-01-01,1998-05-01,,الاطارات,2,,إطارات,2,"manual workers, employees and managers merged in one scale in 1999: matched on the raise, 11 to 19 dinars"
+explosives,monthly,1974-01-01,1998-05-01,,الاطارات,3,,إطارات,3,"manual workers, employees and managers merged in one scale in 1999: matched on the raise, 11 to 19 dinars"
+explosives,monthly,1999-01-01,2018-12-31,,تنفيذ,1,,تنفيذ,1 (until 2018),"new scale of 23 grades in 2019, with no correspondence printed"
+explosives,monthly,1999-01-01,2018-12-31,,تنفيذ,2,,تنفيذ,2 (until 2018),"new scale of 23 grades in 2019, with no correspondence printed"
+explosives,monthly,1999-01-01,2018-12-31,,تنفيذ,3,,تنفيذ,3 (until 2018),"new scale of 23 grades in 2019, with no correspondence printed"
+explosives,monthly,1999-01-01,2018-12-31,,تنفيذ,4,,تنفيذ,4 (until 2018),"new scale of 23 grades in 2019, with no correspondence printed"
+explosives,monthly,1999-01-01,2018-12-31,,تنفيذ,5,,تنفيذ,5 (until 2018),"new scale of 23 grades in 2019, with no correspondence printed"
+explosives,monthly,1999-01-01,2018-12-31,,تنفيذ,6,,تنفيذ,6 (until 2018),"new scale of 23 grades in 2019, with no correspondence printed"
+explosives,monthly,1999-01-01,2018-12-31,,تنفيذ,7,,تنفيذ,7 (until 2018),"new scale of 23 grades in 2019, with no correspondence printed"
+explosives,monthly,1999-01-01,2018-12-31,,تنفيذ,8,,تنفيذ,8 (until 2018),"new scale of 23 grades in 2019, with no correspondence printed"
+explosives,monthly,1999-01-01,2018-12-31,,تنفيذ,9,,تنفيذ,9 (until 2018),"new scale of 23 grades in 2019, with no correspondence printed"
+explosives,monthly,1999-01-01,2018-12-31,,تسيير,1,,تسيير,1 (until 2018),"new scale of 23 grades in 2019, with no correspondence printed"
+explosives,monthly,1999-01-01,2018-12-31,,تسيير,2,,تسيير,2 (until 2018),"new scale of 23 grades in 2019, with no correspondence printed"
+explosives,monthly,1999-01-01,2018-12-31,,تسيير,3,,تسيير,3 (until 2018),"new scale of 23 grades in 2019, with no correspondence printed"
+explosives,monthly,1999-01-01,2018-12-31,,تسيير,4,,تسيير,4 (until 2018),"new scale of 23 grades in 2019, with no correspondence printed"
+explosives,monthly,1999-01-01,2018-12-31,,تسيير,5,,تسيير,5 (until 2018),"new scale of 23 grades in 2019, with no correspondence printed"
+explosives,monthly,1999-01-01,2018-12-31,,إطارات,1,,إطارات,1 (until 2018),"new scale of 23 grades in 2019, with no correspondence printed"
+explosives,monthly,1999-01-01,2018-12-31,,إطارات,2,,إطارات,2 (until 2018),"new scale of 23 grades in 2019, with no correspondence printed"
+explosives,monthly,1999-01-01,2018-12-31,,إطارات,3,,إطارات,3 (until 2018),"new scale of 23 grades in 2019, with no correspondence printed"
+hotels,monthly,1974-01-01,1992-05-01,,الإدارة,,,الإدارة,1,"managers split in two in 1993: followed into the first, which receives the regular raise"
+mechanics_fuel_stations,hourly,1999-01-01,2100-01-01,,1,,,تنفيذ,1,printed as an hourly scale of 16 grades from 1999: the same grades at 173.33 hours a month
+mechanics_fuel_stations,hourly,1999-01-01,2100-01-01,,2,,,تنفيذ,2,printed as an hourly scale of 16 grades from 1999: the same grades at 173.33 hours a month
+mechanics_fuel_stations,hourly,1999-01-01,2100-01-01,,3,,,تنفيذ,3,printed as an hourly scale of 16 grades from 1999: the same grades at 173.33 hours a month
+mechanics_fuel_stations,hourly,1999-01-01,2100-01-01,,4,,,تنفيذ,4,printed as an hourly scale of 16 grades from 1999: the same grades at 173.33 hours a month
+mechanics_fuel_stations,hourly,1999-01-01,2100-01-01,,5,,,تنفيذ,5,printed as an hourly scale of 16 grades from 1999: the same grades at 173.33 hours a month
+mechanics_fuel_stations,hourly,1999-01-01,2100-01-01,,6,,,تنفيذ,6,printed as an hourly scale of 16 grades from 1999: the same grades at 173.33 hours a month
+mechanics_fuel_stations,hourly,1999-01-01,2100-01-01,,7,,,تنفيذ,7,printed as an hourly scale of 16 grades from 1999: the same grades at 173.33 hours a month
+mechanics_fuel_stations,hourly,1999-01-01,2100-01-01,,8,,,تسيير,1,printed as an hourly scale of 16 grades from 1999: the same grades at 173.33 hours a month
+mechanics_fuel_stations,hourly,1999-01-01,2100-01-01,,9,,,تسيير,2,printed as an hourly scale of 16 grades from 1999: the same grades at 173.33 hours a month
+mechanics_fuel_stations,hourly,1999-01-01,2100-01-01,,10,,,تسيير,3,printed as an hourly scale of 16 grades from 1999: the same grades at 173.33 hours a month
+mechanics_fuel_stations,hourly,1999-01-01,2100-01-01,,11,,,تسيير,4,printed as an hourly scale of 16 grades from 1999: the same grades at 173.33 hours a month
+mechanics_fuel_stations,hourly,1999-01-01,2100-01-01,,12,,,اطار,1,printed as an hourly scale of 16 grades from 1999: the same grades at 173.33 hours a month
+mechanics_fuel_stations,hourly,1999-01-01,2100-01-01,,13,,,اطار,2,printed as an hourly scale of 16 grades from 1999: the same grades at 173.33 hours a month
+mechanics_fuel_stations,hourly,1999-01-01,2100-01-01,,14,,,اطار,3,printed as an hourly scale of 16 grades from 1999: the same grades at 173.33 hours a month
+mechanics_fuel_stations,hourly,1999-01-01,2100-01-01,,15,,,اطار,4,printed as an hourly scale of 16 grades from 1999: the same grades at 173.33 hours a month
+mechanics_fuel_stations,hourly,1999-01-01,2100-01-01,,16,,,اطار,5,printed as an hourly scale of 16 grades from 1999: the same grades at 173.33 hours a month
+paint,monthly,1975-01-01,1975-01-01,,Gardien,,,حارس,,titles translated; posts with the same wage are grouped in one row from 1983
+paint,monthly,1975-01-01,1975-01-01,,Garçon de bureau,,,عون مكتب- عون مخزن,,titles translated; posts with the same wage are grouped in one row from 1983
+paint,monthly,1975-01-01,1975-01-01,,Garçon de courses,,,عون متجول,,titles translated; posts with the same wage are grouped in one row from 1983
+paint,monthly,1975-01-01,1975-01-01,,Téléphoniste standard,,,عون الهاتف-مزود-خازن مساعد,,titles translated; posts with the same wage are grouped in one row from 1983
+paint,monthly,1975-01-01,1975-01-01,,Employé aux écritures 1er degré,,,مستكتب من الدرجة الأولى,,titles translated; posts with the same wage are grouped in one row from 1983
+paint,monthly,1975-01-01,1975-01-01,,Employé aux écritures 2ème degré,,,مستكتب من الدرجة الثانية,,titles translated; posts with the same wage are grouped in one row from 1983
+paint,monthly,1975-01-01,1975-01-01,,Dactylo facturier,,,الراقن المعد للفاتورات من الدرجة الأولى,,titles translated; posts with the same wage are grouped in one row from 1983
+paint,monthly,1975-01-01,1975-01-01,,Mécanographe 1er degré,,,ميكانوغرافي من الدرجة الأولى,,titles translated; posts with the same wage are grouped in one row from 1983
+paint,monthly,1975-01-01,1975-01-01,,Aide-mécanicien,,,مساعد ميكانيكي,,titles translated; posts with the same wage are grouped in one row from 1983
+paint,monthly,1975-01-01,1975-01-01,,Chauffeur tourisme,,,سائق عربات سياحية,,titles translated; posts with the same wage are grouped in one row from 1983
+paint,monthly,1975-01-01,1975-01-01,,Chauffeur poids lourds,,,سائق الوزن الثقيل,,titles translated; posts with the same wage are grouped in one row from 1983
+paint,monthly,1975-01-01,1975-01-01,,Chauffeur livreur,,,سائق مزود,,titles translated; posts with the same wage are grouped in one row from 1983
+paint,monthly,1975-01-01,1975-01-01,,Contremaître adjoint,,,مصور-عون مختص مساعد,,titles translated; posts with the same wage are grouped in one row from 1983
+paint,monthly,1975-01-01,1975-01-01,,Aide-comptable 1er degré,,,محتسب مساعد من الدرجة الأولى,,titles translated; posts with the same wage are grouped in one row from 1983
+paint,monthly,1975-01-01,1975-01-01,,Aide-magasinier 2ème degré,,,خازن مساعد من الدرجة الثانية,,titles translated; posts with the same wage are grouped in one row from 1983
+paint,monthly,1975-01-01,1975-01-01,,Vendeur,,,بائع-محتسب م. الدرجة الثانية-راقن الدرجة الثانية,,titles translated; posts with the same wage are grouped in one row from 1983
+paint,monthly,1975-01-01,1975-01-01,,Mécanographe 2ème degré,,,ميكانوغرافي الدرجة الثانية-مختزل راقن-عون اداري,,titles translated; posts with the same wage are grouped in one row from 1983
+paint,monthly,1975-01-01,1975-01-01,,Caissier,,,قابض,,titles translated; posts with the same wage are grouped in one row from 1983
+paint,monthly,1975-01-01,1975-01-01,,Mécano-comptable,,,ميكانوغرافي-محتسب-خازن,,titles translated; posts with the same wage are grouped in one row from 1983
+paint,monthly,1975-01-01,1975-01-01,,Mécanicien,,,ميكانيكي-مستكتب ادارة-عون مستوى عالي-محتسب,,titles translated; posts with the same wage are grouped in one row from 1983
+paint,monthly,1975-01-01,1975-01-01,,Chef de service,,,رئيس مصلحة,,titles translated; posts with the same wage are grouped in one row from 1983
+private_clinics,monthly,1996-01-01,1996-11-01,,تنفيذ,1,clinics_excl_dialysis,تنفيذ,1,"dialysis clinics get their own scale in 2005; the second supervisor grade becomes the third (raise of 5 %, as in the other grades)"
+private_clinics,monthly,1996-01-01,1996-11-01,,تنفيذ,2,clinics_excl_dialysis,تنفيذ,2,"dialysis clinics get their own scale in 2005; the second supervisor grade becomes the third (raise of 5 %, as in the other grades)"
+private_clinics,monthly,1996-01-01,1996-11-01,,تنفيذ,3,clinics_excl_dialysis,تنفيذ,3,"dialysis clinics get their own scale in 2005; the second supervisor grade becomes the third (raise of 5 %, as in the other grades)"
+private_clinics,monthly,1996-01-01,1996-11-01,,تسيير,1,clinics_excl_dialysis,تسيير,1,"dialysis clinics get their own scale in 2005; the second supervisor grade becomes the third (raise of 5 %, as in the other grades)"
+private_clinics,monthly,1996-01-01,1996-11-01,,تسيير,2,clinics_excl_dialysis,تسيير,3,"dialysis clinics get their own scale in 2005; the second supervisor grade becomes the third (raise of 5 %, as in the other grades)"
+private_clinics,monthly,1996-01-01,1996-11-01,,اطارات,1,clinics_excl_dialysis,إطارات,1,"dialysis clinics get their own scale in 2005; the second supervisor grade becomes the third (raise of 5 %, as in the other grades)"
+private_clinics,monthly,1996-01-01,1996-11-01,,اطارات,2,clinics_excl_dialysis,إطارات,2,"dialysis clinics get their own scale in 2005; the second supervisor grade becomes the third (raise of 5 %, as in the other grades)"
+private_clinics,monthly,2002-01-01,2004-05-01,,تنفيذ,1,clinics_excl_dialysis,تنفيذ,1,"dialysis clinics get their own scale in 2005; the second supervisor grade becomes the third (raise of 5 %, as in the other grades)"
+private_clinics,monthly,2002-01-01,2004-05-01,,تنفيذ,2,clinics_excl_dialysis,تنفيذ,2,"dialysis clinics get their own scale in 2005; the second supervisor grade becomes the third (raise of 5 %, as in the other grades)"
+private_clinics,monthly,2002-01-01,2004-05-01,,تنفيذ,3,clinics_excl_dialysis,تنفيذ,3,"dialysis clinics get their own scale in 2005; the second supervisor grade becomes the third (raise of 5 %, as in the other grades)"
+private_clinics,monthly,2002-01-01,2004-05-01,,تسيير,1,clinics_excl_dialysis,تسيير,1,"dialysis clinics get their own scale in 2005; the second supervisor grade becomes the third (raise of 5 %, as in the other grades)"
+private_clinics,monthly,2002-01-01,2004-05-01,,تسيير,2,clinics_excl_dialysis,تسيير,3,"dialysis clinics get their own scale in 2005; the second supervisor grade becomes the third (raise of 5 %, as in the other grades)"
+private_clinics,monthly,2002-01-01,2004-05-01,,إطارات,1,clinics_excl_dialysis,إطارات,1,"dialysis clinics get their own scale in 2005; the second supervisor grade becomes the third (raise of 5 %, as in the other grades)"
+private_clinics,monthly,2002-01-01,2004-05-01,,إطارات,2,clinics_excl_dialysis,إطارات,2,"dialysis clinics get their own scale in 2005; the second supervisor grade becomes the third (raise of 5 %, as in the other grades)"
+private_education,monthly,1988-01-01,1989-01-01,,راقن,,,راقن- محتسب مساعد مستكتب,,posts with the same wage are grouped in one row from 1990
+private_education,monthly,1988-01-01,1989-01-01,,راقن كاتب,,,راقن كاتب - مقتصد مساعد,,posts with the same wage are grouped in one row from 1990
+private_education,monthly,1988-01-01,1989-01-01,,محتسب,,,محتسب- قيّم من الرتبة الثانية,,posts with the same wage are grouped in one row from 1990
+private_education,monthly,1988-01-01,1989-01-01,,مقتصد من الرتبة الثالثة,,,مقتصد رتبة ثالثة-قيّم من الرتبة الأولى,,posts with the same wage are grouped in one row from 1990
+private_education,monthly,1988-01-01,1989-01-01,,قيم عام,,,قيّم عام,,posts with the same wage are grouped in one row from 1990
+private_education,monthly,1990-01-01,1992-07-01,,راقن - مستكتب - محتسب مساعد,,,راقن- محتسب مساعد مستكتب,,"same posts, worded otherwise"
+private_education,monthly,1990-01-01,1992-07-01,,محتسب - قيم من الرتبة الثانية,,,محتسب- قيّم من الرتبة الثانية,,"same posts, worded otherwise"
+private_education,monthly,1990-01-01,1992-07-01,,مقتصد من الرتبة الثالثة - قيم من الرتبة الأولى,,,مقتصد رتبة ثالثة-قيّم من الرتبة الأولى,,"same posts, worded otherwise"
+private_education,monthly,1990-01-01,1992-07-01,,قيم عام,,,قيّم عام,,"same posts, worded otherwise"
+private_education,monthly,1996-01-01,1998-07-01,,محتسب- قيم من الرتبة الثانية,,,محتسب- قيّم من الرتبة الثانية,,"same posts, worded otherwise: raise of 13 to 25 dinars"
+private_education,monthly,1996-01-01,1998-07-01,,مقتصد رتبة ثالثة-قيم الرتبة الأولى,,,مقتصد رتبة ثالثة-قيّم من الرتبة الأولى,,"same posts, worded otherwise: raise of 13 to 25 dinars"
+private_education,monthly,1996-01-01,1998-07-01,,قيم عام,,,قيّم عام,,"same posts, worded otherwise: raise of 13 to 25 dinars"
+private_education,monthly,1996-01-01,1998-07-01,primary_teachers,معلم تطبيق,,,معلم تطبيق,,printed without a staff group from 2002
+private_education,monthly,1996-01-01,1998-07-01,primary_teachers,معلم أول,,,معلم اول,,printed without a staff group from 2002
+private_education,monthly,1996-01-01,1998-07-01,primary_teachers,معلم,,,معلم,,printed without a staff group from 2002
+private_education,monthly,1985-01-01,1992-07-01,primary_teachers,معلم تطبيق,,,معلم تطبيق,,printed without a staff group from 2002
+private_education,monthly,1985-01-01,1992-12-31,primary_teachers,معلم,,primary_teachers,معلم,(until 1992),"five grades until 1992, three from 1996: only the first is followed"
+private_education,monthly,1985-01-01,1992-12-31,kindergartens,عون رعاية وتربية رتبة أولى,,nurseries,عون رعاية وتربية رتبة أولى,,nursery staff printed apart from 1996
+private_education,monthly,1985-01-01,1992-12-31,kindergartens,منشط تطبيق - عون رعاية وتربية رتبة ثانية,,kindergartens,منشط تطبيق,,nursery staff printed apart from 1996; the joint row is followed into the activity leader
+private_education,monthly,1985-01-01,1992-12-31,kindergartens,مساعد عون رعاية وتربية رتبة أولى,,nurseries,مساعد عون رعاية وتربية رتبة أولى,,nursery staff printed apart from 1996
+salt_works,monthly,1990-01-01,2001-12-31,,شغال,,,1,,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1990-01-01,2001-12-31,,شغال مختص,,,2,,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1990-01-01,2001-12-31,,عامل مساعد,,,3,,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1990-01-01,2001-12-31,,عامل,,,4,,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1990-01-01,2001-12-31,,عامل ذو كفاءة,,,5,,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1990-01-01,2001-12-31,,عامل ذو كفاءة عالية,,,6,,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1990-01-01,2001-12-31,,عامل خارج الرتبة,7,,7,,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1990-01-01,2001-12-31,,عامل خارج الرتبة,7أ,,7,أ,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1990-01-01,2001-12-31,,عامل خارج الرتبة,7ب,,7,ب,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1990-01-01,2001-12-31,,عامل خارج الرتبة,7ج,,7,ج,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1990-01-01,2001-12-31,,عامل خارج الرتبة,7د,,7,د,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1990-01-01,2001-12-31,,عامل خارج الرتبة,7هـ,,7,هـ,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1990-01-01,2001-12-31,,رئيس فريق,8,,8,,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1990-01-01,2001-12-31,,رئيس فريق,8أ,,8,أ,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1990-01-01,2001-12-31,,رئيس فريق,8ب,,8,ب,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1990-01-01,2001-12-31,,رئيس فريق,8ج,,8,ج,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1990-01-01,2001-12-31,,رئيس فريق,8د,,8,د,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1990-01-01,2001-12-31,,رئيس فريق,8هـ,,8,هـ,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1975-01-01,1989-12-31,,شغال,,,1,,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1975-01-01,1989-12-31,,شغال مختص,,,2,,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1975-01-01,1989-12-31,,عامل مساعد,,,3,,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1975-01-01,1989-12-31,,عامل,,,4,,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1975-01-01,1989-12-31,,عامل ذو كفاءة,,,5,,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1975-01-01,1989-12-31,,عامل ذو كفاءة عالية,,,6,,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1975-01-01,1989-12-31,,عامل خارج الرتبة,,,7,,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+salt_works,monthly,1975-01-01,1989-12-31,,رئيس فريق,,,8,,"grades numbered from 2002: raise of 77 to 120 millimes an hour, growing with the grade"
+soft_drinks,monthly,1974-01-01,1992-05-01,,6,,,9,,grade added below the highest in 1993 and in 2002: matched on the raise
+soft_drinks,monthly,1993-01-01,2001-05-01,,6,,,7,,"grades 6 and 8 added in 2002: matched on the raise, 10.5 to 19 dinars"
+soft_drinks,monthly,1993-01-01,2001-05-01,,7,,,9,,"grades 6 and 8 added in 2002: matched on the raise, 10.5 to 19 dinars"
+printing_paper,monthly,1974-01-01,1983-12-31,execution,IV,1,,IV,1,printed without a staff group from 1990
+printing_paper,monthly,1974-01-01,1983-12-31,execution,IV,2,,IV,2,printed without a staff group from 1990
+printing_paper,monthly,1974-01-01,1983-12-31,execution,IV,3,,IV,3,printed without a staff group from 1990

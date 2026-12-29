@@ -1,0 +1,682 @@
+{
+"var-1996-060-006": {
+"key": "var-1996-060-006",
+"lang": "ar",
+"year": "1996",
+"sector": "soft_drinks",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-013": {
+"key": "var-1996-060-013",
+"lang": "ar",
+"year": "1996",
+"sector": "footwear",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-021": {
+"key": "var-1996-060-021",
+"lang": "ar",
+"year": "1996",
+"sector": "glass_mirrors",
+"avenant": 4,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-026": {
+"key": "var-1996-060-026",
+"lang": "ar",
+"year": "1996",
+"sector": "flour_mills",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-029": {
+"key": "var-1996-060-029",
+"lang": "ar",
+"year": "1996",
+"sector": "coffee_roasting",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-032": {
+"key": "var-1996-060-032",
+"lang": "ar",
+"year": "1996",
+"sector": "banks",
+"avenant": 4,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-037": {
+"key": "var-1996-060-037",
+"lang": "ar",
+"year": "1996",
+"sector": "leather",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-045": {
+"key": "var-1996-060-045",
+"lang": "ar",
+"year": "1996",
+"sector": "press",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-050": {
+"key": "var-1996-060-050",
+"lang": "ar",
+"year": "1996",
+"sector": "pharmacies",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-052": {
+"key": "var-1996-060-052",
+"lang": "ar",
+"year": "1996",
+"sector": "pasta_couscous",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-055": {
+"key": "var-1996-060-055",
+"lang": "ar",
+"year": "1996",
+"sector": "alcoholic_beverages",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-065": {
+"key": "var-1996-060-065",
+"lang": "ar",
+"year": "1996",
+"sector": "dyeing_laundries",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-073": {
+"key": "var-1996-060-073",
+"lang": "ar",
+"year": "1996",
+"sector": "food_canning",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-079": {
+"key": "var-1996-060-079",
+"lang": "ar",
+"year": "1996",
+"sector": "explosives",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-084": {
+"key": "var-1996-060-084",
+"lang": "ar",
+"year": "1996",
+"sector": "salt_works",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-098": {
+"key": "var-1996-060-098",
+"lang": "ar",
+"year": "1996",
+"sector": "insurance",
+"avenant": 4,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-104": {
+"key": "var-1996-060-104",
+"lang": "ar",
+"year": "1996",
+"sector": "drug_wholesale",
+"avenant": 4,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-109": {
+"key": "var-1996-060-109",
+"lang": "ar",
+"year": "1996",
+"sector": "metal_construction",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-117": {
+"key": "var-1996-060-117",
+"lang": "ar",
+"year": "1996",
+"sector": "agricultural_equipment_dealers",
+"avenant": 4,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-122": {
+"key": "var-1996-060-122",
+"lang": "ar",
+"year": "1996",
+"sector": "mechanics_fuel_stations",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-128": {
+"key": "var-1996-060-128",
+"lang": "ar",
+"year": "1996",
+"sector": "vehicle_dealers",
+"avenant": 4,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-133": {
+"key": "var-1996-060-133",
+"lang": "ar",
+"year": "1996",
+"sector": "confectionery",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-136": {
+"key": "var-1996-060-136",
+"lang": "ar",
+"year": "1996",
+"sector": "dairy",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-149": {
+"key": "var-1996-060-149",
+"lang": "ar",
+"year": "1996",
+"sector": "paint",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-158": {
+"key": "var-1996-060-158",
+"lang": "ar",
+"year": "1996",
+"sector": "knitwear_clothing",
+"avenant": 6,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-164": {
+"key": "var-1996-060-164",
+"lang": "ar",
+"year": "1996",
+"sector": "building_materials_industry",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-172": {
+"key": "var-1996-060-172",
+"lang": "ar",
+"year": "1996",
+"sector": "private_security",
+"avenant": 2,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-178": {
+"key": "var-1996-060-178",
+"lang": "ar",
+"year": "1996",
+"sector": "hotels",
+"avenant": 6,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-185": {
+"key": "var-1996-060-185",
+"lang": "ar",
+"year": "1996",
+"sector": "textile",
+"avenant": 6,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-193": {
+"key": "var-1996-060-193",
+"lang": "ar",
+"year": "1996",
+"sector": "printing_paper",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-202": {
+"key": "var-1996-060-202",
+"lang": "ar",
+"year": "1996",
+"sector": "wholesale_retail_trade",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-210": {
+"key": "var-1996-060-210",
+"lang": "ar",
+"year": "1996",
+"sector": "building_materials_trade",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-215": {
+"key": "var-1996-060-215",
+"lang": "ar",
+"year": "1996",
+"sector": "plastics",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-219": {
+"key": "var-1996-060-219",
+"lang": "ar",
+"year": "1996",
+"sector": "wood_furniture",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-224": {
+"key": "var-1996-060-224",
+"lang": "ar",
+"year": "1996",
+"sector": "foundry_mechanical",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-229": {
+"key": "var-1996-060-229",
+"lang": "ar",
+"year": "1996",
+"sector": "soap_oil_refining",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-234": {
+"key": "var-1996-060-234",
+"lang": "ar",
+"year": "1996",
+"sector": "toiletries_perfumery",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-242": {
+"key": "var-1996-060-242",
+"lang": "ar",
+"year": "1996",
+"sector": "cleaning_products",
+"avenant": 5,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-246": {
+"key": "var-1996-060-246",
+"lang": "ar",
+"year": "1996",
+"sector": "vehicle_rental",
+"avenant": 4,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-060-251": {
+"key": "var-1996-060-251",
+"lang": "ar",
+"year": "1996",
+"sector": "ports_docks",
+"avenant": 1,
+"approved": "1996-07-24",
+"title": "",
+"issue": "ar_1996_060"
+},
+"var-1996-086-005": {
+"key": "var-1996-086-005",
+"lang": "ar",
+"year": "1996",
+"sector": "cafes_restaurants",
+"avenant": 5,
+"approved": "1996-10-16",
+"title": "",
+"issue": "ar_1996_086"
+},
+"var-1996-086-010": {
+"key": "var-1996-086-010",
+"lang": "ar",
+"year": "1996",
+"sector": "petroleum_distribution",
+"avenant": 4,
+"approved": "1996-10-16",
+"title": "",
+"issue": "ar_1996_086"
+},
+"var-1996-086-021": {
+"key": "var-1996-086-021",
+"lang": "ar",
+"year": "1996",
+"sector": "bakeries",
+"avenant": 5,
+"approved": "1996-10-16",
+"title": "",
+"issue": "ar_1996_086"
+},
+"var-1996-093-004": {
+"key": "var-1996-093-004",
+"lang": "ar",
+"year": "1996",
+"sector": "cinemas",
+"avenant": 5,
+"approved": "1996-11-12",
+"title": "",
+"issue": "ar_1996_093"
+},
+"var-1997-014-003": {
+"key": "var-1997-014-003",
+"lang": "ar",
+"year": "1997",
+"sector": "private_clinics",
+"avenant": 0,
+"approved": "1997-02-04",
+"title": "",
+"issue": "ar_1997_014"
+},
+"var-1997-014-012": {
+"key": "var-1997-014-012",
+"lang": "ar",
+"year": "1997",
+"sector": "road_freight",
+"avenant": 0,
+"approved": "1997-02-04",
+"title": "",
+"issue": "ar_1997_014"
+},
+"var-1997-015-003": {
+"key": "var-1997-015-003",
+"lang": "ar",
+"year": "1997",
+"sector": "private_education",
+"avenant": 4,
+"approved": "1997-02-13",
+"title": "",
+"issue": "ar_1997_015"
+},
+"var-1997-041-005": {
+"key": "var-1997-041-005",
+"lang": "ar",
+"year": "1997",
+"sector": "travel_agencies",
+"avenant": 0,
+"approved": "1997-05-15",
+"title": "",
+"issue": "ar_1997_041"
+},
+"var-1999-059-007": {
+"key": "var-1999-059-007",
+"lang": "ar",
+"year": "1999",
+"sector": "wholesale_retail_trade",
+"avenant": 6,
+"approved": "1999-07-14",
+"title": "",
+"issue": "ar_1999_059"
+},
+"var-1999-059-014": {
+"key": "var-1999-059-014",
+"lang": "ar",
+"year": "1999",
+"sector": "pharmacies",
+"avenant": 6,
+"approved": "1999-07-14",
+"title": "",
+"issue": "ar_1999_059"
+},
+"var-1999-059-016": {
+"key": "var-1999-059-016",
+"lang": "ar",
+"year": "1999",
+"sector": "travel_agencies",
+"avenant": 1,
+"approved": "1999-07-14",
+"title": "",
+"issue": "ar_1999_059"
+},
+"var-1999-059-018": {
+"key": "var-1999-059-018",
+"lang": "ar",
+"year": "1999",
+"sector": "glass_mirrors",
+"avenant": 5,
+"approved": "1999-07-14",
+"title": "",
+"issue": "ar_1999_059"
+},
+"var-1999-059-023": {
+"key": "var-1999-059-023",
+"lang": "ar",
+"year": "1999",
+"sector": "dyeing_laundries",
+"avenant": 6,
+"approved": "1999-07-14",
+"title": "",
+"issue": "ar_1999_059"
+},
+"var-1999-059-027": {
+"key": "var-1999-059-027",
+"lang": "ar",
+"year": "1999",
+"sector": "paint",
+"avenant": 6,
+"approved": "1999-07-14",
+"title": "",
+"issue": "ar_1999_059"
+},
+"var-1999-059-032": {
+"key": "var-1999-059-032",
+"lang": "ar",
+"year": "1999",
+"sector": "pasta_couscous",
+"avenant": 6,
+"approved": "1999-07-14",
+"title": "",
+"issue": "ar_1999_059"
+},
+"var-1999-059-036": {
+"key": "var-1999-059-036",
+"lang": "ar",
+"year": "1999",
+"sector": "toiletries_perfumery",
+"avenant": 6,
+"approved": "1999-07-14",
+"title": "",
+"issue": "ar_1999_059"
+},
+"var-1999-059-042": {
+"key": "var-1999-059-042",
+"lang": "ar",
+"year": "1999",
+"sector": "foundry_mechanical",
+"avenant": 6,
+"approved": "1999-07-14",
+"title": "",
+"issue": "ar_1999_059"
+},
+"var-1999-059-047": {
+"key": "var-1999-059-047",
+"lang": "ar",
+"year": "1999",
+"sector": "metal_construction",
+"avenant": 6,
+"approved": "1999-07-14",
+"title": "",
+"issue": "ar_1999_059"
+},
+"var-1999-059-052": {
+"key": "var-1999-059-052",
+"lang": "ar",
+"year": "1999",
+"sector": "food_canning",
+"avenant": 6,
+"approved": "1999-07-14",
+"title": "",
+"issue": "ar_1999_059"
+},
+"var-1999-059-057": {
+"key": "var-1999-059-057",
+"lang": "ar",
+"year": "1999",
+"sector": "leather",
+"avenant": 6,
+"approved": "1999-07-14",
+"title": "",
+"issue": "ar_1999_059"
+},
+"var-1999-078-043": {
+"key": "var-1999-078-043",
+"lang": "ar",
+"year": "1999",
+"sector": "ports_docks",
+"avenant": 2,
+"approved": "1999-09-15",
+"title": "",
+"issue": "ar_1999_078"
+},
+"var-1999-048-016": {
+"key": "var-1999-048-016",
+"lang": "ar",
+"year": "1999",
+"sector": "textile",
+"avenant": 7,
+"approved": "1999-06-09",
+"title": "",
+"issue": "ar_1999_048"
+},
+"var-1999-048-061": {
+"key": "var-1999-048-061",
+"lang": "ar",
+"year": "1999",
+"sector": "coffee_roasting",
+"avenant": 6,
+"approved": "1999-06-09",
+"title": "",
+"issue": "ar_1999_048"
+},
+"var-1999-048-073": {
+"key": "var-1999-048-073",
+"lang": "ar",
+"year": "1999",
+"sector": "explosives",
+"avenant": 6,
+"approved": "1999-06-09",
+"title": "",
+"issue": "ar_1999_048"
+},
+"var-1999-060-054": {
+"key": "var-1999-060-054",
+"lang": "ar",
+"year": "1999",
+"sector": "salt_works",
+"avenant": 6,
+"approved": "1999-07-14",
+"title": "",
+"issue": "ar_1999_060"
+},
+"var-1999-060-070": {
+"key": "var-1999-060-070",
+"lang": "ar",
+"year": "1999",
+"sector": "press",
+"avenant": 6,
+"approved": "1999-07-14",
+"title": "",
+"issue": "ar_1999_060"
+},
+"var-1999-060-075": {
+"key": "var-1999-060-075",
+"lang": "ar",
+"year": "1999",
+"sector": "plastics",
+"avenant": 6,
+"approved": "1999-07-14",
+"title": "",
+"issue": "ar_1999_060"
+},
+"var-1999-060-080": {
+"key": "var-1999-060-080",
+"lang": "ar",
+"year": "1999",
+"sector": "drug_wholesale",
+"avenant": 5,
+"approved": "1999-07-14",
+"title": "",
+"issue": "ar_1999_060"
+}
+}

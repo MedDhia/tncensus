@@ -1,0 +1,9 @@
+# Agriculture (Agricole) — paie-tunisie page 152
+# Source: arrêté du ministre des affaires sociales du 17 novembre 2015 portant approbation de la
+# convention collective cadre du secteur agricole (الاتفاقية المشتركة الإطارية في القطاع الفلاحي),
+# signed 13 October 2015 between UTAP and UGTT; JORT n° 94 du 25 novembre 2015, pp. 3247-3254
+# (Arabic edition; digital text layer). The PDF opens with unrelated decrees on p. 3247.
+# NO WAGE GRID: the framework convention prints no wage table. Art. 14 (الأجور والمنح) only says the
+# base wage depends on category and echelon and is fixed by the wage tables of the sectoral or
+# enterprise collective agreements of the agricultural sector. Nothing transcribed.
+@agreement sector=agriculture page_id=152 pdf=152__agricole-20835.pdf instrument=convention signed=2015-10-13 approved=2015-11-17 jort_no=94 jort_date=2015-11-25 lang=ar

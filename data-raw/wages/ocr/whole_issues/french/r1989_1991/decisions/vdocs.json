@@ -1,0 +1,822 @@
+{
+"vfr-1989-019-016": {
+"key": "vfr-1989-019-016",
+"lang": "fr",
+"year": "1989",
+"sector": "building_materials_trade",
+"avenant": 2,
+"approved": "1989-03-17",
+"title": "",
+"issue": "fr_1989_019"
+},
+"vfr-1989-019-019": {
+"key": "vfr-1989-019-019",
+"lang": "fr",
+"year": "1989",
+"sector": "toiletries_perfumery",
+"avenant": 2,
+"approved": "1989-03-17",
+"title": "",
+"issue": "fr_1989_019"
+},
+"vfr-1989-019-024": {
+"key": "vfr-1989-019-024",
+"lang": "fr",
+"year": "1989",
+"sector": "cinemas",
+"avenant": 2,
+"approved": "1989-03-17",
+"title": "",
+"issue": "fr_1989_019"
+},
+"vfr-1989-019-027": {
+"key": "vfr-1989-019-027",
+"lang": "fr",
+"year": "1989",
+"sector": "coffee_roasting",
+"avenant": 2,
+"approved": "1989-03-17",
+"title": "",
+"issue": "fr_1989_019"
+},
+"vfr-1989-020-021": {
+"key": "vfr-1989-020-021",
+"lang": "fr",
+"year": "1989",
+"sector": "soap_oil_refining",
+"avenant": 2,
+"approved": "1989-03-18",
+"title": "",
+"issue": "fr_1989_020"
+},
+"vfr-1989-020-024": {
+"key": "vfr-1989-020-024",
+"lang": "fr",
+"year": "1989",
+"sector": "pharmacies",
+"avenant": 2,
+"approved": "1989-03-18",
+"title": "",
+"issue": "fr_1989_020"
+},
+"vfr-1989-020-027": {
+"key": "vfr-1989-020-027",
+"lang": "fr",
+"year": "1989",
+"sector": "paint",
+"avenant": 2,
+"approved": "1989-03-18",
+"title": "",
+"issue": "fr_1989_020"
+},
+"vfr-1989-020-032": {
+"key": "vfr-1989-020-032",
+"lang": "fr",
+"year": "1989",
+"sector": "building_materials_industry",
+"avenant": 2,
+"approved": "1989-03-18",
+"title": "",
+"issue": "fr_1989_020"
+},
+"vfr-1989-020-037": {
+"key": "vfr-1989-020-037",
+"lang": "fr",
+"year": "1989",
+"sector": "press",
+"avenant": 2,
+"approved": "1989-03-18",
+"title": "",
+"issue": "fr_1989_020"
+},
+"vfr-1989-020-040": {
+"key": "vfr-1989-020-040",
+"lang": "fr",
+"year": "1989",
+"sector": "cafes_restaurants",
+"avenant": 2,
+"approved": "1989-03-18",
+"title": "",
+"issue": "fr_1989_020"
+},
+"vfr-1989-020-043": {
+"key": "vfr-1989-020-043",
+"lang": "fr",
+"year": "1989",
+"sector": "wood_furniture",
+"avenant": 2,
+"approved": "1989-03-18",
+"title": "",
+"issue": "fr_1989_020"
+},
+"vfr-1989-020-048": {
+"key": "vfr-1989-020-048",
+"lang": "fr",
+"year": "1989",
+"sector": "foundry_mechanical",
+"avenant": 2,
+"approved": "1989-03-18",
+"title": "",
+"issue": "fr_1989_020"
+},
+"vfr-1989-020-053": {
+"key": "vfr-1989-020-053",
+"lang": "fr",
+"year": "1989",
+"sector": "cleaning_products",
+"avenant": 2,
+"approved": "1989-03-18",
+"title": "",
+"issue": "fr_1989_020"
+},
+"vfr-1989-020-058": {
+"key": "vfr-1989-020-058",
+"lang": "fr",
+"year": "1989",
+"sector": "leather",
+"avenant": 2,
+"approved": "1989-03-18",
+"title": "",
+"issue": "fr_1989_020"
+},
+"vfr-1989-020-063": {
+"key": "vfr-1989-020-063",
+"lang": "fr",
+"year": "1989",
+"sector": "drug_wholesale",
+"avenant": 1,
+"approved": "1989-03-18",
+"title": "",
+"issue": "fr_1989_020"
+},
+"vfr-1989-021-017": {
+"key": "vfr-1989-021-017",
+"lang": "fr",
+"year": "1989",
+"sector": "alcoholic_beverages",
+"avenant": 2,
+"approved": "1989-03-22",
+"title": "",
+"issue": "fr_1989_021"
+},
+"vfr-1989-021-022": {
+"key": "vfr-1989-021-022",
+"lang": "fr",
+"year": "1989",
+"sector": "footwear",
+"avenant": 2,
+"approved": "1989-03-22",
+"title": "",
+"issue": "fr_1989_021"
+},
+"vfr-1989-021-027": {
+"key": "vfr-1989-021-027",
+"lang": "fr",
+"year": "1989",
+"sector": "salt_works",
+"avenant": 2,
+"approved": "1989-03-22",
+"title": "",
+"issue": "fr_1989_021"
+},
+"vfr-1989-021-036": {
+"key": "vfr-1989-021-036",
+"lang": "fr",
+"year": "1989",
+"sector": "hotels",
+"avenant": 3,
+"approved": "1989-03-22",
+"title": "",
+"issue": "fr_1989_021"
+},
+"vfr-1989-021-039": {
+"key": "vfr-1989-021-039",
+"lang": "fr",
+"year": "1989",
+"sector": "printing_paper",
+"avenant": 2,
+"approved": "1989-03-22",
+"title": "",
+"issue": "fr_1989_021"
+},
+"vfr-1989-021-044": {
+"key": "vfr-1989-021-044",
+"lang": "fr",
+"year": "1989",
+"sector": "explosives",
+"avenant": 2,
+"approved": "1989-03-22",
+"title": "",
+"issue": "fr_1989_021"
+},
+"vfr-1989-021-047": {
+"key": "vfr-1989-021-047",
+"lang": "fr",
+"year": "1989",
+"sector": "knitwear_clothing",
+"avenant": 2,
+"approved": "1989-03-22",
+"title": "",
+"issue": "fr_1989_021"
+},
+"vfr-1989-021-052": {
+"key": "vfr-1989-021-052",
+"lang": "fr",
+"year": "1989",
+"sector": "dyeing_laundries",
+"avenant": 2,
+"approved": "1989-03-22",
+"title": "",
+"issue": "fr_1989_021"
+},
+"vfr-1989-021-057": {
+"key": "vfr-1989-021-057",
+"lang": "fr",
+"year": "1989",
+"sector": "insurance",
+"avenant": 1,
+"approved": "1989-03-22",
+"title": "",
+"issue": "fr_1989_021"
+},
+"vfr-1989-021-059": {
+"key": "vfr-1989-021-059",
+"lang": "fr",
+"year": "1989",
+"sector": "vehicle_dealers",
+"avenant": 1,
+"approved": "1989-03-22",
+"title": "",
+"issue": "fr_1989_021"
+},
+"vfr-1989-022-017": {
+"key": "vfr-1989-022-017",
+"lang": "fr",
+"year": "1989",
+"sector": "dairy",
+"avenant": 2,
+"approved": "1989-03-22",
+"title": "",
+"issue": "fr_1989_022"
+},
+"vfr-1989-022-024": {
+"key": "vfr-1989-022-024",
+"lang": "fr",
+"year": "1989",
+"sector": "glass_mirrors",
+"avenant": 1,
+"approved": "1989-03-22",
+"title": "",
+"issue": "fr_1989_022"
+},
+"vfr-1989-022-029": {
+"key": "vfr-1989-022-029",
+"lang": "fr",
+"year": "1989",
+"sector": "plastics",
+"avenant": 2,
+"approved": "1989-03-22",
+"title": "",
+"issue": "fr_1989_022"
+},
+"vfr-1989-022-034": {
+"key": "vfr-1989-022-034",
+"lang": "fr",
+"year": "1989",
+"sector": "vehicle_rental",
+"avenant": 1,
+"approved": "1989-03-18",
+"title": "",
+"issue": "fr_1989_022"
+},
+"vfr-1989-022-037": {
+"key": "vfr-1989-022-037",
+"lang": "fr",
+"year": "1989",
+"sector": "wholesale_retail_trade",
+"avenant": 2,
+"approved": "1989-03-17",
+"title": "",
+"issue": "fr_1989_022"
+},
+"vfr-1989-023-013": {
+"key": "vfr-1989-023-013",
+"lang": "fr",
+"year": "1989",
+"sector": "mechanics_fuel_stations",
+"avenant": 2,
+"approved": "1989-03-29",
+"title": "",
+"issue": "fr_1989_023"
+},
+"vfr-1989-023-016": {
+"key": "vfr-1989-023-016",
+"lang": "fr",
+"year": "1989",
+"sector": "food_canning",
+"avenant": 2,
+"approved": "1989-03-29",
+"title": "",
+"issue": "fr_1989_023"
+},
+"vfr-1989-023-021": {
+"key": "vfr-1989-023-021",
+"lang": "fr",
+"year": "1989",
+"sector": "confectionery",
+"avenant": 2,
+"approved": "1989-03-29",
+"title": "",
+"issue": "fr_1989_023"
+},
+"vfr-1989-023-026": {
+"key": "vfr-1989-023-026",
+"lang": "fr",
+"year": "1989",
+"sector": "soft_drinks",
+"avenant": 2,
+"approved": "1989-03-29",
+"title": "",
+"issue": "fr_1989_023"
+},
+"vfr-1989-023-031": {
+"key": "vfr-1989-023-031",
+"lang": "fr",
+"year": "1989",
+"sector": "metal_construction",
+"avenant": 2,
+"approved": "1989-03-29",
+"title": "",
+"issue": "fr_1989_023"
+},
+"vfr-1989-023-036": {
+"key": "vfr-1989-023-036",
+"lang": "fr",
+"year": "1989",
+"sector": "agricultural_equipment_dealers",
+"avenant": 1,
+"approved": "1989-03-29",
+"title": "",
+"issue": "fr_1989_023"
+},
+"vfr-1989-058-025": {
+"key": "vfr-1989-058-025",
+"lang": "fr",
+"year": "1989",
+"sector": "private_security",
+"avenant": 0,
+"approved": "1989-07-27",
+"title": "",
+"issue": "fr_1989_058"
+},
+"vfr-1989-060-036": {
+"key": "vfr-1989-060-036",
+"lang": "fr",
+"year": "1989",
+"sector": "private_education",
+"avenant": 1,
+"approved": "1989-08-10",
+"title": "",
+"issue": "fr_1989_060"
+},
+"vfr-1990-002-012": {
+"key": "vfr-1990-002-012",
+"lang": "fr",
+"year": "1990",
+"sector": "pasta_couscous",
+"avenant": 2,
+"approved": "1989-12-23",
+"title": "",
+"issue": "fr_1990_002"
+},
+"vfr-1990-012-009": {
+"key": "vfr-1990-012-009",
+"lang": "fr",
+"year": "1990",
+"sector": "bakeries",
+"avenant": 2,
+"approved": "1990-02-08",
+"title": "",
+"issue": "fr_1990_012"
+},
+"vfr-1990-012-010": {
+"key": "vfr-1990-012-010",
+"lang": "fr",
+"year": "1990",
+"sector": "flour_mills",
+"avenant": 2,
+"approved": "1990-02-08",
+"title": "",
+"issue": "fr_1990_012"
+},
+"vfr-1990-054-016": {
+"key": "vfr-1990-054-016",
+"lang": "fr",
+"year": "1990",
+"sector": "agricultural_equipment_dealers",
+"avenant": 2,
+"approved": "1990-08-16",
+"title": "",
+"issue": "fr_1990_054"
+},
+"vfr-1990-054-020": {
+"key": "vfr-1990-054-020",
+"lang": "fr",
+"year": "1990",
+"sector": "food_canning",
+"avenant": 3,
+"approved": "1990-08-16",
+"title": "",
+"issue": "fr_1990_054"
+},
+"vfr-1990-054-024": {
+"key": "vfr-1990-054-024",
+"lang": "fr",
+"year": "1990",
+"sector": "soft_drinks",
+"avenant": 3,
+"approved": "1990-08-16",
+"title": "",
+"issue": "fr_1990_054"
+},
+"vfr-1990-055-035": {
+"key": "vfr-1990-055-035",
+"lang": "fr",
+"year": "1990",
+"sector": "glass_mirrors",
+"avenant": 2,
+"approved": "1990-08-16",
+"title": "",
+"issue": "fr_1990_055"
+},
+"vfr-1990-055-039": {
+"key": "vfr-1990-055-039",
+"lang": "fr",
+"year": "1990",
+"sector": "knitwear_clothing",
+"avenant": 3,
+"approved": "1990-08-16",
+"title": "",
+"issue": "fr_1990_055"
+},
+"vfr-1990-055-043": {
+"key": "vfr-1990-055-043",
+"lang": "fr",
+"year": "1990",
+"sector": "paint",
+"avenant": 3,
+"approved": "1990-08-16",
+"title": "",
+"issue": "fr_1990_055"
+},
+"vfr-1990-055-047": {
+"key": "vfr-1990-055-047",
+"lang": "fr",
+"year": "1990",
+"sector": "building_materials_trade",
+"avenant": 3,
+"approved": "1990-08-16",
+"title": "",
+"issue": "fr_1990_055"
+},
+"vfr-1990-055-050": {
+"key": "vfr-1990-055-050",
+"lang": "fr",
+"year": "1990",
+"sector": "printing_paper",
+"avenant": 3,
+"approved": "1990-08-16",
+"title": "",
+"issue": "fr_1990_055"
+},
+"vfr-1990-056-007": {
+"key": "vfr-1990-056-007",
+"lang": "fr",
+"year": "1990",
+"sector": "coffee_roasting",
+"avenant": 3,
+"approved": "1990-08-16",
+"title": "",
+"issue": "fr_1990_056"
+},
+"vfr-1990-056-009": {
+"key": "vfr-1990-056-009",
+"lang": "fr",
+"year": "1990",
+"sector": "confectionery",
+"avenant": 3,
+"approved": "1990-08-16",
+"title": "",
+"issue": "fr_1990_056"
+},
+"vfr-1990-056-013": {
+"key": "vfr-1990-056-013",
+"lang": "fr",
+"year": "1990",
+"sector": "wood_furniture",
+"avenant": 3,
+"approved": "1990-08-16",
+"title": "",
+"issue": "fr_1990_056"
+},
+"vfr-1990-056-018": {
+"key": "vfr-1990-056-018",
+"lang": "fr",
+"year": "1990",
+"sector": "cleaning_products",
+"avenant": 3,
+"approved": "1990-08-16",
+"title": "",
+"issue": "fr_1990_056"
+},
+"vfr-1990-057-020": {
+"key": "vfr-1990-057-020",
+"lang": "fr",
+"year": "1990",
+"sector": "press",
+"avenant": 3,
+"approved": "1990-08-31",
+"title": "",
+"issue": "fr_1990_057"
+},
+"vfr-1990-057-024": {
+"key": "vfr-1990-057-024",
+"lang": "fr",
+"year": "1990",
+"sector": "leather",
+"avenant": 3,
+"approved": "1990-08-31",
+"title": "",
+"issue": "fr_1990_057"
+},
+"vfr-1990-057-029": {
+"key": "vfr-1990-057-029",
+"lang": "fr",
+"year": "1990",
+"sector": "mechanics_fuel_stations",
+"avenant": 3,
+"approved": "1990-08-31",
+"title": "",
+"issue": "fr_1990_057"
+},
+"vfr-1990-057-035": {
+"key": "vfr-1990-057-035",
+"lang": "fr",
+"year": "1990",
+"sector": "soap_oil_refining",
+"avenant": 3,
+"approved": "1990-08-31",
+"title": "",
+"issue": "fr_1990_057"
+},
+"vfr-1990-057-037": {
+"key": "vfr-1990-057-037",
+"lang": "fr",
+"year": "1990",
+"sector": "footwear",
+"avenant": 3,
+"approved": "1990-08-31",
+"title": "",
+"issue": "fr_1990_057"
+},
+"vfr-1990-058-023": {
+"key": "vfr-1990-058-023",
+"lang": "fr",
+"year": "1990",
+"sector": "pharmacies",
+"avenant": 3,
+"approved": "1990-08-31",
+"title": "",
+"issue": "fr_1990_058"
+},
+"vfr-1990-058-026": {
+"key": "vfr-1990-058-026",
+"lang": "fr",
+"year": "1990",
+"sector": "alcoholic_beverages",
+"avenant": 3,
+"approved": "1990-08-31",
+"title": "",
+"issue": "fr_1990_058"
+},
+"vfr-1990-058-030": {
+"key": "vfr-1990-058-030",
+"lang": "fr",
+"year": "1990",
+"sector": "hotels",
+"avenant": 4,
+"approved": "1990-08-31",
+"title": "",
+"issue": "fr_1990_058"
+},
+"vfr-1990-058-032": {
+"key": "vfr-1990-058-032",
+"lang": "fr",
+"year": "1990",
+"sector": "vehicle_dealers",
+"avenant": 2,
+"approved": "1990-08-31",
+"title": "",
+"issue": "fr_1990_058"
+},
+"vfr-1990-059-011": {
+"key": "vfr-1990-059-011",
+"lang": "fr",
+"year": "1990",
+"sector": "salt_works",
+"avenant": 3,
+"approved": "1990-08-31",
+"title": "",
+"issue": "fr_1990_059"
+},
+"vfr-1990-059-019": {
+"key": "vfr-1990-059-019",
+"lang": "fr",
+"year": "1990",
+"sector": "explosives",
+"avenant": 3,
+"approved": "1990-08-31",
+"title": "",
+"issue": "fr_1990_059"
+},
+"vfr-1990-059-025": {
+"key": "vfr-1990-059-025",
+"lang": "fr",
+"year": "1990",
+"sector": "private_education",
+"avenant": 2,
+"approved": "1990-08-31",
+"title": "",
+"issue": "fr_1990_059"
+},
+"vfr-1990-059-031": {
+"key": "vfr-1990-059-031",
+"lang": "fr",
+"year": "1990",
+"sector": "vehicle_rental",
+"avenant": 2,
+"approved": "1990-08-31",
+"title": "",
+"issue": "fr_1990_059"
+},
+"vfr-1990-059-036": {
+"key": "vfr-1990-059-036",
+"lang": "fr",
+"year": "1990",
+"sector": "drug_wholesale",
+"avenant": 2,
+"approved": "1990-08-31",
+"title": "",
+"issue": "fr_1990_059"
+},
+"vfr-1990-066-018": {
+"key": "vfr-1990-066-018",
+"lang": "fr",
+"year": "1990",
+"sector": "building_materials_industry",
+"avenant": 3,
+"approved": "1990-10-13",
+"title": "",
+"issue": "fr_1990_066"
+},
+"vfr-1990-066-020": {
+"key": "vfr-1990-066-020",
+"lang": "fr",
+"year": "1990",
+"sector": "plastics",
+"avenant": 3,
+"approved": "1990-10-13",
+"title": "",
+"issue": "fr_1990_066"
+},
+"vfr-1990-066-023": {
+"key": "vfr-1990-066-023",
+"lang": "fr",
+"year": "1990",
+"sector": "dairy",
+"avenant": 3,
+"approved": "1990-10-13",
+"title": "",
+"issue": "fr_1990_066"
+},
+"vfr-1990-067-012": {
+"key": "vfr-1990-067-012",
+"lang": "fr",
+"year": "1990",
+"sector": "dyeing_laundries",
+"avenant": 3,
+"approved": "1990-10-13",
+"title": "",
+"issue": "fr_1990_067"
+},
+"vfr-1990-067-016": {
+"key": "vfr-1990-067-016",
+"lang": "fr",
+"year": "1990",
+"sector": "flour_mills",
+"avenant": 3,
+"approved": "1990-10-13",
+"title": "",
+"issue": "fr_1990_067"
+},
+"vfr-1990-067-021": {
+"key": "vfr-1990-067-021",
+"lang": "fr",
+"year": "1990",
+"sector": "metal_construction",
+"avenant": 3,
+"approved": "1990-10-13",
+"title": "",
+"issue": "fr_1990_067"
+},
+"vfr-1990-068-011": {
+"key": "vfr-1990-068-011",
+"lang": "fr",
+"year": "1990",
+"sector": "toiletries_perfumery",
+"avenant": 3,
+"approved": "1990-10-13",
+"title": "",
+"issue": "fr_1990_068"
+},
+"vfr-1990-068-015": {
+"key": "vfr-1990-068-015",
+"lang": "fr",
+"year": "1990",
+"sector": "cinemas",
+"avenant": 3,
+"approved": "1990-10-13",
+"title": "",
+"issue": "fr_1990_068"
+},
+"vfr-1990-068-017": {
+"key": "vfr-1990-068-017",
+"lang": "fr",
+"year": "1990",
+"sector": "pasta_couscous",
+"avenant": 3,
+"approved": "1990-10-13",
+"title": "",
+"issue": "fr_1990_068"
+},
+"vfr-1990-074-022": {
+"key": "vfr-1990-074-022",
+"lang": "fr",
+"year": "1990",
+"sector": "insurance",
+"avenant": 2,
+"approved": "1990-11-09",
+"title": "",
+"issue": "fr_1990_074"
+},
+"vfr-1990-074-027": {
+"key": "vfr-1990-074-027",
+"lang": "fr",
+"year": "1990",
+"sector": "foundry_mechanical",
+"avenant": 3,
+"approved": "1990-11-09",
+"title": "",
+"issue": "fr_1990_074"
+},
+"vfr-1991-007-014": {
+"key": "vfr-1991-007-014",
+"lang": "fr",
+"year": "1991",
+"sector": "cafes_restaurants",
+"avenant": 3,
+"approved": "1991-01-11",
+"title": "",
+"issue": "fr_1991_007"
+},
+"vfr-1991-020-006": {
+"key": "vfr-1991-020-006",
+"lang": "fr",
+"year": "1991",
+"sector": "bakeries",
+"avenant": 3,
+"approved": "1991-03-11",
+"title": "",
+"issue": "fr_1991_020"
+},
+"vfr-1991-020-015": {
+"key": "vfr-1991-020-015",
+"lang": "fr",
+"year": "1991",
+"sector": "petroleum_distribution",
+"avenant": 2,
+"approved": "1991-03-11",
+"title": "",
+"issue": "fr_1991_020"
+},
+"vfr-1991-055-013": {
+"key": "vfr-1991-055-013",
+"lang": "fr",
+"year": "1991",
+"sector": "wholesale_retail_trade",
+"avenant": 3,
+"approved": "1991-07-27",
+"title": "",
+"issue": "fr_1991_055"
+}
+}

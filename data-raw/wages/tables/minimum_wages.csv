@@ -1,0 +1,320 @@
+﻿measure,instrument,instrument_date,effective_date,regime_hours,pay_basis,staff_group,bound,value,unit,jort_no,jort_date,jort_page,source,pdf_file,note
+smig,Décret n° 74-63,1974-01-31,1974-01-01,48,hourly,,,0.13,TND/hour,10,1974-02-08,283,JORT,,
+smig,Décret n° 74-63,1974-01-31,1974-01-01,40,hourly,,,0.13,TND/hour,10,1974-02-08,283,JORT,,
+smig,Décret n° 75-357,1975-06-03,1975-06-01,48,monthly,,,30.16,TND/month,38,1975-06-06,1194,JORT,,raise of the hourly wages of execution staff only
+smig,Décret n° 75-357,1975-06-03,1975-06-01,40,monthly,,,25.133,TND/month,38,1975-06-06,1194,JORT,,raise of the hourly wages of execution staff only
+smig,Décret n° 75-357,1975-06-03,1975-06-01,48,hourly,,,0.145,TND/hour,38,1975-06-06,1194,JORT,,raise of the hourly wages of execution staff only
+smig,Décret n° 75-357,1975-06-03,1975-06-01,40,hourly,,,0.145,TND/hour,38,1975-06-06,1194,JORT,,raise of the hourly wages of execution staff only
+general_raise,Décret n° 75-357,1975-06-03,1975-06-01,48,hourly,,,0.01,TND/hour,38,1975-06-06,1194,JORT,,raise of the hourly wages of execution staff only
+general_raise,Décret n° 75-357,1975-06-03,1975-06-01,40,hourly,,,0.01,TND/hour,38,1975-06-06,1194,JORT,,raise of the hourly wages of execution staff only
+smig,Décret n° 77-115,1977-02-02,1977-02-01,48,hourly,,,0.193,TND/hour,9,1977-02-04,293,JORT,,every wage under the labour code is raised by the amounts shown
+smig,Décret n° 77-115,1977-02-02,1977-02-01,40,hourly,,,0.193,TND/hour,9,1977-02-04,293,JORT,,every wage under the labour code is raised by the amounts shown
+general_raise,Décret n° 77-115,1977-02-02,1977-02-01,48,monthly,,,10.0,TND/month,9,1977-02-04,293,JORT,,every wage under the labour code is raised by the amounts shown
+general_raise,Décret n° 77-115,1977-02-02,1977-02-01,40,monthly,,,10.0,TND/month,9,1977-02-04,293,JORT,,every wage under the labour code is raised by the amounts shown
+general_raise,Décret n° 77-115,1977-02-02,1977-02-01,48,hourly,,,0.048,TND/hour,9,1977-02-04,293,JORT,,every wage under the labour code is raised by the amounts shown
+general_raise,Décret n° 77-115,1977-02-02,1977-02-01,40,hourly,,,0.048,TND/hour,9,1977-02-04,293,JORT,,every wage under the labour code is raised by the amounts shown
+smig,Décret n° 78-441,1978-04-26,1978-05-01,48,hourly,,,0.21425,TND/hour,33,1978-05-02,1281,JORT,,every wage under the labour code is raised by the amounts shown
+smig,Décret n° 78-441,1978-04-26,1978-05-01,40,hourly,,,0.21425,TND/hour,33,1978-05-02,1281,JORT,,every wage under the labour code is raised by the amounts shown
+general_raise,Décret n° 78-441,1978-04-26,1978-05-01,48,monthly,,,4.42,TND/month,33,1978-05-02,1281,JORT,,every wage under the labour code is raised by the amounts shown
+general_raise,Décret n° 78-441,1978-04-26,1978-05-01,40,monthly,,,3.684,TND/month,33,1978-05-02,1281,JORT,,every wage under the labour code is raised by the amounts shown
+general_raise,Décret n° 78-441,1978-04-26,1978-05-01,48,hourly,,,0.02125,TND/hour,33,1978-05-02,1281,JORT,,every wage under the labour code is raised by the amounts shown
+general_raise,Décret n° 78-441,1978-04-26,1978-05-01,40,hourly,,,0.02125,TND/hour,33,1978-05-02,1281,JORT,,every wage under the labour code is raised by the amounts shown
+smig,Décret n° 79-473,1979-05-21,1979-05-01,48,monthly,,,48.256,TND/month,34,1979-05-22,1496,JORT,,every wage under the labour code is raised by the amounts shown
+smig,Décret n° 79-473,1979-05-21,1979-05-01,40,monthly,,,40.212,TND/month,34,1979-05-22,1496,JORT,,every wage under the labour code is raised by the amounts shown
+smig,Décret n° 79-473,1979-05-21,1979-05-01,48,hourly,,,0.232,TND/hour,34,1979-05-22,1496,JORT,,every wage under the labour code is raised by the amounts shown
+smig,Décret n° 79-473,1979-05-21,1979-05-01,40,hourly,,,0.232,TND/hour,34,1979-05-22,1496,JORT,,every wage under the labour code is raised by the amounts shown
+general_raise,Décret n° 79-473,1979-05-21,1979-05-01,48,monthly,,,3.692,TND/month,34,1979-05-22,1496,JORT,,every wage under the labour code is raised by the amounts shown
+general_raise,Décret n° 79-473,1979-05-21,1979-05-01,40,monthly,,,3.076,TND/month,34,1979-05-22,1496,JORT,,every wage under the labour code is raised by the amounts shown
+general_raise,Décret n° 79-473,1979-05-21,1979-05-01,48,hourly,,,0.01775,TND/hour,34,1979-05-22,1496,JORT,,every wage under the labour code is raised by the amounts shown
+general_raise,Décret n° 79-473,1979-05-21,1979-05-01,40,hourly,,,0.01775,TND/hour,34,1979-05-22,1496,JORT,,every wage under the labour code is raised by the amounts shown
+smig,Décret n° 80-75,1980-01-21,1980-02-01,48,monthly,,,49.703,TND/month,5,1980-01-25,203,JORT,,every wage under the labour code is raised by the amounts shown
+smig,Décret n° 80-75,1980-01-21,1980-02-01,40,monthly,,,41.418,TND/month,5,1980-01-25,203,JORT,,every wage under the labour code is raised by the amounts shown
+smig,Décret n° 80-75,1980-01-21,1980-02-01,48,hourly,,,0.23896,TND/hour,5,1980-01-25,203,JORT,,every wage under the labour code is raised by the amounts shown
+smig,Décret n° 80-75,1980-01-21,1980-02-01,40,hourly,,,0.23896,TND/hour,5,1980-01-25,203,JORT,,every wage under the labour code is raised by the amounts shown
+general_raise,Décret n° 80-75,1980-01-21,1980-02-01,48,monthly,,,1.447,TND/month,5,1980-01-25,203,JORT,,every wage under the labour code is raised by the amounts shown
+general_raise,Décret n° 80-75,1980-01-21,1980-02-01,40,monthly,,,1.206,TND/month,5,1980-01-25,203,JORT,,every wage under the labour code is raised by the amounts shown
+general_raise,Décret n° 80-75,1980-01-21,1980-02-01,48,hourly,,,0.00696,TND/hour,5,1980-01-25,203,JORT,,every wage under the labour code is raised by the amounts shown
+general_raise,Décret n° 80-75,1980-01-21,1980-02-01,40,hourly,,,0.00696,TND/hour,5,1980-01-25,203,JORT,,every wage under the labour code is raised by the amounts shown
+smig,Décret n° 80-609,1980-05-19,1980-05-01,48,monthly,,,54.704,TND/month,31,1980-05-23,1444,JORT,,every wage under the labour code is raised by the amounts shown
+smig,Décret n° 80-609,1980-05-19,1980-05-01,40,monthly,,,45.586,TND/month,31,1980-05-23,1444,JORT,,every wage under the labour code is raised by the amounts shown
+smig,Décret n° 80-609,1980-05-19,1980-05-01,48,hourly,,,0.263,TND/hour,31,1980-05-23,1444,JORT,,every wage under the labour code is raised by the amounts shown
+smig,Décret n° 80-609,1980-05-19,1980-05-01,40,hourly,,,0.263,TND/hour,31,1980-05-23,1444,JORT,,every wage under the labour code is raised by the amounts shown
+general_raise,Décret n° 80-609,1980-05-19,1980-05-01,48,monthly,,,4.992,TND/month,31,1980-05-23,1444,JORT,,every wage under the labour code is raised by the amounts shown
+general_raise,Décret n° 80-609,1980-05-19,1980-05-01,40,monthly,,,4.16,TND/month,31,1980-05-23,1444,JORT,,every wage under the labour code is raised by the amounts shown
+general_raise,Décret n° 80-609,1980-05-19,1980-05-01,48,hourly,,,0.024,TND/hour,31,1980-05-23,1444,JORT,,every wage under the labour code is raised by the amounts shown
+general_raise,Décret n° 80-609,1980-05-19,1980-05-01,40,hourly,,,0.024,TND/hour,31,1980-05-23,1444,JORT,,every wage under the labour code is raised by the amounts shown
+smig,Décret n° 81-437,1981-04-07,1981-04-01,48,monthly,,,64.704,TND/month,25,1981-04-14,818,JORT,,"minimum wage of May 1980 plus the provisional supplement, which rises with the wage: 10 to 20 dinars a month"
+smig,Décret n° 81-437,1981-04-07,1981-04-01,40,monthly,,,55.586,TND/month,25,1981-04-14,818,JORT,,"minimum wage of May 1980 plus the provisional supplement, which rises with the wage: 10 to 20 dinars a month"
+smig,Décret n° 81-437,1981-04-07,1981-04-01,48,hourly,,,0.311,TND/hour,25,1981-04-14,818,JORT,,"minimum wage of May 1980 plus the provisional supplement, which rises with the wage: 10 to 20 dinars a month"
+smig,Décret n° 81-437,1981-04-07,1981-04-01,40,hourly,,,0.321,TND/hour,25,1981-04-14,818,JORT,,"minimum wage of May 1980 plus the provisional supplement, which rises with the wage: 10 to 20 dinars a month"
+general_raise,Décret n° 81-437,1981-04-07,1981-04-01,48,monthly,,,10.0,TND/month,25,1981-04-14,818,JORT,,"minimum wage of May 1980 plus the provisional supplement, which rises with the wage: 10 to 20 dinars a month"
+general_raise,Décret n° 81-437,1981-04-07,1981-04-01,40,monthly,,,10.0,TND/month,25,1981-04-14,818,JORT,,"minimum wage of May 1980 plus the provisional supplement, which rises with the wage: 10 to 20 dinars a month"
+general_raise,Décret n° 81-437,1981-04-07,1981-04-01,48,hourly,,,0.048,TND/hour,25,1981-04-14,818,JORT,,"minimum wage of May 1980 plus the provisional supplement, which rises with the wage: 10 to 20 dinars a month"
+general_raise,Décret n° 81-437,1981-04-07,1981-04-01,40,hourly,,,0.058,TND/hour,25,1981-04-14,818,JORT,,"minimum wage of May 1980 plus the provisional supplement, which rises with the wage: 10 to 20 dinars a month"
+smig,Décret n° 82-501,1982-03-16,1982-02-01,48,monthly,,,85.072,TND/month,19,1982-03-19,668,JORT,,"raise of the provisional supplement at the minimum wage; 96 millimes (48 h), 115 millimes (40 h) and 20 dinars above it"
+smig,Décret n° 82-501,1982-03-16,1982-02-01,40,monthly,,,75.586,TND/month,19,1982-03-19,668,JORT,,"raise of the provisional supplement at the minimum wage; 96 millimes (48 h), 115 millimes (40 h) and 20 dinars above it"
+smig,Décret n° 82-501,1982-03-16,1982-02-01,48,hourly,,,0.409,TND/hour,19,1982-03-19,668,JORT,,"raise of the provisional supplement at the minimum wage; 96 millimes (48 h), 115 millimes (40 h) and 20 dinars above it"
+smig,Décret n° 82-501,1982-03-16,1982-02-01,40,hourly,,,0.436,TND/hour,19,1982-03-19,668,JORT,,"raise of the provisional supplement at the minimum wage; 96 millimes (48 h), 115 millimes (40 h) and 20 dinars above it"
+general_raise,Décret n° 82-501,1982-03-16,1982-02-01,48,monthly,,,20.368,TND/month,19,1982-03-19,668,JORT,,"raise of the provisional supplement at the minimum wage; 96 millimes (48 h), 115 millimes (40 h) and 20 dinars above it"
+general_raise,Décret n° 82-501,1982-03-16,1982-02-01,40,monthly,,,20.0,TND/month,19,1982-03-19,668,JORT,,"raise of the provisional supplement at the minimum wage; 96 millimes (48 h), 115 millimes (40 h) and 20 dinars above it"
+general_raise,Décret n° 82-501,1982-03-16,1982-02-01,48,hourly,,,0.098,TND/hour,19,1982-03-19,668,JORT,,"raise of the provisional supplement at the minimum wage; 96 millimes (48 h), 115 millimes (40 h) and 20 dinars above it"
+general_raise,Décret n° 82-501,1982-03-16,1982-02-01,40,hourly,,,0.115,TND/hour,19,1982-03-19,668,JORT,,"raise of the provisional supplement at the minimum wage; 96 millimes (48 h), 115 millimes (40 h) and 20 dinars above it"
+smig,Décret n° 83-509,1983-06-04,1983-01-01,48,monthly,,,95.056,TND/month,42,1983-06-07,1561,JORT,,"the raise applies to wages outside the collective agreements (decree 84-424 of 16 April 1984, JORT 26 of 20 April 1984)"
+smig,Décret n° 83-509,1983-06-04,1983-01-01,40,monthly,,,83.906,TND/month,42,1983-06-07,1561,JORT,,"the raise applies to wages outside the collective agreements (decree 84-424 of 16 April 1984, JORT 26 of 20 April 1984)"
+smig,Décret n° 83-509,1983-06-04,1983-01-01,48,hourly,,,0.457,TND/hour,42,1983-06-07,1561,JORT,,"the raise applies to wages outside the collective agreements (decree 84-424 of 16 April 1984, JORT 26 of 20 April 1984)"
+smig,Décret n° 83-509,1983-06-04,1983-01-01,40,hourly,,,0.484,TND/hour,42,1983-06-07,1561,JORT,,"the raise applies to wages outside the collective agreements (decree 84-424 of 16 April 1984, JORT 26 of 20 April 1984)"
+general_raise,Décret n° 83-509,1983-06-04,1983-01-01,48,monthly,,,9.984,TND/month,42,1983-06-07,1561,JORT,,"the raise applies to wages outside the collective agreements (decree 84-424 of 16 April 1984, JORT 26 of 20 April 1984)"
+general_raise,Décret n° 83-509,1983-06-04,1983-01-01,40,monthly,,,8.32,TND/month,42,1983-06-07,1561,JORT,,"the raise applies to wages outside the collective agreements (decree 84-424 of 16 April 1984, JORT 26 of 20 April 1984)"
+general_raise,Décret n° 83-509,1983-06-04,1983-01-01,48,hourly,,,0.048,TND/hour,42,1983-06-07,1561,JORT,,"the raise applies to wages outside the collective agreements (decree 84-424 of 16 April 1984, JORT 26 of 20 April 1984)"
+general_raise,Décret n° 83-509,1983-06-04,1983-01-01,40,hourly,,,0.048,TND/hour,42,1983-06-07,1561,JORT,,"the raise applies to wages outside the collective agreements (decree 84-424 of 16 April 1984, JORT 26 of 20 April 1984)"
+smig,Décret n° 86-689,1986-07-20,1986-07-01,48,monthly,,,100.048,TND/month,41,1986-07-22,819,JORT,,
+smig,Décret n° 86-689,1986-07-20,1986-07-01,40,monthly,,,88.066,TND/month,41,1986-07-22,819,JORT,,
+smig,Décret n° 86-689,1986-07-20,1986-07-01,48,hourly,,,0.481,TND/hour,41,1986-07-22,819,JORT,,
+smig,Décret n° 86-689,1986-07-20,1986-07-01,40,hourly,,,0.508,TND/hour,41,1986-07-22,819,JORT,,
+smig,Décret n° 87-1277,1987-11-05,1987-11-01,48,monthly,,,105.04,TND/month,78,1987-11-06,1395,JORT,,
+smig,Décret n° 87-1277,1987-11-05,1987-11-01,40,monthly,,,92.226,TND/month,78,1987-11-06,1395,JORT,,
+smig,Décret n° 87-1277,1987-11-05,1987-11-01,48,hourly,,,0.505,TND/hour,78,1987-11-06,1395,JORT,,
+smig,Décret n° 87-1277,1987-11-05,1987-11-01,40,hourly,,,0.532,TND/hour,78,1987-11-06,1395,JORT,,
+smig,Décret n° 88-889,1988-05-05,1988-04-01,48,monthly,,,110.032,TND/month,31,1988-05-06,715,JORT,,
+smig,Décret n° 88-889,1988-05-05,1988-04-01,40,monthly,,,96.386,TND/month,31,1988-05-06,715,JORT,,
+smig,Décret n° 88-889,1988-05-05,1988-04-01,48,hourly,,,0.529,TND/hour,31,1988-05-06,715,JORT,,
+smig,Décret n° 88-889,1988-05-05,1988-04-01,40,hourly,,,0.556,TND/hour,31,1988-05-06,715,JORT,,
+smig,Décret n° 89-1551,1989-10-06,1989-08-01,48,monthly,,,110.032,TND/month,69,1989-10-17,1632,JORT,,special allowance added to the minimum wage of April 1988
+smig,Décret n° 89-1551,1989-10-06,1989-08-01,40,monthly,,,96.386,TND/month,69,1989-10-17,1632,JORT,,special allowance added to the minimum wage of April 1988
+smig,Décret n° 89-1551,1989-10-06,1989-08-01,48,hourly,,,0.529,TND/hour,69,1989-10-17,1632,JORT,,special allowance added to the minimum wage of April 1988
+smig,Décret n° 89-1551,1989-10-06,1989-08-01,40,hourly,,,0.556,TND/hour,69,1989-10-17,1632,JORT,,special allowance added to the minimum wage of April 1988
+smig_special_allowance,Décret n° 89-1551,1989-10-06,1989-08-01,,monthly,,,3.0,TND/month,69,1989-10-17,1632,JORT,,special allowance added to the minimum wage of April 1988
+smig_special_allowance,Décret n° 89-1551,1989-10-06,1989-08-01,48,hourly,,,0.014,TND/hour,69,1989-10-17,1632,JORT,,special allowance added to the minimum wage of April 1988
+smig_special_allowance,Décret n° 89-1551,1989-10-06,1989-08-01,40,hourly,,,0.017,TND/hour,69,1989-10-17,1632,JORT,,special allowance added to the minimum wage of April 1988
+smig,Décret n° 90-246,1990-02-05,1990-01-01,48,monthly,,,120.016,TND/month,13,1990-02-16,252,JORT,,the special allowance of 1989 comes on top
+smig,Décret n° 90-246,1990-02-05,1990-01-01,40,monthly,,,104.706,TND/month,13,1990-02-16,252,JORT,,the special allowance of 1989 comes on top
+smig,Décret n° 90-246,1990-02-05,1990-01-01,48,hourly,,,0.577,TND/hour,13,1990-02-16,252,JORT,,the special allowance of 1989 comes on top
+smig,Décret n° 90-246,1990-02-05,1990-01-01,40,hourly,,,0.604,TND/hour,13,1990-02-16,252,JORT,,the special allowance of 1989 comes on top
+smig_special_allowance,Décret n° 90-246,1990-02-05,1990-01-01,,monthly,,,3.0,TND/month,13,1990-02-16,252,JORT,,the special allowance of 1989 comes on top
+smig_special_allowance,Décret n° 90-246,1990-02-05,1990-01-01,48,hourly,,,0.014,TND/hour,13,1990-02-16,252,JORT,,the special allowance of 1989 comes on top
+smig_special_allowance,Décret n° 90-246,1990-02-05,1990-01-01,40,hourly,,,0.017,TND/hour,13,1990-02-16,252,JORT,,the special allowance of 1989 comes on top
+smig,Décret n° 91-1316,1991-09-02,1991-08-01,48,monthly,,,120.016,TND/month,63,1991-09-17,1580,JORT,,special allowance raised; minimum wage of 1990
+smig,Décret n° 91-1316,1991-09-02,1991-08-01,40,monthly,,,104.706,TND/month,63,1991-09-17,1580,JORT,,special allowance raised; minimum wage of 1990
+smig,Décret n° 91-1316,1991-09-02,1991-08-01,48,hourly,,,0.577,TND/hour,63,1991-09-17,1580,JORT,,special allowance raised; minimum wage of 1990
+smig,Décret n° 91-1316,1991-09-02,1991-08-01,40,hourly,,,0.604,TND/hour,63,1991-09-17,1580,JORT,,special allowance raised; minimum wage of 1990
+smig_special_allowance,Décret n° 91-1316,1991-09-02,1991-08-01,,monthly,,,5.0,TND/month,63,1991-09-17,1580,JORT,,special allowance raised; minimum wage of 1990
+smig_special_allowance,Décret n° 91-1316,1991-09-02,1991-08-01,48,hourly,,,0.024,TND/hour,63,1991-09-17,1580,JORT,,special allowance raised; minimum wage of 1990
+smig_special_allowance,Décret n° 91-1316,1991-09-02,1991-08-01,40,hourly,,,0.029,TND/hour,63,1991-09-17,1580,JORT,,special allowance raised; minimum wage of 1990
+smig,Décret n° 92-1299,1992-07-13,1992-05-01,48,monthly,,,132.912,TND/month,49,1992-07-28,935,JORT,,includes the special allowance from this date
+smig,Décret n° 92-1299,1992-07-13,1992-05-01,40,monthly,,,116.318,TND/month,49,1992-07-28,935,JORT,,includes the special allowance from this date
+smig,Décret n° 92-1299,1992-07-13,1992-05-01,48,hourly,,,0.639,TND/hour,49,1992-07-28,935,JORT,,includes the special allowance from this date
+smig,Décret n° 92-1299,1992-07-13,1992-05-01,40,hourly,,,0.671,TND/hour,49,1992-07-28,935,JORT,,includes the special allowance from this date
+smig,Décret n° 92-1630,1992-09-07,1992-08-01,48,monthly,,,134.992,TND/month,63,1992-09-22,1259,JORT,,
+smig,Décret n° 92-1630,1992-09-07,1992-08-01,40,monthly,,,118.398,TND/month,63,1992-09-22,1259,JORT,,
+smig,Décret n° 92-1630,1992-09-07,1992-08-01,48,hourly,,,0.649,TND/hour,63,1992-09-22,1259,JORT,,
+smig,Décret n° 92-1630,1992-09-07,1992-08-01,40,hourly,,,0.683,TND/hour,63,1992-09-22,1259,JORT,,
+smig,Décret n° 93-1256,1993-06-07,1993-05-01,48,monthly,,,142.896,TND/month,44,1993-06-15,830,JORT,,
+smig,Décret n° 93-1256,1993-06-07,1993-05-01,40,monthly,,,124.971,TND/month,44,1993-06-15,830,JORT,,
+smig,Décret n° 93-1256,1993-06-07,1993-05-01,48,hourly,,,0.687,TND/hour,44,1993-06-15,830,JORT,,
+smig,Décret n° 93-1256,1993-06-07,1993-05-01,40,hourly,,,0.721,TND/hour,44,1993-06-15,830,JORT,,
+smig,Décret n° 93-1838,1993-09-06,1993-08-01,48,monthly,,,144.976,TND/month,69,1993-09-14,1489,JORT,,
+smig,Décret n° 93-1838,1993-09-06,1993-08-01,40,monthly,,,127.051,TND/month,69,1993-09-14,1489,JORT,,
+smig,Décret n° 93-1838,1993-09-06,1993-08-01,48,hourly,,,0.697,TND/hour,69,1993-09-14,1489,JORT,,
+smig,Décret n° 93-1838,1993-09-06,1993-08-01,40,hourly,,,0.733,TND/hour,69,1993-09-14,1489,JORT,,
+smig,Décret n° 94-1804,1994-08-29,1994-08-01,48,monthly,,,147.056,TND/month,71,1994-09-09,1499,JORT,,
+smig,Décret n° 94-1804,1994-08-29,1994-08-01,40,monthly,,,129.131,TND/month,71,1994-09-09,1499,JORT,,
+smig,Décret n° 94-1804,1994-08-29,1994-08-01,48,hourly,,,0.707,TND/hour,71,1994-09-09,1499,JORT,,
+smig,Décret n° 94-1804,1994-08-29,1994-08-01,40,hourly,,,0.745,TND/hour,71,1994-09-09,1499,JORT,,
+smig,Décret n° 95-900,1995-05-15,1995-05-01,48,monthly,,,154.128,TND/month,40,1995-05-19,,JORT,,
+smig,Décret n° 95-900,1995-05-15,1995-05-01,40,monthly,,,135.024,TND/month,40,1995-05-19,,JORT,,
+smig,Décret n° 95-900,1995-05-15,1995-05-01,48,hourly,,,0.741,TND/hour,40,1995-05-19,,JORT,,
+smig,Décret n° 95-900,1995-05-15,1995-05-01,40,hourly,,,0.779,TND/hour,40,1995-05-19,,JORT,,
+smig,Décret n° 96-1013,1996-05-27,1996-05-01,48,monthly,,,160.16,TND/month,45,1996-06-04,,JORT,,
+smig,Décret n° 96-1013,1996-05-27,1996-05-01,40,monthly,,,140.051,TND/month,45,1996-06-04,,JORT,,
+smig,Décret n° 96-1013,1996-05-27,1996-05-01,48,hourly,,,0.77,TND/hour,45,1996-06-04,,JORT,,
+smig,Décret n° 96-1013,1996-05-27,1996-05-01,40,hourly,,,0.808,TND/hour,45,1996-06-04,,JORT,,
+smig,Décret n° 96-1547,1996-09-10,1996-09-09,48,monthly,,,162.24,TND/month,74,1996-09-13,,JORT,,
+smig,Décret n° 96-1547,1996-09-10,1996-09-09,40,monthly,,,142.131,TND/month,74,1996-09-13,,JORT,,
+smig,Décret n° 96-1547,1996-09-10,1996-09-09,48,hourly,,,0.78,TND/hour,74,1996-09-13,,JORT,,
+smig,Décret n° 96-1547,1996-09-10,1996-09-09,40,hourly,,,0.82,TND/hour,74,1996-09-13,,JORT,,
+smig,Décret n° 97-1521,1997-08-04,1997-07-20,48,monthly,,,164.32,TND/month,63,1997-08-08,,JORT,,
+smig,Décret n° 97-1521,1997-08-04,1997-07-20,40,monthly,,,144.211,TND/month,63,1997-08-08,,JORT,,
+smig,Décret n° 97-1521,1997-08-04,1997-07-20,48,hourly,,,0.79,TND/hour,63,1997-08-08,,JORT,,
+smig,Décret n° 97-1521,1997-08-04,1997-07-20,40,hourly,,,0.832,TND/hour,63,1997-08-08,,JORT,,
+smig,Décret n° 97-2148,1997-11-12,1997-11-07,48,monthly,,,170.352,TND/month,93,1997-11-21,,JORT,,
+smig,Décret n° 97-2148,1997-11-12,1997-11-07,40,monthly,,,149.237,TND/month,93,1997-11-21,,JORT,,
+smig,Décret n° 97-2148,1997-11-12,1997-11-07,48,hourly,,,0.819,TND/hour,93,1997-11-21,,JORT,,
+smig,Décret n° 97-2148,1997-11-12,1997-11-07,40,hourly,,,0.861,TND/hour,93,1997-11-21,,JORT,,
+smig,Décret n° 98-1674,1998-08-26,1998-08-20,48,monthly,,,172.848,TND/month,71,1998-09-04,,JORT,,
+smig,Décret n° 98-1674,1998-08-26,1998-08-20,40,monthly,,,151.664,TND/month,71,1998-09-04,,JORT,,
+smig,Décret n° 98-1674,1998-08-26,1998-08-20,48,hourly,,,0.831,TND/hour,71,1998-09-04,,JORT,,
+smig,Décret n° 98-1674,1998-08-26,1998-08-20,40,hourly,,,0.875,TND/hour,71,1998-09-04,,JORT,,
+smig,Décret n° 99-994,1999-05-10,1999-05-01,48,monthly,,,178.88,TND/month,38,1999-05-11,692,JORT,,
+smig,Décret n° 99-994,1999-05-10,1999-05-01,40,monthly,,,156.691,TND/month,38,1999-05-11,692,JORT,,
+smig,Décret n° 99-994,1999-05-10,1999-05-01,48,hourly,,,0.86,TND/hour,38,1999-05-11,692,JORT,,
+smig,Décret n° 99-994,1999-05-10,1999-05-01,40,hourly,,,0.904,TND/hour,38,1999-05-11,692,JORT,,
+smig,Décret n° 99-1866,1999-08-31,1999-08-19,48,monthly,,,180.96,TND/month,74,1999-09-14,,JORT,,
+smig,Décret n° 99-1866,1999-08-31,1999-08-19,40,monthly,,,158.771,TND/month,74,1999-09-14,,JORT,,
+smig,Décret n° 99-1866,1999-08-31,1999-08-19,48,hourly,,,0.87,TND/hour,74,1999-09-14,,JORT,,
+smig,Décret n° 99-1866,1999-08-31,1999-08-19,40,hourly,,,0.916,TND/hour,74,1999-09-14,,JORT,,
+smig,Décret n° 2000-949,2000-05-11,2000-05-01,48,monthly,,,186.992,TND/month,38,2000-05-12,1006,JORT,,
+smig,Décret n° 2000-949,2000-05-11,2000-05-01,40,monthly,,,163.798,TND/month,38,2000-05-12,1006,JORT,,
+smig,Décret n° 2000-949,2000-05-11,2000-05-01,48,hourly,,,0.899,TND/hour,38,2000-05-12,1006,JORT,,
+smig,Décret n° 2000-949,2000-05-11,2000-05-01,40,hourly,,,0.945,TND/hour,38,2000-05-12,1006,JORT,,
+smig,Décret n° 2001-1746,2001-08-01,2001-07-01,48,monthly,,,195.52,TND/month,63,2001-08-07,2043,JORT,,
+smig,Décret n° 2001-1746,2001-08-01,2001-07-01,40,monthly,,,170.905,TND/month,63,2001-08-07,2043,JORT,,
+smig,Décret n° 2001-1746,2001-08-01,2001-07-01,48,hourly,,,0.94,TND/hour,63,2001-08-07,2043,JORT,,
+smig,Décret n° 2001-1746,2001-08-01,2001-07-01,40,hourly,,,0.986,TND/hour,63,2001-08-07,2043,JORT,,
+smig,Décret n° 2002-1790,2002-08-12,2002-07-01,48,monthly,,,202.592,TND/month,67,2002-08-16,1954,JORT,,
+smig,Décret n° 2002-1790,2002-08-12,2002-07-01,40,monthly,,,176.799,TND/month,67,2002-08-16,1954,JORT,,
+smig,Décret n° 2002-1790,2002-08-12,2002-07-01,48,hourly,,,0.974,TND/hour,67,2002-08-16,1954,JORT,,
+smig,Décret n° 2002-1790,2002-08-12,2002-07-01,40,hourly,,,1.02,TND/hour,67,2002-08-16,1954,JORT,,
+smig,Décret n° 2003-1691,2003-08-18,2003-07-01,48,monthly,,,211.12,TND/month,67,2003-08-22,2558,JORT,,
+smig,Décret n° 2003-1691,2003-08-18,2003-07-01,40,monthly,,,183.906,TND/month,67,2003-08-22,2558,JORT,,
+smig,Décret n° 2003-1691,2003-08-18,2003-07-01,48,hourly,,,1.015,TND/hour,67,2003-08-22,2558,JORT,,
+smig,Décret n° 2003-1691,2003-08-18,2003-07-01,40,hourly,,,1.061,TND/hour,67,2003-08-22,2558,JORT,,
+smig,Décret n° 2004-1803,2004-08-02,2004-07-01,48,monthly,,,218.192,TND/month,63,2004-08-06,2257,JORT,,
+smig,Décret n° 2004-1803,2004-08-02,2004-07-01,40,monthly,,,189.8,TND/month,63,2004-08-06,2257,JORT,,
+smig,Décret n° 2004-1803,2004-08-02,2004-07-01,48,hourly,,,1.049,TND/hour,63,2004-08-06,2257,JORT,,
+smig,Décret n° 2004-1803,2004-08-02,2004-07-01,40,hourly,,,1.095,TND/hour,63,2004-08-06,2257,JORT,,
+smig,Décret n° 2005-2320,2005-08-22,2005-09-01,48,monthly,,,224.224,TND/month,68,2005-08-26,2319,JORT,,
+smig,Décret n° 2005-2320,2005-08-22,2005-09-01,40,monthly,,,194.827,TND/month,68,2005-08-26,2319,JORT,,
+smig,Décret n° 2005-2320,2005-08-22,2005-09-01,48,hourly,,,1.078,TND/hour,68,2005-08-26,2319,JORT,,
+smig,Décret n° 2005-2320,2005-08-22,2005-09-01,40,hourly,,,1.124,TND/hour,68,2005-08-26,2319,JORT,,
+smig,Décret n° 2006-2098,2006-07-24,2006-07-01,48,monthly,,,231.296,TND/month,62,2006-08-04,2112,JORT,,
+smig,Décret n° 2006-2098,2006-07-24,2006-07-01,40,monthly,,,200.721,TND/month,62,2006-08-04,2112,JORT,,
+smig,Décret n° 2006-2098,2006-07-24,2006-07-01,48,hourly,,,1.112,TND/hour,62,2006-08-04,2112,JORT,,
+smig,Décret n° 2006-2098,2006-07-24,2006-07-01,40,hourly,,,1.158,TND/hour,62,2006-08-04,2112,JORT,,
+smig,Décret n° 2007-2079,2007-08-14,2007-07-01,48,monthly,,,239.824,TND/month,67,2007-08-21,2909,JORT,,
+smig,Décret n° 2007-2079,2007-08-14,2007-07-01,40,monthly,,,207.828,TND/month,67,2007-08-21,2909,JORT,,
+smig,Décret n° 2007-2079,2007-08-14,2007-07-01,48,hourly,,,1.153,TND/hour,67,2007-08-21,2909,JORT,,
+smig,Décret n° 2007-2079,2007-08-14,2007-07-01,40,hourly,,,1.199,TND/hour,67,2007-08-21,2909,JORT,,
+smig,Décret n° 2008-2072,2008-06-02,2008-07-01,48,monthly,,,251.888,TND/month,46,2008-06-06,1736,JORT,,
+smig,Décret n° 2008-2072,2008-06-02,2008-07-01,40,monthly,,,217.88,TND/month,46,2008-06-06,1736,JORT,,
+smig,Décret n° 2008-2072,2008-06-02,2008-07-01,48,hourly,,,1.211,TND/hour,46,2008-06-06,1736,JORT,,
+smig,Décret n° 2008-2072,2008-06-02,2008-07-01,40,hourly,,,1.257,TND/hour,46,2008-06-06,1736,JORT,,
+smig,Décret n° 2009-2257,2009-07-14,2009-08-01,48,monthly,,,260.624,TND/month,62,2009-08-04,2139,JORT,,
+smig,Décret n° 2009-2257,2009-07-14,2009-08-01,40,monthly,,,225.16,TND/month,62,2009-08-04,2139,JORT,,
+smig,Décret n° 2009-2257,2009-07-14,2009-08-01,48,hourly,,,1.253,TND/hour,62,2009-08-04,2139,JORT,,
+smig,Décret n° 2009-2257,2009-07-14,2009-08-01,40,hourly,,,1.299,TND/hour,62,2009-08-04,2139,JORT,,
+smig,Décret n° 2010-1746,2010-07-17,2010-07-01,48,monthly,,,272.48,TND/month,58,2010-07-20,1997,JORT,,
+smig,Décret n° 2010-1746,2010-07-17,2010-07-01,40,monthly,,,235.04,TND/month,58,2010-07-20,1997,JORT,,
+smig,Décret n° 2010-1746,2010-07-17,2010-07-01,48,hourly,,,1.31,TND/hour,58,2010-07-20,1997,JORT,,
+smig,Décret n° 2010-1746,2010-07-17,2010-07-01,40,hourly,,,1.356,TND/hour,58,2010-07-20,1997,JORT,,
+smig,Décret n° 2011-679,2011-06-09,2011-05-01,48,monthly,,,286.0,TND/month,42,2011-06-10,901,JORT,,
+smig,Décret n° 2011-679,2011-06-09,2011-05-01,40,monthly,,,246.306,TND/month,42,2011-06-10,901,JORT,,
+smig,Décret n° 2011-679,2011-06-09,2011-05-01,48,hourly,,,1.375,TND/hour,42,2011-06-10,901,JORT,,
+smig,Décret n° 2011-679,2011-06-09,2011-05-01,40,hourly,,,1.421,TND/hour,42,2011-06-10,901,JORT,,
+smig,Décret n° 2012-1981,2012-09-20,2012-07-01,48,monthly,,,301.808,TND/month,77,2012-09-28,2271,JORT,,
+smig,Décret n° 2012-1981,2012-09-20,2012-07-01,40,monthly,,,259.479,TND/month,77,2012-09-28,2271,JORT,,
+smig,Décret n° 2012-1981,2012-09-20,2012-07-01,48,hourly,,,1.451,TND/hour,77,2012-09-28,2271,JORT,,
+smig,Décret n° 2012-1981,2012-09-20,2012-07-01,40,hourly,,,1.497,TND/hour,77,2012-09-28,2271,JORT,,
+smig,Décret n° 2014-2907,2014-08-11,2014-05-01,48,monthly,,,319.904,TND/month,66,2014-08-15,2062,JORT,,
+smig,Décret n° 2014-2907,2014-08-11,2014-05-01,40,monthly,,,274.559,TND/month,66,2014-08-15,2062,JORT,,
+smig,Décret n° 2014-2907,2014-08-11,2014-05-01,48,hourly,,,1.538,TND/hour,66,2014-08-15,2062,JORT,,
+smig,Décret n° 2014-2907,2014-08-11,2014-05-01,40,hourly,,,1.584,TND/hour,66,2014-08-15,2062,JORT,,
+smig,Décret gouvernemental n° 2015-1762,2015-11-09,2015-05-01,48,monthly,,,338.0,TND/month,91,2015-11-13,2709,JORT,,
+smig,Décret gouvernemental n° 2015-1762,2015-11-09,2015-05-01,40,monthly,,,289.639,TND/month,91,2015-11-13,2709,JORT,,
+smig,Décret gouvernemental n° 2015-1762,2015-11-09,2015-05-01,48,hourly,,,1.625,TND/hour,91,2015-11-13,2709,JORT,,
+smig,Décret gouvernemental n° 2015-1762,2015-11-09,2015-05-01,40,hourly,,,1.671,TND/hour,91,2015-11-13,2709,JORT,,
+smig,Décret gouvernemental n° 2017-668,2017-06-05,2016-08-01,48,monthly,,,357.136,TND/month,45,2017-06-06,2046,JORT,,
+smig,Décret gouvernemental n° 2017-668,2017-06-05,2016-08-01,40,monthly,,,305.586,TND/month,45,2017-06-06,2046,JORT,,
+smig,Décret gouvernemental n° 2017-668,2017-06-05,2016-08-01,48,hourly,,,1.717,TND/hour,45,2017-06-06,2046,JORT,,
+smig,Décret gouvernemental n° 2017-668,2017-06-05,2016-08-01,40,hourly,,,1.763,TND/hour,45,2017-06-06,2046,JORT,,
+smig,Décret gouvernemental n° 2018-672,2018-08-07,2018-05-01,48,monthly,,,378.56,TND/month,64,2018-08-10,2684,JORT,,
+smig,Décret gouvernemental n° 2018-672,2018-08-07,2018-05-01,40,monthly,,,323.439,TND/month,64,2018-08-10,2684,JORT,,
+smig,Décret gouvernemental n° 2018-672,2018-08-07,2018-05-01,48,hourly,,,1.82,TND/hour,64,2018-08-10,2684,JORT,,
+smig,Décret gouvernemental n° 2018-672,2018-08-07,2018-05-01,40,hourly,,,1.866,TND/hour,64,2018-08-10,2684,JORT,,
+smig,Décret gouvernemental n° 2019-454,2019-05-28,2019-05-01,48,monthly,,,403.104,TND/month,43,2019-05-28,1585,JORT,,
+smig,Décret gouvernemental n° 2019-454,2019-05-28,2019-05-01,40,monthly,,,343.892,TND/month,43,2019-05-28,1585,JORT,,
+smig,Décret gouvernemental n° 2019-454,2019-05-28,2019-05-01,48,hourly,,,1.938,TND/hour,43,2019-05-28,1585,JORT,,
+smig,Décret gouvernemental n° 2019-454,2019-05-28,2019-05-01,40,hourly,,,1.984,TND/hour,43,2019-05-28,1585,JORT,,
+smig,Décret gouvernemental n° 2020-1069,2020-12-30,2020-10-01,48,monthly,,,429.312,TND/month,1,2021-01-05,,JORT,,
+smig,Décret gouvernemental n° 2020-1069,2020-12-30,2020-10-01,40,monthly,,,365.732,TND/month,1,2021-01-05,,JORT,,
+smig,Décret gouvernemental n° 2020-1069,2020-12-30,2020-10-01,48,hourly,,,2.064,TND/hour,1,2021-01-05,,JORT,,
+smig,Décret gouvernemental n° 2020-1069,2020-12-30,2020-10-01,40,hourly,,,2.11,TND/hour,1,2021-01-05,,JORT,,
+smig,Décret n° 2022-769,2022-10-19,2022-10-01,48,monthly,,,459.264,TND/month,114,2022-10-21,2835,JORT,,
+smig,Décret n° 2022-769,2022-10-19,2022-10-01,40,monthly,,,390.692,TND/month,114,2022-10-21,2835,JORT,,
+smig,Décret n° 2022-769,2022-10-19,2022-10-01,48,hourly,,,2.208,TND/hour,114,2022-10-21,2835,JORT,,
+smig,Décret n° 2022-769,2022-10-19,2022-10-01,40,hourly,,,2.254,TND/hour,114,2022-10-21,2835,JORT,,
+smig,Décret n° 2024-419,2024-07-09,2024-05-01,48,monthly,,,491.504,TND/month,85,2024-07-09,1802,JORT,fr_2024_085.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2024-419,2024-07-09,2024-05-01,40,monthly,,,417.558,TND/month,85,2024-07-09,1802,JORT,fr_2024_085.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2024-419,2024-07-09,2024-05-01,48,hourly,,,2.363,TND/hour,85,2024-07-09,1802,JORT,fr_2024_085.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2024-419,2024-07-09,2024-05-01,40,hourly,,,2.409,TND/hour,85,2024-07-09,1802,JORT,fr_2024_085.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2024-419,2024-07-09,2025-01-01,48,monthly,,,528.32,TND/month,85,2024-07-09,1802,JORT,fr_2024_085.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2024-419,2024-07-09,2025-01-01,40,monthly,,,448.238,TND/month,85,2024-07-09,1802,JORT,fr_2024_085.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2024-419,2024-07-09,2025-01-01,48,hourly,,,2.54,TND/hour,85,2024-07-09,1802,JORT,fr_2024_085.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2024-419,2024-07-09,2025-01-01,40,hourly,,,2.586,TND/hour,85,2024-07-09,1802,JORT,fr_2024_085.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smag,Décret n° 2024-420,2024-07-09,2024-05-01,,daily,,,18.904,TND/day,85,2024-07-09,1803,JORT,fr_2024_085.pdf,travailleurs âgés de 18 ans au moins
+smag,Décret n° 2024-420,2024-07-09,2025-01-01,,daily,,,20.32,TND/day,85,2024-07-09,1803,JORT,fr_2024_085.pdf,travailleurs âgés de 18 ans au moins
+smag_technicity_bonus_specialised,Décret n° 2024-420,2024-07-09,2024-05-01,,daily,,,1.008,TND/day,85,2024-07-09,1803,JORT,fr_2024_085.pdf,"prime de technicité, s'ajoute au SMAG"
+smag_technicity_bonus_specialised,Décret n° 2024-420,2024-07-09,2025-01-01,,daily,,,1.084,TND/day,85,2024-07-09,1803,JORT,fr_2024_085.pdf,"prime de technicité, s'ajoute au SMAG"
+smag_technicity_bonus_qualified,Décret n° 2024-420,2024-07-09,2024-05-01,,daily,,,1.896,TND/day,85,2024-07-09,1803,JORT,fr_2024_085.pdf,"prime de technicité, s'ajoute au SMAG"
+smag_technicity_bonus_qualified,Décret n° 2024-420,2024-07-09,2025-01-01,,daily,,,2.038,TND/day,85,2024-07-09,1803,JORT,fr_2024_085.pdf,"prime de technicité, s'ajoute au SMAG"
+smag,Décret n° 2026-66,2026-04-30,2026-01-01,,daily,,,21.336,TND/day,44,2026-04-30,836,JORT,smig__jo0442026-58.pdf,travailleurs âgés de 18 ans au moins
+smag,Décret n° 2026-66,2026-04-30,2027-01-01,,daily,,,22.4,TND/day,44,2026-04-30,836,JORT,smig__jo0442026-58.pdf,travailleurs âgés de 18 ans au moins
+smag,Décret n° 2026-66,2026-04-30,2028-01-01,,daily,,,23.52,TND/day,44,2026-04-30,836,JORT,smig__jo0442026-58.pdf,travailleurs âgés de 18 ans au moins
+smag_technicity_bonus_specialised,Décret n° 2026-66,2026-04-30,2026-01-01,,daily,,,1.138,TND/day,44,2026-04-30,836,JORT,smig__jo0442026-58.pdf,"prime de technicité, s'ajoute au SMAG"
+smag_technicity_bonus_specialised,Décret n° 2026-66,2026-04-30,2027-01-01,,daily,,,1.195,TND/day,44,2026-04-30,836,JORT,smig__jo0442026-58.pdf,"prime de technicité, s'ajoute au SMAG"
+smag_technicity_bonus_specialised,Décret n° 2026-66,2026-04-30,2028-01-01,,daily,,,1.255,TND/day,44,2026-04-30,836,JORT,smig__jo0442026-58.pdf,"prime de technicité, s'ajoute au SMAG"
+smag_technicity_bonus_qualified,Décret n° 2026-66,2026-04-30,2026-01-01,,daily,,,2.14,TND/day,44,2026-04-30,836,JORT,smig__jo0442026-58.pdf,"prime de technicité, s'ajoute au SMAG"
+smag_technicity_bonus_qualified,Décret n° 2026-66,2026-04-30,2027-01-01,,daily,,,2.247,TND/day,44,2026-04-30,836,JORT,smig__jo0442026-58.pdf,"prime de technicité, s'ajoute au SMAG"
+smag_technicity_bonus_qualified,Décret n° 2026-66,2026-04-30,2028-01-01,,daily,,,2.359,TND/day,44,2026-04-30,836,JORT,smig__jo0442026-58.pdf,"prime de technicité, s'ajoute au SMAG"
+smig,Décret n° 2026-67,2026-04-30,2026-01-01,48,monthly,,,554.736,TND/month,44,2026-04-30,837,JORT,smig__jo0442026-58.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2026-67,2026-04-30,2026-01-01,40,monthly,,,470.251,TND/month,44,2026-04-30,837,JORT,smig__jo0442026-58.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2026-67,2026-04-30,2026-01-01,48,hourly,,,2.667,TND/hour,44,2026-04-30,837,JORT,smig__jo0442026-58.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2026-67,2026-04-30,2026-01-01,40,hourly,,,2.713,TND/hour,44,2026-04-30,837,JORT,smig__jo0442026-58.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2026-67,2026-04-30,2027-01-01,48,monthly,,,582.4,TND/month,44,2026-04-30,837,JORT,smig__jo0442026-58.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2026-67,2026-04-30,2027-01-01,40,monthly,,,493.304,TND/month,44,2026-04-30,837,JORT,smig__jo0442026-58.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2026-67,2026-04-30,2027-01-01,48,hourly,,,2.8,TND/hour,44,2026-04-30,837,JORT,smig__jo0442026-58.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2026-67,2026-04-30,2027-01-01,40,hourly,,,2.846,TND/hour,44,2026-04-30,837,JORT,smig__jo0442026-58.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2026-67,2026-04-30,2028-01-01,48,monthly,,,611.52,TND/month,44,2026-04-30,837,JORT,smig__jo0442026-58.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2026-67,2026-04-30,2028-01-01,40,monthly,,,517.571,TND/month,44,2026-04-30,837,JORT,smig__jo0442026-58.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2026-67,2026-04-30,2028-01-01,48,hourly,,,2.94,TND/hour,44,2026-04-30,837,JORT,smig__jo0442026-58.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+smig,Décret n° 2026-67,2026-04-30,2028-01-01,40,hourly,,,2.986,TND/hour,44,2026-04-30,837,JORT,smig__jo0442026-58.pdf,y compris l'indemnité complémentaire provisoire; travailleurs de 18 ans au moins
+sectoral_grid_increase_pct,Décret n° 2026-68,2026-04-30,2026-01-01,,,,,5.0,percent,44,2026-04-30,838,JORT,smig__jo0442026-58.pdf,"salaires de base (tous les échelons des dernières grilles annexées aux conventions collectives sectorielles), indemnités de transport et de présence; 2027 et 2028 sur les montants majorés de l'année précédente"
+sectoral_grid_increase_pct,Décret n° 2026-68,2026-04-30,2027-01-01,,,,,5.0,percent,44,2026-04-30,838,JORT,smig__jo0442026-58.pdf,"salaires de base (tous les échelons des dernières grilles annexées aux conventions collectives sectorielles), indemnités de transport et de présence; 2027 et 2028 sur les montants majorés de l'année précédente"
+sectoral_grid_increase_pct,Décret n° 2026-68,2026-04-30,2028-01-01,,,,,5.0,percent,44,2026-04-30,838,JORT,smig__jo0442026-58.pdf,"salaires de base (tous les échelons des dernières grilles annexées aux conventions collectives sectorielles), indemnités de transport et de présence; 2027 et 2028 sur les montants majorés de l'année précédente"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2026-01-01,48,hourly,execution,min,0.174,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2026-01-01,48,monthly,execution,min,36.192,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2026-01-01,40,hourly,execution,min,0.174,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2026-01-01,40,monthly,execution,min,30.159,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2026-01-01,48,hourly,execution,max,0.224,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2026-01-01,48,monthly,execution,max,46.592,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2026-01-01,40,hourly,execution,max,0.224,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2026-01-01,40,monthly,execution,max,38.826,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2026-01-01,48,hourly,maitrise,,0.256,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2026-01-01,48,monthly,maitrise,,53.248,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2026-01-01,40,hourly,maitrise,,0.256,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2026-01-01,40,monthly,maitrise,,44.373,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2026-01-01,48,hourly,cadres,,0.335,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2026-01-01,48,monthly,cadres,,69.68,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2026-01-01,40,hourly,cadres,,0.335,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2026-01-01,40,monthly,cadres,,58.066,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2027-01-01,48,hourly,execution,min,0.183,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2027-01-01,48,monthly,execution,min,38.064,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2027-01-01,40,hourly,execution,min,0.183,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2027-01-01,40,monthly,execution,min,31.72,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2027-01-01,48,hourly,execution,max,0.235,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2027-01-01,48,monthly,execution,max,48.88,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2027-01-01,40,hourly,execution,max,0.235,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2027-01-01,40,monthly,execution,max,40.733,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2027-01-01,48,hourly,maitrise,,0.269,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2027-01-01,48,monthly,maitrise,,55.952,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2027-01-01,40,hourly,maitrise,,0.269,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2027-01-01,40,monthly,maitrise,,46.627,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2027-01-01,48,hourly,cadres,,0.352,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2027-01-01,48,monthly,cadres,,73.216,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2027-01-01,40,hourly,cadres,,0.352,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2027-01-01,40,monthly,cadres,,61.013,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2028-01-01,48,hourly,execution,min,0.192,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2028-01-01,48,monthly,execution,min,39.936,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2028-01-01,40,hourly,execution,min,0.192,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2028-01-01,40,monthly,execution,min,33.28,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2028-01-01,48,hourly,execution,max,0.247,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2028-01-01,48,monthly,execution,max,51.376,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2028-01-01,40,hourly,execution,max,0.247,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2028-01-01,40,monthly,execution,max,42.813,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2028-01-01,48,hourly,maitrise,,0.282,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2028-01-01,48,monthly,maitrise,,58.656,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2028-01-01,40,hourly,maitrise,,0.282,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2028-01-01,40,monthly,maitrise,,48.88,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2028-01-01,48,hourly,cadres,,0.37,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2028-01-01,48,monthly,cadres,,76.96,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2028-01-01,40,hourly,cadres,,0.37,TND/hour,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"
+non_covered_increase,Décret n° 2026-69,2026-04-30,2028-01-01,40,monthly,cadres,,64.133,TND/month,44,2026-04-30,839,JORT,smig__jo0442026-58.pdf,"majoration du salaire de base, secteurs non couverts par une convention collective sectorielle ni un statut particulier"

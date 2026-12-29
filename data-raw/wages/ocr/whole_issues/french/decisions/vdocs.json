@@ -1,0 +1,382 @@
+{
+"vfr-1993-058-015": {
+"key": "vfr-1993-058-015",
+"lang": "fr",
+"year": "1993",
+"sector": "agricultural_equipment_dealers",
+"avenant": 3,
+"approved": "1993-08-02",
+"title": "",
+"issue": "fr_1993_058"
+},
+"vfr-1993-058-023": {
+"key": "vfr-1993-058-023",
+"lang": "fr",
+"year": "1993",
+"sector": "alcoholic_beverages",
+"avenant": 4,
+"approved": "1993-08-02",
+"title": "",
+"issue": "fr_1993_058"
+},
+"vfr-1993-058-031": {
+"key": "vfr-1993-058-031",
+"lang": "fr",
+"year": "1993",
+"sector": "metal_construction",
+"avenant": 4,
+"approved": "1993-08-02",
+"title": "",
+"issue": "fr_1993_058"
+},
+"vfr-1993-058-039": {
+"key": "vfr-1993-058-039",
+"lang": "fr",
+"year": "1993",
+"sector": "hotels",
+"avenant": 5,
+"approved": "1993-08-02",
+"title": "",
+"issue": "fr_1993_058"
+},
+"vfr-1993-058-043": {
+"key": "vfr-1993-058-043",
+"lang": "fr",
+"year": "1993",
+"sector": "printing_paper",
+"avenant": 4,
+"approved": "1993-08-02",
+"title": "",
+"issue": "fr_1993_058"
+},
+"vfr-1993-059-009": {
+"key": "vfr-1993-059-009",
+"lang": "fr",
+"year": "1993",
+"sector": "confectionery",
+"avenant": 4,
+"approved": "1993-08-02",
+"title": "",
+"issue": "fr_1993_059"
+},
+"vfr-1993-059-014": {
+"key": "vfr-1993-059-014",
+"lang": "fr",
+"year": "1993",
+"sector": "foundry_mechanical",
+"avenant": 4,
+"approved": "1993-08-02",
+"title": "",
+"issue": "fr_1993_059"
+},
+"vfr-1993-059-022": {
+"key": "vfr-1993-059-022",
+"lang": "fr",
+"year": "1993",
+"sector": "private_security",
+"avenant": 1,
+"approved": "1993-08-02",
+"title": "",
+"issue": "fr_1993_059"
+},
+"vfr-1993-059-028": {
+"key": "vfr-1993-059-028",
+"lang": "fr",
+"year": "1993",
+"sector": "drug_wholesale",
+"avenant": 3,
+"approved": "1993-08-02",
+"title": "",
+"issue": "fr_1993_059"
+},
+"vfr-1993-059-032": {
+"key": "vfr-1993-059-032",
+"lang": "fr",
+"year": "1993",
+"sector": "pharmacies",
+"avenant": 4,
+"approved": "1993-08-02",
+"title": "",
+"issue": "fr_1993_059"
+},
+"vfr-1993-059-036": {
+"key": "vfr-1993-059-036",
+"lang": "fr",
+"year": "1993",
+"sector": "toiletries_perfumery",
+"avenant": 4,
+"approved": "1993-08-02",
+"title": "",
+"issue": "fr_1993_059"
+},
+"vfr-1993-059-040": {
+"key": "vfr-1993-059-040",
+"lang": "fr",
+"year": "1993",
+"sector": "food_canning",
+"avenant": 4,
+"approved": "1993-08-02",
+"title": "",
+"issue": "fr_1993_059"
+},
+"vfr-1993-060-020": {
+"key": "vfr-1993-060-020",
+"lang": "fr",
+"year": "1993",
+"sector": "press",
+"avenant": 4,
+"approved": "1993-08-05",
+"title": "",
+"issue": "fr_1993_060"
+},
+"vfr-1993-060-026": {
+"key": "vfr-1993-060-026",
+"lang": "fr",
+"year": "1993",
+"sector": "cleaning_products",
+"avenant": 4,
+"approved": "1993-08-05",
+"title": "",
+"issue": "fr_1993_060"
+},
+"vfr-1993-060-031": {
+"key": "vfr-1993-060-031",
+"lang": "fr",
+"year": "1993",
+"sector": "cafes_restaurants",
+"avenant": 4,
+"approved": "1993-08-05",
+"title": "",
+"issue": "fr_1993_060"
+},
+"vfr-1993-060-034": {
+"key": "vfr-1993-060-034",
+"lang": "fr",
+"year": "1993",
+"sector": "flour_mills",
+"avenant": 4,
+"approved": "1993-08-05",
+"title": "",
+"issue": "fr_1993_060"
+},
+"vfr-1993-060-038": {
+"key": "vfr-1993-060-038",
+"lang": "fr",
+"year": "1993",
+"sector": "building_materials_trade",
+"avenant": 4,
+"approved": "1993-08-05",
+"title": "",
+"issue": "fr_1993_060"
+},
+"vfr-1993-061-010": {
+"key": "vfr-1993-061-010",
+"lang": "fr",
+"year": "1993",
+"sector": "paint",
+"avenant": 4,
+"approved": "1993-08-05",
+"title": "",
+"issue": "fr_1993_061"
+},
+"vfr-1993-061-017": {
+"key": "vfr-1993-061-017",
+"lang": "fr",
+"year": "1993",
+"sector": "glass_mirrors",
+"avenant": 3,
+"approved": "1993-08-05",
+"title": "",
+"issue": "fr_1993_061"
+},
+"vfr-1993-061-024": {
+"key": "vfr-1993-061-024",
+"lang": "fr",
+"year": "1993",
+"sector": "vehicle_rental",
+"avenant": 3,
+"approved": "1993-08-05",
+"title": "",
+"issue": "fr_1993_061"
+},
+"vfr-1993-062-014": {
+"key": "vfr-1993-062-014",
+"lang": "fr",
+"year": "1993",
+"sector": "dyeing_laundries",
+"avenant": 4,
+"approved": "1993-08-05",
+"title": "",
+"issue": "fr_1993_062"
+},
+"vfr-1993-062-021": {
+"key": "vfr-1993-062-021",
+"lang": "fr",
+"year": "1993",
+"sector": "footwear",
+"avenant": 4,
+"approved": "1993-08-05",
+"title": "",
+"issue": "fr_1993_062"
+},
+"vfr-1993-063-006": {
+"key": "vfr-1993-063-006",
+"lang": "fr",
+"year": "1993",
+"sector": "salt_works",
+"avenant": 4,
+"approved": "1993-08-02",
+"title": "",
+"issue": "fr_1993_063"
+},
+"vfr-1993-063-013": {
+"key": "vfr-1993-063-013",
+"lang": "fr",
+"year": "1993",
+"sector": "pasta_couscous",
+"avenant": 4,
+"approved": "1993-08-05",
+"title": "",
+"issue": "fr_1993_063"
+},
+"vfr-1993-063-022": {
+"key": "vfr-1993-063-022",
+"lang": "fr",
+"year": "1993",
+"sector": "soap_oil_refining",
+"avenant": 4,
+"approved": "1993-08-05",
+"title": "",
+"issue": "fr_1993_063"
+},
+"vfr-1993-064-014": {
+"key": "vfr-1993-064-014",
+"lang": "fr",
+"year": "1993",
+"sector": "dairy",
+"avenant": 4,
+"approved": "1993-08-05",
+"title": "",
+"issue": "fr_1993_064"
+},
+"vfr-1993-069-026": {
+"key": "vfr-1993-069-026",
+"lang": "fr",
+"year": "1993",
+"sector": "soft_drinks",
+"avenant": 4,
+"approved": "1993-09-07",
+"title": "",
+"issue": "fr_1993_069"
+},
+"vfr-1993-069-034": {
+"key": "vfr-1993-069-034",
+"lang": "fr",
+"year": "1993",
+"sector": "wholesale_retail_trade",
+"avenant": 4,
+"approved": "1993-09-07",
+"title": "",
+"issue": "fr_1993_069"
+},
+"vfr-1993-070-014": {
+"key": "vfr-1993-070-014",
+"lang": "fr",
+"year": "1993",
+"sector": "knitwear_clothing",
+"avenant": 4,
+"approved": "1993-09-07",
+"title": "",
+"issue": "fr_1993_070"
+},
+"vfr-1993-070-021": {
+"key": "vfr-1993-070-021",
+"lang": "fr",
+"year": "1993",
+"sector": "vehicle_dealers",
+"avenant": 3,
+"approved": "1993-09-07",
+"title": "",
+"issue": "fr_1993_070"
+},
+"vfr-1993-071-008": {
+"key": "vfr-1993-071-008",
+"lang": "fr",
+"year": "1993",
+"sector": "building_materials_industry",
+"avenant": 4,
+"approved": "1993-09-07",
+"title": "",
+"issue": "fr_1993_071"
+},
+"vfr-1993-071-017": {
+"key": "vfr-1993-071-017",
+"lang": "fr",
+"year": "1993",
+"sector": "plastics",
+"avenant": 4,
+"approved": "1993-09-07",
+"title": "",
+"issue": "fr_1993_071"
+},
+"vfr-1993-071-023": {
+"key": "vfr-1993-071-023",
+"lang": "fr",
+"year": "1993",
+"sector": "leather",
+"avenant": 4,
+"approved": "1993-09-07",
+"title": "",
+"issue": "fr_1993_071"
+},
+"vfr-1993-074-008": {
+"key": "vfr-1993-074-008",
+"lang": "fr",
+"year": "1993",
+"sector": "cinemas",
+"avenant": 4,
+"approved": "1993-09-07",
+"title": "",
+"issue": "fr_1993_074"
+},
+"vfr-1993-090-018": {
+"key": "vfr-1993-090-018",
+"lang": "fr",
+"year": "1993",
+"sector": "coffee_roasting",
+"avenant": 4,
+"approved": "1993-11-16",
+"title": "",
+"issue": "fr_1993_090"
+},
+"vfr-1993-093-010": {
+"key": "vfr-1993-093-010",
+"lang": "fr",
+"year": "1993",
+"sector": "bakeries",
+"avenant": 4,
+"approved": "1993-11-29",
+"title": "",
+"issue": "fr_1993_093"
+},
+"vfr-1994-007-010": {
+"key": "vfr-1994-007-010",
+"lang": "fr",
+"year": "1994",
+"sector": "petroleum_distribution",
+"avenant": 3,
+"approved": "1994-01-10",
+"title": "",
+"issue": "fr_1994_007"
+},
+"vfr-1994-078-026": {
+"key": "vfr-1994-078-026",
+"lang": "fr",
+"year": "1994",
+"sector": "knitwear_clothing",
+"avenant": 5,
+"approved": "1994-09-22",
+"title": "",
+"issue": "fr_1994_078"
+}
+}

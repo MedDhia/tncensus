@@ -1,0 +1,24 @@
+# Pharmacies d'officines (staff of private pharmacies) — paie-tunisie page 44
+# Source: avenant n° 17 à la convention collective sectorielle des employés des pharmacies
+# (ملحق تعديلي عدد 17 للاتفاقية المشتركة القطاعية لمستخدمي الصيدليات), signed at Tunis on
+# 27 March 2025, JORT n° 46 du 17 avril 2025, pp. 1278-1283 (Arabic edition). The PDF starts
+# with the avenant itself: the approving arrêté (on an earlier page) is not included, so its
+# date is not given here. PDF pages 7-11 (JORT pp. 1284-1288) are unrelated texts (ministry of
+# agriculture decrees), no grid.
+# Art. 2: the wage table "بعنوان سنة 2024" applies from 1 July 2023 (single unnumbered table,
+# typed as table=1). The table does not print the pay basis; the amounts are monthly.
+# Columns = الدرجة 1..12. A second header row "مدة البقاء بالدرجة" (years to be spent in the
+# echelon, not cumulative seniority) reads, from echelon 1 to 12: 1 1 2 2 2 3 3 3 3 3 3 3
+# It is not put in seniority: because it is a duration per echelon.
+@agreement sector=pharmacies page_id=44 pdf=44__eeefffff-33.pdf avenant=17 signed=2025-03-27 jort_no=46 jort_date=2025-04-17 lang=ar
+
+@grid table=1 pdf_page=6 jort_page=1283 rot=90 basis=monthly effective=2023-07-01
+title: جدول الأجور — يقع العمل به بداية من 1 جويلية 2023
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12
+I | 657.973 659.524 667.149 673.645 678.663 689.872 699.595 709.330 719.063 728.832 742.413 754.472
+II | 761.247 766.113 775.848 785.583 795.329 811.496 825.863 840.202 849.666 863.757 873.148 897.712
+III | 900.008 906.120 920.101 932.109 944.118 957.432 975.123 998.574 1016.279 1034.409 1043.546 1063.124
+IV | 1051.877 1054.807 1069.556 1084.307 1104.802 1126.932 1148.303 1167.881 1194.394 1213.986 1227.321 1249.273
+V | 1320.101 1339.882 1355.533 1368.585 1381.638 1406.772 1427.729 1447.307 1469.260 1488.838 1508.418 1527.996

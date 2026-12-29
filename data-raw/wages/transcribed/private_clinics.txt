@@ -1,0 +1,10 @@
+# Cliniques privées (private_clinics) — paie-tunisie page 13
+# The linked PDF holds NO wage grid. It is two pages of JORT n° 75 du 1er juillet 2022 (Arabic edition),
+# pp. 2363-2364, with a text layer: the arrêté du ministre des affaires sociales du 23 juin 2022 approving
+# avenant (ملحق تعديلي) n° 3 to the sectoral convention for private clinics concluded on 6 May 2022 between
+# the CNAM (الصندوق الوطني للتأمين على المرض) and the national chamber of private clinics. This is a
+# health-insurance convention (CNAM / care providers, under law 2004-71), not a collective labour agreement;
+# its footnote says the avenant itself is published in the French edition, and it is not in this PDF.
+# The rest of the two pages is an unrelated arrêté of the ministry of agriculture (fish-processing plants).
+# Nothing to transcribe; the agreement line below only records what the PDF is.
+@agreement sector=private_clinics page_id=13 pdf=13__arrete2022-2260arabe-1-11.pdf instrument=cnam_convention_avenant avenant=3 signed=2022-05-06 approved=2022-06-23 jort_no=75 jort_date=2022-07-01 lang=ar

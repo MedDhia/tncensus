@@ -1,0 +1,11 @@
+# Cliniques de dialyse — paie-tunisie page 155
+# Source: arrêté du ministre des affaires sociales du 18 octobre 2016 portant approbation de la
+# convention sectorielle des cliniques d'hémodialyse (الاتفاقية القطاعية لمصحات تصفية الدم) concluded on
+# 16 August 2016 between the Caisse nationale d'assurance maladie (CNAM) and the chambre syndicale
+# des cliniques d'hémodialyse; JORT n° 91 du 8 novembre 2016, pp. 3619-3621 (Arabic edition; 3 pages).
+# NOT A LABOUR AGREEMENT AND NO WAGE GRID: this is a CNAM / health-provider convention (art. 12 of
+# law 2004-71 on health insurance), not a collective labour agreement. The PDF holds only the
+# arrêté text (pp. 3619-3620, with an unrelated Ministry of Health arrêté) and annex 1, the clinic's
+# application form for joining the convention (p. 3621, scanned image). The convention text
+# itself is not included. Nothing transcribed.
+@agreement sector=dialysis_clinics page_id=155 pdf=155__arrete2016-4760arabe-30428.pdf instrument=cnam_convention signed=2016-08-16 approved=2016-10-18 jort_no=91 jort_date=2016-11-08 lang=ar

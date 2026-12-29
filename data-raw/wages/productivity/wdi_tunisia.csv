@@ -1,0 +1,237 @@
+indicator,label,year,value
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1961,12040118223
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1962,11487466622
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1963,10254402562
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1964,9774911840
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1965,9526952411
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1966,9856096031
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1967,9872058222
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1968,10899712689
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1969,11417210927
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1970,11950352636
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1971,13212333474
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1972,15556560578
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1973,15454720565
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1974,16702655611
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1975,17897914334
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1976,19307706674
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1977,19966311055
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1978,21252236034
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1979,22647981136
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1980,24328175880
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1981,25669649216
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1982,25542908505
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1983,26738806379
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1984,28275978448
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1985,29873167799
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1986,29440906522
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1987,31413850922
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1988,31436518867
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1989,31985620268
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1990,34528419325
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1991,35876597100
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1992,38677027000
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1993,39523987700
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1994,40780222600
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1995,41739238800
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1996,44721958600
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1997,47155255100
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1998,49411050500
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",1999,52402709000
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2000,54870862400
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2001,56953909400
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2002,57707157400
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2003,60420778500
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2004,64188491800
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2005,66426452800
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2006,69909922300
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2007,74600543200
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2008,77761951200
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2009,80128597400
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2010,82509324400
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2011,80820660600
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2012,84228606900
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2013,86275303900
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2014,88941493800
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2015,89802300000
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2016,90805600000
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2017,92851100000
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2018,95271700000
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2019,96748500000
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2020,88065200000
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2021,92236000000
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2022,94774600000
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2023,94949000000
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2024,96481900000
+NY.GDP.MKTP.KN,"GDP, constant 2015 dinars",2025,98887300000
+NY.GDP.MKTP.CN,"GDP, current dinars",1961,363785280
+NY.GDP.MKTP.CN,"GDP, current dinars",1962,369611648
+NY.GDP.MKTP.CN,"GDP, current dinars",1963,431229792
+NY.GDP.MKTP.CN,"GDP, current dinars",1964,457793056
+NY.GDP.MKTP.CN,"GDP, current dinars",1965,520300000
+NY.GDP.MKTP.CN,"GDP, current dinars",1966,546500000
+NY.GDP.MKTP.CN,"GDP, current dinars",1967,570000000
+NY.GDP.MKTP.CN,"GDP, current dinars",1968,637700000
+NY.GDP.MKTP.CN,"GDP, current dinars",1969,677200000
+NY.GDP.MKTP.CN,"GDP, current dinars",1970,755600000
+NY.GDP.MKTP.CN,"GDP, current dinars",1971,881200000
+NY.GDP.MKTP.CN,"GDP, current dinars",1972,1067500000
+NY.GDP.MKTP.CN,"GDP, current dinars",1973,1151300000
+NY.GDP.MKTP.CN,"GDP, current dinars",1974,1547800000
+NY.GDP.MKTP.CN,"GDP, current dinars",1975,1741400000
+NY.GDP.MKTP.CN,"GDP, current dinars",1976,1933000000
+NY.GDP.MKTP.CN,"GDP, current dinars",1977,2191900000
+NY.GDP.MKTP.CN,"GDP, current dinars",1978,2483900000
+NY.GDP.MKTP.CN,"GDP, current dinars",1979,2922000000
+NY.GDP.MKTP.CN,"GDP, current dinars",1980,3540500000
+NY.GDP.MKTP.CN,"GDP, current dinars",1981,4162000000
+NY.GDP.MKTP.CN,"GDP, current dinars",1982,4804400000
+NY.GDP.MKTP.CN,"GDP, current dinars",1983,5668100000
+NY.GDP.MKTP.CN,"GDP, current dinars",1984,6412400000
+NY.GDP.MKTP.CN,"GDP, current dinars",1985,7018300000
+NY.GDP.MKTP.CN,"GDP, current dinars",1986,7160400000
+NY.GDP.MKTP.CN,"GDP, current dinars",1987,8035300000
+NY.GDP.MKTP.CN,"GDP, current dinars",1988,8660600000
+NY.GDP.MKTP.CN,"GDP, current dinars",1989,9589900000
+NY.GDP.MKTP.CN,"GDP, current dinars",1990,10815700000
+NY.GDP.MKTP.CN,"GDP, current dinars",1991,12028800000
+NY.GDP.MKTP.CN,"GDP, current dinars",1992,13705800000
+NY.GDP.MKTP.CN,"GDP, current dinars",1993,14663000000
+NY.GDP.MKTP.CN,"GDP, current dinars",1994,15813800000
+NY.GDP.MKTP.CN,"GDP, current dinars",1995,17051800000
+NY.GDP.MKTP.CN,"GDP, current dinars",1996,19066300000
+NY.GDP.MKTP.CN,"GDP, current dinars",1997,22943400000
+NY.GDP.MKTP.CN,"GDP, current dinars",1998,24827500000
+NY.GDP.MKTP.CN,"GDP, current dinars",1999,27215800000
+NY.GDP.MKTP.CN,"GDP, current dinars",2000,29433400000
+NY.GDP.MKTP.CN,"GDP, current dinars",2001,31746400000
+NY.GDP.MKTP.CN,"GDP, current dinars",2002,32901200000
+NY.GDP.MKTP.CN,"GDP, current dinars",2003,35373200000
+NY.GDP.MKTP.CN,"GDP, current dinars",2004,38838500000
+NY.GDP.MKTP.CN,"GDP, current dinars",2005,41871000000
+NY.GDP.MKTP.CN,"GDP, current dinars",2006,45756200000
+NY.GDP.MKTP.CN,"GDP, current dinars",2007,49864500000
+NY.GDP.MKTP.CN,"GDP, current dinars",2008,55273200000
+NY.GDP.MKTP.CN,"GDP, current dinars",2009,58677200000
+NY.GDP.MKTP.CN,"GDP, current dinars",2010,66139400000
+NY.GDP.MKTP.CN,"GDP, current dinars",2011,67747200000
+NY.GDP.MKTP.CN,"GDP, current dinars",2012,73895300000
+NY.GDP.MKTP.CN,"GDP, current dinars",2013,79097200000
+NY.GDP.MKTP.CN,"GDP, current dinars",2014,85345200000
+NY.GDP.MKTP.CN,"GDP, current dinars",2015,89802200000
+NY.GDP.MKTP.CN,"GDP, current dinars",2016,95286900000
+NY.GDP.MKTP.CN,"GDP, current dinars",2017,102011500000
+NY.GDP.MKTP.CN,"GDP, current dinars",2018,112985500000
+NY.GDP.MKTP.CN,"GDP, current dinars",2019,122969300000
+NY.GDP.MKTP.CN,"GDP, current dinars",2020,119502100000
+NY.GDP.MKTP.CN,"GDP, current dinars",2021,131544600000
+NY.GDP.MKTP.CN,"GDP, current dinars",2022,139444500000
+NY.GDP.MKTP.CN,"GDP, current dinars",2023,149793600000
+NY.GDP.MKTP.CN,"GDP, current dinars",2024,159852700000
+NY.GDP.MKTP.CN,"GDP, current dinars",2025,171642100000
+SL.TLF.TOTL.IN,labour force (ILO estimate),1990,2547966
+SL.TLF.TOTL.IN,labour force (ILO estimate),1991,2629038
+SL.TLF.TOTL.IN,labour force (ILO estimate),1992,2709741
+SL.TLF.TOTL.IN,labour force (ILO estimate),1993,2794283
+SL.TLF.TOTL.IN,labour force (ILO estimate),1994,2876850
+SL.TLF.TOTL.IN,labour force (ILO estimate),1995,2955693
+SL.TLF.TOTL.IN,labour force (ILO estimate),1996,3034707
+SL.TLF.TOTL.IN,labour force (ILO estimate),1997,3114488
+SL.TLF.TOTL.IN,labour force (ILO estimate),1998,3166879
+SL.TLF.TOTL.IN,labour force (ILO estimate),1999,3218934
+SL.TLF.TOTL.IN,labour force (ILO estimate),2000,3270136
+SL.TLF.TOTL.IN,labour force (ILO estimate),2001,3319983
+SL.TLF.TOTL.IN,labour force (ILO estimate),2002,3367629
+SL.TLF.TOTL.IN,labour force (ILO estimate),2003,3412860
+SL.TLF.TOTL.IN,labour force (ILO estimate),2004,3455889
+SL.TLF.TOTL.IN,labour force (ILO estimate),2005,3495960
+SL.TLF.TOTL.IN,labour force (ILO estimate),2006,3585831
+SL.TLF.TOTL.IN,labour force (ILO estimate),2007,3653322
+SL.TLF.TOTL.IN,labour force (ILO estimate),2008,3722463
+SL.TLF.TOTL.IN,labour force (ILO estimate),2009,3800334
+SL.TLF.TOTL.IN,labour force (ILO estimate),2010,3870527
+SL.TLF.TOTL.IN,labour force (ILO estimate),2011,3932836
+SL.TLF.TOTL.IN,labour force (ILO estimate),2012,4026524
+SL.TLF.TOTL.IN,labour force (ILO estimate),2013,4026064
+SL.TLF.TOTL.IN,labour force (ILO estimate),2014,4050207
+SL.TLF.TOTL.IN,labour force (ILO estimate),2015,4077612
+SL.TLF.TOTL.IN,labour force (ILO estimate),2016,4133705
+SL.TLF.TOTL.IN,labour force (ILO estimate),2017,4149640
+SL.TLF.TOTL.IN,labour force (ILO estimate),2018,4284730
+SL.TLF.TOTL.IN,labour force (ILO estimate),2019,4418079
+SL.TLF.TOTL.IN,labour force (ILO estimate),2020,4082144
+SL.TLF.TOTL.IN,labour force (ILO estimate),2021,4089131
+SL.TLF.TOTL.IN,labour force (ILO estimate),2022,4232595
+SL.TLF.TOTL.IN,labour force (ILO estimate),2023,4220581
+SL.TLF.TOTL.IN,labour force (ILO estimate),2024,4241942
+SL.TLF.TOTL.IN,labour force (ILO estimate),2025,4268286
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",1991,15.935
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",1992,15.598
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",1993,15.948
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",1994,16.006
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",1995,16.348
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",1996,16.061
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",1997,15.94
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",1998,15.473
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",1999,15.21
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2000,14.94
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2001,14.4
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2002,14.55
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2003,14.51
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2004,14.23
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2005,12.872
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2006,12.51
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2007,12.365
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2008,12.444
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2009,13.29
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2010,13.049
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2011,18.334
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2012,17.63
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2013,15.934
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2014,14.259
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2015,15.159
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2016,15.557
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2017,15.33
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2018,15.459
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2019,17.153
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2020,17.651
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2021,16.632
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2022,15.3
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2023,15.106
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2024,15.341
+SL.UEM.TOTL.ZS,"unemployment, % (ILO estimate)",2025,15.108
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",1991,66.6799089450082
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",1992,67.1502396294303
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",1993,67.4114850483529
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",1994,67.6607133397783
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",1995,67.7414866772875
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",1996,68.0464020727829
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",1997,68.4333418384107
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",1998,68.7123394113274
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",1999,69.134391180794
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2000,69.5612002927824
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2001,69.9115763575399
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2002,69.9243304855185
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2003,70.1794631084569
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2004,70.625659558504
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2005,70.8317820890877
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2006,70.0018774565914
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2007,71.6526844772866
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2008,71.8473909013451
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2009,70.8346736455968
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2010,70.2905501090781
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2011,73.0276253105345
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2012,73.2627861813452
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2013,73.920930956777
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2014,73.9289215093409
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2015,73.6052002725241
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2016,73.3544793896139
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2017,75.452702439241
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2018,74.6070697492087
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2019,73.7463721611469
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2020,74.2957588312936
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2021,74.7830316143457
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2022,74.9455927172065
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2023,74.8535468864863
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2024,74.9518544796775
+SL.EMP.WORK.ZS,"employees, % of employment (ILO estimate)",2025,75.057003495552

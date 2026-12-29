@@ -1,0 +1,24 @@
+# Clercs des avocats — paie-tunisie page 175
+# Source: the text of the convention collective sectorielle des clercs d'avocats
+# (الاتفاقية القطاعية المشتركة لكتبة المحامين) between the Conseil de l'Ordre national des avocats
+# (مجلس الهيئة الوطنية للمحامين) and the UGTT, as printed in JORT n° 77 du 23 septembre 2014,
+# pp. 2632-2643 (Arabic edition, 12 pages, image-only "Print To PDF" scan). The approving arrêté is
+# not in the PDF, so its date is unknown; no signature date is printed under the signatures (p. 2642).
+# Art. 47: the convention enters into force on 1 May 2014 (effective date of the grid).
+# Art. 42: the base-wage grid of all lawyers' clerks is annex 1 (الملحق عدد 1); annex 2 is the
+# classification (1 مساعد كاتب, 2 كاتب, 3 كاتب أول). Art. 20 sets a 40-hour week, but the table itself
+# names no regime, so regime= is left out. The table does not say monthly; the amounts (335-546 D)
+# and art. 41/44 (allowances per month) show they are monthly base wages.
+# The second header row "مدة البقاء بالدرجة" gives the time spent in each echelon (years), not the
+# cumulative seniority, so it is not put on a seniority: line: 1 1 2 2 3 3 3 3 3 3 3 3 for echelons 1-12.
+# Misprints (C2), confirmed at high zoom: row مساعد كاتب, echelon 2 prints 335.555 below echelon 1
+# 337.758, and echelon 5 prints 348.380 below echelon 4 348.804. Kept as printed with '*'.
+@agreement sector=lawyers_clerks page_id=175 pdf=175__clerc-avocat-47079.pdf instrument=convention jort_no=77 jort_date=2014-09-23 lang=ar
+
+@grid table=1 pdf_page=12 jort_page=2643 basis=monthly effective=2014-05-01
+title: الملحق عدد 1 — جدول شبكة أجور كتبة المحامين
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11 12
+مساعد كاتب | 337.758 335.555* 342.469 348.804 348.380* 354.133 359.125 364.122 369.118 374.133 381.105 387.295
+كاتب | 390.772 393.270 398.268 403.265 408.268 416.567 423.942 431.303 436.161 443.394 448.215 460.824
+كاتب أول | 462.003 465.141 472.317 478.482 484.646 491.481 500.562 512.600 521.689 530.995 535.686 545.736

@@ -1,0 +1,1403 @@
+# Construction and public works: wage grids of the convention of 1975 and its avenants 1 to 9, 1974-2010, typed from the JORT issues downloaded by
+# fetch_jort.py (cache/jort/). The latest avenant is in ../construction.txt. The first grids are those of the convention of 1975.
+# Odd tables: casual workers, hourly, one rate per category. Even tables: administrative and technical staff, monthly, on a
+# 48-hour week (printed in the headings up to 1995), 19 categories x 11 echelons; row labels are the category numbers.
+# In avenants 1 and 2 the tables are not numbered; they are numbered here in page order.
+# printed=millimes: the table prints whole millimes (79664 = 79.664 dinars).
+# link=none: the rise from the previous grid is neither a common factor nor a common amount per row, so check C3 does not apply.
+# The 1983-1992 grids exclude the 1981/1982 supplement (decrees 81-437 and 82-501); those from May 1993 include it.
+# Hourly tables: C3 cannot test a single column. The labels are written the same way in all avenants of one language.
+# From 2008 category 6 is split into I and II.
+# Monthly tables, avenants 6-9: the bands of years are printed reversed (2-0, 4-2) up to 2005; typed ascending.
+# Uneven steps along a row (e.g. category 14 echelon 6, category 6 echelons 2-4) are printed alike in all grids from 1989.
+# Damaged but readable on the scan (category/echelon): 2000: 4/4, 12/5, 13/4, 13/5; 2002-2004: 9/5; 2002: 9/4; 2004: 18/4.
+
+@agreement sector=construction page_id=55 pdf=fr_1975_020.pdf instrument=convention signed=1975-01-16 approved=1975-03-12 jort_no=20 jort_date=1975-03-25 lang=fr
+
+# Approved in JORT 18 of 14 March 1975; the text and the grids are in JORT 20. Effective date: article 58 (1er juin 1974).
+# Annexe III (hourly) and Annexe IV (monthly), numbered 1 and 2 here. Annexe V (drivers) is not a grid and is not transcribed.
+@grid table=1 pdf_page=20 jort_page=570 rot=0 basis=hourly effective=1974-06-01
+title: Annexe III — Grille cadre des salaires du personnel occasionnel
+note: N.B. En cas de permanisation d'un travailleur occasionnel ce dernier sera classé dans la grille des salaires prévue à l'annexe IV et évoluera horizontalement dans les mêmes conditions.
+img: all
+cols: Salaire_horaire
+I;Manœuvre ordinaire | 0.140
+II;Manœuvre spécialisé | 0.155
+III;Aide ouvrier | 0.175
+IV;Ouvrier qualifié 1ère catégorie | 0.205
+V;Ouvrier qualifié 2ème catégorie | 0.220
+VI;Ouvrier hautement qualifié | 0.255
+VII;Chef d'équipe 1er échelon | 0.285
+VII;Chef d'équipe 2ème échelon | 0.295
+VII;Chef d'équipe 3ème échelon | 0.315
+
+# Every row is the starting wage x (1 + 0.05 x (echelon - 1)) to the millime, except the cells marked *, clear on the scan and kept as
+# printed (category;echelon): 1;2 28.393 (rule: 28.392), 8;1 68.440 (rule: 68.640), 8;5 82.362 (rule: 82.368), 11;7 113.568 (rule: 108.160), 18;9 218.406 (rule: 218.400).
+@grid table=2 pdf_page=20 jort_page=570 rot=0 basis=monthly effective=1974-06-01
+title: Annexe IV — Grille des salaires du personnel administratif et technique à traitement mensuel — Base : 48 heures/semaine
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | +24
+1 | 27.040 28.393* 29.744 31.096 32.448 33.800 35.152 36.504 37.856 39.208 40.560
+2 | 29.120 30.576 32.032 33.488 34.944 36.400 37.856 39.312 40.768 42.224 43.680
+3 | 33.280 34.944 36.608 38.272 39.936 41.600 43.264 44.928 46.592 48.256 49.920
+4 | 37.440 39.312 41.184 43.056 44.928 46.800 48.672 50.544 52.416 54.288 56.160
+5 | 41.600 43.680 45.760 47.840 49.920 52.000 54.080 56.160 58.240 60.320 62.400
+6 | 47.840 50.232 52.624 55.016 57.408 59.800 62.192 64.584 66.976 69.368 71.760
+7 | 62.400 65.520 68.640 71.760 74.880 78.000 81.120 84.240 87.360 90.480 93.600
+8 | 68.440* 72.072 75.504 78.936 82.362* 85.800 89.232 92.664 96.096 99.528 102.960
+9 | 74.880 78.624 82.368 86.112 89.856 93.600 97.344 101.088 104.832 108.576 112.320
+10 | 79.040 82.992 86.944 90.896 94.848 98.800 102.752 106.704 110.656 114.608 118.560
+11 | 83.200 87.360 91.520 95.680 99.840 104.000 113.568* 112.320 116.480 120.640 124.800
+12 | 87.360 91.728 96.096 100.464 104.832 109.200 113.568 117.936 122.304 126.672 131.040
+13 | 93.600 98.280 102.960 107.640 112.320 117.000 121.680 126.360 131.040 135.720 140.400
+14 | 99.840 104.832 109.824 114.816 119.808 124.800 129.792 134.784 139.776 144.768 149.760
+15 | 110.240 115.752 121.264 126.776 132.288 137.800 143.312 148.824 154.336 159.848 165.360
+16 | 120.640 126.672 132.704 138.736 144.768 150.800 156.832 162.864 168.896 174.928 180.960
+17 | 131.040 137.592 144.144 150.696 157.248 163.800 170.352 176.904 183.456 190.008 196.560
+18 | 156.000 163.800 171.600 179.400 187.200 195.000 202.800 210.600 218.406* 226.200 234.000
+19 | 187.200 196.560 205.920 215.280 224.640 234.000 243.360 252.720 262.080 271.440 280.800
+
+
+@agreement sector=construction page_id=55 pdf=fr_1983_038.pdf instrument=avenant avenant=1 signed=1983-03-08 approved=1983-04-14 jort_no=38 jort_date=1983-05-20 lang=fr
+
+# Hourly table, category 5: the last digit of 0,408 is a blot (~).
+@grid table=1 pdf_page=18 jort_page=1342 basis=hourly effective=1983-01-01
+title: Convention collective nationale du bâtiment et des travaux publics — Annexe III — Grille des salaires du personnel occasionnel
+note: Non comprises dans cette grille, les augmentations de salaire prévues par les décrets n° 81-437 du 7 avril 1981 et 82-501 du 16 mars 1982
+img: all
+cols: Salaire_horaire
+1;Manœuvre ordinaire | 0.321
+2;Manœuvre spécialisé | 0.331
+3;Aide ouvrier | 0.351
+4;Ouvrier qualifié 1ère catégorie | 0.388
+5;Ouvrier qualifié 2ème catégorie | 0.408~
+6;Ouvrier hautement qualifié | 0.443
+7;Chef d'équipe 1er échelon | 0.478
+7;Chef d'équipe 2ème échelon | 0.488
+7;Chef d'équipe 3ème échelon | 0.508
+
+# Effective date: article 4 of the avenant ("entre en vigueur à partir du 1er janvier 1983"). Table not numbered (second of the two grids).
+# Within each row the step is constant to the millime except in four cells, clear on the scan and kept as printed:
+# 1;echelon 2 (66,064; the step gives 66,063), 8;echelon 1 (106,791; the step gives 107,491),
+# 14;echelon 6 (165,861; the step gives 165,851), 18;echelon 4 (222,950; the step gives 222,951).
+# 18;echelon 6 (238,551): the 8 is smudged by a stroke but readable at high zoom.
+@grid table=2 pdf_page=19 jort_page=1343 rot=270 basis=monthly effective=1983-01-01 link=none
+title: Convention collective nationale du bâtiment et des travaux publics — Grille des salaires du personnel administratif et technique — Mensuel. Base = 48 Heures/Semaine
+note: Non comprises dans cette grille, les augmentations de salaire prévues par les décrets n° 81-437 du 7 avril 1981 et 82-501 du 16 mars 1982
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24 et plus
+1 | 64.711 66.064* 67.415 68.767 70.119 71.471 72.823 74.175 75.527 76.879 78.231
+2 | 66.251 67.707 69.163 70.619 72.075 73.531 74.987 76.443 77.899 79.355 80.811
+3 | 70.911 72.575 74.239 75.903 77.567 79.231 80.895 82.559 84.223 85.887 87.551
+4 | 75.071 76.943 78.815 80.687 82.559 84.431 86.303 88.175 90.047 91.919 93.791
+5 | 80.231 82.311 84.391 86.471 88.551 90.631 92.711 94.791 96.871 98.951 101.031
+6 | 87.471 89.863 92.255 94.647 97.039 99.431 101.823 104.215 106.607 108.999 111.391
+7 | 103.031 106.151 109.271 112.391 115.511 118.631 121.751 124.871 127.991 131.111 134.231
+8 | 106.791* 110.913 114.335 117.757 121.179 124.601 128.023 131.445 134.867 138.289 141.711
+9 | 114.431 118.175 121.919 125.663 129.407 133.151 136.895 140.639 144.383 148.127 151.871
+10 | 118.591 122.543 126.495 130.447 134.399 138.351 142.303 146.255 150.207 154.159 158.111
+11 | 123.751 127.911 132.071 136.231 140.391 144.551 148.711 152.871 157.031 161.191 165.351
+12 | 127.911 132.279 136.647 141.015 145.383 149.751 154.119 158.487 162.855 167.223 171.591
+13 | 134.151 138.831 143.511 148.191 152.871 157.551 162.231 166.911 171.591 176.271 180.951
+14 | 140.891 145.883 150.875 155.867 160.859 165.861* 170.843 175.835 180.827 185.819 190.811
+15 | 151.791 157.303 162.815 168.327 173.839 179.351 184.863 190.375 195.887 201.399 206.911
+16 | 163.191 169.223 175.255 181.287 187.319 193.351 199.383 205.415 211.447 217.479 223.511
+17 | 174.591 181.143 187.695 194.247 200.799 207.351 213.903 220.455 227.007 233.559 240.111
+18 | 199.551 207.351 215.151 222.950* 230.751 238.551 246.351 254.151 261.951 269.751 277.551
+19 | 231.751 241.111 250.471 259.831 269.191 278.551 287.911 297.271 306.631 315.991 325.351
+
+
+@agreement sector=construction page_id=55 pdf=fr_1989_058.pdf instrument=avenant avenant=2 signed=1989-07-12 approved=1989-08-10 jort_no=58 jort_date=1989-08-29 lang=fr
+
+@grid table=1 pdf_page=38 jort_page=1312 basis=hourly effective=1989-01-01
+title: Convention collective nationale du bâtiment et des travaux publics — Grille des salaires du personnel occasionnel
+note: Non comprises dans ces salaires les augmentations prévues par le décret n° 81-437 du 7 avril 1981 et le décret n° 82-501 du 16 mars 1982
+img: all
+cols: Salaire_horaire
+1;Manœuvre ordinaire | 0.393
+2;Manœuvre spécialisé | 0.421
+3;Aide ouvrier | 0.428
+4;Ouvrier qualifié 1ère catégorie | 0.442
+5;Ouvrier qualifié 2ème catégorie | 0.464
+6;Ouvrier hautement qualifié | 0.505
+7;Chef d'équipe 1er échelon | 0.546
+7;Chef d'équipe 2ème échelon | 0.559
+7;Chef d'équipe 3ème échelon | 0.579
+
+# Dense dot-matrix type with touching digits; every row was read again at high zoom. Table not numbered (second of the two grids).
+# Four cells have broken glyphs. The Arabic edition of the same issue (ar_1989_058.pdf, pdf page 38), a separate and clearly printed
+# typesetting, settles two of them: 4;11 (106997) and 14;3 (169748). The other two stay marked ~, because the Arabic edition misprints
+# them: 4;10 (104888; Arabic 104000) and 9;8 (159288, or 159283 as a blind second reader typed; Arabic 153200). Both values kept are the
+# ones the 1990 grid admits (+17000 on the whole row). The Arabic edition has other slips (3;6 80007, 4;7 90561, 6;8 110911, 13;1 152402
+# ...), so the French one is the source here.
+# Uneven steps inside rows (6;3, 8;1, 14;6, ...) are printed that way here and again in all the later grids.
+@grid table=2 pdf_page=39 jort_page=1313 rot=0 basis=monthly effective=1989-01-01 printed=millimes link=none
+title: Convention Collective Nationale du Bâtiment et des Travaux Publics — Grille des Salaires du Personnel Administratif et Technique payé au mois (sur la base de 48 H / Semaine)
+note: N B : Non comprises dans ces salaires les augmentations prévues par le décret N° 81-437 du 7 Avril 1981 et le décret N° 82-501 du 16 Mars 1982.
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24 et +
+1 | 79664 84987 85419 85851 86284 86716 87149 87581 88013 88446 88895
+2 | 85046 85512 85977 86443 86909 87374 87840 88305 88771 89237 90853
+3 | 87324 87866 88409 88951 89494 90037 91797 93658 95519 97380 99240
+4 | 89357 89974 90591 92234 94343 96452 98561 100670 102779 104888~ 106997
+5 | 92449 94812 97174 99536 101898 104260 106622 108985 111329 113476 115623
+6 | 101624 104094 106532 109033 111502 113972 116441 118911 121380 123850 126319
+7 | 120279 123500 126721 129942 133164 136385 139606 142827 146048 149269 152490
+8 | 124161 128417 131949 135482 139015 142548 146081 149614 153147 156680 160212
+9 | 132183 136055 139927 143799 147672 151544 155416 159288~ 163160 167032 170904
+10 | 136511 140597 144684 148771 152858 156944 161031 165118 169205 173292 177378
+11 | 141805 146107 150408 154710 159011 163313 167614 171916 176218 180519 184821
+12 | 146040 150550 155059 159569 164078 168588 173097 177607 182117 186626 191136
+13 | 152482 157314 162146 166977 171809 176641 181472 186304 191136 195967 200799
+14 | 159441 164595 169748 174902 180056 185220 190363 195517 200671 205825 210978
+15 | 173344 179035 184725 190416 196106 201797 207488 213178 218869 224559 230250
+16 | 185188 191416 197643 203871 210098 216326 222553 228780 235008 241235 247463
+17 | 196958 203722 210486 217251 224015 230779 237543 244308 251072 257836 264601
+18 | 222726 230779 238832 246884 254937 262990 271043 279095 287148 295201 303254
+19 | 255970 265633 275296 284960 294623 304286 313949 323613 333276 342939 352602
+
+
+@agreement sector=construction page_id=55 pdf=fr_1990_054.pdf instrument=avenant avenant=3 signed=1990-07-14 approved=1990-08-16 jort_no=54 jort_date=1990-08-24 lang=fr
+
+@grid table=1 pdf_page=28 jort_page=1096 basis=hourly effective=1990-05-01 printed=millimes
+title: Grille des salaires du personnel occasionnel applicable à partir du 1/5/1990
+note: Non comprises dans les salaires fixés dans cette grille les augmentations de salaires prévues par les décrets n° 81-437 du 7 avril 1981 et n° 82-501 du 16 mars 1982
+img: all
+cols: Salaire_horaire
+1;Manœuvre ordinaire | 441
+2;Manœuvre spécialisé | 469
+3;Aide ouvrier | 481
+4;Ouvrier qualifié 1ère catégorie | 500
+5;Ouvrier qualifié 2ème catégorie | 527
+6;Ouvrier hautement qualifié | 568
+7;Chef d'équipe 1er échelon | 628
+7;Chef d'équipe 2ème échelon | 641
+7;Chef d'équipe 3ème échelon | 661
+
+@grid table=3 pdf_page=30 jort_page=1098 rot=270 printed=millimes basis=hourly effective=1991-05-01
+title: Grille des salaires du personnel occasionnel applicable à partir du 1/5/1991
+note: Non comprises dans les salaires fixés dans cette grille les augmentations de salaires prévues par les décrets n° 81-437 du 7 avril 1981 et n° 82-501 du 16 mars 1982
+img: all
+cols: Salaire_horaire
+1;Manœuvre ordinaire | 489
+2;Manœuvre spécialisé | 517
+3;Aide ouvrier | 534
+4;Ouvrier qualifié 1ère catégorie | 558
+5;Ouvrier qualifié 2ème catégorie | 590
+6;Ouvrier hautement qualifié | 631
+7;Chef d'équipe 1er échelon | 710
+7;Chef d'équipe 2ème échelon | 723
+7;Chef d'équipe 3ème échelon | 743
+
+@grid table=5 pdf_page=32 jort_page=1100 rot=270 printed=millimes basis=hourly effective=1992-05-01
+title: Grille des salaires du personnel occasionnel applicable à partir du 1/5/1992
+note: Non comprises dans les salaires fixés dans cette grille les augmentations de salaires prévues par les décrets n° 81-437 du 7 avril 1981 et n° 82-501 du 16 mars 1982
+img: all
+cols: Salaire_horaire
+1;Manœuvre ordinaire | 537
+2;Manœuvre spécialisé | 565
+3;Aide ouvrier | 587
+4;Ouvrier qualifié 1ère catégorie | 616
+5;Ouvrier qualifié 2ème catégorie | 653
+6;Ouvrier hautement qualifié | 694
+7;Chef d'équipe 1er échelon | 792
+7;Chef d'équipe 2ème échelon | 805
+7;Chef d'équipe 3ème échelon | 825
+
+@grid table=2 pdf_page=29 jort_page=1097 rot=270 basis=monthly effective=1990-05-01 printed=millimes
+title: Convention collective nationale du bâtiment et des travaux publics — Grille des salaires du personnel administratif et technique — Mensuel base = 48 Heures/Semaine applicable à partir du 1/5/1990 — Grille N° 2
+note: N.B: Non comprises dans les salaires fixés dans cette grille les augmentations de salaires prévues par les décrets n° 81 - 437 du 7 Avril 1981 et N° 82 - 501 du 16 Mars 1982.
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24 et +
+1 | 89664 94987 95419 95851 96284 96716 97149 97581 98013 98446 98895
+2 | 95046 95512 95977 96443 96909 97374 97840 98305 98771 99237 100853
+3 | 98324 98866 99409 99951 100494 101037 102797 104658 106519 108380 110240
+4 | 101357 101974 102591 104234 106343 108452 110561 112670 114779 116888 118997
+5 | 105449 107812 110174 112536 114898 117260 119622 121985 124329 126476 128623
+6 | 114624 117094 119532 122033 124502 126972 129441 131911 134380 136850 139319
+7 | 137279 140500 143721 146942 150164 153385 156606 159827 163048 166269 169490
+8 | 141161 145417 148949 152482 156015 159548 163081 166614 170147 173680 177212
+9 | 149183 153055 156927 160799 164672 168544 172416 176288 180160 184032 187904
+10 | 153511 157597 161684 165771 169858 173944 178031 182118 186205 190292 194378
+11 | 158805 163107 167408 171710 176011 180313 184614 188916 193218 197519 201821
+12 | 163040 167550 172059 176569 181078 185588 190097 194607 199117 203626 208136
+13 | 169482 174314 179146 183977 188809 193641 198472 203304 208136 212967 217799
+14 | 176441 181595 186748 191902 197056 202220 207363 212517 217671 222825 227978
+15 | 200344 206035 211725 217416 223106 228797 234488 240178 245869 251559 257250
+16 | 212188 218416 224643 230871 237098 243326 249553 255780 262008 268235 274463
+17 | 233958 240722 247486 254251 261015 267779 274543 281308 288072 294836 301601
+18 | 259726 267779 275832 283884 291937 299990 308043 316095 324148 332201 340254
+19 | 292970 302633 312296 321960 331623 341286 350949 360613 370276 379939 389602
+
+@grid table=4 pdf_page=31 jort_page=1099 rot=270 basis=monthly effective=1991-05-01 printed=millimes
+title: Convention collective nationale du bâtiment et des travaux publics — Grille des salaires du personnel administratif et technique — Mensuel base = 48 Heures/Semaine applicable à partir du 1/5/1991 — Grille N° 4
+note: N.B: Non comprises dans les salaires fixés dans cette grille les augmentations de salaires prévues par les décrets n° 81-437 du 7 Avril 1981 et N° 82 - 501 du 16 Mars 1982.
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24 et +
+1 | 99664 104987 105419 105851 106284 106716 107149 107581 108013 108446 108895
+2 | 105046 105512 105977 106443 106909 107374 107840 108305 108771 109237 110853
+3 | 109324 109866 110409 110951 111494 112037 113797 115658 117519 119380 121240
+4 | 113357 113974 114591 116234 118343 120452 122561 124670 126779 128888 130997
+5 | 118449 120812 123174 125536 127898 130260 132622 134985 137329 139476 141623
+6 | 127624 130094 132532 135033 137502 139972 142441 144911 147380 149850 152319
+7 | 154279 157500 160721 163942 167164 170385 173606 176827 180048 183269 186490
+8 | 158161 162417 165949 169482 173015 176548 180081 183614 187147 190680 194212
+9 | 166183 170055 173927 177799 181672 185544 189416 193288 197160 201032 204904
+10 | 170511 174597 178684 182771 186858 190944 195031 199118 203205 207292 211378
+11 | 175805 180107 184408 188710 193011 197313 201614 205916 210218 214519 218821
+12 | 180040 184550 189059 193569 198078 202588 207097 211607 216117 220626 225136
+13 | 186482 191314 196146 200977 205809 210641 215472 220304 225136 229967 234799
+14 | 193441 198595 203748 208902 214056 219220 224363 229517 234671 239825 244978
+15 | 227344 233035 238725 244416 250106 255797 261488 267178 272869 278559 284250
+16 | 239188 245416 251643 257871 264098 270326 276553 282780 289008 295235 301463
+17 | 270958 277722 284486 291251 298015 304779 311543 318308 325072 331836 338601
+18 | 296726 304779 312832 320884 328937 336990 345043 353095 361148 369201 377254
+19 | 329970 339633 349296 358960 368623 378286 387949 397613 407276 416939 426602
+
+@grid table=6 pdf_page=33 jort_page=1101 rot=270 basis=monthly effective=1992-05-01 printed=millimes
+title: Convention collective nationale du bâtiment et des travaux publics — Grille des salaires du personnel administratif et technique — Mensuel base = 48 Heures/Semaine applicable à partir du 1/5/1992 — Grille N° 6
+note: N.B : Non comprises dans les salaires fixés dans cette grille les augmentations de salaires prévues par les décrets n° 81-437 du 7 Avril 1981 et N° 82 - 501 du 16 Mars 1982.
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24 et +
+1 | 109664 114987 115419 115851 116284 116716 117149 117581 118013 118446 118895
+2 | 115046 115512 115977 116443 116909 117374 117840 118305 118771 119237 120853
+3 | 120324 120866 121409 121951 122494 123037 124797 126658 128519 130380 132240
+4 | 125357 125974 126591 128234 130343 132452 134561 136670 138779 140888 142997
+5 | 131449 133812 136174 138536 140898 143260 145622 147985 150329 152476 154623
+6 | 140624 143094 145532 148033 150502 152972 155441 157911 160380 162850 165319
+7 | 171279 174500 177721 180942 184164 187385 190606 193827 197048 200269 203490
+8 | 175161 179417 182949 186482 190015 193548 197081 200614 204147 207680 211212
+9 | 183183 187055 190927 194799 198672 202544 206416 210288 214160 218032 221904
+10 | 187511 191597 195684 199771 203858 207944 212031 216118 220205 224292 228378
+11 | 192805 197107 201408 205710 210011 214313 218614 222916 227218 231519 235821
+12 | 197040 201550 206059 210569 215078 219588 224097 228607 233117 237626 242136
+13 | 203482 208314 213146 217977 222809 227641 232472 237304 242136 246967 251799
+14 | 210441 215595 220748 225902 231056 236220 241363 246517 251671 256825 261978
+15 | 254344 260035 265725 271416 277106 282797 288488 294178 299869 305559 311250
+16 | 266188 272416 278643 284871 291098 297326 303553 309780 316008 322235 328463
+17 | 307958 314722 321486 328251 335015 341779 348543 355308 362072 368836 375601
+18 | 333726 341779 349832 357884 365937 373990 382043 390095 398148 406201 414254
+19 | 366970 376633 386296 395960 405623 415286 424949 434613 444276 453939 463602
+
+
+@agreement sector=construction page_id=55 pdf=fr_1993_069.pdf instrument=avenant avenant=4 signed=1993-08-12 approved=1993-09-07 jort_no=69 jort_date=1993-09-14 lang=fr
+
+@grid table=1 pdf_page=23 jort_page=1495 basis=hourly effective=1993-05-01 printed=millimes
+title: Grille des salaires du personnel occasionnel applicable à partir du 1/5/1993
+note: Les salaires de cette grille comprennent l'indemnité complémentaire provisoire instituée par le décret n° 81-437 du 7 avril 1981 et majorée par le décret n° 82-501 du 16 mars 1982
+img: all
+cols: Salaire_horaire
+1;Manœuvre ordinaire | 732
+2;Manœuvre spécialisé | 762
+3;Aide ouvrier | 787
+4;Ouvrier qualifié 1ère catégorie | 821
+5;Ouvrier qualifié 2ème catégorie | 860
+6;Ouvrier hautement qualifié | 903
+7;Chef d'équipe 1er échelon | 1023
+7;Chef d'équipe 2ème échelon | 1041
+7;Chef d'équipe 3ème échelon | 1066
+
+@grid table=3 pdf_page=24 jort_page=1496 basis=hourly effective=1994-05-01 printed=millimes
+title: Grille des salaires du personnel occasionnel applicable à partir du 1/5/1994
+note: Les salaires de cette grille comprennent l'indemnité complémentaire provisoire instituée par le décret n° 81-437 du 7 avril 1981 et majorée par le décret n° 82-501 du 16 mars 1982
+img: all
+cols: Salaire_horaire
+1;Manœuvre ordinaire | 776
+2;Manœuvre spécialisé | 808
+3;Aide ouvrier | 836
+4;Ouvrier qualifié 1ère catégorie | 870
+5;Ouvrier qualifié 2ème catégorie | 911
+6;Ouvrier hautement qualifié | 956
+7;Chef d'équipe 1er échelon | 1086
+7;Chef d'équipe 2ème échelon | 1109
+7;Chef d'équipe 3ème échelon | 1139
+
+@grid table=5 pdf_page=25 jort_page=1497 basis=hourly effective=1995-05-01 printed=millimes
+title: Grille des salaires du personnel occasionnel applicable à partir du 1/5/1995
+note: Les salaires de cette grille comprennent l'indemnité complémentaire provisoire instituée par le décret n° 81-437 du 7 avril 1981 et majorée par le décret n° 82-501 du 16 mars 1982
+img: all
+cols: Salaire_horaire
+1;Manœuvre ordinaire | 820
+2;Manœuvre spécialisé | 854
+3;Aide ouvrier | 885
+4;Ouvrier qualifié 1ère catégorie | 919
+5;Ouvrier qualifié 2ème catégorie | 962
+6;Ouvrier hautement qualifié | 1009
+7;Chef d'équipe 1er échelon | 1149
+7;Chef d'équipe 2ème échelon | 1177
+7;Chef d'équipe 3ème échelon | 1212
+
+# link=none on this grid: from here the grids include the 1981/1982 supplement, and the rise over May 1992 is not one amount per row
+# (row 1: +38368 at echelon 1, +40500 at the others; similar breaks in most rows).
+@grid table=2 pdf_page=23 jort_page=1495 rot=0 basis=monthly effective=1993-05-01 printed=millimes link=none
+title: Convention collective nationale du bâtiment et des travaux publics — Grille des salaires du personnel administratif et technique — Mensuel base = 48 Heures/Semaine — Applicable à partir du 01/05/1993 — Grille No 2
+note: NB : Les salaires de cette grille comprennent l'indemnité complémentaire provisoire instituée par le décret No 81-437 du 7 avril 1981 et majorée par le décret No 82-501 du 16 mars 1982.
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24 & +
+1 | 148032 155487 155919 156351 156784 157216 157649 158081 158513 158946 159395
+2 | 156046 156512 156977 157443 157909 158374 158840 159305 159771 160237 161853
+3 | 161824 162366 162909 163451 163994 164537 166297 168158 170019 171880 173740
+4 | 167857 168474 169091 170734 172843 174952 177061 179170 181279 183388 187997
+5 | 174449 176812 179174 181536 183898 186260 188622 193485 195829 197976 200123
+6 | 184124 186594 189032 191533 196502 198972 201441 203911 206380 208850 211319
+7 | 219279 222500 225721 228942 232164 235385 238606 244327 247548 250769 253990
+8 | 226661 230917 234449 237982 241515 245048 248581 252114 255647 259180 262712
+9 | 235683 239555 243427 247299 251172 255044 258916 262788 266660 270532 274404
+10 | 240011 244097 248184 252271 256358 260444 264531 268618 272705 276792 283378
+11 | 245305 249607 253908 258210 262511 266813 271114 275416 282218 286519 290821
+12 | 249540 254050 258559 263069 267578 272088 276597 283607 288117 292626 297136
+13 | 255982 260814 265646 270477 275309 282641 287472 292304 297136 301967 306799
+14 | 267941 273095 278248 283402 291056 296220 301363 306517 311671 316825 321978
+15 | 311844 320035 325725 331416 337106 342797 348488 354178 359869 365559 371250
+16 | 326188 332416 338643 344871 351098 357326 363553 369780 376008 382235 388463
+17 | 367958 374722 381486 388251 395015 401779 408543 415308 422072 428836 435601
+18 | 393726 401779 409832 417884 425937 433990 442043 450095 458148 466201 474254
+19 | 431970 441633 451296 460960 470623 480286 489949 499613 509276 518939 528602
+
+@grid table=4 pdf_page=24 jort_page=1496 rot=0 basis=monthly effective=1994-05-01 printed=millimes
+title: Convention collective nationale du bâtiment et des travaux publics — Grille des salaires du personnel administratif et technique — Mensuel base = 48 Heures/Semaine — Applicable à partir du 01/05/1994 — Grille No 4
+note: NB : Les salaires de cette grille comprennent l'indemnité complémentaire provisoire instituée par le décret No 81-437 du 7 avril 1981 et majorée par le décret No 82-501 du 16 mars 1982.
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24 & +
+1 | 157032 164487 164919 165351 165784 166216 166649 167081 167513 167946 168395
+2 | 165546 166012 166477 166943 167409 167874 168340 168805 169271 169737 171353
+3 | 171824 172366 172909 173451 173994 174537 176297 178158 180019 181880 183740
+4 | 177857 178474 179091 180734 182843 184952 187061 189170 191279 193388 197997
+5 | 184949 187312 189674 192036 194398 196760 199122 203985 206329 208476 210623
+6 | 195124 197594 200032 202533 207502 209972 212441 214911 217380 219850 222319
+7 | 232279 235500 238721 241942 245164 248385 251606 257327 260548 263769 266990
+8 | 240661 244917 248449 251982 255515 259048 262581 266114 269647 273180 276712
+9 | 250683 254555 258427 262299 266172 270044 273916 277788 281660 285532 289404
+10 | 255011 259097 263184 267271 271358 275444 279531 283618 287705 291792 298378
+11 | 260305 264607 268908 273210 277511 281813 286114 290416 297218 301519 305821
+12 | 264540 269050 273559 278069 282578 287088 291597 298607 303117 307626 312136
+13 | 270982 275814 280646 285477 290309 297641 302472 307304 312136 316967 321799
+14 | 287941 293095 298248 303402 311056 316220 321363 326517 331671 336825 341978
+15 | 331844 340035 345725 351416 357106 362797 368488 374178 379869 385559 391250
+16 | 346188 352416 358643 364871 371098 377326 383553 389780 396008 402235 408463
+17 | 387958 394722 401486 408251 415015 421779 428543 435308 442072 448836 455601
+18 | 413726 421779 429832 437884 445937 453990 462043 470095 478148 486201 494254
+19 | 456970 466633 476296 485960 495623 505286 514949 524613 534276 543939 553602
+
+@grid table=6 pdf_page=25 jort_page=1497 rot=0 basis=monthly effective=1995-05-01 printed=millimes
+title: Convention collective nationale du bâtiment et des travaux publics — Grille des salaires du personnel administratif et technique — Mensuel base = 48 Heures/Semaine — Applicable à partir du 01/05/1995 — Grille No 6
+note: NB : Les salaires de cette grille comprennent l'indemnité complémentaire provisoire instituée par le décret No 81-437 du 7 avril 1981 et majorée par le décret No 82-501 du 16 mars 1982.
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24 & +
+1 | 166032 173487 173919 174351 174784 175216 175649 176081 176513 176946 177395
+2 | 175046 175512 175977 176443 176909 177374 177840 178305 178771 179237 180853
+3 | 181824 182366 182909 183451 183994 184537 186297 188158 190019 191880 193740
+4 | 187857 188474 189091 190734 192843 194952 197061 199170 201279 203388 207997
+5 | 195449 197812 200174 202536 204898 207260 209622 214485 216829 218976 221123
+6 | 206124 208594 211032 213533 218502 220972 223441 225911 228380 230850 233319
+7 | 245279 248500 251721 254942 258164 261385 264606 270327 273548 276769 279990
+8 | 254661 258917 262449 265982 269515 273048 276581 280114 283647 287180 290712
+9 | 265683 269555 273427 277299 281172 285044 288916 292788 296660 300532 304404
+10 | 270011 274097 278184 282271 286358 290444 294531 298618 302705 306792 313378
+11 | 275305 279607 283908 288210 292511 296813 301114 305416 312218 316519 320821
+12 | 279540 284050 288559 293069 297578 302088 306597 313607 318117 322626 327136
+13 | 285982 290814 295646 300477 305309 312641 317472 322304 327136 331967 336799
+14 | 307941 313095 318248 323402 331056 336220 341363 346517 351671 356825 361978
+15 | 351844 360035 365725 371416 377106 382797 388488 394178 399869 405559 411250
+16 | 366188 372416 378643 384871 391098 397326 403553 409780 416008 422235 428463
+17 | 407958 414722 421486 428251 435015 441779 448543 455308 462072 468836 475601
+18 | 433726 441779 449832 457884 465937 473990 482043 490095 498148 506201 514254
+19 | 481970 491633 501296 510960 520623 530286 539949 549613 559276 568939 578602
+
+
+@agreement sector=construction page_id=55 pdf=fr_1996_086.pdf instrument=avenant avenant=5 signed=1996-09-24 approved=1996-10-16 jort_no=86 jort_date=1996-10-25 lang=fr
+
+@grid table=1 pdf_page=18 jort_page=2150 basis=hourly effective=1996-05-01 printed=millimes
+title: Grille des salaires du personnel occasionnel applicable à partir du 1/5/1996
+note: Les salaires de cette grille comprennent l'indemnité complémentaire provisoire instituée par le décret n° 81-437 du 7 avril 1981 et majorée par le décret n° 82-501 du 16 mars 1982
+img: all
+cols: Salaire_horaire
+1;Manœuvre ordinaire | 862
+2;Manœuvre spécialisé | 896
+3;Aide ouvrier | 929
+4;Ouvrier qualifié 1ère catégorie | 968
+5;Ouvrier qualifié 2ème catégorie | 1013
+6;Ouvrier hautement qualifié | 1062
+7;Chef d'équipe 1er échelon | 1212
+7;Chef d'équipe 2ème échelon | 1245
+7;Chef d'équipe 3ème échelon | 1285
+
+@grid table=3 pdf_page=19 jort_page=2151 basis=hourly effective=1997-05-01 printed=millimes
+title: Grille des salaires du personnel occasionnel applicable à partir du 1/5/1997
+note: Les salaires de cette grille comprennent l'indemnité complémentaire provisoire instituée par le décret n° 81-437 du 7 avril 1981 et majorée par le décret n° 82-501 du 16 mars 1982
+img: all
+cols: Salaire_horaire
+1;Manœuvre ordinaire | 906
+2;Manœuvre spécialisé | 940
+3;Aide ouvrier | 978
+4;Ouvrier qualifié 1ère catégorie | 1017
+5;Ouvrier qualifié 2ème catégorie | 1064
+6;Ouvrier hautement qualifié | 1115
+7;Chef d'équipe 1er échelon | 1275
+7;Chef d'équipe 2ème échelon | 1313
+7;Chef d'équipe 3ème échelon | 1358
+
+@grid table=5 pdf_page=20 jort_page=2152 basis=hourly effective=1998-05-01 printed=millimes
+title: Grille des salaires du personnel occasionnel applicable à partir du 1/5/1998
+note: Les salaires de cette grille comprennent l'indemnité complémentaire provisoire instituée par le décret n° 81-437 du 7 avril 1981 et majorée par le décret n° 82-501 du 16 mars 1982
+img: all
+cols: Salaire_horaire
+1;Manœuvre ordinaire | 950
+2;Manœuvre spécialisé | 984
+3;Aide ouvrier | 1027
+4;Ouvrier qualifié 1ère catégorie | 1066
+5;Ouvrier qualifié 2ème catégorie | 1115
+6;Ouvrier hautement qualifié | 1168
+7;Chef d'équipe 1er échelon | 1338
+7;Chef d'équipe 2ème échelon | 1381
+7;Chef d'équipe 3ème échelon | 1431
+
+# 14;8 (366517): only the foot of the last digit is inked (~).
+@grid table=2 pdf_page=18 jort_page=2150 rot=0 basis=monthly effective=1996-05-01 printed=millimes
+title: Grille des salaires du personnel administratif et technique à traitement mensuel applicable à partir du 01/05/1996 — N°2
+note: NB : Les salaires de cette grille comprennent l'indemnité complémentaire provisoire instituée par le décret N° 81-437 du 7 avril 1981 et majorée par le décret N° 82-501 du 16 mars 1982.
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24 & +
+1 | 174032 181487 181919 182351 182784 183216 183649 184081 184513 184946 185395
+2 | 183546 184012 184477 184943 185409 185874 186340 186805 187271 187737 189353
+3 | 190824 191366 191909 192451 192994 193537 195297 197158 199019 200880 202740
+4 | 197857 198474 199091 200734 202843 204952 207061 209170 211279 213388 217997
+5 | 205949 208312 210674 213036 215398 217760 220122 224985 227329 229476 231623
+6 | 217124 219594 222032 224533 229502 231972 234441 236911 239380 241850 244319
+7 | 258279 261500 264721 267942 271164 274385 277606 283327 286548 289769 292990
+8 | 268661 272917 276449 279982 283515 287048 290581 294114 297647 301180 304712
+9 | 280683 284555 288427 292299 296172 300044 303916 307788 311660 315532 319404
+10 | 285011 289097 293184 297271 301358 305444 309531 313618 317705 321792 328378
+11 | 290305 294607 298908 303210 307511 311813 316114 320416 327218 331519 335821
+12 | 294540 299050 303559 308069 312578 317088 321597 328607 333117 337626 342136
+13 | 300982 305814 310646 315477 320309 327641 332472 337304 342136 346967 351799
+14 | 327941 333095 338248 343402 351056 356220 361363 366517~ 371671 376825 381978
+15 | 371844 380035 385725 391416 397106 402797 408488 414178 419869 425559 431250
+16 | 386188 392416 398643 404871 411098 417326 423553 429780 436008 442235 448463
+17 | 427958 434722 441486 448251 455015 461779 468543 475308 482072 488836 495601
+18 | 453726 461779 469832 477884 485937 493990 502043 510095 518148 526201 534254
+19 | 506970 516633 526296 535960 545623 555286 564949 574613 584276 593939 603602
+
+@grid table=4 pdf_page=19 jort_page=2151 rot=0 basis=monthly effective=1997-05-01 printed=millimes
+title: Grille des salaires du personnel administratif et technique à traitement mensuel applicable à partir du 01/05/1997 — N°4
+note: NB : Les salaires de cette grille comprennent l'indemnité complémentaire provisoire instituée par le décret N° 81-437 du 7 avril 1981 et majorée par le décret N° 82-501 du 16 mars 1982.
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24 & +
+1 | 183032 190487 190919 191351 191784 192216 192649 193081 193513 193946 194395
+2 | 193046 193512 193977 194443 194909 195374 195840 196305 196771 197237 198853
+3 | 200824 201366 201909 202451 202994 203537 205297 207158 209019 210880 212740
+4 | 207857 208474 209091 210734 212843 214952 217061 219170 221279 223388 227997
+5 | 216449 218812 221174 223536 225898 228260 230622 235485 237829 239976 242123
+6 | 228124 230594 233032 235533 240502 242972 245441 247911 250380 252850 255319
+7 | 271279 274500 277721 280942 284164 287385 290606 296327 299548 302769 305990
+8 | 282661 286917 290449 293982 297515 301048 304581 308114 311647 315180 318712
+9 | 295683 299555 303427 307299 311172 315044 318916 322788 326660 330532 334404
+10 | 300011 304097 308184 312271 316358 320444 324531 328618 332705 336792 343378
+11 | 305305 309607 313908 318210 322511 326813 331114 335416 342218 346519 350821
+12 | 309540 314050 318559 323069 327578 332088 336597 343607 348117 352626 357136
+13 | 315982 320814 325646 330477 335309 342641 347472 352304 357136 361967 366799
+14 | 347941 353095 358248 363402 371056 376220 381363 386517 391671 396825 401978
+15 | 391844 400035 405725 411416 417106 422797 428488 434178 439869 445559 451250
+16 | 406188 412416 418643 424871 431098 437326 443553 449780 456008 462235 468463
+17 | 447958 454722 461486 468251 475015 481779 488543 495308 502072 508836 515601
+18 | 473726 481779 489832 497884 505937 513990 522043 530095 538148 546201 554254
+19 | 531970 541633 551296 560960 570623 580286 589949 599613 609276 618939 628602
+
+# A white streak runs down echelon 7 through the second digit. It leaves too little of the digit in 1;7 (201649) and 2;7 (205340),
+# marked ~; the other cells of the column are readable at high zoom.
+@grid table=6 pdf_page=20 jort_page=2152 rot=0 basis=monthly effective=1998-05-01 printed=millimes
+title: Grille des salaires du personnel administratif et technique à traitement mensuel applicable à partir du 01/05/1998 — N°6
+note: NB : Les salaires de cette grille comprennent l'indemnité complémentaire provisoire instituée par le décret N° 81-437 du 7 avril 1981 et majorée par le décret N° 82-501 du 16 mars 1982.
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24 & +
+1 | 192032 199487 199919 200351 200784 201216 201649~ 202081 202513 202946 203395
+2 | 202546 203012 203477 203943 204409 204874 205340~ 205805 206271 206737 208353
+3 | 210824 211366 211909 212451 212994 213537 215297 217158 219019 220880 222740
+4 | 217857 218474 219091 220734 222843 224952 227061 229170 231279 233388 237997
+5 | 226949 229312 231674 234036 236398 238760 241122 245985 248329 250476 252623
+6 | 239124 241594 244032 246533 251502 253972 256441 258911 261380 263850 266319
+7 | 284279 287500 290721 293942 297164 300385 303606 309327 312548 315769 318990
+8 | 296661 300917 304449 307982 311515 315048 318581 322114 325647 329180 332712
+9 | 310683 314555 318427 322299 326172 330044 333916 337788 341660 345532 349404
+10 | 315011 319097 323184 327271 331358 335444 339531 343618 347705 351792 358378
+11 | 320305 324607 328908 333210 337511 341813 346114 350416 357218 361519 365821
+12 | 324540 329050 333559 338069 342578 347088 351597 358607 363117 367626 372136
+13 | 330982 335814 340646 345477 350309 357641 362472 367304 372136 376967 381799
+14 | 367941 373095 378248 383402 391056 396220 401363 406517 411671 416825 421978
+15 | 411844 420035 425725 431416 437106 442797 448488 454178 459869 465559 471250
+16 | 426188 432416 438643 444871 451098 457326 463553 469780 476008 482235 488463
+17 | 467958 474722 481486 488251 495015 501779 508543 515308 522072 528836 535601
+18 | 493726 501779 509832 517884 525937 533990 542043 550095 558148 566201 574254
+19 | 556970 566633 576296 585960 595623 605286 614949 624613 634276 643939 653602
+
+
+@agreement sector=construction page_id=55 pdf=ar_1999_048.pdf avenant=6 signed=1999-05-28 approved=1999-06-09 jort_no=48 jort_date=1999-06-15 lang=ar
+
+@grid table=1 pdf_page=65 jort_page=1157 basis=hourly effective=1999-05-01
+title: الاتفاقية المشتركة القومية للبناء والأشغال العامة — جدول أجور عدد 1 — العملة العرضيين — يقع العمل به بداية من غرة ماي 1999
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: الأجر_بالساعة
+1;عامل عادي | 0.989
+2;عامل مختص | 1.023
+3;نصف عامل | 1.070
+4;عامل ذو كفاءة من الصنف الأول | 1.112
+5;عامل ذو كفاءة من الصنف الثاني | 1.163
+6;عامل ذو كفاءة عالية | 1.218
+7;رئيس فريق درجة أولى | 1.398
+7;رئيس فريق درجة ثانية | 1.446
+7;رئيس فريق درجة ثالثة | 1.501
+
+@grid table=3 pdf_page=66 jort_page=1158 basis=hourly effective=2000-05-01
+title: الاتفاقية المشتركة القومية للبناء والأشغال العامة — جدول أجور عدد 3 — العملة العرضيين — يقع العمل به بداية من غرة ماي 2000
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: الأجر_بالساعة
+1;عامل عادي | 1.028
+2;عامل مختص | 1.062
+3;نصف عامل | 1.113
+4;عامل ذو كفاءة من الصنف الأول | 1.158
+5;عامل ذو كفاءة من الصنف الثاني | 1.211
+6;عامل ذو كفاءة عالية | 1.268
+7;رئيس فريق درجة أولى | 1.458
+7;رئيس فريق درجة ثانية | 1.511
+7;رئيس فريق درجة ثالثة | 1.571
+
+@grid table=5 pdf_page=67 jort_page=1159 basis=hourly effective=2001-05-01
+title: الاتفاقية المشتركة القومية للبناء والأشغال العامة — جدول أجور عدد 5 — العملة العرضيين — يقع العمل به بداية من غرة ماي 2001
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: الأجر_بالساعة
+1;عامل عادي | 1.067
+2;عامل مختص | 1.101
+3;نصف عامل | 1.156
+4;عامل ذو كفاءة من الصنف الأول | 1.204
+5;عامل ذو كفاءة من الصنف الثاني | 1.259
+6;عامل ذو كفاءة عالية | 1.318
+7;رئيس فريق درجة أولى | 1.518
+7;رئيس فريق درجة ثانية | 1.576
+7;رئيس فريق درجة ثالثة | 1.641
+
+@grid table=2 pdf_page=65 jort_page=1157 basis=monthly effective=1999-05-01
+title: الاتفاقية المشتركة القومية للبناء والأشغال العامة — جدول أجور عدد 2 — الأعوان الاداريون والفنيون الخالصون بالشهر — يقع العمل به بداية من غرة ماي 1999
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24+
+1 | 200.032 207.487 207.919 208.351 208.784 209.216 209.649 210.081 210.513 210.946 211.395
+2 | 211.546 212.012 212.477 212.943 213.409 213.874 214.340 214.805 215.271 215.737 217.353
+3 | 219.824 220.366 220.909 221.451 221.994 222.537 224.297 226.158 228.019 229.880 231.740
+4 | 226.857 227.474 228.091 229.734 231.843 233.952 236.061 238.170 240.279 242.388 246.997
+5 | 236.449 238.812 241.174 243.536 245.898 248.260 250.622 255.485 257.829 259.976 262.123
+6 | 249.124 251.594 254.032 256.533 261.502 263.972 266.441 268.911 271.380 273.850 276.319
+7 | 296.279 299.500 302.721 305.942 309.164 312.385 315.606 321.327 324.548 327.769 330.990
+8 | 309.661 313.917 317.449 320.982 324.515 328.048 331.581 335.114 338.647 342.180 345.712
+9 | 324.683 328.555 332.427 336.299 340.172 344.044 347.916 351.788 355.660 359.532 363.404
+10 | 329.011 333.097 337.184 341.271 345.358 349.444 353.531 357.618 361.705 365.792 372.378
+11 | 334.305 338.607 342.908 347.210 351.511 355.813 360.114 364.416 371.218 375.519 379.821
+12 | 338.540 343.050 347.559 352.069 356.578 361.088 365.597 372.607 377.117 381.626 386.136
+13 | 344.982 349.814 354.646 359.477 364.309 371.641 376.472 381.304 386.136 390.967 395.799
+14 | 386.941 392.095 397.248 402.402 410.056 415.220 420.363 425.517 430.671 435.825 440.978
+15 | 430.844 439.035 444.725 450.416 456.106 461.797 467.488 473.178 478.869 484.559 490.250
+16 | 445.188 451.416 457.643 463.871 470.098 476.326 482.553 488.780 495.008 501.235 507.463
+17 | 486.958 493.722 500.486 507.251 514.015 520.779 527.543 534.308 541.072 547.836 554.601
+18 | 512.726 520.779 528.832 536.884 544.937 552.990 561.043 569.095 577.148 585.201 593.254
+19 | 580.970 590.633 600.296 609.960 619.623 629.286 638.949 648.613 658.276 667.939 677.602
+
+@grid table=4 pdf_page=66 jort_page=1158 basis=monthly effective=2000-05-01
+title: الاتفاقية المشتركة القومية للبناء والأشغال العامة — جدول أجور عدد 4 — الأعوان الاداريون والفنيون الخالصون بالشهر — يقع العمل به بداية من غرة ماي 2000
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24+
+1 | 208.032 215.487 215.919 216.351 216.784 217.216 217.649 218.081 218.513 218.946 219.395
+2 | 220.546 221.012 221.477 221.943 222.409 222.874 223.340 223.805 224.271 224.737 226.353
+3 | 228.824 229.366 229.909 230.451 230.994 231.537 233.297 235.158 237.019 238.880 240.740
+4 | 235.857 236.474 237.091 238.734 240.843 242.952 245.061 247.170 249.279 251.388 255.997
+5 | 245.949 248.312 250.674 253.036 255.398 257.760 260.122 264.985 267.329 269.476 271.623
+6 | 259.124 261.594 264.032 266.533 271.502 273.972 276.441 278.911 281.380 283.850 286.319
+7 | 308.279 311.500 314.721 317.942 321.164 324.385 327.606 333.327 336.548 339.769 342.990
+8 | 322.661 326.917 330.449 333.982 337.515 341.048 344.581 348.114 351.647 355.180 358.712
+9 | 338.683 342.555 346.427 350.299 354.172 358.044 361.916 365.788 369.660 373.532 377.404
+10 | 343.011 347.097 351.184 355.271 359.358 363.444 367.531 371.618 375.705 379.792 386.378
+11 | 348.305 352.607 356.908 361.210 365.511 369.813 374.114 378.416 385.218 389.519 393.821
+12 | 352.540 357.050 361.559 366.069 370.578 375.088 379.597 386.607 391.117 395.626 400.136
+13 | 358.982 363.814 368.646 373.477 378.309 385.641 390.472 395.304 400.136 404.967 409.799
+14 | 405.941 411.095 416.248 421.402 429.056 434.220 439.363 444.517 449.671 454.825 459.978
+15 | 449.844 458.035 463.725 469.416 475.106 480.797 486.488 492.178 497.869 503.559 509.250
+16 | 464.188 470.416 476.643 482.871 489.098 495.326 501.553 507.780 514.008 520.235 526.463
+17 | 505.958 512.722 519.486 526.251 533.015 539.779 546.543 553.308 560.072 566.836 573.601
+18 | 531.726 539.779 547.832 555.884 563.937 571.990 580.043 588.095 596.148 604.201 612.254
+19 | 604.970 614.633 624.296 633.960 643.623 653.286 662.949 672.613 682.276 691.939 701.602
+
+@grid table=6 pdf_page=67 jort_page=1159 basis=monthly effective=2001-05-01
+title: الاتفاقية المشتركة القومية للبناء والأشغال العامة — جدول أجور عدد 6 — الأعوان الاداريون والفنيون الخالصون بالشهر — يقع العمل به بداية من غرة ماي 2001
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24+
+1 | 216.032 223.487 223.919 224.351 224.784 225.216 225.649 226.081 226.513 226.946 227.395
+2 | 229.546 230.012 230.477 230.943 231.409 231.874 232.340 232.805 233.271 233.737 235.353
+3 | 237.824 238.366 238.909 239.451 239.994 240.537 242.297 244.158 246.019 247.880 249.740
+4 | 244.857 245.474 246.091 247.734 249.843 251.952 254.061 256.170 258.279 260.388 264.997
+5 | 255.449 257.812 260.174 262.536 264.898 267.260 269.622 274.485 276.829 278.976 281.123
+6 | 269.124 271.594 274.032 276.533 281.502 283.972 286.441 288.911 291.380 293.850 296.319
+7 | 320.279 323.500 326.721 329.942 333.164 336.385 339.606 345.327 348.548 351.769 354.990
+8 | 335.661 339.917 343.449 346.982 350.515 354.048 357.581 361.114 364.647 368.180 371.712
+9 | 352.683 356.555 360.427 364.299 368.172 372.044 375.916 379.788 383.660 387.532 391.404
+10 | 357.011 361.097 365.184 369.271 373.358 377.444 381.531 385.618 389.705 393.792 400.378
+11 | 362.305 366.607 370.908 375.210 379.511 383.813 388.114 392.416 399.218 403.519 407.821
+12 | 366.540 371.050 375.559 380.069 384.578 389.088 393.597 400.607 405.117 409.626 414.136
+13 | 372.982 377.814 382.646 387.477 392.309 399.641 404.472 409.304 414.136 418.967 423.799
+14 | 424.941 430.095 435.248 440.402 448.056 453.220 458.363 463.517 468.671 473.825 478.978
+15 | 468.844 477.035 482.725 488.416 494.106 499.797 505.488 511.178 516.869 522.559 528.250
+16 | 483.188 489.416 495.643 501.871 508.098 514.326 520.553 526.780 533.008 539.235 545.463
+17 | 524.958 531.722 538.486 545.251 552.015 558.779 565.543 572.308 579.072 585.836 592.601
+18 | 550.726 558.779 566.832 574.884 582.937~ 590.990 599.043 607.095 615.148 623.201 631.254
+19 | 628.970 638.633 648.296 657.960 667.623 677.286 686.949 696.613 706.276 715.939 725.602
+
+
+@agreement sector=construction page_id=55 pdf=ar_2002_098.pdf avenant=7 signed=2002-11-14 approved=2002-11-25 jort_no=98 jort_date=2002-12-03 lang=ar
+
+@grid table=1 pdf_page=39 jort_page=3091 basis=hourly effective=2002-05-01
+title: الاتفاقية المشتركة القومية للبناء والأشغال العامة — جدول أجور عدد 1 — العملة العرضيين — يقع العمل به بداية من غرة ماي 2002
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: الأجر_بالساعة
+1;عامل عادي | 1.103
+2;عامل مختص | 1.139
+3;نصف عامل | 1.198
+4;عامل ذو كفاءة من الصنف الأول | 1.248
+5;عامل ذو كفاءة من الصنف الثاني | 1.305
+6;عامل ذو كفاءة عالية | 1.366
+7;رئيس فريق درجة أولى | 1.576
+7;رئيس فريق درجة ثانية | 1.639
+7;رئيس فريق درجة ثالثة | 1.711
+
+@grid table=3 pdf_page=40 jort_page=3092 basis=hourly effective=2003-05-01
+title: الاتفاقية المشتركة القومية للبناء والأشغال العامة — جدول أجور عدد 3 — العملة العرضيين — يقع العمل به بداية من غرة ماي 2003
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: الأجر_بالساعة
+1;عامل عادي | 1.141
+2;عامل مختص | 1.179
+3;نصف عامل | 1.242
+4;عامل ذو كفاءة من الصنف الأول | 1.294
+5;عامل ذو كفاءة من الصنف الثاني | 1.353
+6;عامل ذو كفاءة عالية | 1.416
+7;رئيس فريق درجة أولى | 1.636
+7;رئيس فريق درجة ثانية | 1.704
+7;رئيس فريق درجة ثالثة | 1.781
+
+@grid table=5 pdf_page=41 jort_page=3093 basis=hourly effective=2004-05-01
+title: الاتفاقية المشتركة القومية للبناء والأشغال العامة — جدول أجور عدد 5 — العملة العرضيين — يقع العمل به بداية من غرة ماي 2004
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: الأجر_بالساعة
+1;عامل عادي | 1.181
+2;عامل مختص | 1.221
+3;نصف عامل | 1.288
+4;عامل ذو كفاءة من الصنف الأول | 1.342
+5;عامل ذو كفاءة من الصنف الثاني | 1.403
+6;عامل ذو كفاءة عالية | 1.468
+7;رئيس فريق درجة أولى | 1.698
+7;رئيس فريق درجة ثانية | 1.771
+7;رئيس فريق درجة ثالثة | 1.853
+
+@grid table=2 pdf_page=39 jort_page=3091 basis=monthly effective=2002-05-01
+title: الاتفاقية المشتركة القومية للبناء والأشغال العامة — جدول أجور عدد 2 — الأعوان الاداريون والفنيون الخالصون بالشهر — يقع العمل به بداية من غرة ماي 2002
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24+
+1 | 223.532 230.987 231.419 231.851 232.284 232.716 233.149 233.581 234.013 234.446 234.895
+2 | 237.446 237.912 238.377 238.843 239.309 239.774 240.240 240.705 241.171 241.637 243.253
+3 | 246.524 247.066 247.609 248.151 248.694 249.237 250.997 252.858 254.719 256.580 258.440
+4 | 254.007 254.624 255.241 256.884 258.993 261.102 263.211 265.320 267.429 269.538 274.147
+5 | 265.049 267.412 269.774 272.136 274.498 276.860 279.222 284.085 286.429 288.576 290.723
+6 | 279.124 281.594 284.032 286.533 291.502 293.972 296.441 298.911 301.380 303.850 306.319
+7 | 332.279 335.500 338.721 341.942 345.164 348.385 351.606 357.327 360.548 363.769 366.990
+8 | 348.661 352.917 356.449 359.982 363.515 367.048 370.581 374.114 377.647 381.180 384.712
+9 | 366.683 370.555 374.427 378.299 382.172 386.044 389.916 393.788 397.660 401.532 405.404
+10 | 371.011 375.097 379.184 383.271 387.358 391.444 395.531 399.618 403.705 407.792 414.378
+11 | 376.305 380.607 384.908 389.210 393.511 397.813 402.114 406.416 413.218 417.519 421.821
+12 | 380.540 385.050 389.559 394.069 398.578 403.088 407.597 414.607 419.117 423.626 428.136
+13 | 386.982 391.814 396.646 401.477 406.309 413.641 418.472 423.304 428.136 432.967 437.799
+14 | 443.941 449.095 454.248 459.402 467.056 472.220 477.363 482.517 487.671 492.825 497.978
+15 | 487.844 496.035 501.725 507.416 513.106 518.797 524.488 530.178 535.869 541.559 547.250
+16 | 502.188 508.416 514.643 520.871 527.098 533.326 539.553 545.780 552.008 558.235 564.463
+17 | 543.958 550.722 557.486 564.251 571.015 577.779 584.543 591.308 598.072 604.836 611.601
+18 | 569.726 577.779 585.832 593.884 601.937 609.990 618.043 626.095 634.148 642.201 650.254
+19 | 652.970 662.633 672.296 681.960 691.623 701.286 710.949 720.613 730.276 739.939 749.602
+
+@grid table=4 pdf_page=40 jort_page=3092 basis=monthly effective=2003-05-01
+title: الاتفاقية المشتركة القومية للبناء والأشغال العامة — جدول أجور عدد 4 — الأعوان الاداريون والفنيون الخالصون بالشهر — يقع العمل به بداية من غرة ماي 2003
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24+
+1 | 231.432 238.887 239.319 239.751 240.184 240.616 241.049 241.481 241.913 242.346 242.795
+2 | 245.746 246.212 246.677 247.143 247.609 248.074 248.540 249.005 249.471 249.937 251.553
+3 | 255.724 256.266 256.809 257.351 257.894 258.437 260.197 262.058 263.919 265.780 267.640
+4 | 263.607 264.224 264.841 266.484 268.593 270.702 272.811 274.920 277.029 279.138 283.747
+5 | 275.049 277.412 279.774 282.136 284.498 286.860 289.222 294.085 296.429 298.576 300.723
+6 | 289.524 291.994 294.432 296.933 301.902 304.372 306.841 309.311 311.780 314.250 316.719
+7 | 344.779 348.000 351.221 354.442 357.664 360.885 364.106 369.827 373.048 376.269 379.490
+8 | 362.161 366.417 369.949 373.482 377.015 380.548 384.081 387.614 391.147 394.680 398.212
+9 | 381.283 385.155 389.027 392.899 396.772 400.644 404.516 408.388 412.260 416.132 420.004
+10 | 386.011 390.097 394.184 398.271 402.358 406.444 410.531 414.618 418.705 422.792 429.378
+11 | 391.305 395.607 399.908 404.210 408.511 412.813 417.114 421.416 428.218 432.519 436.821
+12 | 395.540 400.050 404.559 409.069 413.578 418.088 422.597 429.607 434.117 438.626 443.136
+13 | 401.982 406.814 411.646 416.477 421.309 428.641 433.472 438.304 443.136 447.967 452.799
+14 | 463.941 469.095 474.248 479.402 487.056 492.220 497.363 502.517 507.671 512.825 517.978
+15 | 507.844 516.035 521.725 527.416 533.106 538.797 544.488 550.178 555.869 561.559 567.250
+16 | 522.188 528.416 534.643 540.871 547.098 553.326 559.553 565.780 572.008 578.235 584.463
+17 | 563.958 570.722 577.486 584.251 591.015 597.779 604.543 611.308 618.072 624.836 631.601
+18 | 589.726 597.779 605.832 613.884 621.937 629.990 638.043 646.095 654.148 662.201 670.254
+19 | 677.970 687.633 697.296 706.960 716.623 726.286 735.949 745.613 755.276 764.939 774.602
+
+@grid table=6 pdf_page=41 jort_page=3093 basis=monthly effective=2004-05-01
+title: الاتفاقية المشتركة القومية للبناء والأشغال العامة — جدول أجور عدد 6 — الأعوان الاداريون والفنيون الخالصون بالشهر — يقع العمل به بداية من غرة ماي 2004
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24+
+1 | 239.732 247.187 247.619 248.051 248.484 248.916 249.349 249.781 250.213 250.646 251.095
+2 | 254.446 254.912 255.377 255.843 256.309 256.774 257.240 257.705 258.171 258.637 260.253
+3 | 265.324 265.866 266.409 266.951 267.494 268.037 269.797 271.658 273.519 275.380 277.240
+4 | 273.607 274.224 274.841 276.484 278.593 280.702 282.811 284.920 287.029 289.138 293.747
+5 | 285.449 287.812 290.174 292.536 294.898 297.260 299.622 304.485 306.829 308.976 311.123
+6 | 300.324 302.794 305.232 307.733 312.702 315.172 317.641 320.111 322.580 325.050 327.519
+7 | 357.679 360.900 364.121 367.342 370.564 373.785 377.006 382.727 385.948 389.169 392.390
+8 | 376.061 380.317 383.849 387.382 390.915 394.448 397.981 401.514 405.047 408.580 412.112
+9 | 396.283 400.155 404.027 407.899 411.772 415.644 419.516 423.388 427.260 431.132 435.004
+10 | 402.011 406.097 410.184 414.271 418.358 422.444 426.531 430.618 434.705 438.792 445.378
+11 | 407.305 411.607 415.908 420.210 424.511 428.813 433.114 437.416 444.218 448.519 452.821
+12 | 411.540 416.050 420.559 425.069 429.578 434.088 438.597 445.607 450.117 454.626 459.136
+13 | 417.982 422.814 427.646 432.477 437.309 444.641 449.472 454.304 459.136 463.967 468.799
+14 | 484.941 490.095 495.248 500.402 508.056 513.220 518.363 523.517 528.671 533.825 538.978
+15 | 528.844 537.035 542.725 548.416 554.106 559.797 565.488 571.178 576.869 582.559 588.250
+16 | 543.188 549.416 555.643 561.871 568.098 574.326 580.553 586.780 593.008 599.235 605.463
+17 | 584.958 591.722 598.486 605.251 612.015 618.779 625.543 632.308 639.072 645.836 652.601
+18 | 610.726 618.779 626.832 634.884 642.937 650.990 659.043 667.095 675.148 683.201 691.254
+19 | 703.970 713.633 723.296 732.960 742.623 752.286 761.949 771.613 781.276 790.939 800.602
+
+
+@agreement sector=construction page_id=55 pdf=ar_2006_007.pdf avenant=8 signed=2005-12-29 approved=2006-01-17 jort_no=7 jort_date=2006-01-24 lang=ar
+
+@grid table=1 pdf_page=82 jort_page=362 basis=hourly effective=2005-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 1 — العملة العرضيين — يقع العمل به بداية من 1 ماي 2005
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: الأجر_بالساعة
+1;عامل عادي | 1.221
+2;عامل مختص | 1.263
+3;نصف عامل | 1.334
+4;عامل ذو كفاءة من الصنف الأول | 1.390
+5;عامل ذو كفاءة من الصنف الثاني | 1.453
+6;عامل ذو كفاءة عالية | 1.520
+7;رئيس فريق درجة أولى | 1.760
+7;رئيس فريق درجة ثانية | 1.838
+7;رئيس فريق درجة ثالثة | 1.927
+
+@grid table=3 pdf_page=83 jort_page=363 basis=hourly effective=2006-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 3 — العملة العرضيين — يقع العمل به بداية من 1 ماي 2006
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: الأجر_بالساعة
+1;عامل عادي | 1.261
+2;عامل مختص | 1.305
+3;نصف عامل | 1.380
+4;عامل ذو كفاءة من الصنف الأول | 1.438
+5;عامل ذو كفاءة من الصنف الثاني | 1.503
+6;عامل ذو كفاءة عالية | 1.572
+7;رئيس فريق درجة أولى | 1.822
+7;رئيس فريق درجة ثانية | 1.905
+7;رئيس فريق درجة ثالثة | 2.001
+
+@grid table=5 pdf_page=84 jort_page=364 basis=hourly effective=2007-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 5 — العملة العرضيين — يقع العمل به بداية من 1 ماي 2007
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: الأجر_بالساعة
+1;عامل عادي | 1.303
+2;عامل مختص | 1.349
+3;نصف عامل | 1.428
+4;عامل ذو كفاءة من الصنف الأول | 1.488
+5;عامل ذو كفاءة من الصنف الثاني | 1.555
+6;عامل ذو كفاءة عالية | 1.626
+7;رئيس فريق درجة أولى | 1.886
+7;رئيس فريق درجة ثانية | 1.974
+7;رئيس فريق درجة ثالثة | 2.077
+
+@grid table=2 pdf_page=82 jort_page=362 basis=monthly effective=2005-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 2 — الأعوان الاداريون والفنيون الخالصون بالشهر — يقع العمل به بداية من 1 ماي 2005
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24+
+1 | 248.052 255.507 255.939 256.371 256.804 257.236 257.669 258.101 258.533 258.966 259.415
+2 | 263.166 263.632 264.097 264.563 265.029 265.494 265.960 266.425 266.891 267.357 268.973
+3 | 274.844 275.386 275.929 276.471 277.014 277.557 279.317 281.178 283.039 284.900 286.760
+4 | 283.577 284.194 284.811 286.454 288.563 290.672 292.781 294.890 296.999 299.108 303.717
+5 | 295.869 298.232 300.594 302.956 305.318 307.680 310.042 314.905 317.249 319.396 321.543
+6 | 311.144 313.614 316.052 318.553 323.522 325.992 328.461 330.931 333.400 335.870 338.339
+7 | 370.499 373.720 376.941 380.162 383.384 386.605 389.826 395.547 398.768 401.989 405.210
+8 | 389.881 394.137 397.669 401.202 404.735 408.268 411.801 415.334 418.867 422.400 425.932
+9 | 411.103 414.975 418.847 422.719 426.592 430.464 434.336 438.208 442.080 445.952 449.824
+10 | 416.831 420.917 425.004 429.091 433.178 437.264 441.351 445.438 449.525 453.612 460.198
+11 | 422.125 426.427 430.728 435.030 439.331 443.633 447.934 452.236 459.038 463.339 467.641
+12 | 426.360 430.870 435.379 439.889 444.398 448.908 453.417 460.427 464.937 469.446 473.956
+13 | 432.802 437.634 442.466 447.297 452.129 459.461 464.292 469.124 473.956 478.787 483.619
+14 | 504.761 509.915 515.068 520.222 527.876 533.040 538.183 543.337 548.491 553.645 558.798
+15 | 548.664 556.855 562.545 568.236 573.926 579.617 585.308 590.998 596.689 602.379 608.070
+16 | 563.008 569.236 575.463 581.691 587.918 594.146 600.373 606.600 612.828 619.055 625.283
+17 | 604.778 611.542 618.306 625.071 631.835 638.599 645.363 652.128 658.892 665.656 672.421
+18 | 630.546 638.599 646.652 654.704 662.757 670.810 678.863 686.915 694.968 703.021 711.074
+19 | 728.790 738.453 748.116 757.780 767.443 777.106 786.769 796.433 806.096 815.759 825.422
+
+@grid table=4 pdf_page=83 jort_page=363 basis=monthly effective=2006-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 4 — الأعوان الاداريون والفنيون الخالصون بالشهر — يقع العمل به بداية من 1 ماي 2006
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24+
+1 | 256.372 263.827 264.259 264.691 265.124 265.556 265.989 266.421 266.853 267.286 267.735
+2 | 271.886 272.352 272.817 273.283 273.749 274.214 274.680 275.145 275.611 276.077 277.693
+3 | 284.364 284.906 285.449 285.991 286.534 287.077 288.837 290.698 292.559 294.420 296.280
+4 | 293.547 294.164 294.781 296.424 298.533 300.642 302.751 304.860 306.969 309.078 313.687
+5 | 306.289 308.652 311.014 313.376 315.738 318.100 320.462 325.325 327.669 329.816 331.963
+6 | 321.964 324.434 326.872 329.373 334.342 336.812 339.281 341.751 344.220 346.690 349.159
+7 | 383.319 386.540 389.761 392.982 396.204 399.425 402.646 408.367 411.588 414.809 418.030
+8 | 403.701 407.957 411.489 415.022 418.555 422.088 425.621 429.154 432.687 436.220 439.752
+9 | 425.923 429.795 433.667 437.539 441.412 445.284 449.156 453.028 456.900 460.772 464.644
+10 | 431.651 435.737 439.824 443.911 447.998 452.084 456.171 460.258 464.345 468.432 475.018
+11 | 436.945 441.247 445.548 449.850 454.151 458.453 462.754 467.056 473.858 478.159 482.461
+12 | 441.180 445.690 450.199 454.709 459.218 463.728 468.237 475.247 479.757 484.266 488.776
+13 | 447.622 452.454 457.286 462.117 466.949 474.281 479.112 483.944 488.776 493.607 498.439
+14 | 524.581 529.735 534.888 540.042 547.696 552.860 558.003 563.157 568.311 573.465 578.618
+15 | 568.484 576.675 582.365 588.056 593.746 599.437 605.128 610.818 616.509 622.199 627.890
+16 | 582.828 589.056 595.283 601.511 607.738 613.966 620.193 626.420 632.648 638.875 645.103
+17 | 624.598 631.362 638.126 644.891 651.655 658.419 665.183 671.948 678.712 685.476 692.241
+18 | 650.366 658.419 666.472 674.524 682.577 690.630 698.683 706.735 714.788 722.841 730.894
+19 | 753.610 763.273 772.936 782.600 792.263 801.926 811.589 821.253 830.916 840.579 850.242
+
+@grid table=6 pdf_page=84 jort_page=364 basis=monthly effective=2007-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 6 — الأعوان الاداريون والفنيون الخالصون بالشهر — يقع العمل به بداية من 1 ماي 2007
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24+
+1 | 265.108 272.563 272.995 273.427 273.860 274.292 274.725 275.157 275.589 276.022 276.471
+2 | 281.038 281.504 281.969 282.435 282.901 283.366 283.832 284.297 284.763 285.229 286.845
+3 | 294.348 294.890 295.433 295.975 296.518 297.061 298.821 300.682 302.543 304.404 306.264
+4 | 303.947 304.564 305.181 306.824 308.933 311.042 313.151 315.260 317.369 319.478 324.087
+5 | 317.105 319.468 321.830 324.192 326.554 328.916 331.278 336.141 338.485 340.632 342.779
+6 | 333.196 335.666 338.104 340.605 345.574 348.044 350.513 352.983 355.452 357.922 360.391
+7 | 396.631 399.852 403.073 406.294 409.516 412.737 415.958 421.679 424.900 428.121 431.342
+8 | 418.053 422.309 425.841 429.374 432.907 436.440 439.973 443.506 447.039 450.572 454.104
+9 | 441.731 445.603 449.475 453.347 457.220 461.092 464.964 468.836 472.708 476.580 480.452
+10 | 448.459 452.545 456.632 460.719 464.806 468.892 472.979 477.066 481.153 485.240 491.826
+11 | 453.753 458.055 462.356 466.658 470.959 475.261 479.562 483.864 490.666 494.967 499.269
+12 | 457.988 462.498 467.007 471.517 476.026 480.536 485.045 492.055 496.565 501.074 505.584
+13 | 464.430 469.262 474.094 478.925 483.757 491.089 495.920 500.752 505.584 510.415 515.247
+14 | 546.389 551.543 556.696 561.850 569.504 574.668 579.811 584.965 590.119 595.273 600.426
+15 | 590.292 598.483 604.173 609.864 615.554 621.245 626.936 632.626 638.317 644.007 649.698
+16 | 604.636 610.864 617.091 623.319 629.546 635.774 642.001 648.228 654.456 660.683 666.911
+17 | 646.406 653.170 659.934 666.699 673.463 680.227 686.991 693.756 700.520 707.284 714.049
+18 | 672.174 680.227 688.280 696.332 704.385 712.438 720.491 728.543 736.596 744.649 752.702
+19 | 780.418 790.081 799.744 809.408 819.071 828.734 838.397 848.061 857.724 867.387 877.050
+
+
+@agreement sector=construction page_id=55 pdf=ar_2009_016.pdf avenant=9 signed=2009-01-28 approved=2009-02-17 jort_no=16 jort_date=2009-02-24 lang=ar
+
+@grid table=1 pdf_page=187 jort_page=891 rot=90 basis=hourly effective=2008-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 1 — العملة العرضيين — يقع العمل به بداية من 1 ماي 2008
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: الأجر_بالساعة
+1;عامل عادي | 1.371
+2;عامل مختص | 1.422
+3;نصف عامل | 1.505
+4;عامل ذو كفاءة من الصنف الأول | 1.570
+5;عامل ذو كفاءة من الصنف الثاني | 1.642
+6;عامل ذو كفاءة عالية I | 1.722
+6;عامل ذو كفاءة عالية II | 1.856
+7;رئيس فريق درجة أولى | 1.992
+7;رئيس فريق درجة ثانية | 2.094
+7;رئيس فريق درجة ثالثة | 2.221
+
+@grid table=3 pdf_page=188 jort_page=892 rot=90 basis=hourly effective=2009-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 3 — العملة العرضيين — يقع العمل به بداية من 1 ماي 2009
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: الأجر_بالساعة
+1;عامل عادي | 1.439
+2;عامل مختص | 1.495
+3;نصف عامل | 1.582
+4;عامل ذو كفاءة من الصنف الأول | 1.652
+5;عامل ذو كفاءة من الصنف الثاني | 1.729
+6;عامل ذو كفاءة عالية I | 1.818
+6;عامل ذو كفاءة عالية II | 1.956
+7;رئيس فريق درجة أولى | 2.098
+7;رئيس فريق درجة ثانية | 2.214
+7;رئيس فريق درجة ثالثة | 2.365
+
+@grid table=5 pdf_page=189 jort_page=893 rot=90 basis=hourly effective=2010-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 5 — العملة العرضيين — يقع العمل به بداية من 1 ماي 2010
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: الأجر_بالساعة
+1;عامل عادي | 1.509
+2;عامل مختص | 1.570
+3;نصف عامل | 1.661
+4;عامل ذو كفاءة من الصنف الأول | 1.736
+5;عامل ذو كفاءة من الصنف الثاني | 1.818
+6;عامل ذو كفاءة عالية I | 1.916
+6;عامل ذو كفاءة عالية II | 2.058
+7;رئيس فريق درجة أولى | 2.206
+7;رئيس فريق درجة ثانية | 2.336
+7;رئيس فريق درجة ثالثة | 2.511
+
+@grid table=2 pdf_page=187 jort_page=891 rot=90 basis=monthly effective=2008-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 2 — الأعوان الاداريون والفنيون الخالصون بالشهر — يقع العمل به بداية من 1 ماي 2008
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24+
+1 | 279.252 286.707 287.139 287.571 288.004 288.436 288.869 289.301 289.733 290.166 290.615
+2 | 296.222 296.688 297.153 297.619 298.085 298.550 299.016 299.481 299.947 300.413 302.029
+3 | 310.364 310.906 311.449 311.991 312.534 313.077 314.837 316.698 318.559 320.420 322.280
+4 | 320.963 321.580 322.197 323.840 325.949 328.058 330.167 332.276 334.385 336.494 341.103
+5 | 335.201 337.564 339.926 342.288 344.650 347.012 349.374 354.237 356.581 358.728 360.875
+6 | 353.164 355.634 358.072 360.573 365.542 368.012 370.481 372.951 375.420 377.890 380.359
+7 | 418.679 421.900 425.121 428.342 431.564 434.785 438.006 443.727 446.948 450.169 453.390
+8 | 443.013 447.269 450.801 454.334 457.867 461.400 464.933 468.466 471.999 475.532 479.064
+9 | 468.683 472.555 476.427 480.299 484.172 488.044 491.916 495.788 499.660 503.532 507.404
+10 | 476.459 480.545 484.632 488.719 492.806 496.892 500.979 505.066 509.153 513.240 519.826
+11 | 483.753 488.055 492.356 496.658 500.959 505.261 509.562 513.864 520.666 524.967 529.269
+12 | 489.988 494.498 499.007 503.517 508.026 512.536 517.045 524.055 528.565 533.074 537.584
+13 | 504.430 509.262 514.094 518.925 523.757 531.089 535.920 540.752 545.584 550.415 555.247
+14 | 591.389 596.543 601.696 606.850 614.504 619.668 624.811 629.965 635.119 640.273 645.426
+15 | 640.292 648.483 654.173 659.864 665.554 671.245 676.936 682.626 688.317 694.007 699.698
+16 | 659.636 665.864 672.091 678.319 684.546 690.774 697.001 703.228 709.456 715.683 721.911
+17 | 706.406 713.170 719.934 726.699 733.463 740.227 746.991 753.756 760.520 767.284 774.049
+18 | 737.174 745.227 753.280 761.332 769.385 777.438 785.491 793.543 801.596 809.649 817.702
+19 | 850.418 860.081 869.744 879.408 889.071 898.734 908.397 918.061 927.724 937.387 947.050
+
+@grid table=4 pdf_page=188 jort_page=892 rot=90 basis=monthly effective=2009-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 4 — الأعوان الاداريون والفنيون الخالصون بالشهر — يقع العمل به بداية من 1 ماي 2009
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24+
+1 | 293.396 300.851 301.283 301.715 302.148 302.580 303.013 303.445 303.877 304.310 304.759
+2 | 311.406 311.872 312.337 312.803 313.269 313.734 314.200 314.665 315.131 315.597 317.213
+3 | 326.380 326.922 327.465 328.007 328.550 329.093 330.853 332.714 334.575 336.436 338.296
+4 | 337.979 338.596 339.213 340.856 342.965 345.074 347.183 349.292 351.401 353.510 358.119
+5 | 353.297 355.660 358.022 360.384 362.746 365.108 367.470 372.333 374.677 376.824 378.971
+6 | 373.132 375.602 378.040 380.541 385.510 387.980 390.449 392.919 395.388 397.858 400.327
+7 | 440.727 443.948 447.169 450.390 453.612 456.833 460.054 465.775 468.996 472.217 475.438
+8 | 467.973 472.229 475.761 479.294 482.827 486.360 489.893 493.426 496.959 500.492 504.024
+9 | 495.635 499.507 503.379 507.251 511.124 514.996 518.868 522.740 526.612 530.484 534.356
+10 | 504.459 508.545 512.632 516.719 520.806 524.892 528.979 533.066 537.153 541.240 547.826
+11 | 513.753 518.055 522.356 526.658 530.959 535.261 539.562 543.864 550.666 554.967 559.269
+12 | 521.988 526.498 531.007 535.517 540.026 544.536 549.045 556.055 560.565 565.074 569.584
+13 | 544.430 549.262 554.094 558.925 563.757 571.089 575.920 580.752 585.584 590.415 595.247
+14 | 636.389 641.543 646.696 651.850 659.504 664.668 669.811 674.965 680.119 685.273 690.426
+15 | 690.292 698.483 704.173 709.864 715.554 721.245 726.936 732.626 738.317 744.007 749.698
+16 | 714.636 720.864 727.091 733.319 739.546 745.774 752.001 758.228 764.456 770.683 776.911
+17 | 766.406 773.170 779.934 786.699 793.463 800.227 806.991 813.756 820.520 827.284 834.049
+18 | 802.174 810.227 818.280 826.332 834.385 842.438 850.491 858.543 866.596 874.649 882.702
+19 | 920.418 930.081 939.744 949.408 959.071 968.734 978.397 988.061 997.724 1007.387 1017.050
+
+@grid table=6 pdf_page=189 jort_page=893 rot=90 basis=monthly effective=2010-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 6 — الأعوان الاداريون والفنيون الخالصون بالشهر — يقع العمل به بداية من 1 ماي 2010
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24+
+1 | 307.540 314.995 315.427 315.859 316.292 316.724 317.157 317.589 318.021 318.454 318.903
+2 | 326.590 327.056 327.521 327.987 328.453 328.918 329.384 329.849 330.315 330.781 332.397
+3 | 342.396 342.938 343.481 344.023 344.566 345.109 346.869 348.730 350.591 352.452 354.312
+4 | 354.995 355.612 356.229 357.872 359.981 362.090 364.199 366.308 368.417 370.526 375.135
+5 | 371.393 373.756 376.118 378.480 380.842 383.204 385.566 390.429 392.773 394.920 397.067
+6 | 393.100 395.570 398.008 400.509 405.478 407.948 410.417 412.887 415.356 417.826 420.295
+7 | 462.775 465.996 469.217 472.438 475.660 478.881 482.102 487.823 491.044 494.265 497.486
+8 | 492.933 497.189 500.721 504.254 507.787 511.320 514.853 518.386 521.919 525.452 528.984
+9 | 522.587 526.459 530.331 534.203 538.076 541.948 545.820 549.692 553.564 557.436 561.308
+10 | 532.459 536.545 540.632 544.719 548.806 552.892 556.979 561.066 565.153 569.240 575.826
+11 | 543.753 548.055 552.356 556.658 560.959 565.261 569.562 573.864 580.666 584.967 589.269
+12 | 553.988 558.498 563.007 567.517 572.026 576.536 581.045 588.055 592.565 597.074 601.584
+13 | 584.430 589.262 594.094 598.925 603.757 611.089 615.920 620.752 625.584 630.415 635.247
+14 | 681.389 686.543 691.696 696.850 704.504 709.668 714.811 719.965 725.119 730.273 735.426
+15 | 740.292 748.483 754.173 759.864 765.554 771.245 776.936 782.626 788.317 794.007 799.698
+16 | 769.636 775.864 782.091 788.319 794.546 800.774 807.001 813.228 819.456 825.683 831.911
+17 | 826.406 833.170 839.934 846.699 853.463 860.227 866.991 873.756 880.520 887.284 894.049
+18 | 867.174 875.227 883.280 891.332 899.385 907.438 915.491 923.543 931.596 939.649 947.702
+19 | 990.418 1000.081 1009.744 1019.408 1029.071 1038.734 1048.397 1058.061 1067.724 1077.387 1087.050
+
+
+@agreement sector=construction page_id=55 pdf=ar_2011_081.pdf instrument=avenant avenant=10 signed=2011-10-05 approved=2011-10-14 jort_no=81 jort_date=2011-10-25 lang=ar
+
+@grid table=1 pdf_page=54 jort_page=2442 basis=hourly effective=2011-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 1 — العملة العرضيين — يقع العمل به بداية من 1 ماي 2011
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+text: all
+cols: الأجر_بالساعة
+1;عامل عادي | 1.588
+2;عامل مختص | 1.655
+3;نصف عامل | 1.751
+4;عامل ذو كفاءة من الصنف الأول | 1.832
+5;عامل ذو كفاءة من الصنف الثاني | 1.920
+6;عامل ذو كفاءة عالية I | 2.029
+6;عامل ذو كفاءة عالية II | 2.175
+7;رئيس فريق درجة أولى | 2.330
+7;رئيس فريق درجة ثانية | 2.478
+7;رئيس فريق درجة ثالثة | 2.685
+
+@grid table=2 pdf_page=54 jort_page=2442 basis=monthly effective=2011-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 2 — الأعوان الاداريون والفنيون الخالصون بالشهر — يقع العمل به بداية من 1 ماي 2011
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+text: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24+
+1 | 323.948 331.402 331.835 332.267 332.699 333.132 333.564 333.997 334.429 334.862 335.311
+2 | 344.235 344.701 345.166 345.632 346.098 346.563 347.029 347.494 347.960 348.426 350.042
+3 | 361.026 361.568 362.111 362.654 363.197 363.739 365.500 367.360 369.221 371.082 372.943
+4 | 374.869 375.486 376.102 377.746 379.855 381.964 384.073 386.182 388.291 390.399 395.008
+5 | 392.587 394.950 397.312 399.674 402.036 404.398 406.760 411.623 413.967 416.114 418.261
+6 | 416.658 419.128 421.566 424.067 429.036 431.506 433.975 436.445 438.914 441.384 443.853
+7 | 488.500 491.721 494.942 498.163 501.384 504.605 507.827 513.548 516.769 519.990 523.211
+8 | 522.364 526.619 530.152 533.685 537.218 540.751 544.284 547.817 551.349 554.882 558.415
+9 | 554.473 558.345 562.217 566.089 569.961 573.833 577.705 581.577 585.449 589.321 593.193
+10 | 565.703 569.790 573.877 577.964 582.050 586.137 590.224 594.311 598.397 602.484 609.071
+11 | 579.704 584.005 588.307 592.608 596.910 601.211 605.513 609.814 616.616 620.917 625.219
+12 | 592.696 597.205 601.715 606.224 610.734 615.244 619.753 626.763 631.272 635.782 640.291
+13 | 634.766 639.597 644.429 649.261 654.092 661.424 666.256 671.087 675.919 680.750 685.582
+14 | 737.507 742.661 747.815 752.969 760.622 765.786 770.930 776.084 781.237 786.391 791.545
+15 | 802.998 811.188 816.879 822.569 828.260 833.951 839.641 845.332 851.022 856.713 862.403
+16 | 839.645 845.873 852.100 858.328 864.555 870.783 877.010 883.237 889.465 895.692 901.920
+17 | 903.114 909.878 916.642 923.406 930.171 936.935 943.699 950.464 957.228 963.992 970.756
+18 | 951.031 959.084 967.137 975.188 983.242 991.295 999.347 1007.400 1015.453 1023.506 1031.558
+19 | 1079.254 1088.917 1098.580 1108.244 1117.907 1127.570 1137.233 1146.897 1156.560 1166.223 1175.886
+
+@agreement sector=construction page_id=55 pdf=ar_2013_022.pdf instrument=avenant avenant=11 signed=2013-02-25 approved=2013-03-08 jort_no=22 jort_date=2013-03-15 lang=ar
+
+@grid table=1 pdf_page=11 jort_page=1043 basis=hourly effective=2012-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 1 — العملة العرضيين — يقع العمل به بداية من 1 ماي 2012
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+text: all
+cols: الأجر_بالساعة
+1;عامل عادي | 1.683
+2;عامل مختص | 1.754
+3;نصف عامل | 1.856
+4;عامل ذو كفاءة من الصنف الأول | 1.942
+5;عامل ذو كفاءة من الصنف الثاني | 2.035
+6;عامل ذو كفاءة عالية I | 2.151
+6;عامل ذو كفاءة عالية II | 2.306
+7;رئيس فريق درجة أولى | 2.470
+7;رئيس فريق درجة ثانية | 2.627
+7;رئيس فريق درجة ثالثة | 2.846
+
+@grid table=2 pdf_page=11 jort_page=1043 basis=monthly effective=2012-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 2 — الأعوان الاداريون والفنيون الخالصون بالشهر — يقع العمل به بداية من 1 ماي 2012
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+text: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24+
+1 | 343.385 350.839 351.271 351.704 352.136 352.569 353.001 353.434 353.866 354.299 354.748
+2 | 364.889 365.355 365.820 366.286 366.752 367.217 367.683 368.149 368.614 369.080 370.697
+3 | 382.688 383.230 383.773 384.315 384.858 385.401 387.161 389.022 390.883 392.744 394.604
+4 | 397.361 397.978 398.595 400.238 402.347 404.456 406.565 408.674 410.783 412.892 417.501
+5 | 416.143 418.505 420.867 423.229 425.591 427.954 430.316 435.178 437.522 439.669 441.817
+6 | 441.658 444.127 446.566 449.066 454.036 456.505 458.975 461.444 463.914 466.383 468.853
+7 | 517.810 521.031 524.252 527.473 530.694 533.915 537.137 542.858 546.079 549.300 552.521
+8 | 553.706 557.961 561.494 565.027 568.560 572.093 575.626 579.158 582.691 586.224 589.757
+9 | 587.741 591.613 595.485 599.357 603.229 607.101 610.973 614.845 618.717 622.590 626.462
+10 | 599.645 603.732 607.819 611.906 615.992 620.079 624.166 628.253 632.340 636.426 643.013
+11 | 614.486 618.787 623.089 627.390 631.692 635.994 640.295 644.597 651.398 655.700 660.001
+12 | 628.258 632.767 637.277 641.786 646.296 650.805 655.315 662.324 666.834 671.343 675.853
+13 | 672.852 677.683 682.515 687.347 692.178 699.510 704.341 709.173 714.005 718.836 723.668
+14 | 781.758 786.912 792.065 797.219 804.873 810.037 815.180 820.334 825.488 830.641 835.795
+15 | 851.177 859.368 865.059 870.749 876.440 882.130 887.821 893.512 899.202 904.893 910.583
+16 | 890.024 896.252 902.479 908.706 914.934 921.161 927.389 933.616 939.844 946.071 952.299
+17 | 957.300 964.065 970.829 977.593 984.357 991.122 997.886 1004.650 1011.415 1018.179 1024.943
+18 | 1008.093 1016.146 1024.198 1032.250 1040.304 1048.357 1056.409 1064.462 1072.515 1080.568 1088.620
+19 | 1144.009 1153.672 1163.336 1172.999 1182.662 1192.325 1201.989 1211.652 1221.315 1230.978 1240.642
+
+@agreement sector=construction page_id=55 pdf=ar_2014_090.pdf instrument=avenant avenant=12 signed=2014-10-10 approved=2014-10-27 jort_no=90 jort_date=2014-11-07 lang=ar
+
+
+# Read in an incomplete copy of the issue: the site dropped the connection, and the pages received were recovered.
+@grid table=1 pdf_page=14 jort_page=3120 basis=hourly effective=2014-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 1 — العملة العرضيين — يقع العمل به بداية من 1 ماي 2014
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+text: all
+cols: الأجر_بالساعة
+1;عامل عادي | 1.784
+2;عامل مختص | 1.860
+3;نصف عامل | 1.967
+4;عامل ذو كفاءة من الصنف الأول | 2.058
+5;عامل ذو كفاءة من الصنف الثاني | 2.157
+6;عامل ذو كفاءة عالية I | 2.280
+6;عامل ذو كفاءة عالية II | 2.444
+7;رئيس فريق درجة أولى | 2.618
+7;رئيس فريق درجة ثانية | 2.784
+7;رئيس فريق درجة ثالثة | 3.017
+
+@grid table=2 pdf_page=14 jort_page=3120 basis=monthly effective=2014-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 2 — الأعوان الاداريون والفنيون الخالصون بالشهر — يقع العمل به بداية من 1 ماي 2014
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+text: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24+
+1 | 363.988 371.442 371.874 372.307 372.739 373.172 373.604 374.037 374.469 374.902 375.351
+2 | 386.783 387.248 387.714 388.179 388.645 389.111 389.576 390.042 390.508 390.973 392.590
+3 | 405.649 406.191 406.734 407.277 407.819 408.362 410.123 411.983 413.844 415.705 417.566
+4 | 421.203 421.819 422.436 424.080 426.189 428.298 430.406 432.515 434.624 436.733 441.342
+5 | 441.111 443.473 445.836 448.198 450.560 452.922 455.284 460.146 462.490 464.638 466.785
+6 | 468.157 470.626 473.065 475.565 480.535 483.004 485.474 487.943 490.413 492.882 495.352
+7 | 548.879 552.100 555.321 558.542 561.763 564.984 568.205 573.926 577.147 580.368 583.590
+8 | 586.928 591.183 594.716 598.249 601.782 605.315 608.848 612.381 615.914 619.446 622.979
+9 | 623.006 626.878 630.750 634.622 638.494 642.366 646.238 650.110 653.982 657.854 661.726
+10 | 635.624 639.711 643.798 647.884 651.971 656.058 660.145 664.232 668.318 672.405 678.992
+11 | 651.355 655.657 659.958 664.260 668.561 672.863 677.164 681.466 688.267 692.569 696.870
+12 | 665.953 670.463 674.972 679.482 683.991 688.501 693.010 700.020 704.529 709.039 713.548
+13 | 713.223 718.054 722.886 727.718 732.549 739.881 744.713 749.544 754.376 759.207 764.039
+14 | 828.663 833.817 838.971 844.124 851.778 856.942 862.086 867.239 872.393 877.547 882.701
+15 | 902.248 910.439 916.129 921.820 927.510 933.201 938.892 944.582 950.273 955.963 961.654
+16 | 943.426 949.653 955.880 962.108 968.335 974.563 980.790 987.018 993.245 999.473 1005.700
+17 | 1014.738 1021.503 1028.267 1035.031 1041.795 1048.560 1055.324 1062.088 1068.853 1075.617 1082.381
+18 | 1068.579 1076.631 1084.684 1092.736 1100.789 1108.842 1116.895 1124.948 1133.000 1141.053 1149.106
+19 | 1212.650 1222.313 1231.976 1241.639 1251.303 1260.966 1270.629 1280.292 1289.956 1299.619 1309.282
+
+@agreement sector=construction page_id=55 pdf=ar_2016_037.pdf instrument=avenant avenant=13 signed=2016-04-13 approved=2016-05-02 jort_no=37 jort_date=2016-05-06 lang=ar
+
+@grid table=1 pdf_page=7 jort_page=1703 basis=hourly effective=2015-09-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 1 — العملة العرضيين — يقع العمل به بداية من 1 سبتمبر 2015
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: الأجر_بالساعة
+1;عامل عادي | 1.891
+2;عامل مختص | 1.971
+3;نصف عامل | 2.085
+4;عامل ذو كفاءة من الصنف الأول | 2.182
+5;عامل ذو كفاءة من الصنف الثاني | 2.286
+6;عامل ذو كفاءة عالية I | 2.417
+6;عامل ذو كفاءة عالية II | 2.591
+7;رئيس فريق درجة أولى | 2.775
+7;رئيس فريق درجة ثانية | 2.951
+7;رئيس فريق درجة ثالثة | 3.198
+
+@grid table=2 pdf_page=7 jort_page=1703 basis=monthly effective=2015-09-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 2 — الأعوان الاداريون والفنيون الخالصون بالشهر — يقع العمل به بداية من 1 سبتمبر 2015
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24+
+1 | 385.827 393.282 393.714 394.146 394.579 395.011 395.444 395.876 396.308 396.741 397.190
+2 | 409.990 410.455 410.921 411.386 411.852 412.318 412.783 413.249 413.715 414.180 415.797
+3 | 429.988 430.530 431.073 431.616 432.158 432.701 434.461 436.322 438.183 440.044 441.905
+4 | 446.475 447.092 447.708 449.352 451.461 453.570 455.679 457.788 459.897 462.005 466.614
+5 | 467.578 469.940 472.302 474.664 477.027 479.389 481.751 486.613 488.957 491.104 493.252
+6 | 496.246 498.716 501.154 503.655 508.624 511.094 513.563 516.033 518.502 520.972 523.441
+7 | 581.811 585.032 588.254 591.475 594.696 597.917 601.138 606.859 610.080 613.301 616.522
+8 | 622.144 626.399 629.932 633.465 636.998 640.531 644.064 647.596 651.129 654.662 658.195
+9 | 660.386 664.258 668.130 672.002 675.874 679.746 683.618 687.490 691.362 695.234 699.106
+10 | 673.762 677.848 681.935 686.022 690.109 694.195 698.282 702.369 706.456 710.543 717.129
+11 | 690.436 694.738 699.039 703.341 707.642 711.944 716.246 720.547 727.349 731.650 735.952
+12 | 705.910 710.420 714.929 719.439 723.948 728.458 732.967 739.977 744.486 748.996 753.506
+13 | 756.016 760.848 765.679 770.511 775.343 782.674 787.506 792.338 797.169 802.001 806.832
+14 | 878.383 883.537 888.691 893.844 901.498 906.662 911.805 916.959 922.113 927.267 932.420
+15 | 956.383 964.574 970.264 975.955 981.645 987.336 993.027 998.717 1004.408 1010.098 1015.789
+16 | 1000.031 1006.259 1012.486 1018.713 1024.941 1031.168 1037.396 1043.623 1049.851 1056.078 1062.305
+17 | 1075.623 1082.387 1089.151 1095.916 1102.680 1109.444 1116.208 1122.973 1129.737 1136.501 1143.266
+18 | 1132.693 1140.746 1148.799 1156.850 1164.904 1172.957 1181.010 1189.062 1197.115 1205.168 1213.221
+19 | 1285.409 1295.072 1304.735 1314.398 1324.062 1333.725 1343.388 1353.051 1362.715 1372.378 1382.041
+
+@agreement sector=construction page_id=55 pdf=ar_2017_072.pdf instrument=avenant avenant=14 signed=2017-07-11 approved=2017-08-30 jort_no=72 jort_date=2017-09-08 lang=ar
+
+@grid table=1 pdf_page=50 jort_page=3034 basis=hourly effective=2016-08-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 1 — العملة العرضيين — يقع العمل به بداية من 01 أوت 2016
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: الأجر_بالساعة
+1;عامل عادي | 2.004
+2;عامل مختص | 2.089
+3;نصف عامل | 2.210
+4;عامل ذو كفاءة من الصنف الأول | 2.312
+5;عامل ذو كفاءة من الصنف الثاني | 2.424
+6;عامل ذو كفاءة عالية I | 2.562
+6;عامل ذو كفاءة عالية II | 2.746
+7;رئيس فريق درجة أولى | 2.942
+7;رئيس فريق درجة ثانية | 3.128
+7;رئيس فريق درجة ثالثة | 3.390
+
+@grid table=3 pdf_page=51 jort_page=3035 basis=hourly effective=2017-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 3 — العملة العرضيين — يقع العمل به بداية من 01 ماي 2017
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: الأجر_بالساعة
+1;عامل عادي | 2.125
+2;عامل مختص | 2.215
+3;نصف عامل | 2.343
+4;عامل ذو كفاءة من الصنف الأول | 2.451
+5;عامل ذو كفاءة من الصنف الثاني | 2.569
+6;عامل ذو كفاءة عالية I | 2.715
+6;عامل ذو كفاءة عالية II | 2.911
+7;رئيس فريق درجة أولى | 3.118
+7;رئيس فريق درجة ثانية | 3.316
+7;رئيس فريق درجة ثالثة | 3.593
+
+@grid table=2 pdf_page=50 jort_page=3034 basis=monthly effective=2016-08-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 2 — الأعوان الاداريون والفنيون الخالصون بالشهر — يقع العمل به بداية من 01 أوت 2016
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24+
+1 | 408.977 416.431 416.863 417.296 417.728 418.161 418.593 419.026 419.458 419.891 420.340
+2 | 434.589 435.055 435.520 435.986 436.451 436.917 437.383 437.848 438.314 438.780 440.396
+3 | 455.787 456.329 456.872 457.415 457.958 458.500 460.261 462.122 463.982 465.843 467.704
+4 | 473.263 473.880 474.497 476.140 478.249 480.358 482.467 484.576 486.685 488.794 493.403
+5 | 495.632 497.995 500.357 502.719 505.081 507.443 509.806 514.668 517.012 519.159 521.307
+6 | 526.021 528.491 530.929 533.430 538.399 540.869 543.338 545.808 548.277 550.747 553.216
+7 | 616.720 619.941 623.162 626.383 629.604 632.825 636.047 641.768 644.989 648.210 651.431
+8 | 659.472 663.728 667.261 670.794 674.326 677.859 681.392 684.925 688.458 691.991 695.524
+9 | 700.009 703.881 707.753 711.625 715.497 719.369 723.241 727.113 730.985 734.857 738.729
+10 | 714.187 718.274 722.361 726.448 730.534 734.621 738.708 742.795 746.881 750.968 757.555
+11 | 731.863 736.164 740.466 744.767 749.069 753.370 757.672 761.973 768.775 773.076 777.378
+12 | 748.265 752.774 757.284 761.794 766.303 770.813 775.322 782.332 786.841 791.351 795.860
+13 | 801.377 806.209 811.040 815.872 820.704 828.035 832.867 837.699 842.530 847.362 852.193
+14 | 931.086 936.240 941.393 946.547 954.201 959.365 964.508 969.662 974.816 979.970 985.123
+15 | 1013.766 1021.957 1027.647 1033.338 1039.028 1044.719 1050.410 1056.100 1061.791 1067.481 1073.172
+16 | 1060.033 1066.260 1072.488 1078.715 1084.943 1091.170 1097.398 1103.625 1109.852 1116.080 1122.307
+17 | 1140.160 1146.924 1153.689 1160.453 1167.217 1173.981 1180.746 1187.510 1194.274 1201.039 1207.803
+18 | 1200.655 1208.708 1216.760 1224.812 1232.866 1240.919 1248.971 1257.024 1265.077 1273.129 1281.182
+19 | 1362.533 1372.196 1381.860 1391.523 1401.186 1410.849 1420.513 1430.176 1439.839 1449.502 1459.166
+
+@grid table=4 pdf_page=51 jort_page=3035 basis=monthly effective=2017-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 4 — الأعوان الاداريون والفنيون الخالصون بالشهر — يقع العمل به بداية من 01 ماي 2017
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24+
+1 | 433.515 440.970 441.402 441.834 442.267 442.699 443.132 443.564 443.997 444.429 444.879
+2 | 460.664 461.130 461.595 462.061 462.527 462.992 463.458 463.924 464.389 464.855 466.472
+3 | 483.134 483.676 484.219 484.762 485.305 485.848 487.608 489.469 491.330 493.190 495.051
+4 | 501.659 502.276 502.893 504.536 506.645 508.754 510.863 512.972 515.081 517.190 521.799
+5 | 525.370 527.733 530.095 532.457 534.819 537.181 539.544 544.406 546.750 548.897 551.044
+6 | 557.582 560.052 562.490 564.991 569.960 572.430 574.899 577.369 579.838 582.308 584.777
+7 | 653.723 656.944 660.165 663.386 666.608 669.829 673.050 678.771 681.992 685.213 688.434
+8 | 699.041 703.296 706.829 710.362 713.895 717.428 720.960 724.493 728.026 731.559 735.092
+9 | 742.010 745.882 749.754 753.626 757.498 761.370 765.242 769.114 772.986 776.858 780.730
+10 | 757.038 761.125 765.212 769.299 773.386 777.472 781.559 785.646 789.733 793.820 800.406
+11 | 775.774 780.076 784.377 788.679 792.980 797.282 801.583 805.885 812.686 816.988 821.290
+12 | 793.161 797.670 802.180 806.689 811.199 815.708 820.218 827.227 831.737 836.247 840.756
+13 | 849.460 854.291 859.123 863.955 868.786 876.118 880.950 885.781 890.613 895.444 900.276
+14 | 986.951 992.105 997.259 1002.412 1010.066 1015.230 1020.374 1025.527 1030.681 1035.835 1040.989
+15 | 1074.592 1082.783 1088.473 1094.164 1099.854 1105.545 1111.235 1116.926 1122.617 1128.307 1133.998
+16 | 1123.635 1129.862 1136.090 1142.317 1148.545 1154.772 1161.000 1167.227 1173.454 1179.682 1185.909
+17 | 1208.570 1215.334 1222.098 1228.862 1235.627 1242.391 1249.155 1255.920 1262.684 1269.448 1276.212
+18 | 1272.694 1280.747 1288.800 1296.851 1304.905 1312.958 1321.011 1329.063 1337.116 1345.169 1353.221
+19 | 1444.285 1453.948 1463.612 1473.275 1482.938 1492.601 1502.265 1511.928 1521.591 1531.254 1540.918
+
+@agreement sector=construction page_id=55 pdf=ar_2019_004.pdf instrument=avenant avenant=15 signed=2018-11-26 approved=2018-12-17 jort_no=4 jort_date=2019-01-11 lang=ar
+
+
+# Read in an incomplete copy of the issue: the site dropped the connection, and the pages received were recovered.
+@grid table=1 pdf_page=33 jort_page=121 basis=hourly effective=2018-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 1 — العملة العرضيين — يقع العمل به بداية من 01 ماي 2018
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: الأجر_بالساعة
+1;عامل عادي | 2.263
+2;عامل مختص | 2.359
+3;نصف عامل | 2.495
+4;عامل ذو كفاءة من الصنف الأول | 2.611
+5;عامل ذو كفاءة من الصنف الثاني | 2.736
+6;عامل ذو كفاءة عالية I | 2.892
+6;عامل ذو كفاءة عالية II | 3.100
+7;رئيس فريق درجة أولى | 3.321
+7;رئيس فريق درجة ثانية | 3.532
+7;رئيس فريق درجة ثالثة | 3.827
+
+@grid table=3 pdf_page=34 jort_page=122 basis=hourly effective=2019-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 3 — العملة العرضيين — يقع العمل به بداية من 01 ماي 2019
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: الأجر_بالساعة
+1;عامل عادي | 2.410
+2;عامل مختص | 2.512
+3;نصف عامل | 2.657
+4;عامل ذو كفاءة من الصنف الأول | 2.780
+5;عامل ذو كفاءة من الصنف الثاني | 2.914
+6;عامل ذو كفاءة عالية I | 3.080
+6;عامل ذو كفاءة عالية II | 3.302
+7;رئيس فريق درجة أولى | 3.537
+7;رئيس فريق درجة ثانية | 3.761
+7;رئيس فريق درجة ثالثة | 4.076
+
+@grid table=2 pdf_page=33 jort_page=121 basis=monthly effective=2018-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 2 — الأعوان الاداريون والفنيون الخالصون بالشهر — يقع العمل به بداية من 01 ماي 2018
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24+
+1 | 461.694 469.148 469.580 470.013 470.445 470.878 471.310 471.743 472.175 472.608 473.057
+2 | 490.607 491.073 491.539 492.004 492.470 492.936 493.401 493.867 494.332 494.798 496.415
+3 | 514.538 515.080 515.623 516.166 516.709 517.251 519.012 520.872 522.733 524.594 526.455
+4 | 534.267 534.884 535.501 537.144 539.253 541.362 543.471 545.580 547.689 549.798 554.406
+5 | 559.519 561.882 564.244 566.606 568.968 571.330 573.693 578.555 580.899 583.046 585.194
+6 | 593.825 596.295 598.733 601.234 606.203 608.673 611.142 613.612 616.081 618.551 621.020
+7 | 696.215 699.436 702.657 705.879 709.100 712.321 715.542 721.263 724.484 727.705 730.926
+8 | 744.478 748.734 752.267 755.799 759.332 762.865 766.398 769.931 773.464 776.997 780.530
+9 | 790.240 794.112 797.984 801.856 805.728 809.600 813.472 817.345 821.217 825.089 828.961
+10 | 806.246 810.333 814.420 818.506 822.593 826.680 830.767 834.853 838.940 843.027 849.614
+11 | 826.200 830.501 834.803 839.104 843.406 847.707 852.009 856.310 863.112 867.413 871.715
+12 | 844.716 849.226 853.735 858.245 862.754 867.264 871.773 878.783 883.292 887.802 892.312
+13 | 904.675 909.506 914.338 919.170 924.001 931.333 936.164 940.996 945.828 950.659 955.491
+14 | 1051.103 1056.257 1061.410 1066.564 1074.218 1079.382 1084.525 1089.679 1094.833 1099.987 1105.140
+15 | 1144.440 1152.631 1158.322 1164.012 1169.703 1175.393 1181.084 1186.775 1192.465 1198.156 1203.846
+16 | 1196.671 1202.899 1209.126 1215.354 1221.581 1227.808 1234.036 1240.263 1246.491 1252.718 1258.946
+17 | 1287.127 1293.891 1300.655 1307.419 1314.184 1320.948 1327.712 1334.477 1341.241 1348.005 1354.769
+18 | 1355.419 1363.472 1371.525 1379.576 1387.630 1395.683 1403.736 1411.788 1419.841 1427.894 1435.947
+19 | 1538.164 1547.827 1557.490 1567.153 1576.817 1586.480 1596.143 1605.806 1615.470 1625.133 1634.796
+
+@grid table=4 pdf_page=34 jort_page=122 basis=monthly effective=2019-05-01
+title: الاتفاقية المشتركة القطاعية للبناء والأشغال العامة — جدول أجور عدد 4 — الأعوان الاداريون والفنيون الخالصون بالشهر — يقع العمل به بداية من 01 ماي 2019
+note: ملاحظة: تتضمن الأجور المضبوطة بهذا الجدول المنحة التكميلية المؤقتة المحدثة بالأمر عدد 437 لسنة 1981 المؤرخ في 7 أفريل 1981 والمرفع فيها بالأمر عدد 501 لسنة 1982 المؤرخ في 16 مارس 1982
+img: all
+cols: 1 2 3 4 5 6 7 8 9 10 11
+seniority: 0-2 | 2-4 | 4-6 | 6-8 | 8-10 | 10-12 | 12-15 | 15-18 | 18-21 | 21-24 | 24+
+1 | 491.704 499.158 499.591 500.023 500.455 500.888 501.320 501.753 502.185 502.618 503.067
+2 | 522.497 522.963 523.428 523.894 524.359 524.825 525.291 525.756 526.222 526.688 528.304
+3 | 547.983 548.525 549.068 549.611 550.154 550.696 552.457 554.317 556.178 558.039 559.900
+4 | 568.994 569.611 570.228 571.871 573.980 576.089 578.198 580.307 582.416 584.525 589.134
+5 | 595.888 598.251 600.613 602.975 605.337 607.699 610.061 614.924 617.268 619.415 621.562
+6 | 632.424 634.893 637.332 639.832 644.802 647.271 649.741 652.210 654.680 657.149 659.619
+7 | 741.469 744.690 747.911 751.132 754.354 757.575 760.796 766.517 769.738 772.959 776.180
+8 | 792.869 797.125 800.658 804.191 807.723 811.256 814.789 818.322 821.855 825.388 828.921
+9 | 841.606 845.478 849.350 853.222 857.094 860.966 864.838 868.710 872.582 876.454 880.326
+10 | 858.652 862.739 866.825 870.912 874.999 879.086 883.173 887.259 891.346 895.433 902.020
+11 | 879.903 884.204 888.506 892.807 897.109 901.410 905.712 910.013 916.815 921.116 925.418
+12 | 899.623 904.132 908.642 913.151 917.661 922.170 926.680 933.690 938.199 942.709 947.218
+13 | 963.478 968.310 973.142 977.973 982.805 990.137 994.968 999.800 1004.632 1009.463 1014.295
+14 | 1119.425 1124.578 1129.732 1134.886 1142.540 1147.704 1152.847 1158.001 1163.155 1168.308 1173.462
+15 | 1218.829 1227.020 1232.710 1238.401 1244.091 1249.782 1255.473 1261.163 1266.854 1272.544 1278.235
+16 | 1274.455 1280.682 1286.910 1293.137 1299.365 1305.592 1311.819 1318.047 1324.274 1330.502 1336.729
+17 | 1370.790 1377.554 1384.318 1391.083 1397.847 1404.611 1411.376 1418.140 1424.904 1431.668 1438.433
+18 | 1443.522 1451.574 1459.627 1467.679 1475.732 1483.785 1491.838 1499.891 1507.943 1515.996 1524.049
+19 | 1638.144 1647.807 1657.471 1667.134 1676.797 1686.461 1696.124 1705.787 1715.450 1725.114 1734.777
