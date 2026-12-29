@@ -485,7 +485,7 @@ of workers are self-employed and the adjusted share there says little.
 
 **Figures** (`figures/`): `sector_1` to `sector_4` and `pay_vs_productivity` (`pay_productivity.py`), `wages_vs_inflation`, `wage_inequality`,
 `structural_shifts`, and `bargaining/` (six black-and-white plots on bargaining and inequality, by `bargaining.py`)
-and `patterns/` (eight more on the shape of inequality, by `patterns.py`; `household_gini.csv` is the World Bank series used for comparison). They use the shipped Parquet tables. `structural_breaks.py` prints the dates of the breaks, with their tests.
+`grids/` (eight on the wage grids themselves: categories, seniority steps, kind of raise, by `grids.py`), and `patterns/` (eight on the shape of inequality, by `patterns.py`; `household_gini.csv` is the World Bank series used for comparison). They use the shipped Parquet tables. `structural_breaks.py` prints the dates of the breaks, with their tests.
 
 ## Output tables
 
