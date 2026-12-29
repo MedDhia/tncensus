@@ -113,7 +113,7 @@ plot("44_method_finds_2008", "44. The same method does find a break, in 2008", "
 
 q = lh.drop(index="construction")
 plot("46_without_construction", "46. Without construction, low pay slips just behind its trend", "Low minus high categories (%)", [(None, no_trend(q))],
-     f"Plot 39 without construction, whose effect is by far the largest. {NT}{len(q)} sectors.", lim=(-3.2, 2.2))
+     f"Plot 39 without construction. {NT}{len(q)} sectors.", lim=(-3.2, 2.2))
 
 # 45: one estimate per sector
 v = no_trend(lh)[2015].sort_values()
