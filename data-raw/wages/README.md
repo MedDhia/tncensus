@@ -82,6 +82,7 @@ values were obtained; `pdf_file` and `pdf_page` in the tables say where each one
 | `export_tables.py`, `tables/` | The same ten tables as plain CSV, with `tables/codebook.csv`, which describes every column |
 | `allowance_text_check.csv` | For the amounts of digital PDFs: is the amount in the text of its page? |
 | `agreement_parties.csv` | Who signed each agreement since 1989 (UGTT, UTICA, and their rivals CONECT, UTT, CGTT), and the central UGTT-UTICA accord it cites. 635 of 682 could be read; 20 of the agreements after 2011, drawn at random, all match the page image |
+| `ugtt_federations.csv` | The UGTT federation that signs for each of the 38 sectors followed from 2003 to 2018, read in the signature blocks of 2009-2013. Federations that changed their name keep one label |
 | `from_pdf/` | How these inputs were read from their PDFs, once. Not part of the build |
 
 ## How the grids are checked
@@ -492,7 +493,7 @@ spending, and its 2015 value (32.8) neither INS figure for total spending (36.5)
 of the labour share against 65 countries from `labour_share_by_country.csv`), and `revolution_grids/` (eight on the same question inside the wage grids, by
 `revolution_grids.py`: rows and steps of one grid, last round before against first round after, placebo rounds, exposure to low pay) and
 `event_study/` (nine event-study plots of the same cells, with and without the earlier trend, by `event_study.py`), and `bargaining_table/` (two on
-who signs and on the central accords, by `bargaining_table.py`, and two on the raise of 2011 as a copy of that of 2008, by `copy_of_2008.py`). They use the shipped Parquet tables. `structural_breaks.py` prints the dates of the breaks, with their tests.
+who signs and on the central accords, by `bargaining_table.py`, and two on the raise of 2011 as a copy of that of 2008, by `copy_of_2008.py`). `cells_2008_2011.py` writes the raises of each followed cell, with its federation, for the regressions of the paper. They use the shipped Parquet tables. `structural_breaks.py` prints the dates of the breaks, with their tests.
 
 ## Output tables
 
