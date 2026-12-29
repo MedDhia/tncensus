@@ -483,8 +483,8 @@ of workers are self-employed and the adjusted share there says little.
 - `agreed_entry_wage_index` follows jobs present in both 2019 and the year. Food, for example, has no agreed wage in tobacco; finance is insurance alone.
 - A labour share says how income is split, not whether workers are paid their marginal product: that needs data on firms.
 
-**Figures** (`figures/`): `sector_1` to `sector_4` and `pay_vs_productivity` (`pay_productivity.py`), `wages_vs_inflation`, `wage_inequality` and
-`structural_shifts`. They use the shipped Parquet tables. `structural_breaks.py` prints the dates of the breaks, with their tests.
+**Figures** (`figures/`): `sector_1` to `sector_4` and `pay_vs_productivity` (`pay_productivity.py`), `wages_vs_inflation`, `wage_inequality`,
+`structural_shifts`, and `bargaining/` (six black-and-white plots on bargaining and inequality, by `bargaining.py`). They use the shipped Parquet tables. `structural_breaks.py` prints the dates of the breaks, with their tests.
 
 ## Output tables
 
