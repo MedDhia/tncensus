@@ -81,7 +81,8 @@ values were obtained; `pdf_file` and `pdf_page` in the tables say where each one
 | `build.py` | Writes the ten Parquet files, then the CSV files |
 | `export_tables.py`, `tables/` | The same ten tables as plain CSV, with `tables/codebook.csv`, which describes every column |
 | `allowance_text_check.csv` | For the amounts of digital PDFs: is the amount in the text of its page? |
-| `from_pdf/` | How the last three inputs were read from their PDFs, once. Not part of the build |
+| `agreement_parties.csv` | Who signed each agreement since 1989 (UGTT, UTICA, and their rivals CONECT, UTT, CGTT), and the central UGTT-UTICA accord it cites. 635 of 682 could be read; 20 of the agreements after 2011, drawn at random, all match the page image |
+| `from_pdf/` | How these inputs were read from their PDFs, once. Not part of the build |
 
 ## How the grids are checked
 
@@ -490,7 +491,8 @@ the World Bank series is not used: its 2005 value (37.7) is the INS index of con
 spending, and its 2015 value (32.8) neither INS figure for total spending (36.5), so its fall of 5.7 points in 2010-2015 is 2.0 on one INS definition), and `revolution/` (seven on the years around 2011, by `revolution.py`: trend projection, placebo years, event study, and a synthetic control
 of the labour share against 65 countries from `labour_share_by_country.csv`), and `revolution_grids/` (eight on the same question inside the wage grids, by
 `revolution_grids.py`: rows and steps of one grid, last round before against first round after, placebo rounds, exposure to low pay) and
-`event_study/` (nine event-study plots of the same cells, with and without the earlier trend, by `event_study.py`). They use the shipped Parquet tables. `structural_breaks.py` prints the dates of the breaks, with their tests.
+`event_study/` (nine event-study plots of the same cells, with and without the earlier trend, by `event_study.py`), and `bargaining_table/` (two on
+who signs and on the central accords, by `bargaining_table.py`). They use the shipped Parquet tables. `structural_breaks.py` prints the dates of the breaks, with their tests.
 
 ## Output tables
 
