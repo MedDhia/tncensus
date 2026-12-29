@@ -489,7 +489,8 @@ of workers are self-employed and the adjusted share there says little.
 the World Bank series is not used: its 2005 value (37.7) is the INS index of consumption, its 2010 value (38.5) that of total
 spending, and its 2015 value (32.8) neither INS figure for total spending (36.5), so its fall of 5.7 points in 2010-2015 is 2.0 on one INS definition), and `revolution/` (seven on the years around 2011, by `revolution.py`: trend projection, placebo years, event study, and a synthetic control
 of the labour share against 65 countries from `labour_share_by_country.csv`), and `revolution_grids/` (eight on the same question inside the wage grids, by
-`revolution_grids.py`: rows and steps of one grid, last round before against first round after, placebo rounds, exposure to low pay). They use the shipped Parquet tables. `structural_breaks.py` prints the dates of the breaks, with their tests.
+`revolution_grids.py`: rows and steps of one grid, last round before against first round after, placebo rounds, exposure to low pay) and
+`event_study/` (nine event-study plots of the same cells, with and without the earlier trend, by `event_study.py`). They use the shipped Parquet tables. `structural_breaks.py` prints the dates of the breaks, with their tests.
 
 ## Output tables
 
