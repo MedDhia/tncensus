@@ -141,9 +141,9 @@ save(f, "13_ranking", f"Rank correlation {k[1976].corr(k[2024]):.2f}. Dashed lin
 
 # 14
 h = pd.read_csv("data-raw/wages/figures/household_gini.csv").set_index("year").gini
-f, a = new("14. Inequality between households fell too, mostly after 2010", "Gini index (0 = equality)")
+f, a = new("14. Inequality between households fell slowly after 2005", "Gini index (0 = equality)")
 a.plot(h.index, h, K, marker="o", ms=6)
 for y, v in h.items():
     a.annotate(f"{v:.1f}", (y, v), xytext=(0, 9), textcoords="offset points", ha="center")
 a.set(ylim=(0, 50), xticks=list(h.index))
-save(f, "14_households", "All households, survey years only. Based on what households spend, not on wages.\nSource: World Bank, from the INS household survey.")
+save(f, "14_households", "All households, survey years only. Based on total spending, not on wages. World Bank figures mix definitions, so they\nare not used. Source: INS household surveys (2012 report for 2000–10, 2021 release for 2015–21).")
